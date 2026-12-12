@@ -3650,6 +3650,10 @@
       "at": "2026-12-11T06:52:23Z",
       "sha": "d3e5920"
     },
+    "roman-carina-orion-trapezium-quadruple-search-null/all-public-roman-fields": {
+      "at": "2026-12-12T21:09:43Z",
+      "sha": "2282d01"
+    },
     "roman-commissioning-close-quasar-pair-search-null/controls-corrected": {
       "at": "2026-12-12T05:56:49Z",
       "sha": "36bf7f0"
@@ -4051,6 +4055,9 @@
       "findings/followups/roman-1083-tnos-mpc-2026-12-10/assets/second-batch/PBR312_pixcheck.webp",
       "findings/followups/roman-1083-tnos-mpc-2026-12-10/assets/second-batch/PBR327_pixcheck.webp",
       "findings/followups/roman-1083-tnos-mpc-2026-12-10/assets/second-batch/PBR603_pixcheck.webp"
+    ],
+    "roman-carina-orion-trapezium-quadruple-search-null/all-public-roman-fields": [
+      "findings/followups/roman-carina-orion-trapezium-quadruple-search-null/assets/all-public-roman-fields/real_vs_controls.webp"
     ],
     "roman-commissioning-close-quasar-pair-search-null/warm-pixel-companion-variability": [
       "findings/followups/roman-commissioning-close-quasar-pair-search-null/assets/warm-pixel-companion-variability/f24_00425_wfi01_vs_wfi10.png"

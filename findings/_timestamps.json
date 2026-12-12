@@ -1304,6 +1304,10 @@
       "at": "2026-12-11T09:51:09Z",
       "sha": "bc11ac0"
     },
+    "jwst-cosmos3d-three-nircam-transients": {
+      "at": "2026-12-12T23:08:49Z",
+      "sha": "7f1b019"
+    },
     "jwst-hst-54-planet-bvoc-refutation": {
       "at": "2026-12-09T18:32:35Z",
       "sha": "9f43bb3"

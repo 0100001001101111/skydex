@@ -3082,6 +3082,10 @@
       "at": "2026-12-11T06:53:08Z",
       "sha": "71fed35"
     },
+    "euclid-dr1-j1020-6928-radio-dual-qso/vlass-sir-gate6-self-audit": {
+      "at": "2026-12-12T23:20:16Z",
+      "sha": "7c63faa"
+    },
     "euclid-dr1-lens-candidates/star-contamination-check": {
       "at": "2026-12-11T02:52:13Z",
       "sha": "af5ed95"
@@ -4107,6 +4111,9 @@
     ],
     "els25a/vst-omegacam-2017": [
       "findings/followups/els25a/assets/vst-omegacam-2017/vst_detection.png"
+    ],
+    "euclid-dr1-j1020-6928-radio-dual-qso/vlass-sir-gate6-self-audit": [
+      "findings/followups/euclid-dr1-j1020-6928-radio-dual-qso/assets/vlass-sir-gate6-self-audit/j1020_vlass_sir_audit.webp"
     ],
     "gaia-dr4-3788606324138190848-eclipse-period/paradigma-candidates-check": [
       "findings/followups/gaia-dr4-3788606324138190848-eclipse-period/assets/paradigma-candidates-check/figure.jpg"

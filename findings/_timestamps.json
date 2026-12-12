@@ -3210,6 +3210,10 @@
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
     },
+    "gaia-dr4-bh-5256805503783961472/gaia-dr4-5256805503783961472-mass-rv-sensitivity": {
+      "at": "2026-12-12T21:33:09Z",
+      "sha": "2dc3790"
+    },
     "gaia-dr4-class3-dark-companions/dr4-dark-companion-scorecard-1544909842430404480": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -4041,6 +4045,10 @@
     ],
     "gaia-dr4-astrometric-eclipses/hd-18947-oscillations": [
       "findings/followups/gaia-dr4-astrometric-eclipses/assets/hd-18947-oscillations/seismo.webp"
+    ],
+    "gaia-dr4-bh-5256805503783961472/gaia-dr4-5256805503783961472-mass-rv-sensitivity": [
+      "findings/followups/gaia-dr4-bh-5256805503783961472/assets/gaia-dr4-5256805503783961472-mass-rv-sensitivity/cutout.webp",
+      "findings/followups/gaia-dr4-bh-5256805503783961472/assets/gaia-dr4-5256805503783961472-mass-rv-sensitivity/hero.webp"
     ],
     "gaia-dr4-disk-collapse-4153472/poss-plates": [
       "findings/followups/gaia-dr4-disk-collapse-4153472/assets/poss-plates/poss_plates.png"

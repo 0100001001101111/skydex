@@ -2052,6 +2052,10 @@
       "at": "2026-12-11T23:32:04Z",
       "sha": "3fcfac3"
     },
+    "roman-lmc-young-cluster-search-limits": {
+      "at": "2026-12-12T21:22:14Z",
+      "sha": "ebd3afc"
+    },
     "roman-m13-hot-jupiter-occurrence-limit": {
       "at": "2026-12-12T00:24:25Z",
       "sha": "490281b"

@@ -2930,6 +2930,10 @@
       "at": "2026-12-12T06:29:58Z",
       "sha": "71d3f38"
     },
+    "elg-27-j053005/elg-27-period-degeneracy": {
+      "at": "2026-12-12T21:26:50Z",
+      "sha": "36b1310"
+    },
     "elg-5-j120432/dyson-atlas-wise-photometry": {
       "at": "2026-12-12T19:36:32Z",
       "sha": "e8ff0a4"
@@ -3991,6 +3995,10 @@
     ],
     "elg-1-j155337/dyson-atlas-wise-photometry": [
       "findings/followups/elg-1-j155337/assets/dyson-atlas-wise-photometry/residuals.png"
+    ],
+    "elg-27-j053005/elg-27-period-degeneracy": [
+      "findings/followups/elg-27-j053005/assets/elg-27-period-degeneracy/cutout.webp",
+      "findings/followups/elg-27-j053005/assets/elg-27-period-degeneracy/hero.webp"
     ],
     "elg-5-j120432/dyson-atlas-wise-photometry": [
       "findings/followups/elg-5-j120432/assets/dyson-atlas-wise-photometry/residuals.png"

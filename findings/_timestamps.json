@@ -1652,6 +1652,10 @@
       "at": "2026-12-12T12:51:04Z",
       "sha": "bf31dc2"
     },
+    "roman-commissioning-known-cluster-luminosity-functions": {
+      "at": "2026-12-12T21:06:03Z",
+      "sha": "6dfa47d"
+    },
     "roman-commissioning-lmc-shell-search-limits": {
       "at": "2026-12-12T13:05:20Z",
       "sha": "5ca293b"
@@ -2031,6 +2035,10 @@
     "roman-pfac-t-dwarf-candidates": {
       "at": "2026-12-11T04:16:53Z",
       "sha": "cd75b31"
+    },
+    "roman-ps1-kepler-field-faint-proper-motion-candidates": {
+      "at": "2026-12-12T21:05:59Z",
+      "sha": "3877aa5"
     },
     "roman-short-occultation-dip-search-limits": {
       "at": "2026-12-12T09:29:08Z",

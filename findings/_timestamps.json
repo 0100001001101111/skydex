@@ -1580,6 +1580,10 @@
       "at": "2026-12-12T21:10:38Z",
       "sha": "7db6a64"
     },
+    "roman-1054-sagittarius-tracks-j1744307": {
+      "at": "2026-12-12T21:16:31Z",
+      "sha": "44c8b3d"
+    },
     "roman-1061-abell3128-dropouts": {
       "at": "2026-12-11T16:09:18Z",
       "sha": "f604d2c"
@@ -1751,6 +1755,10 @@
     "roman-commissioning-red-extended-galaxy-search-limits": {
       "at": "2026-12-12T21:02:43Z",
       "sha": "c1782b2"
+    },
+    "roman-commissioning-release-coverage-audit": {
+      "at": "2026-12-12T21:16:37Z",
+      "sha": "19508dc"
     },
     "roman-commissioning-stellar-flare-candidates": {
       "at": "2026-12-12T05:02:13Z",

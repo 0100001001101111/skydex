@@ -1960,6 +1960,10 @@
       "at": "2026-12-11T01:42:48Z",
       "sha": "e95911d"
     },
+    "roman-lmc-completeness-vs-crowding-limits": {
+      "at": "2026-12-12T21:19:25Z",
+      "sha": "bf7d2f2"
+    },
     "roman-lmc-grism-emission-line-search-limits": {
       "at": "2026-12-12T13:57:09Z",
       "sha": "a68ad36"

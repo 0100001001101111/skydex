@@ -1972,6 +1972,10 @@
       "at": "2026-12-12T18:05:41Z",
       "sha": "817db3f"
     },
+    "roman-lmc-old-cluster-search-limits": {
+      "at": "2026-12-12T21:08:28Z",
+      "sha": "1fed260"
+    },
     "roman-lmc-short-brightening-event-search": {
       "at": "2026-12-12T15:17:38Z",
       "sha": "fa8594b"

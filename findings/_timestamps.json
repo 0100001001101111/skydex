@@ -1576,6 +1576,10 @@
       "at": "2026-12-12T13:33:06Z",
       "sha": "ff29709"
     },
+    "roman-1086-j2051152-194154": {
+      "at": "2026-12-12T21:03:58Z",
+      "sha": "980b748"
+    },
     "roman-1092-stare-variables": {
       "at": "2026-12-10T23:29:16Z",
       "sha": "3c8fbe8"
@@ -3726,6 +3730,10 @@
       "at": "2026-12-12T09:24:27Z",
       "sha": "6b1ed90"
     },
+    "roman-white-dwarf-infrared-excess-search/j1346-ztf-eclipses": {
+      "at": "2026-12-12T21:03:53Z",
+      "sha": "c46c6e1"
+    },
     "rubin-dp2-four-large-tnos/gout-jwu001": {
       "at": "2026-12-12T13:21:21Z",
       "sha": "3a1770d"
@@ -4045,6 +4053,9 @@
     ],
     "roman-white-dwarf-infrared-excess-search/companion-tests": [
       "findings/followups/roman-white-dwarf-infrared-excess-search/assets/companion-tests/j1701_tests.webp"
+    ],
+    "roman-white-dwarf-infrared-excess-search/j1346-ztf-eclipses": [
+      "findings/followups/roman-white-dwarf-infrared-excess-search/assets/j1346-ztf-eclipses/j1346_ztf.webp"
     ],
     "rubin-dp2-four-large-tnos/gout-jwu001": [
       "findings/followups/rubin-dp2-four-large-tnos/assets/gout-jwu001/JWU001_2026-12-12_01.webp",

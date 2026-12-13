@@ -3048,6 +3048,10 @@
       "at": "2026-12-10T14:21:25Z",
       "sha": "1c1311c"
     },
+    "spherex-spectra-761-solar-system-bodies": {
+      "at": "2026-12-13T21:59:01Z",
+      "sha": "a5b8688"
+    },
     "spherex-wd-j180159-draco-debris-disk": {
       "at": "2026-12-12T03:44:47Z",
       "sha": "e819129"
@@ -6788,7 +6792,8 @@
     "1342": "/mpc-itf-28-main-belt-identifications",
     "1343": "/gaia-dr4-1160-high-order-multiples-200pc",
     "1345": "/nsc-dr2-planet-nine-reference-orbit-exclusion",
-    "1347": "/ogle-lmc-ecl-26996-fading-eclipses"
+    "1347": "/ogle-lmc-ecl-26996-fading-eclipses",
+    "1349": "/spherex-spectra-761-solar-system-bodies"
   },
   "verifications": {
     "jws059": [

@@ -4926,6 +4926,10 @@
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
     },
+    "tic-24978854-transit-candidate/cycle-87-timing": {
+      "at": "2026-12-13T20:32:13Z",
+      "sha": "7bc62cb"
+    },
     "tic-24978854-transit-candidate/independent-recovery": {
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
@@ -5334,6 +5338,9 @@
     ],
     "spherex-wd-j180159-draco-debris-disk/euclid-dr1-and-neowise-pm-lock": [
       "findings/followups/spherex-wd-j180159-draco-debris-disk/assets/euclid-dr1-and-neowise-pm-lock/euclid_neowise_triple_lock.webp"
+    ],
+    "tic-24978854-transit-candidate/cycle-87-timing": [
+      "findings/followups/tic-24978854-transit-candidate/assets/cycle-87-timing/cycle87.png"
     ],
     "tic-369602295-eclipses/dasch-plates": [
       "findings/followups/tic-369602295-eclipses/assets/dasch-plates/dasch_eclipse_search.png"
@@ -6471,6 +6478,7 @@
     "1283": "/ucac4-785-017250-neighbour-oscillations-not-a-neutron-star",
     "1284": "/k2-hidalgo-three-recoveries",
     "1285": "/orthogon-w5-gaia-dr4-euclid-dark-remnants",
-    "1286": "/tic-154844593-transit-candidate#followup-timing-and-dilution"
+    "1286": "/tic-154844593-transit-candidate#followup-timing-and-dilution",
+    "1287": "/tic-24978854-transit-candidate#followup-cycle-87-timing"
   }
 }

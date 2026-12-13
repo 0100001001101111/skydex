@@ -328,6 +328,10 @@
       "at": "2026-12-13T10:53:11Z",
       "sha": "c3bf019"
     },
+    "desi-dr1-laser-line-search": {
+      "at": "2026-12-13T13:52:45Z",
+      "sha": "3a58912"
+    },
     "edf-n-38": {
       "at": "2026-12-13T00:11:55Z",
       "sha": "d994c1e"
@@ -5998,6 +6002,7 @@
     "1174": "/stardiscovery-tess-eb-batch1#followup-version-5-four-more-stars",
     "1175": "/grb-251115a-251214b-lensed#followup-grb-251115a-251214b-lensing-check",
     "1176": "/breakthrough-listen-soi-rfi-battery",
-    "1177": "/gaia-dr4-switching-orbits"
+    "1177": "/gaia-dr4-switching-orbits",
+    "1178": "/desi-dr1-laser-line-search"
   }
 }

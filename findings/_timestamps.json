@@ -140,6 +140,10 @@
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
     },
+    "at-2026anfj-rubin-nuclear-transient": {
+      "at": "2026-12-13T09:12:58Z",
+      "sha": "9796f2c"
+    },
     "bd-12-3458-b": {
       "at": "2026-12-12T04:28:38Z",
       "sha": "d0b3bc7"
@@ -5855,6 +5859,7 @@
     "1131": "/tess-archival-confirmations-2026",
     "1135": "/tess-archival-confirmations-2026",
     "1137": "/gaia-dr4-bh-impostor-triples",
-    "1138": "/compact-hierarchical-triples-tess-gaia-dr4"
+    "1138": "/compact-hierarchical-triples-tess-gaia-dr4",
+    "1141": "/at-2026anfj-rubin-nuclear-transient"
   }
 }

@@ -1888,6 +1888,10 @@
       "at": "2026-12-12T22:11:04Z",
       "sha": "28902af"
     },
+    "roman-commissioning-deep-field-extragalactic-nulls": {
+      "at": "2026-12-13T07:03:48Z",
+      "sha": "d01d25a"
+    },
     "roman-commissioning-dust-lane-edge-on-search-limits": {
       "at": "2026-12-12T18:01:52Z",
       "sha": "906382a"
@@ -1899,6 +1903,14 @@
     "roman-commissioning-fast-mover-streak-search-limits": {
       "at": "2026-12-13T01:12:33Z",
       "sha": "a9859d3"
+    },
+    "roman-commissioning-gaia-dr4-crossmatch-nulls": {
+      "at": "2026-12-13T07:03:48Z",
+      "sha": "d01d25a"
+    },
+    "roman-commissioning-galactic-bulge-m13-orion-nulls": {
+      "at": "2026-12-13T07:03:48Z",
+      "sha": "d01d25a"
     },
     "roman-commissioning-galaxy-cluster-search-limits": {
       "at": "2026-12-12T08:14:27Z",
@@ -1943,6 +1955,10 @@
     "roman-commissioning-lmc-shell-search-limits": {
       "at": "2026-12-12T13:05:20Z",
       "sha": "5ca293b"
+    },
+    "roman-commissioning-lmc-stellar-nulls": {
+      "at": "2026-12-13T07:03:48Z",
+      "sha": "d01d25a"
     },
     "roman-commissioning-m13-bulge-eclipse-bls-search-limits": {
       "at": "2026-12-12T21:27:36Z",
@@ -2043,6 +2059,10 @@
     "roman-commissioning-wd-sequence-cmd-search-limits": {
       "at": "2026-12-12T20:36:26Z",
       "sha": "aca95b3"
+    },
+    "roman-commissioning-wfi-detector-systematics-compendium": {
+      "at": "2026-12-13T07:03:48Z",
+      "sha": "d01d25a"
     },
     "roman-commissioning-wfi-ghost-census-limits": {
       "at": "2026-12-12T21:36:52Z",

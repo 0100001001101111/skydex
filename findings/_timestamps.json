@@ -4870,6 +4870,10 @@
       "at": "2026-12-12T09:30:16Z",
       "sha": "6d1dbe5"
     },
+    "tyc-3778-1167-1/gaia-dr4-dynamics-2021-window": {
+      "at": "2026-12-13T17:15:35Z",
+      "sha": "790ff6b"
+    },
     "tyc-5538-1204-1/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -5241,6 +5245,9 @@
     ],
     "tyc-3134-244-1/kepler-pixels-support-pair": [
       "findings/followups/tyc-3134-244-1/assets/kepler-pixels-support-pair/flicker_position.webp"
+    ],
+    "tyc-3778-1167-1/gaia-dr4-dynamics-2021-window": [
+      "findings/followups/tyc-3778-1167-1/assets/gaia-dr4-dynamics-2021-window/figure.webp"
     ],
     "tyc-5808-328-1-gaia-dr4-865nm-transient/detector-scatter-and-population-controls": [
       "findings/followups/tyc-5808-328-1-gaia-dr4-865nm-transient/assets/detector-scatter-and-population-controls/scatter.webp"
@@ -6337,6 +6344,7 @@
     "1253": "/frb-20231110a-20240203c",
     "1254": "/euclid-dr1-faint-t-dwarf-candidates",
     "1256": "/hd-97841-ab-b#followup-preprint-eclipse-timing-refit",
-    "1257": "/cwise-j061548-vanishing-midir-source#followup-preprint-still-detected-2019-2020"
+    "1257": "/cwise-j061548-vanishing-midir-source#followup-preprint-still-detected-2019-2020",
+    "1258": "/tyc-3778-1167-1#followup-gaia-dr4-dynamics-2021-window"
   }
 }

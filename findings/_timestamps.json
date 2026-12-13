@@ -1212,6 +1212,10 @@
       "at": "2026-12-11T13:40:08Z",
       "sha": "970a565"
     },
+    "gaia-dr4-six-eccentric-heartbeat-binaries": {
+      "at": "2026-12-13T15:26:30Z",
+      "sha": "9f4296c"
+    },
     "gaia-dr4-supp-3541072618542895232": {
       "at": "2026-12-12T19:19:44Z",
       "sha": "db3bd8a"
@@ -6196,6 +6200,7 @@
     "1193": "/desi-two-white-dwarf-binary-spectra",
     "1208": "/tess-prior-candidate-statistical-validations-2026",
     "1212": "/elg-52-bhoi085-072",
-    "1213": "/boscon-wd01"
+    "1213": "/boscon-wd01",
+    "1216": "/gaia-dr4-six-eccentric-heartbeat-binaries"
   }
 }

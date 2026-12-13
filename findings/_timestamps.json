@@ -680,6 +680,10 @@
       "at": "2026-12-11T18:16:51Z",
       "sha": "6704321"
     },
+    "gaia-bhoi-027-invalid-velocities": {
+      "at": "2026-12-13T16:25:44Z",
+      "sha": "b4931ae"
+    },
     "gaia-bhoi-032-sampling-alias-not-a-black-hole": {
       "at": "2026-12-11T21:06:16Z",
       "sha": "bd48791"
@@ -6247,6 +6251,7 @@
     "1224": "/gaia-dr4-j0839-4758-hypervelocity-star",
     "1226": "/gaia-dr4-three-halo-hypervelocity-candidates",
     "1229": "/elg-36-j060230",
-    "1233": "/gaia-bhoi-123-one-year-orbit"
+    "1233": "/gaia-bhoi-123-one-year-orbit",
+    "1234": "/gaia-bhoi-027-invalid-velocities"
   }
 }

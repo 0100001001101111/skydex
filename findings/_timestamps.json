@@ -484,6 +484,10 @@
       "at": "2026-12-10T08:44:42Z",
       "sha": "e055172"
     },
+    "erosita-gaia-dr4-compact-xray-binaries": {
+      "at": "2026-12-13T10:49:02Z",
+      "sha": "246f496"
+    },
     "espresso-hz-planets-hrccs": {
       "at": "2026-12-09T18:31:46Z",
       "sha": "b2cb2bb"
@@ -5937,6 +5941,7 @@
     "1160": "/euclid-dr1-cosmic-noon-merger-physics",
     "1161": "/gaia-dr4-kirkwood-yarkovsky-spin-shadows",
     "1162": "/psr-j1904-0708-black-widow-counterpart",
-    "1163": "/desi-dr1-four-spectroscopic-strong-lenses"
+    "1163": "/desi-dr1-four-spectroscopic-strong-lenses",
+    "1164": "/erosita-gaia-dr4-compact-xray-binaries"
   }
 }

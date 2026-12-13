@@ -4914,6 +4914,10 @@
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
     },
+    "tic-154844593-transit-candidate/timing-and-dilution": {
+      "at": "2026-12-13T20:31:18Z",
+      "sha": "e1162f2"
+    },
     "tic-201816114-transit-candidate/independent-recovery": {
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
@@ -6466,6 +6470,7 @@
     "1282": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole",
     "1283": "/ucac4-785-017250-neighbour-oscillations-not-a-neutron-star",
     "1284": "/k2-hidalgo-three-recoveries",
-    "1285": "/orthogon-w5-gaia-dr4-euclid-dark-remnants"
+    "1285": "/orthogon-w5-gaia-dr4-euclid-dark-remnants",
+    "1286": "/tic-154844593-transit-candidate#followup-timing-and-dilution"
   }
 }

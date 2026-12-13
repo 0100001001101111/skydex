@@ -5010,6 +5010,10 @@
       "at": "2026-12-12T06:10:26Z",
       "sha": "639c54b"
     },
+    "roman-lmc-short-period-variable-candidates/rlmcv-17-049829-pulse-comparison": {
+      "at": "2026-12-13T22:50:33Z",
+      "sha": "87d6ec6"
+    },
     "roman-lmc-short-period-variable-candidates/rlmcv-17-049829-pulse-strength": {
       "at": "2026-12-13T22:13:23Z",
       "sha": "2e02878"
@@ -6827,7 +6831,8 @@
     "1354": "/grb-251115a-251214b-lensed#followup-sonnenfeld-lens-models1",
     "1357": "/roman-lmc-short-period-variable-candidates#followup-rlmcv-17-049829-pulse-strength",
     "1358": "/gaia-dr3-3061588035898344064-ir-excess",
-    "1369": "/tic-203332157-mid-ir-excess#followup-neowise-10yr-lightcurve"
+    "1369": "/tic-203332157-mid-ir-excess#followup-neowise-10yr-lightcurve",
+    "1370": "/roman-lmc-short-period-variable-candidates#followup-rlmcv-17-049829-pulse-comparison"
   },
   "verifications": {
     "jws059": [

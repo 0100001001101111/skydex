@@ -1292,6 +1292,10 @@
       "at": "2026-12-13T15:26:30Z",
       "sha": "9f4296c"
     },
+    "gaia-dr4-six-hierarchical-eclipsing-triples": {
+      "at": "2026-12-13T20:57:59Z",
+      "sha": "5567bfe"
+    },
     "gaia-dr4-supp-3541072618542895232": {
       "at": "2026-12-12T19:19:44Z",
       "sha": "db3bd8a"
@@ -6535,6 +6539,7 @@
     "1293": "/sdss-j170059-hot-wd-reflection-binary",
     "1294": "/spicy-104502-disk-bearing-eclipsing-binary",
     "1295": "/southern-cvz-high-eccentricity-detached-ebs",
+    "1296": "/gaia-dr4-six-hierarchical-eclipsing-triples",
     "1297": "/tic-396004353-circumbinary-etv-candidate",
     "1298": "/roman-wfi-bulge-lmc-nir-variables",
     "1300": "/gaia-dr4-vcc-tess-ellipsoidal-confirmations"

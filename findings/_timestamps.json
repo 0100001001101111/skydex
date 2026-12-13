@@ -2932,6 +2932,10 @@
       "at": "2026-12-12T03:44:47Z",
       "sha": "e819129"
     },
+    "spicy-104502-disk-bearing-eclipsing-binary": {
+      "at": "2026-12-13T20:48:40Z",
+      "sha": "2923249"
+    },
     "stardiscovery-tess-eb-batch1": {
       "at": "2026-12-12T13:28:27Z",
       "sha": "39f4921"
@@ -6507,6 +6511,7 @@
     "1289": "/tyc-8923-1133-1-neutron-star-candidate",
     "1290": "/gaia-dr4-unmatched-sso-identified",
     "1291": "/hd-28426-heavy-unseen-companion",
-    "1292": "/sdss-j023012-quintuple#followup-sdss-j023012-quintuple-binding-and-reflex"
+    "1292": "/sdss-j023012-quintuple#followup-sdss-j023012-quintuple-binding-and-reflex",
+    "1294": "/spicy-104502-disk-bearing-eclipsing-binary"
   }
 }

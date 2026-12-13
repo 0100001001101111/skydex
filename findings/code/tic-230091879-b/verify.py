@@ -2,8 +2,9 @@
 """Self-contained public-MAST transit verification script for Skydex finding `tic-230091879-b`.
 
 Reads `catalog.csv` from the same directory, downloads public NASA MAST TESS SPOC
-2-minute light curves via astroquery, performs local-linear per-transit detrending,
-and verifies depth, SNR, PDCSAP/SAP agreement, and odd/even consistency.
+2-minute and TESS-SPOC FFI light curves via astroquery, performs local-linear per-transit
+detrending around the published Release #41 ephemeris (`P = 133.10670 d`,
+`T0_opt = 2459678.81349 BJD_TDB`), and verifies depth, SNR, and PDCSAP/SAP agreement.
 
 Usage:
     python3 findings/code/tic-230091879-b/verify.py [--tic TIC_ID]
@@ -18,7 +19,7 @@ from pathlib import Path
 import numpy as np
 
 
-def verify_target(tic: str, period_d: float, t0_bjd: float, dur_h: float = 2.0) -> dict:
+def verify_target(tic: str, period_d: float, t0_bjd: float, dur_h: float = 5.65) -> dict:
     from astropy.io import fits
     from astroquery.mast import Observations
 
@@ -26,15 +27,19 @@ def verify_target(tic: str, period_d: float, t0_bjd: float, dur_h: float = 2.0) 
         obs_collection="TESS", target_name=str(tic), dataproduct_type="timeseries"
     )
     prods = Observations.get_product_list(obs)
-    lc_mask = [str(fn).endswith("_lc.fits") and "-s_" in str(fn) for fn in prods["productFilename"]]
+    lc_mask = [
+        str(fn).endswith("_lc.fits") and ("-s_" in str(fn) or "hlsp_tess-spoc" in str(fn).lower())
+        for fn in prods["productFilename"]
+    ]
     selected = prods[np.array(lc_mask, dtype=bool)]
     if len(selected) == 0:
-        return {"tic": tic, "error": "No public SPOC 2-min light curves found"}
+        return {"tic": tic, "error": "No public SPOC or TESS-SPOC light curves found"}
 
-    manifest = Observations.download_products(selected[:20], download_dir="mast_tmp_cache")
-    dur_d = max(0.8, min(6.0, dur_h)) / 24.0
-    half_win_d = max(3.5 * dur_d, 0.14)
+    manifest = Observations.download_products(selected[:45], download_dir="mast_tmp_cache")
+    dur_d = max(0.8, min(8.0, dur_h)) / 24.0
+    half_win_d = max(3.5 * dur_d, 0.40)
     pdc_d, pdc_e, sap_d, sap_e = [], [], [], []
+    seen_epochs: set[int] = set()
 
     for lp in sorted(manifest["Local Path"]):
         with fits.open(lp) as hdul:
@@ -52,18 +57,21 @@ def verify_target(tic: str, period_d: float, t0_bjd: float, dur_h: float = 2.0) 
         k0 = int(math.floor((t.min() - t0_bjd) / period_d))
         k1 = int(math.ceil((t.max() - t0_bjd) / period_d))
         for k in range(k0, k1 + 1):
-            tc = t0_bjd + k * period_d
-            mo = (np.abs(t - tc) >= 0.75 * dur_d) & (np.abs(t - tc) <= half_win_d)
-            mi = np.abs(t - tc) <= 0.45 * dur_d
-            if mi.sum() < 5 or mo.sum() < 20:
+            if k in seen_epochs:
                 continue
+            tc = t0_bjd + k * period_d
+            mo = (np.abs(t - tc) >= 0.70 * dur_d) & (np.abs(t - tc) <= half_win_d)
+            mi = np.abs(t - tc) <= 0.42 * dur_d
+            if mi.sum() < 20 or mo.sum() < 40:
+                continue
+            seen_epochs.add(k)
             for arr, ds, es in ((pdc, pdc_d, pdc_e), (sap, sap_d, sap_e)):
                 co = np.polyfit(t[mo] - tc, arr[mo], 1)
                 ro = arr[mo] - np.polyval(co, t[mo] - tc)
                 ri = arr[mi] - np.polyval(co, t[mi] - tc)
                 sig = float(np.median(np.abs(ro)) * 1.4826)
                 if sig > 0:
-                    ds.append(-float(np.median(ri)))
+                    ds.append(-float(np.mean(ri)))
                     es.append(sig / math.sqrt(len(ri)))
 
     def wmean(ds, es):
@@ -77,8 +85,12 @@ def verify_target(tic: str, period_d: float, t0_bjd: float, dur_h: float = 2.0) 
     return {
         "tic": tic,
         "n_transits": len(pdc_d),
-        "pdc_ppm": p_stat[0], "pdc_err_ppm": p_stat[1], "pdc_snr": p_stat[2],
-        "sap_ppm": s_stat[0], "sap_err_ppm": s_stat[1], "sap_snr": s_stat[2],
+        "pdc_ppm": p_stat[0],
+        "pdc_err_ppm": p_stat[1],
+        "pdc_snr": p_stat[2],
+        "sap_ppm": s_stat[0],
+        "sap_err_ppm": s_stat[1],
+        "sap_snr": s_stat[2],
     }
 
 
@@ -96,8 +108,9 @@ def main() -> None:
         rows = rows[:1]
 
     for r in rows:
-        dur = float(r.get("dur_h") or 2.0)
-        res = verify_target(r["tic"], float(r["period_d"]), float(r["t0_bjd"]), dur)
+        dur = float(r.get("dur_h") or 5.65)
+        t0 = float(r.get("t0_opt_bjd") or r.get("t0_bjd"))
+        res = verify_target(r["tic"], float(r["period_d"]), t0, dur)
         print(f"{r['label']} (TIC {r['tic']}, P={r['period_d']} d): {res}")
 
 

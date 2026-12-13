@@ -496,6 +496,10 @@
       "at": "2026-12-13T05:52:00Z",
       "sha": "f606be3"
     },
+    "elg-52-bhoi085-072": {
+      "at": "2026-12-13T14:57:59Z",
+      "sha": "fe65399"
+    },
     "elg-6-j201328": {
       "at": "2026-12-10T18:46:04Z",
       "sha": "def2269"
@@ -6186,6 +6190,7 @@
     "1191": "/desi-three-redrock-missed-bal-quasars",
     "1192": "/gaia-dr4-5952322268527918208-microlensing",
     "1193": "/desi-two-white-dwarf-binary-spectra",
-    "1208": "/tess-prior-candidate-statistical-validations-2026"
+    "1208": "/tess-prior-candidate-statistical-validations-2026",
+    "1212": "/elg-52-bhoi085-072"
   }
 }

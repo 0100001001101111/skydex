@@ -2800,6 +2800,10 @@
       "at": "2026-12-11T07:20:04Z",
       "sha": "6fd84e0"
     },
+    "roman-wfi-bulge-lmc-nir-variables": {
+      "at": "2026-12-13T20:49:13Z",
+      "sha": "31b210e"
+    },
     "roman-wfi-hot-pixel-false-transients": {
       "at": "2026-12-12T00:48:40Z",
       "sha": "cd92016"
@@ -6527,6 +6531,7 @@
     "1293": "/sdss-j170059-hot-wd-reflection-binary",
     "1294": "/spicy-104502-disk-bearing-eclipsing-binary",
     "1295": "/southern-cvz-high-eccentricity-detached-ebs",
-    "1297": "/tic-396004353-circumbinary-etv-candidate"
+    "1297": "/tic-396004353-circumbinary-etv-candidate",
+    "1298": "/roman-wfi-bulge-lmc-nir-variables"
   }
 }

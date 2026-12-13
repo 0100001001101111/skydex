@@ -1564,6 +1564,10 @@
       "at": "2026-12-11T22:29:55Z",
       "sha": "4daa9a1"
     },
+    "hd-37044-16-year-orbit-hierarchical-triple": {
+      "at": "2026-12-13T21:42:45Z",
+      "sha": "7a014c2"
+    },
     "hd-40397-530d-rv-planet-candidate": {
       "at": "2026-12-11T15:57:09Z",
       "sha": "759fff2"
@@ -6718,6 +6722,7 @@
     "1325": "/gaia-dr4-rotating-wd-8065408#followup-tess-ztf-clock",
     "1326": "/atlas-known-black-holes-neutron-stars-gaia-dr4",
     "1327": "/omega-cen-gaia-dr4-fast-core-stars-spurious",
-    "1329": "/ztf-j0720-6439-gaia-ztf-ephemeris-lisa"
+    "1329": "/ztf-j0720-6439-gaia-ztf-ephemeris-lisa",
+    "1330": "/hd-37044-16-year-orbit-hierarchical-triple"
   }
 }

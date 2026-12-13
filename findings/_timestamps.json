@@ -1892,6 +1892,10 @@
       "at": "2026-12-13T09:54:10Z",
       "sha": "d6f742e"
     },
+    "orthogon-w5-gaia-dr4-euclid-dark-remnants": {
+      "at": "2026-12-13T20:17:55Z",
+      "sha": "4370031"
+    },
     "pbt08-tno-candidate": {
       "at": "2026-12-09T22:39:40Z",
       "sha": "1374ce4"
@@ -6461,6 +6465,7 @@
     "1281": "/gaia-dr4-thisbe-mass-too-high-no-new-binary-asteroids",
     "1282": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole",
     "1283": "/ucac4-785-017250-neighbour-oscillations-not-a-neutron-star",
-    "1284": "/k2-hidalgo-three-recoveries"
+    "1284": "/k2-hidalgo-three-recoveries",
+    "1285": "/orthogon-w5-gaia-dr4-euclid-dark-remnants"
   }
 }

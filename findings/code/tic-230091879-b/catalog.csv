@@ -1,0 +1,2 @@
+label,tic,gaia_dr3_id,ra_deg,dec_deg,tmag,rstar_rsun,teff_k,dist_pc,ruwe_dr3,period_d,t0_bjd,dur_h,rp_rearth,t_eq_a03_k,snr,n_sectors,novelty_class,statistically_validated,fpp_m1,fpp_m20,zenodo_doi,prior_credit
+TIC 230091879 b,230091879,1649494288953515136,247.859057,68.72472,12.212,0.569,3845.0,96.35,1.051,133.101936,2458747.06562,5.58,2.25,216.0,10.59,26,CLEAN_FIRST_ON_EARTH,False,,,,

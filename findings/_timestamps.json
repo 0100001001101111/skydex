@@ -4118,6 +4118,10 @@
       "at": "2026-12-12T04:23:49Z",
       "sha": "dbab891"
     },
+    "gaia-dr4-495742648772328576/tess-season-test": {
+      "at": "2026-12-13T21:36:12Z",
+      "sha": "65b6674"
+    },
     "gaia-dr4-5266565932888683904/j2239-calcium": {
       "at": "2026-12-09T23:44:32Z",
       "sha": "dec414d"
@@ -5259,6 +5263,9 @@
     ],
     "gaia-dr4-4404112795931977984/century-plates": [
       "findings/followups/gaia-dr4-4404112795931977984/assets/century-plates/century_lightcurve.png"
+    ],
+    "gaia-dr4-495742648772328576/tess-season-test": [
+      "findings/followups/gaia-dr4-495742648772328576/assets/tess-season-test/wd-maps.png"
     ],
     "gaia-dr4-5266565932888683904/j2239-calcium": [
       "findings/followups/gaia-dr4-5266565932888683904/assets/j2239-calcium/ca_lines.png"
@@ -6678,6 +6685,7 @@
     "1318": "/tyc-5808-328-1-gaia-dr4-865nm-transient#followup-gaia-rvs-narrow-spike-baseline",
     "1319": "/ogle-lmc-ecl-01166-fading-eclipses",
     "1321": "/gaia-dr4-3431838195613276416#followup-tess-widths",
-    "1322": "/gaia-dr4-xray-binary-distances-speeds"
+    "1322": "/gaia-dr4-xray-binary-distances-speeds",
+    "1323": "/gaia-dr4-495742648772328576#followup-tess-season-test"
   }
 }

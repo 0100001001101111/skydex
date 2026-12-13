@@ -164,6 +164,10 @@
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
     },
+    "boscon-wd01": {
+      "at": "2026-12-13T14:59:09Z",
+      "sha": "4939df9"
+    },
     "bovi-tic-69912980": {
       "at": "2026-12-09T18:40:06Z",
       "sha": "ac3bc02"
@@ -6191,6 +6195,7 @@
     "1192": "/gaia-dr4-5952322268527918208-microlensing",
     "1193": "/desi-two-white-dwarf-binary-spectra",
     "1208": "/tess-prior-candidate-statistical-validations-2026",
-    "1212": "/elg-52-bhoi085-072"
+    "1212": "/elg-52-bhoi085-072",
+    "1213": "/boscon-wd01"
   }
 }

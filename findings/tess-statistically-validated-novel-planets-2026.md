@@ -104,8 +104,7 @@ viewer_data:
     y_label: Relative flux (ppm)
     y_ref: 0
     series:
-    - name: TOI-6284.04 SPOC PDCSAP (binned)
-      points:
+    - points:
       - - -5.43
         - 83.3
         - 45.5
@@ -205,8 +204,8 @@ viewer_data:
       - - 5.43
         - -55.9
         - 40.6
-    - name: TOI-6284.04 SPOC SAP (binned)
-      points:
+      label: TOI-6284.04 SPOC PDCSAP (binned)
+    - points:
       - - -5.43
         - 109.3
         - 44.8
@@ -306,6 +305,7 @@ viewer_data:
       - - 5.43
         - -26.9
         - 42.6
+      label: TOI-6284.04 SPOC SAP (binned)
 reproduce:
   command: python3 findings/code/tess-statistically-validated-novel-planets-2026/verify.py
   files:
@@ -399,3 +399,4 @@ Run `python3 findings/code/tess-statistically-validated-novel-planets-2026/verif
 
 ## Corrections
 - 2026-12-13: Set `images.survey: dss2` to fix southern-sky cutout coverage on lead star TOI-6284 (Dec = -38.84°) and standardized prose to first-person singular.
+- 2026-12-13: Fixed  key (was ) so compact homepage & mobile plot legends render cleanly.

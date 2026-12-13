@@ -61,8 +61,7 @@ viewer_data:
     y_label: Relative flux (ppm)
     y_ref: 0
     series:
-    - name: TIC 350733750 b SPOC PDCSAP (binned)
-      points:
+    - points:
       - - -4.718
         - -121.4
         - 264.3
@@ -162,8 +161,8 @@ viewer_data:
       - - 4.718
         - 178.7
         - 256.8
-    - name: TIC 350733750 b SPOC SAP (binned)
-      points:
+      label: TIC 350733750 b SPOC PDCSAP (binned)
+    - points:
       - - -4.718
         - -115.4
         - 265.2
@@ -263,6 +262,7 @@ viewer_data:
       - - 4.718
         - 99.4
         - 258.8
+      label: TIC 350733750 b SPOC SAP (binned)
 reproduce:
   command: python3 findings/code/tess-archival-confirmations-2026/verify.py
   files:
@@ -331,3 +331,4 @@ Run `python3 findings/code/tess-archival-confirmations-2026/verify.py` (or `--al
 
 ## Corrections
 - 2026-12-13: Standardized prose to first-person singular.
+- 2026-12-13: Fixed  key (was ) so compact homepage & mobile plot legends render cleanly.

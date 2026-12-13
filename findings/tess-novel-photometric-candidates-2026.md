@@ -73,8 +73,7 @@ viewer_data:
     y_label: Relative flux (ppm)
     y_ref: 0
     series:
-    - name: TIC 272285817 b SPOC PDCSAP (binned)
-      points:
+    - points:
       - - -3.428
         - -18.3
         - 13.4
@@ -174,8 +173,8 @@ viewer_data:
       - - 3.428
         - -12.2
         - 13.3
-    - name: TIC 272285817 b SPOC SAP (binned)
-      points:
+      label: TIC 272285817 b SPOC PDCSAP (binned)
+    - points:
       - - -3.428
         - -27.1
         - 14.0
@@ -275,6 +274,7 @@ viewer_data:
       - - 3.428
         - -20.6
         - 13.6
+      label: TIC 272285817 b SPOC SAP (binned)
 reproduce:
   command: python3 findings/code/tess-novel-photometric-candidates-2026/verify.py
   files:
@@ -352,3 +352,4 @@ Run `python3 findings/code/tess-novel-photometric-candidates-2026/verify.py` (or
 
 ## Corrections
 - 2026-12-13: Standardized prose to first-person singular.
+- 2026-12-13: Fixed  key (was ) so compact homepage & mobile plot legends render cleanly.

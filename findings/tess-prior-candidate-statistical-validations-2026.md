@@ -103,8 +103,7 @@ viewer_data:
     y_label: Relative flux (ppm)
     y_ref: 0
     series:
-    - name: TOI-406.03 SPOC PDCSAP (binned)
-      points:
+    - points:
       - - -8.145
         - 245.8
         - 166.3
@@ -204,8 +203,8 @@ viewer_data:
       - - 8.145
         - 103.6
         - 213.0
-    - name: TOI-406.03 SPOC SAP (binned)
-      points:
+      label: TOI-406.03 SPOC PDCSAP (binned)
+    - points:
       - - -8.145
         - 179.4
         - 178.9
@@ -305,6 +304,7 @@ viewer_data:
       - - 8.145
         - 34.2
         - 204.1
+      label: TOI-406.03 SPOC SAP (binned)
 reproduce:
   command: python3 findings/code/tess-prior-candidate-statistical-validations-2026/verify.py
   files:
@@ -400,3 +400,4 @@ Run `python3 findings/code/tess-prior-candidate-statistical-validations-2026/ver
 
 ## Corrections
 - 2026-12-13: Standardized prose to first-person singular.
+- 2026-12-13: Fixed  key (was ) so compact homepage & mobile plot legends render cleanly.

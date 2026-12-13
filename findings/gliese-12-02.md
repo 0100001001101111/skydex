@@ -52,8 +52,7 @@ viewer_data:
     y_label: Relative flux (ppm)
     y_ref: 0
     series:
-    - name: SPOC PDCSAP (binned)
-      points:
+    - points:
       - - -4.752
         - 69.3
         - 158.1
@@ -153,8 +152,8 @@ viewer_data:
       - - 4.752
         - 53.3
         - 144.3
-    - name: SPOC SAP (binned)
-      points:
+      label: SPOC PDCSAP (binned)
+    - points:
       - - -4.752
         - 70.7
         - 150.9
@@ -254,6 +253,7 @@ viewer_data:
       - - 4.752
         - 79.9
         - 146.2
+      label: SPOC SAP (binned)
 reproduce:
   command: python3 findings/code/gliese-12-02/verify.py
   files:
@@ -310,4 +310,4 @@ Ultra-precise space-based transit photometry (HST/JWST/PLATO) or high-precision 
 Run `python3 findings/code/gliese-12-02/verify.py` (requires `astroquery`, `astropy`, `numpy`) or download the frozen reproducibility bundle from [Zenodo 10.5281/zenodo.25051339](https://zenodo.org/records/25051339).
 
 ## Corrections
-None yet.
+- 2026-12-13: Fixed  key (was ) so compact homepage & mobile plot legends render cleanly.

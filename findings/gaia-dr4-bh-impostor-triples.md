@@ -48,8 +48,7 @@ viewer_data:
     x_log: true
     y_ref: 90
     series:
-    - name: M₂ ≥ 3 M☉ BH-impostor regime (69 systems)
-      points:
+    - points:
       - - 1284.78
         - 99.53
       - - 1343.68
@@ -188,8 +187,8 @@ viewer_data:
         - 83.98
       - - 823.13
         - 105.27
-    - name: M₂ < 3 M☉ lower-mass triples (145 systems)
-      points:
+      label: M₂ ≥ 3 M☉ BH-impostor regime (69 systems)
+    - points:
       - - 205.12
         - 93.24
       - - 333.69
@@ -480,6 +479,7 @@ viewer_data:
         - 88.37
       - - 2513.42
         - 83.25
+      label: M₂ < 3 M☉ lower-mass triples (145 systems)
 reproduce:
   command: python3 findings/code/gaia-dr4-bh-impostor-triples/verify.py
   files:
@@ -545,3 +545,4 @@ Run `python3 findings/code/gaia-dr4-bh-impostor-triples/verify.py` or download t
 
 ## Corrections
 - 2026-12-13: Initial Skydex submission incorporating the 2026-12-11 Zenodo post-release erratum (`AUTOLAB-2026-12-11-BHIMPOSTORS`) verbatim in `## Confidence`.
+- 2026-12-13: Fixed  key (was ) so compact homepage & mobile plot legends render cleanly.

@@ -51,8 +51,7 @@ viewer_data:
     y_label: Relative flux (ppm)
     y_ref: 0
     series:
-    - name: SPOC PDCSAP (binned)
-      points:
+    - points:
       - - -9.503
         - -57.5
         - 59.5
@@ -152,8 +151,8 @@ viewer_data:
       - - 9.503
         - -142.5
         - 73.3
-    - name: SPOC SAP (binned)
-      points:
+      label: SPOC PDCSAP (binned)
+    - points:
       - - -9.503
         - -61.3
         - 63.9
@@ -253,6 +252,7 @@ viewer_data:
       - - 9.503
         - -135.4
         - 73.4
+      label: SPOC SAP (binned)
 reproduce:
   command: python3 findings/code/toi-1117-c-transit/verify.py
   files:
@@ -309,4 +309,4 @@ Joint photodynamical + RV refinement combining all 2026 TESS sectors with precis
 Run `python3 findings/code/toi-1117-c-transit/verify.py` or download the full Wave 2 bundle from [Zenodo 10.5281/zenodo.24923376](https://zenodo.org/records/24923376).
 
 ## Corrections
-None yet.
+- 2026-12-13: Fixed  key (was ) so compact homepage & mobile plot legends render cleanly.

@@ -61,8 +61,7 @@ viewer_data:
     y_label: Relative flux (%)
     y_ref: 0
     series:
-    - name: V400 And SPOC PDCSAP (binned)
-      points:
+    - points:
       - - -10.56
         - -0.0428
         - 0.0067
@@ -198,8 +197,8 @@ viewer_data:
       - - 10.56
         - 0.0047
         - 0.0069
-    - name: V400 And SPOC SAP (binned)
-      points:
+      label: V400 And SPOC PDCSAP (binned)
+    - points:
       - - -10.56
         - -0.0672
         - 0.0049
@@ -335,6 +334,7 @@ viewer_data:
       - - 10.56
         - -0.0098
         - 0.0046
+      label: V400 And SPOC SAP (binned)
 reproduce:
   command: python3 findings/code/compact-hierarchical-triples-tess-gaia-dr4/verify.py
   files:
@@ -403,3 +403,4 @@ Run `python3 findings/code/compact-hierarchical-triples-tess-gaia-dr4/verify.py`
 
 ## Corrections
 - 2026-12-13: Initial Skydex submission incorporating the 2026-12-11 Zenodo post-release clarification notes for `V400 Andromedae` and `TIC 99807388` verbatim.
+- 2026-12-13: Fixed  key (was ) so compact homepage & mobile plot legends render cleanly.

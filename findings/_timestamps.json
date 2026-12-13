@@ -24,6 +24,10 @@
       "at": "2026-12-09T06:12:33Z",
       "sha": "361e2db"
     },
+    "2022-oc-ztf": {
+      "at": "2026-12-13T20:33:48Z",
+      "sha": "837b69e"
+    },
     "2022-tw58": {
       "at": "2026-12-09T06:12:33Z",
       "sha": "361e2db"
@@ -6479,6 +6483,7 @@
     "1284": "/k2-hidalgo-three-recoveries",
     "1285": "/orthogon-w5-gaia-dr4-euclid-dark-remnants",
     "1286": "/tic-154844593-transit-candidate#followup-timing-and-dilution",
-    "1287": "/tic-24978854-transit-candidate#followup-cycle-87-timing"
+    "1287": "/tic-24978854-transit-candidate#followup-cycle-87-timing",
+    "1288": "/2022-oc-ztf"
   }
 }

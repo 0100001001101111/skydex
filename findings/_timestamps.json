@@ -1704,6 +1704,10 @@
       "at": "2026-12-11T04:15:42Z",
       "sha": "a267bd3"
     },
+    "psr-j1904-0708-black-widow-counterpart": {
+      "at": "2026-12-13T10:46:20Z",
+      "sha": "682431b"
+    },
     "rave-j040618-giant-roche-limit": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
@@ -5927,6 +5931,7 @@
     "1158": "/tess-archival-confirmations-2026",
     "1159": "/skb1601",
     "1160": "/euclid-dr1-cosmic-noon-merger-physics",
-    "1161": "/gaia-dr4-kirkwood-yarkovsky-spin-shadows"
+    "1161": "/gaia-dr4-kirkwood-yarkovsky-spin-shadows",
+    "1162": "/psr-j1904-0708-black-widow-counterpart"
   }
 }

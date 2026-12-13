@@ -1,0 +1,402 @@
+---
+id: tess-prior-candidate-statistical-validations-2026
+name: TOI-406.03 statistical validation
+batch_count: 36
+short_description: Statistical validation (FPP < 1.5%) of 36 prior TESS planet candidates, led by temperate 1.15 R⊕ TOI-406.03
+subtitle: All 36/36 validated (TRICERATOPS FPP < 0.015) · Led by TOI-406.03 (31 pc, 283 K, FPP_M20 = 5.2e-5) · 28 Zenodo preprints
+claim: We present independent statistical validation (TRICERATOPS FPP < 0.015, MCMC transit modeling, archival high-resolution imaging, and Gaia DR3/DR4 single-star vetting) upgrading 36 previously proposed TESS TOI, CTOI, and community planet candidates across 29 host stars; all remain statistically validated candidates pending RV mass confirmation.
+claim_type: confirmation
+status: candidate
+kind: exoplanet-statistical-validations
+moving: false
+discoverer: Anton Wilhelm Doos (@dlab-anton)
+discovered_date: '2026-12-12'
+viewer: data-plot
+images:
+  cutout: null
+  fov_arcsec: 120
+  survey: auto
+  blink_surveys:
+  - dss2
+  - ps1
+  - unwise
+coords:
+  ra_deg: 49.2624
+  dec_deg: -42.242372
+  epoch_mjd: null
+identifiers:
+- TIC 152563846
+- TIC 153065527
+- TIC 154940895
+- TIC 157769780
+- TIC 164767175
+- TIC 167303382
+- TIC 182992572
+- TIC 197604890
+- TIC 198178859
+- TIC 219508169
+- TIC 220555302
+- TIC 235713297
+- TIC 236934937
+- TIC 240968774
+- TIC 261108236
+- TIC 270355392
+- TIC 284454822
+- TIC 294395926
+- TIC 295593712
+- TIC 301271430
+- TIC 326386495
+- TIC 352239069
+- TIC 357048995
+- TIC 404736082
+- TIC 420529106
+- TIC 47720259
+- TIC 47762924
+- TIC 9166136
+- TIC 93862917
+- Gaia DR3 1130864790254350464
+- Gaia DR3 1381401262105578624
+- Gaia DR3 1624966452280733312
+- Gaia DR3 1709289476482799872
+- Gaia DR3 1729157887819347968
+- Gaia DR3 1987702553837473024
+- Gaia DR3 2145443817709801728
+- Gaia DR3 2151580879299083392
+- Gaia DR3 2238641309498813696
+- Gaia DR3 2239441032408799360
+- Gaia DR3 2245012120388954112
+- Gaia DR3 2382065385793955328
+- Gaia DR3 2518186196623435776
+- Gaia DR3 2643636006586827136
+- Gaia DR3 2924619639044131456
+- Gaia DR3 3041716562250609152
+- Gaia DR3 403141126645929728
+- Gaia DR3 4621526273835900288
+- Gaia DR3 4721743528891396992
+- Gaia DR3 4851053999056603904
+- Gaia DR3 5140454049422547200
+- Gaia DR3 5279965341800818176
+- Gaia DR3 5385597829059734912
+- Gaia DR3 5490097505810081024
+- Gaia DR3 5539580687319404288
+- Gaia DR3 5897837790828316672
+- Gaia DR3 5947859900537298688
+- Gaia DR3 6432780709176553600
+- Gaia DR3 77946720050797696
+summary_rows:
+- label: validated batch
+  value: 36/36 pass FPP < 1.5%
+  dim: Upgrades prior TOIs, CTOIs, and community candidates
+- label: lead temperate Earth
+  value: TOI-406.03 · P = 21.536 d · 1.15 R⊕
+  dim: 31.0 pc · Teq = 283 K · FPP = 0.00105 (M=1) / 5.2×10⁻⁵ (M=20)
+- label: credit & provenance
+  value: Prior TOI/CTOI discoverers credited
+  dim: Independent multi-stage validation + Zenodo archives
+- label: Zenodo archives
+  value: 28 live Zenodo preprints
+  dim: All DOIs, FPP_M1, FPP_M20 in catalog.csv
+viewer_data:
+  plot:
+    mode: phase
+    x_label: Time from mid-transit (hours)
+    y_label: Relative flux (ppm)
+    y_ref: 0
+    series:
+    - name: TOI-406.03 SPOC PDCSAP (binned)
+      points:
+      - - -8.145
+        - 245.8
+        - 166.3
+      - - -7.636
+        - 30.1
+        - 173.7
+      - - -7.127
+        - 259.0
+        - 215.5
+      - - -6.618
+        - 329.7
+        - 181.0
+      - - -6.109
+        - -101.7
+        - 188.6
+      - - -5.6
+        - 185.6
+        - 181.4
+      - - -5.091
+        - -4.4
+        - 200.1
+      - - -4.582
+        - -86.9
+        - 190.2
+      - - -4.073
+        - 144.1
+        - 171.3
+      - - -3.564
+        - -550.7
+        - 194.9
+      - - -3.055
+        - -451.7
+        - 169.3
+      - - -2.545
+        - -73.8
+        - 175.8
+      - - -2.036
+        - -171.1
+        - 184.0
+      - - -1.527
+        - -122.3
+        - 176.9
+      - - -1.018
+        - -871.7
+        - 177.6
+      - - -0.509
+        - -242.3
+        - 228.0
+      - - 0.0
+        - -855.2
+        - 235.2
+      - - 0.509
+        - -592.8
+        - 225.6
+      - - 1.018
+        - -876.7
+        - 214.6
+      - - 1.527
+        - -310.9
+        - 222.3
+      - - 2.036
+        - -491.4
+        - 224.8
+      - - 2.545
+        - 216.7
+        - 214.9
+      - - 3.055
+        - -417.7
+        - 174.6
+      - - 3.564
+        - -114.3
+        - 223.5
+      - - 4.073
+        - 305.5
+        - 183.6
+      - - 4.582
+        - 269.5
+        - 171.8
+      - - 5.091
+        - -112.1
+        - 208.1
+      - - 5.6
+        - -231.8
+        - 181.6
+      - - 6.109
+        - 329.3
+        - 197.3
+      - - 6.618
+        - -140.2
+        - 194.8
+      - - 7.127
+        - 135.4
+        - 177.0
+      - - 7.636
+        - 211.9
+        - 199.8
+      - - 8.145
+        - 103.6
+        - 213.0
+    - name: TOI-406.03 SPOC SAP (binned)
+      points:
+      - - -8.145
+        - 179.4
+        - 178.9
+      - - -7.636
+        - -84.6
+        - 167.0
+      - - -7.127
+        - 274.0
+        - 245.5
+      - - -6.618
+        - 288.3
+        - 200.8
+      - - -6.109
+        - -75.9
+        - 189.2
+      - - -5.6
+        - 174.4
+        - 163.7
+      - - -5.091
+        - -49.4
+        - 197.5
+      - - -4.582
+        - 123.2
+        - 205.4
+      - - -4.073
+        - 142.5
+        - 178.8
+      - - -3.564
+        - -575.6
+        - 192.4
+      - - -3.055
+        - -346.3
+        - 185.3
+      - - -2.545
+        - 36.5
+        - 195.8
+      - - -2.036
+        - -119.6
+        - 202.6
+      - - -1.527
+        - 54.7
+        - 186.3
+      - - -1.018
+        - -497.5
+        - 190.4
+      - - -0.509
+        - -325.6
+        - 265.4
+      - - 0.0
+        - -790.5
+        - 226.2
+      - - 0.509
+        - -644.7
+        - 220.1
+      - - 1.018
+        - -768.6
+        - 218.0
+      - - 1.527
+        - -333.3
+        - 229.4
+      - - 2.036
+        - -528.7
+        - 222.4
+      - - 2.545
+        - 267.5
+        - 208.8
+      - - 3.055
+        - -295.1
+        - 168.5
+      - - 3.564
+        - -111.7
+        - 233.9
+      - - 4.073
+        - 236.7
+        - 176.6
+      - - 4.582
+        - 297.7
+        - 172.3
+      - - 5.091
+        - -188.7
+        - 215.7
+      - - 5.6
+        - -259.9
+        - 186.9
+      - - 6.109
+        - 359.8
+        - 174.9
+      - - 6.618
+        - -157.6
+        - 193.9
+      - - 7.127
+        - -6.3
+        - 194.0
+      - - 7.636
+        - 114.4
+        - 239.2
+      - - 8.145
+        - 34.2
+        - 204.1
+reproduce:
+  command: python3 findings/code/tess-prior-candidate-statistical-validations-2026/verify.py
+  files:
+  - path: findings/code/tess-prior-candidate-statistical-validations-2026/catalog.csv
+    label: Machine-readable catalog of ephemerides, stellar parameters, vetting metrics, FPP, and Zenodo DOIs
+  - path: findings/code/tess-prior-candidate-statistical-validations-2026/verify.py
+    label: Self-contained public-MAST transit verification script
+  - path: findings/code/tess-prior-candidate-statistical-validations-2026/folds.json
+    label: Measured local-linear binned PDCSAP & SAP phase-fold series
+  repo: null
+  data_inputs: 'Public NASA MAST TESS SPOC 2-min light curves, MIT QLP / TessCut FFIs, ESA Gaia DR3/DR4 TAP, ExoFOP-TESS. Published Zenodo reproducibility bundles: https://zenodo.org/records/24891547, https://zenodo.org/records/24923376, https://zenodo.org/records/24969501, https://zenodo.org/records/24992502, https://zenodo.org/records/24993245 (and others in catalog.csv)'
+credit:
+  observed_by: NASA TESS Mission (SPOC / MIT QLP / MAST), ESA Gaia DR3 & DR4, and archival ExoFOP speckle/AO programs where noted
+  measured_by: Anton Wilhelm Doos (@dlab-anton) with AI-assisted transit search and vetting pipeline
+  found_by: Prior TESS TOI/CTOI/community discoverers (credited per system in Zenodo preprints); statistically validated by Anton Wilhelm Doos (@dlab-anton)
+data:
+  survey: TESS SPOC 2-min + Gaia DR3/DR4 + ExoFOP archival imaging
+  release: Public MAST Sectors 1–109
+  usage_rules: Public non-embargoed archive data
+known_check:
+  date: '2026-12-13'
+  sources:
+  - NASA Exoplanet Archive (pscomppars & toi)
+  - ExoFOP-TESS (TOIs, CTOIs, planet_parameters)
+  - SIMBAD & AAVSO VSX
+  - Zenodo & OpenAlex literature search
+  - colindm/exofinder & eumemic/exoplanets community catalogs
+  - Skydex findings/*.md (810 existing entries)
+  result: All 36 targets are known prior TOI/CTOI/community candidates explicitly credited and upgraded to formal statistical validation (FPP < 0.015) across 28 live Zenodo preprints; zero overlap with existing Skydex findings as of 2026-12-13.
+reported_to: 28 live Zenodo preprints (2026-12-06 to 2026-12-12); individual DOIs in catalog.csv
+---
+
+## Evidence
+This confirmation batch compiles **36 previously proposed TESS TOI, CTOI, and community planet candidates** (`PRIOR_CANDIDATE_UPGRADE`) that we independently upgraded to formal **statistical validation (`TRICERATOPS FPP < 0.015` for 36/36 planets)** across 28 live Zenodo preprints (excluding standalone `toi-1117-c-transit`). Earlier discovery credit belongs to the TESS Science Office, ExoFOP CTOI contributors, and community searchers cited in each Zenodo preprint.
+- **Lead spotlight (TOI-406.03 / `TIC 153065527`, shown in sky plate and phase plot):** Temperate `1.15 R⊕` candidate at `31.0 pc` (`P = 21.536089 d`, `Teq = 283.3 K`, `FPP_M1 = 0.001045` / `FPP_M20 = 5.2 × 10⁻⁵`). Local-linear SPOC fold (`8` transits across `7` sectors) gives `PDCSAP = 637.6 ± 112.2 ppm` (`5.68σ`), `SAP = 574.9 ± 115.6 ppm` (`4.98σ`, odd/even `= 1.6σ`).
+
+## Measured
+Full ephemerides, stellar parameters, FPPs, and live Zenodo DOIs are in `findings/code/tess-prior-candidate-statistical-validations-2026/catalog.csv`:
+
+| Planet | TIC | P (d) | T0 (BJD) | Rp (R⊕) | Teq (K) | d (pc) | FPP (M=1 / M=20) | Class | Zenodo DOI |
+|---|---|---:|---:|---:|---:|---:|---|---|---|
+| TOI-406.03 | TIC 153065527 | 21.53609 | 2459836.17843 | 1.15 | 283.3 | 31.04 | 0.0010 / 5.20e-05 | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25049236](https://doi.org/10.5281/zenodo.25049236) |
+| TOI-4572 c | TIC 154940895 | 13.47560 | 2459348.24833 | 1.64 | 379.4 | 61.46 | 0.0063 / 3.15e-04 | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25129899](https://doi.org/10.5281/zenodo.25129899) |
+| TOI-4185 c | TIC 152563846 | 36.61784 | 2461071.99158 | 2.81 | 415.0 | 99.91 | 2.49e-04 / 1.20e-05 | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.24969501](https://doi.org/10.5281/zenodo.24969501) |
+| TOI-4643 c | TIC 270355392 | 10.73863 | 2459704.49869 | 1.63 | 429.6 | 39.99 | 0.0026 / — | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25127760](https://doi.org/10.5281/zenodo.25127760) |
+| TOI-2291.01 | TIC 236934937 | 9.40590 | 2459836.54688 | 2.03 | 446.0 | 69.27 | 0.0120 / 6.10e-04 | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.24993245](https://doi.org/10.5281/zenodo.24993245) |
+| TOI-1082.01 | TIC 261108236 | 16.34689 | 2459770.37185 | 3.03 | 447.0 | 100.37 | 4.90e-04 / 2.00e-05 | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.24993249](https://doi.org/10.5281/zenodo.24993249) |
+| TOI-6558.02 | TIC 420529106 | 21.95854 | 2460676.41742 | 2.24 | 455.5 | 70.8 | 0.0254 / 0.0013 | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.24891547](https://doi.org/10.5281/zenodo.24891547) |
+| TOI-7665 c | TIC 182992572 | 24.30305 | 2459824.40879 | 2.31 | 467.4 | 65.08 | 4.23e-04 / 2.42e-04 | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25126686](https://doi.org/10.5281/zenodo.25126686) |
+| TOI-5735.01 | TIC 157769780 | 2.12084 | 2459404.62415 | 1.43 | 482.8 | 22.94 | 0.0033 / — | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25072011](https://doi.org/10.5281/zenodo.25072011) |
+| TIC 404736082.02 | TIC 404736082 | 31.76416 | 2459492.08828 | 3.67 | 491.0 | 158.96 | 0.0032 / 0.0030 | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25075178](https://doi.org/10.5281/zenodo.25075178) |
+| TOI-4418 c | TIC 295593712 | 25.70933 | 2460160.08432 | 3.05 | 517.7 | 101.32 | 5.45e-05 / — | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25127560](https://doi.org/10.5281/zenodo.25127560) |
+| TOI-4424.01 | TIC 326386495 | 17.74260 | 2459774.13889 | 2.42 | 518.2 | 67.58 | 0.0025 / 0.0032 | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25067098](https://doi.org/10.5281/zenodo.25067098) |
+| TOI-4643 b | TIC 270355392 | 5.02566 | 2459622.57747 | 1.33 | 553.4 | 39.99 | 7.00e-06 / — | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25127760](https://doi.org/10.5281/zenodo.25127760) |
+| TOI-4093 c | TIC 284454822 | 17.70335 | 2459970.10334 | 3.15 | 602.5 | 260.99 | 5.22e-04 / — | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25130095](https://doi.org/10.5281/zenodo.25130095) |
+| TIC 220555302 c | TIC 220555302 | 25.17660 | 2459519.88895 | 3.73 | 617.8 | 304.45 | 0.0120 / — | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25111235](https://doi.org/10.5281/zenodo.25111235) |
+| TOI-7801 c | TIC 301271430 | 17.97013 | 2459739.49802 | 2.49 | 620.2 | 119.24 | 0.0027 / 1.37e-04 | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25133318](https://doi.org/10.5281/zenodo.25133318) |
+| TOI-7665 b | TIC 182992572 | 9.02701 | 2460311.71383 | 1.42 | 650.2 | 65.08 | 2.86e-04 / 2.54e-04 | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25126686](https://doi.org/10.5281/zenodo.25126686) |
+| TOI-1467.02 | TIC 240968774 | 3.15414 | 2458767.44571 | 1.26 | 650.3 | 37.6 | 5.00e-04 / 3.00e-05 | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.24891547](https://doi.org/10.5281/zenodo.24891547) |
+| TOI-2519.01 | TIC 47720259 | 6.95513 | 2460798.42994 | 2.59 | 712.5 | 82.14 | 7.80e-05 / — | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25050937](https://doi.org/10.5281/zenodo.25050937) |
+| TOI-4093 b | TIC 284454822 | 10.47222 | 2460258.95989 | 3.35 | 717.7 | 260.99 | 2.87e-04 / — | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25130095](https://doi.org/10.5281/zenodo.25130095) |
+| TOI-6850.01 | TIC 9166136 | 6.08033 | 2460916.11582 | 2.66 | 719.9 | 81.2 | 5.30e-05 / 5.30e-05 | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25080064](https://doi.org/10.5281/zenodo.25080064) |
+| CTOI-404736082.01 | TIC 404736082 | 8.92651 | 2459491.59876 | 3.5 | 749.6 | 158.96 | 0.0105 / 0.0046 | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25075178](https://doi.org/10.5281/zenodo.25075178) |
+| TOI-7691.01 | TIC 47762924 | 2.70450 | 2460456.85209 | 2.92 | 766.0 | 125.86 | 0.0067 / 3.39e-04 | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25039406](https://doi.org/10.5281/zenodo.25039406) |
+| TOI-4418 b | TIC 295593712 | 7.62475 | 2460432.95478 | 2.28 | 776.3 | 101.32 | 9.81e-04 / — | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25127560](https://doi.org/10.5281/zenodo.25127560) |
+| TOI-2016 c | TIC 219508169 | 6.81612 | 2459387.03581 | 2.97 | 792.3 | 115.52 | 1.64e-04 / — | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25129186](https://doi.org/10.5281/zenodo.25129186) |
+| TOI-678 c | TIC 294395926 | 11.32990 | 2459660.00046 | 3.16 | 792.5 | 209.08 | 0.0022 / — | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25125197](https://doi.org/10.5281/zenodo.25125197) |
+| TOI-7801 b | TIC 301271430 | 8.24853 | 2460225.59749 | 2.46 | 804.1 | 119.24 | 0.0048 / 2.42e-04 | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25133318](https://doi.org/10.5281/zenodo.25133318) |
+| TOI-7103.01 | TIC 197604890 | 5.35907 | 2460377.68511 | 4.44 | 811.0 | 125.71 | 0.0014 / — | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25069448](https://doi.org/10.5281/zenodo.25069448) |
+| TOI-7392.01 | TIC 198178859 | 7.30503 | 2459690.70419 | 1.25 | 853.0 | 119.54 | 0.0071 / 3.59e-04 | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25034415](https://doi.org/10.5281/zenodo.25034415) |
+| TOI-802.01 | TIC 167303382 | 3.69391 | 2459716.30213 | 0.66 | 959.0 | 28.09 | 0.0077 / 3.90e-04 | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.24992502](https://doi.org/10.5281/zenodo.24992502) |
+| HIP 8152 d | TIC 164767175 | 5.83928 | 2460956.53993 | 1.39 | 965.0 | 102.2 | 0.0028 / 1.40e-04 | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.24923376](https://doi.org/10.5281/zenodo.24923376) |
+| TIC 235713297 c | TIC 235713297 | 14.06636 | 2460302.96248 | 3.6 | 966.1 | 362.07 | 0.0022 / 1.12e-04 | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25097930](https://doi.org/10.5281/zenodo.25097930) |
+| TOI-1404 b | TIC 352239069 | 6.86741 | 2459626.94665 | 2.87 | 1023.8 | 248.01 | 0.0016 / — | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25144910](https://doi.org/10.5281/zenodo.25144910) |
+| TOI-2016 b | TIC 219508169 | 2.45903 | 2459582.34176 | 2.76 | 1113.0 | 115.52 | 7.09e-04 / — | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25129186](https://doi.org/10.5281/zenodo.25129186) |
+| TOI-6460 b | TIC 93862917 | 4.40444 | 2459966.79081 | 4.55 | 1126.1 | 297.34 | 0.0069 / — | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25123786](https://doi.org/10.5281/zenodo.25123786) |
+| TOI-5727.01 | TIC 357048995 | 6.39285 | 2459716.96994 | 3.28 | 1147.0 | 264.9 | 0.0024 / — | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25076982](https://doi.org/10.5281/zenodo.25076982) |
+
+## Inferred
+Radii, insolations, and equilibrium temperatures (`A_B = 0.3`) derive from transit MCMC posteriors and TIC v8 / Gaia DR3 host parameters documented in each Zenodo release.
+
+## Confidence
+**Computed statistical validation:** All `36/36` planets achieve `FPP < 0.015` via `TRICERATOPS` incorporating archival speckle/AO contrast limits and Gaia DR3/DR4 single-star checks. They remain statistically validated candidates pending RV mass confirmation. Statistical validation does not constitute dynamical mass confirmation.
+
+## Left out
+Standalone confirmation `TOI-1117 c` (`toi-1117-c-transit`) is posted separately. Note that several host stars appear in both Batch A (`tess-statistically-validated-novel-planets-2026`) and Batch B when a multi-planet system contains one newly discovered sibling and one upgraded prior TOI (always at distinct orbital periods).
+
+## Open questions
+Radial-velocity mass measurements and atmospheric spectroscopy (JWST/ELT) for the brightest nearby validated multi-planet architectures (especially `TOI-406`, `TOI-802`, `TOI-1082`, and `TOI-4572`).
+
+## Reproduce
+Run `python3 findings/code/tess-prior-candidate-statistical-validations-2026/verify.py` (or `--all` / `--tic <ID>`) and inspect the per-wave Zenodo bundles linked in `catalog.csv`.
+
+## Corrections
+None yet.

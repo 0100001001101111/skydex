@@ -400,4 +400,4 @@ Run `python3 findings/code/tess-prior-candidate-statistical-validations-2026/ver
 
 ## Corrections
 - 2026-12-13: Standardized prose to first-person singular.
-- 2026-12-13: Fixed  key (was ) so compact homepage & mobile plot legends render cleanly.
+- 2026-12-13: Fixed `viewer_data.plot.series[*].label` key (was `name`) so compact homepage & mobile plot legends render cleanly.

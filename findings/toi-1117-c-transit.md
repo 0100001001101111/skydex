@@ -309,4 +309,4 @@ Joint photodynamical + RV refinement combining all 2026 TESS sectors with precis
 Run `python3 findings/code/toi-1117-c-transit/verify.py` or download the full Wave 2 bundle from [Zenodo 10.5281/zenodo.24923376](https://zenodo.org/records/24923376).
 
 ## Corrections
-- 2026-12-13: Fixed  key (was ) so compact homepage & mobile plot legends render cleanly.
+- 2026-12-13: Fixed `viewer_data.plot.series[*].label` key (was `name`) so compact homepage & mobile plot legends render cleanly.

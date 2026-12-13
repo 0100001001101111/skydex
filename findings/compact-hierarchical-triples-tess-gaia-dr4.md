@@ -403,4 +403,4 @@ Run `python3 findings/code/compact-hierarchical-triples-tess-gaia-dr4/verify.py`
 
 ## Corrections
 - 2026-12-13: Initial Skydex submission incorporating the 2026-12-11 Zenodo post-release clarification notes for `V400 Andromedae` and `TIC 99807388` verbatim.
-- 2026-12-13: Fixed  key (was ) so compact homepage & mobile plot legends render cleanly.
+- 2026-12-13: Fixed `viewer_data.plot.series[*].label` key (was `name`) so compact homepage & mobile plot legends render cleanly.

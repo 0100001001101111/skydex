@@ -545,4 +545,4 @@ Run `python3 findings/code/gaia-dr4-bh-impostor-triples/verify.py` or download t
 
 ## Corrections
 - 2026-12-13: Initial Skydex submission incorporating the 2026-12-11 Zenodo post-release erratum (`AUTOLAB-2026-12-11-BHIMPOSTORS`) verbatim in `## Confidence`.
-- 2026-12-13: Fixed  key (was ) so compact homepage & mobile plot legends render cleanly.
+- 2026-12-13: Fixed `viewer_data.plot.series[*].label` key (was `name`) so compact homepage & mobile plot legends render cleanly.

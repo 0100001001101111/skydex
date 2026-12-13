@@ -310,4 +310,4 @@ Ultra-precise space-based transit photometry (HST/JWST/PLATO) or high-precision 
 Run `python3 findings/code/gliese-12-02/verify.py` (requires `astroquery`, `astropy`, `numpy`) or download the frozen reproducibility bundle from [Zenodo 10.5281/zenodo.25051339](https://zenodo.org/records/25051339).
 
 ## Corrections
-- 2026-12-13: Fixed  key (was ) so compact homepage & mobile plot legends render cleanly.
+- 2026-12-13: Fixed `viewer_data.plot.series[*].label` key (was `name`) so compact homepage & mobile plot legends render cleanly.

@@ -399,4 +399,4 @@ Run `python3 findings/code/tess-statistically-validated-novel-planets-2026/verif
 
 ## Corrections
 - 2026-12-13: Set `images.survey: dss2` to fix southern-sky cutout coverage on lead star TOI-6284 (Dec = -38.84°) and standardized prose to first-person singular.
-- 2026-12-13: Fixed  key (was ) so compact homepage & mobile plot legends render cleanly.
+- 2026-12-13: Fixed `viewer_data.plot.series[*].label` key (was `name`) so compact homepage & mobile plot legends render cleanly.

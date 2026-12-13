@@ -212,6 +212,10 @@
       "at": "2026-12-11T21:20:55Z",
       "sha": "05100ac"
     },
+    "compact-hierarchical-triples-tess-gaia-dr4": {
+      "at": "2026-12-13T09:06:54Z",
+      "sha": "b55c4c3"
+    },
     "corot-102631100-infrared-excess": {
       "at": "2026-12-10T21:43:52Z",
       "sha": "a57c85f"
@@ -5850,6 +5854,7 @@
     "1130": "/tess-novel-photometric-candidates-2026",
     "1131": "/tess-archival-confirmations-2026",
     "1135": "/tess-archival-confirmations-2026",
-    "1137": "/gaia-dr4-bh-impostor-triples"
+    "1137": "/gaia-dr4-bh-impostor-triples",
+    "1138": "/compact-hierarchical-triples-tess-gaia-dr4"
   }
 }

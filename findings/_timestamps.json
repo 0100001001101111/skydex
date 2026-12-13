@@ -488,6 +488,10 @@
       "at": "2026-12-11T19:49:22Z",
       "sha": "0ae3be5"
     },
+    "euclid-dr1-cosmic-noon-merger-physics": {
+      "at": "2026-12-13T10:17:12Z",
+      "sha": "943852c"
+    },
     "euclid-dr1-cosmos-18-tnos": {
       "at": "2026-12-11T18:19:12Z",
       "sha": "4a99ed2"
@@ -5917,6 +5921,7 @@
     "1156": "/stardiscovery-tess-eb-batch1#followup-version-3-three-more-stars",
     "1157": "/orthogon-ch1b-catwise-dark-hpm-limits",
     "1158": "/tess-archival-confirmations-2026",
-    "1159": "/skb1601"
+    "1159": "/skb1601",
+    "1160": "/euclid-dr1-cosmic-noon-merger-physics"
   }
 }

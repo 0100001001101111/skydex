@@ -1468,6 +1468,10 @@
       "at": "2026-12-12T20:57:25Z",
       "sha": "72880b6"
     },
+    "ngc4941-dwarf-satellite-candidate": {
+      "at": "2026-12-13T01:58:38Z",
+      "sha": "236c639"
+    },
     "nirps-nir-laser-line-search": {
       "at": "2026-12-12T08:50:10Z",
       "sha": "99c671b"

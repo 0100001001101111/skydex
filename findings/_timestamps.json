@@ -1080,6 +1080,10 @@
       "at": "2026-12-09T15:39:52Z",
       "sha": "949a24d"
     },
+    "gaia-dr4-728670102601913728-claim-by-claim-check": {
+      "at": "2026-12-13T21:52:11Z",
+      "sha": "9fda476"
+    },
     "gaia-dr4-728670102601913728-small-grains-dipping-since-1930s": {
       "at": "2026-12-11T21:16:36Z",
       "sha": "47a843c"
@@ -6763,6 +6767,7 @@
     "1336": "/kepler-ai-search-two-planet-candidates-recheck",
     "1338": "/sdss-j152808-213846-hydrogen-switch-independent-test",
     "1339": "/roman-bulge-microlensing-claims-recheck",
-    "1340": "/jws059"
+    "1340": "/jws059",
+    "1341": "/gaia-dr4-728670102601913728-claim-by-claim-check"
   }
 }

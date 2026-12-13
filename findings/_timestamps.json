@@ -6769,5 +6769,29 @@
     "1339": "/roman-bulge-microlensing-claims-recheck",
     "1340": "/jws059",
     "1341": "/gaia-dr4-728670102601913728-claim-by-claim-check"
+  },
+  "verifications": {
+    "jws059": [
+      {
+        "provider": "rubin-sarc",
+        "file": "findings/code/jws059/JWS059_dp2.signed.tno.psv",
+        "sha256": "1007f4f0c24dd0ae29b4bcfe53fc202c48df9a539ca22a73371d22b28a9679d8",
+        "digest": "4c972117d4ba7af54e399fc9ff3d3c0cf45b7c84e0b83ad14916cc621a1d0a3ca9362f6b900c9ba989bfc6d9c9dceed36d585495563224df3055b13ad024329c",
+        "key": "rubin-sarc-service-2026b",
+        "fingerprint": "ecf457be5be86c98237c3fd039b467e41219ce212b462856443d03e63fecf02e",
+        "alg": "ed25519",
+        "signedAt": "2026-12-13T16:44:16Z",
+        "claims": [
+          "sarc-rules-passed",
+          "detections-in-db",
+          "rubin-sarc-check-0.15.1"
+        ],
+        "trkSubs": [
+          "JWS059"
+        ],
+        "tno": true,
+        "method": "offline-ed25519"
+      }
+    ]
   }
 }

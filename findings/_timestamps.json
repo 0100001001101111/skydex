@@ -1632,6 +1632,10 @@
       "at": "2026-12-11T06:31:22Z",
       "sha": "588ecb9"
     },
+    "hip29970-heavy-faint-companion": {
+      "at": "2026-12-13T21:44:22Z",
+      "sha": "460330a"
+    },
     "hvs-survey-lmc-origin-dr4": {
       "at": "2026-12-11T23:32:27Z",
       "sha": "6492eae"
@@ -6728,6 +6732,7 @@
     "1327": "/omega-cen-gaia-dr4-fast-core-stars-spurious",
     "1328": "/2026-bt17-etno-precovery",
     "1329": "/ztf-j0720-6439-gaia-ztf-ephemeris-lisa",
-    "1330": "/hd-37044-16-year-orbit-hierarchical-triple"
+    "1330": "/hd-37044-16-year-orbit-hierarchical-triple",
+    "1332": "/hip29970-heavy-faint-companion"
   }
 }

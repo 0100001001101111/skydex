@@ -3878,6 +3878,10 @@
       "at": "2026-12-12T09:25:58Z",
       "sha": "dc6e5b8"
     },
+    "roman-1020-kbo-candidates/two-visit-links": {
+      "at": "2026-12-13T02:11:53Z",
+      "sha": "5d2a94f"
+    },
     "roman-1083-orion-capricornus-tracklets/j053227.2-053505": {
       "at": "2026-12-12T07:08:52Z",
       "sha": "40b2860"
@@ -4294,6 +4298,9 @@
     ],
     "roman-1020-kbo-candidates/second-epoch-search": [
       "findings/followups/roman-1020-kbo-candidates/assets/second-epoch-search/sh-r1020-007_where_to_look.webp"
+    ],
+    "roman-1020-kbo-candidates/two-visit-links": [
+      "findings/followups/roman-1020-kbo-candidates/assets/two-visit-links/two_visit_links.webp"
     ],
     "roman-1083-orion-capricornus-tracklets/j053227.2-053505": [
       "findings/followups/roman-1083-orion-capricornus-tracklets/assets/j053227.2-053505/cutout.webp",

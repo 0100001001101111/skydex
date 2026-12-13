@@ -772,6 +772,10 @@
       "at": "2026-12-11T16:13:45Z",
       "sha": "81e3c5c"
     },
+    "gaia-dr3-3061588035898344064-ir-excess": {
+      "at": "2026-12-13T22:17:51Z",
+      "sha": "2759c54"
+    },
     "gaia-dr3-long-period-orbit-eclipses": {
       "at": "2026-12-11T19:13:35Z",
       "sha": "793e4f5"
@@ -6811,7 +6815,8 @@
     "1349": "/spherex-spectra-761-solar-system-bodies",
     "1352": "/x-persei-gaia-orbit-neutron-star-mass",
     "1354": "/grb-251115a-251214b-lensed#followup-sonnenfeld-lens-models1",
-    "1357": "/roman-lmc-short-period-variable-candidates#followup-rlmcv-17-049829-pulse-strength"
+    "1357": "/roman-lmc-short-period-variable-candidates#followup-rlmcv-17-049829-pulse-strength",
+    "1358": "/gaia-dr3-3061588035898344064-ir-excess"
   },
   "verifications": {
     "jws059": [

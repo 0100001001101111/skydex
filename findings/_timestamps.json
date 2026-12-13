@@ -2876,6 +2876,10 @@
       "at": "2026-12-10T18:16:11Z",
       "sha": "edfd802"
     },
+    "sdss-j170059-hot-wd-reflection-binary": {
+      "at": "2026-12-13T20:48:59Z",
+      "sha": "5029f1e"
+    },
     "seven-fields-diffuse-search-20261212": {
       "at": "2026-12-13T18:23:19Z",
       "sha": "54996e9"
@@ -3227,6 +3231,10 @@
     "tic-389723320": {
       "at": "2026-12-11T07:10:30Z",
       "sha": "69f23ce"
+    },
+    "tic-396004353-circumbinary-etv-candidate": {
+      "at": "2026-12-13T20:49:05Z",
+      "sha": "b363d1b"
     },
     "tic-406406338-eclipsing-companion": {
       "at": "2026-12-12T10:45:20Z",
@@ -6516,7 +6524,9 @@
     "1290": "/gaia-dr4-unmatched-sso-identified",
     "1291": "/hd-28426-heavy-unseen-companion",
     "1292": "/sdss-j023012-quintuple#followup-sdss-j023012-quintuple-binding-and-reflex",
+    "1293": "/sdss-j170059-hot-wd-reflection-binary",
     "1294": "/spicy-104502-disk-bearing-eclipsing-binary",
-    "1295": "/southern-cvz-high-eccentricity-detached-ebs"
+    "1295": "/southern-cvz-high-eccentricity-detached-ebs",
+    "1297": "/tic-396004353-circumbinary-etv-candidate"
   }
 }

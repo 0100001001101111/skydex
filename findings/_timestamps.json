@@ -1056,6 +1056,10 @@
       "at": "2026-12-12T23:46:12Z",
       "sha": "ff345ce"
     },
+    "gaia-dr4-885273024054466688-halo-variable-amplitude-collapse": {
+      "at": "2026-12-13T19:32:05Z",
+      "sha": "0ef18b3"
+    },
     "gaia-dr4-astrometric-eclipses": {
       "at": "2026-12-11T07:27:34Z",
       "sha": "80dba5f"
@@ -6436,6 +6440,7 @@
     "1273": "/gaia-dr4-5371240367570089728-southern-eclipsing-wd-binaries",
     "1274": "/gaia-dr4-5859908625444588160-erass1-southern-lowstate-cvs",
     "1275": "/asassn-14dx-infrared-rise",
-    "1279": "/roman-1020-kbo-candidates"
+    "1279": "/roman-1020-kbo-candidates",
+    "1280": "/gaia-dr4-885273024054466688-halo-variable-amplitude-collapse"
   }
 }

@@ -3256,6 +3256,10 @@
       "at": "2026-12-11T15:39:17Z",
       "sha": "aedb6db"
     },
+    "tyc-3236-180-1-neutron-star-candidate": {
+      "at": "2026-12-13T16:37:12Z",
+      "sha": "10f0fb9"
+    },
     "tyc-3669-1329-1-eccentric-triple-link": {
       "at": "2026-12-13T07:25:00Z",
       "sha": "ec8bc85"
@@ -6301,6 +6305,7 @@
     "1243": "/v934-her-neutron-star-mass",
     "1245": "/hd-259440-compact-companion-mass",
     "1247": "/xte-j1858-034-wrong-gaia-counterpart",
-    "1249": "/mwc-656-gaia-astrometric-limit"
+    "1249": "/mwc-656-gaia-astrometric-limit",
+    "1250": "/tyc-3236-180-1-neutron-star-candidate"
   }
 }

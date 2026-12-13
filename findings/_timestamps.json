@@ -1,5 +1,9 @@
 {
   "findings": {
+    "1h-1249-637-gaia-dr4-astrometric-orbit": {
+      "at": "2026-12-13T21:46:05Z",
+      "sha": "4e40e8c"
+    },
     "2010-lu108-dark-comet-candidate": {
       "at": "2026-12-11T04:50:23Z",
       "sha": "038c8e3"
@@ -6738,6 +6742,7 @@
     "1329": "/ztf-j0720-6439-gaia-ztf-ephemeris-lisa",
     "1330": "/hd-37044-16-year-orbit-hierarchical-triple",
     "1332": "/hip29970-heavy-faint-companion",
-    "1334": "/tic-203332157-mid-ir-excess"
+    "1334": "/tic-203332157-mid-ir-excess",
+    "1335": "/1h-1249-637-gaia-dr4-astrometric-orbit"
   }
 }

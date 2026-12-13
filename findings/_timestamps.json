@@ -68,6 +68,10 @@
       "at": "2026-12-11T23:47:14Z",
       "sha": "30eb3b9"
     },
+    "2mass-j06205440-zz-ceti-binary-white-dwarf": {
+      "at": "2026-12-13T07:18:02Z",
+      "sha": "4deaf28"
+    },
     "2mass-j07445082-0939272": {
       "at": "2026-12-11T15:39:07Z",
       "sha": "a0ea0e4"
@@ -5767,6 +5771,7 @@
     "1098": "/tic-37442154-kai-biel#followup-independent-recovery",
     "1100": "/gaia-dr4-transit-audit",
     "1103": "/euclid-dr1-desi-quenching-pathways",
+    "1109": "/2mass-j06205440-zz-ceti-binary-white-dwarf",
     "1111": "/tyc-2844-2018-1-eclipsing-hierarchical-triple",
     "1114": "/gaia-dr4-astrometric-eclipses#followup-hd-201172-asteroseismic-orbit"
   }

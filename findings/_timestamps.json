@@ -1768,6 +1768,10 @@
       "at": "2026-12-12T08:14:27Z",
       "sha": "9ac8734"
     },
+    "roman-commissioning-galaxy-size-outlier-search-limits": {
+      "at": "2026-12-13T01:15:16Z",
+      "sha": "a16865c"
+    },
     "roman-commissioning-gravitational-arc-search-limits": {
       "at": "2026-12-12T14:35:43Z",
       "sha": "9ec7ae0"

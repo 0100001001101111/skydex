@@ -1296,6 +1296,10 @@
       "at": "2026-12-13T13:52:11Z",
       "sha": "8a1d0f2"
     },
+    "gaia-dr4-thisbe-mass-too-high-no-new-binary-asteroids": {
+      "at": "2026-12-13T19:32:24Z",
+      "sha": "7ed53e3"
+    },
     "gaia-dr4-three-eccentric-underluminous-binaries": {
       "at": "2026-12-13T15:29:33Z",
       "sha": "527c903"
@@ -6441,6 +6445,7 @@
     "1274": "/gaia-dr4-5859908625444588160-erass1-southern-lowstate-cvs",
     "1275": "/asassn-14dx-infrared-rise",
     "1279": "/roman-1020-kbo-candidates",
-    "1280": "/gaia-dr4-885273024054466688-halo-variable-amplitude-collapse"
+    "1280": "/gaia-dr4-885273024054466688-halo-variable-amplitude-collapse",
+    "1281": "/gaia-dr4-thisbe-mass-too-high-no-new-binary-asteroids"
   }
 }

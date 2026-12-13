@@ -2624,6 +2624,10 @@
       "at": "2026-12-11T20:46:53Z",
       "sha": "3d3bcd1"
     },
+    "skb1601": {
+      "at": "2026-12-13T09:36:42Z",
+      "sha": "a3e2913"
+    },
     "sky-001": {
       "at": "2026-12-13T04:12:17Z",
       "sha": "d66e66e"
@@ -5886,6 +5890,7 @@
     "1142": "/compact-hierarchical-triples-tess-gaia-dr4",
     "1143": "/vultur-roman-ecliptic-census",
     "1144": "/gct-archive-407-tnos",
-    "1145": "/tic-350733750-b"
+    "1145": "/tic-350733750-b",
+    "1147": "/skb1601"
   }
 }

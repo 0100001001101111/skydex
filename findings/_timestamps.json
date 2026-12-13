@@ -4126,6 +4126,10 @@
       "at": "2026-12-12T07:26:54Z",
       "sha": "8e6be83"
     },
+    "grb-251115a-251214b-lensed/grb-251115a-251214b-lensing-check": {
+      "at": "2026-12-13T13:48:53Z",
+      "sha": "1e15bd9"
+    },
     "grb-251115a-251214b-lensed/independent-gbm-37k-null-and-cspec-audit": {
       "at": "2026-12-12T05:09:09Z",
       "sha": "d9a4ab8"
@@ -4749,6 +4753,9 @@
     ],
     "grb-251115a-251214b-lensed/gbm-delay-recovery": [
       "findings/followups/grb-251115a-251214b-lensed/assets/gbm-delay-recovery/gbm_delay.webp"
+    ],
+    "grb-251115a-251214b-lensed/grb-251115a-251214b-lensing-check": [
+      "findings/followups/grb-251115a-251214b-lensed/assets/grb-251115a-251214b-lensing-check/figure.jpg"
     ],
     "grb-251115a-251214b-lensed/master-lat-coverage-and-galaxy-shape": [
       "findings/followups/grb-251115a-251214b-lensed/assets/master-lat-coverage-and-galaxy-shape/coverage_and_galaxy_shape.webp"
@@ -5980,6 +5987,7 @@
     "1171": "/tic-230091879-b",
     "1172": "/ztf-j211151-cyg-rift-variable",
     "1173": "/stardiscovery-tess-eb-batch1#followup-version-4-six-more-stars",
-    "1174": "/stardiscovery-tess-eb-batch1#followup-version-5-four-more-stars"
+    "1174": "/stardiscovery-tess-eb-batch1#followup-version-5-four-more-stars",
+    "1175": "/grb-251115a-251214b-lensed#followup-grb-251115a-251214b-lensing-check"
   }
 }

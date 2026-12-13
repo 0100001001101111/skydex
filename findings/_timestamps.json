@@ -2988,6 +2988,10 @@
       "at": "2026-12-11T15:39:17Z",
       "sha": "aedb6db"
     },
+    "tyc-3669-1329-1-eccentric-triple-link": {
+      "at": "2026-12-13T07:25:00Z",
+      "sha": "ec8bc85"
+    },
     "tyc-3778-1167-1": {
       "at": "2026-12-10T02:58:28Z",
       "sha": "ff8bbf8"
@@ -5778,6 +5782,7 @@
     "1109": "/2mass-j06205440-zz-ceti-binary-white-dwarf",
     "1110": "/hd-56161-asteroseismic-red-giant-eclipses",
     "1111": "/tyc-2844-2018-1-eclipsing-hierarchical-triple",
+    "1112": "/tyc-3669-1329-1-eccentric-triple-link",
     "1114": "/gaia-dr4-astrometric-eclipses#followup-hd-201172-asteroseismic-orbit"
   }
 }

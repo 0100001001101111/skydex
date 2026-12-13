@@ -3436,9 +3436,17 @@
       "at": "2026-12-11T20:45:25Z",
       "sha": "509a6ec"
     },
+    "wise-j191837-excess": {
+      "at": "2026-12-13T17:59:59Z",
+      "sha": "a61052d"
+    },
     "wise-j195159-ir-excess-fade-hendrik": {
       "at": "2026-12-12T20:22:31Z",
       "sha": "be1419f"
+    },
+    "wise-j212319-excess": {
+      "at": "2026-12-13T17:59:59Z",
+      "sha": "a61052d"
     },
     "wise-warm-dust-sun-like-stars": {
       "at": "2026-12-11T00:28:28Z",
@@ -6380,6 +6388,7 @@
     "1263": "/j133451-tic-link",
     "1264": "/j184629-secondary-timing",
     "1265": "/tic-321916531-eclipse-timing",
-    "1267": "/chandra-j004215-410649#followup-hubble-companion-test"
+    "1267": "/chandra-j004215-410649#followup-hubble-companion-test",
+    "1268": "/wise-j191837-excess"
   }
 }

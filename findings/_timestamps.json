@@ -2668,6 +2668,10 @@
       "at": "2026-12-12T17:52:35Z",
       "sha": "8406b42"
     },
+    "tess-archival-confirmations-2026": {
+      "at": "2026-12-13T08:36:08Z",
+      "sha": "1f35cff"
+    },
     "tess-decam-dtn0001": {
       "at": "2026-12-10T20:19:22Z",
       "sha": "4c54265"
@@ -5839,6 +5843,7 @@
     "1127": "/toi-1117-c-transit",
     "1128": "/tess-statistically-validated-novel-planets-2026",
     "1129": "/tess-prior-candidate-statistical-validations-2026",
-    "1130": "/tess-novel-photometric-candidates-2026"
+    "1130": "/tess-novel-photometric-candidates-2026",
+    "1131": "/tess-archival-confirmations-2026"
   }
 }

@@ -4666,6 +4666,10 @@
       "at": "2026-12-12T05:01:02Z",
       "sha": "83c5b86"
     },
+    "grb-251115a-251214b-lensed/sonnenfeld-lens-models1": {
+      "at": "2026-12-13T22:08:45Z",
+      "sha": "7930721"
+    },
     "grb-251115a-251214b-lensed/spectral-lightcurve-xray-audit": {
       "at": "2026-12-12T06:29:58Z",
       "sha": "71d3f38"
@@ -5409,6 +5413,9 @@
     ],
     "grb-251115a-251214b-lensed/master-lat-coverage-and-galaxy-shape": [
       "findings/followups/grb-251115a-251214b-lensed/assets/master-lat-coverage-and-galaxy-shape/coverage_and_galaxy_shape.webp"
+    ],
+    "grb-251115a-251214b-lensed/sonnenfeld-lens-models1": [
+      "findings/followups/grb-251115a-251214b-lensed/assets/sonnenfeld-lens-models1/circular_powerlaw.png"
     ],
     "grb-251115a-251214b-lensed/spectral-lightcurve-xray-audit": [
       "findings/followups/grb-251115a-251214b-lensed/assets/spectral-lightcurve-xray-audit/fig_lc_spec.webp"
@@ -6798,7 +6805,8 @@
     "1345": "/nsc-dr2-planet-nine-reference-orbit-exclusion",
     "1347": "/ogle-lmc-ecl-26996-fading-eclipses",
     "1349": "/spherex-spectra-761-solar-system-bodies",
-    "1352": "/x-persei-gaia-orbit-neutron-star-mass"
+    "1352": "/x-persei-gaia-orbit-neutron-star-mass",
+    "1354": "/grb-251115a-251214b-lensed#followup-sonnenfeld-lens-models1"
   },
   "verifications": {
     "jws059": [

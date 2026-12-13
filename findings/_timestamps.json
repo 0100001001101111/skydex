@@ -940,6 +940,10 @@
       "at": "2026-12-13T00:07:38Z",
       "sha": "08c65cb"
     },
+    "gaia-dr4-5952322268527918208-microlensing": {
+      "at": "2026-12-13T14:27:41Z",
+      "sha": "b12e99c"
+    },
     "gaia-dr4-6211778390953898752": {
       "at": "2026-12-11T03:54:28Z",
       "sha": "224741b"
@@ -6175,6 +6179,7 @@
     "1187": "/tess-four-eclipsing-binaries-gaia-dr4",
     "1189": "/desi-thirteen-strong-lens-candidates",
     "1190": "/desi-j1054-damped-lyman-alpha-quasar",
-    "1191": "/desi-three-redrock-missed-bal-quasars"
+    "1191": "/desi-three-redrock-missed-bal-quasars",
+    "1192": "/gaia-dr4-5952322268527918208-microlensing"
   }
 }

@@ -1340,6 +1340,10 @@
       "at": "2026-12-12T00:48:33Z",
       "sha": "f798310"
     },
+    "gaia-dr4-unmatched-sso-identified": {
+      "at": "2026-12-13T20:37:31Z",
+      "sha": "db58f4c"
+    },
     "gaia-dr4-wd-1637969311150054528": {
       "at": "2026-12-11T15:57:05Z",
       "sha": "0398291"
@@ -6489,6 +6493,7 @@
     "1286": "/tic-154844593-transit-candidate#followup-timing-and-dilution",
     "1287": "/tic-24978854-transit-candidate#followup-cycle-87-timing",
     "1288": "/2022-oc-ztf",
-    "1289": "/tyc-8923-1133-1-neutron-star-candidate"
+    "1289": "/tyc-8923-1133-1-neutron-star-candidate",
+    "1290": "/gaia-dr4-unmatched-sso-identified"
   }
 }

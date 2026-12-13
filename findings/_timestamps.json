@@ -4166,6 +4166,10 @@
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
     },
+    "roman-j034145-472204-sn/psf-photometry-prism-and-sn-modeling": {
+      "at": "2026-12-13T04:08:58Z",
+      "sha": "b535df6"
+    },
     "roman-j034215-471306-transient/latent-image-check": {
       "at": "2026-12-12T06:04:11Z",
       "sha": "3c04f8f"
@@ -4593,6 +4597,12 @@
     ],
     "roman-cosmos-distant-object-ct1/companion-limit": [
       "findings/followups/roman-cosmos-distant-object-ct1/assets/companion-limit/ct1_companion_stacks.webp"
+    ],
+    "roman-j034145-472204-sn/psf-photometry-prism-and-sn-modeling": [
+      "findings/followups/roman-j034145-472204-sn/assets/psf-photometry-prism-and-sn-modeling/phase0_psf_prism.webp",
+      "findings/followups/roman-j034145-472204-sn/assets/psf-photometry-prism-and-sn-modeling/phase1_2_host_sncosmo.webp",
+      "findings/followups/roman-j034145-472204-sn/assets/psf-photometry-prism-and-sn-modeling/phase3_corner_audit.webp",
+      "findings/followups/roman-j034145-472204-sn/assets/psf-photometry-prism-and-sn-modeling/sed_rt_predictions.webp"
     ],
     "roman-j034215-471306-transient/latent-image-check": [
       "findings/followups/roman-j034215-471306-transient/assets/latent-image-check/g1089_grism.png"

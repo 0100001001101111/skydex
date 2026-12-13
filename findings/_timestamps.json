@@ -540,6 +540,10 @@
       "at": "2026-12-10T08:24:07Z",
       "sha": "d737ee7"
     },
+    "epic-211407700": {
+      "at": "2026-12-13T17:21:43Z",
+      "sha": "812db9d"
+    },
     "erass1-soft-xray-counterpart-audit": {
       "at": "2026-12-10T08:44:42Z",
       "sha": "e055172"
@@ -6345,6 +6349,7 @@
     "1254": "/euclid-dr1-faint-t-dwarf-candidates",
     "1256": "/hd-97841-ab-b#followup-preprint-eclipse-timing-refit",
     "1257": "/cwise-j061548-vanishing-midir-source#followup-preprint-still-detected-2019-2020",
-    "1258": "/tyc-3778-1167-1#followup-gaia-dr4-dynamics-2021-window"
+    "1258": "/tyc-3778-1167-1#followup-gaia-dr4-dynamics-2021-window",
+    "1260": "/epic-211407700"
   }
 }

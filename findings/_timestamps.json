@@ -336,6 +336,10 @@
       "at": "2026-12-13T13:52:45Z",
       "sha": "3a58912"
     },
+    "desi-thirteen-strong-lens-candidates": {
+      "at": "2026-12-13T14:22:34Z",
+      "sha": "be6553f"
+    },
     "edf-n-38": {
       "at": "2026-12-13T00:11:55Z",
       "sha": "d994c1e"
@@ -6160,6 +6164,7 @@
     "1184": "/j0222-6826-twelve-year-birth-and-fade",
     "1185": "/j0821-2348-changing-look-agn-xray",
     "1186": "/three-extreme-mid-ir-optical-transients",
-    "1187": "/tess-four-eclipsing-binaries-gaia-dr4"
+    "1187": "/tess-four-eclipsing-binaries-gaia-dr4",
+    "1189": "/desi-thirteen-strong-lens-candidates"
   }
 }

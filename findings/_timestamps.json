@@ -104,6 +104,10 @@
       "at": "2026-12-12T05:21:21Z",
       "sha": "64e85cc"
     },
+    "allwise-fully-enclosed-dyson-sphere-null": {
+      "at": "2026-12-13T03:34:15Z",
+      "sha": "e1d9dff"
+    },
     "alma-venus-titan-enceladus-bvoc": {
       "at": "2026-12-09T18:31:46Z",
       "sha": "b2cb2bb"
@@ -195,6 +199,10 @@
     "ckb1301": {
       "at": "2026-12-11T01:54:58Z",
       "sha": "0e9c01c"
+    },
+    "clarke-belt-limits-442-kepler-tess-planets": {
+      "at": "2026-12-13T03:34:15Z",
+      "sha": "e1d9dff"
     },
     "clarke-exobelt-opacity-limits-kepler-tess": {
       "at": "2026-12-11T21:20:55Z",
@@ -3007,6 +3015,10 @@
     "wisea-j091750-vela-fuor-ice-protostar": {
       "at": "2026-12-11T22:55:21Z",
       "sha": "0da3c11"
+    },
+    "wisea-j093730-obscured-agn-candidate": {
+      "at": "2026-12-13T03:34:15Z",
+      "sha": "e1d9dff"
     },
     "wolf-1455-ag-dor-five-body": {
       "at": "2026-12-11T19:02:27Z",

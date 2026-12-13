@@ -988,6 +988,10 @@
       "at": "2026-12-13T03:34:40Z",
       "sha": "f87ac2d"
     },
+    "gaia-dr4-5859908625444588160-erass1-southern-lowstate-cvs": {
+      "at": "2026-12-13T18:41:11Z",
+      "sha": "09caa74"
+    },
     "gaia-dr4-5868997497779715968": {
       "at": "2026-12-11T03:55:16Z",
       "sha": "161add1"
@@ -6429,6 +6433,7 @@
     "1270": "/ogle-smc-ecl-01095-eclipse-drift",
     "1271": "/asassn-14dx-infrared-rise",
     "1272": "/asassn-14dx-infrared-rise",
-    "1273": "/gaia-dr4-5371240367570089728-southern-eclipsing-wd-binaries"
+    "1273": "/gaia-dr4-5371240367570089728-southern-eclipsing-wd-binaries",
+    "1274": "/gaia-dr4-5859908625444588160-erass1-southern-lowstate-cvs"
   }
 }

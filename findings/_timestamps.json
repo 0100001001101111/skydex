@@ -4350,6 +4350,10 @@
       "at": "2026-12-11T15:57:12Z",
       "sha": "c485cc6"
     },
+    "two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly/bd09-2310-3body-etv-confirmation": {
+      "at": "2026-12-13T06:14:05Z",
+      "sha": "fbefe54"
+    },
     "tyc-1477-344-1/archival-rv-check": {
       "at": "2026-12-10T01:20:52Z",
       "sha": "f891ec6"
@@ -4691,6 +4695,9 @@
     ],
     "tic-369602295-eclipses/dasch-plates": [
       "findings/followups/tic-369602295-eclipses/assets/dasch-plates/dasch_eclipse_search.png"
+    ],
+    "two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly/bd09-2310-3body-etv-confirmation": [
+      "findings/followups/two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly/assets/bd09-2310-3body-etv-confirmation/figure.webp"
     ],
     "tyc-1477-344-1/archival-rv-check": [
       "findings/followups/tyc-1477-344-1/assets/archival-rv-check/tyc1477_rv_epochs.png"
@@ -5687,6 +5694,8 @@
     "1077": "/decam-n1-nr22",
     "1079": "/decam-n1-nr22",
     "1080": "/elg-51-j011532",
-    "1083": "/gaia-dr4-4422243433432653824-nearby-m-dwarf-eclipsing-binary"
+    "1083": "/gaia-dr4-4422243433432653824-nearby-m-dwarf-eclipsing-binary",
+    "1087": "/elg-51-j011532",
+    "1092": "/two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly#followup-bd09-2310-3body-etv-confirmation"
   }
 }

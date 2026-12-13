@@ -1228,6 +1228,10 @@
       "at": "2026-12-13T13:52:11Z",
       "sha": "8a1d0f2"
     },
+    "gaia-dr4-three-eccentric-underluminous-binaries": {
+      "at": "2026-12-13T15:29:33Z",
+      "sha": "527c903"
+    },
     "gaia-dr4-three-eclipsing-nss-systems": {
       "at": "2026-12-11T03:55:23Z",
       "sha": "4259c71"
@@ -6206,6 +6210,7 @@
     "1212": "/elg-52-bhoi085-072",
     "1213": "/boscon-wd01",
     "1216": "/gaia-dr4-six-eccentric-heartbeat-binaries",
-    "1217": "/gaia-dr4-false-brown-dwarfs-around-white-dwarfs"
+    "1217": "/gaia-dr4-false-brown-dwarfs-around-white-dwarfs",
+    "1218": "/gaia-dr4-three-eccentric-underluminous-binaries"
   }
 }

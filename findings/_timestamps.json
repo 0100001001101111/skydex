@@ -4178,6 +4178,10 @@
       "at": "2026-12-12T04:23:34Z",
       "sha": "e8654d2"
     },
+    "tyc-5808-328-1-gaia-dr4-865nm-transient/dr3-uncertainty-and-dr4-controls": {
+      "at": "2026-12-13T03:01:42Z",
+      "sha": "0ad98ac"
+    },
     "vultur-tess-candidates/second-transit-search": {
       "at": "2026-12-10T00:01:27Z",
       "sha": "b178844"
@@ -4472,6 +4476,9 @@
     ],
     "tyc-3134-244-1/kepler-pixels-support-pair": [
       "findings/followups/tyc-3134-244-1/assets/kepler-pixels-support-pair/flicker_position.webp"
+    ],
+    "tyc-5808-328-1-gaia-dr4-865nm-transient/dr3-uncertainty-and-dr4-controls": [
+      "findings/followups/tyc-5808-328-1-gaia-dr4-865nm-transient/assets/dr3-uncertainty-and-dr4-controls/spectra.webp"
     ],
     "vultur-tess-candidates/second-transit-search": [
       "findings/followups/vultur-tess-candidates/assets/second-transit-search/ev_438342844.png",

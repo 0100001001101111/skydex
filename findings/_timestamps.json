@@ -3704,6 +3704,10 @@
       "at": "2026-12-12T20:44:37Z",
       "sha": "e5a2659"
     },
+    "x-persei-gaia-orbit-neutron-star-mass": {
+      "at": "2026-12-13T22:06:22Z",
+      "sha": "4f57336"
+    },
     "xmm-j180858-hard-xray-recurrence": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
@@ -6793,7 +6797,8 @@
     "1343": "/gaia-dr4-1160-high-order-multiples-200pc",
     "1345": "/nsc-dr2-planet-nine-reference-orbit-exclusion",
     "1347": "/ogle-lmc-ecl-26996-fading-eclipses",
-    "1349": "/spherex-spectra-761-solar-system-bodies"
+    "1349": "/spherex-spectra-761-solar-system-bodies",
+    "1352": "/x-persei-gaia-orbit-neutron-star-mass"
   },
   "verifications": {
     "jws059": [

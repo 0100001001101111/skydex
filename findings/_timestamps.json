@@ -4650,6 +4650,10 @@
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
     },
+    "kepler-603-hidden-giant/sap-timing": {
+      "at": "2026-12-13T21:06:13Z",
+      "sha": "53e36be"
+    },
     "nss-tess-eclipses/earlier-listing-98-catalogue": {
       "at": "2026-12-11T19:16:40Z",
       "sha": "84a40c8"
@@ -5262,6 +5266,9 @@
     ],
     "hip-16212-septuple/sb2-a-and-astrometry-audit": [
       "findings/followups/hip-16212-septuple/assets/sb2-a-and-astrometry-audit/figure.webp"
+    ],
+    "kepler-603-hidden-giant/sap-timing": [
+      "findings/followups/kepler-603-hidden-giant/assets/sap-timing/timing.png"
     ],
     "roman-1020-kbo-candidates/binary-candidate": [
       "findings/followups/roman-1020-kbo-candidates/assets/binary-candidate/sh-r1020-007_stack.webp"
@@ -6591,6 +6598,7 @@
     "1304": "/quasar-varstrometry-gaia-dr4",
     "1305": "/chandra-j004300-412131",
     "1306": "/chandra-j004215-410649#followup-september-baseline",
-    "1307": "/tic-220598107-vultur-confirmation#followup-sector30-pixel-audit"
+    "1307": "/tic-220598107-vultur-confirmation#followup-sector30-pixel-audit",
+    "1308": "/kepler-603-hidden-giant#followup-sap-timing"
   }
 }

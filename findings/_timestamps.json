@@ -2952,6 +2952,10 @@
       "at": "2026-12-10T18:16:11Z",
       "sha": "edfd802"
     },
+    "sdss-j152808-213846-hydrogen-switch-independent-test": {
+      "at": "2026-12-13T21:49:24Z",
+      "sha": "307f2fd"
+    },
     "sdss-j170059-hot-wd-reflection-binary": {
       "at": "2026-12-13T20:48:59Z",
       "sha": "5029f1e"
@@ -6748,6 +6752,7 @@
     "1332": "/hip29970-heavy-faint-companion",
     "1334": "/tic-203332157-mid-ir-excess",
     "1335": "/1h-1249-637-gaia-dr4-astrometric-orbit",
-    "1336": "/kepler-ai-search-two-planet-candidates-recheck"
+    "1336": "/kepler-ai-search-two-planet-candidates-recheck",
+    "1338": "/sdss-j152808-213846-hydrogen-switch-independent-test"
   }
 }

@@ -1660,6 +1660,10 @@
       "at": "2026-12-10T20:09:18Z",
       "sha": "4ad3909"
     },
+    "kic-6448982-neutron-star-candidate": {
+      "at": "2026-12-13T16:28:35Z",
+      "sha": "b46da1a"
+    },
     "koi-190-retrograde-third-star": {
       "at": "2026-12-10T14:51:15Z",
       "sha": "4ce5cce"
@@ -6257,6 +6261,7 @@
     "1229": "/elg-36-j060230",
     "1233": "/gaia-bhoi-123-one-year-orbit",
     "1234": "/gaia-bhoi-027-invalid-velocities",
-    "1236": "/gaia-bhoi-075-hidden-eclipsing-binary"
+    "1236": "/gaia-bhoi-075-hidden-eclipsing-binary",
+    "1237": "/kic-6448982-neutron-star-candidate"
   }
 }

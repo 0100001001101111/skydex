@@ -4110,6 +4110,10 @@
       "at": "2026-12-13T21:08:02Z",
       "sha": "363157a"
     },
+    "gaia-dr4-5398325771365454336-eclipsing-wd-mdwarf/tess-timing": {
+      "at": "2026-12-13T21:08:32Z",
+      "sha": "314ce3c"
+    },
     "gaia-dr4-5589555964705650048-ellipsoidal-binary/paradigma-candidates-check": {
       "at": "2026-12-12T22:04:08Z",
       "sha": "82c0b75"
@@ -5219,6 +5223,9 @@
     "gaia-dr4-5371240367570089728-southern-eclipsing-wd-binaries/tess-cycle-count": [
       "findings/followups/gaia-dr4-5371240367570089728-southern-eclipsing-wd-binaries/assets/tess-cycle-count/580593.jpg",
       "findings/followups/gaia-dr4-5371240367570089728-southern-eclipsing-wd-binaries/assets/tess-cycle-count/592309.jpg"
+    ],
+    "gaia-dr4-5398325771365454336-eclipsing-wd-mdwarf/tess-timing": [
+      "findings/followups/gaia-dr4-5398325771365454336-eclipsing-wd-mdwarf/assets/tess-timing/539832.jpg"
     ],
     "gaia-dr4-5589555964705650048-ellipsoidal-binary/paradigma-candidates-check": [
       "findings/followups/gaia-dr4-5589555964705650048-ellipsoidal-binary/assets/paradigma-candidates-check/figure.jpg"
@@ -6608,6 +6615,7 @@
     "1306": "/chandra-j004215-410649#followup-september-baseline",
     "1307": "/tic-220598107-vultur-confirmation#followup-sector30-pixel-audit",
     "1308": "/kepler-603-hidden-giant#followup-sap-timing",
-    "1309": "/gaia-dr4-5371240367570089728-southern-eclipsing-wd-binaries#followup-tess-cycle-count"
+    "1309": "/gaia-dr4-5371240367570089728-southern-eclipsing-wd-binaries#followup-tess-cycle-count",
+    "1310": "/gaia-dr4-5398325771365454336-eclipsing-wd-mdwarf#followup-tess-timing"
   }
 }

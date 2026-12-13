@@ -2200,6 +2200,10 @@
       "at": "2026-12-12T23:06:15Z",
       "sha": "c30a0df"
     },
+    "roman-bulge-microlensing-claims-recheck": {
+      "at": "2026-12-13T21:50:51Z",
+      "sha": "a254bac"
+    },
     "roman-carina-eruptive-census-null": {
       "at": "2026-12-12T21:06:07Z",
       "sha": "52cec5a"
@@ -6753,6 +6757,7 @@
     "1334": "/tic-203332157-mid-ir-excess",
     "1335": "/1h-1249-637-gaia-dr4-astrometric-orbit",
     "1336": "/kepler-ai-search-two-planet-candidates-recheck",
-    "1338": "/sdss-j152808-213846-hydrogen-switch-independent-test"
+    "1338": "/sdss-j152808-213846-hydrogen-switch-independent-test",
+    "1339": "/roman-bulge-microlensing-claims-recheck"
   }
 }

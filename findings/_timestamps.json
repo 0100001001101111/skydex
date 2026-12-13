@@ -956,6 +956,10 @@
       "at": "2026-12-11T17:10:54Z",
       "sha": "e28e066"
     },
+    "gaia-dr4-5371240367570089728-southern-eclipsing-wd-binaries": {
+      "at": "2026-12-13T18:38:29Z",
+      "sha": "cb852d3"
+    },
     "gaia-dr4-5398325771365454336-eclipsing-wd-mdwarf": {
       "at": "2026-12-13T04:53:59Z",
       "sha": "ccebaa5"
@@ -6424,6 +6428,7 @@
     "1268": "/wise-j191837-excess",
     "1270": "/ogle-smc-ecl-01095-eclipse-drift",
     "1271": "/asassn-14dx-infrared-rise",
-    "1272": "/asassn-14dx-infrared-rise"
+    "1272": "/asassn-14dx-infrared-rise",
+    "1273": "/gaia-dr4-5371240367570089728-southern-eclipsing-wd-binaries"
   }
 }

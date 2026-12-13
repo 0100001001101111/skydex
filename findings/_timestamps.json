@@ -1264,6 +1264,10 @@
       "at": "2026-12-12T22:28:44Z",
       "sha": "8a318b5"
     },
+    "gct0517": {
+      "at": "2026-12-13T09:32:27Z",
+      "sha": "a341103"
+    },
     "gdr4-mdwarf-astrometric-bd-candidates": {
       "at": "2026-12-12T16:27:59Z",
       "sha": "55cada0"
@@ -5876,6 +5880,7 @@
     "1138": "/compact-hierarchical-triples-tess-gaia-dr4",
     "1141": "/at-2026anfj-rubin-nuclear-transient",
     "1142": "/compact-hierarchical-triples-tess-gaia-dr4",
-    "1143": "/vultur-roman-ecliptic-census"
+    "1143": "/vultur-roman-ecliptic-census",
+    "1144": "/gct-archive-407-tnos"
   }
 }

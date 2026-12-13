@@ -4442,6 +4442,10 @@
       "at": "2026-12-11T19:25:30Z",
       "sha": "6055129"
     },
+    "hd-97841-ab-b/preprint-eclipse-timing-refit": {
+      "at": "2026-12-13T17:14:00Z",
+      "sha": "aab2c73"
+    },
     "hd-97841-ab-b/rv-pinned-refit-eclipse-timing-rvs-hgca": {
       "at": "2026-12-12T06:29:58Z",
       "sha": "71d3f38"
@@ -5053,6 +5057,9 @@
     ],
     "grb-251115a-251214b-lensed/vlt-uvot-astrometry-sie-audit": [
       "findings/followups/grb-251115a-251214b-lensed/assets/vlt-uvot-astrometry-sie-audit/fig_vlt_uvot_sie_audit.webp"
+    ],
+    "hd-97841-ab-b/preprint-eclipse-timing-refit": [
+      "findings/followups/hd-97841-ab-b/assets/preprint-eclipse-timing-refit/figure.webp"
     ],
     "hip-16212-septuple/sb2-a-and-astrometry-audit": [
       "findings/followups/hip-16212-septuple/assets/sb2-a-and-astrometry-audit/figure.webp"
@@ -6321,6 +6328,7 @@
     "1250": "/tyc-3236-180-1-neutron-star-candidate",
     "1252": "/chandra-j004215-410649#followup-october-decay-and-archive",
     "1253": "/frb-20231110a-20240203c",
-    "1254": "/euclid-dr1-faint-t-dwarf-candidates"
+    "1254": "/euclid-dr1-faint-t-dwarf-candidates",
+    "1256": "/hd-97841-ab-b#followup-preprint-eclipse-timing-refit"
   }
 }

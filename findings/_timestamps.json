@@ -1632,6 +1632,10 @@
       "at": "2026-12-12T03:28:02Z",
       "sha": "2ffc580"
     },
+    "ogle-blg-ecl-165082-orbit": {
+      "at": "2026-12-13T08:05:53Z",
+      "sha": "1ba57e3"
+    },
     "pbt08-tno-candidate": {
       "at": "2026-12-09T22:39:40Z",
       "sha": "1374ce4"
@@ -5794,6 +5798,7 @@
     "1113": "/tyc-67-354-1-eblm-eclipsing-binary",
     "1114": "/gaia-dr4-astrometric-eclipses#followup-hd-201172-asteroseismic-orbit",
     "1118": "/kepler-603-hidden-giant",
-    "1120": "/rx-j2030-5-4751-misassigned-46-day-orbit"
+    "1120": "/rx-j2030-5-4751-misassigned-46-day-orbit",
+    "1121": "/ogle-blg-ecl-165082-orbit"
   }
 }

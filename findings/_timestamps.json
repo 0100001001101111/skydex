@@ -3642,6 +3642,10 @@
       "at": "2026-12-09T23:52:55Z",
       "sha": "8dc3159"
     },
+    "chandra-j004215-410649/hubble-companion-test": {
+      "at": "2026-12-13T17:55:44Z",
+      "sha": "f080ecc"
+    },
     "chandra-j004215-410649/october-decay-and-archive": {
       "at": "2026-12-13T16:45:36Z",
       "sha": "155c768"
@@ -6375,6 +6379,7 @@
     "1262": "/rl00js0",
     "1263": "/j133451-tic-link",
     "1264": "/j184629-secondary-timing",
-    "1265": "/tic-321916531-eclipse-timing"
+    "1265": "/tic-321916531-eclipse-timing",
+    "1267": "/chandra-j004215-410649#followup-hubble-companion-test"
   }
 }

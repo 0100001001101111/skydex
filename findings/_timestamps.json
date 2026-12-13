@@ -1496,6 +1496,10 @@
       "at": "2026-12-13T14:10:30Z",
       "sha": "db4bd43"
     },
+    "j0748-2546-fuor-mid-ir-outburst": {
+      "at": "2026-12-13T14:12:56Z",
+      "sha": "791af06"
+    },
     "j1039-1739-neutron-star-or-ultramassive-white-dwarf": {
       "at": "2026-12-11T21:01:59Z",
       "sha": "c5734ea"
@@ -6135,6 +6139,7 @@
     "1179": "/technosignature-claims-scorecard-2026",
     "1180": "/alien-life-claims-audit-2026",
     "1181": "/j0509-2054-vanishing-binary-companion",
-    "1182": "/j1812-1926-decade-opaque-occultation"
+    "1182": "/j1812-1926-decade-opaque-occultation",
+    "1183": "/j0748-2546-fuor-mid-ir-outburst"
   }
 }

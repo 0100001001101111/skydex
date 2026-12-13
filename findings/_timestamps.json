@@ -1764,6 +1764,10 @@
       "at": "2026-12-11T02:13:20Z",
       "sha": "48bc06c"
     },
+    "mwc-656-gaia-astrometric-limit": {
+      "at": "2026-12-13T16:35:45Z",
+      "sha": "b337126"
+    },
     "n2403-2002-12a-xray": {
       "at": "2026-12-12T05:21:21Z",
       "sha": "64e85cc"
@@ -6296,6 +6300,7 @@
     "1242": "/gaia-dr4-5415437921806122880-repeat-fade",
     "1243": "/v934-her-neutron-star-mass",
     "1245": "/hd-259440-compact-companion-mass",
-    "1247": "/xte-j1858-034-wrong-gaia-counterpart"
+    "1247": "/xte-j1858-034-wrong-gaia-counterpart",
+    "1249": "/mwc-656-gaia-astrometric-limit"
   }
 }

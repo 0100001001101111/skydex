@@ -692,6 +692,10 @@
       "at": "2026-12-11T08:50:13Z",
       "sha": "a603137"
     },
+    "gaia-bhoi-075-hidden-eclipsing-binary": {
+      "at": "2026-12-13T16:27:12Z",
+      "sha": "ca61cbd"
+    },
     "gaia-bhoi-123-one-year-orbit": {
       "at": "2026-12-13T16:24:27Z",
       "sha": "2a66942"
@@ -6252,6 +6256,7 @@
     "1226": "/gaia-dr4-three-halo-hypervelocity-candidates",
     "1229": "/elg-36-j060230",
     "1233": "/gaia-bhoi-123-one-year-orbit",
-    "1234": "/gaia-bhoi-027-invalid-velocities"
+    "1234": "/gaia-bhoi-027-invalid-velocities",
+    "1236": "/gaia-bhoi-075-hidden-eclipsing-binary"
   }
 }

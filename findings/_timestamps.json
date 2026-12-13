@@ -4370,6 +4370,10 @@
       "at": "2026-12-11T13:57:12Z",
       "sha": "ddc7606"
     },
+    "gaia-dr4-magnetic-wd-3446528/tess-ztf-clock": {
+      "at": "2026-12-13T21:36:38Z",
+      "sha": "7c5fcda"
+    },
     "gaia-dr4-mass-gap-bh-pair/dr4-dark-companion-scorecard-5270815309109405696": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -5298,6 +5302,9 @@
     ],
     "gaia-dr4-disk-collapse-4153472/poss-plates": [
       "findings/followups/gaia-dr4-disk-collapse-4153472/assets/poss-plates/poss_plates.png"
+    ],
+    "gaia-dr4-magnetic-wd-3446528/tess-ztf-clock": [
+      "findings/followups/gaia-dr4-magnetic-wd-3446528/assets/tess-ztf-clock/wd-maps.png"
     ],
     "gaia-dr4-wide-triple-coherence/independent-reproduction-and-code-rerun": [
       "findings/followups/gaia-dr4-wide-triple-coherence/assets/independent-reproduction-and-code-rerun/corotation_audit.webp"
@@ -6686,6 +6693,7 @@
     "1319": "/ogle-lmc-ecl-01166-fading-eclipses",
     "1321": "/gaia-dr4-3431838195613276416#followup-tess-widths",
     "1322": "/gaia-dr4-xray-binary-distances-speeds",
-    "1323": "/gaia-dr4-495742648772328576#followup-tess-season-test"
+    "1323": "/gaia-dr4-495742648772328576#followup-tess-season-test",
+    "1324": "/gaia-dr4-magnetic-wd-3446528#followup-tess-ztf-clock"
   }
 }

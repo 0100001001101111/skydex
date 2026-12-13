@@ -1396,6 +1396,10 @@
       "at": "2026-12-11T17:03:33Z",
       "sha": "cae3ab9"
     },
+    "gaia-dr4-xray-binary-distances-speeds": {
+      "at": "2026-12-13T21:35:57Z",
+      "sha": "03fb9c7"
+    },
     "gaia-dr4-ztf-disk-microlensing-dark-lens": {
       "at": "2026-12-13T10:50:32Z",
       "sha": "52e3e1b"
@@ -6673,6 +6677,7 @@
     "1317": "/tic-220598107-eclipse#followup-archival-eclipses-57d",
     "1318": "/tyc-5808-328-1-gaia-dr4-865nm-transient#followup-gaia-rvs-narrow-spike-baseline",
     "1319": "/ogle-lmc-ecl-01166-fading-eclipses",
-    "1321": "/gaia-dr4-3431838195613276416#followup-tess-widths"
+    "1321": "/gaia-dr4-3431838195613276416#followup-tess-widths",
+    "1322": "/gaia-dr4-xray-binary-distances-speeds"
   }
 }

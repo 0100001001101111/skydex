@@ -312,6 +312,10 @@
       "at": "2026-12-09T18:37:52Z",
       "sha": "0790e25"
     },
+    "desi-dr1-four-spectroscopic-strong-lenses": {
+      "at": "2026-12-13T10:47:42Z",
+      "sha": "9ab9cd2"
+    },
     "edf-n-38": {
       "at": "2026-12-13T00:11:55Z",
       "sha": "d994c1e"
@@ -5932,6 +5936,7 @@
     "1159": "/skb1601",
     "1160": "/euclid-dr1-cosmic-noon-merger-physics",
     "1161": "/gaia-dr4-kirkwood-yarkovsky-spin-shadows",
-    "1162": "/psr-j1904-0708-black-widow-counterpart"
+    "1162": "/psr-j1904-0708-black-widow-counterpart",
+    "1163": "/desi-dr1-four-spectroscopic-strong-lenses"
   }
 }

@@ -792,6 +792,10 @@
       "at": "2026-12-11T16:27:55Z",
       "sha": "c1b7cfc"
     },
+    "gaia-dr4-1160-high-order-multiples-200pc": {
+      "at": "2026-12-13T21:55:29Z",
+      "sha": "3d3f93c"
+    },
     "gaia-dr4-1476464453328299264": {
       "at": "2026-12-11T03:55:09Z",
       "sha": "3a91f18"
@@ -6773,7 +6777,8 @@
     "1339": "/roman-bulge-microlensing-claims-recheck",
     "1340": "/jws059",
     "1341": "/gaia-dr4-728670102601913728-claim-by-claim-check",
-    "1342": "/mpc-itf-28-main-belt-identifications"
+    "1342": "/mpc-itf-28-main-belt-identifications",
+    "1343": "/gaia-dr4-1160-high-order-multiples-200pc"
   },
   "verifications": {
     "jws059": [

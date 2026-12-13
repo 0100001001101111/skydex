@@ -1484,6 +1484,10 @@
       "at": "2026-12-10T14:46:53Z",
       "sha": "7afe884"
     },
+    "j0222-6826-twelve-year-birth-and-fade": {
+      "at": "2026-12-13T14:14:09Z",
+      "sha": "7e7878c"
+    },
     "j0231-polar-phase-ephemeris": {
       "at": "2026-12-11T08:55:30Z",
       "sha": "898492c"
@@ -6140,6 +6144,7 @@
     "1180": "/alien-life-claims-audit-2026",
     "1181": "/j0509-2054-vanishing-binary-companion",
     "1182": "/j1812-1926-decade-opaque-occultation",
-    "1183": "/j0748-2546-fuor-mid-ir-outburst"
+    "1183": "/j0748-2546-fuor-mid-ir-outburst",
+    "1184": "/j0222-6826-twelve-year-birth-and-fade"
   }
 }

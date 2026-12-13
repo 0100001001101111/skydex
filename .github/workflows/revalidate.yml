@@ -26,8 +26,12 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Update immutable git timestamps index
+      - name: Update immutable git timestamps & SARC verification index
+        env:
+          RUBIN_VERIFY_TOKEN: ${{ secrets.RUBIN_VERIFY_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          python3 -m pip install -q certifi cryptography || true
           python3 scripts/generate_timestamps.py
           if ! git diff --quiet -- findings/_timestamps.json; then
             git config user.name "github-actions[bot]"

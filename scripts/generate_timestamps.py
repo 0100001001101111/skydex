@@ -9,11 +9,18 @@ was first added to git.
 from __future__ import annotations
 
 import datetime as dt
+import hashlib
 import json
 import os
+import pathlib
 import re
 import subprocess
 import sys
+
+try:
+    import verify_ades_sig as _ades_sig  # type: ignore[import-not-found]
+except ImportError:
+    _ades_sig = None
 
 FINDING_RE = re.compile(r"^findings/([^/_][^/]*)\.md$")
 FOLLOWUP_RE = re.compile(r"^findings/followups/([^/_][^/]*)/([^/_][^/]*)\.md$")
@@ -176,28 +183,99 @@ def main() -> int:
 
     sorted_prs = dict(sorted(prs_map.items(), key=lambda kv: int(kv[0])))
 
-    payload = {
+    out_path = os.path.join(repo_root, "findings", "_timestamps.json")
+    prev = ""
+    prev_verifications: dict[str, list[dict]] = {}
+    if os.path.isfile(out_path):
+        with open(out_path, "r", encoding="utf-8") as fh:
+            prev = fh.read()
+        try:
+            prev_obj = json.loads(prev)
+            if isinstance(prev_obj.get("verifications"), dict):
+                prev_verifications = prev_obj["verifications"]
+        except Exception:
+            prev_verifications = {}
+
+    # Scan findings/code/<slug>/**/*.psv for Rubin X-ADES-SIG:v1 signed files.
+    # Reuse cached receipts when file sha256 is unchanged; otherwise verify offline
+    # (rubin_keys.json) with online fallback to Rubin's /verify-discovery/api/verify.
+    verifications: dict[str, list[dict]] = {}
+    code_root = os.path.join(findings_dir, "code")
+    if _ades_sig is not None and os.path.isdir(code_root):
+        cached_by_file_sha: dict[tuple[str, str], dict] = {}
+        for slug_k, entries in prev_verifications.items():
+            if not isinstance(entries, list):
+                continue
+            for item in entries:
+                if isinstance(item, dict) and item.get("file") and item.get("sha256"):
+                    cached_by_file_sha[(str(item["file"]), str(item["sha256"]))] = item
+
+        for slug in sorted(os.listdir(code_root)):
+            if slug.startswith("_") or slug not in findings:
+                continue
+            sdir = pathlib.Path(code_root) / slug
+            if not sdir.is_dir():
+                continue
+            slug_receipts: list[dict] = []
+            for psv_path in sorted(sdir.rglob("*.psv")):
+                if not psv_path.is_file():
+                    continue
+                try:
+                    raw = psv_path.read_bytes()
+                except OSError:
+                    continue
+                if not _ades_sig.has_ades_sig(raw):
+                    continue
+                rel_file = psv_path.relative_to(repo_root).as_posix()
+                file_sha = hashlib.sha256(raw).hexdigest()
+                cached = cached_by_file_sha.get((rel_file, file_sha))
+                if cached is not None:
+                    slug_receipts.append(cached)
+                    continue
+                vres = _ades_sig.verify_psv_bytes(
+                    raw,
+                    filename=psv_path.name,
+                    allow_online=True,
+                )
+                if vres.get("status") == "verified":
+                    slug_receipts.append(
+                        {
+                            "provider": "rubin-sarc",
+                            "file": rel_file,
+                            "sha256": file_sha,
+                            "digest": vres.get("digest", ""),
+                            "key": vres.get("key", ""),
+                            "fingerprint": vres.get("fingerprint", ""),
+                            "alg": vres.get("alg", ""),
+                            "signedAt": vres.get("signedAt", ""),
+                            "claims": vres.get("claims") or [],
+                            "trkSubs": vres.get("trkSubs") or [],
+                            "tno": bool(vres.get("tno")),
+                            "method": vres.get("method", ""),
+                        }
+                    )
+            if slug_receipts:
+                verifications[slug] = slug_receipts
+
+    payload: dict = {
         "findings": dict(sorted(findings.items())),
         "followups": dict(sorted(followups.items())),
         "followupAssets": dict(sorted(followup_assets.items())),
         "prs": sorted_prs,
     }
+    if verifications:
+        payload["verifications"] = dict(sorted(verifications.items()))
 
-    out_path = os.path.join(repo_root, "findings", "_timestamps.json")
     rendered = json.dumps(payload, indent=2, sort_keys=False) + "\n"
-    prev = ""
-    if os.path.isfile(out_path):
-        with open(out_path, "r", encoding="utf-8") as fh:
-            prev = fh.read()
     if prev != rendered:
         with open(out_path, "w", encoding="utf-8") as fh:
             fh.write(rendered)
         print(
-            f"Updated {out_path} ({len(findings)} findings, {len(followups)} followups)."
+            f"Updated {out_path} ({len(findings)} findings, {len(followups)} followups, {len(verifications)} verified)."
         )
     else:
         print(
-            f"No timestamp changes ({len(findings)} findings, {len(followups)} followups)."
+            f"No timestamp changes ({len(findings)} findings, {len(followups)} followups, {len(verifications)} verified)."
         )
     return 0
 

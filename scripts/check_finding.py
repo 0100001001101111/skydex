@@ -42,6 +42,11 @@ import urllib.request
 from typing import Any
 
 try:
+    import verify_ades_sig as _ades_sig  # type: ignore[import-not-found]
+except ImportError:
+    _ades_sig = None
+
+try:
     import yaml
 except ImportError:
     print("ERROR: PyYAML is required (`pip install pyyaml`).", file=sys.stderr)
@@ -1076,6 +1081,32 @@ def main() -> int:
             and p.resolve().parent == FINDINGS_DIR.resolve()
         )
         if not is_finding_md:
+            if p.suffix.lower() == ".psv" and _ades_sig is not None:
+                try:
+                    raw_psv = p.read_bytes()
+                    if _ades_sig.has_ades_sig(raw_psv):
+                        vres = _ades_sig.verify_psv_file(p, allow_online=not args.offline)
+                        vst = vres.get("status", "")
+                        if vst == "verified":
+                            claims = ", ".join(vres.get("claims") or [])
+                            md_lines.append(
+                                f"- **Rubin SARC signed PSV** `{rel}` — **VERIFIED** "
+                                f"(`{vres.get('key')}`, `{vres.get('signedAt')}`, `{claims}`, `sha256:{sha}…`)"
+                            )
+                            continue
+                        if vst == "invalid":
+                            hard_errors.append(
+                                f"`{rel}`: invalid Rubin `X-ADES-SIG` signature ({vres.get('reason', 'verification failed')})"
+                            )
+                            md_lines.append(f"- **Rubin SARC signed PSV** `{rel}` — **INVALID** (`{vres.get('reason', '')}`)")
+                            continue
+                        md_lines.append(
+                            f"- **Rubin SARC signed PSV** `{rel}` — **{vst.upper()}** "
+                            f"({vres.get('reason', '')}, `sha256:{sha}…`)"
+                        )
+                        continue
+                except Exception as exc:
+                    hard_errors.append(f"`{rel}`: failed to inspect `X-ADES-SIG` signature ({exc})")
             md_lines.append(f"- **Data / code receipt** `{rel}` — `sha256:{sha}…`")
             continue
 
@@ -1257,6 +1288,48 @@ def main() -> int:
             rows.append(viewer_check)
         if repro_check is not None:
             rows.append(repro_check)
+
+        # Verify any attached Rubin X-ADES-SIG signed PSV files under findings/code/<id>/ or reproduce.files
+        if _ades_sig is not None:
+            psv_candidates: list[pathlib.Path] = []
+            seen_psv: set[pathlib.Path] = set()
+            for cp in local_repro_paths:
+                if cp.suffix.lower() == ".psv" and cp not in seen_psv:
+                    seen_psv.add(cp)
+                    psv_candidates.append(cp)
+            code_dir = FINDINGS_DIR / "code" / str(meta.get("id") or p.stem)
+            if code_dir.is_dir():
+                for cp in sorted(code_dir.rglob("*.psv")):
+                    rcp = cp.resolve()
+                    if rcp.is_file() and rcp not in seen_psv:
+                        seen_psv.add(rcp)
+                        psv_candidates.append(rcp)
+            for psv_p in psv_candidates:
+                try:
+                    raw_psv = psv_p.read_bytes()
+                    if not _ades_sig.has_ades_sig(raw_psv):
+                        continue
+                    vres = _ades_sig.verify_psv_file(psv_p, allow_online=not args.offline)
+                    vst = vres.get("status", "")
+                    psv_rel = psv_p.relative_to(REPO_ROOT) if psv_p.is_relative_to(REPO_ROOT) else psv_p
+                    if vst == "verified":
+                        claims = ", ".join(vres.get("claims") or [])
+                        rows.append(
+                            (
+                                "Rubin SARC signature",
+                                "VERIFIED",
+                                f"`{psv_p.name}` · key `{vres.get('key')}` ({vres.get('alg')}) · {claims} · {vres.get('signedAt')}",
+                            )
+                        )
+                    elif vst == "invalid":
+                        hard_errors.append(
+                            f"`{psv_rel}`: invalid Rubin `X-ADES-SIG` signature ({vres.get('reason', 'verification failed')})"
+                        )
+                        rows.append(("Rubin SARC signature", "INVALID", f"`{psv_p.name}`: {vres.get('reason', '')}"))
+                    else:
+                        rows.append(("Rubin SARC signature", vst.upper(), f"`{psv_p.name}`: {vres.get('reason', '')}"))
+                except Exception as exc:
+                    hard_errors.append(f"`{psv_p.name}`: failed to inspect `X-ADES-SIG` signature ({exc})")
 
         sources_txt = " ".join(str(x).lower() for x in (kc.get("sources") or []))
         if dec is not None and dec < -30.0 and ("pan-starrs" in sources_txt or "ps1" in sources_txt) and "gaia" not in sources_txt:

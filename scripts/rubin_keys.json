@@ -1,0 +1,4 @@
+{
+  "_comment": "Trusted Rubin Observatory SARC X-ADES-SIG public keys (ades-sign keys.json format). Add official public key entries from Rubin SARC (e.g. rubin-sarc-service-2026b, fingerprint ecf457be5be86c98237c3fd039b467e41219ce212b462856443d03e63fecf02e) to enable 100% offline verification without calling Rubin's /api/verify endpoint.",
+  "keys": []
+}

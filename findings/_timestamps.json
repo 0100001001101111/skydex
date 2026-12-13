@@ -3140,6 +3140,10 @@
       "at": "2026-12-11T07:20:10Z",
       "sha": "5a5a263"
     },
+    "vultur-roman-ecliptic-census": {
+      "at": "2026-12-13T09:31:43Z",
+      "sha": "a814448"
+    },
     "vultur-tess-candidates": {
       "at": "2026-12-09T17:45:42Z",
       "sha": "63bc37d"
@@ -4390,6 +4394,10 @@
       "at": "2026-12-12T06:10:26Z",
       "sha": "639c54b"
     },
+    "roman-lmc-short-period-variable-candidates/vultur-eclipse-classification": {
+      "at": "2026-12-13T09:31:43Z",
+      "sha": "a814448"
+    },
     "roman-m13-periodic-variable-candidates/tier-b-latent-image-check": {
       "at": "2026-12-12T05:59:12Z",
       "sha": "bdfa4a0"
@@ -4811,6 +4819,12 @@
     ],
     "roman-j052226-692032-hour-long-brightening/second-search-moving-object-test": [
       "findings/followups/roman-j052226-692032-hour-long-brightening/assets/second-search-moving-object-test/halfshift_wfi04_d1_46793.png"
+    ],
+    "roman-lmc-short-period-variable-candidates/vultur-eclipse-classification": [
+      "findings/followups/roman-lmc-short-period-variable-candidates/assets/vultur-eclipse-classification/centroid_shift_by_class.png",
+      "findings/followups/roman-lmc-short-period-variable-candidates/assets/vultur-eclipse-classification/classification_and_depths.png",
+      "findings/followups/roman-lmc-short-period-variable-candidates/assets/vultur-eclipse-classification/injection_recovery.png",
+      "findings/followups/roman-lmc-short-period-variable-candidates/assets/vultur-eclipse-classification/pixel_localisation_ab42.png"
     ],
     "roman-m13-short-brightening-event-null/leftover-lists-examined": [
       "findings/followups/roman-m13-short-brightening-event-null/assets/leftover-lists-examined/leftover_lists.webp"
@@ -5861,6 +5875,7 @@
     "1137": "/gaia-dr4-bh-impostor-triples",
     "1138": "/compact-hierarchical-triples-tess-gaia-dr4",
     "1141": "/at-2026anfj-rubin-nuclear-transient",
-    "1142": "/compact-hierarchical-triples-tess-gaia-dr4"
+    "1142": "/compact-hierarchical-triples-tess-gaia-dr4",
+    "1143": "/vultur-roman-ecliptic-census"
   }
 }

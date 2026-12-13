@@ -344,6 +344,10 @@
       "at": "2026-12-13T14:22:34Z",
       "sha": "be6553f"
     },
+    "desi-three-redrock-missed-bal-quasars": {
+      "at": "2026-12-13T14:26:37Z",
+      "sha": "ed08012"
+    },
     "edf-n-38": {
       "at": "2026-12-13T00:11:55Z",
       "sha": "d994c1e"
@@ -6170,6 +6174,7 @@
     "1186": "/three-extreme-mid-ir-optical-transients",
     "1187": "/tess-four-eclipsing-binaries-gaia-dr4",
     "1189": "/desi-thirteen-strong-lens-candidates",
-    "1190": "/desi-j1054-damped-lyman-alpha-quasar"
+    "1190": "/desi-j1054-damped-lyman-alpha-quasar",
+    "1191": "/desi-three-redrock-missed-bal-quasars"
   }
 }

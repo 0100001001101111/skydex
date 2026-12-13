@@ -1692,6 +1692,10 @@
       "at": "2026-12-12T18:15:09Z",
       "sha": "eb902c9"
     },
+    "k2-hidalgo-three-recoveries": {
+      "at": "2026-12-13T20:03:02Z",
+      "sha": "2fbe2d8"
+    },
     "k2-m-dwarf-transit-candidates-5": {
       "at": "2026-12-11T19:33:56Z",
       "sha": "6c2059b"
@@ -6456,6 +6460,7 @@
     "1280": "/gaia-dr4-885273024054466688-halo-variable-amplitude-collapse",
     "1281": "/gaia-dr4-thisbe-mass-too-high-no-new-binary-asteroids",
     "1282": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole",
-    "1283": "/ucac4-785-017250-neighbour-oscillations-not-a-neutron-star"
+    "1283": "/ucac4-785-017250-neighbour-oscillations-not-a-neutron-star",
+    "1284": "/k2-hidalgo-three-recoveries"
   }
 }

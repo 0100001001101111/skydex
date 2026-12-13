@@ -1948,6 +1948,10 @@
       "at": "2026-12-13T10:46:20Z",
       "sha": "682431b"
     },
+    "quasar-varstrometry-gaia-dr4": {
+      "at": "2026-12-13T21:00:40Z",
+      "sha": "8aa4226"
+    },
     "rave-j040618-giant-roche-limit": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
@@ -6568,6 +6572,7 @@
     "1300": "/gaia-dr4-vcc-tess-ellipsoidal-confirmations",
     "1301": "/bd-48-95-neutron-star-candidate",
     "1302": "/ztf-auriga-five-new-variables#followup-tess-ps1-wise",
-    "1303": "/ztf-oph-j182542-eclipsing-hot-subdwarf-candidate#followup-tess-sector-80"
+    "1303": "/ztf-oph-j182542-eclipsing-hot-subdwarf-candidate#followup-tess-sector-80",
+    "1304": "/quasar-varstrometry-gaia-dr4"
   }
 }

@@ -4054,6 +4054,10 @@
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
     },
+    "gaia-dr4-3431838195613276416/tess-widths": {
+      "at": "2026-12-13T21:34:18Z",
+      "sha": "222b715"
+    },
     "gaia-dr4-3529448096281322368/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -5236,6 +5240,9 @@
     ],
     "euclid-dr1-j1355-6908-achromatic-dual-qso/sir-psf-gate6-self-audit": [
       "findings/followups/euclid-dr1-j1355-6908-achromatic-dual-qso/assets/sir-psf-gate6-self-audit/j1355_sir_psf_audit.webp"
+    ],
+    "gaia-dr4-3431838195613276416/tess-widths": [
+      "findings/followups/gaia-dr4-3431838195613276416/assets/tess-widths/gemini.jpg"
     ],
     "gaia-dr4-3788606324138190848-eclipse-period/paradigma-candidates-check": [
       "findings/followups/gaia-dr4-3788606324138190848-eclipse-period/assets/paradigma-candidates-check/figure.jpg"
@@ -6665,6 +6672,7 @@
     "1315": "/five-hidden-near-earth-asteroids-itf",
     "1317": "/tic-220598107-eclipse#followup-archival-eclipses-57d",
     "1318": "/tyc-5808-328-1-gaia-dr4-865nm-transient#followup-gaia-rvs-narrow-spike-baseline",
-    "1319": "/ogle-lmc-ecl-01166-fading-eclipses"
+    "1319": "/ogle-lmc-ecl-01166-fading-eclipses",
+    "1321": "/gaia-dr4-3431838195613276416#followup-tess-widths"
   }
 }

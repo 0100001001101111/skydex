@@ -18,6 +18,7 @@ import sys
 FINDING_RE = re.compile(r"^findings/([^/_][^/]*)\.md$")
 FOLLOWUP_RE = re.compile(r"^findings/followups/([^/_][^/]*)/([^/_][^/]*)\.md$")
 FOLLOWUP_IMG_EXT_RE = re.compile(r"\.(?:webp|png|jpe?g|svg|gif|avif)$", re.I)
+PR_NUM_RE = re.compile(r"(?:\(#(\d+)\)\s*$|Merge pull request #(\d+)\b)")
 
 
 def to_utc_iso(raw_ts: str) -> str:
@@ -133,10 +134,53 @@ def main() -> int:
                     if imgs:
                         followup_assets[key] = imgs
 
+    # Map merged PR numbers -> canonical URL paths so skydex.org/pr/<N> can redirect
+    # without hitting GitHub API rate limits.
+    pr_proc = subprocess.run(
+        [
+            "git",
+            "log",
+            "--format=COMMIT %s",
+            "--name-only",
+            "--",
+            "findings/",
+        ],
+        cwd=repo_root,
+        capture_output=True,
+        text=True,
+        check=True,
+    )
+    prs_map: dict[str, str] = {}
+    cur_pr: str | None = None
+    for raw_line in pr_proc.stdout.splitlines():
+        line = raw_line.strip()
+        if not line:
+            continue
+        if line.startswith("COMMIT "):
+            subj = line[len("COMMIT ") :]
+            pm = PR_NUM_RE.search(subj)
+            cur_pr = (pm.group(1) or pm.group(2)) if pm else None
+            continue
+        if not cur_pr:
+            continue
+        m_f = FINDING_RE.match(line)
+        if m_f and os.path.isfile(os.path.join(repo_root, line)):
+            # Prefer a top-level finding path if not yet set (or upgrading from a followup)
+            if cur_pr not in prs_map or "#followup-" in prs_map[cur_pr]:
+                prs_map[cur_pr] = f"/{m_f.group(1)}"
+            continue
+        m_fu = FOLLOWUP_RE.match(line)
+        if m_fu and os.path.isfile(os.path.join(repo_root, line)):
+            if cur_pr not in prs_map:
+                prs_map[cur_pr] = f"/{m_fu.group(1)}#followup-{m_fu.group(2)}"
+
+    sorted_prs = dict(sorted(prs_map.items(), key=lambda kv: int(kv[0])))
+
     payload = {
         "findings": dict(sorted(findings.items())),
         "followups": dict(sorted(followups.items())),
         "followupAssets": dict(sorted(followup_assets.items())),
+        "prs": sorted_prs,
     }
 
     out_path = os.path.join(repo_root, "findings", "_timestamps.json")

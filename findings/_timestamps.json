@@ -336,6 +336,10 @@
       "at": "2026-12-13T13:52:45Z",
       "sha": "3a58912"
     },
+    "desi-j1054-damped-lyman-alpha-quasar": {
+      "at": "2026-12-13T14:24:13Z",
+      "sha": "8606eab"
+    },
     "desi-thirteen-strong-lens-candidates": {
       "at": "2026-12-13T14:22:34Z",
       "sha": "be6553f"
@@ -6165,6 +6169,7 @@
     "1185": "/j0821-2348-changing-look-agn-xray",
     "1186": "/three-extreme-mid-ir-optical-transients",
     "1187": "/tess-four-eclipsing-binaries-gaia-dr4",
-    "1189": "/desi-thirteen-strong-lens-candidates"
+    "1189": "/desi-thirteen-strong-lens-candidates",
+    "1190": "/desi-j1054-damped-lyman-alpha-quasar"
   }
 }

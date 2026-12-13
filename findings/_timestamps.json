@@ -2900,6 +2900,10 @@
       "at": "2026-12-09T22:24:16Z",
       "sha": "92ecad4"
     },
+    "southern-cvz-high-eccentricity-detached-ebs": {
+      "at": "2026-12-13T20:48:55Z",
+      "sha": "e92dcc5"
+    },
     "spherex-c-type-asteroid-hydration-band": {
       "at": "2026-12-11T20:58:05Z",
       "sha": "1e6b98e"
@@ -6512,6 +6516,7 @@
     "1290": "/gaia-dr4-unmatched-sso-identified",
     "1291": "/hd-28426-heavy-unseen-companion",
     "1292": "/sdss-j023012-quintuple#followup-sdss-j023012-quintuple-binding-and-reflex",
-    "1294": "/spicy-104502-disk-bearing-eclipsing-binary"
+    "1294": "/spicy-104502-disk-bearing-eclipsing-binary",
+    "1295": "/southern-cvz-high-eccentricity-detached-ebs"
   }
 }

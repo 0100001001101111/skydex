@@ -1660,6 +1660,10 @@
       "at": "2026-12-13T08:05:53Z",
       "sha": "1ba57e3"
     },
+    "orthogon-ch2-euclid-sir-nir-narrowline-limits": {
+      "at": "2026-12-13T09:55:04Z",
+      "sha": "0a04638"
+    },
     "orthogon-ch4-gaia-euclid-vanishing-limits": {
       "at": "2026-12-13T09:54:10Z",
       "sha": "d6f742e"
@@ -5900,6 +5904,7 @@
     "1149": "/gct-archive-407-tnos",
     "1150": "/skb1601",
     "1153": "/orthogon-ch4-gaia-euclid-vanishing-limits",
-    "1154": "/gaia-dr4-4422243433432653824-nearby-m-dwarf-eclipsing-binary"
+    "1154": "/gaia-dr4-4422243433432653824-nearby-m-dwarf-eclipsing-binary",
+    "1155": "/orthogon-ch2-euclid-sir-nir-narrowline-limits"
   }
 }

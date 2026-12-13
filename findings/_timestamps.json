@@ -1920,6 +1920,10 @@
       "at": "2026-12-13T08:05:53Z",
       "sha": "1ba57e3"
     },
+    "ogle-lmc-ecl-01166-fading-eclipses": {
+      "at": "2026-12-13T21:31:18Z",
+      "sha": "323d4db"
+    },
     "ogle-smc-ecl-01095-eclipse-drift": {
       "at": "2026-12-13T18:21:27Z",
       "sha": "b15da2e"
@@ -6660,6 +6664,7 @@
     "1314": "/hd178774-heavy-possibly-dark-companion",
     "1315": "/five-hidden-near-earth-asteroids-itf",
     "1317": "/tic-220598107-eclipse#followup-archival-eclipses-57d",
-    "1318": "/tyc-5808-328-1-gaia-dr4-865nm-transient#followup-gaia-rvs-narrow-spike-baseline"
+    "1318": "/tyc-5808-328-1-gaia-dr4-865nm-transient#followup-gaia-rvs-narrow-spike-baseline",
+    "1319": "/ogle-lmc-ecl-01166-fading-eclipses"
   }
 }

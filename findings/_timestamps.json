@@ -236,6 +236,10 @@
       "at": "2026-12-13T15:44:29Z",
       "sha": "5306d77"
     },
+    "chandra-j004300-412131": {
+      "at": "2026-12-13T21:02:57Z",
+      "sha": "31c3bad"
+    },
     "chime-period-audit": {
       "at": "2026-12-12T05:21:21Z",
       "sha": "64e85cc"
@@ -6578,6 +6582,7 @@
     "1302": "/ztf-auriga-five-new-variables#followup-tess-ps1-wise",
     "1303": "/ztf-oph-j182542-eclipsing-hot-subdwarf-candidate#followup-tess-sector-80",
     "1304": "/quasar-varstrometry-gaia-dr4",
+    "1305": "/chandra-j004300-412131",
     "1306": "/chandra-j004215-410649#followup-september-baseline"
   }
 }

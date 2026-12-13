@@ -660,6 +660,10 @@
       "at": "2026-12-12T20:44:53Z",
       "sha": "420005a"
     },
+    "frb-20231110a-20240203c": {
+      "at": "2026-12-13T16:51:56Z",
+      "sha": "f2f9c65"
+    },
     "g-62-34-b": {
       "at": "2026-12-12T04:30:09Z",
       "sha": "33de835"
@@ -6311,6 +6315,7 @@
     "1247": "/xte-j1858-034-wrong-gaia-counterpart",
     "1249": "/mwc-656-gaia-astrometric-limit",
     "1250": "/tyc-3236-180-1-neutron-star-candidate",
-    "1252": "/chandra-j004215-410649#followup-october-decay-and-archive"
+    "1252": "/chandra-j004215-410649#followup-october-decay-and-archive",
+    "1253": "/frb-20231110a-20240203c"
   }
 }

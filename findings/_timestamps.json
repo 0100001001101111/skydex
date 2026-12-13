@@ -4854,6 +4854,10 @@
       "at": "2026-12-12T13:21:21Z",
       "sha": "3a1770d"
     },
+    "sdss-j023012-quintuple/sdss-j023012-quintuple-binding-and-reflex": {
+      "at": "2026-12-13T20:45:34Z",
+      "sha": "d02bf50"
+    },
     "sdss-j111505-204845-grg/catalogue-and-ne-peak-check": {
       "at": "2026-12-10T01:22:10Z",
       "sha": "a09995a"
@@ -5351,6 +5355,9 @@
     "rubin-dp2-four-large-tnos/gout-jwu001": [
       "findings/followups/rubin-dp2-four-large-tnos/assets/gout-jwu001/JWU001_2026-12-12_01.webp",
       "findings/followups/rubin-dp2-four-large-tnos/assets/gout-jwu001/JWU001_2026-12-12_02.webp"
+    ],
+    "sdss-j023012-quintuple/sdss-j023012-quintuple-binding-and-reflex": [
+      "findings/followups/sdss-j023012-quintuple/assets/sdss-j023012-quintuple-binding-and-reflex/figure.webp"
     ],
     "spherex-wd-j180159-draco-debris-disk/euclid-dr1-and-neowise-pm-lock": [
       "findings/followups/spherex-wd-j180159-draco-debris-disk/assets/euclid-dr1-and-neowise-pm-lock/euclid_neowise_triple_lock.webp"
@@ -6499,6 +6506,7 @@
     "1288": "/2022-oc-ztf",
     "1289": "/tyc-8923-1133-1-neutron-star-candidate",
     "1290": "/gaia-dr4-unmatched-sso-identified",
-    "1291": "/hd-28426-heavy-unseen-companion"
+    "1291": "/hd-28426-heavy-unseen-companion",
+    "1292": "/sdss-j023012-quintuple#followup-sdss-j023012-quintuple-binding-and-reflex"
   }
 }

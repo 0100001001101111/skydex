@@ -1880,6 +1880,10 @@
       "at": "2026-12-11T03:53:28Z",
       "sha": "b3d7ebb"
     },
+    "mpc-itf-28-main-belt-identifications": {
+      "at": "2026-12-13T21:53:51Z",
+      "sha": "ae875e4"
+    },
     "mpc-itf-outer-ss-2026-12-10": {
       "at": "2026-12-10T19:35:22Z",
       "sha": "7d50704"
@@ -6768,7 +6772,8 @@
     "1338": "/sdss-j152808-213846-hydrogen-switch-independent-test",
     "1339": "/roman-bulge-microlensing-claims-recheck",
     "1340": "/jws059",
-    "1341": "/gaia-dr4-728670102601913728-claim-by-claim-check"
+    "1341": "/gaia-dr4-728670102601913728-claim-by-claim-check",
+    "1342": "/mpc-itf-28-main-belt-identifications"
   },
   "verifications": {
     "jws059": [

@@ -4378,6 +4378,10 @@
       "at": "2026-12-13T04:27:26Z",
       "sha": "91822e7"
     },
+    "tyc-5808-328-1-gaia-dr4-865nm-transient/pair-selection-audit": {
+      "at": "2026-12-13T05:24:55Z",
+      "sha": "b79bd6a"
+    },
     "vultur-tess-candidates/second-transit-search": {
       "at": "2026-12-10T00:01:27Z",
       "sha": "b178844"
@@ -4690,6 +4694,9 @@
     ],
     "tyc-5808-328-1-gaia-dr4-865nm-transient/dr3-uncertainty-and-dr4-controls": [
       "findings/followups/tyc-5808-328-1-gaia-dr4-865nm-transient/assets/dr3-uncertainty-and-dr4-controls/spectra.webp"
+    ],
+    "tyc-5808-328-1-gaia-dr4-865nm-transient/pair-selection-audit": [
+      "findings/followups/tyc-5808-328-1-gaia-dr4-865nm-transient/assets/pair-selection-audit/pairs.webp"
     ],
     "vultur-tess-candidates/second-transit-search": [
       "findings/followups/vultur-tess-candidates/assets/second-transit-search/ev_438342844.png",
@@ -5660,6 +5667,7 @@
     "1058": "/gaia-dr4-6497287883844626688-southern-wd-dimmers",
     "1059": "/roman-j034145-472204-sn",
     "1064": "/tic-166760940",
-    "1067": "/ztf-j211151-cyg-rift-variable"
+    "1067": "/ztf-j211151-cyg-rift-variable",
+    "1070": "/tyc-5808-328-1-gaia-dr4-865nm-transient#followup-pair-selection-audit"
   }
 }

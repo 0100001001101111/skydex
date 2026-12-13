@@ -1492,6 +1492,10 @@
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
     },
+    "j0509-2054-vanishing-binary-companion": {
+      "at": "2026-12-13T14:10:30Z",
+      "sha": "db4bd43"
+    },
     "j1039-1739-neutron-star-or-ultramassive-white-dwarf": {
       "at": "2026-12-11T21:01:59Z",
       "sha": "c5734ea"
@@ -6125,6 +6129,7 @@
     "1177": "/gaia-dr4-switching-orbits",
     "1178": "/desi-dr1-laser-line-search",
     "1179": "/technosignature-claims-scorecard-2026",
-    "1180": "/alien-life-claims-audit-2026"
+    "1180": "/alien-life-claims-audit-2026",
+    "1181": "/j0509-2054-vanishing-binary-companion"
   }
 }

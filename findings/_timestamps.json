@@ -2748,6 +2748,10 @@
       "at": "2026-12-12T17:52:35Z",
       "sha": "8406b42"
     },
+    "technosignature-claims-scorecard-2026": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
+    },
     "tess-archival-confirmations-2026": {
       "at": "2026-12-13T08:36:08Z",
       "sha": "1f35cff"
@@ -3458,6 +3462,10 @@
       "at": "2026-12-09T23:52:55Z",
       "sha": "8dc3159"
     },
+    "corot-102631100-infrared-excess/technosignature-claims-scorecard": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
+    },
     "cwise-j021322-383204/novelty-audit": {
       "at": "2026-12-10T02:17:38Z",
       "sha": "74c50f8"
@@ -3469,6 +3477,10 @@
     "cwise-j061548-vanishing-midir-source/deblended-lightcurve-spitzer-ukidss-higal": {
       "at": "2026-12-12T06:29:58Z",
       "sha": "71d3f38"
+    },
+    "cwise-j061548-vanishing-midir-source/technosignature-claims-scorecard": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
     },
     "decam-etno-psdn01/archive-precovery-audit": {
       "at": "2026-12-11T04:29:53Z",
@@ -3485,6 +3497,14 @@
     "elg-1-j155337/dyson-atlas-wise-photometry": {
       "at": "2026-12-12T19:36:32Z",
       "sha": "e8ff0a4"
+    },
+    "elg-1-j155337/technosignature-claims-scorecard": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
+    },
+    "elg-2-j141627/technosignature-claims-scorecard": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
     },
     "elg-21-j193325/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
@@ -3506,13 +3526,25 @@
       "at": "2026-12-12T21:26:50Z",
       "sha": "36b1310"
     },
+    "elg-3-j115942/technosignature-claims-scorecard": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
+    },
     "elg-36-j060230/independent-26bh-dust-and-kick-audit": {
       "at": "2026-12-13T01:31:08Z",
       "sha": "eb694ac"
     },
+    "elg-4-j141635/technosignature-claims-scorecard": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
+    },
     "elg-5-j120432/dyson-atlas-wise-photometry": {
       "at": "2026-12-12T19:36:32Z",
       "sha": "e8ff0a4"
+    },
+    "elg-5-j120432/technosignature-claims-scorecard": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
     },
     "elg-6-j201328/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
@@ -3618,6 +3650,10 @@
       "at": "2026-12-10T10:33:09Z",
       "sha": "1dd2b30"
     },
+    "gaia-dr3-1376763865657488512/technosignature-claims-scorecard": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
+    },
     "gaia-dr4-16762089125252736/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -3625,6 +3661,10 @@
     "gaia-dr4-16762089125252736/mathur-2026-audit": {
       "at": "2026-12-12T04:23:49Z",
       "sha": "dbab891"
+    },
+    "gaia-dr4-1768914166695591296/technosignature-claims-scorecard": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
     },
     "gaia-dr4-201704622143041152/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
@@ -3710,6 +3750,10 @@
       "at": "2026-12-11T03:08:49Z",
       "sha": "5d424b1"
     },
+    "gaia-dr4-4404112795931977984/technosignature-claims-scorecard": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
+    },
     "gaia-dr4-45715567475322496/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -3749,6 +3793,10 @@
     "gaia-dr4-5805568321200905728/mathur-2026-audit": {
       "at": "2026-12-12T04:23:46Z",
       "sha": "46084a3"
+    },
+    "gaia-dr4-6308812594204740352/technosignature-claims-scorecard": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
     },
     "gaia-dr4-6648697438221047680/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
@@ -3921,6 +3969,10 @@
     "gaia-dr4-disk-collapse-4153472/poss-plates": {
       "at": "2026-12-11T02:31:38Z",
       "sha": "ac80a1d"
+    },
+    "gaia-dr4-disk-collapse-4153472/technosignature-claims-scorecard": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
     },
     "gaia-dr4-hr-6266/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
@@ -4250,9 +4302,21 @@
       "at": "2026-12-11T04:50:14Z",
       "sha": "68bf274"
     },
+    "hestia-anomalous-ir-excess-k-dwarfs/technosignature-claims-scorecard-hestia-1": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
+    },
+    "hestia-anomalous-ir-excess-k-dwarfs/technosignature-claims-scorecard-hestia-2": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
+    },
     "hip-16212-septuple/sb2-a-and-astrometry-audit": {
       "at": "2026-12-13T03:46:48Z",
       "sha": "649c4eb"
+    },
+    "hz-hosts-300k-hephaistos-f/technosignature-claims-scorecard": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
     },
     "nss-tess-eclipses/earlier-listing-98-catalogue": {
       "at": "2026-12-11T19:16:40Z",
@@ -4518,6 +4582,46 @@
       "at": "2026-12-11T03:53:39Z",
       "sha": "dd8f75c"
     },
+    "spherex-hephaistos/technosignature-claims-scorecard-a": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
+    },
+    "spherex-hephaistos/technosignature-claims-scorecard-b": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
+    },
+    "spherex-hephaistos/technosignature-claims-scorecard-c": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
+    },
+    "spherex-hephaistos/technosignature-claims-scorecard-d": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
+    },
+    "spherex-hephaistos/technosignature-claims-scorecard-e": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
+    },
+    "spherex-hephaistos/technosignature-claims-scorecard-f": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
+    },
+    "spherex-hephaistos/technosignature-claims-scorecard-g": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
+    },
+    "spherex-hephaistos/technosignature-claims-scorecard-h": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
+    },
+    "spherex-hephaistos/technosignature-claims-scorecard-i": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
+    },
+    "spherex-hephaistos/technosignature-claims-scorecard-j": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
+    },
     "spherex-wd-j180159-draco-debris-disk/euclid-dr1-and-neowise-pm-lock": {
       "at": "2026-12-12T05:57:32Z",
       "sha": "8e0752b"
@@ -4582,6 +4686,10 @@
       "at": "2026-12-10T01:20:52Z",
       "sha": "f891ec6"
     },
+    "tyc-1924-1119-1/technosignature-claims-scorecard": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
+    },
     "tyc-3134-244-1/dark-2msun-companion-confirmed-kepler-spot-signal": {
       "at": "2026-12-12T00:57:51Z",
       "sha": "0599d1a"
@@ -4642,9 +4750,17 @@
       "at": "2026-12-10T00:09:16Z",
       "sha": "01813a1"
     },
+    "wise-j195159-ir-excess-fade-hendrik/technosignature-claims-scorecard": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
+    },
     "wise-warm-dust-sun-like-stars/archival-plates": {
       "at": "2026-12-11T03:09:48Z",
       "sha": "3359ea2"
+    },
+    "wise-warm-dust-sun-like-stars/technosignature-claims-scorecard": {
+      "at": "2026-12-13T13:55:48Z",
+      "sha": "f8a4bc5"
     },
     "wisea-j010754-cassiopeia-midir-outburst/spherex-dr1-l2-spectrum-2025-2026": {
       "at": "2026-12-12T06:00:07Z",
@@ -6003,6 +6119,7 @@
     "1175": "/grb-251115a-251214b-lensed#followup-grb-251115a-251214b-lensing-check",
     "1176": "/breakthrough-listen-soi-rfi-battery",
     "1177": "/gaia-dr4-switching-orbits",
-    "1178": "/desi-dr1-laser-line-search"
+    "1178": "/desi-dr1-laser-line-search",
+    "1179": "/technosignature-claims-scorecard-2026"
   }
 }

@@ -2684,6 +2684,10 @@
       "at": "2026-12-09T18:31:46Z",
       "sha": "b2cb2bb"
     },
+    "tess-prior-candidate-statistical-validations-2026": {
+      "at": "2026-12-13T08:33:59Z",
+      "sha": "945147b"
+    },
     "tess-qlp-single-duo-transit-candidates-hendrik": {
       "at": "2026-12-12T20:22:03Z",
       "sha": "ef203fe"
@@ -5829,6 +5833,7 @@
     "1125": "/toi-1231-c",
     "1126": "/tic-230091879-b",
     "1127": "/toi-1117-c-transit",
-    "1128": "/tess-statistically-validated-novel-planets-2026"
+    "1128": "/tess-statistically-validated-novel-planets-2026",
+    "1129": "/tess-prior-candidate-statistical-validations-2026"
   }
 }

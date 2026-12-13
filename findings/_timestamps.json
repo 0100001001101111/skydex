@@ -3092,6 +3092,10 @@
       "at": "2026-12-11T03:34:51Z",
       "sha": "84efbf7"
     },
+    "tic-321916531-eclipse-timing": {
+      "at": "2026-12-13T17:23:09Z",
+      "sha": "2742972"
+    },
     "tic-349197137-eclipsing-companion": {
       "at": "2026-12-12T00:19:07Z",
       "sha": "b87fa36"
@@ -6370,6 +6374,7 @@
     "1261": "/tic-1970549139-eclipses",
     "1262": "/rl00js0",
     "1263": "/j133451-tic-link",
-    "1264": "/j184629-secondary-timing"
+    "1264": "/j184629-secondary-timing",
+    "1265": "/tic-321916531-eclipse-timing"
   }
 }

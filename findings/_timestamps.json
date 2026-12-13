@@ -1060,6 +1060,10 @@
       "at": "2026-12-10T18:26:17Z",
       "sha": "098000e"
     },
+    "gaia-dr4-kirkwood-yarkovsky-spin-shadows": {
+      "at": "2026-12-13T10:17:19Z",
+      "sha": "4176bd2"
+    },
     "gaia-dr4-l-dwarf-j1845-1758": {
       "at": "2026-12-11T07:39:37Z",
       "sha": "2d3ec5d"
@@ -5922,6 +5926,7 @@
     "1157": "/orthogon-ch1b-catwise-dark-hpm-limits",
     "1158": "/tess-archival-confirmations-2026",
     "1159": "/skb1601",
-    "1160": "/euclid-dr1-cosmic-noon-merger-physics"
+    "1160": "/euclid-dr1-cosmic-noon-merger-physics",
+    "1161": "/gaia-dr4-kirkwood-yarkovsky-spin-shadows"
   }
 }

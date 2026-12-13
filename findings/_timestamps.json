@@ -2972,6 +2972,10 @@
       "at": "2026-12-12T15:42:12Z",
       "sha": "95721be"
     },
+    "tyc-2844-2018-1-eclipsing-hierarchical-triple": {
+      "at": "2026-12-13T07:17:58Z",
+      "sha": "eb555e3"
+    },
     "tyc-3134-244-1": {
       "at": "2026-12-11T15:39:17Z",
       "sha": "aedb6db"
@@ -5763,6 +5767,7 @@
     "1098": "/tic-37442154-kai-biel#followup-independent-recovery",
     "1100": "/gaia-dr4-transit-audit",
     "1103": "/euclid-dr1-desi-quenching-pathways",
+    "1111": "/tyc-2844-2018-1-eclipsing-hierarchical-triple",
     "1114": "/gaia-dr4-astrometric-eclipses#followup-hd-201172-asteroseismic-orbit"
   }
 }

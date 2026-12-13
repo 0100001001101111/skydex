@@ -1848,6 +1848,10 @@
       "at": "2026-12-13T08:05:53Z",
       "sha": "1ba57e3"
     },
+    "ogle-smc-ecl-01095-eclipse-drift": {
+      "at": "2026-12-13T18:21:27Z",
+      "sha": "b15da2e"
+    },
     "orthogon-ch1b-catwise-dark-hpm-limits": {
       "at": "2026-12-13T10:03:27Z",
       "sha": "c10a1eb"
@@ -3064,6 +3068,10 @@
       "at": "2026-12-11T03:34:51Z",
       "sha": "84efbf7"
     },
+    "tic-252294108-two-mode": {
+      "at": "2026-12-13T18:21:27Z",
+      "sha": "b15da2e"
+    },
     "tic-256563947-period-correction": {
       "at": "2026-12-12T20:44:26Z",
       "sha": "f309a98"
@@ -3555,6 +3563,10 @@
     "ztf-sgr-j193259-dwarf-nova-candidate": {
       "at": "2026-12-11T22:49:16Z",
       "sha": "9504dfc"
+    },
+    "ztf-tess-czev1667-secondary-periods": {
+      "at": "2026-12-13T18:21:27Z",
+      "sha": "b15da2e"
     },
     "ztf-vul-j202404-dwarf-nova-candidate": {
       "at": "2026-12-11T15:54:38Z",
@@ -6389,6 +6401,7 @@
     "1264": "/j184629-secondary-timing",
     "1265": "/tic-321916531-eclipse-timing",
     "1267": "/chandra-j004215-410649#followup-hubble-companion-test",
-    "1268": "/wise-j191837-excess"
+    "1268": "/wise-j191837-excess",
+    "1270": "/ogle-smc-ecl-01095-eclipse-drift"
   }
 }

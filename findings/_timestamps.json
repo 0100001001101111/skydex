@@ -1136,6 +1136,10 @@
       "at": "2026-12-10T18:26:17Z",
       "sha": "098000e"
     },
+    "gaia-dr4-j0839-4758-hypervelocity-star": {
+      "at": "2026-12-13T16:08:50Z",
+      "sha": "892d913"
+    },
     "gaia-dr4-kirkwood-yarkovsky-spin-shadows": {
       "at": "2026-12-13T10:17:19Z",
       "sha": "4176bd2"
@@ -6226,6 +6230,7 @@
     "1218": "/gaia-dr4-three-eccentric-underluminous-binaries",
     "1219": "/gaia-dr4-five-vim-triple-candidates",
     "1221": "/chandra-j004215-410649",
-    "1222": "/4u-1954-319-joint-gaia-orbit"
+    "1222": "/4u-1954-319-joint-gaia-orbit",
+    "1224": "/gaia-dr4-j0839-4758-hypervelocity-star"
   }
 }

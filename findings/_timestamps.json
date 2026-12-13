@@ -3032,6 +3032,10 @@
       "at": "2026-12-12T04:48:39Z",
       "sha": "1635ee6"
     },
+    "tic-84231171": {
+      "at": "2026-12-13T11:12:56Z",
+      "sha": "92345fc"
+    },
     "tic-845715917-eclipse-characterization": {
       "at": "2026-12-12T00:39:57Z",
       "sha": "923c164"
@@ -5962,6 +5966,7 @@
     "1165": "/gaia-dr4-ztf-disk-microlensing-dark-lens",
     "1166": "/gaia-dr4-five-uncataloged-dual-quasars",
     "1167": "/desi-dr1-j024855-changing-look-quasar",
-    "1168": "/desi-dr1-five-misclassified-bal-quasars"
+    "1168": "/desi-dr1-five-misclassified-bal-quasars",
+    "1169": "/tic-84231171"
   }
 }

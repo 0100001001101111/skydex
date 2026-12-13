@@ -11,12 +11,13 @@ Guardrails before squash-merging:
   3. Author account age >= 7 days (brand-new accounts still get checks + live preview,
      but wait for a 1-click maintainer merge).
   4. Soft batching nudge + abuse/loop guardrails for new findings (non-maintainers):
-     - Follow-ups (`findings/followups/**`) and updates to existing findings are exempt.
+     - Follow-ups (`findings/followups/**`) and updates to existing findings are exempt
+       and are NOT counted toward the 24h new-finding caps or batching nudge.
      - Established contributors (>= 5 previously merged PRs): no low hard cap; once they
-       pass 10 merges / 24h, auto-merge still proceeds and posts a non-blocking tip
-       recommending `batch_count:` if the candidates come from the same search (with a
-       high 150 / 24h circuit breaker only to catch runaway loops).
-     - Newer contributors (< 5 previously merged PRs): 10 merges / 24h.
+       pass 10 new-finding merges / 24h, auto-merge still proceeds and posts a non-blocking
+       tip recommending `batch_count:` if the candidates come from the same search (with a
+       50 / 24h new-finding circuit breaker to catch runaway loops).
+     - Newer contributors (< 5 previously merged PRs): 10 new-finding merges / 24h.
   5. Squash-merges with atomic `sha` lock (with brief retry on HTTP 409 base-branch races),
      posts a PR comment with the live `https://skydex.org/<id>` link (so GitHub emails
      the author), and immediately calls `skydex.org/api/revalidate` (since GITHUB_TOKEN
@@ -29,6 +30,7 @@ import json
 import os
 import re
 import ssl
+import subprocess
 import sys
 import time
 import urllib.error
@@ -50,11 +52,12 @@ MIN_ACCOUNT_AGE_DAYS = 7
 ESTABLISHED_MIN_MERGED_PRS = 5
 MAX_MERGES_PER_24H_NEW = 10
 BATCH_NUDGE_THRESHOLD_24H = 10
-MAX_MERGES_PER_24H_CIRCUIT_BREAKER = 150
+MAX_MERGES_PER_24H_CIRCUIT_BREAKER = 50
 MERGE_RETRY_DELAYS = (3, 6, 9)
 MAX_PR_FILES = 100
 FINDING_MD_RE = re.compile(r"^findings/([^/_][^/]*)\.md$")
 FOLLOWUP_MD_RE = re.compile(r"^findings/followups/([^/_][^/]*)/([^/_][^/]*)\.md$")
+PR_NUM_IN_COMMIT_RE = re.compile(r"(?:\(#(\d+)\)|Merge pull request #(\d+)\b)")
 
 
 def note(msg: str) -> None:
@@ -224,6 +227,109 @@ def count_author_merged_prs(repo: str, pr_author: str, token: str, since_iso: st
     return None
 
 
+def index_recent_pr_new_findings_from_git(since_iso: str) -> dict[int, bool]:
+    """Map PR number -> True iff its commit in local git added a top-level findings/<slug>.md.
+
+    Follow-ups (`findings/followups/**`) and updates/modifications to existing findings map to False.
+    """
+    repo_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    try:
+        since_dt = dt.datetime.fromisoformat(since_iso.replace("Z", "+00:00")) - dt.timedelta(hours=2)
+        git_since = since_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+    except Exception:
+        git_since = since_iso
+    try:
+        proc = subprocess.run(
+            [
+                "git",
+                "log",
+                f"--since={git_since}",
+                "--format=COMMIT %s",
+                "--name-status",
+                "--",
+                "findings/",
+            ],
+            cwd=repo_root,
+            capture_output=True,
+            text=True,
+            timeout=15,
+            check=True,
+        )
+    except Exception:
+        return {}
+
+    pr_adds_new: dict[int, bool] = {}
+    cur_pr: int | None = None
+    for raw_line in proc.stdout.splitlines():
+        line = raw_line.strip()
+        if not line:
+            continue
+        if line.startswith("COMMIT "):
+            cur_pr = None
+            m = PR_NUM_IN_COMMIT_RE.search(line[7:])
+            if m:
+                cur_pr = int(m.group(1) or m.group(2))
+                pr_adds_new.setdefault(cur_pr, False)
+            continue
+        if cur_pr is None:
+            continue
+        parts = line.split("\t")
+        if len(parts) >= 2 and parts[0].startswith("A") and FINDING_MD_RE.match(parts[1]):
+            pr_adds_new[cur_pr] = True
+    return pr_adds_new
+
+
+def count_author_recent_new_finding_merges(
+    repo: str,
+    pr_author: str,
+    token: str,
+    since_iso: str,
+) -> int | None:
+    """Count merged PRs by `pr_author` since `since_iso` that added a NEW top-level finding.
+
+    Follow-ups (`findings/followups/**`) and updates to existing findings are excluded so
+    contributing follow-ups never eats into a contributor's daily new-finding quota.
+    """
+    terms = [f"repo:{repo}", "is:pr", "is:merged", f"author:{pr_author}", f"merged:>{since_iso}"]
+    q = urllib.parse.quote(" ".join(terms))
+
+    pr_numbers: list[int] = []
+    total_count: int | None = None
+    for page in range(1, 4):
+        scode, search_res = gh_json("GET", f"/search/issues?q={q}&per_page=100&page={page}", token)
+        if scode != 200 or not isinstance(search_res, dict):
+            return None if page == 1 else len(pr_numbers)
+        if total_count is None:
+            total_count = int(search_res.get("total_count") or 0)
+            # Fast path: below every threshold even if 100% were new findings.
+            if total_count < min(BATCH_NUDGE_THRESHOLD_24H, MAX_MERGES_PER_24H_NEW):
+                return total_count
+        items = search_res.get("items")
+        if not isinstance(items, list) or not items:
+            break
+        for item in items:
+            if isinstance(item, dict) and isinstance(item.get("number"), int):
+                pr_numbers.append(item["number"])
+        if len(items) < 100:
+            break
+
+    git_index = index_recent_pr_new_findings_from_git(since_iso)
+    new_finding_count = 0
+    for pr_num in pr_numbers:
+        if pr_num in git_index:
+            if git_index[pr_num]:
+                new_finding_count += 1
+            continue
+        try:
+            pr_files = list_pr_files(repo, pr_num, token)
+            if not is_followup_or_update_pr(pr_files):
+                new_finding_count += 1
+        except Exception:
+            # Fail open on transient API error rather than falsely counting a follow-up.
+            continue
+    return new_finding_count
+
+
 def main() -> int:
     token = os.environ.get("GITHUB_TOKEN", "").strip()
     repo = os.environ.get("REPO_FULL", "macrogrants/skydex").strip()
@@ -327,9 +433,9 @@ def main() -> int:
                 MAX_MERGES_PER_24H_CIRCUIT_BREAKER if is_established else MAX_MERGES_PER_24H_NEW
             )
             since_iso = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M:%SZ")
-            recent_merges = count_author_merged_prs(repo, pr_author, token, since_iso=since_iso)
+            recent_merges = count_author_recent_new_finding_merges(repo, pr_author, token, since_iso)
             if recent_merges is not None and recent_merges >= daily_cap:
-                reason = f"`@{pr_author}` reached the {daily_cap}/24h auto-merge safety limit"
+                reason = f"`@{pr_author}` reached the {daily_cap}/24h new-finding auto-merge safety limit (follow-ups are exempt)"
                 note(f"Auto-merge held for maintainer review on PR #{pr_number}: {reason}.")
                 post_pr_comment(
                     repo,

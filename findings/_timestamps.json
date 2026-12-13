@@ -484,6 +484,10 @@
       "at": "2026-12-12T15:52:39Z",
       "sha": "6649637"
     },
+    "euclid-dr1-desi-quenching-pathways": {
+      "at": "2026-12-13T06:56:34Z",
+      "sha": "9daa360"
+    },
     "euclid-dr1-eb0-turn03-2opp-and-20-tnos": {
       "at": "2026-12-11T23:45:11Z",
       "sha": "cb6cfc0"
@@ -5730,6 +5734,7 @@
     "1092": "/two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly#followup-bd09-2310-3body-etv-confirmation",
     "1097": "/tyc-5808-328-1-gaia-dr4-865nm-transient#followup-siraji-independent-verification",
     "1098": "/tic-37442154-kai-biel#followup-independent-recovery",
-    "1100": "/gaia-dr4-transit-audit"
+    "1100": "/gaia-dr4-transit-audit",
+    "1103": "/euclid-dr1-desi-quenching-pathways"
   }
 }

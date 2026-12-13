@@ -4514,6 +4514,10 @@
       "at": "2026-12-13T09:57:15Z",
       "sha": "2329e9d"
     },
+    "stardiscovery-tess-eb-batch1/version-4-six-more-stars": {
+      "at": "2026-12-13T13:33:06Z",
+      "sha": "956ac87"
+    },
     "tic-154844593-transit-candidate/independent-recovery": {
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
@@ -5970,6 +5974,7 @@
     "1169": "/tic-84231171",
     "1170": "/tyc-5808-328-1-gaia-dr4-865nm-transient#followup-865nm-spikes-match-documented-rvs-artefacts",
     "1171": "/tic-230091879-b",
-    "1172": "/ztf-j211151-cyg-rift-variable"
+    "1172": "/ztf-j211151-cyg-rift-variable",
+    "1173": "/stardiscovery-tess-eb-batch1#followup-version-4-six-more-stars"
   }
 }

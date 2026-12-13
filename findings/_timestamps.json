@@ -140,6 +140,10 @@
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
     },
+    "asteroid-area-to-mass-census-2026": {
+      "at": "2026-12-13T16:29:37Z",
+      "sha": "66e1607"
+    },
     "at-2020bgf-2026-optical-brightening": {
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
@@ -3490,6 +3494,10 @@
     }
   },
   "followups": {
+    "2010-lu108-dark-comet-candidate/asteroid-area-to-mass-census-lu108": {
+      "at": "2026-12-13T16:29:37Z",
+      "sha": "66e1607"
+    },
     "2010-lu108-dark-comet-candidate/joint-refit-and-coma-limits": {
       "at": "2026-12-11T16:09:26Z",
       "sha": "1765a6f"
@@ -6262,6 +6270,7 @@
     "1233": "/gaia-bhoi-123-one-year-orbit",
     "1234": "/gaia-bhoi-027-invalid-velocities",
     "1236": "/gaia-bhoi-075-hidden-eclipsing-binary",
-    "1237": "/kic-6448982-neutron-star-candidate"
+    "1237": "/kic-6448982-neutron-star-candidate",
+    "1239": "/asteroid-area-to-mass-census-2026"
   }
 }

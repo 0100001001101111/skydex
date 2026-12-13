@@ -688,6 +688,10 @@
       "at": "2026-12-11T08:50:13Z",
       "sha": "a603137"
     },
+    "gaia-bhoi-123-one-year-orbit": {
+      "at": "2026-12-13T16:24:27Z",
+      "sha": "2a66942"
+    },
     "gaia-blackout-420": {
       "at": "2026-12-09T04:55:06Z",
       "sha": "6e2aa6b"
@@ -6242,6 +6246,7 @@
     "1223": "/elg-swarm-35-discoveries-audit",
     "1224": "/gaia-dr4-j0839-4758-hypervelocity-star",
     "1226": "/gaia-dr4-three-halo-hypervelocity-candidates",
-    "1229": "/elg-36-j060230"
+    "1229": "/elg-36-j060230",
+    "1233": "/gaia-bhoi-123-one-year-orbit"
   }
 }

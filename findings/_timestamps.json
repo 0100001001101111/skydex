@@ -2088,6 +2088,10 @@
       "at": "2026-12-12T14:55:25Z",
       "sha": "140d0c2"
     },
+    "roman-kepler-wd-candidate-forced-photometry-follow-up": {
+      "at": "2026-12-13T03:07:07Z",
+      "sha": "6d6909c"
+    },
     "roman-lensed-quasar-image-search-limits": {
       "at": "2026-12-12T12:02:35Z",
       "sha": "024f033"
@@ -2331,6 +2335,10 @@
     "roman-wfi-lens-candidates-hendrik": {
       "at": "2026-12-11T17:26:39Z",
       "sha": "48a5367"
+    },
+    "roman-wfi-persistence-decay-law": {
+      "at": "2026-12-13T03:07:11Z",
+      "sha": "94662f5"
     },
     "roman-wfi-t-dwarf-candidates": {
       "at": "2026-12-12T19:51:12Z",
@@ -3746,6 +3754,10 @@
       "at": "2026-12-11T19:31:37Z",
       "sha": "2d1d531"
     },
+    "gaia-dr4-wide-triple-coherence/independent-reproduction-and-code-rerun": {
+      "at": "2026-12-13T03:07:03Z",
+      "sha": "99f144e"
+    },
     "gaia-troi-00948-eclipse-source/ztf-dr24-eclipses": {
       "at": "2026-12-09T23:27:21Z",
       "sha": "273fcf8"
@@ -4307,6 +4319,9 @@
     ],
     "gaia-dr4-disk-collapse-4153472/poss-plates": [
       "findings/followups/gaia-dr4-disk-collapse-4153472/assets/poss-plates/poss_plates.png"
+    ],
+    "gaia-dr4-wide-triple-coherence/independent-reproduction-and-code-rerun": [
+      "findings/followups/gaia-dr4-wide-triple-coherence/assets/independent-reproduction-and-code-rerun/corotation_audit.webp"
     ],
     "gaia-troi-00948-eclipse-source/ztf-dr24-eclipses": [
       "findings/followups/gaia-troi-00948-eclipse-source/assets/ztf-dr24-eclipses/eclipses.png"

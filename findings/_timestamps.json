@@ -948,6 +948,10 @@
       "at": "2026-12-11T15:57:16Z",
       "sha": "000d8b6"
     },
+    "gaia-dr4-bh-impostor-triples": {
+      "at": "2026-12-13T09:05:02Z",
+      "sha": "cef8843"
+    },
     "gaia-dr4-bhoi-094-dormant-bh": {
       "at": "2026-12-13T02:01:17Z",
       "sha": "e7d897b"
@@ -5845,6 +5849,7 @@
     "1129": "/tess-prior-candidate-statistical-validations-2026",
     "1130": "/tess-novel-photometric-candidates-2026",
     "1131": "/tess-archival-confirmations-2026",
-    "1135": "/tess-archival-confirmations-2026"
+    "1135": "/tess-archival-confirmations-2026",
+    "1137": "/gaia-dr4-bh-impostor-triples"
   }
 }

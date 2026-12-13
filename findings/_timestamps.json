@@ -348,6 +348,10 @@
       "at": "2026-12-13T14:26:37Z",
       "sha": "ed08012"
     },
+    "desi-two-white-dwarf-binary-spectra": {
+      "at": "2026-12-13T14:28:30Z",
+      "sha": "df848af"
+    },
     "edf-n-38": {
       "at": "2026-12-13T00:11:55Z",
       "sha": "d994c1e"
@@ -6180,6 +6184,7 @@
     "1189": "/desi-thirteen-strong-lens-candidates",
     "1190": "/desi-j1054-damped-lyman-alpha-quasar",
     "1191": "/desi-three-redrock-missed-bal-quasars",
-    "1192": "/gaia-dr4-5952322268527918208-microlensing"
+    "1192": "/gaia-dr4-5952322268527918208-microlensing",
+    "1193": "/desi-two-white-dwarf-binary-spectra"
   }
 }

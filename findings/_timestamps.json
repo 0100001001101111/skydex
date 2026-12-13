@@ -1552,6 +1552,10 @@
       "at": "2026-12-11T20:52:04Z",
       "sha": "db7cd44"
     },
+    "machine-checked-mass-floors": {
+      "at": "2026-12-13T08:17:17Z",
+      "sha": "fe9a3f7"
+    },
     "macs0416-system6": {
       "at": "2026-12-13T03:36:17Z",
       "sha": "df22f15"
@@ -5799,6 +5803,7 @@
     "1114": "/gaia-dr4-astrometric-eclipses#followup-hd-201172-asteroseismic-orbit",
     "1118": "/kepler-603-hidden-giant",
     "1120": "/rx-j2030-5-4751-misassigned-46-day-orbit",
-    "1121": "/ogle-blg-ecl-165082-orbit"
+    "1121": "/ogle-blg-ecl-165082-orbit",
+    "1122": "/machine-checked-mass-floors"
   }
 }

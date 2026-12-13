@@ -712,6 +712,10 @@
       "at": "2026-12-11T18:16:51Z",
       "sha": "6704321"
     },
+    "gaia-bh4-self-lensing-times": {
+      "at": "2026-12-13T21:14:25Z",
+      "sha": "321d241"
+    },
     "gaia-bhoi-027-invalid-velocities": {
       "at": "2026-12-13T16:25:44Z",
       "sha": "b4931ae"
@@ -6624,6 +6628,7 @@
     "1308": "/kepler-603-hidden-giant#followup-sap-timing",
     "1309": "/gaia-dr4-5371240367570089728-southern-eclipsing-wd-binaries#followup-tess-cycle-count",
     "1310": "/gaia-dr4-5398325771365454336-eclipsing-wd-mdwarf#followup-tess-timing",
-    "1311": "/ztf-j211151-cyg-rift-variable#followup-tess-ps1-alias"
+    "1311": "/ztf-j211151-cyg-rift-variable#followup-tess-ps1-alias",
+    "1312": "/gaia-bh4-self-lensing-times"
   }
 }

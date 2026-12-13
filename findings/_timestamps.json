@@ -1972,6 +1972,10 @@
       "at": "2026-12-13T21:31:18Z",
       "sha": "323d4db"
     },
+    "ogle-lmc-ecl-26996-fading-eclipses": {
+      "at": "2026-12-13T21:57:43Z",
+      "sha": "d209d79"
+    },
     "ogle-smc-ecl-01095-eclipse-drift": {
       "at": "2026-12-13T18:21:27Z",
       "sha": "b15da2e"
@@ -6783,7 +6787,8 @@
     "1341": "/gaia-dr4-728670102601913728-claim-by-claim-check",
     "1342": "/mpc-itf-28-main-belt-identifications",
     "1343": "/gaia-dr4-1160-high-order-multiples-200pc",
-    "1345": "/nsc-dr2-planet-nine-reference-orbit-exclusion"
+    "1345": "/nsc-dr2-planet-nine-reference-orbit-exclusion",
+    "1347": "/ogle-lmc-ecl-26996-fading-eclipses"
   },
   "verifications": {
     "jws059": [

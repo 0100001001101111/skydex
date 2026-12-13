@@ -1660,6 +1660,10 @@
       "at": "2026-12-13T08:05:53Z",
       "sha": "1ba57e3"
     },
+    "orthogon-ch1b-catwise-dark-hpm-limits": {
+      "at": "2026-12-13T10:03:27Z",
+      "sha": "c10a1eb"
+    },
     "orthogon-ch2-euclid-sir-nir-narrowline-limits": {
       "at": "2026-12-13T09:55:04Z",
       "sha": "0a04638"
@@ -5910,6 +5914,7 @@
     "1153": "/orthogon-ch4-gaia-euclid-vanishing-limits",
     "1154": "/gaia-dr4-4422243433432653824-nearby-m-dwarf-eclipsing-binary",
     "1155": "/orthogon-ch2-euclid-sir-nir-narrowline-limits",
-    "1156": "/stardiscovery-tess-eb-batch1#followup-version-3-three-more-stars"
+    "1156": "/stardiscovery-tess-eb-batch1#followup-version-3-three-more-stars",
+    "1157": "/orthogon-ch1b-catwise-dark-hpm-limits"
   }
 }

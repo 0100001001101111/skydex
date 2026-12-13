@@ -3416,6 +3416,10 @@
       "at": "2026-12-12T23:46:21Z",
       "sha": "2e30ddd"
     },
+    "ucac4-785-017250-neighbour-oscillations-not-a-neutron-star": {
+      "at": "2026-12-13T19:59:10Z",
+      "sha": "5e19fdc"
+    },
     "upm-j1358-2752": {
       "at": "2026-12-11T18:10:21Z",
       "sha": "3e77b36"
@@ -6451,6 +6455,7 @@
     "1279": "/roman-1020-kbo-candidates",
     "1280": "/gaia-dr4-885273024054466688-halo-variable-amplitude-collapse",
     "1281": "/gaia-dr4-thisbe-mass-too-high-no-new-binary-asteroids",
-    "1282": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole"
+    "1282": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole",
+    "1283": "/ucac4-785-017250-neighbour-oscillations-not-a-neutron-star"
   }
 }

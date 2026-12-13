@@ -136,6 +136,10 @@
       "at": "2026-12-10T11:54:18Z",
       "sha": "df3714b"
     },
+    "asassn-14dx-infrared-rise": {
+      "at": "2026-12-13T18:23:19Z",
+      "sha": "54996e9"
+    },
     "asassn-21js-blue-photometry": {
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
@@ -1792,6 +1796,10 @@
       "at": "2026-12-12T05:21:21Z",
       "sha": "64e85cc"
     },
+    "nearby-cool-pairs-20261212": {
+      "at": "2026-12-13T18:23:19Z",
+      "sha": "54996e9"
+    },
     "nearby-nova-xray-links": {
       "at": "2026-12-12T05:21:21Z",
       "sha": "64e85cc"
@@ -2832,6 +2840,10 @@
       "at": "2026-12-10T18:16:11Z",
       "sha": "edfd802"
     },
+    "seven-fields-diffuse-search-20261212": {
+      "at": "2026-12-13T18:23:19Z",
+      "sha": "54996e9"
+    },
     "seven-hypervelocity-stars-not-from-sgr-a-star": {
       "at": "2026-12-11T20:46:53Z",
       "sha": "3d3bcd1"
@@ -2963,6 +2975,10 @@
     "three-gaia-white-dwarf-dipper-lookalikes-are-eclipsing-binaries": {
       "at": "2026-12-12T01:03:35Z",
       "sha": "efb9085"
+    },
+    "three-main-belt-identifications": {
+      "at": "2026-12-13T18:23:19Z",
+      "sha": "54996e9"
     },
     "tic-103943494-eclipsing-companion": {
       "at": "2026-12-12T00:19:07Z",
@@ -3131,6 +3147,10 @@
     "tic-367881745": {
       "at": "2026-12-12T17:19:58Z",
       "sha": "c1ff8a1"
+    },
+    "tic-368201471-368201468": {
+      "at": "2026-12-13T18:23:19Z",
+      "sha": "54996e9"
     },
     "tic-369602295-eclipses": {
       "at": "2026-12-10T21:35:07Z",
@@ -6402,6 +6422,7 @@
     "1265": "/tic-321916531-eclipse-timing",
     "1267": "/chandra-j004215-410649#followup-hubble-companion-test",
     "1268": "/wise-j191837-excess",
-    "1270": "/ogle-smc-ecl-01095-eclipse-drift"
+    "1270": "/ogle-smc-ecl-01095-eclipse-drift",
+    "1271": "/asassn-14dx-infrared-rise"
   }
 }

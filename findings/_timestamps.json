@@ -4466,6 +4466,10 @@
       "at": "2026-12-12T13:57:19Z",
       "sha": "2b8b255"
     },
+    "stardiscovery-tess-eb-batch1/version-3-three-more-stars": {
+      "at": "2026-12-13T09:57:15Z",
+      "sha": "2329e9d"
+    },
     "tic-154844593-transit-candidate/independent-recovery": {
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
@@ -5905,6 +5909,7 @@
     "1150": "/skb1601",
     "1153": "/orthogon-ch4-gaia-euclid-vanishing-limits",
     "1154": "/gaia-dr4-4422243433432653824-nearby-m-dwarf-eclipsing-binary",
-    "1155": "/orthogon-ch2-euclid-sir-nir-narrowline-limits"
+    "1155": "/orthogon-ch2-euclid-sir-nir-narrowline-limits",
+    "1156": "/stardiscovery-tess-eb-batch1#followup-version-3-three-more-stars"
   }
 }

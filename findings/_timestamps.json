@@ -1780,6 +1780,10 @@
       "at": "2026-12-11T09:58:58Z",
       "sha": "cd9c075"
     },
+    "kepler-ai-search-two-planet-candidates-recheck": {
+      "at": "2026-12-13T21:47:53Z",
+      "sha": "49ca413"
+    },
     "kepler-j190631-384031": {
       "at": "2026-12-11T11:06:15Z",
       "sha": "ac47395"
@@ -6743,6 +6747,7 @@
     "1330": "/hd-37044-16-year-orbit-hierarchical-triple",
     "1332": "/hip29970-heavy-faint-companion",
     "1334": "/tic-203332157-mid-ir-excess",
-    "1335": "/1h-1249-637-gaia-dr4-astrometric-orbit"
+    "1335": "/1h-1249-637-gaia-dr4-astrometric-orbit",
+    "1336": "/kepler-ai-search-two-planet-candidates-recheck"
   }
 }

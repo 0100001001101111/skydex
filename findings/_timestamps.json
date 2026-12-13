@@ -1888,6 +1888,10 @@
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
     },
+    "rl00js0": {
+      "at": "2026-12-13T17:22:23Z",
+      "sha": "4b65177"
+    },
     "rl00k8m": {
       "at": "2026-12-09T09:11:44Z",
       "sha": "3f0ae51"
@@ -2987,6 +2991,10 @@
     "tic-185167010-vultur-confirmation": {
       "at": "2026-12-11T02:07:53Z",
       "sha": "efd1532"
+    },
+    "tic-1970549139-eclipses": {
+      "at": "2026-12-13T17:22:21Z",
+      "sha": "c2dceff"
     },
     "tic-201816114-transit-candidate": {
       "at": "2026-12-11T00:25:57Z",
@@ -6350,6 +6358,8 @@
     "1256": "/hd-97841-ab-b#followup-preprint-eclipse-timing-refit",
     "1257": "/cwise-j061548-vanishing-midir-source#followup-preprint-still-detected-2019-2020",
     "1258": "/tyc-3778-1167-1#followup-gaia-dr4-dynamics-2021-window",
-    "1260": "/epic-211407700"
+    "1260": "/epic-211407700",
+    "1261": "/tic-1970549139-eclipses",
+    "1262": "/rl00js0"
   }
 }

@@ -96,6 +96,10 @@
       "at": "2026-12-09T15:54:27Z",
       "sha": "2d00c43"
     },
+    "4u-1954-319-joint-gaia-orbit": {
+      "at": "2026-12-13T16:06:41Z",
+      "sha": "20da61a"
+    },
     "82347d3c": {
       "at": "2026-12-09T15:54:27Z",
       "sha": "2d00c43"
@@ -6221,6 +6225,7 @@
     "1217": "/gaia-dr4-false-brown-dwarfs-around-white-dwarfs",
     "1218": "/gaia-dr4-three-eccentric-underluminous-binaries",
     "1219": "/gaia-dr4-five-vim-triple-candidates",
-    "1221": "/chandra-j004215-410649"
+    "1221": "/chandra-j004215-410649",
+    "1222": "/4u-1954-319-joint-gaia-orbit"
   }
 }

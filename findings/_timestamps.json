@@ -1180,6 +1180,10 @@
       "at": "2026-12-12T19:19:44Z",
       "sha": "db3bd8a"
     },
+    "gaia-dr4-switching-orbits": {
+      "at": "2026-12-13T13:52:11Z",
+      "sha": "8a1d0f2"
+    },
     "gaia-dr4-three-eclipsing-nss-systems": {
       "at": "2026-12-11T03:55:23Z",
       "sha": "4259c71"
@@ -5993,6 +5997,7 @@
     "1173": "/stardiscovery-tess-eb-batch1#followup-version-4-six-more-stars",
     "1174": "/stardiscovery-tess-eb-batch1#followup-version-5-four-more-stars",
     "1175": "/grb-251115a-251214b-lensed#followup-grb-251115a-251214b-lensing-check",
-    "1176": "/breakthrough-listen-soi-rfi-battery"
+    "1176": "/breakthrough-listen-soi-rfi-battery",
+    "1177": "/gaia-dr4-switching-orbits"
   }
 }

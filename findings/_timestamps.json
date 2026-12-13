@@ -1500,6 +1500,10 @@
       "at": "2026-12-11T21:01:59Z",
       "sha": "c5734ea"
     },
+    "j1812-1926-decade-opaque-occultation": {
+      "at": "2026-12-13T14:11:45Z",
+      "sha": "3420799"
+    },
     "j190459-optical-clock": {
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
@@ -6130,6 +6134,7 @@
     "1178": "/desi-dr1-laser-line-search",
     "1179": "/technosignature-claims-scorecard-2026",
     "1180": "/alien-life-claims-audit-2026",
-    "1181": "/j0509-2054-vanishing-binary-companion"
+    "1181": "/j0509-2054-vanishing-binary-companion",
+    "1182": "/j1812-1926-decade-opaque-occultation"
   }
 }

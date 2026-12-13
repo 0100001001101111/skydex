@@ -2388,6 +2388,10 @@
       "at": "2026-12-12T13:28:27Z",
       "sha": "39f4921"
     },
+    "swift-fermi-lensed-grb-optical-depth": {
+      "at": "2026-12-13T01:41:00Z",
+      "sha": "3286496"
+    },
     "sylvia-gravity-missing-from-gaia-dr4-asteroid-orbits": {
       "at": "2026-12-11T20:49:55Z",
       "sha": "09e6bd2"

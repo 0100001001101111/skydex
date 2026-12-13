@@ -3950,6 +3950,10 @@
       "at": "2026-12-12T05:56:49Z",
       "sha": "36bf7f0"
     },
+    "roman-commissioning-close-quasar-pair-search-null/hot-pixel-and-xmm-checks": {
+      "at": "2026-12-13T02:09:18Z",
+      "sha": "5a06711"
+    },
     "roman-commissioning-close-quasar-pair-search-null/warm-pixel-companion-variability": {
       "at": "2026-12-12T19:47:54Z",
       "sha": "d2377dd"

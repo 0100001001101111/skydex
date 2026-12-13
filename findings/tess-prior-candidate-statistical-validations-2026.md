@@ -1,10 +1,10 @@
 ---
 id: tess-prior-candidate-statistical-validations-2026
 name: TOI-406.03 statistical validation
-batch_count: 36
-short_description: Statistical validation (FPP < 1.5%) of 36 prior TESS planet candidates, led by temperate 1.15 R⊕ TOI-406.03
-subtitle: All 36/36 validated (TRICERATOPS FPP < 0.015) · Led by TOI-406.03 (31 pc, 283 K, FPP_M20 = 5.2e-5) · 28 Zenodo preprints
-claim: I present independent statistical validation (TRICERATOPS FPP < 0.015, MCMC transit modeling, archival high-resolution imaging, and Gaia DR3/DR4 single-star vetting) upgrading 36 previously proposed TESS TOI, CTOI, and community planet candidates across 29 host stars; all remain statistically validated candidates pending RV mass confirmation.
+batch_count: 37
+short_description: Statistical validation (FPP < 1.5%) of 37 prior TESS planet candidates, led by temperate 1.15 R⊕ TOI-406.03
+subtitle: All 37/37 validated (TRICERATOPS FPP < 0.015) · Led by TOI-406.03 (31 pc, 283 K, FPP_M20 = 5.2e-5) · 29 Zenodo preprints
+claim: I present independent statistical validation (TRICERATOPS FPP < 0.015, MCMC transit modeling, archival high-resolution imaging, and Gaia DR3/DR4 single-star vetting) upgrading 37 previously proposed TESS TOI, CTOI, and community planet candidates across 30 host stars; all remain statistically validated candidates pending RV mass confirmation.
 claim_type: confirmation
 status: candidate
 kind: exoplanet-statistical-validations
@@ -48,6 +48,7 @@ identifiers:
 - TIC 326386495
 - TIC 352239069
 - TIC 357048995
+- TIC 367739494
 - TIC 404736082
 - TIC 420529106
 - TIC 47720259
@@ -58,6 +59,7 @@ identifiers:
 - Gaia DR3 1381401262105578624
 - Gaia DR3 1624966452280733312
 - Gaia DR3 1709289476482799872
+- Gaia DR3 1709557443786770944
 - Gaia DR3 1729157887819347968
 - Gaia DR3 1987702553837473024
 - Gaia DR3 2145443817709801728
@@ -85,7 +87,7 @@ identifiers:
 - Gaia DR3 77946720050797696
 summary_rows:
 - label: validated batch
-  value: 36/36 pass FPP < 1.5%
+  value: 37/37 pass FPP < 1.5%
   dim: Upgrades prior TOIs, CTOIs, and community candidates
 - label: lead temperate Earth
   value: TOI-406.03 · P = 21.536 d · 1.15 R⊕
@@ -94,7 +96,7 @@ summary_rows:
   value: Prior TOI/CTOI discoverers credited
   dim: Independent multi-stage validation + Zenodo archives
 - label: Zenodo archives
-  value: 28 live Zenodo preprints
+  value: 29 live Zenodo preprints
   dim: All DOIs, FPP_M1, FPP_M20 in catalog.csv
 viewer_data:
   plot:
@@ -333,12 +335,12 @@ known_check:
   - Zenodo & OpenAlex literature search
   - colindm/exofinder & eumemic/exoplanets community catalogs
   - Skydex findings/*.md (810 existing entries)
-  result: All 36 targets are known prior TOI/CTOI/community candidates explicitly credited and upgraded to formal statistical validation (FPP < 0.015) across 28 live Zenodo preprints; zero overlap with existing Skydex findings as of 2026-12-13.
-reported_to: 28 live Zenodo preprints (2026-12-06 to 2026-12-12); individual DOIs in catalog.csv
+  result: All 37 targets are known prior TOI/CTOI/community candidates explicitly credited and upgraded to formal statistical validation (FPP < 0.015) across 29 live Zenodo preprints; zero overlap with existing Skydex findings as of 2026-12-13.
+reported_to: 29 live Zenodo preprints (2026-12-06 to 2026-12-13); individual DOIs in catalog.csv
 ---
 
 ## Evidence
-This confirmation batch compiles **36 previously proposed TESS TOI, CTOI, and community planet candidates** (`PRIOR_CANDIDATE_UPGRADE`) that I independently upgraded to formal **statistical validation (`TRICERATOPS FPP < 0.015` for 36/36 planets)** across 28 live Zenodo preprints (excluding standalone `toi-1117-c-transit`). Earlier discovery credit belongs to the TESS Science Office, ExoFOP CTOI contributors, and community searchers cited in each Zenodo preprint.
+This confirmation batch compiles **37 previously proposed TESS TOI, CTOI, and community planet candidates** (`PRIOR_CANDIDATE_UPGRADE`) that I independently upgraded to formal **statistical validation (`TRICERATOPS FPP < 0.015` for 37/37 planets)** across 29 live Zenodo preprints (excluding standalone `toi-1117-c-transit`). Earlier discovery credit belongs to the TESS Science Office, ExoFOP CTOI contributors, and community searchers cited in each Zenodo preprint.
 - **Lead spotlight (TOI-406.03 / `TIC 153065527`, shown in sky plate and phase plot):** Temperate `1.15 R⊕` candidate at `31.0 pc` (`P = 21.536089 d`, `Teq = 283.3 K`, `FPP_M1 = 0.001045` / `FPP_M20 = 5.2 × 10⁻⁵`). Local-linear SPOC fold (`8` transits across `7` sectors) gives `PDCSAP = 637.6 ± 112.2 ppm` (`5.68σ`), `SAP = 574.9 ± 115.6 ppm` (`4.98σ`, odd/even `= 1.6σ`).
 
 ## Measured
@@ -347,6 +349,7 @@ Full ephemerides, stellar parameters, FPPs, and live Zenodo DOIs are in `finding
 | Planet | TIC | P (d) | T0 (BJD) | Rp (R⊕) | Teq (K) | d (pc) | FPP (M=1 / M=20) | Class | Zenodo DOI |
 |---|---|---:|---:|---:|---:|---:|---|---|---|
 | TOI-406.03 | TIC 153065527 | 21.53609 | 2459836.17843 | 1.15 | 283.3 | 31.04 | 0.0010 / 5.20e-05 | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25049236](https://doi.org/10.5281/zenodo.25049236) |
+| TOI-2080 c | TIC 367739494 | 63.58313 | 2459706.86391 | 3.2 | 340.3 | 140.38 | 0.0028 / — | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25149969](https://doi.org/10.5281/zenodo.25149969) |
 | TOI-4572 c | TIC 154940895 | 13.47560 | 2459348.24833 | 1.64 | 379.4 | 61.46 | 0.0063 / 3.15e-04 | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25129899](https://doi.org/10.5281/zenodo.25129899) |
 | TOI-4185 c | TIC 152563846 | 36.61784 | 2461071.99158 | 2.81 | 415.0 | 99.91 | 2.49e-04 / 1.20e-05 | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.24969501](https://doi.org/10.5281/zenodo.24969501) |
 | TOI-4643 c | TIC 270355392 | 10.73863 | 2459704.49869 | 1.63 | 429.6 | 39.99 | 0.0026 / — | PRIOR_CANDIDATE_UPGRADE | [10.5281/zenodo.25127760](https://doi.org/10.5281/zenodo.25127760) |
@@ -387,7 +390,7 @@ Full ephemerides, stellar parameters, FPPs, and live Zenodo DOIs are in `finding
 Radii, insolations, and equilibrium temperatures (`A_B = 0.3`) derive from transit MCMC posteriors and TIC v8 / Gaia DR3 host parameters documented in each Zenodo release.
 
 ## Confidence
-**Computed statistical validation:** All `36/36` planets achieve `FPP < 0.015` via `TRICERATOPS` incorporating archival speckle/AO contrast limits and Gaia DR3/DR4 single-star checks. They remain statistically validated candidates pending RV mass confirmation. Statistical validation does not constitute dynamical mass confirmation.
+**Computed statistical validation:** All `37/37` planets achieve `FPP < 0.015` via `TRICERATOPS` incorporating archival speckle/AO contrast limits and Gaia DR3/DR4 single-star checks. They remain statistically validated candidates pending RV mass confirmation. Statistical validation does not constitute dynamical mass confirmation.
 
 ## Left out
 Standalone confirmation `TOI-1117 c` (`toi-1117-c-transit`) is posted separately. Note that several host stars appear in both Batch A (`tess-statistically-validated-novel-planets-2026`) and Batch B when a multi-planet system contains one newly discovered sibling and one upgraded prior TOI (always at distinct orbital periods).
@@ -401,3 +404,4 @@ Run `python3 findings/code/tess-prior-candidate-statistical-validations-2026/ver
 ## Corrections
 - 2026-12-13: Standardized prose to first-person singular.
 - 2026-12-13: Fixed `viewer_data.plot.series[*].label` key (was `name`) so compact homepage & mobile plot legends render cleanly.
+- 2026-12-13: Added statistically validated temperate sub-Neptune TOI-2080 c (TOI-2080.01 / TIC 367739494, P = 63.583129 d, 3.20 R⊕, Teq = 340.3 K, strictly unboosted M=1 WIYN 832 nm FPP = 0.002848; Zenodo 10.5281/zenodo.25149969).

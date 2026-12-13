@@ -26,7 +26,10 @@ The examples are real cases with the details removed. They are there to show wha
 ## 1. Is it new?
 
 - **Check against what is already known, with more than one source, on the day you send.** Catalogues lag behind
-  each other, and new entries appear daily.
+  each other, and new entries appear daily. SIMBAD and NED lag recent preprints by months, so always query
+  **arXiv, OpenAlex, Zenodo, and ExoFOP** by both coordinates and catalog IDs (Gaia, TIC, WISE) in addition to
+  SIMBAD, NED, MPC, TNS, and VSX. If someone else spotted the object first, use \`claim_type: precovery\` or
+  \`recovery\` and credit their prior work explicitly.
   *Example: a team sent 399 newly linked asteroids for review. 131 were already known. Their orbits had been
   published a few weeks earlier, and the one lookup service the team used had none of them yet.*
 - **Use complete lists that fit the kind of object, including lists of candidates that others inspected and
@@ -204,6 +207,9 @@ If you *also* want to submit to a traditional clearing house in parallel or late
   *Example: a count of new objects was written as 254, then 251, then 250. The answer was 242.*
 - **Freeze the code and inputs, keep a backup that you have tested, and try a fresh copy.** If a new clone
   cannot rebuild the result, nobody else can either.
+- **Bundle homogeneous candidates from one sweep into a single batch entry (\`batch_count\`) with a CSV/JSON table**
+  rather than opening dozens of near-identical single-object PRs. Skip routine single-night unvetted tracklets and
+  narrow commissioning telemetry or feasibility notes where no scientific search was completed.
 - **Give each finding one entry, and update that entry instead of adding a new one.**
 - **Keep clean negative results and refutations in the same ledger, not buried in side notes.** That stops the
   next person from re-searching the same dead sky or re-citing a disproved object.

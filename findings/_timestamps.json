@@ -1932,6 +1932,10 @@
       "at": "2026-12-12T03:09:18Z",
       "sha": "1a5601e"
     },
+    "nsc-dr2-planet-nine-reference-orbit-exclusion": {
+      "at": "2026-12-13T21:57:23Z",
+      "sha": "119ce9b"
+    },
     "nss-tess-eclipses": {
       "at": "2026-12-11T02:51:17Z",
       "sha": "d6828bd"
@@ -6778,7 +6782,8 @@
     "1340": "/jws059",
     "1341": "/gaia-dr4-728670102601913728-claim-by-claim-check",
     "1342": "/mpc-itf-28-main-belt-identifications",
-    "1343": "/gaia-dr4-1160-high-order-multiples-200pc"
+    "1343": "/gaia-dr4-1160-high-order-multiples-200pc",
+    "1345": "/nsc-dr2-planet-nine-reference-orbit-exclusion"
   },
   "verifications": {
     "jws059": [

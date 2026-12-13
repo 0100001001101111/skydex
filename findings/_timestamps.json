@@ -1112,6 +1112,10 @@
       "at": "2026-12-13T10:51:51Z",
       "sha": "88cbd8e"
     },
+    "gaia-dr4-five-vim-triple-candidates": {
+      "at": "2026-12-13T15:30:48Z",
+      "sha": "e8309c7"
+    },
     "gaia-dr4-hd34239-b": {
       "at": "2026-12-12T00:12:10Z",
       "sha": "f31a40e"
@@ -6211,6 +6215,7 @@
     "1213": "/boscon-wd01",
     "1216": "/gaia-dr4-six-eccentric-heartbeat-binaries",
     "1217": "/gaia-dr4-false-brown-dwarfs-around-white-dwarfs",
-    "1218": "/gaia-dr4-three-eccentric-underluminous-binaries"
+    "1218": "/gaia-dr4-three-eccentric-underluminous-binaries",
+    "1219": "/gaia-dr4-five-vim-triple-candidates"
   }
 }

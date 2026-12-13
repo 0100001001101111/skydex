@@ -1660,6 +1660,10 @@
       "at": "2026-12-13T08:05:53Z",
       "sha": "1ba57e3"
     },
+    "orthogon-ch4-gaia-euclid-vanishing-limits": {
+      "at": "2026-12-13T09:54:10Z",
+      "sha": "d6f742e"
+    },
     "pbt08-tno-candidate": {
       "at": "2026-12-09T22:39:40Z",
       "sha": "1374ce4"
@@ -5894,6 +5898,7 @@
     "1147": "/skb1601",
     "1148": "/compact-hierarchical-triples-tess-gaia-dr4",
     "1149": "/gct-archive-407-tnos",
-    "1150": "/skb1601"
+    "1150": "/skb1601",
+    "1153": "/orthogon-ch4-gaia-euclid-vanishing-limits"
   }
 }

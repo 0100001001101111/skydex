@@ -48,6 +48,10 @@
       "at": "2026-12-11T13:42:01Z",
       "sha": "9970c94"
     },
+    "2026-bt17-etno-precovery": {
+      "at": "2026-12-13T21:43:37Z",
+      "sha": "8fb428b"
+    },
     "2026-ew129-decam-2017": {
       "at": "2026-12-11T02:12:16Z",
       "sha": "60631da"
@@ -6722,6 +6726,7 @@
     "1325": "/gaia-dr4-rotating-wd-8065408#followup-tess-ztf-clock",
     "1326": "/atlas-known-black-holes-neutron-stars-gaia-dr4",
     "1327": "/omega-cen-gaia-dr4-fast-core-stars-spurious",
+    "1328": "/2026-bt17-etno-precovery",
     "1329": "/ztf-j0720-6439-gaia-ztf-ephemeris-lisa",
     "1330": "/hd-37044-16-year-orbit-hierarchical-triple"
   }

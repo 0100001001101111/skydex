@@ -5022,6 +5022,10 @@
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
     },
+    "tic-220598107-eclipse/archival-eclipses-57d": {
+      "at": "2026-12-13T21:27:30Z",
+      "sha": "8c67754"
+    },
     "tic-220598107-vultur-confirmation/sector30-pixel-audit": {
       "at": "2026-12-13T21:05:10Z",
       "sha": "c5b38a0"
@@ -5463,6 +5467,9 @@
     ],
     "spherex-wd-j180159-draco-debris-disk/euclid-dr1-and-neowise-pm-lock": [
       "findings/followups/spherex-wd-j180159-draco-debris-disk/assets/euclid-dr1-and-neowise-pm-lock/euclid_neowise_triple_lock.webp"
+    ],
+    "tic-220598107-eclipse/archival-eclipses-57d": [
+      "findings/followups/tic-220598107-eclipse/assets/archival-eclipses-57d/orbit.png"
     ],
     "tic-220598107-vultur-confirmation/sector30-pixel-audit": [
       "findings/followups/tic-220598107-vultur-confirmation/assets/sector30-pixel-audit/pixels.png"
@@ -6644,6 +6651,7 @@
     "1312": "/gaia-bh4-self-lensing-times",
     "1313": "/gaia-dr3-133847437396606720-ir-excess",
     "1314": "/hd178774-heavy-possibly-dark-companion",
-    "1315": "/five-hidden-near-earth-asteroids-itf"
+    "1315": "/five-hidden-near-earth-asteroids-itf",
+    "1317": "/tic-220598107-eclipse#followup-archival-eclipses-57d"
   }
 }

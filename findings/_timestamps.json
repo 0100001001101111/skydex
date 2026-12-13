@@ -5134,6 +5134,10 @@
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
     },
+    "tic-203332157-mid-ir-excess/neowise-10yr-lightcurve": {
+      "at": "2026-12-13T22:48:05Z",
+      "sha": "4290910"
+    },
     "tic-219329329-transit-candidate/independent-recovery": {
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
@@ -6822,7 +6826,8 @@
     "1353": "/tyc8694-2085-1-eccentric-18-year-neutron-star-candidate",
     "1354": "/grb-251115a-251214b-lensed#followup-sonnenfeld-lens-models1",
     "1357": "/roman-lmc-short-period-variable-candidates#followup-rlmcv-17-049829-pulse-strength",
-    "1358": "/gaia-dr3-3061588035898344064-ir-excess"
+    "1358": "/gaia-dr3-3061588035898344064-ir-excess",
+    "1369": "/tic-203332157-mid-ir-excess#followup-neowise-10yr-lightcurve"
   },
   "verifications": {
     "jws059": [

@@ -5101,6 +5101,10 @@
     "xmm40d/symplectic-100myr-dynamics": {
       "at": "2026-12-10T11:45:08Z",
       "sha": "fd4a042"
+    },
+    "ztf-auriga-five-new-variables/tess-ps1-wise": {
+      "at": "2026-12-13T20:58:28Z",
+      "sha": "e7228ca"
     }
   },
   "followupAssets": {
@@ -5435,6 +5439,9 @@
     ],
     "wisea-j053441-auriga-class1-fader/spherex-dr1-l2-spectrum-2025-2026": [
       "findings/followups/wisea-j053441-auriga-class1-fader/assets/spherex-dr1-l2-spectrum-2025-2026/spherex_followup_figure.webp"
+    ],
+    "ztf-auriga-five-new-variables/tess-ps1-wise": [
+      "findings/followups/ztf-auriga-five-new-variables/assets/tess-ps1-wise/eclipsers.jpg"
     ]
   },
   "prs": {
@@ -6542,6 +6549,7 @@
     "1296": "/gaia-dr4-six-hierarchical-eclipsing-triples",
     "1297": "/tic-396004353-circumbinary-etv-candidate",
     "1298": "/roman-wfi-bulge-lmc-nir-variables",
-    "1300": "/gaia-dr4-vcc-tess-ellipsoidal-confirmations"
+    "1300": "/gaia-dr4-vcc-tess-ellipsoidal-confirmations",
+    "1302": "/ztf-auriga-five-new-variables#followup-tess-ps1-wise"
   }
 }

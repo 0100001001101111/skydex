@@ -3400,6 +3400,10 @@
       "at": "2026-12-12T04:03:17Z",
       "sha": "707fd49"
     },
+    "tyc-8923-1133-1-neutron-star-candidate": {
+      "at": "2026-12-13T20:36:54Z",
+      "sha": "0a81876"
+    },
     "tyc-9155-1507-1": {
       "at": "2026-12-10T20:47:18Z",
       "sha": "e60cbb3"
@@ -6484,6 +6488,7 @@
     "1285": "/orthogon-w5-gaia-dr4-euclid-dark-remnants",
     "1286": "/tic-154844593-transit-candidate#followup-timing-and-dilution",
     "1287": "/tic-24978854-transit-candidate#followup-cycle-87-timing",
-    "1288": "/2022-oc-ztf"
+    "1288": "/2022-oc-ztf",
+    "1289": "/tyc-8923-1133-1-neutron-star-candidate"
   }
 }

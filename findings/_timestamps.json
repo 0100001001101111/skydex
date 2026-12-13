@@ -316,6 +316,10 @@
       "at": "2026-12-13T10:47:42Z",
       "sha": "9ab9cd2"
     },
+    "desi-dr1-j024855-changing-look-quasar": {
+      "at": "2026-12-13T10:53:11Z",
+      "sha": "c3bf019"
+    },
     "edf-n-38": {
       "at": "2026-12-13T00:11:55Z",
       "sha": "d994c1e"
@@ -5952,6 +5956,7 @@
     "1163": "/desi-dr1-four-spectroscopic-strong-lenses",
     "1164": "/erosita-gaia-dr4-compact-xray-binaries",
     "1165": "/gaia-dr4-ztf-disk-microlensing-dark-lens",
-    "1166": "/gaia-dr4-five-uncataloged-dual-quasars"
+    "1166": "/gaia-dr4-five-uncataloged-dual-quasars",
+    "1167": "/desi-dr1-j024855-changing-look-quasar"
   }
 }

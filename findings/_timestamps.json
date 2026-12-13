@@ -1128,6 +1128,10 @@
       "at": "2026-12-10T01:13:46Z",
       "sha": "916b65f"
     },
+    "gc-eruptive-16yr-baseline-candidate": {
+      "at": "2026-12-13T03:07:56Z",
+      "sha": "6fdb965"
+    },
     "gcd0001": {
       "at": "2026-12-11T15:49:45Z",
       "sha": "e3e5d8b"
@@ -1716,6 +1720,10 @@
       "at": "2026-12-11T09:03:06Z",
       "sha": "a5a08ee"
     },
+    "roman-8band-metallic-asteroid-search": {
+      "at": "2026-12-13T03:07:48Z",
+      "sha": "b22ccb3"
+    },
     "roman-astrometric-noise-first-measurements": {
       "at": "2026-12-12T20:17:39Z",
       "sha": "1811deb"
@@ -1743,6 +1751,10 @@
     "roman-commissioning-barred-galaxy-census-limits": {
       "at": "2026-12-12T21:29:55Z",
       "sha": "62d804d"
+    },
+    "roman-commissioning-blue-compact-source-followup-limits": {
+      "at": "2026-12-13T03:07:23Z",
+      "sha": "66de10b"
     },
     "roman-commissioning-blue-compact-source-search-limits": {
       "at": "2026-12-12T20:19:24Z",
@@ -1812,6 +1824,10 @@
       "at": "2026-12-12T21:06:03Z",
       "sha": "6dfa47d"
     },
+    "roman-commissioning-known-cluster-tangential-shear-measurement": {
+      "at": "2026-12-13T03:07:36Z",
+      "sha": "74369d3"
+    },
     "roman-commissioning-lmc-shell-search-limits": {
       "at": "2026-12-12T13:05:20Z",
       "sha": "5ca293b"
@@ -1852,6 +1868,10 @@
       "at": "2026-12-12T14:28:34Z",
       "sha": "daed2fc"
     },
+    "roman-commissioning-psf-shape-census-ellipticity": {
+      "at": "2026-12-13T03:07:19Z",
+      "sha": "bb8a78f"
+    },
     "roman-commissioning-published-mover-growth-limits": {
       "at": "2026-12-12T20:43:41Z",
       "sha": "64be553"
@@ -1871,6 +1891,10 @@
     "roman-commissioning-ring-galaxy-search-limits": {
       "at": "2026-12-12T21:41:15Z",
       "sha": "7778a92"
+    },
+    "roman-commissioning-sky-background-levels": {
+      "at": "2026-12-13T03:07:15Z",
+      "sha": "5fd3195"
     },
     "roman-commissioning-stellar-flare-candidates": {
       "at": "2026-12-12T05:02:13Z",
@@ -1932,6 +1956,10 @@
       "at": "2026-12-11T12:18:53Z",
       "sha": "bec3662"
     },
+    "roman-deep-field-spatial-depth-maps": {
+      "at": "2026-12-13T03:07:32Z",
+      "sha": "05953d7"
+    },
     "roman-detector-colour-zeropoint-consistency-measurement": {
       "at": "2026-12-12T20:56:37Z",
       "sha": "9a879c6"
@@ -1947,6 +1975,10 @@
     "roman-ecliptic-stare-rotation": {
       "at": "2026-12-12T08:36:35Z",
       "sha": "4de5c4e"
+    },
+    "roman-edfs-pfac-radio-counterpart-census-limits": {
+      "at": "2026-12-13T03:07:40Z",
+      "sha": "5951748"
     },
     "roman-edfs-pfac-smoothed-lsb-dwarf-search-limits": {
       "at": "2026-12-13T01:10:07Z",
@@ -2240,6 +2272,10 @@
       "at": "2026-12-12T20:31:24Z",
       "sha": "ce092c1"
     },
+    "roman-past-grb-host-candidates": {
+      "at": "2026-12-13T03:07:44Z",
+      "sha": "773bd00"
+    },
     "roman-pfac-changing-sources-2026": {
       "at": "2026-12-12T15:08:29Z",
       "sha": "e0ac191"
@@ -2311,6 +2347,10 @@
     "roman-short-occultation-dip-search-limits": {
       "at": "2026-12-12T09:29:08Z",
       "sha": "3ec39f7"
+    },
+    "roman-supersoft-xray-provenance-reanalysis-limits": {
+      "at": "2026-12-13T03:07:52Z",
+      "sha": "e0928ef"
     },
     "roman-ucd-candidate-variability-search-limits": {
       "at": "2026-12-12T12:10:08Z",

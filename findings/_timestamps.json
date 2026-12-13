@@ -2868,6 +2868,10 @@
       "at": "2026-12-12T00:19:07Z",
       "sha": "b87fa36"
     },
+    "tic-350733750-b": {
+      "at": "2026-12-13T09:33:46Z",
+      "sha": "4c1ac43"
+    },
     "tic-355579149-transit-candidate": {
       "at": "2026-12-11T01:27:14Z",
       "sha": "f4fdec3"
@@ -5881,6 +5885,7 @@
     "1141": "/at-2026anfj-rubin-nuclear-transient",
     "1142": "/compact-hierarchical-triples-tess-gaia-dr4",
     "1143": "/vultur-roman-ecliptic-census",
-    "1144": "/gct-archive-407-tnos"
+    "1144": "/gct-archive-407-tnos",
+    "1145": "/tic-350733750-b"
   }
 }

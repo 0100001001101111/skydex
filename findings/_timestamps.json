@@ -4258,6 +4258,10 @@
       "at": "2026-12-12T04:23:34Z",
       "sha": "e8654d2"
     },
+    "tyc-5808-328-1-gaia-dr4-865nm-transient/865nm-spikes-match-documented-rvs-artefacts": {
+      "at": "2026-12-13T03:19:42Z",
+      "sha": "e4c22c6"
+    },
     "tyc-5808-328-1-gaia-dr4-865nm-transient/dr3-uncertainty-and-dr4-controls": {
       "at": "2026-12-13T03:01:42Z",
       "sha": "0ad98ac"

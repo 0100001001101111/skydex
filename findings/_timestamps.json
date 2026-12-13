@@ -3638,6 +3638,10 @@
       "at": "2026-12-12T17:28:49Z",
       "sha": "91e4dd7"
     },
+    "gaia-dr4-astrometric-eclipses/hd-201172-asteroseismic-orbit": {
+      "at": "2026-12-13T07:17:50Z",
+      "sha": "02c586c"
+    },
     "gaia-dr4-bh-5256805503783961472/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -4560,6 +4564,9 @@
     ],
     "gaia-dr4-astrometric-eclipses/hd-18947-oscillations": [
       "findings/followups/gaia-dr4-astrometric-eclipses/assets/hd-18947-oscillations/seismo.webp"
+    ],
+    "gaia-dr4-astrometric-eclipses/hd-201172-asteroseismic-orbit": [
+      "findings/followups/gaia-dr4-astrometric-eclipses/assets/hd-201172-asteroseismic-orbit/figure.webp"
     ],
     "gaia-dr4-bh-5256805503783961472/gaia-dr4-5256805503783961472-mass-rv-sensitivity": [
       "findings/followups/gaia-dr4-bh-5256805503783961472/assets/gaia-dr4-5256805503783961472-mass-rv-sensitivity/cutout.webp",
@@ -5755,6 +5762,7 @@
     "1097": "/tyc-5808-328-1-gaia-dr4-865nm-transient#followup-siraji-independent-verification",
     "1098": "/tic-37442154-kai-biel#followup-independent-recovery",
     "1100": "/gaia-dr4-transit-audit",
-    "1103": "/euclid-dr1-desi-quenching-pathways"
+    "1103": "/euclid-dr1-desi-quenching-pathways",
+    "1114": "/gaia-dr4-astrometric-eclipses#followup-hd-201172-asteroseismic-orbit"
   }
 }

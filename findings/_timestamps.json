@@ -1272,6 +1272,10 @@
       "at": "2026-12-12T04:25:51Z",
       "sha": "d63b9da"
     },
+    "hd-133981-naked-eye-heartbeat-binary": {
+      "at": "2026-12-13T06:14:31Z",
+      "sha": "cc83298"
+    },
     "hd-134407": {
       "at": "2026-12-11T19:22:25Z",
       "sha": "df84a5e"
@@ -1303,6 +1307,10 @@
     "hd-241325": {
       "at": "2026-12-09T20:37:21Z",
       "sha": "1929413"
+    },
+    "hd-341496-gaia-astrometric-giant-transit": {
+      "at": "2026-12-13T06:14:37Z",
+      "sha": "8a40d45"
     },
     "hd-34855-quadruple": {
       "at": "2026-12-11T22:29:55Z",
@@ -5696,6 +5704,8 @@
     "1080": "/elg-51-j011532",
     "1083": "/gaia-dr4-4422243433432653824-nearby-m-dwarf-eclipsing-binary",
     "1087": "/elg-51-j011532",
+    "1088": "/hd-133981-naked-eye-heartbeat-binary",
+    "1090": "/hd-341496-gaia-astrometric-giant-transit",
     "1092": "/two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly#followup-bd09-2310-3body-etv-confirmation"
   }
 }

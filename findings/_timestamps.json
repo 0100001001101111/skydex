@@ -5142,6 +5142,10 @@
       "at": "2026-12-13T20:58:28Z",
       "sha": "e7228ca"
     },
+    "ztf-j211151-cyg-rift-variable/tess-ps1-alias": {
+      "at": "2026-12-13T21:09:17Z",
+      "sha": "6853171"
+    },
     "ztf-oph-j182542-eclipsing-hot-subdwarf-candidate/tess-sector-80": {
       "at": "2026-12-13T20:59:01Z",
       "sha": "e780015"
@@ -5495,6 +5499,9 @@
     ],
     "ztf-auriga-five-new-variables/tess-ps1-wise": [
       "findings/followups/ztf-auriga-five-new-variables/assets/tess-ps1-wise/eclipsers.jpg"
+    ],
+    "ztf-j211151-cyg-rift-variable/tess-ps1-alias": [
+      "findings/followups/ztf-j211151-cyg-rift-variable/assets/tess-ps1-alias/j211151.png"
     ],
     "ztf-oph-j182542-eclipsing-hot-subdwarf-candidate/tess-sector-80": [
       "findings/followups/ztf-oph-j182542-eclipsing-hot-subdwarf-candidate/assets/tess-sector-80/maps.jpg"
@@ -6616,6 +6623,7 @@
     "1307": "/tic-220598107-vultur-confirmation#followup-sector30-pixel-audit",
     "1308": "/kepler-603-hidden-giant#followup-sap-timing",
     "1309": "/gaia-dr4-5371240367570089728-southern-eclipsing-wd-binaries#followup-tess-cycle-count",
-    "1310": "/gaia-dr4-5398325771365454336-eclipsing-wd-mdwarf#followup-tess-timing"
+    "1310": "/gaia-dr4-5398325771365454336-eclipsing-wd-mdwarf#followup-tess-timing",
+    "1311": "/ztf-j211151-cyg-rift-variable#followup-tess-ps1-alias"
   }
 }

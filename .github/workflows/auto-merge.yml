@@ -45,6 +45,7 @@ jobs:
         env:
           REVALIDATE_SECRET: ${{ secrets.SKYDEX_REVALIDATE_SECRET }}
         run: |
+          python3 -m pip install -q cryptography certifi
           git pull --rebase origin main
           python3 scripts/generate_timestamps.py
           if ! git diff --quiet -- findings/_timestamps.json; then

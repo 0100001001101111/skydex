@@ -3396,6 +3396,10 @@
       "at": "2026-12-12T03:31:41Z",
       "sha": "038996a"
     },
+    "ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole": {
+      "at": "2026-12-13T19:48:39Z",
+      "sha": "59b286a"
+    },
     "ucac4-121-008559-red-source": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
@@ -6446,6 +6450,7 @@
     "1275": "/asassn-14dx-infrared-rise",
     "1279": "/roman-1020-kbo-candidates",
     "1280": "/gaia-dr4-885273024054466688-halo-variable-amplitude-collapse",
-    "1281": "/gaia-dr4-thisbe-mass-too-high-no-new-binary-asteroids"
+    "1281": "/gaia-dr4-thisbe-mass-too-high-no-new-binary-asteroids",
+    "1282": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole"
   }
 }

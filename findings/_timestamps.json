@@ -3332,6 +3332,10 @@
       "at": "2026-12-11T19:02:54Z",
       "sha": "2b52b93"
     },
+    "v934-her-neutron-star-mass": {
+      "at": "2026-12-13T16:31:15Z",
+      "sha": "348afed"
+    },
     "vrg52a": {
       "at": "2026-12-09T21:59:25Z",
       "sha": "b7c6ac5"
@@ -6281,6 +6285,7 @@
     "1237": "/kic-6448982-neutron-star-candidate",
     "1239": "/asteroid-area-to-mass-census-2026",
     "1240": "/igr-j16194-2810-gaia-mass",
-    "1242": "/gaia-dr4-5415437921806122880-repeat-fade"
+    "1242": "/gaia-dr4-5415437921806122880-repeat-fade",
+    "1243": "/v934-her-neutron-star-mass"
   }
 }

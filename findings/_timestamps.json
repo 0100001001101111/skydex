@@ -2792,6 +2792,10 @@
       "at": "2026-12-11T21:52:21Z",
       "sha": "de00187"
     },
+    "tess-four-eclipsing-binaries-gaia-dr4": {
+      "at": "2026-12-13T14:20:35Z",
+      "sha": "b176570"
+    },
     "tess-k2-flare-biofluorescence-null": {
       "at": "2026-12-09T18:31:46Z",
       "sha": "b2cb2bb"
@@ -6155,6 +6159,7 @@
     "1183": "/j0748-2546-fuor-mid-ir-outburst",
     "1184": "/j0222-6826-twelve-year-birth-and-fade",
     "1185": "/j0821-2348-changing-look-agn-xray",
-    "1186": "/three-extreme-mid-ir-optical-transients"
+    "1186": "/three-extreme-mid-ir-optical-transients",
+    "1187": "/tess-four-eclipsing-binaries-gaia-dr4"
   }
 }

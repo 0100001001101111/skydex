@@ -3778,6 +3778,10 @@
       "at": "2026-12-13T16:45:36Z",
       "sha": "155c768"
     },
+    "chandra-j004215-410649/september-baseline": {
+      "at": "2026-12-13T21:02:36Z",
+      "sha": "81cf007"
+    },
     "corot-102631100-infrared-excess/technosignature-claims-scorecard": {
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
@@ -6573,6 +6577,7 @@
     "1301": "/bd-48-95-neutron-star-candidate",
     "1302": "/ztf-auriga-five-new-variables#followup-tess-ps1-wise",
     "1303": "/ztf-oph-j182542-eclipsing-hot-subdwarf-candidate#followup-tess-sector-80",
-    "1304": "/quasar-varstrometry-gaia-dr4"
+    "1304": "/quasar-varstrometry-gaia-dr4",
+    "1306": "/chandra-j004215-410649#followup-september-baseline"
   }
 }

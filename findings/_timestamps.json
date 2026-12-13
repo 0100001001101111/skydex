@@ -1724,6 +1724,10 @@
       "at": "2026-12-13T03:07:48Z",
       "sha": "b22ccb3"
     },
+    "roman-astrometric-distortion-residuals-measurement": {
+      "at": "2026-12-13T03:08:12Z",
+      "sha": "0d0e649"
+    },
     "roman-astrometric-noise-first-measurements": {
       "at": "2026-12-12T20:17:39Z",
       "sha": "1811deb"
@@ -1812,6 +1816,10 @@
       "at": "2026-12-12T10:47:33Z",
       "sha": "9e15021"
     },
+    "roman-commissioning-halo-turnoff-candidate-search-limits": {
+      "at": "2026-12-13T03:08:00Z",
+      "sha": "ce4a291"
+    },
     "roman-commissioning-icl-search-limits": {
       "at": "2026-12-12T15:04:52Z",
       "sha": "47a912a"
@@ -1819,6 +1827,10 @@
     "roman-commissioning-jellyfish-search-limits": {
       "at": "2026-12-12T12:51:04Z",
       "sha": "bf31dc2"
+    },
+    "roman-commissioning-known-cluster-azimuthal-anisotropy-measurement": {
+      "at": "2026-12-13T03:08:08Z",
+      "sha": "3341cbf"
     },
     "roman-commissioning-known-cluster-luminosity-functions": {
       "at": "2026-12-12T21:06:03Z",
@@ -1871,6 +1883,10 @@
     "roman-commissioning-psf-shape-census-ellipticity": {
       "at": "2026-12-13T03:07:19Z",
       "sha": "bb8a78f"
+    },
+    "roman-commissioning-published-mover-colours-measurement": {
+      "at": "2026-12-13T03:08:23Z",
+      "sha": "c0d9242"
     },
     "roman-commissioning-published-mover-growth-limits": {
       "at": "2026-12-12T20:43:41Z",
@@ -2347,6 +2363,10 @@
     "roman-short-occultation-dip-search-limits": {
       "at": "2026-12-12T09:29:08Z",
       "sha": "3ec39f7"
+    },
+    "roman-subarcsec-dual-nucleus-agn-candidates": {
+      "at": "2026-12-13T03:08:04Z",
+      "sha": "885f601"
     },
     "roman-supersoft-xray-provenance-reanalysis-limits": {
       "at": "2026-12-13T03:07:52Z",

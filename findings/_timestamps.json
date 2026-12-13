@@ -4418,6 +4418,10 @@
       "at": "2026-12-13T05:24:55Z",
       "sha": "b79bd6a"
     },
+    "tyc-5808-328-1-gaia-dr4-865nm-transient/siraji-independent-verification": {
+      "at": "2026-12-13T06:42:52Z",
+      "sha": "118c4a1"
+    },
     "vultur-tess-candidates/second-transit-search": {
       "at": "2026-12-10T00:01:27Z",
       "sha": "b178844"
@@ -5724,6 +5728,7 @@
     "1089": "/hd-107693-zeta-aurigae-giant-eclipse",
     "1090": "/hd-341496-gaia-astrometric-giant-transit",
     "1092": "/two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly#followup-bd09-2310-3body-etv-confirmation",
+    "1097": "/tyc-5808-328-1-gaia-dr4-865nm-transient#followup-siraji-independent-verification",
     "1098": "/tic-37442154-kai-biel#followup-independent-recovery",
     "1100": "/gaia-dr4-transit-audit"
   }

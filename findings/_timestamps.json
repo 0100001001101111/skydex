@@ -1552,6 +1552,10 @@
       "at": "2026-12-09T18:32:35Z",
       "sha": "9f43bb3"
     },
+    "igr-j16194-2810-gaia-mass": {
+      "at": "2026-12-13T16:30:00Z",
+      "sha": "2d00319"
+    },
     "iras-planet-nine-source-stayed-put": {
       "at": "2026-12-12T14:06:52Z",
       "sha": "4447426"
@@ -6271,6 +6275,7 @@
     "1234": "/gaia-bhoi-027-invalid-velocities",
     "1236": "/gaia-bhoi-075-hidden-eclipsing-binary",
     "1237": "/kic-6448982-neutron-star-candidate",
-    "1239": "/asteroid-area-to-mass-census-2026"
+    "1239": "/asteroid-area-to-mass-census-2026",
+    "1240": "/igr-j16194-2810-gaia-mass"
   }
 }

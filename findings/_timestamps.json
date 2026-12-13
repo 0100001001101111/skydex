@@ -1056,6 +1056,10 @@
       "at": "2026-12-11T03:54:18Z",
       "sha": "0b35173"
     },
+    "gaia-dr4-five-uncataloged-dual-quasars": {
+      "at": "2026-12-13T10:51:51Z",
+      "sha": "88cbd8e"
+    },
     "gaia-dr4-hd34239-b": {
       "at": "2026-12-12T00:12:10Z",
       "sha": "f31a40e"
@@ -5947,6 +5951,7 @@
     "1162": "/psr-j1904-0708-black-widow-counterpart",
     "1163": "/desi-dr1-four-spectroscopic-strong-lenses",
     "1164": "/erosita-gaia-dr4-compact-xray-binaries",
-    "1165": "/gaia-dr4-ztf-disk-microlensing-dark-lens"
+    "1165": "/gaia-dr4-ztf-disk-microlensing-dark-lens",
+    "1166": "/gaia-dr4-five-uncataloged-dual-quasars"
   }
 }

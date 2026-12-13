@@ -3152,6 +3152,10 @@
       "at": "2026-12-11T03:34:51Z",
       "sha": "84efbf7"
     },
+    "tic-203332157-mid-ir-excess": {
+      "at": "2026-12-13T21:45:38Z",
+      "sha": "86b8da3"
+    },
     "tic-206497169-eclipsing-companion": {
       "at": "2026-12-12T12:47:47Z",
       "sha": "2d0b507"
@@ -6733,6 +6737,7 @@
     "1328": "/2026-bt17-etno-precovery",
     "1329": "/ztf-j0720-6439-gaia-ztf-ephemeris-lisa",
     "1330": "/hd-37044-16-year-orbit-hierarchical-triple",
-    "1332": "/hip29970-heavy-faint-companion"
+    "1332": "/hip29970-heavy-faint-companion",
+    "1334": "/tic-203332157-mid-ir-excess"
   }
 }

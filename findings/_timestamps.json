@@ -4994,6 +4994,10 @@
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
     },
+    "tic-220598107-vultur-confirmation/sector30-pixel-audit": {
+      "at": "2026-12-13T21:05:10Z",
+      "sha": "c5b38a0"
+    },
     "tic-24978854-transit-candidate/cycle-87-timing": {
       "at": "2026-12-13T20:32:13Z",
       "sha": "7bc62cb"
@@ -5417,6 +5421,9 @@
     ],
     "spherex-wd-j180159-draco-debris-disk/euclid-dr1-and-neowise-pm-lock": [
       "findings/followups/spherex-wd-j180159-draco-debris-disk/assets/euclid-dr1-and-neowise-pm-lock/euclid_neowise_triple_lock.webp"
+    ],
+    "tic-220598107-vultur-confirmation/sector30-pixel-audit": [
+      "findings/followups/tic-220598107-vultur-confirmation/assets/sector30-pixel-audit/pixels.png"
     ],
     "tic-24978854-transit-candidate/cycle-87-timing": [
       "findings/followups/tic-24978854-transit-candidate/assets/cycle-87-timing/cycle87.png"
@@ -6583,6 +6590,7 @@
     "1303": "/ztf-oph-j182542-eclipsing-hot-subdwarf-candidate#followup-tess-sector-80",
     "1304": "/quasar-varstrometry-gaia-dr4",
     "1305": "/chandra-j004300-412131",
-    "1306": "/chandra-j004215-410649#followup-september-baseline"
+    "1306": "/chandra-j004215-410649#followup-september-baseline",
+    "1307": "/tic-220598107-vultur-confirmation#followup-sector30-pixel-audit"
   }
 }

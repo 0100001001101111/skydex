@@ -1344,6 +1344,10 @@
       "at": "2026-12-10T06:49:26Z",
       "sha": "ea3372e"
     },
+    "hd-56161-asteroseismic-red-giant-eclipses": {
+      "at": "2026-12-13T07:23:48Z",
+      "sha": "3ca630c"
+    },
     "hd-57375": {
       "at": "2026-12-11T18:10:26Z",
       "sha": "b91663d"
@@ -5772,6 +5776,7 @@
     "1100": "/gaia-dr4-transit-audit",
     "1103": "/euclid-dr1-desi-quenching-pathways",
     "1109": "/2mass-j06205440-zz-ceti-binary-white-dwarf",
+    "1110": "/hd-56161-asteroseismic-red-giant-eclipses",
     "1111": "/tyc-2844-2018-1-eclipsing-hierarchical-triple",
     "1114": "/gaia-dr4-astrometric-eclipses#followup-hd-201172-asteroseismic-orbit"
   }

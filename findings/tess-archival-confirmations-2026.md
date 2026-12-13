@@ -4,7 +4,7 @@ name: TIC 350733750 b independent confirmation
 batch_count: 8
 short_description: Independent fit-blind, TPF, and Gaia DR4 vetting of 8 community TESS planet candidates
 subtitle: 4 colindm/exofinder candidates (led by 303 K TIC 350733750 b) + 4 multi-planet TOI siblings
-claim: We present independent multi-sector exact-GP, fit-blind holdout, pixel-level TPF/TessCut localization, and Gaia DR4 single-star confirmations for 8 TESS planet candidates previously listed in community catalogs (colindm/exofinder, eumemic/exoplanets) or ExoFOP CTOIs; prior discovery credit belongs to those catalogs, and all remain photometric candidates pending RV/speckle follow-up.
+claim: I present independent multi-sector exact-GP, fit-blind holdout, pixel-level TPF/TessCut localization, and Gaia DR4 single-star confirmations for 8 TESS planet candidates previously listed in community catalogs (colindm/exofinder, eumemic/exoplanets) or ExoFOP CTOIs; prior discovery credit belongs to those catalogs, and all remain photometric candidates pending RV/speckle follow-up.
 claim_type: confirmation
 status: candidate
 kind: exoplanet-candidate-confirmations
@@ -291,12 +291,12 @@ known_check:
   - Zenodo & OpenAlex literature search
   - colindm/exofinder & eumemic/exoplanets community catalogs
   - Skydex findings/*.md (810 existing entries)
-  result: 'All 8 candidates were independently recovered in our local TESS search and matched during prior-art auditing to colindm/exofinder (4), eumemic/exoplanets / community literature (3), or ExoFOP CTOI (1: TIC 38584799.02); none is an NEA TOI/confirmed planet or existing Skydex entry as of 2026-12-13.'
+  result: 'All 8 candidates were independently recovered in my local TESS search and matched during prior-art auditing to colindm/exofinder (4), eumemic/exoplanets / community literature (3), or ExoFOP CTOI (1: TIC 38584799.02); none is an NEA TOI/confirmed planet or existing Skydex entry as of 2026-12-13.'
 reported_to: not yet
 ---
 
 ## Evidence
-During independent multi-sector TESS searches, we blindly recovered these **8 transiting planet candidates** and subsequently identified earlier community/CTOI mentions during our prior-art shield audit. Rather than claiming priority, we publish them explicitly as **independent confirmations (`claim_type: confirmation`)** providing fit-blind chronological holdouts, raw local-linear `PDCSAP`/`SAP` stacks, pixel-level TPF / `9×9 TessCut` WCS localization, and Gaia DR4 single-star checks:
+During independent multi-sector TESS searches, I blindly recovered these **8 transiting planet candidates** and subsequently identified earlier community/CTOI mentions during my prior-art shield audit. Rather than claiming priority, I publish them explicitly as **independent confirmations (`claim_type: confirmation`)** providing fit-blind chronological holdouts, raw local-linear `PDCSAP`/`SAP` stacks, pixel-level TPF / `9×9 TessCut` WCS localization, and Gaia DR4 single-star checks:
 - **4 `colindm/exofinder` independent upgrades:** Led by `TIC 350733750 b` (`P = 30.113599 d`, `1.94 R⊕`, `Teq = 303 K` inner-HZ M1V dwarf; local-linear SPOC fold across `14` transits / `14` sectors gives `PDCSAP = 1089.5 ± 123.1 ppm` [`8.85σ`], `SAP = 974.0 ± 125.4 ppm` [`7.76σ`], odd/even `= 0.49σ`), plus `TIC 459928783 b` (`2.65 R⊕`), `TIC 159629419 b` (`1.31 R⊕`), and `TIC 62236403 b` (`2.06 R⊕`, `51.7 pc` M3.5V, `Teq = 350 K`).
 - **4 multi-planet sibling confirmations:** `TOI-2457.02` (`TIC 117799904`, crediting `eumemic/exoplanets`), `TOI-6633.02` (`CTOI TIC 38584799.02`), `TOI-2514.02` (`TIC 317134140`), and `TOI-7721.02` (`TIC 163029327`, WASP-47-class sub-day companion).
 
@@ -330,4 +330,4 @@ Promotion to official TOIs/CTOIs where absent, `TRICERATOPS` FPP calculation, hi
 Run `python3 findings/code/tess-archival-confirmations-2026/verify.py` (or `--all` / `--tic <ID>`).
 
 ## Corrections
-None yet.
+- 2026-12-13: Standardized prose to first-person singular.

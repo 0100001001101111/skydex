@@ -4,7 +4,7 @@ name: TOI-6284.04
 batch_count: 31
 short_description: 31 novel TESS planet candidates (26 statistically validated, FPP < 1.5%) across 30 stars, led by 0.63 R⊕ TOI-6284.04
 subtitle: 20 uncatalogued discoveries + 11 unpromoted SPOC TCEs · 0.42–5.93 R⊕ · 28 live Zenodo preprints
-claim: We report 31 novel transiting planet candidates across 30 TESS host stars (20 previously uncatalogued discoveries and 11 previously unpromoted SPOC TCEs), of which 26 pass formal statistical validation (TRICERATOPS FPP < 0.015) across 28 live Zenodo preprints; none has a direct RV mass measurement yet.
+claim: I report 31 novel transiting planet candidates across 30 TESS host stars (20 previously uncatalogued discoveries and 11 previously unpromoted SPOC TCEs), of which 26 pass formal statistical validation (TRICERATOPS FPP < 0.015) across 28 live Zenodo preprints; none has a direct RV mass measurement yet.
 claim_type: new discovery
 status: candidate
 kind: exoplanet-transit-candidates
@@ -15,10 +15,9 @@ viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 120
-  survey: auto
+  survey: dss2
   blink_surveys:
   - dss2
-  - ps1
   - unwise
 coords:
   ra_deg: 150.349212
@@ -341,7 +340,7 @@ reported_to: 28 live Zenodo preprints (2026-12-06 to 2026-12-12); individual DOI
 
 ## Evidence
 This batch consolidates **31 novel TESS transiting planet candidates** across 30 host stars (excluding standalone flagships `gliese-12-02` and `toi-1231-c`, which have their own dedicated Skydex pages):
-- **20 `CLEAN_FIRST_ON_EARTH` discoveries** with zero prior catalog, TCE, CTOI, or literature mentions prior to our Zenodo preprints.
+- **20 `CLEAN_FIRST_ON_EARTH` discoveries** with zero prior catalog, TCE, CTOI, or literature mentions prior to my Zenodo preprints.
 - **11 `GROUP_B_UNVALIDATED_TCE` discoveries** promoting previously unvetted SPOC TCEs to full multi-sector vetting and statistical validation.
 - **26 / 31 achieve formal statistical validation (`TRICERATOPS FPP < 0.015`)** with full MCMC posteriors, archival high-resolution speckle/AO contrast curves, Gaia DR3/DR4 single-star vetting, and multi-round hostile review documented in their respective live Zenodo preprints.
 - **Lead spotlight (TOI-6284.04 / `TIC 286763141`, shown in sky plate and phase plot):** `21.1 pc`, `P = 2.690886 d`, `0.63 R⊕` sub-Earth, `FPP_M1 = 0.001177` / `FPP_M20 = 5.89 × 10⁻⁵`; local-linear SPOC fold across `51` transits (`6` sectors) gives `PDCSAP = 141.8 ± 20.1 ppm` (`7.04σ`), `SAP = 135.6 ± 20.7 ppm` (`6.55σ`, odd/even `= 3.11σ`).
@@ -390,7 +389,7 @@ Planetary radii (`0.42–5.93 R⊕`), insolations, and equilibrium temperatures 
 **Computed statistical validation:** `26/31` have `TRICERATOPS FPP < 0.015` (with exact `FPP_M1` and `FPP_M20` listed in `catalog.csv`); the remaining `5` are vetted photometric candidates with higher/unboosted FPP reported transparently. None has a direct RV mass confirmation yet. Statistical validation does not constitute dynamical mass confirmation.
 
 ## Left out
-Standalone flagships `Gliese 12.02` (`gliese-12-02`) and `TOI-1231.02` (`toi-1231-c`) are published on separate standalone Skydex pages to avoid duplication. Thousands of transit false positives, background blends, and Gaia DR4 binaries rejected by our multi-stage vetting funnel are excluded.
+Standalone flagships `Gliese 12.02` (`gliese-12-02`) and `TOI-1231.02` (`toi-1231-c`) are published on separate standalone Skydex pages to avoid duplication. Thousands of transit false positives, background blends, and Gaia DR4 binaries rejected by my multi-stage vetting funnel are excluded.
 
 ## Open questions
 Direct RV mass measurements and targeted space-based transit follow-up (CHEOPS/JWST/PLATO), especially for the sub-Earth rocky cohort (`TOI-6284.04`, `TOI-5735.02`, `TOI-802.02`, `TOI-1846 c`, `TOI-220.02`, `TOI-1438.03`).
@@ -399,4 +398,4 @@ Direct RV mass measurements and targeted space-based transit follow-up (CHEOPS/J
 Run `python3 findings/code/tess-statistically-validated-novel-planets-2026/verify.py` (or `--all` / `--tic <ID>`) and see the per-wave Zenodo reproducibility archives linked in `catalog.csv`.
 
 ## Corrections
-None yet.
+- 2026-12-13: Set `images.survey: dss2` to fix southern-sky cutout coverage on lead star TOI-6284 (Dec = -38.84°) and standardized prose to first-person singular.

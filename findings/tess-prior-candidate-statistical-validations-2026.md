@@ -4,7 +4,7 @@ name: TOI-406.03 statistical validation
 batch_count: 36
 short_description: Statistical validation (FPP < 1.5%) of 36 prior TESS planet candidates, led by temperate 1.15 R⊕ TOI-406.03
 subtitle: All 36/36 validated (TRICERATOPS FPP < 0.015) · Led by TOI-406.03 (31 pc, 283 K, FPP_M20 = 5.2e-5) · 28 Zenodo preprints
-claim: We present independent statistical validation (TRICERATOPS FPP < 0.015, MCMC transit modeling, archival high-resolution imaging, and Gaia DR3/DR4 single-star vetting) upgrading 36 previously proposed TESS TOI, CTOI, and community planet candidates across 29 host stars; all remain statistically validated candidates pending RV mass confirmation.
+claim: I present independent statistical validation (TRICERATOPS FPP < 0.015, MCMC transit modeling, archival high-resolution imaging, and Gaia DR3/DR4 single-star vetting) upgrading 36 previously proposed TESS TOI, CTOI, and community planet candidates across 29 host stars; all remain statistically validated candidates pending RV mass confirmation.
 claim_type: confirmation
 status: candidate
 kind: exoplanet-statistical-validations
@@ -338,7 +338,7 @@ reported_to: 28 live Zenodo preprints (2026-12-06 to 2026-12-12); individual DOI
 ---
 
 ## Evidence
-This confirmation batch compiles **36 previously proposed TESS TOI, CTOI, and community planet candidates** (`PRIOR_CANDIDATE_UPGRADE`) that we independently upgraded to formal **statistical validation (`TRICERATOPS FPP < 0.015` for 36/36 planets)** across 28 live Zenodo preprints (excluding standalone `toi-1117-c-transit`). Earlier discovery credit belongs to the TESS Science Office, ExoFOP CTOI contributors, and community searchers cited in each Zenodo preprint.
+This confirmation batch compiles **36 previously proposed TESS TOI, CTOI, and community planet candidates** (`PRIOR_CANDIDATE_UPGRADE`) that I independently upgraded to formal **statistical validation (`TRICERATOPS FPP < 0.015` for 36/36 planets)** across 28 live Zenodo preprints (excluding standalone `toi-1117-c-transit`). Earlier discovery credit belongs to the TESS Science Office, ExoFOP CTOI contributors, and community searchers cited in each Zenodo preprint.
 - **Lead spotlight (TOI-406.03 / `TIC 153065527`, shown in sky plate and phase plot):** Temperate `1.15 R⊕` candidate at `31.0 pc` (`P = 21.536089 d`, `Teq = 283.3 K`, `FPP_M1 = 0.001045` / `FPP_M20 = 5.2 × 10⁻⁵`). Local-linear SPOC fold (`8` transits across `7` sectors) gives `PDCSAP = 637.6 ± 112.2 ppm` (`5.68σ`), `SAP = 574.9 ± 115.6 ppm` (`4.98σ`, odd/even `= 1.6σ`).
 
 ## Measured
@@ -399,4 +399,4 @@ Radial-velocity mass measurements and atmospheric spectroscopy (JWST/ELT) for th
 Run `python3 findings/code/tess-prior-candidate-statistical-validations-2026/verify.py` (or `--all` / `--tic <ID>`) and inspect the per-wave Zenodo bundles linked in `catalog.csv`.
 
 ## Corrections
-None yet.
+- 2026-12-13: Standardized prose to first-person singular.

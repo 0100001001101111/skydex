@@ -4,7 +4,7 @@ name: TIC 272285817 b
 batch_count: 14
 short_description: 14 uncatalogued TESS photometric planet candidates (1.09–3.22 R⊕), led by 1.09 R⊕ USP TIC 272285817 b
 subtitle: 11 multi-planet TOI siblings + 3 CVZ/Y1–8 field discoveries · Fit-blind holdouts, TPF/TessCut & Gaia DR4 vetted
-claim: We report 14 uncatalogued transiting exoplanet candidates (1.09–3.22 R⊕) across 14 TESS stars—11 new sibling candidates in known TOI/confirmed systems (including 3 WASP-47-class inner/outer companions to hot/warm Jupiters and a 3-planet architectural revision of TOI-261) plus 3 field-star discoveries led by 1.09 R⊕ ultra-short-period rocky candidate TIC 272285817 b; all remain photometric candidates pending formal FPP, speckle, and RV follow-up.
+claim: I report 14 uncatalogued transiting exoplanet candidates (1.09–3.22 R⊕) across 14 TESS stars—11 new sibling candidates in known TOI/confirmed systems (including 3 WASP-47-class inner/outer companions to hot/warm Jupiters and a 3-planet architectural revision of TOI-261) plus 3 field-star discoveries led by 1.09 R⊕ ultra-short-period rocky candidate TIC 272285817 b; all remain photometric candidates pending formal FPP, speckle, and RV follow-up.
 claim_type: new discovery
 status: candidate
 kind: exoplanet-transit-candidates
@@ -351,4 +351,4 @@ Formal `TRICERATOPS` statistical validation, high-resolution speckle/AO imaging 
 Run `python3 findings/code/tess-novel-photometric-candidates-2026/verify.py` (or `--all` / `--tic <ID>`).
 
 ## Corrections
-None yet.
+- 2026-12-13: Standardized prose to first-person singular.

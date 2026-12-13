@@ -2568,6 +2568,10 @@
       "at": "2026-12-11T20:57:08Z",
       "sha": "7f0df5f"
     },
+    "rx-j2030-5-4751-misassigned-46-day-orbit": {
+      "at": "2026-12-13T07:55:56Z",
+      "sha": "ea791e0"
+    },
     "sdss-j013855-gaia-21day-alias": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
@@ -5789,6 +5793,7 @@
     "1112": "/tyc-3669-1329-1-eccentric-triple-link",
     "1113": "/tyc-67-354-1-eblm-eclipsing-binary",
     "1114": "/gaia-dr4-astrometric-eclipses#followup-hd-201172-asteroseismic-orbit",
-    "1118": "/kepler-603-hidden-giant"
+    "1118": "/kepler-603-hidden-giant",
+    "1120": "/rx-j2030-5-4751-misassigned-46-day-orbit"
   }
 }

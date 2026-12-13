@@ -4486,6 +4486,10 @@
       "at": "2026-12-12T04:23:49Z",
       "sha": "dbab891"
     },
+    "gaia-dr4-rotating-wd-8065408/tess-ztf-clock": {
+      "at": "2026-12-13T21:36:58Z",
+      "sha": "e1ada28"
+    },
     "gaia-dr4-sb2-heartbeats/earlier-listing-hd-82126": {
       "at": "2026-12-11T19:15:07Z",
       "sha": "be7cd78"
@@ -5305,6 +5309,9 @@
     ],
     "gaia-dr4-magnetic-wd-3446528/tess-ztf-clock": [
       "findings/followups/gaia-dr4-magnetic-wd-3446528/assets/tess-ztf-clock/wd-maps.png"
+    ],
+    "gaia-dr4-rotating-wd-8065408/tess-ztf-clock": [
+      "findings/followups/gaia-dr4-rotating-wd-8065408/assets/tess-ztf-clock/wd-maps.png"
     ],
     "gaia-dr4-wide-triple-coherence/independent-reproduction-and-code-rerun": [
       "findings/followups/gaia-dr4-wide-triple-coherence/assets/independent-reproduction-and-code-rerun/corotation_audit.webp"
@@ -6695,6 +6702,7 @@
     "1321": "/gaia-dr4-3431838195613276416#followup-tess-widths",
     "1322": "/gaia-dr4-xray-binary-distances-speeds",
     "1323": "/gaia-dr4-495742648772328576#followup-tess-season-test",
-    "1324": "/gaia-dr4-magnetic-wd-3446528#followup-tess-ztf-clock"
+    "1324": "/gaia-dr4-magnetic-wd-3446528#followup-tess-ztf-clock",
+    "1325": "/gaia-dr4-rotating-wd-8065408#followup-tess-ztf-clock"
   }
 }

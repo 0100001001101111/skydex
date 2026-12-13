@@ -4358,6 +4358,14 @@
       "at": "2026-12-11T02:22:11Z",
       "sha": "11d3071"
     },
+    "tic-37442154-kai-biel/independent-recovery": {
+      "at": "2026-12-13T06:37:50Z",
+      "sha": "fa79917"
+    },
+    "tic-424431647-01/independent-recovery": {
+      "at": "2026-12-13T06:37:50Z",
+      "sha": "fa79917"
+    },
     "toi-4336-a-b-jwst/toi-4336-a-b-background-check": {
       "at": "2026-12-11T15:57:12Z",
       "sha": "c485cc6"
@@ -4413,6 +4421,10 @@
     "vultur-tess-candidates/second-transit-search": {
       "at": "2026-12-10T00:01:27Z",
       "sha": "b178844"
+    },
+    "vultur-tess-candidates/tic-363933313-independent-eclipse": {
+      "at": "2026-12-13T06:37:50Z",
+      "sha": "fa79917"
     },
     "vultur-tess-candidates/tic-438357439-ground-eclipses": {
       "at": "2026-12-10T16:01:10Z",
@@ -5711,6 +5723,7 @@
     "1088": "/hd-133981-naked-eye-heartbeat-binary",
     "1089": "/hd-107693-zeta-aurigae-giant-eclipse",
     "1090": "/hd-341496-gaia-astrometric-giant-transit",
-    "1092": "/two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly#followup-bd09-2310-3body-etv-confirmation"
+    "1092": "/two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly#followup-bd09-2310-3body-etv-confirmation",
+    "1098": "/tic-37442154-kai-biel#followup-independent-recovery"
   }
 }

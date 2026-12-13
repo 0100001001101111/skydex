@@ -3152,6 +3152,10 @@
       "at": "2026-12-11T21:00:22Z",
       "sha": "316542d"
     },
+    "ztf-j211151-cyg-rift-variable": {
+      "at": "2026-12-13T05:22:33Z",
+      "sha": "6a08746"
+    },
     "ztf-oph-j182542-eclipsing-hot-subdwarf-candidate": {
       "at": "2026-12-12T03:40:02Z",
       "sha": "ee0216c"
@@ -5655,6 +5659,7 @@
     "1057": "/gaia-dr4-5398325771365454336-eclipsing-wd-mdwarf",
     "1058": "/gaia-dr4-6497287883844626688-southern-wd-dimmers",
     "1059": "/roman-j034145-472204-sn",
-    "1064": "/tic-166760940"
+    "1064": "/tic-166760940",
+    "1067": "/ztf-j211151-cyg-rift-variable"
   }
 }

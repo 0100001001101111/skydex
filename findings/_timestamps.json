@@ -3638,6 +3638,10 @@
       "at": "2026-12-12T06:29:58Z",
       "sha": "71d3f38"
     },
+    "cwise-j061548-vanishing-midir-source/preprint-still-detected-2019-2020": {
+      "at": "2026-12-13T17:14:52Z",
+      "sha": "4f83855"
+    },
     "cwise-j061548-vanishing-midir-source/technosignature-claims-scorecard": {
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
@@ -4965,6 +4969,9 @@
     ],
     "cwise-j061548-vanishing-midir-source/deblended-lightcurve-spitzer-ukidss-higal": [
       "findings/followups/cwise-j061548-vanishing-midir-source/assets/deblended-lightcurve-spitzer-ukidss-higal/lightcurve.webp"
+    ],
+    "cwise-j061548-vanishing-midir-source/preprint-still-detected-2019-2020": [
+      "findings/followups/cwise-j061548-vanishing-midir-source/assets/preprint-still-detected-2019-2020/figure.webp"
     ],
     "decam-etno-psdn01/archive-precovery-audit": [
       "findings/followups/decam-etno-psdn01/assets/archive-precovery-audit/fig_psdn01_precovery.png"
@@ -6329,6 +6336,7 @@
     "1252": "/chandra-j004215-410649#followup-october-decay-and-archive",
     "1253": "/frb-20231110a-20240203c",
     "1254": "/euclid-dr1-faint-t-dwarf-candidates",
-    "1256": "/hd-97841-ab-b#followup-preprint-eclipse-timing-refit"
+    "1256": "/hd-97841-ab-b#followup-preprint-eclipse-timing-refit",
+    "1257": "/cwise-j061548-vanishing-midir-source#followup-preprint-still-detected-2019-2020"
   }
 }

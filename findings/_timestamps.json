@@ -3556,6 +3556,10 @@
       "at": "2026-12-10T20:47:18Z",
       "sha": "e60cbb3"
     },
+    "tyc8694-2085-1-eccentric-18-year-neutron-star-candidate": {
+      "at": "2026-12-13T22:29:02Z",
+      "sha": "1391a07"
+    },
     "uc-2692-quadruple": {
       "at": "2026-12-12T03:31:41Z",
       "sha": "038996a"
@@ -6814,6 +6818,7 @@
     "1347": "/ogle-lmc-ecl-26996-fading-eclipses",
     "1349": "/spherex-spectra-761-solar-system-bodies",
     "1352": "/x-persei-gaia-orbit-neutron-star-mass",
+    "1353": "/tyc8694-2085-1-eccentric-18-year-neutron-star-candidate",
     "1354": "/grb-251115a-251214b-lensed#followup-sonnenfeld-lens-models1",
     "1357": "/roman-lmc-short-period-variable-candidates#followup-rlmcv-17-049829-pulse-strength",
     "1358": "/gaia-dr3-3061588035898344064-ir-excess"

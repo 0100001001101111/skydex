@@ -1256,6 +1256,10 @@
       "at": "2026-12-11T03:55:23Z",
       "sha": "4259c71"
     },
+    "gaia-dr4-three-halo-hypervelocity-candidates": {
+      "at": "2026-12-13T16:10:52Z",
+      "sha": "b66819c"
+    },
     "gaia-dr4-transit-audit": {
       "at": "2026-12-11T04:01:11Z",
       "sha": "9e6e9af"
@@ -6236,6 +6240,7 @@
     "1221": "/chandra-j004215-410649",
     "1222": "/4u-1954-319-joint-gaia-orbit",
     "1223": "/elg-swarm-35-discoveries-audit",
-    "1224": "/gaia-dr4-j0839-4758-hypervelocity-star"
+    "1224": "/gaia-dr4-j0839-4758-hypervelocity-star",
+    "1226": "/gaia-dr4-three-halo-hypervelocity-candidates"
   }
 }

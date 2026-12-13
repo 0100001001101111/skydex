@@ -176,6 +176,10 @@
       "at": "2026-12-09T18:31:46Z",
       "sha": "b2cb2bb"
     },
+    "breakthrough-listen-soi-rfi-battery": {
+      "at": "2026-12-13T13:49:42Z",
+      "sha": "acee049"
+    },
     "catwise-ultracool-ml-candidates": {
       "at": "2026-12-11T05:28:41Z",
       "sha": "b3a88ff"
@@ -5988,6 +5992,7 @@
     "1172": "/ztf-j211151-cyg-rift-variable",
     "1173": "/stardiscovery-tess-eb-batch1#followup-version-4-six-more-stars",
     "1174": "/stardiscovery-tess-eb-batch1#followup-version-5-four-more-stars",
-    "1175": "/grb-251115a-251214b-lensed#followup-grb-251115a-251214b-lensing-check"
+    "1175": "/grb-251115a-251214b-lensed#followup-grb-251115a-251214b-lensing-check",
+    "1176": "/breakthrough-listen-soi-rfi-battery"
   }
 }

@@ -5002,6 +5002,10 @@
       "at": "2026-12-12T06:10:26Z",
       "sha": "639c54b"
     },
+    "roman-lmc-short-period-variable-candidates/rlmcv-17-049829-pulse-strength": {
+      "at": "2026-12-13T22:13:23Z",
+      "sha": "2e02878"
+    },
     "roman-lmc-short-period-variable-candidates/vultur-eclipse-classification": {
       "at": "2026-12-13T09:31:43Z",
       "sha": "a814448"
@@ -6806,7 +6810,8 @@
     "1347": "/ogle-lmc-ecl-26996-fading-eclipses",
     "1349": "/spherex-spectra-761-solar-system-bodies",
     "1352": "/x-persei-gaia-orbit-neutron-star-mass",
-    "1354": "/grb-251115a-251214b-lensed#followup-sonnenfeld-lens-models1"
+    "1354": "/grb-251115a-251214b-lensed#followup-sonnenfeld-lens-models1",
+    "1357": "/roman-lmc-short-period-variable-candidates#followup-rlmcv-17-049829-pulse-strength"
   },
   "verifications": {
     "jws059": [

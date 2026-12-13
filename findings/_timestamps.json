@@ -744,6 +744,10 @@
       "at": "2026-12-11T20:38:58Z",
       "sha": "d97543b"
     },
+    "gaia-dr3-133847437396606720-ir-excess": {
+      "at": "2026-12-13T21:15:02Z",
+      "sha": "6539632"
+    },
     "gaia-dr3-1376763865657488512": {
       "at": "2026-12-10T10:20:17Z",
       "sha": "3cd46cb"
@@ -6629,6 +6633,7 @@
     "1309": "/gaia-dr4-5371240367570089728-southern-eclipsing-wd-binaries#followup-tess-cycle-count",
     "1310": "/gaia-dr4-5398325771365454336-eclipsing-wd-mdwarf#followup-tess-timing",
     "1311": "/ztf-j211151-cyg-rift-variable#followup-tess-ps1-alias",
-    "1312": "/gaia-bh4-self-lensing-times"
+    "1312": "/gaia-bh4-self-lensing-times",
+    "1313": "/gaia-dr3-133847437396606720-ir-excess"
   }
 }

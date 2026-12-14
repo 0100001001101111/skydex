@@ -6869,7 +6869,8 @@
     "1413": "/sip-crn-gaia-dr4-25-orbits",
     "1414": "/nearby-ir-excess-3.5m-localization-audit",
     "1415": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole",
-    "1416": "/vultur-variable-candidates"
+    "1416": "/vultur-variable-candidates",
+    "1420": "/tess-prior-candidate-statistical-validations-2026"
   },
   "verifications": {
     "jws059": [

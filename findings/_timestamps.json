@@ -352,6 +352,14 @@
       "at": "2026-12-09T21:45:51Z",
       "sha": "fe54837"
     },
+    "decam-deep-hdu11-14-mba-batch": {
+      "at": "2026-12-14T15:45:38Z",
+      "sha": "e154f5f"
+    },
+    "decam-deep-hdu4-10-mba-batch": {
+      "at": "2026-12-14T15:45:31Z",
+      "sha": "a3196cc"
+    },
     "decam-deep-kbo0001": {
       "at": "2026-12-10T03:25:34Z",
       "sha": "d82fa89"
@@ -6848,6 +6856,7 @@
     "954": "/spherex-dr1-realtime-variable-ice-protostars",
     "955": "/euclid-dr1-j1020-6928-radio-dual-qso#followup-vlass-sir-gate6-self-audit",
     "956": "/euclid-dr1-j1355-6908-achromatic-dual-qso#followup-sir-psf-gate6-self-audit",
+    "957": "/decam-deep-hdu4-10-mba-batch",
     "959": "/gaia-dr4-870745967190617344",
     "960": "/ucac4-741-039867",
     "961": "/ucac4-552-104998",
@@ -7208,7 +7217,8 @@
     "1532": "/lofar-dr3-j0902-4534-orc",
     "1533": "/lotss-dr3-j0118-1029-giant-radio-galaxy",
     "1534": "/v2363-cyg-eclipse-timing-shift",
-    "1535": "/ogle-blg-ecl-165082-orbit"
+    "1535": "/ogle-blg-ecl-165082-orbit",
+    "1536": "/decam-deep-hdu11-14-mba-batch"
   },
   "verifications": {
     "jws059": [

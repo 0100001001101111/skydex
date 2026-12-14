@@ -792,6 +792,10 @@
       "at": "2026-12-11T19:29:38Z",
       "sha": "c8ee19c"
     },
+    "gaia-dr4-100pc-dyson-audit-dippers": {
+      "at": "2026-12-14T02:21:29Z",
+      "sha": "082a4fd"
+    },
     "gaia-dr4-1105691059219319936-new-dipper-candidate-census": {
       "at": "2026-12-11T21:18:04Z",
       "sha": "1cc9e2a"
@@ -6852,7 +6856,8 @@
     "1379": "/tic-144537883-eclipsing-binary",
     "1380": "/bd-06-1124-eccentric-eclipsing-binary",
     "1383": "/wdj044018-dusty-wd",
-    "1406": "/gaia-dr4-transits-weigh-psr-j2032-4127"
+    "1406": "/gaia-dr4-transits-weigh-psr-j2032-4127",
+    "1409": "/gaia-dr4-100pc-dyson-audit-dippers"
   },
   "verifications": {
     "jws059": [

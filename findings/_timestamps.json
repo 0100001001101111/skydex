@@ -704,6 +704,10 @@
       "at": "2026-12-09T09:20:49Z",
       "sha": "0280609"
     },
+    "euclid-dr1-six-compact-reddened-agn": {
+      "at": "2026-12-14T11:44:33Z",
+      "sha": "c278552"
+    },
     "euclid-dr1-three-broadline-dual-quasars": {
       "at": "2026-12-13T00:53:34Z",
       "sha": "fdae5b6"
@@ -7084,7 +7088,8 @@
     "1485": "/gct-archive-407-tnos",
     "1488": "/allsky-3-erosita-dark-tdes-gaia-dr4",
     "1491": "/euclid-dr1-four-strong-lens-candidates",
-    "1492": "/euclid-dr1-three-subarcsecond-quasar-pairs"
+    "1492": "/euclid-dr1-three-subarcsecond-quasar-pairs",
+    "1493": "/euclid-dr1-six-compact-reddened-agn"
   },
   "verifications": {
     "jws059": [

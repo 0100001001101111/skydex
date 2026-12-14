@@ -824,6 +824,10 @@
       "at": "2026-12-13T21:22:18Z",
       "sha": "b419222"
     },
+    "four-compact-triples-gaia-dr4-tess-timing": {
+      "at": "2026-12-14T21:53:55Z",
+      "sha": "227cb25"
+    },
     "frb-20200511c-20211128e": {
       "at": "2026-12-12T20:44:53Z",
       "sha": "420005a"
@@ -7415,7 +7419,8 @@
     "1598": "/2025-nm236",
     "1599": "/2012-yy6-mars-quasi-satellite",
     "1600": "/2017-ht119#followup-july-position-date",
-    "1602": "/ztf-j194050-cygnus-x-eclipsing-binary"
+    "1602": "/ztf-j194050-cygnus-x-eclipsing-binary",
+    "1603": "/four-compact-triples-gaia-dr4-tess-timing"
   },
   "verifications": {
     "jws059": [

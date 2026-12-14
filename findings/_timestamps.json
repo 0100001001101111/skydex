@@ -6868,7 +6868,8 @@
     "1409": "/gaia-dr4-100pc-dyson-audit-dippers",
     "1413": "/sip-crn-gaia-dr4-25-orbits",
     "1414": "/nearby-ir-excess-3.5m-localization-audit",
-    "1415": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole"
+    "1415": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole",
+    "1416": "/vultur-variable-candidates"
   },
   "verifications": {
     "jws059": [

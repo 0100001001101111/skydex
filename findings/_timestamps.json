@@ -2108,6 +2108,10 @@
       "at": "2026-12-13T21:57:23Z",
       "sha": "119ce9b"
     },
+    "nscn-v3-0182-0191-0196": {
+      "at": "2026-12-14T17:03:29Z",
+      "sha": "df8783d"
+    },
     "nss-tess-eclipses": {
       "at": "2026-12-11T02:51:17Z",
       "sha": "d6828bd"
@@ -7267,7 +7271,8 @@
     "1553": "/rubin-ztf-bulge-recurrent-dwarf-novae",
     "1554": "/grb-251115a-251214b-lensed#followup-sonnenfeld-lens-models2",
     "1555": "/elg-58-j125828",
-    "1556": "/hd-111406-long-period-binary"
+    "1556": "/hd-111406-long-period-binary",
+    "1557": "/nscn-v3-0182-0191-0196"
   },
   "verifications": {
     "jws059": [

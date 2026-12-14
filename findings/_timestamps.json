@@ -4210,6 +4210,10 @@
       "at": "2026-12-12T04:23:49Z",
       "sha": "dbab891"
     },
+    "allsky-3-erosita-dark-tdes-gaia-dr4/spherex-host-spectra": {
+      "at": "2026-12-14T22:43:10Z",
+      "sha": "58461b9"
+    },
     "alpha-circini-dark-orbit-rv/mathur-2026-audit": {
       "at": "2026-12-12T04:23:34Z",
       "sha": "e8654d2"
@@ -5742,6 +5746,9 @@
     ],
     "2022-tw58/archival-precovery-sdss-ps1": [
       "findings/followups/2022-tw58/assets/archival-precovery-sdss-ps1/precovery.png"
+    ],
+    "allsky-3-erosita-dark-tdes-gaia-dr4/spherex-host-spectra": [
+      "findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/assets/spherex-host-spectra/spherex_host_spectra.webp"
     ],
     "asassn-21js-blue-photometry/century-plates": [
       "findings/followups/asassn-21js-blue-photometry/assets/century-plates/century_lightcurve.png"
@@ -7439,7 +7446,8 @@
     "1605": "/kepler-transit-shape-null-limits",
     "1607": "/gaia-dr4-5868997497779715968#followup-tess-s99-s102-eclipses-refined-ephemeris",
     "1608": "/ckb0801",
-    "1611": "/astral-1"
+    "1611": "/astral-1",
+    "1613": "/allsky-3-erosita-dark-tdes-gaia-dr4#followup-spherex-host-spectra"
   },
   "verifications": {
     "jws059": [

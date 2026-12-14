@@ -2660,6 +2660,10 @@
       "at": "2026-12-11T23:55:19Z",
       "sha": "c90401c"
     },
+    "roman-j100117p022656-double-transient": {
+      "at": "2026-12-14T08:00:05Z",
+      "sha": "d6e472d"
+    },
     "roman-j151849p720715-transient": {
       "at": "2026-12-13T01:18:02Z",
       "sha": "4ed207b"
@@ -6699,6 +6703,7 @@
     "1032": "/tyc-1704-670-1-quadruple",
     "1035": "/tyc-5808-328-1-gaia-dr4-865nm-transient#followup-detector-scatter-and-population-controls",
     "1040": "/macs0416-system6",
+    "1042": "/roman-j100117p022656-double-transient",
     "1044": "/roman-j034145-472204-sn#followup-psf-photometry-prism-and-sn-modeling",
     "1045": "/sky-001",
     "1050": "/tyc-5808-328-1-gaia-dr4-865nm-transient#followup-independent-check-significance",

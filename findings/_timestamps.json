@@ -7115,7 +7115,8 @@
     "1497": "/jwst-three-broad-halpha-agn-candidates",
     "1498": "/jwst-two-high-ionization-uv-emitters",
     "1499": "/jwst-jades-gdn-26089-projected-pair",
-    "1501": "/tess-prior-candidate-statistical-validations-2026"
+    "1501": "/tess-prior-candidate-statistical-validations-2026",
+    "1504": "/desi-j1054-damped-lyman-alpha-quasar"
   },
   "verifications": {
     "jws059": [

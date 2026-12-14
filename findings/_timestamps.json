@@ -5682,6 +5682,10 @@
       "findings/followups/roman-j052226-692032-hour-long-brightening/assets/second-search-moving-object-test/halfshift_wfi04_d1_46793.png"
     ],
     "roman-j100117p022656-double-transient/jwst-cosmosweb-rubin-audit": [
+      "findings/followups/roman-j100117p022656-double-transient/assets/jwst-cosmosweb-rubin-audit/cutout_jwst_f277w_24arcsec.webp",
+      "findings/followups/roman-j100117p022656-double-transient/assets/jwst-cosmosweb-rubin-audit/cutout_jwst_f444w_rot180.webp",
+      "findings/followups/roman-j100117p022656-double-transient/assets/jwst-cosmosweb-rubin-audit/cutout_jwst_rgb.webp",
+      "findings/followups/roman-j100117p022656-double-transient/assets/jwst-cosmosweb-rubin-audit/cutout_jwst_roman_overlay.webp",
       "findings/followups/roman-j100117p022656-double-transient/assets/jwst-cosmosweb-rubin-audit/fig_jwst_rubin_audit.webp"
     ],
     "roman-lmc-short-period-variable-candidates/vultur-eclipse-classification": [
@@ -6956,7 +6960,8 @@
     "1438": "/gaia-dr4-kirkwood-yarkovsky-spin-shadows#followup-independent-archive-and-family-halo-audit",
     "1439": "/roman-j100117p022656-double-transient#followup-jwst-cosmosweb-rubin-audit",
     "1440": "/vultur-eb-catalogue-purity",
-    "1441": "/roman-lmc-three-visits"
+    "1441": "/roman-lmc-three-visits",
+    "1443": "/roman-j100117p022656-double-transient"
   },
   "verifications": {
     "jws059": [

@@ -4,6 +4,10 @@
       "at": "2026-12-13T21:46:05Z",
       "sha": "4e40e8c"
     },
+    "2006-rh120-2020-cd3-minimoon-returns": {
+      "at": "2026-12-14T23:38:24Z",
+      "sha": "31748bb"
+    },
     "2010-lu108-dark-comet-candidate": {
       "at": "2026-12-11T04:50:23Z",
       "sha": "038c8e3"
@@ -7508,7 +7512,8 @@
     "1624": "/tic-99363286-beer-compact-binary",
     "1625": "/tic-295508622-wd-m-benchmark",
     "1626": "/gaia-dr4-4274206214370247936-ns-cand",
-    "1627": "/gaia-dr4-hypervelocity-m-subdwarfs"
+    "1627": "/gaia-dr4-hypervelocity-m-subdwarfs",
+    "1630": "/2006-rh120-2020-cd3-minimoon-returns"
   },
   "verifications": {
     "jws059": [

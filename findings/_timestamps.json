@@ -2720,6 +2720,10 @@
       "at": "2026-12-14T15:42:23Z",
       "sha": "1769899"
     },
+    "roman-gaia-dr4-runaway-velocity-tail": {
+      "at": "2026-12-14T15:49:31Z",
+      "sha": "02b5f9a"
+    },
     "roman-gaia-orphan-bright-point-source-search-limits": {
       "at": "2026-12-12T18:07:49Z",
       "sha": "5d916a2"
@@ -7030,6 +7034,7 @@
     "1223": "/elg-swarm-35-discoveries-audit",
     "1224": "/gaia-dr4-j0839-4758-hypervelocity-star",
     "1226": "/gaia-dr4-three-halo-hypervelocity-candidates",
+    "1228": "/roman-gaia-dr4-runaway-velocity-tail",
     "1229": "/elg-36-j060230",
     "1232": "/euclid-dr1-j0413-2914-optical-ring",
     "1233": "/gaia-bhoi-123-one-year-orbit",

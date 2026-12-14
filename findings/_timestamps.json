@@ -7377,7 +7377,8 @@
     "1586": "/breakthrough-listen-soi-rfi-battery",
     "1587": "/tess-prior-candidate-statistical-validations-2026#followup-independent-spoc-euclid-dr1-and-companion-audit",
     "1588": "/december-2026-15-unexplained-claims-forensic-audit",
-    "1590": "/gaia-dr3-long-period-orbit-eclipses#followup-priori-tess-three-systems"
+    "1590": "/gaia-dr3-long-period-orbit-eclipses#followup-priori-tess-three-systems",
+    "1593": "/gaia-dr4-switching-orbits"
   },
   "verifications": {
     "jws059": [

@@ -4826,6 +4826,10 @@
       "at": "2026-12-13T22:08:45Z",
       "sha": "7930721"
     },
+    "grb-251115a-251214b-lensed/sonnenfeld-lens-models2": {
+      "at": "2026-12-14T10:33:54Z",
+      "sha": "7acaf48"
+    },
     "grb-251115a-251214b-lensed/spectral-lightcurve-xray-audit": {
       "at": "2026-12-12T06:29:58Z",
       "sha": "71d3f38"
@@ -5595,6 +5599,10 @@
     ],
     "grb-251115a-251214b-lensed/sonnenfeld-lens-models1": [
       "findings/followups/grb-251115a-251214b-lensed/assets/sonnenfeld-lens-models1/circular_powerlaw.png"
+    ],
+    "grb-251115a-251214b-lensed/sonnenfeld-lens-models2": [
+      "findings/followups/grb-251115a-251214b-lensed/assets/sonnenfeld-lens-models2/sie_dt_rmu.png",
+      "findings/followups/grb-251115a-251214b-lensed/assets/sonnenfeld-lens-models2/sie_impos.png"
     ],
     "grb-251115a-251214b-lensed/spectral-lightcurve-xray-audit": [
       "findings/followups/grb-251115a-251214b-lensed/assets/spectral-lightcurve-xray-audit/fig_lc_spec.webp"
@@ -7043,7 +7051,8 @@
     "1465": "/orthogon-w12a-gaia-dr4-highgof-wd-dark-companions",
     "1466": "/orthogon-w9b-jwst-halo-ultracool-dwarfs",
     "1467": "/orthogon-w10b-jwst-halo-ultracool-dwarfs-ext",
-    "1468": "/elg-54-wdj095721"
+    "1468": "/elg-54-wdj095721",
+    "1470": "/grb-251115a-251214b-lensed#followup-sonnenfeld-lens-models2"
   },
   "verifications": {
     "jws059": [

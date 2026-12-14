@@ -1840,6 +1840,10 @@
       "at": "2026-12-09T18:32:35Z",
       "sha": "9f43bb3"
     },
+    "jwst-jades-gdn-26089-projected-pair": {
+      "at": "2026-12-14T11:48:23Z",
+      "sha": "a7f9041"
+    },
     "jwst-rubies-five-highz-spectroscopic-pairs": {
       "at": "2026-12-13T01:03:11Z",
       "sha": "6db19f6"
@@ -7109,7 +7113,8 @@
     "1494": "/euclid-dr1-four-ring-and-shell-galaxies",
     "1496": "/jwst-capers-cosmos-8201-brown-dwarf",
     "1497": "/jwst-three-broad-halpha-agn-candidates",
-    "1498": "/jwst-two-high-ionization-uv-emitters"
+    "1498": "/jwst-two-high-ionization-uv-emitters",
+    "1499": "/jwst-jades-gdn-26089-projected-pair"
   },
   "verifications": {
     "jws059": [

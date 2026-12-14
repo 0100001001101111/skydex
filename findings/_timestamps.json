@@ -1328,6 +1328,10 @@
       "at": "2026-12-10T21:22:51Z",
       "sha": "0fcab1f"
     },
+    "gaia-dr4-runaway-bow-shocks": {
+      "at": "2026-12-14T04:42:50Z",
+      "sha": "93ded33"
+    },
     "gaia-dr4-rvs-black-hole-orbits-refuted-by-astrometry": {
       "at": "2026-12-11T20:36:54Z",
       "sha": "c66612b"
@@ -6885,7 +6889,8 @@
     "1420": "/tess-prior-candidate-statistical-validations-2026",
     "1424": "/roman-j052134-88-695349-1",
     "1427": "/tic-333716609",
-    "1429": "/gaia-dr4-2946774484806929280-eclipsing-cv-candidates"
+    "1429": "/gaia-dr4-2946774484806929280-eclipsing-cv-candidates",
+    "1430": "/gaia-dr4-runaway-bow-shocks"
   },
   "verifications": {
     "jws059": [

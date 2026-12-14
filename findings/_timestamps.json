@@ -1940,6 +1940,10 @@
       "at": "2026-12-10T19:35:22Z",
       "sha": "7d50704"
     },
+    "mpc-itf-stripe82-ra-reflection": {
+      "at": "2026-12-14T09:03:04Z",
+      "sha": "00cbd74"
+    },
     "mpc-itf-trojans-centaur-2026-12-11": {
       "at": "2026-12-11T02:13:20Z",
       "sha": "48bc06c"
@@ -6991,7 +6995,8 @@
     "1446": "/vlass-six-emerging-extragalactic-radio-transients",
     "1447": "/vlass-late-time-tde-and-supernova-rebrightenings",
     "1448": "/vlass-two-proper-motion-locked-stellar-flares",
-    "1449": "/eso-espresso-harps-40star-laser-limits"
+    "1449": "/eso-espresso-harps-40star-laser-limits",
+    "1450": "/mpc-itf-stripe82-ra-reflection"
   },
   "verifications": {
     "jws059": [

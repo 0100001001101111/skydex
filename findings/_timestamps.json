@@ -3680,6 +3680,10 @@
       "at": "2026-12-14T08:37:02Z",
       "sha": "6d93d1b"
     },
+    "vlass-two-proper-motion-locked-stellar-flares": {
+      "at": "2026-12-14T08:40:13Z",
+      "sha": "7787807"
+    },
     "vrg52a": {
       "at": "2026-12-09T21:59:25Z",
       "sha": "b7c6ac5"
@@ -6981,7 +6985,8 @@
     "1444": "/first-j0911-5158-vanished-dwarf-galaxy-radio",
     "1445": "/vlass-j1828-4043-radio-synchrotron-transient",
     "1446": "/vlass-six-emerging-extragalactic-radio-transients",
-    "1447": "/vlass-late-time-tde-and-supernova-rebrightenings"
+    "1447": "/vlass-late-time-tde-and-supernova-rebrightenings",
+    "1448": "/vlass-two-proper-motion-locked-stellar-flares"
   },
   "verifications": {
     "jws059": [

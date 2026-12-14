@@ -1328,6 +1328,10 @@
       "at": "2026-12-11T20:49:04Z",
       "sha": "a8e2468"
     },
+    "gaia-dr4-desi-serpens24-halo-stream": {
+      "at": "2026-12-14T20:48:08Z",
+      "sha": "8f27ad3"
+    },
     "gaia-dr4-discarded-real-orbit-and-new-dark-companion": {
       "at": "2026-12-11T20:40:23Z",
       "sha": "4f8f4ff"
@@ -7378,7 +7382,8 @@
     "1587": "/tess-prior-candidate-statistical-validations-2026#followup-independent-spoc-euclid-dr1-and-companion-audit",
     "1588": "/december-2026-15-unexplained-claims-forensic-audit",
     "1590": "/gaia-dr3-long-period-orbit-eclipses#followup-priori-tess-three-systems",
-    "1593": "/gaia-dr4-switching-orbits"
+    "1593": "/gaia-dr4-switching-orbits",
+    "1595": "/gaia-dr4-desi-serpens24-halo-stream"
   },
   "verifications": {
     "jws059": [

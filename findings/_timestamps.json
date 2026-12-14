@@ -592,6 +592,10 @@
       "at": "2026-12-13T17:21:43Z",
       "sha": "812db9d"
     },
+    "erass-j064449-gaia-dr4-decam-tde": {
+      "at": "2026-12-14T10:36:00Z",
+      "sha": "d6187bd"
+    },
     "erass1-soft-xray-counterpart-audit": {
       "at": "2026-12-10T08:44:42Z",
       "sha": "e055172"
@@ -7052,7 +7056,8 @@
     "1466": "/orthogon-w9b-jwst-halo-ultracool-dwarfs",
     "1467": "/orthogon-w10b-jwst-halo-ultracool-dwarfs-ext",
     "1468": "/elg-54-wdj095721",
-    "1470": "/grb-251115a-251214b-lensed#followup-sonnenfeld-lens-models2"
+    "1470": "/grb-251115a-251214b-lensed#followup-sonnenfeld-lens-models2",
+    "1472": "/erass-j064449-gaia-dr4-decam-tde"
   },
   "verifications": {
     "jws059": [

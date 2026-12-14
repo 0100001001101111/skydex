@@ -2056,6 +2056,10 @@
       "at": "2026-12-13T09:54:10Z",
       "sha": "d6f742e"
     },
+    "orthogon-w10a-bps-cs-29505-0015-db-wd-dark-companion": {
+      "at": "2026-12-14T10:08:51Z",
+      "sha": "8ea034b"
+    },
     "orthogon-w5-gaia-dr4-euclid-dark-remnants": {
       "at": "2026-12-13T20:17:55Z",
       "sha": "4370031"
@@ -7018,7 +7022,8 @@
     "1453": "/euclid-vis-58931-l2-mover",
     "1459": "/gaia-dr4-transit-audit",
     "1460": "/tess-prior-candidate-statistical-validations-2026",
-    "1463": "/orthogon-w6a-gaia-dr4-asb1-dark-remnants"
+    "1463": "/orthogon-w6a-gaia-dr4-asb1-dark-remnants",
+    "1464": "/orthogon-w10a-bps-cs-29505-0015-db-wd-dark-companion"
   },
   "verifications": {
     "jws059": [

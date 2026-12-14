@@ -2696,6 +2696,18 @@
       "at": "2026-12-13T01:10:31Z",
       "sha": "d7ad2bb"
     },
+    "roman-gaia-dr4-grav-lens-candidates": {
+      "at": "2026-12-14T15:42:19Z",
+      "sha": "92ae545"
+    },
+    "roman-gaia-dr4-microlensing-deblend": {
+      "at": "2026-12-14T15:42:15Z",
+      "sha": "34ee49f"
+    },
+    "roman-gaia-dr4-multiples-orbits-companions": {
+      "at": "2026-12-14T15:42:23Z",
+      "sha": "1769899"
+    },
     "roman-gaia-orphan-bright-point-source-search-limits": {
       "at": "2026-12-12T18:07:49Z",
       "sha": "5d916a2"
@@ -2963,6 +2975,10 @@
     "roman-m13-v55-period-correction": {
       "at": "2026-12-11T01:44:05Z",
       "sha": "a41073c"
+    },
+    "roman-multifield-z9-z13-dropout-candidates": {
+      "at": "2026-12-14T15:42:28Z",
+      "sha": "0791c01"
     },
     "roman-nearby-galaxy-tidal-features-limits": {
       "at": "2026-12-12T20:29:28Z",
@@ -6914,6 +6930,8 @@
     "1098": "/tic-37442154-kai-biel#followup-independent-recovery",
     "1100": "/gaia-dr4-transit-audit",
     "1103": "/euclid-dr1-desi-quenching-pathways",
+    "1107": "/roman-gaia-dr4-microlensing-deblend",
+    "1108": "/roman-gaia-dr4-grav-lens-candidates",
     "1109": "/2mass-j06205440-zz-ceti-binary-white-dwarf",
     "1110": "/hd-56161-asteroseismic-red-giant-eclipses",
     "1111": "/tyc-2844-2018-1-eclipsing-hierarchical-triple",
@@ -6933,8 +6951,10 @@
     "1130": "/tess-novel-photometric-candidates-2026",
     "1131": "/tess-archival-confirmations-2026",
     "1135": "/tess-archival-confirmations-2026",
+    "1136": "/roman-gaia-dr4-multiples-orbits-companions",
     "1137": "/gaia-dr4-bh-impostor-triples",
     "1138": "/compact-hierarchical-triples-tess-gaia-dr4",
+    "1139": "/roman-multifield-z9-z13-dropout-candidates",
     "1141": "/at-2026anfj-rubin-nuclear-transient",
     "1142": "/compact-hierarchical-triples-tess-gaia-dr4",
     "1143": "/vultur-roman-ecliptic-census",

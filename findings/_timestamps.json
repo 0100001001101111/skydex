@@ -7433,7 +7433,8 @@
     "1602": "/ztf-j194050-cygnus-x-eclipsing-binary",
     "1603": "/four-compact-triples-gaia-dr4-tess-timing",
     "1605": "/kepler-transit-shape-null-limits",
-    "1607": "/gaia-dr4-5868997497779715968#followup-tess-s99-s102-eclipses-refined-ephemeris"
+    "1607": "/gaia-dr4-5868997497779715968#followup-tess-s99-s102-eclipses-refined-ephemeris",
+    "1608": "/ckb0801"
   },
   "verifications": {
     "jws059": [

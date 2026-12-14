@@ -6867,7 +6867,8 @@
     "1406": "/gaia-dr4-transits-weigh-psr-j2032-4127",
     "1409": "/gaia-dr4-100pc-dyson-audit-dippers",
     "1413": "/sip-crn-gaia-dr4-25-orbits",
-    "1414": "/nearby-ir-excess-3.5m-localization-audit"
+    "1414": "/nearby-ir-excess-3.5m-localization-audit",
+    "1415": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole"
   },
   "verifications": {
     "jws059": [

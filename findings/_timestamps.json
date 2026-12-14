@@ -708,6 +708,10 @@
       "at": "2026-12-11T20:41:11Z",
       "sha": "64f3be6"
     },
+    "first-j0911-5158-vanished-dwarf-galaxy-radio": {
+      "at": "2026-12-14T08:33:31Z",
+      "sha": "5f666d1"
+    },
     "five-hidden-near-earth-asteroids-itf": {
       "at": "2026-12-13T21:22:18Z",
       "sha": "b419222"
@@ -6961,7 +6965,8 @@
     "1439": "/roman-j100117p022656-double-transient#followup-jwst-cosmosweb-rubin-audit",
     "1440": "/vultur-eb-catalogue-purity",
     "1441": "/roman-lmc-three-visits",
-    "1443": "/roman-j100117p022656-double-transient"
+    "1443": "/roman-j100117p022656-double-transient",
+    "1444": "/first-j0911-5158-vanished-dwarf-galaxy-radio"
   },
   "verifications": {
     "jws059": [

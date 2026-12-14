@@ -3024,6 +3024,10 @@
       "at": "2026-12-11T21:00:28Z",
       "sha": "f313819"
     },
+    "rubin-fink-146-tno-recoveries": {
+      "at": "2026-12-14T09:05:25Z",
+      "sha": "9f133fe"
+    },
     "rv-surveys-gaia-dr4-black-hole-search-bg-gem": {
       "at": "2026-12-11T20:57:08Z",
       "sha": "7f0df5f"
@@ -7006,6 +7010,7 @@
     "1449": "/eso-espresso-harps-40star-laser-limits",
     "1450": "/mpc-itf-stripe82-ra-reflection",
     "1451": "/subaru-hsc-sxds-p26917-tno",
+    "1452": "/rubin-fink-146-tno-recoveries",
     "1453": "/euclid-vis-58931-l2-mover"
   },
   "verifications": {

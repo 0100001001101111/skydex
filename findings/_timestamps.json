@@ -7169,7 +7169,8 @@
     "1519": "/vultur-sb1-eclipsing-candidates",
     "1532": "/lofar-dr3-j0902-4534-orc",
     "1533": "/lotss-dr3-j0118-1029-giant-radio-galaxy",
-    "1534": "/v2363-cyg-eclipse-timing-shift"
+    "1534": "/v2363-cyg-eclipse-timing-shift",
+    "1535": "/ogle-blg-ecl-165082-orbit"
   },
   "verifications": {
     "jws059": [

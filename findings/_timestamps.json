@@ -5070,6 +5070,10 @@
       "at": "2026-12-12T06:08:29Z",
       "sha": "adda697"
     },
+    "roman-j100117p022656-double-transient/jwst-cosmosweb-rubin-audit": {
+      "at": "2026-12-14T08:12:06Z",
+      "sha": "415d4aa"
+    },
     "roman-j173931p725738-transient/latent-image-check": {
       "at": "2026-12-12T09:23:44Z",
       "sha": "e0a1844"
@@ -5668,6 +5672,9 @@
     ],
     "roman-j052226-692032-hour-long-brightening/second-search-moving-object-test": [
       "findings/followups/roman-j052226-692032-hour-long-brightening/assets/second-search-moving-object-test/halfshift_wfi04_d1_46793.png"
+    ],
+    "roman-j100117p022656-double-transient/jwst-cosmosweb-rubin-audit": [
+      "findings/followups/roman-j100117p022656-double-transient/assets/jwst-cosmosweb-rubin-audit/fig_jwst_rubin_audit.webp"
     ],
     "roman-lmc-short-period-variable-candidates/vultur-eclipse-classification": [
       "findings/followups/roman-lmc-short-period-variable-candidates/assets/vultur-eclipse-classification/centroid_shift_by_class.png",
@@ -6938,7 +6945,8 @@
     "1435": "/2025-mt387",
     "1436": "/2025-nr562",
     "1437": "/stardiscovery-tess-eb-batch1#followup-versions-6-7-sixteen-more-stars",
-    "1438": "/gaia-dr4-kirkwood-yarkovsky-spin-shadows#followup-independent-archive-and-family-halo-audit"
+    "1438": "/gaia-dr4-kirkwood-yarkovsky-spin-shadows#followup-independent-archive-and-family-halo-audit",
+    "1439": "/roman-j100117p022656-double-transient#followup-jwst-cosmosweb-rubin-audit"
   },
   "verifications": {
     "jws059": [

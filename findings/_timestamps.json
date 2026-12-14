@@ -3672,6 +3672,10 @@
       "at": "2026-12-14T08:35:21Z",
       "sha": "b3efb4d"
     },
+    "vlass-late-time-tde-and-supernova-rebrightenings": {
+      "at": "2026-12-14T08:38:37Z",
+      "sha": "ff78464"
+    },
     "vlass-six-emerging-extragalactic-radio-transients": {
       "at": "2026-12-14T08:37:02Z",
       "sha": "6d93d1b"
@@ -6976,7 +6980,8 @@
     "1443": "/roman-j100117p022656-double-transient",
     "1444": "/first-j0911-5158-vanished-dwarf-galaxy-radio",
     "1445": "/vlass-j1828-4043-radio-synchrotron-transient",
-    "1446": "/vlass-six-emerging-extragalactic-radio-transients"
+    "1446": "/vlass-six-emerging-extragalactic-radio-transients",
+    "1447": "/vlass-late-time-tde-and-supernova-rebrightenings"
   },
   "verifications": {
     "jws059": [

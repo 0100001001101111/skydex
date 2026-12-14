@@ -80,6 +80,10 @@
       "at": "2026-12-12T00:20:43Z",
       "sha": "e283c53"
     },
+    "2026-hz21": {
+      "at": "2026-12-14T10:45:45Z",
+      "sha": "92c00ab"
+    },
     "2m0508-gaia-dark-orbit-phase": {
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
@@ -7058,7 +7062,8 @@
     "1468": "/elg-54-wdj095721",
     "1470": "/grb-251115a-251214b-lensed#followup-sonnenfeld-lens-models2",
     "1472": "/erass-j064449-gaia-dr4-decam-tde",
-    "1473": "/elg-1-j155337"
+    "1473": "/elg-1-j155337",
+    "1474": "/2026-hz21"
   },
   "verifications": {
     "jws059": [

@@ -4222,6 +4222,10 @@
       "at": "2026-12-14T17:06:04Z",
       "sha": "47b22ac"
     },
+    "decam-archive-tnos-mpc-2026-11-15/pbfe26-independent-nscn-v3x-0050": {
+      "at": "2026-12-14T17:06:21Z",
+      "sha": "3f7527d"
+    },
     "decam-etno-psdn01/archive-precovery-audit": {
       "at": "2026-12-11T04:29:53Z",
       "sha": "e6fda6f"
@@ -5461,6 +5465,10 @@
     "stardiscovery-tess-eb-batch1/versions-6-7-sixteen-more-stars": {
       "at": "2026-12-14T07:36:14Z",
       "sha": "c5503bd"
+    },
+    "tess-decam-dtn0001/dtn0001-independent-gaia-dr4-and-ground": {
+      "at": "2026-12-14T17:06:14Z",
+      "sha": "124368e"
     },
     "tic-154844593-transit-candidate/independent-recovery": {
       "at": "2026-12-11T10:12:42Z",
@@ -7301,7 +7309,9 @@
     "1559": "/hd-111406-long-period-binary",
     "1560": "/hsc-coias-itf-0010",
     "1561": "/decam-n1-nr22#followup-nscn-v3x-0043-independent",
-    "1562": "/decam-ai-tno-list-audit-510#followup-c321-c227-independent-nsc-links"
+    "1562": "/decam-ai-tno-list-audit-510#followup-c321-c227-independent-nsc-links",
+    "1563": "/decam-archive-tnos-mpc-2026-11-15#followup-pbfe26-independent-nscn-v3x-0050",
+    "1564": "/tess-decam-dtn0001#followup-dtn0001-independent-gaia-dr4-and-ground"
   },
   "verifications": {
     "jws059": [

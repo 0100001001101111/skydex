@@ -3748,6 +3748,10 @@
       "at": "2026-12-14T19:02:57Z",
       "sha": "3d92220"
     },
+    "tic-99363286-beer-compact-binary": {
+      "at": "2026-12-14T23:33:54Z",
+      "sha": "efc4add"
+    },
     "tno-candidate-drfv8pv": {
       "at": "2026-12-11T03:53:28Z",
       "sha": "b3d7ebb"
@@ -7488,7 +7492,8 @@
     "1618": "/subaru-decam-43-h476281",
     "1620": "/elg-56-wdj085921#followup-vlt-xshooter-2003-sdss",
     "1622": "/elg-55-wdj144819#followup-precession-sensitivity-audit",
-    "1623": "/elg-57-wdj205249#followup-barycentric-ztf-and-prior-catalogs"
+    "1623": "/elg-57-wdj205249#followup-barycentric-ztf-and-prior-catalogs",
+    "1624": "/tic-99363286-beer-compact-binary"
   },
   "verifications": {
     "jws059": [

@@ -4366,6 +4366,10 @@
       "at": "2026-12-11T06:53:08Z",
       "sha": "71fed35"
     },
+    "eso-espresso-harps-40star-laser-limits/barycentric-lock-and-orbital-doppler-scope": {
+      "at": "2026-12-14T17:55:54Z",
+      "sha": "ceab011"
+    },
     "euclid-dr1-j1020-6928-radio-dual-qso/vlass-sir-gate6-self-audit": {
       "at": "2026-12-12T23:20:16Z",
       "sha": "7c63faa"
@@ -5577,6 +5581,10 @@
     "tyc-5808-328-1-gaia-dr4-865nm-transient/detector-scatter-and-population-controls": {
       "at": "2026-12-13T03:53:35Z",
       "sha": "68c023c"
+    },
+    "tyc-5808-328-1-gaia-dr4-865nm-transient/doppler-and-survivorship-audit": {
+      "at": "2026-12-14T17:55:54Z",
+      "sha": "ceab011"
     },
     "tyc-5808-328-1-gaia-dr4-865nm-transient/dr3-uncertainty-and-dr4-controls": {
       "at": "2026-12-13T03:01:42Z",
@@ -7321,7 +7329,8 @@
     "1564": "/tess-decam-dtn0001#followup-dtn0001-independent-gaia-dr4-and-ground",
     "1565": "/ckb0801",
     "1567": "/bd-11-557",
-    "1568": "/mm-sip-crn-gaia-dr4-5-orbits"
+    "1568": "/mm-sip-crn-gaia-dr4-5-orbits",
+    "1573": "/eso-espresso-harps-40star-laser-limits#followup-barycentric-lock-and-orbital-doppler-scope"
   },
   "verifications": {
     "jws059": [

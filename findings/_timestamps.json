@@ -3184,6 +3184,10 @@
       "at": "2026-12-14T09:05:25Z",
       "sha": "9f133fe"
     },
+    "rubin-ztf-bulge-recurrent-dwarf-novae": {
+      "at": "2026-12-14T16:38:18Z",
+      "sha": "0d8eb5e"
+    },
     "rv-surveys-gaia-dr4-black-hole-search-bg-gem": {
       "at": "2026-12-11T20:57:08Z",
       "sha": "7f0df5f"
@@ -7251,7 +7255,8 @@
     "1536": "/decam-deep-hdu11-14-mba-batch",
     "1548": "/grb-251115a-251214b-lensed#followup-sonnenfeld-priors1",
     "1550": "/2025-nz546",
-    "1552": "/lens-first-silent-lensed-grb-search"
+    "1552": "/lens-first-silent-lensed-grb-search",
+    "1553": "/rubin-ztf-bulge-recurrent-dwarf-novae"
   },
   "verifications": {
     "jws059": [

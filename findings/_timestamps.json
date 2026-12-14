@@ -4112,6 +4112,14 @@
       "at": "2026-12-13T21:41:06Z",
       "sha": "4811e82"
     },
+    "ztf-j194050-cygnus-x-eclipsing-binary": {
+      "at": "2026-12-14T21:52:56Z",
+      "sha": "8ba6a65"
+    },
+    "ztf-j194159-cygnus-x-eclipsing-binary": {
+      "at": "2026-12-14T21:52:56Z",
+      "sha": "8ba6a65"
+    },
     "ztf-j211151-cyg-rift-variable": {
       "at": "2026-12-13T05:22:33Z",
       "sha": "6a08746"
@@ -7406,7 +7414,8 @@
     "1597": "/lens-first-silent-lensed-grb-search#followup-full54-allsky-extension",
     "1598": "/2025-nm236",
     "1599": "/2012-yy6-mars-quasi-satellite",
-    "1600": "/2017-ht119#followup-july-position-date"
+    "1600": "/2017-ht119#followup-july-position-date",
+    "1602": "/ztf-j194050-cygnus-x-eclipsing-binary"
   },
   "verifications": {
     "jws059": [

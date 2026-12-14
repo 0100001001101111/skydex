@@ -8,6 +8,10 @@
       "at": "2026-12-11T04:50:23Z",
       "sha": "038c8e3"
     },
+    "2012-yy6-mars-quasi-satellite": {
+      "at": "2026-12-14T21:12:55Z",
+      "sha": "70e5ef0"
+    },
     "2015-dr370-precovery": {
       "at": "2026-12-12T00:19:09Z",
       "sha": "1429d3b"
@@ -7396,7 +7400,8 @@
     "1593": "/gaia-dr4-switching-orbits",
     "1595": "/gaia-dr4-desi-serpens24-halo-stream",
     "1597": "/lens-first-silent-lensed-grb-search#followup-full54-allsky-extension",
-    "1598": "/2025-nm236"
+    "1598": "/2025-nm236",
+    "1599": "/2012-yy6-mars-quasi-satellite"
   },
   "verifications": {
     "jws059": [

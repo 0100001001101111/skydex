@@ -280,6 +280,10 @@
       "at": "2026-12-12T05:21:21Z",
       "sha": "64e85cc"
     },
+    "ckb0801": {
+      "at": "2026-12-14T13:46:05Z",
+      "sha": "2add7f1"
+    },
     "ckb1301": {
       "at": "2026-12-11T01:54:58Z",
       "sha": "0e9c01c"
@@ -7143,7 +7147,8 @@
     "1513": "/roman-ecliptic-stare-asteroids",
     "1514": "/roman-pfac-t-dwarf-candidates",
     "1515": "/euclid-roman-edfn-white-dwarf-candidates",
-    "1516": "/2026-ee138"
+    "1516": "/2026-ee138",
+    "1517": "/ckb0801"
   },
   "verifications": {
     "jws059": [

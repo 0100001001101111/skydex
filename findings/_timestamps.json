@@ -1776,6 +1776,10 @@
       "at": "2026-12-13T21:44:22Z",
       "sha": "460330a"
     },
+    "hsc-coias-itf-0010": {
+      "at": "2026-12-14T17:06:08Z",
+      "sha": "4f9abf7"
+    },
     "hvs-survey-lmc-origin-dr4": {
       "at": "2026-12-11T23:32:27Z",
       "sha": "6492eae"
@@ -7295,6 +7299,7 @@
     "1557": "/nscn-v3-0182-0191-0196",
     "1558": "/nscn-v3x-0065",
     "1559": "/hd-111406-long-period-binary",
+    "1560": "/hsc-coias-itf-0010",
     "1561": "/decam-n1-nr22#followup-nscn-v3x-0043-independent",
     "1562": "/decam-ai-tno-list-audit-510#followup-c321-c227-independent-nsc-links"
   },

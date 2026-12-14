@@ -4622,6 +4622,10 @@
       "at": "2026-12-13T21:36:58Z",
       "sha": "e1ada28"
     },
+    "gaia-dr4-runaway-bow-shocks/figures-and-diagnostics": {
+      "at": "2026-12-14T05:09:01Z",
+      "sha": "fb4c304"
+    },
     "gaia-dr4-sb2-heartbeats/earlier-listing-hd-82126": {
       "at": "2026-12-11T19:15:07Z",
       "sha": "be7cd78"
@@ -6895,7 +6899,8 @@
     "1427": "/tic-333716609",
     "1429": "/gaia-dr4-2946774484806929280-eclipsing-cv-candidates",
     "1430": "/gaia-dr4-runaway-bow-shocks",
-    "1431": "/elg-53-j200547"
+    "1431": "/elg-53-j200547",
+    "1432": "/gaia-dr4-runaway-bow-shocks"
   },
   "verifications": {
     "jws059": [

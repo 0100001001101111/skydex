@@ -140,6 +140,10 @@
       "at": "2026-12-13T13:57:07Z",
       "sha": "d6c6385"
     },
+    "allsky-3-erosita-dark-tdes-gaia-dr4": {
+      "at": "2026-12-14T11:35:03Z",
+      "sha": "fd1da4e"
+    },
     "allwise-fully-enclosed-dyson-sphere-null": {
       "at": "2026-12-13T03:34:15Z",
       "sha": "e1d9dff"
@@ -7069,7 +7073,8 @@
     "1473": "/elg-1-j155337",
     "1474": "/2026-hz21",
     "1480": "/eso-keplerian-orbital-laser-1001-spectra",
-    "1485": "/gct-archive-407-tnos"
+    "1485": "/gct-archive-407-tnos",
+    "1488": "/allsky-3-erosita-dark-tdes-gaia-dr4"
   },
   "verifications": {
     "jws059": [

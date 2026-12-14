@@ -4962,6 +4962,10 @@
       "at": "2026-12-14T10:33:54Z",
       "sha": "7acaf48"
     },
+    "grb-251115a-251214b-lensed/sonnenfeld-priors1": {
+      "at": "2026-12-14T16:15:31Z",
+      "sha": "399b06b"
+    },
     "grb-251115a-251214b-lensed/spectral-lightcurve-xray-audit": {
       "at": "2026-12-12T06:29:58Z",
       "sha": "71d3f38"
@@ -5735,6 +5739,9 @@
     "grb-251115a-251214b-lensed/sonnenfeld-lens-models2": [
       "findings/followups/grb-251115a-251214b-lensed/assets/sonnenfeld-lens-models2/sie_dt_rmu.png",
       "findings/followups/grb-251115a-251214b-lensed/assets/sonnenfeld-lens-models2/sie_impos.png"
+    ],
+    "grb-251115a-251214b-lensed/sonnenfeld-priors1": [
+      "findings/followups/grb-251115a-251214b-lensed/assets/sonnenfeld-priors1/theta_ein_vs_zs.png"
     ],
     "grb-251115a-251214b-lensed/spectral-lightcurve-xray-audit": [
       "findings/followups/grb-251115a-251214b-lensed/assets/spectral-lightcurve-xray-audit/fig_lc_spec.webp"
@@ -7233,7 +7240,8 @@
     "1533": "/lotss-dr3-j0118-1029-giant-radio-galaxy",
     "1534": "/v2363-cyg-eclipse-timing-shift",
     "1535": "/ogle-blg-ecl-165082-orbit",
-    "1536": "/decam-deep-hdu11-14-mba-batch"
+    "1536": "/decam-deep-hdu11-14-mba-batch",
+    "1548": "/grb-251115a-251214b-lensed#followup-sonnenfeld-priors1"
   },
   "verifications": {
     "jws059": [

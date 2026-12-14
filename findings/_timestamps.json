@@ -5158,6 +5158,10 @@
       "at": "2026-12-13T21:06:13Z",
       "sha": "53e36be"
     },
+    "lens-first-silent-lensed-grb-search/full54-allsky-extension": {
+      "at": "2026-12-14T20:59:59Z",
+      "sha": "9ddd049"
+    },
     "nss-tess-eclipses/earlier-listing-98-catalogue": {
       "at": "2026-12-11T19:16:40Z",
       "sha": "84a40c8"
@@ -5864,6 +5868,9 @@
     ],
     "kepler-603-hidden-giant/sap-timing": [
       "findings/followups/kepler-603-hidden-giant/assets/sap-timing/timing.png"
+    ],
+    "lens-first-silent-lensed-grb-search/full54-allsky-extension": [
+      "findings/followups/lens-first-silent-lensed-grb-search/assets/full54-allsky-extension/fig_full54_extension.webp"
     ],
     "roman-1020-kbo-candidates/binary-candidate": [
       "findings/followups/roman-1020-kbo-candidates/assets/binary-candidate/sh-r1020-007_stack.webp"
@@ -7383,7 +7390,8 @@
     "1588": "/december-2026-15-unexplained-claims-forensic-audit",
     "1590": "/gaia-dr3-long-period-orbit-eclipses#followup-priori-tess-three-systems",
     "1593": "/gaia-dr4-switching-orbits",
-    "1595": "/gaia-dr4-desi-serpens24-halo-stream"
+    "1595": "/gaia-dr4-desi-serpens24-halo-stream",
+    "1597": "/lens-first-silent-lensed-grb-search#followup-full54-allsky-extension"
   },
   "verifications": {
     "jws059": [

@@ -1372,6 +1372,10 @@
       "at": "2026-12-11T04:01:11Z",
       "sha": "9e6e9af"
     },
+    "gaia-dr4-transits-weigh-psr-j2032-4127": {
+      "at": "2026-12-14T02:14:10Z",
+      "sha": "f7a177d"
+    },
     "gaia-dr4-two-changing-look-quasars": {
       "at": "2026-12-11T16:27:55Z",
       "sha": "c1b7cfc"
@@ -6847,7 +6851,8 @@
     "1370": "/roman-lmc-short-period-variable-candidates#followup-rlmcv-17-049829-pulse-comparison",
     "1379": "/tic-144537883-eclipsing-binary",
     "1380": "/bd-06-1124-eccentric-eclipsing-binary",
-    "1383": "/wdj044018-dusty-wd"
+    "1383": "/wdj044018-dusty-wd",
+    "1406": "/gaia-dr4-transits-weigh-psr-j2032-4127"
   },
   "verifications": {
     "jws059": [

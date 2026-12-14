@@ -2604,6 +2604,10 @@
       "at": "2026-12-11T23:30:02Z",
       "sha": "8694238"
     },
+    "roman-j052134-88-695349-1": {
+      "at": "2026-12-14T03:47:53Z",
+      "sha": "9454e6d"
+    },
     "roman-j052226-692032-hour-long-brightening": {
       "at": "2026-12-11T20:15:51Z",
       "sha": "7093691"
@@ -6870,7 +6874,8 @@
     "1414": "/nearby-ir-excess-3.5m-localization-audit",
     "1415": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole",
     "1416": "/vultur-variable-candidates",
-    "1420": "/tess-prior-candidate-statistical-validations-2026"
+    "1420": "/tess-prior-candidate-statistical-validations-2026",
+    "1424": "/roman-j052134-88-695349-1"
   },
   "verifications": {
     "jws059": [

@@ -52,6 +52,10 @@
       "at": "2026-12-12T00:44:49Z",
       "sha": "83e76d7"
     },
+    "2025-nr562": {
+      "at": "2026-12-14T07:24:14Z",
+      "sha": "ecb2ead"
+    },
     "2025-ok742-detached-tno-precovery": {
       "at": "2026-12-11T13:42:01Z",
       "sha": "9970c94"
@@ -6915,7 +6919,8 @@
     "1432": "/gaia-dr4-runaway-bow-shocks",
     "1433": "/gaia-dr3-long-period-orbit-eclipses#followup-priori-tess-three-systems",
     "1434": "/kic-7879399-eclipse-timing",
-    "1435": "/2025-mt387"
+    "1435": "/2025-mt387",
+    "1436": "/2025-nr562"
   },
   "verifications": {
     "jws059": [

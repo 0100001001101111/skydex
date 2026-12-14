@@ -572,6 +572,10 @@
       "at": "2026-12-14T10:19:30Z",
       "sha": "44618a7"
     },
+    "elg-55-wdj144819": {
+      "at": "2026-12-14T12:46:56Z",
+      "sha": "10865a9"
+    },
     "elg-6-j201328": {
       "at": "2026-12-10T18:46:04Z",
       "sha": "def2269"
@@ -7119,7 +7123,8 @@
     "1504": "/desi-j1054-damped-lyman-alpha-quasar",
     "1506": "/gaia-dr4-false-brown-dwarfs-around-white-dwarfs",
     "1507": "/j0222-6826-twelve-year-birth-and-fade",
-    "1508": "/roman-1085-vega-wide-companions-null"
+    "1508": "/roman-1085-vega-wide-companions-null",
+    "1509": "/elg-55-wdj144819"
   },
   "verifications": {
     "jws059": [

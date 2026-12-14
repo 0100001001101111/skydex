@@ -5194,6 +5194,10 @@
       "at": "2026-12-13T13:33:31Z",
       "sha": "66b7d6f"
     },
+    "stardiscovery-tess-eb-batch1/versions-6-7-sixteen-more-stars": {
+      "at": "2026-12-14T07:36:14Z",
+      "sha": "c5503bd"
+    },
     "tic-154844593-transit-candidate/independent-recovery": {
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
@@ -6920,7 +6924,8 @@
     "1433": "/gaia-dr3-long-period-orbit-eclipses#followup-priori-tess-three-systems",
     "1434": "/kic-7879399-eclipse-timing",
     "1435": "/2025-mt387",
-    "1436": "/2025-nr562"
+    "1436": "/2025-nr562",
+    "1437": "/stardiscovery-tess-eb-batch1#followup-versions-6-7-sixteen-more-stars"
   },
   "verifications": {
     "jws059": [

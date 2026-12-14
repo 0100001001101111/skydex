@@ -2060,6 +2060,10 @@
       "at": "2026-12-13T20:17:55Z",
       "sha": "4370031"
     },
+    "orthogon-w6a-gaia-dr4-asb1-dark-remnants": {
+      "at": "2026-12-14T10:07:28Z",
+      "sha": "b719e52"
+    },
     "pbt08-tno-candidate": {
       "at": "2026-12-09T22:39:40Z",
       "sha": "1374ce4"
@@ -7013,7 +7017,8 @@
     "1452": "/rubin-fink-146-tno-recoveries",
     "1453": "/euclid-vis-58931-l2-mover",
     "1459": "/gaia-dr4-transit-audit",
-    "1460": "/tess-prior-candidate-statistical-validations-2026"
+    "1460": "/tess-prior-candidate-statistical-validations-2026",
+    "1463": "/orthogon-w6a-gaia-dr4-asb1-dark-remnants"
   },
   "verifications": {
     "jws059": [

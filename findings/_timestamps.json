@@ -708,6 +708,10 @@
       "at": "2026-12-13T00:53:34Z",
       "sha": "fdae5b6"
     },
+    "euclid-dr1-three-subarcsecond-quasar-pairs": {
+      "at": "2026-12-14T11:43:42Z",
+      "sha": "d720b15"
+    },
     "euclid-dr1-two-broadline-dual-quasars": {
       "at": "2026-12-12T23:11:17Z",
       "sha": "3d9f929"
@@ -7079,7 +7083,8 @@
     "1480": "/eso-keplerian-orbital-laser-1001-spectra",
     "1485": "/gct-archive-407-tnos",
     "1488": "/allsky-3-erosita-dark-tdes-gaia-dr4",
-    "1491": "/euclid-dr1-four-strong-lens-candidates"
+    "1491": "/euclid-dr1-four-strong-lens-candidates",
+    "1492": "/euclid-dr1-three-subarcsecond-quasar-pairs"
   },
   "verifications": {
     "jws059": [

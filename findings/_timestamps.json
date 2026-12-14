@@ -20,6 +20,10 @@
       "at": "2026-12-12T04:54:28Z",
       "sha": "37a57bb"
     },
+    "2015-ks513-hsc-recovery": {
+      "at": "2026-12-14T15:44:52Z",
+      "sha": "9930d72"
+    },
     "2016-fb59-decam-2017": {
       "at": "2026-12-11T02:14:13Z",
       "sha": "f042e42"
@@ -7148,6 +7152,7 @@
     "1439": "/roman-j100117p022656-double-transient#followup-jwst-cosmosweb-rubin-audit",
     "1440": "/vultur-eb-catalogue-purity",
     "1441": "/roman-lmc-three-visits",
+    "1442": "/2015-ks513-hsc-recovery",
     "1443": "/roman-j100117p022656-double-transient",
     "1444": "/first-j0911-5158-vanished-dwarf-galaxy-radio",
     "1445": "/vlass-j1828-4043-radio-synchrotron-transient",

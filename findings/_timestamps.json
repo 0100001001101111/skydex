@@ -1092,6 +1092,10 @@
       "at": "2026-12-11T03:54:35Z",
       "sha": "0d86b84"
     },
+    "gaia-dr4-4274206214370247936-ns-cand": {
+      "at": "2026-12-14T23:34:11Z",
+      "sha": "4c04949"
+    },
     "gaia-dr4-428578779134815744": {
       "at": "2026-12-11T19:04:22Z",
       "sha": "f3b195e"
@@ -1387,6 +1391,10 @@
     "gaia-dr4-hr-9107": {
       "at": "2026-12-10T18:26:17Z",
       "sha": "098000e"
+    },
+    "gaia-dr4-hypervelocity-m-subdwarfs": {
+      "at": "2026-12-14T23:34:49Z",
+      "sha": "b3093c4"
     },
     "gaia-dr4-j0839-4758-hypervelocity-star": {
       "at": "2026-12-13T16:08:50Z",
@@ -7498,7 +7506,9 @@
     "1622": "/elg-55-wdj144819#followup-precession-sensitivity-audit",
     "1623": "/elg-57-wdj205249#followup-barycentric-ztf-and-prior-catalogs",
     "1624": "/tic-99363286-beer-compact-binary",
-    "1625": "/tic-295508622-wd-m-benchmark"
+    "1625": "/tic-295508622-wd-m-benchmark",
+    "1626": "/gaia-dr4-4274206214370247936-ns-cand",
+    "1627": "/gaia-dr4-hypervelocity-m-subdwarfs"
   },
   "verifications": {
     "jws059": [

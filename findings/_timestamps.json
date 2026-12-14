@@ -1984,6 +1984,10 @@
       "at": "2026-12-11T11:06:15Z",
       "sha": "ac47395"
     },
+    "kepler-transit-shape-null-limits": {
+      "at": "2026-12-14T22:01:05Z",
+      "sha": "9fcc21d"
+    },
     "kic-5808229": {
       "at": "2026-12-10T20:09:18Z",
       "sha": "4ad3909"
@@ -7420,7 +7424,8 @@
     "1599": "/2012-yy6-mars-quasi-satellite",
     "1600": "/2017-ht119#followup-july-position-date",
     "1602": "/ztf-j194050-cygnus-x-eclipsing-binary",
-    "1603": "/four-compact-triples-gaia-dr4-tess-timing"
+    "1603": "/four-compact-triples-gaia-dr4-tess-timing",
+    "1605": "/kepler-transit-shape-null-limits"
   },
   "verifications": {
     "jws059": [

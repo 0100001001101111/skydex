@@ -4218,6 +4218,10 @@
       "at": "2026-12-11T04:29:53Z",
       "sha": "e6fda6f"
     },
+    "decam-n1-nr22/nscn-v3x-0043-independent": {
+      "at": "2026-12-14T17:05:57Z",
+      "sha": "5efaa4b"
+    },
     "desi-2305843022006328308/gaia-rvs-and-tess": {
       "at": "2026-12-12T05:33:24Z",
       "sha": "ca0d63a"
@@ -5655,6 +5659,14 @@
     ],
     "decam-etno-psdn01/archive-precovery-audit": [
       "findings/followups/decam-etno-psdn01/assets/archive-precovery-audit/fig_psdn01_precovery.png"
+    ],
+    "decam-n1-nr22/nscn-v3x-0043-independent": [
+      "findings/followups/decam-n1-nr22/assets/nscn-v3x-0043-independent/2013-03-11_r.webp",
+      "findings/followups/decam-n1-nr22/assets/nscn-v3x-0043-independent/2017-01-28_i.webp",
+      "findings/followups/decam-n1-nr22/assets/nscn-v3x-0043-independent/2018-01-27_i.webp",
+      "findings/followups/decam-n1-nr22/assets/nscn-v3x-0043-independent/2025-03-29_r.webp",
+      "findings/followups/decam-n1-nr22/assets/nscn-v3x-0043-independent/2025-03-30_i.webp",
+      "findings/followups/decam-n1-nr22/assets/nscn-v3x-0043-independent/2025-04-25_r.webp"
     ],
     "elg-1-j155337/dyson-atlas-wise-photometry": [
       "findings/followups/elg-1-j155337/assets/dyson-atlas-wise-photometry/residuals.png"
@@ -7278,7 +7290,8 @@
     "1556": "/hd-111406-long-period-binary",
     "1557": "/nscn-v3-0182-0191-0196",
     "1558": "/nscn-v3x-0065",
-    "1559": "/hd-111406-long-period-binary"
+    "1559": "/hd-111406-long-period-binary",
+    "1561": "/decam-n1-nr22#followup-nscn-v3x-0043-independent"
   },
   "verifications": {
     "jws059": [

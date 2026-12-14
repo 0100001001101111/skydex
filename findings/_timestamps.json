@@ -756,6 +756,10 @@
       "at": "2026-12-09T09:20:49Z",
       "sha": "0280609"
     },
+    "euclid-dr1-qso-covar-crn-3-lensed-quasars": {
+      "at": "2026-12-14T19:34:48Z",
+      "sha": "0143a41"
+    },
     "euclid-dr1-six-compact-reddened-agn": {
       "at": "2026-12-14T11:44:33Z",
       "sha": "c278552"
@@ -7356,7 +7360,8 @@
     "1577": "/gaia-dr3-430807592283603456-dipper",
     "1578": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole#followup-gaia-dr4-chromaticity-and-uv-audit",
     "1580": "/tic-93546001-eclipse-source",
-    "1581": "/desi-dr1-81-laser-candidates-forensic-audit"
+    "1581": "/desi-dr1-81-laser-candidates-forensic-audit",
+    "1583": "/euclid-dr1-qso-covar-crn-3-lensed-quasars"
   },
   "verifications": {
     "jws059": [

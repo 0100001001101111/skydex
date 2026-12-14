@@ -3012,6 +3012,10 @@
       "at": "2026-12-11T20:46:53Z",
       "sha": "3d3bcd1"
     },
+    "sip-crn-gaia-dr4-25-orbits": {
+      "at": "2026-12-14T02:43:01Z",
+      "sha": "ed6c1a7"
+    },
     "skb1601": {
       "at": "2026-12-13T09:36:42Z",
       "sha": "a3e2913"
@@ -6857,7 +6861,8 @@
     "1380": "/bd-06-1124-eccentric-eclipsing-binary",
     "1383": "/wdj044018-dusty-wd",
     "1406": "/gaia-dr4-transits-weigh-psr-j2032-4127",
-    "1409": "/gaia-dr4-100pc-dyson-audit-dippers"
+    "1409": "/gaia-dr4-100pc-dyson-audit-dippers",
+    "1413": "/sip-crn-gaia-dr4-25-orbits"
   },
   "verifications": {
     "jws059": [

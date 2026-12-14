@@ -3372,6 +3372,10 @@
       "at": "2026-12-12T13:28:27Z",
       "sha": "39f4921"
     },
+    "subaru-decam-43-h476281": {
+      "at": "2026-12-14T23:26:11Z",
+      "sha": "dd73982"
+    },
     "subaru-hsc-sxds-p26917-tno": {
       "at": "2026-12-14T09:03:19Z",
       "sha": "c728586"
@@ -7459,7 +7463,8 @@
     "1614": "/ztf-three-ellipsoidal-compact-binaries",
     "1615": "/two-short-period-compact-binary-candidates",
     "1616": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole",
-    "1617": "/ztf-j194050-cygnus-x-eclipsing-binary"
+    "1617": "/ztf-j194050-cygnus-x-eclipsing-binary",
+    "1618": "/subaru-decam-43-h476281"
   },
   "verifications": {
     "jws059": [

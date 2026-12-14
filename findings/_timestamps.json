@@ -2816,6 +2816,10 @@
       "at": "2026-12-11T23:32:04Z",
       "sha": "3fcfac3"
     },
+    "roman-lmc-three-visits": {
+      "at": "2026-12-14T08:21:27Z",
+      "sha": "941e0dd"
+    },
     "roman-lmc-young-cluster-search-limits": {
       "at": "2026-12-12T21:22:14Z",
       "sha": "ebd3afc"
@@ -6951,7 +6955,8 @@
     "1437": "/stardiscovery-tess-eb-batch1#followup-versions-6-7-sixteen-more-stars",
     "1438": "/gaia-dr4-kirkwood-yarkovsky-spin-shadows#followup-independent-archive-and-family-halo-audit",
     "1439": "/roman-j100117p022656-double-transient#followup-jwst-cosmosweb-rubin-audit",
-    "1440": "/vultur-eb-catalogue-purity"
+    "1440": "/vultur-eb-catalogue-purity",
+    "1441": "/roman-lmc-three-visits"
   },
   "verifications": {
     "jws059": [

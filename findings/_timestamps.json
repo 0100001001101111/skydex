@@ -1644,6 +1644,10 @@
       "at": "2026-12-13T06:14:44Z",
       "sha": "51c5516"
     },
+    "hd-111406-long-period-binary": {
+      "at": "2026-12-14T17:02:00Z",
+      "sha": "59c7d31"
+    },
     "hd-115523": {
       "at": "2026-12-10T21:40:49Z",
       "sha": "24382fe"
@@ -7262,7 +7266,8 @@
     "1552": "/lens-first-silent-lensed-grb-search",
     "1553": "/rubin-ztf-bulge-recurrent-dwarf-novae",
     "1554": "/grb-251115a-251214b-lensed#followup-sonnenfeld-lens-models2",
-    "1555": "/elg-58-j125828"
+    "1555": "/elg-58-j125828",
+    "1556": "/hd-111406-long-period-binary"
   },
   "verifications": {
     "jws059": [

@@ -5498,6 +5498,10 @@
       "at": "2026-12-14T17:06:14Z",
       "sha": "9ae4e16"
     },
+    "tess-prior-candidate-statistical-validations-2026/independent-spoc-euclid-dr1-and-companion-audit": {
+      "at": "2026-12-14T20:03:13Z",
+      "sha": "9558f50"
+    },
     "tic-154844593-transit-candidate/independent-recovery": {
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
@@ -7362,7 +7366,8 @@
     "1580": "/tic-93546001-eclipse-source",
     "1581": "/desi-dr1-81-laser-candidates-forensic-audit",
     "1583": "/euclid-dr1-qso-covar-crn-3-lensed-quasars",
-    "1585": "/tic-93546001-eclipse-source"
+    "1585": "/tic-93546001-eclipse-source",
+    "1587": "/tess-prior-candidate-statistical-validations-2026#followup-independent-spoc-euclid-dr1-and-companion-audit"
   },
   "verifications": {
     "jws059": [

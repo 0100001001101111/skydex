@@ -2072,6 +2072,10 @@
       "at": "2026-12-14T10:07:28Z",
       "sha": "b719e52"
     },
+    "orthogon-w9b-jwst-halo-ultracool-dwarfs": {
+      "at": "2026-12-14T10:10:55Z",
+      "sha": "184f5e5"
+    },
     "pbt08-tno-candidate": {
       "at": "2026-12-09T22:39:40Z",
       "sha": "1374ce4"
@@ -7028,7 +7032,8 @@
     "1460": "/tess-prior-candidate-statistical-validations-2026",
     "1463": "/orthogon-w6a-gaia-dr4-asb1-dark-remnants",
     "1464": "/orthogon-w10a-bps-cs-29505-0015-db-wd-dark-companion",
-    "1465": "/orthogon-w12a-gaia-dr4-highgof-wd-dark-companions"
+    "1465": "/orthogon-w12a-gaia-dr4-highgof-wd-dark-companions",
+    "1466": "/orthogon-w9b-jwst-halo-ultracool-dwarfs"
   },
   "verifications": {
     "jws059": [

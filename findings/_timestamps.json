@@ -596,6 +596,10 @@
       "at": "2026-12-13T10:49:02Z",
       "sha": "246f496"
     },
+    "eso-espresso-harps-40star-laser-limits": {
+      "at": "2026-12-14T08:47:14Z",
+      "sha": "8ea9928"
+    },
     "espresso-hz-planets-hrccs": {
       "at": "2026-12-09T18:31:46Z",
       "sha": "b2cb2bb"
@@ -6986,7 +6990,8 @@
     "1445": "/vlass-j1828-4043-radio-synchrotron-transient",
     "1446": "/vlass-six-emerging-extragalactic-radio-transients",
     "1447": "/vlass-late-time-tde-and-supernova-rebrightenings",
-    "1448": "/vlass-two-proper-motion-locked-stellar-flares"
+    "1448": "/vlass-two-proper-motion-locked-stellar-flares",
+    "1449": "/eso-espresso-harps-40star-laser-limits"
   },
   "verifications": {
     "jws059": [

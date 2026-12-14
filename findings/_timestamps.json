@@ -1968,6 +1968,10 @@
       "at": "2026-12-14T14:48:21Z",
       "sha": "f3d5f0e"
     },
+    "lotss-dr3-j0118-1029-giant-radio-galaxy": {
+      "at": "2026-12-14T14:48:37Z",
+      "sha": "cf9f439"
+    },
     "lp-768-113-b": {
       "at": "2026-12-11T18:37:12Z",
       "sha": "3159394"
@@ -7159,7 +7163,8 @@
     "1517": "/ckb0801",
     "1518": "/roman-ecliptic-stare-rotation",
     "1519": "/vultur-sb1-eclipsing-candidates",
-    "1532": "/lofar-dr3-j0902-4534-orc"
+    "1532": "/lofar-dr3-j0902-4534-orc",
+    "1533": "/lotss-dr3-j0118-1029-giant-radio-galaxy"
   },
   "verifications": {
     "jws059": [

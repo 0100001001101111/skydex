@@ -7311,7 +7311,8 @@
     "1561": "/decam-n1-nr22#followup-nscn-v3x-0043-independent",
     "1562": "/decam-ai-tno-list-audit-510#followup-c321-c227-independent-nsc-links",
     "1563": "/decam-archive-tnos-mpc-2026-11-15#followup-pbfe26-independent-nscn-v3x-0050",
-    "1564": "/tess-decam-dtn0001#followup-dtn0001-independent-gaia-dr4-and-ground"
+    "1564": "/tess-decam-dtn0001#followup-dtn0001-independent-gaia-dr4-and-ground",
+    "1565": "/ckb0801"
   },
   "verifications": {
     "jws059": [

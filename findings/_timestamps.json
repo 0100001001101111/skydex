@@ -576,6 +576,10 @@
       "at": "2026-12-14T12:46:56Z",
       "sha": "10865a9"
     },
+    "elg-56-wdj085921": {
+      "at": "2026-12-14T12:47:02Z",
+      "sha": "37b786e"
+    },
     "elg-6-j201328": {
       "at": "2026-12-10T18:46:04Z",
       "sha": "def2269"
@@ -7124,7 +7128,8 @@
     "1506": "/gaia-dr4-false-brown-dwarfs-around-white-dwarfs",
     "1507": "/j0222-6826-twelve-year-birth-and-fade",
     "1508": "/roman-1085-vega-wide-companions-null",
-    "1509": "/elg-55-wdj144819"
+    "1509": "/elg-55-wdj144819",
+    "1510": "/elg-56-wdj085921"
   },
   "verifications": {
     "jws059": [

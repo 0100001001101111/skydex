@@ -56,6 +56,10 @@
       "at": "2026-12-12T00:44:49Z",
       "sha": "83e76d7"
     },
+    "2025-nm236": {
+      "at": "2026-12-14T21:03:43Z",
+      "sha": "8c04839"
+    },
     "2025-nr562": {
       "at": "2026-12-14T07:24:14Z",
       "sha": "ecb2ead"
@@ -7391,7 +7395,8 @@
     "1590": "/gaia-dr3-long-period-orbit-eclipses#followup-priori-tess-three-systems",
     "1593": "/gaia-dr4-switching-orbits",
     "1595": "/gaia-dr4-desi-serpens24-halo-stream",
-    "1597": "/lens-first-silent-lensed-grb-search#followup-full54-allsky-extension"
+    "1597": "/lens-first-silent-lensed-grb-search#followup-full54-allsky-extension",
+    "1598": "/2025-nm236"
   },
   "verifications": {
     "jws059": [

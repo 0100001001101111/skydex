@@ -64,6 +64,10 @@
       "at": "2026-12-13T21:43:37Z",
       "sha": "8fb428b"
     },
+    "2026-ee138": {
+      "at": "2026-12-14T13:06:04Z",
+      "sha": "43d3cbe"
+    },
     "2026-ew129-decam-2017": {
       "at": "2026-12-11T02:12:16Z",
       "sha": "60631da"
@@ -7138,7 +7142,8 @@
     "1512": "/roman-1020-lens-search-null",
     "1513": "/roman-ecliptic-stare-asteroids",
     "1514": "/roman-pfac-t-dwarf-candidates",
-    "1515": "/euclid-roman-edfn-white-dwarf-candidates"
+    "1515": "/euclid-roman-edfn-white-dwarf-candidates",
+    "1516": "/2026-ee138"
   },
   "verifications": {
     "jws059": [

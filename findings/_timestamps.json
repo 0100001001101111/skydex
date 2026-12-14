@@ -60,6 +60,10 @@
       "at": "2026-12-14T07:24:14Z",
       "sha": "ecb2ead"
     },
+    "2025-nz546": {
+      "at": "2026-12-14T16:25:18Z",
+      "sha": "27c73e7"
+    },
     "2025-ok742-detached-tno-precovery": {
       "at": "2026-12-11T13:42:01Z",
       "sha": "9970c94"
@@ -7241,7 +7245,8 @@
     "1534": "/v2363-cyg-eclipse-timing-shift",
     "1535": "/ogle-blg-ecl-165082-orbit",
     "1536": "/decam-deep-hdu11-14-mba-batch",
-    "1548": "/grb-251115a-251214b-lensed#followup-sonnenfeld-priors1"
+    "1548": "/grb-251115a-251214b-lensed#followup-sonnenfeld-priors1",
+    "1550": "/2025-nz546"
   },
   "verifications": {
     "jws059": [

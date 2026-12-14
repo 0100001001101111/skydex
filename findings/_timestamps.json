@@ -196,6 +196,10 @@
       "at": "2026-12-13T16:29:37Z",
       "sha": "66e1607"
     },
+    "astral-1": {
+      "at": "2026-12-14T22:40:35Z",
+      "sha": "666d41a"
+    },
     "at-2020bgf-2026-optical-brightening": {
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
@@ -7434,7 +7438,8 @@
     "1603": "/four-compact-triples-gaia-dr4-tess-timing",
     "1605": "/kepler-transit-shape-null-limits",
     "1607": "/gaia-dr4-5868997497779715968#followup-tess-s99-s102-eclipses-refined-ephemeris",
-    "1608": "/ckb0801"
+    "1608": "/ckb0801",
+    "1611": "/astral-1"
   },
   "verifications": {
     "jws059": [

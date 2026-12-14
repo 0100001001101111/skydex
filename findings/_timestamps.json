@@ -208,6 +208,10 @@
       "at": "2026-12-14T00:00:57Z",
       "sha": "0746baf"
     },
+    "bd-11-557": {
+      "at": "2026-12-14T17:19:49Z",
+      "sha": "097212a"
+    },
     "bd-12-3458-b": {
       "at": "2026-12-12T04:28:38Z",
       "sha": "d0b3bc7"
@@ -7312,7 +7316,8 @@
     "1562": "/decam-ai-tno-list-audit-510#followup-c321-c227-independent-nsc-links",
     "1563": "/decam-archive-tnos-mpc-2026-11-15#followup-pbfe26-independent-nscn-v3x-0050",
     "1564": "/tess-decam-dtn0001#followup-dtn0001-independent-gaia-dr4-and-ground",
-    "1565": "/ckb0801"
+    "1565": "/ckb0801",
+    "1567": "/bd-11-557"
   },
   "verifications": {
     "jws059": [

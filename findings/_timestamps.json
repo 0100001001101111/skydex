@@ -3320,6 +3320,10 @@
       "at": "2026-12-13T17:23:09Z",
       "sha": "2742972"
     },
+    "tic-333716609": {
+      "at": "2026-12-14T04:10:28Z",
+      "sha": "ff1a446"
+    },
     "tic-349197137-eclipsing-companion": {
       "at": "2026-12-12T00:19:07Z",
       "sha": "b87fa36"
@@ -6875,7 +6879,8 @@
     "1415": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole",
     "1416": "/vultur-variable-candidates",
     "1420": "/tess-prior-candidate-statistical-validations-2026",
-    "1424": "/roman-j052134-88-695349-1"
+    "1424": "/roman-j052134-88-695349-1",
+    "1427": "/tic-333716609"
   },
   "verifications": {
     "jws059": [

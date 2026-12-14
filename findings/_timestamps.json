@@ -7012,7 +7012,8 @@
     "1451": "/subaru-hsc-sxds-p26917-tno",
     "1452": "/rubin-fink-146-tno-recoveries",
     "1453": "/euclid-vis-58931-l2-mover",
-    "1459": "/gaia-dr4-transit-audit"
+    "1459": "/gaia-dr4-transit-audit",
+    "1460": "/tess-prior-candidate-statistical-validations-2026"
   },
   "verifications": {
     "jws059": [

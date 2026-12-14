@@ -2724,6 +2724,10 @@
       "at": "2026-12-14T15:49:31Z",
       "sha": "02b5f9a"
     },
+    "roman-gaia-dr4-vari-agn-crossmatch": {
+      "at": "2026-12-14T15:49:39Z",
+      "sha": "f80fcf4"
+    },
     "roman-gaia-orphan-bright-point-source-search-limits": {
       "at": "2026-12-12T18:07:49Z",
       "sha": "5d916a2"
@@ -3051,6 +3055,10 @@
     "roman-pfac-rcb-fade-search-limits": {
       "at": "2026-12-13T02:39:57Z",
       "sha": "0e5f0bd"
+    },
+    "roman-pfac-small-depth-transit-dip-candidates": {
+      "at": "2026-12-14T15:49:35Z",
+      "sha": "4df66b0"
     },
     "roman-pfac-sn-r1": {
       "at": "2026-12-10T06:50:40Z",
@@ -6967,6 +6975,7 @@
     "1129": "/tess-prior-candidate-statistical-validations-2026",
     "1130": "/tess-novel-photometric-candidates-2026",
     "1131": "/tess-archival-confirmations-2026",
+    "1134": "/roman-gaia-dr4-vari-agn-crossmatch",
     "1135": "/tess-archival-confirmations-2026",
     "1136": "/roman-gaia-dr4-multiples-orbits-companions",
     "1137": "/gaia-dr4-bh-impostor-triples",
@@ -7022,6 +7031,7 @@
     "1192": "/gaia-dr4-5952322268527918208-microlensing",
     "1193": "/desi-two-white-dwarf-binary-spectra",
     "1208": "/tess-prior-candidate-statistical-validations-2026",
+    "1209": "/roman-pfac-small-depth-transit-dip-candidates",
     "1212": "/elg-52-bhoi085-072",
     "1213": "/boscon-wd01",
     "1214": "/m31-phast-c0270-c0720",

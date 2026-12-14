@@ -3644,6 +3644,10 @@
       "at": "2026-12-09T21:07:26Z",
       "sha": "6fed0f0"
     },
+    "wdj044018-dusty-wd": {
+      "at": "2026-12-14T00:28:34Z",
+      "sha": "b3f2044"
+    },
     "wdj0445-3855": {
       "at": "2026-12-11T10:36:45Z",
       "sha": "08d6146"
@@ -6842,7 +6846,8 @@
     "1369": "/tic-203332157-mid-ir-excess#followup-neowise-10yr-lightcurve",
     "1370": "/roman-lmc-short-period-variable-candidates#followup-rlmcv-17-049829-pulse-comparison",
     "1379": "/tic-144537883-eclipsing-binary",
-    "1380": "/bd-06-1124-eccentric-eclipsing-binary"
+    "1380": "/bd-06-1124-eccentric-eclipsing-binary",
+    "1383": "/wdj044018-dusty-wd"
   },
   "verifications": {
     "jws059": [

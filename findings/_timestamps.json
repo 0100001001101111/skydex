@@ -412,6 +412,10 @@
       "at": "2026-12-09T18:37:52Z",
       "sha": "0790e25"
     },
+    "desi-dr1-81-laser-candidates-forensic-audit": {
+      "at": "2026-12-14T19:23:12Z",
+      "sha": "bcc819b"
+    },
     "desi-dr1-five-misclassified-bal-quasars": {
       "at": "2026-12-13T10:54:31Z",
       "sha": "14a6f77"
@@ -7351,7 +7355,8 @@
     "1573": "/eso-espresso-harps-40star-laser-limits#followup-barycentric-lock-and-orbital-doppler-scope",
     "1577": "/gaia-dr3-430807592283603456-dipper",
     "1578": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole#followup-gaia-dr4-chromaticity-and-uv-audit",
-    "1580": "/tic-93546001-eclipse-source"
+    "1580": "/tic-93546001-eclipse-source",
+    "1581": "/desi-dr1-81-laser-candidates-forensic-audit"
   },
   "verifications": {
     "jws059": [

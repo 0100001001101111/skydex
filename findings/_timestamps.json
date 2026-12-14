@@ -7116,7 +7116,8 @@
     "1498": "/jwst-two-high-ionization-uv-emitters",
     "1499": "/jwst-jades-gdn-26089-projected-pair",
     "1501": "/tess-prior-candidate-statistical-validations-2026",
-    "1504": "/desi-j1054-damped-lyman-alpha-quasar"
+    "1504": "/desi-j1054-damped-lyman-alpha-quasar",
+    "1507": "/j0222-6826-twelve-year-birth-and-fade"
   },
   "verifications": {
     "jws059": [

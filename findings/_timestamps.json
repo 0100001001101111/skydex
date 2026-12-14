@@ -560,6 +560,10 @@
       "at": "2026-12-14T05:05:10Z",
       "sha": "dd44006"
     },
+    "elg-54-wdj095721": {
+      "at": "2026-12-14T10:19:30Z",
+      "sha": "44618a7"
+    },
     "elg-6-j201328": {
       "at": "2026-12-10T18:46:04Z",
       "sha": "def2269"
@@ -7038,7 +7042,8 @@
     "1464": "/orthogon-w10a-bps-cs-29505-0015-db-wd-dark-companion",
     "1465": "/orthogon-w12a-gaia-dr4-highgof-wd-dark-companions",
     "1466": "/orthogon-w9b-jwst-halo-ultracool-dwarfs",
-    "1467": "/orthogon-w10b-jwst-halo-ultracool-dwarfs-ext"
+    "1467": "/orthogon-w10b-jwst-halo-ultracool-dwarfs-ext",
+    "1468": "/elg-54-wdj095721"
   },
   "verifications": {
     "jws059": [

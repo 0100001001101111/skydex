@@ -176,6 +176,10 @@
       "at": "2026-12-13T21:37:55Z",
       "sha": "a3a5b05"
     },
+    "bd-06-1124-eccentric-eclipsing-binary": {
+      "at": "2026-12-14T00:00:57Z",
+      "sha": "0746baf"
+    },
     "bd-12-3458-b": {
       "at": "2026-12-12T04:28:38Z",
       "sha": "d0b3bc7"
@@ -6837,7 +6841,8 @@
     "1358": "/gaia-dr3-3061588035898344064-ir-excess",
     "1369": "/tic-203332157-mid-ir-excess#followup-neowise-10yr-lightcurve",
     "1370": "/roman-lmc-short-period-variable-candidates#followup-rlmcv-17-049829-pulse-comparison",
-    "1379": "/tic-144537883-eclipsing-binary"
+    "1379": "/tic-144537883-eclipsing-binary",
+    "1380": "/bd-06-1124-eccentric-eclipsing-binary"
   },
   "verifications": {
     "jws059": [

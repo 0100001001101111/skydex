@@ -5753,6 +5753,9 @@
     "euclid-dr1-j1355-6908-achromatic-dual-qso/sir-psf-gate6-self-audit": [
       "findings/followups/euclid-dr1-j1355-6908-achromatic-dual-qso/assets/sir-psf-gate6-self-audit/j1355_sir_psf_audit.webp"
     ],
+    "gaia-dr3-long-period-orbit-eclipses/priori-tess-three-systems": [
+      "findings/followups/gaia-dr3-long-period-orbit-eclipses/assets/priori-tess-three-systems/TIC-285767040-source.png"
+    ],
     "gaia-dr4-3431838195613276416/tess-widths": [
       "findings/followups/gaia-dr4-3431838195613276416/assets/tess-widths/gemini.jpg"
     ],
@@ -7373,7 +7376,8 @@
     "1585": "/tic-93546001-eclipse-source",
     "1586": "/breakthrough-listen-soi-rfi-battery",
     "1587": "/tess-prior-candidate-statistical-validations-2026#followup-independent-spoc-euclid-dr1-and-companion-audit",
-    "1588": "/december-2026-15-unexplained-claims-forensic-audit"
+    "1588": "/december-2026-15-unexplained-claims-forensic-audit",
+    "1590": "/gaia-dr3-long-period-orbit-eclipses#followup-priori-tess-three-systems"
   },
   "verifications": {
     "jws059": [

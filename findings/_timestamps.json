@@ -4150,6 +4150,10 @@
       "at": "2026-12-12T05:23:08Z",
       "sha": "fa1239a"
     },
+    "2017-ht119/july-position-date": {
+      "at": "2026-12-14T21:48:04Z",
+      "sha": "f03cc13"
+    },
     "2017-ht119/resonance-and-archive-search": {
       "at": "2026-12-11T06:52:10Z",
       "sha": "bf59218"
@@ -7401,7 +7405,8 @@
     "1595": "/gaia-dr4-desi-serpens24-halo-stream",
     "1597": "/lens-first-silent-lensed-grb-search#followup-full54-allsky-extension",
     "1598": "/2025-nm236",
-    "1599": "/2012-yy6-mars-quasi-satellite"
+    "1599": "/2012-yy6-mars-quasi-satellite",
+    "1600": "/2017-ht119#followup-july-position-date"
   },
   "verifications": {
     "jws059": [

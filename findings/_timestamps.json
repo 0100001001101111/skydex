@@ -1968,6 +1968,10 @@
       "at": "2026-12-11T18:37:15Z",
       "sha": "07c8bb3"
     },
+    "lens-first-silent-lensed-grb-search": {
+      "at": "2026-12-14T16:30:57Z",
+      "sha": "863288c"
+    },
     "lhs-1140-b-jwst-transmission": {
       "at": "2026-12-10T20:32:43Z",
       "sha": "995e527"
@@ -7246,7 +7250,8 @@
     "1535": "/ogle-blg-ecl-165082-orbit",
     "1536": "/decam-deep-hdu11-14-mba-batch",
     "1548": "/grb-251115a-251214b-lensed#followup-sonnenfeld-priors1",
-    "1550": "/2025-nz546"
+    "1550": "/2025-nz546",
+    "1552": "/lens-first-silent-lensed-grb-search"
   },
   "verifications": {
     "jws059": [

@@ -612,6 +612,10 @@
       "at": "2026-12-14T08:47:14Z",
       "sha": "8ea9928"
     },
+    "eso-keplerian-orbital-laser-1001-spectra": {
+      "at": "2026-12-14T11:00:29Z",
+      "sha": "c157082"
+    },
     "espresso-hz-planets-hrccs": {
       "at": "2026-12-09T18:31:46Z",
       "sha": "b2cb2bb"
@@ -7063,7 +7067,8 @@
     "1470": "/grb-251115a-251214b-lensed#followup-sonnenfeld-lens-models2",
     "1472": "/erass-j064449-gaia-dr4-decam-tde",
     "1473": "/elg-1-j155337",
-    "1474": "/2026-hz21"
+    "1474": "/2026-hz21",
+    "1480": "/eso-keplerian-orbital-laser-1001-spectra"
   },
   "verifications": {
     "jws059": [

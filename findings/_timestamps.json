@@ -4374,9 +4374,17 @@
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
     },
+    "elg-55-wdj144819/precession-sensitivity-audit": {
+      "at": "2026-12-14T23:32:41Z",
+      "sha": "7af1e57"
+    },
     "elg-56-wdj085921/vlt-xshooter-2003-sdss": {
       "at": "2026-12-14T23:32:21Z",
       "sha": "fe05e2d"
+    },
+    "elg-57-wdj205249/barycentric-ztf-and-prior-catalogs": {
+      "at": "2026-12-14T23:32:37Z",
+      "sha": "c1940f4"
     },
     "elg-6-j201328/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
@@ -5805,8 +5813,14 @@
     "elg-5-j120432/dyson-atlas-wise-photometry": [
       "findings/followups/elg-5-j120432/assets/dyson-atlas-wise-photometry/residuals.png"
     ],
+    "elg-55-wdj144819/precession-sensitivity-audit": [
+      "findings/followups/elg-55-wdj144819/assets/precession-sensitivity-audit/figure.webp"
+    ],
     "elg-56-wdj085921/vlt-xshooter-2003-sdss": [
       "findings/followups/elg-56-wdj085921/assets/vlt-xshooter-2003-sdss/figure.webp"
+    ],
+    "elg-57-wdj205249/barycentric-ztf-and-prior-catalogs": [
+      "findings/followups/elg-57-wdj205249/assets/barycentric-ztf-and-prior-catalogs/figure.webp"
     ],
     "els25a/els25a-independent-check": [
       "findings/followups/els25a/assets/els25a-independent-check/phi_400kyr.webp"
@@ -7472,7 +7486,9 @@
     "1616": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole",
     "1617": "/ztf-j194050-cygnus-x-eclipsing-binary",
     "1618": "/subaru-decam-43-h476281",
-    "1620": "/elg-56-wdj085921#followup-vlt-xshooter-2003-sdss"
+    "1620": "/elg-56-wdj085921#followup-vlt-xshooter-2003-sdss",
+    "1622": "/elg-55-wdj144819#followup-precession-sensitivity-audit",
+    "1623": "/elg-57-wdj205249#followup-barycentric-ztf-and-prior-catalogs"
   },
   "verifications": {
     "jws059": [

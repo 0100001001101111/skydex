@@ -7361,7 +7361,8 @@
     "1578": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole#followup-gaia-dr4-chromaticity-and-uv-audit",
     "1580": "/tic-93546001-eclipse-source",
     "1581": "/desi-dr1-81-laser-candidates-forensic-audit",
-    "1583": "/euclid-dr1-qso-covar-crn-3-lensed-quasars"
+    "1583": "/euclid-dr1-qso-covar-crn-3-lensed-quasars",
+    "1585": "/tic-93546001-eclipse-source"
   },
   "verifications": {
     "jws059": [

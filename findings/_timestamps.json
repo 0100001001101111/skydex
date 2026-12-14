@@ -4374,6 +4374,10 @@
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
     },
+    "elg-56-wdj085921/vlt-xshooter-2003-sdss": {
+      "at": "2026-12-14T23:32:21Z",
+      "sha": "fe05e2d"
+    },
     "elg-6-j201328/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -5800,6 +5804,9 @@
     ],
     "elg-5-j120432/dyson-atlas-wise-photometry": [
       "findings/followups/elg-5-j120432/assets/dyson-atlas-wise-photometry/residuals.png"
+    ],
+    "elg-56-wdj085921/vlt-xshooter-2003-sdss": [
+      "findings/followups/elg-56-wdj085921/assets/vlt-xshooter-2003-sdss/figure.webp"
     ],
     "els25a/els25a-independent-check": [
       "findings/followups/els25a/assets/els25a-independent-check/phi_400kyr.webp"
@@ -7464,7 +7471,8 @@
     "1615": "/two-short-period-compact-binary-candidates",
     "1616": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole",
     "1617": "/ztf-j194050-cygnus-x-eclipsing-binary",
-    "1618": "/subaru-decam-43-h476281"
+    "1618": "/subaru-decam-43-h476281",
+    "1620": "/elg-56-wdj085921#followup-vlt-xshooter-2003-sdss"
   },
   "verifications": {
     "jws059": [

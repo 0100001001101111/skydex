@@ -3816,6 +3816,10 @@
       "at": "2026-12-13T09:31:43Z",
       "sha": "a814448"
     },
+    "vultur-sb1-eclipsing-candidates": {
+      "at": "2026-12-14T13:53:45Z",
+      "sha": "e8bc9c5"
+    },
     "vultur-tess-candidates": {
       "at": "2026-12-09T17:45:42Z",
       "sha": "63bc37d"
@@ -7149,7 +7153,8 @@
     "1515": "/euclid-roman-edfn-white-dwarf-candidates",
     "1516": "/2026-ee138",
     "1517": "/ckb0801",
-    "1518": "/roman-ecliptic-stare-rotation"
+    "1518": "/roman-ecliptic-stare-rotation",
+    "1519": "/vultur-sb1-eclipsing-candidates"
   },
   "verifications": {
     "jws059": [

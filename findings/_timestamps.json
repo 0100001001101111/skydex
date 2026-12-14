@@ -4148,6 +4148,10 @@
       "at": "2026-12-13T18:21:27Z",
       "sha": "b15da2e"
     },
+    "ztf-three-ellipsoidal-compact-binaries": {
+      "at": "2026-12-14T22:45:45Z",
+      "sha": "8282e75"
+    },
     "ztf-vul-j202404-dwarf-nova-candidate": {
       "at": "2026-12-11T15:54:38Z",
       "sha": "528d085"
@@ -7447,7 +7451,8 @@
     "1607": "/gaia-dr4-5868997497779715968#followup-tess-s99-s102-eclipses-refined-ephemeris",
     "1608": "/ckb0801",
     "1611": "/astral-1",
-    "1613": "/allsky-3-erosita-dark-tdes-gaia-dr4#followup-spherex-host-spectra"
+    "1613": "/allsky-3-erosita-dark-tdes-gaia-dr4#followup-spherex-host-spectra",
+    "1614": "/ztf-three-ellipsoidal-compact-binaries"
   },
   "verifications": {
     "jws059": [

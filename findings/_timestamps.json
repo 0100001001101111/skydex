@@ -4514,6 +4514,10 @@
       "at": "2026-12-11T20:17:36Z",
       "sha": "50672b5"
     },
+    "gaia-dr4-kirkwood-yarkovsky-spin-shadows/independent-archive-and-family-halo-audit": {
+      "at": "2026-12-14T07:40:24Z",
+      "sha": "49c3747"
+    },
     "gaia-dr4-l-dwarf-j1845-1758/public-mocadb-crossmatch": {
       "at": "2026-12-11T13:57:12Z",
       "sha": "ddc7606"
@@ -5478,6 +5482,9 @@
     ],
     "gaia-dr4-disk-collapse-4153472/poss-plates": [
       "findings/followups/gaia-dr4-disk-collapse-4153472/assets/poss-plates/poss_plates.png"
+    ],
+    "gaia-dr4-kirkwood-yarkovsky-spin-shadows/independent-archive-and-family-halo-audit": [
+      "findings/followups/gaia-dr4-kirkwood-yarkovsky-spin-shadows/assets/independent-archive-and-family-halo-audit/fig_kirkwood_audit.webp"
     ],
     "gaia-dr4-magnetic-wd-3446528/tess-ztf-clock": [
       "findings/followups/gaia-dr4-magnetic-wd-3446528/assets/tess-ztf-clock/wd-maps.png"
@@ -6925,7 +6932,8 @@
     "1434": "/kic-7879399-eclipse-timing",
     "1435": "/2025-mt387",
     "1436": "/2025-nr562",
-    "1437": "/stardiscovery-tess-eb-batch1#followup-versions-6-7-sixteen-more-stars"
+    "1437": "/stardiscovery-tess-eb-batch1#followup-versions-6-7-sixteen-more-stars",
+    "1438": "/gaia-dr4-kirkwood-yarkovsky-spin-shadows#followup-independent-archive-and-family-halo-audit"
   },
   "verifications": {
     "jws059": [

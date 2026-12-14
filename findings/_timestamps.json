@@ -876,6 +876,10 @@
       "at": "2026-12-10T18:26:10Z",
       "sha": "a80d0bb"
     },
+    "gaia-dr4-2946774484806929280-eclipsing-cv-candidates": {
+      "at": "2026-12-14T04:39:24Z",
+      "sha": "0109bb0"
+    },
     "gaia-dr4-30-accelerating-wd-binaries-250pc": {
       "at": "2026-12-11T03:54:32Z",
       "sha": "d72682b"
@@ -6880,7 +6884,8 @@
     "1416": "/vultur-variable-candidates",
     "1420": "/tess-prior-candidate-statistical-validations-2026",
     "1424": "/roman-j052134-88-695349-1",
-    "1427": "/tic-333716609"
+    "1427": "/tic-333716609",
+    "1429": "/gaia-dr4-2946774484806929280-eclipsing-cv-candidates"
   },
   "verifications": {
     "jws059": [

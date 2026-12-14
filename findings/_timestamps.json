@@ -3664,6 +3664,10 @@
       "at": "2026-12-09T21:59:25Z",
       "sha": "b7c6ac5"
     },
+    "vultur-eb-catalogue-purity": {
+      "at": "2026-12-14T08:17:03Z",
+      "sha": "a3e5877"
+    },
     "vultur-eclipse-periods": {
       "at": "2026-12-09T22:23:15Z",
       "sha": "e4d1666"
@@ -6946,7 +6950,8 @@
     "1436": "/2025-nr562",
     "1437": "/stardiscovery-tess-eb-batch1#followup-versions-6-7-sixteen-more-stars",
     "1438": "/gaia-dr4-kirkwood-yarkovsky-spin-shadows#followup-independent-archive-and-family-halo-audit",
-    "1439": "/roman-j100117p022656-double-transient#followup-jwst-cosmosweb-rubin-audit"
+    "1439": "/roman-j100117p022656-double-transient#followup-jwst-cosmosweb-rubin-audit",
+    "1440": "/vultur-eb-catalogue-purity"
   },
   "verifications": {
     "jws059": [

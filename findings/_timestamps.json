@@ -1820,6 +1820,10 @@
       "at": "2026-12-13T21:51:47Z",
       "sha": "1d6241e"
     },
+    "jwst-capers-cosmos-8201-brown-dwarf": {
+      "at": "2026-12-14T11:45:52Z",
+      "sha": "6eda778"
+    },
     "jwst-cosmos-web-47-moving-object": {
       "at": "2026-12-11T10:20:53Z",
       "sha": "bcb9cb0"
@@ -7094,7 +7098,8 @@
     "1491": "/euclid-dr1-four-strong-lens-candidates",
     "1492": "/euclid-dr1-three-subarcsecond-quasar-pairs",
     "1493": "/euclid-dr1-six-compact-reddened-agn",
-    "1494": "/euclid-dr1-four-ring-and-shell-galaxies"
+    "1494": "/euclid-dr1-four-ring-and-shell-galaxies",
+    "1496": "/jwst-capers-cosmos-8201-brown-dwarf"
   },
   "verifications": {
     "jws059": [

@@ -5610,6 +5610,10 @@
       "at": "2026-12-13T06:42:52Z",
       "sha": "118c4a1"
     },
+    "ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/gaia-dr4-chromaticity-and-uv-audit": {
+      "at": "2026-12-14T18:53:21Z",
+      "sha": "953c505"
+    },
     "vultur-tess-candidates/second-transit-search": {
       "at": "2026-12-10T00:01:27Z",
       "sha": "b178844"
@@ -6038,6 +6042,12 @@
     ],
     "tyc-5808-328-1-gaia-dr4-865nm-transient/pair-selection-audit": [
       "findings/followups/tyc-5808-328-1-gaia-dr4-865nm-transient/assets/pair-selection-audit/pairs.webp"
+    ],
+    "ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/gaia-dr4-chromaticity-and-uv-audit": [
+      "findings/followups/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/assets/gaia-dr4-chromaticity-and-uv-audit/fig1_residuals_vs_color.webp",
+      "findings/followups/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/assets/gaia-dr4-chromaticity-and-uv-audit/fig2_period_mass_color_shift.webp",
+      "findings/followups/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/assets/gaia-dr4-chromaticity-and-uv-audit/fig3_orbit_rv_rave_prediction.webp",
+      "findings/followups/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/assets/gaia-dr4-chromaticity-and-uv-audit/fig4_multimessenger_alternatives.webp"
     ],
     "vultur-tess-candidates/second-transit-search": [
       "findings/followups/vultur-tess-candidates/assets/second-transit-search/ev_438342844.png",
@@ -7335,7 +7345,8 @@
     "1567": "/bd-11-557",
     "1568": "/mm-sip-crn-gaia-dr4-5-orbits",
     "1573": "/eso-espresso-harps-40star-laser-limits#followup-barycentric-lock-and-orbital-doppler-scope",
-    "1577": "/gaia-dr3-430807592283603456-dipper"
+    "1577": "/gaia-dr3-430807592283603456-dipper",
+    "1578": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole#followup-gaia-dr4-chromaticity-and-uv-audit"
   },
   "verifications": {
     "jws059": [

@@ -3668,6 +3668,10 @@
       "at": "2026-12-13T16:31:15Z",
       "sha": "348afed"
     },
+    "vlass-j1828-4043-radio-synchrotron-transient": {
+      "at": "2026-12-14T08:35:21Z",
+      "sha": "b3efb4d"
+    },
     "vrg52a": {
       "at": "2026-12-09T21:59:25Z",
       "sha": "b7c6ac5"
@@ -6966,7 +6970,8 @@
     "1440": "/vultur-eb-catalogue-purity",
     "1441": "/roman-lmc-three-visits",
     "1443": "/roman-j100117p022656-double-transient",
-    "1444": "/first-j0911-5158-vanished-dwarf-galaxy-radio"
+    "1444": "/first-j0911-5158-vanished-dwarf-galaxy-radio",
+    "1445": "/vlass-j1828-4043-radio-synchrotron-transient"
   },
   "verifications": {
     "jws059": [

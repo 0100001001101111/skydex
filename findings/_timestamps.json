@@ -884,6 +884,10 @@
       "at": "2026-12-13T22:17:51Z",
       "sha": "2759c54"
     },
+    "gaia-dr3-430807592283603456-dipper": {
+      "at": "2026-12-14T18:46:44Z",
+      "sha": "873efe3"
+    },
     "gaia-dr3-long-period-orbit-eclipses": {
       "at": "2026-12-11T19:13:35Z",
       "sha": "793e4f5"
@@ -7330,7 +7334,8 @@
     "1565": "/ckb0801",
     "1567": "/bd-11-557",
     "1568": "/mm-sip-crn-gaia-dr4-5-orbits",
-    "1573": "/eso-espresso-harps-40star-laser-limits#followup-barycentric-lock-and-orbital-doppler-scope"
+    "1573": "/eso-espresso-harps-40star-laser-limits#followup-barycentric-lock-and-orbital-doppler-scope",
+    "1577": "/gaia-dr3-430807592283603456-dipper"
   },
   "verifications": {
     "jws059": [

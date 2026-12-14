@@ -2060,6 +2060,10 @@
       "at": "2026-12-14T10:08:51Z",
       "sha": "8ea034b"
     },
+    "orthogon-w10b-jwst-halo-ultracool-dwarfs-ext": {
+      "at": "2026-12-14T10:12:01Z",
+      "sha": "7cc8ad1"
+    },
     "orthogon-w12a-gaia-dr4-highgof-wd-dark-companions": {
       "at": "2026-12-14T10:10:03Z",
       "sha": "34452fa"
@@ -7033,7 +7037,8 @@
     "1463": "/orthogon-w6a-gaia-dr4-asb1-dark-remnants",
     "1464": "/orthogon-w10a-bps-cs-29505-0015-db-wd-dark-companion",
     "1465": "/orthogon-w12a-gaia-dr4-highgof-wd-dark-companions",
-    "1466": "/orthogon-w9b-jwst-halo-ultracool-dwarfs"
+    "1466": "/orthogon-w9b-jwst-halo-ultracool-dwarfs",
+    "1467": "/orthogon-w10b-jwst-halo-ultracool-dwarfs-ext"
   },
   "verifications": {
     "jws059": [

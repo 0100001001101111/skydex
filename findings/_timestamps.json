@@ -1836,6 +1836,10 @@
       "at": "2026-12-13T16:28:35Z",
       "sha": "b46da1a"
     },
+    "kic-7879399-eclipse-timing": {
+      "at": "2026-12-14T07:13:15Z",
+      "sha": "23b13cf"
+    },
     "koi-190-retrograde-third-star": {
       "at": "2026-12-10T14:51:15Z",
       "sha": "4ce5cce"
@@ -6905,7 +6909,8 @@
     "1430": "/gaia-dr4-runaway-bow-shocks",
     "1431": "/elg-53-j200547",
     "1432": "/gaia-dr4-runaway-bow-shocks",
-    "1433": "/gaia-dr3-long-period-orbit-eclipses#followup-priori-tess-three-systems"
+    "1433": "/gaia-dr3-long-period-orbit-eclipses#followup-priori-tess-three-systems",
+    "1434": "/kic-7879399-eclipse-timing"
   },
   "verifications": {
     "jws059": [

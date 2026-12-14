@@ -3788,6 +3788,10 @@
       "at": "2026-12-12T15:33:14Z",
       "sha": "d55abd5"
     },
+    "two-short-period-compact-binary-candidates": {
+      "at": "2026-12-14T22:46:15Z",
+      "sha": "593e1f4"
+    },
     "tyc-1477-344-1": {
       "at": "2026-12-09T19:15:46Z",
       "sha": "a89d020"
@@ -7452,7 +7456,8 @@
     "1608": "/ckb0801",
     "1611": "/astral-1",
     "1613": "/allsky-3-erosita-dark-tdes-gaia-dr4#followup-spherex-host-spectra",
-    "1614": "/ztf-three-ellipsoidal-compact-binaries"
+    "1614": "/ztf-three-ellipsoidal-compact-binaries",
+    "1615": "/two-short-period-compact-binary-candidates"
   },
   "verifications": {
     "jws059": [

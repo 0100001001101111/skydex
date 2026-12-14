@@ -1964,6 +1964,10 @@
       "at": "2026-12-10T18:47:33Z",
       "sha": "96eac58"
     },
+    "lofar-dr3-j0902-4534-orc": {
+      "at": "2026-12-14T14:48:21Z",
+      "sha": "f3d5f0e"
+    },
     "lp-768-113-b": {
       "at": "2026-12-11T18:37:12Z",
       "sha": "3159394"
@@ -7154,7 +7158,8 @@
     "1516": "/2026-ee138",
     "1517": "/ckb0801",
     "1518": "/roman-ecliptic-stare-rotation",
-    "1519": "/vultur-sb1-eclipsing-candidates"
+    "1519": "/vultur-sb1-eclipsing-candidates",
+    "1532": "/lofar-dr3-j0902-4534-orc"
   },
   "verifications": {
     "jws059": [

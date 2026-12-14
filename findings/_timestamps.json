@@ -4138,6 +4138,10 @@
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
     },
+    "gaia-dr3-long-period-orbit-eclipses/priori-tess-three-systems": {
+      "at": "2026-12-14T05:11:20Z",
+      "sha": "30505ae"
+    },
     "gaia-dr4-16762089125252736/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -6900,7 +6904,8 @@
     "1429": "/gaia-dr4-2946774484806929280-eclipsing-cv-candidates",
     "1430": "/gaia-dr4-runaway-bow-shocks",
     "1431": "/elg-53-j200547",
-    "1432": "/gaia-dr4-runaway-bow-shocks"
+    "1432": "/gaia-dr4-runaway-bow-shocks",
+    "1433": "/gaia-dr3-long-period-orbit-eclipses#followup-priori-tess-three-systems"
   },
   "verifications": {
     "jws059": [

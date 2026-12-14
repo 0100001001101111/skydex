@@ -1992,6 +1992,10 @@
       "at": "2026-12-11T03:54:25Z",
       "sha": "c6304d8"
     },
+    "m31-phast-c0270-c0720": {
+      "at": "2026-12-14T15:42:08Z",
+      "sha": "01c856f"
+    },
     "m62-vla1-partner-star-first-velocities": {
       "at": "2026-12-11T20:52:04Z",
       "sha": "db7cd44"
@@ -2767,6 +2771,10 @@
     "roman-j100000-023101-fast-white-dwarf-candidate": {
       "at": "2026-12-11T23:03:56Z",
       "sha": "a99ead5"
+    },
+    "roman-j100021p023004-transient": {
+      "at": "2026-12-14T15:42:11Z",
+      "sha": "c79b5a3"
     },
     "roman-j100038p020701-transient": {
       "at": "2026-12-12T19:43:53Z",
@@ -6879,6 +6887,7 @@
     "1035": "/tyc-5808-328-1-gaia-dr4-865nm-transient#followup-detector-scatter-and-population-controls",
     "1040": "/macs0416-system6",
     "1042": "/roman-j100117p022656-double-transient",
+    "1043": "/roman-j100021p023004-transient",
     "1044": "/roman-j034145-472204-sn#followup-psf-photometry-prism-and-sn-modeling",
     "1045": "/sky-001",
     "1050": "/tyc-5808-328-1-gaia-dr4-865nm-transient#followup-independent-check-significance",
@@ -6978,6 +6987,7 @@
     "1208": "/tess-prior-candidate-statistical-validations-2026",
     "1212": "/elg-52-bhoi085-072",
     "1213": "/boscon-wd01",
+    "1214": "/m31-phast-c0270-c0720",
     "1216": "/gaia-dr4-six-eccentric-heartbeat-binaries",
     "1217": "/gaia-dr4-false-brown-dwarfs-around-white-dwarfs",
     "1218": "/gaia-dr4-three-eccentric-underluminous-binaries",
@@ -6988,6 +6998,7 @@
     "1224": "/gaia-dr4-j0839-4758-hypervelocity-star",
     "1226": "/gaia-dr4-three-halo-hypervelocity-candidates",
     "1229": "/elg-36-j060230",
+    "1232": "/euclid-dr1-j0413-2914-optical-ring",
     "1233": "/gaia-bhoi-123-one-year-orbit",
     "1234": "/gaia-bhoi-027-invalid-velocities",
     "1236": "/gaia-bhoi-075-hidden-eclipsing-binary",
@@ -7152,7 +7163,9 @@
     "1498": "/jwst-two-high-ionization-uv-emitters",
     "1499": "/jwst-jades-gdn-26089-projected-pair",
     "1501": "/tess-prior-candidate-statistical-validations-2026",
+    "1503": "/euclid-dr1-four-ring-and-shell-galaxies",
     "1504": "/desi-j1054-damped-lyman-alpha-quasar",
+    "1505": "/desi-three-redrock-missed-bal-quasars",
     "1506": "/gaia-dr4-false-brown-dwarfs-around-white-dwarfs",
     "1507": "/j0222-6826-twelve-year-birth-and-fade",
     "1508": "/roman-1085-vega-wide-companions-null",

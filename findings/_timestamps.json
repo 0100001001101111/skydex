@@ -4214,6 +4214,10 @@
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
     },
+    "decam-ai-tno-list-audit-510/c321-c227-independent-nsc-links": {
+      "at": "2026-12-14T17:06:04Z",
+      "sha": "47b22ac"
+    },
     "decam-etno-psdn01/archive-precovery-audit": {
       "at": "2026-12-11T04:29:53Z",
       "sha": "e6fda6f"
@@ -7291,7 +7295,8 @@
     "1557": "/nscn-v3-0182-0191-0196",
     "1558": "/nscn-v3x-0065",
     "1559": "/hd-111406-long-period-binary",
-    "1561": "/decam-n1-nr22#followup-nscn-v3x-0043-independent"
+    "1561": "/decam-n1-nr22#followup-nscn-v3x-0043-independent",
+    "1562": "/decam-ai-tno-list-audit-510#followup-c321-c227-independent-nsc-links"
   },
   "verifications": {
     "jws059": [

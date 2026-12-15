@@ -2456,6 +2456,10 @@
       "at": "2026-12-15T00:32:34Z",
       "sha": "d098fa4"
     },
+    "ngc1567-se-brightness-break": {
+      "at": "2026-12-15T23:23:32Z",
+      "sha": "3a11407"
+    },
     "ngc300-c5-fading-source": {
       "at": "2026-12-12T20:57:25Z",
       "sha": "72880b6"
@@ -8628,7 +8632,8 @@
     "1795": "/gaia-bh16-most-eccentric-black-hole-orbit-records-birth",
     "1796": "/sn-2019bao-late-radio-brightening",
     "1797": "/vlass-late-time-tde-and-supernova-rebrightenings#followup-askap-independent-sn2015bi",
-    "1798": "/gaia-bh5-metal-poor-label-wrong-distance"
+    "1798": "/gaia-bh5-metal-poor-label-wrong-distance",
+    "1799": "/ngc1567-se-brightness-break"
   },
   "verifications": {
     "jws059": [

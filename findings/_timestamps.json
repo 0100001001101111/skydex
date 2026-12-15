@@ -92,6 +92,10 @@
       "at": "2026-12-11T13:42:01Z",
       "sha": "9970c94"
     },
+    "2025-ow342-4opp-recovery": {
+      "at": "2026-12-15T20:16:10Z",
+      "sha": "b2bcd2f"
+    },
     "2025-xn6-earth-quasi-satellite": {
       "at": "2026-12-15T01:08:17Z",
       "sha": "9d1b378"
@@ -8512,7 +8516,8 @@
     "1777": "/jwst-ember-cosmos-830404",
     "1778": "/elg-61-j175939",
     "1779": "/euclid-dr1-mage-j1211-6939",
-    "1780": "/orthogon-ch26-hst-jwst-halo-discoveries"
+    "1780": "/orthogon-ch26-hst-jwst-halo-discoveries",
+    "1781": "/2025-ow342-4opp-recovery"
   },
   "verifications": {
     "jws059": [

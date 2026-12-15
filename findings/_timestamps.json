@@ -2156,6 +2156,10 @@
       "at": "2026-12-12T02:39:01Z",
       "sha": "a399807"
     },
+    "ngc-6326-hen-2-161-period-corrections": {
+      "at": "2026-12-15T00:32:34Z",
+      "sha": "d098fa4"
+    },
     "ngc300-c5-fading-source": {
       "at": "2026-12-12T20:57:25Z",
       "sha": "72880b6"
@@ -7561,7 +7565,8 @@
     "1637": "/elg-53-j200547#followup-epoch-rvs-and-systemic-recoil",
     "1638": "/subaru-decam-43-h476281#followup-decam-cfht-without-subaru",
     "1639": "/elg-53-j200547#followup-hidden-k-dwarf-recovery",
-    "1641": "/gaia-dr4-ztf-pn-binary-central-stars"
+    "1641": "/gaia-dr4-ztf-pn-binary-central-stars",
+    "1642": "/ngc-6326-hen-2-161-period-corrections"
   },
   "verifications": {
     "jws059": [

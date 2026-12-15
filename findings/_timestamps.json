@@ -5058,6 +5058,10 @@
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
     },
+    "gaia-dr4-5369309453349923456/starhorse-xp-tess-nested-audit": {
+      "at": "2026-12-15T15:07:52Z",
+      "sha": "4df8931"
+    },
     "gaia-dr4-5371240367570089728-southern-eclipsing-wd-binaries/tess-cycle-count": {
       "at": "2026-12-13T21:08:02Z",
       "sha": "363157a"
@@ -6467,6 +6471,9 @@
     ],
     "gaia-dr4-5266565932888683904/j2239-calcium": [
       "findings/followups/gaia-dr4-5266565932888683904/assets/j2239-calcium/ca_lines.png"
+    ],
+    "gaia-dr4-5369309453349923456/starhorse-xp-tess-nested-audit": [
+      "findings/followups/gaia-dr4-5369309453349923456/assets/starhorse-xp-tess-nested-audit/audit_figure.webp"
     ],
     "gaia-dr4-5371240367570089728-southern-eclipsing-wd-binaries/tess-cycle-count": [
       "findings/followups/gaia-dr4-5371240367570089728-southern-eclipsing-wd-binaries/assets/tess-cycle-count/580593.jpg",
@@ -8220,7 +8227,8 @@
     "1739": "/gaia-dr4-1334427239149680128",
     "1740": "/gaia-dr4-277802646532785920",
     "1741": "/gaia-dr4-6108504974611129088",
-    "1742": "/gaia-dr4-2147472313583736704"
+    "1742": "/gaia-dr4-2147472313583736704",
+    "1744": "/gaia-dr4-5369309453349923456#followup-starhorse-xp-tess-nested-audit"
   },
   "verifications": {
     "jws059": [

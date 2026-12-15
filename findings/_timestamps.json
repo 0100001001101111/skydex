@@ -2304,6 +2304,10 @@
       "at": "2026-12-11T04:15:42Z",
       "sha": "a267bd3"
     },
+    "pm-1-23-orbital-period-decrease": {
+      "at": "2026-12-15T01:50:51Z",
+      "sha": "c2c4a03"
+    },
     "psr-j1904-0708-black-widow-counterpart": {
       "at": "2026-12-13T10:46:20Z",
       "sha": "682431b"
@@ -7601,7 +7605,8 @@
     "1645": "/elg-52-bhoi085-072#followup-conjunction-vim-and-archival-pulsation",
     "1646": "/2025-xn6-earth-quasi-satellite",
     "1647": "/gaia-dr4-ztf-pn-binary-central-stars#followup-tess-test-longer-periods-and-ztf-unconfirmed",
-    "1648": "/gaia-dr4-supp-3541072618542895232#followup-three-epoch-orbits-and-flux-limits"
+    "1648": "/gaia-dr4-supp-3541072618542895232#followup-three-epoch-orbits-and-flux-limits",
+    "1649": "/pm-1-23-orbital-period-decrease"
   },
   "verifications": {
     "jws059": [

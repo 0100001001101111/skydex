@@ -3492,6 +3492,10 @@
       "at": "2026-12-15T08:34:55Z",
       "sha": "11657df"
     },
+    "rsg-m33-lmc-great-dimmings-2026": {
+      "at": "2026-12-15T14:53:11Z",
+      "sha": "a011ae6"
+    },
     "rubin-alerce-cap25a": {
       "at": "2026-12-11T01:27:20Z",
       "sha": "a2ec6ab"
@@ -8170,7 +8174,8 @@
     "1730": "/gaia-dr4-728670102601913728#followup-phase-drift-ir-and-twin-search",
     "1731": "/cross-dataset-self-lensing-bh-null",
     "1732": "/jwst-venus-a1689-arc41a-t1t2",
-    "1733": "/gaia-dr4-two-bright-ellipsoidal-ns-candidates"
+    "1733": "/gaia-dr4-two-bright-ellipsoidal-ns-candidates",
+    "1734": "/rsg-m33-lmc-great-dimmings-2026"
   },
   "verifications": {
     "jws059": [

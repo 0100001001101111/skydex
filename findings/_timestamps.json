@@ -748,6 +748,10 @@
       "at": "2026-12-15T08:33:32Z",
       "sha": "b4604d1"
     },
+    "euclid-dr1-four-dspl-nisp-redshifts": {
+      "at": "2026-12-15T08:34:55Z",
+      "sha": "11657df"
+    },
     "euclid-dr1-four-ring-and-shell-galaxies": {
       "at": "2026-12-14T11:45:20Z",
       "sha": "3df7040"
@@ -803,6 +807,10 @@
     "euclid-dr1-lens-candidates": {
       "at": "2026-12-09T09:20:49Z",
       "sha": "0280609"
+    },
+    "euclid-dr1-m81-three-resolved-dwarfs": {
+      "at": "2026-12-15T08:34:55Z",
+      "sha": "11657df"
     },
     "euclid-dr1-qso-covar-crn-3-lensed-quasars": {
       "at": "2026-12-14T19:34:48Z",
@@ -1348,6 +1356,10 @@
       "at": "2026-12-11T19:02:04Z",
       "sha": "ea513dd"
     },
+    "gaia-dr4-bright-zp-shoes-cepheid-h0": {
+      "at": "2026-12-15T08:34:55Z",
+      "sha": "11657df"
+    },
     "gaia-dr4-class3-dark-companions": {
       "at": "2026-12-11T03:56:28Z",
       "sha": "dfbab63"
@@ -1887,6 +1899,10 @@
     "hg-7-155-no-close-stellar-companion": {
       "at": "2026-12-12T01:03:31Z",
       "sha": "3b52369"
+    },
+    "hi-dark-apertif-fashi-wallaby-census": {
+      "at": "2026-12-15T08:34:55Z",
+      "sha": "11657df"
     },
     "hip-16212-septuple": {
       "at": "2026-12-13T02:12:31Z",
@@ -3364,6 +3380,10 @@
       "at": "2026-12-12T21:13:58Z",
       "sha": "2578ec5"
     },
+    "rsg-five-galaxy-episodic-dimmings": {
+      "at": "2026-12-15T08:34:55Z",
+      "sha": "11657df"
+    },
     "rubin-alerce-cap25a": {
       "at": "2026-12-11T01:27:20Z",
       "sha": "a2ec6ab"
@@ -3403,6 +3423,10 @@
     "sdss-j123646-434917-white-dwarf-dimmed-15pct": {
       "at": "2026-12-11T21:15:20Z",
       "sha": "9590e41"
+    },
+    "sdss-j131232-einstein-spiral": {
+      "at": "2026-12-15T08:34:55Z",
+      "sha": "11657df"
     },
     "sdss-j152808-213846": {
       "at": "2026-12-10T18:16:11Z",
@@ -7970,6 +7994,7 @@
     "1690": "/ztf-j211151-cyg-rift-variable",
     "1691": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf",
     "1692": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-tess-confirms-16-more-outside-ztf",
+    "1693": "/euclid-dr1-four-dspl-nisp-redshifts",
     "1694": "/bps-cs-22959-0126-and-ree-ap-r2-survey",
     "1695": "/euclid-dr1-five-lsb-udg-candidates"
   },

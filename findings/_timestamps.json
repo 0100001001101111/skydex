@@ -4584,6 +4584,10 @@
       "at": "2026-12-14T21:52:56Z",
       "sha": "8ba6a65"
     },
+    "ztf-j194244-cyg-3h-variable": {
+      "at": "2026-12-15T21:44:04Z",
+      "sha": "bb18b84"
+    },
     "ztf-j211151-cyg-rift-variable": {
       "at": "2026-12-13T05:22:33Z",
       "sha": "6a08746"
@@ -8536,7 +8540,8 @@
     "1782": "/gaia-dr4-two-bright-ellipsoidal-ns-candidates#followup-rvs-astrometry-and-uv-audit",
     "1783": "/ckb0801",
     "1784": "/rubin-euclid-edfs-five-nuclear-transients",
-    "1785": "/tic-29261958-two-detached-eclipsing-binaries"
+    "1785": "/tic-29261958-two-detached-eclipsing-binaries",
+    "1786": "/ztf-j194244-cyg-3h-variable"
   },
   "verifications": {
     "jws059": [

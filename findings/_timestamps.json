@@ -176,6 +176,10 @@
       "at": "2026-12-12T06:59:30Z",
       "sha": "32ed887"
     },
+    "accreted-halo-exoplanet-census-2026": {
+      "at": "2026-12-15T14:56:41Z",
+      "sha": "266c38e"
+    },
     "agu-maxi-daily-timing": {
       "at": "2026-12-12T05:21:21Z",
       "sha": "64e85cc"
@@ -8180,7 +8184,8 @@
     "1732": "/jwst-venus-a1689-arc41a-t1t2",
     "1733": "/gaia-dr4-two-bright-ellipsoidal-ns-candidates",
     "1734": "/rsg-m33-lmc-great-dimmings-2026",
-    "1735": "/euclid-dr1-j0232-3529-dspl"
+    "1735": "/euclid-dr1-j0232-3529-dspl",
+    "1736": "/accreted-halo-exoplanet-census-2026"
   },
   "verifications": {
     "jws059": [

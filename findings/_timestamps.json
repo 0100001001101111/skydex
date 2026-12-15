@@ -2156,6 +2156,10 @@
       "at": "2026-12-15T08:35:23Z",
       "sha": "5ba33f7"
     },
+    "jwst-beacon-lrd-census": {
+      "at": "2026-12-15T17:43:35Z",
+      "sha": "2ab4f1f"
+    },
     "jwst-capers-cosmos-8201-brown-dwarf": {
       "at": "2026-12-14T11:45:52Z",
       "sha": "6eda778"
@@ -8406,7 +8410,8 @@
     "1758": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-tess-pixel-centroid-and-85d-wd-binary",
     "1759": "/elg-59-j221208#followup-galpy-traceback-and-origin-odds",
     "1760": "/elg-60-j041232#followup-galpy-traceback-and-origin-odds",
-    "1761": "/southern-cvz-high-eccentricity-detached-ebs#followup-corrected-t0-timing-and-eccentricity"
+    "1761": "/southern-cvz-high-eccentricity-detached-ebs#followup-corrected-t0-timing-and-eccentricity",
+    "1762": "/jwst-beacon-lrd-census"
   },
   "verifications": {
     "jws059": [

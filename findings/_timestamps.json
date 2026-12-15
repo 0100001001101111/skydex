@@ -4414,6 +4414,10 @@
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
     },
+    "elg-51-j011532/epoch-node-test-and-wide-orbit": {
+      "at": "2026-12-15T00:34:45Z",
+      "sha": "b1d4b1e"
+    },
     "elg-53-j200547/epoch-rvs-and-systemic-recoil": {
       "at": "2026-12-15T00:15:39Z",
       "sha": "2e91352"
@@ -5868,6 +5872,9 @@
     ],
     "elg-5-j120432/dyson-atlas-wise-photometry": [
       "findings/followups/elg-5-j120432/assets/dyson-atlas-wise-photometry/residuals.png"
+    ],
+    "elg-51-j011532/epoch-node-test-and-wide-orbit": [
+      "findings/followups/elg-51-j011532/assets/epoch-node-test-and-wide-orbit/nodes.png"
     ],
     "elg-53-j200547/epoch-rvs-and-systemic-recoil": [
       "findings/followups/elg-53-j200547/assets/epoch-rvs-and-systemic-recoil/spectra.png"
@@ -7566,7 +7573,8 @@
     "1638": "/subaru-decam-43-h476281#followup-decam-cfht-without-subaru",
     "1639": "/elg-53-j200547#followup-hidden-k-dwarf-recovery",
     "1641": "/gaia-dr4-ztf-pn-binary-central-stars",
-    "1642": "/ngc-6326-hen-2-161-period-corrections"
+    "1642": "/ngc-6326-hen-2-161-period-corrections",
+    "1643": "/elg-51-j011532#followup-epoch-node-test-and-wide-orbit"
   },
   "verifications": {
     "jws059": [

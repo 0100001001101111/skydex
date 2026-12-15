@@ -4666,6 +4666,10 @@
       "at": "2026-12-10T00:06:35Z",
       "sha": "bd4a869"
     },
+    "bps-cs-22959-0126-and-ree-ap-r2-survey/tess-pixel-centroid-and-85d-wd-binary": {
+      "at": "2026-12-15T17:24:01Z",
+      "sha": "5ab96c7"
+    },
     "cd40-5690-hermes-orbit/mathur-2026-audit": {
       "at": "2026-12-12T04:23:34Z",
       "sha": "e8654d2"
@@ -4926,6 +4930,10 @@
       "at": "2026-12-15T05:55:05Z",
       "sha": "2064c57"
     },
+    "euclid-dr1-four-dspl-nisp-redshifts/dither-redteam-audit-silver9-only": {
+      "at": "2026-12-15T17:24:01Z",
+      "sha": "5ab96c7"
+    },
     "euclid-dr1-j1020-6928-radio-dual-qso/vlass-sir-gate6-self-audit": {
       "at": "2026-12-12T23:20:16Z",
       "sha": "7c63faa"
@@ -4937,6 +4945,10 @@
     "euclid-dr1-lens-candidates/star-contamination-check": {
       "at": "2026-12-11T02:52:13Z",
       "sha": "af5ed95"
+    },
+    "euclid-dr1-m81-three-resolved-dwarfs/morphology-trgb-cirrus-redteam-pass": {
+      "at": "2026-12-15T17:24:01Z",
+      "sha": "5ab96c7"
     },
     "fashi-zoa-465-galaxies/unqueried-catalogue-crossmatch": {
       "at": "2026-12-10T02:02:15Z",
@@ -5198,6 +5210,14 @@
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
     },
+    "gaia-dr4-accreted-halo-planet-audit/exofop-live-status-and-rvoi00044-tess": {
+      "at": "2026-12-15T17:24:01Z",
+      "sha": "5ab96c7"
+    },
+    "gaia-dr4-apogee-nsc-and-cluster-ejecta/galactic-bar-and-cn-age-redteam-audit": {
+      "at": "2026-12-15T17:24:01Z",
+      "sha": "5ab96c7"
+    },
     "gaia-dr4-astrometric-eclipses/earlier-listing-long-period-search": {
       "at": "2026-12-11T19:14:34Z",
       "sha": "4cdc3b5"
@@ -5217,6 +5237,10 @@
     "gaia-dr4-bh-5256805503783961472/gaia-dr4-5256805503783961472-mass-rv-sensitivity": {
       "at": "2026-12-12T21:33:09Z",
       "sha": "2dc3790"
+    },
+    "gaia-dr4-bright-zp-shoes-cepheid-h0/wide-binary-6sigma-zp-reframe": {
+      "at": "2026-12-15T17:24:01Z",
+      "sha": "5ab96c7"
     },
     "gaia-dr4-class3-dark-companions/dr4-dark-companion-scorecard-1544909842430404480": {
       "at": "2026-12-11T22:47:18Z",
@@ -5349,6 +5373,10 @@
     "gaia-dr4-extragalactic-lp-730-23/hunt-audit": {
       "at": "2026-12-15T07:10:27Z",
       "sha": "4f6aad3"
+    },
+    "gaia-dr4-fifteen-exoplanet-astrometric-orbits/rv-imaging-and-fov-redteam-audit": {
+      "at": "2026-12-15T17:24:01Z",
+      "sha": "5ab96c7"
     },
     "gaia-dr4-hr-6266/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
@@ -5754,6 +5782,10 @@
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
     },
+    "hi-dark-apertif-fashi-wallaby-census/radio-agn-and-isolation-redteam-audit": {
+      "at": "2026-12-15T17:24:01Z",
+      "sha": "5ab96c7"
+    },
     "hip-16212-septuple/sb2-a-and-astrometry-audit": {
       "at": "2026-12-13T03:46:48Z",
       "sha": "649c4eb"
@@ -6070,6 +6102,10 @@
       "at": "2026-12-12T15:05:24Z",
       "sha": "868e742"
     },
+    "roman-wfi-four-strong-lenses/sersic-5band-and-euclid-redteam-audit": {
+      "at": "2026-12-15T17:24:01Z",
+      "sha": "5ab96c7"
+    },
     "roman-wfi-lens-candidates-hendrik/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
@@ -6082,6 +6118,10 @@
       "at": "2026-12-12T21:03:53Z",
       "sha": "c46c6e1"
     },
+    "rsg-five-galaxy-episodic-dimmings/rsg-luminosity-and-periodicity-audit": {
+      "at": "2026-12-15T17:24:01Z",
+      "sha": "5ab96c7"
+    },
     "rubin-dp2-four-large-tnos/gout-jwu001": {
       "at": "2026-12-12T13:21:21Z",
       "sha": "3a1770d"
@@ -6093,6 +6133,10 @@
     "sdss-j111505-204845-grg/catalogue-and-ne-peak-check": {
       "at": "2026-12-10T01:22:10Z",
       "sha": "a09995a"
+    },
+    "sdss-j131232-einstein-spiral/dust-dipole-hsc-and-desi-audit": {
+      "at": "2026-12-15T17:24:01Z",
+      "sha": "5ab96c7"
     },
     "spherex-cold-dwarf-candidates/novelty-audit": {
       "at": "2026-12-10T02:17:34Z",
@@ -6803,6 +6847,9 @@
     ],
     "sdss-j023012-quintuple/sdss-j023012-quintuple-binding-and-reflex": [
       "findings/followups/sdss-j023012-quintuple/assets/sdss-j023012-quintuple-binding-and-reflex/figure.webp"
+    ],
+    "sdss-j131232-einstein-spiral/dust-dipole-hsc-and-desi-audit": [
+      "findings/followups/sdss-j131232-einstein-spiral/assets/dust-dipole-hsc-and-desi-audit/figure.webp"
     ],
     "spherex-wd-j180159-draco-debris-disk/euclid-dr1-and-neowise-pm-lock": [
       "findings/followups/spherex-wd-j180159-draco-debris-disk/assets/euclid-dr1-and-neowise-pm-lock/euclid_neowise_triple_lock.webp"
@@ -8306,7 +8353,8 @@
     "1754": "/elg-54-wdj095721#followup-triplet-covariance-and-profile",
     "1755": "/elg-58-j125828#followup-midpoint-orbit-and-compact-pair",
     "1756": "/elg-59-j221208#followup-plate-motion-and-disk-crossing",
-    "1757": "/elg-60-j041232#followup-inbound-orbit-and-distance-audit"
+    "1757": "/elg-60-j041232#followup-inbound-orbit-and-distance-audit",
+    "1758": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-tess-pixel-centroid-and-85d-wd-binary"
   },
   "verifications": {
     "jws059": [

@@ -4216,6 +4216,10 @@
       "at": "2026-12-14T22:46:15Z",
       "sha": "593e1f4"
     },
+    "tyc-1179-1576-1-neutron-star-candidate": {
+      "at": "2026-12-15T22:47:58Z",
+      "sha": "4245f6d"
+    },
     "tyc-1477-344-1": {
       "at": "2026-12-09T19:15:46Z",
       "sha": "a89d020"
@@ -8598,7 +8602,8 @@
     "1788": "/lofar-dr3-j0902-4534-orc#followup-live-lotss-flux-morphology-audit",
     "1789": "/elg-37-j141034#followup-epoch-refit-and-covariance-correction",
     "1791": "/jwst-miri-10planet-industrial-pollution-limits",
-    "1792": "/elg-61-j175939#followup-luminous-lens-and-imaging-geometry"
+    "1792": "/elg-61-j175939#followup-luminous-lens-and-imaging-geometry",
+    "1793": "/tyc-1179-1576-1-neutron-star-candidate"
   },
   "verifications": {
     "jws059": [

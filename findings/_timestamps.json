@@ -5074,6 +5074,10 @@
       "at": "2026-12-11T21:52:48Z",
       "sha": "aa5d9ee"
     },
+    "gaia-dr4-supp-3541072618542895232/three-epoch-orbits-and-flux-limits": {
+      "at": "2026-12-15T01:23:25Z",
+      "sha": "b1fd41a"
+    },
     "gaia-dr4-three-eclipsing-nss-systems/earlier-listing-ucac4-406-141482": {
       "at": "2026-12-11T19:16:35Z",
       "sha": "470ed93"
@@ -5985,6 +5989,9 @@
     ],
     "gaia-dr4-rotating-wd-8065408/tess-ztf-clock": [
       "findings/followups/gaia-dr4-rotating-wd-8065408/assets/tess-ztf-clock/wd-maps.png"
+    ],
+    "gaia-dr4-supp-3541072618542895232/three-epoch-orbits-and-flux-limits": [
+      "findings/followups/gaia-dr4-supp-3541072618542895232/assets/three-epoch-orbits-and-flux-limits/orbits.webp"
     ],
     "gaia-dr4-wide-triple-coherence/independent-reproduction-and-code-rerun": [
       "findings/followups/gaia-dr4-wide-triple-coherence/assets/independent-reproduction-and-code-rerun/corotation_audit.webp"
@@ -7593,7 +7600,8 @@
     "1644": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole",
     "1645": "/elg-52-bhoi085-072#followup-conjunction-vim-and-archival-pulsation",
     "1646": "/2025-xn6-earth-quasi-satellite",
-    "1647": "/gaia-dr4-ztf-pn-binary-central-stars#followup-tess-test-longer-periods-and-ztf-unconfirmed"
+    "1647": "/gaia-dr4-ztf-pn-binary-central-stars#followup-tess-test-longer-periods-and-ztf-unconfirmed",
+    "1648": "/gaia-dr4-supp-3541072618542895232#followup-three-epoch-orbits-and-flux-limits"
   },
   "verifications": {
     "jws059": [

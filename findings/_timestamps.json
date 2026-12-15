@@ -4104,6 +4104,10 @@
       "at": "2026-12-12T00:39:57Z",
       "sha": "923c164"
     },
+    "tic-92016178-eclipses": {
+      "at": "2026-12-15T18:52:10Z",
+      "sha": "5268fd8"
+    },
     "tic-93546001-eclipse-source": {
       "at": "2026-12-14T19:02:57Z",
       "sha": "3d92220"
@@ -8475,6 +8479,7 @@
     "1767": "/gaia-dr4-ucac4-424-054515",
     "1768": "/fl16y-chandra-counts",
     "1769": "/galah-dr4-four-przybylski-star-analogs#followup-independent-galah-retest",
+    "1771": "/tic-92016178-eclipses",
     "1772": "/gaia-dr3-long-period-orbit-eclipses#followup-tic-93025330-shallow-dips",
     "1773": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-tess-13sigma-roemer-timing-and-galex-wd"
   },

@@ -7,6 +7,7 @@ claim: "First-time 3D orbital inclinations and true dynamical masses for seven c
 claim_type: new discovery
 kind: exoplanet astrometric orbit
 moving: false
+hunt: gaia-dr4-known-exoplanet-astrometry
 
 discoverer: "Siam Siraji (@SSJ2024)"
 discovered_date: "2026-12-14"

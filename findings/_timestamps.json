@@ -3976,6 +3976,10 @@
       "at": "2026-12-11T02:07:53Z",
       "sha": "efd1532"
     },
+    "tic-29261958-two-detached-eclipsing-binaries": {
+      "at": "2026-12-15T21:36:11Z",
+      "sha": "fe1877f"
+    },
     "tic-295508622-wd-m-benchmark": {
       "at": "2026-12-14T23:34:06Z",
       "sha": "ab53227"
@@ -8531,7 +8535,8 @@
     "1781": "/2025-ow342-4opp-recovery",
     "1782": "/gaia-dr4-two-bright-ellipsoidal-ns-candidates#followup-rvs-astrometry-and-uv-audit",
     "1783": "/ckb0801",
-    "1784": "/rubin-euclid-edfs-five-nuclear-transients"
+    "1784": "/rubin-euclid-edfs-five-nuclear-transients",
+    "1785": "/tic-29261958-two-detached-eclipsing-binaries"
   },
   "verifications": {
     "jws059": [

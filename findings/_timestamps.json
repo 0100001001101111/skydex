@@ -4044,6 +4044,10 @@
       "at": "2026-12-11T07:20:10Z",
       "sha": "5a5a263"
     },
+    "vultur-kostov-eb-candidates": {
+      "at": "2026-12-15T03:17:30Z",
+      "sha": "ae8e261"
+    },
     "vultur-roman-ecliptic-census": {
       "at": "2026-12-13T09:31:43Z",
       "sha": "a814448"
@@ -7655,7 +7659,8 @@
     "1659": "/compact-triples-gaia-dr4-eclipse-timing",
     "1660": "/gaia-dr4-3128293958949443328",
     "1661": "/tic-97024806-six-detached-eclipsing-binaries",
-    "1662": "/roman-1020-j102209p192655-dropout"
+    "1662": "/roman-1020-j102209p192655-dropout",
+    "1663": "/vultur-kostov-eb-candidates"
   },
   "verifications": {
     "jws059": [

@@ -5010,6 +5010,10 @@
       "at": "2026-12-14T05:11:20Z",
       "sha": "30505ae"
     },
+    "gaia-dr3-long-period-orbit-eclipses/tic-93025330-shallow-dips": {
+      "at": "2026-12-15T18:48:20Z",
+      "sha": "329e893"
+    },
     "gaia-dr4-16762089125252736/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -8438,7 +8442,8 @@
     "1766": "/ckb0801",
     "1767": "/gaia-dr4-ucac4-424-054515",
     "1768": "/fl16y-chandra-counts",
-    "1769": "/galah-dr4-four-przybylski-star-analogs#followup-independent-galah-retest"
+    "1769": "/galah-dr4-four-przybylski-star-analogs#followup-independent-galah-retest",
+    "1772": "/gaia-dr3-long-period-orbit-eclipses#followup-tic-93025330-shallow-dips"
   },
   "verifications": {
     "jws059": [

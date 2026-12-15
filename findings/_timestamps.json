@@ -4946,6 +4946,10 @@
       "at": "2026-12-15T17:12:56Z",
       "sha": "5522464"
     },
+    "elg-61-j175939/luminous-lens-and-imaging-geometry": {
+      "at": "2026-12-15T22:46:05Z",
+      "sha": "f11dc72"
+    },
     "elg-7-j110718/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -6702,6 +6706,10 @@
     ],
     "elg-60-j041232/inbound-orbit-and-distance-audit": [
       "findings/followups/elg-60-j041232/assets/inbound-orbit-and-distance-audit/audit.webp"
+    ],
+    "elg-61-j175939/luminous-lens-and-imaging-geometry": [
+      "findings/followups/elg-61-j175939/assets/luminous-lens-and-imaging-geometry/ELG-61-AO.webp",
+      "findings/followups/elg-61-j175939/assets/luminous-lens-and-imaging-geometry/ELG-61.webp"
     ],
     "els25a/els25a-independent-check": [
       "findings/followups/els25a/assets/els25a-independent-check/phi_400kyr.webp"
@@ -8589,7 +8597,8 @@
     "1787": "/euclid-dr1-four-etg-tidal-shells",
     "1788": "/lofar-dr3-j0902-4534-orc#followup-live-lotss-flux-morphology-audit",
     "1789": "/elg-37-j141034#followup-epoch-refit-and-covariance-correction",
-    "1791": "/jwst-miri-10planet-industrial-pollution-limits"
+    "1791": "/jwst-miri-10planet-industrial-pollution-limits",
+    "1792": "/elg-61-j175939#followup-luminous-lens-and-imaging-geometry"
   },
   "verifications": {
     "jws059": [

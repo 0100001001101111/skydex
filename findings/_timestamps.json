@@ -5062,6 +5062,10 @@
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
     },
+    "gaia-dr4-extragalactic-lp-730-23/hunt-audit": {
+      "at": "2026-12-15T07:10:27Z",
+      "sha": "4f6aad3"
+    },
     "gaia-dr4-hr-6266/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -5389,6 +5393,10 @@
     "hd-209767/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
+    },
+    "hd-22781-b-and-six-gaia-dr4-true-masses/hunt-audit": {
+      "at": "2026-12-15T07:10:27Z",
+      "sha": "4f6aad3"
     },
     "hd-241325/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",

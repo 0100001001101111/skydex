@@ -4136,6 +4136,10 @@
       "at": "2026-12-10T20:32:33Z",
       "sha": "ee2e85d"
     },
+    "trappist-1-gaia-dr4-joint-outer-planet-limits": {
+      "at": "2026-12-15T17:13:01Z",
+      "sha": "dec38c7"
+    },
     "two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly": {
       "at": "2026-12-11T20:43:22Z",
       "sha": "2676028"
@@ -4849,6 +4853,10 @@
     "elg-6-j201328/period-alias-and-rvs-favour-ordinary-companion": {
       "at": "2026-12-11T22:05:22Z",
       "sha": "003251f"
+    },
+    "elg-60-j041232/inbound-orbit-and-distance-audit": {
+      "at": "2026-12-15T17:12:56Z",
+      "sha": "5522464"
     },
     "elg-7-j110718/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
@@ -6482,6 +6490,9 @@
     ],
     "elg-59-j221208/plate-motion-and-disk-crossing": [
       "findings/followups/elg-59-j221208/assets/plate-motion-and-disk-crossing/audit.webp"
+    ],
+    "elg-60-j041232/inbound-orbit-and-distance-audit": [
+      "findings/followups/elg-60-j041232/assets/inbound-orbit-and-distance-audit/audit.webp"
     ],
     "els25a/els25a-independent-check": [
       "findings/followups/els25a/assets/els25a-independent-check/phi_400kyr.webp"
@@ -8294,7 +8305,8 @@
     "1753": "/decam-dtn0004",
     "1754": "/elg-54-wdj095721#followup-triplet-covariance-and-profile",
     "1755": "/elg-58-j125828#followup-midpoint-orbit-and-compact-pair",
-    "1756": "/elg-59-j221208#followup-plate-motion-and-disk-crossing"
+    "1756": "/elg-59-j221208#followup-plate-motion-and-disk-crossing",
+    "1757": "/elg-60-j041232#followup-inbound-orbit-and-distance-audit"
   },
   "verifications": {
     "jws059": [

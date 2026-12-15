@@ -968,6 +968,10 @@
       "at": "2026-12-09T06:12:33Z",
       "sha": "361e2db"
     },
+    "gaia-bh16-most-eccentric-black-hole-orbit-records-birth": {
+      "at": "2026-12-15T23:18:03Z",
+      "sha": "d8b7b81"
+    },
     "gaia-bh27-nearest-black-hole-independent-confirmation": {
       "at": "2026-12-11T18:16:51Z",
       "sha": "6704321"
@@ -6538,6 +6542,10 @@
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
     },
+    "vlass-late-time-tde-and-supernova-rebrightenings/askap-independent-sn2015bi": {
+      "at": "2026-12-15T23:17:53Z",
+      "sha": "7016b52"
+    },
     "vlt-muse-desi043-highz-dspl/live-eso-muse-lens-audit": {
       "at": "2026-12-15T22:07:03Z",
       "sha": "d011906"
@@ -8608,7 +8616,9 @@
     "1791": "/jwst-miri-10planet-industrial-pollution-limits",
     "1792": "/elg-61-j175939#followup-luminous-lens-and-imaging-geometry",
     "1793": "/tyc-1179-1576-1-neutron-star-candidate",
-    "1794": "/tyc-1068-2128-1-neutron-star-candidate"
+    "1794": "/tyc-1068-2128-1-neutron-star-candidate",
+    "1795": "/gaia-bh16-most-eccentric-black-hole-orbit-records-birth",
+    "1797": "/vlass-late-time-tde-and-supernova-rebrightenings#followup-askap-independent-sn2015bi"
   },
   "verifications": {
     "jws059": [

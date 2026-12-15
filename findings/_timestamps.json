@@ -1144,6 +1144,10 @@
       "at": "2026-12-11T16:27:55Z",
       "sha": "c1b7cfc"
     },
+    "gaia-dr4-4059525989337726976-ellipsoidal-wd": {
+      "at": "2026-12-15T11:43:51Z",
+      "sha": "eb50c9e"
+    },
     "gaia-dr4-4072589080760933376": {
       "at": "2026-12-10T21:51:55Z",
       "sha": "ff82bc3"
@@ -8100,7 +8104,8 @@
     "1712": "/galah-dr4-four-przybylski-star-analogs",
     "1713": "/gaia-dr4-gaia1-stream-empty-void",
     "1714": "/gaia-dr4-ylgr-stream-kink-spur",
-    "1715": "/roman-wfi-three-strong-lenses"
+    "1715": "/roman-wfi-three-strong-lenses",
+    "1717": "/gaia-dr4-4059525989337726976-ellipsoidal-wd"
   },
   "verifications": {
     "jws059": [

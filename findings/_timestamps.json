@@ -1232,6 +1232,10 @@
       "at": "2026-12-13T00:07:38Z",
       "sha": "08c65cb"
     },
+    "gaia-dr4-5931796001411431808-stripped-giant-dark-companion": {
+      "at": "2026-12-15T04:10:58Z",
+      "sha": "14added"
+    },
     "gaia-dr4-5952322268527918208-microlensing": {
       "at": "2026-12-13T14:27:41Z",
       "sha": "b12e99c"
@@ -7690,7 +7694,8 @@
     "1666": "/tyc-8656-1674-1-eclipsing-binary-theia-1934#followup-gaia-dr4-velocities-and-membership",
     "1667": "/hip-99770-gaia-dr4-astrometric-bend",
     "1668": "/tyc-9263-765-1-tic-263630223-rapid-pulsator-heavy-elements",
-    "1669": "/ucac4-300-080651-vlt-uves-ap-creu"
+    "1669": "/ucac4-300-080651-vlt-uves-ap-creu",
+    "1670": "/gaia-dr4-5931796001411431808-stripped-giant-dark-companion"
   },
   "verifications": {
     "jws059": [

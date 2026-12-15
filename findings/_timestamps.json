@@ -4216,6 +4216,10 @@
       "at": "2026-12-13T16:31:15Z",
       "sha": "348afed"
     },
+    "van-maanen-2-dr4-orbit-perspective-artefact": {
+      "at": "2026-12-15T14:40:21Z",
+      "sha": "a6e5f6e"
+    },
     "vlass-j1828-4043-radio-synchrotron-transient": {
       "at": "2026-12-14T08:35:21Z",
       "sha": "b3efb4d"
@@ -8149,6 +8153,7 @@
     "1724": "/tess-transit-crn-16-validated-exoplanets",
     "1725": "/gaia-dr4-euclid-planet-nine-exclusion",
     "1727": "/elg-58-j125828#followup-gaia-dr4-independent-check",
+    "1729": "/van-maanen-2-dr4-orbit-perspective-artefact",
     "1730": "/gaia-dr4-728670102601913728#followup-phase-drift-ir-and-twin-search",
     "1731": "/cross-dataset-self-lensing-bh-null"
   },

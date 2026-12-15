@@ -1988,6 +1988,10 @@
       "at": "2026-12-14T11:48:23Z",
       "sha": "a7f9041"
     },
+    "jwst-nircam-goods-s-37617": {
+      "at": "2026-12-15T05:17:48Z",
+      "sha": "bb3f6ba"
+    },
     "jwst-rubies-five-highz-spectroscopic-pairs": {
       "at": "2026-12-13T01:03:11Z",
       "sha": "6db19f6"
@@ -7809,7 +7813,8 @@
     "1674": "/wdj1747-1649",
     "1675": "/gaia-dr4-extragalactic-lp-730-23",
     "1676": "/erass-j064449-gaia-dr4-decam-tde#followup-superseded-by-allsky-triad",
-    "1678": "/mm-sip-crn-gaia-dr4-5-orbits#followup-independent-epoch-and-velocity-tests"
+    "1678": "/mm-sip-crn-gaia-dr4-5-orbits#followup-independent-epoch-and-velocity-tests",
+    "1679": "/jwst-nircam-goods-s-37617"
   },
   "verifications": {
     "jws059": [

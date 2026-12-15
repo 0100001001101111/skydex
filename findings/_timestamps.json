@@ -4410,6 +4410,10 @@
       "at": "2026-12-15T00:15:39Z",
       "sha": "2e91352"
     },
+    "elg-53-j200547/hidden-k-dwarf-recovery": {
+      "at": "2026-12-15T00:23:11Z",
+      "sha": "9544ab9"
+    },
     "elg-55-wdj144819/precession-sensitivity-audit": {
       "at": "2026-12-14T23:32:41Z",
       "sha": "7af1e57"
@@ -5859,6 +5863,9 @@
     ],
     "elg-53-j200547/epoch-rvs-and-systemic-recoil": [
       "findings/followups/elg-53-j200547/assets/epoch-rvs-and-systemic-recoil/spectra.png"
+    ],
+    "elg-53-j200547/hidden-k-dwarf-recovery": [
+      "findings/followups/elg-53-j200547/assets/hidden-k-dwarf-recovery/recovery.png"
     ],
     "elg-55-wdj144819/precession-sensitivity-audit": [
       "findings/followups/elg-55-wdj144819/assets/precession-sensitivity-audit/figure.webp"
@@ -7548,7 +7555,8 @@
     "1635": "/ogle-smc-ecl-04567-deepening-eclipses",
     "1636": "/ztf-j194050-cygnus-x-eclipsing-binary",
     "1637": "/elg-53-j200547#followup-epoch-rvs-and-systemic-recoil",
-    "1638": "/subaru-decam-43-h476281#followup-decam-cfht-without-subaru"
+    "1638": "/subaru-decam-43-h476281#followup-decam-cfht-without-subaru",
+    "1639": "/elg-53-j200547#followup-hidden-k-dwarf-recovery"
   },
   "verifications": {
     "jws059": [

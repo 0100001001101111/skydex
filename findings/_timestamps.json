@@ -3976,6 +3976,10 @@
       "at": "2026-12-10T20:47:18Z",
       "sha": "e60cbb3"
     },
+    "tyc-9263-765-1-tic-263630223-rapid-pulsator-heavy-elements": {
+      "at": "2026-12-15T03:59:13Z",
+      "sha": "01fda35"
+    },
     "tyc8694-2085-1-eccentric-18-year-neutron-star-candidate": {
       "at": "2026-12-13T22:29:02Z",
       "sha": "1391a07"
@@ -7685,6 +7689,7 @@
     "1665": "/gaia-dr4-948585824160038912-ellipsoidal-dark-companion",
     "1666": "/tyc-8656-1674-1-eclipsing-binary-theia-1934#followup-gaia-dr4-velocities-and-membership",
     "1667": "/hip-99770-gaia-dr4-astrometric-bend",
+    "1668": "/tyc-9263-765-1-tic-263630223-rapid-pulsator-heavy-elements",
     "1669": "/ucac4-300-080651-vlt-uves-ap-creu"
   },
   "verifications": {

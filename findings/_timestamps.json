@@ -1472,6 +1472,10 @@
       "at": "2026-12-10T17:35:28Z",
       "sha": "6f7d3dd"
     },
+    "gaia-dr4-dark-compact-tier-a-11": {
+      "at": "2026-12-15T15:08:14Z",
+      "sha": "7a8b55f"
+    },
     "gaia-dr4-dark-companion-giants-uv-bright": {
       "at": "2026-12-11T20:49:04Z",
       "sha": "a8e2468"
@@ -8228,6 +8232,7 @@
     "1740": "/gaia-dr4-277802646532785920",
     "1741": "/gaia-dr4-6108504974611129088",
     "1742": "/gaia-dr4-2147472313583736704",
+    "1743": "/gaia-dr4-dark-compact-tier-a-11",
     "1744": "/gaia-dr4-5369309453349923456#followup-starhorse-xp-tess-nested-audit"
   },
   "verifications": {

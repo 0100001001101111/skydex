@@ -4634,6 +4634,10 @@
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
     },
+    "euclid-dr1-des-j0248-3955-dspl/raw-euclid-eso-deep-audit": {
+      "at": "2026-12-15T05:55:05Z",
+      "sha": "2064c57"
+    },
     "euclid-dr1-j1020-6928-radio-dual-qso/vlass-sir-gate6-self-audit": {
       "at": "2026-12-12T23:20:16Z",
       "sha": "7c63faa"
@@ -4854,6 +4858,10 @@
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
     },
+    "gaia-dr4-5931796001411431808-stripped-giant-dark-companion/roche-flux-and-astrometry-deep-audit": {
+      "at": "2026-12-15T05:55:05Z",
+      "sha": "2064c57"
+    },
     "gaia-dr4-6308812594204740352/technosignature-claims-scorecard": {
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
@@ -5034,6 +5042,10 @@
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
     },
+    "gaia-dr4-desi-serpens24-halo-stream/unfiltered-desi-dr1-deep-audit": {
+      "at": "2026-12-15T05:55:05Z",
+      "sha": "2064c57"
+    },
     "gaia-dr4-disk-collapse-4153472/poss-plates": {
       "at": "2026-12-11T02:31:38Z",
       "sha": "ac80a1d"
@@ -5073,6 +5085,10 @@
     "gaia-dr4-j0839-4758-hypervelocity-star/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
+    },
+    "gaia-dr4-j0839-4758-hypervelocity-star/raw-dr4-sed-snr-deep-audit": {
+      "at": "2026-12-15T05:55:05Z",
+      "sha": "2064c57"
     },
     "gaia-dr4-kirkwood-yarkovsky-spin-shadows/independent-archive-and-family-halo-audit": {
       "at": "2026-12-14T07:40:24Z",
@@ -5685,6 +5701,10 @@
     "roman-j162850-750754/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
+    },
+    "roman-j162850-750754/raw-roman-achromaticity-audit": {
+      "at": "2026-12-15T05:55:05Z",
+      "sha": "2064c57"
     },
     "roman-j173416p731800-lens-candidate/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",

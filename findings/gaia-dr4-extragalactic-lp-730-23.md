@@ -2,15 +2,18 @@
 id: gaia-dr4-extragalactic-lp-730-23
 name: LP 730-23 (Gaia-ASOI-04289)
 batch_count: 6
-short_description: 6 planet & brown-dwarf candidates on retrograde or highly radial Milky Way orbits
-claim: 'All-sky 6D kinematic and raw per-CCD Gaia DR4 EPOCH_ASTROMETRY census of all 9,595 Gaia DR4 exoplanet
-  candidates identifies 6 previously unreported planet and low-mass brown-dwarf candidates (4.6-18.7 M_Jup)
-  around stars on retrograde (L_z < 0) or highly radial (e >= 0.88) Milky Way halo orbits — led by Gold
-  raw-CCD-verified retrograde planetary-mass candidate LP 730-23 (Gaia-ASOI-04289; L_z = -574 kpc km/s,
-  P = 1260.9 d, M_2 = 11.5-12.0 M_Jup, 488 AL CCDs, blind #1 peak 1251 d, joint 2psi/3psi residual dchi2
-  = 4.4) — compared to only 2 contested kinematic-halo host stars across all 5,465 confirmed NASA Exoplanet
-  Archive planets. None of the six hosts passes ESA DR4 medium-quality spectroscopic RVS cuts; accreted
-  dwarf-galaxy versus heated Milky Way (''Splash'') origin remains open pending high-resolution spectroscopy.'
+short_description: 6 halo-orbit planet & brown-dwarf candidates (4 disk-excluded in Andrae+23)
+claim: 'All-sky 6D kinematic, Andrae+23 XP metallicity, and raw per-CCD Gaia DR4 EPOCH_ASTROMETRY census of
+  all 9,595 Gaia DR4 exoplanet candidates identifies 6 previously unreported planet and low-mass brown-dwarf
+  candidates (4.6-18.7 M_Jup) around stars on retrograde (L_z < 0) or highly radial (e >= 0.88) Milky Way
+  halo orbits — led by Gold raw-CCD-verified retrograde planetary-mass candidate LP 730-23 (Gaia-ASOI-04289;
+  L_z = -574 kpc km/s, P = 1260.9 d, M_2 = 11.5-12.0 M_Jup, 488 AL CCDs, blind #1 peak 1251 d, joint 2psi/3psi
+  residual dchi2 = 4.4) — compared to only 2 contested kinematic-halo hosts across 5,465 confirmed NASA
+  Exoplanet Archive planets. Andrae, Rix & Chandra (2023) XP metallicities (empirically benchmarked on 1,720
+  Hejazi+22 cool dwarfs: 0/1,507 disk dM false positives at mh_xgboost <= -0.95) exclude the Milky Way disk
+  and Splash ([Fe/H] > -0.7) for 4 of the 6 hosts (LP 888-25: -1.17, LP 730-23: -1.09, G 17-27: -0.98,
+  LP 576-37: -0.96 + Hejazi optical -1.05 to -1.40), while WT 697 (-0.65) is borderline and warm K-dwarf
+  LP 719-26 (-0.45) sits in the Splash metallicity regime.'
 claim_type: new discovery
 kind: exoplanet-astrometric-candidates
 moving: false
@@ -464,10 +467,11 @@ reproduce:
     label: G 165-38 1-yr alias control EPOCH_ASTROMETRY (1,192 AL CCDs)
   - path: findings/code/gaia-dr4-extragalactic-lp-730-23/tyc3039_epoch_photometry.csv
     label: TYC 3039-527-1 runaway control EPOCH_PHOTOMETRY (111 epochs)
-  repo: https://github.com/barber5/gaia-dr4-extragalactic-planets/tree/2d20f74
+  repo: https://github.com/barber5/gaia-dr4-extragalactic-planets/tree/92be65e
   data_inputs: ESA Gaia DR4 TAP (gaiadr4.gaia_exoplanet_candidates, gaia_source, nss_two_body_orbit, nss_masses,
-    nss_orbital_alternative_validation_criteria_k1_a0, ap_rvs, ap_chem), ESA Gaia DR4 DataLink (RETRIEVAL_TYPE=EPOCH_ASTROMETRY
-    & EPOCH_PHOTOMETRY, DATA_STRUCTURE=DATAMODEL_STANDARD), and NASA Exoplanet Archive pscomppars.
+    nss_orbital_alternative_validation_criteria_k1_a0, ap_rvs, ap_chem, external.xgboost_table1), ESA Gaia DR4
+    DataLink (RETRIEVAL_TYPE=EPOCH_ASTROMETRY & EPOCH_PHOTOMETRY, DATA_STRUCTURE=DATAMODEL_STANDARD), Hejazi+22
+    (ApJ 927, 122), and NASA Exoplanet Archive pscomppars.
 credit:
   observed_by: ESA/Gaia/DPAC
   measured_by: ESA/Gaia/DPAC (Gaia DR4 NSS & AGIS per-CCD centroids)
@@ -488,7 +492,7 @@ known_check:
   result: '0 prior exoplanet/substellar listings across NASA Exoplanet Archive, ExoFOP, SkyDex, Zenodo,
     and arXiv for all 6 flagship candidates. Known halo systems recovered and excluded: EGGR 199 (SkyDex),
     TOI-7019 (arXiv:2512.06069), HD 233832 b (NEA), and NEA benchmarks BD+20 2457 & Kapteyn''s Star.'
-reported_to: GitHub (barber5/gaia-dr4-extragalactic-planets v1.1.0, commit 2d20f74); Hence (hence.pub/f/26d9501c-37c3-4e53-ac2a-8d43c0e735ae);
+reported_to: GitHub (barber5/gaia-dr4-extragalactic-planets v1.2.0, commit 92be65e); Hence (hence.pub/f/26d9501c-37c3-4e53-ac2a-8d43c0e735ae);
   Zenodo auto-archive triggered
 ---
 ## Evidence
@@ -497,7 +501,7 @@ reported_to: GitHub (barber5/gaia-dr4-extragalactic-planets v1.1.0, commit 2d20f
 Cross-matching all `6,477` confirmed planets in the NASA Exoplanet Archive (`pscomppars`) to bias-corrected ESA Gaia DR4 6D kinematics (`plx_corr = parallax - tentative_parallax_bias`, `SNR_plx >= 5`, `N = 5,465` planets across `4,034` hosts) yields **only 2 kinematic-halo host stars** (`v_Toomre >= 210 km/s`): `BD+20 2457` (`L_z = -264 kpc km/s`, dynamically unstable in N-body integrations, Horner+2014 `arXiv:1401.2793`) and `Kapteyn's Star` (`L_z = -343 kpc km/s`, contested stellar activity, Robertson+2015 `arXiv:1505.02778`).
 
 ### 2. Independent Raw Per-CCD `EPOCH_ASTROMETRY` Verification & Scan-Angle Orthogonality
-Sweeping all `9,595` ESA Gaia DR4 exoplanet candidates (`7,177` with 6D kinematics plus high-`v_tan` hosts lacking Gaia RVs), eliminating 9 faint M-dwarf RVS velocity outliers via proper-motion tangential-velocity checks (`v_tan`), and excluding prior literature (`EGGR 199`, `TOI-7019`, `HD 233832 b`, `G 99-10`) yields **6 previously unreported retrograde (`L_z < 0`) and Gaia-Sausage-Enceladus (`e >= 0.88`, `|L_z| < 500 kpc km/s`) exoplanet & low-mass brown-dwarf candidates**.
+Sweeping all `9,595` ESA Gaia DR4 exoplanet candidates (`7,177` with 6D kinematics plus high-`v_tan` hosts lacking Gaia RVs), eliminating 9 faint M-dwarf RVS velocity outliers via proper-motion tangential-velocity checks (`v_tan`), and excluding prior literature (`EGGR 199`, `TOI-7019`, `HD 233832 b`, `G 99-10`) yields **6 previously unreported retrograde (`L_z < 0`) and highly radial (`e >= 0.88`, `|L_z| < 500 kpc km/s`) halo-orbit planet & low-mass brown-dwarf candidates**.
 
 For every flagship candidate we downloaded raw per-CCD along-scan centroids (`centroid_pos_al`, `DATA_STRUCTURE=DATAMODEL_STANDARD`) directly from ESA Gaia DR4 DataLink (**0 multipeak transits and 0 blended transits across all 6 hosts**) and performed independent weighted least-squares fits comparing: (i) a 5-parameter single-star null, (ii) a `2psi/3psi` scan-angle harmonic null, (iii) a 700-period blind `20-3,000 d` linear Thiele-Innes periodogram scanning Gaia's `63 d`, `182.6 d`, and `365.25 d` scanning-law alias zones, (iv) a joint `(5p + 2psi/3psi + orbit)` orthogonality test, and (v) split-half matched-filter SNRs and leave-one-year-out (LOYO) `a_0` stability.
 
@@ -506,32 +510,31 @@ For every flagship candidate we downloaded raw per-CCD along-scan centroids (`ce
 
 ## Measured
 
-All 6 unclaimed extragalactic-origin candidates (`SkyDex: 0 | NEA: 0 | Zenodo: 0 | arXiv: 0`) plus 3 documented controls (full machine-readable table in `findings/code/gaia-dr4-extragalactic-lp-730-23/catalog.csv`):
+All 6 unclaimed halo-orbit candidates (`SkyDex: 0 | NEA: 0 | Zenodo: 0 | arXiv: 0`) plus 3 documented controls (full 79-column machine-readable table in `findings/code/gaia-dr4-extragalactic-lp-730-23/catalog.csv`):
 
-| Tier | Star (`Gaia-ASOI`) | Gaia DR4 `source_id` | `d` (`G`) | `v_tan` / `RV` (`km/s`) | `L_z` (`kpc km/s`) / `v_T` / `e` | `P` (`d`) / `a_0` (`mas`) | `M_2` refit / cat (`M_Jup`) | Raw CCDs / `Δχ²(orb|scan)` / `Δχ²(scan|orb)` |
+| Tier | Star (`Gaia-ASOI`) | Gaia DR4 `source_id` | `d` (`G`) | `L_z` / `v_T` / `e` | Andrae+23 `mh_xgb` (`Teff_xgb`) | `P` (`d`) / `a_0` (`mas`) | `M_2` refit / cat (`M_Jup`) | Raw CCDs / `Δχ²(orb\|scan)` / `Δχ²(scan\|orb)` |
 |---|---|---|---|---|---|---|---|---|
-| **GOLD** | **LP 730-23** (`ASOI-04289`) | `3760531703472052352` | `147 pc` (`15.13`) | `221.4` / `+253.7 ± 4.7` | `-574 ± 28` / `322` / `0.82` (Retrograde) | `1260.9 ± 45.0` / `0.346` | **`11.5`** / `12.0` | `488` / `110.3` / `4.4` |
-| **GOLD** | **G 17-27** (`ASOI-04471`) | `4354390509300721536` | `87 pc` (`13.19`) | `293.9` / `+159.8 ± 0.6` | `+135 ± 3` / `334` / `1.00` (GSE) | `244.1 ± 0.9` / `0.197` | `15.3` / `14.9` | `768` / `269.4` / `2.1` |
-| **GOLD** | **WT 697** (`ASOI-06281`) | `6423042162885872768` | `127 pc` (`14.67`) | `391.2` / `-62.5 ± 1.6` | `-292 ± 9` / `380` / `1.00` (Retrograde) | `298.0 ± 1.8` / `0.207` | `18.7` / `18.6` | `1023` / `316.7` / `0.7` |
-| **GOLD** | **LP 888-25** (`ASOI-00039`) | `5055723587443420928` | `137 pc` (`14.61`) | `326.9` / `+37.5 ± 1.5` | `+468 ± 6` / `330` / `0.88` (GSE, DR3+4) | `516.4 ± 2.5` / `0.274` | `17.3` / `17.8` | `945` / `348.4` / `2.7` |
-| **SILVER** | **LP 576-37** (`ASOI-02496`) | `1732989587058316800` | `71 pc` (`15.39`) | `179.5` / `-327.0 ± 4.7` | `-896 ± 29` / `362` / `0.67` (Retrograde) | `1776.1 ± 246.1` / `0.764` | **`4.6`** / `5.3` | `490` / `154.7` / `0.3` |
-| **SILVER** | **LP 719-26** (`ASOI-03578`) | `2994823009799571584` | `205 pc` (`12.64`) | `188.6` / `+150.9 ± 0.7` | `+196 ± 4` / `231` / `1.00` (Low-α GSE) | `1670.9 ± 22.1` / `0.283` | `18.5` / `18.5` | `581` / `360.8` / `3.4` |
+| **GOLD** | **LP 730-23** (`ASOI-04289`) | `3760531703472052352` | `147 pc` (`15.13`) | `-574 ± 28` / `322` / `0.82` (Retrograde) | **`-1.090`** (`3941 K`, disk excl.) | `1260.9 ± 45.0` / `0.346` | **`11.5`** / `12.0` | `488` / `110.3` / `4.4` |
+| **GOLD** | **LP 888-25** (`ASOI-00039`) | `5055723587443420928` | `137 pc` (`14.61`) | `+468 ± 6` / `330` / `0.88` (Radial, DR3+4) | **`-1.165`** (`3923 K`, disk excl.) | `516.4 ± 2.5` / `0.274` | `17.3` / `17.8` | `945` / `348.4` / `2.7` |
+| **GOLD** | **G 17-27** (`ASOI-04471`) | `4354390509300721536` | `87 pc` (`13.19`) | `+135 ± 3` / `334` / `1.00` (Radial) | **`-0.977`** (`3965 K`, disk excl.) | `244.1 ± 0.9` / `0.197` | `15.3` / `14.9` | `768` / `269.4` / `2.1` |
+| **SILVER** | **LP 576-37** (`ASOI-02496`) | `1732989587058316800` | `71 pc` (`15.39`) | `-896 ± 29` / `362` / `0.67` (Retrograde) | **`-0.961`** (`3844 K` + `esdM3.0` `-1.05..-1.40`) | `1776.1 ± 246.1` / `0.764` | **`4.6`** / `5.3` | `490` / `154.7` / `0.3` |
+| **GOLD** | **WT 697** (`ASOI-06281`) | `6423042162885872768` | `127 pc` (`14.67`) | `-292 ± 9` / `380` / `1.00` (Retrograde) | `-0.646` (`3732 K`, borderline) | `298.0 ± 1.8` / `0.207` | `18.7` / `18.6` | `1023` / `316.7` / `0.7` |
+| **SILVER** | **LP 719-26** (`ASOI-03578`) | `2994823009799571584` | `205 pc` (`12.64`) | `+196 ± 4` / `231` / `1.00` (Radial) | `-0.449` (`5080 K`, Splash-comp.) | `1670.9 ± 22.1` / `0.283` | `18.5` / `18.5` | `581` / `360.8` / `3.4` |
 
 ## Inferred
 
-- **Kinematic Selection vs. Host Birthplace (Accreted vs. Splash Open):** Three hosts (`LP 576-37`, `LP 730-23`, `WT 697`) have 100% retrograde Monte Carlo orbits under our adopted potential (`L_z = -292 to -896 kpc km/s`), and three (`LP 719-26`, `G 17-27`, `LP 888-25`) sit on highly radial halo orbits (`e = 0.88-1.00`, `|L_z| < 500 kpc km/s`, `z_max = 2.4-19.9 kpc`). However, retrograde or radial kinematics alone cannot prove extragalactic accretion, because ancient mergers also scatter Milky Way disk stars ("Splash", Belokurov+2020 `arXiv:1909.04679`) onto radial and retrograde orbits.
-- **Host Chemistry Status (All 6 Fail ESA DR4 Medium-Quality RVS Cuts):**
-  - **`LP 719-26`:** Gaia DR4 RVS gives `[M/H] = -0.74 (-0.90 to -0.59)`, `[α/Fe] = +0.18 (-0.04 to +0.34)` (ANN `+0.10`), but `T_eff` half-width (`438 K`) exceeds ESA's `375 K` medium-quality cut and the 16th-84th `[α/Fe]` interval spans both low-α and high-α values; DR4 XP gives `[M/H] = -0.14`, Zhang+23 XP (`qflag=0`) gives `[Fe/H] = -0.40 ± 0.03`, and raw SkyMapper DR4 `(v-g)-1.5(g-i) = 0.527` (un-dereddened).
-  - **`G 17-27`:** DR4 RVS gives `[M/H] = -1.16 (-1.31 to -1.00)`, `[α/Fe] = +0.27 (+0.23 to +0.30)` (ANN `+0.14`), but fails ESA's `3800 K` medium-quality floor at `log g = 4.93` (`T_eff = 3696 K`), and its calibrated `ap_chem [Ca/Fe] = +0.15` lacks an uncalibrated underlying measurement and is excluded per ESA guidance.
-  - **`LP 576-37`:** DR4 RVS is flagged (withheld). Independent optical spectroscopy (`PM_I21064+0443`, `esdM3.0`) exists in Hejazi+2020 (`[M/H] = -1.40 ± 0.14, [α/Fe] = +0.425 ± 0.139`) and Hejazi+2022 (`-1.15 ± 0.22, +0.200 ± 0.119` normal; `-1.05 ± 0.12, +0.125 ± 0.059` reduced-correlation): all three confirm low metallicity, while `[α/Fe]` shifts by `0.30 dex` along the M-subdwarf `[M/H]+[α/Fe]` fitting degeneracy (`~ -0.95`).
-  - **`LP 730-23`, `LP 888-25`, `WT 697`:** DR4 RVS solutions are flagged with large `[M/H]` half-widths (`0.60-1.48 dex`, withheld), and all three Hattori (2024) XP matches fail Hattori's high-precision cuts. All five cool hosts sit `0.61-2.65 mag` below the Gaia DR4 candidate sample CMD median and have 2MASS AAA `J - H = 0.465-0.565`, consistent with metal-poor hosts warranting spectroscopic follow-up, while leaving accreted vs. Splash origin open.
+- **Disk/Splash Exclusion via Andrae, Rix & Chandra (2023) XP Metallicities (`4 vs. 2` Split):** Following Rohan Naidu's framing that separating the Milky Way thin/thick disk & Splash (`[Fe/H] > -0.7`, Belokurov+2020 `arXiv:1909.04679`) requires coarse metallicity rather than high-precision individual elemental abundances, we queried `external.xgboost_table1` (Andrae+23) plus APOGEE DR17, GALAH DR4 (`galah_dr4.mainstartable`), LAMOST DR9 LRS/MRS, Gaia-ESO Survey, and RAVE DR6 (`0` spectroscopic survey matches for all 6 hosts).
+  - **Empirical cool-dwarf benchmark (`2,956` Hejazi+22 stars; `1,720` in `3,650-4,050 K`):** Because Andrae+23's APOGEE training set thins out below `4,000 K`, we cross-matched all `3,745` Hejazi+22 M dwarfs/subdwarfs via GAVO `gaia.dr3lite` to `external.xgboost_table1`. In our hosts' exact `3,650-4,050 K` window, **`0 / 1,507` (`0.00%`) disk `dM` stars** reach `mh_xgboost <= -0.95` (also **`0 / 268`** in our Gaia DR4 thin-disk cool dwarfs; `dM` median `= -0.30`, p01 `= -0.75`). In Hejazi's reliable `Teff <= 3,550 K` regime (`N = 1,087`), `19 / 19` (`100%`) stars with `mh_xgboost <= -0.95` are spectroscopic subdwarfs (`13 esdM`, `4 usdM`, `2 sdM`) and **`17 / 19` (`89.5%`) have true optical `[M/H] <= -0.70`** (median `-1.20`), with a conservative upward regression bias (`+0.80 dex` below `-1.2`).
+  - **Four disk/Splash-excluded hosts (`mh_xgboost <= -0.96`):** `LP 888-25` (`-1.165`), `LP 730-23` (`-1.090`), `G 17-27` (`-0.977`), and `LP 576-37` (`-0.961`, independently confirmed metal-poor in Hejazi+2020/2022 `esdM3.0` at `[M/H] = -1.40 to -1.05`, though `[α/Fe]` shifts by `0.30 dex` across fits).
+  - **Two hosts that do NOT exclude the disk/Splash:** `WT 697` (`-0.646`) sits on the `-0.7` boundary (where ~50% of Hejazi M dwarfs at `<= -0.65` still have `[M/H] > -0.7`), and warm `5080 K` K-dwarf **`LP 719-26`** (`-0.449`, matching Zhang+23 `qflag=0` `-0.401` and DR4 RVS ANN `-0.42`) sits squarely in Belokurov+2020's **Milky Way Splash regime (`> -0.7`)**.
+- **Gaia DR4 RVS Quality Cuts:** None of the six hosts passes ESA's recommended DR4 medium-quality RVS cut (`LP 719-26` RVS `[α/Fe] = +0.18 [-0.04..+0.34]`, `Teff` half-width `438 K > 375 K`; `G 17-27` `3696 K < 3800 K` and its calibrated `ap_chem [Ca/Fe]` lacks a raw value and is excluded; four M-subdwarfs are flagged; three Hattori+24 XP matches fail precision cuts).
 - **Optical Cutout Blend Check:** Visual inspection of `24" x 24"` Legacy Surveys DR10 cutouts (`LP 730-23`, `G 17-27`, `WT 697`, `LP 888-25`, `LP 576-37`) and a Pan-STARRS DR2 cutout + stack catalog check (`LP 719-26`, 0 other cataloged sources within `10.8"`) shows no obvious resolved background interloper along the `2014.5-2020.2` proper-motion tracks (`WT 697`'s nearest Gaia DR4 neighbor is `G = 20.69`, `ΔG = +6.0 mag` at `2.86"` in `2014.5`, receding to `>5"` in H2 where the `298 d` signal persists at `12.7σ`). Faint unresolved contamination inside the bright PSF cores remains open without injection-recovery completeness tests.
 - **Companion Regime:** Under dark-companion assumptions (`fluxratio = 0`), `LP 576-37` (`4.6-5.3 M_Jup`) and `LP 730-23` (`11.5-12.0 M_Jup`) sit below the `13 M_Jup` deuterium-burning threshold, while `G 17-27`, `LP 888-25`, `LP 719-26`, and `WT 697` (`14.9-18.7 M_Jup`) span the super-Jupiter / low-mass brown-dwarf boundary.
 
 ## Confidence
 
 - **Astrometric Signal (High for Gold Tier `LP 730-23`, `G 17-27`, `WT 697`, `LP 888-25`; Moderate/Baseline-Limited for Silver Tier `LP 576-37`, `LP 719-26`):** Gold stars show multi-orbit raw per-CCD signals (`1.48-6.92` orbits), blind `#1` periodogram recovery, zero `2psi/3psi` scan-angle residual (`Δχ² = 0.7-4.4`), ESA `k1_a0` Tier `T1`, and `>7σ` to `>12σ` RVS twin-binary exclusion (`G 17-27`, `WT 697`). Silver stars cover `1.04-1.05` cycles (`e = 0.72-0.79`) and need Gaia DR5 or RVs to close the period (with `>20σ` RVS twin-binary exclusion already established for `LP 719-26`).
-- **Extragalactic vs. Splash Host Origin (Open):** Retrograde and radial kinematics motivate accreted-origin follow-up, but current Gaia DR4 RVS/XP and low-resolution optical abundances do not yet decisively separate accreted dwarf-galaxy debris from heated Milky Way Splash stars.
+- **Non-Disk Halo Membership (High for `LP 888-25`, `LP 730-23`, `G 17-27`, `LP 576-37`; Borderline for `WT 697`; Splash-Compatible for `LP 719-26`):** Andrae+23 `mh_xgboost <= -0.96` (`0/1,507` disk `dM` false positives in Hejazi+22) cleanly excludes the Milky Way thin/thick disk and Splash for four hosts; high-resolution spectroscopy remains needed to distinguish individual accreted dwarf-galaxy progenitors (GSE, Sequoia, Thamnos) from a metal-poor pre-disk "Aurora" tail.
 
 ## Left out
 
@@ -541,7 +544,7 @@ All 6 unclaimed extragalactic-origin candidates (`SkyDex: 0 | NEA: 0 | Zenodo: 0
 
 ## Open questions
 
-1. **Accreted vs. Splash origin via high-resolution spectroscopy (`Fe, Mg, Mn, Al`):** Start with the brightest hosts `LP 719-26` (`G = 12.64`) and `G 17-27` (`G = 13.19`) on the `[Mg/Mn]` vs `[Al/Fe]` plane against temperature- and gravity-matched reference stars, and test validated high-resolution abundance diagnostics on the cool M-subdwarf `LP 576-37`.
+1. **Progenitor identification via high-resolution spectroscopy:** Start with the disk-excluded hosts `G 17-27` (`G = 13.19`), `LP 888-25` (`14.61`), `LP 730-23` (`15.13`), and `LP 576-37` (`15.39`) to confirm `[Fe/H] < -1.0` and separate accreted progenitors (GSE, Thamnos, Sequoia) from the pre-disk Aurora tail, and check whether `LP 719-26` (`G = 12.64`, `mh_xgboost = -0.45`) is indeed high-α Splash.
 2. **Ground-based RVs for `LP 576-37` and `LP 730-23`:** 2-3 optical/NIR echelle RV epochs (`<= 0.5 km/s` at `G = 15.1-15.4`) separated by 6-12 months to decisively separate a `5-12 M_Jup` planet (`K_1 < 0.5 km/s`) from a photocenter-canceling `q ≈ 0.85` subdwarf twin (`K_1 = 6.7-8.7 km/s`).
 3. **Full nonlinear eccentric MCMC refit & Gaia DR5 baseline:** Tighten period and eccentricity posteriors for single-cycle Silver candidates `LP 576-37` and `LP 719-26`.
 
@@ -553,9 +556,10 @@ Run the zero-network offline verifier directly inside this repository:
 python3 findings/code/gaia-dr4-extragalactic-lp-730-23/verify_offline.py
 ```
 
-Full acquisition scripts, the 5.9 MB all-sky Gaia DR4 catalog CSV, the 5,465-planet NEA 6D benchmark CSV, and all three publication figures (`fig1`, `fig2`, `fig3`) are archived at https://github.com/barber5/gaia-dr4-extragalactic-planets (v1.1.0, commit `2d20f74`).
+Full acquisition scripts, the 5.9 MB all-sky Gaia DR4 catalog CSV, the 2,956-star Hejazi+22 x Andrae+23 calibration CSV, the 5,465-planet NEA 6D benchmark CSV, and all three publication figures (`fig1`, `fig2`, `fig3`) are archived at https://github.com/barber5/gaia-dr4-extragalactic-planets (v1.2.0, commit `92be65e`).
 
 ## Corrections
 
-- 2026-12-15 (v2): Following feedback from Rohan Naidu and an independent chemistry review, separated the retrograde/radial kinematic selection from the accreted-vs-Splash origin hypothesis (which remains open). Documented that none of the six hosts passes ESA DR4 medium-quality RVS cuts, added full 16th-84th RVS `[α/Fe]` and `[M/H]` percentile intervals (including `LP 719-26`'s `-0.04 to +0.34` `[α/Fe]` range), removed `G 17-27`'s calibrated `ap_chem [Ca/Fe]` (missing uncalibrated value), added Hattori (2024) XP matches, Hejazi et al. (2020/2022) 3-fit `[M/H]-[α/Fe]` degeneracy comparison for `LP 576-37`, 2MASS/SkyMapper photometry, and optical LS-DR10/PS1 PM-track cutout checks.
+- 2026-12-15 (v3): Added Andrae, Rix & Chandra (2023) Gaia DR3 XP metallicities (`external.xgboost_table1`) empirically calibrated on 2,956 Hejazi et al. (2022) optical M dwarfs/subdwarfs (`0/1,507` disk `dM` false positives at `mh_xgboost <= -0.95` in `3,650-4,050 K`; `17/19 = 89.5%` true `[M/H] <= -0.70` in `Teff <= 3,550 K`, median `-1.20`) plus APOGEE DR17, GALAH DR4, LAMOST DR9, Gaia-ESO, and RAVE DR6 crossmatches (0 hits for all 6 hosts). This splits the sample into 4 disk/Splash-excluded halo hosts (`LP 888-25: -1.17`, `LP 730-23: -1.09`, `G 17-27: -0.98`, `LP 576-37: -0.96` + Hejazi `esdM3.0`), 1 borderline host (`WT 697: -0.65`), and 1 Splash-compatible warm K dwarf (`LP 719-26: -0.45`, matching Zhang+23 `-0.40` and RVS ANN `-0.42`).
+- 2026-12-15 (v2): Separated retrograde/radial kinematic selection from accreted-vs-Splash origin, documented ESA DR4 medium-quality RVS cuts, added full 16th-84th RVS intervals, excluded `G 17-27`'s uncalibrated-missing `ap_chem [Ca/Fe]`, added Hattori+24 XP, Hejazi+20/22 3-fit comparison for `LP 576-37`, 2MASS/SkyMapper photometry, and optical LS-DR10/PS1 cutouts.
 - 2026-12-14: Initial submission.

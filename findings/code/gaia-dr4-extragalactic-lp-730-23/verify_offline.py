@@ -118,6 +118,11 @@ def main():
     std_mmag = float(ep["g_mag"].std() * 1000.0)
     print(f"TYC 3039-527-1 epoch phot: N={len(ep)}, std={std_mmag:.2f} mmag (flat)")
     assert len(ep) == 111 and std_mmag < 5.0
+    prim = cat[cat["tier"].isin(["GOLD-FLAGSHIP", "SILVER-FLAGSHIP"])]
+    excl = prim[prim["andrae23_mh_xgboost"] <= -0.95]
+    print(f"Andrae+23 disk/Splash excluded (mh_xgboost <= -0.95): {len(excl)}/6 -> {excl['simbad_name'].tolist()}")
+    lp719_mh = float(cat.loc[cat["gaia_candidate_id"] == "Gaia-ASOI-03578", "andrae23_mh_xgboost"].iloc[0])
+    assert len(excl) == 4 and lp719_mh > -0.70
     print("ALL CHECKS PASSED")
 
 if __name__ == "__main__":

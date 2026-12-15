@@ -4376,6 +4376,10 @@
       "at": "2026-12-15T04:31:53Z",
       "sha": "59cadb7"
     },
+    "wdj1749-2355-dr4-brown-dwarf-candidate": {
+      "at": "2026-12-15T16:20:28Z",
+      "sha": "9857789"
+    },
     "wh24-j151602-arc": {
       "at": "2026-12-12T04:00:52Z",
       "sha": "814337f"
@@ -8256,7 +8260,8 @@
     "1748": "/mm-sip-crn-gaia-dr4-5-orbits",
     "1749": "/galah-dr4-seven-przybylski-star-analogs",
     "1750": "/hh399-southern-arc",
-    "1751": "/gct-archive-407-tnos"
+    "1751": "/gct-archive-407-tnos",
+    "1752": "/wdj1749-2355-dr4-brown-dwarf-candidate"
   },
   "verifications": {
     "jws059": [

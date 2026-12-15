@@ -1876,6 +1876,10 @@
       "at": "2026-12-13T21:44:22Z",
       "sha": "460330a"
     },
+    "hot-subdwarf-binary-candidates-gaia-dr4-ztf": {
+      "at": "2026-12-15T08:08:40Z",
+      "sha": "ab1beff"
+    },
     "hsc-coias-itf-0010": {
       "at": "2026-12-14T17:06:08Z",
       "sha": "0e697aa"
@@ -7919,7 +7923,8 @@
     "1687": "/hd-22781-b-and-six-gaia-dr4-true-masses",
     "1688": "/gaia-dr4-extragalactic-lp-730-23",
     "1689": "/vlt-muse-desi043-highz-dspl",
-    "1690": "/ztf-j211151-cyg-rift-variable"
+    "1690": "/ztf-j211151-cyg-rift-variable",
+    "1691": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf"
   },
   "verifications": {
     "jws059": [

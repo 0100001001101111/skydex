@@ -4810,6 +4810,10 @@
       "at": "2026-12-15T00:23:11Z",
       "sha": "9544ab9"
     },
+    "elg-54-wdj095721/triplet-covariance-and-profile": {
+      "at": "2026-12-15T17:10:40Z",
+      "sha": "8d2df6b"
+    },
     "elg-55-wdj144819/precession-sensitivity-audit": {
       "at": "2026-12-14T23:32:41Z",
       "sha": "7af1e57"
@@ -6452,6 +6456,9 @@
     ],
     "elg-53-j200547/hidden-k-dwarf-recovery": [
       "findings/followups/elg-53-j200547/assets/hidden-k-dwarf-recovery/recovery.png"
+    ],
+    "elg-54-wdj095721/triplet-covariance-and-profile": [
+      "findings/followups/elg-54-wdj095721/assets/triplet-covariance-and-profile/audit.webp"
     ],
     "elg-55-wdj144819/precession-sensitivity-audit": [
       "findings/followups/elg-55-wdj144819/assets/precession-sensitivity-audit/figure.webp"
@@ -8270,7 +8277,8 @@
     "1750": "/hh399-southern-arc",
     "1751": "/gct-archive-407-tnos",
     "1752": "/wdj1749-2355-dr4-brown-dwarf-candidate",
-    "1753": "/decam-dtn0004"
+    "1753": "/decam-dtn0004",
+    "1754": "/elg-54-wdj095721#followup-triplet-covariance-and-profile"
   },
   "verifications": {
     "jws059": [

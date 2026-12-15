@@ -5835,7 +5835,8 @@
       "findings/followups/elg-27-j053005/assets/elg-27-period-degeneracy/hero.webp"
     ],
     "elg-36-j060230/rv-binding-and-blaauw-recoil": [
-      "findings/followups/elg-36-j060230/assets/rv-binding-and-blaauw-recoil/binding.png"
+      "findings/followups/elg-36-j060230/assets/rv-binding-and-blaauw-recoil/binding.png",
+      "findings/followups/elg-36-j060230/assets/rv-binding-and-blaauw-recoil/rvs.png"
     ],
     "elg-5-j120432/dyson-atlas-wise-photometry": [
       "findings/followups/elg-5-j120432/assets/dyson-atlas-wise-photometry/residuals.png"
@@ -7522,7 +7523,8 @@
     "1627": "/gaia-dr4-hypervelocity-m-subdwarfs",
     "1630": "/2006-rh120-2020-cd3-minimoon-returns",
     "1631": "/elg-36-j060230#followup-rv-binding-and-blaauw-recoil",
-    "1632": "/ztf-j194050-cygnus-x-eclipsing-binary"
+    "1632": "/ztf-j194050-cygnus-x-eclipsing-binary",
+    "1633": "/elg-36-j060230#followup-rv-binding-and-blaauw-recoil"
   },
   "verifications": {
     "jws059": [

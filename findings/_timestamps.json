@@ -3616,6 +3616,10 @@
       "at": "2026-12-12T20:35:45Z",
       "sha": "a655f69"
     },
+    "tic-263176654-halo-audit": {
+      "at": "2026-12-15T02:11:00Z",
+      "sha": "52567e4"
+    },
     "tic-264003924-01": {
       "at": "2026-12-10T20:22:49Z",
       "sha": "fd1d2fa"
@@ -7606,7 +7610,8 @@
     "1646": "/2025-xn6-earth-quasi-satellite",
     "1647": "/gaia-dr4-ztf-pn-binary-central-stars#followup-tess-test-longer-periods-and-ztf-unconfirmed",
     "1648": "/gaia-dr4-supp-3541072618542895232#followup-three-epoch-orbits-and-flux-limits",
-    "1649": "/pm-1-23-orbital-period-decrease"
+    "1649": "/pm-1-23-orbital-period-decrease",
+    "1650": "/tic-263176654-halo-audit"
   },
   "verifications": {
     "jws059": [

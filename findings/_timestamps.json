@@ -2188,6 +2188,10 @@
       "at": "2026-12-12T23:08:49Z",
       "sha": "7f1b019"
     },
+    "jwst-ember-cosmos-830404": {
+      "at": "2026-12-15T19:47:00Z",
+      "sha": "e73b98a"
+    },
     "jwst-hst-54-planet-bvoc-refutation": {
       "at": "2026-12-09T18:32:35Z",
       "sha": "9f43bb3"
@@ -8492,7 +8496,8 @@
     "1773": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-tess-13sigma-roemer-timing-and-galex-wd",
     "1774": "/ztf-j194050-cygnus-x-eclipsing-binary",
     "1775": "/tic-212347535",
-    "1776": "/binary-evolution-pulsators-gaia-dr4"
+    "1776": "/binary-evolution-pulsators-gaia-dr4",
+    "1777": "/jwst-ember-cosmos-830404"
   },
   "verifications": {
     "jws059": [

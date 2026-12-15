@@ -816,6 +816,10 @@
       "at": "2026-12-15T08:34:55Z",
       "sha": "11657df"
     },
+    "euclid-dr1-ngc7793-dw1": {
+      "at": "2026-12-15T13:31:32Z",
+      "sha": "2e7dcb8"
+    },
     "euclid-dr1-qso-covar-crn-3-lensed-quasars": {
       "at": "2026-12-14T19:34:48Z",
       "sha": "0143a41"
@@ -8111,7 +8115,8 @@
     "1715": "/roman-wfi-three-strong-lenses",
     "1716": "/gaia-dr4-rv-constrained-ephemeris-fixes",
     "1717": "/gaia-dr4-4059525989337726976-ellipsoidal-wd",
-    "1719": "/gaia-bhoi-059-probable-black-hole"
+    "1719": "/gaia-bhoi-059-probable-black-hole",
+    "1720": "/euclid-dr1-ngc7793-dw1"
   },
   "verifications": {
     "jws059": [

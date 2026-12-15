@@ -3180,6 +3180,10 @@
       "at": "2026-12-12T15:02:43Z",
       "sha": "998da65"
     },
+    "roman-j033105-strong-lens-candidate": {
+      "at": "2026-12-15T23:38:14Z",
+      "sha": "bbf0438"
+    },
     "roman-j033112-22-523809-1": {
       "at": "2026-12-12T15:03:59Z",
       "sha": "c1ef569"
@@ -8633,7 +8637,8 @@
     "1796": "/sn-2019bao-late-radio-brightening",
     "1797": "/vlass-late-time-tde-and-supernova-rebrightenings#followup-askap-independent-sn2015bi",
     "1798": "/gaia-bh5-metal-poor-label-wrong-distance",
-    "1799": "/ngc1567-se-brightness-break"
+    "1799": "/ngc1567-se-brightness-break",
+    "1801": "/roman-j033105-strong-lens-candidate"
   },
   "verifications": {
     "jws059": [

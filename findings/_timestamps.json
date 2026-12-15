@@ -4834,6 +4834,10 @@
       "at": "2026-12-15T17:10:51Z",
       "sha": "7eb0b82"
     },
+    "elg-59-j221208/plate-motion-and-disk-crossing": {
+      "at": "2026-12-15T17:11:42Z",
+      "sha": "cffa7c3"
+    },
     "elg-6-j201328/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -6475,6 +6479,9 @@
     ],
     "elg-58-j125828/midpoint-orbit-and-compact-pair": [
       "findings/followups/elg-58-j125828/assets/midpoint-orbit-and-compact-pair/audit.webp"
+    ],
+    "elg-59-j221208/plate-motion-and-disk-crossing": [
+      "findings/followups/elg-59-j221208/assets/plate-motion-and-disk-crossing/audit.webp"
     ],
     "els25a/els25a-independent-check": [
       "findings/followups/els25a/assets/els25a-independent-check/phi_400kyr.webp"
@@ -8286,7 +8293,8 @@
     "1752": "/wdj1749-2355-dr4-brown-dwarf-candidate",
     "1753": "/decam-dtn0004",
     "1754": "/elg-54-wdj095721#followup-triplet-covariance-and-profile",
-    "1755": "/elg-58-j125828#followup-midpoint-orbit-and-compact-pair"
+    "1755": "/elg-58-j125828#followup-midpoint-orbit-and-compact-pair",
+    "1756": "/elg-59-j221208#followup-plate-motion-and-disk-crossing"
   },
   "verifications": {
     "jws059": [

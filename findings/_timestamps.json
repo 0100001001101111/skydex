@@ -3608,6 +3608,10 @@
       "at": "2026-12-14T23:34:06Z",
       "sha": "ab53227"
     },
+    "tic-299941037-m-dwarf-eclipsing-binary": {
+      "at": "2026-12-15T00:12:02Z",
+      "sha": "9a207ab"
+    },
     "tic-316249183-eb-location": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
@@ -7524,7 +7528,8 @@
     "1630": "/2006-rh120-2020-cd3-minimoon-returns",
     "1631": "/elg-36-j060230#followup-rv-binding-and-blaauw-recoil",
     "1632": "/ztf-j194050-cygnus-x-eclipsing-binary",
-    "1633": "/elg-36-j060230#followup-rv-binding-and-blaauw-recoil"
+    "1633": "/elg-36-j060230#followup-rv-binding-and-blaauw-recoil",
+    "1634": "/tic-299941037-m-dwarf-eclipsing-binary"
   },
   "verifications": {
     "jws059": [

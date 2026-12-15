@@ -31,6 +31,8 @@ images:
   cutouts:
     - src: findings/assets/allsky-3-erosita-dark-tdes-gaia-dr4/ALLSKY_TRIAD_3_TDES_FIGURE.webp
       label: "All-Sky Triad: SRGE J161001 (3.03 yr, CFHT u +263σ), 1eRASS J064449 (>=558 d, DECam +118σ), eRASSU J145622 (404 d, DECam +59σ); 0/975 flagship nulls"
+    - src: findings/assets/erass-j064449-gaia-dr4-decam-tde/J064449_discovery_figure.webp
+      label: "Flagship 2 (1eRASS J064449.4-603704) standalone discovery plate: Gaia DR4 +1.75 mag flare, 325 same-shard nulls, and 4m DECam g-band diff-img"
 summary_rows:
   - label: flagship 1 (ru)
     value: "SRGE J161001.2+330121 · Δt = 1,106 d (3.03 yr)"
@@ -66,8 +68,17 @@ This population finding builds on and unifies our standalone priority anchor for
 - **Strict Pruning:** Two weaker `eROSITA-DE` candidates (`1eRASS J034004.8-380004` and `1eRASS J143623.9-174103`) were deliberately pruned during adversarial verification, and previously published or overlapping objects (`eRASSt J0344-3327`, `arXiv:2505.02708`; MIRONG overlaps with `arXiv:2612.10806`) were excluded.
 - **Physical Interpretation:** For `SRGE J161001.2+330121`, the clean 3.03-year separation between the UV-bright (`Δu = -1.75 mag`) 2017 nuclear flare (which fully returned to quiescence by July 2018) and the sudden `>15x` Aug 2020 eROSITA X-ray outburst admits either an extreme ~3-year delayed accretion-disk/X-ray turn-on or a **repeating partial TDE (`P ~ 3 yr`)**. For `1eRASS J064449.4-603704`, a 255.1-day pre-flare Gaia gap bounds `t_peak <= MJD 58415.85` and `Δt >= 558 d`.
 
+## Consolidated Flagship 2 Verification Details (`1eRASS J064449.4-603704`)
+
+Consolidated from the original standalone entry ([`erass-j064449-gaia-dr4-decam-tde`](https://skydex.org/erass-j064449-gaia-dr4-decam-tde)) so all measurements, caveats, and verification artifacts live in one place:
+
+- **Gaia DR4 epoch photometry (`46` clean transits):** `26` flat quiescent transits (`G = 21.05`) followed by `20` consecutive flare/decay transits (`G_peak = 19.29`, `M_G <= -19.21`, `BP-RP` shifting blue from `+1.63` to `+0.80–1.30`, first flare transit `MJD 58415.85` / `2018-10-24`). Plain `Z = 45.92`, `X_24` 4th-order scan-angle harmonics `Z = 47.06` (`LOTO = 42.95`, `ΔBIC_21 = +37.8`), Leave-Peak-Season-Out `Z = 33.26`, and host-subtracted `t^(-5/3)` decay (`χ² = 104.3`, `t_s,rest = 250.8 d`) beating exponential decay (`χ² = 250.3`) by `Δχ² = +146.0`. Same-shard (`region=9200`) matched nulls yield `0 / 325` false positives (`95% CL UL = 0.92%`, null max `Z = 10.92`).
+- **Astrometry, DECam multi-aperture & pre-flare check:** Legacy Surveys DR10 `g, r, z` nuclear offsets are `0.071"–0.078"`. Standalone 4m Blanco/DECam PSF-homogenized `g` difference photometry (`2016` vs `2019-02-25`) yields `dmag5 = -0.617 / -0.625` (`+115.8σ / +107.7σ`, offset `0.022"`, consistent from `r = 4` to `12 px` / `6.3"` diameter: `-0.652` to `-0.478`), `r = -0.237` (`+55.4σ`, `0.025"`), `z = -0.073` (`+14.2σ`), with flat pre-flare `r` (`-0.012`) and same-night `g` (`-0.001`) controls. An additional `2018-01-04` (`MJD 58122`) DECam `g` frame in the standalone repo independently confirms both the flat pre-flare baseline and the `2019-02-25` flare flux.
+- **NEOWISE mid-IR glint audit & TESS caveat:** A raw `901`-exposure NEOWISE audit (2014–2024) refutes Grotova et al.'s claimed `58.3σ` `MJD 57499` mid-IR flare as 3 unflagged single-frame `W1`-only glints (`MJD 57333.34`, `57337.54`, `57499.79`; `1/38` exposures `W1 = 11.409` vs visit median `15.192`, quiescent `W2 ≈ 14.9`). TESS CVZ FFIs (`Sectors 1–7, 29–34, 61–64`) were audited and found sensitivity-limited (`10–180 e-/s` crowding/roll residuals vs `~2.9 e-/s` target flux).
+
 ## Reproducibility & Permanent Archive
 
 - **GitHub Verification Repo (`v1.0.0`, 37 SHA-256 archival files, 5/5 offline gates via `verify_triad_offline.py`):** https://github.com/Belzedar94/allsky-3-erosita-dark-tdes-gaia-dr4
 - **Zenodo Permanent Archive (DOI):** https://doi.org/10.5281/zenodo.25189542
-- **Standalone Flagship #2 Anchor:** https://skydex.org/erass-j064449-gaia-dr4-decam-tde (DOI `10.5281/zenodo.25187371`)
+- **Standalone Flagship #2 Verification Repo (`v1.0.0`, 7/7 offline gates via `verify_offline.py`, includes `2018-01-04` DECam `g` frame):** https://github.com/Belzedar94/erass-j064449-gaia-dr4-decam-tde
+- **Standalone Flagship #2 Anchor (superseded):** https://skydex.org/erass-j064449-gaia-dr4-decam-tde (DOI `10.5281/zenodo.25187371`)

@@ -792,6 +792,10 @@
       "at": "2026-12-15T08:34:55Z",
       "sha": "11657df"
     },
+    "euclid-dr1-four-etg-tidal-shells": {
+      "at": "2026-12-15T21:50:48Z",
+      "sha": "f9a0fd4"
+    },
     "euclid-dr1-four-ring-and-shell-galaxies": {
       "at": "2026-12-14T11:45:20Z",
       "sha": "3df7040"
@@ -8541,7 +8545,8 @@
     "1783": "/ckb0801",
     "1784": "/rubin-euclid-edfs-five-nuclear-transients",
     "1785": "/tic-29261958-two-detached-eclipsing-binaries",
-    "1786": "/ztf-j194244-cyg-3h-variable"
+    "1786": "/ztf-j194244-cyg-3h-variable",
+    "1787": "/euclid-dr1-four-etg-tidal-shells"
   },
   "verifications": {
     "jws059": [

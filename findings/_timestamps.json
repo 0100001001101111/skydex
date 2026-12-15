@@ -4354,6 +4354,10 @@
       "at": "2026-12-11T02:22:58Z",
       "sha": "9853bb4"
     },
+    "bd-11-557/orbit-parallax-and-mass-audit": {
+      "at": "2026-12-15T05:18:47Z",
+      "sha": "2e12a82"
+    },
     "bd-plus20-1726/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -6028,6 +6032,9 @@
     ],
     "asassn-21js-blue-photometry/century-plates": [
       "findings/followups/asassn-21js-blue-photometry/assets/century-plates/century_lightcurve.png"
+    ],
+    "bd-11-557/orbit-parallax-and-mass-audit": [
+      "findings/followups/bd-11-557/assets/orbit-parallax-and-mass-audit/audit.webp"
     ],
     "bovi-tic-69912980/ztf-blend-test": [
       "findings/followups/bovi-tic-69912980/assets/ztf-blend-test/blend.png"
@@ -7814,7 +7821,8 @@
     "1675": "/gaia-dr4-extragalactic-lp-730-23",
     "1676": "/erass-j064449-gaia-dr4-decam-tde#followup-superseded-by-allsky-triad",
     "1678": "/mm-sip-crn-gaia-dr4-5-orbits#followup-independent-epoch-and-velocity-tests",
-    "1679": "/jwst-nircam-goods-s-37617"
+    "1679": "/jwst-nircam-goods-s-37617",
+    "1680": "/bd-11-557#followup-orbit-parallax-and-mass-audit"
   },
   "verifications": {
     "jws059": [

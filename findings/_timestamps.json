@@ -3816,6 +3816,10 @@
       "at": "2026-12-14T19:02:57Z",
       "sha": "3d92220"
     },
+    "tic-97024806-six-detached-eclipsing-binaries": {
+      "at": "2026-12-15T02:57:53Z",
+      "sha": "cbaf033"
+    },
     "tic-99363286-beer-compact-binary": {
       "at": "2026-12-14T23:33:54Z",
       "sha": "efc4add"
@@ -7645,7 +7649,8 @@
     "1657": "/2003-qd112-not-uranus-quasi-satellite",
     "1658": "/2026-rf64-mars-l5-trojan",
     "1659": "/compact-triples-gaia-dr4-eclipse-timing",
-    "1660": "/gaia-dr4-3128293958949443328"
+    "1660": "/gaia-dr4-3128293958949443328",
+    "1661": "/tic-97024806-six-detached-eclipsing-binaries"
   },
   "verifications": {
     "jws059": [

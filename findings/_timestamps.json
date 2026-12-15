@@ -4842,6 +4842,10 @@
       "at": "2026-12-15T17:10:51Z",
       "sha": "7eb0b82"
     },
+    "elg-59-j221208/galpy-traceback-and-origin-odds": {
+      "at": "2026-12-15T17:30:04Z",
+      "sha": "c4be07a"
+    },
     "elg-59-j221208/plate-motion-and-disk-crossing": {
       "at": "2026-12-15T17:11:42Z",
       "sha": "cffa7c3"
@@ -6531,6 +6535,9 @@
     ],
     "elg-58-j125828/midpoint-orbit-and-compact-pair": [
       "findings/followups/elg-58-j125828/assets/midpoint-orbit-and-compact-pair/audit.webp"
+    ],
+    "elg-59-j221208/galpy-traceback-and-origin-odds": [
+      "findings/followups/elg-59-j221208/assets/galpy-traceback-and-origin-odds/traceback.webp"
     ],
     "elg-59-j221208/plate-motion-and-disk-crossing": [
       "findings/followups/elg-59-j221208/assets/plate-motion-and-disk-crossing/audit.webp"
@@ -8354,7 +8361,8 @@
     "1755": "/elg-58-j125828#followup-midpoint-orbit-and-compact-pair",
     "1756": "/elg-59-j221208#followup-plate-motion-and-disk-crossing",
     "1757": "/elg-60-j041232#followup-inbound-orbit-and-distance-audit",
-    "1758": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-tess-pixel-centroid-and-85d-wd-binary"
+    "1758": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-tess-pixel-centroid-and-85d-wd-binary",
+    "1759": "/elg-59-j221208#followup-galpy-traceback-and-origin-odds"
   },
   "verifications": {
     "jws059": [

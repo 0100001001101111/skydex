@@ -1820,6 +1820,10 @@
       "at": "2026-12-15T11:43:25Z",
       "sha": "ebfa42b"
     },
+    "galah-dr4-seven-przybylski-star-analogs": {
+      "at": "2026-12-15T15:47:03Z",
+      "sha": "a048c29"
+    },
     "gc-eruptive-16yr-baseline-candidate": {
       "at": "2026-12-13T03:07:56Z",
       "sha": "6fdb965"
@@ -8245,7 +8249,8 @@
     "1745": "/mpc-itf-hsc-decam-kbo-links",
     "1746": "/tic-159848948-two-detached-eclipsing-binaries",
     "1747": "/bd-11-557",
-    "1748": "/mm-sip-crn-gaia-dr4-5-orbits"
+    "1748": "/mm-sip-crn-gaia-dr4-5-orbits",
+    "1749": "/galah-dr4-seven-przybylski-star-analogs"
   },
   "verifications": {
     "jws059": [

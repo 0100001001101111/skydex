@@ -2224,6 +2224,10 @@
       "at": "2026-12-13T18:21:27Z",
       "sha": "b15da2e"
     },
+    "ogle-smc-ecl-04567-deepening-eclipses": {
+      "at": "2026-12-15T00:12:33Z",
+      "sha": "7f6045d"
+    },
     "omega-cen-gaia-dr4-fast-core-stars-spurious": {
       "at": "2026-12-13T21:39:36Z",
       "sha": "f5e7311"
@@ -7529,7 +7533,8 @@
     "1631": "/elg-36-j060230#followup-rv-binding-and-blaauw-recoil",
     "1632": "/ztf-j194050-cygnus-x-eclipsing-binary",
     "1633": "/elg-36-j060230#followup-rv-binding-and-blaauw-recoil",
-    "1634": "/tic-299941037-m-dwarf-eclipsing-binary"
+    "1634": "/tic-299941037-m-dwarf-eclipsing-binary",
+    "1635": "/ogle-smc-ecl-04567-deepening-eclipses"
   },
   "verifications": {
     "jws059": [

@@ -4112,6 +4112,10 @@
       "at": "2026-12-12T07:39:39Z",
       "sha": "47100c7"
     },
+    "wdj1747-1649": {
+      "at": "2026-12-15T04:31:53Z",
+      "sha": "59cadb7"
+    },
     "wh24-j151602-arc": {
       "at": "2026-12-12T04:00:52Z",
       "sha": "814337f"
@@ -7698,7 +7702,8 @@
     "1670": "/gaia-dr4-5931796001411431808-stripped-giant-dark-companion",
     "1671": "/hsc-coias-itf-0010",
     "1672": "/decam-ai-tno-list-audit-510#followup-c321-c227-independent-nsc-links",
-    "1673": "/gaia-dr4-dark-4504502502541695104"
+    "1673": "/gaia-dr4-dark-4504502502541695104",
+    "1674": "/wdj1747-1649"
   },
   "verifications": {
     "jws059": [

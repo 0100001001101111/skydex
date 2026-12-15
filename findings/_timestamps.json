@@ -120,6 +120,10 @@
       "at": "2026-12-14T10:45:45Z",
       "sha": "92c00ab"
     },
+    "2026-rf64-mars-l5-trojan": {
+      "at": "2026-12-15T02:54:01Z",
+      "sha": "9e2f654"
+    },
     "2m0508-gaia-dark-orbit-phase": {
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
@@ -7634,7 +7638,8 @@
     "1654": "/gaia-dr3-430807592283603456-dipper",
     "1655": "/gaia-dr4-3128293958949443328",
     "1656": "/gaia-dr4-3128293958949443328",
-    "1657": "/2003-qd112-not-uranus-quasi-satellite"
+    "1657": "/2003-qd112-not-uranus-quasi-satellite",
+    "1658": "/2026-rf64-mars-l5-trojan"
   },
   "verifications": {
     "jws059": [

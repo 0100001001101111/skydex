@@ -3804,6 +3804,10 @@
       "at": "2026-12-11T11:38:36Z",
       "sha": "c42a457"
     },
+    "tic-159848948-two-detached-eclipsing-binaries": {
+      "at": "2026-12-15T15:35:39Z",
+      "sha": "fd4092d"
+    },
     "tic-166760940": {
       "at": "2026-12-13T05:19:12Z",
       "sha": "db5fdcc"
@@ -8238,7 +8242,8 @@
     "1742": "/gaia-dr4-2147472313583736704",
     "1743": "/gaia-dr4-dark-compact-tier-a-11",
     "1744": "/gaia-dr4-5369309453349923456#followup-starhorse-xp-tess-nested-audit",
-    "1745": "/mpc-itf-hsc-decam-kbo-links"
+    "1745": "/mpc-itf-hsc-decam-kbo-links",
+    "1746": "/tic-159848948-two-detached-eclipsing-binaries"
   },
   "verifications": {
     "jws059": [

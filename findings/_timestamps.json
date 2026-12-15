@@ -848,6 +848,10 @@
       "at": "2026-12-10T22:47:49Z",
       "sha": "2560452"
     },
+    "euclid-sdssv-gaia-dr4-shs-null-limits": {
+      "at": "2026-12-15T08:35:23Z",
+      "sha": "5ba33f7"
+    },
     "euclid-vis-58931-l2-mover": {
       "at": "2026-12-14T09:03:26Z",
       "sha": "3644be1"
@@ -1055,6 +1059,10 @@
     "gaia-dr4-23-lyn": {
       "at": "2026-12-10T18:26:10Z",
       "sha": "a80d0bb"
+    },
+    "gaia-dr4-23-stream-kinks-and-kshir-n1": {
+      "at": "2026-12-15T08:35:23Z",
+      "sha": "5ba33f7"
     },
     "gaia-dr4-2946774484806929280-eclipsing-cv-candidates": {
       "at": "2026-12-14T04:39:24Z",
@@ -1416,6 +1424,10 @@
       "at": "2026-12-11T20:49:04Z",
       "sha": "a8e2468"
     },
+    "gaia-dr4-desi-corbor-serpens-stream": {
+      "at": "2026-12-15T08:35:23Z",
+      "sha": "5ba33f7"
+    },
     "gaia-dr4-desi-serpens24-halo-stream": {
       "at": "2026-12-14T20:48:08Z",
       "sha": "8f27ad3"
@@ -1495,6 +1507,10 @@
     "gaia-dr4-long-dimming-giant": {
       "at": "2026-12-12T00:05:51Z",
       "sha": "f097941"
+    },
+    "gaia-dr4-low-lat-skydex-pup1-and-rrl-null": {
+      "at": "2026-12-15T08:35:23Z",
+      "sha": "5ba33f7"
     },
     "gaia-dr4-magnetic-wd-3446528": {
       "at": "2026-12-10T21:22:36Z",
@@ -1591,6 +1607,10 @@
     "gaia-dr4-switching-orbits": {
       "at": "2026-12-13T13:52:11Z",
       "sha": "8a1d0f2"
+    },
+    "gaia-dr4-tess-self-lensing-bh-null": {
+      "at": "2026-12-15T08:35:23Z",
+      "sha": "5ba33f7"
     },
     "gaia-dr4-thisbe-mass-too-high-no-new-binary-asteroids": {
       "at": "2026-12-13T19:32:24Z",
@@ -2015,6 +2035,10 @@
     "jws059": {
       "at": "2026-12-13T21:51:47Z",
       "sha": "1d6241e"
+    },
+    "jwst-38-fields-z14-frontier-null": {
+      "at": "2026-12-15T08:35:23Z",
+      "sha": "5ba33f7"
     },
     "jwst-capers-cosmos-8201-brown-dwarf": {
       "at": "2026-12-14T11:45:52Z",
@@ -7996,7 +8020,8 @@
     "1692": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-tess-confirms-16-more-outside-ztf",
     "1693": "/euclid-dr1-four-dspl-nisp-redshifts",
     "1694": "/bps-cs-22959-0126-and-ree-ap-r2-survey",
-    "1695": "/euclid-dr1-five-lsb-udg-candidates"
+    "1695": "/euclid-dr1-five-lsb-udg-candidates",
+    "1696": "/euclid-sdssv-gaia-dr4-shs-null-limits"
   },
   "verifications": {
     "jws059": [

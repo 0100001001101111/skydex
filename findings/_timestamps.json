@@ -5410,6 +5410,10 @@
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
     },
+    "hvs-survey-lmc-origin-dr4/hvs6-flight-time": {
+      "at": "2026-12-15T05:20:44Z",
+      "sha": "4cb09ad"
+    },
     "hz-hosts-300k-hephaistos-f/technosignature-claims-scorecard": {
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
@@ -6222,6 +6226,9 @@
     ],
     "hip-16212-septuple/sb2-a-and-astrometry-audit": [
       "findings/followups/hip-16212-septuple/assets/sb2-a-and-astrometry-audit/figure.webp"
+    ],
+    "hvs-survey-lmc-origin-dr4/hvs6-flight-time": [
+      "findings/followups/hvs-survey-lmc-origin-dr4/assets/hvs6-flight-time/flight.png"
     ],
     "kepler-603-hidden-giant/sap-timing": [
       "findings/followups/kepler-603-hidden-giant/assets/sap-timing/timing.png"
@@ -7822,7 +7829,8 @@
     "1676": "/erass-j064449-gaia-dr4-decam-tde#followup-superseded-by-allsky-triad",
     "1678": "/mm-sip-crn-gaia-dr4-5-orbits#followup-independent-epoch-and-velocity-tests",
     "1679": "/jwst-nircam-goods-s-37617",
-    "1680": "/bd-11-557#followup-orbit-parallax-and-mass-audit"
+    "1680": "/bd-11-557#followup-orbit-parallax-and-mass-audit",
+    "1681": "/hvs-survey-lmc-origin-dr4#followup-hvs6-flight-time"
   },
   "verifications": {
     "jws059": [

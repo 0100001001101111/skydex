@@ -5110,6 +5110,10 @@
       "at": "2026-12-13T03:07:03Z",
       "sha": "99f144e"
     },
+    "gaia-dr4-ztf-pn-binary-central-stars/tess-test-longer-periods-and-ztf-unconfirmed": {
+      "at": "2026-12-15T01:08:01Z",
+      "sha": "6a4ad58"
+    },
     "gaia-troi-00948-eclipse-source/ztf-dr24-eclipses": {
       "at": "2026-12-09T23:27:21Z",
       "sha": "273fcf8"
@@ -7583,7 +7587,8 @@
     "1642": "/ngc-6326-hen-2-161-period-corrections",
     "1643": "/elg-51-j011532#followup-epoch-node-test-and-wide-orbit",
     "1644": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole",
-    "1645": "/elg-52-bhoi085-072#followup-conjunction-vim-and-archival-pulsation"
+    "1645": "/elg-52-bhoi085-072#followup-conjunction-vim-and-archival-pulsation",
+    "1647": "/gaia-dr4-ztf-pn-binary-central-stars#followup-tess-test-longer-periods-and-ztf-unconfirmed"
   },
   "verifications": {
     "jws059": [

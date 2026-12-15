@@ -5582,6 +5582,10 @@
       "at": "2026-12-15T08:20:30Z",
       "sha": "0ee29dd"
     },
+    "hot-subdwarf-binary-candidates-gaia-dr4-ztf/tess-third-survey-check": {
+      "at": "2026-12-15T09:49:42Z",
+      "sha": "7e6344c"
+    },
     "hot-subdwarf-binary-candidates-gaia-dr4-ztf/timing-test-nada-v75-period-change": {
       "at": "2026-12-15T09:42:26Z",
       "sha": "f28be0d"
@@ -8048,7 +8052,8 @@
     "1699": "/2019-oe31-jupiter-temporary-moon",
     "1700": "/gaia-dr4-known-planet-hosts-census",
     "1701": "/gct0335",
-    "1702": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-timing-test-nada-v75-period-change"
+    "1702": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-timing-test-nada-v75-period-change",
+    "1703": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-tess-third-survey-check"
   },
   "verifications": {
     "jws059": [

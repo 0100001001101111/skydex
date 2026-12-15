@@ -784,6 +784,10 @@
       "at": "2026-12-11T22:52:47Z",
       "sha": "f3eeb64"
     },
+    "euclid-dr1-j0232-3529-dspl": {
+      "at": "2026-12-15T14:53:49Z",
+      "sha": "3ef9208"
+    },
     "euclid-dr1-j0337-5941-polar-ring": {
       "at": "2026-12-11T22:42:37Z",
       "sha": "ad141f6"
@@ -8175,7 +8179,8 @@
     "1731": "/cross-dataset-self-lensing-bh-null",
     "1732": "/jwst-venus-a1689-arc41a-t1t2",
     "1733": "/gaia-dr4-two-bright-ellipsoidal-ns-candidates",
-    "1734": "/rsg-m33-lmc-great-dimmings-2026"
+    "1734": "/rsg-m33-lmc-great-dimmings-2026",
+    "1735": "/euclid-dr1-j0232-3529-dspl"
   },
   "verifications": {
     "jws059": [

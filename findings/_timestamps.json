@@ -5478,6 +5478,10 @@
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
     },
+    "hot-subdwarf-binary-candidates-gaia-dr4-ztf/tess-confirms-16-more-outside-ztf": {
+      "at": "2026-12-15T08:20:30Z",
+      "sha": "0ee29dd"
+    },
     "hvs-survey-lmc-origin-dr4/hvs6-flight-time": {
       "at": "2026-12-15T05:20:44Z",
       "sha": "4cb09ad"
@@ -7924,7 +7928,8 @@
     "1688": "/gaia-dr4-extragalactic-lp-730-23",
     "1689": "/vlt-muse-desi043-highz-dspl",
     "1690": "/ztf-j211151-cyg-rift-variable",
-    "1691": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf"
+    "1691": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf",
+    "1692": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-tess-confirms-16-more-outside-ztf"
   },
   "verifications": {
     "jws059": [

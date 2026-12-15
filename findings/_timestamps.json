@@ -912,6 +912,10 @@
       "at": "2026-12-13T21:22:18Z",
       "sha": "b419222"
     },
+    "fl16y-chandra-counts": {
+      "at": "2026-12-15T18:20:27Z",
+      "sha": "0ee12bb"
+    },
     "four-compact-triples-gaia-dr4-tess-timing": {
       "at": "2026-12-14T21:53:55Z",
       "sha": "227cb25"
@@ -8424,7 +8428,8 @@
     "1764": "/vultur-sb1-eclipsing-candidates",
     "1765": "/ztf-j211151-cyg-rift-variable",
     "1766": "/ckb0801",
-    "1767": "/gaia-dr4-ucac4-424-054515"
+    "1767": "/gaia-dr4-ucac4-424-054515",
+    "1768": "/fl16y-chandra-counts"
   },
   "verifications": {
     "jws059": [

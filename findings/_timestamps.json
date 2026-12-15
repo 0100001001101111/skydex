@@ -3424,6 +3424,10 @@
       "at": "2026-12-12T19:51:12Z",
       "sha": "4779d28"
     },
+    "roman-wfi-three-strong-lenses": {
+      "at": "2026-12-15T11:43:38Z",
+      "sha": "c256bbd"
+    },
     "roman-wfi-transients-1042-hendrik": {
       "at": "2026-12-11T07:20:04Z",
       "sha": "6fd84e0"
@@ -8095,7 +8099,8 @@
     "1711": "/tess-prior-candidate-statistical-validations-2026",
     "1712": "/galah-dr4-four-przybylski-star-analogs",
     "1713": "/gaia-dr4-gaia1-stream-empty-void",
-    "1714": "/gaia-dr4-ylgr-stream-kink-spur"
+    "1714": "/gaia-dr4-ylgr-stream-kink-spur",
+    "1715": "/roman-wfi-three-strong-lenses"
   },
   "verifications": {
     "jws059": [

@@ -6146,6 +6146,10 @@
       "at": "2026-12-15T17:24:01Z",
       "sha": "5ab96c7"
     },
+    "southern-cvz-high-eccentricity-detached-ebs/corrected-t0-timing-and-eccentricity": {
+      "at": "2026-12-15T17:31:21Z",
+      "sha": "9a1bced"
+    },
     "spherex-cold-dwarf-candidates/novelty-audit": {
       "at": "2026-12-10T02:17:34Z",
       "sha": "1e067c8"
@@ -6270,6 +6274,10 @@
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
     },
+    "tic-299941037-m-dwarf-eclipsing-binary/third-star-timing-and-gaia": {
+      "at": "2026-12-15T17:31:21Z",
+      "sha": "9a1bced"
+    },
     "tic-355579149-transit-candidate/independent-recovery": {
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
@@ -6305,6 +6313,14 @@
     "tyc-1924-1119-1/technosignature-claims-scorecard": {
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
+    },
+    "tyc-2439-790-1/periastron-confirmed-lower-eccentricity": {
+      "at": "2026-12-15T17:31:21Z",
+      "sha": "9a1bced"
+    },
+    "tyc-2844-2018-1-eclipsing-hierarchical-triple/three-body-model-and-gaia-eclipse": {
+      "at": "2026-12-15T17:31:21Z",
+      "sha": "9a1bced"
     },
     "tyc-3134-244-1/dark-2msun-companion-confirmed-kepler-spot-signal": {
       "at": "2026-12-12T00:57:51Z",
@@ -6369,6 +6385,10 @@
     "tyc-8656-1674-1-eclipsing-binary-theia-1934/gaia-dr4-velocities-and-membership": {
       "at": "2026-12-15T03:53:52Z",
       "sha": "d1cbc15"
+    },
+    "tyc-9155-1507-1/gaia-epoch-astrometry-and-timing-limit": {
+      "at": "2026-12-15T17:31:21Z",
+      "sha": "9a1bced"
     },
     "tyc-9263-765-1-tic-263630223-rapid-pulsator-heavy-elements/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
@@ -6865,6 +6885,9 @@
     "sdss-j131232-einstein-spiral/dust-dipole-hsc-and-desi-audit": [
       "findings/followups/sdss-j131232-einstein-spiral/assets/dust-dipole-hsc-and-desi-audit/figure.webp"
     ],
+    "southern-cvz-high-eccentricity-detached-ebs/corrected-t0-timing-and-eccentricity": [
+      "findings/followups/southern-cvz-high-eccentricity-detached-ebs/assets/corrected-t0-timing-and-eccentricity/figure.webp"
+    ],
     "spherex-wd-j180159-draco-debris-disk/euclid-dr1-and-neowise-pm-lock": [
       "findings/followups/spherex-wd-j180159-draco-debris-disk/assets/euclid-dr1-and-neowise-pm-lock/euclid_neowise_triple_lock.webp"
     ],
@@ -6877,6 +6900,9 @@
     "tic-24978854-transit-candidate/cycle-87-timing": [
       "findings/followups/tic-24978854-transit-candidate/assets/cycle-87-timing/cycle87.png"
     ],
+    "tic-299941037-m-dwarf-eclipsing-binary/third-star-timing-and-gaia": [
+      "findings/followups/tic-299941037-m-dwarf-eclipsing-binary/assets/third-star-timing-and-gaia/figure.webp"
+    ],
     "tic-369602295-eclipses/dasch-plates": [
       "findings/followups/tic-369602295-eclipses/assets/dasch-plates/dasch_eclipse_search.png"
     ],
@@ -6885,6 +6911,12 @@
     ],
     "tyc-1477-344-1/archival-rv-check": [
       "findings/followups/tyc-1477-344-1/assets/archival-rv-check/tyc1477_rv_epochs.png"
+    ],
+    "tyc-2439-790-1/periastron-confirmed-lower-eccentricity": [
+      "findings/followups/tyc-2439-790-1/assets/periastron-confirmed-lower-eccentricity/figure.webp"
+    ],
+    "tyc-2844-2018-1-eclipsing-hierarchical-triple/three-body-model-and-gaia-eclipse": [
+      "findings/followups/tyc-2844-2018-1-eclipsing-hierarchical-triple/assets/three-body-model-and-gaia-eclipse/figure.webp"
     ],
     "tyc-3134-244-1/dark-2msun-companion-confirmed-kepler-spot-signal": [
       "findings/followups/tyc-3134-244-1/assets/dark-2msun-companion-confirmed-kepler-spot-signal/kepler_4p86d.webp"
@@ -6906,6 +6938,9 @@
     ],
     "tyc-5808-328-1-gaia-dr4-865nm-transient/pair-selection-audit": [
       "findings/followups/tyc-5808-328-1-gaia-dr4-865nm-transient/assets/pair-selection-audit/pairs.webp"
+    ],
+    "tyc-9155-1507-1/gaia-epoch-astrometry-and-timing-limit": [
+      "findings/followups/tyc-9155-1507-1/assets/gaia-epoch-astrometry-and-timing-limit/figure.webp"
     ],
     "ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/gaia-dr4-chromaticity-and-uv-audit": [
       "findings/followups/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/assets/gaia-dr4-chromaticity-and-uv-audit/fig1_residuals_vs_color.webp",
@@ -8370,7 +8405,8 @@
     "1757": "/elg-60-j041232#followup-inbound-orbit-and-distance-audit",
     "1758": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-tess-pixel-centroid-and-85d-wd-binary",
     "1759": "/elg-59-j221208#followup-galpy-traceback-and-origin-odds",
-    "1760": "/elg-60-j041232#followup-galpy-traceback-and-origin-odds"
+    "1760": "/elg-60-j041232#followup-galpy-traceback-and-origin-odds",
+    "1761": "/southern-cvz-high-eccentricity-detached-ebs#followup-corrected-t0-timing-and-eccentricity"
   },
   "verifications": {
     "jws059": [

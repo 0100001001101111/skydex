@@ -2372,6 +2372,10 @@
       "at": "2026-12-12T21:17:45Z",
       "sha": "fb4cf09"
     },
+    "roman-1020-j102209p192655-dropout": {
+      "at": "2026-12-15T03:15:59Z",
+      "sha": "6fa6a5e"
+    },
     "roman-1020-j2227495-082818": {
       "at": "2026-12-12T21:13:53Z",
       "sha": "8064f94"
@@ -7650,7 +7654,8 @@
     "1658": "/2026-rf64-mars-l5-trojan",
     "1659": "/compact-triples-gaia-dr4-eclipse-timing",
     "1660": "/gaia-dr4-3128293958949443328",
-    "1661": "/tic-97024806-six-detached-eclipsing-binaries"
+    "1661": "/tic-97024806-six-detached-eclipsing-binaries",
+    "1662": "/roman-1020-j102209p192655-dropout"
   },
   "verifications": {
     "jws059": [

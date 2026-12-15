@@ -1764,6 +1764,10 @@
       "at": "2026-12-10T20:19:41Z",
       "sha": "6e4b036"
     },
+    "gct0335": {
+      "at": "2026-12-15T09:41:56Z",
+      "sha": "a37ff18"
+    },
     "gct0514": {
       "at": "2026-12-12T22:28:44Z",
       "sha": "8a318b5"
@@ -8038,7 +8042,8 @@
     "1697": "/stardiscovery-tess-eb-batch1#followup-version-8-seven-more-stars-and-credits",
     "1698": "/vultur-variable-candidates",
     "1699": "/2019-oe31-jupiter-temporary-moon",
-    "1700": "/gaia-dr4-known-planet-hosts-census"
+    "1700": "/gaia-dr4-known-planet-hosts-census",
+    "1701": "/gct0335"
   },
   "verifications": {
     "jws059": [

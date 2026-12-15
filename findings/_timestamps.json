@@ -4682,6 +4682,10 @@
       "at": "2026-12-10T00:06:35Z",
       "sha": "bd4a869"
     },
+    "bps-cs-22959-0126-and-ree-ap-r2-survey/tess-13sigma-roemer-timing-and-galex-wd": {
+      "at": "2026-12-15T18:48:54Z",
+      "sha": "c35f790"
+    },
     "bps-cs-22959-0126-and-ree-ap-r2-survey/tess-pixel-centroid-and-85d-wd-binary": {
       "at": "2026-12-15T17:24:01Z",
       "sha": "5ab96c7"
@@ -5265,6 +5269,10 @@
     "gaia-dr4-bh-5256805503783961472/gaia-dr4-5256805503783961472-mass-rv-sensitivity": {
       "at": "2026-12-12T21:33:09Z",
       "sha": "2dc3790"
+    },
+    "gaia-dr4-bright-zp-shoes-cepheid-h0/allsky-20k-wb-ccd-gate-zp-and-h0": {
+      "at": "2026-12-15T18:48:54Z",
+      "sha": "c35f790"
     },
     "gaia-dr4-bright-zp-shoes-cepheid-h0/wide-binary-6sigma-zp-reframe": {
       "at": "2026-12-15T17:24:01Z",
@@ -6142,6 +6150,10 @@
       "at": "2026-12-15T17:24:01Z",
       "sha": "5ab96c7"
     },
+    "roman-wfi-four-strong-lenses/two-sersic-aligned-sie-grade-a-promotion": {
+      "at": "2026-12-15T18:48:54Z",
+      "sha": "c35f790"
+    },
     "roman-wfi-lens-candidates-hendrik/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
@@ -6153,6 +6165,10 @@
     "roman-white-dwarf-infrared-excess-search/j1346-ztf-eclipses": {
       "at": "2026-12-12T21:03:53Z",
       "sha": "c46c6e1"
+    },
+    "rsg-five-galaxy-episodic-dimmings/all-14-rsg-audit-and-flat-z-rate": {
+      "at": "2026-12-15T18:48:54Z",
+      "sha": "c35f790"
     },
     "rsg-five-galaxy-episodic-dimmings/rsg-luminosity-and-periodicity-audit": {
       "at": "2026-12-15T17:24:01Z",
@@ -6169,6 +6185,10 @@
     "sdss-j111505-204845-grg/catalogue-and-ne-peak-check": {
       "at": "2026-12-10T01:22:10Z",
       "sha": "a09995a"
+    },
+    "sdss-j131232-einstein-spiral/desi-1p5arcsec-fiber-closes-lens": {
+      "at": "2026-12-15T18:48:54Z",
+      "sha": "c35f790"
     },
     "sdss-j131232-einstein-spiral/dust-dipole-hsc-and-desi-audit": {
       "at": "2026-12-15T17:24:01Z",
@@ -6524,6 +6544,9 @@
     "bovi-tic-69912980/ztf-blend-test": [
       "findings/followups/bovi-tic-69912980/assets/ztf-blend-test/blend.png"
     ],
+    "bps-cs-22959-0126-and-ree-ap-r2-survey/tess-13sigma-roemer-timing-and-galex-wd": [
+      "findings/followups/bps-cs-22959-0126-and-ree-ap-r2-survey/assets/tess-13sigma-roemer-timing-and-galex-wd/figure.webp"
+    ],
     "cep-ob3b-yso-j22572702/dss-plates": [
       "findings/followups/cep-ob3b-yso-j22572702/assets/dss-plates/plates_lightcurve.png"
     ],
@@ -6673,6 +6696,9 @@
     "gaia-dr4-bh-5256805503783961472/gaia-dr4-5256805503783961472-mass-rv-sensitivity": [
       "findings/followups/gaia-dr4-bh-5256805503783961472/assets/gaia-dr4-5256805503783961472-mass-rv-sensitivity/cutout.webp",
       "findings/followups/gaia-dr4-bh-5256805503783961472/assets/gaia-dr4-5256805503783961472-mass-rv-sensitivity/hero.webp"
+    ],
+    "gaia-dr4-bright-zp-shoes-cepheid-h0/allsky-20k-wb-ccd-gate-zp-and-h0": [
+      "findings/followups/gaia-dr4-bright-zp-shoes-cepheid-h0/assets/allsky-20k-wb-ccd-gate-zp-and-h0/figure.webp"
     ],
     "gaia-dr4-disk-collapse-4153472/poss-plates": [
       "findings/followups/gaia-dr4-disk-collapse-4153472/assets/poss-plates/poss_plates.png"
@@ -6897,6 +6923,9 @@
     "roman-m13-short-brightening-event-null/leftover-lists-examined": [
       "findings/followups/roman-m13-short-brightening-event-null/assets/leftover-lists-examined/leftover_lists.webp"
     ],
+    "roman-wfi-four-strong-lenses/two-sersic-aligned-sie-grade-a-promotion": [
+      "findings/followups/roman-wfi-four-strong-lenses/assets/two-sersic-aligned-sie-grade-a-promotion/figure.webp"
+    ],
     "roman-white-dwarf-infrared-excess-search/companion-tests": [
       "findings/followups/roman-white-dwarf-infrared-excess-search/assets/companion-tests/j1701_tests.webp"
     ],
@@ -6909,6 +6938,9 @@
     ],
     "sdss-j023012-quintuple/sdss-j023012-quintuple-binding-and-reflex": [
       "findings/followups/sdss-j023012-quintuple/assets/sdss-j023012-quintuple-binding-and-reflex/figure.webp"
+    ],
+    "sdss-j131232-einstein-spiral/desi-1p5arcsec-fiber-closes-lens": [
+      "findings/followups/sdss-j131232-einstein-spiral/assets/desi-1p5arcsec-fiber-closes-lens/figure.webp"
     ],
     "sdss-j131232-einstein-spiral/dust-dipole-hsc-and-desi-audit": [
       "findings/followups/sdss-j131232-einstein-spiral/assets/dust-dipole-hsc-and-desi-audit/figure.webp"
@@ -8443,7 +8475,8 @@
     "1767": "/gaia-dr4-ucac4-424-054515",
     "1768": "/fl16y-chandra-counts",
     "1769": "/galah-dr4-four-przybylski-star-analogs#followup-independent-galah-retest",
-    "1772": "/gaia-dr3-long-period-orbit-eclipses#followup-tic-93025330-shallow-dips"
+    "1772": "/gaia-dr3-long-period-orbit-eclipses#followup-tic-93025330-shallow-dips",
+    "1773": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-tess-13sigma-roemer-timing-and-galex-wd"
   },
   "verifications": {
     "jws059": [

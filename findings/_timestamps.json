@@ -5374,6 +5374,10 @@
       "at": "2026-12-14T20:59:59Z",
       "sha": "9ddd049"
     },
+    "mm-sip-crn-gaia-dr4-5-orbits/independent-epoch-and-velocity-tests": {
+      "at": "2026-12-15T04:59:13Z",
+      "sha": "d835e59"
+    },
     "nss-tess-eclipses/earlier-listing-98-catalogue": {
       "at": "2026-12-11T19:16:40Z",
       "sha": "84a40c8"
@@ -6125,6 +6129,9 @@
     ],
     "lens-first-silent-lensed-grb-search/full54-allsky-extension": [
       "findings/followups/lens-first-silent-lensed-grb-search/assets/full54-allsky-extension/fig_full54_extension.webp"
+    ],
+    "mm-sip-crn-gaia-dr4-5-orbits/independent-epoch-and-velocity-tests": [
+      "findings/followups/mm-sip-crn-gaia-dr4-5-orbits/assets/independent-epoch-and-velocity-tests/audit.webp"
     ],
     "roman-1020-kbo-candidates/binary-candidate": [
       "findings/followups/roman-1020-kbo-candidates/assets/binary-candidate/sh-r1020-007_stack.webp"
@@ -7713,7 +7720,8 @@
     "1673": "/gaia-dr4-dark-4504502502541695104",
     "1674": "/wdj1747-1649",
     "1675": "/gaia-dr4-extragalactic-lp-730-23",
-    "1676": "/erass-j064449-gaia-dr4-decam-tde#followup-superseded-by-allsky-triad"
+    "1676": "/erass-j064449-gaia-dr4-decam-tde#followup-superseded-by-allsky-triad",
+    "1678": "/mm-sip-crn-gaia-dr4-5-orbits#followup-independent-epoch-and-velocity-tests"
   },
   "verifications": {
     "jws059": [

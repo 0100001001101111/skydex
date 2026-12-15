@@ -852,6 +852,10 @@
       "at": "2026-12-15T08:34:55Z",
       "sha": "11657df"
     },
+    "euclid-dr1-mage-j1211-6939": {
+      "at": "2026-12-15T19:51:22Z",
+      "sha": "3f0c4d9"
+    },
     "euclid-dr1-ngc7793-dw1": {
       "at": "2026-12-15T13:31:32Z",
       "sha": "2e7dcb8"
@@ -8502,7 +8506,8 @@
     "1775": "/tic-212347535",
     "1776": "/binary-evolution-pulsators-gaia-dr4",
     "1777": "/jwst-ember-cosmos-830404",
-    "1778": "/elg-61-j175939"
+    "1778": "/elg-61-j175939",
+    "1779": "/euclid-dr1-mage-j1211-6939"
   },
   "verifications": {
     "jws059": [

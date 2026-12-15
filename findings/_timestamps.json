@@ -5606,6 +5606,10 @@
       "at": "2026-12-14T07:36:14Z",
       "sha": "c5503bd"
     },
+    "subaru-decam-43-h476281/decam-cfht-without-subaru": {
+      "at": "2026-12-15T00:22:10Z",
+      "sha": "0a24d02"
+    },
     "tess-decam-dtn0001/dtn0001-independent-gaia-dr4-and-ground": {
       "at": "2026-12-14T17:06:14Z",
       "sha": "9ae4e16"
@@ -7543,7 +7547,8 @@
     "1634": "/tic-299941037-m-dwarf-eclipsing-binary",
     "1635": "/ogle-smc-ecl-04567-deepening-eclipses",
     "1636": "/ztf-j194050-cygnus-x-eclipsing-binary",
-    "1637": "/elg-53-j200547#followup-epoch-rvs-and-systemic-recoil"
+    "1637": "/elg-53-j200547#followup-epoch-rvs-and-systemic-recoil",
+    "1638": "/subaru-decam-43-h476281#followup-decam-cfht-without-subaru"
   },
   "verifications": {
     "jws059": [

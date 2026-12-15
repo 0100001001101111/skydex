@@ -1096,6 +1096,10 @@
       "at": "2026-12-15T08:35:23Z",
       "sha": "5ba33f7"
     },
+    "gaia-dr4-277802646532785920": {
+      "at": "2026-12-15T15:07:04Z",
+      "sha": "abcc1c1"
+    },
     "gaia-dr4-2946774484806929280-eclipsing-cv-candidates": {
       "at": "2026-12-14T04:39:24Z",
       "sha": "0109bb0"
@@ -8205,7 +8209,8 @@
     "1736": "/accreted-halo-exoplanet-census-2026",
     "1737": "/gaia-dr4-unbound-halo-runaway-stars",
     "1738": "/gaia-dr4-accreted-halo-ctoi-census",
-    "1739": "/gaia-dr4-1334427239149680128"
+    "1739": "/gaia-dr4-1334427239149680128",
+    "1740": "/gaia-dr4-277802646532785920"
   },
   "verifications": {
     "jws059": [

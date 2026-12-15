@@ -684,6 +684,10 @@
       "at": "2026-12-10T18:46:04Z",
       "sha": "def2269"
     },
+    "elg-60-j041232": {
+      "at": "2026-12-15T15:05:56Z",
+      "sha": "fc0d742"
+    },
     "elg-7-j110718": {
       "at": "2026-12-10T18:46:25Z",
       "sha": "790227a"
@@ -8181,6 +8185,7 @@
     "1719": "/gaia-bhoi-059-probable-black-hole",
     "1720": "/euclid-dr1-ngc7793-dw1",
     "1721": "/elg-59-j221208",
+    "1722": "/elg-60-j041232",
     "1723": "/gaia-mond-wide-binaries#followup-dr4-200pc-aqual-flame-eccentricity-audit",
     "1724": "/tess-transit-crn-16-validated-exoplanets",
     "1725": "/gaia-dr4-euclid-planet-nine-exclusion",

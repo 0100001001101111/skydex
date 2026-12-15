@@ -272,6 +272,10 @@
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
     },
+    "binary-evolution-pulsators-gaia-dr4": {
+      "at": "2026-12-15T19:31:51Z",
+      "sha": "1f77983"
+    },
     "boscon-wd01": {
       "at": "2026-12-13T14:59:09Z",
       "sha": "4939df9"
@@ -8487,7 +8491,8 @@
     "1772": "/gaia-dr3-long-period-orbit-eclipses#followup-tic-93025330-shallow-dips",
     "1773": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-tess-13sigma-roemer-timing-and-galex-wd",
     "1774": "/ztf-j194050-cygnus-x-eclipsing-binary",
-    "1775": "/tic-212347535"
+    "1775": "/tic-212347535",
+    "1776": "/binary-evolution-pulsators-gaia-dr4"
   },
   "verifications": {
     "jws059": [

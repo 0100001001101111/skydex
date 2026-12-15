@@ -4342,6 +4342,10 @@
       "at": "2026-12-12T04:23:49Z",
       "sha": "dbab891"
     },
+    "allsky-3-erosita-dark-tdes-gaia-dr4/host-subtracted-flares-tde-shock-fits": {
+      "at": "2026-12-15T05:23:31Z",
+      "sha": "a78b829"
+    },
     "allsky-3-erosita-dark-tdes-gaia-dr4/spherex-host-spectra": {
       "at": "2026-12-14T22:43:10Z",
       "sha": "58461b9"
@@ -6030,6 +6034,15 @@
     ],
     "2022-tw58/archival-precovery-sdss-ps1": [
       "findings/followups/2022-tw58/assets/archival-precovery-sdss-ps1/precovery.png"
+    ],
+    "allsky-3-erosita-dark-tdes-gaia-dr4/host-subtracted-flares-tde-shock-fits": [
+      "findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/assets/host-subtracted-flares-tde-shock-fits/corner_J064449.webp",
+      "findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/assets/host-subtracted-flares-tde-shock-fits/corner_J145622.webp",
+      "findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/assets/host-subtracted-flares-tde-shock-fits/corner_J161001.webp",
+      "findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/assets/host-subtracted-flares-tde-shock-fits/gaia_hostsub_lc.webp",
+      "findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/assets/host-subtracted-flares-tde-shock-fits/gaia_raw_lc.webp",
+      "findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/assets/host-subtracted-flares-tde-shock-fits/mosfit_tde_shock_fits.webp",
+      "findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/assets/host-subtracted-flares-tde-shock-fits/population_context.webp"
     ],
     "allsky-3-erosita-dark-tdes-gaia-dr4/spherex-host-spectra": [
       "findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/assets/spherex-host-spectra/spherex_host_spectra.webp"
@@ -7830,7 +7843,8 @@
     "1678": "/mm-sip-crn-gaia-dr4-5-orbits#followup-independent-epoch-and-velocity-tests",
     "1679": "/jwst-nircam-goods-s-37617",
     "1680": "/bd-11-557#followup-orbit-parallax-and-mass-audit",
-    "1681": "/hvs-survey-lmc-origin-dr4#followup-hvs6-flight-time"
+    "1681": "/hvs-survey-lmc-origin-dr4#followup-hvs6-flight-time",
+    "1682": "/allsky-3-erosita-dark-tdes-gaia-dr4#followup-host-subtracted-flares-tde-shock-fits"
   },
   "verifications": {
     "jws059": [

@@ -4,6 +4,10 @@
       "at": "2026-12-13T21:46:05Z",
       "sha": "4e40e8c"
     },
+    "2004-tz387-recovery": {
+      "at": "2026-12-15T02:11:42Z",
+      "sha": "996243f"
+    },
     "2006-rh120-2020-cd3-minimoon-returns": {
       "at": "2026-12-14T23:38:24Z",
       "sha": "31748bb"
@@ -2403,6 +2407,10 @@
     "roman-1049-wfi17-moving-source": {
       "at": "2026-12-12T11:59:11Z",
       "sha": "16a938f"
+    },
+    "roman-1053-plane-cold-brown-dwarfs": {
+      "at": "2026-12-15T02:11:44Z",
+      "sha": "4479b3f"
     },
     "roman-1054-bulge-ir-variables": {
       "at": "2026-12-12T08:18:55Z",
@@ -7611,7 +7619,9 @@
     "1647": "/gaia-dr4-ztf-pn-binary-central-stars#followup-tess-test-longer-periods-and-ztf-unconfirmed",
     "1648": "/gaia-dr4-supp-3541072618542895232#followup-three-epoch-orbits-and-flux-limits",
     "1649": "/pm-1-23-orbital-period-decrease",
-    "1650": "/tic-263176654-halo-audit"
+    "1650": "/tic-263176654-halo-audit",
+    "1651": "/roman-1053-plane-cold-brown-dwarfs",
+    "1652": "/2004-tz387-recovery"
   },
   "verifications": {
     "jws059": [

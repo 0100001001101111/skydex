@@ -980,6 +980,10 @@
       "at": "2026-12-13T21:14:25Z",
       "sha": "321d241"
     },
+    "gaia-bh5-metal-poor-label-wrong-distance": {
+      "at": "2026-12-15T23:21:46Z",
+      "sha": "1a77ec9"
+    },
     "gaia-bhoi-027-invalid-velocities": {
       "at": "2026-12-13T16:25:44Z",
       "sha": "b4931ae"
@@ -8623,7 +8627,8 @@
     "1794": "/tyc-1068-2128-1-neutron-star-candidate",
     "1795": "/gaia-bh16-most-eccentric-black-hole-orbit-records-birth",
     "1796": "/sn-2019bao-late-radio-brightening",
-    "1797": "/vlass-late-time-tde-and-supernova-rebrightenings#followup-askap-independent-sn2015bi"
+    "1797": "/vlass-late-time-tde-and-supernova-rebrightenings#followup-askap-independent-sn2015bi",
+    "1798": "/gaia-bh5-metal-poor-label-wrong-distance"
   },
   "verifications": {
     "jws059": [

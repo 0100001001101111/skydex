@@ -8144,7 +8144,8 @@
     "1723": "/gaia-mond-wide-binaries#followup-dr4-200pc-aqual-flame-eccentricity-audit",
     "1724": "/tess-transit-crn-16-validated-exoplanets",
     "1725": "/gaia-dr4-euclid-planet-nine-exclusion",
-    "1727": "/elg-58-j125828#followup-gaia-dr4-independent-check"
+    "1727": "/elg-58-j125828#followup-gaia-dr4-independent-check",
+    "1730": "/gaia-dr4-728670102601913728#followup-phase-drift-ir-and-twin-search"
   },
   "verifications": {
     "jws059": [

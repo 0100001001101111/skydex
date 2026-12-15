@@ -2020,6 +2020,10 @@
       "at": "2026-12-13T14:15:19Z",
       "sha": "baf86a1"
     },
+    "j0933-chandra": {
+      "at": "2026-12-15T10:15:41Z",
+      "sha": "d6f49fe"
+    },
     "j1039-1739-neutron-star-or-ultramassive-white-dwarf": {
       "at": "2026-12-11T21:01:59Z",
       "sha": "c5734ea"
@@ -8063,7 +8067,8 @@
     "1702": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-timing-test-nada-v75-period-change",
     "1703": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-tess-third-survey-check",
     "1704": "/orthogon-ch22-gaia-uv-hot-wd-and-dark-remnants",
-    "1705": "/orthogon-ch23-hst-jwst-halo-kinematics"
+    "1705": "/orthogon-ch23-hst-jwst-halo-kinematics",
+    "1706": "/j0933-chandra"
   },
   "verifications": {
     "jws059": [

@@ -5654,6 +5654,14 @@
       "at": "2026-12-11T02:21:21Z",
       "sha": "5c562bb"
     },
+    "galah-dr4-four-przybylski-star-analogs/independent-galah-retest": {
+      "at": "2026-12-15T18:35:22Z",
+      "sha": "bb450e2"
+    },
+    "galah-dr4-seven-przybylski-star-analogs/independent-galah-retest": {
+      "at": "2026-12-15T18:35:22Z",
+      "sha": "bb450e2"
+    },
     "gct0098/decam-precovery-2014-2019": {
       "at": "2026-12-11T06:52:31Z",
       "sha": "fca7e1a"
@@ -8429,7 +8437,8 @@
     "1765": "/ztf-j211151-cyg-rift-variable",
     "1766": "/ckb0801",
     "1767": "/gaia-dr4-ucac4-424-054515",
-    "1768": "/fl16y-chandra-counts"
+    "1768": "/fl16y-chandra-counts",
+    "1769": "/galah-dr4-four-przybylski-star-analogs#followup-independent-galah-retest"
   },
   "verifications": {
     "jws059": [

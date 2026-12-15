@@ -344,6 +344,10 @@
       "at": "2026-12-13T09:06:54Z",
       "sha": "b55c4c3"
     },
+    "compact-triples-gaia-dr4-eclipse-timing": {
+      "at": "2026-12-15T02:54:44Z",
+      "sha": "d424382"
+    },
     "corot-102631100-infrared-excess": {
       "at": "2026-12-10T21:43:52Z",
       "sha": "a57c85f"
@@ -7639,7 +7643,8 @@
     "1655": "/gaia-dr4-3128293958949443328",
     "1656": "/gaia-dr4-3128293958949443328",
     "1657": "/2003-qd112-not-uranus-quasi-satellite",
-    "1658": "/2026-rf64-mars-l5-trojan"
+    "1658": "/2026-rf64-mars-l5-trojan",
+    "1659": "/compact-triples-gaia-dr4-eclipse-timing"
   },
   "verifications": {
     "jws059": [

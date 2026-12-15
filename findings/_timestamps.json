@@ -1020,6 +1020,10 @@
       "at": "2026-12-13T21:55:29Z",
       "sha": "3d3f93c"
     },
+    "gaia-dr4-1334427239149680128": {
+      "at": "2026-12-15T15:06:43Z",
+      "sha": "289444b"
+    },
     "gaia-dr4-1476464453328299264": {
       "at": "2026-12-11T03:55:09Z",
       "sha": "3a91f18"
@@ -8200,7 +8204,8 @@
     "1735": "/euclid-dr1-j0232-3529-dspl",
     "1736": "/accreted-halo-exoplanet-census-2026",
     "1737": "/gaia-dr4-unbound-halo-runaway-stars",
-    "1738": "/gaia-dr4-accreted-halo-ctoi-census"
+    "1738": "/gaia-dr4-accreted-halo-ctoi-census",
+    "1739": "/gaia-dr4-1334427239149680128"
   },
   "verifications": {
     "jws059": [

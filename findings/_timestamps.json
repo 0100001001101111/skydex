@@ -4858,6 +4858,10 @@
       "at": "2026-12-15T00:02:07Z",
       "sha": "62593d0"
     },
+    "elg-37-j141034/epoch-refit-and-covariance-correction": {
+      "at": "2026-12-15T22:20:23Z",
+      "sha": "be46919"
+    },
     "elg-4-j141635/technosignature-claims-scorecard": {
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
@@ -6648,6 +6652,10 @@
     "elg-36-j060230/rv-binding-and-blaauw-recoil": [
       "findings/followups/elg-36-j060230/assets/rv-binding-and-blaauw-recoil/binding.png",
       "findings/followups/elg-36-j060230/assets/rv-binding-and-blaauw-recoil/rvs.png"
+    ],
+    "elg-37-j141034/epoch-refit-and-covariance-correction": [
+      "findings/followups/elg-37-j141034/assets/epoch-refit-and-covariance-correction/ELG-37-RV.webp",
+      "findings/followups/elg-37-j141034/assets/epoch-refit-and-covariance-correction/ELG-37.webp"
     ],
     "elg-5-j120432/dyson-atlas-wise-photometry": [
       "findings/followups/elg-5-j120432/assets/dyson-atlas-wise-photometry/residuals.png"
@@ -8575,7 +8583,8 @@
     "1785": "/tic-29261958-two-detached-eclipsing-binaries",
     "1786": "/ztf-j194244-cyg-3h-variable",
     "1787": "/euclid-dr1-four-etg-tidal-shells",
-    "1788": "/lofar-dr3-j0902-4534-orc#followup-live-lotss-flux-morphology-audit"
+    "1788": "/lofar-dr3-j0902-4534-orc#followup-live-lotss-flux-morphology-audit",
+    "1789": "/elg-37-j141034#followup-epoch-refit-and-covariance-correction"
   },
   "verifications": {
     "jws059": [

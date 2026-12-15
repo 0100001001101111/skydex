@@ -4862,6 +4862,10 @@
       "at": "2026-12-11T22:05:22Z",
       "sha": "003251f"
     },
+    "elg-60-j041232/galpy-traceback-and-origin-odds": {
+      "at": "2026-12-15T17:30:15Z",
+      "sha": "bba7639"
+    },
     "elg-60-j041232/inbound-orbit-and-distance-audit": {
       "at": "2026-12-15T17:12:56Z",
       "sha": "5522464"
@@ -6541,6 +6545,9 @@
     ],
     "elg-59-j221208/plate-motion-and-disk-crossing": [
       "findings/followups/elg-59-j221208/assets/plate-motion-and-disk-crossing/audit.webp"
+    ],
+    "elg-60-j041232/galpy-traceback-and-origin-odds": [
+      "findings/followups/elg-60-j041232/assets/galpy-traceback-and-origin-odds/traceback.webp"
     ],
     "elg-60-j041232/inbound-orbit-and-distance-audit": [
       "findings/followups/elg-60-j041232/assets/inbound-orbit-and-distance-audit/audit.webp"
@@ -8362,7 +8369,8 @@
     "1756": "/elg-59-j221208#followup-plate-motion-and-disk-crossing",
     "1757": "/elg-60-j041232#followup-inbound-orbit-and-distance-audit",
     "1758": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-tess-pixel-centroid-and-85d-wd-binary",
-    "1759": "/elg-59-j221208#followup-galpy-traceback-and-origin-odds"
+    "1759": "/elg-59-j221208#followup-galpy-traceback-and-origin-odds",
+    "1760": "/elg-60-j041232#followup-galpy-traceback-and-origin-odds"
   },
   "verifications": {
     "jws059": [

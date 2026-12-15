@@ -3956,6 +3956,10 @@
       "at": "2026-12-12T04:03:17Z",
       "sha": "707fd49"
     },
+    "tyc-8656-1674-1-eclipsing-binary-theia-1934": {
+      "at": "2026-12-15T03:48:15Z",
+      "sha": "49bf4a4"
+    },
     "tyc-8923-1133-1-neutron-star-candidate": {
       "at": "2026-12-13T20:36:54Z",
       "sha": "0a81876"
@@ -7660,7 +7664,8 @@
     "1660": "/gaia-dr4-3128293958949443328",
     "1661": "/tic-97024806-six-detached-eclipsing-binaries",
     "1662": "/roman-1020-j102209p192655-dropout",
-    "1663": "/vultur-kostov-eb-candidates"
+    "1663": "/vultur-kostov-eb-candidates",
+    "1664": "/tyc-8656-1674-1-eclipsing-binary-theia-1934"
   },
   "verifications": {
     "jws059": [

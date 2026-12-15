@@ -5918,6 +5918,18 @@
       "at": "2026-12-14T20:59:59Z",
       "sha": "9ddd049"
     },
+    "lofar-dr3-j0902-4534-orc/live-lotss-flux-morphology-audit": {
+      "at": "2026-12-15T22:07:03Z",
+      "sha": "d011906"
+    },
+    "lotss-dr3-j0118-1029-giant-radio-galaxy/live-radio-photoz-audit": {
+      "at": "2026-12-15T22:07:03Z",
+      "sha": "d011906"
+    },
+    "macs0416-system6/live-mast-hst-jwst-audit": {
+      "at": "2026-12-15T22:07:03Z",
+      "sha": "d011906"
+    },
     "mm-sip-crn-gaia-dr4-5-orbits/independent-epoch-and-velocity-tests": {
       "at": "2026-12-15T04:59:13Z",
       "sha": "d835e59"
@@ -6506,6 +6518,10 @@
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
     },
+    "vlt-muse-desi043-highz-dspl/live-eso-muse-lens-audit": {
+      "at": "2026-12-15T22:07:03Z",
+      "sha": "d011906"
+    },
     "vultur-tess-candidates/second-transit-search": {
       "at": "2026-12-10T00:01:27Z",
       "sha": "b178844"
@@ -6825,6 +6841,15 @@
     "lens-first-silent-lensed-grb-search/full54-allsky-extension": [
       "findings/followups/lens-first-silent-lensed-grb-search/assets/full54-allsky-extension/fig_full54_extension.webp"
     ],
+    "lofar-dr3-j0902-4534-orc/live-lotss-flux-morphology-audit": [
+      "findings/followups/lofar-dr3-j0902-4534-orc/assets/live-lotss-flux-morphology-audit/figure.webp"
+    ],
+    "lotss-dr3-j0118-1029-giant-radio-galaxy/live-radio-photoz-audit": [
+      "findings/followups/lotss-dr3-j0118-1029-giant-radio-galaxy/assets/live-radio-photoz-audit/figure.webp"
+    ],
+    "macs0416-system6/live-mast-hst-jwst-audit": [
+      "findings/followups/macs0416-system6/assets/live-mast-hst-jwst-audit/figure.webp"
+    ],
     "mm-sip-crn-gaia-dr4-5-orbits/independent-epoch-and-velocity-tests": [
       "findings/followups/mm-sip-crn-gaia-dr4-5-orbits/assets/independent-epoch-and-velocity-tests/audit.webp"
     ],
@@ -7062,6 +7087,9 @@
       "findings/followups/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/assets/gaia-dr4-chromaticity-and-uv-audit/fig2_period_mass_color_shift.webp",
       "findings/followups/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/assets/gaia-dr4-chromaticity-and-uv-audit/fig3_orbit_rv_rave_prediction.webp",
       "findings/followups/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/assets/gaia-dr4-chromaticity-and-uv-audit/fig4_multimessenger_alternatives.webp"
+    ],
+    "vlt-muse-desi043-highz-dspl/live-eso-muse-lens-audit": [
+      "findings/followups/vlt-muse-desi043-highz-dspl/assets/live-eso-muse-lens-audit/figure.webp"
     ],
     "vultur-tess-candidates/second-transit-search": [
       "findings/followups/vultur-tess-candidates/assets/second-transit-search/ev_438342844.png",
@@ -8546,7 +8574,8 @@
     "1784": "/rubin-euclid-edfs-five-nuclear-transients",
     "1785": "/tic-29261958-two-detached-eclipsing-binaries",
     "1786": "/ztf-j194244-cyg-3h-variable",
-    "1787": "/euclid-dr1-four-etg-tidal-shells"
+    "1787": "/euclid-dr1-four-etg-tidal-shells",
+    "1788": "/lofar-dr3-j0902-4534-orc#followup-live-lotss-flux-morphology-audit"
   },
   "verifications": {
     "jws059": [

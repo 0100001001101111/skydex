@@ -2540,6 +2540,10 @@
       "at": "2026-12-15T09:53:27Z",
       "sha": "4a34d50"
     },
+    "orthogon-ch26-hst-jwst-halo-discoveries": {
+      "at": "2026-12-15T20:14:04Z",
+      "sha": "6d80a6a"
+    },
     "orthogon-ch4-gaia-euclid-vanishing-limits": {
       "at": "2026-12-13T09:54:10Z",
       "sha": "d6f742e"
@@ -8507,7 +8511,8 @@
     "1776": "/binary-evolution-pulsators-gaia-dr4",
     "1777": "/jwst-ember-cosmos-830404",
     "1778": "/elg-61-j175939",
-    "1779": "/euclid-dr1-mage-j1211-6939"
+    "1779": "/euclid-dr1-mage-j1211-6939",
+    "1780": "/orthogon-ch26-hst-jwst-halo-discoveries"
   },
   "verifications": {
     "jws059": [

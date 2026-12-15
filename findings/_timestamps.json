@@ -3872,6 +3872,10 @@
       "at": "2026-12-12T12:47:47Z",
       "sha": "2d0b507"
     },
+    "tic-212347535": {
+      "at": "2026-12-15T19:08:48Z",
+      "sha": "f697d4f"
+    },
     "tic-219329329-transit-candidate": {
       "at": "2026-12-11T01:26:14Z",
       "sha": "b4e47a9"
@@ -8482,7 +8486,8 @@
     "1771": "/tic-92016178-eclipses",
     "1772": "/gaia-dr3-long-period-orbit-eclipses#followup-tic-93025330-shallow-dips",
     "1773": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-tess-13sigma-roemer-timing-and-galex-wd",
-    "1774": "/ztf-j194050-cygnus-x-eclipsing-binary"
+    "1774": "/ztf-j194050-cygnus-x-eclipsing-binary",
+    "1775": "/tic-212347535"
   },
   "verifications": {
     "jws059": [

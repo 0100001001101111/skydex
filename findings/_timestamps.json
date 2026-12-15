@@ -444,6 +444,14 @@
       "at": "2026-12-11T16:56:41Z",
       "sha": "16cdf22"
     },
+    "decam-dtn0004": {
+      "at": "2026-12-15T17:05:39Z",
+      "sha": "963d4b0"
+    },
+    "decam-dtn0005": {
+      "at": "2026-12-15T17:05:39Z",
+      "sha": "963d4b0"
+    },
     "decam-etno-psdn01": {
       "at": "2026-12-10T01:07:18Z",
       "sha": "bed51fe"
@@ -8261,7 +8269,8 @@
     "1749": "/galah-dr4-seven-przybylski-star-analogs",
     "1750": "/hh399-southern-arc",
     "1751": "/gct-archive-407-tnos",
-    "1752": "/wdj1749-2355-dr4-brown-dwarf-candidate"
+    "1752": "/wdj1749-2355-dr4-brown-dwarf-candidate",
+    "1753": "/decam-dtn0004"
   },
   "verifications": {
     "jws059": [

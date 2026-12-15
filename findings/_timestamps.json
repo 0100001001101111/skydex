@@ -4586,6 +4586,10 @@
       "at": "2026-12-11T06:53:08Z",
       "sha": "71fed35"
     },
+    "erass-j064449-gaia-dr4-decam-tde/superseded-by-allsky-triad": {
+      "at": "2026-12-15T04:44:56Z",
+      "sha": "d17a857"
+    },
     "eso-espresso-harps-40star-laser-limits/barycentric-lock-and-orbital-doppler-scope": {
       "at": "2026-12-14T17:55:54Z",
       "sha": "ceab011"
@@ -7708,7 +7712,8 @@
     "1672": "/decam-ai-tno-list-audit-510#followup-c321-c227-independent-nsc-links",
     "1673": "/gaia-dr4-dark-4504502502541695104",
     "1674": "/wdj1747-1649",
-    "1675": "/gaia-dr4-extragalactic-lp-730-23"
+    "1675": "/gaia-dr4-extragalactic-lp-730-23",
+    "1676": "/erass-j064449-gaia-dr4-decam-tde#followup-superseded-by-allsky-triad"
   },
   "verifications": {
     "jws059": [

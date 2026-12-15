@@ -1780,6 +1780,10 @@
       "at": "2026-12-11T17:56:57Z",
       "sha": "0a06bb5"
     },
+    "hd-22781-b-and-six-gaia-dr4-true-masses": {
+      "at": "2026-12-15T06:14:44Z",
+      "sha": "8616b83"
+    },
     "hd-241325": {
       "at": "2026-12-09T20:37:21Z",
       "sha": "1929413"
@@ -7899,7 +7903,8 @@
     "1683": "/2006-rh120-2020-cd3-minimoon-returns#followup-capture-frame-check",
     "1684": "/2025-nm236#followup-season-holdouts-and-massless-saturn",
     "1685": "/gaia-dr4-1826385849976147840#followup-independent-orbit-and-light-test",
-    "1686": "/gaia-dr4-extragalactic-lp-730-23"
+    "1686": "/gaia-dr4-extragalactic-lp-730-23",
+    "1687": "/hd-22781-b-and-six-gaia-dr4-true-masses"
   },
   "verifications": {
     "jws059": [

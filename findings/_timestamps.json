@@ -1400,6 +1400,10 @@
       "at": "2026-12-10T21:01:05Z",
       "sha": "d4b48b0"
     },
+    "gaia-dr4-extragalactic-lp-730-23": {
+      "at": "2026-12-15T04:35:28Z",
+      "sha": "e37574d"
+    },
     "gaia-dr4-extreme-eccentric-orbits": {
       "at": "2026-12-11T03:54:18Z",
       "sha": "0b35173"
@@ -7703,7 +7707,8 @@
     "1671": "/hsc-coias-itf-0010",
     "1672": "/decam-ai-tno-list-audit-510#followup-c321-c227-independent-nsc-links",
     "1673": "/gaia-dr4-dark-4504502502541695104",
-    "1674": "/wdj1747-1649"
+    "1674": "/wdj1747-1649",
+    "1675": "/gaia-dr4-extragalactic-lp-730-23"
   },
   "verifications": {
     "jws059": [

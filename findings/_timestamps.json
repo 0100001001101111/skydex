@@ -2384,6 +2384,10 @@
       "at": "2026-12-13T09:55:04Z",
       "sha": "0a04638"
     },
+    "orthogon-ch22-gaia-uv-hot-wd-and-dark-remnants": {
+      "at": "2026-12-15T09:52:43Z",
+      "sha": "ec1bdde"
+    },
     "orthogon-ch4-gaia-euclid-vanishing-limits": {
       "at": "2026-12-13T09:54:10Z",
       "sha": "d6f742e"
@@ -8053,7 +8057,8 @@
     "1700": "/gaia-dr4-known-planet-hosts-census",
     "1701": "/gct0335",
     "1702": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-timing-test-nada-v75-period-change",
-    "1703": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-tess-third-survey-check"
+    "1703": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-tess-third-survey-check",
+    "1704": "/orthogon-ch22-gaia-uv-hot-wd-and-dark-remnants"
   },
   "verifications": {
     "jws059": [

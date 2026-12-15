@@ -4064,6 +4064,10 @@
       "at": "2026-12-14T08:40:13Z",
       "sha": "7787807"
     },
+    "vlt-muse-desi043-highz-dspl": {
+      "at": "2026-12-15T07:00:08Z",
+      "sha": "feec527"
+    },
     "vrg52a": {
       "at": "2026-12-09T21:59:25Z",
       "sha": "b7c6ac5"
@@ -7905,7 +7909,8 @@
     "1685": "/gaia-dr4-1826385849976147840#followup-independent-orbit-and-light-test",
     "1686": "/gaia-dr4-extragalactic-lp-730-23",
     "1687": "/hd-22781-b-and-six-gaia-dr4-true-masses",
-    "1688": "/gaia-dr4-extragalactic-lp-730-23"
+    "1688": "/gaia-dr4-extragalactic-lp-730-23",
+    "1689": "/vlt-muse-desi043-highz-dspl"
   },
   "verifications": {
     "jws059": [

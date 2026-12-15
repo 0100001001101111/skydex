@@ -627,3 +627,12 @@ tranche2_sweep_known17.csv,24876885,minimumnz17,ok,156 new eclipsing binaries fo
 tranche2_sweep_known17.csv,24881307,minimumnz17,ok,"Replication Data and Code for: Astrometric-Spectroscopic Audits of Gaia DR4 Black Hole Candidates, an Archive Classification Discrepancy, and an Inclination-Controlled TESS Census of Low-Flux-Ratio Ec",2026-12-06,1,14,paper5_bh_audits_ebs_zenodo_24881307.zip:zip_members_searched_14_of_21,0,0,
 tranche2_sweep_known17.csv,24890386,minimumnz17,ok,"Eclipses of 183 Gaia DR4 binaries with edge-on orbits, found in TESS light curves",2026-12-06,6,6,,0,0,
 tranche2_sweep_known17.csv,24923266,minimumnz17,ok,"Eclipses of 413 Gaia DR4 binaries, found in TESS light curves",2026-12-07,7,7,,0,0,
+batch21_headline9,summary,headline,ok,DSCT listings only 6 records adjudicated clean,2026-12-15,,,see known_check asymmetry ranks1801-2400,,0 EB identifications,239836575
+batch21_headline9,summary,headline,ok,zero hits,2026-12-15,,,see known_check asymmetry ranks1801-2400,,0 EB identifications,417269353
+batch21_headline9,summary,headline,ok,fdr_flags NONE NONE 7 versions + OBAF parent only,2026-12-15,,,see known_check asymmetry ranks1801-2400,,0 EB identifications,77512770
+batch21_headline9,summary,headline,ok,zero hits,2026-12-15,,,see known_check asymmetry ranks1801-2400,,0 EB identifications,145027870
+batch21_headline9,summary,headline,ok,zero hits,2026-12-15,,,see known_check asymmetry ranks1801-2400,,0 EB identifications,347301717
+batch21_headline9,summary,headline,ok,zero hits,2026-12-15,,,see known_check asymmetry ranks1801-2400,,0 EB identifications,111993560
+batch21_headline9,summary,headline,ok,zero hits,2026-12-15,,,see known_check asymmetry ranks1801-2400,,0 EB identifications,153855511
+batch21_headline9,summary,headline,ok,zero hits,2026-12-15,,,see known_check asymmetry ranks1801-2400,,0 EB identifications,332110299
+batch21_headline9,summary,headline,ok,zero hits,2026-12-15,,,see known_check asymmetry ranks1801-2400,,0 EB identifications,288019211

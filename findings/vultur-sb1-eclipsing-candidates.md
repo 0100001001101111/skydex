@@ -1,19 +1,19 @@
 ---
 id: vultur-sb1-eclipsing-candidates
-name: "12 Eclipsing Gaia DR4 SB1 Systems from 1,200 Fresh Systems (Project VULTUR)"
-batch_count: 12
-short_description: "12 catalogue-unknown eclipsing SB1 systems, PSF-localised, from 1,200 fresh Gaia DR4 orbits"
-claim: "Twelve Gaia DR4 NSS single-lined spectroscopic binaries (SB1) from two fresh tranches totalling 1,200 systems (ranks 601-1800 by R/a in a 59,770-system pool, never measured before) show eclipses at the Gaia orbital period in TESS QLP light curves, localised to the target by per-sector sky-frame PSF difference imaging, with no eclipsing-binary identity in Prsa et al. 2022, the Villanova TESS EB catalog, IJspeert et al. 2024, VSX, ASAS-SN, Gaia DR3 position-mapped variability tables, or Gaia DR4 vari_eb/classifier tables checked 2026-12-14. Periods 2.638-16.328 d. Primary depths are pipeline-absorbed KSPSAP/DET values 1,073-16,649 ppm; SAP depths at the same window are 11,511-43,798 ppm and include ellipsoidal signal, so the pair is reported, never SAP alone. Eight carry non-EB variable tags; none is an EB-class catalogue entry. TIC 73094369 (capable neighbour 2.08 arcsec) and TIC 119170373 (2.73 arcsec, sky offset 8.49 arcsec) are disclosed blend risks PSF cannot fully separate. SB1 inclination is unknown; no edge-on claim. These are eclipsing-system candidates, not spectroscopically confirmed eclipsing binaries."
+name: "21 Eclipsing Gaia DR4 SB1 Systems from 3,000 Fresh Systems (Project VULTUR)"
+batch_count: 21
+short_description: "21 catalogue-unknown eclipsing SB1 systems, PSF-localised, from 3,000 fresh Gaia DR4 orbits"
+claim: "Twenty-one Gaia DR4 NSS single-lined spectroscopic binaries (SB1) from five fresh tranches totalling 3,000 systems (ranks 601-3600 by R/a in a 59,770-system pool) show eclipses at the Gaia orbital period in TESS QLP light curves, localised to the target by per-sector sky-frame PSF difference imaging, with no eclipsing-binary identity in Prsa et al. 2022, the Villanova TESS EB catalog, IJspeert et al. 2024, VSX, ASAS-SN, Gaia DR3 position-mapped variability tables, or Gaia DR4 vari_eb/classifier tables checked 2026-12-14 to 2026-12-15. Periods 2.281-16.328 d. Primary depths are pipeline-absorbed KSPSAP/DET values 1,073-37,486 ppm; SAP depths at the same window are 8,527-69,680 ppm and include ellipsoidal signal, so the pair is reported, never SAP alone. Non-EB variable tags are disclosed per system; none is an EB-class catalogue entry. TIC 73094369 (capable neighbour 2.08 arcsec) and TIC 119170373 (2.73 arcsec, sky offset 8.49 arcsec) are disclosed blend risks PSF cannot fully separate. SB1 inclination is unknown; no edge-on claim. These are eclipsing-system candidates, not spectroscopically confirmed eclipsing binaries."
 claim_type: new discovery
 status: candidate
 kind: eclipsing-binary candidates
 moving: false
 discoverer: "Gilang Adam (@bO-05)"
-discovered_date: "2026-12-14"
+discovered_date: "2026-12-15"
 viewer: figure
 images:
-  figure: "findings/assets/vultur-sb1-eclipsing-candidates/headline6b_folds.png"
-  figure_caption: "Second-tranche headline 6 (ranks 1201-1800) folded at the Gaia DR4 NSS period, drift-corrected, phase relative to the primary conjunction (solid red; dashed red is the other conjunction). Blue KSPSAP/DET (pipeline-absorbed eclipse), gold SAP (includes ellipsoidal variation). Depths in panel titles are the KSPSAP/DET primary depth and the SAP depth at the same window."
+  figure: "findings/assets/vultur-sb1-eclipsing-candidates/headline9_folds.png"
+  figure_caption: "New headline 9 (ranks 1801-3600) folded at the Gaia DR4 NSS period, drift-corrected, phase relative to the primary conjunction (solid red; dashed red is the other conjunction). Blue KSPSAP/DET (pipeline-absorbed eclipse), gold SAP (includes ellipsoidal variation). Depths in panel titles are the KSPSAP/DET primary depth and the SAP depth at the same window."
 coords:
   ra_deg: 196.845941
   dec_deg: -65.312933
@@ -31,15 +31,24 @@ identifiers:
   - "TIC 119170373"
   - "TIC 54228807"
   - "TIC 458982644"
+  - "TIC 239836575"
+  - "TIC 417269353"
+  - "TIC 77512770"
+  - "TIC 145027870"
+  - "TIC 347301717"
+  - "TIC 111993560"
+  - "TIC 153855511"
+  - "TIC 332110299"
+  - "TIC 288019211"
 summary_rows:
   - label: source sample
-    value: "Gaia DR4 NSS SB1 pool 59,770 (P 2-100 d, G < 12.5, R 0.5-10 Rsun) sorted by R/a; fresh ranks 601-1800, denominator 1,200 (two 600-system tranches)"
+    value: "Gaia DR4 NSS SB1 pool 59,770 (P 2-100 d, G < 12.5, R 0.5-10 Rsun) sorted by R/a; fresh ranks 601-3600, denominator 3,000 (five 600-system tranches)"
   - label: headline
-    value: "12 eclipsing candidates passing measurement, catalogue, PSF, robustness and novelty gates; FLAG systems disclosed in ledger, not counted"
+    value: "21 eclipsing candidates passing measurement, catalogue, PSF, robustness and novelty gates; FLAG systems disclosed in ledger, not counted"
   - label: periods
-    value: "2.638-16.328 d (Gaia orbital periods; tranche tables below)"
+    value: "2.281-16.328 d (Gaia orbital periods; tranche tables below)"
   - label: localisation
-    value: "per-sector sky-frame PSF median offsets 0.089-0.462 px; blend neighbours TIC 73094369 2.08 arcsec, TIC 119170373 2.73 arcsec disclosed"
+    value: "per-sector sky-frame PSF median offsets 0.079-0.462 px; blend neighbours TIC 73094369 2.08 arcsec, TIC 119170373 2.73 arcsec disclosed"
   - label: status
     value: "candidates - no eclipse spectroscopy; SB1 inclination unknown"
 viewer_data: {}
@@ -47,19 +56,19 @@ reproduce:
   command: "python3 findings/code/vultur-sb1-eclipsing-candidates/reproduce.py"
   files:
     - path: findings/code/vultur-sb1-eclipsing-candidates/reproduce.py
-      label: "Recounts the 1,200-system funnel and headline 12 from the attached ledger"
-    - path: findings/code/vultur-sb1-eclipsing-candidates/ledger_1200.csv
-      label: "1,200-row ledger: measurement, catalogue tags, PSF, novelty, disposition"
-    - path: findings/code/vultur-sb1-eclipsing-candidates/headline12.csv
-      label: "Headline 12 with sectors, robustness and PSF detail"
+      label: "Recounts the 3,000-system funnel and headline 21 from the attached ledger"
+    - path: findings/code/vultur-sb1-eclipsing-candidates/ledger_3000.csv
+      label: "3,000-row ledger: measurement, catalogue tags, PSF, novelty, disposition"
+    - path: findings/code/vultur-sb1-eclipsing-candidates/headline21.csv
+      label: "Headline 21 with sectors, robustness and PSF detail"
     - path: findings/code/vultur-sb1-eclipsing-candidates/catalogues_ledger.csv
-      label: "Non-Gaia catalogue layers for 352 candidates incl. canaries"
+      label: "Non-Gaia catalogue layers, ranks 601-1800 candidates incl. canaries (later tranches in ledger_3000 known_tags)"
     - path: findings/code/vultur-sb1-eclipsing-candidates/gaia_alt_ledger.csv
-      label: "Gaia DR3 position-mapped + DR4 vari_eb/classifier alt-route ledger, 224 candidates"
+      label: "Gaia DR3 position-mapped + DR4 vari_eb/classifier alt-route ledger, ranks 601-1800 (later tranches in ledger_3000 known_tags)"
     - path: findings/code/vultur-sb1-eclipsing-candidates/novelty_ledger.csv
-      label: "Skydex live novelty check, 46 catalogue-unknown S/W candidates"
+      label: "Skydex live novelty check, ranks 601-1800 candidates plus headline 9 summary rows"
     - path: findings/code/vultur-sb1-eclipsing-candidates/zenodo_ledger.csv
-      label: "Zenodo prior-report sweep summary per record set, with hit adjudication"
+      label: "Zenodo prior-report sweep summary ranks 601-1800 plus headline 9 adjudication rows"
   repo: "https://github.com/bO-05/project-vultur-remeasurement"
   data_inputs: "Gaia DR4 NSS SB1 orbits; NASA TESS QLP light curves via MAST; TESSCut pixels"
 credit:
@@ -71,7 +80,7 @@ data:
   release: "DR4 NSS SB1 solutions; QLP FFI light curves"
   usage_rules: "Public archive data; no proprietary restrictions"
 known_check:
-  date: "2026-12-14"
+  date: "2026-12-15"
   sources:
     - "Prsa et al. 2022 TESS EBs, exact TIC + 21 arcsec positional"
     - "Villanova TESS EB catalog, exact TIC"
@@ -80,8 +89,8 @@ known_check:
     - "ASAS-SN, cone 21 arcsec, EB types kill, other types tags"
     - "Gaia DR3 position-mapped via VizieR I/355 cone + I/358 veb/vclassre (DR4 ids never queried in DR3; canaries TIC 63951404 and 179738283 recovered)"
     - "Gaia DR4 vari_eb/classifier via ESA CDN parquet tiles, exact source_id (Gaia TAP down on both servers all run; alt route canary-verified)"
-    - "Zenodo prior-report sweep per tranche: 314 unique records each (known-17 + 297 fresh candidate), ID + position < 21 arcsec, incl. large-record stream completion (record 20123193 OBAF catalog: OBAF_EB.csv, OBAF_full.csv 723 MB, 979/982 zip members)"
-    - "Skydex live 2026-12-14: tranche 1 985 primaries/151 open PRs; tranche 2 HEAD 28c6f0a, 997 primaries, 420 followups, 171 open PRs, position/TIC/source_id"
+    - "Zenodo prior-report sweep, ID + position < 21 arcsec, per tranche: ranks 601-1800, 314 records each incl. OBAF record 20123193 streamed (OBAF_EB, OBAF_full, 979/982 zip members); ranks 1801-2400, 314 records all ok, OBAF_EB searched zero hits, OBAF_full and mass grid NOT searched for this pair (caps, not-done is not absence); ranks 2401-3600, discovery redone complete paging, 327 records swept ok plus OBAF streamed (OBAF_EB 0 hits, OBAF_full searched, 981/982 zip members), canary8 8/8, four records created 2026-12-15 swept zero hits"
+    - "Skydex live: 2026-12-14 tranches 1-2 (985-997 primaries, 151-171 open PRs); 2026-12-15 ranks 1801-2400 code search TIC/source_id/coords + 195 open PRs zero hits (code-search depth only, no full cone parse for this pair); ranks 2401-3000 clone HEAD 8e87a6e 1073 primaries/196 open PRs clean; ranks 3001-3600 HEAD 7ef9015 1110 primaries/195 open PRs clean. Submission-hour recheck owed"
   result: "None of the 6 has an EB identity in any layer. Non-EB tags: 208591627 VSX VAR, 440606996 VSX DSCT|GDOR|SXPHE, 275612322 VSX RS, 398980580 VSX/ASAS-SN ROT, 398464458 VSX MISC + ASAS-SN ROT, 73094369 none. Gaia DR4 prob_ecl 0.007-0.072 for the 6, no vari_eb row. TIC 208591627 and 440606996 appear in the OBAF parent sample (OBAF_full.csv, Vrancken et al. 2026) but not in its EB subset (OBAF_EB.csv, 0 hits for all targets incl. known-EB control TIC 63951404, itself in OBAF_full only); parent-sample presence is not an EB identification. Tranche 2: none of its 6 has an EB identity either; tags 54228807 VSX ACV|roAm|roAp|SXARI, 119170373 VSX DSCT|GDOR|SXPHE, 323571406 VSX/ASAS-SN ROT, others none; Gaia DR4 prob_ecl 0.013-0.121 where classified, no vari_eb row; TIC 119170373 and 258878153 in OBAF parent sample only, absent OBAF_EB. Catalogue absence is supporting evidence only; the claim rests on eclipse at the Gaia period plus PSF localisation."
 reported_to: "not yet"
 ---
@@ -216,6 +225,45 @@ ledger_480.csv table (row 104, half-period 1.287 d alias, excluded
 then for a Kostov unvetted-list flag, never claimed or headlined).
 Disclosure does not cure a frozen novelty gate, so it stays
 headline_PASS_pending_novelty, not counted in batch_count.
+
+
+## Tranches 3-5 (ranks 1801-3600): headline 9 more, batch 21
+
+Same frozen gates, three disjoint fresh 600-system tranches.
+Grades: ranks 1801-2400 S 64, W 13, C_weak 60, C_spot_suspect 11,
+null 440, no_LC 12, injection W-or-better 67/71/92/96% at
+500/1000/3000/10000 ppm, headline 2. Ranks 2401-3000 S 55, W 11,
+C_weak 68, C_spot_suspect 11, null 446, no_LC 9, injection
+50/79/88/96%, headline 4. Ranks 3001-3600 S 52, W 17, C_weak 64,
+C_spot_suspect 9, null 453, no_LC 5, injection 46/75/96/100%,
+headline 3. Combined funnel over 3,000 is in the attached ledger
+and reproduce script: headline_PASS 21, FLAG 88, SAP_only_FLAG 449,
+known_EB_recovery 333, known_EB_gaia 13, C_weak 171,
+C_spot_suspect 32, null 1837, no_LC 54, FLAG_prior_zenodo 1,
+headline_PASS_pending_novelty 1 (TIC 97739271, disclosed above,
+still not counted). Earlier-tranche fold figures:
+findings/assets/vultur-sb1-eclipsing-candidates/headline6_folds.png
+and headline6b_folds.png; new 9 in headline9_folds.png.
+
+| TIC | Rank | P (d) | Primary (ppm) | SAP (ppm) | Other conj. (ppm) | PSF px / arcsec | Nearest capable neighbour |
+|---|---|---|---|---|---|---|---|
+| TIC 239836575 | 2016 | 2.281 | 3,976 | 8,527 | 4,146 | 0.381 / 4.17 | 9.4 arcsec, req. frac. 0.413 |
+| TIC 417269353 | 2269 | 4.651 | 5,670 | 13,822 | 4,502 | 0.367 / 4.30 | 8.7 arcsec, req. frac. 0.875 |
+| TIC 77512770 | 2470 | 3.457 | 8,103 | 16,129 | 1,370 | 0.185 / 2.66 | 23.5 arcsec, req. frac. 0.394 |
+| TIC 145027870 | 2557 | 9.614 | 2,873 | 24,408 | 1,997 | 0.338 / 1.21 | 11.6 arcsec, req. frac. 0.053 |
+| TIC 347301717 | 2774 | 2.493 | 30,423 | 32,615 | 2,984 | 0.100 / 0.67 | 23.1 arcsec, req. frac. 0.676 |
+| TIC 111993560 | 2822 | 3.564 | 37,486 | 39,815 | 3,317 | 0.217 / 0.60 | 41.5 arcsec, req. frac. 0.967 |
+| TIC 153855511 | 3422 | 16.056 | 11,332 | 69,680 | 2,383 | 0.245 / 2.69 | 7.9 arcsec, req. frac. 0.241 |
+| TIC 332110299 | 3465 | 6.337 | 5,866 | 35,303 | 4,468 | 0.134 / 1.77 | none capable recorded |
+| TIC 288019211 | 3511 | 3.787 | 21,913 | 24,702 | 1,353 | 0.079 / 0.85 | 26.8 arcsec, req. frac. 0.415 |
+
+Identity tags, none an EB kill: TIC 239836575 VSX DSCT, Gaia DR4
+prob_ecl 0.073; TIC 417269353 prob_ecl 0.154, no VSX tag;
+TIC 77512770 VSX VAR; TIC 145027870 VSX ROT; TIC 347301717 none;
+TIC 111993560 VSX RS; TIC 153855511 VSX VAR, prob_ecl 0.296;
+TIC 332110299 VSX RS, prob_ecl 0.259; TIC 288019211 prob_ecl
+0.420, no VSX tag. No vari_eb row for any headline system.
+Novelty and Zenodo adjudication for these 9 is in known_check.
 
 ## Confidence
 

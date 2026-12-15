@@ -700,6 +700,10 @@
       "at": "2026-12-15T15:05:56Z",
       "sha": "fc0d742"
     },
+    "elg-61-j175939": {
+      "at": "2026-12-15T19:48:06Z",
+      "sha": "4fd39fa"
+    },
     "elg-7-j110718": {
       "at": "2026-12-10T18:46:25Z",
       "sha": "790227a"
@@ -8497,7 +8501,8 @@
     "1774": "/ztf-j194050-cygnus-x-eclipsing-binary",
     "1775": "/tic-212347535",
     "1776": "/binary-evolution-pulsators-gaia-dr4",
-    "1777": "/jwst-ember-cosmos-830404"
+    "1777": "/jwst-ember-cosmos-830404",
+    "1778": "/elg-61-j175939"
   },
   "verifications": {
     "jws059": [

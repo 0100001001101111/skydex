@@ -1676,6 +1676,10 @@
       "at": "2026-12-14T02:14:10Z",
       "sha": "f7a177d"
     },
+    "gaia-dr4-two-bright-ellipsoidal-ns-candidates": {
+      "at": "2026-12-15T14:52:36Z",
+      "sha": "af4cc63"
+    },
     "gaia-dr4-two-changing-look-quasars": {
       "at": "2026-12-11T16:27:55Z",
       "sha": "c1b7cfc"
@@ -8165,7 +8169,8 @@
     "1729": "/van-maanen-2-dr4-orbit-perspective-artefact",
     "1730": "/gaia-dr4-728670102601913728#followup-phase-drift-ir-and-twin-search",
     "1731": "/cross-dataset-self-lensing-bh-null",
-    "1732": "/jwst-venus-a1689-arc41a-t1t2"
+    "1732": "/jwst-venus-a1689-arc41a-t1t2",
+    "1733": "/gaia-dr4-two-bright-ellipsoidal-ns-candidates"
   },
   "verifications": {
     "jws059": [

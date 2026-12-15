@@ -5582,6 +5582,10 @@
       "at": "2026-12-15T08:20:30Z",
       "sha": "0ee29dd"
     },
+    "hot-subdwarf-binary-candidates-gaia-dr4-ztf/timing-test-nada-v75-period-change": {
+      "at": "2026-12-15T09:42:26Z",
+      "sha": "f28be0d"
+    },
     "hvs-survey-lmc-origin-dr4/hvs6-flight-time": {
       "at": "2026-12-15T05:20:44Z",
       "sha": "4cb09ad"
@@ -8043,7 +8047,8 @@
     "1698": "/vultur-variable-candidates",
     "1699": "/2019-oe31-jupiter-temporary-moon",
     "1700": "/gaia-dr4-known-planet-hosts-census",
-    "1701": "/gct0335"
+    "1701": "/gct0335",
+    "1702": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-timing-test-nada-v75-period-change"
   },
   "verifications": {
     "jws059": [

@@ -48,6 +48,10 @@
       "at": "2026-12-09T06:12:33Z",
       "sha": "361e2db"
     },
+    "2019-oe31-jupiter-temporary-moon": {
+      "at": "2026-12-15T09:21:31Z",
+      "sha": "08cc2c8"
+    },
     "2022-oc-ztf": {
       "at": "2026-12-13T20:33:48Z",
       "sha": "837b69e"
@@ -8027,7 +8031,8 @@
     "1695": "/euclid-dr1-five-lsb-udg-candidates",
     "1696": "/euclid-sdssv-gaia-dr4-shs-null-limits",
     "1697": "/stardiscovery-tess-eb-batch1#followup-version-8-seven-more-stars-and-credits",
-    "1698": "/vultur-variable-candidates"
+    "1698": "/vultur-variable-candidates",
+    "1699": "/2019-oe31-jupiter-temporary-moon"
   },
   "verifications": {
     "jws059": [

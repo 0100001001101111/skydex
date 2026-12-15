@@ -1456,6 +1456,10 @@
       "at": "2026-12-10T21:22:44Z",
       "sha": "23a0e89"
     },
+    "gaia-dr4-euclid-planet-nine-exclusion": {
+      "at": "2026-12-15T14:16:01Z",
+      "sha": "b5f44ea"
+    },
     "gaia-dr4-exotic-multiples": {
       "at": "2026-12-10T21:01:05Z",
       "sha": "d4b48b0"
@@ -8134,7 +8138,8 @@
     "1720": "/euclid-dr1-ngc7793-dw1",
     "1721": "/elg-59-j221208",
     "1723": "/gaia-mond-wide-binaries#followup-dr4-200pc-aqual-flame-eccentricity-audit",
-    "1724": "/tess-transit-crn-16-validated-exoplanets"
+    "1724": "/tess-transit-crn-16-validated-exoplanets",
+    "1725": "/gaia-dr4-euclid-planet-nine-exclusion"
   },
   "verifications": {
     "jws059": [

@@ -8110,7 +8110,8 @@
     "1714": "/gaia-dr4-ylgr-stream-kink-spur",
     "1715": "/roman-wfi-three-strong-lenses",
     "1716": "/gaia-dr4-rv-constrained-ephemeris-fixes",
-    "1717": "/gaia-dr4-4059525989337726976-ellipsoidal-wd"
+    "1717": "/gaia-dr4-4059525989337726976-ellipsoidal-wd",
+    "1719": "/gaia-bhoi-059-probable-black-hole"
   },
   "verifications": {
     "jws059": [

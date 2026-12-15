@@ -16,7 +16,7 @@ The Pan-STARRS1 Surveys (PS1) and the PS1 public science archive have been made 
 
 ## COIAS (our sentence; COIAS publishes no acknowledgement text)
 
-The object was first found and reported to the Minor Planet Center by the COIAS project ("Come On! Impacting ASteroids"; Japan Spaceguard Association and University of Aizu, led by S. Urakawa), whose volunteers measured its three tracklets (H495293, H430117, H495294) in HSC-SSP images.
+The object was first found and reported to the Minor Planet Center by the COIAS project ("Come On! Impacting ASteroids"; Japan Spaceguard Association and University of Aizu, led by S. Urakawa), whose volunteers measured its four tracklets (H495293, H430117, H495294, H489648) in HSC-SSP images.
 
 ## Known-object services (our sentence)
 

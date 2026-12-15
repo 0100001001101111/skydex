@@ -1736,6 +1736,10 @@
       "at": "2026-12-12T00:12:10Z",
       "sha": "f31a40e"
     },
+    "gaia-dr4-ucac4-424-054515": {
+      "at": "2026-12-15T18:18:32Z",
+      "sha": "c3e0de5"
+    },
     "gaia-dr4-ucac4-692-013003-b": {
       "at": "2026-12-12T00:18:29Z",
       "sha": "41cc121"
@@ -8419,7 +8423,8 @@
     "1763": "/rr-lyrae-companions-068-mode",
     "1764": "/vultur-sb1-eclipsing-candidates",
     "1765": "/ztf-j211151-cyg-rift-variable",
-    "1766": "/ckb0801"
+    "1766": "/ckb0801",
+    "1767": "/gaia-dr4-ucac4-424-054515"
   },
   "verifications": {
     "jws059": [

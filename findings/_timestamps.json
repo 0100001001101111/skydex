@@ -4694,6 +4694,10 @@
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
     },
+    "gaia-dr4-1826385849976147840/independent-orbit-and-light-test": {
+      "at": "2026-12-15T05:37:00Z",
+      "sha": "73856de"
+    },
     "gaia-dr4-201704622143041152/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -6155,6 +6159,9 @@
     ],
     "gaia-dr3-long-period-orbit-eclipses/priori-tess-three-systems": [
       "findings/followups/gaia-dr3-long-period-orbit-eclipses/assets/priori-tess-three-systems/TIC-285767040-source.png"
+    ],
+    "gaia-dr4-1826385849976147840/independent-orbit-and-light-test": [
+      "findings/followups/gaia-dr4-1826385849976147840/assets/independent-orbit-and-light-test/audit.webp"
     ],
     "gaia-dr4-3431838195613276416/tess-widths": [
       "findings/followups/gaia-dr4-3431838195613276416/assets/tess-widths/gemini.jpg"
@@ -7870,7 +7877,8 @@
     "1681": "/hvs-survey-lmc-origin-dr4#followup-hvs6-flight-time",
     "1682": "/allsky-3-erosita-dark-tdes-gaia-dr4#followup-host-subtracted-flares-tde-shock-fits",
     "1683": "/2006-rh120-2020-cd3-minimoon-returns#followup-capture-frame-check",
-    "1684": "/2025-nm236#followup-season-holdouts-and-massless-saturn"
+    "1684": "/2025-nm236#followup-season-holdouts-and-massless-saturn",
+    "1685": "/gaia-dr4-1826385849976147840#followup-independent-orbit-and-light-test"
   },
   "verifications": {
     "jws059": [

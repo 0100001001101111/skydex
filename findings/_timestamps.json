@@ -5458,6 +5458,10 @@
       "at": "2026-12-15T01:08:01Z",
       "sha": "6a4ad58"
     },
+    "gaia-mond-wide-binaries/dr4-200pc-aqual-flame-eccentricity-audit": {
+      "at": "2026-12-15T13:35:11Z",
+      "sha": "eef6c37"
+    },
     "gaia-troi-00948-eclipse-source/ztf-dr24-eclipses": {
       "at": "2026-12-09T23:27:21Z",
       "sha": "273fcf8"
@@ -6434,6 +6438,9 @@
     ],
     "gaia-dr4-wide-triple-coherence/independent-reproduction-and-code-rerun": [
       "findings/followups/gaia-dr4-wide-triple-coherence/assets/independent-reproduction-and-code-rerun/corotation_audit.webp"
+    ],
+    "gaia-mond-wide-binaries/dr4-200pc-aqual-flame-eccentricity-audit": [
+      "findings/followups/gaia-mond-wide-binaries/assets/dr4-200pc-aqual-flame-eccentricity-audit/figure.webp"
     ],
     "gaia-troi-00948-eclipse-source/ztf-dr24-eclipses": [
       "findings/followups/gaia-troi-00948-eclipse-source/assets/ztf-dr24-eclipses/eclipses.png"
@@ -8116,7 +8123,8 @@
     "1716": "/gaia-dr4-rv-constrained-ephemeris-fixes",
     "1717": "/gaia-dr4-4059525989337726976-ellipsoidal-wd",
     "1719": "/gaia-bhoi-059-probable-black-hole",
-    "1720": "/euclid-dr1-ngc7793-dw1"
+    "1720": "/euclid-dr1-ngc7793-dw1",
+    "1723": "/gaia-mond-wide-binaries#followup-dr4-200pc-aqual-flame-eccentricity-audit"
   },
   "verifications": {
     "jws059": [

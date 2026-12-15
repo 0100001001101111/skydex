@@ -3552,6 +3552,10 @@
       "at": "2026-12-12T21:13:58Z",
       "sha": "2578ec5"
     },
+    "rr-lyrae-companions-068-mode": {
+      "at": "2026-12-15T17:45:10Z",
+      "sha": "fe0f490"
+    },
     "rsg-five-galaxy-episodic-dimmings": {
       "at": "2026-12-15T08:34:55Z",
       "sha": "11657df"
@@ -8411,7 +8415,8 @@
     "1759": "/elg-59-j221208#followup-galpy-traceback-and-origin-odds",
     "1760": "/elg-60-j041232#followup-galpy-traceback-and-origin-odds",
     "1761": "/southern-cvz-high-eccentricity-detached-ebs#followup-corrected-t0-timing-and-eccentricity",
-    "1762": "/jwst-beacon-lrd-census"
+    "1762": "/jwst-beacon-lrd-census",
+    "1763": "/rr-lyrae-companions-068-mode"
   },
   "verifications": {
     "jws059": [

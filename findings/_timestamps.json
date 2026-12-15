@@ -1288,6 +1288,10 @@
       "at": "2026-12-13T19:32:05Z",
       "sha": "0ef18b3"
     },
+    "gaia-dr4-948585824160038912-ellipsoidal-dark-companion": {
+      "at": "2026-12-15T03:51:22Z",
+      "sha": "e600386"
+    },
     "gaia-dr4-astrometric-eclipses": {
       "at": "2026-12-11T07:27:34Z",
       "sha": "80dba5f"
@@ -7665,7 +7669,8 @@
     "1661": "/tic-97024806-six-detached-eclipsing-binaries",
     "1662": "/roman-1020-j102209p192655-dropout",
     "1663": "/vultur-kostov-eb-candidates",
-    "1664": "/tyc-8656-1674-1-eclipsing-binary-theia-1934"
+    "1664": "/tyc-8656-1674-1-eclipsing-binary-theia-1934",
+    "1665": "/gaia-dr4-948585824160038912-ellipsoidal-dark-companion"
   },
   "verifications": {
     "jws059": [

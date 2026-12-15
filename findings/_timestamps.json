@@ -3684,6 +3684,10 @@
       "at": "2026-12-09T21:39:31Z",
       "sha": "b1e6b51"
     },
+    "tess-transit-crn-16-validated-exoplanets": {
+      "at": "2026-12-15T14:07:38Z",
+      "sha": "04f8dcb"
+    },
     "tess-ztf-p9c0002": {
       "at": "2026-12-10T22:44:34Z",
       "sha": "caa4985"
@@ -8129,7 +8133,8 @@
     "1719": "/gaia-bhoi-059-probable-black-hole",
     "1720": "/euclid-dr1-ngc7793-dw1",
     "1721": "/elg-59-j221208",
-    "1723": "/gaia-mond-wide-binaries#followup-dr4-200pc-aqual-flame-eccentricity-audit"
+    "1723": "/gaia-mond-wide-binaries#followup-dr4-200pc-aqual-flame-eccentricity-audit",
+    "1724": "/tess-transit-crn-16-validated-exoplanets"
   },
   "verifications": {
     "jws059": [

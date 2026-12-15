@@ -4418,6 +4418,10 @@
       "at": "2026-12-15T00:34:45Z",
       "sha": "b1d4b1e"
     },
+    "elg-52-bhoi085-072/conjunction-vim-and-archival-pulsation": {
+      "at": "2026-12-15T00:46:26Z",
+      "sha": "a963a29"
+    },
     "elg-53-j200547/epoch-rvs-and-systemic-recoil": {
       "at": "2026-12-15T00:15:39Z",
       "sha": "2e91352"
@@ -5875,6 +5879,9 @@
     ],
     "elg-51-j011532/epoch-node-test-and-wide-orbit": [
       "findings/followups/elg-51-j011532/assets/epoch-node-test-and-wide-orbit/nodes.png"
+    ],
+    "elg-52-bhoi085-072/conjunction-vim-and-archival-pulsation": [
+      "findings/followups/elg-52-bhoi085-072/assets/conjunction-vim-and-archival-pulsation/audit.webp"
     ],
     "elg-53-j200547/epoch-rvs-and-systemic-recoil": [
       "findings/followups/elg-53-j200547/assets/epoch-rvs-and-systemic-recoil/spectra.png"
@@ -7575,7 +7582,8 @@
     "1641": "/gaia-dr4-ztf-pn-binary-central-stars",
     "1642": "/ngc-6326-hen-2-161-period-corrections",
     "1643": "/elg-51-j011532#followup-epoch-node-test-and-wide-orbit",
-    "1644": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole"
+    "1644": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole",
+    "1645": "/elg-52-bhoi085-072#followup-conjunction-vim-and-archival-pulsation"
   },
   "verifications": {
     "jws059": [

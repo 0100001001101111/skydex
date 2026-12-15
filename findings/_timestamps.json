@@ -1592,6 +1592,10 @@
       "at": "2026-12-14T04:42:50Z",
       "sha": "93ded33"
     },
+    "gaia-dr4-rv-constrained-ephemeris-fixes": {
+      "at": "2026-12-15T11:43:58Z",
+      "sha": "45a86e3"
+    },
     "gaia-dr4-rvs-black-hole-orbits-refuted-by-astrometry": {
       "at": "2026-12-11T20:36:54Z",
       "sha": "c66612b"
@@ -8105,6 +8109,7 @@
     "1713": "/gaia-dr4-gaia1-stream-empty-void",
     "1714": "/gaia-dr4-ylgr-stream-kink-spur",
     "1715": "/roman-wfi-three-strong-lenses",
+    "1716": "/gaia-dr4-rv-constrained-ephemeris-fixes",
     "1717": "/gaia-dr4-4059525989337726976-ellipsoidal-wd"
   },
   "verifications": {

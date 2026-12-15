@@ -5826,6 +5826,10 @@
       "at": "2026-12-13T06:42:52Z",
       "sha": "118c4a1"
     },
+    "tyc-8656-1674-1-eclipsing-binary-theia-1934/gaia-dr4-velocities-and-membership": {
+      "at": "2026-12-15T03:53:52Z",
+      "sha": "d1cbc15"
+    },
     "ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/gaia-dr4-chromaticity-and-uv-audit": {
       "at": "2026-12-14T18:53:21Z",
       "sha": "953c505"
@@ -7670,7 +7674,8 @@
     "1662": "/roman-1020-j102209p192655-dropout",
     "1663": "/vultur-kostov-eb-candidates",
     "1664": "/tyc-8656-1674-1-eclipsing-binary-theia-1934",
-    "1665": "/gaia-dr4-948585824160038912-ellipsoidal-dark-companion"
+    "1665": "/gaia-dr4-948585824160038912-ellipsoidal-dark-companion",
+    "1666": "/tyc-8656-1674-1-eclipsing-binary-theia-1934#followup-gaia-dr4-velocities-and-membership"
   },
   "verifications": {
     "jws059": [

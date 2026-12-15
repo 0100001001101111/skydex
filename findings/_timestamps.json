@@ -4406,6 +4406,10 @@
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
     },
+    "elg-53-j200547/epoch-rvs-and-systemic-recoil": {
+      "at": "2026-12-15T00:15:39Z",
+      "sha": "2e91352"
+    },
     "elg-55-wdj144819/precession-sensitivity-audit": {
       "at": "2026-12-14T23:32:41Z",
       "sha": "7af1e57"
@@ -5848,6 +5852,9 @@
     ],
     "elg-5-j120432/dyson-atlas-wise-photometry": [
       "findings/followups/elg-5-j120432/assets/dyson-atlas-wise-photometry/residuals.png"
+    ],
+    "elg-53-j200547/epoch-rvs-and-systemic-recoil": [
+      "findings/followups/elg-53-j200547/assets/epoch-rvs-and-systemic-recoil/spectra.png"
     ],
     "elg-55-wdj144819/precession-sensitivity-audit": [
       "findings/followups/elg-55-wdj144819/assets/precession-sensitivity-audit/figure.webp"
@@ -7535,7 +7542,8 @@
     "1633": "/elg-36-j060230#followup-rv-binding-and-blaauw-recoil",
     "1634": "/tic-299941037-m-dwarf-eclipsing-binary",
     "1635": "/ogle-smc-ecl-04567-deepening-eclipses",
-    "1636": "/ztf-j194050-cygnus-x-eclipsing-binary"
+    "1636": "/ztf-j194050-cygnus-x-eclipsing-binary",
+    "1637": "/elg-53-j200547#followup-epoch-rvs-and-systemic-recoil"
   },
   "verifications": {
     "jws059": [

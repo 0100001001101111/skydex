@@ -2304,6 +2304,10 @@
       "at": "2026-12-12T20:57:25Z",
       "sha": "72880b6"
     },
+    "ngc3344-lbv-eruption": {
+      "at": "2026-12-15T10:42:53Z",
+      "sha": "41f4af8"
+    },
     "ngc4941-dwarf-satellite-candidate": {
       "at": "2026-12-13T01:58:38Z",
       "sha": "236c639"
@@ -8069,7 +8073,8 @@
     "1704": "/orthogon-ch22-gaia-uv-hot-wd-and-dark-remnants",
     "1705": "/orthogon-ch23-hst-jwst-halo-kinematics",
     "1706": "/j0933-chandra",
-    "1707": "/elg-36-j060230"
+    "1707": "/elg-36-j060230",
+    "1708": "/ngc3344-lbv-eruption"
   },
   "verifications": {
     "jws059": [

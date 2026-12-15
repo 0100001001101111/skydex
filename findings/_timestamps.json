@@ -4322,6 +4322,10 @@
       "at": "2026-12-11T06:52:53Z",
       "sha": "f2948eb"
     },
+    "2025-nm236/season-holdouts-and-massless-saturn": {
+      "at": "2026-12-15T05:33:29Z",
+      "sha": "86d2e11"
+    },
     "2025-nz546/rubin-only-orbit-check": {
       "at": "2026-12-15T05:23:59Z",
       "sha": "06ab5ff"
@@ -7865,7 +7869,8 @@
     "1680": "/bd-11-557#followup-orbit-parallax-and-mass-audit",
     "1681": "/hvs-survey-lmc-origin-dr4#followup-hvs6-flight-time",
     "1682": "/allsky-3-erosita-dark-tdes-gaia-dr4#followup-host-subtracted-flares-tde-shock-fits",
-    "1683": "/2006-rh120-2020-cd3-minimoon-returns#followup-capture-frame-check"
+    "1683": "/2006-rh120-2020-cd3-minimoon-returns#followup-capture-frame-check",
+    "1684": "/2025-nm236#followup-season-holdouts-and-massless-saturn"
   },
   "verifications": {
     "jws059": [

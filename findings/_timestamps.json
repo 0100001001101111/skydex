@@ -668,6 +668,10 @@
       "at": "2026-12-14T17:00:08Z",
       "sha": "6e21841"
     },
+    "elg-59-j221208": {
+      "at": "2026-12-15T13:35:33Z",
+      "sha": "d12f64f"
+    },
     "elg-6-j201328": {
       "at": "2026-12-10T18:46:04Z",
       "sha": "def2269"
@@ -8124,6 +8128,7 @@
     "1717": "/gaia-dr4-4059525989337726976-ellipsoidal-wd",
     "1719": "/gaia-bhoi-059-probable-black-hole",
     "1720": "/euclid-dr1-ngc7793-dw1",
+    "1721": "/elg-59-j221208",
     "1723": "/gaia-mond-wide-binaries#followup-dr4-200pc-aqual-flame-eccentricity-audit"
   },
   "verifications": {

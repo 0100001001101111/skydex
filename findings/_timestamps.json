@@ -2020,6 +2020,10 @@
       "at": "2026-12-12T01:03:31Z",
       "sha": "3b52369"
     },
+    "hh399-southern-arc": {
+      "at": "2026-12-15T15:51:10Z",
+      "sha": "4039219"
+    },
     "hi-dark-apertif-fashi-wallaby-census": {
       "at": "2026-12-15T08:34:55Z",
       "sha": "11657df"
@@ -8250,7 +8254,8 @@
     "1746": "/tic-159848948-two-detached-eclipsing-binaries",
     "1747": "/bd-11-557",
     "1748": "/mm-sip-crn-gaia-dr4-5-orbits",
-    "1749": "/galah-dr4-seven-przybylski-star-analogs"
+    "1749": "/galah-dr4-seven-przybylski-star-analogs",
+    "1750": "/hh399-southern-arc"
   },
   "verifications": {
     "jws059": [

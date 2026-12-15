@@ -1704,6 +1704,10 @@
       "at": "2026-12-12T00:18:29Z",
       "sha": "41cc121"
     },
+    "gaia-dr4-unbound-halo-runaway-stars": {
+      "at": "2026-12-15T15:03:04Z",
+      "sha": "ceacbb9"
+    },
     "gaia-dr4-unlisted-transients": {
       "at": "2026-12-12T00:48:33Z",
       "sha": "f798310"
@@ -8185,7 +8189,8 @@
     "1733": "/gaia-dr4-two-bright-ellipsoidal-ns-candidates",
     "1734": "/rsg-m33-lmc-great-dimmings-2026",
     "1735": "/euclid-dr1-j0232-3529-dspl",
-    "1736": "/accreted-halo-exoplanet-census-2026"
+    "1736": "/accreted-halo-exoplanet-census-2026",
+    "1737": "/gaia-dr4-unbound-halo-runaway-stars"
   },
   "verifications": {
     "jws059": [

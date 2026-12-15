@@ -2348,6 +2348,10 @@
       "at": "2026-12-13T21:53:51Z",
       "sha": "ae875e4"
     },
+    "mpc-itf-hsc-decam-kbo-links": {
+      "at": "2026-12-15T15:26:32Z",
+      "sha": "eee7f91"
+    },
     "mpc-itf-outer-ss-2026-12-10": {
       "at": "2026-12-10T19:35:22Z",
       "sha": "7d50704"
@@ -8233,7 +8237,8 @@
     "1741": "/gaia-dr4-6108504974611129088",
     "1742": "/gaia-dr4-2147472313583736704",
     "1743": "/gaia-dr4-dark-compact-tier-a-11",
-    "1744": "/gaia-dr4-5369309453349923456#followup-starhorse-xp-tess-nested-audit"
+    "1744": "/gaia-dr4-5369309453349923456#followup-starhorse-xp-tess-nested-audit",
+    "1745": "/mpc-itf-hsc-decam-kbo-links"
   },
   "verifications": {
     "jws059": [

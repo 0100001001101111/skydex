@@ -2144,6 +2144,10 @@
       "at": "2026-12-14T11:47:35Z",
       "sha": "15c3ad2"
     },
+    "jwst-venus-a1689-arc41a-t1t2": {
+      "at": "2026-12-15T14:45:26Z",
+      "sha": "1a54b1e"
+    },
     "jwst-venus-eelg1": {
       "at": "2026-12-12T18:18:04Z",
       "sha": "8666b37"
@@ -8160,7 +8164,8 @@
     "1728": "/gaia-dr4-polluted-white-dwarf-companion-limits",
     "1729": "/van-maanen-2-dr4-orbit-perspective-artefact",
     "1730": "/gaia-dr4-728670102601913728#followup-phase-drift-ir-and-twin-search",
-    "1731": "/cross-dataset-self-lensing-bh-null"
+    "1731": "/cross-dataset-self-lensing-bh-null",
+    "1732": "/jwst-venus-a1689-arc41a-t1t2"
   },
   "verifications": {
     "jws059": [

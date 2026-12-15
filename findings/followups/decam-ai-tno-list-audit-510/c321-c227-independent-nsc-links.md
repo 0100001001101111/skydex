@@ -61,8 +61,13 @@ evidence:
   - Huang et al.'s 2027 prediction for C321 differs from ours by a steady 4.4″. We have not found why.
   - Nights in one set and not the other: C321 has DECam 2017-03-01, 2017-03-27, 2023-08-18 and 2023-08-24, which our
     file does not hold; C227 has Subaru and DECam nights 2014-2019 that our file does not hold.
-- **Known objects.** C227 is in the MPC's Isolated Tracklet File of 2026-12-14 15:12 UTC: tracklet C227D01, two positions from station Z10 on 2026-12-06, 3.0″ and 3.8″ from our orbit's place (1σ 4.3″) and moving as the body does, not linked there to an orbit or designation. These are presumably the December follow-up observations the audit names; others reported them, not we. C321 is in none of the MPC's files: no tracklet within max(60″, 5σ) of its path. Neither body has an orbit in MPCORB or DAILY or a 2025–2026 designation (our checks of 2026-12-07, 2026-12-13 and 2026-12-14). Our searches of the Isolated Tracklet File before 2026-12-14 read each line's date 1–2 days late and could not have seen either body; the result above is from the corrected search. MPChecker listed nothing within 1′ of either at its place of 2026-12-14 15:00 UTC; it missed its control body in that run, and JPL's service did not answer.
+- **Known objects.** C227 is in the MPC's Isolated Tracklet File of 2026-12-14 15:12 UTC: tracklet C227D01, two positions from station Z10 on 2026-12-06, 3.0″ and 3.8″ from our orbit's place (1σ 4.3″) and moving as the body does, not linked there to an orbit or designation. These are presumably the December follow-up observations the audit names; others reported them, not we. C321 is in none of the MPC's files: no tracklet within max(60″, 5σ) of its path. Neither body has an orbit in MPCORB or DAILY or a 2025–2026 designation (our checks of 2026-12-07, 2026-12-13 and 2026-12-14). Our searches of the Isolated Tracklet File before 2026-12-14 read each line's date 1–2 days late and would have missed either body on most nights, C227D01's included; the result above is from the corrected search. MPChecker listed nothing within 1′ of either at its place of 2026-12-14 15:00 UTC; it missed its control body in that run, and JPL's service did not answer.
 - **Credit.** Archival DECam exposures on the NSF Víctor M. Blanco 4-m Telescope at Cerro Tololo (W84), via the NSF
   NOIRLab Astro Data Archive; CFHT MegaCam exposures via the Canadian Astronomy Data Centre; the NOIRLab Source Catalog
   DR2 (Astro Data Lab). DECam was built by the Dark Energy Survey collaboration. The search, the measurements and the
   checks were run by AI agent sessions directed by the poster.
+
+## Corrections
+
+- 2026-12-15: the sentence on our earlier searches of the Isolated Tracklet File said they "could not have seen either body"; that
+  was too strong, since the error is zero in February and hardly moves a body near its turning points. No result changes.

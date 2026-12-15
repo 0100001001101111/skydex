@@ -3692,6 +3692,10 @@
       "at": "2026-12-13T04:12:17Z",
       "sha": "d66e66e"
     },
+    "sn-2019bao-late-radio-brightening": {
+      "at": "2026-12-15T23:18:39Z",
+      "sha": "7a7eeb7"
+    },
     "sn-ia-time-dilation-z-gt-1p2": {
       "at": "2026-12-12T00:04:48Z",
       "sha": "734f053"
@@ -8618,6 +8622,7 @@
     "1793": "/tyc-1179-1576-1-neutron-star-candidate",
     "1794": "/tyc-1068-2128-1-neutron-star-candidate",
     "1795": "/gaia-bh16-most-eccentric-black-hole-orbit-records-birth",
+    "1796": "/sn-2019bao-late-radio-brightening",
     "1797": "/vlass-late-time-tde-and-supernova-rebrightenings#followup-askap-independent-sn2015bi"
   },
   "verifications": {

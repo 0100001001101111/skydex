@@ -5958,6 +5958,10 @@
       "at": "2026-12-13T13:33:31Z",
       "sha": "66b7d6f"
     },
+    "stardiscovery-tess-eb-batch1/version-8-seven-more-stars-and-credits": {
+      "at": "2026-12-15T08:52:01Z",
+      "sha": "1ce1fea"
+    },
     "stardiscovery-tess-eb-batch1/versions-6-7-sixteen-more-stars": {
       "at": "2026-12-14T07:36:14Z",
       "sha": "c5503bd"
@@ -8021,7 +8025,8 @@
     "1693": "/euclid-dr1-four-dspl-nisp-redshifts",
     "1694": "/bps-cs-22959-0126-and-ree-ap-r2-survey",
     "1695": "/euclid-dr1-five-lsb-udg-candidates",
-    "1696": "/euclid-sdssv-gaia-dr4-shs-null-limits"
+    "1696": "/euclid-sdssv-gaia-dr4-shs-null-limits",
+    "1697": "/stardiscovery-tess-eb-batch1#followup-version-8-seven-more-stars-and-credits"
   },
   "verifications": {
     "jws059": [

@@ -1352,6 +1352,10 @@
       "at": "2026-12-15T03:51:22Z",
       "sha": "e600386"
     },
+    "gaia-dr4-accreted-halo-ctoi-census": {
+      "at": "2026-12-15T15:04:32Z",
+      "sha": "e619b71"
+    },
     "gaia-dr4-accreted-halo-planet-audit": {
       "at": "2026-12-15T08:33:32Z",
       "sha": "b4604d1"
@@ -8190,7 +8194,8 @@
     "1734": "/rsg-m33-lmc-great-dimmings-2026",
     "1735": "/euclid-dr1-j0232-3529-dspl",
     "1736": "/accreted-halo-exoplanet-census-2026",
-    "1737": "/gaia-dr4-unbound-halo-runaway-stars"
+    "1737": "/gaia-dr4-unbound-halo-runaway-stars",
+    "1738": "/gaia-dr4-accreted-halo-ctoi-census"
   },
   "verifications": {
     "jws059": [

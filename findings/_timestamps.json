@@ -4730,6 +4730,10 @@
       "at": "2026-12-14T23:32:37Z",
       "sha": "c1940f4"
     },
+    "elg-58-j125828/gaia-dr4-independent-check": {
+      "at": "2026-12-15T14:25:40Z",
+      "sha": "823847e"
+    },
     "elg-6-j201328/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -8139,7 +8143,8 @@
     "1721": "/elg-59-j221208",
     "1723": "/gaia-mond-wide-binaries#followup-dr4-200pc-aqual-flame-eccentricity-audit",
     "1724": "/tess-transit-crn-16-validated-exoplanets",
-    "1725": "/gaia-dr4-euclid-planet-nine-exclusion"
+    "1725": "/gaia-dr4-euclid-planet-nine-exclusion",
+    "1727": "/elg-58-j125828#followup-gaia-dr4-independent-check"
   },
   "verifications": {
     "jws059": [

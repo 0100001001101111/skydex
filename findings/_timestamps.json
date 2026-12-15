@@ -8418,7 +8418,8 @@
     "1762": "/jwst-beacon-lrd-census",
     "1763": "/rr-lyrae-companions-068-mode",
     "1764": "/vultur-sb1-eclipsing-candidates",
-    "1765": "/ztf-j211151-cyg-rift-variable"
+    "1765": "/ztf-j211151-cyg-rift-variable",
+    "1766": "/ckb0801"
   },
   "verifications": {
     "jws059": [

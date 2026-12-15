@@ -80,6 +80,10 @@
       "at": "2026-12-11T13:42:01Z",
       "sha": "9970c94"
     },
+    "2025-xn6-earth-quasi-satellite": {
+      "at": "2026-12-15T01:08:17Z",
+      "sha": "9d1b378"
+    },
     "2026-bt17-etno-precovery": {
       "at": "2026-12-13T21:43:37Z",
       "sha": "8fb428b"
@@ -7588,6 +7592,7 @@
     "1643": "/elg-51-j011532#followup-epoch-node-test-and-wide-orbit",
     "1644": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole",
     "1645": "/elg-52-bhoi085-072#followup-conjunction-vim-and-archival-pulsation",
+    "1646": "/2025-xn6-earth-quasi-satellite",
     "1647": "/gaia-dr4-ztf-pn-binary-central-stars#followup-tess-test-longer-periods-and-ztf-unconfirmed"
   },
   "verifications": {

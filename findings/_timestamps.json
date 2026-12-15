@@ -1588,6 +1588,10 @@
       "at": "2026-12-10T18:26:26Z",
       "sha": "43bf7dc"
     },
+    "gaia-dr4-polluted-white-dwarf-companion-limits": {
+      "at": "2026-12-15T14:40:26Z",
+      "sha": "7677050"
+    },
     "gaia-dr4-preregistered-predictions": {
       "at": "2026-12-11T19:02:35Z",
       "sha": "5bab990"
@@ -8153,6 +8157,7 @@
     "1724": "/tess-transit-crn-16-validated-exoplanets",
     "1725": "/gaia-dr4-euclid-planet-nine-exclusion",
     "1727": "/elg-58-j125828#followup-gaia-dr4-independent-check",
+    "1728": "/gaia-dr4-polluted-white-dwarf-companion-limits",
     "1729": "/van-maanen-2-dr4-orbit-perspective-artefact",
     "1730": "/gaia-dr4-728670102601913728#followup-phase-drift-ir-and-twin-search",
     "1731": "/cross-dataset-self-lensing-bh-null"

@@ -740,6 +740,10 @@
       "at": "2026-12-13T16:59:19Z",
       "sha": "730c0e3"
     },
+    "euclid-dr1-five-lsb-udg-candidates": {
+      "at": "2026-12-15T08:33:32Z",
+      "sha": "b4604d1"
+    },
     "euclid-dr1-four-ring-and-shell-galaxies": {
       "at": "2026-12-14T11:45:20Z",
       "sha": "3df7040"
@@ -799,6 +803,10 @@
     "euclid-dr1-qso-covar-crn-3-lensed-quasars": {
       "at": "2026-12-14T19:34:48Z",
       "sha": "0143a41"
+    },
+    "euclid-dr1-seven-extragalactic-tidal-features": {
+      "at": "2026-12-15T08:33:32Z",
+      "sha": "b4604d1"
     },
     "euclid-dr1-six-compact-reddened-agn": {
       "at": "2026-12-14T11:44:33Z",
@@ -1296,6 +1304,10 @@
       "at": "2026-12-15T03:51:22Z",
       "sha": "e600386"
     },
+    "gaia-dr4-accreted-halo-planet-audit": {
+      "at": "2026-12-15T08:33:32Z",
+      "sha": "b4604d1"
+    },
     "gaia-dr4-astrometric-eclipses": {
       "at": "2026-12-11T07:27:34Z",
       "sha": "80dba5f"
@@ -1411,6 +1423,10 @@
     "gaia-dr4-false-brown-dwarfs-around-white-dwarfs": {
       "at": "2026-12-13T15:28:16Z",
       "sha": "57c5258"
+    },
+    "gaia-dr4-five-ellipsoidal-dark-companions": {
+      "at": "2026-12-15T08:33:32Z",
+      "sha": "b4604d1"
     },
     "gaia-dr4-five-uncataloged-dual-quasars": {
       "at": "2026-12-13T10:51:51Z",
@@ -1991,6 +2007,10 @@
     "jwst-hst-54-planet-bvoc-refutation": {
       "at": "2026-12-09T18:32:35Z",
       "sha": "9f43bb3"
+    },
+    "jwst-hst-highz-lyc-leaker-null-audit": {
+      "at": "2026-12-15T08:33:32Z",
+      "sha": "b4604d1"
     },
     "jwst-jades-gdn-26089-projected-pair": {
       "at": "2026-12-14T11:48:23Z",
@@ -7929,7 +7949,8 @@
     "1689": "/vlt-muse-desi043-highz-dspl",
     "1690": "/ztf-j211151-cyg-rift-variable",
     "1691": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf",
-    "1692": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-tess-confirms-16-more-outside-ztf"
+    "1692": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-tess-confirms-16-more-outside-ztf",
+    "1695": "/euclid-dr1-five-lsb-udg-candidates"
   },
   "verifications": {
     "jws059": [

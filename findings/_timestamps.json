@@ -4594,6 +4594,10 @@
       "at": "2026-12-14T17:55:54Z",
       "sha": "ceab011"
     },
+    "euclid-dr1-des-j0248-3955-dspl/hunt-audit": {
+      "at": "2026-12-15T05:11:54Z",
+      "sha": "fc818cd"
+    },
     "euclid-dr1-j1020-6928-radio-dual-qso/vlass-sir-gate6-self-audit": {
       "at": "2026-12-12T23:20:16Z",
       "sha": "7c63faa"
@@ -4782,6 +4786,10 @@
       "at": "2026-12-13T21:08:32Z",
       "sha": "314ce3c"
     },
+    "gaia-dr4-5589555964705650048-ellipsoidal-binary/hunt-audit": {
+      "at": "2026-12-15T05:11:54Z",
+      "sha": "fc818cd"
+    },
     "gaia-dr4-5589555964705650048-ellipsoidal-binary/paradigma-candidates-check": {
       "at": "2026-12-12T22:04:08Z",
       "sha": "82c0b75"
@@ -4801,6 +4809,10 @@
     "gaia-dr4-5868997497779715968/tess-s99-s102-eclipses-refined-ephemeris": {
       "at": "2026-12-14T22:07:54Z",
       "sha": "9c45cd8"
+    },
+    "gaia-dr4-5931796001411431808-stripped-giant-dark-companion/hunt-audit": {
+      "at": "2026-12-15T05:11:54Z",
+      "sha": "fc818cd"
     },
     "gaia-dr4-6308812594204740352/technosignature-claims-scorecard": {
       "at": "2026-12-13T13:55:48Z",
@@ -4841,6 +4853,10 @@
     "gaia-dr4-728670102601913728/radio-xray-limits-and-spherex-reconfirmation": {
       "at": "2026-12-10T15:27:51Z",
       "sha": "d4e4c18"
+    },
+    "gaia-dr4-948585824160038912-ellipsoidal-dark-companion/hunt-audit": {
+      "at": "2026-12-15T05:11:54Z",
+      "sha": "fc818cd"
     },
     "gaia-dr4-astrometric-eclipses/earlier-listing-long-period-search": {
       "at": "2026-12-11T19:14:34Z",
@@ -4974,6 +4990,10 @@
       "at": "2026-12-12T04:23:46Z",
       "sha": "46084a3"
     },
+    "gaia-dr4-desi-serpens24-halo-stream/hunt-audit": {
+      "at": "2026-12-15T05:11:54Z",
+      "sha": "fc818cd"
+    },
     "gaia-dr4-disk-collapse-4153472/poss-plates": {
       "at": "2026-12-11T02:31:38Z",
       "sha": "ac80a1d"
@@ -5005,6 +5025,14 @@
     "gaia-dr4-hr-9107/wrong-parallax-and-rvs-miss-the-orbit": {
       "at": "2026-12-11T20:17:36Z",
       "sha": "50672b5"
+    },
+    "gaia-dr4-hypervelocity-m-subdwarfs/hunt-audit": {
+      "at": "2026-12-15T05:11:54Z",
+      "sha": "fc818cd"
+    },
+    "gaia-dr4-j0839-4758-hypervelocity-star/hunt-audit": {
+      "at": "2026-12-15T05:11:54Z",
+      "sha": "fc818cd"
     },
     "gaia-dr4-kirkwood-yarkovsky-spin-shadows/independent-archive-and-family-halo-audit": {
       "at": "2026-12-14T07:40:24Z",
@@ -5166,9 +5194,17 @@
       "at": "2026-12-11T07:20:41Z",
       "sha": "a76cc12"
     },
+    "gaia-dr4-three-halo-hypervelocity-candidates/hunt-audit": {
+      "at": "2026-12-15T05:11:54Z",
+      "sha": "fc818cd"
+    },
     "gaia-dr4-two-new-subparsec-flybys/galactic-orbit-and-binary-test": {
       "at": "2026-12-12T03:32:19Z",
       "sha": "1e8cb89"
+    },
+    "gaia-dr4-vcc-tess-ellipsoidal-confirmations/hunt-audit": {
+      "at": "2026-12-15T05:11:54Z",
+      "sha": "fc818cd"
     },
     "gaia-dr4-wd-1637969311150054528/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
@@ -5362,6 +5398,10 @@
       "at": "2026-12-13T03:46:48Z",
       "sha": "649c4eb"
     },
+    "hip-99770-gaia-dr4-astrometric-bend/hunt-audit": {
+      "at": "2026-12-15T05:11:54Z",
+      "sha": "fc818cd"
+    },
     "hz-hosts-300k-hephaistos-f/technosignature-claims-scorecard": {
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
@@ -5377,6 +5417,10 @@
     "mm-sip-crn-gaia-dr4-5-orbits/independent-epoch-and-velocity-tests": {
       "at": "2026-12-15T04:59:13Z",
       "sha": "d835e59"
+    },
+    "ngc4941-dwarf-satellite-candidate/hunt-audit": {
+      "at": "2026-12-15T05:11:54Z",
+      "sha": "fc818cd"
     },
     "nss-tess-eclipses/earlier-listing-98-catalogue": {
       "at": "2026-12-11T19:16:40Z",
@@ -5530,6 +5574,14 @@
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
     },
+    "roman-gaia-dr4-grav-lens-candidates/hunt-audit": {
+      "at": "2026-12-15T05:11:54Z",
+      "sha": "fc818cd"
+    },
+    "roman-gaia-dr4-runaway-velocity-tail/hunt-audit": {
+      "at": "2026-12-15T05:11:54Z",
+      "sha": "fc818cd"
+    },
     "roman-j034145-472204-sn/independent-audit-correction": {
       "at": "2026-12-13T05:07:37Z",
       "sha": "21f9cdf"
@@ -5586,6 +5638,14 @@
       "at": "2026-12-14T08:12:06Z",
       "sha": "415d4aa"
     },
+    "roman-j162850-750754/hunt-audit": {
+      "at": "2026-12-15T05:11:54Z",
+      "sha": "fc818cd"
+    },
+    "roman-j173416p731800-lens-candidate/hunt-audit": {
+      "at": "2026-12-15T05:11:54Z",
+      "sha": "fc818cd"
+    },
     "roman-j173931p725738-transient/latent-image-check": {
       "at": "2026-12-12T09:23:44Z",
       "sha": "e0a1844"
@@ -5629,6 +5689,10 @@
     "roman-m13-short-brightening-event-null/leftover-lists-examined": {
       "at": "2026-12-12T15:05:24Z",
       "sha": "868e742"
+    },
+    "roman-wfi-lens-candidates-hendrik/hunt-audit": {
+      "at": "2026-12-15T05:11:54Z",
+      "sha": "fc818cd"
     },
     "roman-white-dwarf-infrared-excess-search/companion-tests": {
       "at": "2026-12-12T09:24:27Z",
@@ -5786,6 +5850,10 @@
       "at": "2026-12-13T06:37:50Z",
       "sha": "fa79917"
     },
+    "tic-99363286-beer-compact-binary/hunt-audit": {
+      "at": "2026-12-15T05:11:54Z",
+      "sha": "fc818cd"
+    },
     "toi-4336-a-b-jwst/toi-4336-a-b-background-check": {
       "at": "2026-12-11T15:57:12Z",
       "sha": "c485cc6"
@@ -5817,6 +5885,10 @@
     "tyc-3778-1167-1/gaia-dr4-dynamics-2021-window": {
       "at": "2026-12-13T17:15:35Z",
       "sha": "790ff6b"
+    },
+    "tyc-4048-1664-1/hunt-audit": {
+      "at": "2026-12-15T05:11:54Z",
+      "sha": "fc818cd"
     },
     "tyc-5538-1204-1/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
@@ -5862,9 +5934,21 @@
       "at": "2026-12-15T03:53:52Z",
       "sha": "d1cbc15"
     },
+    "tyc-9263-765-1-tic-263630223-rapid-pulsator-heavy-elements/hunt-audit": {
+      "at": "2026-12-15T05:11:54Z",
+      "sha": "fc818cd"
+    },
     "ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/gaia-dr4-chromaticity-and-uv-audit": {
       "at": "2026-12-14T18:53:21Z",
       "sha": "953c505"
+    },
+    "ucac4-300-080651-vlt-uves-ap-creu/hunt-audit": {
+      "at": "2026-12-15T05:11:54Z",
+      "sha": "fc818cd"
+    },
+    "ucac4-552-104998/hunt-audit": {
+      "at": "2026-12-15T05:11:54Z",
+      "sha": "fc818cd"
     },
     "vultur-tess-candidates/second-transit-search": {
       "at": "2026-12-10T00:01:27Z",
@@ -5881,6 +5965,10 @@
     "wd-1917-386/speckle-paper-check": {
       "at": "2026-12-10T00:09:16Z",
       "sha": "01813a1"
+    },
+    "wh24-j151602-arc/hunt-audit": {
+      "at": "2026-12-15T05:11:54Z",
+      "sha": "fc818cd"
     },
     "wise-j195159-ir-excess-fade-hendrik/technosignature-claims-scorecard": {
       "at": "2026-12-13T13:55:48Z",

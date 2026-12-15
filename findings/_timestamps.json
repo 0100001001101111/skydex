@@ -5646,6 +5646,10 @@
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
     },
+    "gaia-dr4-two-bright-ellipsoidal-ns-candidates/rvs-astrometry-and-uv-audit": {
+      "at": "2026-12-15T21:02:52Z",
+      "sha": "9c58737"
+    },
     "gaia-dr4-two-new-subparsec-flybys/galactic-orbit-and-binary-test": {
       "at": "2026-12-12T03:32:19Z",
       "sha": "1e8cb89"
@@ -6746,6 +6750,9 @@
     ],
     "gaia-dr4-supp-3541072618542895232/three-epoch-orbits-and-flux-limits": [
       "findings/followups/gaia-dr4-supp-3541072618542895232/assets/three-epoch-orbits-and-flux-limits/orbits.webp"
+    ],
+    "gaia-dr4-two-bright-ellipsoidal-ns-candidates/rvs-astrometry-and-uv-audit": [
+      "findings/followups/gaia-dr4-two-bright-ellipsoidal-ns-candidates/assets/rvs-astrometry-and-uv-audit/figure.webp"
     ],
     "gaia-dr4-wide-triple-coherence/independent-reproduction-and-code-rerun": [
       "findings/followups/gaia-dr4-wide-triple-coherence/assets/independent-reproduction-and-code-rerun/corotation_audit.webp"
@@ -8517,7 +8524,8 @@
     "1778": "/elg-61-j175939",
     "1779": "/euclid-dr1-mage-j1211-6939",
     "1780": "/orthogon-ch26-hst-jwst-halo-discoveries",
-    "1781": "/2025-ow342-4opp-recovery"
+    "1781": "/2025-ow342-4opp-recovery",
+    "1782": "/gaia-dr4-two-bright-ellipsoidal-ns-candidates#followup-rvs-astrometry-and-uv-audit"
   },
   "verifications": {
     "jws059": [

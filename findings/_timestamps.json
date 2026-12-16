@@ -2444,6 +2444,10 @@
       "at": "2026-12-13T03:36:17Z",
       "sha": "df22f15"
     },
+    "marbles-decam-201403": {
+      "at": "2026-12-16T05:34:22Z",
+      "sha": "8f8676e"
+    },
     "mct-0413-4029": {
       "at": "2026-12-10T03:11:52Z",
       "sha": "cc34d9e"
@@ -8862,7 +8866,8 @@
     "1843": "/tootie-dec2014-c33",
     "1844": "/tess-prior-candidate-statistical-validations-2026",
     "1845": "/gaia-dr4-accreted-halo-planet-audit#followup-epic211407755-k2-tpf-beb-refutation",
-    "1847": "/j1019-6713-lens-candidate"
+    "1847": "/j1019-6713-lens-candidate",
+    "1849": "/marbles-decam-201403"
   },
   "verifications": {
     "jws059": [

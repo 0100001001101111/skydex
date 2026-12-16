@@ -744,6 +744,10 @@
       "at": "2026-12-15T19:48:06Z",
       "sha": "4fd39fa"
     },
+    "elg-62-j203236": {
+      "at": "2026-12-16T08:32:30Z",
+      "sha": "17ef64a"
+    },
     "elg-7-j110718": {
       "at": "2026-12-10T18:46:25Z",
       "sha": "790227a"
@@ -9142,7 +9146,8 @@
     "1881": "/three-rubin-etno-highi-kbo-decam-recoveries",
     "1882": "/2017-ht119#followup-ty328-separation",
     "1883": "/gaia-dr4-quadrupole-sgwb-shear-systematics",
-    "1884": "/2025-md398-precovery#followup-gct0093-cross-identification"
+    "1884": "/2025-md398-precovery#followup-gct0093-cross-identification",
+    "1885": "/elg-62-j203236"
   },
   "verifications": {
     "jws059": [

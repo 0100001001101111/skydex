@@ -2580,6 +2580,10 @@
       "at": "2026-12-13T03:36:17Z",
       "sha": "df22f15"
     },
+    "majipoor-dr4-sb1-three-brown-dwarf-tois": {
+      "at": "2026-12-16T19:55:54Z",
+      "sha": "7dff5a9"
+    },
     "majipoor-tess-four-eclipsing-variables": {
       "at": "2026-12-16T11:35:40Z",
       "sha": "1926cb9"
@@ -9437,7 +9441,8 @@
     "1953": "/toi-5526-b",
     "1954": "/sky-hunt-itf-links-2026-12",
     "1955": "/toi-7153-b",
-    "1956": "/toi-7356-b"
+    "1956": "/toi-7356-b",
+    "1957": "/majipoor-dr4-sb1-three-brown-dwarf-tois"
   },
   "verifications": {
     "jws059": [

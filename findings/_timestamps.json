@@ -5726,6 +5726,10 @@
       "at": "2026-12-12T04:23:49Z",
       "sha": "dbab891"
     },
+    "gaia-dr4-polluted-white-dwarf-companion-limits/eggr-519-modulation": {
+      "at": "2026-12-16T04:06:20Z",
+      "sha": "b95e4cc"
+    },
     "gaia-dr4-rotating-wd-8065408/tess-ztf-clock": {
       "at": "2026-12-13T21:36:58Z",
       "sha": "e1ada28"
@@ -8770,7 +8774,8 @@
     "1824": "/at-2022czy-radio-brightening",
     "1825": "/chandra-j232121-115415",
     "1826": "/vlass-j003135-2608-radio-brightening",
-    "1827": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-spectral-controls-and-companion-light"
+    "1827": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-spectral-controls-and-companion-light",
+    "1828": "/gaia-dr4-polluted-white-dwarf-companion-limits#followup-eggr-519-modulation"
   },
   "verifications": {
     "jws059": [

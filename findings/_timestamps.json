@@ -4528,6 +4528,10 @@
       "at": "2026-12-09T21:07:26Z",
       "sha": "6fed0f0"
     },
+    "wdj0042-5753-rapid-modulation": {
+      "at": "2026-12-16T04:45:27Z",
+      "sha": "9209f4f"
+    },
     "wdj044018-dusty-wd": {
       "at": "2026-12-14T00:28:34Z",
       "sha": "b3f2044"
@@ -4535,6 +4539,10 @@
     "wdj0445-3855": {
       "at": "2026-12-11T10:36:45Z",
       "sha": "08d6146"
+    },
+    "wdj0850-5625-eclipse": {
+      "at": "2026-12-16T04:45:32Z",
+      "sha": "a87bb44"
     },
     "wdj1203-0351-dark-compact-companion-candidate": {
       "at": "2026-12-12T07:39:39Z",
@@ -8803,7 +8811,9 @@
     "1830": "/lspm-j2310-2652-modulation",
     "1831": "/sn-2021lan-late-radio-brightening",
     "1832": "/euclid-dr1-eso245-g005-udg1",
-    "1833": "/at-2023mhs-radio-brightening"
+    "1833": "/at-2023mhs-radio-brightening",
+    "1835": "/wdj0042-5753-rapid-modulation",
+    "1836": "/wdj0850-5625-eclipse"
   },
   "verifications": {
     "jws059": [

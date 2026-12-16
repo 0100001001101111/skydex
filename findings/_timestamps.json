@@ -2200,6 +2200,10 @@
       "at": "2026-12-15T10:15:41Z",
       "sha": "d6f49fe"
     },
+    "j1019-6713-lens-candidate": {
+      "at": "2026-12-16T05:33:02Z",
+      "sha": "42b885e"
+    },
     "j1039-1739-neutron-star-or-ultramassive-white-dwarf": {
       "at": "2026-12-11T21:01:59Z",
       "sha": "c5734ea"
@@ -8857,7 +8861,8 @@
     "1842": "/vlass-nuclear-radio-variables",
     "1843": "/tootie-dec2014-c33",
     "1844": "/tess-prior-candidate-statistical-validations-2026",
-    "1845": "/gaia-dr4-accreted-halo-planet-audit#followup-epic211407755-k2-tpf-beb-refutation"
+    "1845": "/gaia-dr4-accreted-halo-planet-audit#followup-epic211407755-k2-tpf-beb-refutation",
+    "1847": "/j1019-6713-lens-candidate"
   },
   "verifications": {
     "jws059": [

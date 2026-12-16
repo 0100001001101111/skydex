@@ -5746,6 +5746,10 @@
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
     },
+    "gaia-dr4-6790555608096181120-ellipsoidal-compact-companion/astrometric-wobble-white-dwarf-mass": {
+      "at": "2026-12-16T18:31:06Z",
+      "sha": "3c6c8a9"
+    },
     "gaia-dr4-6847340813826419200/archival-plates": {
       "at": "2026-12-11T02:24:29Z",
       "sha": "4a0456e"
@@ -7406,6 +7410,9 @@
     ],
     "gaia-dr4-5868997497779715968/tess-s99-s102-eclipses-refined-ephemeris": [
       "findings/followups/gaia-dr4-5868997497779715968/assets/tess-s99-s102-eclipses-refined-ephemeris/figure.webp"
+    ],
+    "gaia-dr4-6790555608096181120-ellipsoidal-compact-companion/astrometric-wobble-white-dwarf-mass": [
+      "findings/followups/gaia-dr4-6790555608096181120-ellipsoidal-compact-companion/assets/astrometric-wobble-white-dwarf-mass/figure.webp"
     ],
     "gaia-dr4-6847340813826419200/archival-plates": [
       "findings/followups/gaia-dr4-6847340813826419200/assets/archival-plates/dss_plates_lightcurve.png"
@@ -9417,7 +9424,8 @@
     "1947": "/gaia-dr4-5620089711849774080-ellipsoidal-massgap-bh-candidate#followup-lighter-giant-and-unproven-darkness",
     "1948": "/gaia-dr4-solar-acceleration-systematics#followup-degree-ten-acceleration-and-redshift",
     "1949": "/gaia-dr4-quadrupole-sgwb-shear-systematics#followup-belt-contrast-and-degree-ten-limits",
-    "1950": "/toi-4071-b"
+    "1950": "/toi-4071-b",
+    "1951": "/gaia-dr4-6790555608096181120-ellipsoidal-compact-companion#followup-astrometric-wobble-white-dwarf-mass"
   },
   "verifications": {
     "jws059": [

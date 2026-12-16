@@ -324,6 +324,10 @@
       "at": "2026-12-13T13:49:42Z",
       "sha": "acee049"
     },
+    "catwise-j014857-cold-dwarf-candidate": {
+      "at": "2026-12-16T06:07:52Z",
+      "sha": "df8fd3a"
+    },
     "catwise-ultracool-ml-candidates": {
       "at": "2026-12-11T05:28:41Z",
       "sha": "b3a88ff"
@@ -8947,7 +8951,8 @@
     "1861": "/gaia-dr4-4040991173822849664-eclipsing-giant",
     "1862": "/ngc-7250-hsc-85058936-fading",
     "1863": "/gaia18aya-lotss-counterpart",
-    "1864": "/euclid-nisp-two-mid-t-spectra"
+    "1864": "/euclid-nisp-two-mid-t-spectra",
+    "1865": "/catwise-j014857-cold-dwarf-candidate"
   },
   "verifications": {
     "jws059": [

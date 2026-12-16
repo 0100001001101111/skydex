@@ -5702,6 +5702,10 @@
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
     },
+    "gaia-dr4-extragalactic-lp-730-23/g17-27-uves-sb2-refutation": {
+      "at": "2026-12-16T06:22:52Z",
+      "sha": "0e21bbc"
+    },
     "gaia-dr4-extragalactic-lp-730-23/hunt-audit": {
       "at": "2026-12-15T07:10:27Z",
       "sha": "4f6aad3"
@@ -7088,6 +7092,9 @@
     ],
     "gaia-dr4-disk-collapse-4153472/poss-plates": [
       "findings/followups/gaia-dr4-disk-collapse-4153472/assets/poss-plates/poss_plates.png"
+    ],
+    "gaia-dr4-extragalactic-lp-730-23/g17-27-uves-sb2-refutation": [
+      "findings/followups/gaia-dr4-extragalactic-lp-730-23/assets/g17-27-uves-sb2-refutation/figure.webp"
     ],
     "gaia-dr4-kirkwood-yarkovsky-spin-shadows/independent-archive-and-family-halo-audit": [
       "findings/followups/gaia-dr4-kirkwood-yarkovsky-spin-shadows/assets/independent-archive-and-family-halo-audit/fig_kirkwood_audit.webp"
@@ -8983,7 +8990,8 @@
     "1869": "/archival-precovery-positions-dec-2026",
     "1870": "/tyc-3798-1630-1-archival-velocities",
     "1871": "/euclid-two-known-object-recoveries",
-    "1872": "/decam-september-2021-trail"
+    "1872": "/decam-september-2021-trail",
+    "1873": "/gaia-dr4-extragalactic-lp-730-23#followup-g17-27-uves-sb2-refutation"
   },
   "verifications": {
     "jws059": [

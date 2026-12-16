@@ -4808,6 +4808,10 @@
       "at": "2026-12-12T15:33:14Z",
       "sha": "d55abd5"
     },
+    "two-rubin-outer-classical-kbo-decam-recoveries": {
+      "at": "2026-12-16T22:38:49Z",
+      "sha": "350aacb"
+    },
     "two-short-period-compact-binary-candidates": {
       "at": "2026-12-14T22:46:15Z",
       "sha": "593e1f4"
@@ -9807,7 +9811,8 @@
     "1990": "/elg-64-j193251#followup-rvs-asassn-and-solar-gap",
     "1992": "/gaia-dr4-1164484419857659904-ultrametalrich-inner-bulge-halo-ejecta",
     "1993": "/four-bright-rubin-kbo-decam-recoveries",
-    "1994": "/tess-galah-ucac4-301-056063-roap#followup-independent-pixel-and-spectrum-audit"
+    "1994": "/tess-galah-ucac4-301-056063-roap#followup-independent-pixel-and-spectrum-audit",
+    "1995": "/two-rubin-outer-classical-kbo-decam-recoveries"
   },
   "verifications": {
     "jws059": [

@@ -4460,6 +4460,10 @@
       "at": "2026-12-10T18:46:59Z",
       "sha": "3e3ba78"
     },
+    "toi-7695-b": {
+      "at": "2026-12-16T14:30:19Z",
+      "sha": "1f2d3ef"
+    },
     "toi-771-b-miri-eclipses": {
       "at": "2026-12-09T18:32:35Z",
       "sha": "9f43bb3"
@@ -9264,7 +9268,8 @@
     "1909": "/tic-301553359-five-detached-eclipsing-binaries",
     "1910": "/gaia-dr4-4040991173822849664-eclipsing-giant",
     "1911": "/decam-four-archival-asteroid-arcs",
-    "1912": "/elg-64-j193251"
+    "1912": "/elg-64-j193251",
+    "1913": "/toi-7695-b"
   },
   "verifications": {
     "jws059": [

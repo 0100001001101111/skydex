@@ -6142,6 +6142,10 @@
       "at": "2026-12-15T22:07:03Z",
       "sha": "d011906"
     },
+    "lspm-j2310-2652-modulation/gaia-dr4-pre-ztf-recovery": {
+      "at": "2026-12-16T05:55:12Z",
+      "sha": "194a8d5"
+    },
     "macs0416-system6/live-mast-hst-jwst-audit": {
       "at": "2026-12-15T22:07:03Z",
       "sha": "d011906"
@@ -7115,6 +7119,9 @@
     ],
     "lotss-dr3-j0118-1029-giant-radio-galaxy/live-radio-photoz-audit": [
       "findings/followups/lotss-dr3-j0118-1029-giant-radio-galaxy/assets/live-radio-photoz-audit/figure.webp"
+    ],
+    "lspm-j2310-2652-modulation/gaia-dr4-pre-ztf-recovery": [
+      "findings/followups/lspm-j2310-2652-modulation/assets/gaia-dr4-pre-ztf-recovery/gaia-phase.svg"
     ],
     "macs0416-system6/live-mast-hst-jwst-audit": [
       "findings/followups/macs0416-system6/assets/live-mast-hst-jwst-audit/figure.webp"
@@ -8912,7 +8919,8 @@
     "1855": "/euclid-dr1-cosmos-18-tnos#followup-euclid-jwst-second-opposition",
     "1856": "/gaia-dr4-5266565932888683904#followup-southern-fades-image-differences",
     "1857": "/mpc-isolated-tracklet-links-dec-2026",
-    "1858": "/gaia-dr4-4040991173822849664-eclipsing-giant"
+    "1858": "/gaia-dr4-4040991173822849664-eclipsing-giant",
+    "1859": "/lspm-j2310-2652-modulation#followup-gaia-dr4-pre-ztf-recovery"
   },
   "verifications": {
     "jws059": [

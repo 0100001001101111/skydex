@@ -4564,6 +4564,10 @@
       "at": "2026-12-09T18:32:35Z",
       "sha": "9f43bb3"
     },
+    "toi-863-b": {
+      "at": "2026-12-16T20:22:07Z",
+      "sha": "ca36e1b"
+    },
     "tootie-dec2014-c33": {
       "at": "2026-12-16T05:15:03Z",
       "sha": "a39d3b7"
@@ -9493,7 +9497,8 @@
     "1962": "/tess-galah-ucac4-301-056063-roap",
     "1963": "/ap-col-gaia-dr4-jwst-1184",
     "1964": "/lp-655-48-gaia-dr4-cold-giant",
-    "1966": "/gaia-dr4-five-ellipsoidal-dark-companions#followup-hd-300315-disc-and-stripped-giant"
+    "1966": "/gaia-dr4-five-ellipsoidal-dark-companions#followup-hd-300315-disc-and-stripped-giant",
+    "1968": "/toi-863-b"
   },
   "verifications": {
     "jws059": [

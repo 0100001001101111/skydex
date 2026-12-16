@@ -1920,6 +1920,10 @@
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
     },
+    "gaia-short-period-followup-targets": {
+      "at": "2026-12-16T06:24:27Z",
+      "sha": "c417c85"
+    },
     "gaia-troi-00948-eclipse-source": {
       "at": "2026-12-09T19:01:04Z",
       "sha": "8bcae57"
@@ -8991,7 +8995,8 @@
     "1870": "/tyc-3798-1630-1-archival-velocities",
     "1871": "/euclid-two-known-object-recoveries",
     "1872": "/decam-september-2021-trail",
-    "1873": "/gaia-dr4-extragalactic-lp-730-23#followup-g17-27-uves-sb2-refutation"
+    "1873": "/gaia-dr4-extragalactic-lp-730-23#followup-g17-27-uves-sb2-refutation",
+    "1874": "/gaia-short-period-followup-targets"
   },
   "verifications": {
     "jws059": [

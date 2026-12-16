@@ -4724,6 +4724,10 @@
       "at": "2026-12-16T03:47:49Z",
       "sha": "0e657b9"
     },
+    "vlass-j093308-0911-radio-flare": {
+      "at": "2026-12-16T17:37:56Z",
+      "sha": "964c2ba"
+    },
     "vlass-j140953-2932-offnuclear-radio-transient": {
       "at": "2026-12-16T01:36:10Z",
       "sha": "9c69005"
@@ -9364,7 +9368,8 @@
     "1935": "/toi-4071-b",
     "1936": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-qlp-clock-and-joint-timing",
     "1937": "/j1931-1653",
-    "1938": "/toi-5084-b"
+    "1938": "/toi-5084-b",
+    "1939": "/vlass-j093308-0911-radio-flare"
   },
   "verifications": {
     "jws059": [

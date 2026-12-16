@@ -3132,6 +3132,10 @@
       "at": "2026-12-10T14:35:52Z",
       "sha": "21a66f9"
     },
+    "roman-1084-uncatalogued-qso-locus-host-decomposition": {
+      "at": "2026-12-16T21:42:01Z",
+      "sha": "27f63fb"
+    },
     "roman-1085-vega-wide-companions-null": {
       "at": "2026-12-12T13:33:06Z",
       "sha": "ff29709"
@@ -3180,6 +3184,10 @@
       "at": "2026-12-12T23:06:15Z",
       "sha": "c30a0df"
     },
+    "roman-bulge-gaia-dr4-nss-orbital-measurement": {
+      "at": "2026-12-16T21:42:08Z",
+      "sha": "e5998db"
+    },
     "roman-bulge-microlensing-claims-recheck": {
       "at": "2026-12-13T21:50:51Z",
       "sha": "a254bac"
@@ -3195,6 +3203,10 @@
     "roman-close-binary-psf-search-limits": {
       "at": "2026-12-12T09:21:40Z",
       "sha": "54d0ffd"
+    },
+    "roman-cluster-richness-wave1-matched": {
+      "at": "2026-12-16T21:41:48Z",
+      "sha": "70aed04"
     },
     "roman-commissioning-1084-void-photoz-slice-limits": {
       "at": "2026-12-12T20:59:57Z",
@@ -3219,6 +3231,10 @@
     "roman-commissioning-close-quasar-pair-search-null": {
       "at": "2026-12-12T03:50:21Z",
       "sha": "4b73bdf"
+    },
+    "roman-commissioning-collisional-ring-galaxy-search-limits": {
+      "at": "2026-12-16T21:42:17Z",
+      "sha": "2927cfd"
     },
     "roman-commissioning-comet-activity-candidate": {
       "at": "2026-12-12T07:21:43Z",
@@ -3260,6 +3276,10 @@
       "at": "2026-12-16T21:08:42Z",
       "sha": "c520df7"
     },
+    "roman-commissioning-gaia-wd-mass-radius-measurement": {
+      "at": "2026-12-16T21:43:44Z",
+      "sha": "72ae41d"
+    },
     "roman-commissioning-galactic-bulge-m13-orion-nulls": {
       "at": "2026-12-13T07:03:48Z",
       "sha": "d01d25a"
@@ -3279,6 +3299,10 @@
     "roman-commissioning-grism-emission-line-candidates": {
       "at": "2026-12-12T10:47:33Z",
       "sha": "9e15021"
+    },
+    "roman-commissioning-halo-giant-candidate-search-limits": {
+      "at": "2026-12-16T21:42:24Z",
+      "sha": "82b595f"
     },
     "roman-commissioning-halo-turnoff-candidate-search-limits": {
       "at": "2026-12-13T03:08:00Z",
@@ -3508,6 +3532,10 @@
       "at": "2026-12-12T07:54:19Z",
       "sha": "21e4b8a"
     },
+    "roman-faint-red-gaia-orphan-unknown-objects": {
+      "at": "2026-12-16T21:43:33Z",
+      "sha": "a1e7757"
+    },
     "roman-gaia-dr4-dormant-bh-remnant-candidates": {
       "at": "2026-12-13T01:10:31Z",
       "sha": "d7ad2bb"
@@ -3527,6 +3555,10 @@
     "roman-gaia-dr4-runaway-velocity-tail": {
       "at": "2026-12-14T15:49:31Z",
       "sha": "02b5f9a"
+    },
+    "roman-gaia-dr4-science-alerts-dispositions": {
+      "at": "2026-12-16T21:43:01Z",
+      "sha": "5f003fc"
     },
     "roman-gaia-dr4-vari-agn-crossmatch": {
       "at": "2026-12-14T15:49:39Z",
@@ -3696,6 +3728,14 @@
       "at": "2026-12-13T01:02:32Z",
       "sha": "8f2526c"
     },
+    "roman-lmc-gaia-dr4-proper-motion-outlier-census-measurement": {
+      "at": "2026-12-16T21:42:32Z",
+      "sha": "37d6a50"
+    },
+    "roman-lmc-gaia-dr4-xp-outlier-census-measurement": {
+      "at": "2026-12-16T21:43:11Z",
+      "sha": "f3446db"
+    },
     "roman-lmc-grism-emission-line-search-limits": {
       "at": "2026-12-12T13:57:09Z",
       "sha": "a68ad36"
@@ -3864,6 +3904,10 @@
       "at": "2026-12-12T15:08:29Z",
       "sha": "e0ac191"
     },
+    "roman-pfac-delta-scuti-short-period-search-limits": {
+      "at": "2026-12-16T21:41:54Z",
+      "sha": "f5bc173"
+    },
     "roman-pfac-diff-transients-hendrik": {
       "at": "2026-12-12T20:22:59Z",
       "sha": "66d47a3"
@@ -3879,6 +3923,10 @@
     "roman-pfac-edfs-z7-dropout-candidates": {
       "at": "2026-12-12T04:25:11Z",
       "sha": "85fc203"
+    },
+    "roman-pfac-full-footprint-smoothed-lsb-dwarf-search-limits": {
+      "at": "2026-12-16T21:42:51Z",
+      "sha": "ccdf7d1"
     },
     "roman-pfac-gaia-variable-recovery-census": {
       "at": "2026-12-13T01:47:26Z",
@@ -3924,9 +3972,17 @@
       "at": "2026-12-11T04:16:53Z",
       "sha": "cd75b31"
     },
+    "roman-pfac-trail-masked-merger-reranking-limits": {
+      "at": "2026-12-16T21:43:22Z",
+      "sha": "90f2740"
+    },
     "roman-pfac-wd-box-pulsation-search-limits": {
       "at": "2026-12-16T21:09:06Z",
       "sha": "08f418b"
+    },
+    "roman-pm-moving-group-search-limits": {
+      "at": "2026-12-16T21:42:42Z",
+      "sha": "237e549"
     },
     "roman-program-1054-bulge-cepheid-feasibility-limits": {
       "at": "2026-12-13T01:56:13Z",
@@ -3963,6 +4019,10 @@
     "roman-ucd-candidate-variability-search-limits": {
       "at": "2026-12-12T12:10:08Z",
       "sha": "3ae0f77"
+    },
+    "roman-void-aperture-faint-extended-candidates": {
+      "at": "2026-12-16T21:43:55Z",
+      "sha": "37bc0dd"
     },
     "roman-wd-candidate-within-visit-variability-search-limits": {
       "at": "2026-12-12T20:17:45Z",
@@ -8975,9 +9035,11 @@
     "1010": "/tyc-5808-328-1-gaia-dr4-865nm-transient#followup-dr3-uncertainty-and-dr4-controls",
     "1011": "/roman-astrometric-distortion-residuals-measurement",
     "1012": "/roman-j034145-472204-sn",
+    "1014": "/roman-void-aperture-faint-extended-candidates",
     "1015": "/gaia-dr4-binary-spin-orbit-obliquity",
     "1018": "/tyc-5808-328-1-gaia-dr4-865nm-transient#followup-865nm-spikes-match-documented-rvs-artefacts",
     "1020": "/tyc-5808-328-1-gaia-dr4-865nm-transient#followup-865nm-spikes-match-documented-rvs-artefacts",
+    "1022": "/roman-1084-uncatalogued-qso-locus-host-decomposition",
     "1024": "/macs0416-system6",
     "1030": "/gaia-dr4-1842873159934811136",
     "1031": "/hip-16212-septuple#followup-sb2-a-and-astrometry-audit",
@@ -9021,11 +9083,15 @@
     "1112": "/tyc-3669-1329-1-eccentric-triple-link",
     "1113": "/tyc-67-354-1-eblm-eclipsing-binary",
     "1114": "/gaia-dr4-astrometric-eclipses#followup-hd-201172-asteroseismic-orbit",
+    "1115": "/roman-gaia-dr4-science-alerts-dispositions",
+    "1116": "/roman-lmc-gaia-dr4-proper-motion-outlier-census-measurement",
+    "1117": "/roman-faint-red-gaia-orphan-unknown-objects",
     "1118": "/kepler-603-hidden-giant",
     "1120": "/rx-j2030-5-4751-misassigned-46-day-orbit",
     "1121": "/ogle-blg-ecl-165082-orbit",
     "1122": "/machine-checked-mass-floors",
     "1123": "/gliese-12-02",
+    "1124": "/roman-lmc-gaia-dr4-xp-outlier-census-measurement",
     "1125": "/toi-1231-c",
     "1126": "/tic-230091879-b",
     "1127": "/toi-1117-c-transit",
@@ -9033,12 +9099,14 @@
     "1129": "/tess-prior-candidate-statistical-validations-2026",
     "1130": "/tess-novel-photometric-candidates-2026",
     "1131": "/tess-archival-confirmations-2026",
+    "1132": "/roman-pfac-full-footprint-smoothed-lsb-dwarf-search-limits",
     "1134": "/roman-gaia-dr4-vari-agn-crossmatch",
     "1135": "/tess-archival-confirmations-2026",
     "1136": "/roman-gaia-dr4-multiples-orbits-companions",
     "1137": "/gaia-dr4-bh-impostor-triples",
     "1138": "/compact-hierarchical-triples-tess-gaia-dr4",
     "1139": "/roman-multifield-z9-z13-dropout-candidates",
+    "1140": "/roman-bulge-gaia-dr4-nss-orbital-measurement",
     "1141": "/at-2026anfj-rubin-nuclear-transient",
     "1142": "/compact-hierarchical-triples-tess-gaia-dr4",
     "1143": "/vultur-roman-ecliptic-census",
@@ -9083,11 +9151,18 @@
     "1185": "/j0821-2348-changing-look-agn-xray",
     "1186": "/three-extreme-mid-ir-optical-transients",
     "1187": "/tess-four-eclipsing-binaries-gaia-dr4",
+    "1188": "/roman-pm-moving-group-search-limits",
     "1189": "/desi-thirteen-strong-lens-candidates",
     "1190": "/desi-j1054-damped-lyman-alpha-quasar",
     "1191": "/desi-three-redrock-missed-bal-quasars",
     "1192": "/gaia-dr4-5952322268527918208-microlensing",
     "1193": "/desi-two-white-dwarf-binary-spectra",
+    "1194": "/roman-commissioning-gaia-wd-mass-radius-measurement",
+    "1196": "/roman-pfac-delta-scuti-short-period-search-limits",
+    "1197": "/roman-commissioning-halo-giant-candidate-search-limits",
+    "1198": "/roman-cluster-richness-wave1-matched",
+    "1199": "/roman-pfac-trail-masked-merger-reranking-limits",
+    "1200": "/roman-commissioning-collisional-ring-galaxy-search-limits",
     "1201": "/roman-pfac-dwarf-nova-outburst-search-limits",
     "1202": "/roman-pfac-cepheid-template-search-limits",
     "1203": "/roman-commissioning-intragroup-star-search-limits",

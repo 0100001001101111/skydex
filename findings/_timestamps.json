@@ -2076,6 +2076,10 @@
       "at": "2026-12-13T02:12:31Z",
       "sha": "d5979d5"
     },
+    "hip-54639-wolf-365": {
+      "at": "2026-12-16T01:22:16Z",
+      "sha": "b52596c"
+    },
     "hip-64443-b": {
       "at": "2026-12-11T06:31:22Z",
       "sha": "588ecb9"
@@ -8647,7 +8651,8 @@
     "1803": "/tic-97024806-six-detached-eclipsing-binaries",
     "1804": "/ckb0801",
     "1805": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-independent-galah-tess-retest",
-    "1806": "/vultur-sb1-eclipsing-candidates"
+    "1806": "/vultur-sb1-eclipsing-candidates",
+    "1807": "/hip-54639-wolf-365"
   },
   "verifications": {
     "jws059": [

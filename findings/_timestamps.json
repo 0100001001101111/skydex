@@ -1288,6 +1288,10 @@
       "at": "2026-12-11T21:09:01Z",
       "sha": "95cb3e4"
     },
+    "gaia-dr4-3878686077691287936-ellipsoidal-compact-companion": {
+      "at": "2026-12-16T10:45:46Z",
+      "sha": "01367b6"
+    },
     "gaia-dr4-3976098620318789888-fast-white-dwarf": {
       "at": "2026-12-12T18:02:25Z",
       "sha": "2c24851"
@@ -1395,6 +1399,10 @@
     "gaia-dr4-5597869062894792192": {
       "at": "2026-12-13T03:34:40Z",
       "sha": "f87ac2d"
+    },
+    "gaia-dr4-5620089711849774080-ellipsoidal-massgap-bh-candidate": {
+      "at": "2026-12-16T10:45:59Z",
+      "sha": "3783200"
     },
     "gaia-dr4-5714152755501738368": {
       "at": "2026-12-10T07:39:34Z",
@@ -9192,7 +9200,9 @@
     "1891": "/elg-64-j193251",
     "1892": "/orthogon-ch33-gaia-deep-orbital-dark-remnants",
     "1893": "/orthogon-ch34-hst-jwst-wave4-halo-discoveries",
-    "1894": "/gaia-dr4-6790555608096181120-ellipsoidal-compact-companion"
+    "1894": "/gaia-dr4-6790555608096181120-ellipsoidal-compact-companion",
+    "1895": "/gaia-dr4-3878686077691287936-ellipsoidal-compact-companion",
+    "1896": "/gaia-dr4-5620089711849774080-ellipsoidal-massgap-bh-candidate"
   },
   "verifications": {
     "jws059": [

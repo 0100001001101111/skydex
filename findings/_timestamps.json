@@ -960,6 +960,10 @@
       "at": "2026-12-15T08:35:23Z",
       "sha": "5ba33f7"
     },
+    "euclid-two-known-object-recoveries": {
+      "at": "2026-12-16T06:19:42Z",
+      "sha": "197c4c4"
+    },
     "euclid-vis-58931-l2-mover": {
       "at": "2026-12-14T09:03:26Z",
       "sha": "3644be1"
@@ -8973,7 +8977,8 @@
     "1867": "/gaia-dr4-4040991173822849664-eclipsing-giant",
     "1868": "/euclid-nsc-cool-white-dwarf-candidate",
     "1869": "/archival-precovery-positions-dec-2026",
-    "1870": "/tyc-3798-1630-1-archival-velocities"
+    "1870": "/tyc-3798-1630-1-archival-velocities",
+    "1871": "/euclid-two-known-object-recoveries"
   },
   "verifications": {
     "jws059": [

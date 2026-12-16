@@ -3836,6 +3836,10 @@
       "at": "2026-12-13T04:12:17Z",
       "sha": "d66e66e"
     },
+    "skyhunt-g026-g011": {
+      "at": "2026-12-16T06:57:51Z",
+      "sha": "2005f56"
+    },
     "sn-2019bao-late-radio-brightening": {
       "at": "2026-12-15T23:18:39Z",
       "sha": "7a7eeb7"
@@ -9021,7 +9025,8 @@
     "1876": "/euclid-catwise-late-t-spectra",
     "1877": "/orcus-vanth-hst-circumbinary-null",
     "1878": "/gaia-dr4-solar-acceleration-systematics",
-    "1879": "/stardiscovery-tess-eb-batch1#followup-version-10-eighteen-more-stars"
+    "1879": "/stardiscovery-tess-eb-batch1#followup-version-10-eighteen-more-stars",
+    "1880": "/skyhunt-g026-g011"
   },
   "verifications": {
     "jws059": [

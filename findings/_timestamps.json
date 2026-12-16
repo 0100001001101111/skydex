@@ -488,6 +488,10 @@
       "at": "2026-12-10T01:07:18Z",
       "sha": "bed51fe"
     },
+    "decam-four-archival-asteroid-arcs": {
+      "at": "2026-12-16T06:09:36Z",
+      "sha": "c61de8f"
+    },
     "decam-n1-nr22": {
       "at": "2026-12-13T05:35:24Z",
       "sha": "34580f4"
@@ -8952,7 +8956,8 @@
     "1862": "/ngc-7250-hsc-85058936-fading",
     "1863": "/gaia18aya-lotss-counterpart",
     "1864": "/euclid-nisp-two-mid-t-spectra",
-    "1865": "/catwise-j014857-cold-dwarf-candidate"
+    "1865": "/catwise-j014857-cold-dwarf-candidate",
+    "1866": "/decam-four-archival-asteroid-arcs"
   },
   "verifications": {
     "jws059": [

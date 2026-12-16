@@ -2712,6 +2712,10 @@
       "at": "2026-12-16T10:11:19Z",
       "sha": "6ffca34"
     },
+    "orthogon-ch30-roman-wfi-halo-discoveries": {
+      "at": "2026-12-16T10:15:40Z",
+      "sha": "ed94105"
+    },
     "orthogon-ch4-gaia-euclid-vanishing-limits": {
       "at": "2026-12-13T09:54:10Z",
       "sha": "d6f742e"
@@ -9162,7 +9166,8 @@
     "1885": "/elg-62-j203236",
     "1886": "/elg-63-j191428",
     "1887": "/orthogon-ch28-hst-jwst-wave3-halo-discoveries",
-    "1888": "/orthogon-ch29-gaia-east-dark-remnants"
+    "1888": "/orthogon-ch29-gaia-east-dark-remnants",
+    "1889": "/orthogon-ch30-roman-wfi-halo-discoveries"
   },
   "verifications": {
     "jws059": [

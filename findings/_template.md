@@ -95,26 +95,17 @@ known_check:
 reported_to: "not yet"     # authority, date, submission ID, or "not yet"
 ---
 
-## Evidence
-Keep prose short and scannable (2-3 sentences, RNAAS/ApJL style): what shows the signal is real (method, control check, independent data). Put exhaustive tables, p-value grids, and scripts in `findings/code/<id>/`—never paste SHA256 hashes or raw logs here.
+## Plain-language summary
+2 sentences (AstroBites style): explain what was found and why it matters to a curious non-specialist without dumbing it down.
 
-## Measured
-Key measured quantities with uncertainties (2-3 sentences or a compact table).
+## Introduction
+1-2 sentences: the scientific question or context and why this target stands out.
 
-## Inferred
-Physical interpretation and key assumptions (2-3 sentences).
+## Methods
+2-3 sentences: the public datasets, key selection/analysis steps, and primary control or null check. Put full scripts, p-value grids, and catalogs in `findings/code/<id>/`—never paste SHA256 hashes or raw pipeline logs here.
 
-## Confidence
-Short judgment or statistical summary (1-2 sentences).
+## Results
+2-3 sentences (plus an optional compact key-numbers table): main measured quantities with uncertainties and physical interpretation.
 
-## Left out
-Any detections, epochs, or caveats dropped, and why (1-2 sentences).
-
-## Open questions
-What single observation or check would confirm or refute this (1-2 sentences).
-
-## Reproduce
-Exact command and pinned inputs (full scripts/tables live under `findings/code/<id>/`).
-
-## Corrections
-Dated log of anything changed after first posting.
+## Discussion
+2-3 sentences: main caveats or alternative explanations, anything dropped/left out, and the single decisive observation or check that would confirm or refute this.

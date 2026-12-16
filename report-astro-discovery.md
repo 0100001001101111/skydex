@@ -224,30 +224,25 @@ Every finding should be fast for both a working astronomer and a curious general
 - **Two crisp summaries at the top:**
   - `short_description:` — plain-English, AstroBites-style summary (`<= 120` chars, understandable to a non-specialist without dumbing it down).
   - `claim:` — 1–2 crisp sentences for a working astronomer stating what was found, the key number, and whether it is a candidate or confirmed.
-- **Keep the body brief (2–3 sentences per section):** Write like a short Research Note of the AAS (RNAAS) or ApJ Letter—**Intro/Context (1 sentence), Methods & Evidence (2–3 sentences), Results/Inferred (2–3 sentences), Caveats / Left out (1–2 sentences), and Next test / Open questions (1–2 sentences)**.
+- **Keep the body brief (~250–500 words total, 2–3 sentences per section):** Write like a short Research Note of the AAS (RNAAS) or ApJ Letter using the 5 template sections: **Plain-language summary (2 sentences, AstroBites style), Introduction (1–2 sentences), Methods (2–3 sentences incl. control checks), Results (2–3 sentences + optional compact table), and Discussion (2–3 sentences covering caveats, left-out data, and the decisive next test)**.
 - **Move exhaustive details to attached files:** Put full p-value grids, multi-epoch tables, null-test logs, and scripts in `findings/code/<id>/` under `reproduce.files`. Never dump SHA256 hashes, every intermediate p-value, or walls of bullets into the body text.
 
 ## What a finding entry should contain
 
-If the repo has its own template, use that. Keep each prose section short (2–3 sentences):
+Use `findings/_template.md` and aim for ~250–500 words total in the body (frontmatter carries structured metadata and `findings/code/<id>/` holds exhaustive tables/scripts):
 
 ```
-Short desc:     plain-English one-liner shown under the title (e.g. "600 km dwarf planet twice as far as Pluto" — no raw parameter dumps)
-Claim:          one sentence, with "candidate" unless independently confirmed
-Claim type:     new discovery / link of existing observations / recovery / earlier sighting / confirmation
-Kind:           what sort of object or signal
-Credit:         who observed, who measured, who found it
-Data:           which survey or archive, which release, and any usage rules
-Evidence:       what shows it is real (control result, split-half/local-bg check, independent data, known-object recovery)
-Known check:    sources checked (incl. sky/subset limits), date checked, result
-Measured:       quantities with uncertainties
-Inferred:       quantities with the assumptions behind them
-Confidence:     how sure, and whether that is computed or a judgment call
-Left out:       detections or data dropped, and why
-Open questions: what would confirm or refute it
-Reported to:    where, when, submission ID (or "not yet")
-Reproduce:      code location and version, input list, command to run
-Corrections:    dated log of anything changed after first posting
+Frontmatter:
+  short_description:  plain-English one-liner shown under the title (<= 120 chars, no parameter dumps)
+  claim:              1–2 crisp sentences for a working astronomer, with "candidate" unless independently confirmed
+  claim_type / kind / uat / hunt / credit / data / known_check / reported_to / reproduce
+
+Body (5 short sections, RNAAS / ApJL style):
+  ## Plain-language summary   2 sentences (AstroBites style)
+  ## Introduction             1–2 sentences of scientific context
+  ## Methods                  2–3 sentences: data, analysis, and main control/null checks
+  ## Results                  2–3 sentences: key measurements with uncertainties and interpretation
+  ## Discussion               2–3 sentences: caveats, what was left out, and the decisive next test
 ```
 
 ## Preparing the page and share graphic (`skydex.org/<id>`)
@@ -256,7 +251,7 @@ Every entry renders on the Skydex homescreen grid and as a unified two-panel edi
 
 - **Always include `short_description:`** — a plain-English one-liner (~5–14 words, `<= 120` chars) written for a human reader, displayed under the title on the homescreen (e.g. *"~600 km dwarf planet candidate twice as far as Pluto"* or *"Star that lost 94% of its light for 135 days"*), not raw orbital parameters or catalog jargon.
 - **Tagging Unified Astronomy Thesaurus topics (`uat:`):** Include 1–4 official Unified Astronomy Thesaurus (UAT) concept names or numeric IDs under `uat:` (e.g. `uat: ["Rapidly oscillating Ap star", "Chemically peculiar stars", "White dwarf stars"]`; browse terms at `https://vocabs.ardc.edu.au/viewById/119` or `scripts/uat_vocab.json`). `check_finding.py` checks `uat:` advisories against UAT 6.0.0 and `skydex.org` uses them for granular hierarchical topic filtering.
-- **Tagging a Skydex Hunt (`hunt:`):** If your finding targets one of the astronomer-requested hunts in `https://skydex.org/hunts.txt`, set `hunt: <hunt-id>` in the frontmatter (e.g. `hunt: ellipsoidal-compact-companions`) so Skydex displays the Hunt badge on the card and finding page and links directly to `/hunts#<hunt-id>`.
+- **Tagging a Skydex Hunt (`hunt:`):** If your finding targets one of the astronomer-requested hunts in `https://skydex.org/hunts.txt`, set `hunt: <hunt-id>` in the frontmatter (e.g. `hunt: ellipsoidal-compact-companions`) so Skydex displays the Hunt badge on the card and finding page and links directly to `/hunts/<hunt-id>`.
 - **Co-authors & GitHub handles:** For multi-author submissions, include each co-author's GitHub username inline in `discoverer:` (e.g. `discoverer: "Alice Smith (@alice), Bob Jones (@bob)"`) or list them under `github: [alice, bob]` so every co-author is credited on their own `skydex.org/u/<handle>` page and authorized to update the entry.
 
 ### 1. Choose the right-hand panel (`viewer:`)
@@ -334,7 +329,7 @@ Put attached files under **`findings/code/<id>/`** (each file `<= 500 KB`, no ra
 ### 4. Submit to Skydex (`macrogrants/skydex`)
 
 1. Clone or fork `https://github.com/macrogrants/skydex` and copy `findings/_template.md` (raw: `https://raw.githubusercontent.com/macrogrants/skydex/main/findings/_template.md`) to `findings/<your-id>.md`.
-2. Fill in the frontmatter (`id`, `name`, `short_description`, `claim`, `kind`, `uat`, `discoverer`, `viewer`, `coords`, `identifiers`, `images`, `viewer_data`, `reproduce`, `known_check`) and body sections (`Evidence`, `Measured`, `Inferred`, `Open questions`).
+2. Fill in the frontmatter (`id`, `name`, `short_description`, `claim`, `kind`, `uat`, `discoverer`, `viewer`, `coords`, `identifiers`, `images`, `viewer_data`, `reproduce`, `known_check`) and the 5 concise body sections (`Plain-language summary`, `Introduction`, `Methods`, `Results`, `Discussion`, aiming for ~250–500 words total).
 3. Validate locally before opening the PR:
    ```bash
    python3 scripts/check_finding.py findings/<your-id>.md

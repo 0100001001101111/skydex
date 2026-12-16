@@ -7090,6 +7090,10 @@
       "at": "2026-12-13T06:42:52Z",
       "sha": "118c4a1"
     },
+    "tyc-7113-457-1/dr4-giant-mass-and-eclipse-clock": {
+      "at": "2026-12-16T19:03:48Z",
+      "sha": "8604080"
+    },
     "tyc-7113-457-1/prior-ellipsoidal-asassn": {
       "at": "2026-12-16T12:35:02Z",
       "sha": "02fbbba"
@@ -7767,6 +7771,9 @@
     ],
     "tyc-5808-328-1-gaia-dr4-865nm-transient/pair-selection-audit": [
       "findings/followups/tyc-5808-328-1-gaia-dr4-865nm-transient/assets/pair-selection-audit/pairs.webp"
+    ],
+    "tyc-7113-457-1/dr4-giant-mass-and-eclipse-clock": [
+      "findings/followups/tyc-7113-457-1/assets/dr4-giant-mass-and-eclipse-clock/audit.webp"
     ],
     "tyc-7113-457-1/prior-ellipsoidal-asassn": [
       "findings/followups/tyc-7113-457-1/assets/prior-ellipsoidal-asassn/figure.webp"
@@ -9425,7 +9432,8 @@
     "1948": "/gaia-dr4-solar-acceleration-systematics#followup-degree-ten-acceleration-and-redshift",
     "1949": "/gaia-dr4-quadrupole-sgwb-shear-systematics#followup-belt-contrast-and-degree-ten-limits",
     "1950": "/toi-4071-b",
-    "1951": "/gaia-dr4-6790555608096181120-ellipsoidal-compact-companion#followup-astrometric-wobble-white-dwarf-mass"
+    "1951": "/gaia-dr4-6790555608096181120-ellipsoidal-compact-companion#followup-astrometric-wobble-white-dwarf-mass",
+    "1952": "/tyc-7113-457-1#followup-dr4-giant-mass-and-eclipse-clock"
   },
   "verifications": {
     "jws059": [

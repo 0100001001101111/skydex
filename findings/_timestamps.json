@@ -6530,6 +6530,10 @@
       "at": "2026-12-15T18:35:22Z",
       "sha": "bb450e2"
     },
+    "gct0010/decam-2014-ps1": {
+      "at": "2026-12-16T23:17:48Z",
+      "sha": "eb86eda"
+    },
     "gct0098/decam-precovery-2014-2019": {
       "at": "2026-12-11T06:52:31Z",
       "sha": "fca7e1a"
@@ -7788,6 +7792,10 @@
     ],
     "gaia24bux-early-rise/dss-plates": [
       "findings/followups/gaia24bux-early-rise/assets/dss-plates/dss_plates.png"
+    ],
+    "gct0010/decam-2014-ps1": [
+      "findings/followups/gct0010/assets/decam-2014-ps1/earlier.webp",
+      "findings/followups/gct0010/assets/decam-2014-ps1/neighbors.webp"
     ],
     "gct0098/decam-precovery-2014-2019": [
       "findings/followups/gct0098/assets/decam-precovery-2014-2019/gct0098_precovery.png"
@@ -9828,7 +9836,8 @@
     "1994": "/tess-galah-ucac4-301-056063-roap#followup-independent-pixel-and-spectrum-audit",
     "1995": "/two-rubin-outer-classical-kbo-decam-recoveries",
     "1996": "/tess-galah-ucac4-301-056063-roap#followup-tess-110-111-phase-check",
-    "1997": "/tootie-dec2014-c33#followup-decam-trail-remeasurement"
+    "1997": "/tootie-dec2014-c33#followup-decam-trail-remeasurement",
+    "1998": "/gct0010#followup-decam-2014-ps1"
   },
   "verifications": {
     "jws059": [

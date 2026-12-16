@@ -212,6 +212,10 @@
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
     },
+    "ap-col-gaia-dr4-jwst-1184": {
+      "at": "2026-12-16T20:11:57Z",
+      "sha": "a51a313"
+    },
     "aqr33a": {
       "at": "2026-12-10T11:54:18Z",
       "sha": "df3714b"
@@ -2539,6 +2543,10 @@
     "lp-368-128-gaia-carmenes-jwst": {
       "at": "2026-12-16T12:47:28Z",
       "sha": "637a345"
+    },
+    "lp-655-48-gaia-dr4-cold-giant": {
+      "at": "2026-12-16T20:12:18Z",
+      "sha": "b0a3b87"
     },
     "lp-768-113-b": {
       "at": "2026-12-11T18:37:12Z",
@@ -9459,7 +9467,9 @@
     "1957": "/majipoor-dr4-sb1-three-brown-dwarf-tois",
     "1958": "/toi-5084-b",
     "1959": "/elg-62-j203236#followup-epoch-orbit-rv-sets-and-luminous-pair",
-    "1960": "/elg-63-j191428#followup-independent-epoch-orbit-and-mass-limits"
+    "1960": "/elg-63-j191428#followup-independent-epoch-orbit-and-mass-limits",
+    "1963": "/ap-col-gaia-dr4-jwst-1184",
+    "1964": "/lp-655-48-gaia-dr4-cold-giant"
   },
   "verifications": {
     "jws059": [

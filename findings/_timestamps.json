@@ -5990,6 +5990,10 @@
       "at": "2026-12-15T17:24:01Z",
       "sha": "5ab96c7"
     },
+    "gaia-dr4-five-ellipsoidal-dark-companions/hd-300315-disc-and-stripped-giant": {
+      "at": "2026-12-16T20:18:59Z",
+      "sha": "d3624ac"
+    },
     "gaia-dr4-hr-6266/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -7474,6 +7478,9 @@
     ],
     "gaia-dr4-extragalactic-lp-730-23/g17-27-uves-sb2-refutation": [
       "findings/followups/gaia-dr4-extragalactic-lp-730-23/assets/g17-27-uves-sb2-refutation/figure.webp"
+    ],
+    "gaia-dr4-five-ellipsoidal-dark-companions/hd-300315-disc-and-stripped-giant": [
+      "findings/followups/gaia-dr4-five-ellipsoidal-dark-companions/assets/hd-300315-disc-and-stripped-giant/figure.webp"
     ],
     "gaia-dr4-kirkwood-yarkovsky-spin-shadows/independent-archive-and-family-halo-audit": [
       "findings/followups/gaia-dr4-kirkwood-yarkovsky-spin-shadows/assets/independent-archive-and-family-halo-audit/fig_kirkwood_audit.webp"
@@ -9470,7 +9477,8 @@
     "1960": "/elg-63-j191428#followup-independent-epoch-orbit-and-mass-limits",
     "1961": "/gaia-dr4-extragalactic-halo-bds",
     "1963": "/ap-col-gaia-dr4-jwst-1184",
-    "1964": "/lp-655-48-gaia-dr4-cold-giant"
+    "1964": "/lp-655-48-gaia-dr4-cold-giant",
+    "1966": "/gaia-dr4-five-ellipsoidal-dark-companions#followup-hd-300315-disc-and-stripped-giant"
   },
   "verifications": {
     "jws059": [

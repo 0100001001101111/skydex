@@ -6598,6 +6598,10 @@
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
     },
+    "vlass-j1828-4043-radio-synchrotron-transient/askap-j1828-mid2": {
+      "at": "2026-12-16T03:02:54Z",
+      "sha": "ec7a689"
+    },
     "vlass-late-time-tde-and-supernova-rebrightenings/askap-independent-sn2015bi": {
       "at": "2026-12-15T23:17:53Z",
       "sha": "7016b52"
@@ -8702,7 +8706,8 @@
     "1812": "/roman-lmc-wfi01-shallow-dips",
     "1813": "/2022-oc-ztf#followup-2018-ztf-precovery",
     "1814": "/gaia-dr4-ztf-pn-binary-central-stars#followup-decam-check-of-southern-gaia-only-periods",
-    "1816": "/tic-651059545-eclipse-candidate"
+    "1816": "/tic-651059545-eclipse-candidate",
+    "1817": "/vlass-j1828-4043-radio-synchrotron-transient#followup-askap-j1828-mid2"
   },
   "verifications": {
     "jws059": [

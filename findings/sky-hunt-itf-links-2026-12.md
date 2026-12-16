@@ -1,9 +1,9 @@
 ---
 id: sky-hunt-itf-links-2026-12
 name: Y001
-batch_count: 88
-short_description: "88 candidate asteroids and Kuiper belt objects linked from unclaimed survey sightings"
-claim: "88 candidate links of tracklets in the Minor Planet Center Isolated Tracklet File, each joining unlinked tracklets into one bound orbit: 61 seen again at the predicted position in Subaru HSC-SSP PDR3 images not used to form the link, 25 spanning 5 or more nights and 3 or more apparitions, and 2 backed by independent DECam detections."
+batch_count: 89
+short_description: "89 candidate asteroids and Kuiper belt objects linked from unclaimed survey sightings"
+claim: "89 candidate links of tracklets in the Minor Planet Center Isolated Tracklet File, each joining unlinked tracklets into one bound orbit: 61 seen again at the predicted position in Subaru HSC-SSP PDR3 images not used to form the link, 25 spanning 5 or more nights and 3 or more apparitions, and 3 backed by independent DECam detections."
 claim_type: link of existing observations
 kind: small-body-candidates
 moving: true
@@ -103,15 +103,16 @@ identifiers:
   - "S129 (ITF: H259508|T09 H301677|T09 H366323|T09)"
   - "S086 (ITF: H416043|T09 H417200|T09 H476315|T09)"
   - "S092 (ITF: H474496|T09 H357392|T09 H500226|T09)"
+  - "D002 (ITF: IZa0186|F52 P22dDqi|F52 C1G1R55|V00 P22qGGK|F52)"
 summary_rows:
   - label: links
-    value: "88 links of unlinked MPC ITF tracklets"
-    dim: "29 distant (a > 30 au), 27 Jupiter Trojan, 21 main belt, 6 Hilda/outer belt, 5 Centaur"
+    value: "89 links of unlinked MPC ITF tracklets"
+    dim: "29 distant (a > 30 au), 27 Jupiter Trojan, 21 main belt, 6 Centaur, 6 Hilda/outer belt"
   - label: lead (Y001)
     value: "a 32.5 au · e 0.397 · i 25.2°"
     dim: "4 T09 tracklets, 2015-2019, seen on 12 more HSC PDR3 nights"
   - label: evidence
-    value: "61 by images, 25 by 5+ nights over 3+ apparitions, 2 by independent DECam data"
+    value: "61 by images, 25 by 5+ nights over 3+ apparitions, 3 by independent DECam data"
     dim: "image test: 5 sigma within 2 px of the predicted spot on held-out nights; chance odds calibrated on random spots"
   - label: MPC
     value: "all sent to the MPC identifications service 2026-11-19 to 2026-12-16"
@@ -151,7 +152,7 @@ reported_to: "MPC identifications service, 2026-11-19 to 2026-12-16 (per-link da
 Each link joins tracklets that the MPC still lists as unlinked, fitted as one orbit with planetary perturbations. A good fit alone is weak evidence, so every link here also has one of these (column basis):
 - **Independent images (61 links).** HSC-SSP PDR3 exposures on nights not used in the link were searched at the predicted position. A pass is a 5 sigma source within 2 pixels. Chance odds come from random positions in the same exposures (column image_chance) and are better than 1 in 1,000 for every link listed. 34 are graded confirmed, 27 strong support.
 - **Long baselines (25 links).** 5 to 11 nights spread over 3 to 6 apparitions, with no independent image check.
-- **Independent DECam data (2 links).** L012 and D001; see the note column.
+- **Independent DECam data (3 links).** L012, D001 and D002; see the note column.
 
 9 other links from the same search have been designated by the MPC: 2016 RK112, 2016 GV407, 2018 AB89, 2025 UC151, 2025 QO242, 2020 RT197, 2020 SM135, 2026 VX57, 2016 NQ217.
 
@@ -193,4 +194,5 @@ MPC acceptance of the identifications. Independent recovery of the links that re
 itf_lines.txt and the orbits in catalog.csv can be refitted with any orbit fitter (Find_Orb, OrbFit).
 
 ## Corrections
-- 2026-12-16: first posting.
+- 2026-12-16: first posting, 88 links.
+- 2026-12-16: added D002 (a 7.03 au Centaur); now 89 links.

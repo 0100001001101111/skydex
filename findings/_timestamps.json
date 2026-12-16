@@ -1944,6 +1944,10 @@
       "at": "2026-12-15T08:35:23Z",
       "sha": "5ba33f7"
     },
+    "gaia-dr4-tess-whole-sky-self-lensing-bh-null": {
+      "at": "2026-12-16T21:44:36Z",
+      "sha": "b6c231f"
+    },
     "gaia-dr4-thisbe-mass-too-high-no-new-binary-asteroids": {
       "at": "2026-12-13T19:32:24Z",
       "sha": "7ed53e3"
@@ -9780,6 +9784,7 @@
     "1977": "/vvv-virac2-six-gc-great-dimmers-and-wc9d",
     "1978": "/gaia-dr4-hot-star-rvs-bias-and-gc-giants",
     "1979": "/jwst-pyflip-below-stability-contrast-and-ap-col",
+    "1981": "/gaia-dr4-tess-whole-sky-self-lensing-bh-null",
     "1982": "/gaia-dr4-allsky-semi-relativistic-hvs-null",
     "1983": "/jwst-dja-roman-p1084-z14-frontier-null",
     "1984": "/toi-863-b",

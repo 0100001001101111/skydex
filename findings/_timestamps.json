@@ -2588,6 +2588,10 @@
       "at": "2026-12-15T15:26:32Z",
       "sha": "eee7f91"
     },
+    "mpc-itf-links-2017-tc54-2026-wd10": {
+      "at": "2026-12-16T14:35:45Z",
+      "sha": "422a048"
+    },
     "mpc-itf-outer-ss-2026-12-10": {
       "at": "2026-12-10T19:35:22Z",
       "sha": "7d50704"
@@ -9269,7 +9273,8 @@
     "1910": "/gaia-dr4-4040991173822849664-eclipsing-giant",
     "1911": "/decam-four-archival-asteroid-arcs",
     "1912": "/elg-64-j193251",
-    "1913": "/toi-7695-b"
+    "1913": "/toi-7695-b",
+    "1915": "/mpc-itf-links-2017-tc54-2026-wd10"
   },
   "verifications": {
     "jws059": [

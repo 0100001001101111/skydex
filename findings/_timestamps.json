@@ -236,6 +236,10 @@
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
     },
+    "at-2022lri-radio-brightening": {
+      "at": "2026-12-16T03:11:07Z",
+      "sha": "0ceca0f"
+    },
     "at-2022vxg-difference-localization": {
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
@@ -8715,7 +8719,8 @@
     "1814": "/gaia-dr4-ztf-pn-binary-central-stars#followup-decam-check-of-southern-gaia-only-periods",
     "1816": "/tic-651059545-eclipse-candidate",
     "1817": "/vlass-j1828-4043-radio-synchrotron-transient#followup-askap-j1828-mid2",
-    "1818": "/rl00js0#followup-independent-remeasurement-and-orbit"
+    "1818": "/rl00js0#followup-independent-remeasurement-and-orbit",
+    "1819": "/at-2022lri-radio-brightening"
   },
   "verifications": {
     "jws059": [

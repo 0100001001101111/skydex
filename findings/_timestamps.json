@@ -5446,6 +5446,10 @@
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
     },
+    "gaia-dr4-accreted-halo-planet-audit/epic211407755-k2-tpf-beb-refutation": {
+      "at": "2026-12-16T05:16:13Z",
+      "sha": "343ac72"
+    },
     "gaia-dr4-accreted-halo-planet-audit/exofop-live-status-and-rvoi00044-tess": {
       "at": "2026-12-15T17:24:01Z",
       "sha": "5ab96c7"
@@ -6970,6 +6974,9 @@
     ],
     "gaia-dr4-6847340813826419200/lightcurve-extension-2026": [
       "findings/followups/gaia-dr4-6847340813826419200/assets/lightcurve-extension-2026/asassn_g_2017_2026.png"
+    ],
+    "gaia-dr4-accreted-halo-planet-audit/epic211407755-k2-tpf-beb-refutation": [
+      "findings/followups/gaia-dr4-accreted-halo-planet-audit/assets/epic211407755-k2-tpf-beb-refutation/figure.webp"
     ],
     "gaia-dr4-astrometric-eclipses/hd-18947-oscillations": [
       "findings/followups/gaia-dr4-astrometric-eclipses/assets/hd-18947-oscillations/seismo.webp"
@@ -8849,7 +8856,8 @@
     "1841": "/gaia-dr4-extragalactic-halo-bds",
     "1842": "/vlass-nuclear-radio-variables",
     "1843": "/tootie-dec2014-c33",
-    "1844": "/tess-prior-candidate-statistical-validations-2026"
+    "1844": "/tess-prior-candidate-statistical-validations-2026",
+    "1845": "/gaia-dr4-accreted-halo-planet-audit#followup-epic211407755-k2-tpf-beb-refutation"
   },
   "verifications": {
     "jws059": [

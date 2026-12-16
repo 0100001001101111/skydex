@@ -504,6 +504,10 @@
       "at": "2026-12-09T21:45:52Z",
       "sha": "77644d5"
     },
+    "decam-september-2021-trail": {
+      "at": "2026-12-16T06:21:50Z",
+      "sha": "3fc3067"
+    },
     "decam-tno-disc1": {
       "at": "2026-12-09T18:40:42Z",
       "sha": "7848a39"
@@ -8978,7 +8982,8 @@
     "1868": "/euclid-nsc-cool-white-dwarf-candidate",
     "1869": "/archival-precovery-positions-dec-2026",
     "1870": "/tyc-3798-1630-1-archival-velocities",
-    "1871": "/euclid-two-known-object-recoveries"
+    "1871": "/euclid-two-known-object-recoveries",
+    "1872": "/decam-september-2021-trail"
   },
   "verifications": {
     "jws059": [

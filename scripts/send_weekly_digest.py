@@ -231,6 +231,8 @@ def load_subscribers(repo: str, token: str, path: str) -> list[dict[str, Any]]:
         obj = json.loads(resp.read().decode("utf-8"))
     raw = base64.b64decode(obj.get("content") or "").decode("utf-8")
     parsed = json.loads(raw)
+    if isinstance(parsed, list):
+        return parsed
     return parsed.get("subscribers") or []
 
 
@@ -242,6 +244,7 @@ def rank_top3(
     vocab = _uat.load_vocab()["by_id"]
     want_uat = [int(x) for x in (sub.get("uatIds") or [])]
     want_topics = set(str(x) for x in (sub.get("topics") or []))
+    has_prefs = bool(want_uat or want_topics)
 
     scored: list[tuple[float, dict[str, Any], list[str]]] = []
     for f in findings:
@@ -255,7 +258,7 @@ def rank_top3(
                     matched.append(vocab[target_id]["name"])
         if f["topic"] in want_topics:
             score += 2.0
-        if score <= 0:
+        if has_prefs and score <= 0:
             continue
         score += min(2.0, f["followups"] * 0.4)
         scored.append((score, f, matched))
@@ -301,34 +304,86 @@ def render_email(
 ) -> tuple[str, str, str]:
     week_label = dt.date.today().strftime("%b %d, %Y")
     subject = f"Skydex weekly top {len(picks)} ({week_label})"
-    greeting = f"Hi {sub['name']}," if sub.get("name") else "Hi,"
+    has_prefs = bool((sub.get("uatIds") or []) or (sub.get("topics") or []))
+    intro_line = (
+        f"This week's top {len(picks)} submissions matched to your topics."
+        if has_prefs
+        else f"This week's top {len(picks)} submissions across Skydex."
+    )
 
-    text_lines = [greeting, "", f"Here are this week's top {len(picks)} Skydex submissions matching your interests:", ""]
-    html_items: list[str] = []
-    for f, matched in picks:
+    text_lines = [f"Skydex Weekly Digest ({week_label})", "", intro_line, ""]
+    html_rows: list[str] = []
+    for idx, (f, matched) in enumerate(picks, 1):
         url = f"https://skydex.org/{f['slug']}"
-        tag_str = f"Matched: {', '.join(dict.fromkeys(matched))}" if matched else f"Topic: {f['topic']}"
-        text_lines.append(f"- {f['name']} ({f['discoverer']})")
-        text_lines.append(f"  {f['short_description']}")
-        text_lines.append(f"  {tag_str} | {url}")
+        clean_author = re.sub(r"\s*\(@[^)]+\)\s*", "", f["discoverer"]).strip() or f["discoverer"]
+        fup_n = int(f.get("followups") or 0)
+        fup_txt = f" · {fup_n} {'follow-up' if fup_n == 1 else 'follow-ups'}" if fup_n > 0 else ""
+        unique_tags = list(dict.fromkeys(matched))
+        tag_line = " · ".join(unique_tags[:3]) if unique_tags else ""
+
+        text_lines.append(f"{idx}. {f['name']} ({clean_author}{fup_txt})")
+        text_lines.append(f"   {f['short_description']}")
+        if tag_line:
+            text_lines.append(f"   {tag_line}")
+        text_lines.append(f"   {url}")
         text_lines.append("")
-        html_items.append(
-            "<div style='padding:12px 14px;margin-bottom:12px;border:1px solid #e5e7eb'>"
-            f"<div style='font-weight:600;font-size:15px'><a href='{url}' style='color:#111;text-decoration:none'>{html.escape(f['name'])}</a></div>"
-            f"<div style='font-size:13px;color:#374151;margin:4px 0'>{html.escape(f['short_description'])}</div>"
-            f"<div style='font-size:12px;color:#6b7280'>{html.escape(f['discoverer'])} · {html.escape(tag_str)} · <a href='{url}'>View finding</a></div>"
-            "</div>"
+
+        border_top = "" if idx == 1 else "border-top:1px solid #e6e4dc;"
+        tag_html = (
+            f"<div style='margin-top:8px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;"
+            f"font-size:11px;color:#69665b;letter-spacing:0.01em'>{html.escape(tag_line)}</div>"
+            if tag_line
+            else ""
+        )
+        html_rows.append(
+            f"<tr><td style='padding:20px 0;{border_top}'>"
+            f"<div style='font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;"
+            f"color:#8c897d;margin-bottom:6px'>0{idx} &nbsp;·&nbsp; {html.escape(clean_author)}{html.escape(fup_txt)}</div>"
+            f"<div style='font-size:17px;line-height:1.35;font-weight:600;letter-spacing:-0.015em;margin-bottom:6px'>"
+            f"<a href='{url}' style='color:#14120a;text-decoration:none'>{html.escape(f['name'])}</a></div>"
+            f"<div style='font-size:14px;line-height:1.55;color:#3f3c33'>{html.escape(f['short_description'])}</div>"
+            f"{tag_html}"
+            f"<div style='margin-top:10px'>"
+            f"<a href='{url}' style='font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;"
+            f"color:#14120a;text-decoration:none;border-bottom:1px solid #c8c6bd;padding-bottom:1px'>Read finding &rarr;</a>"
+            f"</div>"
+            f"</td></tr>"
         )
 
-    text_lines.extend(["Manage preferences: https://skydex.org/digest", f"Unsubscribe: {unsub_url}"])
+    text_lines.extend(["Browse all findings: https://skydex.org", "Update topics: https://skydex.org/digest", f"Unsubscribe: {unsub_url}"])
+
     html_body = (
-        "<div style='font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;max-width:580px;margin:0 auto;color:#111'>"
-        f"<p>{html.escape(greeting)}</p>"
-        f"<p>Here are this week's top {len(picks)} Skydex submissions matching your research topics:</p>"
-        + "".join(html_items)
-        + "<p style='font-size:12px;color:#6b7280;margin-top:20px'>"
-        "<a href='https://skydex.org/digest'>Update topics</a> · "
-        f"<a href='{html.escape(unsub_url)}'>Unsubscribe</a></p></div>"
+        "<!doctype html><html><body style='margin:0;padding:0;background-color:#f7f7f4;color:#14120a;"
+        "font-family:-apple-system,BlinkMacSystemFont,Helvetica Neue,Arial,sans-serif'>"
+        "<table role='presentation' width='100%' cellspacing='0' cellpadding='0' style='background-color:#f7f7f4;padding:32px 16px'>"
+        "<tr><td align='center'>"
+        "<table role='presentation' width='100%' cellspacing='0' cellpadding='0' "
+        "style='max-width:600px;background-color:#ffffff;border:1px solid #deddd6'>"
+        "<tr><td style='padding:24px 28px 18px;border-bottom:1px solid #deddd6'>"
+        "<table role='presentation' width='100%' cellspacing='0' cellpadding='0'><tr>"
+        "<td style='font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;font-weight:600;"
+        "letter-spacing:0.08em;color:#14120a'><a href='https://skydex.org' style='color:#14120a;text-decoration:none'>skydex</a></td>"
+        f"<td align='right' style='font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;color:#69665b'>"
+        f"Weekly digest &middot; {html.escape(week_label)}</td>"
+        "</tr></table>"
+        f"<div style='margin-top:14px;font-size:14px;line-height:1.5;color:#5c594f'>{html.escape(intro_line)}</div>"
+        "</td></tr>"
+        "<tr><td style='padding:4px 28px 12px'>"
+        "<table role='presentation' width='100%' cellspacing='0' cellpadding='0'>"
+        + "".join(html_rows)
+        + "</table>"
+        "</td></tr>"
+        "<tr><td style='padding:16px 28px;border-top:1px solid #deddd6;background-color:#f2f1ed;"
+        "font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;color:#69665b'>"
+        "<a href='https://skydex.org' style='color:#14120a;text-decoration:none'>All findings</a>"
+        "&nbsp;&nbsp;&middot;&nbsp;&nbsp;"
+        "<a href='https://skydex.org/digest' style='color:#14120a;text-decoration:none'>Update topics</a>"
+        "&nbsp;&nbsp;&middot;&nbsp;&nbsp;"
+        f"<a href='{html.escape(unsub_url)}' style='color:#69665b;text-decoration:none'>Unsubscribe</a>"
+        "</td></tr>"
+        "</table>"
+        "</td></tr></table>"
+        "</body></html>"
     )
     return subject, html_body, "\n".join(text_lines)
 
@@ -337,6 +392,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="Send weekly Skydex astronomer digest")
     ap.add_argument("--days", type=int, default=7, help="Lookback window in days")
     ap.add_argument("--dry-run", action="store_true", help="Print sample digest without sending emails")
+    ap.add_argument("--demo-to", default="", help="Send a single demo digest email to this address")
     args = ap.parse_args()
 
     findings = load_recent_findings(args.days)
@@ -347,8 +403,21 @@ def main() -> int:
     sub_token = os.environ.get("SKYDEX_SUBSCRIBERS_TOKEN", "").strip()
     sub_path = os.environ.get("SKYDEX_SUBSCRIBERS_PATH", "subscribers.json").strip()
     resend_key = os.environ.get("RESEND_API_KEY", "").strip()
-    from_addr = os.environ.get("SKYDEX_DIGEST_FROM", "Skydex Digest <digest@skydex.org>").strip()
+    from_addr = os.environ.get("SKYDEX_DIGEST_FROM", "Skydex <digest@skydex.org>").strip()
     secret = os.environ.get("SKYDEX_DIGEST_SECRET", "").strip()
+
+    if args.demo_to:
+        demo_sub = {"email": args.demo_to, "name": "Joshua", "uatIds": [], "topics": []}
+        picks = rank_top3(demo_sub, findings, ancestors)
+        tok = sign_unsub_token(args.demo_to, secret)
+        unsub_url = f"https://skydex.org/api/digest/unsubscribe?token={urllib.parse.quote(tok)}"
+        subj, html_body, text_body = render_email(demo_sub, picks, unsub_url)
+        if not resend_key:
+            print("RESEND_API_KEY not set.", file=sys.stderr)
+            return 1
+        send_resend_email(resend_key, from_addr, args.demo_to, subj, html_body, text_body)
+        print(f"Sent demo digest to {args.demo_to}: {subj}")
+        return 0
 
     if args.dry_run and (not sub_repo or not sub_token):
         sample_sub = {"email": "preview@example.edu", "name": "Preview", "uatIds": [1799, 1643, 1705], "topics": ["compact", "extragalactic"]}

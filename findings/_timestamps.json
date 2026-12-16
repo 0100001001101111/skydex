@@ -792,6 +792,10 @@
       "at": "2026-12-11T23:45:11Z",
       "sha": "cb6cfc0"
     },
+    "euclid-dr1-eso245-g005-udg1": {
+      "at": "2026-12-16T04:20:33Z",
+      "sha": "dae0704"
+    },
     "euclid-dr1-faint-t-dwarf-candidates": {
       "at": "2026-12-13T16:59:19Z",
       "sha": "730c0e3"
@@ -3743,6 +3747,10 @@
     "sn-2019bao-late-radio-brightening": {
       "at": "2026-12-15T23:18:39Z",
       "sha": "7a7eeb7"
+    },
+    "sn-2021lan-late-radio-brightening": {
+      "at": "2026-12-16T04:20:45Z",
+      "sha": "b63143c"
     },
     "sn-ia-time-dilation-z-gt-1p2": {
       "at": "2026-12-12T00:04:48Z",
@@ -8788,7 +8796,9 @@
     "1827": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-spectral-controls-and-companion-light",
     "1828": "/gaia-dr4-polluted-white-dwarf-companion-limits#followup-eggr-519-modulation",
     "1829": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-gaia-epoch-orbit-and-rvs",
-    "1830": "/lspm-j2310-2652-modulation"
+    "1830": "/lspm-j2310-2652-modulation",
+    "1831": "/sn-2021lan-late-radio-brightening",
+    "1832": "/euclid-dr1-eso245-g005-udg1"
   },
   "verifications": {
     "jws059": [

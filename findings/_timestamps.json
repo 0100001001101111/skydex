@@ -4724,6 +4724,10 @@
       "at": "2026-12-11T22:57:43Z",
       "sha": "eb4ddee"
     },
+    "ztf-j0313-5206-onset": {
+      "at": "2026-12-16T05:57:23Z",
+      "sha": "8273d04"
+    },
     "ztf-j0328-1219-jwst-warm-silicate-dust": {
       "at": "2026-12-11T21:00:22Z",
       "sha": "316542d"
@@ -8925,7 +8929,8 @@
     "1856": "/gaia-dr4-5266565932888683904#followup-southern-fades-image-differences",
     "1857": "/mpc-isolated-tracklet-links-dec-2026",
     "1858": "/gaia-dr4-4040991173822849664-eclipsing-giant",
-    "1859": "/lspm-j2310-2652-modulation#followup-gaia-dr4-pre-ztf-recovery"
+    "1859": "/lspm-j2310-2652-modulation#followup-gaia-dr4-pre-ztf-recovery",
+    "1860": "/ztf-j0313-5206-onset"
   },
   "verifications": {
     "jws059": [

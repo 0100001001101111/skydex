@@ -6,6 +6,9 @@ short_description: "Plain-English one-liner shown under the title (e.g. '600 km 
 claim: One-sentence statement of the finding
 claim_type: new discovery  # e.g. new discovery, link, recovery, precovery, confirmation, null-result
 kind: unknown              # completely open-ended: anything in astronomy
+# uat:                     # Optional (recommended): 1-4 Unified Astronomy Thesaurus (UAT) concepts or numeric IDs (https://vocabs.ardc.edu.au/viewById/119)
+#   - Trans-Neptunian objects
+#   - Dwarf planets
 moving: false              # set true for Solar System bodies so dedup uses a wider cone + SkyBoT at epoch_mjd
 # hunt: <hunt-id>          # Optional: if targeting an open hunt from skydex.org/hunts.txt, adds the Hunt badge & link
 # withdrawn: true          # Optional: set only if withdrawing a previously published entry
@@ -93,25 +96,25 @@ reported_to: "not yet"     # authority, date, submission ID, or "not yet"
 ---
 
 ## Evidence
-What shows the signal is real (control result, split-half/local-background check, independent data, blind known-object recovery).
+Keep prose short and scannable (2-3 sentences, RNAAS/ApJL style): what shows the signal is real (method, control check, independent data). Put exhaustive tables, p-value grids, and scripts in `findings/code/<id>/`—never paste SHA256 hashes or raw logs here.
 
 ## Measured
-Raw quantities with uncertainties (timestamps, positions, fluxes/magnitudes, bands, source IDs).
+Key measured quantities with uncertainties (2-3 sentences or a compact table).
 
 ## Inferred
-Derived quantities (distance, radius, mass, orbit, velocity, redshift, etc.) with the explicit assumptions behind them.
+Physical interpretation and key assumptions (2-3 sentences).
 
 ## Confidence
-How sure you are, and whether that is computed or a judgment call.
+Short judgment or statistical summary (1-2 sentences).
 
 ## Left out
-Any detections, epochs, or data dropped, and why.
+Any detections, epochs, or caveats dropped, and why (1-2 sentences).
 
 ## Open questions
-What independent observation or check would confirm or refute this.
+What single observation or check would confirm or refute this (1-2 sentences).
 
 ## Reproduce
-Code location and version, pinned input list, and exact command to rebuild the result.
+Exact command and pinned inputs (full scripts/tables live under `findings/code/<id>/`).
 
 ## Corrections
 Dated log of anything changed after first posting.

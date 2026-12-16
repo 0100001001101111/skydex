@@ -47,6 +47,11 @@ except ImportError:
     _ades_sig = None
 
 try:
+    import uat as _uat  # type: ignore[import-not-found]
+except ImportError:
+    _uat = None
+
+try:
     import yaml
 except ImportError:
     print("ERROR: PyYAML is required (`pip install pyyaml`).", file=sys.stderr)
@@ -1311,6 +1316,8 @@ def main() -> int:
             rows.append(viewer_check)
         if repro_check is not None:
             rows.append(repro_check)
+        if _uat is not None:
+            rows.append(_uat.validate_uat_field(meta))
 
         # Verify any attached Rubin X-ADES-SIG signed PSV files under findings/code/<id>/ or reproduce.files
         if _ades_sig is not None:

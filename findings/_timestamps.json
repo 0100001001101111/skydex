@@ -3420,6 +3420,10 @@
       "at": "2026-12-14T08:21:27Z",
       "sha": "941e0dd"
     },
+    "roman-lmc-wfi01-shallow-dips": {
+      "at": "2026-12-16T02:13:43Z",
+      "sha": "f7fd741"
+    },
     "roman-lmc-young-cluster-search-limits": {
       "at": "2026-12-12T21:22:14Z",
       "sha": "ebd3afc"
@@ -8675,7 +8679,8 @@
     "1808": "/vlass-j140953-2932-offnuclear-radio-transient",
     "1809": "/tic-343247662-white-dwarf-eclipse-candidate",
     "1810": "/hip-54639-wolf-365#followup-gemini-north-speckle-2025",
-    "1811": "/psr-j1213-4415-spider-counterpart"
+    "1811": "/psr-j1213-4415-spider-counterpart",
+    "1812": "/roman-lmc-wfi01-shallow-dips"
   },
   "verifications": {
     "jws059": [

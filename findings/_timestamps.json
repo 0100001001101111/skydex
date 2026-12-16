@@ -4818,6 +4818,10 @@
       "at": "2026-12-10T00:06:35Z",
       "sha": "bd4a869"
     },
+    "bps-cs-22959-0126-and-ree-ap-r2-survey/gaia-epoch-orbit-and-rvs": {
+      "at": "2026-12-16T04:13:06Z",
+      "sha": "edd0c8b"
+    },
     "bps-cs-22959-0126-and-ree-ap-r2-survey/independent-galah-tess-retest": {
       "at": "2026-12-16T00:35:05Z",
       "sha": "13b4545"
@@ -6756,6 +6760,9 @@
     ],
     "bovi-tic-69912980/ztf-blend-test": [
       "findings/followups/bovi-tic-69912980/assets/ztf-blend-test/blend.png"
+    ],
+    "bps-cs-22959-0126-and-ree-ap-r2-survey/gaia-epoch-orbit-and-rvs": [
+      "findings/followups/bps-cs-22959-0126-and-ree-ap-r2-survey/assets/gaia-epoch-orbit-and-rvs/orbit.webp"
     ],
     "bps-cs-22959-0126-and-ree-ap-r2-survey/spectral-controls-and-companion-light": [
       "findings/followups/bps-cs-22959-0126-and-ree-ap-r2-survey/assets/spectral-controls-and-companion-light/Eu.webp",
@@ -8775,7 +8782,8 @@
     "1825": "/chandra-j232121-115415",
     "1826": "/vlass-j003135-2608-radio-brightening",
     "1827": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-spectral-controls-and-companion-light",
-    "1828": "/gaia-dr4-polluted-white-dwarf-companion-limits#followup-eggr-519-modulation"
+    "1828": "/gaia-dr4-polluted-white-dwarf-companion-limits#followup-eggr-519-modulation",
+    "1829": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-gaia-epoch-orbit-and-rvs"
   },
   "verifications": {
     "jws059": [

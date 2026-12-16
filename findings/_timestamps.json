@@ -1616,6 +1616,10 @@
       "at": "2026-12-11T20:37:57Z",
       "sha": "c4f956b"
     },
+    "gaia-dr4-cosmic-dipole-extinction-law": {
+      "at": "2026-12-16T20:33:14Z",
+      "sha": "48fa72f"
+    },
     "gaia-dr4-dark-1507664470155950464": {
       "at": "2026-12-10T17:52:42Z",
       "sha": "33b3262"
@@ -9503,7 +9507,8 @@
     "1964": "/lp-655-48-gaia-dr4-cold-giant",
     "1966": "/gaia-dr4-five-ellipsoidal-dark-companions#followup-hd-300315-disc-and-stripped-giant",
     "1967": "/four-compact-triples-gaia-dr4-tess-timing",
-    "1968": "/toi-863-b"
+    "1968": "/toi-863-b",
+    "1969": "/gaia-dr4-cosmic-dipole-extinction-law"
   },
   "verifications": {
     "jws059": [

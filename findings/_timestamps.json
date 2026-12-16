@@ -2188,6 +2188,10 @@
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
     },
+    "j1931-1653": {
+      "at": "2026-12-16T03:25:49Z",
+      "sha": "cf30dd8"
+    },
     "joint-pta-gaia-roman-sgwb-spectrum": {
       "at": "2026-12-12T20:51:30Z",
       "sha": "cc3a04e"
@@ -8736,7 +8740,8 @@
     "1818": "/rl00js0#followup-independent-remeasurement-and-orbit",
     "1819": "/at-2022lri-radio-brightening",
     "1820": "/2022-oc-ztf#followup-2014-pan-starrs-precovery",
-    "1821": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-second-batch-more-candidates"
+    "1821": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-second-batch-more-candidates",
+    "1822": "/j1931-1653"
   },
   "verifications": {
     "jws059": [

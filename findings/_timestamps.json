@@ -752,6 +752,10 @@
       "at": "2026-12-16T08:37:36Z",
       "sha": "94e5509"
     },
+    "elg-64-j193251": {
+      "at": "2026-12-16T10:22:14Z",
+      "sha": "c9119d0"
+    },
     "elg-7-j110718": {
       "at": "2026-12-10T18:46:25Z",
       "sha": "790227a"
@@ -9172,7 +9176,8 @@
     "1887": "/orthogon-ch28-hst-jwst-wave3-halo-discoveries",
     "1888": "/orthogon-ch29-gaia-east-dark-remnants",
     "1889": "/orthogon-ch30-roman-wfi-halo-discoveries",
-    "1890": "/orthogon-ch32-jwst-cy34-substellar-discoveries"
+    "1890": "/orthogon-ch32-jwst-cy34-substellar-discoveries",
+    "1891": "/elg-64-j193251"
   },
   "verifications": {
     "jws059": [

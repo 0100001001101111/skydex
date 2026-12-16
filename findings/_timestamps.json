@@ -5418,6 +5418,14 @@
       "at": "2026-12-15T22:46:05Z",
       "sha": "f11dc72"
     },
+    "elg-62-j203236/epoch-orbit-rv-sets-and-luminous-pair": {
+      "at": "2026-12-16T20:05:44Z",
+      "sha": "715857f"
+    },
+    "elg-63-j191428/independent-epoch-orbit-and-mass-limits": {
+      "at": "2026-12-16T20:06:07Z",
+      "sha": "20e4981"
+    },
     "elg-7-j110718/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -7357,6 +7365,12 @@
     "elg-61-j175939/luminous-lens-and-imaging-geometry": [
       "findings/followups/elg-61-j175939/assets/luminous-lens-and-imaging-geometry/ELG-61-AO.webp",
       "findings/followups/elg-61-j175939/assets/luminous-lens-and-imaging-geometry/ELG-61.webp"
+    ],
+    "elg-62-j203236/epoch-orbit-rv-sets-and-luminous-pair": [
+      "findings/followups/elg-62-j203236/assets/epoch-orbit-rv-sets-and-luminous-pair/audit.webp"
+    ],
+    "elg-63-j191428/independent-epoch-orbit-and-mass-limits": [
+      "findings/followups/elg-63-j191428/assets/independent-epoch-orbit-and-mass-limits/audit.webp"
     ],
     "els25a/els25a-independent-check": [
       "findings/followups/els25a/assets/els25a-independent-check/phi_400kyr.webp"
@@ -9443,7 +9457,9 @@
     "1955": "/toi-7153-b",
     "1956": "/toi-7356-b",
     "1957": "/majipoor-dr4-sb1-three-brown-dwarf-tois",
-    "1958": "/toi-5084-b"
+    "1958": "/toi-5084-b",
+    "1959": "/elg-62-j203236#followup-epoch-orbit-rv-sets-and-luminous-pair",
+    "1960": "/elg-63-j191428#followup-independent-epoch-orbit-and-mass-limits"
   },
   "verifications": {
     "jws059": [

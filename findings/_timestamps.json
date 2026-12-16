@@ -1576,6 +1576,10 @@
       "at": "2026-12-10T21:01:05Z",
       "sha": "d4b48b0"
     },
+    "gaia-dr4-extragalactic-halo-bds": {
+      "at": "2026-12-16T05:03:53Z",
+      "sha": "bbc1ef0"
+    },
     "gaia-dr4-extragalactic-lp-730-23": {
       "at": "2026-12-15T04:35:28Z",
       "sha": "e37574d"
@@ -8833,7 +8837,8 @@
     "1837": "/euclid-catwise-late-t-spectra",
     "1838": "/tic-99363286-beer-compact-binary#followup-gaia-g-amplitude-halves",
     "1839": "/gaia-atlas-ztf-white-dwarf-fades",
-    "1840": "/ztf21abmqecu-radio-counterpart"
+    "1840": "/ztf21abmqecu-radio-counterpart",
+    "1841": "/gaia-dr4-extragalactic-halo-bds"
   },
   "verifications": {
     "jws059": [

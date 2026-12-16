@@ -200,6 +200,10 @@
       "at": "2026-12-13T03:34:15Z",
       "sha": "e1d9dff"
     },
+    "allwise-j020241-carbon-mira": {
+      "at": "2026-12-16T05:56:18Z",
+      "sha": "b4f7bee"
+    },
     "alma-venus-titan-enceladus-bvoc": {
       "at": "2026-12-09T18:31:46Z",
       "sha": "b2cb2bb"
@@ -8897,6 +8901,7 @@
     "1831": "/sn-2021lan-late-radio-brightening",
     "1832": "/euclid-dr1-eso245-g005-udg1",
     "1833": "/at-2023mhs-radio-brightening",
+    "1834": "/allwise-j020241-carbon-mira",
     "1835": "/wdj0042-5753-rapid-modulation",
     "1836": "/wdj0850-5625-eclipse",
     "1837": "/euclid-catwise-late-t-spectra",

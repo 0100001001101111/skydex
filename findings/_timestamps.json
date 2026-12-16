@@ -2396,6 +2396,10 @@
       "at": "2026-12-11T21:04:43Z",
       "sha": "3ae68ca"
     },
+    "lspm-j2310-2652-modulation": {
+      "at": "2026-12-16T04:13:40Z",
+      "sha": "384d61b"
+    },
     "ltt-1445-a-c-jwst": {
       "at": "2026-12-11T03:54:25Z",
       "sha": "c6304d8"
@@ -8783,7 +8787,8 @@
     "1826": "/vlass-j003135-2608-radio-brightening",
     "1827": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-spectral-controls-and-companion-light",
     "1828": "/gaia-dr4-polluted-white-dwarf-companion-limits#followup-eggr-519-modulation",
-    "1829": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-gaia-epoch-orbit-and-rvs"
+    "1829": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-gaia-epoch-orbit-and-rvs",
+    "1830": "/lspm-j2310-2652-modulation"
   },
   "verifications": {
     "jws059": [

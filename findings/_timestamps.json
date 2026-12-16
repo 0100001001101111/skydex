@@ -920,6 +920,10 @@
       "at": "2026-12-12T15:19:16Z",
       "sha": "2d56cc5"
     },
+    "euclid-gaia-wide-white-dwarf-pairs": {
+      "at": "2026-12-16T05:41:31Z",
+      "sha": "5f795fa"
+    },
     "euclid-l2-ctio-stereoscopic-parallax-tno": {
       "at": "2026-12-11T23:40:39Z",
       "sha": "a022bc4"
@@ -8881,7 +8885,8 @@
     "1848": "/ngc-3621-hsc-44261340-fade",
     "1849": "/marbles-decam-201403",
     "1850": "/gaia-dr4-4040991173822849664-eclipsing-giant",
-    "1851": "/gaia-dr4-accreted-halo-ctoi-census#followup-ctoi-tess-asteroid-straylight-refutation"
+    "1851": "/gaia-dr4-accreted-halo-ctoi-census#followup-ctoi-tess-asteroid-straylight-refutation",
+    "1852": "/euclid-gaia-wide-white-dwarf-pairs"
   },
   "verifications": {
     "jws059": [

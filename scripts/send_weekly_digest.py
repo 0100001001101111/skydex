@@ -152,6 +152,39 @@ def extract_uat_ids(meta: dict[str, Any]) -> list[int]:
     return ids
 
 
+def resolve_thumbnail_url(meta: dict[str, Any]) -> str:
+    """Resolve the same primary thumbnail used by FindingTile (cutout/figure or live sky plate)."""
+    raw_base = "https://raw.githubusercontent.com/macrogrants/skydex/main/"
+    images = meta.get("images") if isinstance(meta.get("images"), dict) else {}
+    cutout = images.get("cutout")
+    if isinstance(cutout, str) and cutout.strip():
+        c = cutout.strip()
+        return c if c.startswith("http") else raw_base + c.lstrip("/")
+    cutouts = images.get("cutouts")
+    if isinstance(cutouts, list) and cutouts:
+        first = cutouts[0]
+        src = first.get("src") if isinstance(first, dict) else (first if isinstance(first, str) else "")
+        if isinstance(src, str) and src.strip():
+            s = src.strip()
+            return s if s.startswith("http") else raw_base + s.lstrip("/")
+    coords = meta.get("coords") if isinstance(meta.get("coords"), dict) else {}
+    ra = coords.get("ra_deg")
+    dec = coords.get("dec_deg")
+    if isinstance(ra, (int, float)) and isinstance(dec, (int, float)):
+        fov = images.get("fov_arcsec")
+        fov_val = float(fov) if isinstance(fov, (int, float)) and fov > 0 else 60.0
+        survey = str(images.get("survey") or "auto").strip()
+        return (
+            f"https://skydex.org/api/cutout?ra={ra:.6f}&dec={dec:.6f}"
+            f"&fov={fov_val:g}&survey={urllib.parse.quote(survey)}"
+        )
+    fig = images.get("figure")
+    if isinstance(fig, str) and fig.strip():
+        fg = fig.strip()
+        return fg if fg.startswith("http") else raw_base + fg.lstrip("/")
+    return ""
+
+
 def load_recent_findings(days: int) -> list[dict[str, Any]]:
     ts_path = FINDINGS_DIR / "_timestamps.json"
     ts_data = json.loads(ts_path.read_text(encoding="utf-8")) if ts_path.is_file() else {}
@@ -201,6 +234,7 @@ def load_recent_findings(days: int) -> list[dict[str, Any]]:
                 "uat_ids": extract_uat_ids(meta),
                 "posted_at": at_str,
                 "followups": fup_counts.get(slug, 0),
+                "thumb_url": resolve_thumbnail_url(meta),
             }
         )
     recent.sort(key=lambda f: f["posted_at"], reverse=True)
@@ -335,18 +369,32 @@ def render_email(
             if tag_line
             else ""
         )
+        thumb_url = str(f.get("thumb_url") or "").strip()
+        thumb_cell = (
+            f"<td width='96' valign='top' style='padding-right:16px;width:96px'>"
+            f"<a href='{url}' style='display:block;text-decoration:none'>"
+            f"<img src='{html.escape(thumb_url)}' alt='{html.escape(f['name'])}' width='96' height='96' "
+            f"style='display:block;width:96px;height:96px;object-fit:cover;border:1px solid #deddd6;background-color:#1b1912' />"
+            f"</a></td>"
+            if thumb_url
+            else ""
+        )
         html_rows.append(
             f"<tr><td style='padding:20px 0;{border_top}'>"
+            "<table role='presentation' width='100%' cellspacing='0' cellpadding='0'><tr>"
+            f"{thumb_cell}"
+            "<td valign='top'>"
             f"<div style='font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;"
-            f"color:#8c897d;margin-bottom:6px'>0{idx} &nbsp;·&nbsp; {html.escape(clean_author)}{html.escape(fup_txt)}</div>"
-            f"<div style='font-size:17px;line-height:1.35;font-weight:600;letter-spacing:-0.015em;margin-bottom:6px'>"
+            f"color:#8c897d;margin-bottom:5px'>0{idx} &nbsp;&middot;&nbsp; {html.escape(clean_author)}{html.escape(fup_txt)}</div>"
+            f"<div style='font-size:16px;line-height:1.35;font-weight:600;letter-spacing:-0.015em;margin-bottom:5px'>"
             f"<a href='{url}' style='color:#14120a;text-decoration:none'>{html.escape(f['name'])}</a></div>"
-            f"<div style='font-size:14px;line-height:1.55;color:#3f3c33'>{html.escape(f['short_description'])}</div>"
+            f"<div style='font-size:13.5px;line-height:1.5;color:#3f3c33'>{html.escape(f['short_description'])}</div>"
             f"{tag_html}"
-            f"<div style='margin-top:10px'>"
-            f"<a href='{url}' style='font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;"
+            f"<div style='margin-top:8px'>"
+            f"<a href='{url}' style='font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11.5px;"
             f"color:#14120a;text-decoration:none;border-bottom:1px solid #c8c6bd;padding-bottom:1px'>Read finding &rarr;</a>"
             f"</div>"
+            "</td></tr></table>"
             f"</td></tr>"
         )
 

@@ -6558,6 +6558,10 @@
       "at": "2026-12-13T06:37:50Z",
       "sha": "fa79917"
     },
+    "tic-99363286-beer-compact-binary/gaia-g-amplitude-halves": {
+      "at": "2026-12-16T04:47:35Z",
+      "sha": "ae7966d"
+    },
     "tic-99363286-beer-compact-binary/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
@@ -8813,7 +8817,8 @@
     "1832": "/euclid-dr1-eso245-g005-udg1",
     "1833": "/at-2023mhs-radio-brightening",
     "1835": "/wdj0042-5753-rapid-modulation",
-    "1836": "/wdj0850-5625-eclipse"
+    "1836": "/wdj0850-5625-eclipse",
+    "1838": "/tic-99363286-beer-compact-binary#followup-gaia-g-amplitude-halves"
   },
   "verifications": {
     "jws059": [

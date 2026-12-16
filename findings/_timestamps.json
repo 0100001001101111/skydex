@@ -2524,6 +2524,10 @@
       "at": "2026-12-13T03:36:17Z",
       "sha": "df22f15"
     },
+    "majipoor-tess-four-eclipsing-variables": {
+      "at": "2026-12-16T11:35:40Z",
+      "sha": "1926cb9"
+    },
     "marbles-decam-201403": {
       "at": "2026-12-16T05:34:22Z",
       "sha": "8f8676e"
@@ -9202,7 +9206,8 @@
     "1893": "/orthogon-ch34-hst-jwst-wave4-halo-discoveries",
     "1894": "/gaia-dr4-6790555608096181120-ellipsoidal-compact-companion",
     "1895": "/gaia-dr4-3878686077691287936-ellipsoidal-compact-companion",
-    "1896": "/gaia-dr4-5620089711849774080-ellipsoidal-massgap-bh-candidate"
+    "1896": "/gaia-dr4-5620089711849774080-ellipsoidal-massgap-bh-candidate",
+    "1897": "/majipoor-tess-four-eclipsing-variables"
   },
   "verifications": {
     "jws059": [

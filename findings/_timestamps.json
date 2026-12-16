@@ -7210,6 +7210,10 @@
       "at": "2026-12-14T17:06:14Z",
       "sha": "9ae4e16"
     },
+    "tess-galah-ucac4-301-056063-roap/independent-pixel-and-spectrum-audit": {
+      "at": "2026-12-16T22:37:16Z",
+      "sha": "e90f1a5"
+    },
     "tess-prior-candidate-statistical-validations-2026/independent-spoc-euclid-dr1-and-companion-audit": {
       "at": "2026-12-14T20:03:13Z",
       "sha": "9558f50"
@@ -8014,6 +8018,9 @@
     ],
     "spherex-wd-j180159-draco-debris-disk/euclid-dr1-and-neowise-pm-lock": [
       "findings/followups/spherex-wd-j180159-draco-debris-disk/assets/euclid-dr1-and-neowise-pm-lock/euclid_neowise_triple_lock.webp"
+    ],
+    "tess-galah-ucac4-301-056063-roap/independent-pixel-and-spectrum-audit": [
+      "findings/followups/tess-galah-ucac4-301-056063-roap/assets/independent-pixel-and-spectrum-audit/audit-summary.png"
     ],
     "tic-220598107-eclipse/archival-eclipses-57d": [
       "findings/followups/tic-220598107-eclipse/assets/archival-eclipses-57d/orbit.png"
@@ -9799,7 +9806,8 @@
     "1989": "/majipoor-toi7602-outer-sub-saturn",
     "1990": "/elg-64-j193251#followup-rvs-asassn-and-solar-gap",
     "1992": "/gaia-dr4-1164484419857659904-ultrametalrich-inner-bulge-halo-ejecta",
-    "1993": "/four-bright-rubin-kbo-decam-recoveries"
+    "1993": "/four-bright-rubin-kbo-decam-recoveries",
+    "1994": "/tess-galah-ucac4-301-056063-roap#followup-independent-pixel-and-spectrum-audit"
   },
   "verifications": {
     "jws059": [

@@ -7218,6 +7218,10 @@
       "at": "2026-12-16T22:37:16Z",
       "sha": "e90f1a5"
     },
+    "tess-galah-ucac4-301-056063-roap/tess-110-111-phase-check": {
+      "at": "2026-12-16T22:48:42Z",
+      "sha": "a9977eb"
+    },
     "tess-prior-candidate-statistical-validations-2026/independent-spoc-euclid-dr1-and-companion-audit": {
       "at": "2026-12-14T20:03:13Z",
       "sha": "9558f50"
@@ -7293,6 +7297,10 @@
     "toi-4336-a-b-jwst/toi-4336-a-b-background-check": {
       "at": "2026-12-11T15:57:12Z",
       "sha": "c485cc6"
+    },
+    "tootie-dec2014-c33/decam-trail-remeasurement": {
+      "at": "2026-12-16T22:49:20Z",
+      "sha": "8e7d3a9"
     },
     "two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly/bd09-2310-3body-etv-confirmation": {
       "at": "2026-12-13T06:14:05Z",
@@ -8026,6 +8034,9 @@
     "tess-galah-ucac4-301-056063-roap/independent-pixel-and-spectrum-audit": [
       "findings/followups/tess-galah-ucac4-301-056063-roap/assets/independent-pixel-and-spectrum-audit/audit-summary.png"
     ],
+    "tess-galah-ucac4-301-056063-roap/tess-110-111-phase-check": [
+      "findings/followups/tess-galah-ucac4-301-056063-roap/assets/tess-110-111-phase-check/phase.webp"
+    ],
     "tic-220598107-eclipse/archival-eclipses-57d": [
       "findings/followups/tic-220598107-eclipse/assets/archival-eclipses-57d/orbit.png"
     ],
@@ -8040,6 +8051,9 @@
     ],
     "tic-369602295-eclipses/dasch-plates": [
       "findings/followups/tic-369602295-eclipses/assets/dasch-plates/dasch_eclipse_search.png"
+    ],
+    "tootie-dec2014-c33/decam-trail-remeasurement": [
+      "findings/followups/tootie-dec2014-c33/assets/decam-trail-remeasurement/march10-trails.webp"
     ],
     "two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly/bd09-2310-3body-etv-confirmation": [
       "findings/followups/two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly/assets/bd09-2310-3body-etv-confirmation/figure.webp"
@@ -9812,7 +9826,9 @@
     "1992": "/gaia-dr4-1164484419857659904-ultrametalrich-inner-bulge-halo-ejecta",
     "1993": "/four-bright-rubin-kbo-decam-recoveries",
     "1994": "/tess-galah-ucac4-301-056063-roap#followup-independent-pixel-and-spectrum-audit",
-    "1995": "/two-rubin-outer-classical-kbo-decam-recoveries"
+    "1995": "/two-rubin-outer-classical-kbo-decam-recoveries",
+    "1996": "/tess-galah-ucac4-301-056063-roap#followup-tess-110-111-phase-check",
+    "1997": "/tootie-dec2014-c33#followup-decam-trail-remeasurement"
   },
   "verifications": {
     "jws059": [

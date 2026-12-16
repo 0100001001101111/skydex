@@ -5614,6 +5614,10 @@
       "at": "2026-12-16T20:06:07Z",
       "sha": "20e4981"
     },
+    "elg-64-j193251/rvs-asassn-and-solar-gap": {
+      "at": "2026-12-16T21:23:36Z",
+      "sha": "f3f1213"
+    },
     "elg-7-j110718/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -7566,6 +7570,9 @@
     ],
     "elg-63-j191428/independent-epoch-orbit-and-mass-limits": [
       "findings/followups/elg-63-j191428/assets/independent-epoch-orbit-and-mass-limits/audit.webp"
+    ],
+    "elg-64-j193251/rvs-asassn-and-solar-gap": [
+      "findings/followups/elg-64-j193251/assets/rvs-asassn-and-solar-gap/audit.webp"
     ],
     "els25a/els25a-independent-check": [
       "findings/followups/els25a/assets/els25a-independent-check/phi_400kyr.webp"
@@ -9705,7 +9712,8 @@
     "1986": "/gaia-dr4-smash-milky-way-satellites-null",
     "1987": "/gaia-dr4-outer-halo-6d-streams-null",
     "1988": "/toi-1692-b-c",
-    "1989": "/majipoor-toi7602-outer-sub-saturn"
+    "1989": "/majipoor-toi7602-outer-sub-saturn",
+    "1990": "/elg-64-j193251#followup-rvs-asassn-and-solar-gap"
   },
   "verifications": {
     "jws059": [

@@ -6042,6 +6042,10 @@
       "at": "2026-12-12T06:29:58Z",
       "sha": "71d3f38"
     },
+    "rl00js0/independent-remeasurement-and-orbit": {
+      "at": "2026-12-16T03:06:08Z",
+      "sha": "f8f3640"
+    },
     "roman-1020-kbo-candidates/057-059-distance-column": {
       "at": "2026-12-13T02:45:54Z",
       "sha": "d451602"
@@ -6958,6 +6962,9 @@
     ],
     "mm-sip-crn-gaia-dr4-5-orbits/independent-epoch-and-velocity-tests": [
       "findings/followups/mm-sip-crn-gaia-dr4-5-orbits/assets/independent-epoch-and-velocity-tests/audit.webp"
+    ],
+    "rl00js0/independent-remeasurement-and-orbit": [
+      "findings/followups/rl00js0/assets/independent-remeasurement-and-orbit/figure.webp"
     ],
     "roman-1020-kbo-candidates/binary-candidate": [
       "findings/followups/roman-1020-kbo-candidates/assets/binary-candidate/sh-r1020-007_stack.webp"
@@ -8707,7 +8714,8 @@
     "1813": "/2022-oc-ztf#followup-2018-ztf-precovery",
     "1814": "/gaia-dr4-ztf-pn-binary-central-stars#followup-decam-check-of-southern-gaia-only-periods",
     "1816": "/tic-651059545-eclipse-candidate",
-    "1817": "/vlass-j1828-4043-radio-synchrotron-transient#followup-askap-j1828-mid2"
+    "1817": "/vlass-j1828-4043-radio-synchrotron-transient#followup-askap-j1828-mid2",
+    "1818": "/rl00js0#followup-independent-remeasurement-and-orbit"
   },
   "verifications": {
     "jws059": [

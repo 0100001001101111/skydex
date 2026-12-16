@@ -4894,6 +4894,10 @@
       "at": "2026-12-11T06:52:53Z",
       "sha": "f2948eb"
     },
+    "2025-md398-precovery/gct0093-cross-identification": {
+      "at": "2026-12-16T08:15:16Z",
+      "sha": "8f7392b"
+    },
     "2025-nm236/season-holdouts-and-massless-saturn": {
       "at": "2026-12-15T05:33:29Z",
       "sha": "86d2e11"
@@ -4949,6 +4953,14 @@
     "alpha-circini-dark-orbit-rv/mathur-2026-audit": {
       "at": "2026-12-12T04:23:34Z",
       "sha": "e8654d2"
+    },
+    "aqr33a/gct-catalogue-cross-identification": {
+      "at": "2026-12-16T08:15:16Z",
+      "sha": "8f7392b"
+    },
+    "aqr40a/gcs0136-cross-identification": {
+      "at": "2026-12-16T08:15:16Z",
+      "sha": "8f7392b"
     },
     "asassn-21js-blue-photometry/century-plates": {
       "at": "2026-12-11T02:22:58Z",
@@ -5018,6 +5030,10 @@
       "at": "2026-12-13T21:02:36Z",
       "sha": "81cf007"
     },
+    "ckb0801/nsc-decam-catalogue-precovery": {
+      "at": "2026-12-16T08:15:16Z",
+      "sha": "8f7392b"
+    },
     "corot-102631100-infrared-excess/technosignature-claims-scorecard": {
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
@@ -5046,6 +5062,18 @@
       "at": "2026-12-14T17:06:04Z",
       "sha": "3fe3947"
     },
+    "decam-ai-tno-list-audit-510/nsc-decam-catalogue-precovery": {
+      "at": "2026-12-16T08:15:16Z",
+      "sha": "8f7392b"
+    },
+    "decam-archive-tnos-mpc-2026-11-15/gct-catalogue-cross-identification": {
+      "at": "2026-12-16T08:15:16Z",
+      "sha": "8f7392b"
+    },
+    "decam-archive-tnos-mpc-2026-11-15/nsc-decam-catalogue-precovery": {
+      "at": "2026-12-16T08:15:16Z",
+      "sha": "8f7392b"
+    },
     "decam-archive-tnos-mpc-2026-11-15/pbfe26-independent-nscn-v3x-0050": {
       "at": "2026-12-14T17:06:21Z",
       "sha": "4cccc5b"
@@ -5054,9 +5082,17 @@
       "at": "2026-12-11T04:29:53Z",
       "sha": "e6fda6f"
     },
+    "decam-n1-nr22/gct-catalogue-cross-identification": {
+      "at": "2026-12-16T08:15:16Z",
+      "sha": "8f7392b"
+    },
     "decam-n1-nr22/nscn-v3x-0043-independent": {
       "at": "2026-12-14T17:05:57Z",
       "sha": "9492574"
+    },
+    "decam-nsc-highlat-tnos-mpc-2026-11-17/gct-catalogue-cross-identification": {
+      "at": "2026-12-16T08:15:16Z",
+      "sha": "8f7392b"
     },
     "desi-2305843022006328308/gaia-rvs-and-tess": {
       "at": "2026-12-12T05:33:24Z",
@@ -6238,9 +6274,25 @@
       "at": "2026-12-15T04:59:13Z",
       "sha": "d835e59"
     },
+    "mpc-itf-outer-ss-2026-12-10/gct-catalogue-cross-identification": {
+      "at": "2026-12-16T08:15:16Z",
+      "sha": "8f7392b"
+    },
+    "mpc-itf-outer-ss-2026-12-10/nsc-decam-catalogue-precovery": {
+      "at": "2026-12-16T08:15:16Z",
+      "sha": "8f7392b"
+    },
     "ngc4941-dwarf-satellite-candidate/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
+    },
+    "nscn-v3-0182-0191-0196/nsc-decam-catalogue-precovery": {
+      "at": "2026-12-16T08:15:16Z",
+      "sha": "8f7392b"
+    },
+    "nscn-v3x-0065/gcs0048-cross-identification": {
+      "at": "2026-12-16T08:15:16Z",
+      "sha": "8f7392b"
     },
     "nss-tess-eclipses/earlier-listing-98-catalogue": {
       "at": "2026-12-11T19:16:40Z",
@@ -6262,6 +6314,10 @@
       "at": "2026-12-11T07:37:19Z",
       "sha": "0b301f4"
     },
+    "pbt08-tno-candidate/gct-catalogue-cross-identification": {
+      "at": "2026-12-16T08:15:16Z",
+      "sha": "8f7392b"
+    },
     "rave-j040618-giant-roche-limit/dr4-sb1-roche-class-test": {
       "at": "2026-12-12T06:29:58Z",
       "sha": "71d3f38"
@@ -6269,6 +6325,10 @@
     "rl00js0/independent-remeasurement-and-orbit": {
       "at": "2026-12-16T03:06:08Z",
       "sha": "f8f3640"
+    },
+    "rl00k8m/gct-catalogue-cross-identification": {
+      "at": "2026-12-16T08:15:16Z",
+      "sha": "8f7392b"
     },
     "roman-1020-kbo-candidates/057-059-distance-column": {
       "at": "2026-12-13T02:45:54Z",
@@ -6546,9 +6606,21 @@
       "at": "2026-12-15T17:24:01Z",
       "sha": "5ab96c7"
     },
+    "rubin-alerce-cap25a/2025-ns546-identification": {
+      "at": "2026-12-16T08:15:16Z",
+      "sha": "8f7392b"
+    },
+    "rubin-dp2-four-large-tnos/gct-catalogue-cross-identification": {
+      "at": "2026-12-16T08:15:16Z",
+      "sha": "8f7392b"
+    },
     "rubin-dp2-four-large-tnos/gout-jwu001": {
       "at": "2026-12-12T13:21:21Z",
       "sha": "3a1770d"
+    },
+    "rubin-dp2-four-large-tnos/nsc-decam-catalogue-precovery": {
+      "at": "2026-12-16T08:15:16Z",
+      "sha": "8f7392b"
     },
     "sdss-j023012-quintuple/sdss-j023012-quintuple-binding-and-reflex": {
       "at": "2026-12-13T20:45:34Z",
@@ -6658,6 +6730,10 @@
       "at": "2026-12-15T00:22:10Z",
       "sha": "0a24d02"
     },
+    "subaru-decam-43-h476281/nsc-decam-catalogue-precovery": {
+      "at": "2026-12-16T08:15:16Z",
+      "sha": "8f7392b"
+    },
     "tess-decam-dtn0001/dtn0001-independent-gaia-dr4-and-ground": {
       "at": "2026-12-14T17:06:14Z",
       "sha": "9ae4e16"
@@ -6729,6 +6805,10 @@
     "tic-99363286-beer-compact-binary/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
+    },
+    "tno-candidate-hk7q1lz/gct-catalogue-cross-identification": {
+      "at": "2026-12-16T08:15:16Z",
+      "sha": "8f7392b"
     },
     "toi-4336-a-b-jwst/toi-4336-a-b-background-check": {
       "at": "2026-12-11T15:57:12Z",
@@ -6850,6 +6930,10 @@
       "at": "2026-12-15T22:07:03Z",
       "sha": "d011906"
     },
+    "vrg52a/gct-catalogue-cross-identification": {
+      "at": "2026-12-16T08:15:16Z",
+      "sha": "8f7392b"
+    },
     "vultur-tess-candidates/second-transit-search": {
       "at": "2026-12-10T00:01:27Z",
       "sha": "b178844"
@@ -6890,9 +6974,25 @@
       "at": "2026-12-12T05:57:35Z",
       "sha": "97742fb"
     },
+    "xmm35b/gct-catalogue-cross-identification": {
+      "at": "2026-12-16T08:15:16Z",
+      "sha": "8f7392b"
+    },
+    "xmm38a/gct-catalogue-cross-identification": {
+      "at": "2026-12-16T08:15:16Z",
+      "sha": "8f7392b"
+    },
+    "xmm40d/gct-catalogue-cross-identification": {
+      "at": "2026-12-16T08:15:16Z",
+      "sha": "8f7392b"
+    },
     "xmm40d/symplectic-100myr-dynamics": {
       "at": "2026-12-10T11:45:08Z",
       "sha": "fd4a042"
+    },
+    "xmm41c/gct-catalogue-cross-identification": {
+      "at": "2026-12-16T08:15:16Z",
+      "sha": "8f7392b"
     },
     "ztf-auriga-five-new-variables/tess-ps1-wise": {
       "at": "2026-12-13T20:58:28Z",
@@ -9041,7 +9141,8 @@
     "1880": "/skyhunt-g026-g011",
     "1881": "/three-rubin-etno-highi-kbo-decam-recoveries",
     "1882": "/2017-ht119#followup-ty328-separation",
-    "1883": "/gaia-dr4-quadrupole-sgwb-shear-systematics"
+    "1883": "/gaia-dr4-quadrupole-sgwb-shear-systematics",
+    "1884": "/2025-md398-precovery#followup-gct0093-cross-identification"
   },
   "verifications": {
     "jws059": [

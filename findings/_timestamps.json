@@ -6970,6 +6970,10 @@
       "at": "2026-12-13T06:42:52Z",
       "sha": "118c4a1"
     },
+    "tyc-7113-457-1/prior-ellipsoidal-asassn": {
+      "at": "2026-12-16T12:35:02Z",
+      "sha": "02fbbba"
+    },
     "tyc-8656-1674-1-eclipsing-binary-theia-1934/gaia-dr4-velocities-and-membership": {
       "at": "2026-12-15T03:53:52Z",
       "sha": "d1cbc15"
@@ -7628,6 +7632,9 @@
     ],
     "tyc-5808-328-1-gaia-dr4-865nm-transient/pair-selection-audit": [
       "findings/followups/tyc-5808-328-1-gaia-dr4-865nm-transient/assets/pair-selection-audit/pairs.webp"
+    ],
+    "tyc-7113-457-1/prior-ellipsoidal-asassn": [
+      "findings/followups/tyc-7113-457-1/assets/prior-ellipsoidal-asassn/figure.webp"
     ],
     "tyc-9155-1507-1/gaia-epoch-astrometry-and-timing-limit": [
       "findings/followups/tyc-9155-1507-1/assets/gaia-epoch-astrometry-and-timing-limit/figure.webp"
@@ -9237,7 +9244,8 @@
     "1900": "/desi-j132643-lowz-lrd-candidate",
     "1901": "/hsc-ls-twelve-etg-tidal-features",
     "1902": "/fashi-wallaby-twelve-hi-dark-and-almost-dark",
-    "1904": "/euclid-decam-lv-resolved-dwarf-limits"
+    "1904": "/euclid-decam-lv-resolved-dwarf-limits",
+    "1905": "/tyc-7113-457-1#followup-prior-ellipsoidal-asassn"
   },
   "verifications": {
     "jws059": [

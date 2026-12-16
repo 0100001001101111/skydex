@@ -1464,6 +1464,10 @@
       "at": "2026-12-11T17:19:22Z",
       "sha": "f621a5c"
     },
+    "gaia-dr4-6790555608096181120-ellipsoidal-compact-companion": {
+      "at": "2026-12-16T10:44:56Z",
+      "sha": "b3b0009"
+    },
     "gaia-dr4-6847340813826419200": {
       "at": "2026-12-09T18:37:52Z",
       "sha": "0790e25"
@@ -9187,7 +9191,8 @@
     "1890": "/orthogon-ch32-jwst-cy34-substellar-discoveries",
     "1891": "/elg-64-j193251",
     "1892": "/orthogon-ch33-gaia-deep-orbital-dark-remnants",
-    "1893": "/orthogon-ch34-hst-jwst-wave4-halo-discoveries"
+    "1893": "/orthogon-ch34-hst-jwst-wave4-halo-discoveries",
+    "1894": "/gaia-dr4-6790555608096181120-ellipsoidal-compact-companion"
   },
   "verifications": {
     "jws059": [

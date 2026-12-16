@@ -6606,6 +6606,10 @@
       "at": "2026-12-12T05:57:32Z",
       "sha": "8e0752b"
     },
+    "stardiscovery-tess-eb-batch1/version-10-eighteen-more-stars": {
+      "at": "2026-12-16T06:56:32Z",
+      "sha": "f871e93"
+    },
     "stardiscovery-tess-eb-batch1/version-2-two-more-stars": {
       "at": "2026-12-12T13:57:19Z",
       "sha": "2b8b255"
@@ -6625,6 +6629,10 @@
     "stardiscovery-tess-eb-batch1/version-8-seven-more-stars-and-credits": {
       "at": "2026-12-15T08:52:01Z",
       "sha": "1ce1fea"
+    },
+    "stardiscovery-tess-eb-batch1/version-9-correction-0046": {
+      "at": "2026-12-16T06:56:32Z",
+      "sha": "f871e93"
     },
     "stardiscovery-tess-eb-batch1/versions-6-7-sixteen-more-stars": {
       "at": "2026-12-14T07:36:14Z",
@@ -9012,7 +9020,8 @@
     "1875": "/euclid-transient-pair",
     "1876": "/euclid-catwise-late-t-spectra",
     "1877": "/orcus-vanth-hst-circumbinary-null",
-    "1878": "/gaia-dr4-solar-acceleration-systematics"
+    "1878": "/gaia-dr4-solar-acceleration-systematics",
+    "1879": "/stardiscovery-tess-eb-batch1#followup-version-10-eighteen-more-stars"
   },
   "verifications": {
     "jws059": [

@@ -2684,6 +2684,10 @@
       "at": "2026-12-16T11:35:40Z",
       "sha": "1926cb9"
     },
+    "majipoor-toi7602-outer-sub-saturn": {
+      "at": "2026-12-16T21:14:20Z",
+      "sha": "89d3d5f"
+    },
     "marbles-decam-201403": {
       "at": "2026-12-16T05:34:22Z",
       "sha": "8f8676e"
@@ -9700,7 +9704,8 @@
     "1985": "/hst-uvis-ten-disjoint-mosaics-lyc-null",
     "1986": "/gaia-dr4-smash-milky-way-satellites-null",
     "1987": "/gaia-dr4-outer-halo-6d-streams-null",
-    "1988": "/toi-1692-b-c"
+    "1988": "/toi-1692-b-c",
+    "1989": "/majipoor-toi7602-outer-sub-saturn"
   },
   "verifications": {
     "jws059": [

@@ -5770,6 +5770,10 @@
       "at": "2026-12-13T03:07:03Z",
       "sha": "99f144e"
     },
+    "gaia-dr4-ztf-pn-binary-central-stars/decam-check-of-southern-gaia-only-periods": {
+      "at": "2026-12-16T02:33:29Z",
+      "sha": "686f076"
+    },
     "gaia-dr4-ztf-pn-binary-central-stars/tess-test-longer-periods-and-ztf-unconfirmed": {
       "at": "2026-12-15T01:08:01Z",
       "sha": "6a4ad58"
@@ -8692,7 +8696,8 @@
     "1810": "/hip-54639-wolf-365#followup-gemini-north-speckle-2025",
     "1811": "/psr-j1213-4415-spider-counterpart",
     "1812": "/roman-lmc-wfi01-shallow-dips",
-    "1813": "/2022-oc-ztf#followup-2018-ztf-precovery"
+    "1813": "/2022-oc-ztf#followup-2018-ztf-precovery",
+    "1814": "/gaia-dr4-ztf-pn-binary-central-stars#followup-decam-check-of-southern-gaia-only-periods"
   },
   "verifications": {
     "jws059": [

@@ -4874,6 +4874,10 @@
       "at": "2026-12-11T06:52:10Z",
       "sha": "bf59218"
     },
+    "2017-ht119/ty328-separation": {
+      "at": "2026-12-16T07:50:49Z",
+      "sha": "12dbc61"
+    },
     "2022-oc-ztf/2014-pan-starrs-precovery": {
       "at": "2026-12-16T03:16:43Z",
       "sha": "7e06dc9"
@@ -9031,7 +9035,8 @@
     "1878": "/gaia-dr4-solar-acceleration-systematics",
     "1879": "/stardiscovery-tess-eb-batch1#followup-version-10-eighteen-more-stars",
     "1880": "/skyhunt-g026-g011",
-    "1881": "/three-rubin-etno-highi-kbo-decam-recoveries"
+    "1881": "/three-rubin-etno-highi-kbo-decam-recoveries",
+    "1882": "/2017-ht119#followup-ty328-separation"
   },
   "verifications": {
     "jws059": [

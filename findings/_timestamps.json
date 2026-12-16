@@ -988,6 +988,10 @@
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
     },
+    "gaia-atlas-ztf-white-dwarf-fades": {
+      "at": "2026-12-16T04:53:19Z",
+      "sha": "eaea3ed"
+    },
     "gaia-bh-4041396": {
       "at": "2026-12-09T06:12:33Z",
       "sha": "361e2db"
@@ -4723,6 +4727,10 @@
     "ztf-vul-j202404-dwarf-nova-candidate": {
       "at": "2026-12-11T15:54:38Z",
       "sha": "528d085"
+    },
+    "ztf21abmqecu-radio-counterpart": {
+      "at": "2026-12-16T04:53:15Z",
+      "sha": "602b043"
     }
   },
   "followups": {
@@ -8823,7 +8831,9 @@
     "1835": "/wdj0042-5753-rapid-modulation",
     "1836": "/wdj0850-5625-eclipse",
     "1837": "/euclid-catwise-late-t-spectra",
-    "1838": "/tic-99363286-beer-compact-binary#followup-gaia-g-amplitude-halves"
+    "1838": "/tic-99363286-beer-compact-binary#followup-gaia-g-amplitude-halves",
+    "1839": "/gaia-atlas-ztf-white-dwarf-fades",
+    "1840": "/ztf21abmqecu-radio-counterpart"
   },
   "verifications": {
     "jws059": [

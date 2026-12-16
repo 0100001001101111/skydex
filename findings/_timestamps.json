@@ -2468,6 +2468,10 @@
       "at": "2026-12-11T03:53:28Z",
       "sha": "b3d7ebb"
     },
+    "mpc-isolated-tracklet-links-dec-2026": {
+      "at": "2026-12-16T05:50:02Z",
+      "sha": "4aa1b03"
+    },
     "mpc-itf-28-main-belt-identifications": {
       "at": "2026-12-13T21:53:51Z",
       "sha": "ae875e4"
@@ -8906,7 +8910,8 @@
     "1853": "/euclid-l2-ctio-stereoscopic-parallax-tno#followup-decam-euclid-four-oppositions",
     "1854": "/tic-229745824-eccentric-eclipsing-binary",
     "1855": "/euclid-dr1-cosmos-18-tnos#followup-euclid-jwst-second-opposition",
-    "1856": "/gaia-dr4-5266565932888683904#followup-southern-fades-image-differences"
+    "1856": "/gaia-dr4-5266565932888683904#followup-southern-fades-image-differences",
+    "1857": "/mpc-isolated-tracklet-links-dec-2026"
   },
   "verifications": {
     "jws059": [

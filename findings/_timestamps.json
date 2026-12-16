@@ -5942,6 +5942,10 @@
       "at": "2026-12-13T03:46:48Z",
       "sha": "649c4eb"
     },
+    "hip-54639-wolf-365/gemini-north-speckle-2025": {
+      "at": "2026-12-16T01:52:18Z",
+      "sha": "6bf3076"
+    },
     "hip-99770-gaia-dr4-astrometric-bend/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
@@ -6899,6 +6903,9 @@
     ],
     "hip-16212-septuple/sb2-a-and-astrometry-audit": [
       "findings/followups/hip-16212-septuple/assets/sb2-a-and-astrometry-audit/figure.webp"
+    ],
+    "hip-54639-wolf-365/gemini-north-speckle-2025": [
+      "findings/followups/hip-54639-wolf-365/assets/gemini-north-speckle-2025/speckle.webp"
     ],
     "hvs-survey-lmc-origin-dr4/hvs6-flight-time": [
       "findings/followups/hvs-survey-lmc-origin-dr4/assets/hvs6-flight-time/flight.png"
@@ -8662,7 +8669,8 @@
     "1806": "/vultur-sb1-eclipsing-candidates",
     "1807": "/hip-54639-wolf-365",
     "1808": "/vlass-j140953-2932-offnuclear-radio-transient",
-    "1809": "/tic-343247662-white-dwarf-eclipse-candidate"
+    "1809": "/tic-343247662-white-dwarf-eclipse-candidate",
+    "1810": "/hip-54639-wolf-365#followup-gemini-north-speckle-2025"
   },
   "verifications": {
     "jws059": [

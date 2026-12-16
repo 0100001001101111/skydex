@@ -2704,6 +2704,10 @@
       "at": "2026-12-15T20:14:04Z",
       "sha": "6d80a6a"
     },
+    "orthogon-ch28-hst-jwst-wave3-halo-discoveries": {
+      "at": "2026-12-16T10:05:52Z",
+      "sha": "4a45404"
+    },
     "orthogon-ch4-gaia-euclid-vanishing-limits": {
       "at": "2026-12-13T09:54:10Z",
       "sha": "d6f742e"
@@ -9152,7 +9156,8 @@
     "1883": "/gaia-dr4-quadrupole-sgwb-shear-systematics",
     "1884": "/2025-md398-precovery#followup-gct0093-cross-identification",
     "1885": "/elg-62-j203236",
-    "1886": "/elg-63-j191428"
+    "1886": "/elg-63-j191428",
+    "1887": "/orthogon-ch28-hst-jwst-wave3-halo-discoveries"
   },
   "verifications": {
     "jws059": [

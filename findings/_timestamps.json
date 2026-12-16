@@ -4762,6 +4762,10 @@
       "at": "2026-12-10T00:06:35Z",
       "sha": "bd4a869"
     },
+    "bps-cs-22959-0126-and-ree-ap-r2-survey/independent-galah-tess-retest": {
+      "at": "2026-12-16T00:35:05Z",
+      "sha": "13b4545"
+    },
     "bps-cs-22959-0126-and-ree-ap-r2-survey/tess-13sigma-roemer-timing-and-galex-wd": {
       "at": "2026-12-15T18:48:54Z",
       "sha": "c35f790"
@@ -8641,7 +8645,8 @@
     "1801": "/roman-j033105-strong-lens-candidate",
     "1802": "/psr-j1904-0708-black-widow-counterpart",
     "1803": "/tic-97024806-six-detached-eclipsing-binaries",
-    "1804": "/ckb0801"
+    "1804": "/ckb0801",
+    "1805": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-independent-galah-tess-retest"
   },
   "verifications": {
     "jws059": [

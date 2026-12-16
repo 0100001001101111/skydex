@@ -4710,6 +4710,10 @@
       "at": "2026-12-11T06:52:10Z",
       "sha": "bf59218"
     },
+    "2022-oc-ztf/2014-pan-starrs-precovery": {
+      "at": "2026-12-16T03:16:43Z",
+      "sha": "7e06dc9"
+    },
     "2022-oc-ztf/2018-ztf-precovery": {
       "at": "2026-12-16T02:16:07Z",
       "sha": "e3cb858"
@@ -6683,6 +6687,12 @@
     ],
     "2017-ht119/resonance-and-archive-search": [
       "findings/followups/2017-ht119/assets/resonance-and-archive-search/resonance_archive.png"
+    ],
+    "2022-oc-ztf/2014-pan-starrs-precovery": [
+      "findings/followups/2022-oc-ztf/assets/2014-pan-starrs-precovery/2014-12-03.webp",
+      "findings/followups/2022-oc-ztf/assets/2014-pan-starrs-precovery/2014-12-27.webp",
+      "findings/followups/2022-oc-ztf/assets/2014-pan-starrs-precovery/2014-12-29.webp",
+      "findings/followups/2022-oc-ztf/assets/2014-pan-starrs-precovery/three-nights.webp"
     ],
     "2022-oc-ztf/2018-ztf-precovery": [
       "findings/followups/2022-oc-ztf/assets/2018-ztf-precovery/20181006.png",
@@ -8720,7 +8730,8 @@
     "1816": "/tic-651059545-eclipse-candidate",
     "1817": "/vlass-j1828-4043-radio-synchrotron-transient#followup-askap-j1828-mid2",
     "1818": "/rl00js0#followup-independent-remeasurement-and-orbit",
-    "1819": "/at-2022lri-radio-brightening"
+    "1819": "/at-2022lri-radio-brightening",
+    "1820": "/2022-oc-ztf#followup-2014-pan-starrs-precovery"
   },
   "verifications": {
     "jws059": [

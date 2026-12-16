@@ -938,6 +938,9 @@
       "Gaia DR4 1693818007850161024",
       "LSPM J1503+6833"
     ],
+    "gaia-dr4-accreted-halo-substellar-companions": [
+      "Gaia DR4 4808236061335548544"
+    ],
     "gaia-dr4-apogee-nsc-and-cluster-ejecta": [
       "Gaia DR4 794811568170240896",
       "UCAC4 626-045763",
@@ -1040,6 +1043,10 @@
     ],
     "gaia-dr4-hd34239-b": [
       "Gaia DR4 3210313648024869376"
+    ],
+    "gaia-dr4-hot-star-rvs-bias-and-gc-giants": [
+      "Gaia DR4 6017498500288050560",
+      "Gaia DR3 6017498500288050560"
     ],
     "gaia-dr4-hr-6266": [
       "Gaia DR4 5964984862850305920",
@@ -1544,6 +1551,9 @@
       "CPD-20 393",
       "TYC 5876-879-1"
     ],
+    "hip-48714-b-rotation-refutation": [
+      "Gaia DR4 1051547052218220160"
+    ],
     "hip-54639-wolf-365": [
       "Gaia DR4 3817965105666070016"
     ],
@@ -1806,6 +1816,13 @@
       "Gaia DR3 6448703802205094656",
       "2MASS J19555329-5622215"
     ],
+    "majipoor-toi7602-outer-sub-saturn": [
+      "Gaia DR4 5576056882490184832",
+      "TYC 7632-2098-1",
+      "TIC 156716001",
+      "Gaia DR3 5576056882490184832",
+      "2MASS J06522550-3941152"
+    ],
     "mct-0413-4029": [
       "Gaia DR4 4841120770494891520",
       "MCT 0413-4029",
@@ -2005,6 +2022,9 @@
       "ACT-CL J0330.9-5228"
     ],
     "roman-commissioning-icl-search-limits": [
+      "ACT-CL J0330.9-5228"
+    ],
+    "roman-commissioning-intragroup-star-search-limits": [
       "ACT-CL J0330.9-5228"
     ],
     "roman-commissioning-known-cluster-luminosity-functions": [
@@ -2621,12 +2641,18 @@
       "2MASS J12410230+8804547",
       "TIC 154869806"
     ],
+    "toi-7356-b": [
+      "Gaia DR4 2760577967373990784"
+    ],
     "toi-7695-b": [
       "Gaia DR4 2695552540468718592"
     ],
     "toi-771-b-miri-eclipses": [
       "Gaia DR4 5229384714547758720",
       "TOI-771c"
+    ],
+    "toi-863-b": [
+      "Gaia DR4 5550483856934123264"
     ],
     "trappist-1-e-jwst": [
       "TRAPPIST-1i"
@@ -2921,6 +2947,9 @@
       "TYC 8997-2242-1",
       "2MASS J13072304-6518465"
     ],
+    "vvv-virac2-six-gc-great-dimmers-and-wc9d": [
+      "Gaia DR4 4057490209087833088"
+    ],
     "wd-0618-134": [
       "Gaia DR4 3332449083268903296"
     ],
@@ -3079,6 +3108,7 @@
     "at-2023mhs-radio-brightening": "205.8152,19.2502",
     "at-2026anfj-rubin-nuclear-transient": "151.3812,1.3422",
     "atlas-known-black-holes-neutron-stars-gaia-dr4": "266.4168,-29.0078",
+    "atrous-hsc-ls-seven-lsb-udg-dwarfs": "223.8010,2.3762",
     "bd-06-1124-eccentric-eclipsing-binary": "78.9563,-5.8742",
     "bd-11-557": "44.1955,-10.4902",
     "bd-12-3458-b": "173.7087,-13.2424",
@@ -3353,6 +3383,7 @@
     "gaia-dr4-948585824160038912-ellipsoidal-dark-companion": "111.1729,40.6703",
     "gaia-dr4-accreted-halo-ctoi-census": "225.8673,68.5515",
     "gaia-dr4-accreted-halo-planet-audit": "33.3491,36.5220",
+    "gaia-dr4-accreted-halo-substellar-companions": "85.5855,-39.5271",
     "gaia-dr4-apogee-nsc-and-cluster-ejecta": "146.5701,35.1683",
     "gaia-dr4-astrometric-eclipses": "2.2970,-64.2713",
     "gaia-dr4-bd-companions-late-m-hendrik": "193.8382,58.7654",
@@ -3386,6 +3417,7 @@
     "gaia-dr4-five-uncataloged-dual-quasars": "47.9160,-67.2894",
     "gaia-dr4-five-vim-triple-candidates": "310.6180,9.2549",
     "gaia-dr4-hd34239-b": "78.9417,-4.7933",
+    "gaia-dr4-hot-star-rvs-bias-and-gc-giants": "248.7698,-39.1050",
     "gaia-dr4-hr-6266": "253.6123,-42.4789",
     "gaia-dr4-hr-9107": "1.2285,34.6602",
     "gaia-dr4-hypervelocity-m-subdwarfs": "316.8885,-24.8915",
@@ -3483,6 +3515,7 @@
     "hh399-southern-arc": "270.6163,-23.0724",
     "hi-dark-apertif-fashi-wallaby-census": "32.7348,40.5822",
     "hip-16212-septuple": "52.2256,-19.9798",
+    "hip-48714-b-rotation-refutation": "149.0329,62.7856",
     "hip-54639-wolf-365": "167.7472,6.4174",
     "hip-64443-b": "198.1245,-34.7560",
     "hip-99770-gaia-dr4-astrometric-bend": "303.6339,36.8066",
@@ -3558,6 +3591,7 @@
     "macs0416-system6": "64.0416,-24.0620",
     "majipoor-dr4-sb1-three-brown-dwarf-tois": "193.1312,34.9010",
     "majipoor-tess-four-eclipsing-variables": "298.9721,-56.3727",
+    "majipoor-toi7602-outer-sub-saturn": "103.1063,-39.6876",
     "mct-0413-4029": "63.9159,-40.3757",
     "mg-b2016-112-second-black-hole-not-established": "304.8258,11.4522",
     "mm-sip-crn-gaia-dr4-5-orbits": "143.4352,-28.0291",
@@ -3617,8 +3651,11 @@
     "roman-1092-stare-variables": "137.2077,-70.1539",
     "roman-bcg-envelope-profiles-limits": "52.7347,-52.4720",
     "roman-bulge-microlensing-claims-recheck": "266.7531,-28.9032",
+    "roman-cluster-richness-wave1-matched": "52.7313,-52.4631",
+    "roman-commissioning-collisional-ring-galaxy-search-limits": "59.3583,-49.3535",
     "roman-commissioning-grism-emission-line-candidates": "264.0876,73.1210",
     "roman-commissioning-icl-search-limits": "52.7347,-52.4720",
+    "roman-commissioning-intragroup-star-search-limits": "52.7347,-52.4720",
     "roman-commissioning-known-cluster-luminosity-functions": "52.4608,-52.5800",
     "roman-commissioning-known-cluster-tangential-shear-measurement": "52.4608,-52.5800",
     "roman-commissioning-merging-galaxy-candidates": "58.5493,-49.5426",
@@ -3700,6 +3737,7 @@
     "roman-pfac-t-dwarf-candidates": "263.1901,73.0791",
     "roman-ps1-kepler-field-faint-proper-motion-candidates": "299.0495,40.7919",
     "roman-subarcsec-dual-nucleus-agn-candidates": "244.5666,55.3630",
+    "roman-void-aperture-faint-extended-candidates": "262.4679,72.9234",
     "roman-wd-m6-binary-1440791069146031104": "269.2338,65.1067",
     "roman-wfi-blazar-1043-hendrik": "294.7981,46.3808",
     "roman-wfi-bulge-lmc-nir-variables": "267.9890,-28.5710",
@@ -3850,8 +3888,10 @@
     "toi-6673-b": "172.2583,63.5736",
     "toi-6961-b": "30.2183,12.5833",
     "toi-7153-b": "190.2556,88.0820",
+    "toi-7356-b": "357.4096,11.0918",
     "toi-7695-b": "329.7882,3.1981",
     "toi-771-b-miri-eclipses": "164.1139,-72.9852",
+    "toi-863-b": "93.7295,-49.7563",
     "trappist-1-e-jwst": "346.6224,-5.0414",
     "trappist-1-gaia-dr4-joint-outer-planet-limits": "346.6269,-5.0437",
     "two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly": "254.5360,-68.5131",
@@ -3899,7 +3939,10 @@
     "v934-her-neutron-star-mass": "256.6438,23.9718",
     "van-maanen-2-dr4-orbit-perspective-artefact": "12.2973,5.3754",
     "vlass-j003135-2608-radio-brightening": "7.8962,-26.1339",
+    "vlass-j093308-0911-radio-flare": "143.2842,9.1851",
     "vlass-j140953-2932-offnuclear-radio-transient": "212.4744,29.5438",
+    "vlass-j160907-2323-radio-flare": "242.2816,23.3858",
+    "vlass-j164141-6425-nuclear-flare": "250.4239,64.4190",
     "vlass-j1828-4043-radio-synchrotron-transient": "277.0739,40.7253",
     "vlass-late-time-tde-and-supernova-rebrightenings": "172.2069,15.6729",
     "vlass-nuclear-radio-variables": "231.2474,32.7128",
@@ -3910,6 +3953,7 @@
     "vultur-kostov-eb-candidates": "187.0618,-41.6592",
     "vultur-roman-ecliptic-census": "303.0516,-19.8144",
     "vultur-sb1-eclipsing-candidates": "196.8459,-65.3129",
+    "vvv-virac2-six-gc-great-dimmers-and-wc9d": "266.4699,-28.8307",
     "wd-0618-134": "95.2177,13.4082",
     "wd-1126-222-later-brightening-source": "172.2951,-22.5645",
     "wd-1917-386": "289.7445,38.7214",

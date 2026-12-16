@@ -5874,6 +5874,10 @@
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
     },
+    "gaia-dr4-309743008344194816/tess-eclipsing-inner-binary-triple": {
+      "at": "2026-12-16T23:31:46Z",
+      "sha": "235534a"
+    },
     "gaia-dr4-3401898906303342848/composite-giant-with-be-companion": {
       "at": "2026-12-11T08:14:20Z",
       "sha": "40e4c39"
@@ -9430,6 +9434,7 @@
     "1534": "/v2363-cyg-eclipse-timing-shift",
     "1535": "/ogle-blg-ecl-165082-orbit",
     "1536": "/decam-deep-hdu11-14-mba-batch",
+    "1542": "/gaia-dr4-309743008344194816#followup-tess-eclipsing-inner-binary-triple",
     "1548": "/grb-251115a-251214b-lensed#followup-sonnenfeld-priors1",
     "1550": "/2025-nz546",
     "1552": "/lens-first-silent-lensed-grb-search",

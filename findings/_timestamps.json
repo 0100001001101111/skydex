@@ -2048,6 +2048,10 @@
       "at": "2026-12-12T16:27:59Z",
       "sha": "55cada0"
     },
+    "gj-1128-gaia-dr4-cold-jupiter": {
+      "at": "2026-12-16T12:47:14Z",
+      "sha": "66a6ace"
+    },
     "gj-836-rave-velocity-revision": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
@@ -2503,6 +2507,10 @@
     "lotss-dr3-j0118-1029-giant-radio-galaxy": {
       "at": "2026-12-14T14:48:37Z",
       "sha": "cf9f439"
+    },
+    "lp-368-128-gaia-carmenes-jwst": {
+      "at": "2026-12-16T12:47:28Z",
+      "sha": "637a345"
     },
     "lp-768-113-b": {
       "at": "2026-12-11T18:37:12Z",
@@ -9245,7 +9253,9 @@
     "1901": "/hsc-ls-twelve-etg-tidal-features",
     "1902": "/fashi-wallaby-twelve-hi-dark-and-almost-dark",
     "1904": "/euclid-decam-lv-resolved-dwarf-limits",
-    "1905": "/tyc-7113-457-1#followup-prior-ellipsoidal-asassn"
+    "1905": "/tyc-7113-457-1#followup-prior-ellipsoidal-asassn",
+    "1906": "/lp-368-128-gaia-carmenes-jwst",
+    "1907": "/gj-1128-gaia-dr4-cold-jupiter"
   },
   "verifications": {
     "jws059": [

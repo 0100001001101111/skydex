@@ -10,6 +10,11 @@ claim: >-
 claim_type: archival corroboration & joint orbit characterization
 status: candidate
 kind: exoplanet-candidate
+uat:
+  - "Astrometric exoplanet detection"
+  - "Extrasolar gaseous planets"
+  - "Radial velocity"
+  - "M dwarf stars"
 moving: false
 known_host: true
 discoverer: "Joel Kronander (@JoelKronander)"

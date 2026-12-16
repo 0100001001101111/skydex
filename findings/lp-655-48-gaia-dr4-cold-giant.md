@@ -10,6 +10,11 @@ claim: >-
 claim_type: archival vetting & binary-veto characterization
 status: candidate
 kind: exoplanet-candidate
+uat:
+  - "Astrometric exoplanet detection"
+  - "Extrasolar gaseous giant planets"
+  - "M dwarf stars"
+  - "Space astrometry"
 moving: false
 known_host: true
 discoverer: "Joel Kronander (@JoelKronander)"

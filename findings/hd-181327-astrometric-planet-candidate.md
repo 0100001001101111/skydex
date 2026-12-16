@@ -9,6 +9,11 @@ claim: >-
 claim_type: new candidate
 status: candidate
 kind: exoplanet-candidate
+uat:
+  - "Astrometric exoplanet detection"
+  - "Extrasolar gaseous giant planets"
+  - "Debris disks"
+  - "Space astrometry"
 moving: false
 
 discoverer: "Joel K (@JoelKronander)"

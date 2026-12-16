@@ -10,6 +10,11 @@ claim: >-
 claim_type: archival characterization & follow-up candidate
 status: candidate
 kind: exoplanet-candidate
+uat:
+  - "Astrometric exoplanet detection"
+  - "Extrasolar gaseous giant planets"
+  - "Pre-main sequence stars"
+  - "Coronagraphic imaging"
 moving: false
 known_host: true
 discoverer: "Joel Kronander (@JoelKronander)"

@@ -11,6 +11,11 @@ claim: >-
   true-mass confirmation of G 178-27 b (59.1 M_Jup).
 claim_type: "new discovery (4 candidates) + true-mass/retrograde confirmation (1 prior SB1)"
 kind: extragalactic-halo-brown-dwarf-companions
+uat:
+  - "Brown dwarfs"
+  - "Substellar companion stars"
+  - "Halo stars"
+  - "Space astrometry"
 moving: false
 hunt: extragalactic-origin-host-planets
 discoverer: "Joel Kronander (@JoelKronander)"

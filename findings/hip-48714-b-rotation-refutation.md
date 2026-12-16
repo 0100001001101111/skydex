@@ -10,6 +10,11 @@ claim: >-
 claim_type: archival refutation
 status: refuted
 kind: exoplanet-refutation
+uat:
+  - "Exoplanets"
+  - "Radial velocity"
+  - "Stellar rotation"
+  - "Stellar activity"
 moving: false
 known_host: true
 discoverer: "Joel Kronander (@JoelKronander)"

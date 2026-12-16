@@ -636,3 +636,20 @@ batch21_headline9,summary,headline,ok,zero hits,2026-12-15,,,see known_check asy
 batch21_headline9,summary,headline,ok,zero hits,2026-12-15,,,see known_check asymmetry ranks1801-2400,,0 EB identifications,153855511
 batch21_headline9,summary,headline,ok,zero hits,2026-12-15,,,see known_check asymmetry ranks1801-2400,,0 EB identifications,332110299
 batch21_headline9,summary,headline,ok,zero hits,2026-12-15,,,see known_check asymmetry ranks1801-2400,,0 EB identifications,288019211
+batch30_headline9,summary,headline,ok,zero hits; OBAF_full/mass grid not-done for this pair,2026-12-16,,,see known_check ranks3601-4200,,0 EB identifications,468347241
+batch30_headline9,summary,headline,ok,zero hits; OBAF_full/mass grid not-done for this pair,2026-12-16,,,see known_check ranks3601-4200,,0 EB identifications,132171883
+batch30_headline9,summary,headline,ok,"zero headline hits; OBAF_full position-only neighbour TIC 193395727 at 8.35 arcsec, disclosure only; mass grid not-done",2026-12-16,,,zenodo_finish_all.md,,0 EB identifications,193395724
+batch30_headline9,summary,headline,ok,zero headline hits; mass grid not-done,2026-12-16,,,zenodo_finish_all.md,,0 EB identifications,283115851
+batch30_headline9,summary,headline,ok,zero headline hits; mass grid not-done,2026-12-16,,,zenodo_finish_all.md,,0 EB identifications,286795830
+batch30_headline9,summary,headline,ok,zero headline hits; mass grid not-done,2026-12-16,,,zenodo_finish_all.md,,0 EB identifications,173326994
+batch30_headline9,summary,headline,ok,"zero headline hits; OBAF_full position-only neighbour TIC 315822757 at 3.79 arcsec, disclosure only; mass grid not-done",2026-12-16,,,zenodo_finish_all.md,,0 EB identifications,315822760
+batch30_headline9,summary,headline,ok,zero headline hits; mass grid not-done,2026-12-16,,,zenodo_finish_all.md,,0 EB identifications,368382814
+batch30_headline9,summary,headline,ok,zero headline hits; mass grid not-done,2026-12-16,,,zenodo_finish_all.md,,0 EB identifications,400057775
+batch30_demotion,23986126,known17,ok,"Kostov Ten Thousand table 3 (checks/tess10k_catalogue.csv) prior EB listing, P2.054858 d",2026-12-15,,,,1,demoted FLAG_prior_zenodo,361411144
+batch30_demotion,23986126+23303750,known17,ok,"Kostov Ten Thousand table 3 + Liu EA table prior EB listing, P4.452587 d",2026-12-15,,,,1,demoted FLAG_prior_zenodo,297096947
+batch30_demotion,23351697,known17,ok,"Eclipses by appointment object A96 = HD 140021 confirmed EB, P2.7560089 d",2026-12-16,,,,1,demoted FLAG_prior_zenodo,426877400
+batch30_demotion,25239103,fresh_candidate,ok,"Bright southern TESS EBs catalogue, new_eclipses_known_binary, P2.746748 d, created 2026-12-15",2026-12-16,,,,1,demoted FLAG_prior_zenodo,374150086
+batch30_demotion,23986126,known17,ok,"Kostov gaia_tess_eclipsing_sb1_survey_v2.0.0.zip checks/tess10k_catalogue.csv listing, P2.22695 d",2026-12-16,,,,1,demoted FLAG_prior_zenodo,384017247
+batch30_demotion,19057921,fresh_candidate,ok,"NewVar EA+GDOR + pulsating-EB catalogues prior EB listing, P6.080 d",2026-12-16,,,,1,demoted FLAG_prior_zenodo,303348882
+batch32_headline2,summary,headline,ok,zero hits; 347/347 records incl OBAF_full streamed and 980/982 mass grid members,2026-12-16,,,discovery_sb1_6600 report,,0 EB identifications,50494241
+batch32_headline2,summary,headline,ok,zero hits; 347/347 records incl OBAF_full streamed and 980/982 mass grid members,2026-12-16,,,discovery_sb1_6600 report,,0 EB identifications,302240754

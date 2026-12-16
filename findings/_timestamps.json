@@ -4252,6 +4252,10 @@
       "at": "2026-12-15T00:12:02Z",
       "sha": "9a207ab"
     },
+    "tic-301553359-five-detached-eclipsing-binaries": {
+      "at": "2026-12-16T13:11:06Z",
+      "sha": "d715b47"
+    },
     "tic-316249183-eb-location": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
@@ -9255,7 +9259,8 @@
     "1904": "/euclid-decam-lv-resolved-dwarf-limits",
     "1905": "/tyc-7113-457-1#followup-prior-ellipsoidal-asassn",
     "1906": "/lp-368-128-gaia-carmenes-jwst",
-    "1907": "/gj-1128-gaia-dr4-cold-jupiter"
+    "1907": "/gj-1128-gaia-dr4-cold-jupiter",
+    "1908": "/tic-301553359-five-detached-eclipsing-binaries"
   },
   "verifications": {
     "jws059": [

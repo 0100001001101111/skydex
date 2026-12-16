@@ -564,6 +564,7 @@ reported_to: "not yet (VSX not accepting new accounts)"
 
 ## Inferred
 - First-order e cos ω from the secondary phases: TIC 301499122 ≈ +0.32, TIC 331481791 ≈ +0.24, TIC 58097782 ≈ −0.09, TIC 301553359 ≈ +0.06; TIC 24425986 is consistent with a circular orbit (judgment, from phases alone).
+- TIC 24425986 is likely a pair of cool red dwarfs (judgment, no spectrum): Gaia DR3 gives BP−RP = 2.06, GSP-Phot Teff ≈ 3,600 K and log g ≈ 4.4 from the combined light, and M_G ≈ 7.9 from a parallax of 0.90 ± 0.16 mas (distance ≈ 1.1 kpc, uncertain). Its 0.92 mag primary eclipse in ZTF r means the eclipsed star supplies at least 57% of the system's light, so the pair is unequal. The other four are FGK stars on the same Gaia evidence: TIC 58097782 ≈ 4,800 K; TIC 301499122, 331481791 and 301553359 ≈ 5,200–5,600 K.
 
 ## Confidence
 - High (judgment) that all five are eclipsing binaries with the stated periods. Novelty is "no listing or published period in the sources checked on 2026-12-16"; several stars already carry automated variability or eclipse labels without periods (see known_check), and this entry supplies the first ephemerides.
@@ -579,3 +580,4 @@ reported_to: "not yet (VSX not accepting new accounts)"
 Download the ZTF light curves at the listed positions from IRSA and fold on the ephemerides in catalog.csv. TESS: TESScut cutouts of sectors 45, 46 and 72 for TIC 301499122 and 301553359.
 
 ## Corrections
+- 2026-12-16: Added the Gaia DR3 colour, temperature and absolute-magnitude inference for TIC 24425986 and the spectral-class estimates for the other four (Inferred). No measurements changed.

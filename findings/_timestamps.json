@@ -2724,6 +2724,10 @@
       "at": "2026-12-16T10:20:15Z",
       "sha": "2873490"
     },
+    "orthogon-ch33-gaia-deep-orbital-dark-remnants": {
+      "at": "2026-12-16T10:24:58Z",
+      "sha": "01524ed"
+    },
     "orthogon-ch4-gaia-euclid-vanishing-limits": {
       "at": "2026-12-13T09:54:10Z",
       "sha": "d6f742e"
@@ -9177,7 +9181,8 @@
     "1888": "/orthogon-ch29-gaia-east-dark-remnants",
     "1889": "/orthogon-ch30-roman-wfi-halo-discoveries",
     "1890": "/orthogon-ch32-jwst-cy34-substellar-discoveries",
-    "1891": "/elg-64-j193251"
+    "1891": "/elg-64-j193251",
+    "1892": "/orthogon-ch33-gaia-deep-orbital-dark-remnants"
   },
   "verifications": {
     "jws059": [

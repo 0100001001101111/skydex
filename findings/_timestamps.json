@@ -1744,6 +1744,10 @@
       "at": "2026-12-11T07:39:37Z",
       "sha": "2d3ec5d"
     },
+    "gaia-dr4-life-m-dwarf-companion-limits": {
+      "at": "2026-12-16T17:40:24Z",
+      "sha": "9ee03c2"
+    },
     "gaia-dr4-light-curves-lensed-quasars-vs-look-alike-pairs": {
       "at": "2026-12-11T20:50:43Z",
       "sha": "c576c71"
@@ -9369,7 +9373,8 @@
     "1936": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-qlp-clock-and-joint-timing",
     "1937": "/j1931-1653",
     "1938": "/toi-5084-b",
-    "1939": "/vlass-j093308-0911-radio-flare"
+    "1939": "/vlass-j093308-0911-radio-flare",
+    "1940": "/gaia-dr4-life-m-dwarf-companion-limits"
   },
   "verifications": {
     "jws059": [

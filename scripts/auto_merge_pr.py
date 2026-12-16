@@ -617,46 +617,51 @@ def sweep_open_passing_prs(
     repo: str,
     token: str,
     revalidate_secret: str,
-    max_merges: int = 25,
+    max_merges: int = 15,
 ) -> int:
-    """Catch-up sweep: merge any open non-draft PRs whose `check` run passed."""
+    """Fast catch-up sweep: query ONLY open non-draft passing PRs updated recently."""
     all_slugs: list[str] = []
     all_authors: list[str] = []
     last_sha = ""
     merged_count = 0
 
-    for page in range(1, 3):
-        code, prs = gh_json(
-            "GET",
-            f"/repos/{repo}/pulls?state=open&sort=updated&direction=desc&per_page=100&page={page}",
-            token,
+    cutoff = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=3)).strftime("%Y-%m-%d")
+    q = urllib.parse.quote(
+        f"repo:{repo} is:pr is:open draft:false status:success updated:>={cutoff}"
+    )
+    code, res = gh_json(
+        "GET",
+        f"/search/issues?q={q}&sort=updated&order=desc&per_page=30",
+        token,
+    )
+    items = res.get("items") if code == 200 and isinstance(res, dict) else []
+    if not isinstance(items, list):
+        items = []
+
+    for item in items:
+        if merged_count >= max_merges:
+            break
+        pr_num = item.get("number") if isinstance(item, dict) else None
+        if not isinstance(pr_num, int):
+            continue
+        pcode, pr = gh_json("GET", f"/repos/{repo}/pulls/{pr_num}", token)
+        if pcode != 200 or not isinstance(pr, dict) or pr.get("state") != "open" or pr.get("draft"):
+            continue
+        head_sha = str((pr.get("head") or {}).get("sha") or "").strip()
+        if not head_sha or not pr_check_passed(repo, head_sha, token):
+            continue
+        merged, slugs, authors, msha = process_pr(
+            repo, pr, head_sha, token, revalidate_secret
         )
-        if code != 200 or not isinstance(prs, list) or not prs:
-            break
-        for pr in prs:
-            if merged_count >= max_merges:
-                break
-            if not isinstance(pr, dict) or pr.get("draft"):
-                continue
-            head_sha = str((pr.get("head") or {}).get("sha") or "").strip()
-            if not head_sha:
-                continue
-            if not pr_check_passed(repo, head_sha, token):
-                continue
-            merged, slugs, authors, msha = process_pr(
-                repo, pr, head_sha, token, revalidate_secret
-            )
-            if merged:
-                merged_count += 1
-                last_sha = msha
-                for s in slugs:
-                    if s not in all_slugs:
-                        all_slugs.append(s)
-                for a in authors:
-                    if a not in all_authors:
-                        all_authors.append(a)
-        if len(prs) < 100 or merged_count >= max_merges:
-            break
+        if merged:
+            merged_count += 1
+            last_sha = msha
+            for s in slugs:
+                if s not in all_slugs:
+                    all_slugs.append(s)
+            for a in authors:
+                if a not in all_authors:
+                    all_authors.append(a)
 
     if merged_count > 0:
         write_github_output(
@@ -667,7 +672,7 @@ def sweep_open_passing_prs(
                 "authors_json": json.dumps(all_authors),
             }
         )
-    note(f"Sweep complete: merged {merged_count} passing open PR(s).")
+    note(f"Sweep complete: checked {len(items)} recent passing PR(s), merged {merged_count}.")
     return 0
 
 

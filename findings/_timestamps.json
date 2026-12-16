@@ -4088,6 +4088,10 @@
       "at": "2026-12-13T14:20:35Z",
       "sha": "b176570"
     },
+    "tess-galah-ucac4-301-056063-roap": {
+      "at": "2026-12-16T20:19:35Z",
+      "sha": "aa5c9e4"
+    },
     "tess-k2-flare-biofluorescence-null": {
       "at": "2026-12-09T18:31:46Z",
       "sha": "b2cb2bb"
@@ -9476,6 +9480,7 @@
     "1959": "/elg-62-j203236#followup-epoch-orbit-rv-sets-and-luminous-pair",
     "1960": "/elg-63-j191428#followup-independent-epoch-orbit-and-mass-limits",
     "1961": "/gaia-dr4-extragalactic-halo-bds",
+    "1962": "/tess-galah-ucac4-301-056063-roap",
     "1963": "/ap-col-gaia-dr4-jwst-1184",
     "1964": "/lp-655-48-gaia-dr4-cold-giant",
     "1966": "/gaia-dr4-five-ellipsoidal-dark-companions#followup-hd-300315-disc-and-stripped-giant"

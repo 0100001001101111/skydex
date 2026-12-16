@@ -144,7 +144,7 @@ known_check:
     - "MPCORB (about 1.6M orbits) and JPL Horizons positions, checked when each link was sent (2026-11-19 to 2026-12-16)"
     - "MPC observation-status service, every observation of every link, 2026-12-16"
     - "Skydex findings (main branch, 2026-12-16): tracklet match; Cerati GCT/OrbitSift, Huang et al. and Barbaste lists: match on 2026-12-15"
-  result: "No known object at the links' positions when sent; all observations still unlinked at the MPC on 2026-12-16. 5 links match objects also found by others (see Measured)"
+  result: "No known object at the links' positions when sent; all observations still unlinked at the MPC on 2026-12-16. 6 links match objects also found by others (see Measured)"
 reported_to: "MPC identifications service, 2026-11-19 to 2026-12-16 (per-link dates in catalog.csv); receipt acknowledged, no decision yet"
 ---
 
@@ -154,17 +154,30 @@ Each link joins tracklets that the MPC still lists as unlinked, fitted as one or
 - **Long baselines (25 links).** 5 to 11 nights spread over 3 to 6 apparitions, with no independent image check.
 - **Independent DECam data (3 links).** L012, D001 and D002; see the note column.
 
-9 other links from the same search have been designated by the MPC: 2016 RK112, 2016 GV407, 2018 AB89, 2025 UC151, 2025 QO242, 2020 RT197, 2020 SM135, 2026 VX57, 2016 NQ217.
+9 other links from the same search have been designated by the MPC: 2016 RK112, 2016 GV407, 2018 AB89, 2025 UC151, 2025 QO242, 2020 RT197, 2020 SM135, 2026 VX57, 2016 NQ217 (see Accepted by the MPC).
+
+## Accepted by the MPC
+Links we reported whose observations now carry an MPC designation. They are not counted in the 89 links above. The MPC service does not say whose report led to the designation.
+- A = 2016 RK112: H496438|T09 H496436|T09 H495527|T09 (we reported it 2026-11-19)
+- C = 2016 GV407: H370030|T09 H473993|T09 H474000|T09 (we reported it 2026-11-19)
+- T001 = 2018 AB89: P100Op3|F51 P10fOrI|F51 P10pVUd|F51 P10G2MQ|F51 P10GwuS|F51 P10MGr2|F51 P10Z9r3|F51 P10Zn92|F51 P11Hbds|F51 P11YFDo|F51 P21Zwql|F52 P22eMf5|F52 PDOB609|Z84 C1HUDN5|V00 P12t02Z|F51 (we reported it 2026-12-07)
+- T004 = 2025 UC151: N341919|W84 P10PnIX|F51 P21nnu3|F52 JKu282|T09 MDME139|O18 (we reported it 2026-12-07)
+- T008 = 2025 QO242: P10zvLw|F51 P11YFDR|F51 P22dIrL|F52 C15LF55|V00 P22hTBv|F52 (we reported it 2026-12-07)
+- K002 = 2020 RT197: P10zO66|F51 P115RZl|F51 C3A3F22|G96 C08ZP75|V00 P22cShZ|F52 P22rWvz|F52 P12sBL4|F51 P12tmpo|F51 (we reported it 2026-12-15)
+- K006 = 2020 SM135: P11761A|F51 P117oZq|F51 P22f7eN|F52 C1757D5|V00 P22hgEn|F52 (we reported it 2026-12-15)
+- K008 = 2026 VX57: P22si5l|F52 P22swuq|F52 P12sUQ0|F51 P12sUQ7|F51 P12till|F51 (we reported it 2026-12-15)
+- G001 = 2016 NQ217: H367094|T09 H489396|T09 H354712|T09 H500482|T09 (we reported it 2026-12-15)
 
 ## Measured
 All positions are the original ITF lines (itf_lines.txt). Orbits are in catalog.csv.
 
-These objects were also found by others:
-- L012 (sent to the MPC 2026-12-07): Gioele Cerati GCT0443 (independent DECam 2022-2026)
-- V011 (sent to the MPC 2026-12-09): David Jimenez Alba, skydex subaru-hsc-sxds-p26917-tno (2026-12-14)
-- V002 (sent to the MPC 2026-12-09): Jackie Luo, skydex subaru-decam-43-h476281 (2026-12-14)
-- Z001 (sent to the MPC 2026-12-12): Jacob West-Roberts, skydex mpc-itf-hsc-decam-kbo-links (2026-12-15)
-- J013 (sent to the MPC 2026-12-15): Marce Coll MC-TRJ03, skydex mpc-itf-trojans-centaur-2026-12-11 (4 of the same 5 tracklets)
+Already on SkyDex before this entry, posted by others:
+- L012: Gioele Cerati, GCT0443 (independent DECam data 2022-2026): on SkyDex since 2026-12-10 (gct-archive-407-tnos; that entry dates its finds 2026-10-30). That is before this entry (2026-12-16) and after our MPC report (2026-12-07)
+- V011: David Jimenez Alba: on SkyDex since 2026-12-14 (subaru-hsc-sxds-p26917-tno). That is before this entry (2026-12-16) and after our MPC report (2026-12-09)
+- V002: Jackie Luo: on SkyDex since 2026-12-14 (subaru-decam-43-h476281). That is before this entry (2026-12-16) and after our MPC report (2026-12-09)
+- Z001: Jacob West-Roberts: on SkyDex since 2026-12-15 (mpc-itf-hsc-decam-kbo-links). That is before this entry (2026-12-16) and after our MPC report (2026-12-12)
+- J013: Marce Coll, MC-TRJ03 (4 of the same 5 tracklets): on SkyDex since 2026-12-11 (mpc-itf-trojans-centaur-2026-12-11). That is before this entry (2026-12-16) and before our MPC report (2026-12-15)
+- D001: Gioele Cerati, GCT0247 (DECam data with the same first and last dates, 2013-2019): on SkyDex since 2026-12-10 (gct-archive-407-tnos; that entry dates its finds 2026-10-30). That is before this entry (2026-12-16) and before our MPC report (2026-12-15)
 
 ## Inferred
 Orbital classes come from the osculating semi-major axis. Sizes are not estimated.
@@ -196,3 +209,4 @@ itf_lines.txt and the orbits in catalog.csv can be refitted with any orbit fitte
 ## Corrections
 - 2026-12-16: first posting, 88 links.
 - 2026-12-16: added D002 (a 7.03 au Centaur); now 89 links.
+- 2026-12-16: credited Gioele Cerati for D001 (GCT0247), missed in the earlier versions; added posting dates for every link others posted first, and listed the links the MPC has designated.

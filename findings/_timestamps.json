@@ -5142,6 +5142,10 @@
       "at": "2026-12-16T00:35:05Z",
       "sha": "13b4545"
     },
+    "bps-cs-22959-0126-and-ree-ap-r2-survey/qlp-clock-and-joint-timing": {
+      "at": "2026-12-16T16:58:40Z",
+      "sha": "48898f7"
+    },
     "bps-cs-22959-0126-and-ree-ap-r2-survey/spectral-controls-and-companion-light": {
       "at": "2026-12-16T03:56:46Z",
       "sha": "658c534"
@@ -7211,6 +7215,9 @@
     ],
     "bps-cs-22959-0126-and-ree-ap-r2-survey/gaia-epoch-orbit-and-rvs": [
       "findings/followups/bps-cs-22959-0126-and-ree-ap-r2-survey/assets/gaia-epoch-orbit-and-rvs/orbit.webp"
+    ],
+    "bps-cs-22959-0126-and-ree-ap-r2-survey/qlp-clock-and-joint-timing": [
+      "findings/followups/bps-cs-22959-0126-and-ree-ap-r2-survey/assets/qlp-clock-and-joint-timing/timing.webp"
     ],
     "bps-cs-22959-0126-and-ree-ap-r2-survey/spectral-controls-and-companion-light": [
       "findings/followups/bps-cs-22959-0126-and-ree-ap-r2-survey/assets/spectral-controls-and-companion-light/Eu.webp",
@@ -9350,7 +9357,8 @@
     "1932": "/toi-7153-b",
     "1933": "/toi-5526-b",
     "1934": "/toi-4071-b",
-    "1935": "/toi-4071-b"
+    "1935": "/toi-4071-b",
+    "1936": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-qlp-clock-and-joint-timing"
   },
   "verifications": {
     "jws059": [

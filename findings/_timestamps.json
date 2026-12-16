@@ -772,6 +772,10 @@
       "at": "2026-12-09T18:31:46Z",
       "sha": "b2cb2bb"
     },
+    "euclid-catwise-late-t-spectra": {
+      "at": "2026-12-16T04:49:37Z",
+      "sha": "db6df97"
+    },
     "euclid-dr1-beta0-13-distant-tnos": {
       "at": "2026-12-11T19:49:22Z",
       "sha": "0ae3be5"
@@ -8818,6 +8822,7 @@
     "1833": "/at-2023mhs-radio-brightening",
     "1835": "/wdj0042-5753-rapid-modulation",
     "1836": "/wdj0850-5625-eclipse",
+    "1837": "/euclid-catwise-late-t-spectra",
     "1838": "/tic-99363286-beer-compact-binary#followup-gaia-g-amplitude-halves"
   },
   "verifications": {

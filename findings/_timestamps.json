@@ -236,6 +236,10 @@
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
     },
+    "at-2022czy-radio-brightening": {
+      "at": "2026-12-16T03:33:24Z",
+      "sha": "b7f8f43"
+    },
     "at-2022lri-radio-brightening": {
       "at": "2026-12-16T03:11:07Z",
       "sha": "0ceca0f"
@@ -8746,7 +8750,8 @@
     "1820": "/2022-oc-ztf#followup-2014-pan-starrs-precovery",
     "1821": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-second-batch-more-candidates",
     "1822": "/j1931-1653",
-    "1823": "/gaia-dr4-4040991173822849664-eclipsing-giant"
+    "1823": "/gaia-dr4-4040991173822849664-eclipsing-giant",
+    "1824": "/at-2022czy-radio-brightening"
   },
   "verifications": {
     "jws059": [

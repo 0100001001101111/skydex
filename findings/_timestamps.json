@@ -4164,6 +4164,10 @@
       "at": "2026-12-11T02:07:53Z",
       "sha": "efd1532"
     },
+    "tic-651059545-eclipse-candidate": {
+      "at": "2026-12-16T02:56:26Z",
+      "sha": "87aca86"
+    },
     "tic-66955501-eclipse-timing": {
       "at": "2026-12-11T03:47:34Z",
       "sha": "2f08537"
@@ -8697,7 +8701,8 @@
     "1811": "/psr-j1213-4415-spider-counterpart",
     "1812": "/roman-lmc-wfi01-shallow-dips",
     "1813": "/2022-oc-ztf#followup-2018-ztf-precovery",
-    "1814": "/gaia-dr4-ztf-pn-binary-central-stars#followup-decam-check-of-southern-gaia-only-periods"
+    "1814": "/gaia-dr4-ztf-pn-binary-central-stars#followup-decam-check-of-southern-gaia-only-periods",
+    "1816": "/tic-651059545-eclipse-candidate"
   },
   "verifications": {
     "jws059": [

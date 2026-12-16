@@ -4040,6 +4040,10 @@
       "at": "2026-12-14T04:10:28Z",
       "sha": "ff1a446"
     },
+    "tic-343247662-white-dwarf-eclipse-candidate": {
+      "at": "2026-12-16T01:36:01Z",
+      "sha": "d338dd9"
+    },
     "tic-349197137-eclipsing-companion": {
       "at": "2026-12-12T00:19:07Z",
       "sha": "b87fa36"
@@ -4399,6 +4403,10 @@
     "van-maanen-2-dr4-orbit-perspective-artefact": {
       "at": "2026-12-15T14:40:21Z",
       "sha": "a6e5f6e"
+    },
+    "vlass-j140953-2932-offnuclear-radio-transient": {
+      "at": "2026-12-16T01:36:10Z",
+      "sha": "9c69005"
     },
     "vlass-j1828-4043-radio-synchrotron-transient": {
       "at": "2026-12-14T08:35:21Z",
@@ -8652,7 +8660,9 @@
     "1804": "/ckb0801",
     "1805": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-independent-galah-tess-retest",
     "1806": "/vultur-sb1-eclipsing-candidates",
-    "1807": "/hip-54639-wolf-365"
+    "1807": "/hip-54639-wolf-365",
+    "1808": "/vlass-j140953-2932-offnuclear-radio-transient",
+    "1809": "/tic-343247662-white-dwarf-eclipse-candidate"
   },
   "verifications": {
     "jws059": [

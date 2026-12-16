@@ -4284,6 +4284,10 @@
       "at": "2026-12-09T18:32:35Z",
       "sha": "9f43bb3"
     },
+    "tootie-dec2014-c33": {
+      "at": "2026-12-16T05:15:03Z",
+      "sha": "a39d3b7"
+    },
     "trappist-1-e-jwst": {
       "at": "2026-12-10T20:32:33Z",
       "sha": "ee2e85d"
@@ -8843,7 +8847,9 @@
     "1839": "/gaia-atlas-ztf-white-dwarf-fades",
     "1840": "/ztf21abmqecu-radio-counterpart",
     "1841": "/gaia-dr4-extragalactic-halo-bds",
-    "1842": "/vlass-nuclear-radio-variables"
+    "1842": "/vlass-nuclear-radio-variables",
+    "1843": "/tootie-dec2014-c33",
+    "1844": "/tess-prior-candidate-statistical-validations-2026"
   },
   "verifications": {
     "jws059": [

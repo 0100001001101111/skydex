@@ -1048,6 +1048,10 @@
       "at": "2026-12-15T18:20:27Z",
       "sha": "0ee12bb"
     },
+    "four-bright-rubin-kbo-decam-recoveries": {
+      "at": "2026-12-16T21:59:12Z",
+      "sha": "5e0a28d"
+    },
     "four-compact-triples-gaia-dr4-tess-timing": {
       "at": "2026-12-14T21:53:55Z",
       "sha": "227cb25"
@@ -9794,7 +9798,8 @@
     "1988": "/toi-1692-b-c",
     "1989": "/majipoor-toi7602-outer-sub-saturn",
     "1990": "/elg-64-j193251#followup-rvs-asassn-and-solar-gap",
-    "1992": "/gaia-dr4-1164484419857659904-ultrametalrich-inner-bulge-halo-ejecta"
+    "1992": "/gaia-dr4-1164484419857659904-ultrametalrich-inner-bulge-halo-ejecta",
+    "1993": "/four-bright-rubin-kbo-decam-recoveries"
   },
   "verifications": {
     "jws059": [

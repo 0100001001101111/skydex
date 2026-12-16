@@ -1752,6 +1752,10 @@
       "at": "2026-12-11T13:39:02Z",
       "sha": "60b6034"
     },
+    "gaia-dr4-quadrupole-sgwb-shear-systematics": {
+      "at": "2026-12-16T08:10:06Z",
+      "sha": "66d012e"
+    },
     "gaia-dr4-quarter-year-black-hole-candidates": {
       "at": "2026-12-11T20:53:06Z",
       "sha": "d1d6dd9"
@@ -9036,7 +9040,8 @@
     "1879": "/stardiscovery-tess-eb-batch1#followup-version-10-eighteen-more-stars",
     "1880": "/skyhunt-g026-g011",
     "1881": "/three-rubin-etno-highi-kbo-decam-recoveries",
-    "1882": "/2017-ht119#followup-ty328-separation"
+    "1882": "/2017-ht119#followup-ty328-separation",
+    "1883": "/gaia-dr4-quadrupole-sgwb-shear-systematics"
   },
   "verifications": {
     "jws059": [

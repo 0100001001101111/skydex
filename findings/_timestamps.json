@@ -4702,6 +4702,10 @@
       "at": "2026-12-11T06:52:10Z",
       "sha": "bf59218"
     },
+    "2022-oc-ztf/2018-ztf-precovery": {
+      "at": "2026-12-16T02:16:07Z",
+      "sha": "e3cb858"
+    },
     "2022-tw58/archival-precovery-sdss-ps1": {
       "at": "2026-12-11T06:52:53Z",
       "sha": "f2948eb"
@@ -6659,6 +6663,13 @@
     ],
     "2017-ht119/resonance-and-archive-search": [
       "findings/followups/2017-ht119/assets/resonance-and-archive-search/resonance_archive.png"
+    ],
+    "2022-oc-ztf/2018-ztf-precovery": [
+      "findings/followups/2022-oc-ztf/assets/2018-ztf-precovery/20181006.png",
+      "findings/followups/2022-oc-ztf/assets/2018-ztf-precovery/20181009.png",
+      "findings/followups/2022-oc-ztf/assets/2018-ztf-precovery/20181103.png",
+      "findings/followups/2022-oc-ztf/assets/2018-ztf-precovery/20181107.png",
+      "findings/followups/2022-oc-ztf/assets/2018-ztf-precovery/four-nights.webp"
     ],
     "2022-tw58/archival-precovery-sdss-ps1": [
       "findings/followups/2022-tw58/assets/archival-precovery-sdss-ps1/precovery.png"
@@ -8680,7 +8691,8 @@
     "1809": "/tic-343247662-white-dwarf-eclipse-candidate",
     "1810": "/hip-54639-wolf-365#followup-gemini-north-speckle-2025",
     "1811": "/psr-j1213-4415-spider-counterpart",
-    "1812": "/roman-lmc-wfi01-shallow-dips"
+    "1812": "/roman-lmc-wfi01-shallow-dips",
+    "1813": "/2022-oc-ztf#followup-2018-ztf-precovery"
   },
   "verifications": {
     "jws059": [

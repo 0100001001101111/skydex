@@ -1884,6 +1884,10 @@
       "at": "2026-12-13T13:52:11Z",
       "sha": "8a1d0f2"
     },
+    "gaia-dr4-tess-long-period-eclipsing-binaries": {
+      "at": "2026-12-16T20:30:24Z",
+      "sha": "49bc367"
+    },
     "gaia-dr4-tess-self-lensing-bh-null": {
       "at": "2026-12-15T08:35:23Z",
       "sha": "5ba33f7"
@@ -9498,6 +9502,7 @@
     "1963": "/ap-col-gaia-dr4-jwst-1184",
     "1964": "/lp-655-48-gaia-dr4-cold-giant",
     "1966": "/gaia-dr4-five-ellipsoidal-dark-companions#followup-hd-300315-disc-and-stripped-giant",
+    "1967": "/four-compact-triples-gaia-dr4-tess-timing",
     "1968": "/toi-863-b"
   },
   "verifications": {

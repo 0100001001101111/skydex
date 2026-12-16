@@ -544,6 +544,10 @@
       "at": "2026-12-13T14:24:13Z",
       "sha": "8606eab"
     },
+    "desi-j132643-lowz-lrd-candidate": {
+      "at": "2026-12-16T12:20:39Z",
+      "sha": "2eec121"
+    },
     "desi-thirteen-strong-lens-candidates": {
       "at": "2026-12-13T14:22:34Z",
       "sha": "be6553f"
@@ -808,6 +812,10 @@
       "at": "2026-12-16T04:49:37Z",
       "sha": "db6df97"
     },
+    "euclid-decam-lv-resolved-dwarf-limits": {
+      "at": "2026-12-16T12:21:12Z",
+      "sha": "c0a87bb"
+    },
     "euclid-dr1-beta0-13-distant-tnos": {
       "at": "2026-12-11T19:49:22Z",
       "sha": "0ae3be5"
@@ -940,6 +948,10 @@
       "at": "2026-12-13T00:53:34Z",
       "sha": "fdae5b6"
     },
+    "euclid-dr1-three-dspls-and-desi-j0847-spiral-lens": {
+      "at": "2026-12-16T12:20:42Z",
+      "sha": "1edfc3f"
+    },
     "euclid-dr1-three-subarcsecond-quasar-pairs": {
       "at": "2026-12-14T11:43:42Z",
       "sha": "d720b15"
@@ -987,6 +999,10 @@
     "euclid-vis-58931-l2-mover": {
       "at": "2026-12-14T09:03:26Z",
       "sha": "3644be1"
+    },
+    "fashi-wallaby-twelve-hi-dark-and-almost-dark": {
+      "at": "2026-12-16T12:21:05Z",
+      "sha": "07c85f2"
     },
     "fashi-zoa-465-galaxies": {
       "at": "2026-12-09T16:30:39Z",
@@ -2216,6 +2232,10 @@
       "at": "2026-12-14T17:06:08Z",
       "sha": "0e697aa"
     },
+    "hsc-ls-twelve-etg-tidal-features": {
+      "at": "2026-12-16T12:20:50Z",
+      "sha": "d14f7dc"
+    },
     "hvs-survey-lmc-origin-dr4": {
       "at": "2026-12-11T23:32:27Z",
       "sha": "6492eae"
@@ -3439,6 +3459,10 @@
     "roman-j100117p022656-double-transient": {
       "at": "2026-12-14T08:00:05Z",
       "sha": "d6e472d"
+    },
+    "roman-j143800-p1023-strong-lens": {
+      "at": "2026-12-16T12:20:15Z",
+      "sha": "9d8b303"
     },
     "roman-j151849p720715-transient": {
       "at": "2026-12-13T01:18:02Z",
@@ -9207,7 +9231,13 @@
     "1894": "/gaia-dr4-6790555608096181120-ellipsoidal-compact-companion",
     "1895": "/gaia-dr4-3878686077691287936-ellipsoidal-compact-companion",
     "1896": "/gaia-dr4-5620089711849774080-ellipsoidal-massgap-bh-candidate",
-    "1897": "/majipoor-tess-four-eclipsing-variables"
+    "1897": "/majipoor-tess-four-eclipsing-variables",
+    "1898": "/roman-j143800-p1023-strong-lens",
+    "1899": "/euclid-dr1-three-dspls-and-desi-j0847-spiral-lens",
+    "1900": "/desi-j132643-lowz-lrd-candidate",
+    "1901": "/hsc-ls-twelve-etg-tidal-features",
+    "1902": "/fashi-wallaby-twelve-hi-dark-and-almost-dark",
+    "1904": "/euclid-decam-lv-resolved-dwarf-limits"
   },
   "verifications": {
     "jws059": [

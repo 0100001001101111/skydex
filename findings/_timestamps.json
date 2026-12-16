@@ -2628,6 +2628,10 @@
       "at": "2026-12-15T01:50:51Z",
       "sha": "c2c4a03"
     },
+    "psr-j1213-4415-spider-counterpart": {
+      "at": "2026-12-16T02:12:27Z",
+      "sha": "ddf121d"
+    },
     "psr-j1904-0708-black-widow-counterpart": {
       "at": "2026-12-13T10:46:20Z",
       "sha": "682431b"
@@ -8670,7 +8674,8 @@
     "1807": "/hip-54639-wolf-365",
     "1808": "/vlass-j140953-2932-offnuclear-radio-transient",
     "1809": "/tic-343247662-white-dwarf-eclipse-candidate",
-    "1810": "/hip-54639-wolf-365#followup-gemini-north-speckle-2025"
+    "1810": "/hip-54639-wolf-365#followup-gemini-north-speckle-2025",
+    "1811": "/psr-j1213-4415-spider-counterpart"
   },
   "verifications": {
     "jws059": [

@@ -964,6 +964,10 @@
       "at": "2026-12-15T08:35:23Z",
       "sha": "5ba33f7"
     },
+    "euclid-transient-pair": {
+      "at": "2026-12-16T06:26:37Z",
+      "sha": "ed4e0b8"
+    },
     "euclid-two-known-object-recoveries": {
       "at": "2026-12-16T06:19:42Z",
       "sha": "197c4c4"
@@ -8996,7 +9000,8 @@
     "1871": "/euclid-two-known-object-recoveries",
     "1872": "/decam-september-2021-trail",
     "1873": "/gaia-dr4-extragalactic-lp-730-23#followup-g17-27-uves-sb2-refutation",
-    "1874": "/gaia-short-period-followup-targets"
+    "1874": "/gaia-short-period-followup-targets",
+    "1875": "/euclid-transient-pair"
   },
   "verifications": {
     "jws059": [

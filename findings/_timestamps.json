@@ -932,6 +932,10 @@
       "at": "2026-12-11T23:40:39Z",
       "sha": "a022bc4"
     },
+    "euclid-nisp-two-mid-t-spectra": {
+      "at": "2026-12-16T06:05:28Z",
+      "sha": "7aa10f2"
+    },
     "euclid-roman-edfn-white-dwarf-candidates": {
       "at": "2026-12-10T22:47:49Z",
       "sha": "2560452"
@@ -8942,7 +8946,8 @@
     "1860": "/ztf-j0313-5206-onset",
     "1861": "/gaia-dr4-4040991173822849664-eclipsing-giant",
     "1862": "/ngc-7250-hsc-85058936-fading",
-    "1863": "/gaia18aya-lotss-counterpart"
+    "1863": "/gaia18aya-lotss-counterpart",
+    "1864": "/euclid-nisp-two-mid-t-spectra"
   },
   "verifications": {
     "jws059": [

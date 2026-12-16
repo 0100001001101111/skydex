@@ -8930,7 +8930,8 @@
     "1857": "/mpc-isolated-tracklet-links-dec-2026",
     "1858": "/gaia-dr4-4040991173822849664-eclipsing-giant",
     "1859": "/lspm-j2310-2652-modulation#followup-gaia-dr4-pre-ztf-recovery",
-    "1860": "/ztf-j0313-5206-onset"
+    "1860": "/ztf-j0313-5206-onset",
+    "1861": "/gaia-dr4-4040991173822849664-eclipsing-giant"
   },
   "verifications": {
     "jws059": [

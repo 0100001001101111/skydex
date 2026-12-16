@@ -63,7 +63,15 @@ def main():
     b9, *_ = np.linalg.lstsq(X9 * w[:, None], y * w, rcond=None)
     r9 = y - X9 @ b9
     chi2_9 = float(np.sum((r9 / sig) ** 2))
-    print(f"Raw AL astrometry (n={len(y)} transits): RMS_5={np.std(r5):.4f} mas, chi2_5={chi2_5:.1f} -> RMS_9={np.std(r9):.4f} mas, chi2_9={chi2_9:.1f}, Delta_chi2={chi2_5 - chi2_9:.1f}")
+    print(f"Raw AL astrometry formal CCD errors (n={len(y)}): RMS_5={np.std(r5):.4f} mas, chi2_5={chi2_5:.1f} -> RMS_9={np.std(r9):.4f} mas, chi2_9={chi2_9:.1f}, Delta_chi2={chi2_5 - chi2_9:.1f}")
+    jitter = float(df["agis_source_excess_noise"].iloc[0])
+    sig_j = np.hypot(sig, jitter)
+    wj = 1.0 / sig_j
+    b5j, *_ = np.linalg.lstsq(X5 * wj[:, None], y * wj, rcond=None)
+    b9j, *_ = np.linalg.lstsq(X9 * wj[:, None], y * wj, rcond=None)
+    c5j = float(np.sum(((y - X5 @ b5j) / sig_j) ** 2))
+    c9j = float(np.sum(((y - X9 @ b9j) / sig_j) ** 2))
+    print(f"Raw AL with AGIS excess noise ({jitter:.4f} mas): chi2_5={c5j:.1f} -> chi2_9={c9j:.1f}, Delta_chi2={c5j - c9j:.1f}")
 
 
 if __name__ == "__main__":

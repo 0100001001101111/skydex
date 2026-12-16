@@ -15,11 +15,11 @@
     "b_deg": -3.146
   },
   "ephemeris": {
-    "P_ecl_d": 457.675,
-    "P_ecl_err_d": 1.41,
-    "T0_mjd": 57854.086,
-    "phi_sec": 0.4345,
-    "next_primary_mjd": 61515.48
+    "P_ecl_prelim_d": 457.68,
+    "T0_mjd": 57854.09,
+    "phi_sec_approx": 0.435,
+    "next_primary_window_mjd": "61515 +/- 15",
+    "note": "Sparse single-night eclipse sampling leaves true eclipse centers unconstrained within ~2-3 d; propagated to +/-10-15 d at E=8."
   },
   "astrometry": {
     "P_astro_d": 454.36,
@@ -28,7 +28,10 @@
     "a0_mas": 0.103,
     "blind_refit_P_d": 457.0,
     "blind_refit_dchi2": 206.4,
-    "blind_refit_a0_mas": 0.1028
+    "blind_refit_a0_mas": 0.1028,
+    "blind_refit_dchi2_formal": 206.3,
+    "blind_refit_dchi2_with_0p033mas_jitter": 79.6,
+    "official_nss_significance": 7.59
   },
   "rvs": {
     "n_transits": 14,
@@ -40,7 +43,8 @@
     "vbroad_pc05_pc95_kms": [
       17.35,
       52.07
-    ]
+    ],
+    "vbroad_n_transits": 12
   },
   "tess_ffi": {
     "sectors": [
@@ -60,5 +64,14 @@
     ]
   },
   "zenodo_v2_doi": "10.5281/zenodo.25243516",
-  "zenodo_concept_doi": "10.5281/zenodo.25236895"
+  "zenodo_concept_doi": "10.5281/zenodo.25236895",
+  "asassn": {
+    "n_measurements": 305,
+    "n_unique_nights": 174,
+    "cameras": [
+      "be",
+      "bg"
+    ]
+  },
+  "zenodo_v2_1_doi": "10.5281/zenodo.25270274"
 }

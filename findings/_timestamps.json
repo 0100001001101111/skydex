@@ -4822,6 +4822,10 @@
       "at": "2026-12-16T00:35:05Z",
       "sha": "13b4545"
     },
+    "bps-cs-22959-0126-and-ree-ap-r2-survey/spectral-controls-and-companion-light": {
+      "at": "2026-12-16T03:56:46Z",
+      "sha": "658c534"
+    },
     "bps-cs-22959-0126-and-ree-ap-r2-survey/tess-13sigma-roemer-timing-and-galex-wd": {
       "at": "2026-12-15T18:48:54Z",
       "sha": "c35f790"
@@ -6748,6 +6752,10 @@
     ],
     "bovi-tic-69912980/ztf-blend-test": [
       "findings/followups/bovi-tic-69912980/assets/ztf-blend-test/blend.png"
+    ],
+    "bps-cs-22959-0126-and-ree-ap-r2-survey/spectral-controls-and-companion-light": [
+      "findings/followups/bps-cs-22959-0126-and-ree-ap-r2-survey/assets/spectral-controls-and-companion-light/Eu.webp",
+      "findings/followups/bps-cs-22959-0126-and-ree-ap-r2-survey/assets/spectral-controls-and-companion-light/REE.webp"
     ],
     "bps-cs-22959-0126-and-ree-ap-r2-survey/tess-13sigma-roemer-timing-and-galex-wd": [
       "findings/followups/bps-cs-22959-0126-and-ree-ap-r2-survey/assets/tess-13sigma-roemer-timing-and-galex-wd/figure.webp"
@@ -8761,7 +8769,8 @@
     "1823": "/gaia-dr4-4040991173822849664-eclipsing-giant",
     "1824": "/at-2022czy-radio-brightening",
     "1825": "/chandra-j232121-115415",
-    "1826": "/vlass-j003135-2608-radio-brightening"
+    "1826": "/vlass-j003135-2608-radio-brightening",
+    "1827": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-spectral-controls-and-companion-light"
   },
   "verifications": {
     "jws059": [

@@ -2436,6 +2436,10 @@
       "at": "2026-12-15T08:33:32Z",
       "sha": "b4604d1"
     },
+    "jwst-hst-muse-cool-j0335-1927": {
+      "at": "2026-12-16T21:03:34Z",
+      "sha": "03aae54"
+    },
     "jwst-jades-gdn-26089-projected-pair": {
       "at": "2026-12-14T11:48:23Z",
       "sha": "a7f9041"
@@ -9349,6 +9353,7 @@
     "1787": "/euclid-dr1-four-etg-tidal-shells",
     "1788": "/lofar-dr3-j0902-4534-orc#followup-live-lotss-flux-morphology-audit",
     "1789": "/elg-37-j141034#followup-epoch-refit-and-covariance-correction",
+    "1790": "/jwst-hst-muse-cool-j0335-1927",
     "1791": "/jwst-miri-10planet-industrial-pollution-limits",
     "1792": "/elg-61-j175939#followup-luminous-lens-and-imaging-geometry",
     "1793": "/tyc-1179-1576-1-neutron-star-candidate",

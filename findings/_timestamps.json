@@ -4408,6 +4408,10 @@
       "at": "2026-12-10T02:58:28Z",
       "sha": "ff8bbf8"
     },
+    "tyc-3798-1630-1-archival-velocities": {
+      "at": "2026-12-16T06:17:09Z",
+      "sha": "7d4a5dd"
+    },
     "tyc-4048-1664-1": {
       "at": "2026-12-10T13:59:45Z",
       "sha": "4f5ef8b"
@@ -8968,7 +8972,8 @@
     "1866": "/decam-four-archival-asteroid-arcs",
     "1867": "/gaia-dr4-4040991173822849664-eclipsing-giant",
     "1868": "/euclid-nsc-cool-white-dwarf-candidate",
-    "1869": "/archival-precovery-positions-dec-2026"
+    "1869": "/archival-precovery-positions-dec-2026",
+    "1870": "/tyc-3798-1630-1-archival-velocities"
   },
   "verifications": {
     "jws059": [

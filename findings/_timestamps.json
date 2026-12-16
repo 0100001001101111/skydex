@@ -248,6 +248,10 @@
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
     },
+    "at-2023mhs-radio-brightening": {
+      "at": "2026-12-16T04:38:14Z",
+      "sha": "3141927"
+    },
     "at-2026anfj-rubin-nuclear-transient": {
       "at": "2026-12-13T09:12:58Z",
       "sha": "9796f2c"
@@ -8798,7 +8802,8 @@
     "1829": "/bps-cs-22959-0126-and-ree-ap-r2-survey#followup-gaia-epoch-orbit-and-rvs",
     "1830": "/lspm-j2310-2652-modulation",
     "1831": "/sn-2021lan-late-radio-brightening",
-    "1832": "/euclid-dr1-eso245-g005-udg1"
+    "1832": "/euclid-dr1-eso245-g005-udg1",
+    "1833": "/at-2023mhs-radio-brightening"
   },
   "verifications": {
     "jws059": [

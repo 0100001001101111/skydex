@@ -1,9 +1,9 @@
 ---
 id: vultur-sb1-eclipsing-candidates
-name: "32 Eclipsing Gaia DR4 SB1 Systems from 6,600 Fresh Systems (Project VULTUR)"
-batch_count: 32
-short_description: "32 catalogue-unknown eclipsing SB1 systems, PSF-localised, from 6,600 fresh Gaia DR4 orbits"
-claim: "Thirty-two Gaia DR4 NSS single-lined spectroscopic binaries (SB1) from eleven fresh tranches totalling 6,600 systems (ranks 601-7200 by R/a in a 59,770-system pool) show eclipses at the Gaia orbital period in TESS QLP light curves, localised to the target by per-sector sky-frame PSF difference imaging, with no eclipsing-binary identity in Prsa et al. 2022, the Villanova TESS EB catalog, IJspeert et al. 2024, VSX, ASAS-SN, Gaia DR3 position-mapped variability tables, or Gaia DR4 vari_eb/classifier tables checked 2026-12-14 to 2026-12-16, including the Zenodo prior-report sweep that demoted six provisional systems in ranks 3601-6600 (Kostov Ten Thousand listings incl. the gaia_tess_eclipsing_sb1_survey_v2.0.0 table, an Eclipses by appointment confirmed EB, a bright-southern-TESS EB catalogue entry created 2026-12-15, and a NewVar EA listing; all disclosed in the body and ledger, none counted). Periods 2.058-16.328 d. Primary depths are pipeline-absorbed KSPSAP/DET values 1,073-53,655 ppm; SAP depths at the same window are 7,695-69,680 ppm and include ellipsoidal signal, so the pair is reported, never SAP alone. Non-EB variable tags are disclosed per system; none is an EB-class catalogue entry. TIC 73094369 (capable neighbour 2.08 arcsec) and TIC 119170373 (2.73 arcsec, sky offset 8.49 arcsec) are disclosed blend risks PSF cannot fully separate. SB1 inclination is unknown; no edge-on claim. These are eclipsing-system candidates, not spectroscopically confirmed eclipsing binaries."
+name: "38 Eclipsing Gaia DR4 SB1 Systems from 7,800 Fresh Systems (Project VULTUR)"
+batch_count: 38
+short_description: "38 catalogue-unknown eclipsing SB1 systems, PSF-localised, from 7,800 fresh Gaia DR4 orbits"
+claim: "Thirty-eight Gaia DR4 NSS single-lined spectroscopic binaries (SB1) from thirteen fresh tranches totalling 7,800 systems (ranks 601-8400 by R/a in a 59,770-system pool) show eclipses at the Gaia orbital period in TESS QLP light curves, localised to the target by per-sector sky-frame PSF difference imaging, with no eclipsing-binary identity in Prsa et al. 2022, the Villanova TESS EB catalog, IJspeert et al. 2024, VSX, ASAS-SN, Gaia DR3 position-mapped variability tables, or Gaia DR4 vari_eb/classifier tables checked 2026-12-14 to 2026-12-16, including the Zenodo prior-report sweep that demoted eleven provisional systems in ranks 3601-8400 (Kostov Ten Thousand listings incl. the gaia_tess_eclipsing_sb1_survey_v2.0.0 table, an Eclipses by appointment confirmed EB, a bright-southern-TESS EB catalogue entry created 2026-12-15, NewVar EA listings, and EMONT/VSX bulk-import listings; all disclosed in the body and ledger, none counted). Periods 2.058-16.328 d. Primary depths are pipeline-absorbed KSPSAP/DET values 1,073-115,397 ppm; SAP depths at the same window are 7,695-125,271 ppm and include ellipsoidal signal, so the pair is reported, never SAP alone. Non-EB variable tags are disclosed per system; none is an EB-class catalogue entry. TIC 73094369 (capable neighbour 2.08 arcsec) and TIC 119170373 (2.73 arcsec, sky offset 8.49 arcsec) are disclosed blend risks PSF cannot fully separate. SB1 inclination is unknown; no edge-on claim. These are eclipsing-system candidates, not spectroscopically confirmed eclipsing binaries."
 claim_type: new discovery
 status: candidate
 kind: eclipsing-binary candidates
@@ -12,8 +12,8 @@ discoverer: "Gilang Adam (@bO-05)"
 discovered_date: "2026-12-16"
 viewer: figure
 images:
-  figure: "findings/assets/vultur-sb1-eclipsing-candidates/headline2_folds.png"
-  figure_caption: "New headline 2 (ranks 6601-7200) folded at the Gaia DR4 NSS period, drift-corrected, phase relative to the primary conjunction (solid red; dashed red is the other conjunction). Blue KSPSAP/DET (pipeline-absorbed eclipse), gold SAP (includes ellipsoidal variation). Depths in panel titles are the KSPSAP/DET primary depth and the SAP depth at the same window."
+  figure: "findings/assets/vultur-sb1-eclipsing-candidates/headline6c_folds.png"
+  figure_caption: "New headline 6 (ranks 7201-8400) folded at the Gaia DR4 NSS period, drift-corrected, phase relative to the primary conjunction (solid red; dashed red is the other conjunction). Blue KSPSAP/DET (pipeline-absorbed eclipse), gold SAP (includes ellipsoidal variation). Depths in panel titles are the KSPSAP/DET primary depth and the SAP depth at the same window."
 coords:
   ra_deg: 196.845941
   dec_deg: -65.312933
@@ -51,11 +51,17 @@ identifiers:
   - "TIC 400057775"
   - "TIC 50494241"
   - "TIC 302240754"
+  - "TIC 356677571"
+  - "TIC 260071327"
+  - "TIC 110909908"
+  - "TIC 375302184"
+  - "TIC 417021154"
+  - "TIC 328085481"
 summary_rows:
   - label: source sample
-    value: "Gaia DR4 NSS SB1 pool 59,770 (P 2-100 d, G < 12.5, R 0.5-10 Rsun) sorted by R/a; fresh ranks 601-7200, denominator 6,600 (eleven 600-system tranches)"
+    value: "Gaia DR4 NSS SB1 pool 59,770 (P 2-100 d, G < 12.5, R 0.5-10 Rsun) sorted by R/a; fresh ranks 601-8400, denominator 7,800 (thirteen 600-system tranches)"
   - label: headline
-    value: "32 eclipsing candidates passing measurement, catalogue, PSF, robustness and novelty gates; FLAG and prior-reported systems disclosed in ledger, not counted"
+    value: "38 eclipsing candidates passing measurement, catalogue, PSF, robustness and novelty gates; FLAG and prior-reported systems disclosed in ledger, not counted"
   - label: periods
     value: "2.058-16.328 d (Gaia orbital periods; tranche tables below)"
   - label: localisation
@@ -67,23 +73,25 @@ reproduce:
   command: "python3 findings/code/vultur-sb1-eclipsing-candidates/reproduce.py"
   files:
     - path: findings/code/vultur-sb1-eclipsing-candidates/reproduce.py
-      label: "Recounts the 6,600-system funnel and headline 32 from the attached ledgers"
+      label: "Recounts the 7,800-system funnel and headline 38 from the attached ledgers"
     - path: findings/code/vultur-sb1-eclipsing-candidates/ledger_3000.csv
       label: "3,000-row ledger ranks 601-3600: measurement, catalogue tags, PSF, novelty, disposition"
     - path: findings/code/vultur-sb1-eclipsing-candidates/ledger_3601_6600.csv
       label: "3,000-row ledger ranks 3601-6600, dispositions corrected for Zenodo adjudication incl. Kostov v2.0.0 demotions"
     - path: findings/code/vultur-sb1-eclipsing-candidates/ledger_6601_7200.csv
       label: "600-row ledger ranks 6601-7200, Zenodo sweep complete 347/347 records"
-    - path: findings/code/vultur-sb1-eclipsing-candidates/headline32.csv
-      label: "Headline 32 with sectors, robustness and PSF detail"
+    - path: findings/code/vultur-sb1-eclipsing-candidates/ledger_7201_8400.csv
+      label: "1,200-row ledger ranks 7201-8400, Zenodo sweeps complete, five demotions disclosed"
+    - path: findings/code/vultur-sb1-eclipsing-candidates/headline38.csv
+      label: "Headline 38 with sectors, robustness and PSF detail"
     - path: findings/code/vultur-sb1-eclipsing-candidates/catalogues_ledger.csv
       label: "Non-Gaia catalogue layers, ranks 601-1800 candidates incl. canaries (later tranches in ledger known_tags)"
     - path: findings/code/vultur-sb1-eclipsing-candidates/gaia_alt_ledger.csv
       label: "Gaia DR3 position-mapped + DR4 vari_eb/classifier alt-route ledger, ranks 601-1800 (later tranches in ledger known_tags)"
     - path: findings/code/vultur-sb1-eclipsing-candidates/novelty_ledger.csv
-      label: "Skydex live novelty check, ranks 601-1800 candidates plus headline summary rows for ranks 1801-7200"
+      label: "Skydex live novelty check, ranks 601-1800 candidates plus headline summary rows for ranks 1801-8400"
     - path: findings/code/vultur-sb1-eclipsing-candidates/zenodo_ledger.csv
-      label: "Zenodo prior-report sweep summary ranks 601-1800 plus headline and demotion adjudication rows for ranks 1801-7200"
+      label: "Zenodo prior-report sweep summary ranks 601-1800 plus headline and demotion adjudication rows for ranks 1801-8400"
   repo: "https://github.com/bO-05/project-vultur-remeasurement"
   data_inputs: "Gaia DR4 NSS SB1 orbits; NASA TESS QLP light curves via MAST; TESSCut pixels"
 credit:
@@ -104,9 +112,9 @@ known_check:
     - "ASAS-SN, cone 21 arcsec, EB types kill, other types tags"
     - "Gaia DR3 position-mapped via VizieR I/355 cone + I/358 veb/vclassre (DR4 ids never queried in DR3; canaries TIC 63951404 and 179738283 recovered)"
     - "Gaia DR4 vari_eb/classifier via ESA CDN parquet tiles, exact source_id (Gaia TAP down on both servers all run; alt route canary-verified)"
-    - "Zenodo prior-report sweep, ID + position < 21 arcsec, per tranche: ranks 601-1800, 314 records each incl. OBAF record 20123193 streamed (OBAF_EB, OBAF_full, 979/982 zip members); ranks 1801-2400, 314 records all ok, OBAF_EB searched zero hits, OBAF_full and mass grid NOT searched for this pair (caps, not-done is not absence); ranks 2401-3600, discovery redone complete paging, 327 records swept ok plus OBAF streamed (OBAF_EB 0 hits, OBAF_full searched, 981/982 zip members), canary8 8/8, four records created 2026-12-15 swept zero hits; ranks 3601-4200, 306 fresh + known17 17/17 swept, OBAF_EB zero hits, OBAF_full and mass grid not-done for this pair (caps, not absence), two S PSF-PASS systems demoted as Kostov Ten Thousand table 3 listings (Zenodo 23986126; one also Liu EA table 23303750); ranks 4201-4800, 4801-5400 and 6001-6600, discovery redone complete paging, 345 records swept ok (known17 17/17 + fresh 328/328 excl. OBAF), canary8 8/8, OBAF_EB 0 headline hits, OBAF_full position-only neighbour rows for TIC 193395724 (TIC 193395727 at 8.35 arcsec) and TIC 315822760 (TIC 315822757 at 3.79 arcsec) disclosed, mass_magnitude_grid.zip not-done for these targets (download throttled, stated not absence), cap-skipped files streamed separately zero headline hits; that sweep demoted TIC 426877400 (Eclipses by appointment A96 = HD 140021, record 23351697), TIC 374150086 (bright southern TESS EB catalogue created 2026-12-15, record 25239103), TIC 384017247 (Kostov gaia_tess_eclipsing_sb1_survey_v2.0.0.zip tess10k table, record 23986126) and confirmed TIC 303348882 EA prior listing; ranks 5401-6000 headline 0 on PSF alone, Zenodo sweep incomplete at finalize and non-binding; ranks 6601-7200, 347/347 records swept ok (known17 17/17 + fresh 329/329 + OBAF record 20123193 streamed: OBAF_EB hits only known-EB recoveries, OBAF_full parent-sample presence only, 980/982 mass grid members zero hits), headline 2 zero hits everywhere"
-    - "Skydex live: 2026-12-14 tranches 1-2 (985-997 primaries, 151-171 open PRs); 2026-12-15 ranks 1801-2400 code search TIC/source_id/coords + 195 open PRs zero hits (code-search depth only, no full cone parse for this pair); ranks 2401-3000 clone HEAD 8e87a6e 1073 primaries/196 open PRs clean; ranks 3001-3600 HEAD 7ef9015 1110 primaries/195 open PRs clean; ranks 3601-6600 against clone HEAD 7ef9015 (1110 primaries, 494 followups, 3426 tables) plus live open PRs 197-198 and connector code search where run, headline systems clean, merged-after-clone position cone not-done stated; ranks 6601-7200 novelty-clean 28/28. Submission-hour recheck owed"
-  result: "None of the 6 has an EB identity in any layer. Non-EB tags: 208591627 VSX VAR, 440606996 VSX DSCT|GDOR|SXPHE, 275612322 VSX RS, 398980580 VSX/ASAS-SN ROT, 398464458 VSX MISC + ASAS-SN ROT, 73094369 none. Gaia DR4 prob_ecl 0.007-0.072 for the 6, no vari_eb row. TIC 208591627 and 440606996 appear in the OBAF parent sample (OBAF_full.csv, Vrancken et al. 2026) but not in its EB subset (OBAF_EB.csv, 0 hits for all targets incl. known-EB control TIC 63951404, itself in OBAF_full only); parent-sample presence is not an EB identification. Tranche 2: none of its 6 has an EB identity either; tags 54228807 VSX ACV|roAm|roAp|SXARI, 119170373 VSX DSCT|GDOR|SXPHE, 323571406 VSX/ASAS-SN ROT, others none; Gaia DR4 prob_ecl 0.013-0.121 where classified, no vari_eb row; TIC 119170373 and 258878153 in OBAF parent sample only, absent OBAF_EB. Tranches 3-5 (ranks 1801-3600): none of the 9 has an EB identity; TIC 239836575 DSCT-catalogue listings only (CzeV1885, prob_ecl 0.073) adjudicated clean, TIC 77512770 gaia-orbit-transits fdr_flags presence-only (NONE,NONE, 7 versions) plus OBAF parent-sample presence absent OBAF_EB, others zero hits; prob_ecl up to 0.420 (288019211) named, no vari_eb row. Tranches 6-10 (ranks 3601-6600): none of the new 9 has an EB identity; tags 283115851 VSX VAR, 286795830 VSX ROT + prob_ecl 0.083, 173326994 prob_ecl 0.064, others none, no vari_eb row; OBAF_full position-only neighbour rows for 193395724 and 315822760 are different TICs, disclosure only. Six provisional systems in these tranches were demoted as prior-reported and are not counted: 361411144 and 297096947 (Kostov Ten Thousand table 3), 426877400 (Eclipses by appointment confirmed EB), 374150086 (bright southern TESS EB catalogue, 2026-12-15), 384017247 (Kostov survey v2.0.0 tess10k table), 303348882 (NewVar EA). Tranche 11 (ranks 6601-7200): neither new system has an EB identity or any identity tag, no vari_eb row, zero Zenodo hits in 347/347 records. Catalogue absence is supporting evidence only; the claim rests on eclipse at the Gaia period plus PSF localisation."
+    - "Zenodo prior-report sweep, ID + position < 21 arcsec, per tranche: ranks 601-1800, 314 records each incl. OBAF record 20123193 streamed (OBAF_EB, OBAF_full, 979/982 zip members); ranks 1801-2400, 314 records all ok, OBAF_EB searched zero hits, OBAF_full and mass grid NOT searched for this pair (caps, not-done is not absence); ranks 2401-3600, discovery redone complete paging, 327 records swept ok plus OBAF streamed (OBAF_EB 0 hits, OBAF_full searched, 981/982 zip members), canary8 8/8, four records created 2026-12-15 swept zero hits; ranks 3601-4200, 306 fresh + known17 17/17 swept, OBAF_EB zero hits, OBAF_full and mass grid not-done for this pair (caps, not absence), two S PSF-PASS systems demoted as Kostov Ten Thousand table 3 listings (Zenodo 23986126; one also Liu EA table 23303750); ranks 4201-4800, 4801-5400 and 6001-6600, discovery redone complete paging, 345 records swept ok (known17 17/17 + fresh 328/328 excl. OBAF), canary8 8/8, OBAF_EB 0 headline hits, OBAF_full position-only neighbour rows for TIC 193395724 (TIC 193395727 at 8.35 arcsec) and TIC 315822760 (TIC 315822757 at 3.79 arcsec) disclosed, mass_magnitude_grid.zip not-done for these targets (download throttled, stated not absence), cap-skipped files streamed separately zero headline hits; that sweep demoted TIC 426877400 (Eclipses by appointment A96 = HD 140021, record 23351697), TIC 374150086 (bright southern TESS EB catalogue created 2026-12-15, record 25239103), TIC 384017247 (Kostov gaia_tess_eclipsing_sb1_survey_v2.0.0.zip tess10k table, record 23986126) and confirmed TIC 303348882 EA prior listing; ranks 5401-6000 headline 0 on PSF alone, Zenodo sweep incomplete at finalize and non-binding; ranks 6601-7200, 347/347 records swept ok (known17 17/17 + fresh 329/329 + OBAF record 20123193 streamed: OBAF_EB hits only known-EB recoveries, OBAF_full parent-sample presence only, 980/982 mass grid members zero hits), headline 2 zero hits everywhere; ranks 7201-7800, 347/347 records swept ok (known17 17/17 + fresh 329/329 + OBAF streamed, mass grid 982 entries, cap-skipped extra check incl. EMONT/VSX gz and BPM zip members recovered), headline 1 zero hits, three S PSF-PASS systems demoted as EMONT/VSX bulk-import and Liu/Kostov/ellipsoidal prior listings (records 24886983, 23303750, 23986126, 20481440); ranks 7801-8400, known17 17/17 + fresh 330/330 swept ok (9 api_none retried clean) + OBAF streamed (mass grid 982 entries), cap-skipped extra check searched, BPM zip in record 23760259 not recovered stated not-done, headline 5 with presence-only hits for TIC 375302184 (OBAF parent sample, absent OBAF_EB) and TIC 417021154 (gaia-orbit-transits fdr_flags NONE,NONE), other three zero hits, two S PSF-PASS systems demoted as NewVar/EB_Pul prior listings (record 19057921 family)"
+    - "Skydex live: 2026-12-14 tranches 1-2 (985-997 primaries, 151-171 open PRs); 2026-12-15 ranks 1801-2400 code search TIC/source_id/coords + 195 open PRs zero hits (code-search depth only, no full cone parse for this pair); ranks 2401-3000 clone HEAD 8e87a6e 1073 primaries/196 open PRs clean; ranks 3001-3600 HEAD 7ef9015 1110 primaries/195 open PRs clean; ranks 3601-6600 against clone HEAD 7ef9015 (1110 primaries, 494 followups, 3426 tables) plus live open PRs 197-198 and connector code search where run, headline systems clean, merged-after-clone position cone not-done stated; ranks 6601-7200 novelty-clean 28/28; ranks 7201-7800 novelty-clean 19/19 (stale clone plus merged-after-stale delta to live HEAD 54c603e, 199 open PRs); ranks 7801-8400 headline 5 novelty-clean (stale clone plus delta to live HEAD 911f610, 199 open PRs, three not-clean non-headline adjudicated in tranche report). Submission-hour recheck owed"
+  result: "None of the 6 has an EB identity in any layer. Non-EB tags: 208591627 VSX VAR, 440606996 VSX DSCT|GDOR|SXPHE, 275612322 VSX RS, 398980580 VSX/ASAS-SN ROT, 398464458 VSX MISC + ASAS-SN ROT, 73094369 none. Gaia DR4 prob_ecl 0.007-0.072 for the 6, no vari_eb row. TIC 208591627 and 440606996 appear in the OBAF parent sample (OBAF_full.csv, Vrancken et al. 2026) but not in its EB subset (OBAF_EB.csv, 0 hits for all targets incl. known-EB control TIC 63951404, itself in OBAF_full only); parent-sample presence is not an EB identification. Tranche 2: none of its 6 has an EB identity either; tags 54228807 VSX ACV|roAm|roAp|SXARI, 119170373 VSX DSCT|GDOR|SXPHE, 323571406 VSX/ASAS-SN ROT, others none; Gaia DR4 prob_ecl 0.013-0.121 where classified, no vari_eb row; TIC 119170373 and 258878153 in OBAF parent sample only, absent OBAF_EB. Tranches 3-5 (ranks 1801-3600): none of the 9 has an EB identity; TIC 239836575 DSCT-catalogue listings only (CzeV1885, prob_ecl 0.073) adjudicated clean, TIC 77512770 gaia-orbit-transits fdr_flags presence-only (NONE,NONE, 7 versions) plus OBAF parent-sample presence absent OBAF_EB, others zero hits; prob_ecl up to 0.420 (288019211) named, no vari_eb row. Tranches 6-10 (ranks 3601-6600): none of the new 9 has an EB identity; tags 283115851 VSX VAR, 286795830 VSX ROT + prob_ecl 0.083, 173326994 prob_ecl 0.064, others none, no vari_eb row; OBAF_full position-only neighbour rows for 193395724 and 315822760 are different TICs, disclosure only. Six provisional systems in these tranches were demoted as prior-reported and are not counted: 361411144 and 297096947 (Kostov Ten Thousand table 3), 426877400 (Eclipses by appointment confirmed EB), 374150086 (bright southern TESS EB catalogue, 2026-12-15), 384017247 (Kostov survey v2.0.0 tess10k table), 303348882 (NewVar EA). Tranche 11 (ranks 6601-7200): neither new system has an EB identity or any identity tag, no vari_eb row, zero Zenodo hits in 347/347 records. Tranches 12-13 (ranks 7201-8400): none of the new 6 has an EB identity; tags 375302184 VSX ROT, 417021154 VSX RS, 328085481 prob_ecl 0.068, others none, no vari_eb row; TIC 375302184 OBAF parent-sample presence absent OBAF_EB and TIC 417021154 fdr_flags presence-only are not EB identifications, other four zero Zenodo hits. Five provisional systems in these tranches were demoted as prior-reported and are not counted: 121196452, 187203061 and 452210127 (EMONT/VSX bulk import, with Liu/Kostov/ellipsoidal listings for the first two), 601646479 and 373896170 (NewVar/EB_Pul family). Catalogue absence is supporting evidence only; the claim rests on eclipse at the Gaia period plus PSF localisation."
 reported_to: "not yet"
 ---
 
@@ -367,6 +375,54 @@ No identity tags for either system, no vari_eb row. Excluded
 S PSF-PASS disclosed: TIC 5995826 and TIC 461571059, both
 cycle SNR below 5, gates not moved.
 
+## Tranches 12-13 (ranks 7201-8400): headline 6 more, batch 38
+
+Same frozen gates, two disjoint fresh 600-system tranches.
+Ranks 7201-7800: grades S 54, W 11, C_weak 49, C_spot_suspect 8,
+null 468, no_LC 10, injection W-or-better 58/88/100/100% at
+500/1000/3000/10000 ppm, headline 1. Ranks 7801-8400: S 81,
+W 10, C_weak 47, C_spot_suspect 6, null 449, no_LC 7, injection
+62.5/91.7/95.8/100%, headline 5; QLP sectors 74-79 fetched
+v02-first with v01 fallback in this tranche (the v01-only fetch
+missed refiled files; measurement unchanged). Combined funnel
+over 7,800 is in the attached ledgers and reproduce script:
+headline_PASS 38, FLAG 255, SAP_only_FLAG 1285,
+known_EB_recovery 853, known_EB_gaia 13, C_weak 365,
+C_spot_suspect 73, null 4786, no_LC 119, FLAG_prior_zenodo 12,
+headline_PASS_pending_novelty 1 (TIC 97739271, still not
+counted). New folds in headline6c_folds.png; earlier figures
+headline6_folds.png, headline6b_folds.png, headline9_folds.png,
+headline9b_folds.png and headline2_folds.png retained.
+
+| TIC | Rank | P (d) | Primary (ppm) | SAP (ppm) | Other conj. (ppm) | PSF px / arcsec | Nearest capable neighbour |
+|---|---|---|---|---|---|---|---|
+| TIC 356677571 | 7263 | 5.929 | 41,981 | 45,629 | 25,287 | 0.126 / 2.04 | 26.7 arcsec, req. frac. 0.428 |
+| TIC 260071327 | 8068 | 10.695 | 115,397 | 125,271 | 9,064 | 0.108 / 0.92 | 9.8 arcsec, req. frac. 0.966 |
+| TIC 110909908 | 8102 | 2.581 | 19,485 | 24,021 | 1,778 | 0.162 / 2.52 | 25.0 arcsec, req. frac. 0.364 |
+| TIC 375302184 | 8142 | 2.546 | 22,848 | 25,728 | 1,635 | 0.124 / 1.45 | 33.3 arcsec, req. frac. 0.096 |
+| TIC 417021154 | 8169 | 5.347 | 9,033 | 21,453 | 728 | 0.333 / 2.96 | 36.3 arcsec, req. frac. 0.579 |
+| TIC 328085481 | 8287 | 2.987 | 70,492 | 69,352 | 8,874 | 0.083 / 1.70 | none capable in cone |
+
+Identity tags, none an EB kill: TIC 375302184 VSX ROT;
+TIC 417021154 VSX RS; TIC 328085481 Gaia DR4 prob_ecl 0.068;
+the other three none. No vari_eb row for any headline system.
+Novelty and Zenodo adjudication for these 6 is in known_check.
+
+Disclosed, not counted: five provisional systems in these
+tranches passed measurement, catalogue, PSF and Skydex novelty
+gates and were then demoted by the Zenodo prior-report sweep.
+TIC 121196452, TIC 187203061 and TIC 452210127 are EMONT/VSX
+bulk-import listings (the first two also in the Liu EA table,
+Kostov tess10k and ellipsoidal-candidate tables). TIC 601646479
+and TIC 373896170 are NewVar EA listings in the EB_Pul family.
+All five sit in the ledger as FLAG_prior_zenodo. The local VSX
+bulk pull is stale against the EMONT/VSX import and the
+catalogue stack misses the NewVar/EB_Pul catalogues; both
+should become permanent layers before further tranches are
+claimed. Excluded S PSF-PASS disclosed: TIC 311398753 (cycle
+SNR below 5) and TIC 434217008 (prior Skydex mention, cycle
+SNR below 5), gates not moved.
+
 ## Confidence
 
 Judgment call, not a computed probability. Each headline system needs
@@ -385,7 +441,7 @@ does not carry, the claim. No spectroscopy of the eclipse exists yet.
 
 ## Next
 
-Ground-based eclipse photometry of TIC 283115851 (deepest primary depth in the batch), TIC 440606996 and TIC 73094369 first
+Ground-based eclipse photometry of TIC 260071327 (deepest primary depth in the batch), TIC 283115851, TIC 440606996 and TIC 73094369 first
 (deepest primary depths; 73094369 also resolves the blend question at
 2.08 arcsec), then radial-velocity or double-line spectroscopy at
 conjunction for the six. A submission-hour novelty recheck is owed

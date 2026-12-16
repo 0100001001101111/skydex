@@ -653,3 +653,14 @@ batch30_demotion,23986126,known17,ok,"Kostov gaia_tess_eclipsing_sb1_survey_v2.0
 batch30_demotion,19057921,fresh_candidate,ok,"NewVar EA+GDOR + pulsating-EB catalogues prior EB listing, P6.080 d",2026-12-16,,,,1,demoted FLAG_prior_zenodo,303348882
 batch32_headline2,summary,headline,ok,zero hits; 347/347 records incl OBAF_full streamed and 980/982 mass grid members,2026-12-16,,,discovery_sb1_6600 report,,0 EB identifications,50494241
 batch32_headline2,summary,headline,ok,zero hits; 347/347 records incl OBAF_full streamed and 980/982 mass grid members,2026-12-16,,,discovery_sb1_6600 report,,0 EB identifications,302240754
+batch38_headline1,summary,headline,ok,"zero hits; 347/347 records incl OBAF streamed, cap-skipped extra check clean",2026-12-16,,,,,0 EB identifications,356677571
+batch38_headline5,summary,headline,ok,"zero hits; known17 17/17 + fresh 330/330 + OBAF streamed, cap-skipped extra check; BPM zip 23760259 not recovered stated not-done",2026-12-16,,,,,0 EB identifications,260071327
+batch38_headline5,summary,headline,ok,"zero hits; known17 17/17 + fresh 330/330 + OBAF streamed, cap-skipped extra check; BPM zip 23760259 not recovered stated not-done",2026-12-16,,,,,0 EB identifications,110909908
+batch38_headline5,summary,headline,ok,"zero hits; known17 17/17 + fresh 330/330 + OBAF streamed, cap-skipped extra check; BPM zip 23760259 not recovered stated not-done",2026-12-16,,,,,0 EB identifications,328085481
+batch38_headline5,20123193,headline,ok,"OBAF parent sample presence only, absent OBAF_EB subset; not an EB identification",2026-12-16,,,,,0 EB identifications,375302184
+batch38_headline5,summary,headline,ok,"gaia-orbit-transits fdr_flags search rows flagged NONE,NONE, presence-only; not an EB identification",2026-12-16,,,,,0 EB identifications,417021154
+batch38_demotion,24886983,fresh_candidate,ok,"EMONT EA + VSX bulk import prior EB listing (also Liu EA 23303750, Kostov tess10k 23986126)",2026-12-16,,,,1,demoted FLAG_prior_zenodo,121196452
+batch38_demotion,20481440,fresh_candidate,ok,Ellipsoidal EB candidates + EMONT EA + VSX bulk import prior listing (also Liu EA),2026-12-16,,,,1,demoted FLAG_prior_zenodo,187203061
+batch38_demotion,24886983,fresh_candidate,ok,"EMONT gold + VSX bulk import prior listing, position 0.20 arcsec",2026-12-16,,,,1,demoted FLAG_prior_zenodo,452210127
+batch38_demotion,19057921,fresh_candidate,ok,NewVar EA+GDOR + EB_Pul/GDOR catalogue family prior listing,2026-12-16,,,,1,demoted FLAG_prior_zenodo,601646479
+batch38_demotion,19057921,fresh_candidate,ok,NewVar EA+ROT + EB_Pul catalogue family prior listing,2026-12-16,,,,1,demoted FLAG_prior_zenodo,373896170

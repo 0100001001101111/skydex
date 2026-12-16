@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
-"""Recount SB1 batch-32 funnel from attached ledgers (ranks 601-7200)."""
+"""Recount SB1 batch-38 funnel from attached ledgers (ranks 601-8400)."""
 import csv, collections, os
-EXPECTED_ROWS=6600
-EXPECTED_HEADLINE=32
-EXPECTED={'null': 4040, 'headline_PASS': 32, 'SAP_only_FLAG': 1082, 'known_EB_gaia': 13, 'C_weak': 321, 'FLAG': 218, 'known_EB_recovery': 720, 'no_LC': 102, 'C_spot_suspect': 64, 'FLAG_prior_zenodo': 7, 'headline_PASS_pending_novelty': 1}
+EXPECTED_ROWS=7800
+EXPECTED_HEADLINE=38
+EXPECTED={'null': 4786, 'headline_PASS': 38, 'SAP_only_FLAG': 1285, 'known_EB_gaia': 13, 'C_weak': 365, 'FLAG': 255, 'known_EB_recovery': 853, 'no_LC': 119, 'C_spot_suspect': 73, 'FLAG_prior_zenodo': 12, 'headline_PASS_pending_novelty': 1}
 here=os.path.dirname(os.path.abspath(__file__))
 rows=[]
-for name in ('ledger_3000.csv','ledger_3601_6600.csv','ledger_6601_7200.csv'):
+for name in ('ledger_3000.csv','ledger_3601_6600.csv','ledger_6601_7200.csv','ledger_7201_8400.csv'):
     rows+=list(csv.DictReader(open(os.path.join(here,name))))
-head=list(csv.DictReader(open(os.path.join(here,'headline32.csv'))))
+head=list(csv.DictReader(open(os.path.join(here,'headline38.csv'))))
 rows.sort(key=lambda r:int(r['rank']))
 assert len(rows)==EXPECTED_ROWS, len(rows)
 assert len({r['tic'] for r in rows})==EXPECTED_ROWS
-assert [int(r['rank']) for r in rows]==list(range(601,7201))
+assert [int(r['rank']) for r in rows]==list(range(601,8401))
 counts=dict(collections.Counter(r['disposition'] for r in rows))
 assert counts==EXPECTED, counts
 assert len(head)==EXPECTED_HEADLINE

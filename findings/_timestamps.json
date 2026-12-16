@@ -348,6 +348,10 @@
       "at": "2026-12-13T21:02:57Z",
       "sha": "31c3bad"
     },
+    "chandra-j232121-115415": {
+      "at": "2026-12-16T03:42:00Z",
+      "sha": "1acb054"
+    },
     "chime-period-audit": {
       "at": "2026-12-12T05:21:21Z",
       "sha": "64e85cc"
@@ -8751,7 +8755,8 @@
     "1821": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-second-batch-more-candidates",
     "1822": "/j1931-1653",
     "1823": "/gaia-dr4-4040991173822849664-eclipsing-giant",
-    "1824": "/at-2022czy-radio-brightening"
+    "1824": "/at-2022czy-radio-brightening",
+    "1825": "/chandra-j232121-115415"
   },
   "verifications": {
     "jws059": [

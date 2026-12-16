@@ -2528,6 +2528,10 @@
       "at": "2026-12-15T00:32:34Z",
       "sha": "d098fa4"
     },
+    "ngc-7250-hsc-85058936-fading": {
+      "at": "2026-12-16T06:00:59Z",
+      "sha": "0d7726c"
+    },
     "ngc1567-se-brightness-break": {
       "at": "2026-12-15T23:23:32Z",
       "sha": "3a11407"
@@ -8917,6 +8921,7 @@
     "1843": "/tootie-dec2014-c33",
     "1844": "/tess-prior-candidate-statistical-validations-2026",
     "1845": "/gaia-dr4-accreted-halo-planet-audit#followup-epic211407755-k2-tpf-beb-refutation",
+    "1846": "/vultur-sb1-eclipsing-candidates",
     "1847": "/j1019-6713-lens-candidate",
     "1848": "/ngc-3621-hsc-44261340-fade",
     "1849": "/marbles-decam-201403",
@@ -8931,7 +8936,8 @@
     "1858": "/gaia-dr4-4040991173822849664-eclipsing-giant",
     "1859": "/lspm-j2310-2652-modulation#followup-gaia-dr4-pre-ztf-recovery",
     "1860": "/ztf-j0313-5206-onset",
-    "1861": "/gaia-dr4-4040991173822849664-eclipsing-giant"
+    "1861": "/gaia-dr4-4040991173822849664-eclipsing-giant",
+    "1862": "/ngc-7250-hsc-85058936-fading"
   },
   "verifications": {
     "jws059": [

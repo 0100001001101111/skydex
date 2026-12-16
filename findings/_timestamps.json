@@ -5978,6 +5978,10 @@
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
     },
+    "hot-subdwarf-binary-candidates-gaia-dr4-ztf/second-batch-more-candidates": {
+      "at": "2026-12-16T03:17:50Z",
+      "sha": "4aa5658"
+    },
     "hot-subdwarf-binary-candidates-gaia-dr4-ztf/tess-confirms-16-more-outside-ztf": {
       "at": "2026-12-15T08:20:30Z",
       "sha": "0ee29dd"
@@ -8731,7 +8735,8 @@
     "1817": "/vlass-j1828-4043-radio-synchrotron-transient#followup-askap-j1828-mid2",
     "1818": "/rl00js0#followup-independent-remeasurement-and-orbit",
     "1819": "/at-2022lri-radio-brightening",
-    "1820": "/2022-oc-ztf#followup-2014-pan-starrs-precovery"
+    "1820": "/2022-oc-ztf#followup-2014-pan-starrs-precovery",
+    "1821": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-second-batch-more-candidates"
   },
   "verifications": {
     "jws059": [

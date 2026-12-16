@@ -4024,6 +4024,10 @@
       "at": "2026-12-11T02:07:53Z",
       "sha": "efd1532"
     },
+    "tic-229745824-eccentric-eclipsing-binary": {
+      "at": "2026-12-16T05:44:47Z",
+      "sha": "3382d99"
+    },
     "tic-230091879-b": {
       "at": "2026-12-13T08:31:16Z",
       "sha": "1d3a4ac"
@@ -5169,6 +5173,10 @@
     "eso-espresso-harps-40star-laser-limits/barycentric-lock-and-orbital-doppler-scope": {
       "at": "2026-12-14T17:55:54Z",
       "sha": "ceab011"
+    },
+    "euclid-dr1-cosmos-18-tnos/euclid-jwst-second-opposition": {
+      "at": "2026-12-16T05:44:45Z",
+      "sha": "8e3b411"
     },
     "euclid-dr1-des-j0248-3955-dspl/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
@@ -8891,7 +8899,9 @@
     "1850": "/gaia-dr4-4040991173822849664-eclipsing-giant",
     "1851": "/gaia-dr4-accreted-halo-ctoi-census#followup-ctoi-tess-asteroid-straylight-refutation",
     "1852": "/euclid-gaia-wide-white-dwarf-pairs",
-    "1853": "/euclid-l2-ctio-stereoscopic-parallax-tno#followup-decam-euclid-four-oppositions"
+    "1853": "/euclid-l2-ctio-stereoscopic-parallax-tno#followup-decam-euclid-four-oppositions",
+    "1854": "/tic-229745824-eccentric-eclipsing-binary",
+    "1855": "/euclid-dr1-cosmos-18-tnos#followup-euclid-jwst-second-opposition"
   },
   "verifications": {
     "jws059": [

@@ -4436,6 +4436,10 @@
       "at": "2026-12-15T14:40:21Z",
       "sha": "a6e5f6e"
     },
+    "vlass-j003135-2608-radio-brightening": {
+      "at": "2026-12-16T03:47:49Z",
+      "sha": "0e657b9"
+    },
     "vlass-j140953-2932-offnuclear-radio-transient": {
       "at": "2026-12-16T01:36:10Z",
       "sha": "9c69005"
@@ -8756,7 +8760,8 @@
     "1822": "/j1931-1653",
     "1823": "/gaia-dr4-4040991173822849664-eclipsing-giant",
     "1824": "/at-2022czy-radio-brightening",
-    "1825": "/chandra-j232121-115415"
+    "1825": "/chandra-j232121-115415",
+    "1826": "/vlass-j003135-2608-radio-brightening"
   },
   "verifications": {
     "jws059": [

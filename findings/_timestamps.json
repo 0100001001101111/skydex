@@ -4480,6 +4480,10 @@
       "at": "2026-12-14T08:38:37Z",
       "sha": "ff78464"
     },
+    "vlass-nuclear-radio-variables": {
+      "at": "2026-12-16T05:08:43Z",
+      "sha": "4283d1e"
+    },
     "vlass-six-emerging-extragalactic-radio-transients": {
       "at": "2026-12-14T08:37:02Z",
       "sha": "6d93d1b"
@@ -8838,7 +8842,8 @@
     "1838": "/tic-99363286-beer-compact-binary#followup-gaia-g-amplitude-halves",
     "1839": "/gaia-atlas-ztf-white-dwarf-fades",
     "1840": "/ztf21abmqecu-radio-counterpart",
-    "1841": "/gaia-dr4-extragalactic-halo-bds"
+    "1841": "/gaia-dr4-extragalactic-halo-bds",
+    "1842": "/vlass-nuclear-radio-variables"
   },
   "verifications": {
     "jws059": [

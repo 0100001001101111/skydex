@@ -1792,6 +1792,10 @@
       "at": "2026-12-13T20:57:59Z",
       "sha": "5567bfe"
     },
+    "gaia-dr4-solar-acceleration-systematics": {
+      "at": "2026-12-16T06:32:29Z",
+      "sha": "e432b04"
+    },
     "gaia-dr4-supp-3541072618542895232": {
       "at": "2026-12-12T19:19:44Z",
       "sha": "db3bd8a"
@@ -9006,7 +9010,9 @@
     "1873": "/gaia-dr4-extragalactic-lp-730-23#followup-g17-27-uves-sb2-refutation",
     "1874": "/gaia-short-period-followup-targets",
     "1875": "/euclid-transient-pair",
-    "1877": "/orcus-vanth-hst-circumbinary-null"
+    "1876": "/euclid-catwise-late-t-spectra",
+    "1877": "/orcus-vanth-hst-circumbinary-null",
+    "1878": "/gaia-dr4-solar-acceleration-systematics"
   },
   "verifications": {
     "jws059": [

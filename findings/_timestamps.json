@@ -6130,6 +6130,10 @@
       "at": "2026-12-16T04:06:20Z",
       "sha": "b95e4cc"
     },
+    "gaia-dr4-quadrupole-sgwb-shear-systematics/belt-contrast-and-degree-ten-limits": {
+      "at": "2026-12-16T18:29:33Z",
+      "sha": "31bdbe5"
+    },
     "gaia-dr4-rotating-wd-8065408/tess-ztf-clock": {
       "at": "2026-12-13T21:36:58Z",
       "sha": "e1ada28"
@@ -7439,6 +7443,9 @@
     ],
     "gaia-dr4-magnetic-wd-3446528/tess-ztf-clock": [
       "findings/followups/gaia-dr4-magnetic-wd-3446528/assets/tess-ztf-clock/wd-maps.png"
+    ],
+    "gaia-dr4-quadrupole-sgwb-shear-systematics/belt-contrast-and-degree-ten-limits": [
+      "findings/followups/gaia-dr4-quadrupole-sgwb-shear-systematics/assets/belt-contrast-and-degree-ten-limits/audit.webp"
     ],
     "gaia-dr4-rotating-wd-8065408/tess-ztf-clock": [
       "findings/followups/gaia-dr4-rotating-wd-8065408/assets/tess-ztf-clock/wd-maps.png"
@@ -9409,6 +9416,7 @@
     "1946": "/bd-61-1700",
     "1947": "/gaia-dr4-5620089711849774080-ellipsoidal-massgap-bh-candidate#followup-lighter-giant-and-unproven-darkness",
     "1948": "/gaia-dr4-solar-acceleration-systematics#followup-degree-ten-acceleration-and-redshift",
+    "1949": "/gaia-dr4-quadrupole-sgwb-shear-systematics#followup-belt-contrast-and-degree-ten-limits",
     "1950": "/toi-4071-b"
   },
   "verifications": {

@@ -5374,6 +5374,10 @@
       "at": "2026-12-09T23:44:32Z",
       "sha": "dec414d"
     },
+    "gaia-dr4-5266565932888683904/southern-fades-image-differences": {
+      "at": "2026-12-16T05:46:48Z",
+      "sha": "ce572cf"
+    },
     "gaia-dr4-5292011728629544320/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -8901,7 +8905,8 @@
     "1852": "/euclid-gaia-wide-white-dwarf-pairs",
     "1853": "/euclid-l2-ctio-stereoscopic-parallax-tno#followup-decam-euclid-four-oppositions",
     "1854": "/tic-229745824-eccentric-eclipsing-binary",
-    "1855": "/euclid-dr1-cosmos-18-tnos#followup-euclid-jwst-second-opposition"
+    "1855": "/euclid-dr1-cosmos-18-tnos#followup-euclid-jwst-second-opposition",
+    "1856": "/gaia-dr4-5266565932888683904#followup-southern-fades-image-differences"
   },
   "verifications": {
     "jws059": [

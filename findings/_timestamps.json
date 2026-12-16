@@ -236,6 +236,10 @@
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
     },
+    "asteroid-10757-1990-sf3-binary-candidate": {
+      "at": "2026-12-16T20:20:57Z",
+      "sha": "0da133d"
+    },
     "asteroid-area-to-mass-census-2026": {
       "at": "2026-12-13T16:29:37Z",
       "sha": "66e1607"
@@ -2415,6 +2419,10 @@
     "jwst-miri-10planet-industrial-pollution-limits": {
       "at": "2026-12-15T22:33:54Z",
       "sha": "6899a4e"
+    },
+    "jwst-miri-bd05-4868-ab-archival-reanalysis": {
+      "at": "2026-12-16T20:21:06Z",
+      "sha": "5a1326c"
     },
     "jwst-nircam-goods-s-37617": {
       "at": "2026-12-15T05:17:48Z",
@@ -9322,6 +9330,7 @@
     "1797": "/vlass-late-time-tde-and-supernova-rebrightenings#followup-askap-independent-sn2015bi",
     "1798": "/gaia-bh5-metal-poor-label-wrong-distance",
     "1799": "/ngc1567-se-brightness-break",
+    "1800": "/jwst-miri-bd05-4868-ab-archival-reanalysis",
     "1801": "/roman-j033105-strong-lens-candidate",
     "1802": "/psr-j1904-0708-black-widow-counterpart",
     "1803": "/tic-97024806-six-detached-eclipsing-binaries",
@@ -9336,6 +9345,7 @@
     "1812": "/roman-lmc-wfi01-shallow-dips",
     "1813": "/2022-oc-ztf#followup-2018-ztf-precovery",
     "1814": "/gaia-dr4-ztf-pn-binary-central-stars#followup-decam-check-of-southern-gaia-only-periods",
+    "1815": "/asteroid-10757-1990-sf3-binary-candidate",
     "1816": "/tic-651059545-eclipse-candidate",
     "1817": "/vlass-j1828-4043-radio-synchrotron-transient#followup-askap-j1828-mid2",
     "1818": "/rl00js0#followup-independent-remeasurement-and-orbit",

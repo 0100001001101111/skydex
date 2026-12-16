@@ -613,37 +613,78 @@ def pr_check_passed(repo: str, head_sha: str, token: str) -> bool:
     return latest.get("status") == "completed" and latest.get("conclusion") == "success"
 
 
+def list_open_passing_prs_graphql(repo: str, token: str, limit: int = 50) -> list[int]:
+    """Return PR numbers of recently updated open non-draft PRs whose latest commit checks succeeded (single real-time GraphQL call)."""
+    if "/" not in repo:
+        return []
+    owner, name = repo.split("/", 1)
+    query = """
+      query OpenPassingPRs($owner: String!, $name: String!, $limit: Int!) {
+        repository(owner: $owner, name: $name) {
+          pullRequests(states: OPEN, first: $limit, orderBy: {field: UPDATED_AT, direction: DESC}) {
+            nodes {
+              number
+              isDraft
+              commits(last: 1) {
+                nodes {
+                  commit {
+                    statusCheckRollup {
+                      state
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    """
+    code, res = gh_json(
+        "POST",
+        "/graphql",
+        token,
+        payload={"query": query, "variables": {"owner": owner, "name": name, "limit": limit}},
+    )
+    if code != 200 or not isinstance(res, dict):
+        return []
+    nodes = (
+        ((res.get("data") or {}).get("repository") or {})
+        .get("pullRequests", {})
+        .get("nodes")
+    )
+    if not isinstance(nodes, list):
+        return []
+    pr_nums: list[int] = []
+    for node in nodes:
+        if not isinstance(node, dict) or node.get("isDraft"):
+            continue
+        commits = (node.get("commits") or {}).get("nodes") or []
+        state = (
+            ((commits[0].get("commit") or {}).get("statusCheckRollup") or {}).get("state")
+            if commits and isinstance(commits[0], dict)
+            else None
+        )
+        if state == "SUCCESS" and isinstance(node.get("number"), int):
+            pr_nums.append(node["number"])
+    return pr_nums
+
+
 def sweep_open_passing_prs(
     repo: str,
     token: str,
     revalidate_secret: str,
     max_merges: int = 15,
 ) -> int:
-    """Fast catch-up sweep: query ONLY open non-draft passing PRs updated recently."""
+    """Fast real-time catch-up sweep via single GraphQL query (zero search-index lag)."""
     all_slugs: list[str] = []
     all_authors: list[str] = []
     last_sha = ""
     merged_count = 0
 
-    cutoff = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=3)).strftime("%Y-%m-%d")
-    q = urllib.parse.quote(
-        f"repo:{repo} is:pr is:open draft:false status:success updated:>={cutoff}"
-    )
-    code, res = gh_json(
-        "GET",
-        f"/search/issues?q={q}&sort=updated&order=desc&per_page=30",
-        token,
-    )
-    items = res.get("items") if code == 200 and isinstance(res, dict) else []
-    if not isinstance(items, list):
-        items = []
-
-    for item in items:
+    pr_nums = list_open_passing_prs_graphql(repo, token, limit=50)
+    for pr_num in pr_nums:
         if merged_count >= max_merges:
             break
-        pr_num = item.get("number") if isinstance(item, dict) else None
-        if not isinstance(pr_num, int):
-            continue
         pcode, pr = gh_json("GET", f"/repos/{repo}/pulls/{pr_num}", token)
         if pcode != 200 or not isinstance(pr, dict) or pr.get("state") != "open" or pr.get("draft"):
             continue
@@ -672,7 +713,7 @@ def sweep_open_passing_prs(
                 "authors_json": json.dumps(all_authors),
             }
         )
-    note(f"Sweep complete: checked {len(items)} recent passing PR(s), merged {merged_count}.")
+    note(f"Sweep complete: checked {len(pr_nums)} real-time passing PR(s), merged {merged_count}.")
     return 0
 
 

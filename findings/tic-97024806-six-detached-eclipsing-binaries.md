@@ -3478,7 +3478,7 @@ reported_to: "AAVSO contacted 2026-12-15 (VSX not accepting new accounts; awaiti
 
 ## Inferred
 - Secondary eclipses away from phase 0.5 imply eccentric orbits for TIC 97024806 (phase 0.445; e ≈ 0.28 from eclipse phase and widths, an estimate), Gaia DR3 1947357447821829760 (0.6145) and Gaia DR3 2091570084415950720 (0.264), and slightly eccentric orbits for Gaia DR3 1326833668250488832 (0.519) and Gaia DR3 601834697533969280 (0.4815).
-- TIC 97024806 sits about 0.6 mag above the Gaia single-star sequence at its colour, consistent with a near-equal pair of M dwarfs (judgment, no spectrum).
+- TIC 97024806 is an unequal pair: a 0.99 mag primary eclipse means the eclipsed star supplies at least 60% of the system's light. Gaia DR4 places the system at about 1.4 kpc (judgment, no spectrum; see Corrections).
 
 ## Confidence
 - High (judgment) that all six are eclipsing binaries: repeated eclipses over seven years, and TESS confirmation for three.
@@ -3495,3 +3495,4 @@ reported_to: "AAVSO contacted 2026-12-15 (VSX not accepting new accounts; awaiti
 Download the public ZTF light curves at the listed positions from IRSA and fold on the ephemerides in catalog.csv. TESS light curves are from MAST full-frame images.
 
 ## Corrections
+- 2026-12-16: An earlier version said TIC 97024806 was "consistent with a near-equal pair of M dwarfs". That is ruled out: a 0.99 mag eclipse requires the eclipsed star to supply at least 60% of the light. The distance is about 1.4 kpc per Gaia DR4 (the Gaia DR3 parallax of 0.87 mas implied about 1.15 kpc). Both corrections were pointed out by Roke Cepeda-Arroita (IAC). The period, epoch and eclipse measurements are unchanged.

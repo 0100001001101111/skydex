@@ -220,6 +220,10 @@
       "at": "2026-12-10T11:54:18Z",
       "sha": "df3714b"
     },
+    "archival-precovery-positions-dec-2026": {
+      "at": "2026-12-16T06:14:27Z",
+      "sha": "8df8025"
+    },
     "asassn-14dx-infrared-rise": {
       "at": "2026-12-13T18:23:19Z",
       "sha": "54996e9"
@@ -8963,7 +8967,8 @@
     "1865": "/catwise-j014857-cold-dwarf-candidate",
     "1866": "/decam-four-archival-asteroid-arcs",
     "1867": "/gaia-dr4-4040991173822849664-eclipsing-giant",
-    "1868": "/euclid-nsc-cool-white-dwarf-candidate"
+    "1868": "/euclid-nsc-cool-white-dwarf-candidate",
+    "1869": "/archival-precovery-positions-dec-2026"
   },
   "verifications": {
     "jws059": [

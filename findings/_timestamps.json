@@ -1168,6 +1168,10 @@
       "at": "2026-12-13T21:55:29Z",
       "sha": "3d3f93c"
     },
+    "gaia-dr4-1164484419857659904-ultrametalrich-inner-bulge-halo-ejecta": {
+      "at": "2026-12-16T20:42:51Z",
+      "sha": "adafa9f"
+    },
     "gaia-dr4-1334427239149680128": {
       "at": "2026-12-15T15:06:43Z",
       "sha": "289444b"
@@ -1175,6 +1179,10 @@
     "gaia-dr4-1476464453328299264": {
       "at": "2026-12-11T03:55:09Z",
       "sha": "3a91f18"
+    },
+    "gaia-dr4-1553105052348786176-supersolar-outer-halo-runaway": {
+      "at": "2026-12-16T20:43:01Z",
+      "sha": "61d8da4"
     },
     "gaia-dr4-159946613624145408-probable-neutron-star-impostor": {
       "at": "2026-12-11T21:07:41Z",
@@ -1303,6 +1311,10 @@
     "gaia-dr4-3529448096281322368": {
       "at": "2026-12-10T00:15:38Z",
       "sha": "d37f834"
+    },
+    "gaia-dr4-3686630125355192832-retrograde-supersolar-inner-galaxy-ejecta": {
+      "at": "2026-12-16T20:42:42Z",
+      "sha": "b42360e"
     },
     "gaia-dr4-3757501346346401664-fast-white-dwarf": {
       "at": "2026-12-12T18:00:51Z",
@@ -1543,6 +1555,10 @@
     "gaia-dr4-826654730580393856": {
       "at": "2026-12-11T03:55:12Z",
       "sha": "1f6d7dc"
+    },
+    "gaia-dr4-835750921556098560-extreme-supersolar-outer-halo-runaway": {
+      "at": "2026-12-16T20:42:55Z",
+      "sha": "f8bd80c"
     },
     "gaia-dr4-870745967190617344": {
       "at": "2026-12-12T23:46:12Z",
@@ -9508,7 +9524,11 @@
     "1966": "/gaia-dr4-five-ellipsoidal-dark-companions#followup-hd-300315-disc-and-stripped-giant",
     "1967": "/four-compact-triples-gaia-dr4-tess-timing",
     "1968": "/toi-863-b",
-    "1969": "/gaia-dr4-cosmic-dipole-extinction-law"
+    "1969": "/gaia-dr4-cosmic-dipole-extinction-law",
+    "1970": "/gaia-dr4-3686630125355192832-retrograde-supersolar-inner-galaxy-ejecta",
+    "1971": "/gaia-dr4-1164484419857659904-ultrametalrich-inner-bulge-halo-ejecta",
+    "1972": "/gaia-dr4-1553105052348786176-supersolar-outer-halo-runaway",
+    "1973": "/gaia-dr4-835750921556098560-extreme-supersolar-outer-halo-runaway"
   },
   "verifications": {
     "jws059": [

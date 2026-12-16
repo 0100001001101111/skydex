@@ -4736,6 +4736,10 @@
       "at": "2026-12-16T01:36:10Z",
       "sha": "9c69005"
     },
+    "vlass-j160907-2323-radio-flare": {
+      "at": "2026-12-16T17:43:37Z",
+      "sha": "e49af04"
+    },
     "vlass-j1828-4043-radio-synchrotron-transient": {
       "at": "2026-12-14T08:35:21Z",
       "sha": "b3efb4d"
@@ -9374,7 +9378,8 @@
     "1937": "/j1931-1653",
     "1938": "/toi-5084-b",
     "1939": "/vlass-j093308-0911-radio-flare",
-    "1940": "/gaia-dr4-life-m-dwarf-companion-limits"
+    "1940": "/gaia-dr4-life-m-dwarf-companion-limits",
+    "1941": "/vlass-j160907-2323-radio-flare"
   },
   "verifications": {
     "jws059": [

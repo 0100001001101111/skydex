@@ -944,6 +944,10 @@
       "at": "2026-12-16T06:05:28Z",
       "sha": "7aa10f2"
     },
+    "euclid-nsc-cool-white-dwarf-candidate": {
+      "at": "2026-12-16T06:12:05Z",
+      "sha": "13074b5"
+    },
     "euclid-roman-edfn-white-dwarf-candidates": {
       "at": "2026-12-10T22:47:49Z",
       "sha": "2560452"
@@ -8958,7 +8962,8 @@
     "1864": "/euclid-nisp-two-mid-t-spectra",
     "1865": "/catwise-j014857-cold-dwarf-candidate",
     "1866": "/decam-four-archival-asteroid-arcs",
-    "1867": "/gaia-dr4-4040991173822849664-eclipsing-giant"
+    "1867": "/gaia-dr4-4040991173822849664-eclipsing-giant",
+    "1868": "/euclid-nsc-cool-white-dwarf-candidate"
   },
   "verifications": {
     "jws059": [

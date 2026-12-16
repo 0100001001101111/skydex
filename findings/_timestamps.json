@@ -5330,6 +5330,10 @@
       "at": "2026-12-11T06:52:53Z",
       "sha": "f2948eb"
     },
+    "2022-tw58/neptune-resonance-both-directions": {
+      "at": "2026-12-16T23:26:06Z",
+      "sha": "75c4707"
+    },
     "2025-md398-precovery/gct0093-cross-identification": {
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
@@ -7531,6 +7535,9 @@
     ],
     "2022-tw58/archival-precovery-sdss-ps1": [
       "findings/followups/2022-tw58/assets/archival-precovery-sdss-ps1/precovery.png"
+    ],
+    "2022-tw58/neptune-resonance-both-directions": [
+      "findings/followups/2022-tw58/assets/neptune-resonance-both-directions/resonance.png"
     ],
     "allsky-3-erosita-dark-tdes-gaia-dr4/host-subtracted-flares-tde-shock-fits": [
       "findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/assets/host-subtracted-flares-tde-shock-fits/corner_J064449.webp",
@@ -9837,7 +9844,8 @@
     "1995": "/two-rubin-outer-classical-kbo-decam-recoveries",
     "1996": "/tess-galah-ucac4-301-056063-roap#followup-tess-110-111-phase-check",
     "1997": "/tootie-dec2014-c33#followup-decam-trail-remeasurement",
-    "1998": "/gct0010#followup-decam-2014-ps1"
+    "1998": "/gct0010#followup-decam-2014-ps1",
+    "1999": "/2022-tw58#followup-neptune-resonance-both-directions"
   },
   "verifications": {
     "jws059": [

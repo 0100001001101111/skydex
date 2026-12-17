@@ -6018,6 +6018,10 @@
       "at": "2026-12-17T05:21:38Z",
       "sha": "385d38c"
     },
+    "gaia-bhoi-075-hidden-eclipsing-binary/v3-separation-limit-13-au-wang-credited": {
+      "at": "2026-12-17T12:08:03Z",
+      "sha": "7c25f9b"
+    },
     "gaia-blackout-420/guillochon-five-survey-followup": {
       "at": "2026-12-09T23:12:17Z",
       "sha": "d73f1b2"
@@ -10171,7 +10175,8 @@
     "2085": "/gaia-dr4-sdss-dr19-dissolved-cluster-audit",
     "2086": "/2025-nm236",
     "2087": "/gct-archive-407-tnos",
-    "2088": "/jmrd258"
+    "2088": "/jmrd258",
+    "2089": "/gaia-bhoi-075-hidden-eclipsing-binary#followup-v3-separation-limit-13-au-wang-credited"
   },
   "verifications": {
     "jws059": [

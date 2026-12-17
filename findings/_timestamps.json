@@ -7662,6 +7662,10 @@
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
     },
+    "xte-j1858-034-wrong-gaia-counterpart/v4-error-circle-roche-conditions-donor-tables": {
+      "at": "2026-12-17T09:22:00Z",
+      "sha": "1d4641e"
+    },
     "ztf-auriga-five-new-variables/tess-ps1-wise": {
       "at": "2026-12-13T20:58:28Z",
       "sha": "e7228ca"
@@ -10069,7 +10073,8 @@
     "2062": "/toi-4071-b",
     "2063": "/toi-6961-b",
     "2064": "/tic-238868282-eclipses",
-    "2065": "/gliese-12-02"
+    "2065": "/gliese-12-02",
+    "2066": "/xte-j1858-034-wrong-gaia-counterpart#followup-v4-error-circle-roche-conditions-donor-tables"
   },
   "verifications": {
     "jws059": [

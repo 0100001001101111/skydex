@@ -2948,6 +2948,10 @@
       "at": "2026-12-14T10:10:55Z",
       "sha": "184f5e5"
     },
+    "parallax-crn-kbo-f4-tno2-4opp": {
+      "at": "2026-12-17T00:24:27Z",
+      "sha": "064e17a"
+    },
     "pbt08-tno-candidate": {
       "at": "2026-12-09T22:39:40Z",
       "sha": "1374ce4"
@@ -9853,7 +9857,8 @@
     "1999": "/2022-tw58#followup-neptune-resonance-both-directions",
     "2000": "/ap-col-gaia-dr4-jwst-1184",
     "2001": "/2022-tw58#followup-neptune-resonance-both-directions",
-    "2002": "/ckb0801"
+    "2002": "/ckb0801",
+    "2005": "/parallax-crn-kbo-f4-tno2-4opp"
   },
   "verifications": {
     "jws059": [

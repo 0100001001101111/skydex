@@ -1440,6 +1440,10 @@
       "at": "2026-12-12T18:00:51Z",
       "sha": "2874830"
     },
+    "gaia-dr4-5249484573076025472-mass-gap-dark-companion": {
+      "at": "2026-12-17T01:56:49Z",
+      "sha": "a6f7d95"
+    },
     "gaia-dr4-5266565932888683904": {
       "at": "2026-12-09T20:52:25Z",
       "sha": "39bb8f6"
@@ -1591,6 +1595,10 @@
     "gaia-dr4-948585824160038912-ellipsoidal-dark-companion": {
       "at": "2026-12-15T03:51:22Z",
       "sha": "e600386"
+    },
+    "gaia-dr4-9d-chemodynamical-cluster-traceback": {
+      "at": "2026-12-17T01:56:44Z",
+      "sha": "bb4d135"
     },
     "gaia-dr4-accreted-halo-ctoi-census": {
       "at": "2026-12-15T15:04:32Z",
@@ -1779,6 +1787,10 @@
     "gaia-dr4-hd34239-b": {
       "at": "2026-12-12T00:12:10Z",
       "sha": "f31a40e"
+    },
+    "gaia-dr4-hot-jupiter-outer-giant-companions": {
+      "at": "2026-12-17T01:56:57Z",
+      "sha": "d274e65"
     },
     "gaia-dr4-hot-star-rvs-bias-and-gc-giants": {
       "at": "2026-12-16T21:10:41Z",
@@ -2172,6 +2184,10 @@
       "at": "2026-12-12T01:03:43Z",
       "sha": "983dbfc"
     },
+    "gwosc-o4c-gwtc6-bbh-completeness-null": {
+      "at": "2026-12-17T01:56:53Z",
+      "sha": "7efffd7"
+    },
     "halo-dark-companions-five-gaia-dr4": {
       "at": "2026-12-12T11:22:37Z",
       "sha": "eef3c33"
@@ -2487,6 +2503,10 @@
     "jwst-dja-roman-p1084-z14-frontier-null": {
       "at": "2026-12-16T21:10:46Z",
       "sha": "38a322d"
+    },
+    "jwst-dja-v46-six-highz-broadline-agn-lrd": {
+      "at": "2026-12-17T01:57:14Z",
+      "sha": "7e234ad"
     },
     "jwst-ember-cosmos-830404": {
       "at": "2026-12-15T19:47:00Z",
@@ -2991,6 +3011,14 @@
     "pm-1-23-orbital-period-decrease": {
       "at": "2026-12-15T01:50:51Z",
       "sha": "c2c4a03"
+    },
+    "post-csc-chandra-nearby-galaxy-hlx-null-and-mcg0203061-x1": {
+      "at": "2026-12-17T01:57:20Z",
+      "sha": "b03d678"
+    },
+    "post-csc-chandra-serendipitous-dwarf-imbh-candidates": {
+      "at": "2026-12-17T01:57:17Z",
+      "sha": "5c08061"
     },
     "psr-j1213-4415-spider-counterpart": {
       "at": "2026-12-16T02:12:27Z",
@@ -4204,6 +4232,10 @@
       "at": "2026-12-14T02:43:01Z",
       "sha": "ed6c1a7"
     },
+    "six-band-galaxy-residual-information-matrix": {
+      "at": "2026-12-17T01:57:22Z",
+      "sha": "6ac5d72"
+    },
     "skb1601": {
       "at": "2026-12-13T09:36:42Z",
       "sha": "a3e2913"
@@ -4911,6 +4943,10 @@
     "tyc-7113-457-1": {
       "at": "2026-12-12T08:53:08Z",
       "sha": "eb173ac"
+    },
+    "tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion": {
+      "at": "2026-12-17T01:57:40Z",
+      "sha": "879edd0"
     },
     "tyc-734-755-1": {
       "at": "2026-12-12T15:44:57Z",
@@ -9876,7 +9912,16 @@
     "2008": "/hip-48714-b-rotation-refutation",
     "2010": "/euclid-dr1-j1142-7527-warped-disk",
     "2011": "/hsc-coias-itf-0010",
-    "2012": "/nscn-v3-0182-0191-0196"
+    "2012": "/nscn-v3-0182-0191-0196",
+    "2013": "/gaia-dr4-5249484573076025472-mass-gap-dark-companion",
+    "2014": "/gaia-dr4-9d-chemodynamical-cluster-traceback",
+    "2015": "/gaia-dr4-hot-jupiter-outer-giant-companions",
+    "2016": "/gwosc-o4c-gwtc6-bbh-completeness-null",
+    "2017": "/jwst-dja-v46-six-highz-broadline-agn-lrd",
+    "2018": "/post-csc-chandra-nearby-galaxy-hlx-null-and-mcg0203061-x1",
+    "2019": "/post-csc-chandra-serendipitous-dwarf-imbh-candidates",
+    "2020": "/six-band-galaxy-residual-information-matrix",
+    "2021": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion"
   },
   "verifications": {
     "jws059": [

@@ -5966,6 +5966,10 @@
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
     },
+    "gaia-dr3-1376763865657488512/wise-offset-template-test": {
+      "at": "2026-12-17T09:27:15Z",
+      "sha": "66564be"
+    },
     "gaia-dr3-long-period-orbit-eclipses/priori-tess-three-systems": {
       "at": "2026-12-14T05:11:20Z",
       "sha": "30505ae"
@@ -7855,6 +7859,9 @@
     ],
     "euclid-dr1-j1355-6908-achromatic-dual-qso/sir-psf-gate6-self-audit": [
       "findings/followups/euclid-dr1-j1355-6908-achromatic-dual-qso/assets/sir-psf-gate6-self-audit/j1355_sir_psf_audit.webp"
+    ],
+    "gaia-dr3-1376763865657488512/wise-offset-template-test": [
+      "findings/followups/gaia-dr3-1376763865657488512/assets/wise-offset-template-test/offset.webp"
     ],
     "gaia-dr3-long-period-orbit-eclipses/priori-tess-three-systems": [
       "findings/followups/gaia-dr3-long-period-orbit-eclipses/assets/priori-tess-three-systems/TIC-285767040-source.png"
@@ -10079,7 +10086,8 @@
     "2064": "/tic-238868282-eclipses",
     "2065": "/gliese-12-02",
     "2066": "/xte-j1858-034-wrong-gaia-counterpart#followup-v4-error-circle-roche-conditions-donor-tables",
-    "2067": "/1h-1249-637-gaia-dr4-astrometric-orbit#followup-v4-period-error-likelihood-ratio-fov-offset"
+    "2067": "/1h-1249-637-gaia-dr4-astrometric-orbit#followup-v4-period-error-likelihood-ratio-fov-offset",
+    "2068": "/gaia-dr3-1376763865657488512#followup-wise-offset-template-test"
   },
   "verifications": {
     "jws059": [

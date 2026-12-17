@@ -2684,6 +2684,10 @@
       "at": "2026-12-15T05:17:48Z",
       "sha": "bb3f6ba"
     },
+    "jwst-published-z14-candidates-audit": {
+      "at": "2026-12-17T14:05:51Z",
+      "sha": "ca74b45"
+    },
     "jwst-pyflip-below-stability-contrast-and-ap-col": {
       "at": "2026-12-16T21:10:15Z",
       "sha": "bb44f15"
@@ -10391,7 +10395,8 @@
     "2109": "/roman-1049-cosmos-sne",
     "2110": "/asteroid-pass-615892-558284-2028",
     "2111": "/gaia-dr3-allwise-w3-screen-318425",
-    "2112": "/planck-pr4-act-dr6-hi4pi-birefringence-dust-stratification"
+    "2112": "/planck-pr4-act-dr6-hi4pi-birefringence-dust-stratification",
+    "2113": "/jwst-published-z14-candidates-audit"
   },
   "verifications": {
     "jws059": [

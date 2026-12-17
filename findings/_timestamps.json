@@ -1988,6 +1988,10 @@
       "at": "2026-12-11T05:06:49Z",
       "sha": "922e16d"
     },
+    "gaia-dr4-sdss-dr19-dissolved-cluster-audit": {
+      "at": "2026-12-17T11:32:30Z",
+      "sha": "caa3762"
+    },
     "gaia-dr4-sextuple-and-new-quintuples": {
       "at": "2026-12-11T13:40:08Z",
       "sha": "970a565"
@@ -10159,7 +10163,8 @@
     "2081": "/sdss5-mwm-eleven-heavy-ncapture-cemp-stars",
     "2082": "/wallaby-four-isolated-hi-dark-halos",
     "2083": "/cold-ism-ifu-multiwavelength-galaxy-couplings",
-    "2084": "/toi-863-b"
+    "2084": "/toi-863-b",
+    "2085": "/gaia-dr4-sdss-dr19-dissolved-cluster-audit"
   },
   "verifications": {
     "jws059": [

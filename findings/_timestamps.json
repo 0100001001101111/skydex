@@ -5060,6 +5060,10 @@
       "at": "2026-12-16T03:47:49Z",
       "sha": "0e657b9"
     },
+    "vlass-j064749-1543-radio-brightening": {
+      "at": "2026-12-17T05:07:43Z",
+      "sha": "8dfb8e0"
+    },
     "vlass-j093308-0911-radio-flare": {
       "at": "2026-12-16T17:37:56Z",
       "sha": "964c2ba"
@@ -9962,7 +9966,8 @@
     "2034": "/sn-2024rjq-late-radio-detection",
     "2035": "/vultur-sb1-eclipsing-candidates",
     "2036": "/tic-339398136-01",
-    "2037": "/white-dwarf-escape-dynamics"
+    "2037": "/white-dwarf-escape-dynamics",
+    "2038": "/vlass-j064749-1543-radio-brightening"
   },
   "verifications": {
     "jws059": [

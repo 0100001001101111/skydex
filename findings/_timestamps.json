@@ -6902,6 +6902,10 @@
       "at": "2026-12-17T14:54:26Z",
       "sha": "6d1f5c6"
     },
+    "gaia-dr4-uncatalogued-wide-companions/tier-and-decoy-addendum": {
+      "at": "2026-12-17T14:56:18Z",
+      "sha": "b6dd164"
+    },
     "gaia-dr4-vcc-tess-ellipsoidal-confirmations/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
@@ -10411,7 +10415,8 @@
     "2113": "/jwst-published-z14-candidates-audit",
     "2115": "/gaia-dr4-uncatalogued-wide-companions",
     "2116": "/toi-5705-b",
-    "2117": "/gaia-dr4-uncatalogued-wide-companions#followup-lead-star-simbad-name-clarification"
+    "2117": "/gaia-dr4-uncatalogued-wide-companions#followup-lead-star-simbad-name-clarification",
+    "2118": "/gaia-dr4-uncatalogued-wide-companions#followup-tier-and-decoy-addendum"
   },
   "verifications": {
     "jws059": [

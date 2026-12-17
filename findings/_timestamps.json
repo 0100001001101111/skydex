@@ -312,6 +312,10 @@
       "at": "2026-12-11T17:56:43Z",
       "sha": "2a6b27a"
     },
+    "bd17-3346-c-gaia-dr4-comoving-companion": {
+      "at": "2026-12-17T02:17:52Z",
+      "sha": "a6ad2ff"
+    },
     "bd67-967-b-period-test": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
@@ -9921,7 +9925,8 @@
     "2018": "/post-csc-chandra-nearby-galaxy-hlx-null-and-mcg0203061-x1",
     "2019": "/post-csc-chandra-serendipitous-dwarf-imbh-candidates",
     "2020": "/six-band-galaxy-residual-information-matrix",
-    "2021": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion"
+    "2021": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion",
+    "2022": "/bd17-3346-c-gaia-dr4-comoving-companion"
   },
   "verifications": {
     "jws059": [

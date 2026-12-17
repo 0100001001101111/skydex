@@ -4776,6 +4776,10 @@
       "at": "2026-12-11T02:07:53Z",
       "sha": "efd1532"
     },
+    "tic-466169044-01": {
+      "at": "2026-12-17T07:09:25Z",
+      "sha": "28bb8c7"
+    },
     "tic-651059545-eclipse-candidate": {
       "at": "2026-12-16T02:56:26Z",
       "sha": "87aca86"
@@ -10019,7 +10023,8 @@
     "2047": "/tess-prior-candidate-statistical-validations-2026",
     "2048": "/gaia-dr4-black-holes-disfavour-pulsar-velocity-natal-kicks",
     "2049": "/rubin-galplane-tno-j1907-2327",
-    "2051": "/euclid-dr1-meerkat-fornax-41hi-clouds"
+    "2051": "/euclid-dr1-meerkat-fornax-41hi-clouds",
+    "2052": "/tic-466169044-01"
   },
   "verifications": {
     "jws059": [

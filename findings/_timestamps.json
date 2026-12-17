@@ -5534,6 +5534,10 @@
       "at": "2026-12-15T05:18:47Z",
       "sha": "2e12a82"
     },
+    "bd-48-95-neutron-star-candidate/v6-direct-refit-limits-giant-mass-caveat": {
+      "at": "2026-12-17T07:56:03Z",
+      "sha": "a814bbb"
+    },
     "bd-plus20-1726/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -7325,6 +7329,10 @@
     "stardiscovery-tess-eb-batch1/version-10-eighteen-more-stars": {
       "at": "2026-12-16T06:56:32Z",
       "sha": "f871e93"
+    },
+    "stardiscovery-tess-eb-batch1/version-11-five-more-stars": {
+      "at": "2026-12-17T07:56:08Z",
+      "sha": "0e08d0e"
     },
     "stardiscovery-tess-eb-batch1/version-2-two-more-stars": {
       "at": "2026-12-12T13:57:19Z",
@@ -10039,7 +10047,9 @@
     "2052": "/tic-466169044-01",
     "2053": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-southern-tess-test-85-new-periods",
     "2054": "/tic-235941358-01",
-    "2055": "/igr-j16194-2810-gaia-mass#followup-v2-mass-range-chandrasekhar-statement-withdrawn"
+    "2055": "/igr-j16194-2810-gaia-mass#followup-v2-mass-range-chandrasekhar-statement-withdrawn",
+    "2056": "/bd-48-95-neutron-star-candidate#followup-v6-direct-refit-limits-giant-mass-caveat",
+    "2057": "/stardiscovery-tess-eb-batch1#followup-version-11-five-more-stars"
   },
   "verifications": {
     "jws059": [

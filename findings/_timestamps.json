@@ -4684,6 +4684,10 @@
       "at": "2026-12-13T08:35:26Z",
       "sha": "6f5ef53"
     },
+    "tess-pc-20-hidden-ebs": {
+      "at": "2026-12-17T18:54:32Z",
+      "sha": "a7aac0d"
+    },
     "tess-prior-candidate-statistical-validations-2026": {
       "at": "2026-12-13T08:33:59Z",
       "sha": "945147b"
@@ -10469,7 +10473,8 @@
     "2128": "/majipoor-tic7907570-dr4-eclipsing-brown-dwarf",
     "2130": "/sky-hunt-itf-links-2026-12",
     "2131": "/tyc0001-ps1-dr2-inner-mba",
-    "2132": "/gaia-dr4-j2309-3405-quasar-pair"
+    "2132": "/gaia-dr4-j2309-3405-quasar-pair",
+    "2133": "/tess-pc-20-hidden-ebs"
   },
   "verifications": {
     "jws059": [

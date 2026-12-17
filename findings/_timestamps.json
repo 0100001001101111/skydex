@@ -4660,6 +4660,10 @@
       "at": "2026-12-13T14:20:35Z",
       "sha": "b176570"
     },
+    "tess-gaia-dr4-highlat-galactic-tno-survey": {
+      "at": "2026-12-17T16:36:07Z",
+      "sha": "abc36b4"
+    },
     "tess-galah-ucac4-301-056063-roap": {
       "at": "2026-12-16T20:19:35Z",
       "sha": "aa5c9e4"
@@ -10441,7 +10445,8 @@
     "2120": "/rsg-dwarf-irregulars-dimming-null",
     "2121": "/isolated-lg-dwarfs-satellite-search-null",
     "2122": "/hsc-coias-itf-0010",
-    "2123": "/gaia-dr4-uncatalogued-wide-companions#followup-wb7-framework-transition-candidate"
+    "2123": "/gaia-dr4-uncatalogued-wide-companions#followup-wb7-framework-transition-candidate",
+    "2124": "/tess-gaia-dr4-highlat-galactic-tno-survey"
   },
   "verifications": {
     "jws059": [

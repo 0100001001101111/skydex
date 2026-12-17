@@ -424,6 +424,10 @@
       "at": "2026-12-11T21:20:55Z",
       "sha": "05100ac"
     },
+    "cold-ism-ifu-multiwavelength-galaxy-couplings": {
+      "at": "2026-12-17T11:20:48Z",
+      "sha": "0d4fb2b"
+    },
     "compact-hierarchical-triples-tess-gaia-dr4": {
       "at": "2026-12-13T09:06:54Z",
       "sha": "b55c4c3"
@@ -10153,7 +10157,8 @@
     "2079": "/hsc-ls-extreme-udg-j022120-xmm-lss",
     "2080": "/massive-star-episodic-ejections-cross-hr",
     "2081": "/sdss5-mwm-eleven-heavy-ncapture-cemp-stars",
-    "2082": "/wallaby-four-isolated-hi-dark-halos"
+    "2082": "/wallaby-four-isolated-hi-dark-halos",
+    "2083": "/cold-ism-ifu-multiwavelength-galaxy-couplings"
   },
   "verifications": {
     "jws059": [

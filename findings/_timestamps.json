@@ -4616,6 +4616,10 @@
       "at": "2026-12-14T04:10:28Z",
       "sha": "ff1a446"
     },
+    "tic-339398136-01": {
+      "at": "2026-12-17T03:39:23Z",
+      "sha": "7ccaf8d"
+    },
     "tic-343247662-white-dwarf-eclipse-candidate": {
       "at": "2026-12-16T01:36:01Z",
       "sha": "d338dd9"
@@ -9939,7 +9943,8 @@
     "2024": "/bd17-3346-c-gaia-dr4-comoving-companion",
     "2025": "/bd17-3346-c-gaia-dr4-comoving-companion",
     "2026": "/bd17-3346-c-gaia-dr4-comoving-companion",
-    "2029": "/tess-qlp-eclipsing-binaries-dec2026"
+    "2029": "/tess-qlp-eclipsing-binaries-dec2026",
+    "2031": "/tic-339398136-01"
   },
   "verifications": {
     "jws059": [

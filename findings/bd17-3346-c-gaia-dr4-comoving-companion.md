@@ -6,7 +6,7 @@ claim: Gaia DR4 4550945633151517952 is a bound, co-moving third star of the wide
 claim_type: new discovery
 kind: wide binary companion
 moving: false
-discoverer: "Carl Zimmerman (@carlzimmermanbriar)"
+discoverer: "Carl Zimmerman (@carlzimmerman)"
 discovered_date: "2026-12-16"
 viewer: sky-cutout
 images:

@@ -972,6 +972,10 @@
       "at": "2026-12-15T19:51:22Z",
       "sha": "3f0c4d9"
     },
+    "euclid-dr1-meerkat-fornax-41hi-clouds": {
+      "at": "2026-12-17T07:06:17Z",
+      "sha": "4f9ecb7"
+    },
     "euclid-dr1-ngc7793-dw1": {
       "at": "2026-12-15T13:31:32Z",
       "sha": "2e7dcb8"
@@ -10014,7 +10018,8 @@
     "2046": "/catwise-gaia-dr4-desi-dipole-dissection",
     "2047": "/tess-prior-candidate-statistical-validations-2026",
     "2048": "/gaia-dr4-black-holes-disfavour-pulsar-velocity-natal-kicks",
-    "2049": "/rubin-galplane-tno-j1907-2327"
+    "2049": "/rubin-galplane-tno-j1907-2327",
+    "2051": "/euclid-dr1-meerkat-fornax-41hi-clouds"
   },
   "verifications": {
     "jws059": [

@@ -5898,6 +5898,10 @@
       "at": "2026-12-13T02:02:17Z",
       "sha": "5677701"
     },
+    "gaia-bhoi-059-probable-black-hole/v3-hidden-hierarchy-search-and-proved-floors": {
+      "at": "2026-12-17T05:21:38Z",
+      "sha": "385d38c"
+    },
     "gaia-blackout-420/guillochon-five-survey-followup": {
       "at": "2026-12-09T23:12:17Z",
       "sha": "d73f1b2"
@@ -9972,7 +9976,8 @@
     "2036": "/tic-339398136-01",
     "2037": "/white-dwarf-escape-dynamics",
     "2038": "/vlass-j064749-1543-radio-brightening",
-    "2039": "/at-2023cmt-radio-brightening"
+    "2039": "/at-2023cmt-radio-brightening",
+    "2040": "/gaia-bhoi-059-probable-black-hole#followup-v3-hidden-hierarchy-search-and-proved-floors"
   },
   "verifications": {
     "jws059": [

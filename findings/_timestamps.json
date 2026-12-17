@@ -9931,7 +9931,8 @@
     "2020": "/six-band-galaxy-residual-information-matrix",
     "2021": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion",
     "2022": "/bd17-3346-c-gaia-dr4-comoving-companion",
-    "2023": "/sadie-bd01-254"
+    "2023": "/sadie-bd01-254",
+    "2024": "/bd17-3346-c-gaia-dr4-comoving-companion"
   },
   "verifications": {
     "jws059": [

@@ -3072,6 +3072,10 @@
       "at": "2026-12-13T17:22:23Z",
       "sha": "4b65177"
     },
+    "rl00k6w-decam-3opp-tno": {
+      "at": "2026-12-17T10:01:22Z",
+      "sha": "a30308f"
+    },
     "rl00k8m": {
       "at": "2026-12-09T09:11:44Z",
       "sha": "3f0ae51"
@@ -10093,7 +10097,8 @@
     "2067": "/1h-1249-637-gaia-dr4-astrometric-orbit#followup-v4-period-error-likelihood-ratio-fov-offset",
     "2068": "/gaia-dr3-1376763865657488512#followup-wise-offset-template-test",
     "2069": "/gaia-dr4-bh-impostor-triples",
-    "2070": "/gaia-dr4-gaia6-stream-gap-m3"
+    "2070": "/gaia-dr4-gaia6-stream-gap-m3",
+    "2071": "/rl00k6w-decam-3opp-tno"
   },
   "verifications": {
     "jws059": [

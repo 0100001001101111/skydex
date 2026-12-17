@@ -5124,6 +5124,10 @@
       "at": "2026-12-16T16:36:02Z",
       "sha": "5085d99"
     },
+    "toi-5705-b": {
+      "at": "2026-12-17T14:50:14Z",
+      "sha": "76c1398"
+    },
     "toi-6673-b": {
       "at": "2026-12-16T15:50:33Z",
       "sha": "747bfe6"
@@ -10401,7 +10405,8 @@
     "2111": "/gaia-dr3-allwise-w3-screen-318425",
     "2112": "/planck-pr4-act-dr6-hi4pi-birefringence-dust-stratification",
     "2113": "/jwst-published-z14-candidates-audit",
-    "2115": "/gaia-dr4-uncatalogued-wide-companions"
+    "2115": "/gaia-dr4-uncatalogued-wide-companions",
+    "2116": "/toi-5705-b"
   },
   "verifications": {
     "jws059": [

@@ -9949,7 +9949,8 @@
     "2026": "/bd17-3346-c-gaia-dr4-comoving-companion",
     "2029": "/tess-qlp-eclipsing-binaries-dec2026",
     "2031": "/tic-339398136-01",
-    "2032": "/decam-cfht-f6-ak5379"
+    "2032": "/decam-cfht-f6-ak5379",
+    "2033": "/decam-cfht-f6-ak5379"
   },
   "verifications": {
     "jws059": [

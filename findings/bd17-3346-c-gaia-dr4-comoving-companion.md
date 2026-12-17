@@ -1,7 +1,6 @@
 ---
 id: bd17-3346-c-gaia-dr4-comoving-companion
 name: BD+17 3346 C (Gaia DR4 4550945633151517952)
-batch_count: null
 short_description: "Uncatalogued M-dwarf companion 757 AU from a known wide binary"
 claim: Gaia DR4 4550945633151517952 is a bound, co-moving third star of the wide binary BD+17 3346, absent from WDS, SUPERWIDE, El-Badry et al. 2021 and SIMBAD.
 claim_type: new discovery
@@ -16,18 +15,13 @@ discoverer: "Carl Zimmerman (@carlzimmermanbriar)"
 discovered_date: "2026-12-16"
 viewer: sky-cutout
 images:
-  cutout: null
-  cutout_label: null
   fov_arcsec: 36
-  survey: ps1
-  blink_surveys: ["dss2", "ps1", "legacy"]
-  scale_label: '5.3" = 757 AU at 143 pc'
-  figure: null
-  figure_caption: null
+  survey: auto
+  blink_surveys: ["dss2", "ps1", "unwise"]
+  scale_label: 5.3 arcsec = 757 AU at 143 pc
 coords:
   ra_deg: 267.3161587
   dec_deg: 17.6028591
-  epoch_mjd: null
 identifiers:
   - "Gaia DR4 4550945633151517952 (C, new)"
   - "BD+17 3346 = Gaia DR4 4550945628856274560 = TYC 1556-2034-1 = TIC 44394706 (A)"
@@ -48,9 +42,8 @@ summary_rows:
     value: "0.30 Msun"
   - label: DR4 astrometric acceleration (C)
     value: "5.9 sigma: inner companion candidate"
-viewer_data: {}
 reproduce:
-  command: null
+  command: "see Zenodo 10.5281/zenodo.25311993 (WBC1_search.py)"
   files:
     - path: findings/code/bd17-3346-c-gaia-dr4-comoving-companion/WBC1_seven_systems.csv
       label: The seven reliable bound third stars found in the search, with separations, velocities and catalogue status
@@ -58,7 +51,6 @@ reproduce:
       label: Gaia DR2/DR3/DR4 reference-epoch positions of A, B, C against the DR4 proper motion
     - path: findings/code/bd17-3346-c-gaia-dr4-comoving-companion/WBC1_ps1_check.csv
       label: Pan-STARRS DR2 detections of A, B, C at the predicted positions
-  repo: null
   data_inputs: "Gaia DR4 gaiadr4.all_source_astrometry cones around 8,769 wide-binary candidates (ESA Gaia TAP); full note, search script and tables in Zenodo 10.5281/zenodo.25311993"
 credit:
   observed_by: "ESA Gaia; Pan-STARRS1"

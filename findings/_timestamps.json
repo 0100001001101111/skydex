@@ -10372,7 +10372,13 @@
     "2098": "/cwise-j023818-212008",
     "2099": "/gaia-dr4-4311179908525129088",
     "2100": "/gaia-dr4-bh-impostor-triples",
-    "2101": "/asteroid-pass-615892-558284-2028"
+    "2101": "/asteroid-pass-615892-558284-2028",
+    "2102": "/gaia-dr4-vcc-tess-ellipsoidal-confirmations",
+    "2103": "/gaia-dr4-3788606324138190848-eclipse-period",
+    "2104": "/southern-cvz-high-eccentricity-detached-ebs",
+    "2105": "/tic-99363286-beer-compact-binary",
+    "2106": "/galah-dr4-four-przybylski-star-analogs",
+    "2107": "/gaia-dr4-hypervelocity-m-subdwarfs"
   },
   "verifications": {
     "jws059": [

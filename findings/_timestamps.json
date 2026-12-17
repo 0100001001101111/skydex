@@ -7894,6 +7894,10 @@
       "at": "2026-12-16T12:35:02Z",
       "sha": "02fbbba"
     },
+    "tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion/second-star-in-the-spectra": {
+      "at": "2026-12-17T19:55:33Z",
+      "sha": "e803f04"
+    },
     "tyc-8656-1674-1-eclipsing-binary-theia-1934/gaia-dr4-velocities-and-membership": {
       "at": "2026-12-15T03:53:52Z",
       "sha": "d1cbc15"
@@ -8615,6 +8619,9 @@
     ],
     "tyc-7113-457-1/prior-ellipsoidal-asassn": [
       "findings/followups/tyc-7113-457-1/assets/prior-ellipsoidal-asassn/figure.webp"
+    ],
+    "tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion/second-star-in-the-spectra": [
+      "findings/followups/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion/assets/second-star-in-the-spectra/figure.webp"
     ],
     "tyc-9155-1507-1/gaia-epoch-astrometry-and-timing-limit": [
       "findings/followups/tyc-9155-1507-1/assets/gaia-epoch-astrometry-and-timing-limit/figure.webp"
@@ -10484,7 +10491,8 @@
     "2136": "/roman-1018-lmc-dsct",
     "2137": "/fashi-zoa-pps-5spirals",
     "2138": "/cwise-j023818-212008",
-    "2139": "/tic-375035131"
+    "2139": "/tic-375035131",
+    "2142": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion#followup-second-star-in-the-spectra"
   },
   "verifications": {
     "jws059": [

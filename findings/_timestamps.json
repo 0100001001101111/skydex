@@ -9874,7 +9874,9 @@
     "2006": "/parkes-uwl-2021-july-calibration",
     "2007": "/2004-nt33-companion",
     "2008": "/hip-48714-b-rotation-refutation",
-    "2010": "/euclid-dr1-j1142-7527-warped-disk"
+    "2010": "/euclid-dr1-j1142-7527-warped-disk",
+    "2011": "/hsc-coias-itf-0010",
+    "2012": "/nscn-v3-0182-0191-0196"
   },
   "verifications": {
     "jws059": [

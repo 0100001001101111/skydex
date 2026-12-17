@@ -5,11 +5,6 @@ short_description: "Uncatalogued M-dwarf companion 757 AU from a known wide bina
 claim: Gaia DR4 4550945633151517952 is a bound, co-moving third star of the wide binary BD+17 3346, absent from WDS, SUPERWIDE, El-Badry et al. 2021 and SIMBAD.
 claim_type: new discovery
 kind: wide binary companion
-uat:
-  - Wide binary stars
-  - Multiple stars
-  - M dwarf stars
-  - Astrometry
 moving: false
 discoverer: "Carl Zimmerman (@carlzimmermanbriar)"
 discovered_date: "2026-12-16"

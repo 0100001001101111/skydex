@@ -6594,6 +6594,10 @@
       "at": "2026-12-15T01:23:25Z",
       "sha": "b1fd41a"
     },
+    "gaia-dr4-thisbe-mass-too-high-no-new-binary-asteroids/v4-formal-significance-li-2023-credited": {
+      "at": "2026-12-17T07:57:51Z",
+      "sha": "d8d3d05"
+    },
     "gaia-dr4-three-eclipsing-nss-systems/earlier-listing-ucac4-406-141482": {
       "at": "2026-12-11T19:16:35Z",
       "sha": "470ed93"
@@ -10054,7 +10058,8 @@
     "2055": "/igr-j16194-2810-gaia-mass#followup-v2-mass-range-chandrasekhar-statement-withdrawn",
     "2056": "/bd-48-95-neutron-star-candidate#followup-v6-direct-refit-limits-giant-mass-caveat",
     "2057": "/stardiscovery-tess-eb-batch1#followup-version-11-five-more-stars",
-    "2058": "/atlas-known-black-holes-neutron-stars-gaia-dr4#followup-v6-recount-6954-entries-820-gaia-dr4-sources"
+    "2058": "/atlas-known-black-holes-neutron-stars-gaia-dr4#followup-v6-recount-6954-entries-820-gaia-dr4-sources",
+    "2059": "/gaia-dr4-thisbe-mass-too-high-no-new-binary-asteroids#followup-v4-formal-significance-li-2023-credited"
   },
   "verifications": {
     "jws059": [

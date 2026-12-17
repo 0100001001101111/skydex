@@ -4628,6 +4628,10 @@
       "at": "2026-12-13T17:23:09Z",
       "sha": "2742972"
     },
+    "tic-325018789-01": {
+      "at": "2026-12-17T06:22:57Z",
+      "sha": "3c00476"
+    },
     "tic-333716609": {
       "at": "2026-12-14T04:10:28Z",
       "sha": "ff1a446"
@@ -9993,7 +9997,8 @@
     "2041": "/hd165353-nearest-neutron-star-candidate#followup-v19-light-limit-machine-checked-exclusions",
     "2042": "/tic-264875309-gaia-scan",
     "2043": "/vlass-j213155-1048-radio-brightening",
-    "2044": "/tess-prior-candidate-statistical-validations-2026"
+    "2044": "/tess-prior-candidate-statistical-validations-2026",
+    "2045": "/tic-325018789-01"
   },
   "verifications": {
     "jws059": [

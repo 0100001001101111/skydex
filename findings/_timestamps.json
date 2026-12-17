@@ -6770,6 +6770,10 @@
       "at": "2026-12-11T17:32:49Z",
       "sha": "0378ee9"
     },
+    "hd165353-nearest-neutron-star-candidate/v19-light-limit-machine-checked-exclusions": {
+      "at": "2026-12-17T05:42:09Z",
+      "sha": "9c0519d"
+    },
     "hestia-anomalous-ir-excess-k-dwarfs/d1-correction": {
       "at": "2026-12-11T09:31:44Z",
       "sha": "75c641e"
@@ -9977,7 +9981,8 @@
     "2037": "/white-dwarf-escape-dynamics",
     "2038": "/vlass-j064749-1543-radio-brightening",
     "2039": "/at-2023cmt-radio-brightening",
-    "2040": "/gaia-bhoi-059-probable-black-hole#followup-v3-hidden-hierarchy-search-and-proved-floors"
+    "2040": "/gaia-bhoi-059-probable-black-hole#followup-v3-hidden-hierarchy-search-and-proved-floors",
+    "2041": "/hd165353-nearest-neutron-star-candidate#followup-v19-light-limit-machine-checked-exclusions"
   },
   "verifications": {
     "jws059": [

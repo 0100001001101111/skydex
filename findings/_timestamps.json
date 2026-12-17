@@ -4564,6 +4564,10 @@
       "at": "2026-12-12T16:23:49Z",
       "sha": "8bf8d94"
     },
+    "tic-235941358-01": {
+      "at": "2026-12-17T07:46:28Z",
+      "sha": "3619d3c"
+    },
     "tic-238891168": {
       "at": "2026-12-10T12:23:39Z",
       "sha": "66918f7"
@@ -10029,7 +10033,8 @@
     "2049": "/rubin-galplane-tno-j1907-2327",
     "2051": "/euclid-dr1-meerkat-fornax-41hi-clouds",
     "2052": "/tic-466169044-01",
-    "2053": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-southern-tess-test-85-new-periods"
+    "2053": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-southern-tess-test-85-new-periods",
+    "2054": "/tic-235941358-01"
   },
   "verifications": {
     "jws059": [

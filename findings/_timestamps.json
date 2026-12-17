@@ -5410,6 +5410,10 @@
     }
   },
   "followups": {
+    "1h-1249-637-gaia-dr4-astrometric-orbit/v4-period-error-likelihood-ratio-fov-offset": {
+      "at": "2026-12-17T09:23:01Z",
+      "sha": "a21e093"
+    },
     "2006-rh120-2020-cd3-minimoon-returns/capture-frame-check": {
       "at": "2026-12-15T05:23:59Z",
       "sha": "06ab5ff"
@@ -10074,7 +10078,8 @@
     "2063": "/toi-6961-b",
     "2064": "/tic-238868282-eclipses",
     "2065": "/gliese-12-02",
-    "2066": "/xte-j1858-034-wrong-gaia-counterpart#followup-v4-error-circle-roche-conditions-donor-tables"
+    "2066": "/xte-j1858-034-wrong-gaia-counterpart#followup-v4-error-circle-roche-conditions-donor-tables",
+    "2067": "/1h-1249-637-gaia-dr4-astrometric-orbit#followup-v4-period-error-likelihood-ratio-fov-offset"
   },
   "verifications": {
     "jws059": [

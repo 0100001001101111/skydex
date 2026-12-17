@@ -5380,6 +5380,10 @@
       "at": "2026-12-16T17:48:57Z",
       "sha": "ce315b2"
     },
+    "vlass-j175727-3027-rising-radio-source": {
+      "at": "2026-12-17T15:00:48Z",
+      "sha": "b5c8ade"
+    },
     "vlass-j1828-4043-radio-synchrotron-transient": {
       "at": "2026-12-14T08:35:21Z",
       "sha": "b3efb4d"
@@ -10416,7 +10420,8 @@
     "2115": "/gaia-dr4-uncatalogued-wide-companions",
     "2116": "/toi-5705-b",
     "2117": "/gaia-dr4-uncatalogued-wide-companions#followup-lead-star-simbad-name-clarification",
-    "2118": "/gaia-dr4-uncatalogued-wide-companions#followup-tier-and-decoy-addendum"
+    "2118": "/gaia-dr4-uncatalogued-wide-companions#followup-tier-and-decoy-addendum",
+    "2119": "/vlass-j175727-3027-rising-radio-source"
   },
   "verifications": {
     "jws059": [

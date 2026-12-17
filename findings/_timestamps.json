@@ -5456,6 +5456,10 @@
       "at": "2026-12-09T17:45:42Z",
       "sha": "63bc37d"
     },
+    "vultur-tidal-dark-companion-candidates": {
+      "at": "2026-12-17T16:38:26Z",
+      "sha": "640411e"
+    },
     "vultur-variable-candidates": {
       "at": "2026-12-11T02:54:09Z",
       "sha": "78d0e2f"
@@ -10446,7 +10450,8 @@
     "2121": "/isolated-lg-dwarfs-satellite-search-null",
     "2122": "/hsc-coias-itf-0010",
     "2123": "/gaia-dr4-uncatalogued-wide-companions#followup-wb7-framework-transition-candidate",
-    "2124": "/tess-gaia-dr4-highlat-galactic-tno-survey"
+    "2124": "/tess-gaia-dr4-highlat-galactic-tno-survey",
+    "2125": "/vultur-tidal-dark-companion-candidates"
   },
   "verifications": {
     "jws059": [

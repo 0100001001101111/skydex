@@ -2952,6 +2952,10 @@
       "at": "2026-12-17T00:24:27Z",
       "sha": "064e17a"
     },
+    "parkes-uwl-2021-july-calibration": {
+      "at": "2026-12-17T00:37:10Z",
+      "sha": "09c4251"
+    },
     "pbt08-tno-candidate": {
       "at": "2026-12-09T22:39:40Z",
       "sha": "1374ce4"
@@ -9858,7 +9862,8 @@
     "2000": "/ap-col-gaia-dr4-jwst-1184",
     "2001": "/2022-tw58#followup-neptune-resonance-both-directions",
     "2002": "/ckb0801",
-    "2005": "/parallax-crn-kbo-f4-tno2-4opp"
+    "2005": "/parallax-crn-kbo-f4-tno2-4opp",
+    "2006": "/parkes-uwl-2021-july-calibration"
   },
   "verifications": {
     "jws059": [

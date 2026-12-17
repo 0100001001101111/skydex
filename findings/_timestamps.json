@@ -6918,6 +6918,10 @@
       "at": "2026-12-17T14:56:18Z",
       "sha": "b6dd164"
     },
+    "gaia-dr4-uncatalogued-wide-companions/wb7-framework-transition-candidate": {
+      "at": "2026-12-17T16:14:09Z",
+      "sha": "3e3ee66"
+    },
     "gaia-dr4-vcc-tess-ellipsoidal-confirmations/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
@@ -8258,6 +8262,10 @@
     ],
     "gaia-dr4-two-bright-ellipsoidal-ns-candidates/rvs-astrometry-and-uv-audit": [
       "findings/followups/gaia-dr4-two-bright-ellipsoidal-ns-candidates/assets/rvs-astrometry-and-uv-audit/figure.webp"
+    ],
+    "gaia-dr4-uncatalogued-wide-companions/wb7-framework-transition-candidate": [
+      "findings/followups/gaia-dr4-uncatalogued-wide-companions/assets/wb7-framework-transition-candidate/cutouts.jpg",
+      "findings/followups/gaia-dr4-uncatalogued-wide-companions/assets/wb7-framework-transition-candidate/gravity_figure.jpg"
     ],
     "gaia-dr4-wide-triple-coherence/independent-reproduction-and-code-rerun": [
       "findings/followups/gaia-dr4-wide-triple-coherence/assets/independent-reproduction-and-code-rerun/corotation_audit.webp"
@@ -10432,7 +10440,8 @@
     "2119": "/vlass-j175727-3027-rising-radio-source",
     "2120": "/rsg-dwarf-irregulars-dimming-null",
     "2121": "/isolated-lg-dwarfs-satellite-search-null",
-    "2122": "/hsc-coias-itf-0010"
+    "2122": "/hsc-coias-itf-0010",
+    "2123": "/gaia-dr4-uncatalogued-wide-companions#followup-wb7-framework-transition-candidate"
   },
   "verifications": {
     "jws059": [

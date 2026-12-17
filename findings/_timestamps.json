@@ -7346,6 +7346,10 @@
       "at": "2026-12-13T20:45:34Z",
       "sha": "d02bf50"
     },
+    "sdss-j023012-quintuple/v3-mass-budget-corrected-tyc7188-prior-work-credited": {
+      "at": "2026-12-17T12:08:55Z",
+      "sha": "b2c0697"
+    },
     "sdss-j111505-204845-grg/catalogue-and-ne-peak-check": {
       "at": "2026-12-10T01:22:10Z",
       "sha": "a09995a"
@@ -10176,7 +10180,8 @@
     "2086": "/2025-nm236",
     "2087": "/gct-archive-407-tnos",
     "2088": "/jmrd258",
-    "2089": "/gaia-bhoi-075-hidden-eclipsing-binary#followup-v3-separation-limit-13-au-wang-credited"
+    "2089": "/gaia-bhoi-075-hidden-eclipsing-binary#followup-v3-separation-limit-13-au-wang-credited",
+    "2090": "/sdss-j023012-quintuple#followup-v3-mass-budget-corrected-tyc7188-prior-work-credited"
   },
   "verifications": {
     "jws059": [

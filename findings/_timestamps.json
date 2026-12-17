@@ -7918,6 +7918,10 @@
       "at": "2026-12-16T12:35:02Z",
       "sha": "02fbbba"
     },
+    "tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion/albireo-confirms-moving-second-spectrum": {
+      "at": "2026-12-17T22:45:27Z",
+      "sha": "fb6b26e"
+    },
     "tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion/second-star-in-the-spectra": {
       "at": "2026-12-17T19:55:33Z",
       "sha": "e803f04"
@@ -8647,6 +8651,9 @@
     ],
     "tyc-7113-457-1/prior-ellipsoidal-asassn": [
       "findings/followups/tyc-7113-457-1/assets/prior-ellipsoidal-asassn/figure.webp"
+    ],
+    "tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion/albireo-confirms-moving-second-spectrum": [
+      "findings/followups/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion/assets/albireo-confirms-moving-second-spectrum/audit.webp"
     ],
     "tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion/second-star-in-the-spectra": [
       "findings/followups/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion/assets/second-star-in-the-spectra/figure.webp"
@@ -10530,7 +10537,8 @@
     "2146": "/vultur-tidal-dark-companion-candidates#followup-tic-210071950-gas-disc-and-checked-amplitudes",
     "2147": "/hsc-legacy-mlcg0978-southeast-optical-arc",
     "2148": "/roman-1023-8band-f213-z15-frontier-null",
-    "2149": "/high-latitude-nsc-decam-parallax-null"
+    "2149": "/high-latitude-nsc-decam-parallax-null",
+    "2151": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion#followup-albireo-confirms-moving-second-spectrum"
   },
   "verifications": {
     "jws059": [

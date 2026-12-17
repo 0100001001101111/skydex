@@ -2156,6 +2156,10 @@
       "at": "2026-12-15T15:03:04Z",
       "sha": "ceacbb9"
     },
+    "gaia-dr4-uncatalogued-wide-companions": {
+      "at": "2026-12-17T14:49:14Z",
+      "sha": "25f7de4"
+    },
     "gaia-dr4-unlisted-transients": {
       "at": "2026-12-12T00:48:33Z",
       "sha": "f798310"
@@ -10396,7 +10400,8 @@
     "2110": "/asteroid-pass-615892-558284-2028",
     "2111": "/gaia-dr3-allwise-w3-screen-318425",
     "2112": "/planck-pr4-act-dr6-hi4pi-birefringence-dust-stratification",
-    "2113": "/jwst-published-z14-candidates-audit"
+    "2113": "/jwst-published-z14-candidates-audit",
+    "2115": "/gaia-dr4-uncatalogued-wide-companions"
   },
   "verifications": {
     "jws059": [

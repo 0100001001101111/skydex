@@ -7962,6 +7962,10 @@
       "at": "2026-12-10T16:01:10Z",
       "sha": "b9be043"
     },
+    "vultur-tidal-dark-companion-candidates/tic-210071950-gas-disc-and-checked-amplitudes": {
+      "at": "2026-12-17T21:30:04Z",
+      "sha": "09dba4e"
+    },
     "wd-1917-386/speckle-paper-check": {
       "at": "2026-12-10T00:09:16Z",
       "sha": "01813a1"
@@ -8653,6 +8657,9 @@
     ],
     "vultur-tess-candidates/tic-438357439-ground-eclipses": [
       "findings/followups/vultur-tess-candidates/assets/tic-438357439-ground-eclipses/ground-eclipses.png"
+    ],
+    "vultur-tidal-dark-companion-candidates/tic-210071950-gas-disc-and-checked-amplitudes": [
+      "findings/followups/vultur-tidal-dark-companion-candidates/assets/tic-210071950-gas-disc-and-checked-amplitudes/figure.webp"
     ],
     "wise-warm-dust-sun-like-stars/archival-plates": [
       "findings/followups/wise-warm-dust-sun-like-stars/assets/archival-plates/plates_lightcurves.png"
@@ -10507,7 +10514,8 @@
     "2142": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion#followup-second-star-in-the-spectra",
     "2143": "/gaia-dr4-toi1408-d-3d-orbit",
     "2144": "/nscn-v3-0182-0191-0196",
-    "2145": "/roman-lmc-rr-lyrae-eight-filter-pl"
+    "2145": "/roman-lmc-rr-lyrae-eight-filter-pl",
+    "2146": "/vultur-tidal-dark-companion-candidates#followup-tic-210071950-gas-disc-and-checked-amplitudes"
   },
   "verifications": {
     "jws059": [

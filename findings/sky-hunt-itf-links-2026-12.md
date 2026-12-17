@@ -150,7 +150,7 @@ known_check:
     - "MPCORB (about 1.6M orbits) and JPL Horizons positions, checked when each link was sent (2026-11-19 to 2026-12-17)"
     - "MPC observation-status service, every observation of every link, 2026-12-17"
     - "Skydex findings (main branch, 2026-12-17): tracklet match; Cerati GCT/OrbitSift, Huang et al. and Barbaste lists: match on 2026-12-15"
-  result: "No known object at the links' positions when sent; all observations still unlinked at the MPC on 2026-12-17. 6 links match objects also found by others (see Measured)"
+  result: "No known object at the links' positions when sent; all observations still unlinked at the MPC on 2026-12-17. 12 links match objects also found by others (see Measured)"
 reported_to: "MPC identifications service, 2026-11-19 to 2026-12-17 (per-link dates in catalog.csv); receipt acknowledged, no decision yet"
 ---
 
@@ -185,6 +185,14 @@ Already on SkyDex before this entry, posted by others:
 - J013: Marce Coll, MC-TRJ03 (4 of the same 5 tracklets): on SkyDex since 2026-12-11 (mpc-itf-trojans-centaur-2026-12-11). That is before this entry (2026-12-16) and before our MPC report (2026-12-15)
 - D001: Gioele Cerati, GCT0247 (DECam data with the same first and last dates, 2013-2019): on SkyDex since 2026-12-10 (gct-archive-407-tnos; that entry dates its finds 2026-10-30). That is before this entry (2026-12-16) and before our MPC report (2026-12-15)
 
+Matched earlier by COIAS volunteers, in public lists on GitHub that we learned of on 2026-12-17:
+- Q020: dkbk, COIAS volunteer: same three tracklets, 5 nights (github.com/dkbk/misc_coias, public since 2026-06-30), before our MPC report (2026-12-04)
+- Q025: dkbk, COIAS volunteer: same three tracklets, 6 nights (github.com/dkbk/misc_coias, public since 2026-06-30), before our MPC report (2026-12-04)
+- V009: Mira-Ao, COIAS volunteer: the pair H307626 + H307639 (github.com/Mira-Ao/COIAS_TNO, listed since 2024-06-27), before our MPC report (2026-12-09)
+- V051: Mira-Ao, COIAS volunteer: the pair H307846 + H307848 (github.com/Mira-Ao/COIAS_TNO, listed since 2024-06-27), before our MPC report (2026-12-10)
+- Z012: Mira-Ao, COIAS volunteer: the pair H358750 + H361563 (github.com/Mira-Ao/COIAS_TNO, listed since 2024-09-23), before our MPC report (2026-12-13)
+- S252: dkbk, COIAS volunteer: same three tracklets, 8 nights (github.com/dkbk/misc_coias, public since 2026-06-30), before our MPC report (2026-12-17)
+
 ## Inferred
 Orbital classes come from the osculating semi-major axis. Sizes are not estimated.
 
@@ -201,7 +209,7 @@ Held for more checks:
 - T005: joint fit is poorer than the rest (two single-night seasons pull against it); needs another look
 - V000: single-night 2018 season not independently tested
 - V064: single-night 2014 season not independently tested
-- Y014: single-night 2017 season not independently tested
+- Y014: now supported: dkbk's 8 Subaru nights on H259318 + H454535 predict the 2017 tracklet to about 2 arcsec; to be added after a last check
 - S018: single-night 2019 season not independently tested
 - S029: shares two tracklets with a stronger link found later (9 of 9 image tests) but not the third; being sorted out
 - 28 links with no independent confirmation yet: T011, K009, K010, G002, G003, G004, G005, G006, G007, G008, G009, G010, G011, G012, G013, G014, G015, G016, G017, G018, G020, G021, G023, G024, G025, G026, G027, G029
@@ -217,3 +225,4 @@ itf_lines.txt and the orbits in catalog.csv can be refitted with any orbit fitte
 - 2026-12-16: added D002 (a 7.03 au Centaur); now 89 links.
 - 2026-12-16: credited Gioele Cerati for D001 (GCT0247), missed in the earlier versions; added posting dates for every link others posted first, and listed the links the MPC has designated.
 - 2026-12-17: added D003, D004, D005 (Jupiter Trojans), S230 (main belt), S252 and S254 (distant, stretched orbits); now 95 links.
+- 2026-12-17: credited COIAS volunteers dkbk (Q020, Q025, S252) and Mira-Ao (pairs inside V009, V051, Z012), whose public lists predate our reports.

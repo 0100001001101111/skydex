@@ -2124,6 +2124,10 @@
       "at": "2026-12-13T16:10:52Z",
       "sha": "b66819c"
     },
+    "gaia-dr4-toi1408-d-3d-orbit": {
+      "at": "2026-12-17T20:00:24Z",
+      "sha": "844b974"
+    },
     "gaia-dr4-transit-audit": {
       "at": "2026-12-11T04:01:11Z",
       "sha": "9e6e9af"
@@ -10492,7 +10496,8 @@
     "2137": "/fashi-zoa-pps-5spirals",
     "2138": "/cwise-j023818-212008",
     "2139": "/tic-375035131",
-    "2142": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion#followup-second-star-in-the-spectra"
+    "2142": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion#followup-second-star-in-the-spectra",
+    "2143": "/gaia-dr4-toi1408-d-3d-orbit"
   },
   "verifications": {
     "jws059": [

@@ -2548,6 +2548,10 @@
       "at": "2026-12-12T14:06:52Z",
       "sha": "4447426"
     },
+    "isolated-lg-dwarfs-satellite-search-null": {
+      "at": "2026-12-17T15:39:20Z",
+      "sha": "01499bc"
+    },
     "izanamisia-probable-isolated-black-hole-gaia-dr4": {
       "at": "2026-12-11T20:54:30Z",
       "sha": "f17feef"
@@ -4415,6 +4419,10 @@
     "rr-lyrae-companions-068-mode": {
       "at": "2026-12-15T17:45:10Z",
       "sha": "fe0f490"
+    },
+    "rsg-dwarf-irregulars-dimming-null": {
+      "at": "2026-12-17T15:39:23Z",
+      "sha": "394f89e"
     },
     "rsg-five-galaxy-episodic-dimmings": {
       "at": "2026-12-15T08:34:55Z",
@@ -10421,7 +10429,9 @@
     "2116": "/toi-5705-b",
     "2117": "/gaia-dr4-uncatalogued-wide-companions#followup-lead-star-simbad-name-clarification",
     "2118": "/gaia-dr4-uncatalogued-wide-companions#followup-tier-and-decoy-addendum",
-    "2119": "/vlass-j175727-3027-rising-radio-source"
+    "2119": "/vlass-j175727-3027-rising-radio-source",
+    "2120": "/rsg-dwarf-irregulars-dimming-null",
+    "2121": "/isolated-lg-dwarfs-satellite-search-null"
   },
   "verifications": {
     "jws059": [

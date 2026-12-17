@@ -4388,6 +4388,10 @@
       "at": "2026-12-13T08:33:59Z",
       "sha": "945147b"
     },
+    "tess-qlp-eclipsing-binaries-dec2026": {
+      "at": "2026-12-17T03:26:44Z",
+      "sha": "0783b3d"
+    },
     "tess-qlp-single-duo-transit-candidates-hendrik": {
       "at": "2026-12-12T20:22:03Z",
       "sha": "ef203fe"
@@ -9934,7 +9938,8 @@
     "2023": "/sadie-bd01-254",
     "2024": "/bd17-3346-c-gaia-dr4-comoving-companion",
     "2025": "/bd17-3346-c-gaia-dr4-comoving-companion",
-    "2026": "/bd17-3346-c-gaia-dr4-comoving-companion"
+    "2026": "/bd17-3346-c-gaia-dr4-comoving-companion",
+    "2029": "/tess-qlp-eclipsing-binaries-dec2026"
   },
   "verifications": {
     "jws059": [

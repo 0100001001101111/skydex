@@ -360,6 +360,10 @@
       "at": "2026-12-13T13:49:42Z",
       "sha": "acee049"
     },
+    "catwise-gaia-dr4-desi-dipole-dissection": {
+      "at": "2026-12-17T06:39:19Z",
+      "sha": "d30d5d0"
+    },
     "catwise-j014857-cold-dwarf-candidate": {
       "at": "2026-12-16T06:07:52Z",
       "sha": "df8fd3a"
@@ -9998,7 +10002,8 @@
     "2042": "/tic-264875309-gaia-scan",
     "2043": "/vlass-j213155-1048-radio-brightening",
     "2044": "/tess-prior-candidate-statistical-validations-2026",
-    "2045": "/tic-325018789-01"
+    "2045": "/tic-325018789-01",
+    "2046": "/catwise-gaia-dr4-desi-dipole-dissection"
   },
   "verifications": {
     "jws059": [

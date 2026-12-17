@@ -1212,6 +1212,10 @@
       "at": "2026-12-14T18:46:44Z",
       "sha": "873efe3"
     },
+    "gaia-dr3-allwise-w3-screen-318425": {
+      "at": "2026-12-17T13:13:32Z",
+      "sha": "2f3137b"
+    },
     "gaia-dr3-long-period-orbit-eclipses": {
       "at": "2026-12-11T19:13:35Z",
       "sha": "793e4f5"
@@ -10381,7 +10385,8 @@
     "2107": "/gaia-dr4-hypervelocity-m-subdwarfs",
     "2108": "/lotss-dr3-five-megaparsec-grgs",
     "2109": "/roman-1049-cosmos-sne",
-    "2110": "/asteroid-pass-615892-558284-2028"
+    "2110": "/asteroid-pass-615892-558284-2028",
+    "2111": "/gaia-dr3-allwise-w3-screen-318425"
   },
   "verifications": {
     "jws059": [

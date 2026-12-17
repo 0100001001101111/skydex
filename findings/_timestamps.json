@@ -2880,6 +2880,10 @@
       "at": "2026-12-16T11:35:40Z",
       "sha": "1926cb9"
     },
+    "majipoor-tic7907570-dr4-eclipsing-brown-dwarf": {
+      "at": "2026-12-17T18:06:34Z",
+      "sha": "23af75a"
+    },
     "majipoor-toi7602-outer-sub-saturn": {
       "at": "2026-12-16T21:14:20Z",
       "sha": "89d3d5f"
@@ -10453,7 +10457,8 @@
     "2124": "/tess-gaia-dr4-highlat-galactic-tno-survey",
     "2125": "/vultur-tidal-dark-companion-candidates",
     "2126": "/vultur-tidal-dark-companion-candidates",
-    "2127": "/sky-hunt-itf-links-2026-12"
+    "2127": "/sky-hunt-itf-links-2026-12",
+    "2128": "/majipoor-tic7907570-dr4-eclipsing-brown-dwarf"
   },
   "verifications": {
     "jws059": [

@@ -5092,6 +5092,10 @@
       "at": "2026-12-14T08:35:21Z",
       "sha": "b3efb4d"
     },
+    "vlass-j213155-1048-radio-brightening": {
+      "at": "2026-12-17T06:00:59Z",
+      "sha": "1c31ad4"
+    },
     "vlass-late-time-tde-and-supernova-rebrightenings": {
       "at": "2026-12-14T08:38:37Z",
       "sha": "ff78464"
@@ -9987,7 +9991,8 @@
     "2039": "/at-2023cmt-radio-brightening",
     "2040": "/gaia-bhoi-059-probable-black-hole#followup-v3-hidden-hierarchy-search-and-proved-floors",
     "2041": "/hd165353-nearest-neutron-star-candidate#followup-v19-light-limit-machine-checked-exclusions",
-    "2042": "/tic-264875309-gaia-scan"
+    "2042": "/tic-264875309-gaia-scan",
+    "2043": "/vlass-j213155-1048-radio-brightening"
   },
   "verifications": {
     "jws059": [

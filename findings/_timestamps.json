@@ -268,6 +268,10 @@
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
     },
+    "at-2023cmt-radio-brightening": {
+      "at": "2026-12-17T05:14:40Z",
+      "sha": "99dd3e9"
+    },
     "at-2023mhs-radio-brightening": {
       "at": "2026-12-16T04:38:14Z",
       "sha": "3141927"
@@ -9967,7 +9971,8 @@
     "2035": "/vultur-sb1-eclipsing-candidates",
     "2036": "/tic-339398136-01",
     "2037": "/white-dwarf-escape-dynamics",
-    "2038": "/vlass-j064749-1543-radio-brightening"
+    "2038": "/vlass-j064749-1543-radio-brightening",
+    "2039": "/at-2023cmt-radio-brightening"
   },
   "verifications": {
     "jws059": [

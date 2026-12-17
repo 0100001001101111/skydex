@@ -476,6 +476,10 @@
       "at": "2026-12-09T21:45:51Z",
       "sha": "fe54837"
     },
+    "decam-cfht-f6-ak5379": {
+      "at": "2026-12-17T03:43:22Z",
+      "sha": "702fa1c"
+    },
     "decam-deep-hdu11-14-mba-batch": {
       "at": "2026-12-14T15:45:38Z",
       "sha": "e154f5f"
@@ -9944,7 +9948,8 @@
     "2025": "/bd17-3346-c-gaia-dr4-comoving-companion",
     "2026": "/bd17-3346-c-gaia-dr4-comoving-companion",
     "2029": "/tess-qlp-eclipsing-binaries-dec2026",
-    "2031": "/tic-339398136-01"
+    "2031": "/tic-339398136-01",
+    "2032": "/decam-cfht-f6-ak5379"
   },
   "verifications": {
     "jws059": [

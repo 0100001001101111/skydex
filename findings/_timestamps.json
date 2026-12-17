@@ -6898,6 +6898,10 @@
       "at": "2026-12-12T03:32:19Z",
       "sha": "1e8cb89"
     },
+    "gaia-dr4-uncatalogued-wide-companions/lead-star-simbad-name-clarification": {
+      "at": "2026-12-17T14:54:26Z",
+      "sha": "6d1f5c6"
+    },
     "gaia-dr4-vcc-tess-ellipsoidal-confirmations/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
@@ -10406,7 +10410,8 @@
     "2112": "/planck-pr4-act-dr6-hi4pi-birefringence-dust-stratification",
     "2113": "/jwst-published-z14-candidates-audit",
     "2115": "/gaia-dr4-uncatalogued-wide-companions",
-    "2116": "/toi-5705-b"
+    "2116": "/toi-5705-b",
+    "2117": "/gaia-dr4-uncatalogued-wide-companions#followup-lead-star-simbad-name-clarification"
   },
   "verifications": {
     "jws059": [

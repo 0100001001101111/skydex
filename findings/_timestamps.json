@@ -2536,6 +2536,10 @@
       "at": "2026-12-16T03:25:49Z",
       "sha": "cf30dd8"
     },
+    "jmrd258": {
+      "at": "2026-12-17T11:43:50Z",
+      "sha": "205951d"
+    },
     "joint-pta-gaia-roman-sgwb-spectrum": {
       "at": "2026-12-12T20:51:30Z",
       "sha": "cc3a04e"
@@ -10166,7 +10170,8 @@
     "2084": "/toi-863-b",
     "2085": "/gaia-dr4-sdss-dr19-dissolved-cluster-audit",
     "2086": "/2025-nm236",
-    "2087": "/gct-archive-407-tnos"
+    "2087": "/gct-archive-407-tnos",
+    "2088": "/jmrd258"
   },
   "verifications": {
     "jws059": [

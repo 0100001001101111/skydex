@@ -580,6 +580,10 @@
       "at": "2026-12-13T13:52:45Z",
       "sha": "3a58912"
     },
+    "desi-dr1-seven-lowz-little-red-dots": {
+      "at": "2026-12-17T11:15:53Z",
+      "sha": "7218b06"
+    },
     "desi-j1054-damped-lyman-alpha-quasar": {
       "at": "2026-12-13T14:24:13Z",
       "sha": "8606eab"
@@ -1028,6 +1032,10 @@
       "at": "2026-12-16T06:12:05Z",
       "sha": "13074b5"
     },
+    "euclid-q1-desi-j1758-edge-on-einstein-spiral": {
+      "at": "2026-12-17T11:15:48Z",
+      "sha": "091e90c"
+    },
     "euclid-roman-edfn-white-dwarf-candidates": {
       "at": "2026-12-10T22:47:49Z",
       "sha": "2560452"
@@ -1316,6 +1324,10 @@
       "at": "2026-12-13T03:34:40Z",
       "sha": "f87ac2d"
     },
+    "gaia-dr4-31-untouched-streams-subhalo-audit": {
+      "at": "2026-12-17T11:16:09Z",
+      "sha": "6a00c04"
+    },
     "gaia-dr4-3112602038233556736": {
       "at": "2026-12-12T02:53:26Z",
       "sha": "207d7a4"
@@ -1471,6 +1483,10 @@
     "gaia-dr4-5292011728629544320": {
       "at": "2026-12-11T16:27:55Z",
       "sha": "c1b7cfc"
+    },
+    "gaia-dr4-53-ari-hd-61770-orion-runaway-pair": {
+      "at": "2026-12-17T11:16:16Z",
+      "sha": "e31a6ca"
     },
     "gaia-dr4-5362426995896831104": {
       "at": "2026-12-11T22:02:56Z",
@@ -1812,6 +1828,10 @@
       "at": "2026-12-17T09:51:36Z",
       "sha": "eebd529"
     },
+    "gaia-dr4-grav-lens-nine-new-quasar-time-delays": {
+      "at": "2026-12-17T11:15:58Z",
+      "sha": "ff78d28"
+    },
     "gaia-dr4-hd34239-b": {
       "at": "2026-12-12T00:12:10Z",
       "sha": "f31a40e"
@@ -1947,6 +1967,10 @@
     "gaia-dr4-rv-constrained-ephemeris-fixes": {
       "at": "2026-12-15T11:43:58Z",
       "sha": "45a86e3"
+    },
+    "gaia-dr4-rv-constrained-mass-function-audit-six-orbits": {
+      "at": "2026-12-17T11:16:31Z",
+      "sha": "ca4a3b0"
     },
     "gaia-dr4-rvs-black-hole-orbits-refuted-by-astrometry": {
       "at": "2026-12-11T20:36:54Z",
@@ -10098,7 +10122,13 @@
     "2068": "/gaia-dr3-1376763865657488512#followup-wise-offset-template-test",
     "2069": "/gaia-dr4-bh-impostor-triples",
     "2070": "/gaia-dr4-gaia6-stream-gap-m3",
-    "2071": "/rl00k6w-decam-3opp-tno"
+    "2071": "/rl00k6w-decam-3opp-tno",
+    "2072": "/desi-dr1-seven-lowz-little-red-dots",
+    "2073": "/euclid-q1-desi-j1758-edge-on-einstein-spiral",
+    "2074": "/gaia-dr4-31-untouched-streams-subhalo-audit",
+    "2075": "/gaia-dr4-53-ari-hd-61770-orion-runaway-pair",
+    "2076": "/gaia-dr4-grav-lens-nine-new-quasar-time-delays",
+    "2077": "/gaia-dr4-rv-constrained-mass-function-audit-six-orbits"
   },
   "verifications": {
     "jws059": [

@@ -1,13 +1,13 @@
 ---
 id: gaia-dr4-bh-impostor-triples
-name: 339 Gaia DR4 Compact Triple BH Impostors
+name: 339 Gaia DR4 Candidate Compact Hierarchical Triples
 batch_count: 339
-short_description: 339 Gaia DR4 compact hierarchical triple black-hole impostors and edge-on enrichment in TESS + Gaia DR4
-subtitle: 339 systems (69 with M₂ ≥ 3 M☉) · 42 TESS dual-EBs · 18+ ETV/LTTE confirmations · Zenodo 10.5281/zenodo.25047082
-claim: I report an all-sky Gaia DR4 + NASA TESS catalog of 339 compact hierarchical triple systems acting as black-hole impostors (69 with dark/unresolved companion mass M₂ ≥ 3 M☉, 42 TESS-confirmed dual eclipsing binaries, and 18+ ETV/LTTE confirmations including a bound 0.9023 d eclipsing subsystem in the Zhao et al. target TIC 72449166 where LTTE timing reduces χ² from 213.3 to 0.30).
+short_description: 339 Gaia DR4 candidate compact hierarchical triples, TESS eclipsing confirmations, and TIC 72449166 LTTE refutation
+subtitle: 339 candidate triples (68 unrounded / 69 CSV with M₂ ≥ 3 M☉) · 42 TESS dual-EBs · 18 ETV/LTTE · Zenodo 10.5281/zenodo.25047082
+claim: I report an all-sky Gaia DR4 + NASA TESS catalog of 339 candidate compact hierarchical triple systems representing potential contaminants of compact-object orbit searches (not 339 confirmed black-hole impostors). Of the 339 systems, 68 have unrounded Gaia DR4 companion mass M₂ ≥ 3 M☉ (69 at 3-decimal CSV rounding due to boundary source Gaia DR4 4062962164925813120 at m2_msun = 3.000, m2_lower_msun = 2.556), 44 retain M₂,lower ≥ 3 M☉, 63/68 (64/69) are classified as non-dark in catalog.csv, 53/68 (54/69) carry Gaia's primary-mass warning flag M, and 0/339 appear in Gaia DR4's dedicated bh_two_body_orbit table. TESS confirms 47 systems (42 CONFIRMED_DUAL_EB, 3 ellipsoidal, 2 single/alias EBs) alongside 18 cataloged ETV/LTTE detections (16/18 improving under independent light-travel-time modeling), including the Zhao et al. (arXiv:2612.09075) compact-object candidate TIC 72449166 where a bound 0.9023 d eclipsing subsystem reduces the catalog LTTE timing χ² from 507.61 to 0.02.
 claim_type: new discovery
 status: candidate
-kind: compact-hierarchical-triples-bh-impostors
+kind: compact-hierarchical-triple-candidates
 moving: false
 discoverer: Anton Wilhelm Doos (@dlab-anton)
 discovered_date: '2026-12-10'
@@ -29,17 +29,17 @@ identifiers:
 - HD 8560
 summary_rows:
 - label: catalog size
-  value: 339 Gaia DR4 compact triples
-  dim: 69 with M₂ ≥ 3 M☉ · 145 with M₂ < 3 M☉ · 125 without M₂
+  value: 339 candidate compact triples
+  dim: 68 unrounded (69 CSV) M₂ ≥ 3 M☉ · 44 with M₂,lower ≥ 3 M☉ · 0/339 in bh_two_body_orbit
 - label: edge-on excess
-  value: 39 / 47 selected systems edge-on
-  dim: Fisher p = 0.007 above vs. below 3 M☉ (smooth trend also fits)
+  value: 39/47 Gaia ASB1 · 32/47 TESS
+  dim: Gaia ASB1 Fisher p = 0.0070 (smooth trend fits better); TESS 32/47 (30/42 dual-EB, p ≈ 0.65–1.00)
 - label: TESS & ETV proof
-  value: 42 CONFIRMED_DUAL_EB · 18+ ETV/LTTE
-  dim: 'Includes Zhao et al. TIC 72449166 (LTTE χ²: 213.3 → 0.30)'
+  value: 42 CONFIRMED_DUAL_EB · 18 ETV/LTTE
+  dim: '16/18 independent LTTE improvements; TIC 72449166 catalog χ²: 507.61 → 0.02'
 - label: preprint & archive
   value: 10.5281/zenodo.25047082
-  dim: Published 2026-12-10 (+ 2026-12-11 erratum note included)
+  dim: Published 2026-12-10 (+ 2026-12-11 erratum & 2026-12-17 corrections)
 viewer_data:
   plot:
     mode: scatter
@@ -187,7 +187,7 @@ viewer_data:
         - 83.98
       - - 823.13
         - 105.27
-      label: M₂ ≥ 3 M☉ BH-impostor regime (69 systems)
+      label: M₂ ≥ 3 M☉ high-mass regime (69 CSV / 68 unrounded)
     - points:
       - - 205.12
         - 93.24
@@ -511,13 +511,16 @@ reported_to: Zenodo 10.5281/zenodo.25047082 (2026-12-10; post-release erratum 20
 ---
 
 ## Evidence
-By cross-matching ESA Gaia DR4 astrometric/spectroscopic outer orbits against Gaia DR4 eclipsing variability and NASA TESS photometry, I assembled a **339-system all-sky catalog of compact hierarchical triple stars** whose unresolved inner binaries mimic massive dark companions (`69` systems with `M₂ ≥ 3 M☉`, `145` with `M₂ < 3 M☉`).
-- **TESS & ETV confirmation:** `42` systems are independently confirmed as dual-eclipse binaries (`CONFIRMED_DUAL_EB`) in TESS (`+3` ellipsoidal, `+2` single/alias EBs), and `18+` exhibit confirmed eclipse timing variations (ETV/LTTE) locked to the Gaia DR4 outer orbit `P_out`.
-- **Zhao et al. target (`TIC 72449166` / `Gaia DR4 469618600393556096`, `M₂ = 3.70 M☉`, `P_out = 594.0 d`, `i_out = 103.3°`):** TESS photometry confirms a bound `P_in = 0.902318 d` eclipsing subsystem whose LTTE timing reduces `χ²` from `213.3` to `0.30`.
-- **Edge-on excess:** In the TESS-selected subsample, `39 / 47` systems lie near edge-on outer inclination (Fisher `p = 0.007` above vs. below `3 M☉`), plotted directly in the viewer (`i_out` vs. `P_out`).
+By cross-matching ESA Gaia DR4 astrometric/spectroscopic outer orbits against Gaia DR4 eclipsing variability and NASA TESS photometry, I assembled a **339-system all-sky catalog of candidate compact hierarchical triple stars** that represent potential contaminants of compact-object orbit searches (not `339` confirmed black-hole impostors).
+- **High-mass companion accounting & Gaia quality flags:** `68` systems have unrounded Gaia DR4 companion mass `M₂ ≥ 3 M☉` (`69` at 3-decimal CSV rounding in `catalog.csv` because boundary source `Gaia DR4 4062962164925813120` has `m2_msun = 3.000`, `m2_lower_msun = 2.556`), `145` have `M₂ < 3 M☉`, and `125` lack a Gaia `M₂` estimate. Within the high-mass subset, **`44`** retain `M₂,lower ≥ 3 M☉`, **`63 / 68`** (`64 / 69` with CSV rounding) are classified as non-dark (`is_dark_companion = False`) in `catalog.csv`, and **`53 / 68`** (`54 / 69` with CSV rounding) carry Gaia's primary-mass warning flag (`M` in `nss_masses_flag`). **`0 / 339`** appear in Gaia DR4's dedicated `bh_two_body_orbit` black-hole candidate table.
+- **TESS & ETV/LTTE confirmation:** TESS confirms `47` systems in `catalog.csv` (`42` `CONFIRMED_DUAL_EB`, `+3` ellipsoidal, `+2` single/alias EBs), alongside `18` cataloged `P_out`-locked `ETV/LTTE` detections (`16 / 18` show timing improvement under independent light-travel-time modeling; `7` additional systems show non-linear in-phase ETVs).
+- **Flagship compact-object candidate (`TIC 72449166` / `Gaia DR4 469618600393556096` / `ZTF J035822.03+570300.1`):** In this Zhao et al. (`arXiv:2612.09075`) target (`M₂ = 3.70 M☉`, `P_out = 594.0 d`, `i_out = 103.3°`), TESS photometry confirms a bound `P_in = 0.9023 d` (`0.902318 d`) eclipsing subsystem. The reproducible light-travel-time fit recorded in `catalog.csv` reduces `χ²` from **`507.61` to `0.02`**, with a predicted signed delay of **`-554 s`** (`553.8 s` amplitude) matching the measured TESS delay of **`-557 ± 40 s`** and Gaia `G_RP` delay of **`-566 ± 203 s`** (noting that the three TESS sectors yield one independent timing baseline strengthened by Gaia epoch photometry).
+- **Edge-on inclination statistics (two distinct 47-object samples):**
+  - *Gaia-selected high-mass `AstroSpectroSB1` subsample:* **`39 / 47` (`83.0%`)** lie near edge-on (Fisher `p = 0.0070` above vs. below `3 M☉`; a continuous mass-dependent trend fits better than a sharp physical break at `3 M☉`).
+  - *TESS-confirmed subsample (`47` systems in `catalog.csv`):* **`32 / 47` (`68.1%`)** lie near edge-on (`|cos i_out| ≤ 0.35`, and **`30 / 42` (`71.4%`)** among the `42` `CONFIRMED_DUAL_EB` systems), where the TESS above-vs.-below `3 M☉` Fisher comparison is non-significant (`p ≈ 0.65–1.00`, limited by the small `5`-system lower-mass TESS sample).
 
 ## Measured
-The complete 69-column machine-readable catalog for all 339 systems is attached verbatim at `findings/code/gaia-dr4-bh-impostor-triples/catalog.csv` (matching [Zenodo 10.5281/zenodo.25047082](https://doi.org/10.5281/zenodo.25047082)). Representative high-mass highlights:
+The complete 69-column machine-readable catalog for all 339 systems is attached verbatim at `findings/code/gaia-dr4-bh-impostor-triples/catalog.csv` (matching [Zenodo 10.5281/zenodo.25047082](https://doi.org/10.5281/zenodo.25047082)). Values of `m2_msun` in `catalog.csv` are rounded to three decimal places (placing boundary source `Gaia DR4 4062962164925813120` at `3.000 M☉`, `m2_lower_msun = 2.556 M☉`), and `TIC 72449166` carries `etv_ltte_pred_sec = 553.8` with `chi2=0.02 vs 507.61`. Representative high-mass highlights:
 
 | System | Gaia DR4 ID | TIC | M₂ (M☉) | P_out (d) | i_out (deg) | P_in (d) |
 |---|---|---|---:|---:|---:|---:|
@@ -529,20 +532,21 @@ The complete 69-column machine-readable catalog for all 339 systems is attached 
 | ZTF J035822.03+570300.1 | 469618600393556096 | 72449166 | 3.70 | 593.99 | 103.27 | 0.9023 |
 
 ## Inferred
-Companion masses (`M₂`), astrometric mass-ratio functions (`A_raw`, `A_zp`, `A_tpb`), and inclination trends depend on Gaia DR4 parallax zero-point calibration and primary mass priors (`m1_msun`).
+Companion masses (`M₂`), astrometric mass-ratio functions (`A_raw`, `A_zp`, `A_tpb`), companion darkness classifications (`is_dark_companion`), and inclination trends depend on Gaia DR4 parallax zero-point calibration, flux-ratio assumptions, and primary mass priors (`m1_msun`, with `53 / 68` unrounded [`54 / 69` CSV] high-mass systems carrying Gaia's `M` primary-mass warning flag). Because `0 / 339` catalog systems enter Gaia DR4's `bh_two_body_orbit` black-hole candidate table and `63 / 68` (`64 / 69`) of the `M₂ ≥ 3 M☉` systems are classified as non-dark in `catalog.csv`, the full sample should be treated as candidate compact hierarchical triples that can contaminate compact-object orbit searches rather than `339` established black-hole impostors.
 
 ## Confidence
-**Catalog & post-release erratum (`AUTOLAB-2026-12-11-BHIMPOSTORS`):** Independent live-Gaia and raw-TESS reanalysis confirmed the 339-system Gaia DR4 catalog, the selected-sample edge-on excess (`39/47`; Fisher `p = 0.007` above vs. below `3 M☉`), and the bound `0.9023 d` eclipsing subsystem in `TIC 72449166` (LTTE `χ²: 213.3 → 0.30`). **Important caveats from my 2026-12-11 erratum note:** (1) a smooth mass-dependent edge-on enrichment trend fits the data at least as well as a sharp physical break at `3 M☉`; (2) the luminous-vs-dark showcase BIC depends on the adopted Gaia parallax zero-point calibration; and (3) the no-tide maximum eccentricity (`0.397`) is sensitive to integration timestep. Systems without TESS/ETV confirmation (`291` `UNTESTED` in `catalog.csv`) remain candidate triples pending spectroscopic or multi-sector photometric follow-up.
+**Catalog verification & caveats from my 2026-12-11 post-release erratum note on Zenodo:** Independent live-Gaia and raw-TESS checks confirmed the 339-system Gaia DR4 candidate catalog, the `39 / 47` (`83.0%`) edge-on fraction in the Gaia-selected high-mass `AstroSpectroSB1` subsample (Fisher `p = 0.0070` above vs. below `3 M☉`), the distinct `32 / 47` (`68.1%`; `30 / 42` or `71.4%` for `CONFIRMED_DUAL_EB`) edge-on fraction in the TESS-confirmed subsample (where the above-vs.-below `3 M☉` Fisher comparison is non-significant, `p ≈ 0.65–1.00`, limited by the small lower-mass TESS sample), `16 / 18` independent timing improvements among the `18` cataloged `ETV/LTTE` detections, and the bound `0.9023 d` eclipsing subsystem in `TIC 72449166` (reproducible catalog LTTE `χ²: 507.61 → 0.02`, predicted `-554 s` vs. measured TESS `-557 ± 40 s` and Gaia `G_RP` `-566 ± 203 s`, from one independent three-sector TESS timing baseline reinforced by Gaia epoch photometry). **Important caveats from my 2026-12-11 post-release erratum note on Zenodo:** (1) a continuous mass-dependent edge-on enrichment trend fits the Gaia `AstroSpectroSB1` data better than a sharp physical break at `3 M☉`; (2) the luminous-vs.-dark showcase BIC depends on the adopted Gaia parallax zero-point calibration; and (3) the no-tide maximum eccentricity (`0.397`) is sensitive to integration timestep. Across the `M₂ ≥ 3 M☉` subset (`68` unrounded, `69` CSV-rounded), only `44` retain `M₂,lower ≥ 3 M☉`, `63 / 68` (`64 / 69`) are classified as non-dark (`is_dark_companion = False`), `53 / 68` (`54 / 69`) carry Gaia's `M` primary-mass warning flag, and `0 / 339` appear in Gaia DR4's `bh_two_body_orbit` table. Systems without TESS/ETV confirmation (`291` `UNTESTED` plus `1` `NO_TESS_LC` in `catalog.csv`) remain candidate triples pending spectroscopic or multi-sector photometric follow-up.
 
 ## Left out
 The `20.4 MB` full reproducibility archive (`gaia_dr4_compact_triple_bh_impostors_repro_v1.0.0.zip`) exceeds GitHub/Skydex file limits and is hosted permanently at [Zenodo 10.5281/zenodo.25047082](https://doi.org/10.5281/zenodo.25047082).
 
 ## Open questions
-Multi-epoch high-resolution spectroscopy (SB2/SB3) and TESS/ground ETV follow-up on the remaining `291` untested systems to measure true dynamical component masses and mutual inclination distributions across mass regimes.
+Multi-epoch high-resolution spectroscopy (SB2/SB3) and TESS/ground ETV follow-up on the remaining `291` untested systems (`+1` without TESS light curves) to measure true dynamical component masses and mutual inclination distributions across mass regimes.
 
 ## Reproduce
 Run `python3 findings/code/gaia-dr4-bh-impostor-triples/verify.py` or download the full archival bundle from [Zenodo 10.5281/zenodo.25047082](https://doi.org/10.5281/zenodo.25047082).
 
 ## Corrections
-- 2026-12-13: Initial Skydex submission incorporating the 2026-12-11 Zenodo post-release erratum (`AUTOLAB-2026-12-11-BHIMPOSTORS`) verbatim in `## Confidence`.
+- 2026-12-13: Initial Skydex submission incorporating my 2026-12-11 post-release erratum note on Zenodo in `## Confidence`.
 - 2026-12-13: Fixed `viewer_data.plot.series[*].label` key (was `name`) so compact homepage & mobile plot legends render cleanly.
+- 2026-12-17: Applied scientific audit corrections across title, claim, summary rows, and prose while keeping `catalog.csv` byte-identical to Zenodo `10.5281/zenodo.25047082`: reframed the catalog from 339 blanket black-hole impostors to 339 candidate compact hierarchical triples representing potential compact-object search contaminants; separated the `39 / 47` (`83.0%`, Fisher `p = 0.0070`) Gaia-selected high-mass `AstroSpectroSB1` edge-on subsample from the distinct `32 / 47` (`68.1%`, `30 / 42` or `71.4%` dual-EB, non-significant Fisher `p ≈ 0.65–1.00`) TESS-confirmed subsample; clarified `68` unrounded vs. `69` 3-decimal CSV-rounded `M₂ ≥ 3 M☉` systems (boundary source `Gaia DR4 4062962164925813120` at `3.000 M☉`, `m2_lower_msun = 2.556 M☉`), `44` with `M₂,lower ≥ 3 M☉`, `63 / 68` (`64 / 69`) non-dark (`is_dark_companion = False`), `53 / 68` (`54 / 69`) Gaia `M`-flagged, and `0 / 339` in Gaia DR4 `bh_two_body_orbit`; noted that a continuous mass-dependent inclination trend fits better than a sharp `3 M☉` transition; reconciled `TIC 72449166` LTTE `χ²` by replacing the previously cited `213.3 → 0.30` with the directly reproducible `507.61 → 0.02` value recorded in `catalog.csv` (`-554 s` predicted vs. `-557 ± 40 s` TESS and `-566 ± 203 s` Gaia `G_RP`, one independent three-sector TESS timing baseline reinforced by Gaia epoch photometry); noted `16 / 18` independent timing improvements among the `18` cataloged `ETV/LTTE` detections; and removed an internal erratum code in favor of plain Zenodo erratum attribution.

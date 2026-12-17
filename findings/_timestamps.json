@@ -4188,6 +4188,10 @@
       "at": "2026-12-14T09:05:25Z",
       "sha": "9f133fe"
     },
+    "rubin-galplane-tno-j1907-2327": {
+      "at": "2026-12-17T06:56:50Z",
+      "sha": "441eb3b"
+    },
     "rubin-ztf-bulge-recurrent-dwarf-novae": {
       "at": "2026-12-14T16:38:18Z",
       "sha": "0d8eb5e"
@@ -10009,7 +10013,8 @@
     "2045": "/tic-325018789-01",
     "2046": "/catwise-gaia-dr4-desi-dipole-dissection",
     "2047": "/tess-prior-candidate-statistical-validations-2026",
-    "2048": "/gaia-dr4-black-holes-disfavour-pulsar-velocity-natal-kicks"
+    "2048": "/gaia-dr4-black-holes-disfavour-pulsar-velocity-natal-kicks",
+    "2049": "/rubin-galplane-tno-j1907-2327"
   },
   "verifications": {
     "jws059": [

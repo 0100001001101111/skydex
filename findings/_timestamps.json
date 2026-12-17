@@ -10165,7 +10165,8 @@
     "2083": "/cold-ism-ifu-multiwavelength-galaxy-couplings",
     "2084": "/toi-863-b",
     "2085": "/gaia-dr4-sdss-dr19-dissolved-cluster-audit",
-    "2086": "/2025-nm236"
+    "2086": "/2025-nm236",
+    "2087": "/gct-archive-407-tnos"
   },
   "verifications": {
     "jws059": [

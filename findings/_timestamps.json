@@ -4184,6 +4184,10 @@
       "at": "2026-12-13T07:55:56Z",
       "sha": "ea791e0"
     },
+    "sadie-bd01-254": {
+      "at": "2026-12-17T02:28:05Z",
+      "sha": "69f77cf"
+    },
     "sdss-galaxy-waste-heat-kardashev-iii-null": {
       "at": "2026-12-16T21:07:35Z",
       "sha": "13a6b4f"
@@ -9926,7 +9930,8 @@
     "2019": "/post-csc-chandra-serendipitous-dwarf-imbh-candidates",
     "2020": "/six-band-galaxy-residual-information-matrix",
     "2021": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion",
-    "2022": "/bd17-3346-c-gaia-dr4-comoving-companion"
+    "2022": "/bd17-3346-c-gaia-dr4-comoving-companion",
+    "2023": "/sadie-bd01-254"
   },
   "verifications": {
     "jws059": [

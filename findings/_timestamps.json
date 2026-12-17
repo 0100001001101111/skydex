@@ -5188,6 +5188,10 @@
       "at": "2026-12-11T20:44:15Z",
       "sha": "05c7129"
     },
+    "white-dwarf-escape-dynamics": {
+      "at": "2026-12-17T05:01:36Z",
+      "sha": "3bc8bbb"
+    },
     "white-dwarf-pairs-gw-decay-factor-21-correction": {
       "at": "2026-12-11T20:45:25Z",
       "sha": "509a6ec"
@@ -9957,7 +9961,8 @@
     "2033": "/decam-cfht-f6-ak5379",
     "2034": "/sn-2024rjq-late-radio-detection",
     "2035": "/vultur-sb1-eclipsing-candidates",
-    "2036": "/tic-339398136-01"
+    "2036": "/tic-339398136-01",
+    "2037": "/white-dwarf-escape-dynamics"
   },
   "verifications": {
     "jws059": [

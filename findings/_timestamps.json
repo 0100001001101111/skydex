@@ -10087,7 +10087,8 @@
     "2065": "/gliese-12-02",
     "2066": "/xte-j1858-034-wrong-gaia-counterpart#followup-v4-error-circle-roche-conditions-donor-tables",
     "2067": "/1h-1249-637-gaia-dr4-astrometric-orbit#followup-v4-period-error-likelihood-ratio-fov-offset",
-    "2068": "/gaia-dr3-1376763865657488512#followup-wise-offset-template-test"
+    "2068": "/gaia-dr3-1376763865657488512#followup-wise-offset-template-test",
+    "2069": "/gaia-dr4-bh-impostor-triples"
   },
   "verifications": {
     "jws059": [

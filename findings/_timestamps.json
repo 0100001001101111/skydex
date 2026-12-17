@@ -1808,6 +1808,10 @@
       "at": "2026-12-15T11:43:12Z",
       "sha": "a302171"
     },
+    "gaia-dr4-gaia6-stream-gap-m3": {
+      "at": "2026-12-17T09:51:36Z",
+      "sha": "eebd529"
+    },
     "gaia-dr4-hd34239-b": {
       "at": "2026-12-12T00:12:10Z",
       "sha": "f31a40e"
@@ -10088,7 +10092,8 @@
     "2066": "/xte-j1858-034-wrong-gaia-counterpart#followup-v4-error-circle-roche-conditions-donor-tables",
     "2067": "/1h-1249-637-gaia-dr4-astrometric-orbit#followup-v4-period-error-likelihood-ratio-fov-offset",
     "2068": "/gaia-dr3-1376763865657488512#followup-wise-offset-template-test",
-    "2069": "/gaia-dr4-bh-impostor-triples"
+    "2069": "/gaia-dr4-bh-impostor-triples",
+    "2070": "/gaia-dr4-gaia6-stream-gap-m3"
   },
   "verifications": {
     "jws059": [

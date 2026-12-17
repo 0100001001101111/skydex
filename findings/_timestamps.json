@@ -1936,6 +1936,10 @@
       "at": "2026-12-13T16:08:50Z",
       "sha": "892d913"
     },
+    "gaia-dr4-j2309-3405-quasar-pair": {
+      "at": "2026-12-17T18:52:25Z",
+      "sha": "21cdfca"
+    },
     "gaia-dr4-kirkwood-yarkovsky-spin-shadows": {
       "at": "2026-12-13T10:17:19Z",
       "sha": "4176bd2"
@@ -10464,7 +10468,8 @@
     "2127": "/sky-hunt-itf-links-2026-12",
     "2128": "/majipoor-tic7907570-dr4-eclipsing-brown-dwarf",
     "2130": "/sky-hunt-itf-links-2026-12",
-    "2131": "/tyc0001-ps1-dr2-inner-mba"
+    "2131": "/tyc0001-ps1-dr2-inner-mba",
+    "2132": "/gaia-dr4-j2309-3405-quasar-pair"
   },
   "verifications": {
     "jws059": [

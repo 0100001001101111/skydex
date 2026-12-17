@@ -4152,6 +4152,10 @@
       "at": "2026-12-12T22:41:27Z",
       "sha": "a4ba7a6"
     },
+    "roman-lmc-rr-lyrae-eight-filter-pl": {
+      "at": "2026-12-17T20:38:12Z",
+      "sha": "934cb32"
+    },
     "roman-lmc-short-brightening-event-search": {
       "at": "2026-12-12T15:17:38Z",
       "sha": "fa8594b"
@@ -7526,6 +7530,10 @@
       "at": "2026-12-12T06:10:26Z",
       "sha": "639c54b"
     },
+    "roman-lmc-leavitt/rr-lyrae-f213-independent-confirmation": {
+      "at": "2026-12-17T20:38:12Z",
+      "sha": "934cb32"
+    },
     "roman-lmc-short-period-variable-candidates/rlmcv-17-049829-pulse-comparison": {
       "at": "2026-12-13T22:50:33Z",
       "sha": "87d6ec6"
@@ -10498,7 +10506,8 @@
     "2139": "/tic-375035131",
     "2142": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion#followup-second-star-in-the-spectra",
     "2143": "/gaia-dr4-toi1408-d-3d-orbit",
-    "2144": "/nscn-v3-0182-0191-0196"
+    "2144": "/nscn-v3-0182-0191-0196",
+    "2145": "/roman-lmc-rr-lyrae-eight-filter-pl"
   },
   "verifications": {
     "jws059": [

@@ -4272,6 +4272,10 @@
       "at": "2026-12-16T04:20:45Z",
       "sha": "b63143c"
     },
+    "sn-2024rjq-late-radio-detection": {
+      "at": "2026-12-17T03:59:43Z",
+      "sha": "4a20880"
+    },
     "sn-ia-time-dilation-z-gt-1p2": {
       "at": "2026-12-12T00:04:48Z",
       "sha": "734f053"
@@ -9950,7 +9954,8 @@
     "2029": "/tess-qlp-eclipsing-binaries-dec2026",
     "2031": "/tic-339398136-01",
     "2032": "/decam-cfht-f6-ak5379",
-    "2033": "/decam-cfht-f6-ak5379"
+    "2033": "/decam-cfht-f6-ak5379",
+    "2034": "/sn-2024rjq-late-radio-detection"
   },
   "verifications": {
     "jws059": [

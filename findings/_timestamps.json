@@ -2516,6 +2516,10 @@
       "at": "2026-12-14T17:06:08Z",
       "sha": "0e697aa"
     },
+    "hsc-legacy-mlcg0978-southeast-optical-arc": {
+      "at": "2026-12-17T21:33:20Z",
+      "sha": "974f16c"
+    },
     "hsc-ls-extreme-udg-j022120-xmm-lss": {
       "at": "2026-12-17T11:18:54Z",
       "sha": "38f31b9"
@@ -10515,7 +10519,8 @@
     "2143": "/gaia-dr4-toi1408-d-3d-orbit",
     "2144": "/nscn-v3-0182-0191-0196",
     "2145": "/roman-lmc-rr-lyrae-eight-filter-pl",
-    "2146": "/vultur-tidal-dark-companion-candidates#followup-tic-210071950-gas-disc-and-checked-amplitudes"
+    "2146": "/vultur-tidal-dark-companion-candidates#followup-tic-210071950-gas-disc-and-checked-amplitudes",
+    "2147": "/hsc-legacy-mlcg0978-southeast-optical-arc"
   },
   "verifications": {
     "jws059": [

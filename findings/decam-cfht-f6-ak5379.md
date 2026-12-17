@@ -57,8 +57,8 @@ summary_rows:
     value: "CFHT, 2005"
     dim: "tracklet AK5379, reported to the MPC by the survey that took the images; unlinked in the file of 2026-12-16"
   - label: MPC
-    value: "not yet reported"
-    dim: "the DECam positions and the link are prepared, not sent"
+    value: "positions submitted 2026-12-17"
+    dim: "the 53 attached DECam positions (UTC date); not processed yet; the link to AK5379 not proposed yet"
 viewer_data:
   export_pill: "Candidate · DECam stacks 2019, 2021 + CFHT 2005, 2016"
 reproduce:
@@ -95,7 +95,7 @@ known_check:
     - "Skydex, local copy of the repository of 2026-12-16 19:31 UTC (commit c431f3a7, 1,261 findings files): nothing near the body at the dates given"
     - "494 bodies from DECam archive images (Huang et al., positions as released, copy of 2026-12-16): C538 passes 42″ away on 2019-08-28 but stood 183″ away in July: another body"
   result: "Not found in these lists. The team that took the images of 2019 and 2021 may hold the body unpublished. No online service was asked, so as not to give the place away."
-reported_to: "not yet"
+reported_to: "Minor Planet Center: the 53 attached DECam positions of 2019 and 2021 were submitted by the poster on 2026-12-17 UTC (submission 2026-12-17T03:56:11.202_0000CQBb), a few minutes after this entry was first posted. Not processed or designated. The link to AK5379 is named there and has not been proposed formally."
 ---
 
 ## Evidence
@@ -160,4 +160,4 @@ R. Wainscoat; CFHT's queue observing team took both. The providers' texts are in
 
 ## Corrections
 
-- None yet.
+- 2026-12-17: the positions were submitted to the Minor Planet Center after the first posting; the MPC row and `reported_to` say so.

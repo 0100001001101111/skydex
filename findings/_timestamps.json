@@ -168,6 +168,10 @@
       "at": "2026-12-12T06:03:07Z",
       "sha": "e0f7442"
     },
+    "2qz-j1302-0149": {
+      "at": "2026-12-17T23:31:56Z",
+      "sha": "8e290b3"
+    },
     "4257263f": {
       "at": "2026-12-09T15:54:27Z",
       "sha": "2d00c43"
@@ -5528,6 +5532,10 @@
       "at": "2026-12-16T04:45:27Z",
       "sha": "9209f4f"
     },
+    "wdj0357-3322": {
+      "at": "2026-12-17T23:32:34Z",
+      "sha": "9e92879"
+    },
     "wdj044018-dusty-wd": {
       "at": "2026-12-14T00:28:34Z",
       "sha": "b3f2044"
@@ -5536,9 +5544,29 @@
       "at": "2026-12-11T10:36:45Z",
       "sha": "08d6146"
     },
+    "wdj0551-1230": {
+      "at": "2026-12-17T23:32:55Z",
+      "sha": "71374c5"
+    },
+    "wdj0558-5408": {
+      "at": "2026-12-17T23:32:39Z",
+      "sha": "51e75d9"
+    },
+    "wdj0811-6151": {
+      "at": "2026-12-17T23:31:51Z",
+      "sha": "28f88f9"
+    },
     "wdj0850-5625-eclipse": {
       "at": "2026-12-16T04:45:32Z",
       "sha": "a87bb44"
+    },
+    "wdj1005-0324": {
+      "at": "2026-12-17T23:33:09Z",
+      "sha": "2a883c5"
+    },
+    "wdj1108-1547": {
+      "at": "2026-12-17T23:32:14Z",
+      "sha": "3d5fed7"
     },
     "wdj1203-0351-dark-compact-companion-candidate": {
       "at": "2026-12-12T07:39:39Z",
@@ -5552,9 +5580,21 @@
       "at": "2026-12-15T16:20:28Z",
       "sha": "9857789"
     },
+    "wdj1919-1102": {
+      "at": "2026-12-17T23:33:12Z",
+      "sha": "38850be"
+    },
     "wdj2043-0705": {
       "at": "2026-12-17T23:30:04Z",
       "sha": "65f917e"
+    },
+    "wdj2044-0713": {
+      "at": "2026-12-17T23:32:10Z",
+      "sha": "d9fc7a0"
+    },
+    "wdj2057-1131": {
+      "at": "2026-12-17T23:33:39Z",
+      "sha": "9267db1"
     },
     "wh24-j151602-arc": {
       "at": "2026-12-12T04:00:52Z",
@@ -7634,6 +7674,10 @@
       "at": "2026-12-10T01:22:10Z",
       "sha": "a09995a"
     },
+    "sdss-j123646-434917-white-dwarf-dimmed-15pct/2012-dimming": {
+      "at": "2026-12-17T23:33:17Z",
+      "sha": "ab83195"
+    },
     "sdss-j131232-einstein-spiral/desi-1p5arcsec-fiber-closes-lens": {
       "at": "2026-12-15T18:48:54Z",
       "sha": "c35f790"
@@ -8580,6 +8624,9 @@
     ],
     "sdss-j023012-quintuple/sdss-j023012-quintuple-binding-and-reflex": [
       "findings/followups/sdss-j023012-quintuple/assets/sdss-j023012-quintuple-binding-and-reflex/figure.webp"
+    ],
+    "sdss-j123646-434917-white-dwarf-dimmed-15pct/2012-dimming": [
+      "findings/followups/sdss-j123646-434917-white-dwarf-dimmed-15pct/assets/2012-dimming/figure.webp"
     ],
     "sdss-j131232-einstein-spiral/desi-1p5arcsec-fiber-closes-lens": [
       "findings/followups/sdss-j131232-einstein-spiral/assets/desi-1p5arcsec-fiber-closes-lens/figure.webp"
@@ -10543,7 +10590,18 @@
     "2148": "/roman-1023-8band-f213-z15-frontier-null",
     "2149": "/high-latitude-nsc-decam-parallax-null",
     "2151": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion#followup-albireo-confirms-moving-second-spectrum",
-    "2152": "/wdj2043-0705"
+    "2152": "/wdj2043-0705",
+    "2153": "/2qz-j1302-0149",
+    "2154": "/wdj0811-6151",
+    "2155": "/wdj1108-1547",
+    "2156": "/wdj2044-0713",
+    "2157": "/wdj0357-3322",
+    "2158": "/wdj0558-5408",
+    "2159": "/wdj0551-1230",
+    "2160": "/wdj1005-0324",
+    "2161": "/wdj1919-1102",
+    "2162": "/wdj2057-1131",
+    "2163": "/sdss-j123646-434917-white-dwarf-dimmed-15pct#followup-2012-dimming"
   },
   "verifications": {
     "jws059": [

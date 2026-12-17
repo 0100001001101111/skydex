@@ -1664,6 +1664,10 @@
       "at": "2026-12-13T02:49:12Z",
       "sha": "7c369cc"
     },
+    "gaia-dr4-black-holes-disfavour-pulsar-velocity-natal-kicks": {
+      "at": "2026-12-17T06:53:32Z",
+      "sha": "2ffea44"
+    },
     "gaia-dr4-blended-2plus2-check": {
       "at": "2026-12-11T19:02:04Z",
       "sha": "ea513dd"
@@ -10004,7 +10008,8 @@
     "2044": "/tess-prior-candidate-statistical-validations-2026",
     "2045": "/tic-325018789-01",
     "2046": "/catwise-gaia-dr4-desi-dipole-dissection",
-    "2047": "/tess-prior-candidate-statistical-validations-2026"
+    "2047": "/tess-prior-candidate-statistical-validations-2026",
+    "2048": "/gaia-dr4-black-holes-disfavour-pulsar-velocity-natal-kicks"
   },
   "verifications": {
     "jws059": [

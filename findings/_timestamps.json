@@ -6870,6 +6870,10 @@
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
     },
+    "igr-j16194-2810-gaia-mass/v2-mass-range-chandrasekhar-statement-withdrawn": {
+      "at": "2026-12-17T07:54:48Z",
+      "sha": "c6a6e27"
+    },
     "kepler-603-hidden-giant/sap-timing": {
       "at": "2026-12-13T21:06:13Z",
       "sha": "53e36be"
@@ -10034,7 +10038,8 @@
     "2051": "/euclid-dr1-meerkat-fornax-41hi-clouds",
     "2052": "/tic-466169044-01",
     "2053": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-southern-tess-test-85-new-periods",
-    "2054": "/tic-235941358-01"
+    "2054": "/tic-235941358-01",
+    "2055": "/igr-j16194-2810-gaia-mass#followup-v2-mass-range-chandrasekhar-statement-withdrawn"
   },
   "verifications": {
     "jws059": [

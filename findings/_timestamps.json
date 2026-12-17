@@ -5552,6 +5552,10 @@
       "at": "2026-12-15T16:20:28Z",
       "sha": "9857789"
     },
+    "wdj2043-0705": {
+      "at": "2026-12-17T23:30:04Z",
+      "sha": "65f917e"
+    },
     "wh24-j151602-arc": {
       "at": "2026-12-12T04:00:52Z",
       "sha": "814337f"
@@ -10538,7 +10542,8 @@
     "2147": "/hsc-legacy-mlcg0978-southeast-optical-arc",
     "2148": "/roman-1023-8band-f213-z15-frontier-null",
     "2149": "/high-latitude-nsc-decam-parallax-null",
-    "2151": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion#followup-albireo-confirms-moving-second-spectrum"
+    "2151": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion#followup-albireo-confirms-moving-second-spectrum",
+    "2152": "/wdj2043-0705"
   },
   "verifications": {
     "jws059": [

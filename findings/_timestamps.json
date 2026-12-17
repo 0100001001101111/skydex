@@ -5530,6 +5530,10 @@
       "at": "2026-12-11T02:22:58Z",
       "sha": "9853bb4"
     },
+    "atlas-known-black-holes-neutron-stars-gaia-dr4/v6-recount-6954-entries-820-gaia-dr4-sources": {
+      "at": "2026-12-17T07:56:56Z",
+      "sha": "7315b6b"
+    },
     "bd-11-557/orbit-parallax-and-mass-audit": {
       "at": "2026-12-15T05:18:47Z",
       "sha": "2e12a82"
@@ -10049,7 +10053,8 @@
     "2054": "/tic-235941358-01",
     "2055": "/igr-j16194-2810-gaia-mass#followup-v2-mass-range-chandrasekhar-statement-withdrawn",
     "2056": "/bd-48-95-neutron-star-candidate#followup-v6-direct-refit-limits-giant-mass-caveat",
-    "2057": "/stardiscovery-tess-eb-batch1#followup-version-11-five-more-stars"
+    "2057": "/stardiscovery-tess-eb-batch1#followup-version-11-five-more-stars",
+    "2058": "/atlas-known-black-holes-neutron-stars-gaia-dr4#followup-v6-recount-6954-entries-820-gaia-dr4-sources"
   },
   "verifications": {
     "jws059": [

@@ -45,13 +45,14 @@ We put together different kinds of evidence and tests: the transit signal, diffe
 
 ## Methods
 
+
 We analyzed public TESS observations spanning 39 sectors from 2018 to 2025 using SPOC/TESS-SPOC PDC and SAP and MIT QLP light curves. These reductions use shared exposures, not independent telescope detections. The Astra analysis locally detrended and stacked seven clean windows (Sectors 1, 27, 32, 38, 69, 90 and 96), estimated correlated-noise uncertainties empirically, and fitted a limb-darkened transit model. Sector 12 was excluded for straylight; gap- and motion-sensitive Sector 64 was treated cautiously in an eight-epoch Neon analysis using a Matérn-3/2 Gaussian process.
 
-To test the signal and its location, we compared reductions and nearby control stars, examined individual windows and a half-phase eclipse test, and modeled pixel-level difference images against the target and catalogued neighbors. We also examined archival sky images and Gaia and GALAH stellar data. A temporal holdout and off-event resampling tested the fixed ephemeris; cyclic-shift blind period scans tested how often structured noise could produce a competing signal. Fixed-time significance and searched-noise tests answer different questions.
+To test the signal and its location, we compared reductions and nearby control stars, examined individual windows and a half-phase eclipse test, and modeled pixel-level difference images against the target and catalogued neighbors. We also examined archival sky images and Gaia and GALAH stellar data. A temporal split and off-event resampling tested the fixed ephemeris; cyclic-shift blind period scans tested how often structured noise could produce a competing signal. Fixed-time significance and searched-noise tests answer different questions.
 
 ## Results
 
-The seven-window PDC stack yields a depth of 385 ± 52 ppm (7.46σ at the fixed time), with a duration of about 7.9 hours. SAP and QLP depths are 328 ± 55 ppm and 315 ± 46 ppm, respectively. The eight-epoch Neon model yields 409.6 ± 47.1 ppm (8.70σ at the fixed ephemeris). A temporal holdout gives 4.23σ; 0 of 200,000 off-event resamples matched the fixed-time signal. These figures do not account for the full search.
+The seven-window PDC stack yields a depth of 385 ± 52 ppm (7.46σ at the fixed time), with a duration of about 7.9 hours. SAP and QLP depths are 328 ± 55 ppm and 315 ± 46 ppm, respectively. The eight-epoch Neon model yields 409.6 ± 47.1 ppm (8.70σ at the fixed ephemeris). A temporal split gives 4.23σ; 0 of 200,000 off-event resamples matched the fixed-time signal. It is not established whether the split was fixed before candidate selection, so it should not be treated as independent confirmation. These figures do not account for the full search.
 
 The Astra blind scan reports a period of 142.78574 days, while the event table uses a 142.790738-day reference period. We quote approximately 142.79 days and do not treat the two ephemerides as interchangeable. In 635 cyclic-shift blind scans, the single-star null rate was 2.5% masked to 5.5% unmasked. No defensible global false-positive probability is available without a calibrated selection function.
 
@@ -84,3 +85,4 @@ The recurring signal and its supporting checks make TIC 38515255 a compelling pl
 ## Provenance and reproducibility
 
 The candidate was identified and analyzed by AI systems under Emmett Bicker's direction. The [Zenodo working paper v2](https://doi.org/10.5281/zenodo.25361576) provides processed tables and figures. The local data bundle includes archival inputs and derived outputs, but the full automated pipeline is not included; the public record does not fully reproduce the analysis. An exact-name Skydex search found no result, and the working paper reports no matching TOI, CTOI or confirmed planet as of 17 December 2026; these are not a comprehensive independent prior-art check.
+

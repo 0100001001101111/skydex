@@ -1148,6 +1148,10 @@
       "at": "2026-12-13T21:22:18Z",
       "sha": "b419222"
     },
+    "five-multifacility-rubin-decam-etno-kbos": {
+      "at": "2026-12-18T14:18:27Z",
+      "sha": "b6c4529"
+    },
     "five-rubin-kbo-itf-multiopp-locks": {
       "at": "2026-12-18T10:49:20Z",
       "sha": "706b572"
@@ -10955,7 +10959,8 @@
     "2240": "/at2021yky-delayed-ghz-radio-rebrightening",
     "2241": "/ztf21aaoeqai-unreported-optical-radio-transient",
     "2242": "/racs-vlass-j135259-2141-rising-radio-source",
-    "2243": "/tess-eb-vsx-known-planets-audit"
+    "2243": "/tess-eb-vsx-known-planets-audit",
+    "2244": "/five-multifacility-rubin-decam-etno-kbos"
   },
   "verifications": {
     "jws059": [

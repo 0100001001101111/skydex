@@ -2072,6 +2072,10 @@
       "at": "2026-12-11T20:53:06Z",
       "sha": "d1d6dd9"
     },
+    "gaia-dr4-r136-post-dr3-runaway-expansion": {
+      "at": "2026-12-18T08:37:26Z",
+      "sha": "9850920"
+    },
     "gaia-dr4-rotating-wd-8065408": {
       "at": "2026-12-10T21:22:51Z",
       "sha": "0fcab1f"
@@ -10758,7 +10762,8 @@
     "2196": "/ogle-hv2153-dpv-eclipse-amplitudes",
     "2197": "/ztf-tess-eccentric-eclipsing-binaries-cygnus",
     "2198": "/2026-fs35-cfht-11yr-tno",
-    "2200": "/rubin-discoveries-decam-precoveries"
+    "2200": "/rubin-discoveries-decam-precoveries",
+    "2201": "/gaia-dr4-r136-post-dr3-runaway-expansion"
   },
   "verifications": {
     "jws059": [

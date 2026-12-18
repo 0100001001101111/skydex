@@ -568,6 +568,22 @@
       "at": "2026-12-14T15:45:38Z",
       "sha": "e154f5f"
     },
+    "decam-deep-hdu15-18-batch": {
+      "at": "2026-12-18T22:41:32Z",
+      "sha": "08c8aa7"
+    },
+    "decam-deep-hdu19-22-batch": {
+      "at": "2026-12-18T22:41:27Z",
+      "sha": "81e846e"
+    },
+    "decam-deep-hdu23-30-batch": {
+      "at": "2026-12-18T22:41:36Z",
+      "sha": "db29498"
+    },
+    "decam-deep-hdu31-38-batch": {
+      "at": "2026-12-18T22:41:23Z",
+      "sha": "2535631"
+    },
     "decam-deep-hdu4-10-mba-batch": {
       "at": "2026-12-14T15:45:31Z",
       "sha": "a3196cc"
@@ -10851,6 +10867,7 @@
     "1637": "/elg-53-j200547#followup-epoch-rvs-and-systemic-recoil",
     "1638": "/subaru-decam-43-h476281#followup-decam-cfht-without-subaru",
     "1639": "/elg-53-j200547#followup-hidden-k-dwarf-recovery",
+    "1640": "/decam-deep-hdu15-18-batch",
     "1641": "/gaia-dr4-ztf-pn-binary-central-stars",
     "1642": "/ngc-6326-hen-2-161-period-corrections",
     "1643": "/elg-51-j011532#followup-epoch-node-test-and-wide-orbit",
@@ -10935,6 +10952,7 @@
     "1723": "/gaia-mond-wide-binaries#followup-dr4-200pc-aqual-flame-eccentricity-audit",
     "1724": "/tess-transit-crn-16-validated-exoplanets",
     "1725": "/gaia-dr4-euclid-planet-nine-exclusion",
+    "1726": "/decam-deep-hdu19-22-batch",
     "1727": "/elg-58-j125828#followup-gaia-dr4-independent-check",
     "1728": "/gaia-dr4-polluted-white-dwarf-companion-limits",
     "1729": "/van-maanen-2-dr4-orbit-perspective-artefact",
@@ -11121,6 +11139,7 @@
     "1911": "/decam-four-archival-asteroid-arcs",
     "1912": "/elg-64-j193251",
     "1913": "/toi-7695-b",
+    "1914": "/decam-deep-hdu23-30-batch",
     "1915": "/mpc-itf-links-2017-tc54-2026-wd10",
     "1916": "/toi-7695-b",
     "1917": "/sky-hunt-itf-links-2026-12",
@@ -11227,6 +11246,7 @@
     "2024": "/bd17-3346-c-gaia-dr4-comoving-companion",
     "2025": "/bd17-3346-c-gaia-dr4-comoving-companion",
     "2026": "/bd17-3346-c-gaia-dr4-comoving-companion",
+    "2028": "/decam-deep-hdu31-38-batch",
     "2029": "/tess-qlp-eclipsing-binaries-dec2026",
     "2031": "/tic-339398136-01",
     "2032": "/decam-cfht-f6-ak5379",

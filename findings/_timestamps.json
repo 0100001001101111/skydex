@@ -6466,6 +6466,10 @@
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
     },
+    "asas-j091029-4855-single-lined-dark-companion/orbit-size-and-ultraviolet-checks": {
+      "at": "2026-12-18T19:09:23Z",
+      "sha": "35aec05"
+    },
     "asassn-21js-blue-photometry/century-plates": {
       "at": "2026-12-11T02:22:58Z",
       "sha": "9853bb4"
@@ -8722,6 +8726,9 @@
     ],
     "allsky-3-erosita-dark-tdes-gaia-dr4/spherex-host-spectra": [
       "findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/assets/spherex-host-spectra/spherex_host_spectra.webp"
+    ],
+    "asas-j091029-4855-single-lined-dark-companion/orbit-size-and-ultraviolet-checks": [
+      "findings/followups/asas-j091029-4855-single-lined-dark-companion/assets/orbit-size-and-ultraviolet-checks/figure.webp"
     ],
     "asassn-21js-blue-photometry/century-plates": [
       "findings/followups/asassn-21js-blue-photometry/assets/century-plates/century_lightcurve.png"
@@ -11359,7 +11366,8 @@
     "2278": "/bandit-gaia-dr4-1533758183184133120",
     "2279": "/at2021abae",
     "2280": "/at2021abae",
-    "2281": "/five-extreme-detached-tnos-decam-multifacility"
+    "2281": "/five-extreme-detached-tnos-decam-multifacility",
+    "2283": "/asas-j091029-4855-single-lined-dark-companion#followup-orbit-size-and-ultraviolet-checks"
   },
   "verifications": {
     "jws059": [

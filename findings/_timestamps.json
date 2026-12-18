@@ -5304,6 +5304,10 @@
       "at": "2026-12-13T05:19:12Z",
       "sha": "db5fdcc"
     },
+    "tic-175399745-quadruple-eb": {
+      "at": "2026-12-18T21:32:34Z",
+      "sha": "a9c24f0"
+    },
     "tic-185167010-oscillations": {
       "at": "2026-12-10T23:12:35Z",
       "sha": "687b1f7"
@@ -5631,6 +5635,10 @@
     "tic-466169044-01": {
       "at": "2026-12-17T07:09:25Z",
       "sha": "28bb8c7"
+    },
+    "tic-468900162-rapid-mdwarf-binaries": {
+      "at": "2026-12-18T21:32:59Z",
+      "sha": "535c58d"
     },
     "tic-651059545-eclipse-candidate": {
       "at": "2026-12-16T02:56:26Z",
@@ -11434,7 +11442,9 @@
     "2291": "/pg-0812-482",
     "2292": "/bandit-gaia-dr4-1533758183184133120",
     "2293": "/nasa-ps-transit-radius-consistency",
-    "2294": "/tess-decam-dtn0002#followup-dtn0002-sdss-2002-ps1-2011-2014-precovery"
+    "2294": "/tess-decam-dtn0002#followup-dtn0002-sdss-2002-ps1-2011-2014-precovery",
+    "2295": "/tic-175399745-quadruple-eb",
+    "2296": "/tic-468900162-rapid-mdwarf-binaries"
   },
   "verifications": {
     "jws059": [

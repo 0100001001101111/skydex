@@ -1364,6 +1364,10 @@
       "at": "2026-12-13T03:34:40Z",
       "sha": "f87ac2d"
     },
+    "gaia-dr4-1904898294485587456": {
+      "at": "2026-12-18T16:21:44Z",
+      "sha": "128a262"
+    },
     "gaia-dr4-1965355216217558016": {
       "at": "2026-12-11T03:54:51Z",
       "sha": "eb558e8"
@@ -1459,6 +1463,10 @@
     "gaia-dr4-3138415654972991488": {
       "at": "2026-12-13T03:34:40Z",
       "sha": "f87ac2d"
+    },
+    "gaia-dr4-3150425689202962944": {
+      "at": "2026-12-18T16:22:16Z",
+      "sha": "d9a9361"
     },
     "gaia-dr4-3340527779312131584": {
       "at": "2026-12-12T02:51:57Z",
@@ -11300,7 +11308,9 @@
     "2265": "/omega-cen-residual-xray-census-post-trapum",
     "2266": "/omega-cen-gaia-dr4-fast-core-stars-spurious#followup-ocs-paper-h-joint-context",
     "2267": "/jwst-brown-dwarf-phosphine-census",
-    "2268": "/eclipse-1488-cairo-delta-t"
+    "2268": "/eclipse-1488-cairo-delta-t",
+    "2270": "/gaia-dr4-1904898294485587456",
+    "2271": "/gaia-dr4-3150425689202962944"
   },
   "verifications": {
     "jws059": [

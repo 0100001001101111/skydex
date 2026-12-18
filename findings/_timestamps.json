@@ -2640,6 +2640,10 @@
       "at": "2026-12-13T02:12:31Z",
       "sha": "d5979d5"
     },
+    "hip-39330-gaia-dr4-epoch-null": {
+      "at": "2026-12-18T17:13:31Z",
+      "sha": "4447b64"
+    },
     "hip-48714-b-rotation-refutation": {
       "at": "2026-12-16T21:07:22Z",
       "sha": "3133097"
@@ -11321,7 +11325,8 @@
     "2270": "/gaia-dr4-1904898294485587456",
     "2271": "/gaia-dr4-3150425689202962944",
     "2272": "/tic-377783607-01",
-    "2273": "/openiti-historical-astrophysics-catalog"
+    "2273": "/openiti-historical-astrophysics-catalog",
+    "2274": "/hip-39330-gaia-dr4-epoch-null"
   },
   "verifications": {
     "jws059": [

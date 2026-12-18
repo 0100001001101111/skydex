@@ -5188,6 +5188,10 @@
       "at": "2026-12-11T02:07:53Z",
       "sha": "efd1532"
     },
+    "tic-459868484-01": {
+      "at": "2026-12-18T08:43:27Z",
+      "sha": "ff256bf"
+    },
     "tic-466169044-01": {
       "at": "2026-12-17T07:09:25Z",
       "sha": "28bb8c7"
@@ -10763,7 +10767,8 @@
     "2197": "/ztf-tess-eccentric-eclipsing-binaries-cygnus",
     "2198": "/2026-fs35-cfht-11yr-tno",
     "2200": "/rubin-discoveries-decam-precoveries",
-    "2201": "/gaia-dr4-r136-post-dr3-runaway-expansion"
+    "2201": "/gaia-dr4-r136-post-dr3-runaway-expansion",
+    "2202": "/tic-459868484-01"
   },
   "verifications": {
     "jws059": [

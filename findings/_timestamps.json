@@ -4912,6 +4912,10 @@
       "at": "2026-12-18T10:46:45Z",
       "sha": "77ecdcc"
     },
+    "three-4opp-rubin-decam-etno-kbos": {
+      "at": "2026-12-18T13:28:56Z",
+      "sha": "9ae2bf4"
+    },
     "three-extreme-mid-ir-optical-transients": {
       "at": "2026-12-13T14:16:31Z",
       "sha": "f485d89"
@@ -10925,7 +10929,8 @@
     "2234": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion",
     "2235": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion#followup-non-caii-metal-lines-and-bootstrap-audit",
     "2236": "/sfjc-archival-tno-precoveries",
-    "2237": "/gaia-dr4-hot-jupiter-outer-giant-companions#followup-hg4-pma-26yr-census"
+    "2237": "/gaia-dr4-hot-jupiter-outer-giant-companions#followup-hg4-pma-26yr-census",
+    "2238": "/three-4opp-rubin-decam-etno-kbos"
   },
   "verifications": {
     "jws059": [

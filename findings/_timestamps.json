@@ -4736,6 +4736,10 @@
       "at": "2026-12-11T17:26:39Z",
       "sha": "48a5367"
     },
+    "roman-wfi-lsdr10-three-lsb-udgs": {
+      "at": "2026-12-18T14:58:32Z",
+      "sha": "a115dc1"
+    },
     "roman-wfi-persistence-decay-law": {
       "at": "2026-12-13T03:07:11Z",
       "sha": "94662f5"
@@ -11254,7 +11258,8 @@
     "2254": "/tess-validated-exoplanets-2026-12-17",
     "2255": "/toi-738-b",
     "2256": "/toi-7430-b",
-    "2257": "/tic-230133616-planet-search-eclipsing-binary-candidate"
+    "2257": "/tic-230133616-planet-search-eclipsing-binary-candidate",
+    "2258": "/roman-wfi-lsdr10-three-lsb-udgs"
   },
   "verifications": {
     "jws059": [

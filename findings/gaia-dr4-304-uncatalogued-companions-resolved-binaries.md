@@ -1,9 +1,9 @@
 ---
 id: gaia-dr4-304-uncatalogued-companions-resolved-binaries
-name: "304 Uncatalogued Gaia DR4 Wide-Binary Companions"
-batch_count: 304
-short_description: "304 uncatalogued stars moving with Gaia DR4 binaries, turning them into triples"
-claim: "Gaia DR4 astrometry reveals 304 co-moving third stars of Gaia DR4 resolved binaries that none of the checked double-star catalogues or publication searches lists; a proper-motion decoy test in the same fields gives a mean of 0.125 chance co-movers against 378 real ones."
+name: "262 Uncatalogued Gaia DR4 Wide-Binary Companions"
+batch_count: 262
+short_description: "262 uncatalogued stars moving with Gaia DR4 binaries, turning them into triples"
+claim: "Gaia DR4 astrometry reveals 262 co-moving third stars of Gaia DR4 resolved binaries that none of the checked double-star catalogues or publication searches lists; a proper-motion decoy test in the same fields gives a mean of 0.125 chance co-movers against 378 real ones."
 claim_type: new discovery
 kind: wide binary companions (batch)
 uat: [Wide binary stars, Trinary stars, Multiple stars, Astrometry]
@@ -15,7 +15,7 @@ identifiers:
   - "Informal names: Bandit (HD 108973), Smokey, Crispy Chicken (HD 156924), Fried Okra (own Skydex pages); the rest Zimmerman 2-301"
 summary_rows:
   - label: new companions
-    value: "304 (271 Newtonian-bound, 33 bound only on the a0 line)"
+    value: "262 (237 Newtonian-bound, 25 bound only on the a0 line)"
   - label: candidates checked
     value: "354 (18 in WDS, 1 on Skydex, 3 not recovered, 28 failed Pan-STARRS)"
   - label: decoy control (8 shifted motions, 344 fields)
@@ -25,7 +25,7 @@ summary_rows:
   - label: projected separation
     value: "428 - 29,052 AU (median 2,417)"
 viewer_data:
-  export_pill: "304 new co-moving companions · decoys 0.125 vs 378 real"
+  export_pill: "262 new co-moving companions · decoys 0.125 vs 378 real"
   plot:
     mode: scatter
     x_label: Projected separation (AU)
@@ -39,11 +39,6 @@ viewer_data:
       text: "Smokey"
       align: left
       color: '#111827'
-    - x: 960
-      y: 0.0117
-      text: "Crispy Chicken"
-      align: left
-      color: '#111827'
     - x: 5038
       y: 0.5525
       text: "Bandit"
@@ -54,8 +49,13 @@ viewer_data:
       text: "Fried Okra"
       align: left
       color: '#111827'
+    - x: 5450
+      y: 0.0614
+      text: "Crispy Chicken"
+      align: left
+      color: '#111827'
     series:
-    - label: Newtonian-bound (271)
+    - label: Newtonian-bound (237)
       color: '#2563eb'
       style: points
       points:
@@ -70,8 +70,6 @@ viewer_data:
       - [1229, 0.8443]
       - [3965, 0.7621]
       - [431, 0.7697]
-      - [9857, 0.7486]
-      - [1086, 0.5814]
       - [1349, 0.9294]
       - [2145, 0.4257]
       - [7793, 0.4883]
@@ -89,7 +87,6 @@ viewer_data:
       - [730, 0.3411]
       - [861, 0.7093]
       - [20991, 0.6113]
-      - [457, 0.3053]
       - [527, 0.1108]
       - [5213, 0.8133]
       - [12532, 0.8851]
@@ -122,7 +119,6 @@ viewer_data:
       - [3529, 0.9530]
       - [3316, 0.8815]
       - [1387, 0.8911]
-      - [3912, 0.7970]
       - [9772, 0.9110]
       - [5676, 0.7895]
       - [13861, 0.6433]
@@ -133,10 +129,7 @@ viewer_data:
       - [7877, 0.5958]
       - [3605, 0.9853]
       - [3692, 0.2257]
-      - [793, 0.8035]
       - [891, 0.3560]
-      - [3931, 0.5966]
-      - [4018, 0.3065]
       - [2443, 0.7004]
       - [12206, 0.7057]
       - [982, 0.9192]
@@ -159,7 +152,6 @@ viewer_data:
       - [1658, 0.5986]
       - [2849, 0.3202]
       - [1353, 0.6993]
-      - [809, 0.3202]
       - [4739, 0.5601]
       - [696, 0.4219]
       - [859, 0.9767]
@@ -176,11 +168,8 @@ viewer_data:
       - [3868, 0.1715]
       - [13312, 0.8425]
       - [3683, 0.5652]
-      - [11487, 0.3435]
       - [4927, 0.5001]
-      - [9475, 0.6706]
       - [8892, 0.9964]
-      - [517, 0.2303]
       - [7494, 0.3840]
       - [1683, 0.4553]
       - [654, 0.3604]
@@ -202,7 +191,6 @@ viewer_data:
       - [2458, 0.6513]
       - [1160, 0.2600]
       - [2574, 0.3149]
-      - [5450, 0.0614]
       - [1234, 0.5543]
       - [8828, 0.9700]
       - [1712, 0.1867]
@@ -224,14 +212,7 @@ viewer_data:
       - [945, 0.5241]
       - [11555, 0.9464]
       - [1334, 0.7790]
-      - [1945, 0.9044]
-      - [9919, 0.6609]
-      - [6876, 0.7534]
-      - [4938, 0.9163]
-      - [3904, 0.4622]
-      - [23018, 0.7231]
       - [1251, 0.8932]
-      - [1467, 0.3530]
       - [929, 0.2524]
       - [1496, 0.7301]
       - [2075, 0.8626]
@@ -241,11 +222,7 @@ viewer_data:
       - [1548, 0.8046]
       - [626, 0.4808]
       - [1583, 0.9097]
-      - [700, 0.8448]
-      - [12537, 0.7253]
       - [3267, 0.5608]
-      - [924, 0.6083]
-      - [15381, 0.8950]
       - [9756, 0.3599]
       - [1003, 0.2171]
       - [11180, 0.7092]
@@ -255,14 +232,11 @@ viewer_data:
       - [5920, 0.8927]
       - [27962, 0.9945]
       - [2502, 0.7247]
-      - [25375, 0.2440]
       - [2927, 0.9430]
       - [3998, 0.7232]
       - [4415, 0.7742]
-      - [1431, 0.8950]
       - [871, 0.5342]
       - [990, 0.8328]
-      - [793, 0.9438]
       - [901, 0.6425]
       - [3750, 0.6848]
       - [1719, 0.0747]
@@ -283,14 +257,12 @@ viewer_data:
       - [990, 0.3992]
       - [17887, 0.4973]
       - [1712, 0.5787]
-      - [1074, 0.7583]
       - [1200, 0.4362]
       - [680, 0.6724]
       - [1702, 0.6316]
       - [428, 0.1329]
       - [807, 0.5669]
       - [2464, 0.7497]
-      - [2875, 0.2625]
       - [1003, 0.7978]
       - [1019, 0.2255]
       - [15187, 0.9300]
@@ -300,8 +272,6 @@ viewer_data:
       - [743, 0.1247]
       - [1583, 0.1765]
       - [10337, 0.8057]
-      - [9054, 0.5730]
-      - [3387, 0.7062]
       - [19026, 0.6421]
       - [2553, 0.1786]
       - [918, 0.3416]
@@ -310,23 +280,19 @@ viewer_data:
       - [1463, 0.2597]
       - [1480, 0.7395]
       - [3970, 0.9755]
-      - [567, 0.6419]
-      - [2551, 0.7573]
       - [2347, 0.7172]
       - [1438, 0.9426]
       - [629, 0.7167]
-      - [853, 0.8812]
       - [1048, 0.1979]
       - [1145, 0.8406]
       - [1427, 0.4196]
       - [2640, 0.2728]
-      - [1711, 0.6979]
       - [4546, 0.5056]
       - [1069, 0.4976]
       - [3509, 0.1536]
       - [635, 0.6900]
       - [6421, 0.8459]
-    - label: bound only on the a0 line (33)
+    - label: bound only on the a0 line (25)
       color: '#ea580c'
       style: points
       points:
@@ -341,24 +307,16 @@ viewer_data:
       - [27753, 1.7631]
       - [17145, 1.4102]
       - [13809, 1.3846]
-      - [16314, 1.5460]
       - [10696, 1.2105]
       - [10506, 1.1647]
       - [23482, 1.3123]
-      - [14120, 1.0030]
       - [19703, 1.2139]
       - [10944, 1.1062]
-      - [15161, 1.0251]
-      - [27995, 1.7899]
       - [16734, 1.3643]
       - [10529, 1.1339]
       - [26813, 1.6504]
-      - [19775, 1.1173]
-      - [15214, 1.1106]
-      - [29045, 1.3261]
       - [21209, 1.4681]
       - [13387, 1.2223]
-      - [16795, 1.1674]
       - [8243, 1.1468]
       - [29052, 1.3029]
       - [19137, 1.1705]
@@ -368,17 +326,17 @@ viewer_data:
       style: points
       points:
       - [28721, 0.8941]
-      - [960, 0.0117]
       - [5038, 0.5525]
       - [992, 0.4914]
+      - [5450, 0.0614]
 reproduce:
-  command: "see Zenodo 10.5281/zenodo.25392991 (WBC14 archive: scripts, tables, decoy control, a figure per companion)"
+  command: "see Zenodo 10.5281/zenodo.25397900 (WBC14 archive: scripts, tables, decoy control, a figure per companion)"
   files:
     - path: findings/code/gaia-dr4-304-uncatalogued-companions-resolved-binaries/catalog.csv
-      label: All 304 new companions with names, Gaia DR4/DR3 ids, host ids, positions, astrometry, separations and velocities
+      label: All 262 new companions with names, Gaia DR4/DR3 ids, host ids, positions, astrometry, separations and velocities
     - path: findings/assets/gaia-dr4-304-uncatalogued-companions-resolved-binaries/overview.jpg
-      label: v_rel/v_esc vs separation for all 354 candidates (new vs removed) and sky positions of the 304
-  data_inputs: "Gaia DR4 all_source_astrometry cones around 191,477 nss_resolved_pair binaries (ESA Gaia TAP); full method, checks and tables in Zenodo 10.5281/zenodo.25392991"
+      label: v_rel/v_esc vs separation for all 354 candidates (new vs removed) and sky positions of the 262
+  data_inputs: "Gaia DR4 all_source_astrometry cones around 191,477 nss_resolved_pair binaries (ESA Gaia TAP); full method, checks and tables in Zenodo 10.5281/zenodo.25397900"
 credit:
   observed_by: "ESA Gaia; Pan-STARRS1"
   measured_by: "Gaia DR4 astrometry"
@@ -390,20 +348,23 @@ data:
 known_check:
   date: "2026-12-18"
   sources: ["WDS (by host, separation and PA)", "SUPERWIDE", "El-Badry & Rix 2018", "El-Badry et al. 2021", "Tian et al. 2020", "NESSI", "Moschella et al. 2022", "Gonzalez-Payo et al. 2023", "Gaia DR4 NSS tables", "SIMBAD", "Zenodo", "OpenAlex", "Skydex"]
-  result: "354 candidates in; 18 listed in WDS as a component of the host, 1 in a Skydex table; no publication found for the 304 under their Gaia DR4 or DR3 ids."
-reported_to: "Zenodo 10.5281/zenodo.25392991 (2026-12-18); not yet to WDS"
+  result: "354 candidates in; 18 listed in WDS as a component of the host, 1 in a Skydex table; no publication found for the 262 under their Gaia DR4 or DR3 ids."
+reported_to: "Zenodo 10.5281/zenodo.25397900 (2026-12-18); not yet to WDS"
 ---
 ## Plain-language summary
-Many stars that look like pairs are really triples: a third star far out moves through space with the pair. We found 304 such third stars around Gaia DR4 double stars that no catalogue of double or multiple stars lists, from a naked-eye-bright HD star (Bandit) to faint red dwarfs.
+Many stars that look like pairs are really triples: a third star far out moves through space with the pair. We found 262 such third stars around Gaia DR4 double stars that no catalogue of double or multiple stars lists, from a naked-eye-bright HD star (Bandit) to faint red dwarfs.
 
 ## Introduction
 Wide binaries and triples are used to test gravity at low accelerations, and unseen third stars bias those tests. We searched around 191,477 resolved binaries of Gaia DR4 (100-200 pc, 20-5,000 AU apart) for co-moving third stars.
 
 ## Methods
-Gaia DR4 all-source stars within 30,000 AU of each binary with matching parallax (3 sigma), matching proper motion (5 sigma or the orbital allowance), clean astrometry and sky-plane relative velocity below escape speed; 354 were absent from SUPERWIDE, Tian+2020, El-Badry+2018/2021, NESSI, Moschella+2022, Gonzalez-Payo+2023 and the Gaia DR4 multiple-star tables. Each was then checked against WDS by host, separation and position angle, SIMBAD, Pan-STARRS DR2, and Zenodo/OpenAlex/Skydex by Gaia id, and re-screened in a fresh Gaia field with 8 decoy motions (10 and 20 km/s in +/-RA, +/-Dec).
+Gaia DR4 all-source stars within 30,000 AU of each binary with matching parallax (3 sigma), matching proper motion (5 sigma or the orbital allowance), clean astrometry and sky-plane relative velocity below escape speed; 354 were absent from SUPERWIDE, Tian+2020, El-Badry+2018/2021, NESSI, Moschella+2022, Gonzalez-Payo+2023 and the Gaia DR4 multiple-star tables. Each was then checked against WDS by host, separation and position angle, SIMBAD, Pan-STARRS DR2, and Zenodo/OpenAlex/Skydex by Gaia id, and re-screened in a fresh Gaia field with 8 decoy motions (10 and 20 km/s in +/-RA, +/-Dec). Version 1.1 then re-checked every companion and host parallax against Gaia DR4 gaia_source (host parallax/error >= 10 and >= 4.5 mas, companion parallax/error >= 5, agreement within 3 sigma with a 0.05 mas allowance).
 
 ## Results
-304 pass every check: 271 are bound in projection by Newtonian escape speed and 33 only under the a0-line escape speed (a0 = 9.36e-11 m/s^2). The decoys give a mean of 0.125 chance co-movers per run against 378 real ones in the same 344 fields, so these are physical co-movers. Four have nicknames and their own pages: Bandit (brightest), Smokey (widest), Crispy Chicken (most tightly bound), Fried Okra (nearest); the rest are Zimmerman 2-301 in order of right ascension.
+262 pass every check: 237 are bound in projection by Newtonian escape speed and 25 only under the a0-line escape speed (a0 = 9.36e-11 m/s^2). The decoys give a mean of 0.125 chance co-movers per run against 378 real ones in the same 344 fields, so these are physical co-movers. Four have nicknames and their own pages: Bandit (brightest), Smokey (widest), Crispy Chicken (most tightly bound), Fried Okra (nearest); the rest keep their version 1.0 names Zimmerman N (numbers of withdrawn stars are retired).
 
 ## Discussion
-Boundness is projected and two-dimensional; radial velocities agreeing within about 1 km/s would confirm each triple in 3D. The 33 bound only on the a0 line depend on the gravity law and on the unknown line-of-sight separation and are listed as co-movers first. The decoy test shows co-motion; it does not decide which law binds them. Full note, scripts and a figure per companion: Zenodo 10.5281/zenodo.25392991.
+Boundness is projected and two-dimensional; radial velocities agreeing within about 1 km/s would confirm each triple in 3D. The 25 bound only on the a0 line depend on the gravity law and on the unknown line-of-sight separation and are listed as co-movers first. The decoy test shows co-motion; it does not decide which law binds them. Full note, scripts and a figure per companion: Zenodo 10.5281/zenodo.25397900.
+
+## Corrections
+- 2026-12-18: superseded counts withdrawn. Version 1.0 (Zenodo 10.5281/zenodo.25392991) listed 304 companions; its 3-sigma parallax test let distant background stars through where a host pair's parallax was poor. Version 1.1 (Zenodo 10.5281/zenodo.25397900) re-checks every parallax and withdraws 42 stars, listed with reasons in the note and in WBC14_parallax.csv; 262 remain (237 Newtonian-bound, 25 a0-line only). The page id keeps its original number. The version 1.0 Crispy Chicken (HD 156924, skydex.org/crispy-chicken-gaia-dr4-1360196939846587136) is withdrawn; the nickname moved to Gaia DR4 3966667043935767168.

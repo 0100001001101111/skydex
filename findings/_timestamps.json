@@ -4516,6 +4516,10 @@
       "at": "2026-12-11T01:27:20Z",
       "sha": "a2ec6ab"
     },
+    "rubin-discoveries-decam-precoveries": {
+      "at": "2026-12-18T08:24:05Z",
+      "sha": "6a05f35"
+    },
     "rubin-dp2-four-large-tnos": {
       "at": "2026-12-11T21:00:28Z",
       "sha": "f313819"
@@ -10753,7 +10757,8 @@
     "2195": "/gaia-tess-atlas-j1138-5139-slow-clock",
     "2196": "/ogle-hv2153-dpv-eclipse-amplitudes",
     "2197": "/ztf-tess-eccentric-eclipsing-binaries-cygnus",
-    "2198": "/2026-fs35-cfht-11yr-tno"
+    "2198": "/2026-fs35-cfht-11yr-tno",
+    "2200": "/rubin-discoveries-decam-precoveries"
   },
   "verifications": {
     "jws059": [

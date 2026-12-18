@@ -5856,6 +5856,10 @@
       "at": "2026-12-11T20:45:25Z",
       "sha": "509a6ec"
     },
+    "white-dwarf-periodic-candidates-gaia-dr4-ztf-tess": {
+      "at": "2026-12-18T14:21:37Z",
+      "sha": "59fbce6"
+    },
     "wise-j191837-excess": {
       "at": "2026-12-13T17:59:59Z",
       "sha": "a61052d"
@@ -10965,7 +10969,8 @@
     "2242": "/racs-vlass-j135259-2141-rising-radio-source",
     "2243": "/tess-eb-vsx-known-planets-audit",
     "2244": "/five-multifacility-rubin-decam-etno-kbos",
-    "2245": "/toi-4190-b"
+    "2245": "/toi-4190-b",
+    "2246": "/white-dwarf-periodic-candidates-gaia-dr4-ztf-tess"
   },
   "verifications": {
     "jws059": [

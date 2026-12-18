@@ -5392,6 +5392,10 @@
       "at": "2026-12-16T16:49:17Z",
       "sha": "7cc050e"
     },
+    "toi-4190-b": {
+      "at": "2026-12-18T14:19:57Z",
+      "sha": "4f801cf"
+    },
     "toi-4336-a-b-jwst": {
       "at": "2026-12-10T18:46:59Z",
       "sha": "3e3ba78"
@@ -10960,7 +10964,8 @@
     "2241": "/ztf21aaoeqai-unreported-optical-radio-transient",
     "2242": "/racs-vlass-j135259-2141-rising-radio-source",
     "2243": "/tess-eb-vsx-known-planets-audit",
-    "2244": "/five-multifacility-rubin-decam-etno-kbos"
+    "2244": "/five-multifacility-rubin-decam-etno-kbos",
+    "2245": "/toi-4190-b"
   },
   "verifications": {
     "jws059": [

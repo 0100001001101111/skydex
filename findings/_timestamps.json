@@ -11326,7 +11326,8 @@
     "2271": "/gaia-dr4-3150425689202962944",
     "2272": "/tic-377783607-01",
     "2273": "/openiti-historical-astrophysics-catalog",
-    "2274": "/hip-39330-gaia-dr4-epoch-null"
+    "2274": "/hip-39330-gaia-dr4-epoch-null",
+    "2275": "/openiti-historical-astrophysics-catalog"
   },
   "verifications": {
     "jws059": [

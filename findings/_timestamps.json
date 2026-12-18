@@ -3188,6 +3188,10 @@
       "at": "2026-12-12T05:21:21Z",
       "sha": "64e85cc"
     },
+    "nasa-ps-transit-radius-consistency": {
+      "at": "2026-12-18T20:57:57Z",
+      "sha": "2ded7c0"
+    },
     "nearby-cool-pairs-20261212": {
       "at": "2026-12-13T18:23:19Z",
       "sha": "54996e9"
@@ -11424,6 +11428,7 @@
     "2289": "/tic-38515255-transit-candidate",
     "2290": "/gaia-dr4-southern-quasar-time-delays-h0",
     "2291": "/pg-0812-482",
+    "2293": "/nasa-ps-transit-radius-consistency",
     "2294": "/tess-decam-dtn0002#followup-dtn0002-sdss-2002-ps1-2011-2014-precovery"
   },
   "verifications": {

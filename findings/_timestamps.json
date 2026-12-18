@@ -8414,6 +8414,10 @@
       "at": "2026-12-14T17:06:14Z",
       "sha": "9ae4e16"
     },
+    "tess-decam-dtn0002/dtn0002-sdss-2002-ps1-2011-2014-precovery": {
+      "at": "2026-12-18T20:57:21Z",
+      "sha": "8146de2"
+    },
     "tess-galah-ucac4-301-056063-roap/independent-pixel-and-spectrum-audit": {
       "at": "2026-12-16T22:37:16Z",
       "sha": "e90f1a5"
@@ -9282,6 +9286,9 @@
     ],
     "spherex-wd-j180159-draco-debris-disk/euclid-dr1-and-neowise-pm-lock": [
       "findings/followups/spherex-wd-j180159-draco-debris-disk/assets/euclid-dr1-and-neowise-pm-lock/euclid_neowise_triple_lock.webp"
+    ],
+    "tess-decam-dtn0002/dtn0002-sdss-2002-ps1-2011-2014-precovery": [
+      "findings/followups/tess-decam-dtn0002/assets/dtn0002-sdss-2002-ps1-2011-2014-precovery/sdss_2002_gri_precovery.webp"
     ],
     "tess-galah-ucac4-301-056063-roap/independent-pixel-and-spectrum-audit": [
       "findings/followups/tess-galah-ucac4-301-056063-roap/assets/independent-pixel-and-spectrum-audit/audit-summary.png"
@@ -11416,7 +11423,8 @@
     "2288": "/gaia-dr4-euclid-planet-nine-exclusion#followup-gaia-dr4-allsky-blindspot-closure",
     "2289": "/tic-38515255-transit-candidate",
     "2290": "/gaia-dr4-southern-quasar-time-delays-h0",
-    "2291": "/pg-0812-482"
+    "2291": "/pg-0812-482",
+    "2294": "/tess-decam-dtn0002#followup-dtn0002-sdss-2002-ps1-2011-2014-precovery"
   },
   "verifications": {
     "jws059": [

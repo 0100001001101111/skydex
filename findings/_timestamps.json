@@ -3788,6 +3788,14 @@
       "at": "2026-12-17T12:20:02Z",
       "sha": "cc8cda8"
     },
+    "roman-1089-j1201572m191500": {
+      "at": "2026-12-18T22:28:44Z",
+      "sha": "3eebd03"
+    },
+    "roman-1089-j1202551m191005": {
+      "at": "2026-12-18T22:28:48Z",
+      "sha": "25181c7"
+    },
     "roman-1092-binaries": {
       "at": "2026-12-17T12:20:46Z",
       "sha": "4df5d1b"
@@ -6128,6 +6136,10 @@
       "at": "2026-12-16T04:45:27Z",
       "sha": "9209f4f"
     },
+    "wdj0152-2326": {
+      "at": "2026-12-18T22:23:07Z",
+      "sha": "1a61221"
+    },
     "wdj0357-3322": {
       "at": "2026-12-17T23:32:34Z",
       "sha": "9e92879"
@@ -6151,6 +6163,10 @@
     "wdj0811-6151": {
       "at": "2026-12-17T23:31:51Z",
       "sha": "28f88f9"
+    },
+    "wdj0830-2453": {
+      "at": "2026-12-18T22:22:43Z",
+      "sha": "c419329"
     },
     "wdj0850-5625-eclipse": {
       "at": "2026-12-16T04:45:32Z",
@@ -7653,6 +7669,10 @@
     "gaia-dr4-uncatalogued-wide-companions/wb7-framework-transition-candidate": {
       "at": "2026-12-17T16:14:09Z",
       "sha": "3e3ee66"
+    },
+    "gaia-dr4-uncatalogued-wide-companions/wbc6-decoy-epoch-novelty-checks": {
+      "at": "2026-12-18T22:29:24Z",
+      "sha": "a1f6622"
     },
     "gaia-dr4-vcc-tess-ellipsoidal-confirmations/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
@@ -11299,6 +11319,7 @@
     "2137": "/fashi-zoa-pps-5spirals",
     "2138": "/cwise-j023818-212008",
     "2139": "/tic-375035131",
+    "2140": "/gaia-dr4-uncatalogued-wide-companions",
     "2142": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion#followup-second-star-in-the-spectra",
     "2143": "/gaia-dr4-toi1408-d-3d-orbit",
     "2144": "/nscn-v3-0182-0191-0196",
@@ -11354,6 +11375,7 @@
     "2196": "/ogle-hv2153-dpv-eclipse-amplitudes",
     "2197": "/ztf-tess-eccentric-eclipsing-binaries-cygnus",
     "2198": "/2026-fs35-cfht-11yr-tno",
+    "2199": "/roman-1089-j1201572m191500",
     "2200": "/rubin-discoveries-decam-precoveries",
     "2201": "/gaia-dr4-r136-post-dr3-runaway-expansion",
     "2202": "/tic-459868484-01",
@@ -11414,6 +11436,7 @@
     "2257": "/tic-230133616-planet-search-eclipsing-binary-candidate",
     "2258": "/roman-wfi-lsdr10-three-lsb-udgs",
     "2259": "/toi-5229-b",
+    "2260": "/roman-1089-j1202551m191005",
     "2261": "/gc-radio-imbh-gas-density-provenance",
     "2262": "/gaia-gc-ejecta-count-test-preregistered",
     "2263": "/ocs-ds01-omega-cen-cv-candidate",
@@ -11449,7 +11472,9 @@
     "2294": "/tess-decam-dtn0002#followup-dtn0002-sdss-2002-ps1-2011-2014-precovery",
     "2295": "/tic-175399745-quadruple-eb",
     "2296": "/tic-468900162-rapid-mdwarf-binaries",
-    "2297": "/five-multifacility-detached-outer-tnos-decam-cfht"
+    "2297": "/five-multifacility-detached-outer-tnos-decam-cfht",
+    "2298": "/wdj0830-2453",
+    "2299": "/wdj0152-2326"
   },
   "verifications": {
     "jws059": [

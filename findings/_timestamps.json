@@ -5620,6 +5620,10 @@
       "at": "2026-12-16T17:19:35Z",
       "sha": "bac4afe"
     },
+    "toi-5229-b": {
+      "at": "2026-12-18T15:23:48Z",
+      "sha": "f88df26"
+    },
     "toi-5526-b": {
       "at": "2026-12-16T16:36:02Z",
       "sha": "5085d99"
@@ -11259,7 +11263,8 @@
     "2255": "/toi-738-b",
     "2256": "/toi-7430-b",
     "2257": "/tic-230133616-planet-search-eclipsing-binary-candidate",
-    "2258": "/roman-wfi-lsdr10-three-lsb-udgs"
+    "2258": "/roman-wfi-lsdr10-three-lsb-udgs",
+    "2259": "/toi-5229-b"
   },
   "verifications": {
     "jws059": [

@@ -7010,6 +7010,10 @@
       "at": "2026-12-16T20:18:59Z",
       "sha": "d3624ac"
     },
+    "gaia-dr4-hot-jupiter-outer-giant-companions/hg4-pma-26yr-census": {
+      "at": "2026-12-18T13:25:01Z",
+      "sha": "f9ee3f7"
+    },
     "gaia-dr4-hr-6266/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -8595,6 +8599,9 @@
     ],
     "gaia-dr4-five-ellipsoidal-dark-companions/hd-300315-disc-and-stripped-giant": [
       "findings/followups/gaia-dr4-five-ellipsoidal-dark-companions/assets/hd-300315-disc-and-stripped-giant/figure.webp"
+    ],
+    "gaia-dr4-hot-jupiter-outer-giant-companions/hg4-pma-26yr-census": [
+      "findings/followups/gaia-dr4-hot-jupiter-outer-giant-companions/assets/hg4-pma-26yr-census/figure.webp"
     ],
     "gaia-dr4-kirkwood-yarkovsky-spin-shadows/independent-archive-and-family-halo-audit": [
       "findings/followups/gaia-dr4-kirkwood-yarkovsky-spin-shadows/assets/independent-archive-and-family-halo-audit/fig_kirkwood_audit.webp"
@@ -10917,7 +10924,8 @@
     "2233": "/tess-cvz-extended-kilonova-null",
     "2234": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion",
     "2235": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion#followup-non-caii-metal-lines-and-bootstrap-audit",
-    "2236": "/sfjc-archival-tno-precoveries"
+    "2236": "/sfjc-archival-tno-precoveries",
+    "2237": "/gaia-dr4-hot-jupiter-outer-giant-companions#followup-hg4-pma-26yr-census"
   },
   "verifications": {
     "jws059": [

@@ -6,7 +6,8 @@ Usage: python3 <script.py> [--ephem de441_part-1.bsp]
 """
 import argparse, math
 import numpy as np
-from skyfield.api import load, wgs84, Star
+from skyfield.api import GREGORIAN_START, load, wgs84, Star
+from skyfield.eclipselib import lunar_eclipses
 
 R_SUN_KM = 696340.0
 R_MOON_UMBRAL_KM = 1736.645  # IAU umbral radius k = 0.272281 * 6378.1366 km
@@ -92,13 +93,23 @@ def main():
     dt1491 = delta_t_s15(1491 + 127.5 / 365)
     mag, obsc, tot_s, *_ = local_peak(eph, ts, 2265773.0, 30.0444, 31.2357, dt1491)
     print(f"  1491-05-08 Cairo (textual check) | S15={dt1491:.1f}s | m={mag:.4f} ({obsc*100:.2f}%) | tot={tot_s}s")
-    # 9 Jul 1256 CE lunar eclipse daylight check (06:49:10 TT, S15=776.3s)
-    dt1256 = delta_t_s15(1256.52)
-    t1256 = ts.tt_jd(2180001.7841)
+    # Find maximum in TT. Apply the rotation model once, to the observer.
+    # Compare NASA LEcat5 07864 (9 July 1256, 06:59:02 TD, Julian).
+    tscale = load.timescale(delta_t=delta_t_s15(1256.52))
+    tscale.julian_calendar_cutoff = GREGORIAN_START
+    times, kinds, _ = lunar_eclipses(tscale.tt(1256, 7, 1), tscale.tt(1256, 7, 15), eph)
+    if len(times) != 1 or kinds[0] != 1:
+        raise RuntimeError("Expected one partial lunar eclipse")
+    peak = times[0]
+    print("  Lunar maximum:", peak.tt_strftime("%Y-%m-%d %H:%M:%S TT"),
+          peak.ut1_strftime("(%H:%M:%S UT1)"))
     for city, lat, lon in [("Damascus", 33.5138, 36.2765), ("Huth", 16.21, 43.98)]:
-        lon_eff = lon - OMEGA_DEG_S * (dt1256 - float(t1256.delta_t))
-        alt_m = (eph["earth"] + wgs84.latlon(lat, lon_eff)).at(t1256).observe(eph["moon"]).apparent().altaz()[0].degrees
-        print(f"  1256-07-09 lunar eclipse peak @ {city:8s}: Moon alt = {alt_m:+.2f} deg (invisible in daylight)")
+        here = (eph["earth"] + wgs84.latlon(lat, lon)).at(peak)
+        moon = here.observe(eph["moon"]).apparent().altaz()[0].degrees
+        sun = here.observe(eph["sun"]).apparent().altaz()[0].degrees
+        print(f"  {city:8s} | Moon alt = {moon:+.2f} deg | Sun alt = {sun:+.2f} deg")
+        if not moon < 0 < sun:
+            raise RuntimeError(f"Check daylight geometry at {city}")
 
 if __name__ == "__main__":
     main()

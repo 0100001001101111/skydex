@@ -91,7 +91,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-We systematically searched 9,539 digitized pre-modern Arabic and Persian texts (644–1901 CE) and verified every dated sky report against NASA's JPL DE441 planetary ephemeris. The survey recovers 69 verified astronomical observations—including pre-telescopic Earth-rotation checks, a moonless Iraqi aurora, medieval sunspots, uncited comets, and a daytime-lunar-eclipse refutation of a 2,073 km volcanic veil—while resolving several persistent errors in published catalogs.
+We searched 9,539 digitized texts in OpenITI and recovered 69 historical sky events. Examples include eclipses that help test models of Earth’s rotation, a possible aurora in Iraq, sunspots and comets. In July 1256, observers in Syria and Yemen described a red Sun and Moon. A lunar eclipse occurred, but it peaked in daylight with the Moon below both horizons.
 
 ## Introduction
 Pre-telescopic reconstructions of Earth's variable rotation (ΔT = TT − UT1), geomagnetic superstorms, and historical comets rely on dated observations traditionally culled manually from a few dozen metropolitan chronicles. Scanning the entire OpenITI Primary 2025.1.9 corpus (4.63 GB) opens regional histories, biographical dictionaries, medical encyclopedias, and legal commentaries to reproducible astrophysical verification.
@@ -100,7 +100,11 @@ Pre-telescopic reconstructions of Earth's variable rotation (ΔT = TT − UT1), 
 Normalized Arabic and Persian queries across six phenomena returned 2,510 raw excerpts, of which 2,128 (84.8%) underwent direct LLM-assisted contextual screening, including 100% (205/205) of legal-commentary triage skips (yielding 2/205 duplicates of already-captured events and zero missed unique events). Uniform random audits of the remaining unscreened triage strata found 0/66 false negatives (95% one-sided Clopper–Pearson upper bound 4.4%). From 428 promoted passages, 128 high-value candidates underwent full stemma collation and deterministic JPL DE441 checks using the Morrison et al. (2021) Table S15 ΔT spline, IAU umbral lunar radius (k = 0.272281, 1 s sampling), and Holocene paleomagnetic dipole models (CALS10k.2, pfm9k.1a, ARCH10k.1), collapsing strictly to 93 deduplicated unique events.
 
 ## Results
-Sixty-nine unique events passed verification (20 absent from historical-astrophysics catalogs and 49 new regional witnesses), anchored by three standalone pre-1650 entries (1488 Cairo and 732 Mecca ΔT checks; 958 al-Sinn aurora) and a newly traced contemporary northern Yemeni witness (*Sīrat Abī Ṭayr*, L16490) synchronizing the 9–10 July 1256 CE Harrat Rahat volcanic aerosol veil across 2,073 km to Damascus while DE441 rules out a lunar eclipse (Moon alt −49.0° and −54.2° at 06:36 UT).
+Sixty-nine unique events passed verification (20 absent from the historical astrophysics catalogs checked and 49 new regional witnesses). Three have standalone entries for Cairo in 1488, Mecca in 732 and al-Sinn in 958.
+
+**Damascus and Ḥūth, 9–10 July 1256 (Julian)**
+
+A newly traced northern Yemeni account (*Sīrat Abī Ṭayr*, lines 16490–16497) describes smoke and dim red luminaries. Damascus has a parallel report. The sites are about 2,073 km apart. [NASA LE 07864](https://eclipse.gsfc.nasa.gov/LEcat5/LE1201-1300.html) was a partial lunar eclipse. Skyfield with DE441 puts maximum at approximately 06:59 TT on 9 July (06:46 UT1 on Table S15). The Moon was 50.9° below the horizon in Damascus and 56.4° below it in Ḥūth. The Sun was 50.0° and 56.0° above their respective horizons. Haze from the Harrat Rahat eruption near Medina is a plausible explanation. The reports do not establish the extent of a plume.
 
 **Cairo, 8 May 1491 (Julian)**
 

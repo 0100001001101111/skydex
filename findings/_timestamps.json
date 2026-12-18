@@ -492,6 +492,10 @@
       "at": "2026-12-18T18:09:07Z",
       "sha": "6ec08e4"
     },
+    "crispy-chicken-gaia-dr4-3966667043935767168": {
+      "at": "2026-12-18T20:59:55Z",
+      "sha": "4ce45f8"
+    },
     "cross-dataset-self-lensing-bh-null": {
       "at": "2026-12-15T14:38:48Z",
       "sha": "9349567"
@@ -11428,6 +11432,7 @@
     "2289": "/tic-38515255-transit-candidate",
     "2290": "/gaia-dr4-southern-quasar-time-delays-h0",
     "2291": "/pg-0812-482",
+    "2292": "/bandit-gaia-dr4-1533758183184133120",
     "2293": "/nasa-ps-transit-radius-consistency",
     "2294": "/tess-decam-dtn0002#followup-dtn0002-sdss-2002-ps1-2011-2014-precovery"
   },

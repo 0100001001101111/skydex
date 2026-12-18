@@ -1200,6 +1200,10 @@
       "at": "2026-12-13T21:22:18Z",
       "sha": "b419222"
     },
+    "five-multifacility-detached-outer-tnos-decam-cfht": {
+      "at": "2026-12-18T22:03:02Z",
+      "sha": "712d227"
+    },
     "five-multifacility-rubin-decam-etno-kbos": {
       "at": "2026-12-18T14:18:27Z",
       "sha": "b6c4529"
@@ -11444,7 +11448,8 @@
     "2293": "/nasa-ps-transit-radius-consistency",
     "2294": "/tess-decam-dtn0002#followup-dtn0002-sdss-2002-ps1-2011-2014-precovery",
     "2295": "/tic-175399745-quadruple-eb",
-    "2296": "/tic-468900162-rapid-mdwarf-binaries"
+    "2296": "/tic-468900162-rapid-mdwarf-binaries",
+    "2297": "/five-multifacility-detached-outer-tnos-decam-cfht"
   },
   "verifications": {
     "jws059": [

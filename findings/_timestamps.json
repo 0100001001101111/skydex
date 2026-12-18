@@ -4748,6 +4748,10 @@
       "at": "2026-12-15T14:07:38Z",
       "sha": "04f8dcb"
     },
+    "tess-validated-exoplanets-2026-12-17": {
+      "at": "2026-12-18T04:07:26Z",
+      "sha": "4f01d2c"
+    },
     "tess-ztf-p9c0002": {
       "at": "2026-12-10T22:44:34Z",
       "sha": "caa4985"
@@ -10648,7 +10652,8 @@
     "2171": "/vultur-tidal-dark-companion-candidates",
     "2172": "/tic-137479581-01",
     "2173": "/tic-308025598-01",
-    "2174": "/grb-251002a-tess-prompt-optical-flash"
+    "2174": "/grb-251002a-tess-prompt-optical-flash",
+    "2175": "/tess-validated-exoplanets-2026-12-17"
   },
   "verifications": {
     "jws059": [

@@ -5076,6 +5076,10 @@
       "at": "2026-12-13T20:49:05Z",
       "sha": "b363d1b"
     },
+    "tic-397138827-01": {
+      "at": "2026-12-18T04:47:01Z",
+      "sha": "9605abd"
+    },
     "tic-406406338-eclipsing-companion": {
       "at": "2026-12-12T10:45:20Z",
       "sha": "8c9721d"
@@ -10653,7 +10657,8 @@
     "2172": "/tic-137479581-01",
     "2173": "/tic-308025598-01",
     "2174": "/grb-251002a-tess-prompt-optical-flash",
-    "2175": "/tess-validated-exoplanets-2026-12-17"
+    "2175": "/tess-validated-exoplanets-2026-12-17",
+    "2177": "/tic-397138827-01"
   },
   "verifications": {
     "jws059": [

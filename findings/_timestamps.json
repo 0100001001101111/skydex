@@ -8194,6 +8194,10 @@
       "at": "2026-12-17T22:45:27Z",
       "sha": "fb6b26e"
     },
+    "tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion/non-caii-metal-lines-and-bootstrap-audit": {
+      "at": "2026-12-18T12:26:51Z",
+      "sha": "ccc4476"
+    },
     "tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion/second-star-in-the-spectra": {
       "at": "2026-12-17T19:55:33Z",
       "sha": "e803f04"
@@ -8935,6 +8939,9 @@
     ],
     "tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion/albireo-confirms-moving-second-spectrum": [
       "findings/followups/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion/assets/albireo-confirms-moving-second-spectrum/audit.webp"
+    ],
+    "tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion/non-caii-metal-lines-and-bootstrap-audit": [
+      "findings/followups/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion/assets/non-caii-metal-lines-and-bootstrap-audit/figure.webp"
     ],
     "tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion/second-star-in-the-spectra": [
       "findings/followups/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion/assets/second-star-in-the-spectra/figure.webp"
@@ -10900,7 +10907,8 @@
     "2231": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion",
     "2232": "/tic-99363286-beer-compact-binary",
     "2233": "/tess-cvz-extended-kilonova-null",
-    "2234": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion"
+    "2234": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion",
+    "2235": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion#followup-non-caii-metal-lines-and-bootstrap-audit"
   },
   "verifications": {
     "jws059": [

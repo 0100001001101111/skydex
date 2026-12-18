@@ -300,6 +300,10 @@
       "at": "2026-12-13T09:12:58Z",
       "sha": "9796f2c"
     },
+    "at2021yky-delayed-ghz-radio-rebrightening": {
+      "at": "2026-12-18T13:32:14Z",
+      "sha": "c26ea36"
+    },
     "atlas-known-black-holes-neutron-stars-gaia-dr4": {
       "at": "2026-12-13T21:37:55Z",
       "sha": "a3a5b05"
@@ -3344,6 +3348,10 @@
       "at": "2026-12-13T21:00:40Z",
       "sha": "8aa4226"
     },
+    "racs-vlass-j135259-2141-rising-radio-source": {
+      "at": "2026-12-18T13:32:37Z",
+      "sha": "abcad75"
+    },
     "rave-j040618-giant-roche-limit": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
@@ -5788,6 +5796,10 @@
       "at": "2026-12-12T07:39:39Z",
       "sha": "47100c7"
     },
+    "wdj125340-5003-eclipsing-wd-mdwarf-binary": {
+      "at": "2026-12-18T13:32:17Z",
+      "sha": "d4b22ce"
+    },
     "wdj1747-1649": {
       "at": "2026-12-15T04:31:53Z",
       "sha": "59cadb7"
@@ -5995,6 +6007,10 @@
     "ztf-vul-j202404-dwarf-nova-candidate": {
       "at": "2026-12-11T15:54:38Z",
       "sha": "528d085"
+    },
+    "ztf21aaoeqai-unreported-optical-radio-transient": {
+      "at": "2026-12-18T13:32:12Z",
+      "sha": "0f21cde"
     },
     "ztf21abmqecu-radio-counterpart": {
       "at": "2026-12-16T04:53:15Z",
@@ -10930,7 +10946,11 @@
     "2235": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion#followup-non-caii-metal-lines-and-bootstrap-audit",
     "2236": "/sfjc-archival-tno-precoveries",
     "2237": "/gaia-dr4-hot-jupiter-outer-giant-companions#followup-hg4-pma-26yr-census",
-    "2238": "/three-4opp-rubin-decam-etno-kbos"
+    "2238": "/three-4opp-rubin-decam-etno-kbos",
+    "2239": "/wdj125340-5003-eclipsing-wd-mdwarf-binary",
+    "2240": "/at2021yky-delayed-ghz-radio-rebrightening",
+    "2241": "/ztf21aaoeqai-unreported-optical-radio-transient",
+    "2242": "/racs-vlass-j135259-2141-rising-radio-source"
   },
   "verifications": {
     "jws059": [

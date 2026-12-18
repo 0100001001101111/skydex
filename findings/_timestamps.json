@@ -1124,6 +1124,10 @@
       "at": "2026-12-13T21:22:18Z",
       "sha": "b419222"
     },
+    "five-rubin-kbo-itf-multiopp-locks": {
+      "at": "2026-12-18T10:49:20Z",
+      "sha": "706b572"
+    },
     "fl16y-chandra-counts": {
       "at": "2026-12-15T18:20:27Z",
       "sha": "0ee12bb"
@@ -10786,7 +10790,8 @@
     "2205": "/gaia-dr4-3604705445250272384",
     "2206": "/roman-1014-1017-smc-prism-grism",
     "2207": "/roman-1023-8band-f213-z15-frontier-null",
-    "2208": "/three-3facility-3opp-rubin-tnos"
+    "2208": "/three-3facility-3opp-rubin-tnos",
+    "2209": "/five-rubin-kbo-itf-multiopp-locks"
   },
   "verifications": {
     "jws059": [

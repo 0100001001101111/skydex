@@ -4784,6 +4784,10 @@
       "at": "2026-12-16T07:23:33Z",
       "sha": "781b873"
     },
+    "three-rubin-kbo-decam-itf-multiopp": {
+      "at": "2026-12-18T07:29:01Z",
+      "sha": "308ffa9"
+    },
     "tic-103943494-eclipsing-companion": {
       "at": "2026-12-12T00:19:07Z",
       "sha": "b87fa36"
@@ -10684,7 +10688,8 @@
     "2181": "/gaia-dr4-312367065858785024",
     "2182": "/gaia-dr4-5750619883999186176#followup-orbit-and-parallax-hold-host-below-main-sequence",
     "2183": "/2026-kx9-decam-6opp-tno",
-    "2184": "/asas-j091029-4855-single-lined-dark-companion"
+    "2184": "/asas-j091029-4855-single-lined-dark-companion",
+    "2185": "/three-rubin-kbo-decam-itf-multiopp"
   },
   "verifications": {
     "jws059": [

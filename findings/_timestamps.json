@@ -312,6 +312,10 @@
       "at": "2026-12-16T21:07:28Z",
       "sha": "0d4a97c"
     },
+    "aurora-958-al-sinn-iraq": {
+      "at": "2026-12-18T14:39:32Z",
+      "sha": "fb745fd"
+    },
     "bd-06-1124-eccentric-eclipsing-binary": {
       "at": "2026-12-14T00:00:57Z",
       "sha": "0746baf"
@@ -667,6 +671,14 @@
     "desi-two-white-dwarf-binary-spectra": {
       "at": "2026-12-13T14:28:30Z",
       "sha": "df848af"
+    },
+    "eclipse-1488-cairo-delta-t": {
+      "at": "2026-12-18T14:39:32Z",
+      "sha": "fb745fd"
+    },
+    "eclipse-732-mecca-delta-t": {
+      "at": "2026-12-18T14:39:32Z",
+      "sha": "fb745fd"
     },
     "edf-n-38": {
       "at": "2026-12-13T00:11:55Z",
@@ -3215,6 +3227,10 @@
     "omega-cen-gaia-dr4-fast-core-stars-spurious": {
       "at": "2026-12-13T21:39:36Z",
       "sha": "f5e7311"
+    },
+    "openiti-historical-astrophysics-catalog": {
+      "at": "2026-12-18T14:39:32Z",
+      "sha": "fb745fd"
     },
     "orcus-vanth-hst-circumbinary-null": {
       "at": "2026-12-16T06:30:52Z",
@@ -10996,7 +11012,8 @@
     "2249": "/toi-5069-b",
     "2250": "/koi-5901-01",
     "2251": "/toi-4679-b",
-    "2252": "/tess-statistically-validated-novel-planets-2026"
+    "2252": "/tess-statistically-validated-novel-planets-2026",
+    "2253": "/aurora-958-al-sinn-iraq"
   },
   "verifications": {
     "jws059": [

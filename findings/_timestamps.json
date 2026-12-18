@@ -7362,6 +7362,10 @@
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
     },
+    "gaia-dr4-euclid-planet-nine-exclusion/gaia-dr4-allsky-blindspot-closure": {
+      "at": "2026-12-18T19:48:27Z",
+      "sha": "4857353"
+    },
     "gaia-dr4-extragalactic-lp-730-23/g17-27-uves-sb2-refutation": {
       "at": "2026-12-16T06:22:52Z",
       "sha": "0e21bbc"
@@ -8968,6 +8972,9 @@
     ],
     "gaia-dr4-disk-collapse-4153472/poss-plates": [
       "findings/followups/gaia-dr4-disk-collapse-4153472/assets/poss-plates/poss_plates.png"
+    ],
+    "gaia-dr4-euclid-planet-nine-exclusion/gaia-dr4-allsky-blindspot-closure": [
+      "findings/followups/gaia-dr4-euclid-planet-nine-exclusion/assets/gaia-dr4-allsky-blindspot-closure/allsky_closure.webp"
     ],
     "gaia-dr4-extragalactic-lp-730-23/g17-27-uves-sb2-refutation": [
       "findings/followups/gaia-dr4-extragalactic-lp-730-23/assets/g17-27-uves-sb2-refutation/figure.webp"
@@ -11392,7 +11399,8 @@
     "2284": "/decam-etno-breal2",
     "2285": "/decam-plutino-breal1",
     "2286": "/decam-tno-breal0",
-    "2287": "/decam-six-rubin-tno-precoveries"
+    "2287": "/decam-six-rubin-tno-precoveries",
+    "2288": "/gaia-dr4-euclid-planet-nine-exclusion#followup-gaia-dr4-allsky-blindspot-closure"
   },
   "verifications": {
     "jws059": [

@@ -300,6 +300,10 @@
       "at": "2026-12-13T09:12:58Z",
       "sha": "9796f2c"
     },
+    "at2021abae": {
+      "at": "2026-12-18T18:14:14Z",
+      "sha": "c738a9a"
+    },
     "at2021yky-delayed-ghz-radio-rebrightening": {
       "at": "2026-12-18T13:32:14Z",
       "sha": "c26ea36"
@@ -11348,7 +11352,8 @@
     "2273": "/openiti-historical-astrophysics-catalog",
     "2274": "/hip-39330-gaia-dr4-epoch-null",
     "2275": "/openiti-historical-astrophysics-catalog",
-    "2278": "/bandit-gaia-dr4-1533758183184133120"
+    "2278": "/bandit-gaia-dr4-1533758183184133120",
+    "2279": "/at2021abae"
   },
   "verifications": {
     "jws059": [

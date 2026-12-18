@@ -2916,6 +2916,10 @@
       "at": "2026-12-10T14:51:15Z",
       "sha": "4ce5cce"
     },
+    "koi-5901-01": {
+      "at": "2026-12-18T14:23:16Z",
+      "sha": "b507e6d"
+    },
     "koi-6017-third-body": {
       "at": "2026-12-10T08:28:57Z",
       "sha": "bec1faf"
@@ -5388,6 +5392,10 @@
       "at": "2026-12-16T16:10:15Z",
       "sha": "942637a"
     },
+    "toi-2327-b": {
+      "at": "2026-12-18T14:23:42Z",
+      "sha": "27be8cb"
+    },
     "toi-4071-b": {
       "at": "2026-12-16T16:49:17Z",
       "sha": "7cc050e"
@@ -5400,6 +5408,10 @@
       "at": "2026-12-10T18:46:59Z",
       "sha": "3e3ba78"
     },
+    "toi-5069-b": {
+      "at": "2026-12-18T14:23:11Z",
+      "sha": "2606462"
+    },
     "toi-5084-b": {
       "at": "2026-12-16T17:19:35Z",
       "sha": "bac4afe"
@@ -5411,6 +5423,10 @@
     "toi-5705-b": {
       "at": "2026-12-17T14:50:14Z",
       "sha": "76c1398"
+    },
+    "toi-6661-b": {
+      "at": "2026-12-18T14:23:13Z",
+      "sha": "e31c6b7"
     },
     "toi-6673-b": {
       "at": "2026-12-16T15:50:33Z",
@@ -10970,7 +10986,11 @@
     "2243": "/tess-eb-vsx-known-planets-audit",
     "2244": "/five-multifacility-rubin-decam-etno-kbos",
     "2245": "/toi-4190-b",
-    "2246": "/white-dwarf-periodic-candidates-gaia-dr4-ztf-tess"
+    "2246": "/white-dwarf-periodic-candidates-gaia-dr4-ztf-tess",
+    "2247": "/toi-6661-b",
+    "2248": "/toi-2327-b",
+    "2249": "/toi-5069-b",
+    "2250": "/koi-5901-01"
   },
   "verifications": {
     "jws059": [

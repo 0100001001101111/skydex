@@ -4680,6 +4680,14 @@
       "at": "2026-12-11T20:46:53Z",
       "sha": "3d3bcd1"
     },
+    "sfjc-archival-tno-precoveries": {
+      "at": "2026-12-18T12:54:13Z",
+      "sha": "222d195"
+    },
+    "sfjc-archival-tnos": {
+      "at": "2026-12-18T12:54:13Z",
+      "sha": "222d195"
+    },
     "sip-crn-gaia-dr4-25-orbits": {
       "at": "2026-12-14T02:43:01Z",
       "sha": "ed6c1a7"
@@ -10908,7 +10916,8 @@
     "2232": "/tic-99363286-beer-compact-binary",
     "2233": "/tess-cvz-extended-kilonova-null",
     "2234": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion",
-    "2235": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion#followup-non-caii-metal-lines-and-bootstrap-audit"
+    "2235": "/tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion#followup-non-caii-metal-lines-and-bootstrap-audit",
+    "2236": "/sfjc-archival-tno-precoveries"
   },
   "verifications": {
     "jws059": [

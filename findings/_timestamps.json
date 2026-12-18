@@ -5824,6 +5824,10 @@
       "at": "2026-12-13T18:21:27Z",
       "sha": "b15da2e"
     },
+    "ztf-tess-eccentric-eclipsing-binaries-cygnus": {
+      "at": "2026-12-18T07:52:33Z",
+      "sha": "20cac82"
+    },
     "ztf-three-ellipsoidal-compact-binaries": {
       "at": "2026-12-14T22:45:45Z",
       "sha": "8282e75"
@@ -10697,7 +10701,8 @@
     "2183": "/2026-kx9-decam-6opp-tno",
     "2184": "/asas-j091029-4855-single-lined-dark-companion",
     "2185": "/three-rubin-kbo-decam-itf-multiopp",
-    "2186": "/four-bright-rubin-kbo-decam-recoveries#followup-bp17-subaru-hsc-4opp-upgrade"
+    "2186": "/four-bright-rubin-kbo-decam-recoveries#followup-bp17-subaru-hsc-4opp-upgrade",
+    "2187": "/ztf-tess-eccentric-eclipsing-binaries-cygnus"
   },
   "verifications": {
     "jws059": [

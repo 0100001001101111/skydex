@@ -5032,6 +5032,10 @@
       "at": "2026-12-18T03:41:58Z",
       "sha": "04a17e1"
     },
+    "tic-309964948-01": {
+      "at": "2026-12-18T09:40:59Z",
+      "sha": "323d084"
+    },
     "tic-316249183-eb-location": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
@@ -10773,7 +10777,8 @@
     "2200": "/rubin-discoveries-decam-precoveries",
     "2201": "/gaia-dr4-r136-post-dr3-runaway-expansion",
     "2202": "/tic-459868484-01",
-    "2203": "/gaia-dr3-allwise-w3-screen-318425#followup-w4-image-validation"
+    "2203": "/gaia-dr3-allwise-w3-screen-318425#followup-w4-image-validation",
+    "2204": "/tic-309964948-01"
   },
   "verifications": {
     "jws059": [

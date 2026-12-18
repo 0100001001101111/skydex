@@ -10659,7 +10659,9 @@
     "2174": "/grb-251002a-tess-prompt-optical-flash",
     "2175": "/tess-validated-exoplanets-2026-12-17",
     "2177": "/tic-397138827-01",
-    "2178": "/gaia-dr4-cosmic-dipole-extinction-law"
+    "2178": "/gaia-dr4-cosmic-dipole-extinction-law",
+    "2179": "/catwise-gaia-dr4-desi-dipole-dissection",
+    "2180": "/planck-pr4-act-dr6-hi4pi-birefringence-dust-stratification"
   },
   "verifications": {
     "jws059": [

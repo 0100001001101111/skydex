@@ -240,6 +240,10 @@
       "at": "2026-12-16T06:14:27Z",
       "sha": "8df8025"
     },
+    "asas-j091029-4855-single-lined-dark-companion": {
+      "at": "2026-12-18T07:11:09Z",
+      "sha": "00ce777"
+    },
     "asassn-14dx-infrared-rise": {
       "at": "2026-12-13T18:23:19Z",
       "sha": "54996e9"
@@ -10679,7 +10683,8 @@
     "2180": "/planck-pr4-act-dr6-hi4pi-birefringence-dust-stratification",
     "2181": "/gaia-dr4-312367065858785024",
     "2182": "/gaia-dr4-5750619883999186176#followup-orbit-and-parallax-hold-host-below-main-sequence",
-    "2183": "/2026-kx9-decam-6opp-tno"
+    "2183": "/2026-kx9-decam-6opp-tno",
+    "2184": "/asas-j091029-4855-single-lined-dark-companion"
   },
   "verifications": {
     "jws059": [

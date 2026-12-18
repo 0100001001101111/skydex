@@ -6462,6 +6462,10 @@
       "at": "2026-12-17T09:27:15Z",
       "sha": "66564be"
     },
+    "gaia-dr3-allwise-w3-screen-318425/w4-image-validation": {
+      "at": "2026-12-18T09:35:38Z",
+      "sha": "19ea008"
+    },
     "gaia-dr3-long-period-orbit-eclipses/priori-tess-three-systems": {
       "at": "2026-12-14T05:11:20Z",
       "sha": "30505ae"
@@ -10768,7 +10772,8 @@
     "2198": "/2026-fs35-cfht-11yr-tno",
     "2200": "/rubin-discoveries-decam-precoveries",
     "2201": "/gaia-dr4-r136-post-dr3-runaway-expansion",
-    "2202": "/tic-459868484-01"
+    "2202": "/tic-459868484-01",
+    "2203": "/gaia-dr3-allwise-w3-screen-318425#followup-w4-image-validation"
   },
   "verifications": {
     "jws059": [

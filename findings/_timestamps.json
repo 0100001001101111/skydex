@@ -5188,6 +5188,10 @@
       "at": "2026-12-10T12:24:24Z",
       "sha": "1d97079"
     },
+    "tess-sn2026aaoq-335gal-kilonova-null": {
+      "at": "2026-12-18T19:23:13Z",
+      "sha": "3d6cc16"
+    },
     "tess-statistically-validated-novel-planets-2026": {
       "at": "2026-12-13T08:33:16Z",
       "sha": "3e085f6"
@@ -11383,6 +11387,7 @@
     "2279": "/at2021abae",
     "2280": "/at2021abae",
     "2281": "/five-extreme-detached-tnos-decam-multifacility",
+    "2282": "/tess-sn2026aaoq-335gal-kilonova-null",
     "2283": "/asas-j091029-4855-single-lined-dark-companion#followup-orbit-size-and-ultraviolet-checks",
     "2284": "/decam-etno-breal2",
     "2285": "/decam-plutino-breal1",

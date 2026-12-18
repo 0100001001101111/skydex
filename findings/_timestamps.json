@@ -1380,6 +1380,10 @@
       "at": "2026-12-12T02:53:26Z",
       "sha": "207d7a4"
     },
+    "gaia-dr4-312367065858785024": {
+      "at": "2026-12-18T06:25:55Z",
+      "sha": "bce8c6c"
+    },
     "gaia-dr4-3128293958949443328": {
       "at": "2026-12-15T02:38:11Z",
       "sha": "5b5b38d"
@@ -10669,6 +10673,7 @@
     "2178": "/gaia-dr4-cosmic-dipole-extinction-law",
     "2179": "/catwise-gaia-dr4-desi-dipole-dissection",
     "2180": "/planck-pr4-act-dr6-hi4pi-birefringence-dust-stratification",
+    "2181": "/gaia-dr4-312367065858785024",
     "2182": "/gaia-dr4-5750619883999186176#followup-orbit-and-parallax-hold-host-below-main-sequence"
   },
   "verifications": {

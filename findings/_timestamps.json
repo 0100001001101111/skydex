@@ -132,6 +132,10 @@
       "at": "2026-12-14T10:45:45Z",
       "sha": "92c00ab"
     },
+    "2026-kx9-decam-6opp-tno": {
+      "at": "2026-12-18T07:03:46Z",
+      "sha": "1a004eb"
+    },
     "2026-rf64-mars-l5-trojan": {
       "at": "2026-12-15T02:54:01Z",
       "sha": "9e2f654"
@@ -10674,7 +10678,8 @@
     "2179": "/catwise-gaia-dr4-desi-dipole-dissection",
     "2180": "/planck-pr4-act-dr6-hi4pi-birefringence-dust-stratification",
     "2181": "/gaia-dr4-312367065858785024",
-    "2182": "/gaia-dr4-5750619883999186176#followup-orbit-and-parallax-hold-host-below-main-sequence"
+    "2182": "/gaia-dr4-5750619883999186176#followup-orbit-and-parallax-hold-host-below-main-sequence",
+    "2183": "/2026-kx9-decam-6opp-tno"
   },
   "verifications": {
     "jws059": [

@@ -416,6 +416,10 @@
       "at": "2026-12-11T05:28:41Z",
       "sha": "b3a88ff"
     },
+    "catwise2020-pm-zeropoint-audit": {
+      "at": "2026-12-18T22:34:50Z",
+      "sha": "cfaa328"
+    },
     "cd-34-111": {
       "at": "2026-12-09T19:16:16Z",
       "sha": "9dc6be1"
@@ -1108,6 +1112,10 @@
       "at": "2026-12-14T11:44:33Z",
       "sha": "c278552"
     },
+    "euclid-dr1-spe-reliability-audit": {
+      "at": "2026-12-18T22:34:35Z",
+      "sha": "ba5a42b"
+    },
     "euclid-dr1-three-broadline-dual-quasars": {
       "at": "2026-12-13T00:53:34Z",
       "sha": "fdae5b6"
@@ -1127,6 +1135,10 @@
     "euclid-dr1-two-spectroscopic-qso-companion-pairs": {
       "at": "2026-12-12T15:19:16Z",
       "sha": "2d56cc5"
+    },
+    "euclid-edfs-j040600-transient": {
+      "at": "2026-12-18T22:35:05Z",
+      "sha": "3e95659"
     },
     "euclid-gaia-wide-white-dwarf-pairs": {
       "at": "2026-12-16T05:41:31Z",
@@ -10789,7 +10801,10 @@
     "1565": "/ckb0801",
     "1567": "/bd-11-557",
     "1568": "/mm-sip-crn-gaia-dr4-5-orbits",
+    "1570": "/euclid-dr1-spe-reliability-audit",
+    "1571": "/catwise2020-pm-zeropoint-audit",
     "1573": "/eso-espresso-harps-40star-laser-limits#followup-barycentric-lock-and-orbital-doppler-scope",
+    "1574": "/euclid-edfs-j040600-transient",
     "1577": "/gaia-dr3-430807592283603456-dipper",
     "1578": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole#followup-gaia-dr4-chromaticity-and-uv-audit",
     "1580": "/tic-93546001-eclipse-source",

@@ -2232,6 +2232,10 @@
       "at": "2026-12-16T06:32:29Z",
       "sha": "e432b04"
     },
+    "gaia-dr4-southern-quasar-time-delays-h0": {
+      "at": "2026-12-18T20:46:35Z",
+      "sha": "4c36349"
+    },
     "gaia-dr4-supp-3541072618542895232": {
       "at": "2026-12-12T19:19:44Z",
       "sha": "db3bd8a"
@@ -11406,7 +11410,8 @@
     "2286": "/decam-tno-breal0",
     "2287": "/decam-six-rubin-tno-precoveries",
     "2288": "/gaia-dr4-euclid-planet-nine-exclusion#followup-gaia-dr4-allsky-blindspot-closure",
-    "2289": "/tic-38515255-transit-candidate"
+    "2289": "/tic-38515255-transit-candidate",
+    "2290": "/gaia-dr4-southern-quasar-time-delays-h0"
   },
   "verifications": {
     "jws059": [

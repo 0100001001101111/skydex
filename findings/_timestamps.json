@@ -2804,6 +2804,10 @@
       "at": "2026-12-15T17:43:35Z",
       "sha": "2ab4f1f"
     },
+    "jwst-brown-dwarf-phosphine-census": {
+      "at": "2026-12-18T16:01:08Z",
+      "sha": "9d4a4c3"
+    },
     "jwst-capers-cosmos-8201-brown-dwarf": {
       "at": "2026-12-14T11:45:52Z",
       "sha": "6eda778"
@@ -11294,7 +11298,8 @@
     "2263": "/ocs-ds01-omega-cen-cv-candidate",
     "2264": "/omega-cen-nsc-dr2-variables-vetted-32",
     "2265": "/omega-cen-residual-xray-census-post-trapum",
-    "2266": "/omega-cen-gaia-dr4-fast-core-stars-spurious#followup-ocs-paper-h-joint-context"
+    "2266": "/omega-cen-gaia-dr4-fast-core-stars-spurious#followup-ocs-paper-h-joint-context",
+    "2267": "/jwst-brown-dwarf-phosphine-census"
   },
   "verifications": {
     "jws059": [

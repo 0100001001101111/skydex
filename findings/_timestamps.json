@@ -116,6 +116,10 @@
       "at": "2026-12-11T02:12:16Z",
       "sha": "60631da"
     },
+    "2026-fs35-cfht-11yr-tno": {
+      "at": "2026-12-18T08:21:34Z",
+      "sha": "8d97728"
+    },
     "2026-fv37-precovery": {
       "at": "2026-12-12T00:21:06Z",
       "sha": "4b72517"
@@ -10747,7 +10751,9 @@
     "2193": "/gaia-dr4-eclipsing-triple-photocentre-response",
     "2194": "/gaia-ztf-j0526-5934-moderate-chirp",
     "2195": "/gaia-tess-atlas-j1138-5139-slow-clock",
-    "2196": "/ogle-hv2153-dpv-eclipse-amplitudes"
+    "2196": "/ogle-hv2153-dpv-eclipse-amplitudes",
+    "2197": "/ztf-tess-eccentric-eclipsing-binaries-cygnus",
+    "2198": "/2026-fs35-cfht-11yr-tno"
   },
   "verifications": {
     "jws059": [

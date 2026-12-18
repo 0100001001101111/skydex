@@ -596,6 +596,10 @@
       "at": "2026-12-15T17:05:39Z",
       "sha": "963d4b0"
     },
+    "decam-etno-breal2": {
+      "at": "2026-12-18T19:14:37Z",
+      "sha": "8900952"
+    },
     "decam-etno-psdn01": {
       "at": "2026-12-10T01:07:18Z",
       "sha": "bed51fe"
@@ -616,9 +620,21 @@
       "at": "2026-12-09T21:45:52Z",
       "sha": "77644d5"
     },
+    "decam-plutino-breal1": {
+      "at": "2026-12-18T19:14:49Z",
+      "sha": "e53d06c"
+    },
     "decam-september-2021-trail": {
       "at": "2026-12-16T06:21:50Z",
       "sha": "3fc3067"
+    },
+    "decam-six-rubin-tno-precoveries": {
+      "at": "2026-12-18T19:14:57Z",
+      "sha": "7fa7eae"
+    },
+    "decam-tno-breal0": {
+      "at": "2026-12-18T19:14:51Z",
+      "sha": "c3913c9"
     },
     "decam-tno-disc1": {
       "at": "2026-12-09T18:40:42Z",
@@ -11367,7 +11383,11 @@
     "2279": "/at2021abae",
     "2280": "/at2021abae",
     "2281": "/five-extreme-detached-tnos-decam-multifacility",
-    "2283": "/asas-j091029-4855-single-lined-dark-companion#followup-orbit-size-and-ultraviolet-checks"
+    "2283": "/asas-j091029-4855-single-lined-dark-companion#followup-orbit-size-and-ultraviolet-checks",
+    "2284": "/decam-etno-breal2",
+    "2285": "/decam-plutino-breal1",
+    "2286": "/decam-tno-breal0",
+    "2287": "/decam-six-rubin-tno-precoveries"
   },
   "verifications": {
     "jws059": [

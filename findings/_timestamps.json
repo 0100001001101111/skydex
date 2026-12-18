@@ -1172,6 +1172,10 @@
       "at": "2026-12-14T08:33:31Z",
       "sha": "5f666d1"
     },
+    "five-extreme-detached-tnos-decam-multifacility": {
+      "at": "2026-12-18T18:55:00Z",
+      "sha": "95c73c6"
+    },
     "five-hidden-near-earth-asteroids-itf": {
       "at": "2026-12-13T21:22:18Z",
       "sha": "b419222"
@@ -11354,7 +11358,8 @@
     "2275": "/openiti-historical-astrophysics-catalog",
     "2278": "/bandit-gaia-dr4-1533758183184133120",
     "2279": "/at2021abae",
-    "2280": "/at2021abae"
+    "2280": "/at2021abae",
+    "2281": "/five-extreme-detached-tnos-decam-multifacility"
   },
   "verifications": {
     "jws059": [

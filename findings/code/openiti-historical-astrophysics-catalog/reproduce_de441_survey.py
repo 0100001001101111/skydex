@@ -87,6 +87,11 @@ def main():
         dt = delta_t_s15(yr)
         mag, obsc, tot_s, lmt, alt, _ = local_peak(eph, ts, jd_max, lat, lon, dt)
         print(f"  {lbl:20s} | S15={dt:6.1f}s | m={mag:.4f} ({obsc*100:5.2f}%) | tot={tot_s:3d}s | {int(lmt):02d}:{int((lmt%1)*60):02d} LMT | alt={alt:5.2f} deg")
+    # Separate textual check, outside the eight pre-1650 rotation brackets.
+    # 8 May 1491 Julian, 12:00 TT = JD 2265773.0. Search ±4 h from noon.
+    dt1491 = delta_t_s15(1491 + 127.5 / 365)
+    mag, obsc, tot_s, *_ = local_peak(eph, ts, 2265773.0, 30.0444, 31.2357, dt1491)
+    print(f"  1491-05-08 Cairo (textual check) | S15={dt1491:.1f}s | m={mag:.4f} ({obsc*100:.2f}%) | tot={tot_s}s")
     # 9 Jul 1256 CE lunar eclipse daylight check (06:49:10 TT, S15=776.3s)
     dt1256 = delta_t_s15(1256.52)
     t1256 = ts.tt_jd(2180001.7841)

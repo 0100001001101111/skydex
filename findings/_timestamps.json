@@ -3588,9 +3588,21 @@
       "at": "2026-12-11T16:09:18Z",
       "sha": "f604d2c"
     },
+    "roman-1061-bright-point-sources-gaia-orphans": {
+      "at": "2026-12-18T14:57:09Z",
+      "sha": "0748894"
+    },
+    "roman-1061-eclipsing-box-search": {
+      "at": "2026-12-18T14:57:03Z",
+      "sha": "aaf11e1"
+    },
     "roman-1061-grism": {
       "at": "2026-12-17T12:20:02Z",
       "sha": "cc8cda8"
+    },
+    "roman-1061-native-variable-search": {
+      "at": "2026-12-18T14:56:57Z",
+      "sha": "4c5437c"
     },
     "roman-1062-strong-lenses": {
       "at": "2026-12-17T12:20:02Z",
@@ -4104,6 +4116,10 @@
       "at": "2026-12-13T01:10:31Z",
       "sha": "d7ad2bb"
     },
+    "roman-gaia-dr4-ecliptic-stare-search": {
+      "at": "2026-12-18T14:56:22Z",
+      "sha": "4fce21e"
+    },
     "roman-gaia-dr4-exoplanet-companion-imaging": {
       "at": "2026-12-18T14:48:19Z",
       "sha": "8970fcf"
@@ -4139,6 +4155,10 @@
     "roman-gaia-dr4-spec-search-1043": {
       "at": "2026-12-18T14:51:34Z",
       "sha": "1d2ca02"
+    },
+    "roman-gaia-dr4-ultracool-candidates-deep-fields": {
+      "at": "2026-12-18T14:56:00Z",
+      "sha": "671411e"
     },
     "roman-gaia-dr4-vari-agn-crossmatch": {
       "at": "2026-12-14T15:49:39Z",
@@ -4287,6 +4307,10 @@
     "roman-j175114-290014-bulge-brightening-candidates": {
       "at": "2026-12-11T23:19:33Z",
       "sha": "06e92f4"
+    },
+    "roman-kepler-bright-point-sources-gaia-orphans": {
+      "at": "2026-12-18T14:56:45Z",
+      "sha": "8247513"
     },
     "roman-kepler-field-gaia-dr4-new-match-search-limits": {
       "at": "2026-12-18T14:49:03Z",
@@ -4468,6 +4492,10 @@
       "at": "2026-12-18T14:49:19Z",
       "sha": "e08cbf0"
     },
+    "roman-m13-gaia-dr4-dsc-classifications": {
+      "at": "2026-12-18T14:56:07Z",
+      "sha": "b5fa181"
+    },
     "roman-m13-hot-jupiter-occurrence-limit": {
       "at": "2026-12-12T00:24:25Z",
       "sha": "490281b"
@@ -4623,6 +4651,10 @@
     "roman-program-1054-bulge-eclipsing-binary-template-search": {
       "at": "2026-12-18T14:50:45Z",
       "sha": "573b06d"
+    },
+    "roman-program-1054-bulge-new-variable-candidates": {
+      "at": "2026-12-18T14:56:15Z",
+      "sha": "f824a02"
     },
     "roman-program-1054-bulge-rr-lyrae-search": {
       "at": "2026-12-13T01:00:00Z",
@@ -10449,13 +10481,19 @@
     "1352": "/x-persei-gaia-orbit-neutron-star-mass",
     "1353": "/tyc8694-2085-1-eccentric-18-year-neutron-star-candidate",
     "1354": "/grb-251115a-251214b-lensed#followup-sonnenfeld-lens-models1",
+    "1355": "/roman-gaia-dr4-ultracool-candidates-deep-fields",
     "1356": "/roman-deep-field-colour-change-search",
     "1357": "/roman-lmc-short-period-variable-candidates#followup-rlmcv-17-049829-pulse-strength",
     "1358": "/gaia-dr3-3061588035898344064-ir-excess",
     "1360": "/roman-kepler-tile-colour-changing-sources",
     "1361": "/roman-m13-f213-excess-unknown-objects",
+    "1363": "/roman-program-1054-bulge-new-variable-candidates",
+    "1365": "/roman-gaia-dr4-ecliptic-stare-search",
     "1369": "/tic-203332157-mid-ir-excess#followup-neowise-10yr-lightcurve",
     "1370": "/roman-lmc-short-period-variable-candidates#followup-rlmcv-17-049829-pulse-comparison",
+    "1371": "/roman-m13-gaia-dr4-dsc-classifications",
+    "1372": "/roman-kepler-bright-point-sources-gaia-orphans",
+    "1373": "/roman-1061-native-variable-search",
     "1374": "/roman-bulge-gaia-dr4-apclass-dsc-candidates",
     "1375": "/roman-bulge-colour-change-search",
     "1379": "/tic-144537883-eclipsing-binary",
@@ -10470,6 +10508,8 @@
     "1398": "/roman-m13-short-flare-candidates",
     "1401": "/roman-program-1054-bulge-eclipsing-binary-template-search",
     "1402": "/roman-1043-pooled-period-search",
+    "1403": "/roman-1061-bright-point-sources-gaia-orphans",
+    "1405": "/roman-1061-eclipsing-box-search",
     "1406": "/gaia-dr4-transits-weigh-psr-j2032-4127",
     "1409": "/gaia-dr4-100pc-dyson-audit-dippers",
     "1413": "/sip-crn-gaia-dr4-25-orbits",

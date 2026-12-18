@@ -1864,6 +1864,10 @@
       "at": "2026-12-15T03:51:22Z",
       "sha": "e600386"
     },
+    "gaia-dr4-98-uncatalogued-companions-acceleration-solution-stars": {
+      "at": "2026-12-18T22:50:08Z",
+      "sha": "89c64f7"
+    },
     "gaia-dr4-9d-chemodynamical-cluster-traceback": {
       "at": "2026-12-17T01:56:44Z",
       "sha": "bb4d135"
@@ -11509,7 +11513,8 @@
     "2296": "/tic-468900162-rapid-mdwarf-binaries",
     "2297": "/five-multifacility-detached-outer-tnos-decam-cfht",
     "2298": "/wdj0830-2453",
-    "2299": "/wdj0152-2326"
+    "2299": "/wdj0152-2326",
+    "2300": "/gaia-dr4-98-uncatalogued-companions-acceleration-solution-stars"
   },
   "verifications": {
     "jws059": [

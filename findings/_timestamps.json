@@ -10895,7 +10895,8 @@
     "2226": "/desi-dr1-faint-shs-spectral-null-limits",
     "2227": "/gwosc-o4b-competing-model-bbh-null",
     "2228": "/uvudf-2d-pixel-model-highz-lyc-null",
-    "2229": "/cwise-five-t-dwarfs-spherex-methane"
+    "2229": "/cwise-five-t-dwarfs-spherex-methane",
+    "2230": "/gaia-dr3-allwise-w3-screen-318425#followup-w4-image-validation"
   },
   "verifications": {
     "jws059": [

@@ -4740,6 +4740,10 @@
       "at": "2026-12-13T08:36:08Z",
       "sha": "1f35cff"
     },
+    "tess-cvz-extended-kilonova-null": {
+      "at": "2026-12-18T11:11:53Z",
+      "sha": "b952dce"
+    },
     "tess-decam-dtn0001": {
       "at": "2026-12-10T20:19:22Z",
       "sha": "4c54265"
@@ -10791,7 +10795,8 @@
     "2206": "/roman-1014-1017-smc-prism-grism",
     "2207": "/roman-1023-8band-f213-z15-frontier-null",
     "2208": "/three-3facility-3opp-rubin-tnos",
-    "2209": "/five-rubin-kbo-itf-multiopp-locks"
+    "2209": "/five-rubin-kbo-itf-multiopp-locks",
+    "2210": "/tess-cvz-extended-kilonova-null"
   },
   "verifications": {
     "jws059": [

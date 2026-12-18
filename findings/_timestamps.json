@@ -2336,6 +2336,10 @@
       "at": "2026-12-11T20:47:50Z",
       "sha": "0c74c09"
     },
+    "gaia-gc-ejecta-count-test-preregistered": {
+      "at": "2026-12-18T15:36:27Z",
+      "sha": "ff24523"
+    },
     "gaia-mond-wide-binaries": {
       "at": "2026-12-09T06:12:33Z",
       "sha": "361e2db"
@@ -2391,6 +2395,10 @@
     "gc-eruptive-16yr-baseline-candidate": {
       "at": "2026-12-13T03:07:56Z",
       "sha": "6fdb965"
+    },
+    "gc-radio-imbh-gas-density-provenance": {
+      "at": "2026-12-18T15:36:33Z",
+      "sha": "5a9f2f4"
     },
     "gcd0001": {
       "at": "2026-12-11T15:49:45Z",
@@ -3200,6 +3208,10 @@
       "at": "2026-12-11T01:47:49Z",
       "sha": "fe818d1"
     },
+    "ocs-ds01-omega-cen-cv-candidate": {
+      "at": "2026-12-18T15:36:54Z",
+      "sha": "97103a3"
+    },
     "ogle-2016-blg-0357": {
       "at": "2026-12-12T03:26:43Z",
       "sha": "c730a62"
@@ -3239,6 +3251,14 @@
     "omega-cen-gaia-dr4-fast-core-stars-spurious": {
       "at": "2026-12-13T21:39:36Z",
       "sha": "f5e7311"
+    },
+    "omega-cen-nsc-dr2-variables-vetted-32": {
+      "at": "2026-12-18T15:36:35Z",
+      "sha": "a00c960"
+    },
+    "omega-cen-residual-xray-census-post-trapum": {
+      "at": "2026-12-18T15:36:22Z",
+      "sha": "cbdadb7"
     },
     "openiti-historical-astrophysics-catalog": {
       "at": "2026-12-18T14:39:32Z",
@@ -7858,6 +7878,10 @@
       "at": "2026-12-11T07:37:19Z",
       "sha": "0b301f4"
     },
+    "omega-cen-gaia-dr4-fast-core-stars-spurious/ocs-paper-h-joint-context": {
+      "at": "2026-12-18T15:36:18Z",
+      "sha": "c14c17d"
+    },
     "pbt08-tno-candidate/gct-catalogue-cross-identification": {
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
@@ -11264,7 +11288,13 @@
     "2256": "/toi-7430-b",
     "2257": "/tic-230133616-planet-search-eclipsing-binary-candidate",
     "2258": "/roman-wfi-lsdr10-three-lsb-udgs",
-    "2259": "/toi-5229-b"
+    "2259": "/toi-5229-b",
+    "2261": "/gc-radio-imbh-gas-density-provenance",
+    "2262": "/gaia-gc-ejecta-count-test-preregistered",
+    "2263": "/ocs-ds01-omega-cen-cv-candidate",
+    "2264": "/omega-cen-nsc-dr2-variables-vetted-32",
+    "2265": "/omega-cen-residual-xray-census-post-trapum",
+    "2266": "/omega-cen-gaia-dr4-fast-core-stars-spurious#followup-ocs-paper-h-joint-context"
   },
   "verifications": {
     "jws059": [

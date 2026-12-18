@@ -316,6 +316,10 @@
       "at": "2026-12-18T14:39:32Z",
       "sha": "fb745fd"
     },
+    "bandit-gaia-dr4-1533758183184133120": {
+      "at": "2026-12-18T18:09:07Z",
+      "sha": "6ec08e4"
+    },
     "bd-06-1124-eccentric-eclipsing-binary": {
       "at": "2026-12-14T00:00:57Z",
       "sha": "0746baf"
@@ -479,6 +483,10 @@
     "cosmos2025-665004": {
       "at": "2026-12-09T18:37:52Z",
       "sha": "0790e25"
+    },
+    "crispy-chicken-gaia-dr4-1360196939846587136": {
+      "at": "2026-12-18T18:09:07Z",
+      "sha": "6ec08e4"
     },
     "cross-dataset-self-lensing-bh-null": {
       "at": "2026-12-15T14:38:48Z",
@@ -1192,6 +1200,10 @@
       "at": "2026-12-13T16:51:56Z",
       "sha": "f2f9c65"
     },
+    "fried-okra-gaia-dr4-1837130449376223232": {
+      "at": "2026-12-18T18:09:07Z",
+      "sha": "6ec08e4"
+    },
     "g-62-34-b": {
       "at": "2026-12-12T04:30:09Z",
       "sha": "33de835"
@@ -1431,6 +1443,10 @@
     "gaia-dr4-30-accelerating-wd-binaries-250pc": {
       "at": "2026-12-11T03:54:32Z",
       "sha": "d72682b"
+    },
+    "gaia-dr4-304-uncatalogued-companions-resolved-binaries": {
+      "at": "2026-12-18T18:09:07Z",
+      "sha": "6ec08e4"
     },
     "gaia-dr4-3082412751767070720": {
       "at": "2026-12-13T03:34:40Z",
@@ -4963,6 +4979,10 @@
     "skyhunt-g026-g011": {
       "at": "2026-12-16T06:57:51Z",
       "sha": "2005f56"
+    },
+    "smokey-gaia-dr4-1582967856877986048": {
+      "at": "2026-12-18T18:09:07Z",
+      "sha": "6ec08e4"
     },
     "sn-2019bao-late-radio-brightening": {
       "at": "2026-12-15T23:18:39Z",
@@ -11327,7 +11347,8 @@
     "2272": "/tic-377783607-01",
     "2273": "/openiti-historical-astrophysics-catalog",
     "2274": "/hip-39330-gaia-dr4-epoch-null",
-    "2275": "/openiti-historical-astrophysics-catalog"
+    "2275": "/openiti-historical-astrophysics-catalog",
+    "2278": "/bandit-gaia-dr4-1533758183184133120"
   },
   "verifications": {
     "jws059": [

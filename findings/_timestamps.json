@@ -6562,6 +6562,10 @@
       "at": "2026-12-16T18:04:14Z",
       "sha": "f3287ef"
     },
+    "gaia-dr4-5750619883999186176/orbit-and-parallax-hold-host-below-main-sequence": {
+      "at": "2026-12-18T06:15:29Z",
+      "sha": "5facc4c"
+    },
     "gaia-dr4-5805568321200905728/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -8357,6 +8361,9 @@
     ],
     "gaia-dr4-5620089711849774080-ellipsoidal-massgap-bh-candidate/lighter-giant-and-unproven-darkness": [
       "findings/followups/gaia-dr4-5620089711849774080-ellipsoidal-massgap-bh-candidate/assets/lighter-giant-and-unproven-darkness/figure.webp"
+    ],
+    "gaia-dr4-5750619883999186176/orbit-and-parallax-hold-host-below-main-sequence": [
+      "findings/followups/gaia-dr4-5750619883999186176/assets/orbit-and-parallax-hold-host-below-main-sequence/audit.webp"
     ],
     "gaia-dr4-5868997497779715968/tess-s99-s102-eclipses-refined-ephemeris": [
       "findings/followups/gaia-dr4-5868997497779715968/assets/tess-s99-s102-eclipses-refined-ephemeris/figure.webp"
@@ -10661,7 +10668,8 @@
     "2177": "/tic-397138827-01",
     "2178": "/gaia-dr4-cosmic-dipole-extinction-law",
     "2179": "/catwise-gaia-dr4-desi-dipole-dissection",
-    "2180": "/planck-pr4-act-dr6-hi4pi-birefringence-dust-stratification"
+    "2180": "/planck-pr4-act-dr6-hi4pi-birefringence-dust-stratification",
+    "2182": "/gaia-dr4-5750619883999186176#followup-orbit-and-parallax-hold-host-below-main-sequence"
   },
   "verifications": {
     "jws059": [

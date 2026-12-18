@@ -130,8 +130,15 @@ def finite_number(value: Any) -> bool:
 def valid_orbit(row: Any) -> bool:
     if not isinstance(row, dict):
         return False
-    fields = {"a": "a_au", "e": "e", "i": "i_deg", "node": "node_deg", "peri": "peri_deg"}
-    return all(finite_number(row.get(key, row.get(alias))) for key, alias in fields.items())
+    src = row.get("el") if isinstance(row.get("el"), dict) else row
+    groups = (
+        ("a", "a_au"),
+        ("e", "ecc"),
+        ("i", "i_deg", "incl", "inc"),
+        ("node", "node_deg", "Omega", "om", "lan", "omega_big", "long_node"),
+        ("peri", "peri_deg", "omega", "w", "argperi", "arg_peri"),
+    )
+    return all(any(finite_number(src.get(k)) for k in keys) for keys in groups)
 
 
 def check_solar_orbit(data: dict[str, Any]) -> list[str]:
@@ -156,8 +163,9 @@ def check_solar_orbit(data: dict[str, Any]) -> list[str]:
                 if not isinstance(rows, str) or not rows.strip():
                     raise ValueError("expected a repository-relative CSV or JSON path")
                 ref = pathlib.Path(rows.strip())
-                path = (REPO_ROOT / ref).resolve()
-                if ref.is_absolute() or not path.is_relative_to(REPO_ROOT) or not path.is_file():
+                root_resolved = REPO_ROOT.resolve()
+                path = (root_resolved / ref).resolve()
+                if ref.is_absolute() or not path.is_relative_to(root_resolved) or not path.is_file():
                     raise ValueError("expected a file inside the repository")
                 if path.stat().st_size > MAX_FILE_BYTES:
                     raise ValueError("catalog exceeds 500 KB")
@@ -167,7 +175,7 @@ def check_solar_orbit(data: dict[str, Any]) -> list[str]:
                     elif path.suffix.lower() == ".json":
                         rows = json.load(src)
                         if isinstance(rows, dict):
-                            rows = rows.get("orbits")
+                            rows = rows.get("objects") if isinstance(rows.get("objects"), list) else rows.get("orbits")
                     else:
                         raise ValueError("expected CSV or JSON")
             except (ValueError, OSError, csv.Error, RuntimeError) as exc:

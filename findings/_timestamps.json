@@ -4816,6 +4816,10 @@
       "at": "2026-12-10T22:44:34Z",
       "sha": "caa4985"
     },
+    "three-3facility-3opp-rubin-tnos": {
+      "at": "2026-12-18T10:46:45Z",
+      "sha": "77ecdcc"
+    },
     "three-extreme-mid-ir-optical-transients": {
       "at": "2026-12-13T14:16:31Z",
       "sha": "f485d89"
@@ -10781,7 +10785,8 @@
     "2204": "/tic-309964948-01",
     "2205": "/gaia-dr4-3604705445250272384",
     "2206": "/roman-1014-1017-smc-prism-grism",
-    "2207": "/roman-1023-8band-f213-z15-frontier-null"
+    "2207": "/roman-1023-8band-f213-z15-frontier-null",
+    "2208": "/three-3facility-3opp-rubin-tnos"
   },
   "verifications": {
     "jws059": [

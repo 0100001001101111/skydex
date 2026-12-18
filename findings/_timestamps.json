@@ -11299,7 +11299,8 @@
     "2264": "/omega-cen-nsc-dr2-variables-vetted-32",
     "2265": "/omega-cen-residual-xray-census-post-trapum",
     "2266": "/omega-cen-gaia-dr4-fast-core-stars-spurious#followup-ocs-paper-h-joint-context",
-    "2267": "/jwst-brown-dwarf-phosphine-census"
+    "2267": "/jwst-brown-dwarf-phosphine-census",
+    "2268": "/eclipse-1488-cairo-delta-t"
   },
   "verifications": {
     "jws059": [

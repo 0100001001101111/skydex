@@ -168,7 +168,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-A contemporary Cairo chronicle never consulted by earlier eclipse catalogs preserves an eyewitness account of the 9 July 1488 CE solar eclipse, describing the Sun nearly covered with a thin sliver remaining while stars appeared. Because totality grazed immediately north of Cairo, that surviving sliver sets a hard geometric lower limit on Earth's rotational clock error (ΔT > +102 s) and matches Venus and Jupiter shining high above the city at maximum eclipse.
+A contemporary Cairo chronicle never consulted by earlier eclipse catalogs preserves an eyewitness account of the 9 July 1488 CE solar eclipse, describing the Sun nearly covered with a thin sliver remaining while stars appeared. In the Table S15 reconstruction, the northern edge of totality passed just south of Cairo. The surviving sliver sets a geometric lower limit on Earth’s rotational clock error (ΔT > +102 s). Venus and Jupiter were high above the city at maximum eclipse.
 
 ## Introduction
 The total solar eclipse of 9 July 1488 CE (NASA SE#08285, Saros 120) was previously documented only in Assam (*Ahom Buranji*; Kapoor 2021), Ming China, and Joseon Korea, with no Near Eastern witness in Said, Stephenson & Rada (1989) or Stephenson (1997). Recovering a grazing-edge witness from Cairo adds a rare late-15th-century geometric test of Earth's rotation from the Arabic tradition.
@@ -177,6 +177,8 @@ The total solar eclipse of 9 July 1488 CE (NASA SE#08285, Saros 120) was previou
 Scanning OpenITI Primary 2025.1.9 recovered Zayn al-Dīn al-Malaṭī's contemporary *Nayl al-amal* (printed 2002; `0920IbnKhalilZaynDinMalati.NaylAmal.Sham19Y0017097-ara1`, L93658), omitted by Ibn Iyās: *"the sun was eclipsed except for the measure of two digits; the atmosphere darkened from it, and some of the stars were seen."* We evaluated topocentric eclipse circumstances with NASA JPL DE441 at 1 s resolution across three historic Cairo locations (Tahrir, al-Azhar, Mamluk Citadel) and both lunar-radius conventions (IAU umbral k = 0.272281 and mean k = 0.27240) against the Morrison et al. (2021) Table S15 spline (ΔT = +314.4 s), and checked topocentric planetary/stellar altitudes at peak (06:43 LMT).
 
 ## Results
+At Tahrir’s longitude (31.2357°E), the Table S15 model gives totality at 29.76°N and a partial eclipse at 29.77°N. This brackets the northern limit of totality south of Tahrir (30.0444°N).
+
 Cairo lies inside the umbral shadow for all ΔT ≤ +102 s at Tahrir under IAU umbral k = 0.272281 (shifting up to +125 s at the Citadel under mean k = 0.27240, plus ±25 s lunar-limb topography). Al-Malaṭī's explicit non-totality therefore yields a conservative hard lower bound ΔT > +102 s, consistent with Table S15 (+314.4 s, where m = 0.9916 and 99.48% of the solar disk is obscured). At 06:43 LMT (Sun alt +18.3°), DE441 places Venus (V = −3.89, alt +44.3°) and Jupiter (V = −2.66, alt +36.7°, 122.5° from the Sun) well above Cairo, naturally accounting for daytime "stars" (*al-nujūm*) and suggesting a soft photometric ceiling ΔT ≲ +1,320 s (m ≥ 0.95).
 
 | Cairo Site | k = 0.272281 Cutoff | k = 0.27240 Cutoff | Magnitude at Table S15 (+314.4 s) | Obscuration |

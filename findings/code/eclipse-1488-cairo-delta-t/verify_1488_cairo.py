@@ -84,6 +84,11 @@ def main():
                     last_tot = dt
             m_s15, o_s15, _, _, _, pk_jd = local_peak(eph, ts, JD_MAX_1488, lat, lon, dt_s15, rm)
             print(f"  {site:8s} | {k_lbl:10s} | last tot dT=+{last_tot}s | m(S15)={m_s15:.4f} ({o_s15*100:.2f}%)")
+    # Bracket the northern limit on Tahrir's meridian with the same S15 model.
+    print("North limit check at 31.2357°E (IAU umbral radius):")
+    for lat in (29.76, 29.77, 30.0444):
+        mag, _, tot_s, _, _, _ = local_peak(eph, ts, JD_MAX_1488, lat, 31.2357, dt_s15)
+        print(f"  {lat:.4f}°N  m={mag:.6f}  totality={tot_s} s")
     # Overhead bright planets at peak (Tahrir)
     _, _, _, lmt, alt_s, pk_jd = local_peak(eph, ts, JD_MAX_1488, 30.0444, 31.2357, dt_s15)
     t_pk = ts.tt_jd(pk_jd)

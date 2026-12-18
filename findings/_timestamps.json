@@ -3068,6 +3068,10 @@
       "at": "2026-12-16T11:35:40Z",
       "sha": "1926cb9"
     },
+    "majipoor-tic165413845-tyc1979-dr4-eccentric-eb": {
+      "at": "2026-12-18T16:24:37Z",
+      "sha": "ec084a4"
+    },
     "majipoor-tic7907570-dr4-eclipsing-brown-dwarf": {
       "at": "2026-12-17T18:06:34Z",
       "sha": "23af75a"
@@ -11309,6 +11313,7 @@
     "2266": "/omega-cen-gaia-dr4-fast-core-stars-spurious#followup-ocs-paper-h-joint-context",
     "2267": "/jwst-brown-dwarf-phosphine-census",
     "2268": "/eclipse-1488-cairo-delta-t",
+    "2269": "/majipoor-tic165413845-tyc1979-dr4-eccentric-eb",
     "2270": "/gaia-dr4-1904898294485587456",
     "2271": "/gaia-dr4-3150425689202962944"
   },

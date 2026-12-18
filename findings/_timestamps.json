@@ -472,6 +472,10 @@
       "at": "2026-12-15T14:38:48Z",
       "sha": "9349567"
     },
+    "cwise-five-t-dwarfs-spherex-methane": {
+      "at": "2026-12-18T11:39:42Z",
+      "sha": "7e56923"
+    },
     "cwise-j003313-453051": {
       "at": "2026-12-11T16:13:45Z",
       "sha": "81e3c5c"
@@ -511,6 +515,10 @@
     "cwise-j225942-061001": {
       "at": "2026-12-11T00:11:13Z",
       "sha": "8a5bc53"
+    },
+    "cwise-lt-t-dwarf-candidates-spherex": {
+      "at": "2026-12-18T11:39:42Z",
+      "sha": "7e56923"
     },
     "decam-ai-tno-list-audit-510": {
       "at": "2026-12-12T15:43:04Z",
@@ -572,6 +580,10 @@
       "at": "2026-12-16T06:09:36Z",
       "sha": "c61de8f"
     },
+    "decam-lsdr10-five-model-lv-resolved-dwarf-limits": {
+      "at": "2026-12-18T11:36:44Z",
+      "sha": "e05b9c4"
+    },
     "decam-n1-nr22": {
       "at": "2026-12-13T05:35:24Z",
       "sha": "34580f4"
@@ -600,6 +612,10 @@
       "at": "2026-12-14T19:23:12Z",
       "sha": "bcc819b"
     },
+    "desi-dr1-faint-shs-spectral-null-limits": {
+      "at": "2026-12-18T11:37:04Z",
+      "sha": "fafb6da"
+    },
     "desi-dr1-five-misclassified-bal-quasars": {
       "at": "2026-12-13T10:54:31Z",
       "sha": "14a6f77"
@@ -607,6 +623,10 @@
     "desi-dr1-four-spectroscopic-strong-lenses": {
       "at": "2026-12-13T10:47:42Z",
       "sha": "9ab9cd2"
+    },
+    "desi-dr1-gaia-dr4-faint-halo-streams-census-null": {
+      "at": "2026-12-18T11:36:54Z",
+      "sha": "a60f30f"
     },
     "desi-dr1-j024855-changing-look-quasar": {
       "at": "2026-12-13T10:53:11Z",
@@ -1916,6 +1936,10 @@
       "at": "2026-12-15T08:33:46Z",
       "sha": "0d2e00b"
     },
+    "gaia-dr4-first-parallax-ultracool": {
+      "at": "2026-12-18T11:39:42Z",
+      "sha": "7e56923"
+    },
     "gaia-dr4-five-ellipsoidal-dark-companions": {
       "at": "2026-12-15T08:33:32Z",
       "sha": "b4604d1"
@@ -1935,6 +1959,10 @@
     "gaia-dr4-gaia6-stream-gap-m3": {
       "at": "2026-12-17T09:51:36Z",
       "sha": "eebd529"
+    },
+    "gaia-dr4-galah-accreted-halo-substellar-benchmark": {
+      "at": "2026-12-18T11:36:01Z",
+      "sha": "8042399"
     },
     "gaia-dr4-grav-lens-nine-new-quasar-time-delays": {
       "at": "2026-12-17T11:15:58Z",
@@ -2140,6 +2168,10 @@
       "at": "2026-12-13T13:52:11Z",
       "sha": "8a1d0f2"
     },
+    "gaia-dr4-tess-cycles57-competing-model-slb-audit": {
+      "at": "2026-12-18T11:36:50Z",
+      "sha": "cf33f2c"
+    },
     "gaia-dr4-tess-long-period-eclipsing-binaries": {
       "at": "2026-12-16T20:30:24Z",
       "sha": "49bc367"
@@ -2167,6 +2199,14 @@
     "gaia-dr4-three-halo-hypervelocity-candidates": {
       "at": "2026-12-13T16:10:52Z",
       "sha": "b66819c"
+    },
+    "gaia-dr4-three-non-vcc-ellipsoidal-compact-companions": {
+      "at": "2026-12-18T11:35:41Z",
+      "sha": "ff3e45f"
+    },
+    "gaia-dr4-toi1130-d-and-hj-population-models": {
+      "at": "2026-12-18T11:35:54Z",
+      "sha": "87df395"
     },
     "gaia-dr4-toi1408-d-3d-orbit": {
       "at": "2026-12-17T20:00:24Z",
@@ -2312,6 +2352,10 @@
       "at": "2026-12-15T11:43:25Z",
       "sha": "ebfa42b"
     },
+    "galah-dr4-gaia-dr4-multipotential-cluster-hvs-null": {
+      "at": "2026-12-18T11:36:46Z",
+      "sha": "5541553"
+    },
     "galah-dr4-seven-przybylski-star-analogs": {
       "at": "2026-12-15T15:47:03Z",
       "sha": "a048c29"
@@ -2383,6 +2427,10 @@
     "grb-251115a-251214b-lensed": {
       "at": "2026-12-12T01:03:43Z",
       "sha": "983dbfc"
+    },
+    "gwosc-o4b-competing-model-bbh-null": {
+      "at": "2026-12-18T11:37:13Z",
+      "sha": "443aef1"
     },
     "gwosc-o4c-gwtc6-bbh-completeness-null": {
       "at": "2026-12-17T01:56:53Z",
@@ -2536,6 +2584,10 @@
       "at": "2026-12-15T08:34:55Z",
       "sha": "11657df"
     },
+    "hi-uv-extended-disk-multiwavelength-couplings": {
+      "at": "2026-12-18T11:35:34Z",
+      "sha": "4d98f52"
+    },
     "high-latitude-nsc-decam-parallax-null": {
       "at": "2026-12-17T21:53:01Z",
       "sha": "28bb2f1"
@@ -2583,6 +2635,10 @@
     "hsc-ls-extreme-udg-j022120-xmm-lss": {
       "at": "2026-12-17T11:18:54Z",
       "sha": "38f31b9"
+    },
+    "hsc-ls-seven-s0-tidal-shells-2d-models": {
+      "at": "2026-12-18T11:35:48Z",
+      "sha": "1dc2ebb"
     },
     "hsc-ls-twelve-etg-tidal-features": {
       "at": "2026-12-16T12:20:50Z",
@@ -2911,6 +2967,10 @@
     "lp-890-9-c-jwst-prism": {
       "at": "2026-12-09T18:32:35Z",
       "sha": "9f43bb3"
+    },
+    "ls-dr10-gaia-dr4-5d-mw-satellite-benchmark-and-null": {
+      "at": "2026-12-18T11:36:34Z",
+      "sha": "76c9b1a"
     },
     "lspm-j0340-1734-brown-dwarf-candidate-hyades": {
       "at": "2026-12-11T21:12:46Z",
@@ -4392,6 +4452,10 @@
       "at": "2026-12-16T21:09:06Z",
       "sha": "08f418b"
     },
+    "roman-pid1089-competing-model-lens-search": {
+      "at": "2026-12-18T11:35:57Z",
+      "sha": "9c9c9bf"
+    },
     "roman-pm-moving-group-search-limits": {
       "at": "2026-12-16T21:42:42Z",
       "sha": "237e549"
@@ -4560,6 +4624,10 @@
       "at": "2026-12-17T02:28:05Z",
       "sha": "69f77cf"
     },
+    "sdss-dr17-four-lowz-little-red-dots": {
+      "at": "2026-12-18T11:36:09Z",
+      "sha": "e07f580"
+    },
     "sdss-galaxy-waste-heat-kardashev-iii-null": {
       "at": "2026-12-16T21:07:35Z",
       "sha": "13a6b4f"
@@ -4651,6 +4719,10 @@
     "sn-ia-time-dilation-z-gt-1p2": {
       "at": "2026-12-12T00:04:48Z",
       "sha": "734f053"
+    },
+    "snia-host-models-hubble-tension-audit": {
+      "at": "2026-12-18T11:36:57Z",
+      "sha": "74cdc48"
     },
     "soho-c2-kreutz-candidate-20261104": {
       "at": "2026-12-09T22:24:16Z",
@@ -4755,6 +4827,10 @@
     "tess-exomoon-trojan-limits": {
       "at": "2026-12-11T21:52:21Z",
       "sha": "de00187"
+    },
+    "tess-ffi-nearby-galaxy-kilonova-search-and-rate-bound": {
+      "at": "2026-12-18T11:36:18Z",
+      "sha": "006d792"
     },
     "tess-four-eclipsing-binaries-gaia-dr4": {
       "at": "2026-12-13T14:20:35Z",
@@ -5519,6 +5595,10 @@
     "upm-j1358-2752": {
       "at": "2026-12-11T18:10:21Z",
       "sha": "3e77b36"
+    },
+    "uvudf-2d-pixel-model-highz-lyc-null": {
+      "at": "2026-12-18T11:37:07Z",
+      "sha": "8f00209"
     },
     "v0831-car-period-alias": {
       "at": "2026-12-11T19:02:54Z",
@@ -10796,7 +10876,26 @@
     "2207": "/roman-1023-8band-f213-z15-frontier-null",
     "2208": "/three-3facility-3opp-rubin-tnos",
     "2209": "/five-rubin-kbo-itf-multiopp-locks",
-    "2210": "/tess-cvz-extended-kilonova-null"
+    "2210": "/tess-cvz-extended-kilonova-null",
+    "2211": "/roman-1023-8band-f213-z15-frontier-null",
+    "2212": "/gaia-dr4-toi1130-d-and-hj-population-models",
+    "2213": "/hi-uv-extended-disk-multiwavelength-couplings",
+    "2214": "/gaia-dr4-three-non-vcc-ellipsoidal-compact-companions",
+    "2215": "/hsc-ls-seven-s0-tidal-shells-2d-models",
+    "2216": "/gaia-dr4-galah-accreted-halo-substellar-benchmark",
+    "2217": "/sdss-dr17-four-lowz-little-red-dots",
+    "2218": "/tess-ffi-nearby-galaxy-kilonova-search-and-rate-bound",
+    "2219": "/roman-pid1089-competing-model-lens-search",
+    "2220": "/decam-lsdr10-five-model-lv-resolved-dwarf-limits",
+    "2221": "/galah-dr4-gaia-dr4-multipotential-cluster-hvs-null",
+    "2222": "/ls-dr10-gaia-dr4-5d-mw-satellite-benchmark-and-null",
+    "2223": "/gaia-dr4-tess-cycles57-competing-model-slb-audit",
+    "2224": "/desi-dr1-gaia-dr4-faint-halo-streams-census-null",
+    "2225": "/snia-host-models-hubble-tension-audit",
+    "2226": "/desi-dr1-faint-shs-spectral-null-limits",
+    "2227": "/gwosc-o4b-competing-model-bbh-null",
+    "2228": "/uvudf-2d-pixel-model-highz-lyc-null",
+    "2229": "/cwise-five-t-dwarfs-spherex-methane"
   },
   "verifications": {
     "jws059": [

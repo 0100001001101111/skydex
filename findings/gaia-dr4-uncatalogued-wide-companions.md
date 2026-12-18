@@ -2,8 +2,8 @@
 id: gaia-dr4-uncatalogued-wide-companions
 name: Uncatalogued co-moving companions to Gaia DR4 wide binaries (WBC2–WBC5)
 batch_count: 13
-short_description: "Thirteen uncatalogued candidate companions to Gaia DR4 wide binaries, eight clean"
-claim: "Eight bound, co-moving companion candidates to Gaia DR4 wide binaries are absent from WDS, SUPERWIDE, El-Badry et al. 2018/2021, Tian et al. 2020 and SIMBAD; five further uncatalogued co-movers are flagged lower-confidence."
+short_description: "Thirteen uncatalogued candidate companions to Gaia DR4 wide binaries; two survive decoy, epoch and novelty checks"
+claim: "Thirteen bound, co-moving companion candidates to Gaia DR4 wide binaries; after decoy, epoch and novelty checks (WBC6 follow-up) two, Gaia DR4 6798197072173560320 and 1363126412484710656, survive as strong candidates absent from WDS, SUPERWIDE, El-Badry et al. 2018/2021, Tian et al. 2020 and SIMBAD. The rest are candidates or flagged."
 claim_type: new discovery
 kind: wide binary companion
 moving: false
@@ -28,7 +28,7 @@ identifiers:
   - "Gaia DR4 10352730904258432, 152390735360582784, 2018146793889366272, 5853787055746710528, 1903325477461834624 (flagged candidates)"
 summary_rows:
   - label: batch
-    value: "8 claim-grade + 5 flagged uncatalogued co-movers"
+    value: "2 strong candidates after WBC6 checks (of 8 first called clean) + 5 flagged"
   - label: lead separation
     value: "12.45 arcsec (2,291 AU projected) at 184 pc"
   - label: lead G / parallax
@@ -63,7 +63,7 @@ reported_to: "not yet"
 ---
 
 ## Plain-language summary
-Faint stars that travel through space alongside a widely separated pair of stars are easy to miss, and they matter because unseen companions can mimic or hide gravity signals at large separations. Gaia DR4's all-source astrometry lets us find them: we report eight convincing new co-moving companion candidates and flag five more.
+Faint stars that travel through space alongside a widely separated pair of stars are easy to miss, and they matter because unseen companions can mimic or hide gravity signals at large separations. Gaia DR4's all-source astrometry lets us find them: we first reported eight candidates and flagged five more. Follow-up checks (decoy cones, Pan-STARRS epoch positions, catalogue lookups) leave two strong candidates; the lead star below turned out to be in SIMBAD as a single star, and the others lack imaging or fail a quality cut. See the WBC6 follow-up.
 
 ## Introduction
 Wide binaries are laboratories for gravity at low acceleration, and a hidden third star changes a pair's apparent velocity. A complete census of such companions is therefore needed before the widest pairs can be used as clean test particles.
@@ -72,7 +72,7 @@ Wide binaries are laboratories for gravity at low acceleration, and a hidden thi
 We ran a cut-13 literal + orbit-aware third-star search in 30 kAU/d Gaia DR4 all-source astrometry cones around three parent samples: 13,413 wave7A DR4 wide binaries, 10,000 Chae binaries, and 3,804 Chae pairs with Newtonian internal acceleration below a0. Candidates required clean DR4 astrometry, a bound two-dimensional relative velocity (v_rel < v_esc) and no DR4 NSS entry, and were cross-matched against WDS, SUPERWIDE, El-Badry et al. 2018/2021, Tian et al. 2020, NESSI, Moschella et al. 2022, González-Payo et al. 2023, SIMBAD and the Skydex index. The same pipeline recovers catalogued companions at a high rate in the wave7A control sample (22 of 30 bound thirds).
 
 ## Results
-Eight candidates are new: four from the wave7A sample (separations 0.71–19.9 kAU, G 18.5–20.4, v_rel/v_esc 0.24–0.71) and four from the Chae sample (0.12–2.29 kAU, G 11.9–20.5, v_rel/v_esc 0.23–0.53). All have RUWE 0.98–1.06, astrometric excess noise 0–1.53, no DR4 NSS entry and no catalogued counterpart; the brightest, a G = 11.91 star 2,291 AU from its host, appears in SIMBAD only as GPM 182.275286+69.239826. Five further uncatalogued co-movers (four from the a_N < a0 sweep and one from a widened G < 22 cone search) have RUWE 1.0–5.2, excess noise up to 14, or a 2.5σ parallax; they are listed as flagged, not claim-grade.
+Eight candidates are new: four from the wave7A sample (separations 0.71–19.9 kAU, G 18.5–20.4, v_rel/v_esc 0.24–0.71) and four from the Chae sample (0.12–2.29 kAU, G 11.9–20.5, v_rel/v_esc 0.23–0.53). All have RUWE 0.98–1.06, astrometric excess noise 0–1.53, no DR4 NSS entry and no catalogued counterpart; the brightest, a G = 11.91 star 2,291 AU from its host, appears in SIMBAD only as GPM 182.275286+69.239826. Follow-up checks (WBC6) leave two of the eight, Gaia DR4 6798197072173560320 and 1363126412484710656, as strong candidates; see the follow-up notes for the outcome of each. Five further uncatalogued co-movers (four from the a_N < a0 sweep and one from a widened G < 22 cone search) have RUWE 1.0–5.2, excess noise up to 14, or a 2.5σ parallax; they are listed as flagged, not claim-grade.
 
 ## Discussion
 Velocities are two-dimensional and separations are projected; masses use a photometric mass–luminosity relation, and no radial velocities are available yet. Radial velocities (or Gaia DR5 parallaxes) would confirm or reject each candidate individually. The full 13-row catalog and summary script are attached.

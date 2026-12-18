@@ -348,6 +348,10 @@
       "at": "2026-12-13T14:59:09Z",
       "sha": "4939df9"
     },
+    "boss-lamost-wise-bet-halpha-contrast": {
+      "at": "2026-12-18T07:59:46Z",
+      "sha": "0888cff"
+    },
     "bovi-tic-69912980": {
       "at": "2026-12-09T18:40:06Z",
       "sha": "ac3bc02"
@@ -1872,6 +1876,10 @@
       "at": "2026-12-10T21:22:44Z",
       "sha": "23a0e89"
     },
+    "gaia-dr4-eclipsing-triple-photocentre-response": {
+      "at": "2026-12-18T07:59:58Z",
+      "sha": "e6d77f3"
+    },
     "gaia-dr4-euclid-planet-nine-exclusion": {
       "at": "2026-12-15T14:16:01Z",
       "sha": "b5f44ea"
@@ -1943,6 +1951,10 @@
     "gaia-dr4-hr-9107": {
       "at": "2026-12-10T18:26:17Z",
       "sha": "098000e"
+    },
+    "gaia-dr4-hst-cepheid-ccd-chromaticity": {
+      "at": "2026-12-18T07:59:13Z",
+      "sha": "429cfa1"
     },
     "gaia-dr4-hypervelocity-m-subdwarfs": {
       "at": "2026-12-14T23:34:49Z",
@@ -2039,6 +2051,10 @@
     "gaia-dr4-preregistered-predictions": {
       "at": "2026-12-11T19:02:35Z",
       "sha": "5bab990"
+    },
+    "gaia-dr4-psr-j1957-2516-ellipsoidal": {
+      "at": "2026-12-18T07:59:42Z",
+      "sha": "6489736"
     },
     "gaia-dr4-published-unbound-stars-audit": {
       "at": "2026-12-11T13:39:02Z",
@@ -2256,9 +2272,17 @@
       "at": "2026-12-16T06:24:27Z",
       "sha": "c417c85"
     },
+    "gaia-tess-atlas-j1138-5139-slow-clock": {
+      "at": "2026-12-18T08:00:08Z",
+      "sha": "89ac3e1"
+    },
     "gaia-troi-00948-eclipse-source": {
       "at": "2026-12-09T19:01:04Z",
       "sha": "8bcae57"
+    },
+    "gaia-ztf-j0526-5934-moderate-chirp": {
+      "at": "2026-12-18T08:00:13Z",
+      "sha": "1801673"
     },
     "gaia18aya-lotss-counterpart": {
       "at": "2026-12-16T06:03:07Z",
@@ -3083,6 +3107,10 @@
     "ogle-blg-ecl-165082-orbit": {
       "at": "2026-12-13T08:05:53Z",
       "sha": "1ba57e3"
+    },
+    "ogle-hv2153-dpv-eclipse-amplitudes": {
+      "at": "2026-12-18T08:00:26Z",
+      "sha": "5f4fbea"
     },
     "ogle-lmc-ecl-01166-fading-eclipses": {
       "at": "2026-12-13T21:31:18Z",
@@ -4712,9 +4740,17 @@
       "at": "2026-12-13T14:20:35Z",
       "sha": "b176570"
     },
+    "tess-gaia-bh4-two-day-aperture-wave": {
+      "at": "2026-12-18T07:59:51Z",
+      "sha": "cdc3f6b"
+    },
     "tess-gaia-dr4-highlat-galactic-tno-survey": {
       "at": "2026-12-17T16:36:07Z",
       "sha": "abc36b4"
+    },
+    "tess-gaia-hd59756-heartbeat-harmonics": {
+      "at": "2026-12-18T07:59:56Z",
+      "sha": "1aa6476"
     },
     "tess-galah-ucac4-301-056063-roap": {
       "at": "2026-12-16T20:19:35Z",
@@ -10702,7 +10738,16 @@
     "2184": "/asas-j091029-4855-single-lined-dark-companion",
     "2185": "/three-rubin-kbo-decam-itf-multiopp",
     "2186": "/four-bright-rubin-kbo-decam-recoveries#followup-bp17-subaru-hsc-4opp-upgrade",
-    "2187": "/ztf-tess-eccentric-eclipsing-binaries-cygnus"
+    "2187": "/ztf-tess-eccentric-eclipsing-binaries-cygnus",
+    "2188": "/gaia-dr4-psr-j1957-2516-ellipsoidal",
+    "2189": "/gaia-dr4-hst-cepheid-ccd-chromaticity",
+    "2190": "/boss-lamost-wise-bet-halpha-contrast",
+    "2191": "/tess-gaia-hd59756-heartbeat-harmonics",
+    "2192": "/tess-gaia-bh4-two-day-aperture-wave",
+    "2193": "/gaia-dr4-eclipsing-triple-photocentre-response",
+    "2194": "/gaia-ztf-j0526-5934-moderate-chirp",
+    "2195": "/gaia-tess-atlas-j1138-5139-slow-clock",
+    "2196": "/ogle-hv2153-dpv-eclipse-amplitudes"
   },
   "verifications": {
     "jws059": [

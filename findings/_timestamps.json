@@ -5536,6 +5536,10 @@
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
     },
+    "tic-38515255-transit-candidate": {
+      "at": "2026-12-18T19:50:18Z",
+      "sha": "f1b89a3"
+    },
     "tic-38699429-01": {
       "at": "2026-12-09T22:56:22Z",
       "sha": "7794b86"
@@ -11390,6 +11394,7 @@
     "2273": "/openiti-historical-astrophysics-catalog",
     "2274": "/hip-39330-gaia-dr4-epoch-null",
     "2275": "/openiti-historical-astrophysics-catalog",
+    "2277": "/tic-38515255-transit-candidate",
     "2278": "/bandit-gaia-dr4-1533758183184133120",
     "2279": "/at2021abae",
     "2280": "/at2021abae",

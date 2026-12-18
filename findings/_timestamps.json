@@ -4840,6 +4840,10 @@
       "at": "2026-12-11T06:07:06Z",
       "sha": "6d83c28"
     },
+    "tess-eb-vsx-known-planets-audit": {
+      "at": "2026-12-18T14:13:20Z",
+      "sha": "54d6cfd"
+    },
     "tess-exomoon-trojan-limits": {
       "at": "2026-12-11T21:52:21Z",
       "sha": "de00187"
@@ -10950,7 +10954,8 @@
     "2239": "/wdj125340-5003-eclipsing-wd-mdwarf-binary",
     "2240": "/at2021yky-delayed-ghz-radio-rebrightening",
     "2241": "/ztf21aaoeqai-unreported-optical-radio-transient",
-    "2242": "/racs-vlass-j135259-2141-rising-radio-source"
+    "2242": "/racs-vlass-j135259-2141-rising-radio-source",
+    "2243": "/tess-eb-vsx-known-planets-audit"
   },
   "verifications": {
     "jws059": [

@@ -6362,6 +6362,10 @@
       "at": "2026-12-10T02:02:15Z",
       "sha": "352b0f2"
     },
+    "four-bright-rubin-kbo-decam-recoveries/bp17-subaru-hsc-4opp-upgrade": {
+      "at": "2026-12-18T07:46:14Z",
+      "sha": "d41c59d"
+    },
     "gaia-bh-4041396/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -8331,6 +8335,9 @@
     ],
     "euclid-dr1-j1355-6908-achromatic-dual-qso/sir-psf-gate6-self-audit": [
       "findings/followups/euclid-dr1-j1355-6908-achromatic-dual-qso/assets/sir-psf-gate6-self-audit/j1355_sir_psf_audit.webp"
+    ],
+    "four-bright-rubin-kbo-decam-recoveries/bp17-subaru-hsc-4opp-upgrade": [
+      "findings/followups/four-bright-rubin-kbo-decam-recoveries/assets/bp17-subaru-hsc-4opp-upgrade/residuals_3facility.webp"
     ],
     "gaia-dr3-1376763865657488512/wise-offset-template-test": [
       "findings/followups/gaia-dr3-1376763865657488512/assets/wise-offset-template-test/offset.webp"
@@ -10689,7 +10696,8 @@
     "2182": "/gaia-dr4-5750619883999186176#followup-orbit-and-parallax-hold-host-below-main-sequence",
     "2183": "/2026-kx9-decam-6opp-tno",
     "2184": "/asas-j091029-4855-single-lined-dark-companion",
-    "2185": "/three-rubin-kbo-decam-itf-multiopp"
+    "2185": "/three-rubin-kbo-decam-itf-multiopp",
+    "2186": "/four-bright-rubin-kbo-decam-recoveries#followup-bp17-subaru-hsc-4opp-upgrade"
   },
   "verifications": {
     "jws059": [

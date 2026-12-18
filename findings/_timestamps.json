@@ -2328,6 +2328,10 @@
       "at": "2026-12-13T08:23:16Z",
       "sha": "de8fac0"
     },
+    "grb-251002a-tess-prompt-optical-flash": {
+      "at": "2026-12-18T03:53:25Z",
+      "sha": "5d4a6b6"
+    },
     "grb-251115a-251214b-lensed": {
       "at": "2026-12-12T01:03:43Z",
       "sha": "983dbfc"
@@ -10643,7 +10647,8 @@
     "2170": "/tic-161663730-01",
     "2171": "/vultur-tidal-dark-companion-candidates",
     "2172": "/tic-137479581-01",
-    "2173": "/tic-308025598-01"
+    "2173": "/tic-308025598-01",
+    "2174": "/grb-251002a-tess-prompt-optical-flash"
   },
   "verifications": {
     "jws059": [

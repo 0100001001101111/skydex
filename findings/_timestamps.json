@@ -1292,6 +1292,10 @@
       "at": "2026-12-14T09:03:26Z",
       "sha": "3644be1"
     },
+    "fashi-dr2-lsdr10-hi-udgs-and-dark-halos": {
+      "at": "2026-12-19T15:37:57Z",
+      "sha": "4d17976"
+    },
     "fashi-wallaby-twelve-hi-dark-and-almost-dark": {
       "at": "2026-12-16T12:21:05Z",
       "sha": "07c85f2"
@@ -3336,6 +3340,10 @@
       "at": "2026-12-10T18:47:33Z",
       "sha": "96eac58"
     },
+    "lmc-bar-four-massive-star-episodic-events": {
+      "at": "2026-12-19T15:38:14Z",
+      "sha": "0f0d3d7"
+    },
     "lofar-dr3-j0902-4534-orc": {
       "at": "2026-12-14T14:48:21Z",
       "sha": "f3d5f0e"
@@ -3507,6 +3515,10 @@
     "nasa-ps-transit-radius-consistency": {
       "at": "2026-12-18T20:57:57Z",
       "sha": "2ded7c0"
+    },
+    "native-uvis-jwst-highz-lyc-leaker-null": {
+      "at": "2026-12-19T15:37:35Z",
+      "sha": "5f0ece2"
     },
     "nearby-cool-pairs-20261212": {
       "at": "2026-12-13T18:23:19Z",
@@ -12490,12 +12502,15 @@
     "2430": "/lamost-dr11-four-lowz-little-red-dots",
     "2431": "/desi-dr1-gaia-dr4-four-faint-hvs-and-disk-ejecta",
     "2432": "/gaia-dr4-faint-nss-microlensing-slb-null",
+    "2433": "/lmc-bar-four-massive-star-episodic-events",
     "2434": "/gaia-dr4-north-six-young-cluster-escapers",
     "2435": "/vvv-decaps-gaia-dr4-bulge-lmc-cluster-benchmark-and-null",
     "2436": "/gaia-dr4-allsky-plz-multiplicity-hubble-audit",
     "2437": "/gaia-dr4-rrl-outer-halo-streams-null",
     "2438": "/desi-dr1-wdj122822-polluted-daz",
     "2439": "/sculptor-outer-halo-five-model-ippp-dwarf-limits",
+    "2440": "/native-uvis-jwst-highz-lyc-leaker-null",
+    "2441": "/fashi-dr2-lsdr10-hi-udgs-and-dark-halos",
     "2442": "/gaia-dr4-eight-accreted-halo-substellar-companions",
     "2443": "/gaia-dr4-hypervelocity-wd-d6-frontier-null",
     "2444": "/ls-dr10-gaia-dr4-southern-cold-streams-subhalo-audit",

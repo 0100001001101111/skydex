@@ -948,6 +948,10 @@
       "at": "2026-12-16T10:22:14Z",
       "sha": "c9119d0"
     },
+    "elg-65-j181010": {
+      "at": "2026-12-19T09:34:01Z",
+      "sha": "bb5adb6"
+    },
     "elg-7-j110718": {
       "at": "2026-12-10T18:46:25Z",
       "sha": "790227a"
@@ -11854,7 +11858,8 @@
     "2363": "/gaia-dr4-voparquet-tperiastron-schema-audit#followup-142-table-expansion-and-g13-ipd-step",
     "2364": "/vultur-tidal-dark-companion-candidates",
     "2365": "/three-triples-gaia-dr4-outer-orbit-timing",
-    "2366": "/sfjc-archival-tno-precoveries"
+    "2366": "/sfjc-archival-tno-precoveries",
+    "2367": "/elg-65-j181010"
   },
   "verifications": {
     "jws059": [

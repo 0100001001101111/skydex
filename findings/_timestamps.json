@@ -300,6 +300,10 @@
       "at": "2026-12-13T09:12:58Z",
       "sha": "9796f2c"
     },
+    "at2019aaqs-siblings": {
+      "at": "2026-12-19T12:02:35Z",
+      "sha": "b13eea0"
+    },
     "at2020arh-off-nuclear-radio-turn-on": {
       "at": "2026-12-19T07:54:43Z",
       "sha": "39215e3"
@@ -11898,7 +11902,8 @@
     "2375": "/elg-65-j181010",
     "2377": "/wdj0830-2453",
     "2378": "/wdj2320-5522",
-    "2379": "/tess-1230-uncovered-galaxies-kilonova-null"
+    "2379": "/tess-1230-uncovered-galaxies-kilonova-null",
+    "2380": "/at2019aaqs-siblings"
   },
   "verifications": {
     "jws059": [

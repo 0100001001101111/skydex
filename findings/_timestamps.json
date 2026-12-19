@@ -1040,6 +1040,14 @@
       "at": "2026-12-19T09:34:01Z",
       "sha": "bb5adb6"
     },
+    "elg-66-j195555": {
+      "at": "2026-12-19T21:28:17Z",
+      "sha": "1b9c1bd"
+    },
+    "elg-67-gams-ms-compact-triples": {
+      "at": "2026-12-19T21:27:46Z",
+      "sha": "0a5764f"
+    },
     "elg-7-j110718": {
       "at": "2026-12-10T18:46:25Z",
       "sha": "790227a"
@@ -2379,6 +2387,10 @@
     "gaia-dr4-multiplanet-3d-orbits-and-ten-rv-masses": {
       "at": "2026-12-19T15:31:22Z",
       "sha": "888c329"
+    },
+    "gaia-dr4-negative-thetae-microlens-signflip": {
+      "at": "2026-12-19T21:28:05Z",
+      "sha": "afab8ef"
     },
     "gaia-dr4-north-six-young-cluster-escapers": {
       "at": "2026-12-19T15:32:48Z",
@@ -12711,7 +12723,10 @@
     "2488": "/gaia-dr4-53-ari-hd-61770-orion-runaway-pair#followup-independent-potential-validation",
     "2489": "/toi-6703-b",
     "2490": "/gaia-dr4-three-bright-ellipsoidal-compact-companions#followup-tidal-signal-needs-lighter-giants",
-    "2491": "/tic-233210692-eclipse-host"
+    "2491": "/tic-233210692-eclipse-host",
+    "2492": "/elg-67-gams-ms-compact-triples",
+    "2493": "/gaia-dr4-negative-thetae-microlens-signflip",
+    "2494": "/elg-66-j195555"
   },
   "verifications": {
     "jws059": [

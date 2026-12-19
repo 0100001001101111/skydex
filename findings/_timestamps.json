@@ -1384,6 +1384,10 @@
       "at": "2026-12-14T21:53:55Z",
       "sha": "227cb25"
     },
+    "four-opp-dwarf-planet-2023-fs54-decam": {
+      "at": "2026-12-19T23:36:53Z",
+      "sha": "6e4a516"
+    },
     "frb-20200511c-20211128e": {
       "at": "2026-12-12T20:44:53Z",
       "sha": "420005a"
@@ -12751,7 +12755,8 @@
     "2496": "/wdj0416-4002",
     "2497": "/cwise-j023818-212008#followup-public-mocadb-spherex",
     "2498": "/toi-6282-b",
-    "2499": "/vultur-sb1-eclipsing-candidates"
+    "2499": "/vultur-sb1-eclipsing-candidates",
+    "2500": "/four-opp-dwarf-planet-2023-fs54-decam"
   },
   "verifications": {
     "jws059": [

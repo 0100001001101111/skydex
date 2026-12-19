@@ -640,6 +640,22 @@
       "at": "2026-12-15T17:05:39Z",
       "sha": "963d4b0"
     },
+    "decam-dtn0006": {
+      "at": "2026-12-19T16:48:45Z",
+      "sha": "7dca85c"
+    },
+    "decam-dtn0007": {
+      "at": "2026-12-19T16:48:45Z",
+      "sha": "7dca85c"
+    },
+    "decam-dtn0008": {
+      "at": "2026-12-19T16:48:45Z",
+      "sha": "7dca85c"
+    },
+    "decam-dtn0009": {
+      "at": "2026-12-19T16:48:45Z",
+      "sha": "7dca85c"
+    },
     "decam-dtn0010": {
       "at": "2026-12-19T14:37:43Z",
       "sha": "a62e9e9"
@@ -12591,7 +12607,8 @@
     "2464": "/decam-six-rubin-tno-precoveries",
     "2465": "/roman-wfi-pid1084-five-strong-lens-candidates",
     "2466": "/des-x3-stacked-tnos-x003-x004",
-    "2468": "/tess-1230-uncovered-galaxies-kilonova-null"
+    "2468": "/tess-1230-uncovered-galaxies-kilonova-null",
+    "2469": "/decam-dtn0006"
   },
   "verifications": {
     "jws059": [

@@ -1512,6 +1512,10 @@
       "at": "2026-12-15T08:35:23Z",
       "sha": "5ba33f7"
     },
+    "gaia-dr4-2325938753170457216-triple-syzygy-refutation": {
+      "at": "2026-12-19T08:11:00Z",
+      "sha": "5d1a1d2"
+    },
     "gaia-dr4-277802646532785920": {
       "at": "2026-12-15T15:07:04Z",
       "sha": "abcc1c1"
@@ -1564,6 +1568,10 @@
       "at": "2026-12-18T16:22:16Z",
       "sha": "d9a9361"
     },
+    "gaia-dr4-3158024448422975104-k5v-compact-remnant": {
+      "at": "2026-12-19T08:10:31Z",
+      "sha": "0f43c2e"
+    },
     "gaia-dr4-3340527779312131584": {
       "at": "2026-12-12T02:51:57Z",
       "sha": "723faf6"
@@ -1571,6 +1579,10 @@
     "gaia-dr4-3401898906303342848": {
       "at": "2026-12-11T03:54:38Z",
       "sha": "a099f50"
+    },
+    "gaia-dr4-3423557983998844288-eclipse-refutation": {
+      "at": "2026-12-19T08:10:58Z",
+      "sha": "813967f"
     },
     "gaia-dr4-3431838195613276416": {
       "at": "2026-12-09T19:05:23Z",
@@ -1783,6 +1795,10 @@
     "gaia-dr4-5750619883999186176": {
       "at": "2026-12-17T12:20:00Z",
       "sha": "aae22a0"
+    },
+    "gaia-dr4-5760347057211910272-f3v-compact-remnant": {
+      "at": "2026-12-19T08:11:03Z",
+      "sha": "0f465c5"
     },
     "gaia-dr4-5788346533133183744-compact-remnant-binary": {
       "at": "2026-12-19T03:30:05Z",
@@ -7266,6 +7282,10 @@
       "at": "2026-12-12T04:23:49Z",
       "sha": "dbab891"
     },
+    "gaia-dr4-472003196296355712-heavy-ns-candidate/raw-apogee-lamost-tess-forensics": {
+      "at": "2026-12-19T08:11:10Z",
+      "sha": "831f311"
+    },
     "gaia-dr4-495742648772328576/tess-season-test": {
       "at": "2026-12-13T21:36:12Z",
       "sha": "65b6674"
@@ -7317,6 +7337,10 @@
     "gaia-dr4-5750619883999186176/orbit-and-parallax-hold-host-below-main-sequence": {
       "at": "2026-12-18T06:15:29Z",
       "sha": "5facc4c"
+    },
+    "gaia-dr4-5788346533133183744-compact-remnant-binary/dr4-rvs-ca-irt-activity-and-archive-audit": {
+      "at": "2026-12-19T08:11:23Z",
+      "sha": "3732d47"
     },
     "gaia-dr4-5805568321200905728/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
@@ -11797,7 +11821,13 @@
     "2350": "/at2022sfe-late-ghz-radio-detection",
     "2351": "/vlass-askap-extragalactic-radio-variables",
     "2352": "/vlass-askap-late-radio-optical-transients",
-    "2353": "/spt0411-euclid-pair"
+    "2353": "/spt0411-euclid-pair",
+    "2354": "/gaia-dr4-3158024448422975104-k5v-compact-remnant",
+    "2355": "/gaia-dr4-5760347057211910272-f3v-compact-remnant",
+    "2356": "/gaia-dr4-2325938753170457216-triple-syzygy-refutation",
+    "2357": "/gaia-dr4-3423557983998844288-eclipse-refutation",
+    "2358": "/gaia-dr4-472003196296355712-heavy-ns-candidate#followup-raw-apogee-lamost-tess-forensics",
+    "2359": "/gaia-dr4-5788346533133183744-compact-remnant-binary#followup-dr4-rvs-ca-irt-activity-and-archive-audit"
   },
   "verifications": {
     "jws059": [

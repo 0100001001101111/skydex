@@ -6152,6 +6152,10 @@
       "at": "2026-12-15T03:56:25Z",
       "sha": "3b93504"
     },
+    "ucac4-550-000280-irradiated-wd": {
+      "at": "2026-12-19T10:57:10Z",
+      "sha": "004fdd8"
+    },
     "ucac4-552-104998": {
       "at": "2026-12-12T23:46:37Z",
       "sha": "1e8f0e1"
@@ -6323,6 +6327,10 @@
     "wd-1917-386": {
       "at": "2026-12-09T21:07:26Z",
       "sha": "6fed0f0"
+    },
+    "wd-photometric-periods-four-wd-binaries": {
+      "at": "2026-12-19T10:57:37Z",
+      "sha": "8b7336f"
     },
     "wdj0042-5753-rapid-modulation": {
       "at": "2026-12-16T04:45:27Z",
@@ -11875,7 +11883,9 @@
     "2368": "/tic-244210624-01",
     "2369": "/tic-375035131",
     "2370": "/gaia-dr4-lower-mass-gap-bh-candidate-and-eclipsing-triple",
-    "2371": "/three-more-triples-gaia-dr4-outer-orbit-timing"
+    "2371": "/three-more-triples-gaia-dr4-outer-orbit-timing",
+    "2372": "/ucac4-550-000280-irradiated-wd",
+    "2373": "/wd-photometric-periods-four-wd-binaries"
   },
   "verifications": {
     "jws059": [

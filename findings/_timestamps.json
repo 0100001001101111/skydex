@@ -7838,6 +7838,10 @@
       "at": "2026-12-15T18:35:22Z",
       "sha": "bb450e2"
     },
+    "gct-archive-407-tnos/gct0053-resonance-and-gct0516-retrograde-audit": {
+      "at": "2026-12-19T05:58:25Z",
+      "sha": "803b947"
+    },
     "gct0010/decam-2014-ps1": {
       "at": "2026-12-16T23:17:48Z",
       "sha": "eb86eda"
@@ -9232,6 +9236,9 @@
     ],
     "gaia24bux-early-rise/dss-plates": [
       "findings/followups/gaia24bux-early-rise/assets/dss-plates/dss_plates.png"
+    ],
+    "gct-archive-407-tnos/gct0053-resonance-and-gct0516-retrograde-audit": [
+      "findings/followups/gct-archive-407-tnos/assets/gct0053-resonance-and-gct0516-retrograde-audit/gct-diagnostics.webp"
     ],
     "gct0010/decam-2014-ps1": [
       "findings/followups/gct0010/assets/decam-2014-ps1/earlier.webp",
@@ -11703,7 +11710,8 @@
     "2329": "/decam-subaru-hsc-extreme-tnos-farfarout-null",
     "2330": "/skyhunt-g194-g113",
     "2331": "/tic-230133616-planet-search-eclipsing-binary-candidate",
-    "2332": "/tic-454244928-01"
+    "2332": "/tic-454244928-01",
+    "2333": "/gct-archive-407-tnos#followup-gct0053-resonance-and-gct0516-retrograde-audit"
   },
   "verifications": {
     "jws059": [

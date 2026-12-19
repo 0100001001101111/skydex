@@ -6048,6 +6048,10 @@
       "at": "2026-12-12T12:47:47Z",
       "sha": "2d0b507"
     },
+    "tic-207109417-01": {
+      "at": "2026-12-19T16:09:13Z",
+      "sha": "e05bdab"
+    },
     "tic-212347535": {
       "at": "2026-12-15T19:08:48Z",
       "sha": "f697d4f"
@@ -6167,6 +6171,10 @@
     "tic-29261958-two-detached-eclipsing-binaries": {
       "at": "2026-12-15T21:36:11Z",
       "sha": "fe1877f"
+    },
+    "tic-293689266-01": {
+      "at": "2026-12-19T16:08:59Z",
+      "sha": "14d509f"
     },
     "tic-295508622-wd-m-benchmark": {
       "at": "2026-12-14T23:34:06Z",
@@ -6367,6 +6375,10 @@
     "tic-468900162-rapid-mdwarf-binaries": {
       "at": "2026-12-18T21:32:59Z",
       "sha": "535c58d"
+    },
+    "tic-61710094-01": {
+      "at": "2026-12-19T16:09:18Z",
+      "sha": "562eb1c"
     },
     "tic-64599527-b-candidate": {
       "at": "2026-12-19T14:31:37Z",
@@ -12562,7 +12574,11 @@
     "2455": "/gaia-dr4-toi2530b-hd103774c-toi2518-3d-astrometry#followup-fov-bidirectional-confirmation-toi2518",
     "2456": "/gaia-dr4-toi2158d-toi5027c-toi3362c-3d-orbits#followup-fov-bidirectional-confirmation-toi3362-toi5027",
     "2457": "/vultur-tidal-dark-companion-candidates#followup-raw-rvs-chromatic-confirmation-tic12248288-tic60374011",
-    "2458": "/ngc-3621-hsc-44261340-fade#followup-atlas-2015-2026"
+    "2458": "/ngc-3621-hsc-44261340-fade#followup-atlas-2015-2026",
+    "2459": "/tic-293689266-01",
+    "2460": "/tic-207109417-01",
+    "2461": "/tic-61710094-01",
+    "2462": "/tic-235941358-01"
   },
   "verifications": {
     "jws059": [

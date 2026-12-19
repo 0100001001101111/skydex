@@ -8002,6 +8002,10 @@
       "at": "2026-12-12T01:10:51Z",
       "sha": "b43f8b3"
     },
+    "gaia-dr4-53-ari-hd-61770-orion-runaway-pair/independent-potential-validation": {
+      "at": "2026-12-19T20:37:32Z",
+      "sha": "ff6f136"
+    },
     "gaia-dr4-5369309453349923456/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -12688,7 +12692,8 @@
     "2483": "/wd-0121-429-gaia-dr4-tess-magnetic-double-white-dwarf",
     "2484": "/gaia-dr4-eleven-lensed-quasar-time-delays-h0",
     "2486": "/hst-go18004-go17730-highz-lyc-leakers-audit",
-    "2487": "/gaia-dr4-4044526172423743488"
+    "2487": "/gaia-dr4-4044526172423743488",
+    "2488": "/gaia-dr4-53-ari-hd-61770-orion-runaway-pair#followup-independent-potential-validation"
   },
   "verifications": {
     "jws059": [

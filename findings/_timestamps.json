@@ -11681,7 +11681,8 @@
     "2323": "/gaia-dr4-472003196296355712-heavy-ns-candidate",
     "2324": "/gaia-dr4-5788346533133183744-compact-remnant-binary",
     "2325": "/gaia-dr4-voparquet-tperiastron-schema-audit",
-    "2326": "/kic-6448982-neutron-star-candidate#followup-independent-blind-dr4-confirmation"
+    "2326": "/kic-6448982-neutron-star-candidate#followup-independent-blind-dr4-confirmation",
+    "2327": "/ngc-3621-hsc-44261340-fade#followup-catalina-crts-2007-2016"
   },
   "verifications": {
     "jws059": [

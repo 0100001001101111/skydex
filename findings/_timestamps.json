@@ -5420,6 +5420,10 @@
       "at": "2026-12-18T07:29:01Z",
       "sha": "308ffa9"
     },
+    "three-triples-gaia-dr4-outer-orbit-timing": {
+      "at": "2026-12-19T09:09:35Z",
+      "sha": "ae094a3"
+    },
     "tic-103943494-eclipsing-companion": {
       "at": "2026-12-12T00:19:07Z",
       "sha": "b87fa36"
@@ -11848,7 +11852,8 @@
     "2361": "/euclid-dr1-einstein-spirals-dspl-spectroscopy",
     "2362": "/gaia-dr4-142-table-archive-schema-audit",
     "2363": "/gaia-dr4-voparquet-tperiastron-schema-audit#followup-142-table-expansion-and-g13-ipd-step",
-    "2364": "/vultur-tidal-dark-companion-candidates"
+    "2364": "/vultur-tidal-dark-companion-candidates",
+    "2365": "/three-triples-gaia-dr4-outer-orbit-timing"
   },
   "verifications": {
     "jws059": [

@@ -3284,6 +3284,10 @@
       "at": "2026-12-12T05:21:21Z",
       "sha": "64e85cc"
     },
+    "neo-pair-candidate-2011gc-2021gc6": {
+      "at": "2026-12-19T07:18:17Z",
+      "sha": "0c84aae"
+    },
     "neptune-decam-moon-recovery": {
       "at": "2026-12-12T02:39:01Z",
       "sha": "a399807"
@@ -5239,6 +5243,10 @@
     "technosignature-claims-scorecard-2026": {
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
+    },
+    "technosignature-search-controlled-nulls": {
+      "at": "2026-12-19T07:18:17Z",
+      "sha": "0c84aae"
     },
     "tess-archival-confirmations-2026": {
       "at": "2026-12-13T08:36:08Z",
@@ -11759,7 +11767,8 @@
     "2340": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf",
     "2341": "/gaia-dr4-unmatched-sso-identified",
     "2342": "/gaia-dr4-toi2530b-hd103774c-toi2518-3d-astrometry",
-    "2343": "/gaia-dr4-ztf-pn-binary-central-stars"
+    "2343": "/gaia-dr4-ztf-pn-binary-central-stars",
+    "2344": "/neo-pair-candidate-2011gc-2021gc6"
   },
   "verifications": {
     "jws059": [

@@ -2896,6 +2896,10 @@
       "at": "2026-12-15T08:35:23Z",
       "sha": "5ba33f7"
     },
+    "jwst-7700-deep-tno-stack": {
+      "at": "2026-12-19T00:26:26Z",
+      "sha": "950e808"
+    },
     "jwst-beacon-lrd-census": {
       "at": "2026-12-15T17:43:35Z",
       "sha": "2ab4f1f"
@@ -11547,7 +11551,8 @@
     "2302": "/jwst-k2-18b-nine-visit-ttv-3d-dynamics",
     "2303": "/k2-18b-unpublished-g395h-transits-ch4-co2",
     "2305": "/skyhunt-g018-g013",
-    "2306": "/ngc-3621-hsc-44261340-fade#followup-multiband-fade-and-dust-models"
+    "2306": "/ngc-3621-hsc-44261340-fade#followup-multiband-fade-and-dust-models",
+    "2307": "/jwst-7700-deep-tno-stack"
   },
   "verifications": {
     "jws059": [

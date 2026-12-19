@@ -69,7 +69,7 @@ known_check:
   date: "2026-12-19"
   sources: ["Zenodo: files of 1,982 records from 1-19 December 2026, including zip and gzip contents and PDF text", "Skydex repository and open pull requests, by identifier", "GitHub code search", "SIMBAD (CfA mirror), by position", "VizieR catalogues of eclipsing binaries and triple stars, by position", "Kostov et al. 2025, by TIC", "Czavalinga et al. 2023", "web search"]
   result: "No earlier report of a third star or of eclipse timing changes found for any of the three. All three were classified as eclipsing binaries in Gaia DR3 (Mowlavi et al. 2023) and are in VSX; Gaia DR4 published both the eclipse period and the long orbit. TIC 265237996 and TIC 273241608 are ATLAS variables; TIC 101816646 and 273241608 are in ASAS-SN catalogues (Jayasinghe et al. 2018; Christy et al. 2023); TIC 273241608 is in IJspeert et al. 2024. TIC 101816646 and 273241608 are in the input list of Roberts 2026 (Zenodo 25149326) but not among its tested systems. TIC 265237996 had a 967 d astrometric orbit in Gaia DR3 and is not in Czavalinga et al. 2023; it is in an ephemeris test by Badul 2026 (Zenodo 25210453), and its faint wide companion Gaia DR3 3080282929021774464 (G 18.6, 18 arcsec) is in the wide-pair tables of Dindar 2026 (Zenodo 25067373). 158 Zenodo files over 150 MB were not read."
-reported_to: "Zenodo doi:10.5281/zenodo.25415148 (2026-12-19, not peer reviewed)"
+reported_to: "Zenodo doi:10.5281/zenodo.25415148 (2026-12-19, not peer reviewed; Gaia DR4 epoch-photometry follow-up: Zenodo doi:10.5281/zenodo.25417358 (2026-12-19, not peer reviewed)"
 ---
 
 ## Evidence
@@ -86,6 +86,8 @@ reported_to: "Zenodo doi:10.5281/zenodo.25415148 (2026-12-19, not peer reviewed)
 - Leaving out any one TESS season, Gaia's curve still fits better than a constant period in every case.
 - ZTF test for TIC 273241608: with the ephemeris fixed from TESS only, one eclipse time per ZTF season (8 seasons, 2018 to 2025) gives chi2 7.1 against Gaia's curve and 30.5 against a constant period (2.4 and 20.8 with one constant offset, 7 degrees of freedom).
 - TIC 265237996 has one usable ZTF season, 2.3 +/- 2.6 minutes from Gaia's curve and 7.7 minutes from the constant-period prediction. TIC 101816646 is too far south for ZTF.
+
+- Gaia DR4 epoch photometry (2014 to 2020, mostly before TESS; follow-up note doi:10.5281/zenodo.25417358): fitting all of each star's Gaia G-band points with the size of the predicted timing change free (alpha; 0 = none, +/-1 = Gaia's prediction, sign from TESS), and with an offset and period difference free so that only the shape counts, gives alpha = +1.4 +/- 0.1 for TIC 273241608, +1.1 +/- 0.2 for TIC 101816646 and -0.9 +/- 0.3 for TIC 265237996; a constant period is worse by chi2 68, 23 and 10, and the real orbit phase fits better than all 19 shifted phases in each. TIC 101816646's Gaia-era period differs from its TESS-era period by about -2 s, which could mean a further companion; the period-difference term was added after a first fit without it showed no timing change for this star.
 
 ## Measured
 - 486 TESS primary-eclipse times with uncertainties (eclipse_times.csv), covering 1.36 to 2.59 outer orbits.

@@ -71,7 +71,7 @@ known_check:
   date: "2026-12-19"
   sources: ["SIMBAD (CfA mirror)", "VizieR, all catalogues within 3 arcsec", "VSX", "Zenodo: files of 613 records from 4-19 December 2026", "Skydex repository, all text files, by identifier and position", "GitHub", "web search", "Roberts 2026 (Zenodo 25149326)", "Doos 2026 (Zenodo 25327250)"]
   result: "No earlier report of a third star or of eclipse timing changes found for any of the three. All three were classified as eclipsing binaries in Gaia DR3 (Mowlavi et al. 2023), and Gaia DR4 published both the eclipse period and the long orbit; they are in VSX and in catalogues of TESS eclipsing binaries (Kostov et al. 2025; IJspeert et al. 2024). TIC 52254063 is the ATLAS variable ATO J176.6904-23.0439 and TIC 390061183 is ASASSN-V J184854.36+375109.4. TIC 302811582 and TIC 390061183 are in the 16,010-row Gaia input table of Roberts 2026 but not among its tested or reported candidates. Some very large Zenodo files were not read."
-reported_to: "Zenodo doi:10.5281/zenodo.25407107 (2026-12-19, not peer reviewed)"
+reported_to: "Zenodo doi:10.5281/zenodo.25407107 (2026-12-19, not peer reviewed; Gaia DR4 epoch-photometry follow-up: Zenodo doi:10.5281/zenodo.25417358 (2026-12-19, not peer reviewed)"
 ---
 
 ## Evidence
@@ -88,6 +88,8 @@ reported_to: "Zenodo doi:10.5281/zenodo.25407107 (2026-12-19, not peer reviewed)
 - Leaving out any one TESS season, Gaia's curve still fits better than a constant period in every case for all three stars.
 - ZTF test for TIC 302811582: with the ephemeris fixed from TESS only, one eclipse time per ZTF season (8 seasons, 2018 to 2025, three of them before TESS observed the star) gives chi2 8.8 against Gaia's curve and 119 against a constant period.
 - ZTF test for TIC 390061183: the seasons need a constant offset of -8.7 minutes; with it, chi2 is 27.1 for Gaia's curve and 50.4 for a constant period (7 degrees of freedom). TIC 52254063 is too far south for ZTF.
+
+- Gaia DR4 epoch photometry (2014 to 2020, mostly before TESS; follow-up note doi:10.5281/zenodo.25417358): fitting all of each star's Gaia G-band points with the size of the predicted timing change free (alpha; 0 = none, +/-1 = Gaia's prediction, sign from TESS), and with an offset and period difference free so that only the shape counts, gives alpha = -1.0 +/- 0.1 for TIC 302811582 (constant period worse by chi2 37; real orbit phase better than all 19 shifted phases) and +0.9 +/- 0.35 for TIC 52254063 (worse by chi2 4.8; 13 of 19). TIC 390061183 has too few Gaia points in eclipse to test.
 
 ## Measured
 - 335 TESS eclipse times with uncertainties (eclipse_times.csv), covering 1.07 to 2.18 outer orbits.

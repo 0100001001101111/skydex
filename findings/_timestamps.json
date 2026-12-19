@@ -5960,6 +5960,10 @@
       "at": "2026-12-18T21:32:59Z",
       "sha": "535c58d"
     },
+    "tic-64599527-b-candidate": {
+      "at": "2026-12-19T14:31:37Z",
+      "sha": "db170f8"
+    },
     "tic-651059545-eclipse-candidate": {
       "at": "2026-12-16T02:56:26Z",
       "sha": "87aca86"
@@ -6047,6 +6051,10 @@
     "toi-4336-a-b-jwst": {
       "at": "2026-12-10T18:46:59Z",
       "sha": "3e3ba78"
+    },
+    "toi-4611-b": {
+      "at": "2026-12-19T14:31:22Z",
+      "sha": "753c7a4"
     },
     "toi-4679-b": {
       "at": "2026-12-18T14:34:57Z",
@@ -12044,7 +12052,9 @@
     "2393": "/roman-1007-psf-spatial-variation-measurement",
     "2405": "/gaia-dr4-desi-j1700-hvs-and-allsky-census",
     "2408": "/gaia-dr4-three-non-vcc-ellipsoidal-compact-companions#followup-hot-companion-test-and-third-bodies",
-    "2409": "/toi-5608-b"
+    "2409": "/toi-5608-b",
+    "2410": "/toi-4611-b",
+    "2411": "/tic-64599527-b-candidate"
   },
   "verifications": {
     "jws059": [

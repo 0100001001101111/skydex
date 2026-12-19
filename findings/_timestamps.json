@@ -5296,6 +5296,10 @@
       "at": "2026-12-19T07:18:17Z",
       "sha": "0c84aae"
     },
+    "tess-1230-uncovered-galaxies-kilonova-null": {
+      "at": "2026-12-19T11:46:36Z",
+      "sha": "b584f25"
+    },
     "tess-archival-confirmations-2026": {
       "at": "2026-12-13T08:36:08Z",
       "sha": "1f35cff"
@@ -11893,7 +11897,8 @@
     "2374": "/gaia-dr4-microlensing-bh-vim-harmonic-audit",
     "2375": "/elg-65-j181010",
     "2377": "/wdj0830-2453",
-    "2378": "/wdj2320-5522"
+    "2378": "/wdj2320-5522",
+    "2379": "/tess-1230-uncovered-galaxies-kilonova-null"
   },
   "verifications": {
     "jws059": [

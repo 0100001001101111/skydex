@@ -2216,6 +2216,10 @@
       "at": "2026-12-11T03:54:15Z",
       "sha": "bac999e"
     },
+    "gaia-dr4-microlensing-bh-vim-harmonic-audit": {
+      "at": "2026-12-19T11:03:53Z",
+      "sha": "48e4127"
+    },
     "gaia-dr4-ns-3068726065385555072": {
       "at": "2026-12-11T15:57:01Z",
       "sha": "b718a05"
@@ -11885,7 +11889,9 @@
     "2370": "/gaia-dr4-lower-mass-gap-bh-candidate-and-eclipsing-triple",
     "2371": "/three-more-triples-gaia-dr4-outer-orbit-timing",
     "2372": "/ucac4-550-000280-irradiated-wd",
-    "2373": "/wd-photometric-periods-four-wd-binaries"
+    "2373": "/wd-photometric-periods-four-wd-binaries",
+    "2374": "/gaia-dr4-microlensing-bh-vim-harmonic-audit",
+    "2375": "/elg-65-j181010"
   },
   "verifications": {
     "jws059": [

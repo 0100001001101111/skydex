@@ -5716,6 +5716,10 @@
       "at": "2026-12-17T01:57:22Z",
       "sha": "6ac5d72"
     },
+    "six-bright-dwarf-and-extreme-tnos-decam-cfht": {
+      "at": "2026-12-19T19:15:56Z",
+      "sha": "80160a9"
+    },
     "skb1601": {
       "at": "2026-12-13T09:36:42Z",
       "sha": "a3e2913"
@@ -12648,7 +12652,8 @@
     "2474": "/jwst-minerva-mirage-ms0451-z14-frontier-audit",
     "2475": "/tic-302959238-01",
     "2476": "/toi-5991-b",
-    "2477": "/tic-149600955-01"
+    "2477": "/tic-149600955-01",
+    "2478": "/six-bright-dwarf-and-extreme-tnos-decam-cfht"
   },
   "verifications": {
     "jws059": [

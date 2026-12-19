@@ -5068,6 +5068,10 @@
       "at": "2026-12-16T14:56:57Z",
       "sha": "da3aea4"
     },
+    "skyhunt-g018-g013": {
+      "at": "2026-12-19T00:19:58Z",
+      "sha": "a935e5d"
+    },
     "skyhunt-g026-g011": {
       "at": "2026-12-16T06:57:51Z",
       "sha": "2005f56"
@@ -8021,6 +8025,10 @@
     "mpc-itf-outer-ss-2026-12-10/nsc-decam-catalogue-precovery": {
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
+    },
+    "ngc-3621-hsc-44261340-fade/vlt-spitzer-jwst-bolometric-collapse": {
+      "at": "2026-12-19T00:00:21Z",
+      "sha": "4f9c7e6"
     },
     "ngc4941-dwarf-satellite-candidate/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
@@ -11529,7 +11537,8 @@
     "2300": "/gaia-dr4-98-uncatalogued-companions-acceleration-solution-stars",
     "2301": "/gct-archive-407-tnos",
     "2302": "/jwst-k2-18b-nine-visit-ttv-3d-dynamics",
-    "2303": "/k2-18b-unpublished-g395h-transits-ch4-co2"
+    "2303": "/k2-18b-unpublished-g395h-transits-ch4-co2",
+    "2305": "/skyhunt-g018-g013"
   },
   "verifications": {
     "jws059": [

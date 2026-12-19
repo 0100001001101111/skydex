@@ -632,6 +632,34 @@
       "at": "2026-12-15T17:05:39Z",
       "sha": "963d4b0"
     },
+    "decam-dtn0010": {
+      "at": "2026-12-19T14:37:43Z",
+      "sha": "a62e9e9"
+    },
+    "decam-dtn0011": {
+      "at": "2026-12-19T14:37:43Z",
+      "sha": "a62e9e9"
+    },
+    "decam-dtn0012": {
+      "at": "2026-12-19T14:37:43Z",
+      "sha": "a62e9e9"
+    },
+    "decam-dtn0013": {
+      "at": "2026-12-19T14:37:43Z",
+      "sha": "a62e9e9"
+    },
+    "decam-dtn0014": {
+      "at": "2026-12-19T14:37:43Z",
+      "sha": "a62e9e9"
+    },
+    "decam-dtn0015": {
+      "at": "2026-12-19T14:37:43Z",
+      "sha": "a62e9e9"
+    },
+    "decam-dtn0016": {
+      "at": "2026-12-19T14:37:43Z",
+      "sha": "a62e9e9"
+    },
     "decam-etno-breal2": {
       "at": "2026-12-18T19:14:37Z",
       "sha": "8900952"
@@ -12054,7 +12082,8 @@
     "2408": "/gaia-dr4-three-non-vcc-ellipsoidal-compact-companions#followup-hot-companion-test-and-third-bodies",
     "2409": "/toi-5608-b",
     "2410": "/toi-4611-b",
-    "2411": "/tic-64599527-b-candidate"
+    "2411": "/tic-64599527-b-candidate",
+    "2412": "/decam-dtn0010"
   },
   "verifications": {
     "jws059": [

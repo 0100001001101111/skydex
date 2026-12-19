@@ -728,6 +728,10 @@
       "at": "2026-12-14T20:07:46Z",
       "sha": "53c9585"
     },
+    "des-x3-stacked-tnos-x003-x004": {
+      "at": "2026-12-19T16:29:20Z",
+      "sha": "c3e4d1e"
+    },
     "desi-2305843022006328308": {
       "at": "2026-12-09T18:37:52Z",
       "sha": "0790e25"
@@ -5511,6 +5515,10 @@
     "roman-wfi-persistence-kepler-tile-1087-measurement": {
       "at": "2026-12-19T15:32:11Z",
       "sha": "e81a07d"
+    },
+    "roman-wfi-pid1084-five-strong-lens-candidates": {
+      "at": "2026-12-19T16:29:30Z",
+      "sha": "1890ff7"
     },
     "roman-wfi-t-dwarf-candidates": {
       "at": "2026-12-12T19:51:12Z",
@@ -12580,7 +12588,9 @@
     "2461": "/tic-61710094-01",
     "2462": "/tic-235941358-01",
     "2463": "/decam-etno-breal2",
-    "2464": "/decam-six-rubin-tno-precoveries"
+    "2464": "/decam-six-rubin-tno-precoveries",
+    "2465": "/roman-wfi-pid1084-five-strong-lens-candidates",
+    "2466": "/des-x3-stacked-tnos-x003-x004"
   },
   "verifications": {
     "jws059": [

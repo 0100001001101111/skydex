@@ -8026,6 +8026,10 @@
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
     },
+    "ngc-3621-hsc-44261340-fade/multiband-fade-and-dust-models": {
+      "at": "2026-12-19T00:23:17Z",
+      "sha": "95b0feb"
+    },
     "ngc-3621-hsc-44261340-fade/vlt-spitzer-jwst-bolometric-collapse": {
       "at": "2026-12-19T00:00:21Z",
       "sha": "4f9c7e6"
@@ -9194,6 +9198,10 @@
     ],
     "mm-sip-crn-gaia-dr4-5-orbits/independent-epoch-and-velocity-tests": [
       "findings/followups/mm-sip-crn-gaia-dr4-5-orbits/assets/independent-epoch-and-velocity-tests/audit.webp"
+    ],
+    "ngc-3621-hsc-44261340-fade/multiband-fade-and-dust-models": [
+      "findings/followups/ngc-3621-hsc-44261340-fade/assets/multiband-fade-and-dust-models/archive.webp",
+      "findings/followups/ngc-3621-hsc-44261340-fade/assets/multiband-fade-and-dust-models/dust-models.png"
     ],
     "rl00js0/independent-remeasurement-and-orbit": [
       "findings/followups/rl00js0/assets/independent-remeasurement-and-orbit/figure.webp"
@@ -11538,7 +11546,8 @@
     "2301": "/gct-archive-407-tnos",
     "2302": "/jwst-k2-18b-nine-visit-ttv-3d-dynamics",
     "2303": "/k2-18b-unpublished-g395h-transits-ch4-co2",
-    "2305": "/skyhunt-g018-g013"
+    "2305": "/skyhunt-g018-g013",
+    "2306": "/ngc-3621-hsc-44261340-fade#followup-multiband-fade-and-dust-models"
   },
   "verifications": {
     "jws059": [

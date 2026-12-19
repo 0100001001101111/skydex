@@ -8046,6 +8046,10 @@
       "at": "2026-12-19T00:23:17Z",
       "sha": "95b0feb"
     },
+    "ngc-3621-hsc-44261340-fade/plates-xray-host": {
+      "at": "2026-12-19T01:18:02Z",
+      "sha": "6b6957c"
+    },
     "ngc-3621-hsc-44261340-fade/vlt-spitzer-jwst-bolometric-collapse": {
       "at": "2026-12-19T00:00:21Z",
       "sha": "4f9c7e6"
@@ -9232,6 +9236,9 @@
     "ngc-3621-hsc-44261340-fade/multiband-fade-and-dust-models": [
       "findings/followups/ngc-3621-hsc-44261340-fade/assets/multiband-fade-and-dust-models/archive.webp",
       "findings/followups/ngc-3621-hsc-44261340-fade/assets/multiband-fade-and-dust-models/dust-models.png"
+    ],
+    "ngc-3621-hsc-44261340-fade/plates-xray-host": [
+      "findings/followups/ngc-3621-hsc-44261340-fade/assets/plates-xray-host/figure.png"
     ],
     "pm-1-23-orbital-period-decrease/asas-baseline-and-companion-test": [
       "findings/followups/pm-1-23-orbital-period-decrease/assets/asas-baseline-and-companion-test/scores.png"
@@ -11583,7 +11590,8 @@
     "2306": "/ngc-3621-hsc-44261340-fade#followup-multiband-fade-and-dust-models",
     "2307": "/jwst-7700-deep-tno-stack",
     "2308": "/binary-evolution-pulsators-gaia-dr4#followup-combination-peaks-and-early-tess-delays",
-    "2309": "/ngc-3621-hsc-44261340-fade#followup-dust-survival-predictions"
+    "2309": "/ngc-3621-hsc-44261340-fade#followup-dust-survival-predictions",
+    "2310": "/ngc-3621-hsc-44261340-fade#followup-plates-xray-host"
   },
   "verifications": {
     "jws059": [

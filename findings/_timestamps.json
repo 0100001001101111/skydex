@@ -2348,6 +2348,10 @@
       "at": "2026-12-17T20:00:24Z",
       "sha": "844b974"
     },
+    "gaia-dr4-toi2530b-hd103774c-toi2518-3d-astrometry": {
+      "at": "2026-12-19T07:12:38Z",
+      "sha": "ccf8c32"
+    },
     "gaia-dr4-transit-audit": {
       "at": "2026-12-11T04:01:11Z",
       "sha": "9e6e9af"
@@ -11753,7 +11757,9 @@
     "2338": "/roman-pfac-changing-sources-2026#followup-tns-at2026aobl-registration",
     "2339": "/ngc-3621-hsc-44261340-fade#followup-decam-2014-2025-and-early-hubble",
     "2340": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf",
-    "2341": "/gaia-dr4-unmatched-sso-identified"
+    "2341": "/gaia-dr4-unmatched-sso-identified",
+    "2342": "/gaia-dr4-toi2530b-hd103774c-toi2518-3d-astrometry",
+    "2343": "/gaia-dr4-ztf-pn-binary-central-stars"
   },
   "verifications": {
     "jws059": [

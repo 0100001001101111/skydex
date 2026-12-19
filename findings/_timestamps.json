@@ -5312,6 +5312,10 @@
       "at": "2026-12-18T04:07:26Z",
       "sha": "4f01d2c"
     },
+    "tess-validated-exoplanets-2026-12-19": {
+      "at": "2026-12-19T04:17:48Z",
+      "sha": "240d598"
+    },
     "tess-ztf-p9c0002": {
       "at": "2026-12-10T22:44:34Z",
       "sha": "caa4985"
@@ -11682,7 +11686,8 @@
     "2324": "/gaia-dr4-5788346533133183744-compact-remnant-binary",
     "2325": "/gaia-dr4-voparquet-tperiastron-schema-audit",
     "2326": "/kic-6448982-neutron-star-candidate#followup-independent-blind-dr4-confirmation",
-    "2327": "/ngc-3621-hsc-44261340-fade#followup-catalina-crts-2007-2016"
+    "2327": "/ngc-3621-hsc-44261340-fade#followup-catalina-crts-2007-2016",
+    "2328": "/tess-validated-exoplanets-2026-12-19"
   },
   "verifications": {
     "jws059": [

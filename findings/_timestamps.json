@@ -2084,6 +2084,10 @@
       "at": "2026-12-18T07:59:58Z",
       "sha": "e6d77f3"
     },
+    "gaia-dr4-epoch-timedomain-gw-null": {
+      "at": "2026-12-19T13:28:29Z",
+      "sha": "f7a564c"
+    },
     "gaia-dr4-euclid-planet-nine-exclusion": {
       "at": "2026-12-15T14:16:01Z",
       "sha": "b5f44ea"
@@ -3664,6 +3668,14 @@
       "at": "2026-12-18T14:50:48Z",
       "sha": "649b7f4"
     },
+    "roman-1007-bright-star-saturated-flux-recovery-measurement": {
+      "at": "2026-12-19T13:28:29Z",
+      "sha": "f7a564c"
+    },
+    "roman-1007-gaia-dr4-nss-orbital-disposition": {
+      "at": "2026-12-19T13:28:29Z",
+      "sha": "f7a564c"
+    },
     "roman-1007-gaia-dr4-spectroscopic-search": {
       "at": "2026-12-18T14:51:29Z",
       "sha": "a01e0c1"
@@ -3671,6 +3683,10 @@
     "roman-1007-pointings-roman-only-proper-motion-candidates": {
       "at": "2026-12-18T14:50:10Z",
       "sha": "aba633c"
+    },
+    "roman-1007-psf-spatial-variation-measurement": {
+      "at": "2026-12-19T13:28:18Z",
+      "sha": "cf3fd71"
     },
     "roman-1007-within-visit-flare-candidates": {
       "at": "2026-12-18T14:50:29Z",
@@ -3775,6 +3791,14 @@
     "roman-1042-at2026amwt": {
       "at": "2026-12-11T16:13:45Z",
       "sha": "81e3c5c"
+    },
+    "roman-1043-brightflux-saturation-recovery": {
+      "at": "2026-12-19T13:28:29Z",
+      "sha": "f7a564c"
+    },
+    "roman-1043-f158-f213-colour-change": {
+      "at": "2026-12-19T13:28:18Z",
+      "sha": "cf3fd71"
     },
     "roman-1043-pooled-period-search": {
       "at": "2026-12-18T14:51:37Z",
@@ -3936,6 +3960,10 @@
       "at": "2026-12-17T12:20:25Z",
       "sha": "48e8060"
     },
+    "roman-1087-kepler-crosstalk-coefficient": {
+      "at": "2026-12-19T13:28:33Z",
+      "sha": "66474c0"
+    },
     "roman-1088-quasars": {
       "at": "2026-12-17T12:20:02Z",
       "sha": "cc8cda8"
@@ -3979,6 +4007,10 @@
     "roman-bds124-hii": {
       "at": "2026-12-17T12:20:25Z",
       "sha": "48e8060"
+    },
+    "roman-bulge-1054-brighter-fatter-measurement": {
+      "at": "2026-12-19T13:28:14Z",
+      "sha": "5525d3e"
     },
     "roman-bulge-colour-change-search": {
       "at": "2026-12-18T14:49:50Z",
@@ -4028,6 +4060,14 @@
       "at": "2026-12-12T20:19:24Z",
       "sha": "a6401b4"
     },
+    "roman-commissioning-brighter-fatter-deep-fields-measurement": {
+      "at": "2026-12-19T13:28:33Z",
+      "sha": "66474c0"
+    },
+    "roman-commissioning-brighter-fatter-lmc-fields-measurement": {
+      "at": "2026-12-19T13:28:18Z",
+      "sha": "cf3fd71"
+    },
     "roman-commissioning-carbon-star-search-limits": {
       "at": "2026-12-12T21:57:11Z",
       "sha": "6cfbfeb"
@@ -4067,6 +4107,10 @@
     "roman-commissioning-dust-lane-edge-on-search-limits": {
       "at": "2026-12-12T18:01:52Z",
       "sha": "906382a"
+    },
+    "roman-commissioning-ecliptic-detector-pixel-noise-measurement": {
+      "at": "2026-12-19T13:28:14Z",
+      "sha": "5525d3e"
     },
     "roman-commissioning-faint-galaxy-counts": {
       "at": "2026-12-12T20:47:38Z",
@@ -4147,6 +4191,10 @@
     "roman-commissioning-lmc-stellar-nulls": {
       "at": "2026-12-13T07:03:48Z",
       "sha": "d01d25a"
+    },
+    "roman-commissioning-m13-1055-stare-sky-flat-residual-measurement": {
+      "at": "2026-12-19T13:28:18Z",
+      "sha": "cf3fd71"
     },
     "roman-commissioning-m13-bulge-eclipse-bls-search-limits": {
       "at": "2026-12-12T21:27:36Z",
@@ -4320,9 +4368,25 @@
       "at": "2026-12-11T09:03:06Z",
       "sha": "a5a08ee"
     },
+    "roman-ecliptic-1020-1083-brighter-fatter-measurement": {
+      "at": "2026-12-19T13:28:14Z",
+      "sha": "5525d3e"
+    },
+    "roman-ecliptic-1020-1083-psf-spatial-variation-measurement": {
+      "at": "2026-12-19T13:28:14Z",
+      "sha": "5525d3e"
+    },
+    "roman-ecliptic-1020-1083-unsaturated-nonlinearity-curvature-measurement": {
+      "at": "2026-12-19T13:28:29Z",
+      "sha": "f7a564c"
+    },
     "roman-ecliptic-bright-gaia-orphans": {
       "at": "2026-12-18T14:49:52Z",
       "sha": "e6afdd8"
+    },
+    "roman-ecliptic-bright-star-saturated-flux-recovery-measurement": {
+      "at": "2026-12-19T13:28:29Z",
+      "sha": "f7a564c"
     },
     "roman-ecliptic-gaia-dr4-apclass-dsc-candidates": {
       "at": "2026-12-18T14:51:23Z",
@@ -4372,6 +4436,10 @@
       "at": "2026-12-17T12:19:57Z",
       "sha": "d1fc55f"
     },
+    "roman-gaia-dr4-bulge-bright-flux-recovery-measurement": {
+      "at": "2026-12-19T13:28:33Z",
+      "sha": "66474c0"
+    },
     "roman-gaia-dr4-dormant-bh-remnant-candidates": {
       "at": "2026-12-13T01:10:31Z",
       "sha": "d7ad2bb"
@@ -4391,6 +4459,10 @@
     "roman-gaia-dr4-high-pm-sources-and-anomaly-search": {
       "at": "2026-12-18T14:48:30Z",
       "sha": "ed6840a"
+    },
+    "roman-gaia-dr4-lmc-bright-flux-recovery-measurement": {
+      "at": "2026-12-19T13:28:33Z",
+      "sha": "66474c0"
     },
     "roman-gaia-dr4-microlensing-deblend": {
       "at": "2026-12-14T15:42:15Z",
@@ -4588,6 +4660,10 @@
       "at": "2026-12-18T14:49:03Z",
       "sha": "537431a"
     },
+    "roman-kepler-gaia-bright-flux-recovery": {
+      "at": "2026-12-19T13:28:14Z",
+      "sha": "5525d3e"
+    },
     "roman-kepler-tile-colour-changing-sources": {
       "at": "2026-12-18T14:49:22Z",
       "sha": "35a9f3a"
@@ -4720,6 +4796,10 @@
       "at": "2026-12-12T21:08:28Z",
       "sha": "1fed260"
     },
+    "roman-lmc-persistence-latent-measurement": {
+      "at": "2026-12-19T13:28:14Z",
+      "sha": "5525d3e"
+    },
     "roman-lmc-rgb-agb-cmd-census-measurement": {
       "at": "2026-12-12T22:41:27Z",
       "sha": "a4ba7a6"
@@ -4760,6 +4840,10 @@
       "at": "2026-12-12T21:22:14Z",
       "sha": "ebd3afc"
     },
+    "roman-m13-bright-saturated-flux-recovery": {
+      "at": "2026-12-19T13:28:33Z",
+      "sha": "66474c0"
+    },
     "roman-m13-f213-excess-unknown-objects": {
       "at": "2026-12-18T14:49:19Z",
       "sha": "e08cbf0"
@@ -4775,6 +4859,10 @@
     "roman-m13-periodic-variable-candidates": {
       "at": "2026-12-12T03:36:03Z",
       "sha": "3c37929"
+    },
+    "roman-m13-persistence-latent-measurement": {
+      "at": "2026-12-19T13:28:18Z",
+      "sha": "cf3fd71"
     },
     "roman-m13-short-brightening-event-null": {
       "at": "2026-12-12T03:37:07Z",
@@ -11934,7 +12022,11 @@
     "2384": "/three-more-triples-gaia-dr4-outer-orbit-timing",
     "2385": "/tic-279215008-01",
     "2388": "/gaia-dr4-galah-dr4-barium-wd-orbits",
-    "2389": "/gaia-dr4-desi-sylgr-6d-stream-bend"
+    "2389": "/gaia-dr4-desi-sylgr-6d-stream-bend",
+    "2390": "/gaia-dr4-epoch-timedomain-gw-null",
+    "2391": "/roman-bulge-1054-brighter-fatter-measurement",
+    "2392": "/roman-1087-kepler-crosstalk-coefficient",
+    "2393": "/roman-1007-psf-spatial-variation-measurement"
   },
   "verifications": {
     "jws059": [

@@ -6610,6 +6610,10 @@
       "at": "2026-12-12T10:18:02Z",
       "sha": "b485ea1"
     },
+    "binary-evolution-pulsators-gaia-dr4/combination-peaks-and-early-tess-delays": {
+      "at": "2026-12-19T00:57:27Z",
+      "sha": "dd23c38"
+    },
     "bovi-tic-69912980/ztf-blend-test": {
       "at": "2026-12-10T00:06:35Z",
       "sha": "bd4a869"
@@ -8078,6 +8082,10 @@
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
     },
+    "pm-1-23-orbital-period-decrease/asas-baseline-and-companion-test": {
+      "at": "2026-12-19T00:57:27Z",
+      "sha": "dd23c38"
+    },
     "rave-j040618-giant-roche-limit/dr4-sb1-roche-class-test": {
       "at": "2026-12-12T06:29:58Z",
       "sha": "71d3f38"
@@ -8876,6 +8884,9 @@
     "bd-11-557/orbit-parallax-and-mass-audit": [
       "findings/followups/bd-11-557/assets/orbit-parallax-and-mass-audit/audit.webp"
     ],
+    "binary-evolution-pulsators-gaia-dr4/combination-peaks-and-early-tess-delays": [
+      "findings/followups/binary-evolution-pulsators-gaia-dr4/assets/combination-peaks-and-early-tess-delays/calcium.png"
+    ],
     "bovi-tic-69912980/ztf-blend-test": [
       "findings/followups/bovi-tic-69912980/assets/ztf-blend-test/blend.png"
     ],
@@ -9206,6 +9217,9 @@
     "ngc-3621-hsc-44261340-fade/multiband-fade-and-dust-models": [
       "findings/followups/ngc-3621-hsc-44261340-fade/assets/multiband-fade-and-dust-models/archive.webp",
       "findings/followups/ngc-3621-hsc-44261340-fade/assets/multiband-fade-and-dust-models/dust-models.png"
+    ],
+    "pm-1-23-orbital-period-decrease/asas-baseline-and-companion-test": [
+      "findings/followups/pm-1-23-orbital-period-decrease/assets/asas-baseline-and-companion-test/scores.png"
     ],
     "rl00js0/independent-remeasurement-and-orbit": [
       "findings/followups/rl00js0/assets/independent-remeasurement-and-orbit/figure.webp"
@@ -11552,7 +11566,8 @@
     "2303": "/k2-18b-unpublished-g395h-transits-ch4-co2",
     "2305": "/skyhunt-g018-g013",
     "2306": "/ngc-3621-hsc-44261340-fade#followup-multiband-fade-and-dust-models",
-    "2307": "/jwst-7700-deep-tno-stack"
+    "2307": "/jwst-7700-deep-tno-stack",
+    "2308": "/binary-evolution-pulsators-gaia-dr4#followup-combination-peaks-and-early-tess-delays"
   },
   "verifications": {
     "jws059": [

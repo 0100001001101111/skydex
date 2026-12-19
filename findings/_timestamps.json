@@ -2200,6 +2200,10 @@
       "at": "2026-12-15T08:35:23Z",
       "sha": "5ba33f7"
     },
+    "gaia-dr4-lower-mass-gap-bh-candidate-and-eclipsing-triple": {
+      "at": "2026-12-19T10:02:30Z",
+      "sha": "93a2908"
+    },
     "gaia-dr4-magnetic-wd-3446528": {
       "at": "2026-12-10T21:22:36Z",
       "sha": "31f9aac"
@@ -11865,7 +11869,8 @@
     "2366": "/sfjc-archival-tno-precoveries",
     "2367": "/elg-65-j181010",
     "2368": "/tic-244210624-01",
-    "2369": "/tic-375035131"
+    "2369": "/tic-375035131",
+    "2370": "/gaia-dr4-lower-mass-gap-bh-candidate-and-eclipsing-triple"
   },
   "verifications": {
     "jws059": [

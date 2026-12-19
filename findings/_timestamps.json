@@ -6228,6 +6228,10 @@
       "at": "2026-12-16T13:11:06Z",
       "sha": "d715b47"
     },
+    "tic-302959238-01": {
+      "at": "2026-12-19T17:36:26Z",
+      "sha": "52be31d"
+    },
     "tic-308025598-01": {
       "at": "2026-12-18T03:41:58Z",
       "sha": "04a17e1"
@@ -12633,7 +12637,8 @@
     "2471": "/tess-dtn0003",
     "2472": "/toi-6484-b",
     "2473": "/gaia-dr4-tess-four-ellipsoidal-compact-binaries",
-    "2474": "/jwst-minerva-mirage-ms0451-z14-frontier-audit"
+    "2474": "/jwst-minerva-mirage-ms0451-z14-frontier-audit",
+    "2475": "/tic-302959238-01"
   },
   "verifications": {
     "jws059": [

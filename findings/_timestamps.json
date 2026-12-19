@@ -4436,6 +4436,10 @@
       "at": "2026-12-11T23:03:56Z",
       "sha": "a99ead5"
     },
+    "roman-j100020p021024-transient": {
+      "at": "2026-12-19T06:25:02Z",
+      "sha": "4fc4b0d"
+    },
     "roman-j100021p023004-transient": {
       "at": "2026-12-14T15:42:11Z",
       "sha": "c79b5a3"
@@ -4456,6 +4460,10 @@
       "at": "2026-12-16T12:20:15Z",
       "sha": "9d8b303"
     },
+    "roman-j151411p713102-transient": {
+      "at": "2026-12-19T06:24:59Z",
+      "sha": "4519c87"
+    },
     "roman-j151849p720715-transient": {
       "at": "2026-12-13T01:18:02Z",
       "sha": "4ed207b"
@@ -4467,6 +4475,10 @@
     "roman-j164117-363601-transit-like-eclipses": {
       "at": "2026-12-12T00:22:53Z",
       "sha": "1df321a"
+    },
+    "roman-j165625p340813-transient": {
+      "at": "2026-12-19T06:24:42Z",
+      "sha": "9eaf12e"
     },
     "roman-j173416p731800-lens-candidate": {
       "at": "2026-12-12T01:07:20Z",
@@ -8438,6 +8450,10 @@
       "at": "2026-12-12T15:05:24Z",
       "sha": "868e742"
     },
+    "roman-pfac-changing-sources-2026/tns-at2026aobl-registration": {
+      "at": "2026-12-19T06:24:25Z",
+      "sha": "74f2aba"
+    },
     "roman-wfi-four-strong-lenses/sersic-5band-and-euclid-redteam-audit": {
       "at": "2026-12-15T17:24:01Z",
       "sha": "5ab96c7"
@@ -9494,6 +9510,9 @@
     ],
     "roman-m13-short-brightening-event-null/leftover-lists-examined": [
       "findings/followups/roman-m13-short-brightening-event-null/assets/leftover-lists-examined/leftover_lists.webp"
+    ],
+    "roman-pfac-changing-sources-2026/tns-at2026aobl-registration": [
+      "findings/followups/roman-pfac-changing-sources-2026/assets/tns-at2026aobl-registration/p1084_f19_l2_montage.webp"
     ],
     "roman-wfi-four-strong-lenses/two-sersic-aligned-sie-grade-a-promotion": [
       "findings/followups/roman-wfi-four-strong-lenses/assets/two-sersic-aligned-sie-grade-a-promotion/figure.webp"
@@ -11716,7 +11735,11 @@
     "2331": "/tic-230133616-planet-search-eclipsing-binary-candidate",
     "2332": "/tic-454244928-01",
     "2333": "/gct-archive-407-tnos#followup-gct0053-resonance-and-gct0516-retrograde-audit",
-    "2334": "/euclid-dr1-m81-dws1-ultrafaint-dwarf-candidate"
+    "2334": "/euclid-dr1-m81-dws1-ultrafaint-dwarf-candidate",
+    "2335": "/roman-j165625p340813-transient",
+    "2336": "/roman-j100020p021024-transient",
+    "2337": "/roman-j151411p713102-transient",
+    "2338": "/roman-pfac-changing-sources-2026#followup-tns-at2026aobl-registration"
   },
   "verifications": {
     "jws059": [

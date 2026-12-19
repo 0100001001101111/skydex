@@ -5732,6 +5732,10 @@
       "at": "2026-12-11T02:07:53Z",
       "sha": "efd1532"
     },
+    "tic-454244928-01": {
+      "at": "2026-12-19T05:50:46Z",
+      "sha": "7b34d1f"
+    },
     "tic-459868484-01": {
       "at": "2026-12-18T08:43:27Z",
       "sha": "ff256bf"
@@ -11698,7 +11702,8 @@
     "2328": "/tess-validated-exoplanets-2026-12-19",
     "2329": "/decam-subaru-hsc-extreme-tnos-farfarout-null",
     "2330": "/skyhunt-g194-g113",
-    "2331": "/tic-230133616-planet-search-eclipsing-binary-candidate"
+    "2331": "/tic-230133616-planet-search-eclipsing-binary-candidate",
+    "2332": "/tic-454244928-01"
   },
   "verifications": {
     "jws059": [

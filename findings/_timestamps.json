@@ -2296,6 +2296,10 @@
       "at": "2026-12-17T11:32:30Z",
       "sha": "caa3762"
     },
+    "gaia-dr4-self-lensing-2027-2029-ephemeris-catalog": {
+      "at": "2026-12-19T08:15:11Z",
+      "sha": "3095842"
+    },
     "gaia-dr4-sextuple-and-new-quintuples": {
       "at": "2026-12-11T13:40:08Z",
       "sha": "970a565"
@@ -11827,7 +11831,8 @@
     "2356": "/gaia-dr4-2325938753170457216-triple-syzygy-refutation",
     "2357": "/gaia-dr4-3423557983998844288-eclipse-refutation",
     "2358": "/gaia-dr4-472003196296355712-heavy-ns-candidate#followup-raw-apogee-lamost-tess-forensics",
-    "2359": "/gaia-dr4-5788346533133183744-compact-remnant-binary#followup-dr4-rvs-ca-irt-activity-and-archive-audit"
+    "2359": "/gaia-dr4-5788346533133183744-compact-remnant-binary#followup-dr4-rvs-ca-irt-activity-and-archive-audit",
+    "2360": "/gaia-dr4-self-lensing-2027-2029-ephemeris-catalog"
   },
   "verifications": {
     "jws059": [

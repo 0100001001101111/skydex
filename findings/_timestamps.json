@@ -3220,6 +3220,10 @@
       "at": "2026-12-18T23:21:19Z",
       "sha": "b257d06"
     },
+    "jwst-lp890-9c-secular-tdv-3d-architecture": {
+      "at": "2026-12-19T19:26:05Z",
+      "sha": "ee066a3"
+    },
     "jwst-minerva-mirage-ms0451-z14-frontier-audit": {
       "at": "2026-12-19T17:34:39Z",
       "sha": "f1bfb10"
@@ -12653,7 +12657,8 @@
     "2475": "/tic-302959238-01",
     "2476": "/toi-5991-b",
     "2477": "/tic-149600955-01",
-    "2478": "/six-bright-dwarf-and-extreme-tnos-decam-cfht"
+    "2478": "/six-bright-dwarf-and-extreme-tnos-decam-cfht",
+    "2479": "/jwst-lp890-9c-secular-tdv-3d-architecture"
   },
   "verifications": {
     "jws059": [

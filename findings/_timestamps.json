@@ -11770,7 +11770,8 @@
     "2343": "/gaia-dr4-ztf-pn-binary-central-stars",
     "2344": "/neo-pair-candidate-2011gc-2021gc6",
     "2345": "/gaia-dr4-voparquet-tperiastron-schema-audit",
-    "2346": "/kic-6448982-neutron-star-candidate#followup-independent-blind-dr4-confirmation"
+    "2346": "/kic-6448982-neutron-star-candidate#followup-independent-blind-dr4-confirmation",
+    "2347": "/gaia-dr4-5788346533133183744-compact-remnant-binary"
   },
   "verifications": {
     "jws059": [

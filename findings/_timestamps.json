@@ -2988,6 +2988,10 @@
       "at": "2026-12-19T00:26:26Z",
       "sha": "950e808"
     },
+    "jwst-7700-tiles-t1-t3": {
+      "at": "2026-12-19T12:17:35Z",
+      "sha": "47397f3"
+    },
     "jwst-beacon-lrd-census": {
       "at": "2026-12-15T17:43:35Z",
       "sha": "2ab4f1f"
@@ -11913,7 +11917,8 @@
     "2379": "/tess-1230-uncovered-galaxies-kilonova-null",
     "2380": "/at2019aaqs-siblings",
     "2381": "/gaia-dr4-toi2158d-toi5027c-toi3362c-3d-orbits",
-    "2382": "/gaia-dr4-galah-dr4-4clock-escaped-cluster-siblings"
+    "2382": "/gaia-dr4-galah-dr4-4clock-escaped-cluster-siblings",
+    "2383": "/jwst-7700-tiles-t1-t3"
   },
   "verifications": {
     "jws059": [

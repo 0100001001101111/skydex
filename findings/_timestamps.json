@@ -6604,6 +6604,10 @@
       "at": "2026-12-19T18:53:55Z",
       "sha": "5ab8404"
     },
+    "toi-6282-b": {
+      "at": "2026-12-19T22:54:00Z",
+      "sha": "54ce82e"
+    },
     "toi-6484-b": {
       "at": "2026-12-19T16:58:34Z",
       "sha": "156bc84"
@@ -12745,7 +12749,8 @@
     "2494": "/elg-66-j195555",
     "2495": "/tess-prior-candidate-statistical-validations-2026#followup-independent-spoc-euclid-dr1-and-companion-audit",
     "2496": "/wdj0416-4002",
-    "2497": "/cwise-j023818-212008#followup-public-mocadb-spherex"
+    "2497": "/cwise-j023818-212008#followup-public-mocadb-spherex",
+    "2498": "/toi-6282-b"
   },
   "verifications": {
     "jws059": [

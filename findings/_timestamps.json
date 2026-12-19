@@ -5996,6 +5996,10 @@
       "at": "2026-12-12T01:03:35Z",
       "sha": "efb9085"
     },
+    "three-live-rubin-cosmos-tnos-dec-2026": {
+      "at": "2026-12-19T19:46:56Z",
+      "sha": "aff244e"
+    },
     "three-main-belt-identifications": {
       "at": "2026-12-13T18:23:19Z",
       "sha": "54996e9"
@@ -12663,7 +12667,8 @@
     "2477": "/tic-149600955-01",
     "2478": "/six-bright-dwarf-and-extreme-tnos-decam-cfht",
     "2479": "/jwst-lp890-9c-secular-tdv-3d-architecture",
-    "2480": "/tic-308544372-01"
+    "2480": "/tic-308544372-01",
+    "2481": "/three-live-rubin-cosmos-tnos-dec-2026"
   },
   "verifications": {
     "jws059": [

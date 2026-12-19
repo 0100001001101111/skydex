@@ -6540,6 +6540,10 @@
       "at": "2026-12-17T14:50:14Z",
       "sha": "76c1398"
     },
+    "toi-6484-b": {
+      "at": "2026-12-19T16:58:34Z",
+      "sha": "156bc84"
+    },
     "toi-6661-b": {
       "at": "2026-12-18T14:23:13Z",
       "sha": "e31c6b7"
@@ -12618,7 +12622,8 @@
     "2468": "/tess-1230-uncovered-galaxies-kilonova-null",
     "2469": "/decam-dtn0006",
     "2470": "/gaia-dr4-hip65407d-hr2562bc-hd45652-astrometry",
-    "2471": "/tess-dtn0003"
+    "2471": "/tess-dtn0003",
+    "2472": "/toi-6484-b"
   },
   "verifications": {
     "jws059": [

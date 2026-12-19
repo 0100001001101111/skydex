@@ -656,6 +656,10 @@
       "at": "2026-12-18T19:14:57Z",
       "sha": "7fa7eae"
     },
+    "decam-subaru-hsc-extreme-tnos-farfarout-null": {
+      "at": "2026-12-19T04:22:39Z",
+      "sha": "01ba1ff"
+    },
     "decam-tno-breal0": {
       "at": "2026-12-18T19:14:51Z",
       "sha": "c3913c9"
@@ -11687,7 +11691,8 @@
     "2325": "/gaia-dr4-voparquet-tperiastron-schema-audit",
     "2326": "/kic-6448982-neutron-star-candidate#followup-independent-blind-dr4-confirmation",
     "2327": "/ngc-3621-hsc-44261340-fade#followup-catalina-crts-2007-2016",
-    "2328": "/tess-validated-exoplanets-2026-12-19"
+    "2328": "/tess-validated-exoplanets-2026-12-19",
+    "2329": "/decam-subaru-hsc-extreme-tnos-farfarout-null"
   },
   "verifications": {
     "jws059": [

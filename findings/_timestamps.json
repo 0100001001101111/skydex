@@ -6248,6 +6248,10 @@
       "at": "2026-12-18T03:41:58Z",
       "sha": "04a17e1"
     },
+    "tic-308544372-01": {
+      "at": "2026-12-19T19:37:24Z",
+      "sha": "add965d"
+    },
     "tic-309964948-01": {
       "at": "2026-12-18T09:40:59Z",
       "sha": "323d084"
@@ -12658,7 +12662,8 @@
     "2476": "/toi-5991-b",
     "2477": "/tic-149600955-01",
     "2478": "/six-bright-dwarf-and-extreme-tnos-decam-cfht",
-    "2479": "/jwst-lp890-9c-secular-tdv-3d-architecture"
+    "2479": "/jwst-lp890-9c-secular-tdv-3d-architecture",
+    "2480": "/tic-308544372-01"
   },
   "verifications": {
     "jws059": [

@@ -1028,6 +1028,10 @@
       "at": "2026-12-11T23:45:11Z",
       "sha": "cb6cfc0"
     },
+    "euclid-dr1-einstein-spirals-dspl-spectroscopy": {
+      "at": "2026-12-19T08:36:04Z",
+      "sha": "90322d5"
+    },
     "euclid-dr1-eso245-g005-udg1": {
       "at": "2026-12-16T04:20:33Z",
       "sha": "dae0704"
@@ -1415,6 +1419,10 @@
     "gaia-dr4-1334427239149680128": {
       "at": "2026-12-15T15:06:43Z",
       "sha": "289444b"
+    },
+    "gaia-dr4-142-table-archive-schema-audit": {
+      "at": "2026-12-19T08:36:33Z",
+      "sha": "017e7c7"
     },
     "gaia-dr4-1476464453328299264": {
       "at": "2026-12-11T03:55:09Z",
@@ -7858,6 +7866,10 @@
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
     },
+    "gaia-dr4-voparquet-tperiastron-schema-audit/142-table-expansion-and-g13-ipd-step": {
+      "at": "2026-12-19T08:36:40Z",
+      "sha": "8fead85"
+    },
     "gaia-dr4-wd-1637969311150054528/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -11832,7 +11844,10 @@
     "2357": "/gaia-dr4-3423557983998844288-eclipse-refutation",
     "2358": "/gaia-dr4-472003196296355712-heavy-ns-candidate#followup-raw-apogee-lamost-tess-forensics",
     "2359": "/gaia-dr4-5788346533133183744-compact-remnant-binary#followup-dr4-rvs-ca-irt-activity-and-archive-audit",
-    "2360": "/gaia-dr4-self-lensing-2027-2029-ephemeris-catalog"
+    "2360": "/gaia-dr4-self-lensing-2027-2029-ephemeris-catalog",
+    "2361": "/euclid-dr1-einstein-spirals-dspl-spectroscopy",
+    "2362": "/gaia-dr4-142-table-archive-schema-audit",
+    "2363": "/gaia-dr4-voparquet-tperiastron-schema-audit#followup-142-table-expansion-and-g13-ipd-step"
   },
   "verifications": {
     "jws059": [

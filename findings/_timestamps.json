@@ -6032,6 +6032,10 @@
       "at": "2026-12-10T09:30:59Z",
       "sha": "2cd0ac2"
     },
+    "tic-149600955-01": {
+      "at": "2026-12-19T18:56:27Z",
+      "sha": "01f9400"
+    },
     "tic-154844593-transit-candidate": {
       "at": "2026-12-11T00:09:46Z",
       "sha": "b64f036"
@@ -12643,7 +12647,8 @@
     "2473": "/gaia-dr4-tess-four-ellipsoidal-compact-binaries",
     "2474": "/jwst-minerva-mirage-ms0451-z14-frontier-audit",
     "2475": "/tic-302959238-01",
-    "2476": "/toi-5991-b"
+    "2476": "/toi-5991-b",
+    "2477": "/tic-149600955-01"
   },
   "verifications": {
     "jws059": [

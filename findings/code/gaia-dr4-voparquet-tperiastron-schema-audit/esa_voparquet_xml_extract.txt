@@ -1,6 +1,6 @@
 ================================================================================
 VERBATIM ESA GAIA DR4 VOPARQUET XML METADATA EXTRACT (`IVOA.VOTable-Parquet.content`)
-Extracted UTC: 2026-12-18T22:03:45Z
+Extracted UTC: 2026-12-19T05:56:33Z
 ================================================================================
 
 BUG SUMMARY:

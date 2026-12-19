@@ -1744,6 +1744,10 @@
       "at": "2026-12-16T03:31:24Z",
       "sha": "853de0b"
     },
+    "gaia-dr4-4044526172423743488": {
+      "at": "2026-12-19T20:30:23Z",
+      "sha": "c38d6eb"
+    },
     "gaia-dr4-4046550789993469056": {
       "at": "2026-12-11T16:27:55Z",
       "sha": "c1b7cfc"
@@ -3039,6 +3043,10 @@
     "hsc-ls-twelve-etg-tidal-features": {
       "at": "2026-12-16T12:20:50Z",
       "sha": "d14f7dc"
+    },
+    "hst-go18004-go17730-highz-lyc-leakers-audit": {
+      "at": "2026-12-19T20:29:38Z",
+      "sha": "758cab0"
     },
     "hst-uvis-ten-disjoint-mosaics-lyc-null": {
       "at": "2026-12-16T21:10:48Z",
@@ -12678,7 +12686,9 @@
     "2480": "/tic-308544372-01",
     "2481": "/three-live-rubin-cosmos-tnos-dec-2026",
     "2483": "/wd-0121-429-gaia-dr4-tess-magnetic-double-white-dwarf",
-    "2484": "/gaia-dr4-eleven-lensed-quasar-time-delays-h0"
+    "2484": "/gaia-dr4-eleven-lensed-quasar-time-delays-h0",
+    "2486": "/hst-go18004-go17730-highz-lyc-leakers-audit",
+    "2487": "/gaia-dr4-4044526172423743488"
   },
   "verifications": {
     "jws059": [

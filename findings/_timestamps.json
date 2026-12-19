@@ -5236,6 +5236,10 @@
       "at": "2026-12-18T07:59:51Z",
       "sha": "cdc3f6b"
     },
+    "tess-gaia-dr4-double-self-lensing-candidates": {
+      "at": "2026-12-19T03:23:15Z",
+      "sha": "0140d6d"
+    },
     "tess-gaia-dr4-highlat-galactic-tno-survey": {
       "at": "2026-12-17T16:36:07Z",
       "sha": "abc36b4"
@@ -8050,6 +8054,10 @@
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
     },
+    "ngc-3621-hsc-44261340-fade/archive-sweep-2004-2013": {
+      "at": "2026-12-19T03:23:03Z",
+      "sha": "06c1ca2"
+    },
     "ngc-3621-hsc-44261340-fade/catalina-crts-2007-2016": {
       "at": "2026-12-19T02:08:01Z",
       "sha": "75b2f51"
@@ -9257,6 +9265,13 @@
     ],
     "mm-sip-crn-gaia-dr4-5-orbits/independent-epoch-and-velocity-tests": [
       "findings/followups/mm-sip-crn-gaia-dr4-5-orbits/assets/independent-epoch-and-velocity-tests/audit.webp"
+    ],
+    "ngc-3621-hsc-44261340-fade/archive-sweep-2004-2013": [
+      "findings/followups/ngc-3621-hsc-44261340-fade/assets/archive-sweep-2004-2013/eso.webp",
+      "findings/followups/ngc-3621-hsc-44261340-fade/assets/archive-sweep-2004-2013/noirlab.webp",
+      "findings/followups/ngc-3621-hsc-44261340-fade/assets/archive-sweep-2004-2013/summary.webp",
+      "findings/followups/ngc-3621-hsc-44261340-fade/assets/archive-sweep-2004-2013/uv.webp",
+      "findings/followups/ngc-3621-hsc-44261340-fade/assets/archive-sweep-2004-2013/wise-spitzer.webp"
     ],
     "ngc-3621-hsc-44261340-fade/catalina-crts-2007-2016": [
       "findings/followups/ngc-3621-hsc-44261340-fade/assets/catalina-crts-2007-2016/figure.png"
@@ -11644,7 +11659,9 @@
     "2316": "/ztf21aaoeqai-unreported-optical-radio-transient#followup-radio-brightening-2026",
     "2318": "/ngc-3621-hsc-44261340-fade#followup-catalina-crts-2007-2016",
     "2319": "/five-multifacility-detached-outer-tnos-w84-cfht-hsc",
-    "2320": "/ouranos-gaia-dr4-dark-companions"
+    "2320": "/ouranos-gaia-dr4-dark-companions",
+    "2321": "/tess-gaia-dr4-double-self-lensing-candidates",
+    "2322": "/ngc-3621-hsc-44261340-fade#followup-archive-sweep-2004-2013"
   },
   "verifications": {
     "jws059": [

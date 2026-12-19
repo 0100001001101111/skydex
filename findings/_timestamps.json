@@ -5108,6 +5108,10 @@
       "at": "2026-12-16T06:57:51Z",
       "sha": "2005f56"
     },
+    "skyhunt-g194-g113": {
+      "at": "2026-12-19T05:12:42Z",
+      "sha": "9ab3185"
+    },
     "smokey-gaia-dr4-1582967856877986048": {
       "at": "2026-12-18T18:09:07Z",
       "sha": "6ec08e4"
@@ -11692,7 +11696,8 @@
     "2326": "/kic-6448982-neutron-star-candidate#followup-independent-blind-dr4-confirmation",
     "2327": "/ngc-3621-hsc-44261340-fade#followup-catalina-crts-2007-2016",
     "2328": "/tess-validated-exoplanets-2026-12-19",
-    "2329": "/decam-subaru-hsc-extreme-tnos-farfarout-null"
+    "2329": "/decam-subaru-hsc-extreme-tnos-farfarout-null",
+    "2330": "/skyhunt-g194-g113"
   },
   "verifications": {
     "jws059": [

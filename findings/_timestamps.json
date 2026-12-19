@@ -3464,6 +3464,10 @@
       "at": "2026-12-14T10:10:55Z",
       "sha": "184f5e5"
     },
+    "ouranos-gaia-dr4-dark-companions": {
+      "at": "2026-12-19T02:18:32Z",
+      "sha": "d8ee5ef"
+    },
     "outer-sso-517717-347449": {
       "at": "2026-12-17T12:19:44Z",
       "sha": "b111365"
@@ -11639,7 +11643,8 @@
     "2315": "/ngc-3621-hsc-44261340-fade#followup-faded-by-april-2011",
     "2316": "/ztf21aaoeqai-unreported-optical-radio-transient#followup-radio-brightening-2026",
     "2318": "/ngc-3621-hsc-44261340-fade#followup-catalina-crts-2007-2016",
-    "2319": "/five-multifacility-detached-outer-tnos-w84-cfht-hsc"
+    "2319": "/five-multifacility-detached-outer-tnos-w84-cfht-hsc",
+    "2320": "/ouranos-gaia-dr4-dark-companions"
   },
   "verifications": {
     "jws059": [

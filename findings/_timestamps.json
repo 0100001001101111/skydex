@@ -8114,6 +8114,10 @@
       "at": "2026-12-19T02:08:01Z",
       "sha": "75b2f51"
     },
+    "ngc-3621-hsc-44261340-fade/decam-2014-2025-and-early-hubble": {
+      "at": "2026-12-19T06:42:07Z",
+      "sha": "a7aa008"
+    },
     "ngc-3621-hsc-44261340-fade/dust-survival-predictions": {
       "at": "2026-12-19T01:04:16Z",
       "sha": "7cdb5a8"
@@ -9334,6 +9338,9 @@
     ],
     "ngc-3621-hsc-44261340-fade/catalina-crts-2007-2016": [
       "findings/followups/ngc-3621-hsc-44261340-fade/assets/catalina-crts-2007-2016/figure.png"
+    ],
+    "ngc-3621-hsc-44261340-fade/decam-2014-2025-and-early-hubble": [
+      "findings/followups/ngc-3621-hsc-44261340-fade/assets/decam-2014-2025-and-early-hubble/decam.webp"
     ],
     "ngc-3621-hsc-44261340-fade/dust-survival-predictions": [
       "findings/followups/ngc-3621-hsc-44261340-fade/assets/dust-survival-predictions/models_deep.webp"
@@ -11739,7 +11746,8 @@
     "2335": "/roman-j165625p340813-transient",
     "2336": "/roman-j100020p021024-transient",
     "2337": "/roman-j151411p713102-transient",
-    "2338": "/roman-pfac-changing-sources-2026#followup-tns-at2026aobl-registration"
+    "2338": "/roman-pfac-changing-sources-2026#followup-tns-at2026aobl-registration",
+    "2339": "/ngc-3621-hsc-44261340-fade#followup-decam-2014-2025-and-early-hubble"
   },
   "verifications": {
     "jws059": [

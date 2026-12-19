@@ -8046,6 +8046,10 @@
       "at": "2026-12-19T01:04:16Z",
       "sha": "7cdb5a8"
     },
+    "ngc-3621-hsc-44261340-fade/faded-by-april-2011": {
+      "at": "2026-12-19T01:38:47Z",
+      "sha": "b1a4e5a"
+    },
     "ngc-3621-hsc-44261340-fade/faint-counterpart-and-motion": {
       "at": "2026-12-19T01:04:16Z",
       "sha": "7cdb5a8"
@@ -9240,6 +9244,9 @@
     ],
     "ngc-3621-hsc-44261340-fade/dust-survival-predictions": [
       "findings/followups/ngc-3621-hsc-44261340-fade/assets/dust-survival-predictions/models_deep.webp"
+    ],
+    "ngc-3621-hsc-44261340-fade/faded-by-april-2011": [
+      "findings/followups/ngc-3621-hsc-44261340-fade/assets/faded-by-april-2011/april-2011.webp"
     ],
     "ngc-3621-hsc-44261340-fade/faint-counterpart-and-motion": [
       "findings/followups/ngc-3621-hsc-44261340-fade/assets/faint-counterpart-and-motion/counterpart.webp",
@@ -11609,7 +11616,8 @@
     "2310": "/ngc-3621-hsc-44261340-fade#followup-plates-xray-host",
     "2311": "/roman-wfi-lsdr10-pgc74656-shell-galaxy",
     "2312": "/tic-229715396-01",
-    "2313": "/ngc-3621-hsc-44261340-fade#followup-herschel-pacs-2011"
+    "2313": "/ngc-3621-hsc-44261340-fade#followup-herschel-pacs-2011",
+    "2314": "/ngc-3621-hsc-44261340-fade#followup-faded-by-april-2011"
   },
   "verifications": {
     "jws059": [

@@ -11891,7 +11891,9 @@
     "2372": "/ucac4-550-000280-irradiated-wd",
     "2373": "/wd-photometric-periods-four-wd-binaries",
     "2374": "/gaia-dr4-microlensing-bh-vim-harmonic-audit",
-    "2375": "/elg-65-j181010"
+    "2375": "/elg-65-j181010",
+    "2377": "/wdj0830-2453",
+    "2378": "/wdj2320-5522"
   },
   "verifications": {
     "jws059": [

@@ -8886,6 +8886,10 @@
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
     },
+    "white-dwarf-periodic-candidates-gaia-dr4-ztf-tess/fainter-batch-g18-19": {
+      "at": "2026-12-19T07:07:16Z",
+      "sha": "27f5f6b"
+    },
     "wise-j195159-ir-excess-fade-hendrik/technosignature-claims-scorecard": {
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
@@ -11747,7 +11751,8 @@
     "2336": "/roman-j100020p021024-transient",
     "2337": "/roman-j151411p713102-transient",
     "2338": "/roman-pfac-changing-sources-2026#followup-tns-at2026aobl-registration",
-    "2339": "/ngc-3621-hsc-44261340-fade#followup-decam-2014-2025-and-early-hubble"
+    "2339": "/ngc-3621-hsc-44261340-fade#followup-decam-2014-2025-and-early-hubble",
+    "2340": "/hot-subdwarf-binary-candidates-gaia-dr4-ztf"
   },
   "verifications": {
     "jws059": [

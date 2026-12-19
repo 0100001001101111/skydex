@@ -2068,6 +2068,10 @@
       "at": "2026-12-14T20:48:08Z",
       "sha": "8f27ad3"
     },
+    "gaia-dr4-desi-sylgr-6d-stream-bend": {
+      "at": "2026-12-19T13:26:35Z",
+      "sha": "eae6f0d"
+    },
     "gaia-dr4-discarded-real-orbit-and-new-dark-companion": {
       "at": "2026-12-11T20:40:23Z",
       "sha": "4f8f4ff"
@@ -11929,7 +11933,8 @@
     "2383": "/jwst-7700-tiles-t1-t3",
     "2384": "/three-more-triples-gaia-dr4-outer-orbit-timing",
     "2385": "/tic-279215008-01",
-    "2388": "/gaia-dr4-galah-dr4-barium-wd-orbits"
+    "2388": "/gaia-dr4-galah-dr4-barium-wd-orbits",
+    "2389": "/gaia-dr4-desi-sylgr-6d-stream-bend"
   },
   "verifications": {
     "jws059": [

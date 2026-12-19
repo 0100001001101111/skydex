@@ -11796,7 +11796,8 @@
     "2349": "/vlass-j153859-0234-off-nuclear-radio-transient",
     "2350": "/at2022sfe-late-ghz-radio-detection",
     "2351": "/vlass-askap-extragalactic-radio-variables",
-    "2352": "/vlass-askap-late-radio-optical-transients"
+    "2352": "/vlass-askap-late-radio-optical-transients",
+    "2353": "/spt0411-euclid-pair"
   },
   "verifications": {
     "jws059": [

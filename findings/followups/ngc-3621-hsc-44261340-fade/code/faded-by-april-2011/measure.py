@@ -20,6 +20,8 @@ PX, C = 0.2, 120
 yy, xx = np.mgrid[:241, :241]
 R = np.hypot(xx - C, yy - C) * PX
 FIT, NULL, RAP = 20.0, 14.0, 0.5
+# The J fit assumes equal J and Ks flux densities. Published January 2004 values are 12.6 and 12.5 uJy, or 3.59 and 9.0 uJy.
+J_TO_KS = {"both, J 12.6 uJy": 1.0, "both, J 3.6 uJy": 3.59 / 9.0}
 rng = np.random.default_rng(11)
 load = lambda n: np.genfromtxt(HERE / n, delimiter=",")
 t04, t13 = load("ks2004.csv"), load("ks2013.csv")
@@ -102,11 +104,13 @@ def main():
                 keep[(tname, how, band)] = (f, e.std())
                 faint = np.mean(1 + e <= f)
                 rows.append((band, tname, how, f, e.std(), (1 - f) / e.std(), 100 * faint, len(e)))
-        for how in ("aperture", "profile"):
-            v = [keep[(tname, how, b)] for b in data]
-            w = np.array([1 / s**2 for _, s in v])
-            f, s = float(np.sum(w * [x for x, _ in v]) / w.sum()), float(w.sum() ** -0.5)
-            rows.append(("both", tname, how, f, s, (1 - f) / s, None, None))
+        for label, ratio in J_TO_KS.items():
+            for how in ("aperture", "profile"):
+                fj, sj = keep[(tname, how, "J")]
+                v = [keep[(tname, how, "Ks and 2.168 um")], ((fj - present) / ratio + present, sj / ratio)]
+                w = np.array([1 / s**2 for _, s in v])
+                f, s = float(np.sum(w * [x for x, _ in v]) / w.sum()), float(w.sum() ** -0.5)
+                rows.append((label, tname, how, f, s, (1 - f) / s, None, None))
     with open(HERE / "results.csv", "w", newline="") as fh:
         w = csv.writer(fh)
         w.writerow(["band", "vlt_template", "method", "light_fraction", "noise", "sigma_below_full", "percent_of_artificial_stars_as_faint", "positions"])

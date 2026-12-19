@@ -43,9 +43,15 @@ Two choices were varied. The VLT image used in the fit is either the 2013 one, w
 | J | 2013 | profile | −1.20 ± 0.64 | 3.4σ |
 | J | 2004 | aperture | −0.48 ± 0.71 | 2.1σ |
 | J | 2004 | profile | −1.48 ± 0.90 | 2.8σ |
-| Combined | 2013 | aperture | 0.03 ± 0.20 | 4.8σ |
-| Combined | 2013 | profile | 0.18 ± 0.22 | 3.8σ |
-| Combined | 2004 | aperture | 0.08 ± 0.31 | 3.0σ |
-| Combined | 2004 | profile | 0.15 ± 0.29 | 2.9σ |
+| Combined, J flux 12.6 μJy | 2013 | aperture | 0.03 ± 0.20 | 4.8σ |
+| Combined, J flux 12.6 μJy | 2013 | profile | 0.18 ± 0.22 | 3.8σ |
+| Combined, J flux 12.6 μJy | 2004 | aperture | 0.08 ± 0.31 | 3.0σ |
+| Combined, J flux 12.6 μJy | 2004 | profile | 0.15 ± 0.29 | 2.9σ |
+| Combined, J flux 3.6 μJy | 2013 | aperture | 0.08 ± 0.22 | 4.3σ |
+| Combined, J flux 3.6 μJy | 2013 | profile | 0.29 ± 0.23 | 3.1σ |
+| Combined, J flux 3.6 μJy | 2004 | aperture | 0.11 ± 0.33 | 2.7σ |
+| Combined, J flux 3.6 μJy | 2004 | profile | 0.24 ± 0.31 | 2.5σ |
 
-The J fit uses a Kₛ image as its model, so it assumes that the star had the same J to Kₛ ratio as the surrounding stars. The published 2004 fluxes of 12.6 μJy in J and 12.5 μJy in Kₛ support a ratio typical of red giants. Steady comparison stars return 0.79 ± 0.12 of their expected light in J and 1.09 ± 0.05 in Kₛ. Correcting J for this lowers the combined significances by about 0.2σ.
+The J fit uses a Kₛ image as its model and assumes that the star was equally bright in J and Kₛ. Earlier follow-ups disagree on the star's J flux in January 2004. One gives 12.6 μJy in J and 12.5 μJy in Kₛ, which matches the assumption. The other gives 3.59 μJy in J and 9.0 μJy in Kₛ, which makes the star 0.40 times as bright in J. The J rows use equal brightness and the combined rows show both cases. The Kₛ and 2.168 μm rows do not depend on this.
+
+Steady comparison stars return 0.79 ± 0.12 of their expected light in J and 1.09 ± 0.05 in Kₛ. Correcting J for this lowers the combined significances by about 0.2σ.

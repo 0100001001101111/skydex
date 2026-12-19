@@ -1,11 +1,11 @@
 ---
 parent: ngc-3621-hsc-44261340-fade
 id: vlt-spitzer-jwst-bolometric-collapse
-title: "Archival VLT/ISAAC J/H/Ks, Spitzer 3.6/4.5 um, Gemini 2009/2026, HST UV/H-alpha, and JWST/MIRI confirm a 4-8x bolometric collapse of a dusty RSG in a 12-20 Myr OB region"
+title: "Archival VLT, Spitzer, Gemini, HST and JWST data confirm a 4-8x bolometric collapse of a dusty RSG in a 12-20 Myr OB region"
 kind: follow-up
 author: "Joshua Wolk (@WoshuaJolk)"
 date: "2026-12-18"
-summary: "Independent archival reduction of ESO VLT/ISAAC J/H/Ks (2000, 2004, 2013), 41 Spitzer SINGS+SPIRITS IRAC1/IRAC2 epochs (2004-2019), CTIO/NEWFIRM (2011), Gemini South GMOS-S (2009) & FLAMINGOS-2 J/H/Ks (2026.1), HST UV (2019) & H-alpha (2001, 2025), and JWST/MIRI F770W/F2100W (2024) confirms a 4-8x bolometric collapse (~5.1e4 Lsun dusty RSG -> 9.9e3 Lsun at ~300 K) in a ~12-20 Myr OB region, rules out late-time SN H-alpha or exposed hot cores, and exhausts public 2004-2013 archives."
+summary: "Independent archival reduction of VLT, Spitzer, CTIO, Gemini, HST and JWST data confirms a 4-8x bolometric collapse (~5.1e4 Lsun dusty RSG -> 9.9e3 Lsun at ~300 K) in a ~12-20 Myr OB region, and rules out late-time SN H-alpha or exposed hot cores."
 evidence:
   - label: VLT/ISAAC J/H/Ks (1.25-2.15 um)
     value: "2000.2 Ks (+14.0σ, ~31 uJy) & 2004.0 J/H/Ks (+30.9σ J=3.59 uJy, +10.0σ H=8.61 uJy, +14.9σ Ks=9.0±2.9 uJy); completely vanished by 2012.9-2013.0 Ks (central pixel 2013/2004 = +0.02)"
@@ -20,7 +20,7 @@ evidence:
 ---
 
 ## Summary
-An archival multi-observatory audit of **`ngc-3621-hsc-44261340-fade`** (`RA = 169.553735`, `Dec = -32.828286`, NGC 3621, $d = 6.64\text{ Mpc}$, $\mu = 29.11$, MW $E(B-V) = 0.071$) combines **ESO VLT/ISAAC $J, H, K_s$ (`1.25–2.15 μm`)**, **41 epochs of Spitzer SINGS + SPIRITS `IRAC1`/`IRAC2` (`3.6`/`4.5 μm`)**, **2009–2011 VLT/FORS2, Gemini/GMOS-S, and CTIO/NEWFIRM mid-gap checks**, **HST `F435W/F555W/F814W` (2003), `F275W/F336W` (2019), and `F658N/F657N` Hα (2001, 2025)**, **PSF-matched 2024 JWST/MIRI `F770W`/`F2100W` core photometry**, and **2026.10 Gemini South `FLAMINGOS-2` `J/H/Ks`**. Together with the parent entry's 1999 VLT/FORS1 and 2003/2023 HST/ACS measurements, these data establish a **5-observatory disappearance across 0.54–4.5 μm** between **2004.4 and 2012.9** of a dusty, mass-losing red supergiant residing in a **~12–20 Myr OB star-forming region**, leaving behind a compact `~300 K` dusty mid-IR remnant at **4–8× lower bolometric luminosity** with zero post-fade UV, Hα, or 2026 NIR recovery — a close analog to `M31-2014-DS1` and `NGC 6946-BH1`, with no prior counterpart in TNS, SPIRITS, CRTS, ASAS-3, or the literature.
+An archival multi-observatory audit of **`ngc-3621-hsc-44261340-fade`** (`RA = 169.553735`, `Dec = -32.828286`, NGC 3621, $d = 6.64\text{ Mpc}$, $\mu = 29.11$, MW $E(B-V) = 0.071$) combines **ESO VLT/ISAAC $J, H, K_s$ (`1.25–2.15 μm`)**, **41 epochs of Spitzer SINGS + SPIRITS `IRAC1`/`IRAC2` (`3.6`/`4.5 μm`)**, **2009–2011 VLT/FORS2, Gemini/GMOS-S, and CTIO/NEWFIRM mid-gap checks**, **HST `F435W/F555W/F814W` (2003), `F275W/F336W` (2019), and `F658N/F657N` Hα (2001, 2025)**, **PSF-matched 2024 JWST/MIRI `F770W`/`F2100W` core photometry**, and **2026.10 Gemini South `FLAMINGOS-2` `J/H/Ks`**. Together with the parent entry's 1999 VLT/FORS1 and 2003/2023 HST/ACS measurements, these data establish a **5-observatory disappearance across 0.54–4.5 μm** between **2004.4 and 2012.9** (probably by [April 2011](https://skydex.org/ngc-3621-hsc-44261340-fade#followup-faded-by-april-2011)) of a dusty, mass-losing red supergiant residing in a **~12–20 Myr OB star-forming region**, leaving behind a compact `~300 K` dusty mid-IR remnant at **4–8× lower bolometric luminosity** with zero post-fade UV, Hα, or 2026 NIR recovery — a close analog to `M31-2014-DS1` and `NGC 6946-BH1`, with no prior counterpart in TNS, SPIRITS, CRTS, ASAS-3, or the literature.
 
 ## 1. VLT/ISAAC $J, H, K_s$ (2000–2013): Bright Dusty Progenitor in 2000–2004, Vanished by 2012.9–2013.0
 Sky-subtracted ESO VLT/ISAAC stacks (`2000-03-22` $K_s$, `2004-01-13` $J, H, K_s$ using same-night off-field pointings as pixel-space detector-sky templates, and `2013-01-01` $K_s$, 9–12 frames) were star-registered to 2003 HST/ACS `F814W` via 106+ matched field stars (median astrometric residual `0.02″`) and calibrated via 42 field stars plus 2MASS PSC stars in the ISAAC field (`ZP_Ks(r=3.5 px) = 23.52` in 2004.0, seeing `0.37″`):
@@ -54,8 +54,8 @@ All 21 `IRAC1` (`3.55 μm`) and 20 `IRAC2` (`4.49 μm`) PBCD `*_maic.fits` mosai
 - **Mid-gap (`2004.4–2012.9`) global public-archive sweep:**
   - `2009-04-25` VLT/FORS2 `FILT_691_55` (`4000 s`, color-calibrated against 20 field stars, `r = 0.955`): mild `-2.27σ` deficit (`obs/pred = 0.58`), ruling out any `< 23 mag` outburst.
   - `2009-11-22` Gemini South `GMOS-S g` (`GS-2009B-Q-29`, reduced stack `mrgS20091122S0067_add.fits.bz2`): clean null (`SNR = -0.32σ`).
-  - `2011-04-13..15` CTIO 4 m `NEWFIRM Ks` (`2011A-0139`, 7 `skysub` frames = `420 s`, `1.6″` seeing): null (`+0.5σ`), `3σ` limit `Ks > 18.4` (`< 29 μJy`), ruling out an outburst or `2000.2`-level state (too coarse in seeing for `Ks = 19.7`).
-  - **Exhaustion checks:** **0** overlapping science frames in `2004–2013` HST (MAST), Gemini red/NIR, Data Central/AAT (all dates, including `IRIS2`), and Subaru JVO (`Suprime-Cam`, `MOIRCS`); **0** transient detections in **CRTS** (`2005–2013`, `< 9″`) and **ASAS-3** (`2000–2009`, `< 30″`). Thus `2004.4–2012.9` is the global public archival floor (leaving only private/PI Magellan `PANIC`/`FourStar` holdings unsearched).
+  - `2011-04-13..15` CTIO 4 m `NEWFIRM Ks` (`2011A-0139`, 7 `skysub` frames = `420 s`, `1.6″` seeing): null (`+0.5σ`), `3σ` limit `Ks > 18.4` (`< 29 μJy`), ruling out an outburst or `2000.2`-level state (too coarse in seeing for `Ks = 19.7`). A [deeper stack of 70 frames from the same run](https://skydex.org/ngc-3621-hsc-44261340-fade#followup-faded-by-april-2011) indicates that the star had probably faded by then.
+  - **Exhaustion checks:** **0** overlapping science frames in `2004–2013` HST (MAST), Gemini red/NIR, Data Central/AAT (all dates, including `IRIS2`), and Subaru JVO (`Suprime-Cam`, `MOIRCS`); **0** transient detections in **CRTS** (`2005–2013`, `< 9″`) and **ASAS-3** (`2000–2009`, `< 30″`). Private/PI Magellan `PANIC`/`FourStar` holdings remain unsearched.
 
 ## 5. Pre-Fade 7-Band SED vs. Post-Fade Bolometric Luminosity
 At $d = 6.64\text{ Mpc}$ (MW $E(B-V) = 0.071$ dereddened, neighbor-subtracted in $J/H$):

@@ -5,14 +5,14 @@ title: "HSC 44261340 had probably already faded by April 2011"
 kind: follow-up
 author: "Joshua Wolk (@WoshuaJolk)"
 date: "2026-12-19"
-summary: "Archival near-infrared images from the CTIO 4 m telescope show no sign of the star on 14–16 April 2011. A star at its January 2004 brightness is disfavored at 2.9–4.8σ. The fade probably happened between June 2004 and April 2011."
+summary: "Archival near-infrared images from the CTIO 4 m telescope show no sign of the star on 14–16 April 2011. In Kₛ, a star at its January 2004 brightness is disfavored at 2.1–4.0σ. The fade probably happened between June 2004 and April 2011."
 evidence:
   - label: "Data"
     value: "CTIO 4 m/NEWFIRM, 14–16 April 2011 UT. 23 exposures in Kₛ, 47 at 2.168 μm and 19 in J."
   - label: "Kₛ and 2.168 μm"
     value: "12–35% of the lost light was present, with uncertainties of 22–34%. Full 2004 brightness is 2.1–4.0σ away."
   - label: "Combined with J"
-    value: "3–18% of the lost light was present, with uncertainties of 20–31%. Full 2004 brightness is 2.9–4.8σ away."
+    value: "Full 2004 brightness is 2.5–4.8σ away. The range covers two published values of the star's 2004 J flux, 3.6 and 12.6 μJy."
   - label: "Comparison stars"
     value: "27 steady stars return 1.09 ± 0.05 of their expected light in Kₛ and 0.79 ± 0.12 in J."
 images:
@@ -48,11 +48,13 @@ reproduce:
 
 [Earlier follow-ups](https://skydex.org/ngc-3621-hsc-44261340-fade#followup-multiband-fade-and-dust-models) placed a single fade between June 2004, when Spitzer last saw the source bright, and January 2013, when it was faint in VLT Kₛ images. The CTIO 4 m telescope observed NGC 3621 in the near infrared on 14–16 April 2011. Those images cover the star and shorten the interval by about 1.7 years.
 
+An [earlier check](https://skydex.org/ngc-3621-hsc-44261340-fade#followup-vlt-spitzer-jwst-bolometric-collapse) used 7 Kₛ frames from this run and could not reach the star's 2004 brightness. This analysis uses 23 Kₛ frames and 47 at 2.168 μm. It also subtracts a VLT image matched to the same blur, which removes most of the light from crowded neighbors.
+
 ## Was the star still there?
 
 I compared the April 2011 images with VLT images from 2004 and 2013, matched to the same blur. In Kₛ and a narrow filter at 2.168 μm, 12–35% of the light that later went missing was present, with uncertainties of 22–34%. That is consistent with none. Full 2004 brightness lies 2.1–4.0σ away, depending on the VLT image and the flux method.
 
-Short J exposures from 14 and 16 April also show no source. They are noisier and recover about 79% of the light of steady comparison stars. Combining them with Kₛ puts full brightness 2.9–4.8σ away. The [full table](https://github.com/macrogrants/skydex/blob/main/findings/followups/ngc-3621-hsc-44261340-fade/code/faded-by-april-2011/README.md) lists every combination.
+Short J exposures from 14 and 16 April also show no source. They are noisier and recover about 79% of the light of steady comparison stars. Their weight depends on the star's J flux in 2004, which earlier follow-ups give as [3.6 μJy](https://skydex.org/ngc-3621-hsc-44261340-fade#followup-vlt-spitzer-jwst-bolometric-collapse) and [12.6 μJy](https://skydex.org/ngc-3621-hsc-44261340-fade#followup-faint-counterpart-and-motion). Combining J with Kₛ puts full brightness 2.5–4.8σ away across both values. The [full table](https://github.com/macrogrants/skydex/blob/main/findings/followups/ngc-3621-hsc-44261340-fade/code/faded-by-april-2011/README.md) lists every combination.
 
 ## What it means
 

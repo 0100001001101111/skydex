@@ -8034,6 +8034,14 @@
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
     },
+    "ngc-3621-hsc-44261340-fade/dust-survival-predictions": {
+      "at": "2026-12-19T01:04:16Z",
+      "sha": "7cdb5a8"
+    },
+    "ngc-3621-hsc-44261340-fade/faint-counterpart-and-motion": {
+      "at": "2026-12-19T01:04:16Z",
+      "sha": "7cdb5a8"
+    },
     "ngc-3621-hsc-44261340-fade/multiband-fade-and-dust-models": {
       "at": "2026-12-19T00:23:17Z",
       "sha": "95b0feb"
@@ -9213,6 +9221,13 @@
     ],
     "mm-sip-crn-gaia-dr4-5-orbits/independent-epoch-and-velocity-tests": [
       "findings/followups/mm-sip-crn-gaia-dr4-5-orbits/assets/independent-epoch-and-velocity-tests/audit.webp"
+    ],
+    "ngc-3621-hsc-44261340-fade/dust-survival-predictions": [
+      "findings/followups/ngc-3621-hsc-44261340-fade/assets/dust-survival-predictions/models_deep.webp"
+    ],
+    "ngc-3621-hsc-44261340-fade/faint-counterpart-and-motion": [
+      "findings/followups/ngc-3621-hsc-44261340-fade/assets/faint-counterpart-and-motion/counterpart.webp",
+      "findings/followups/ngc-3621-hsc-44261340-fade/assets/faint-counterpart-and-motion/motion.webp"
     ],
     "ngc-3621-hsc-44261340-fade/multiband-fade-and-dust-models": [
       "findings/followups/ngc-3621-hsc-44261340-fade/assets/multiband-fade-and-dust-models/archive.webp",
@@ -11567,7 +11582,8 @@
     "2305": "/skyhunt-g018-g013",
     "2306": "/ngc-3621-hsc-44261340-fade#followup-multiband-fade-and-dust-models",
     "2307": "/jwst-7700-deep-tno-stack",
-    "2308": "/binary-evolution-pulsators-gaia-dr4#followup-combination-peaks-and-early-tess-delays"
+    "2308": "/binary-evolution-pulsators-gaia-dr4#followup-combination-peaks-and-early-tess-delays",
+    "2309": "/ngc-3621-hsc-44261340-fade#followup-dust-survival-predictions"
   },
   "verifications": {
     "jws059": [

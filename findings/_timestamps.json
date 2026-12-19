@@ -5644,6 +5644,10 @@
       "at": "2026-12-17T05:51:19Z",
       "sha": "0724b09"
     },
+    "tic-279215008-01": {
+      "at": "2026-12-19T12:27:30Z",
+      "sha": "9e012df"
+    },
     "tic-285004850-01": {
       "at": "2026-12-18T00:34:23Z",
       "sha": "5c03b7f"
@@ -11918,7 +11922,9 @@
     "2380": "/at2019aaqs-siblings",
     "2381": "/gaia-dr4-toi2158d-toi5027c-toi3362c-3d-orbits",
     "2382": "/gaia-dr4-galah-dr4-4clock-escaped-cluster-siblings",
-    "2383": "/jwst-7700-tiles-t1-t3"
+    "2383": "/jwst-7700-tiles-t1-t3",
+    "2384": "/three-more-triples-gaia-dr4-outer-orbit-timing",
+    "2385": "/tic-279215008-01"
   },
   "verifications": {
     "jws059": [

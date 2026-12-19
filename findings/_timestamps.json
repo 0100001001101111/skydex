@@ -2192,6 +2192,10 @@
       "at": "2026-12-19T15:33:47Z",
       "sha": "932f373"
     },
+    "gaia-dr4-eleven-lensed-quasar-time-delays-h0": {
+      "at": "2026-12-19T20:16:06Z",
+      "sha": "c902d67"
+    },
     "gaia-dr4-epoch-timedomain-gw-null": {
       "at": "2026-12-19T13:28:29Z",
       "sha": "f7a564c"
@@ -12673,7 +12677,8 @@
     "2479": "/jwst-lp890-9c-secular-tdv-3d-architecture",
     "2480": "/tic-308544372-01",
     "2481": "/three-live-rubin-cosmos-tnos-dec-2026",
-    "2483": "/wd-0121-429-gaia-dr4-tess-magnetic-double-white-dwarf"
+    "2483": "/wd-0121-429-gaia-dr4-tess-magnetic-double-white-dwarf",
+    "2484": "/gaia-dr4-eleven-lensed-quasar-time-delays-h0"
   },
   "verifications": {
     "jws059": [

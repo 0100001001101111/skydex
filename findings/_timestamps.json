@@ -2140,6 +2140,10 @@
       "at": "2026-12-19T12:12:28Z",
       "sha": "26ff5a9"
     },
+    "gaia-dr4-galah-dr4-barium-wd-orbits": {
+      "at": "2026-12-19T13:24:09Z",
+      "sha": "9258ce4"
+    },
     "gaia-dr4-grav-lens-nine-new-quasar-time-delays": {
       "at": "2026-12-17T11:15:58Z",
       "sha": "ff78d28"
@@ -11924,7 +11928,8 @@
     "2382": "/gaia-dr4-galah-dr4-4clock-escaped-cluster-siblings",
     "2383": "/jwst-7700-tiles-t1-t3",
     "2384": "/three-more-triples-gaia-dr4-outer-orbit-timing",
-    "2385": "/tic-279215008-01"
+    "2385": "/tic-279215008-01",
+    "2388": "/gaia-dr4-galah-dr4-barium-wd-orbits"
   },
   "verifications": {
     "jws059": [

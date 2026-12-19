@@ -5868,6 +5868,10 @@
       "at": "2026-12-11T06:07:06Z",
       "sha": "6d83c28"
     },
+    "tess-dtn0003": {
+      "at": "2026-12-19T16:50:48Z",
+      "sha": "e3c4120"
+    },
     "tess-eb-vsx-known-planets-audit": {
       "at": "2026-12-18T14:13:20Z",
       "sha": "54d6cfd"
@@ -12613,7 +12617,8 @@
     "2466": "/des-x3-stacked-tnos-x003-x004",
     "2468": "/tess-1230-uncovered-galaxies-kilonova-null",
     "2469": "/decam-dtn0006",
-    "2470": "/gaia-dr4-hip65407d-hr2562bc-hd45652-astrometry"
+    "2470": "/gaia-dr4-hip65407d-hr2562bc-hd45652-astrometry",
+    "2471": "/tess-dtn0003"
   },
   "verifications": {
     "jws059": [

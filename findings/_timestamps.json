@@ -6068,6 +6068,10 @@
       "at": "2026-12-16T16:36:02Z",
       "sha": "5085d99"
     },
+    "toi-5608-b": {
+      "at": "2026-12-19T14:29:49Z",
+      "sha": "e8c8e59"
+    },
     "toi-5705-b": {
       "at": "2026-12-17T14:50:14Z",
       "sha": "76c1398"
@@ -12039,7 +12043,8 @@
     "2392": "/roman-1087-kepler-crosstalk-coefficient",
     "2393": "/roman-1007-psf-spatial-variation-measurement",
     "2405": "/gaia-dr4-desi-j1700-hvs-and-allsky-census",
-    "2408": "/gaia-dr4-three-non-vcc-ellipsoidal-compact-companions#followup-hot-companion-test-and-third-bodies"
+    "2408": "/gaia-dr4-three-non-vcc-ellipsoidal-compact-companions#followup-hot-companion-test-and-third-bodies",
+    "2409": "/toi-5608-b"
   },
   "verifications": {
     "jws059": [

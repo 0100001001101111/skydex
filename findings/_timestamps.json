@@ -6600,6 +6600,10 @@
       "at": "2026-12-16T15:50:33Z",
       "sha": "747bfe6"
     },
+    "toi-6703-b": {
+      "at": "2026-12-19T20:45:28Z",
+      "sha": "72dcec6"
+    },
     "toi-6961-b": {
       "at": "2026-12-16T16:02:57Z",
       "sha": "005300f"
@@ -12693,7 +12697,8 @@
     "2484": "/gaia-dr4-eleven-lensed-quasar-time-delays-h0",
     "2486": "/hst-go18004-go17730-highz-lyc-leakers-audit",
     "2487": "/gaia-dr4-4044526172423743488",
-    "2488": "/gaia-dr4-53-ari-hd-61770-orion-runaway-pair#followup-independent-potential-validation"
+    "2488": "/gaia-dr4-53-ari-hd-61770-orion-runaway-pair#followup-independent-potential-validation",
+    "2489": "/toi-6703-b"
   },
   "verifications": {
     "jws059": [

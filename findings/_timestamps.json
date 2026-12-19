@@ -5572,6 +5572,10 @@
       "at": "2026-12-11T20:34:37Z",
       "sha": "a90c302"
     },
+    "tic-244210624-01": {
+      "at": "2026-12-19T09:48:37Z",
+      "sha": "ccf2eba"
+    },
     "tic-24978854-transit-candidate": {
       "at": "2026-12-11T00:08:51Z",
       "sha": "f003f38"
@@ -11859,7 +11863,8 @@
     "2364": "/vultur-tidal-dark-companion-candidates",
     "2365": "/three-triples-gaia-dr4-outer-orbit-timing",
     "2366": "/sfjc-archival-tno-precoveries",
-    "2367": "/elg-65-j181010"
+    "2367": "/elg-65-j181010",
+    "2368": "/tic-244210624-01"
   },
   "verifications": {
     "jws059": [

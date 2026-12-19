@@ -11847,7 +11847,8 @@
     "2360": "/gaia-dr4-self-lensing-2027-2029-ephemeris-catalog",
     "2361": "/euclid-dr1-einstein-spirals-dspl-spectroscopy",
     "2362": "/gaia-dr4-142-table-archive-schema-audit",
-    "2363": "/gaia-dr4-voparquet-tperiastron-schema-audit#followup-142-table-expansion-and-g13-ipd-step"
+    "2363": "/gaia-dr4-voparquet-tperiastron-schema-audit#followup-142-table-expansion-and-g13-ipd-step",
+    "2364": "/vultur-tidal-dark-companion-candidates"
   },
   "verifications": {
     "jws059": [

@@ -7020,6 +7020,10 @@
       "at": "2026-12-17T23:32:34Z",
       "sha": "9e92879"
     },
+    "wdj0416-4002": {
+      "at": "2026-12-19T22:32:45Z",
+      "sha": "3d24c88"
+    },
     "wdj044018-dusty-wd": {
       "at": "2026-12-14T00:28:34Z",
       "sha": "b3f2044"
@@ -12727,7 +12731,8 @@
     "2492": "/elg-67-gams-ms-compact-triples",
     "2493": "/gaia-dr4-negative-thetae-microlens-signflip",
     "2494": "/elg-66-j195555",
-    "2495": "/tess-prior-candidate-statistical-validations-2026#followup-independent-spoc-euclid-dr1-and-companion-audit"
+    "2495": "/tess-prior-candidate-statistical-validations-2026#followup-independent-spoc-euclid-dr1-and-companion-audit",
+    "2496": "/wdj0416-4002"
   },
   "verifications": {
     "jws059": [

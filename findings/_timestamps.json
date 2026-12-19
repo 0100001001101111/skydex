@@ -300,6 +300,10 @@
       "at": "2026-12-13T09:12:58Z",
       "sha": "9796f2c"
     },
+    "at2020arh-off-nuclear-radio-turn-on": {
+      "at": "2026-12-19T07:54:43Z",
+      "sha": "39215e3"
+    },
     "at2021abae": {
       "at": "2026-12-18T18:14:14Z",
       "sha": "c738a9a"
@@ -307,6 +311,10 @@
     "at2021yky-delayed-ghz-radio-rebrightening": {
       "at": "2026-12-18T13:32:14Z",
       "sha": "c26ea36"
+    },
+    "at2022sfe-late-ghz-radio-detection": {
+      "at": "2026-12-19T07:55:20Z",
+      "sha": "97a5d9e"
     },
     "atlas-known-black-holes-neutron-stars-gaia-dr4": {
       "at": "2026-12-13T21:37:55Z",
@@ -6140,6 +6148,14 @@
       "at": "2026-12-15T14:40:21Z",
       "sha": "a6e5f6e"
     },
+    "vlass-askap-extragalactic-radio-variables": {
+      "at": "2026-12-19T07:55:25Z",
+      "sha": "eebfaf9"
+    },
+    "vlass-askap-late-radio-optical-transients": {
+      "at": "2026-12-19T07:54:59Z",
+      "sha": "b151ffb"
+    },
     "vlass-j003135-2608-radio-brightening": {
       "at": "2026-12-16T03:47:49Z",
       "sha": "0e657b9"
@@ -6155,6 +6171,10 @@
     "vlass-j140953-2932-offnuclear-radio-transient": {
       "at": "2026-12-16T01:36:10Z",
       "sha": "9c69005"
+    },
+    "vlass-j153859-0234-off-nuclear-radio-transient": {
+      "at": "2026-12-19T07:55:02Z",
+      "sha": "9223413"
     },
     "vlass-j160907-2323-radio-flare": {
       "at": "2026-12-16T17:43:37Z",
@@ -11771,7 +11791,12 @@
     "2344": "/neo-pair-candidate-2011gc-2021gc6",
     "2345": "/gaia-dr4-voparquet-tperiastron-schema-audit",
     "2346": "/kic-6448982-neutron-star-candidate#followup-independent-blind-dr4-confirmation",
-    "2347": "/gaia-dr4-5788346533133183744-compact-remnant-binary"
+    "2347": "/gaia-dr4-5788346533133183744-compact-remnant-binary",
+    "2348": "/at2020arh-off-nuclear-radio-turn-on",
+    "2349": "/vlass-j153859-0234-off-nuclear-radio-transient",
+    "2350": "/at2022sfe-late-ghz-radio-detection",
+    "2351": "/vlass-askap-extragalactic-radio-variables",
+    "2352": "/vlass-askap-late-radio-optical-transients"
   },
   "verifications": {
     "jws059": [

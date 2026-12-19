@@ -5420,6 +5420,10 @@
       "at": "2026-12-11T02:07:53Z",
       "sha": "efd1532"
     },
+    "tic-229715396-01": {
+      "at": "2026-12-19T01:27:30Z",
+      "sha": "3d2c80a"
+    },
     "tic-229745824-eccentric-eclipsing-binary": {
       "at": "2026-12-16T05:44:47Z",
       "sha": "3382d99"
@@ -11596,7 +11600,8 @@
     "2308": "/binary-evolution-pulsators-gaia-dr4#followup-combination-peaks-and-early-tess-delays",
     "2309": "/ngc-3621-hsc-44261340-fade#followup-dust-survival-predictions",
     "2310": "/ngc-3621-hsc-44261340-fade#followup-plates-xray-host",
-    "2311": "/roman-wfi-lsdr10-pgc74656-shell-galaxy"
+    "2311": "/roman-wfi-lsdr10-pgc74656-shell-galaxy",
+    "2312": "/tic-229715396-01"
   },
   "verifications": {
     "jws059": [

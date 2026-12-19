@@ -8861,6 +8861,10 @@
     "ztf-oph-j182542-eclipsing-hot-subdwarf-candidate/tess-sector-80": {
       "at": "2026-12-13T20:59:01Z",
       "sha": "e780015"
+    },
+    "ztf21aaoeqai-unreported-optical-radio-transient/radio-brightening-2026": {
+      "at": "2026-12-19T01:59:43Z",
+      "sha": "4e736d2"
     }
   },
   "followupAssets": {
@@ -9563,6 +9567,9 @@
     ],
     "ztf-oph-j182542-eclipsing-hot-subdwarf-candidate/tess-sector-80": [
       "findings/followups/ztf-oph-j182542-eclipsing-hot-subdwarf-candidate/assets/tess-sector-80/maps.jpg"
+    ],
+    "ztf21aaoeqai-unreported-optical-radio-transient/radio-brightening-2026": [
+      "findings/followups/ztf21aaoeqai-unreported-optical-radio-transient/assets/radio-brightening-2026/radio-and-flare.webp"
     ]
   },
   "prs": {
@@ -11618,7 +11625,8 @@
     "2312": "/tic-229715396-01",
     "2313": "/ngc-3621-hsc-44261340-fade#followup-herschel-pacs-2011",
     "2314": "/ngc-3621-hsc-44261340-fade#followup-faded-by-april-2011",
-    "2315": "/ngc-3621-hsc-44261340-fade#followup-faded-by-april-2011"
+    "2315": "/ngc-3621-hsc-44261340-fade#followup-faded-by-april-2011",
+    "2316": "/ztf21aaoeqai-unreported-optical-radio-transient#followup-radio-brightening-2026"
   },
   "verifications": {
     "jws059": [

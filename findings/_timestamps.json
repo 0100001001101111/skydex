@@ -1104,6 +1104,10 @@
       "at": "2026-12-09T09:20:49Z",
       "sha": "0280609"
     },
+    "euclid-dr1-m81-dws1-ultrafaint-dwarf-candidate": {
+      "at": "2026-12-19T06:16:52Z",
+      "sha": "6b6b060"
+    },
     "euclid-dr1-m81-three-resolved-dwarfs": {
       "at": "2026-12-15T08:34:55Z",
       "sha": "11657df"
@@ -11711,7 +11715,8 @@
     "2330": "/skyhunt-g194-g113",
     "2331": "/tic-230133616-planet-search-eclipsing-binary-candidate",
     "2332": "/tic-454244928-01",
-    "2333": "/gct-archive-407-tnos#followup-gct0053-resonance-and-gct0516-retrograde-audit"
+    "2333": "/gct-archive-407-tnos#followup-gct0053-resonance-and-gct0516-retrograde-audit",
+    "2334": "/euclid-dr1-m81-dws1-ultrafaint-dwarf-candidate"
   },
   "verifications": {
     "jws059": [

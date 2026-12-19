@@ -5420,6 +5420,10 @@
       "at": "2026-12-13T18:23:19Z",
       "sha": "54996e9"
     },
+    "three-more-triples-gaia-dr4-outer-orbit-timing": {
+      "at": "2026-12-19T10:40:07Z",
+      "sha": "dcbfcaf"
+    },
     "three-rubin-etno-highi-kbo-decam-recoveries": {
       "at": "2026-12-16T07:23:33Z",
       "sha": "781b873"
@@ -11870,7 +11874,8 @@
     "2367": "/elg-65-j181010",
     "2368": "/tic-244210624-01",
     "2369": "/tic-375035131",
-    "2370": "/gaia-dr4-lower-mass-gap-bh-candidate-and-eclipsing-triple"
+    "2370": "/gaia-dr4-lower-mass-gap-bh-candidate-and-eclipsing-triple",
+    "2371": "/three-more-triples-gaia-dr4-outer-orbit-timing"
   },
   "verifications": {
     "jws059": [

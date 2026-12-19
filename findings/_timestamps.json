@@ -8202,6 +8202,10 @@
       "at": "2026-12-16T20:18:59Z",
       "sha": "d3624ac"
     },
+    "gaia-dr4-galah-dr4-4clock-escaped-cluster-siblings/erass1-xray-and-3pot-confirmation-ngc2451b": {
+      "at": "2026-12-19T15:41:11Z",
+      "sha": "ca04a58"
+    },
     "gaia-dr4-hot-jupiter-outer-giant-companions/hg4-pma-26yr-census": {
       "at": "2026-12-18T13:25:01Z",
       "sha": "f9ee3f7"
@@ -8425,6 +8429,14 @@
     "gaia-dr4-three-non-vcc-ellipsoidal-compact-companions/hot-companion-test-and-third-bodies": {
       "at": "2026-12-19T14:22:12Z",
       "sha": "eb994cf"
+    },
+    "gaia-dr4-toi2158d-toi5027c-toi3362c-3d-orbits/fov-bidirectional-confirmation-toi3362-toi5027": {
+      "at": "2026-12-19T15:41:20Z",
+      "sha": "c4b511e"
+    },
+    "gaia-dr4-toi2530b-hd103774c-toi2518-3d-astrometry/fov-bidirectional-confirmation-toi2518": {
+      "at": "2026-12-19T15:41:35Z",
+      "sha": "517a022"
     },
     "gaia-dr4-two-bright-ellipsoidal-ns-candidates/rvs-astrometry-and-uv-audit": {
       "at": "2026-12-15T21:02:52Z",
@@ -9534,6 +9546,10 @@
       "at": "2026-12-10T16:01:10Z",
       "sha": "b9be043"
     },
+    "vultur-tidal-dark-companion-candidates/raw-rvs-chromatic-confirmation-tic12248288-tic60374011": {
+      "at": "2026-12-19T15:41:30Z",
+      "sha": "6c8f39a"
+    },
     "vultur-tidal-dark-companion-candidates/tic-210071950-gas-disc-and-checked-amplitudes": {
       "at": "2026-12-17T21:30:04Z",
       "sha": "09dba4e"
@@ -9885,6 +9901,9 @@
     "gaia-dr4-five-ellipsoidal-dark-companions/hd-300315-disc-and-stripped-giant": [
       "findings/followups/gaia-dr4-five-ellipsoidal-dark-companions/assets/hd-300315-disc-and-stripped-giant/figure.webp"
     ],
+    "gaia-dr4-galah-dr4-4clock-escaped-cluster-siblings/erass1-xray-and-3pot-confirmation-ngc2451b": [
+      "findings/followups/gaia-dr4-galah-dr4-4clock-escaped-cluster-siblings/assets/erass1-xray-and-3pot-confirmation-ngc2451b/figure.webp"
+    ],
     "gaia-dr4-hot-jupiter-outer-giant-companions/hg4-pma-26yr-census": [
       "findings/followups/gaia-dr4-hot-jupiter-outer-giant-companions/assets/hg4-pma-26yr-census/figure.webp"
     ],
@@ -9908,6 +9927,12 @@
     ],
     "gaia-dr4-three-non-vcc-ellipsoidal-compact-companions/hot-companion-test-and-third-bodies": [
       "findings/followups/gaia-dr4-three-non-vcc-ellipsoidal-compact-companions/assets/hot-companion-test-and-third-bodies/figure.webp"
+    ],
+    "gaia-dr4-toi2158d-toi5027c-toi3362c-3d-orbits/fov-bidirectional-confirmation-toi3362-toi5027": [
+      "findings/followups/gaia-dr4-toi2158d-toi5027c-toi3362c-3d-orbits/assets/fov-bidirectional-confirmation-toi3362-toi5027/figure.webp"
+    ],
+    "gaia-dr4-toi2530b-hd103774c-toi2518-3d-astrometry/fov-bidirectional-confirmation-toi2518": [
+      "findings/followups/gaia-dr4-toi2530b-hd103774c-toi2518-3d-astrometry/assets/fov-bidirectional-confirmation-toi2518/figure.webp"
     ],
     "gaia-dr4-two-bright-ellipsoidal-ns-candidates/rvs-astrometry-and-uv-audit": [
       "findings/followups/gaia-dr4-two-bright-ellipsoidal-ns-candidates/assets/rvs-astrometry-and-uv-audit/figure.webp"
@@ -10312,6 +10337,9 @@
     ],
     "vultur-tess-candidates/tic-438357439-ground-eclipses": [
       "findings/followups/vultur-tess-candidates/assets/tic-438357439-ground-eclipses/ground-eclipses.png"
+    ],
+    "vultur-tidal-dark-companion-candidates/raw-rvs-chromatic-confirmation-tic12248288-tic60374011": [
+      "findings/followups/vultur-tidal-dark-companion-candidates/assets/raw-rvs-chromatic-confirmation-tic12248288-tic60374011/figure.webp"
     ],
     "vultur-tidal-dark-companion-candidates/tic-210071950-gas-disc-and-checked-amplitudes": [
       "findings/followups/vultur-tidal-dark-companion-candidates/assets/tic-210071950-gas-disc-and-checked-amplitudes/figure.webp"
@@ -12522,7 +12550,11 @@
     "2450": "/decam-ps1-sdss-five-northern-tidal-shells-streams-2d",
     "2451": "/southern-tess-200s-kilonova-search-158gal",
     "2452": "/desi-dr1-southern-three-lowz-little-red-dots",
-    "2453": "/gaia-dr4-three-bright-ellipsoidal-compact-companions"
+    "2453": "/gaia-dr4-three-bright-ellipsoidal-compact-companions",
+    "2454": "/gaia-dr4-galah-dr4-4clock-escaped-cluster-siblings#followup-erass1-xray-and-3pot-confirmation-ngc2451b",
+    "2455": "/gaia-dr4-toi2530b-hd103774c-toi2518-3d-astrometry#followup-fov-bidirectional-confirmation-toi2518",
+    "2456": "/gaia-dr4-toi2158d-toi5027c-toi3362c-3d-orbits#followup-fov-bidirectional-confirmation-toi3362-toi5027",
+    "2457": "/vultur-tidal-dark-companion-candidates#followup-raw-rvs-chromatic-confirmation-tic12248288-tic60374011"
   },
   "verifications": {
     "jws059": [

@@ -6160,6 +6160,10 @@
       "at": "2026-12-12T12:47:47Z",
       "sha": "2d0b507"
     },
+    "tic-233210692-eclipse-host": {
+      "at": "2026-12-19T20:58:28Z",
+      "sha": "e95ae04"
+    },
     "tic-235046039-eclipsing-companion": {
       "at": "2026-12-12T16:23:49Z",
       "sha": "8bf8d94"
@@ -12706,7 +12710,8 @@
     "2487": "/gaia-dr4-4044526172423743488",
     "2488": "/gaia-dr4-53-ari-hd-61770-orion-runaway-pair#followup-independent-potential-validation",
     "2489": "/toi-6703-b",
-    "2490": "/gaia-dr4-three-bright-ellipsoidal-compact-companions#followup-tidal-signal-needs-lighter-giants"
+    "2490": "/gaia-dr4-three-bright-ellipsoidal-compact-companions#followup-tidal-signal-needs-lighter-giants",
+    "2491": "/tic-233210692-eclipse-host"
   },
   "verifications": {
     "jws059": [

@@ -3220,6 +3220,10 @@
       "at": "2026-12-18T23:21:19Z",
       "sha": "b257d06"
     },
+    "jwst-minerva-mirage-ms0451-z14-frontier-audit": {
+      "at": "2026-12-19T17:34:39Z",
+      "sha": "f1bfb10"
+    },
     "jwst-miri-10planet-industrial-pollution-limits": {
       "at": "2026-12-15T22:33:54Z",
       "sha": "6899a4e"
@@ -12628,7 +12632,8 @@
     "2470": "/gaia-dr4-hip65407d-hr2562bc-hd45652-astrometry",
     "2471": "/tess-dtn0003",
     "2472": "/toi-6484-b",
-    "2473": "/gaia-dr4-tess-four-ellipsoidal-compact-binaries"
+    "2473": "/gaia-dr4-tess-four-ellipsoidal-compact-binaries",
+    "2474": "/jwst-minerva-mirage-ms0451-z14-frontier-audit"
   },
   "verifications": {
     "jws059": [

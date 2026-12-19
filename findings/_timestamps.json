@@ -2520,6 +2520,10 @@
       "at": "2026-12-18T11:36:50Z",
       "sha": "cf33f2c"
     },
+    "gaia-dr4-tess-four-ellipsoidal-compact-binaries": {
+      "at": "2026-12-19T17:15:55Z",
+      "sha": "b73c1f1"
+    },
     "gaia-dr4-tess-long-period-eclipsing-binaries": {
       "at": "2026-12-16T20:30:24Z",
       "sha": "49bc367"
@@ -12623,7 +12627,8 @@
     "2469": "/decam-dtn0006",
     "2470": "/gaia-dr4-hip65407d-hr2562bc-hd45652-astrometry",
     "2471": "/tess-dtn0003",
-    "2472": "/toi-6484-b"
+    "2472": "/toi-6484-b",
+    "2473": "/gaia-dr4-tess-four-ellipsoidal-compact-binaries"
   },
   "verifications": {
     "jws059": [

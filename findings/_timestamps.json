@@ -1664,6 +1664,10 @@
       "at": "2026-12-11T06:41:28Z",
       "sha": "b7a9412"
     },
+    "gaia-dr4-472003196296355712-heavy-ns-candidate": {
+      "at": "2026-12-19T03:29:54Z",
+      "sha": "7bb8375"
+    },
     "gaia-dr4-4798783250633738496": {
       "at": "2026-12-13T03:34:40Z",
       "sha": "f87ac2d"
@@ -1763,6 +1767,10 @@
     "gaia-dr4-5750619883999186176": {
       "at": "2026-12-17T12:20:00Z",
       "sha": "aae22a0"
+    },
+    "gaia-dr4-5788346533133183744-compact-remnant-binary": {
+      "at": "2026-12-19T03:30:05Z",
+      "sha": "5e13bfb"
     },
     "gaia-dr4-5805568321200905728": {
       "at": "2026-12-09T18:37:52Z",
@@ -2383,6 +2391,10 @@
     "gaia-dr4-vcc-tess-ellipsoidal-confirmations": {
       "at": "2026-12-13T20:49:27Z",
       "sha": "8688798"
+    },
+    "gaia-dr4-voparquet-tperiastron-schema-audit": {
+      "at": "2026-12-19T03:30:02Z",
+      "sha": "4066809"
     },
     "gaia-dr4-wd-1637969311150054528": {
       "at": "2026-12-11T15:57:05Z",
@@ -8022,6 +8034,10 @@
       "at": "2026-12-13T21:06:13Z",
       "sha": "53e36be"
     },
+    "kic-6448982-neutron-star-candidate/independent-blind-dr4-confirmation": {
+      "at": "2026-12-19T03:29:35Z",
+      "sha": "40a4602"
+    },
     "lens-first-silent-lensed-grb-search/full54-allsky-extension": {
       "at": "2026-12-14T20:59:59Z",
       "sha": "9ddd049"
@@ -11661,7 +11677,11 @@
     "2319": "/five-multifacility-detached-outer-tnos-w84-cfht-hsc",
     "2320": "/ouranos-gaia-dr4-dark-companions",
     "2321": "/tess-gaia-dr4-double-self-lensing-candidates",
-    "2322": "/ngc-3621-hsc-44261340-fade#followup-archive-sweep-2004-2013"
+    "2322": "/ngc-3621-hsc-44261340-fade#followup-archive-sweep-2004-2013",
+    "2323": "/gaia-dr4-472003196296355712-heavy-ns-candidate",
+    "2324": "/gaia-dr4-5788346533133183744-compact-remnant-binary",
+    "2325": "/gaia-dr4-voparquet-tperiastron-schema-audit",
+    "2326": "/kic-6448982-neutron-star-candidate#followup-independent-blind-dr4-confirmation"
   },
   "verifications": {
     "jws059": [

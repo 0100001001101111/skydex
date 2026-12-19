@@ -7514,6 +7514,10 @@
       "at": "2026-12-10T02:17:38Z",
       "sha": "74c50f8"
     },
+    "cwise-j023818-212008/public-mocadb-spherex": {
+      "at": "2026-12-19T22:42:09Z",
+      "sha": "d1ce65a"
+    },
     "cwise-j060802-314819/zheng-gu-2026-euclid-dr1": {
       "at": "2026-12-11T13:29:46Z",
       "sha": "27cc157"
@@ -8326,6 +8330,10 @@
       "at": "2026-12-15T17:24:01Z",
       "sha": "5ab96c7"
     },
+    "gaia-dr4-first-parallax-ultracool/public-mocadb-spherex": {
+      "at": "2026-12-19T22:42:09Z",
+      "sha": "d1ce65a"
+    },
     "gaia-dr4-five-ellipsoidal-dark-companions/hd-300315-disc-and-stripped-giant": {
       "at": "2026-12-16T20:18:59Z",
       "sha": "d3624ac"
@@ -9025,6 +9033,10 @@
     "roman-1020-kbo-candidates/two-visit-links": {
       "at": "2026-12-13T02:11:53Z",
       "sha": "5d2a94f"
+    },
+    "roman-1020-six-tdwarfs/public-mocadb-roman": {
+      "at": "2026-12-19T22:42:09Z",
+      "sha": "d1ce65a"
     },
     "roman-1083-orion-capricornus-tracklets/j053227.2-053505": {
       "at": "2026-12-12T07:08:52Z",
@@ -12732,7 +12744,8 @@
     "2493": "/gaia-dr4-negative-thetae-microlens-signflip",
     "2494": "/elg-66-j195555",
     "2495": "/tess-prior-candidate-statistical-validations-2026#followup-independent-spoc-euclid-dr1-and-companion-audit",
-    "2496": "/wdj0416-4002"
+    "2496": "/wdj0416-4002",
+    "2497": "/cwise-j023818-212008#followup-public-mocadb-spherex"
   },
   "verifications": {
     "jws059": [

@@ -8042,6 +8042,10 @@
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
     },
+    "ngc-3621-hsc-44261340-fade/catalina-crts-2007-2016": {
+      "at": "2026-12-19T02:08:01Z",
+      "sha": "75b2f51"
+    },
     "ngc-3621-hsc-44261340-fade/dust-survival-predictions": {
       "at": "2026-12-19T01:04:16Z",
       "sha": "7cdb5a8"
@@ -9245,6 +9249,9 @@
     ],
     "mm-sip-crn-gaia-dr4-5-orbits/independent-epoch-and-velocity-tests": [
       "findings/followups/mm-sip-crn-gaia-dr4-5-orbits/assets/independent-epoch-and-velocity-tests/audit.webp"
+    ],
+    "ngc-3621-hsc-44261340-fade/catalina-crts-2007-2016": [
+      "findings/followups/ngc-3621-hsc-44261340-fade/assets/catalina-crts-2007-2016/figure.png"
     ],
     "ngc-3621-hsc-44261340-fade/dust-survival-predictions": [
       "findings/followups/ngc-3621-hsc-44261340-fade/assets/dust-survival-predictions/models_deep.webp"
@@ -11626,7 +11633,8 @@
     "2313": "/ngc-3621-hsc-44261340-fade#followup-herschel-pacs-2011",
     "2314": "/ngc-3621-hsc-44261340-fade#followup-faded-by-april-2011",
     "2315": "/ngc-3621-hsc-44261340-fade#followup-faded-by-april-2011",
-    "2316": "/ztf21aaoeqai-unreported-optical-radio-transient#followup-radio-brightening-2026"
+    "2316": "/ztf21aaoeqai-unreported-optical-radio-transient#followup-radio-brightening-2026",
+    "2318": "/ngc-3621-hsc-44261340-fade#followup-catalina-crts-2007-2016"
   },
   "verifications": {
     "jws059": [

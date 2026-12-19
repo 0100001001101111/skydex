@@ -2064,6 +2064,10 @@
       "at": "2026-12-15T08:35:23Z",
       "sha": "5ba33f7"
     },
+    "gaia-dr4-desi-j1700-hvs-and-allsky-census": {
+      "at": "2026-12-19T13:42:50Z",
+      "sha": "7434cda"
+    },
     "gaia-dr4-desi-serpens24-halo-stream": {
       "at": "2026-12-14T20:48:08Z",
       "sha": "8f27ad3"
@@ -12026,7 +12030,8 @@
     "2390": "/gaia-dr4-epoch-timedomain-gw-null",
     "2391": "/roman-bulge-1054-brighter-fatter-measurement",
     "2392": "/roman-1087-kepler-crosstalk-coefficient",
-    "2393": "/roman-1007-psf-spatial-variation-measurement"
+    "2393": "/roman-1007-psf-spatial-variation-measurement",
+    "2405": "/gaia-dr4-desi-j1700-hvs-and-allsky-census"
   },
   "verifications": {
     "jws059": [

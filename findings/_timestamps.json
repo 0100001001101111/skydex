@@ -13134,7 +13134,8 @@
     "2724": "/tic-353151196-gaia-dr4-4515264384911734016-triple",
     "2725": "/tic-88459227-gaia-dr4-1003078204548479872-triple",
     "2726": "/tobit-pysr-hi-outer-disk-law",
-    "2727": "/gaia-dr4-304-uncatalogued-companions-resolved-binaries"
+    "2727": "/gaia-dr4-304-uncatalogued-companions-resolved-binaries",
+    "2728": "/tobit-pysr-hi-outer-disk-law"
   },
   "verifications": {
     "jws059": [

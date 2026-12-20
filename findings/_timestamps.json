@@ -2524,6 +2524,10 @@
       "at": "2026-12-11T13:40:08Z",
       "sha": "970a565"
     },
+    "gaia-dr4-sgra-ejection-asymmetry-null": {
+      "at": "2026-12-20T04:01:28Z",
+      "sha": "e6b7dae"
+    },
     "gaia-dr4-six-eccentric-heartbeat-binaries": {
       "at": "2026-12-13T15:26:30Z",
       "sha": "9f4296c"
@@ -12961,7 +12965,8 @@
     "2543": "/rubin-at2026aopk-transient",
     "2544": "/rubin-at2026aopl-transient",
     "2545": "/rubin-at2026aopm-transient",
-    "2546": "/rubin-at2026aopn-transient"
+    "2546": "/rubin-at2026aopn-transient",
+    "2586": "/gaia-dr4-sgra-ejection-asymmetry-null"
   },
   "verifications": {
     "jws059": [

@@ -448,6 +448,10 @@
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
     },
+    "cena-outer-halo-five-model-ippp-dwarf-limits": {
+      "at": "2026-12-20T21:35:45Z",
+      "sha": "8bf4e60"
+    },
     "centaur-p10lnm6": {
       "at": "2026-12-11T07:15:01Z",
       "sha": "345a8f7"
@@ -2204,6 +2208,10 @@
       "at": "2026-12-11T19:02:04Z",
       "sha": "ea513dd"
     },
+    "gaia-dr4-bright-gc-sgra-escaper-census-null": {
+      "at": "2026-12-20T21:36:03Z",
+      "sha": "e508773"
+    },
     "gaia-dr4-bright-nss-tess-self-lensing-bh-null": {
       "at": "2026-12-20T21:31:49Z",
       "sha": "f0616be"
@@ -2215,6 +2223,10 @@
     "gaia-dr4-cepheid-mira-crowding-hubble-audit": {
       "at": "2026-12-16T21:10:23Z",
       "sha": "ffaee33"
+    },
+    "gaia-dr4-chemodynamical-halo-planet-null": {
+      "at": "2026-12-20T21:35:42Z",
+      "sha": "0e1de62"
     },
     "gaia-dr4-class3-dark-companions": {
       "at": "2026-12-11T03:56:28Z",
@@ -2283,6 +2295,10 @@
     "gaia-dr4-desi-corbor-serpens-stream": {
       "at": "2026-12-15T08:35:23Z",
       "sha": "5ba33f7"
+    },
+    "gaia-dr4-desi-dr1-6d-stream-kinks-subhalo-audit": {
+      "at": "2026-12-20T21:36:27Z",
+      "sha": "2d924ea"
     },
     "gaia-dr4-desi-j1700-hvs-and-allsky-census": {
       "at": "2026-12-19T13:42:50Z",
@@ -2507,6 +2523,10 @@
     "gaia-dr4-mass-ratio-reversal-3": {
       "at": "2026-12-11T03:54:15Z",
       "sha": "bac999e"
+    },
+    "gaia-dr4-metalpoor-halo-ultrawide-siblings-null": {
+      "at": "2026-12-20T21:36:06Z",
+      "sha": "a28ac1e"
     },
     "gaia-dr4-microlensing-bh-vim-harmonic-audit": {
       "at": "2026-12-19T11:03:53Z",
@@ -2991,6 +3011,10 @@
     "gwosc-o4a-competing-model-bbh-imbh-null": {
       "at": "2026-12-19T15:31:51Z",
       "sha": "08bdabe"
+    },
+    "gwosc-o4a-lower-mass-gap-nsbh-null": {
+      "at": "2026-12-20T21:36:18Z",
+      "sha": "31ad9b0"
     },
     "gwosc-o4b-competing-model-bbh-null": {
       "at": "2026-12-18T11:37:13Z",
@@ -3632,6 +3656,10 @@
       "at": "2026-12-20T10:20:08Z",
       "sha": "71ce3ed"
     },
+    "lsdr10-isolated-void-quenched-udg-limits": {
+      "at": "2026-12-20T21:35:59Z",
+      "sha": "6ddaa14"
+    },
     "lsdr10-ps1-five-southern-lsb-udgs": {
       "at": "2026-12-19T15:31:31Z",
       "sha": "649c8c2"
@@ -3827,6 +3855,10 @@
     "nonwd-extragalactic-hvs-6d-null-limits": {
       "at": "2026-12-20T21:31:30Z",
       "sha": "9f60f3f"
+    },
+    "northern-gaia-dr4-ztf-chromatic-ellipsoidal-null-census": {
+      "at": "2026-12-20T21:35:51Z",
+      "sha": "8c36649"
     },
     "northern-tess-ztf-kilonova-search-42-84mpc": {
       "at": "2026-12-19T15:32:06Z",
@@ -5619,6 +5651,10 @@
     "sdss-dr17-four-lowz-little-red-dots": {
       "at": "2026-12-18T11:36:09Z",
       "sha": "e07f580"
+    },
+    "sdss-dr18-gama-dr4-lowz-lrd-xray-null-result": {
+      "at": "2026-12-20T21:35:38Z",
+      "sha": "b1f7b8a"
     },
     "sdss-galaxy-waste-heat-kardashev-iii-null": {
       "at": "2026-12-16T21:07:35Z",
@@ -13018,7 +13054,16 @@
     "2700": "/gaia-dr4-bright-nss-tess-self-lensing-bh-null",
     "2701": "/tess-cycle78-228gal-kilonova-search",
     "2702": "/gaia-dr4-12table-wide-binary-mond-test",
-    "2703": "/gaia-dr4-dormant-compact-lower-mass-gap"
+    "2703": "/gaia-dr4-dormant-compact-lower-mass-gap",
+    "2704": "/cena-outer-halo-five-model-ippp-dwarf-limits",
+    "2705": "/sdss-dr18-gama-dr4-lowz-lrd-xray-null-result",
+    "2706": "/northern-gaia-dr4-ztf-chromatic-ellipsoidal-null-census",
+    "2707": "/gaia-dr4-chemodynamical-halo-planet-null",
+    "2708": "/lsdr10-isolated-void-quenched-udg-limits",
+    "2709": "/gaia-dr4-metalpoor-halo-ultrawide-siblings-null",
+    "2710": "/gaia-dr4-desi-dr1-6d-stream-kinks-subhalo-audit",
+    "2711": "/gaia-dr4-bright-gc-sgra-escaper-census-null",
+    "2712": "/gwosc-o4a-lower-mass-gap-nsbh-null"
   },
   "verifications": {
     "jws059": [

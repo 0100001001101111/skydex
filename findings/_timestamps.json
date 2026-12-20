@@ -824,6 +824,10 @@
       "at": "2026-12-19T15:33:21Z",
       "sha": "e3ed704"
     },
+    "desi-galex-lyc-leaker-null-and-green-peas": {
+      "at": "2026-12-20T21:31:20Z",
+      "sha": "994335d"
+    },
     "desi-hsc-three-edgeon-einstein-spirals-v2": {
       "at": "2026-12-19T15:30:47Z",
       "sha": "652d1c6"
@@ -2196,6 +2200,10 @@
       "at": "2026-12-11T19:02:04Z",
       "sha": "ea513dd"
     },
+    "gaia-dr4-bright-nss-tess-self-lensing-bh-null": {
+      "at": "2026-12-20T21:31:49Z",
+      "sha": "f0616be"
+    },
     "gaia-dr4-bright-zp-shoes-cepheid-h0": {
       "at": "2026-12-15T08:34:55Z",
       "sha": "11657df"
@@ -2435,6 +2443,10 @@
     "gaia-dr4-imaged-and-circumbinary-exoplanet-astrometry": {
       "at": "2026-12-20T10:20:03Z",
       "sha": "b6c836e"
+    },
+    "gaia-dr4-inner-halo-6d-retrograde-streams-null": {
+      "at": "2026-12-20T21:32:02Z",
+      "sha": "6a35812"
     },
     "gaia-dr4-j0839-4758-hypervelocity-star": {
       "at": "2026-12-13T16:08:50Z",
@@ -2960,6 +2972,10 @@
       "at": "2026-12-12T01:03:43Z",
       "sha": "983dbfc"
     },
+    "gwosc-o3a-highq-hm-bbh-null": {
+      "at": "2026-12-20T21:31:47Z",
+      "sha": "93567ed"
+    },
     "gwosc-o3b-3det-coherent-bbh-imbh-null": {
       "at": "2026-12-19T15:34:06Z",
       "sha": "0f35fb3"
@@ -3355,6 +3371,10 @@
     "jwst-cosmos3d-three-nircam-transients": {
       "at": "2026-12-12T23:08:49Z",
       "sha": "7f1b019"
+    },
+    "jwst-cycle23-3field-z14-frontier-null": {
+      "at": "2026-12-20T21:31:45Z",
+      "sha": "7ec6420"
     },
     "jwst-dja-roman-p1084-z14-frontier-null": {
       "at": "2026-12-16T21:10:46Z",
@@ -3795,6 +3815,10 @@
     "nirps-nir-laser-line-search": {
       "at": "2026-12-12T08:50:10Z",
       "sha": "99c671b"
+    },
+    "nonwd-extragalactic-hvs-6d-null-limits": {
+      "at": "2026-12-20T21:31:30Z",
+      "sha": "9f60f3f"
     },
     "northern-tess-ztf-kilonova-search-42-84mpc": {
       "at": "2026-12-19T15:32:06Z",
@@ -4375,6 +4399,10 @@
     "roman-1092-stare-variables": {
       "at": "2026-12-10T23:29:16Z",
       "sha": "3c8fbe8"
+    },
+    "roman-4prog-competing-model-lens-search": {
+      "at": "2026-12-20T21:31:26Z",
+      "sha": "21d7ec9"
     },
     "roman-743841-jump-trail": {
       "at": "2026-12-11T09:03:06Z",
@@ -5692,6 +5720,10 @@
       "at": "2026-12-19T05:12:42Z",
       "sha": "9ab3185"
     },
+    "smash-dr2-gaia-dr4-outer-magellanic-satellite-limits": {
+      "at": "2026-12-20T21:31:24Z",
+      "sha": "a5ef597"
+    },
     "smokey-gaia-dr4-1582967856877986048": {
       "at": "2026-12-18T18:09:07Z",
       "sha": "6ec08e4"
@@ -5823,6 +5855,10 @@
     "tess-cvz-extended-kilonova-null": {
       "at": "2026-12-18T11:11:53Z",
       "sha": "b952dce"
+    },
+    "tess-cycle78-228gal-kilonova-search": {
+      "at": "2026-12-20T21:32:20Z",
+      "sha": "e7b2733"
     },
     "tess-decam-dtn0001": {
       "at": "2026-12-10T20:19:22Z",
@@ -12963,7 +12999,16 @@
     "2689": "/rubin-at2026aouc-transient",
     "2690": "/rubin-at2026aoud-transient",
     "2691": "/robopol-fermi-lat-fig5a-duration-correlation-window-bias",
-    "2692": "/rubin-lsstcam-7-cosmos-tns-transients"
+    "2692": "/rubin-lsstcam-7-cosmos-tns-transients",
+    "2693": "/roman-4prog-competing-model-lens-search",
+    "2694": "/smash-dr2-gaia-dr4-outer-magellanic-satellite-limits",
+    "2695": "/jwst-cycle23-3field-z14-frontier-null",
+    "2696": "/nonwd-extragalactic-hvs-6d-null-limits",
+    "2697": "/desi-galex-lyc-leaker-null-and-green-peas",
+    "2698": "/gwosc-o3a-highq-hm-bbh-null",
+    "2699": "/gaia-dr4-inner-halo-6d-retrograde-streams-null",
+    "2700": "/gaia-dr4-bright-nss-tess-self-lensing-bh-null",
+    "2701": "/tess-cycle78-228gal-kilonova-search"
   },
   "verifications": {
     "jws059": [

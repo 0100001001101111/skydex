@@ -1120,6 +1120,10 @@
       "at": "2026-12-11T19:49:22Z",
       "sha": "0ae3be5"
     },
+    "euclid-dr1-columba-euclid-1-outer-halo-candidate": {
+      "at": "2026-12-20T08:09:15Z",
+      "sha": "0312298"
+    },
     "euclid-dr1-cosmic-noon-merger-physics": {
       "at": "2026-12-13T10:17:12Z",
       "sha": "943852c"
@@ -12553,7 +12557,8 @@
     "2598": "/high-inclination-centaur-sdo-decam-2018",
     "2599": "/seven-multi-opp-detached-and-high-i-tnos-decam",
     "2600": "/tic-2232963-gaia-dr4-180991433684864000-triple",
-    "2601": "/tyc-6174-522-1-dark-partner"
+    "2601": "/tyc-6174-522-1-dark-partner",
+    "2602": "/euclid-dr1-columba-euclid-1-outer-halo-candidate"
   },
   "verifications": {
     "jws059": [

@@ -6808,6 +6808,10 @@
       "at": "2026-12-20T17:28:47Z",
       "sha": "cc2ede3"
     },
+    "tyche-2026-gaia-dr4-nea-host-accelerations": {
+      "at": "2026-12-20T18:19:05Z",
+      "sha": "b719547"
+    },
     "tyche-2026-galah-gaia-dr4-li-rich-giant-binaries": {
       "at": "2026-12-20T16:21:53Z",
       "sha": "2750dc6"
@@ -12904,7 +12908,8 @@
     "2671": "/tyche-2026-gaia-dr4-galah-dr4-disrupted-conatal-pairs",
     "2672": "/thirteen-multi-opp-archival-tno-locks-cfht-decam",
     "2673": "/rubin-lsstcam-8-wave78-tns-transients",
-    "2674": "/gaia-dr4-at2017kjq-microlensing"
+    "2674": "/gaia-dr4-at2017kjq-microlensing",
+    "2675": "/tyche-2026-gaia-dr4-nea-host-accelerations"
   },
   "verifications": {
     "jws059": [

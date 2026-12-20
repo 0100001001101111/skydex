@@ -6688,6 +6688,10 @@
       "at": "2026-12-13T22:29:02Z",
       "sha": "1391a07"
     },
+    "tyche-2026-desi-southern-lrd-z045-080": {
+      "at": "2026-12-20T13:54:21Z",
+      "sha": "6606c11"
+    },
     "tyche-2026-kilonovae-tess-null": {
       "at": "2026-12-20T12:20:24Z",
       "sha": "8972d9f"
@@ -12726,7 +12730,8 @@
     "2633": "/short-grb-gw170817-late-radio-limits",
     "2634": "/fairall-0867-changing-look-sy19-to-sy12",
     "2635": "/erosita-five-variable-agn-batch",
-    "2636": "/tess-ffi-79k-glade-galaxies-kilonova-null"
+    "2636": "/tess-ffi-79k-glade-galaxies-kilonova-null",
+    "2637": "/tyche-2026-desi-southern-lrd-z045-080"
   },
   "verifications": {
     "jws059": [

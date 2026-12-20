@@ -4260,6 +4260,22 @@
       "at": "2026-12-12T20:17:39Z",
       "sha": "1811deb"
     },
+    "roman-at2026aobx-transient": {
+      "at": "2026-12-20T07:05:04Z",
+      "sha": "b5ff18f"
+    },
+    "roman-at2026aoci-transient": {
+      "at": "2026-12-20T07:05:18Z",
+      "sha": "1b6e60e"
+    },
+    "roman-at2026aock-transient": {
+      "at": "2026-12-20T07:04:51Z",
+      "sha": "86fdb35"
+    },
+    "roman-at2026aoem-transient": {
+      "at": "2026-12-20T07:04:38Z",
+      "sha": "50fd0c9"
+    },
     "roman-bcg-envelope-profiles-limits": {
       "at": "2026-12-12T23:06:15Z",
       "sha": "c30a0df"
@@ -5467,6 +5483,10 @@
     "seven-hypervelocity-stars-not-from-sgr-a-star": {
       "at": "2026-12-11T20:46:53Z",
       "sha": "3d3bcd1"
+    },
+    "seven-multi-opp-detached-and-high-i-tnos-decam": {
+      "at": "2026-12-20T07:10:20Z",
+      "sha": "02b8277"
     },
     "sfjc-archival-tno-precoveries": {
       "at": "2026-12-18T12:54:13Z",
@@ -12511,6 +12531,10 @@
     "2511": "/three-four-opp-extreme-and-detached-tnos-decam",
     "2520": "/decam-tno-breal0",
     "2521": "/decam-plutino-breal1",
+    "2581": "/roman-at2026aobx-transient",
+    "2582": "/roman-at2026aoci-transient",
+    "2583": "/roman-at2026aock-transient",
+    "2584": "/roman-at2026aoem-transient",
     "2586": "/gaia-dr4-sgra-ejection-asymmetry-null",
     "2587": "/sky-hunt-itf-links-2026-12",
     "2588": "/five-four-opp-extreme-and-detached-tnos-cfht-decam-hsc",
@@ -12518,7 +12542,8 @@
     "2591": "/ngc-3621-hsc-44261340-fade#followup-siding-spring-frame-index",
     "2595": "/toi-6257-b",
     "2597": "/decam-dtn0017",
-    "2598": "/high-inclination-centaur-sdo-decam-2018"
+    "2598": "/high-inclination-centaur-sdo-decam-2018",
+    "2599": "/seven-multi-opp-detached-and-high-i-tnos-decam"
   },
   "verifications": {
     "jws059": [

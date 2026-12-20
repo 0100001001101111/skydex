@@ -6944,6 +6944,10 @@
       "at": "2026-12-20T18:19:05Z",
       "sha": "b719547"
     },
+    "tyche-2026-gaia-dr4-neowise-massive-star-ejections": {
+      "at": "2026-12-20T23:15:12Z",
+      "sha": "56a11d8"
+    },
     "tyche-2026-galah-gaia-dr4-li-rich-giant-binaries": {
       "at": "2026-12-20T16:21:53Z",
       "sha": "2750dc6"
@@ -13098,7 +13102,8 @@
     "2716": "/euclid-dr1-fashi-dr2-narrow-hi-lsb-udg-catalog",
     "2717": "/euclid-dr1-gaia-white-dwarfs-strong-h2-absorption",
     "2718": "/euclid-dr1-faint-infrared-faint-white-dwarf-candidates",
-    "2719": "/euclid-dr1-racs-infrared-faint-radio-sources"
+    "2719": "/euclid-dr1-racs-infrared-faint-radio-sources",
+    "2720": "/tyche-2026-gaia-dr4-neowise-massive-star-ejections"
   },
   "verifications": {
     "jws059": [

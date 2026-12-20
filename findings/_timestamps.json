@@ -12909,7 +12909,8 @@
     "2672": "/thirteen-multi-opp-archival-tno-locks-cfht-decam",
     "2673": "/rubin-lsstcam-8-wave78-tns-transients",
     "2674": "/gaia-dr4-at2017kjq-microlensing",
-    "2675": "/tyche-2026-gaia-dr4-nea-host-accelerations"
+    "2675": "/tyche-2026-gaia-dr4-nea-host-accelerations",
+    "2676": "/mpc-isolated-tracklet-links-dec-2026"
   },
   "verifications": {
     "jws059": [

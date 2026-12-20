@@ -7978,6 +7978,10 @@
       "at": "2026-12-16T23:31:46Z",
       "sha": "235534a"
     },
+    "gaia-dr4-3158024448422975104-k5v-compact-remnant/catalogue-check-and-periastron-uncertainty": {
+      "at": "2026-12-20T18:59:12Z",
+      "sha": "d84db07"
+    },
     "gaia-dr4-3401898906303342848/composite-giant-with-be-companion": {
       "at": "2026-12-11T08:14:20Z",
       "sha": "40e4c39"
@@ -10037,6 +10041,9 @@
     ],
     "gaia-dr4-1826385849976147840/independent-orbit-and-light-test": [
       "findings/followups/gaia-dr4-1826385849976147840/assets/independent-orbit-and-light-test/audit.webp"
+    ],
+    "gaia-dr4-3158024448422975104-k5v-compact-remnant/catalogue-check-and-periastron-uncertainty": [
+      "findings/followups/gaia-dr4-3158024448422975104-k5v-compact-remnant/assets/catalogue-check-and-periastron-uncertainty/figure.webp"
     ],
     "gaia-dr4-3431838195613276416/tess-widths": [
       "findings/followups/gaia-dr4-3431838195613276416/assets/tess-widths/gemini.jpg"
@@ -12930,7 +12937,8 @@
     "2677": "/gaia-dr4-2091067362782109440-dark-companion",
     "2678": "/tyc-1551-2162-1-eccentric-eclipsing-binary",
     "2679": "/euclid-dr1-l011037-dspl",
-    "2680": "/tyc-3549-277-1-mass-mismatch"
+    "2680": "/tyc-3549-277-1-mass-mismatch",
+    "2681": "/gaia-dr4-3158024448422975104-k5v-compact-remnant#followup-catalogue-check-and-periastron-uncertainty"
   },
   "verifications": {
     "jws059": [

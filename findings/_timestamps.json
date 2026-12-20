@@ -6664,6 +6664,10 @@
       "at": "2026-12-20T12:56:02Z",
       "sha": "a532419"
     },
+    "tyche-2026-toi-hj-outer-giants": {
+      "at": "2026-12-20T13:04:37Z",
+      "sha": "c19ecc7"
+    },
     "uc-2692-quadruple": {
       "at": "2026-12-12T03:31:41Z",
       "sha": "038996a"
@@ -12674,7 +12678,8 @@
     "2625": "/tyche-2026-kilonovae-tess-null",
     "2626": "/roman-1086-tno-candidates-cross-visit",
     "2627": "/j1013-0148#followup-projection-test",
-    "2628": "/tyche-2026-self-lensing-bh-sb1-null"
+    "2628": "/tyche-2026-self-lensing-bh-sb1-null",
+    "2629": "/tyche-2026-toi-hj-outer-giants"
   },
   "verifications": {
     "jws059": [

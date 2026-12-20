@@ -6576,6 +6576,10 @@
       "at": "2026-12-18T14:23:42Z",
       "sha": "27be8cb"
     },
+    "toi-2501-b": {
+      "at": "2026-12-20T02:15:54Z",
+      "sha": "a34e812"
+    },
     "toi-4071-b": {
       "at": "2026-12-16T16:49:17Z",
       "sha": "7cc050e"
@@ -12784,7 +12788,8 @@
     "2505": "/gaia-dr4-914338240273555072-sb1-alias-and-remnant",
     "2506": "/gaia-dr4-6593961481644958464-supp-impostor-refutation",
     "2507": "/gaia-dr4-vari-compact-companion-three-refutations",
-    "2508": "/gaia-dr4-acceleration-bh3-scale-null-audit"
+    "2508": "/gaia-dr4-acceleration-bh3-scale-null-audit",
+    "2509": "/toi-2501-b"
   },
   "verifications": {
     "jws059": [

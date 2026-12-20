@@ -6040,6 +6040,10 @@
       "at": "2026-12-13T14:16:31Z",
       "sha": "f485d89"
     },
+    "three-four-opp-extreme-and-detached-tnos-decam": {
+      "at": "2026-12-20T02:41:42Z",
+      "sha": "0ff3dd4"
+    },
     "three-gaia-white-dwarf-dipper-lookalikes-are-eclipsing-binaries": {
       "at": "2026-12-12T01:03:35Z",
       "sha": "efb9085"
@@ -12789,7 +12793,8 @@
     "2506": "/gaia-dr4-6593961481644958464-supp-impostor-refutation",
     "2507": "/gaia-dr4-vari-compact-companion-three-refutations",
     "2508": "/gaia-dr4-acceleration-bh3-scale-null-audit",
-    "2509": "/toi-2501-b"
+    "2509": "/toi-2501-b",
+    "2511": "/three-four-opp-extreme-and-detached-tnos-decam"
   },
   "verifications": {
     "jws059": [

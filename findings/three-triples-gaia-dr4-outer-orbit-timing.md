@@ -71,7 +71,7 @@ known_check:
   date: "2026-12-19"
   sources: ["SIMBAD (CfA mirror)", "VizieR, all catalogues within 3 arcsec", "VSX", "Zenodo: files of 613 records from 4-19 December 2026", "Skydex repository, all text files, by identifier and position", "GitHub", "web search", "Roberts 2026 (Zenodo 25149326)", "Doos 2026 (Zenodo 25327250)"]
   result: "No earlier report of a third star or of eclipse timing changes found for any of the three. All three were classified as eclipsing binaries in Gaia DR3 (Mowlavi et al. 2023), and Gaia DR4 published both the eclipse period and the long orbit; they are in VSX and in catalogues of TESS eclipsing binaries (Kostov et al. 2025; IJspeert et al. 2024). TIC 52254063 is the ATLAS variable ATO J176.6904-23.0439 and TIC 390061183 is ASASSN-V J184854.36+375109.4. TIC 302811582 and TIC 390061183 are in the 16,010-row Gaia input table of Roberts 2026 but not among its tested or reported candidates. Some very large Zenodo files were not read."
-reported_to: "Zenodo doi:10.5281/zenodo.25407107 (2026-12-19, not peer reviewed; Gaia DR4 epoch-photometry follow-up: Zenodo doi:10.5281/zenodo.25417358 (2026-12-19, not peer reviewed)"
+reported_to: "Zenodo doi:10.5281/zenodo.25407107 (2026-12-19, not peer reviewed; Gaia DR4 epoch-photometry follow-up: Zenodo doi:10.5281/zenodo.25417358 (2026-12-19, not peer reviewed); predicted eclipse times 2027-2028: Zenodo doi:10.5281/zenodo.25445862 (2026-12-20)"
 ---
 
 ## Evidence
@@ -108,6 +108,7 @@ Computed: see the table; the phase test gives 3%, 4% and 0%. The three were chos
 - Ten stars were dropped because their secondary eclipses could not be told apart from the primaries reliably.
 
 ## Open questions
+- Predicted eclipse times, published before the data (Zenodo doi:10.5281/zenodo.25445862, 2026-12-20): every primary eclipse of 2027-2028 for TIC 302811582, from a third-star model fitted to all eclipse times and starting from Gaia's orbit, with uncertainties checked by a hold-out test and multiplied by 1.5. Decisive test: TESS sector 126 (about January 2028), where the eclipses should come 17.6 min later than with a constant period (3.6 sigma); sectors 119 and 120 (mid-2027) differ by 4.3 and 6.1 min (1.0 and 1.4 sigma). TIC 52254063 and 390061183 were not included. The outcome will be reported, pass or fail.
 - No spectra separate the stars yet. Spectra showing the pair and the third star moving against each other would confirm or refute each system.
 - No professional astronomer has checked this. The search, analysis and text were produced by Claude (Anthropic) at the author's direction.
 

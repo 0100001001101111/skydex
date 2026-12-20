@@ -7666,6 +7666,10 @@
       "at": "2026-12-15T05:55:05Z",
       "sha": "2064c57"
     },
+    "euclid-dr1-faint-t-dwarf-candidates/cepe26-candidate-8": {
+      "at": "2026-12-20T13:25:12Z",
+      "sha": "892e4db"
+    },
     "euclid-dr1-four-dspl-nisp-redshifts/dither-redteam-audit-silver9-only": {
       "at": "2026-12-15T17:24:01Z",
       "sha": "5ab96c7"
@@ -12680,7 +12684,8 @@
     "2627": "/j1013-0148#followup-projection-test",
     "2628": "/tyche-2026-self-lensing-bh-sb1-null",
     "2629": "/tyche-2026-toi-hj-outer-giants",
-    "2630": "/four-live-rubin-tnos-and-second-opp-locks-2026"
+    "2630": "/four-live-rubin-tnos-and-second-opp-locks-2026",
+    "2631": "/euclid-dr1-faint-t-dwarf-candidates#followup-cepe26-candidate-8"
   },
   "verifications": {
     "jws059": [

@@ -716,6 +716,10 @@
       "at": "2026-12-20T14:12:13Z",
       "sha": "b24466e"
     },
+    "decam-nea-onenight-2020": {
+      "at": "2026-12-20T15:22:21Z",
+      "sha": "608e1c6"
+    },
     "decam-nsc-highlat-tnos-mpc-2026-11-17": {
       "at": "2026-12-09T21:45:52Z",
       "sha": "77644d5"
@@ -12779,7 +12783,8 @@
     "2643": "/toi-4040-b",
     "2644": "/hip-90717-ca-ii-335d",
     "2645": "/ep261114a-tess-optical-flare",
-    "2646": "/tess-merger-triggers-kilonova-limits"
+    "2646": "/tess-merger-triggers-kilonova-limits",
+    "2647": "/decam-nea-onenight-2020"
   },
   "verifications": {
     "jws059": [

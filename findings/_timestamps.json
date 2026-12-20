@@ -6528,6 +6528,10 @@
       "at": "2026-12-20T02:15:54Z",
       "sha": "a34e812"
     },
+    "toi-3879-b": {
+      "at": "2026-12-20T19:03:57Z",
+      "sha": "4f20360"
+    },
     "toi-4040-b": {
       "at": "2026-12-20T14:45:32Z",
       "sha": "eefd329"
@@ -12938,7 +12942,8 @@
     "2678": "/tyc-1551-2162-1-eccentric-eclipsing-binary",
     "2679": "/euclid-dr1-l011037-dspl",
     "2680": "/tyc-3549-277-1-mass-mismatch",
-    "2681": "/gaia-dr4-3158024448422975104-k5v-compact-remnant#followup-catalogue-check-and-periastron-uncertainty"
+    "2681": "/gaia-dr4-3158024448422975104-k5v-compact-remnant#followup-catalogue-check-and-periastron-uncertainty",
+    "2682": "/toi-3879-b"
   },
   "verifications": {
     "jws059": [

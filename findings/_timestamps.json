@@ -776,6 +776,10 @@
       "at": "2026-12-19T15:31:19Z",
       "sha": "08e2a07"
     },
+    "desi-dr1-euclid-dr1-lowz-lrd-candidates-euc-lrd-1": {
+      "at": "2026-12-20T16:51:30Z",
+      "sha": "bfafc98"
+    },
     "desi-dr1-faint-shs-spectral-null-limits": {
       "at": "2026-12-18T11:37:04Z",
       "sha": "fafb6da"
@@ -12864,7 +12868,8 @@
     "2663": "/spherex-spiff-m31-halo-lpv-candidates",
     "2664": "/tyche-2026-galah-gaia-dr4-li-rich-giant-binaries",
     "2665": "/tic-272824008-eccentric-eclipsing-binary",
-    "2666": "/lisa-dwd-15yr-gr-orbital-decay-gaia-dr4-9ccd"
+    "2666": "/lisa-dwd-15yr-gr-orbital-decay-gaia-dr4-9ccd",
+    "2667": "/desi-dr1-euclid-dr1-lowz-lrd-candidates-euc-lrd-1"
   },
   "verifications": {
     "jws059": [

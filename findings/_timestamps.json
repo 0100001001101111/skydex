@@ -6640,6 +6640,10 @@
       "at": "2026-12-11T12:24:41Z",
       "sha": "0192b4d"
     },
+    "tobit-pysr-hi-outer-disk-law": {
+      "at": "2026-12-20T23:44:39Z",
+      "sha": "18052e5"
+    },
     "toi-1117-c-transit": {
       "at": "2026-12-13T08:32:07Z",
       "sha": "2609c36"
@@ -13128,7 +13132,8 @@
     "2722": "/roap-tess-200s-gaia-ap",
     "2723": "/tic-345216299-gaia-dr4-1997600598028502400-triple",
     "2724": "/tic-353151196-gaia-dr4-4515264384911734016-triple",
-    "2725": "/tic-88459227-gaia-dr4-1003078204548479872-triple"
+    "2725": "/tic-88459227-gaia-dr4-1003078204548479872-triple",
+    "2726": "/tobit-pysr-hi-outer-disk-law"
   },
   "verifications": {
     "jws059": [

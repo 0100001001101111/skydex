@@ -5916,6 +5916,10 @@
       "at": "2026-12-11T02:07:53Z",
       "sha": "efd1532"
     },
+    "tic-2232963-gaia-dr4-180991433684864000-triple": {
+      "at": "2026-12-20T07:19:47Z",
+      "sha": "e90562b"
+    },
     "tic-229715396-01": {
       "at": "2026-12-19T01:27:30Z",
       "sha": "3d2c80a"
@@ -12543,7 +12547,8 @@
     "2595": "/toi-6257-b",
     "2597": "/decam-dtn0017",
     "2598": "/high-inclination-centaur-sdo-decam-2018",
-    "2599": "/seven-multi-opp-detached-and-high-i-tnos-decam"
+    "2599": "/seven-multi-opp-detached-and-high-i-tnos-decam",
+    "2600": "/tic-2232963-gaia-dr4-180991433684864000-triple"
   },
   "verifications": {
     "jws059": [

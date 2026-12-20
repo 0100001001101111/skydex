@@ -3040,6 +3040,10 @@
       "at": "2026-12-18T11:35:34Z",
       "sha": "4d98f52"
     },
+    "high-inclination-centaur-sdo-decam-2018": {
+      "at": "2026-12-20T06:44:15Z",
+      "sha": "0245e7b"
+    },
     "high-latitude-nsc-decam-parallax-null": {
       "at": "2026-12-17T21:53:01Z",
       "sha": "28bb2f1"
@@ -3948,37 +3952,13 @@
       "at": "2026-12-18T14:50:48Z",
       "sha": "649b7f4"
     },
-    "roman-1007-bright-star-saturated-flux-recovery-measurement": {
-      "at": "2026-12-19T13:28:29Z",
-      "sha": "f7a564c"
-    },
-    "roman-1007-detector-pixel-noise-measurement": {
-      "at": "2026-12-19T15:31:42Z",
-      "sha": "a536360"
-    },
-    "roman-1007-gaia-dr4-nss-orbital-disposition": {
-      "at": "2026-12-19T13:28:29Z",
-      "sha": "f7a564c"
-    },
     "roman-1007-gaia-dr4-spectroscopic-search": {
       "at": "2026-12-18T14:51:29Z",
       "sha": "a01e0c1"
     },
-    "roman-1007-persistence-latent-measurement": {
-      "at": "2026-12-19T15:31:59Z",
-      "sha": "e8f0ccc"
-    },
     "roman-1007-pointings-roman-only-proper-motion-candidates": {
       "at": "2026-12-18T14:50:10Z",
       "sha": "aba633c"
-    },
-    "roman-1007-psf-spatial-variation-measurement": {
-      "at": "2026-12-19T13:28:18Z",
-      "sha": "cf3fd71"
-    },
-    "roman-1007-static-defect-pixel-census": {
-      "at": "2026-12-19T15:30:33Z",
-      "sha": "b5f3979"
     },
     "roman-1007-within-visit-flare-candidates": {
       "at": "2026-12-18T14:50:29Z",
@@ -4072,14 +4052,6 @@
       "at": "2026-12-18T14:51:14Z",
       "sha": "d42550d"
     },
-    "roman-1026-cosmic-ray-sharp-pixel-rate": {
-      "at": "2026-12-19T15:31:14Z",
-      "sha": "c5c90c0"
-    },
-    "roman-1026-detector-pixel-noise-measurement": {
-      "at": "2026-12-19T15:31:37Z",
-      "sha": "c362f1b"
-    },
     "roman-1026-gaia-dr4-pm-outlier-and-runaway-search": {
       "at": "2026-12-18T14:51:07Z",
       "sha": "dbbe364"
@@ -4092,33 +4064,9 @@
       "at": "2026-12-11T16:13:45Z",
       "sha": "81e3c5c"
     },
-    "roman-1043-brightflux-saturation-recovery": {
-      "at": "2026-12-19T13:28:29Z",
-      "sha": "f7a564c"
-    },
-    "roman-1043-cosmic-ray-sharp-pixel-rate": {
-      "at": "2026-12-19T15:31:27Z",
-      "sha": "36c5ad6"
-    },
-    "roman-1043-detector-pixel-noise-measurement": {
-      "at": "2026-12-19T15:31:59Z",
-      "sha": "e8f0ccc"
-    },
-    "roman-1043-f158-f213-colour-change": {
-      "at": "2026-12-19T13:28:18Z",
-      "sha": "cf3fd71"
-    },
-    "roman-1043-persistence-latent-measurement": {
-      "at": "2026-12-19T15:32:11Z",
-      "sha": "e81a07d"
-    },
     "roman-1043-pooled-period-search": {
       "at": "2026-12-18T14:51:37Z",
       "sha": "0ccadcf"
-    },
-    "roman-1043-static-defect-census": {
-      "at": "2026-12-19T15:30:33Z",
-      "sha": "b5f3979"
     },
     "roman-1049-cosmos-sne": {
       "at": "2026-12-17T12:20:46Z",
@@ -4168,10 +4116,6 @@
       "at": "2026-12-17T12:20:25Z",
       "sha": "48e8060"
     },
-    "roman-1055-m13-static-defect-census": {
-      "at": "2026-12-19T15:30:33Z",
-      "sha": "b5f3979"
-    },
     "roman-1059-carina": {
       "at": "2026-12-17T12:20:25Z",
       "sha": "48e8060"
@@ -4188,17 +4132,9 @@
       "at": "2026-12-18T14:57:09Z",
       "sha": "0748894"
     },
-    "roman-1061-detector-pixel-noise-measurement": {
-      "at": "2026-12-19T15:31:37Z",
-      "sha": "c362f1b"
-    },
     "roman-1061-eclipsing-box-search": {
       "at": "2026-12-18T14:57:03Z",
       "sha": "aaf11e1"
-    },
-    "roman-1061-gaia-bright-star-saturated-flux-recovery": {
-      "at": "2026-12-19T15:31:42Z",
-      "sha": "a536360"
     },
     "roman-1061-grism": {
       "at": "2026-12-17T12:20:02Z",
@@ -4207,22 +4143,6 @@
     "roman-1061-native-variable-search": {
       "at": "2026-12-18T14:56:57Z",
       "sha": "4c5437c"
-    },
-    "roman-1061-persistence-latent-measurement": {
-      "at": "2026-12-19T15:32:11Z",
-      "sha": "e81a07d"
-    },
-    "roman-1061-psf-spatial-variation-measurement": {
-      "at": "2026-12-19T15:31:59Z",
-      "sha": "e8f0ccc"
-    },
-    "roman-1061-static-defect-census": {
-      "at": "2026-12-19T15:30:39Z",
-      "sha": "31a23c7"
-    },
-    "roman-1062-edfs-persistence-latent-measurement": {
-      "at": "2026-12-19T15:31:27Z",
-      "sha": "36c5ad6"
     },
     "roman-1062-strong-lenses": {
       "at": "2026-12-17T12:20:02Z",
@@ -4300,25 +4220,9 @@
       "at": "2026-12-12T21:09:45Z",
       "sha": "27e49a5"
     },
-    "roman-1087-f146-unsaturated-nonlinearity-curvature": {
-      "at": "2026-12-19T15:32:24Z",
-      "sha": "7a18eb6"
-    },
     "roman-1087-kepler-companions": {
       "at": "2026-12-17T12:20:25Z",
       "sha": "48e8060"
-    },
-    "roman-1087-kepler-crosstalk-coefficient": {
-      "at": "2026-12-19T13:28:33Z",
-      "sha": "66474c0"
-    },
-    "roman-1087-kepler-f146-cosmic-ray-sharp-pixel-rate": {
-      "at": "2026-12-19T15:30:39Z",
-      "sha": "31a23c7"
-    },
-    "roman-1087-kepler-static-defect-census": {
-      "at": "2026-12-19T15:30:33Z",
-      "sha": "b5f3979"
     },
     "roman-1088-quasars": {
       "at": "2026-12-17T12:20:02Z",
@@ -4364,10 +4268,6 @@
       "at": "2026-12-17T12:20:25Z",
       "sha": "48e8060"
     },
-    "roman-bulge-1054-brighter-fatter-measurement": {
-      "at": "2026-12-19T13:28:14Z",
-      "sha": "5525d3e"
-    },
     "roman-bulge-colour-change-search": {
       "at": "2026-12-18T14:49:50Z",
       "sha": "aae7df2"
@@ -4400,26 +4300,6 @@
       "at": "2026-12-16T21:41:48Z",
       "sha": "70aed04"
     },
-    "roman-commissioning-1007-sky-flat-residuals": {
-      "at": "2026-12-19T15:31:37Z",
-      "sha": "c362f1b"
-    },
-    "roman-commissioning-1026-brighter-fatter-measurement": {
-      "at": "2026-12-19T15:31:14Z",
-      "sha": "c5c90c0"
-    },
-    "roman-commissioning-1026-psf-spatial-variation-measurement": {
-      "at": "2026-12-19T15:31:14Z",
-      "sha": "c5c90c0"
-    },
-    "roman-commissioning-1043-psf-spatial-variation-measurement": {
-      "at": "2026-12-19T15:31:59Z",
-      "sha": "e8f0ccc"
-    },
-    "roman-commissioning-1043-sky-flat-residuals": {
-      "at": "2026-12-19T15:31:04Z",
-      "sha": "c5f945e"
-    },
     "roman-commissioning-1084-void-photoz-slice-limits": {
       "at": "2026-12-12T20:59:57Z",
       "sha": "de0895e"
@@ -4435,42 +4315,6 @@
     "roman-commissioning-blue-compact-source-search-limits": {
       "at": "2026-12-12T20:19:24Z",
       "sha": "a6401b4"
-    },
-    "roman-commissioning-brighter-fatter-deep-fields-measurement": {
-      "at": "2026-12-19T13:28:33Z",
-      "sha": "66474c0"
-    },
-    "roman-commissioning-brighter-fatter-kepler-tile-1087-measurement": {
-      "at": "2026-12-19T15:31:14Z",
-      "sha": "c5c90c0"
-    },
-    "roman-commissioning-brighter-fatter-lmc-fields-measurement": {
-      "at": "2026-12-19T13:28:18Z",
-      "sha": "cf3fd71"
-    },
-    "roman-commissioning-brighter-fatter-program-1043-measurement": {
-      "at": "2026-12-19T15:31:59Z",
-      "sha": "e8f0ccc"
-    },
-    "roman-commissioning-brighter-fatter-program-1061-measurement": {
-      "at": "2026-12-19T15:31:37Z",
-      "sha": "c362f1b"
-    },
-    "roman-commissioning-bulge-1054-detector-pixel-noise-measurement": {
-      "at": "2026-12-19T15:31:59Z",
-      "sha": "e8f0ccc"
-    },
-    "roman-commissioning-bulge-1054-sky-flat-residuals": {
-      "at": "2026-12-19T15:31:37Z",
-      "sha": "c362f1b"
-    },
-    "roman-commissioning-bulge-1054-static-defect-census": {
-      "at": "2026-12-19T15:30:39Z",
-      "sha": "31a23c7"
-    },
-    "roman-commissioning-bulge-psf-spatial-variation-measurement": {
-      "at": "2026-12-19T15:32:11Z",
-      "sha": "e81a07d"
     },
     "roman-commissioning-carbon-star-search-limits": {
       "at": "2026-12-12T21:57:11Z",
@@ -4500,17 +4344,9 @@
       "at": "2026-12-12T22:11:04Z",
       "sha": "28902af"
     },
-    "roman-commissioning-cosmos-compact-group-search-limits": {
-      "at": "2026-12-19T15:31:04Z",
-      "sha": "c5f945e"
-    },
     "roman-commissioning-deep-field-extragalactic-nulls": {
       "at": "2026-12-13T07:03:48Z",
       "sha": "d01d25a"
-    },
-    "roman-commissioning-deep-field-large-scale-sky-flat-residuals": {
-      "at": "2026-12-19T15:31:42Z",
-      "sha": "a536360"
     },
     "roman-commissioning-deep-field-single-epoch-nuclear-brightening-candidates": {
       "at": "2026-12-18T14:48:36Z",
@@ -4519,10 +4355,6 @@
     "roman-commissioning-dust-lane-edge-on-search-limits": {
       "at": "2026-12-12T18:01:52Z",
       "sha": "906382a"
-    },
-    "roman-commissioning-ecliptic-detector-pixel-noise-measurement": {
-      "at": "2026-12-19T13:28:14Z",
-      "sha": "5525d3e"
     },
     "roman-commissioning-faint-galaxy-counts": {
       "at": "2026-12-12T20:47:38Z",
@@ -4584,10 +4416,6 @@
       "at": "2026-12-12T12:51:04Z",
       "sha": "bf31dc2"
     },
-    "roman-commissioning-kepler-tile-psf-spatial-variation-measurement": {
-      "at": "2026-12-19T15:31:14Z",
-      "sha": "c5c90c0"
-    },
     "roman-commissioning-known-cluster-azimuthal-anisotropy-measurement": {
       "at": "2026-12-13T03:08:08Z",
       "sha": "3341cbf"
@@ -4607,10 +4435,6 @@
     "roman-commissioning-lmc-stellar-nulls": {
       "at": "2026-12-13T07:03:48Z",
       "sha": "d01d25a"
-    },
-    "roman-commissioning-m13-1055-stare-sky-flat-residual-measurement": {
-      "at": "2026-12-19T13:28:18Z",
-      "sha": "cf3fd71"
     },
     "roman-commissioning-m13-bulge-eclipse-bls-search-limits": {
       "at": "2026-12-12T21:27:36Z",
@@ -4655,10 +4479,6 @@
     "roman-commissioning-psf-shape-census-ellipticity": {
       "at": "2026-12-13T03:07:19Z",
       "sha": "bb8a78f"
-    },
-    "roman-commissioning-psf-spatial-variation-measurement": {
-      "at": "2026-12-19T15:31:42Z",
-      "sha": "a536360"
     },
     "roman-commissioning-published-mover-colours-measurement": {
       "at": "2026-12-13T03:08:23Z",
@@ -4748,14 +4568,6 @@
       "at": "2026-12-16T21:08:23Z",
       "sha": "cdac852"
     },
-    "roman-cosmos-kepler-pn-colour-search-limits": {
-      "at": "2026-12-19T15:32:24Z",
-      "sha": "7a18eb6"
-    },
-    "roman-cosmos-smoothed-lsb-dwarf-search-limits": {
-      "at": "2026-12-19T15:31:04Z",
-      "sha": "c5f945e"
-    },
     "roman-cross-survey-8band-sn-search-limits": {
       "at": "2026-12-13T01:51:00Z",
       "sha": "9d24594"
@@ -4775,10 +4587,6 @@
     "roman-deep-field-spatial-depth-maps": {
       "at": "2026-12-13T03:07:32Z",
       "sha": "05953d7"
-    },
-    "roman-deep-fields-detector-nonlinearity-curve-measurement": {
-      "at": "2026-12-19T15:32:24Z",
-      "sha": "7a18eb6"
     },
     "roman-deep-fields-gaia-dr4-new-match-search-limits": {
       "at": "2026-12-16T21:08:48Z",
@@ -4800,37 +4608,13 @@
       "at": "2026-12-11T09:03:06Z",
       "sha": "a5a08ee"
     },
-    "roman-ecliptic-1020-1083-brighter-fatter-measurement": {
-      "at": "2026-12-19T13:28:14Z",
-      "sha": "5525d3e"
-    },
-    "roman-ecliptic-1020-1083-psf-spatial-variation-measurement": {
-      "at": "2026-12-19T13:28:14Z",
-      "sha": "5525d3e"
-    },
-    "roman-ecliptic-1020-1083-static-defect-census": {
-      "at": "2026-12-19T15:30:33Z",
-      "sha": "b5f3979"
-    },
-    "roman-ecliptic-1020-1083-unsaturated-nonlinearity-curvature-measurement": {
-      "at": "2026-12-19T13:28:29Z",
-      "sha": "f7a564c"
-    },
     "roman-ecliptic-bright-gaia-orphans": {
       "at": "2026-12-18T14:49:52Z",
       "sha": "e6afdd8"
     },
-    "roman-ecliptic-bright-star-saturated-flux-recovery-measurement": {
-      "at": "2026-12-19T13:28:29Z",
-      "sha": "f7a564c"
-    },
     "roman-ecliptic-gaia-dr4-apclass-dsc-candidates": {
       "at": "2026-12-18T14:51:23Z",
       "sha": "508a1f7"
-    },
-    "roman-ecliptic-persistence-latent-measurement": {
-      "at": "2026-12-19T15:32:11Z",
-      "sha": "e81a07d"
     },
     "roman-ecliptic-stare-asteroids": {
       "at": "2026-12-10T07:48:14Z",
@@ -4847,10 +4631,6 @@
     "roman-edfs-pfac-smoothed-lsb-dwarf-search-limits": {
       "at": "2026-12-13T01:10:07Z",
       "sha": "2548681"
-    },
-    "roman-edfs-wfi-static-defect-pixel-census": {
-      "at": "2026-12-19T15:30:39Z",
-      "sha": "31a23c7"
     },
     "roman-eight-distant-mover-candidates": {
       "at": "2026-12-11T22:09:48Z",
@@ -4880,14 +4660,6 @@
       "at": "2026-12-17T12:19:57Z",
       "sha": "d1fc55f"
     },
-    "roman-gaia-dr4-bright-star-flux-recovery-measurement": {
-      "at": "2026-12-19T15:31:27Z",
-      "sha": "36c5ad6"
-    },
-    "roman-gaia-dr4-bulge-bright-flux-recovery-measurement": {
-      "at": "2026-12-19T13:28:33Z",
-      "sha": "66474c0"
-    },
     "roman-gaia-dr4-dormant-bh-remnant-candidates": {
       "at": "2026-12-13T01:10:31Z",
       "sha": "d7ad2bb"
@@ -4907,10 +4679,6 @@
     "roman-gaia-dr4-high-pm-sources-and-anomaly-search": {
       "at": "2026-12-18T14:48:30Z",
       "sha": "ed6840a"
-    },
-    "roman-gaia-dr4-lmc-bright-flux-recovery-measurement": {
-      "at": "2026-12-19T13:28:33Z",
-      "sha": "66474c0"
     },
     "roman-gaia-dr4-microlensing-deblend": {
       "at": "2026-12-14T15:42:15Z",
@@ -5108,30 +4876,6 @@
       "at": "2026-12-18T14:49:03Z",
       "sha": "537431a"
     },
-    "roman-kepler-field-globular-cluster-search-limits": {
-      "at": "2026-12-19T15:30:39Z",
-      "sha": "31a23c7"
-    },
-    "roman-kepler-gaia-bright-flux-recovery": {
-      "at": "2026-12-19T13:28:14Z",
-      "sha": "5525d3e"
-    },
-    "roman-kepler-gaia-dr4-variable-disposition-limits": {
-      "at": "2026-12-19T15:31:04Z",
-      "sha": "c5f945e"
-    },
-    "roman-kepler-gaia-dr4-xp-classification-candidates": {
-      "at": "2026-12-19T15:31:27Z",
-      "sha": "36c5ad6"
-    },
-    "roman-kepler-tile-1087-detector-pixel-noise-measurement": {
-      "at": "2026-12-19T15:31:59Z",
-      "sha": "e8f0ccc"
-    },
-    "roman-kepler-tile-1087-f146-sky-flat-residuals": {
-      "at": "2026-12-19T15:31:27Z",
-      "sha": "36c5ad6"
-    },
     "roman-kepler-tile-colour-changing-sources": {
       "at": "2026-12-18T14:49:22Z",
       "sha": "35a9f3a"
@@ -5147,10 +4891,6 @@
     "roman-lensed-quasar-image-search-limits": {
       "at": "2026-12-12T12:02:35Z",
       "sha": "024f033"
-    },
-    "roman-lmc-1018-1006-static-sharp-seed-defect-census": {
-      "at": "2026-12-19T15:31:37Z",
-      "sha": "c362f1b"
     },
     "roman-lmc-15min-ir-variable": {
       "at": "2026-12-11T01:42:48Z",
@@ -5171,10 +4911,6 @@
     "roman-lmc-extreme-f158-f213-unknown-objects": {
       "at": "2026-12-18T14:48:44Z",
       "sha": "f3d54d0"
-    },
-    "roman-lmc-gaia-dr4-new-match-search-limits": {
-      "at": "2026-12-19T15:32:24Z",
-      "sha": "7a18eb6"
     },
     "roman-lmc-gaia-dr4-proper-motion-outlier-census-measurement": {
       "at": "2026-12-16T21:42:32Z",
@@ -5272,10 +5008,6 @@
       "at": "2026-12-12T21:08:28Z",
       "sha": "1fed260"
     },
-    "roman-lmc-persistence-latent-measurement": {
-      "at": "2026-12-19T13:28:14Z",
-      "sha": "5525d3e"
-    },
     "roman-lmc-rgb-agb-cmd-census-measurement": {
       "at": "2026-12-12T22:41:27Z",
       "sha": "a4ba7a6"
@@ -5316,26 +5048,6 @@
       "at": "2026-12-12T21:22:14Z",
       "sha": "ebd3afc"
     },
-    "roman-m13-1055-brighter-fatter-stare-measurement": {
-      "at": "2026-12-19T15:31:42Z",
-      "sha": "a536360"
-    },
-    "roman-m13-1055-cosmic-ray-sharp-pixel-rate": {
-      "at": "2026-12-19T15:30:39Z",
-      "sha": "31a23c7"
-    },
-    "roman-m13-1055-psf-spatial-variation-measurement": {
-      "at": "2026-12-19T15:31:14Z",
-      "sha": "c5c90c0"
-    },
-    "roman-m13-1055-stare-detector-read-noise-measurement": {
-      "at": "2026-12-19T15:31:42Z",
-      "sha": "a536360"
-    },
-    "roman-m13-bright-saturated-flux-recovery": {
-      "at": "2026-12-19T13:28:33Z",
-      "sha": "66474c0"
-    },
     "roman-m13-f213-excess-unknown-objects": {
       "at": "2026-12-18T14:49:19Z",
       "sha": "e08cbf0"
@@ -5351,10 +5063,6 @@
     "roman-m13-periodic-variable-candidates": {
       "at": "2026-12-12T03:36:03Z",
       "sha": "3c37929"
-    },
-    "roman-m13-persistence-latent-measurement": {
-      "at": "2026-12-19T13:28:18Z",
-      "sha": "cf3fd71"
     },
     "roman-m13-short-brightening-event-null": {
       "at": "2026-12-12T03:37:07Z",
@@ -5500,10 +5208,6 @@
       "at": "2026-12-16T21:42:42Z",
       "sha": "237e549"
     },
-    "roman-program-1018-ogle-eclipsing-binary-saturated-two-epoch-measurement": {
-      "at": "2026-12-19T15:31:14Z",
-      "sha": "c5c90c0"
-    },
     "roman-program-1054-bulge-cepheid-feasibility-limits": {
       "at": "2026-12-13T01:56:13Z",
       "sha": "87e5267"
@@ -5511,10 +5215,6 @@
     "roman-program-1054-bulge-eclipsing-binary-template-search": {
       "at": "2026-12-18T14:50:45Z",
       "sha": "573b06d"
-    },
-    "roman-program-1054-bulge-microlens-gaia-dr4-source-measurement": {
-      "at": "2026-12-19T15:32:24Z",
-      "sha": "7a18eb6"
     },
     "roman-program-1054-bulge-new-variable-candidates": {
       "at": "2026-12-18T14:56:15Z",
@@ -5612,10 +5312,6 @@
       "at": "2026-12-13T03:07:11Z",
       "sha": "94662f5"
     },
-    "roman-wfi-persistence-kepler-tile-1087-measurement": {
-      "at": "2026-12-19T15:32:11Z",
-      "sha": "e81a07d"
-    },
     "roman-wfi-pid1084-five-strong-lens-candidates": {
       "at": "2026-12-19T16:29:30Z",
       "sha": "1890ff7"
@@ -5675,138 +5371,6 @@
     "rubin-alerce-cap25a": {
       "at": "2026-12-11T01:27:20Z",
       "sha": "a2ec6ab"
-    },
-    "rubin-at2026aoni-transient": {
-      "at": "2026-12-20T02:46:24Z",
-      "sha": "55f57a0"
-    },
-    "rubin-at2026aonj-transient": {
-      "at": "2026-12-20T02:47:25Z",
-      "sha": "d504623"
-    },
-    "rubin-at2026aonn-transient": {
-      "at": "2026-12-20T02:46:22Z",
-      "sha": "d6d5f38"
-    },
-    "rubin-at2026aono-transient": {
-      "at": "2026-12-20T02:46:20Z",
-      "sha": "f8a37d3"
-    },
-    "rubin-at2026aonp-transient": {
-      "at": "2026-12-20T02:46:35Z",
-      "sha": "c7d03eb"
-    },
-    "rubin-at2026aood-transient": {
-      "at": "2026-12-20T02:46:53Z",
-      "sha": "eca6552"
-    },
-    "rubin-at2026aooe-transient": {
-      "at": "2026-12-20T02:47:00Z",
-      "sha": "0082373"
-    },
-    "rubin-at2026aoof-transient": {
-      "at": "2026-12-20T02:47:05Z",
-      "sha": "8ad4237"
-    },
-    "rubin-at2026aoog-transient": {
-      "at": "2026-12-20T03:05:18Z",
-      "sha": "6abfe9d"
-    },
-    "rubin-at2026aooh-transient": {
-      "at": "2026-12-20T03:05:32Z",
-      "sha": "6d59239"
-    },
-    "rubin-at2026aooi-transient": {
-      "at": "2026-12-20T03:05:27Z",
-      "sha": "accc7dd"
-    },
-    "rubin-at2026aooj-transient": {
-      "at": "2026-12-20T03:05:23Z",
-      "sha": "3464c28"
-    },
-    "rubin-at2026aook-transient": {
-      "at": "2026-12-20T03:05:43Z",
-      "sha": "1f6c171"
-    },
-    "rubin-at2026aool-transient": {
-      "at": "2026-12-20T03:05:46Z",
-      "sha": "ab38798"
-    },
-    "rubin-at2026aoom-transient": {
-      "at": "2026-12-20T03:06:03Z",
-      "sha": "2650e7e"
-    },
-    "rubin-at2026aoon-transient": {
-      "at": "2026-12-20T03:06:07Z",
-      "sha": "27d9a3b"
-    },
-    "rubin-at2026aooo-transient": {
-      "at": "2026-12-20T03:06:13Z",
-      "sha": "91635c2"
-    },
-    "rubin-at2026aoop-transient": {
-      "at": "2026-12-20T03:06:15Z",
-      "sha": "54b60e1"
-    },
-    "rubin-at2026aooz-transient": {
-      "at": "2026-12-20T03:06:34Z",
-      "sha": "79ebcd3"
-    },
-    "rubin-at2026aopa-transient": {
-      "at": "2026-12-20T03:06:43Z",
-      "sha": "2386813"
-    },
-    "rubin-at2026aopb-transient": {
-      "at": "2026-12-20T03:06:40Z",
-      "sha": "bcaf2c6"
-    },
-    "rubin-at2026aopc-transient": {
-      "at": "2026-12-20T03:06:50Z",
-      "sha": "96cec21"
-    },
-    "rubin-at2026aopd-transient": {
-      "at": "2026-12-20T03:06:53Z",
-      "sha": "d21d72f"
-    },
-    "rubin-at2026aope-transient": {
-      "at": "2026-12-20T03:06:55Z",
-      "sha": "b024061"
-    },
-    "rubin-at2026aopf-transient": {
-      "at": "2026-12-20T03:07:01Z",
-      "sha": "67fef63"
-    },
-    "rubin-at2026aopg-transient": {
-      "at": "2026-12-20T03:07:16Z",
-      "sha": "b8fff2c"
-    },
-    "rubin-at2026aoph-transient": {
-      "at": "2026-12-20T03:07:26Z",
-      "sha": "31d5abd"
-    },
-    "rubin-at2026aopi-transient": {
-      "at": "2026-12-20T03:07:11Z",
-      "sha": "517b8d1"
-    },
-    "rubin-at2026aopj-transient": {
-      "at": "2026-12-20T03:07:38Z",
-      "sha": "22519cc"
-    },
-    "rubin-at2026aopk-transient": {
-      "at": "2026-12-20T03:07:40Z",
-      "sha": "847cc17"
-    },
-    "rubin-at2026aopl-transient": {
-      "at": "2026-12-20T03:07:51Z",
-      "sha": "cb7fa6c"
-    },
-    "rubin-at2026aopm-transient": {
-      "at": "2026-12-20T03:07:45Z",
-      "sha": "8e815ce"
-    },
-    "rubin-at2026aopn-transient": {
-      "at": "2026-12-20T03:07:58Z",
-      "sha": "0a04a8d"
     },
     "rubin-discoveries-decam-precoveries": {
       "at": "2026-12-18T08:24:05Z",
@@ -12844,20 +12408,7 @@
     "2388": "/gaia-dr4-galah-dr4-barium-wd-orbits",
     "2389": "/gaia-dr4-desi-sylgr-6d-stream-bend",
     "2390": "/gaia-dr4-epoch-timedomain-gw-null",
-    "2391": "/roman-bulge-1054-brighter-fatter-measurement",
-    "2392": "/roman-1087-kepler-crosstalk-coefficient",
-    "2393": "/roman-1007-psf-spatial-variation-measurement",
-    "2394": "/roman-1087-f146-unsaturated-nonlinearity-curvature",
-    "2395": "/roman-1043-persistence-latent-measurement",
-    "2396": "/roman-1007-persistence-latent-measurement",
-    "2398": "/roman-1007-detector-pixel-noise-measurement",
-    "2399": "/roman-1026-detector-pixel-noise-measurement",
-    "2400": "/roman-1043-cosmic-ray-sharp-pixel-rate",
-    "2402": "/roman-1026-cosmic-ray-sharp-pixel-rate",
-    "2403": "/roman-commissioning-1043-sky-flat-residuals",
-    "2404": "/roman-1061-static-defect-census",
     "2405": "/gaia-dr4-desi-j1700-hvs-and-allsky-census",
-    "2406": "/roman-1007-static-defect-pixel-census",
     "2408": "/gaia-dr4-three-non-vcc-ellipsoidal-compact-companions#followup-hot-companion-test-and-third-bodies",
     "2409": "/toi-5608-b",
     "2410": "/toi-4611-b",
@@ -12958,48 +12509,16 @@
     "2508": "/gaia-dr4-acceleration-bh3-scale-null-audit",
     "2509": "/toi-2501-b",
     "2511": "/three-four-opp-extreme-and-detached-tnos-decam",
-    "2512": "/rubin-at2026aoni-transient",
-    "2513": "/rubin-at2026aonj-transient",
-    "2514": "/rubin-at2026aonn-transient",
-    "2515": "/rubin-at2026aono-transient",
-    "2516": "/rubin-at2026aonp-transient",
-    "2517": "/rubin-at2026aood-transient",
-    "2518": "/rubin-at2026aooe-transient",
-    "2519": "/rubin-at2026aoof-transient",
     "2520": "/decam-tno-breal0",
     "2521": "/decam-plutino-breal1",
-    "2522": "/rubin-at2026aoog-transient",
-    "2523": "/rubin-at2026aooh-transient",
-    "2524": "/rubin-at2026aooi-transient",
-    "2525": "/rubin-at2026aooj-transient",
-    "2526": "/rubin-at2026aook-transient",
-    "2527": "/rubin-at2026aool-transient",
-    "2528": "/rubin-at2026aoom-transient",
-    "2529": "/rubin-at2026aoon-transient",
-    "2530": "/rubin-at2026aooo-transient",
-    "2531": "/rubin-at2026aoop-transient",
-    "2532": "/rubin-at2026aooz-transient",
-    "2533": "/rubin-at2026aopa-transient",
-    "2534": "/rubin-at2026aopb-transient",
-    "2535": "/rubin-at2026aopc-transient",
-    "2536": "/rubin-at2026aopd-transient",
-    "2537": "/rubin-at2026aope-transient",
-    "2538": "/rubin-at2026aopf-transient",
-    "2539": "/rubin-at2026aopg-transient",
-    "2540": "/rubin-at2026aoph-transient",
-    "2541": "/rubin-at2026aopi-transient",
-    "2542": "/rubin-at2026aopj-transient",
-    "2543": "/rubin-at2026aopk-transient",
-    "2544": "/rubin-at2026aopl-transient",
-    "2545": "/rubin-at2026aopm-transient",
-    "2546": "/rubin-at2026aopn-transient",
     "2586": "/gaia-dr4-sgra-ejection-asymmetry-null",
     "2587": "/sky-hunt-itf-links-2026-12",
     "2588": "/five-four-opp-extreme-and-detached-tnos-cfht-decam-hsc",
     "2590": "/galah-dr4-twelve-extreme-ree-ap-candidates",
     "2591": "/ngc-3621-hsc-44261340-fade#followup-siding-spring-frame-index",
     "2595": "/toi-6257-b",
-    "2597": "/decam-dtn0017"
+    "2597": "/decam-dtn0017",
+    "2598": "/high-inclination-centaur-sdo-decam-2018"
   },
   "verifications": {
     "jws059": [

@@ -8938,6 +8938,10 @@
       "at": "2026-12-20T12:45:56Z",
       "sha": "8e4b37f"
     },
+    "j1019-6713-lens-candidate/sie-lens-modeling": {
+      "at": "2026-12-20T19:57:51Z",
+      "sha": "265096a"
+    },
     "kepler-603-hidden-giant/sap-timing": {
       "at": "2026-12-13T21:06:13Z",
       "sha": "53e36be"
@@ -10230,6 +10234,9 @@
     ],
     "j1013-0148/projection-test": [
       "findings/followups/j1013-0148/assets/projection-test/projection.png"
+    ],
+    "j1019-6713-lens-candidate/sie-lens-modeling": [
+      "findings/followups/j1019-6713-lens-candidate/assets/sie-lens-modeling/lens_comparison.webp"
     ],
     "kepler-603-hidden-giant/sap-timing": [
       "findings/followups/kepler-603-hidden-giant/assets/sap-timing/timing.png"
@@ -12925,7 +12932,8 @@
     "2682": "/toi-3879-b",
     "2683": "/euclid-dr1-l011037-dspl",
     "2684": "/euclid-dr1-karp2026-einstein-rings-spiral-lens-j1744-j0919",
-    "2685": "/des-x3-stacked-tnos-y004-y002"
+    "2685": "/des-x3-stacked-tnos-y004-y002",
+    "2686": "/j1019-6713-lens-candidate#followup-sie-lens-modeling"
   },
   "verifications": {
     "jws059": [

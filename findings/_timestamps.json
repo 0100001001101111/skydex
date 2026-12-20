@@ -6724,6 +6724,10 @@
       "at": "2026-12-13T16:37:12Z",
       "sha": "10f0fb9"
     },
+    "tyc-3549-277-1-mass-mismatch": {
+      "at": "2026-12-20T18:56:32Z",
+      "sha": "f31cc30"
+    },
     "tyc-3669-1329-1-eccentric-triple-link": {
       "at": "2026-12-13T07:25:00Z",
       "sha": "ec8bc85"
@@ -12925,7 +12929,8 @@
     "2676": "/mpc-isolated-tracklet-links-dec-2026",
     "2677": "/gaia-dr4-2091067362782109440-dark-companion",
     "2678": "/tyc-1551-2162-1-eccentric-eclipsing-binary",
-    "2679": "/euclid-dr1-l011037-dspl"
+    "2679": "/euclid-dr1-l011037-dspl",
+    "2680": "/tyc-3549-277-1-mass-mismatch"
   },
   "verifications": {
     "jws059": [

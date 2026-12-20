@@ -2788,6 +2788,10 @@
       "at": "2026-12-15T15:47:03Z",
       "sha": "a048c29"
     },
+    "galah-dr4-twelve-extreme-ree-ap-candidates": {
+      "at": "2026-12-20T05:34:22Z",
+      "sha": "556f794"
+    },
     "gc-eruptive-16yr-baseline-candidate": {
       "at": "2026-12-13T03:07:56Z",
       "sha": "6fdb965"
@@ -12972,7 +12976,8 @@
     "2546": "/rubin-at2026aopn-transient",
     "2586": "/gaia-dr4-sgra-ejection-asymmetry-null",
     "2587": "/sky-hunt-itf-links-2026-12",
-    "2588": "/five-four-opp-extreme-and-detached-tnos-cfht-decam-hsc"
+    "2588": "/five-four-opp-extreme-and-detached-tnos-cfht-decam-hsc",
+    "2590": "/galah-dr4-twelve-extreme-ree-ap-candidates"
   },
   "verifications": {
     "jws059": [

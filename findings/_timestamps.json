@@ -6768,6 +6768,10 @@
       "at": "2026-12-20T13:54:21Z",
       "sha": "6606c11"
     },
+    "tyche-2026-galah-gaia-dr4-li-rich-giant-binaries": {
+      "at": "2026-12-20T16:21:53Z",
+      "sha": "2750dc6"
+    },
     "tyche-2026-kilonovae-tess-null": {
       "at": "2026-12-20T12:20:24Z",
       "sha": "8972d9f"
@@ -12849,7 +12853,8 @@
     "2660": "/hip-90717-ca-ii-335d#followup-forecast-2027",
     "2661": "/eleven-multi-opp-archival-tno-locks-cfht-decam",
     "2662": "/decam-nea-onenight-2020",
-    "2663": "/spherex-spiff-m31-halo-lpv-candidates"
+    "2663": "/spherex-spiff-m31-halo-lpv-candidates",
+    "2664": "/tyche-2026-galah-gaia-dr4-li-rich-giant-binaries"
   },
   "verifications": {
     "jws059": [

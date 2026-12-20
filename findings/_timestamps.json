@@ -684,6 +684,14 @@
       "at": "2026-12-19T14:37:43Z",
       "sha": "a62e9e9"
     },
+    "decam-dtn0017": {
+      "at": "2026-12-20T06:30:32Z",
+      "sha": "7ccc125"
+    },
+    "decam-dtn0018": {
+      "at": "2026-12-20T06:30:32Z",
+      "sha": "7ccc125"
+    },
     "decam-etno-breal2": {
       "at": "2026-12-18T19:14:37Z",
       "sha": "8900952"
@@ -12990,7 +12998,8 @@
     "2588": "/five-four-opp-extreme-and-detached-tnos-cfht-decam-hsc",
     "2590": "/galah-dr4-twelve-extreme-ree-ap-candidates",
     "2591": "/ngc-3621-hsc-44261340-fade#followup-siding-spring-frame-index",
-    "2595": "/toi-6257-b"
+    "2595": "/toi-6257-b",
+    "2597": "/decam-dtn0017"
   },
   "verifications": {
     "jws059": [

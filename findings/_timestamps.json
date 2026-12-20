@@ -764,6 +764,10 @@
       "at": "2026-12-19T16:29:20Z",
       "sha": "c3e4d1e"
     },
+    "des-x3-stacked-tnos-y004-y002": {
+      "at": "2026-12-20T19:57:01Z",
+      "sha": "57f05d3"
+    },
     "desi-2305843022006328308": {
       "at": "2026-12-09T18:37:52Z",
       "sha": "0790e25"
@@ -12920,7 +12924,8 @@
     "2681": "/gaia-dr4-3158024448422975104-k5v-compact-remnant#followup-catalogue-check-and-periastron-uncertainty",
     "2682": "/toi-3879-b",
     "2683": "/euclid-dr1-l011037-dspl",
-    "2684": "/euclid-dr1-karp2026-einstein-rings-spiral-lens-j1744-j0919"
+    "2684": "/euclid-dr1-karp2026-einstein-rings-spiral-lens-j1744-j0919",
+    "2685": "/des-x3-stacked-tnos-y004-y002"
   },
   "verifications": {
     "jws059": [

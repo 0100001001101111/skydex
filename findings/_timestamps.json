@@ -5632,6 +5632,10 @@
       "at": "2026-12-20T21:07:57Z",
       "sha": "508cad3"
     },
+    "rubin-lsstcam-8-dec20-tns-transients": {
+      "at": "2026-12-20T22:34:37Z",
+      "sha": "e967df7"
+    },
     "rubin-lsstcam-8-wave78-tns-transients": {
       "at": "2026-12-20T17:39:22Z",
       "sha": "0470272"
@@ -13073,7 +13077,8 @@
     "2711": "/gaia-dr4-bright-gc-sgra-escaper-census-null",
     "2712": "/gwosc-o4a-lower-mass-gap-nsbh-null",
     "2713": "/roman-1020-two-date-tno-candidate-pd025a",
-    "2714": "/jades-gs-bd-23-ers-yd9-moving-brown-dwarf"
+    "2714": "/jades-gs-bd-23-ers-yd9-moving-brown-dwarf",
+    "2715": "/rubin-lsstcam-8-dec20-tns-transients"
   },
   "verifications": {
     "jws059": [

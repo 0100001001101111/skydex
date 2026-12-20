@@ -5824,6 +5824,10 @@
       "at": "2026-12-09T18:31:46Z",
       "sha": "b2cb2bb"
     },
+    "tess-merger-triggers-kilonova-limits": {
+      "at": "2026-12-20T15:07:05Z",
+      "sha": "4723bf2"
+    },
     "tess-novel-photometric-candidates-2026": {
       "at": "2026-12-13T08:35:26Z",
       "sha": "6f5ef53"
@@ -12774,7 +12778,8 @@
     "2642": "/toi-7063-b",
     "2643": "/toi-4040-b",
     "2644": "/hip-90717-ca-ii-335d",
-    "2645": "/ep261114a-tess-optical-flare"
+    "2645": "/ep261114a-tess-optical-flare",
+    "2646": "/tess-merger-triggers-kilonova-limits"
   },
   "verifications": {
     "jws059": [

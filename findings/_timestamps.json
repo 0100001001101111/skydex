@@ -1204,6 +1204,10 @@
       "at": "2026-12-13T16:59:19Z",
       "sha": "730c0e3"
     },
+    "euclid-dr1-fashi-dr2-narrow-hi-lsb-udg-catalog": {
+      "at": "2026-12-20T22:46:21Z",
+      "sha": "4d27ea1"
+    },
     "euclid-dr1-five-lsb-udg-candidates": {
       "at": "2026-12-15T08:33:32Z",
       "sha": "b4604d1"
@@ -13078,7 +13082,8 @@
     "2712": "/gwosc-o4a-lower-mass-gap-nsbh-null",
     "2713": "/roman-1020-two-date-tno-candidate-pd025a",
     "2714": "/jades-gs-bd-23-ers-yd9-moving-brown-dwarf",
-    "2715": "/rubin-lsstcam-8-dec20-tns-transients"
+    "2715": "/rubin-lsstcam-8-dec20-tns-transients",
+    "2716": "/euclid-dr1-fashi-dr2-narrow-hi-lsb-udg-catalog"
   },
   "verifications": {
     "jws059": [

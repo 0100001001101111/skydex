@@ -9426,6 +9426,10 @@
       "at": "2026-12-11T03:53:39Z",
       "sha": "dd8f75c"
     },
+    "spherex-euclid-j042312-wd-ultracool-dust/energy-budget-and-archival-audit": {
+      "at": "2026-12-20T20:11:10Z",
+      "sha": "a6ad482"
+    },
     "spherex-hephaistos/technosignature-claims-scorecard-a": {
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
@@ -10484,6 +10488,10 @@
     ],
     "southern-cvz-high-eccentricity-detached-ebs/corrected-t0-timing-and-eccentricity": [
       "findings/followups/southern-cvz-high-eccentricity-detached-ebs/assets/corrected-t0-timing-and-eccentricity/figure.webp"
+    ],
+    "spherex-euclid-j042312-wd-ultracool-dust/energy-budget-and-archival-audit": [
+      "findings/followups/spherex-euclid-j042312-wd-ultracool-dust/assets/energy-budget-and-archival-audit/cutout.webp",
+      "findings/followups/spherex-euclid-j042312-wd-ultracool-dust/assets/energy-budget-and-archival-audit/figure.webp"
     ],
     "spherex-wd-j180159-draco-debris-disk/euclid-dr1-and-neowise-pm-lock": [
       "findings/followups/spherex-wd-j180159-draco-debris-disk/assets/euclid-dr1-and-neowise-pm-lock/euclid_neowise_triple_lock.webp"
@@ -12933,7 +12941,9 @@
     "2683": "/euclid-dr1-l011037-dspl",
     "2684": "/euclid-dr1-karp2026-einstein-rings-spiral-lens-j1744-j0919",
     "2685": "/des-x3-stacked-tnos-y004-y002",
-    "2686": "/j1019-6713-lens-candidate#followup-sie-lens-modeling"
+    "2686": "/j1019-6713-lens-candidate#followup-sie-lens-modeling",
+    "2687": "/des-x3-stacked-tnos-x003-x004",
+    "2688": "/spherex-euclid-j042312-wd-ultracool-dust#followup-energy-budget-and-archival-audit"
   },
   "verifications": {
     "jws059": [

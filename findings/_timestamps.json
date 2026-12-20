@@ -868,6 +868,10 @@
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
     },
+    "eleven-multi-opp-archival-tno-locks-cfht-decam": {
+      "at": "2026-12-20T16:11:43Z",
+      "sha": "a1972a6"
+    },
     "elg-1-j155337": {
       "at": "2026-12-10T11:45:16Z",
       "sha": "23a2840"
@@ -12838,7 +12842,8 @@
     "2657": "/tic-268944177-gaia-dr4-2014955323917666944-triple",
     "2658": "/gaia-dr4-hot-jupiter-outer-giant-companions#followup-hj-excess-is-two-deficits",
     "2659": "/roap-tess-200s-renson",
-    "2660": "/hip-90717-ca-ii-335d#followup-forecast-2027"
+    "2660": "/hip-90717-ca-ii-335d#followup-forecast-2027",
+    "2661": "/eleven-multi-opp-archival-tno-locks-cfht-decam"
   },
   "verifications": {
     "jws059": [

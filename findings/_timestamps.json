@@ -6520,6 +6520,10 @@
       "at": "2026-12-19T14:31:22Z",
       "sha": "753c7a4"
     },
+    "toi-4675-b": {
+      "at": "2026-12-20T17:10:20Z",
+      "sha": "af21084"
+    },
     "toi-4679-b": {
       "at": "2026-12-18T14:34:57Z",
       "sha": "4f661ac"
@@ -12869,7 +12873,8 @@
     "2664": "/tyche-2026-galah-gaia-dr4-li-rich-giant-binaries",
     "2665": "/tic-272824008-eccentric-eclipsing-binary",
     "2666": "/lisa-dwd-15yr-gr-orbital-decay-gaia-dr4-9ccd",
-    "2667": "/desi-dr1-euclid-dr1-lowz-lrd-candidates-euc-lrd-1"
+    "2667": "/desi-dr1-euclid-dr1-lowz-lrd-candidates-euc-lrd-1",
+    "2668": "/toi-4675-b"
   },
   "verifications": {
     "jws059": [

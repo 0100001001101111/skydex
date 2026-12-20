@@ -812,6 +812,10 @@
       "at": "2026-12-19T15:30:47Z",
       "sha": "652d1c6"
     },
+    "desi-hsc-two-inclined-disk-spectroscopic-lens-candidates": {
+      "at": "2026-12-20T10:20:15Z",
+      "sha": "97954bd"
+    },
     "desi-j1014-7123": {
       "at": "2026-12-17T12:21:08Z",
       "sha": "2520e83"
@@ -2368,6 +2372,10 @@
       "at": "2026-12-19T15:33:38Z",
       "sha": "d7b7dc8"
     },
+    "gaia-dr4-imaged-and-circumbinary-exoplanet-astrometry": {
+      "at": "2026-12-20T10:20:03Z",
+      "sha": "b6c836e"
+    },
     "gaia-dr4-j0839-4758-hypervelocity-star": {
       "at": "2026-12-13T16:08:50Z",
       "sha": "892d913"
@@ -2423,6 +2431,10 @@
     "gaia-dr4-microlensing-bh-vim-harmonic-audit": {
       "at": "2026-12-19T11:03:53Z",
       "sha": "48e4127"
+    },
+    "gaia-dr4-misaligned-usp-hj-outer-giants": {
+      "at": "2026-12-20T10:19:50Z",
+      "sha": "16d64c1"
     },
     "gaia-dr4-multiplanet-3d-orbits-and-ten-rv-masses": {
       "at": "2026-12-19T15:31:22Z",
@@ -2595,6 +2607,10 @@
     "gaia-dr4-tess-self-lensing-bh-null": {
       "at": "2026-12-15T08:35:23Z",
       "sha": "5ba33f7"
+    },
+    "gaia-dr4-tess-three-uncatalogued-roap-stars": {
+      "at": "2026-12-20T10:20:00Z",
+      "sha": "9cb58b0"
     },
     "gaia-dr4-tess-whole-sky-self-lensing-bh-null": {
       "at": "2026-12-16T21:44:36Z",
@@ -2791,6 +2807,10 @@
     "gaia24bux-early-rise": {
       "at": "2026-12-10T01:13:46Z",
       "sha": "916b65f"
+    },
+    "galactic-plane-obscured-clbv-episodic-outbursts": {
+      "at": "2026-12-20T10:19:38Z",
+      "sha": "8967071"
     },
     "galah-dr4-four-przybylski-star-analogs": {
       "at": "2026-12-15T11:43:25Z",
@@ -3444,6 +3464,10 @@
       "at": "2026-12-14T16:30:57Z",
       "sha": "863288c"
     },
+    "lensed-qso-chromatic-microlensing-h0-audit": {
+      "at": "2026-12-20T10:19:43Z",
+      "sha": "b354dac"
+    },
     "lhs-1140-b-jwst-transmission": {
       "at": "2026-12-10T20:32:43Z",
       "sha": "995e527"
@@ -3499,6 +3523,10 @@
     "ls-dr10-gaia-dr4-southern-cold-streams-subhalo-audit": {
       "at": "2026-12-19T15:34:12Z",
       "sha": "e828663"
+    },
+    "lsdr10-five-spiral-tidal-streams-umbrellas-2d": {
+      "at": "2026-12-20T10:20:08Z",
+      "sha": "71ce3ed"
     },
     "lsdr10-ps1-five-southern-lsb-udgs": {
       "at": "2026-12-19T15:31:31Z",
@@ -3935,6 +3963,10 @@
     "racs-vlass-j135259-2141-rising-radio-source": {
       "at": "2026-12-18T13:32:37Z",
       "sha": "abcad75"
+    },
+    "radio-optical-ir-desi-galaxy-coupling": {
+      "at": "2026-12-20T10:19:35Z",
+      "sha": "641c352"
     },
     "rave-j040618-giant-roche-limit": {
       "at": "2026-12-10T18:42:40Z",
@@ -6779,6 +6811,10 @@
     "vvv-virac2-six-gc-great-dimmers-and-wc9d": {
       "at": "2026-12-16T21:10:36Z",
       "sha": "ec10940"
+    },
+    "wallaby-dr2-lsdr10-south-hi-udgs-and-dark-audit": {
+      "at": "2026-12-20T10:20:16Z",
+      "sha": "eacc521"
     },
     "wallaby-four-isolated-hi-dark-halos": {
       "at": "2026-12-17T11:19:32Z",
@@ -12572,7 +12608,16 @@
     "2605": "/gaia-dr4-known-planet-hosts-census",
     "2606": "/gaia-dr4-unmatched-sso-identified",
     "2607": "/four-compact-triples-gaia-dr4-tess-timing",
-    "2608": "/three-multi-opp-detached-and-high-i-tnos-cfht-decam"
+    "2608": "/three-multi-opp-detached-and-high-i-tnos-cfht-decam",
+    "2609": "/gaia-dr4-misaligned-usp-hj-outer-giants",
+    "2610": "/gaia-dr4-tess-three-uncatalogued-roap-stars",
+    "2611": "/radio-optical-ir-desi-galaxy-coupling",
+    "2612": "/galactic-plane-obscured-clbv-episodic-outbursts",
+    "2613": "/lensed-qso-chromatic-microlensing-h0-audit",
+    "2614": "/wallaby-dr2-lsdr10-south-hi-udgs-and-dark-audit",
+    "2615": "/gaia-dr4-imaged-and-circumbinary-exoplanet-astrometry",
+    "2616": "/desi-hsc-two-inclined-disk-spectroscopic-lens-candidates",
+    "2617": "/lsdr10-five-spiral-tidal-streams-umbrellas-2d"
   },
   "verifications": {
     "jws059": [

@@ -5552,6 +5552,10 @@
       "at": "2026-12-20T19:31:54Z",
       "sha": "895f0fd"
     },
+    "rubin-lsstcam-7-cosmos-tns-transients": {
+      "at": "2026-12-20T21:07:57Z",
+      "sha": "508cad3"
+    },
     "rubin-lsstcam-8-wave78-tns-transients": {
       "at": "2026-12-20T17:39:22Z",
       "sha": "0470272"
@@ -12958,7 +12962,8 @@
     "2688": "/spherex-euclid-j042312-wd-ultracool-dust#followup-energy-budget-and-archival-audit",
     "2689": "/rubin-at2026aouc-transient",
     "2690": "/rubin-at2026aoud-transient",
-    "2691": "/robopol-fermi-lat-fig5a-duration-correlation-window-bias"
+    "2691": "/robopol-fermi-lat-fig5a-duration-correlation-window-bias",
+    "2692": "/rubin-lsstcam-7-cosmos-tns-transients"
   },
   "verifications": {
     "jws059": [

@@ -4224,6 +4224,10 @@
       "at": "2026-12-17T12:20:46Z",
       "sha": "4df5d1b"
     },
+    "roman-1020-two-date-tno-candidate-pd025a": {
+      "at": "2026-12-20T22:03:53Z",
+      "sha": "46ea8b4"
+    },
     "roman-1020-two-visit-object-52au": {
       "at": "2026-12-11T23:08:09Z",
       "sha": "f63c978"
@@ -13063,7 +13067,8 @@
     "2709": "/gaia-dr4-metalpoor-halo-ultrawide-siblings-null",
     "2710": "/gaia-dr4-desi-dr1-6d-stream-kinks-subhalo-audit",
     "2711": "/gaia-dr4-bright-gc-sgra-escaper-census-null",
-    "2712": "/gwosc-o4a-lower-mass-gap-nsbh-null"
+    "2712": "/gwosc-o4a-lower-mass-gap-nsbh-null",
+    "2713": "/roman-1020-two-date-tno-candidate-pd025a"
   },
   "verifications": {
     "jws059": [

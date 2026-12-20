@@ -9138,6 +9138,10 @@
       "at": "2026-12-19T01:18:02Z",
       "sha": "6b6957c"
     },
+    "ngc-3621-hsc-44261340-fade/siding-spring-frame-index": {
+      "at": "2026-12-20T05:38:55Z",
+      "sha": "b70c00a"
+    },
     "ngc-3621-hsc-44261340-fade/vlt-spitzer-jwst-bolometric-collapse": {
       "at": "2026-12-19T00:00:21Z",
       "sha": "4f9c7e6"
@@ -10387,6 +10391,9 @@
     ],
     "ngc-3621-hsc-44261340-fade/plates-xray-host": [
       "findings/followups/ngc-3621-hsc-44261340-fade/assets/plates-xray-host/figure.png"
+    ],
+    "ngc-3621-hsc-44261340-fade/siding-spring-frame-index": [
+      "findings/followups/ngc-3621-hsc-44261340-fade/assets/siding-spring-frame-index/coverage.webp"
     ],
     "pm-1-23-orbital-period-decrease/asas-baseline-and-companion-test": [
       "findings/followups/pm-1-23-orbital-period-decrease/assets/asas-baseline-and-companion-test/scores.png"
@@ -12977,7 +12984,8 @@
     "2586": "/gaia-dr4-sgra-ejection-asymmetry-null",
     "2587": "/sky-hunt-itf-links-2026-12",
     "2588": "/five-four-opp-extreme-and-detached-tnos-cfht-decam-hsc",
-    "2590": "/galah-dr4-twelve-extreme-ree-ap-candidates"
+    "2590": "/galah-dr4-twelve-extreme-ree-ap-candidates",
+    "2591": "/ngc-3621-hsc-44261340-fade#followup-siding-spring-frame-index"
   },
   "verifications": {
     "jws059": [

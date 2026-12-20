@@ -12835,7 +12835,8 @@
     "2517": "/rubin-at2026aood-transient",
     "2518": "/rubin-at2026aooe-transient",
     "2519": "/rubin-at2026aoof-transient",
-    "2520": "/decam-tno-breal0"
+    "2520": "/decam-tno-breal0",
+    "2521": "/decam-plutino-breal1"
   },
   "verifications": {
     "jws059": [

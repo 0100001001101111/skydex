@@ -8522,6 +8522,10 @@
       "at": "2026-12-19T05:58:25Z",
       "sha": "803b947"
     },
+    "gct-archive-407-tnos/gct0351-rubin-x05-sixth-opposition-recovery": {
+      "at": "2026-12-20T12:16:29Z",
+      "sha": "cb5c133"
+    },
     "gct0010/decam-2014-ps1": {
       "at": "2026-12-16T23:17:48Z",
       "sha": "eb86eda"
@@ -9962,6 +9966,9 @@
     ],
     "gct-archive-407-tnos/gct0053-resonance-and-gct0516-retrograde-audit": [
       "findings/followups/gct-archive-407-tnos/assets/gct0053-resonance-and-gct0516-retrograde-audit/gct-diagnostics.webp"
+    ],
+    "gct-archive-407-tnos/gct0351-rubin-x05-sixth-opposition-recovery": [
+      "findings/followups/gct-archive-407-tnos/assets/gct0351-rubin-x05-sixth-opposition-recovery/gct0351_rubin_cutouts.webp"
     ],
     "gct0010/decam-2014-ps1": [
       "findings/followups/gct0010/assets/decam-2014-ps1/earlier.webp",
@@ -12643,7 +12650,8 @@
     "2620": "/sheu26-dual-galaxy-lensed-quasar-time-delays",
     "2621": "/four-live-rubin-tnos-and-second-opp-locks-2026",
     "2622": "/roman-1089-ngc300-resolved-ufd-census",
-    "2623": "/j1013-0148"
+    "2623": "/j1013-0148",
+    "2624": "/gct-archive-407-tnos#followup-gct0351-rubin-x05-sixth-opposition-recovery"
   },
   "verifications": {
     "jws059": [

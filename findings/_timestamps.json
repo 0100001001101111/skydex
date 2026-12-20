@@ -6780,6 +6780,10 @@
       "at": "2026-12-19T18:53:55Z",
       "sha": "5ab8404"
     },
+    "toi-6257-b": {
+      "at": "2026-12-20T05:55:29Z",
+      "sha": "ce622eb"
+    },
     "toi-6282-b": {
       "at": "2026-12-19T22:54:00Z",
       "sha": "54ce82e"
@@ -12985,7 +12989,8 @@
     "2587": "/sky-hunt-itf-links-2026-12",
     "2588": "/five-four-opp-extreme-and-detached-tnos-cfht-decam-hsc",
     "2590": "/galah-dr4-twelve-extreme-ree-ap-candidates",
-    "2591": "/ngc-3621-hsc-44261340-fade#followup-siding-spring-frame-index"
+    "2591": "/ngc-3621-hsc-44261340-fade#followup-siding-spring-frame-index",
+    "2595": "/toi-6257-b"
   },
   "verifications": {
     "jws059": [

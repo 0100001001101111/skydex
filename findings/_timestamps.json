@@ -1096,6 +1096,10 @@
       "at": "2026-12-10T08:44:42Z",
       "sha": "e055172"
     },
+    "erosita-five-variable-agn-batch": {
+      "at": "2026-12-20T13:37:30Z",
+      "sha": "72a5e77"
+    },
     "erosita-gaia-dr4-compact-xray-binaries": {
       "at": "2026-12-13T10:49:02Z",
       "sha": "246f496"
@@ -12716,7 +12720,8 @@
     "2631": "/euclid-dr1-faint-t-dwarf-candidates#followup-cepe26-candidate-8",
     "2632": "/sky-hunt-itf-links-2026-12",
     "2633": "/short-grb-gw170817-late-radio-limits",
-    "2634": "/fairall-0867-changing-look-sy19-to-sy12"
+    "2634": "/fairall-0867-changing-look-sy19-to-sy12",
+    "2635": "/erosita-five-variable-agn-batch"
   },
   "verifications": {
     "jws059": [

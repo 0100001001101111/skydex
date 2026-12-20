@@ -1608,6 +1608,10 @@
       "at": "2026-12-16T20:42:51Z",
       "sha": "adafa9f"
     },
+    "gaia-dr4-12table-wide-binary-mond-test": {
+      "at": "2026-12-20T21:34:11Z",
+      "sha": "f65d20d"
+    },
     "gaia-dr4-1334427239149680128": {
       "at": "2026-12-15T15:06:43Z",
       "sha": "289444b"
@@ -2299,6 +2303,10 @@
     "gaia-dr4-disk-collapse-4153472": {
       "at": "2026-12-10T21:22:44Z",
       "sha": "23a0e89"
+    },
+    "gaia-dr4-dormant-compact-lower-mass-gap": {
+      "at": "2026-12-20T21:34:51Z",
+      "sha": "ed9b84b"
     },
     "gaia-dr4-eccentric-warm-jupiter-outer-companions": {
       "at": "2026-12-19T15:32:08Z",
@@ -13008,7 +13016,9 @@
     "2698": "/gwosc-o3a-highq-hm-bbh-null",
     "2699": "/gaia-dr4-inner-halo-6d-retrograde-streams-null",
     "2700": "/gaia-dr4-bright-nss-tess-self-lensing-bh-null",
-    "2701": "/tess-cycle78-228gal-kilonova-search"
+    "2701": "/tess-cycle78-228gal-kilonova-search",
+    "2702": "/gaia-dr4-12table-wide-binary-mond-test",
+    "2703": "/gaia-dr4-dormant-compact-lower-mass-gap"
   },
   "verifications": {
     "jws059": [

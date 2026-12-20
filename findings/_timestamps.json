@@ -12966,7 +12966,8 @@
     "2544": "/rubin-at2026aopl-transient",
     "2545": "/rubin-at2026aopm-transient",
     "2546": "/rubin-at2026aopn-transient",
-    "2586": "/gaia-dr4-sgra-ejection-asymmetry-null"
+    "2586": "/gaia-dr4-sgra-ejection-asymmetry-null",
+    "2587": "/sky-hunt-itf-links-2026-12"
   },
   "verifications": {
     "jws059": [

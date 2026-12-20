@@ -5804,6 +5804,10 @@
       "at": "2026-12-19T10:40:07Z",
       "sha": "dcbfcaf"
     },
+    "three-multi-opp-detached-and-high-i-tnos-cfht-decam": {
+      "at": "2026-12-20T09:59:14Z",
+      "sha": "463cab9"
+    },
     "three-rubin-etno-highi-kbo-decam-recoveries": {
       "at": "2026-12-16T07:23:33Z",
       "sha": "781b873"
@@ -12567,7 +12571,8 @@
     "2604": "/dr11-gaia-dr4-milky-way-satellite-search-limits",
     "2605": "/gaia-dr4-known-planet-hosts-census",
     "2606": "/gaia-dr4-unmatched-sso-identified",
-    "2607": "/four-compact-triples-gaia-dr4-tess-timing"
+    "2607": "/four-compact-triples-gaia-dr4-tess-timing",
+    "2608": "/three-multi-opp-detached-and-high-i-tnos-cfht-decam"
   },
   "verifications": {
     "jws059": [

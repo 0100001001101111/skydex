@@ -8318,6 +8318,10 @@
       "at": "2026-12-18T13:25:01Z",
       "sha": "f9ee3f7"
     },
+    "gaia-dr4-hot-jupiter-outer-giant-companions/hj-excess-is-two-deficits": {
+      "at": "2026-12-20T15:53:07Z",
+      "sha": "570f8bd"
+    },
     "gaia-dr4-hr-6266/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -12820,7 +12824,8 @@
     "2654": "/tic-326639768-gaia-dr4-2017581782317411968-triple",
     "2655": "/tic-366972961-gaia-dr4-2280705669439649920-triple",
     "2656": "/tic-355797947-gaia-dr4-5301373554750512768-triple",
-    "2657": "/tic-268944177-gaia-dr4-2014955323917666944-triple"
+    "2657": "/tic-268944177-gaia-dr4-2014955323917666944-triple",
+    "2658": "/gaia-dr4-hot-jupiter-outer-giant-companions#followup-hj-excess-is-two-deficits"
   },
   "verifications": {
     "jws059": [

@@ -1268,6 +1268,10 @@
       "at": "2026-12-12T03:42:29Z",
       "sha": "29b8fff"
     },
+    "euclid-dr1-karp2026-einstein-rings-spiral-lens-j1744-j0919": {
+      "at": "2026-12-20T19:18:58Z",
+      "sha": "5b1e156"
+    },
     "euclid-dr1-l011037-dspl": {
       "at": "2026-12-20T18:37:27Z",
       "sha": "3ad6d30"
@@ -12944,7 +12948,8 @@
     "2680": "/tyc-3549-277-1-mass-mismatch",
     "2681": "/gaia-dr4-3158024448422975104-k5v-compact-remnant#followup-catalogue-check-and-periastron-uncertainty",
     "2682": "/toi-3879-b",
-    "2683": "/euclid-dr1-l011037-dspl"
+    "2683": "/euclid-dr1-l011037-dspl",
+    "2684": "/euclid-dr1-karp2026-einstein-rings-spiral-lens-j1744-j0919"
   },
   "verifications": {
     "jws059": [

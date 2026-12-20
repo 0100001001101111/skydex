@@ -3528,6 +3528,10 @@
       "at": "2026-12-10T18:47:33Z",
       "sha": "96eac58"
     },
+    "lisa-dwd-15yr-gr-orbital-decay-gaia-dr4-9ccd": {
+      "at": "2026-12-20T16:38:27Z",
+      "sha": "6933b18"
+    },
     "lmc-bar-four-massive-star-episodic-events": {
       "at": "2026-12-19T15:38:14Z",
       "sha": "0f0d3d7"
@@ -12859,7 +12863,8 @@
     "2662": "/decam-nea-onenight-2020",
     "2663": "/spherex-spiff-m31-halo-lpv-candidates",
     "2664": "/tyche-2026-galah-gaia-dr4-li-rich-giant-binaries",
-    "2665": "/tic-272824008-eccentric-eclipsing-binary"
+    "2665": "/tic-272824008-eccentric-eclipsing-binary",
+    "2666": "/lisa-dwd-15yr-gr-orbital-decay-gaia-dr4-9ccd"
   },
   "verifications": {
     "jws059": [

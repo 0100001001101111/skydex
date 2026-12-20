@@ -4272,6 +4272,10 @@
       "at": "2026-12-12T21:09:45Z",
       "sha": "27e49a5"
     },
+    "roman-1086-tno-candidates-cross-visit": {
+      "at": "2026-12-20T12:22:33Z",
+      "sha": "922a05e"
+    },
     "roman-1087-kepler-companions": {
       "at": "2026-12-17T12:20:25Z",
       "sha": "48e8060"
@@ -12656,7 +12660,8 @@
     "2622": "/roman-1089-ngc300-resolved-ufd-census",
     "2623": "/j1013-0148",
     "2624": "/gct-archive-407-tnos#followup-gct0351-rubin-x05-sixth-opposition-recovery",
-    "2625": "/tyche-2026-kilonovae-tess-null"
+    "2625": "/tyche-2026-kilonovae-tess-null",
+    "2626": "/roman-1086-tno-candidates-cross-visit"
   },
   "verifications": {
     "jws059": [

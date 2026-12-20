@@ -3220,6 +3220,10 @@
       "at": "2026-12-15T10:15:41Z",
       "sha": "d6f49fe"
     },
+    "j1013-0148": {
+      "at": "2026-12-20T12:10:23Z",
+      "sha": "c42f632"
+    },
     "j1019-6713-lens-candidate": {
       "at": "2026-12-16T05:33:02Z",
       "sha": "42b885e"
@@ -12633,7 +12637,8 @@
     "2618": "/sfjc-archival-tno-precoveries",
     "2619": "/gaia-dr4-galah-dr4-stellar-common-origins-audit",
     "2620": "/sheu26-dual-galaxy-lensed-quasar-time-delays",
-    "2621": "/four-live-rubin-tnos-and-second-opp-locks-2026"
+    "2621": "/four-live-rubin-tnos-and-second-opp-locks-2026",
+    "2623": "/j1013-0148"
   },
   "verifications": {
     "jws059": [

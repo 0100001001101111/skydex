@@ -5728,6 +5728,10 @@
       "at": "2026-12-13T21:59:01Z",
       "sha": "a5b8688"
     },
+    "spherex-spiff-m31-halo-lpv-candidates": {
+      "at": "2026-12-20T16:19:25Z",
+      "sha": "12eb670"
+    },
     "spherex-wd-j180159-draco-debris-disk": {
       "at": "2026-12-12T03:44:47Z",
       "sha": "e819129"
@@ -12844,7 +12848,8 @@
     "2659": "/roap-tess-200s-renson",
     "2660": "/hip-90717-ca-ii-335d#followup-forecast-2027",
     "2661": "/eleven-multi-opp-archival-tno-locks-cfht-decam",
-    "2662": "/decam-nea-onenight-2020"
+    "2662": "/decam-nea-onenight-2020",
+    "2663": "/spherex-spiff-m31-halo-lpv-candidates"
   },
   "verifications": {
     "jws059": [

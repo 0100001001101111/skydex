@@ -1200,6 +1200,10 @@
       "at": "2026-12-16T04:20:33Z",
       "sha": "dae0704"
     },
+    "euclid-dr1-faint-infrared-faint-white-dwarf-candidates": {
+      "at": "2026-12-20T23:01:29Z",
+      "sha": "e537cdc"
+    },
     "euclid-dr1-faint-t-dwarf-candidates": {
       "at": "2026-12-13T16:59:19Z",
       "sha": "730c0e3"
@@ -1227,6 +1231,10 @@
     "euclid-dr1-four-strong-lens-candidates": {
       "at": "2026-12-14T11:43:06Z",
       "sha": "346a55f"
+    },
+    "euclid-dr1-gaia-white-dwarfs-strong-h2-absorption": {
+      "at": "2026-12-20T23:01:08Z",
+      "sha": "4cbc80a"
     },
     "euclid-dr1-interacting-galaxy-candidates": {
       "at": "2026-12-11T02:28:16Z",
@@ -1319,6 +1327,10 @@
     "euclid-dr1-qso-covar-crn-3-lensed-quasars": {
       "at": "2026-12-14T19:34:48Z",
       "sha": "0143a41"
+    },
+    "euclid-dr1-racs-infrared-faint-radio-sources": {
+      "at": "2026-12-20T23:01:32Z",
+      "sha": "fc88aee"
     },
     "euclid-dr1-seven-extragalactic-tidal-features": {
       "at": "2026-12-15T08:33:32Z",
@@ -13083,7 +13095,10 @@
     "2713": "/roman-1020-two-date-tno-candidate-pd025a",
     "2714": "/jades-gs-bd-23-ers-yd9-moving-brown-dwarf",
     "2715": "/rubin-lsstcam-8-dec20-tns-transients",
-    "2716": "/euclid-dr1-fashi-dr2-narrow-hi-lsb-udg-catalog"
+    "2716": "/euclid-dr1-fashi-dr2-narrow-hi-lsb-udg-catalog",
+    "2717": "/euclid-dr1-gaia-white-dwarfs-strong-h2-absorption",
+    "2718": "/euclid-dr1-faint-infrared-faint-white-dwarf-candidates",
+    "2719": "/euclid-dr1-racs-infrared-faint-radio-sources"
   },
   "verifications": {
     "jws059": [

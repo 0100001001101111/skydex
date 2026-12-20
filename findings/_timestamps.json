@@ -8742,6 +8742,10 @@
       "at": "2026-12-17T07:54:48Z",
       "sha": "c6a6e27"
     },
+    "j1013-0148/projection-test": {
+      "at": "2026-12-20T12:45:56Z",
+      "sha": "8e4b37f"
+    },
     "kepler-603-hidden-giant/sap-timing": {
       "at": "2026-12-13T21:06:13Z",
       "sha": "53e36be"
@@ -10021,6 +10025,9 @@
     ],
     "hvs-survey-lmc-origin-dr4/hvs6-flight-time": [
       "findings/followups/hvs-survey-lmc-origin-dr4/assets/hvs6-flight-time/flight.png"
+    ],
+    "j1013-0148/projection-test": [
+      "findings/followups/j1013-0148/assets/projection-test/projection.png"
     ],
     "kepler-603-hidden-giant/sap-timing": [
       "findings/followups/kepler-603-hidden-giant/assets/sap-timing/timing.png"
@@ -12661,7 +12668,8 @@
     "2623": "/j1013-0148",
     "2624": "/gct-archive-407-tnos#followup-gct0351-rubin-x05-sixth-opposition-recovery",
     "2625": "/tyche-2026-kilonovae-tess-null",
-    "2626": "/roman-1086-tno-candidates-cross-visit"
+    "2626": "/roman-1086-tno-candidates-cross-visit",
+    "2627": "/j1013-0148#followup-projection-test"
   },
   "verifications": {
     "jws059": [

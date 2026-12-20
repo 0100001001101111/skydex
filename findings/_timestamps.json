@@ -1988,6 +1988,10 @@
       "at": "2026-12-13T04:53:52Z",
       "sha": "806dfbb"
     },
+    "gaia-dr4-6593961481644958464-supp-impostor-refutation": {
+      "at": "2026-12-20T00:43:43Z",
+      "sha": "67e5a86"
+    },
     "gaia-dr4-6648697438221047680": {
       "at": "2026-12-11T17:11:01Z",
       "sha": "802a021"
@@ -2032,6 +2036,10 @@
       "at": "2026-12-13T19:32:05Z",
       "sha": "0ef18b3"
     },
+    "gaia-dr4-914338240273555072-sb1-alias-and-remnant": {
+      "at": "2026-12-20T00:43:21Z",
+      "sha": "d86a8cc"
+    },
     "gaia-dr4-948585824160038912-ellipsoidal-dark-companion": {
       "at": "2026-12-15T03:51:22Z",
       "sha": "e600386"
@@ -2043,6 +2051,10 @@
     "gaia-dr4-9d-chemodynamical-cluster-traceback": {
       "at": "2026-12-17T01:56:44Z",
       "sha": "bb4d135"
+    },
+    "gaia-dr4-acceleration-bh3-scale-null-audit": {
+      "at": "2026-12-20T00:43:35Z",
+      "sha": "e87e6f0"
     },
     "gaia-dr4-accreted-halo-ctoi-census": {
       "at": "2026-12-15T15:04:32Z",
@@ -2651,6 +2663,10 @@
     "gaia-dr4-unmatched-sso-identified": {
       "at": "2026-12-13T20:37:31Z",
       "sha": "db58f4c"
+    },
+    "gaia-dr4-vari-compact-companion-three-refutations": {
+      "at": "2026-12-20T00:43:14Z",
+      "sha": "86a56b2"
     },
     "gaia-dr4-vcc-tess-ellipsoidal-confirmations": {
       "at": "2026-12-13T20:49:27Z",
@@ -12764,7 +12780,11 @@
     "2501": "/vultur-sb1-eclipsing-candidates",
     "2502": "/euclid-dr1-j0605-3042-orthogonal-polar-structure-galaxies",
     "2503": "/tic-175399745-quadruple-eb",
-    "2504": "/tic-468900162-rapid-mdwarf-binaries"
+    "2504": "/tic-468900162-rapid-mdwarf-binaries",
+    "2505": "/gaia-dr4-914338240273555072-sb1-alias-and-remnant",
+    "2506": "/gaia-dr4-6593961481644958464-supp-impostor-refutation",
+    "2507": "/gaia-dr4-vari-compact-companion-three-refutations",
+    "2508": "/gaia-dr4-acceleration-bh3-scale-null-audit"
   },
   "verifications": {
     "jws059": [

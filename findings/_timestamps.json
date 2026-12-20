@@ -4288,6 +4288,10 @@
       "at": "2026-12-18T22:28:48Z",
       "sha": "25181c7"
     },
+    "roman-1089-ngc300-resolved-ufd-census": {
+      "at": "2026-12-20T12:14:17Z",
+      "sha": "8f9cb42"
+    },
     "roman-1092-binaries": {
       "at": "2026-12-17T12:20:46Z",
       "sha": "4df5d1b"
@@ -12638,6 +12642,7 @@
     "2619": "/gaia-dr4-galah-dr4-stellar-common-origins-audit",
     "2620": "/sheu26-dual-galaxy-lensed-quasar-time-delays",
     "2621": "/four-live-rubin-tnos-and-second-opp-locks-2026",
+    "2622": "/roman-1089-ngc300-resolved-ufd-census",
     "2623": "/j1013-0148"
   },
   "verifications": {

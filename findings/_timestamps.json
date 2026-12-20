@@ -12617,7 +12617,8 @@
     "2614": "/wallaby-dr2-lsdr10-south-hi-udgs-and-dark-audit",
     "2615": "/gaia-dr4-imaged-and-circumbinary-exoplanet-astrometry",
     "2616": "/desi-hsc-two-inclined-disk-spectroscopic-lens-candidates",
-    "2617": "/lsdr10-five-spiral-tidal-streams-umbrellas-2d"
+    "2617": "/lsdr10-five-spiral-tidal-streams-umbrellas-2d",
+    "2618": "/sfjc-archival-tno-precoveries"
   },
   "verifications": {
     "jws059": [

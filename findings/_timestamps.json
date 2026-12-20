@@ -4032,6 +4032,10 @@
       "at": "2026-12-09T09:11:44Z",
       "sha": "3f0ae51"
     },
+    "roap-tess-200s-renson": {
+      "at": "2026-12-20T15:59:23Z",
+      "sha": "1fb8985"
+    },
     "roman-1007-bright-point-sources-gaia-orphans": {
       "at": "2026-12-18T14:50:48Z",
       "sha": "649b7f4"
@@ -12825,7 +12829,8 @@
     "2655": "/tic-366972961-gaia-dr4-2280705669439649920-triple",
     "2656": "/tic-355797947-gaia-dr4-5301373554750512768-triple",
     "2657": "/tic-268944177-gaia-dr4-2014955323917666944-triple",
-    "2658": "/gaia-dr4-hot-jupiter-outer-giant-companions#followup-hj-excess-is-two-deficits"
+    "2658": "/gaia-dr4-hot-jupiter-outer-giant-companions#followup-hj-excess-is-two-deficits",
+    "2659": "/roap-tess-200s-renson"
   },
   "verifications": {
     "jws059": [

@@ -1356,6 +1356,10 @@
       "at": "2026-12-18T18:55:00Z",
       "sha": "95c73c6"
     },
+    "five-four-opp-extreme-and-detached-tnos-cfht-decam-hsc": {
+      "at": "2026-12-20T05:12:20Z",
+      "sha": "f9e4e9d"
+    },
     "five-hidden-near-earth-asteroids-itf": {
       "at": "2026-12-13T21:22:18Z",
       "sha": "b419222"
@@ -12967,7 +12971,8 @@
     "2545": "/rubin-at2026aopm-transient",
     "2546": "/rubin-at2026aopn-transient",
     "2586": "/gaia-dr4-sgra-ejection-asymmetry-null",
-    "2587": "/sky-hunt-itf-links-2026-12"
+    "2587": "/sky-hunt-itf-links-2026-12",
+    "2588": "/five-four-opp-extreme-and-detached-tnos-cfht-decam-hsc"
   },
   "verifications": {
     "jws059": [

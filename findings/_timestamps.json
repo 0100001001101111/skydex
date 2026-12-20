@@ -3356,6 +3356,10 @@
       "at": "2026-12-16T03:25:49Z",
       "sha": "cf30dd8"
     },
+    "jades-gs-bd-23-ers-yd9-moving-brown-dwarf": {
+      "at": "2026-12-20T22:32:33Z",
+      "sha": "a3f2781"
+    },
     "jmrd258": {
       "at": "2026-12-17T11:43:50Z",
       "sha": "205951d"
@@ -13068,7 +13072,8 @@
     "2710": "/gaia-dr4-desi-dr1-6d-stream-kinks-subhalo-audit",
     "2711": "/gaia-dr4-bright-gc-sgra-escaper-census-null",
     "2712": "/gwosc-o4a-lower-mass-gap-nsbh-null",
-    "2713": "/roman-1020-two-date-tno-candidate-pd025a"
+    "2713": "/roman-1020-two-date-tno-candidate-pd025a",
+    "2714": "/jades-gs-bd-23-ers-yd9-moving-brown-dwarf"
   },
   "verifications": {
     "jws059": [

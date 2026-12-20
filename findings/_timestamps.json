@@ -5908,6 +5908,10 @@
       "at": "2026-12-10T22:44:34Z",
       "sha": "caa4985"
     },
+    "thirteen-multi-opp-archival-tno-locks-cfht-decam": {
+      "at": "2026-12-20T17:32:59Z",
+      "sha": "23b596e"
+    },
     "three-3facility-3opp-rubin-tnos": {
       "at": "2026-12-18T10:46:45Z",
       "sha": "77ecdcc"
@@ -12879,7 +12883,8 @@
     "2666": "/lisa-dwd-15yr-gr-orbital-decay-gaia-dr4-9ccd",
     "2667": "/desi-dr1-euclid-dr1-lowz-lrd-candidates-euc-lrd-1",
     "2668": "/toi-4675-b",
-    "2671": "/tyche-2026-gaia-dr4-galah-dr4-disrupted-conatal-pairs"
+    "2671": "/tyche-2026-gaia-dr4-galah-dr4-disrupted-conatal-pairs",
+    "2672": "/thirteen-multi-opp-archival-tno-locks-cfht-decam"
   },
   "verifications": {
     "jws059": [

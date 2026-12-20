@@ -1344,6 +1344,10 @@
       "at": "2026-12-14T09:03:26Z",
       "sha": "3644be1"
     },
+    "fairall-0867-changing-look-sy19-to-sy12": {
+      "at": "2026-12-20T13:36:51Z",
+      "sha": "4656671"
+    },
     "fashi-dr2-lsdr10-hi-udgs-and-dark-halos": {
       "at": "2026-12-19T15:37:57Z",
       "sha": "4d17976"
@@ -4320,6 +4324,22 @@
       "at": "2026-12-12T20:17:39Z",
       "sha": "1811deb"
     },
+    "roman-at2026anyn-transient": {
+      "at": "2026-12-20T13:32:47Z",
+      "sha": "c24e609"
+    },
+    "roman-at2026aobq-transient": {
+      "at": "2026-12-20T13:32:19Z",
+      "sha": "e0a87ad"
+    },
+    "roman-at2026aobr-transient": {
+      "at": "2026-12-20T13:32:33Z",
+      "sha": "b8f15ad"
+    },
+    "roman-at2026aobt-transient": {
+      "at": "2026-12-20T13:32:05Z",
+      "sha": "b83056f"
+    },
     "roman-at2026aobx-transient": {
       "at": "2026-12-20T07:05:04Z",
       "sha": "b5ff18f"
@@ -5559,6 +5579,10 @@
     "sheu26-dual-galaxy-lensed-quasar-time-delays": {
       "at": "2026-12-20T11:49:07Z",
       "sha": "6a0f3e4"
+    },
+    "short-grb-gw170817-late-radio-limits": {
+      "at": "2026-12-20T13:36:05Z",
+      "sha": "3297a10"
     },
     "sip-crn-gaia-dr4-25-orbits": {
       "at": "2026-12-14T02:43:01Z",
@@ -12641,6 +12665,10 @@
     "2511": "/three-four-opp-extreme-and-detached-tnos-decam",
     "2520": "/decam-tno-breal0",
     "2521": "/decam-plutino-breal1",
+    "2575": "/roman-at2026anyn-transient",
+    "2578": "/roman-at2026aobq-transient",
+    "2579": "/roman-at2026aobr-transient",
+    "2580": "/roman-at2026aobt-transient",
     "2581": "/roman-at2026aobx-transient",
     "2582": "/roman-at2026aoci-transient",
     "2583": "/roman-at2026aock-transient",
@@ -12686,7 +12714,9 @@
     "2629": "/tyche-2026-toi-hj-outer-giants",
     "2630": "/four-live-rubin-tnos-and-second-opp-locks-2026",
     "2631": "/euclid-dr1-faint-t-dwarf-candidates#followup-cepe26-candidate-8",
-    "2632": "/sky-hunt-itf-links-2026-12"
+    "2632": "/sky-hunt-itf-links-2026-12",
+    "2633": "/short-grb-gw170817-late-radio-limits",
+    "2634": "/fairall-0867-changing-look-sy19-to-sy12"
   },
   "verifications": {
     "jws059": [

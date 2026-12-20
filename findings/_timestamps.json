@@ -2328,6 +2328,10 @@
       "at": "2026-12-19T13:24:09Z",
       "sha": "9258ce4"
     },
+    "gaia-dr4-galah-dr4-stellar-common-origins-audit": {
+      "at": "2026-12-20T11:32:45Z",
+      "sha": "c7cb680"
+    },
     "gaia-dr4-galah-dr4-three-young-cluster-escapers": {
       "at": "2026-12-19T15:30:59Z",
       "sha": "57be612"
@@ -12618,7 +12622,8 @@
     "2615": "/gaia-dr4-imaged-and-circumbinary-exoplanet-astrometry",
     "2616": "/desi-hsc-two-inclined-disk-spectroscopic-lens-candidates",
     "2617": "/lsdr10-five-spiral-tidal-streams-umbrellas-2d",
-    "2618": "/sfjc-archival-tno-precoveries"
+    "2618": "/sfjc-archival-tno-precoveries",
+    "2619": "/gaia-dr4-galah-dr4-stellar-common-origins-audit"
   },
   "verifications": {
     "jws059": [

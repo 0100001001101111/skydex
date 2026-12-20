@@ -5688,6 +5688,106 @@
       "at": "2026-12-20T02:47:05Z",
       "sha": "8ad4237"
     },
+    "rubin-at2026aoog-transient": {
+      "at": "2026-12-20T03:05:18Z",
+      "sha": "6abfe9d"
+    },
+    "rubin-at2026aooh-transient": {
+      "at": "2026-12-20T03:05:32Z",
+      "sha": "6d59239"
+    },
+    "rubin-at2026aooi-transient": {
+      "at": "2026-12-20T03:05:27Z",
+      "sha": "accc7dd"
+    },
+    "rubin-at2026aooj-transient": {
+      "at": "2026-12-20T03:05:23Z",
+      "sha": "3464c28"
+    },
+    "rubin-at2026aook-transient": {
+      "at": "2026-12-20T03:05:43Z",
+      "sha": "1f6c171"
+    },
+    "rubin-at2026aool-transient": {
+      "at": "2026-12-20T03:05:46Z",
+      "sha": "ab38798"
+    },
+    "rubin-at2026aoom-transient": {
+      "at": "2026-12-20T03:06:03Z",
+      "sha": "2650e7e"
+    },
+    "rubin-at2026aoon-transient": {
+      "at": "2026-12-20T03:06:07Z",
+      "sha": "27d9a3b"
+    },
+    "rubin-at2026aooo-transient": {
+      "at": "2026-12-20T03:06:13Z",
+      "sha": "91635c2"
+    },
+    "rubin-at2026aoop-transient": {
+      "at": "2026-12-20T03:06:15Z",
+      "sha": "54b60e1"
+    },
+    "rubin-at2026aooz-transient": {
+      "at": "2026-12-20T03:06:34Z",
+      "sha": "79ebcd3"
+    },
+    "rubin-at2026aopa-transient": {
+      "at": "2026-12-20T03:06:43Z",
+      "sha": "2386813"
+    },
+    "rubin-at2026aopb-transient": {
+      "at": "2026-12-20T03:06:40Z",
+      "sha": "bcaf2c6"
+    },
+    "rubin-at2026aopc-transient": {
+      "at": "2026-12-20T03:06:50Z",
+      "sha": "96cec21"
+    },
+    "rubin-at2026aopd-transient": {
+      "at": "2026-12-20T03:06:53Z",
+      "sha": "d21d72f"
+    },
+    "rubin-at2026aope-transient": {
+      "at": "2026-12-20T03:06:55Z",
+      "sha": "b024061"
+    },
+    "rubin-at2026aopf-transient": {
+      "at": "2026-12-20T03:07:01Z",
+      "sha": "67fef63"
+    },
+    "rubin-at2026aopg-transient": {
+      "at": "2026-12-20T03:07:16Z",
+      "sha": "b8fff2c"
+    },
+    "rubin-at2026aoph-transient": {
+      "at": "2026-12-20T03:07:26Z",
+      "sha": "31d5abd"
+    },
+    "rubin-at2026aopi-transient": {
+      "at": "2026-12-20T03:07:11Z",
+      "sha": "517b8d1"
+    },
+    "rubin-at2026aopj-transient": {
+      "at": "2026-12-20T03:07:38Z",
+      "sha": "22519cc"
+    },
+    "rubin-at2026aopk-transient": {
+      "at": "2026-12-20T03:07:40Z",
+      "sha": "847cc17"
+    },
+    "rubin-at2026aopl-transient": {
+      "at": "2026-12-20T03:07:51Z",
+      "sha": "cb7fa6c"
+    },
+    "rubin-at2026aopm-transient": {
+      "at": "2026-12-20T03:07:45Z",
+      "sha": "8e815ce"
+    },
+    "rubin-at2026aopn-transient": {
+      "at": "2026-12-20T03:07:58Z",
+      "sha": "0a04a8d"
+    },
     "rubin-discoveries-decam-precoveries": {
       "at": "2026-12-18T08:24:05Z",
       "sha": "6a05f35"
@@ -12836,7 +12936,32 @@
     "2518": "/rubin-at2026aooe-transient",
     "2519": "/rubin-at2026aoof-transient",
     "2520": "/decam-tno-breal0",
-    "2521": "/decam-plutino-breal1"
+    "2521": "/decam-plutino-breal1",
+    "2522": "/rubin-at2026aoog-transient",
+    "2523": "/rubin-at2026aooh-transient",
+    "2524": "/rubin-at2026aooi-transient",
+    "2525": "/rubin-at2026aooj-transient",
+    "2526": "/rubin-at2026aook-transient",
+    "2527": "/rubin-at2026aool-transient",
+    "2528": "/rubin-at2026aoom-transient",
+    "2529": "/rubin-at2026aoon-transient",
+    "2530": "/rubin-at2026aooo-transient",
+    "2531": "/rubin-at2026aoop-transient",
+    "2532": "/rubin-at2026aooz-transient",
+    "2533": "/rubin-at2026aopa-transient",
+    "2534": "/rubin-at2026aopb-transient",
+    "2535": "/rubin-at2026aopc-transient",
+    "2536": "/rubin-at2026aopd-transient",
+    "2537": "/rubin-at2026aope-transient",
+    "2538": "/rubin-at2026aopf-transient",
+    "2539": "/rubin-at2026aopg-transient",
+    "2540": "/rubin-at2026aoph-transient",
+    "2541": "/rubin-at2026aopi-transient",
+    "2542": "/rubin-at2026aopj-transient",
+    "2543": "/rubin-at2026aopk-transient",
+    "2544": "/rubin-at2026aopl-transient",
+    "2545": "/rubin-at2026aopm-transient",
+    "2546": "/rubin-at2026aopn-transient"
   },
   "verifications": {
     "jws059": [

@@ -5532,6 +5532,10 @@
       "at": "2026-12-17T06:56:50Z",
       "sha": "441eb3b"
     },
+    "rubin-lsstcam-8-wave78-tns-transients": {
+      "at": "2026-12-20T17:39:22Z",
+      "sha": "0470272"
+    },
     "rubin-ztf-bulge-recurrent-dwarf-novae": {
       "at": "2026-12-14T16:38:18Z",
       "sha": "0d8eb5e"
@@ -12884,7 +12888,8 @@
     "2667": "/desi-dr1-euclid-dr1-lowz-lrd-candidates-euc-lrd-1",
     "2668": "/toi-4675-b",
     "2671": "/tyche-2026-gaia-dr4-galah-dr4-disrupted-conatal-pairs",
-    "2672": "/thirteen-multi-opp-archival-tno-locks-cfht-decam"
+    "2672": "/thirteen-multi-opp-archival-tno-locks-cfht-decam",
+    "2673": "/rubin-lsstcam-8-wave78-tns-transients"
   },
   "verifications": {
     "jws059": [

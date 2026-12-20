@@ -8826,6 +8826,10 @@
       "at": "2026-12-16T01:52:18Z",
       "sha": "6bf3076"
     },
+    "hip-90717-ca-ii-335d/forecast-2027": {
+      "at": "2026-12-20T16:05:42Z",
+      "sha": "d831993"
+    },
     "hip-99770-gaia-dr4-astrometric-bend/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
@@ -10146,6 +10150,9 @@
     ],
     "hip-54639-wolf-365/gemini-north-speckle-2025": [
       "findings/followups/hip-54639-wolf-365/assets/gemini-north-speckle-2025/speckle.webp"
+    ],
+    "hip-90717-ca-ii-335d/forecast-2027": [
+      "findings/followups/hip-90717-ca-ii-335d/assets/forecast-2027/forecast.webp"
     ],
     "hvs-survey-lmc-origin-dr4/hvs6-flight-time": [
       "findings/followups/hvs-survey-lmc-origin-dr4/assets/hvs6-flight-time/flight.png"
@@ -12830,7 +12837,8 @@
     "2656": "/tic-355797947-gaia-dr4-5301373554750512768-triple",
     "2657": "/tic-268944177-gaia-dr4-2014955323917666944-triple",
     "2658": "/gaia-dr4-hot-jupiter-outer-giant-companions#followup-hj-excess-is-two-deficits",
-    "2659": "/roap-tess-200s-renson"
+    "2659": "/roap-tess-200s-renson",
+    "2660": "/hip-90717-ca-ii-335d#followup-forecast-2027"
   },
   "verifications": {
     "jws059": [

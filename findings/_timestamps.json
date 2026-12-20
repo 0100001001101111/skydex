@@ -1268,6 +1268,10 @@
       "at": "2026-12-12T03:42:29Z",
       "sha": "29b8fff"
     },
+    "euclid-dr1-l011037-dspl": {
+      "at": "2026-12-20T18:37:27Z",
+      "sha": "3ad6d30"
+    },
     "euclid-dr1-lens-candidates": {
       "at": "2026-12-09T09:20:49Z",
       "sha": "0280609"
@@ -1679,6 +1683,10 @@
     "gaia-dr4-2081660216175705856": {
       "at": "2026-12-10T14:35:46Z",
       "sha": "39931bc"
+    },
+    "gaia-dr4-2091067362782109440-dark-companion": {
+      "at": "2026-12-20T18:37:22Z",
+      "sha": "6b1a9cf"
     },
     "gaia-dr4-2147472313583736704": {
       "at": "2026-12-15T15:07:45Z",
@@ -6687,6 +6695,10 @@
     "tyc-1477-344-1": {
       "at": "2026-12-09T19:15:46Z",
       "sha": "a89d020"
+    },
+    "tyc-1551-2162-1-eccentric-eclipsing-binary": {
+      "at": "2026-12-20T18:37:15Z",
+      "sha": "515f16d"
     },
     "tyc-1704-670-1-quadruple": {
       "at": "2026-12-13T02:12:23Z",
@@ -12910,7 +12922,10 @@
     "2673": "/rubin-lsstcam-8-wave78-tns-transients",
     "2674": "/gaia-dr4-at2017kjq-microlensing",
     "2675": "/tyche-2026-gaia-dr4-nea-host-accelerations",
-    "2676": "/mpc-isolated-tracklet-links-dec-2026"
+    "2676": "/mpc-isolated-tracklet-links-dec-2026",
+    "2677": "/gaia-dr4-2091067362782109440-dark-companion",
+    "2678": "/tyc-1551-2162-1-eccentric-eclipsing-binary",
+    "2679": "/euclid-dr1-l011037-dspl"
   },
   "verifications": {
     "jws059": [

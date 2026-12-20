@@ -1412,6 +1412,10 @@
       "at": "2026-12-14T21:53:55Z",
       "sha": "227cb25"
     },
+    "four-live-rubin-tnos-and-second-opp-locks-2026": {
+      "at": "2026-12-20T12:02:12Z",
+      "sha": "f9d794d"
+    },
     "four-opp-dwarf-planet-2023-fs54-decam": {
       "at": "2026-12-19T23:36:53Z",
       "sha": "6e4a516"
@@ -12628,7 +12632,8 @@
     "2617": "/lsdr10-five-spiral-tidal-streams-umbrellas-2d",
     "2618": "/sfjc-archival-tno-precoveries",
     "2619": "/gaia-dr4-galah-dr4-stellar-common-origins-audit",
-    "2620": "/sheu26-dual-galaxy-lensed-quasar-time-delays"
+    "2620": "/sheu26-dual-galaxy-lensed-quasar-time-delays",
+    "2621": "/four-live-rubin-tnos-and-second-opp-locks-2026"
   },
   "verifications": {
     "jws059": [

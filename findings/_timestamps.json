@@ -6520,6 +6520,10 @@
       "at": "2026-12-18T14:42:52Z",
       "sha": "0c5a7fd"
     },
+    "toi-7390-b": {
+      "at": "2026-12-20T14:41:53Z",
+      "sha": "2d12934"
+    },
     "toi-7430-b": {
       "at": "2026-12-18T14:51:19Z",
       "sha": "4f2d33a"
@@ -12744,7 +12748,8 @@
     "2636": "/tess-ffi-79k-glade-galaxies-kilonova-null",
     "2637": "/tyche-2026-desi-southern-lrd-z045-080",
     "2638": "/decam-nea-a3",
-    "2639": "/tyc-6174-522-1-dark-partner#followup-companion-light-and-primary-mass"
+    "2639": "/tyc-6174-522-1-dark-partner#followup-companion-light-and-primary-mass",
+    "2640": "/toi-7390-b"
   },
   "verifications": {
     "jws059": [

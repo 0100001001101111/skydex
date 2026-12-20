@@ -4152,6 +4152,10 @@
       "at": "2026-12-09T09:11:44Z",
       "sha": "3f0ae51"
     },
+    "roap-tess-200s-gaia-ap": {
+      "at": "2026-12-20T23:39:54Z",
+      "sha": "07c5170"
+    },
     "roap-tess-200s-renson": {
       "at": "2026-12-20T15:59:23Z",
       "sha": "1fb8985"
@@ -6400,6 +6404,10 @@
       "at": "2026-12-16T01:36:01Z",
       "sha": "d338dd9"
     },
+    "tic-345216299-gaia-dr4-1997600598028502400-triple": {
+      "at": "2026-12-20T23:40:40Z",
+      "sha": "f3930a0"
+    },
     "tic-349197137-eclipsing-companion": {
       "at": "2026-12-12T00:19:07Z",
       "sha": "b87fa36"
@@ -6407,6 +6415,10 @@
     "tic-350733750-b": {
       "at": "2026-12-13T09:33:46Z",
       "sha": "4c1ac43"
+    },
+    "tic-353151196-gaia-dr4-4515264384911734016-triple": {
+      "at": "2026-12-20T23:40:30Z",
+      "sha": "ab2f239"
     },
     "tic-355579149-transit-candidate": {
       "at": "2026-12-11T01:27:14Z",
@@ -6591,6 +6603,10 @@
     "tic-845715917-eclipse-characterization": {
       "at": "2026-12-12T00:39:57Z",
       "sha": "923c164"
+    },
+    "tic-88459227-gaia-dr4-1003078204548479872-triple": {
+      "at": "2026-12-20T23:40:33Z",
+      "sha": "8b3137f"
     },
     "tic-92016178-eclipses": {
       "at": "2026-12-15T18:52:10Z",
@@ -13108,7 +13124,11 @@
     "2718": "/euclid-dr1-faint-infrared-faint-white-dwarf-candidates",
     "2719": "/euclid-dr1-racs-infrared-faint-radio-sources",
     "2720": "/tyche-2026-gaia-dr4-neowise-massive-star-ejections",
-    "2721": "/gaia-dr4-tess-extragalactic-halo-planet-cliff"
+    "2721": "/gaia-dr4-tess-extragalactic-halo-planet-cliff",
+    "2722": "/roap-tess-200s-gaia-ap",
+    "2723": "/tic-345216299-gaia-dr4-1997600598028502400-triple",
+    "2724": "/tic-353151196-gaia-dr4-4515264384911734016-triple",
+    "2725": "/tic-88459227-gaia-dr4-1003078204548479872-triple"
   },
   "verifications": {
     "jws059": [

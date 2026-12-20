@@ -6160,6 +6160,10 @@
       "at": "2026-12-20T15:33:47Z",
       "sha": "29f5158"
     },
+    "tic-272824008-eccentric-eclipsing-binary": {
+      "at": "2026-12-20T16:24:48Z",
+      "sha": "8f39cca"
+    },
     "tic-279215008-01": {
       "at": "2026-12-19T12:27:30Z",
       "sha": "9e012df"
@@ -12854,7 +12858,8 @@
     "2661": "/eleven-multi-opp-archival-tno-locks-cfht-decam",
     "2662": "/decam-nea-onenight-2020",
     "2663": "/spherex-spiff-m31-halo-lpv-candidates",
-    "2664": "/tyche-2026-galah-gaia-dr4-li-rich-giant-binaries"
+    "2664": "/tyche-2026-galah-gaia-dr4-li-rich-giant-binaries",
+    "2665": "/tic-272824008-eccentric-eclipsing-binary"
   },
   "verifications": {
     "jws059": [

@@ -836,6 +836,10 @@
       "at": "2026-12-13T14:28:30Z",
       "sha": "df848af"
     },
+    "dr11-gaia-dr4-milky-way-satellite-search-limits": {
+      "at": "2026-12-20T08:37:05Z",
+      "sha": "7cc149e"
+    },
     "eclipse-1488-cairo-delta-t": {
       "at": "2026-12-18T14:39:32Z",
       "sha": "fb745fd"
@@ -12559,7 +12563,8 @@
     "2600": "/tic-2232963-gaia-dr4-180991433684864000-triple",
     "2601": "/tyc-6174-522-1-dark-partner",
     "2602": "/euclid-dr1-columba-euclid-1-outer-halo-candidate",
-    "2603": "/vultur-tidal-dark-companion-candidates"
+    "2603": "/vultur-tidal-dark-companion-candidates",
+    "2604": "/dr11-gaia-dr4-milky-way-satellite-search-limits"
   },
   "verifications": {
     "jws059": [

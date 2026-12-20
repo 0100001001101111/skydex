@@ -5656,6 +5656,38 @@
       "at": "2026-12-11T01:27:20Z",
       "sha": "a2ec6ab"
     },
+    "rubin-at2026aoni-transient": {
+      "at": "2026-12-20T02:46:24Z",
+      "sha": "55f57a0"
+    },
+    "rubin-at2026aonj-transient": {
+      "at": "2026-12-20T02:47:25Z",
+      "sha": "d504623"
+    },
+    "rubin-at2026aonn-transient": {
+      "at": "2026-12-20T02:46:22Z",
+      "sha": "d6d5f38"
+    },
+    "rubin-at2026aono-transient": {
+      "at": "2026-12-20T02:46:20Z",
+      "sha": "f8a37d3"
+    },
+    "rubin-at2026aonp-transient": {
+      "at": "2026-12-20T02:46:35Z",
+      "sha": "c7d03eb"
+    },
+    "rubin-at2026aood-transient": {
+      "at": "2026-12-20T02:46:53Z",
+      "sha": "eca6552"
+    },
+    "rubin-at2026aooe-transient": {
+      "at": "2026-12-20T02:47:00Z",
+      "sha": "0082373"
+    },
+    "rubin-at2026aoof-transient": {
+      "at": "2026-12-20T02:47:05Z",
+      "sha": "8ad4237"
+    },
     "rubin-discoveries-decam-precoveries": {
       "at": "2026-12-18T08:24:05Z",
       "sha": "6a05f35"
@@ -12794,7 +12826,15 @@
     "2507": "/gaia-dr4-vari-compact-companion-three-refutations",
     "2508": "/gaia-dr4-acceleration-bh3-scale-null-audit",
     "2509": "/toi-2501-b",
-    "2511": "/three-four-opp-extreme-and-detached-tnos-decam"
+    "2511": "/three-four-opp-extreme-and-detached-tnos-decam",
+    "2512": "/rubin-at2026aoni-transient",
+    "2513": "/rubin-at2026aonj-transient",
+    "2514": "/rubin-at2026aonn-transient",
+    "2515": "/rubin-at2026aono-transient",
+    "2516": "/rubin-at2026aonp-transient",
+    "2517": "/rubin-at2026aood-transient",
+    "2518": "/rubin-at2026aooe-transient",
+    "2519": "/rubin-at2026aoof-transient"
   },
   "verifications": {
     "jws059": [

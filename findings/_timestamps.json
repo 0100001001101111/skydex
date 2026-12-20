@@ -2712,6 +2712,10 @@
       "at": "2026-12-18T11:36:50Z",
       "sha": "cf33f2c"
     },
+    "gaia-dr4-tess-extragalactic-halo-planet-cliff": {
+      "at": "2026-12-20T23:19:51Z",
+      "sha": "1ffaff4"
+    },
     "gaia-dr4-tess-four-ellipsoidal-compact-binaries": {
       "at": "2026-12-19T17:15:55Z",
       "sha": "b73c1f1"
@@ -13103,7 +13107,8 @@
     "2717": "/euclid-dr1-gaia-white-dwarfs-strong-h2-absorption",
     "2718": "/euclid-dr1-faint-infrared-faint-white-dwarf-candidates",
     "2719": "/euclid-dr1-racs-infrared-faint-radio-sources",
-    "2720": "/tyche-2026-gaia-dr4-neowise-massive-star-ejections"
+    "2720": "/tyche-2026-gaia-dr4-neowise-massive-star-ejections",
+    "2721": "/gaia-dr4-tess-extragalactic-halo-planet-cliff"
   },
   "verifications": {
     "jws059": [

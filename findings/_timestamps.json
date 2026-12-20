@@ -1200,6 +1200,10 @@
       "at": "2026-12-11T19:25:11Z",
       "sha": "6328297"
     },
+    "euclid-dr1-j0605-3042-orthogonal-polar-structure-galaxies": {
+      "at": "2026-12-20T00:12:22Z",
+      "sha": "11e3254"
+    },
     "euclid-dr1-j0618-4841-merging-quasar": {
       "at": "2026-12-10T06:37:29Z",
       "sha": "beffbf4"
@@ -12757,7 +12761,8 @@
     "2498": "/toi-6282-b",
     "2499": "/vultur-sb1-eclipsing-candidates",
     "2500": "/four-opp-dwarf-planet-2023-fs54-decam",
-    "2501": "/vultur-sb1-eclipsing-candidates"
+    "2501": "/vultur-sb1-eclipsing-candidates",
+    "2502": "/euclid-dr1-j0605-3042-orthogonal-polar-structure-galaxies"
   },
   "verifications": {
     "jws059": [

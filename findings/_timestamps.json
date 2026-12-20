@@ -12564,7 +12564,8 @@
     "2601": "/tyc-6174-522-1-dark-partner",
     "2602": "/euclid-dr1-columba-euclid-1-outer-halo-candidate",
     "2603": "/vultur-tidal-dark-companion-candidates",
-    "2604": "/dr11-gaia-dr4-milky-way-satellite-search-limits"
+    "2604": "/dr11-gaia-dr4-milky-way-satellite-search-limits",
+    "2605": "/gaia-dr4-known-planet-hosts-census"
   },
   "verifications": {
     "jws059": [

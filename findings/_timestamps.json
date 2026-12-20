@@ -712,6 +712,10 @@
       "at": "2026-12-13T05:35:24Z",
       "sha": "34580f4"
     },
+    "decam-nea-a3": {
+      "at": "2026-12-20T14:12:13Z",
+      "sha": "b24466e"
+    },
     "decam-nsc-highlat-tnos-mpc-2026-11-17": {
       "at": "2026-12-09T21:45:52Z",
       "sha": "77644d5"
@@ -12731,7 +12735,8 @@
     "2634": "/fairall-0867-changing-look-sy19-to-sy12",
     "2635": "/erosita-five-variable-agn-batch",
     "2636": "/tess-ffi-79k-glade-galaxies-kilonova-null",
-    "2637": "/tyche-2026-desi-southern-lrd-z045-080"
+    "2637": "/tyche-2026-desi-southern-lrd-z045-080",
+    "2638": "/decam-nea-a3"
   },
   "verifications": {
     "jws059": [

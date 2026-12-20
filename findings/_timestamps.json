@@ -5540,6 +5540,10 @@
       "at": "2026-12-18T12:54:13Z",
       "sha": "222d195"
     },
+    "sheu26-dual-galaxy-lensed-quasar-time-delays": {
+      "at": "2026-12-20T11:49:07Z",
+      "sha": "6a0f3e4"
+    },
     "sip-crn-gaia-dr4-25-orbits": {
       "at": "2026-12-14T02:43:01Z",
       "sha": "ed6c1a7"
@@ -12623,7 +12627,8 @@
     "2616": "/desi-hsc-two-inclined-disk-spectroscopic-lens-candidates",
     "2617": "/lsdr10-five-spiral-tidal-streams-umbrellas-2d",
     "2618": "/sfjc-archival-tno-precoveries",
-    "2619": "/gaia-dr4-galah-dr4-stellar-common-origins-audit"
+    "2619": "/gaia-dr4-galah-dr4-stellar-common-origins-audit",
+    "2620": "/sheu26-dual-galaxy-lensed-quasar-time-delays"
   },
   "verifications": {
     "jws059": [

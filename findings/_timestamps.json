@@ -2144,6 +2144,10 @@
       "at": "2026-12-11T07:27:34Z",
       "sha": "80dba5f"
     },
+    "gaia-dr4-at2017kjq-microlensing": {
+      "at": "2026-12-20T17:40:27Z",
+      "sha": "2040fb2"
+    },
     "gaia-dr4-bd-companions-late-m-hendrik": {
       "at": "2026-12-12T20:22:45Z",
       "sha": "fc05716"
@@ -12889,7 +12893,8 @@
     "2668": "/toi-4675-b",
     "2671": "/tyche-2026-gaia-dr4-galah-dr4-disrupted-conatal-pairs",
     "2672": "/thirteen-multi-opp-archival-tno-locks-cfht-decam",
-    "2673": "/rubin-lsstcam-8-wave78-tns-transients"
+    "2673": "/rubin-lsstcam-8-wave78-tns-transients",
+    "2674": "/gaia-dr4-at2017kjq-microlensing"
   },
   "verifications": {
     "jws059": [

@@ -4068,6 +4068,10 @@
       "at": "2026-12-20T15:59:23Z",
       "sha": "1fb8985"
     },
+    "robopol-fermi-lat-fig5a-duration-correlation-window-bias": {
+      "at": "2026-12-20T20:46:29Z",
+      "sha": "b19dc8c"
+    },
     "roman-1007-bright-point-sources-gaia-orphans": {
       "at": "2026-12-18T14:50:48Z",
       "sha": "649b7f4"
@@ -12953,7 +12957,8 @@
     "2687": "/des-x3-stacked-tnos-x003-x004",
     "2688": "/spherex-euclid-j042312-wd-ultracool-dust#followup-energy-budget-and-archival-audit",
     "2689": "/rubin-at2026aouc-transient",
-    "2690": "/rubin-at2026aoud-transient"
+    "2690": "/rubin-at2026aoud-transient",
+    "2691": "/robopol-fermi-lat-fig5a-duration-correlation-window-bias"
   },
   "verifications": {
     "jws059": [

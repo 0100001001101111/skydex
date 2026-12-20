@@ -5772,6 +5772,10 @@
       "at": "2026-12-11T21:52:21Z",
       "sha": "de00187"
     },
+    "tess-ffi-79k-glade-galaxies-kilonova-null": {
+      "at": "2026-12-20T13:50:41Z",
+      "sha": "bf05b80"
+    },
     "tess-ffi-nearby-galaxy-kilonova-search-and-rate-bound": {
       "at": "2026-12-18T11:36:18Z",
       "sha": "006d792"
@@ -12721,7 +12725,8 @@
     "2632": "/sky-hunt-itf-links-2026-12",
     "2633": "/short-grb-gw170817-late-radio-limits",
     "2634": "/fairall-0867-changing-look-sy19-to-sy12",
-    "2635": "/erosita-five-variable-agn-batch"
+    "2635": "/erosita-five-variable-agn-batch",
+    "2636": "/tess-ffi-79k-glade-galaxies-kilonova-null"
   },
   "verifications": {
     "jws059": [

@@ -5424,6 +5424,10 @@
       "at": "2026-12-11T11:03:08Z",
       "sha": "1bd12e7"
     },
+    "roman-wfi-17-vetted-tns-transients": {
+      "at": "2026-12-20T17:56:05Z",
+      "sha": "8eaf93c"
+    },
     "roman-wfi-blazar-1043-hendrik": {
       "at": "2026-12-11T07:20:04Z",
       "sha": "6fd84e0"
@@ -5535,6 +5539,10 @@
     "rubin-galplane-tno-j1907-2327": {
       "at": "2026-12-17T06:56:50Z",
       "sha": "441eb3b"
+    },
+    "rubin-lsstcam-20-vetted-tns-transients": {
+      "at": "2026-12-20T17:56:24Z",
+      "sha": "5b3483a"
     },
     "rubin-lsstcam-8-wave78-tns-transients": {
       "at": "2026-12-20T17:39:22Z",
@@ -12873,6 +12881,8 @@
     "2646": "/tess-merger-triggers-kilonova-limits",
     "2647": "/decam-nea-onenight-2020",
     "2648": "/decam-nea-a3",
+    "2649": "/rubin-lsstcam-20-vetted-tns-transients",
+    "2650": "/roman-wfi-17-vetted-tns-transients",
     "2651": "/tic-158631654-gaia-dr4-2102510053312028928-triple",
     "2652": "/kic-12022718-gaia-dr4-2135326455312216576-triple",
     "2653": "/tic-134813099-gaia-dr4-6151196331055251712-triple",

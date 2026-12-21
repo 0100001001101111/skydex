@@ -7208,6 +7208,10 @@
       "at": "2026-12-13T22:29:02Z",
       "sha": "1391a07"
     },
+    "tyche-2026-decam-ps1-five-2mrs-elliptical-tidal-shells": {
+      "at": "2026-12-21T15:42:09Z",
+      "sha": "f59e14d"
+    },
     "tyche-2026-desi-erass1-quiescent-xbongs": {
       "at": "2026-12-21T04:10:25Z",
       "sha": "7524cda"
@@ -13611,7 +13615,8 @@
     "2836": "/epic-212422536-b-c",
     "2837": "/toi-4451-b",
     "2838": "/rubin-lsstcam-16-dec21-tns-transients",
-    "2839": "/tic-287927016-01"
+    "2839": "/tic-287927016-01",
+    "2840": "/tyche-2026-decam-ps1-five-2mrs-elliptical-tidal-shells"
   },
   "verifications": {
     "jws059": [

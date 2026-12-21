@@ -5816,6 +5816,10 @@
       "at": "2026-12-17T06:56:50Z",
       "sha": "441eb3b"
     },
+    "rubin-lsstcam-16-dec21-tns-transients": {
+      "at": "2026-12-21T15:14:23Z",
+      "sha": "3f23a4a"
+    },
     "rubin-lsstcam-20-vetted-tns-transients": {
       "at": "2026-12-20T17:56:24Z",
       "sha": "5b3483a"
@@ -13601,7 +13605,8 @@
     "2834": "/tyche-2026-tanh-radius-stellar-mass-law",
     "2835": "/toi-7028-b",
     "2836": "/epic-212422536-b-c",
-    "2837": "/toi-4451-b"
+    "2837": "/toi-4451-b",
+    "2838": "/rubin-lsstcam-16-dec21-tns-transients"
   },
   "verifications": {
     "jws059": [

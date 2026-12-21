@@ -4264,6 +4264,10 @@
       "at": "2026-12-17T01:57:17Z",
       "sha": "5c08061"
     },
+    "ps1-bootes-2013": {
+      "at": "2026-12-21T19:56:56Z",
+      "sha": "edeb9d9"
+    },
     "psr-j1213-4415-spider-counterpart": {
       "at": "2026-12-16T02:12:27Z",
       "sha": "ddf121d"
@@ -13765,7 +13769,8 @@
     "2859": "/tic-107018378-02",
     "2860": "/toi-7357-b-c",
     "2861": "/tyche-2026-gaia-dr4-tess-four-chromatic-ellipsoidal-giants",
-    "2862": "/tic-160489521-01"
+    "2862": "/tic-160489521-01",
+    "2863": "/ps1-bootes-2013"
   },
   "verifications": {
     "jws059": [

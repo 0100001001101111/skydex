@@ -13628,7 +13628,9 @@
     "2841": "/des-x3-stacked-tnos-x008-z003",
     "2842": "/des-x3-stacked-tno-x011",
     "2843": "/sky-hunt-itf-links-2026-12",
-    "2844": "/mpc309-itf-bug-and-rescued-tnos"
+    "2844": "/mpc309-itf-bug-and-rescued-tnos",
+    "2845": "/pysr-asteroseismic-cn-alpha-dnu-law",
+    "2846": "/pysr-virial-bounded-fundamental-plane"
   },
   "verifications": {
     "jws059": [

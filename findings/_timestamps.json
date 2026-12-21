@@ -7032,6 +7032,10 @@
       "at": "2026-12-13T20:36:54Z",
       "sha": "0a81876"
     },
+    "tyc-9020-02110-1-ellipsoidal-high-mass-function": {
+      "at": "2026-12-21T04:25:51Z",
+      "sha": "f358edc"
+    },
     "tyc-9155-1507-1": {
       "at": "2026-12-10T20:47:18Z",
       "sha": "e60cbb3"
@@ -13320,7 +13324,8 @@
     "2772": "/skyhunt-gaia-545313928648169728",
     "2773": "/tyche-2026-desi-erass1-quiescent-xbongs",
     "2774": "/gaia-dr4-compact-binary-eccentricity-cliff",
-    "2775": "/5xmm-j231833-cv-candidate"
+    "2775": "/5xmm-j231833-cv-candidate",
+    "2776": "/tyc-9020-02110-1-ellipsoidal-high-mass-function"
   },
   "verifications": {
     "jws059": [

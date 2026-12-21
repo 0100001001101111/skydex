@@ -3380,6 +3380,10 @@
       "at": "2026-12-16T21:10:48Z",
       "sha": "44ad2c2"
     },
+    "hv17020": {
+      "at": "2026-12-21T21:01:23Z",
+      "sha": "63e493a"
+    },
     "hvs-survey-lmc-origin-dr4": {
       "at": "2026-12-11T23:32:27Z",
       "sha": "6492eae"
@@ -13780,7 +13784,8 @@
     "2862": "/tic-160489521-01",
     "2863": "/ps1-bootes-2013",
     "2864": "/tyche-2026-sdss-dr18-ls-dr10-j1615-einstein-spiral",
-    "2865": "/tyc-901-644-1-dark-companion-uv"
+    "2865": "/tyc-901-644-1-dark-companion-uv",
+    "2866": "/hv17020"
   },
   "verifications": {
     "jws059": [

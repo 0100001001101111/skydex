@@ -7040,6 +7040,10 @@
       "at": "2026-12-11T18:10:21Z",
       "sha": "3e77b36"
     },
+    "uranus-subaru-2008-2024": {
+      "at": "2026-12-21T00:36:39Z",
+      "sha": "bc73457"
+    },
     "uvudf-2d-pixel-model-highz-lyc-null": {
       "at": "2026-12-18T11:37:07Z",
       "sha": "8f00209"
@@ -13147,7 +13151,8 @@
     "2729": "/tobit-pysr-hi-outer-disk-law",
     "2731": "/ligo-o4a-30day-blind-bbh-census-40slide-forensics",
     "2732": "/roman-j173322-grism",
-    "2733": "/roman-j173322-grism"
+    "2733": "/roman-j173322-grism",
+    "2734": "/uranus-subaru-2008-2024"
   },
   "verifications": {
     "jws059": [

@@ -7348,6 +7348,10 @@
       "at": "2026-12-21T00:36:39Z",
       "sha": "bc73457"
     },
+    "ursa-minor-ii-euclid-ufss1-gemini-gmos-gaia-dr4-6d": {
+      "at": "2026-12-21T17:23:00Z",
+      "sha": "3a5002b"
+    },
     "uvudf-2d-pixel-model-highz-lyc-null": {
       "at": "2026-12-18T11:37:07Z",
       "sha": "8f00209"
@@ -13655,7 +13659,8 @@
     "2848": "/pysr-asteroseismic-scale-height-law",
     "2849": "/pysr-quasar-virial-wind-corona-law",
     "2850": "/toi-797-c-d",
-    "2851": "/tyche-2026-decam-ps1-five-dr10only-group-udgs"
+    "2851": "/tyche-2026-decam-ps1-five-dr10only-group-udgs",
+    "2852": "/ursa-minor-ii-euclid-ufss1-gemini-gmos-gaia-dr4-6d"
   },
   "verifications": {
     "jws059": [

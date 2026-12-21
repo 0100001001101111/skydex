@@ -5752,6 +5752,10 @@
       "at": "2026-12-20T17:39:22Z",
       "sha": "0470272"
     },
+    "rubin-x05-cosmos-11-provisional-asteroids-and-2024-rn188": {
+      "at": "2026-12-21T06:01:15Z",
+      "sha": "9c39743"
+    },
     "rubin-ztf-bulge-recurrent-dwarf-novae": {
       "at": "2026-12-14T16:38:18Z",
       "sha": "0d8eb5e"
@@ -13388,7 +13392,8 @@
     "2781": "/gaia-mond-wide-binaries#followup-pysr-triple-diagnostic-and-shifted-sky-confirm",
     "2782": "/orphan-ward-outer-solar-system-links",
     "2783": "/gaia-dr4-rvs-rsg-faint-state-spectroscopy-non-specificity",
-    "2787": "/ngc-7250-hsc-85058936-fading#followup-multiband-hst-and-archive-audit"
+    "2787": "/ngc-7250-hsc-85058936-fading#followup-multiband-hst-and-archive-audit",
+    "2788": "/rubin-x05-cosmos-11-provisional-asteroids-and-2024-rn188"
   },
   "verifications": {
     "jws059": [

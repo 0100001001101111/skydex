@@ -2016,6 +2016,10 @@
       "at": "2026-12-12T18:00:51Z",
       "sha": "2874830"
     },
+    "gaia-dr4-5230425299224777088-tess": {
+      "at": "2026-12-21T18:13:58Z",
+      "sha": "fd0494b"
+    },
     "gaia-dr4-5249484573076025472-mass-gap-dark-companion": {
       "at": "2026-12-17T01:56:49Z",
       "sha": "a6f7d95"
@@ -13740,7 +13744,8 @@
     "2854": "/elg-65-j181010#followup-lens-light-and-parallax-sensitivity",
     "2855": "/pysr-asteroseismic-scale-height-law#followup-power-law-transfer-and-grid-scatter",
     "2856": "/tyche-2026-gaia-dr4-crvad2-three-b-cluster-runaways",
-    "2857": "/bandit-gaia-dr4-1533758183184133120#followup-photometric-mass-vesc-correction"
+    "2857": "/bandit-gaia-dr4-1533758183184133120#followup-photometric-mass-vesc-correction",
+    "2858": "/gaia-dr4-5230425299224777088-tess"
   },
   "verifications": {
     "jws059": [

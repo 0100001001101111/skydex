@@ -7790,6 +7790,10 @@
       "at": "2026-12-11T04:29:53Z",
       "sha": "e6fda6f"
     },
+    "decam-etno-psdn01/rubin-rl00jyk-orbit-test": {
+      "at": "2026-12-21T01:56:06Z",
+      "sha": "89c1f2b"
+    },
     "decam-n1-nr22/gct-catalogue-cross-identification": {
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
@@ -9278,6 +9282,10 @@
       "at": "2026-12-16T03:06:08Z",
       "sha": "f8f3640"
     },
+    "rl00js0/predicting-both-cfht-seasons": {
+      "at": "2026-12-21T01:56:06Z",
+      "sha": "89c1f2b"
+    },
     "rl00k8m/gct-catalogue-cross-identification": {
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
@@ -9586,6 +9594,10 @@
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
     },
+    "rubin-dp2-four-large-tnos/rubin-c-decam-epoch-check": {
+      "at": "2026-12-21T01:56:06Z",
+      "sha": "89c1f2b"
+    },
     "sdss-j023012-quintuple/sdss-j023012-quintuple-binding-and-reflex": {
       "at": "2026-12-13T20:45:34Z",
       "sha": "d02bf50"
@@ -9609,6 +9621,10 @@
     "sdss-j131232-einstein-spiral/dust-dipole-hsc-and-desi-audit": {
       "at": "2026-12-15T17:24:01Z",
       "sha": "5ab96c7"
+    },
+    "sky-hunt-itf-links-2026-12/archive-tests-s252-l012-d001": {
+      "at": "2026-12-21T01:56:06Z",
+      "sha": "89c1f2b"
     },
     "southern-cvz-high-eccentricity-detached-ebs/corrected-t0-timing-and-eccentricity": {
       "at": "2026-12-15T17:31:21Z",
@@ -9710,6 +9726,10 @@
       "at": "2026-12-15T00:22:10Z",
       "sha": "0a24d02"
     },
+    "subaru-decam-43-h476281/h501338-fifth-subaru-night": {
+      "at": "2026-12-21T01:56:06Z",
+      "sha": "89c1f2b"
+    },
     "subaru-decam-43-h476281/nsc-decam-catalogue-precovery": {
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
@@ -9801,6 +9821,14 @@
     "tno-candidate-hk7q1lz/gct-catalogue-cross-identification": {
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
+    },
+    "tno-d47208-h229555/rl025rs-rubin-2025": {
+      "at": "2026-12-21T01:56:06Z",
+      "sha": "89c1f2b"
+    },
+    "tno-d54946-h441856/sensitivity-to-2014-astrometry": {
+      "at": "2026-12-21T01:56:06Z",
+      "sha": "89c1f2b"
     },
     "toi-4336-a-b-jwst/toi-4336-a-b-background-check": {
       "at": "2026-12-11T15:57:12Z",
@@ -13194,7 +13222,8 @@
     "2741": "/keystone-decam-four",
     "2742": "/pysr-exoplanet-thermal-mr-law",
     "2745": "/u24112a-gemini-2024",
-    "2746": "/d31-subaru-2008"
+    "2746": "/d31-subaru-2008",
+    "2753": "/decam-etno-psdn01#followup-rubin-rl00jyk-orbit-test"
   },
   "verifications": {
     "jws059": [

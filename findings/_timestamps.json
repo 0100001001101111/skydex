@@ -2684,6 +2684,10 @@
       "at": "2026-12-11T20:36:54Z",
       "sha": "c66612b"
     },
+    "gaia-dr4-rvs-rsg-faint-state-spectroscopy-non-specificity": {
+      "at": "2026-12-21T05:32:17Z",
+      "sha": "a7fba0a"
+    },
     "gaia-dr4-sb1-impossible-orbits": {
       "at": "2026-12-12T13:47:37Z",
       "sha": "0cc6a46"
@@ -3195,6 +3199,10 @@
     "hd-67065-hd-39660-dark-companions": {
       "at": "2026-12-11T18:14:09Z",
       "sha": "7fce4e6"
+    },
+    "hd-70573-b-gaia-dr4-epoch-test": {
+      "at": "2026-12-21T05:32:21Z",
+      "sha": "a051e68"
     },
     "hd-97841-ab-b": {
       "at": "2026-12-09T09:41:51Z",
@@ -13006,6 +13014,7 @@
     "2301": "/gct-archive-407-tnos",
     "2302": "/jwst-k2-18b-nine-visit-ttv-3d-dynamics",
     "2303": "/k2-18b-unpublished-g395h-transits-ch4-co2",
+    "2304": "/hd-70573-b-gaia-dr4-epoch-test",
     "2305": "/skyhunt-g018-g013",
     "2306": "/ngc-3621-hsc-44261340-fade#followup-multiband-fade-and-dust-models",
     "2307": "/jwst-7700-deep-tno-stack",
@@ -13370,7 +13379,8 @@
     "2779": "/594913-ztf-recovery",
     "2780": "/pysr-snia-two-component-dust-law",
     "2781": "/gaia-mond-wide-binaries#followup-pysr-triple-diagnostic-and-shifted-sky-confirm",
-    "2782": "/orphan-ward-outer-solar-system-links"
+    "2782": "/orphan-ward-outer-solar-system-links",
+    "2783": "/gaia-dr4-rvs-rsg-faint-state-spectroscopy-non-specificity"
   },
   "verifications": {
     "jws059": [

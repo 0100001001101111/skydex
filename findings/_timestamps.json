@@ -6544,6 +6544,10 @@
       "at": "2026-12-18T00:31:59Z",
       "sha": "c7f0a57"
     },
+    "tic-287927016-01": {
+      "at": "2026-12-21T15:34:19Z",
+      "sha": "cfae56c"
+    },
     "tic-29261958-two-detached-eclipsing-binaries": {
       "at": "2026-12-15T21:36:11Z",
       "sha": "fe1877f"
@@ -13606,7 +13610,8 @@
     "2835": "/toi-7028-b",
     "2836": "/epic-212422536-b-c",
     "2837": "/toi-4451-b",
-    "2838": "/rubin-lsstcam-16-dec21-tns-transients"
+    "2838": "/rubin-lsstcam-16-dec21-tns-transients",
+    "2839": "/tic-287927016-01"
   },
   "verifications": {
     "jws059": [

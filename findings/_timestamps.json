@@ -4136,6 +4136,10 @@
       "at": "2026-12-13T10:46:20Z",
       "sha": "682431b"
     },
+    "pysr-exoplanet-thermal-mr-law": {
+      "at": "2026-12-21T01:20:01Z",
+      "sha": "3397769"
+    },
     "quasar-varstrometry-gaia-dr4": {
       "at": "2026-12-13T21:00:40Z",
       "sha": "8aa4226"
@@ -13179,7 +13183,8 @@
     "2738": "/s2023-u1-subaru-2008",
     "2739": "/skyhunt-g057",
     "2740": "/jupiter-itf-2011-2026",
-    "2741": "/keystone-decam-four"
+    "2741": "/keystone-decam-four",
+    "2742": "/pysr-exoplanet-thermal-mr-law"
   },
   "verifications": {
     "jws059": [

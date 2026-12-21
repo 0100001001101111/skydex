@@ -8498,6 +8498,10 @@
       "at": "2026-12-15T18:48:20Z",
       "sha": "329e893"
     },
+    "gaia-dr4-1328877935244212608-dark-companion/lamost-epoch-refits-and-dark-mass": {
+      "at": "2026-12-21T23:17:16Z",
+      "sha": "8ce7ffb"
+    },
     "gaia-dr4-16762089125252736/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -10729,6 +10733,10 @@
     ],
     "gaia-dr3-long-period-orbit-eclipses/priori-tess-three-systems": [
       "findings/followups/gaia-dr3-long-period-orbit-eclipses/assets/priori-tess-three-systems/TIC-285767040-source.png"
+    ],
+    "gaia-dr4-1328877935244212608-dark-companion/lamost-epoch-refits-and-dark-mass": [
+      "findings/followups/gaia-dr4-1328877935244212608-dark-companion/assets/lamost-epoch-refits-and-dark-mass/orbit.webp",
+      "findings/followups/gaia-dr4-1328877935244212608-dark-companion/assets/lamost-epoch-refits-and-dark-mass/velocities.webp"
     ],
     "gaia-dr4-1826385849976147840/independent-orbit-and-light-test": [
       "findings/followups/gaia-dr4-1826385849976147840/assets/independent-orbit-and-light-test/audit.webp"
@@ -13846,7 +13854,8 @@
     "2873": "/roman-1020-two-date-tno-candidate-pd025a",
     "2874": "/bolometric-coronal-xray-saturation-law",
     "2875": "/starspot-convective-cliff-law",
-    "2877": "/carina-ii-iii-vlt-flames-hr21-gaia-dr4-6d"
+    "2877": "/carina-ii-iii-vlt-flames-hr21-gaia-dr4-6d",
+    "2878": "/gaia-dr4-1328877935244212608-dark-companion#followup-lamost-epoch-refits-and-dark-mass"
   },
   "verifications": {
     "jws059": [

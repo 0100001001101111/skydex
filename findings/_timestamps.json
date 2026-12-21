@@ -3864,6 +3864,10 @@
       "at": "2026-12-11T02:13:20Z",
       "sha": "48bc06c"
     },
+    "mpc705-four-unmirrored-tnos": {
+      "at": "2026-12-21T07:56:40Z",
+      "sha": "900dde3"
+    },
     "multiepoch-xray-neowise-galaxy-coupling": {
       "at": "2026-12-19T15:34:18Z",
       "sha": "14c7b1d"
@@ -13417,7 +13421,8 @@
     "2790": "/pysr-snia-two-component-dust-law#followup-c5-eiv-bbc-flight-certification",
     "2792": "/gaia-dr4-hot-jupiter-outer-giant-companions#followup-toi4492-rvs-inner-orbit-alias",
     "2793": "/vultur-tidal-dark-companion-candidates",
-    "2794": "/pysr-gr-neutron-star-ilovelove-pade-law"
+    "2794": "/pysr-gr-neutron-star-ilovelove-pade-law",
+    "2795": "/mpc705-four-unmirrored-tnos"
   },
   "verifications": {
     "jws059": [

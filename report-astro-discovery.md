@@ -295,6 +295,18 @@ We strongly encourage attaching a real detection cutout (when the survey's data-
 - **No custom cutout?** Leave `images.cutout` empty and include `coords: { ra_deg, dec_deg }` — Skydex will automatically pull a real live public cutout from Pan-STARRS1, Legacy Survey DR10, DSS2, or unWISE (and let viewers blink epochs via `images.blink_surveys`).
 - **No cutout and no point coordinates?** Skydex cleanly displays only the orbit, graph, or sky-map without an empty left box.
 
+### 2b. Equation cards for symbolic-regression & scaling-law findings (`kind: astrophysical-scaling-law`)
+For population-level mathematical laws (such as `hunt: symbolic-regression-laws`) that have no single sky coordinate, spotlight the flagship equation in the left panel and provide machine-readable LaTeX in frontmatter:
+- **Structured `equation:` frontmatter** (enables native LaTeX rendering on the Skydex frontend):
+  ```yaml
+  equation:
+    latex: '\log_{10}\!\left(\frac{R_p}{R_\oplus}\right) = \tanh\!\left[\,a\,\left(m^3 + \log_{10} P\right)\right] + b\,\log_{10} S'
+    params: 'a = 0.1874 ± 0.0060, b = 0.0518 ± 0.0014'
+    baseline: 'ΔBIC = −203.9 vs. Chen & Kipping (2017)'
+  ```
+- **Fallback equation card (`images.cutout`):** Render a **1:1 square `1024×1024` px WebP (`<= 150 KB`)** with a plain `#ffffff` background, crisp `#000000` Computer Modern LaTeX (`matplotlib` `mathtext.fontset = "cm"`), no boxes/borders/decorations, and generous horizontal margins (~15% padding on each side) so Skydex's square thumbnails never clip wide formulas. Always set **`images.crosshair: false`**.
+- **Keep labels concise:** Keep `images.cutout_label` `<= 60` chars and `images.figure_caption` `<= 140` chars so captions fit cleanly inside plate frames, and omit `batch_count` on scaling-law findings (so Skydex does not append `+ N` to the title).
+
 | `viewer:` | Required fields | Left panel | Right panel |
 |---|---|---|---|
 | `solar-orbit` | `viewer_data.el` + `obs_jd`, `viewer_data.orbits` / `orbits_file`, or `viewer_data.dots` | Detection cutout (or live sky plate) | Interactive 3D single/multi-orbit view and/or Solar System dots |

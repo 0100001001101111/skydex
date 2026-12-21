@@ -2804,6 +2804,10 @@
       "at": "2026-12-11T03:54:41Z",
       "sha": "5a34138"
     },
+    "gaia-dr4-two-stage-substellar-formation-transition": {
+      "at": "2026-12-21T02:50:49Z",
+      "sha": "1251ba5"
+    },
     "gaia-dr4-ucac4-185-012015-b": {
       "at": "2026-12-12T00:12:10Z",
       "sha": "f31a40e"
@@ -13282,7 +13286,8 @@
     "2762": "/toi-5639-b",
     "2763": "/tyche-2026-gaia-dr4-accreted-halo-subdwarf-accelerators",
     "2764": "/a1p008-subaru-2008",
-    "2765": "/pysr-exoplanet-thermal-mr-law"
+    "2765": "/pysr-exoplanet-thermal-mr-law",
+    "2766": "/gaia-dr4-two-stage-substellar-formation-transition"
   },
   "verifications": {
     "jws059": [

@@ -7208,6 +7208,10 @@
       "at": "2026-12-20T16:21:53Z",
       "sha": "2750dc6"
     },
+    "tyche-2026-galah-gaia-dr4-southern-halo-streams-null": {
+      "at": "2026-12-21T14:36:28Z",
+      "sha": "71db77e"
+    },
     "tyche-2026-kilonovae-tess-null": {
       "at": "2026-12-20T12:20:24Z",
       "sha": "8972d9f"
@@ -13566,7 +13570,8 @@
     "2827": "/mpc-itf-kids-309-ra-hour-overflow",
     "2828": "/gaia-dr4-ms-tidal-circularization-age-kraft-break",
     "2829": "/rubin-x05-com1-edfs-b66-retrograde-polar-comet",
-    "2830": "/tyche-2026-ps1-des-gaia-dr4-mw-satellites-null"
+    "2830": "/tyche-2026-ps1-des-gaia-dr4-mw-satellites-null",
+    "2831": "/tyche-2026-galah-gaia-dr4-southern-halo-streams-null"
   },
   "verifications": {
     "jws059": [

@@ -1220,6 +1220,10 @@
       "at": "2026-12-14T11:00:29Z",
       "sha": "c157082"
     },
+    "eso-vst-kids-dr5-precoveries-etno-2026-ds89-and-dwarf-2014-sv349": {
+      "at": "2026-12-21T23:30:34Z",
+      "sha": "2083ba6"
+    },
     "espresso-hz-planets-hrccs": {
       "at": "2026-12-09T18:31:46Z",
       "sha": "b2cb2bb"
@@ -13855,7 +13859,8 @@
     "2874": "/bolometric-coronal-xray-saturation-law",
     "2875": "/starspot-convective-cliff-law",
     "2877": "/carina-ii-iii-vlt-flames-hr21-gaia-dr4-6d",
-    "2878": "/gaia-dr4-1328877935244212608-dark-companion#followup-lamost-epoch-refits-and-dark-mass"
+    "2878": "/gaia-dr4-1328877935244212608-dark-companion#followup-lamost-epoch-refits-and-dark-mass",
+    "2879": "/eso-vst-kids-dr5-precoveries-etno-2026-ds89-and-dwarf-2014-sv349"
   },
   "verifications": {
     "jws059": [

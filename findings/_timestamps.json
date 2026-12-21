@@ -7000,6 +7000,10 @@
       "at": "2026-12-18T14:51:19Z",
       "sha": "4f2d33a"
     },
+    "toi-7483-b": {
+      "at": "2026-12-21T15:00:27Z",
+      "sha": "310eb30"
+    },
     "toi-7526-b": {
       "at": "2026-12-21T02:26:58Z",
       "sha": "b3d3c22"
@@ -7227,6 +7231,10 @@
     "tyche-2026-self-lensing-bh-sb1-null": {
       "at": "2026-12-20T12:56:02Z",
       "sha": "a532419"
+    },
+    "tyche-2026-tanh-radius-stellar-mass-law": {
+      "at": "2026-12-21T15:00:52Z",
+      "sha": "0e9c5f9"
     },
     "tyche-2026-toi-hj-outer-giants": {
       "at": "2026-12-20T13:04:37Z",
@@ -13576,7 +13584,9 @@
     "2829": "/rubin-x05-com1-edfs-b66-retrograde-polar-comet",
     "2830": "/tyche-2026-ps1-des-gaia-dr4-mw-satellites-null",
     "2831": "/tyche-2026-galah-gaia-dr4-southern-halo-streams-null",
-    "2832": "/gaia-dr4-hipparcos-lowmass-wide-bh-null"
+    "2832": "/gaia-dr4-hipparcos-lowmass-wide-bh-null",
+    "2833": "/toi-7483-b",
+    "2834": "/tyche-2026-tanh-radius-stellar-mass-law"
   },
   "verifications": {
     "jws059": [

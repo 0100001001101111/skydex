@@ -2508,6 +2508,10 @@
       "at": "2026-12-21T10:46:27Z",
       "sha": "75acb98"
     },
+    "gaia-dr4-high-mass-function-ellipsoidal-giants": {
+      "at": "2026-12-21T12:38:55Z",
+      "sha": "3141d54"
+    },
     "gaia-dr4-hip18880-wide-bh-candidate": {
       "at": "2026-12-21T10:41:04Z",
       "sha": "fa192ec"
@@ -13529,7 +13533,8 @@
     "2818": "/tyche-2026-wallaby-lsdr10-isolated-hi-dark-galaxies",
     "2819": "/seven-live-rubin-and-archival-tno-discoveries-dec-2026",
     "2820": "/m31-wise-untimely-lpv-census",
-    "2821": "/euclid-dr1-gaia-dr4-u44-a002-twin-quasars"
+    "2821": "/euclid-dr1-gaia-dr4-u44-a002-twin-quasars",
+    "2822": "/gaia-dr4-high-mass-function-ellipsoidal-giants"
   },
   "verifications": {
     "jws059": [

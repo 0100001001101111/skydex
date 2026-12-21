@@ -720,6 +720,14 @@
       "at": "2026-12-21T10:39:49Z",
       "sha": "87e5330"
     },
+    "decam-dtn0020": {
+      "at": "2026-12-21T10:43:33Z",
+      "sha": "afee30e"
+    },
+    "decam-dtn0021": {
+      "at": "2026-12-21T10:43:50Z",
+      "sha": "d768b75"
+    },
     "decam-etno-breal2": {
       "at": "2026-12-18T19:14:37Z",
       "sha": "8900952"
@@ -2215,6 +2223,10 @@
     "gaia-dr4-apogee-nsc-and-cluster-ejecta": {
       "at": "2026-12-15T08:33:46Z",
       "sha": "0d2e00b"
+    },
+    "gaia-dr4-appeals-court-326354-kill-4720-wall": {
+      "at": "2026-12-21T10:43:38Z",
+      "sha": "296e4b4"
     },
     "gaia-dr4-astrometric-eclipses": {
       "at": "2026-12-11T07:27:34Z",
@@ -13464,7 +13476,10 @@
     "2805": "/sfjc-archival-tno-precoveries",
     "2806": "/decam-dtn0019",
     "2807": "/gaia-dr4-hip18880-wide-bh-candidate",
-    "2808": "/gaia-dr4-spectro-bh-null-and-refutations"
+    "2808": "/gaia-dr4-spectro-bh-null-and-refutations",
+    "2809": "/decam-dtn0020",
+    "2810": "/decam-dtn0021",
+    "2811": "/gaia-dr4-appeals-court-326354-kill-4720-wall"
   },
   "verifications": {
     "jws059": [

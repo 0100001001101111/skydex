@@ -2432,6 +2432,10 @@
       "at": "2026-12-13T15:30:48Z",
       "sha": "e8309c7"
     },
+    "gaia-dr4-five-warm-toi-outer-giants": {
+      "at": "2026-12-21T04:28:49Z",
+      "sha": "7c71e83"
+    },
     "gaia-dr4-four-faint-non-nss-ellipsoidal-compact-companions": {
       "at": "2026-12-19T15:31:55Z",
       "sha": "ad762d2"
@@ -13325,7 +13329,8 @@
     "2773": "/tyche-2026-desi-erass1-quiescent-xbongs",
     "2774": "/gaia-dr4-compact-binary-eccentricity-cliff",
     "2775": "/5xmm-j231833-cv-candidate",
-    "2776": "/tyc-9020-02110-1-ellipsoidal-high-mass-function"
+    "2776": "/tyc-9020-02110-1-ellipsoidal-high-mass-function",
+    "2777": "/gaia-dr4-five-warm-toi-outer-giants"
   },
   "verifications": {
     "jws059": [

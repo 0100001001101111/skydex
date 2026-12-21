@@ -3928,6 +3928,10 @@
       "at": "2026-12-11T02:13:20Z",
       "sha": "48bc06c"
     },
+    "mpc309-itf-bug-and-rescued-tnos": {
+      "at": "2026-12-21T16:11:05Z",
+      "sha": "44c43fe"
+    },
     "mpc705-four-unmirrored-tnos": {
       "at": "2026-12-21T07:56:40Z",
       "sha": "900dde3"
@@ -13623,7 +13627,8 @@
     "2840": "/tyche-2026-decam-ps1-five-2mrs-elliptical-tidal-shells",
     "2841": "/des-x3-stacked-tnos-x008-z003",
     "2842": "/des-x3-stacked-tno-x011",
-    "2843": "/sky-hunt-itf-links-2026-12"
+    "2843": "/sky-hunt-itf-links-2026-12",
+    "2844": "/mpc309-itf-bug-and-rescued-tnos"
   },
   "verifications": {
     "jws059": [

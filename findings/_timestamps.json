@@ -7184,6 +7184,10 @@
       "at": "2026-12-20T13:04:37Z",
       "sha": "c19ecc7"
     },
+    "tyche-2026-wallaby-lsdr10-isolated-hi-dark-galaxies": {
+      "at": "2026-12-21T12:07:43Z",
+      "sha": "eba5085"
+    },
     "u24112a-gemini-2024": {
       "at": "2026-12-21T01:36:57Z",
       "sha": "d8cb585"
@@ -13509,7 +13513,8 @@
     "2814": "/gaia-dr4-hot-jupiter-outer-giant-companions#followup-toi4201-rv-sensitivity",
     "2815": "/pysr-virial-bounded-fundamental-plane",
     "2816": "/pysr-asteroseismic-cn-alpha-dnu-law",
-    "2817": "/gaia-dr4-hot-jupiter-outer-giant-companions#followup-toi5293-dr4-companion-audit"
+    "2817": "/gaia-dr4-hot-jupiter-outer-giant-companions#followup-toi5293-dr4-companion-audit",
+    "2818": "/tyche-2026-wallaby-lsdr10-isolated-hi-dark-galaxies"
   },
   "verifications": {
     "jws059": [

@@ -13281,7 +13281,8 @@
     "2761": "/pysr-linear-rossby-spindown-law",
     "2762": "/toi-5639-b",
     "2763": "/tyche-2026-gaia-dr4-accreted-halo-subdwarf-accelerators",
-    "2764": "/a1p008-subaru-2008"
+    "2764": "/a1p008-subaru-2008",
+    "2765": "/pysr-exoplanet-thermal-mr-law"
   },
   "verifications": {
     "jws059": [

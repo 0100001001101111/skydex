@@ -716,6 +716,10 @@
       "at": "2026-12-20T06:30:32Z",
       "sha": "7ccc125"
     },
+    "decam-dtn0019": {
+      "at": "2026-12-21T10:39:49Z",
+      "sha": "87e5330"
+    },
     "decam-etno-breal2": {
       "at": "2026-12-18T19:14:37Z",
       "sha": "8900952"
@@ -13449,7 +13453,8 @@
     "2801": "/tic-186937636-01#followup-gaia-dr4-and-triceratops",
     "2802": "/tic-92350382-02#followup-gaia-dr4-and-triceratops",
     "2804": "/vultur-tidal-dark-companion-candidates",
-    "2805": "/sfjc-archival-tno-precoveries"
+    "2805": "/sfjc-archival-tno-precoveries",
+    "2806": "/decam-dtn0019"
   },
   "verifications": {
     "jws059": [

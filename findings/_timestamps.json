@@ -5828,6 +5828,10 @@
       "at": "2026-12-20T17:39:22Z",
       "sha": "0470272"
     },
+    "rubin-x05-com1-edfs-b66-retrograde-polar-comet": {
+      "at": "2026-12-21T13:59:26Z",
+      "sha": "fce5f9f"
+    },
     "rubin-x05-cosmos-11-provisional-asteroids-and-2024-rn188": {
       "at": "2026-12-21T06:01:15Z",
       "sha": "9c39743"
@@ -13556,7 +13560,8 @@
     "2825": "/s-2023-u-1-subaru-2008",
     "2826": "/s-2023-u-1-subaru-2008",
     "2827": "/mpc-itf-kids-309-ra-hour-overflow",
-    "2828": "/gaia-dr4-ms-tidal-circularization-age-kraft-break"
+    "2828": "/gaia-dr4-ms-tidal-circularization-age-kraft-break",
+    "2829": "/rubin-x05-com1-edfs-b66-retrograde-polar-comet"
   },
   "verifications": {
     "jws059": [

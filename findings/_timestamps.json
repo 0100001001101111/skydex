@@ -7946,6 +7946,10 @@
       "at": "2026-12-17T07:56:56Z",
       "sha": "7315b6b"
     },
+    "bandit-gaia-dr4-1533758183184133120/photometric-mass-vesc-correction": {
+      "at": "2026-12-21T18:05:20Z",
+      "sha": "ee101a4"
+    },
     "bd-11-557/orbit-parallax-and-mass-audit": {
       "at": "2026-12-15T05:18:47Z",
       "sha": "2e12a82"
@@ -13735,7 +13739,8 @@
     "2853": "/euclid-edfn-j180107-supernova",
     "2854": "/elg-65-j181010#followup-lens-light-and-parallax-sensitivity",
     "2855": "/pysr-asteroseismic-scale-height-law#followup-power-law-transfer-and-grid-scatter",
-    "2856": "/tyche-2026-gaia-dr4-crvad2-three-b-cluster-runaways"
+    "2856": "/tyche-2026-gaia-dr4-crvad2-three-b-cluster-runaways",
+    "2857": "/bandit-gaia-dr4-1533758183184133120#followup-photometric-mass-vesc-correction"
   },
   "verifications": {
     "jws059": [

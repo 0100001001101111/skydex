@@ -7444,6 +7444,10 @@
       "at": "2026-12-11T16:01:10Z",
       "sha": "845f794"
     },
+    "wisea-j020533-monotonic-clagn-turnon": {
+      "at": "2026-12-21T04:32:11Z",
+      "sha": "5936b3c"
+    },
     "wisea-j035615-perseus-class0-fader": {
       "at": "2026-12-11T23:01:38Z",
       "sha": "4400c10"
@@ -13330,7 +13334,8 @@
     "2774": "/gaia-dr4-compact-binary-eccentricity-cliff",
     "2775": "/5xmm-j231833-cv-candidate",
     "2776": "/tyc-9020-02110-1-ellipsoidal-high-mass-function",
-    "2777": "/gaia-dr4-five-warm-toi-outer-giants"
+    "2777": "/gaia-dr4-five-warm-toi-outer-giants",
+    "2778": "/wisea-j020533-monotonic-clagn-turnon"
   },
   "verifications": {
     "jws059": [

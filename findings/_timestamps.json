@@ -2520,6 +2520,10 @@
       "at": "2026-12-19T16:50:12Z",
       "sha": "25ae7e4"
     },
+    "gaia-dr4-hipparcos-lowmass-wide-bh-null": {
+      "at": "2026-12-21T14:49:16Z",
+      "sha": "4a97c27"
+    },
     "gaia-dr4-hot-jupiter-outer-giant-companions": {
       "at": "2026-12-17T01:56:57Z",
       "sha": "d274e65"
@@ -13571,7 +13575,8 @@
     "2828": "/gaia-dr4-ms-tidal-circularization-age-kraft-break",
     "2829": "/rubin-x05-com1-edfs-b66-retrograde-polar-comet",
     "2830": "/tyche-2026-ps1-des-gaia-dr4-mw-satellites-null",
-    "2831": "/tyche-2026-galah-gaia-dr4-southern-halo-streams-null"
+    "2831": "/tyche-2026-galah-gaia-dr4-southern-halo-streams-null",
+    "2832": "/gaia-dr4-hipparcos-lowmass-wide-bh-null"
   },
   "verifications": {
     "jws059": [

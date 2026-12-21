@@ -4268,6 +4268,10 @@
       "at": "2026-12-21T11:41:03Z",
       "sha": "bb25dbf"
     },
+    "pysr-asteroseismic-scale-height-law": {
+      "at": "2026-12-21T17:16:03Z",
+      "sha": "3cbc12f"
+    },
     "pysr-exoplanet-thermal-mr-law": {
       "at": "2026-12-21T01:20:01Z",
       "sha": "3397769"
@@ -4280,9 +4284,17 @@
       "at": "2026-12-21T02:21:52Z",
       "sha": "38f40f4"
     },
+    "pysr-quasar-virial-wind-corona-law": {
+      "at": "2026-12-21T17:16:21Z",
+      "sha": "34a6bf7"
+    },
     "pysr-snia-two-component-dust-law": {
       "at": "2026-12-21T05:03:55Z",
       "sha": "8e0eacd"
+    },
+    "pysr-universal-gravitational-equilibrium-law": {
+      "at": "2026-12-21T17:16:10Z",
+      "sha": "63a1150"
     },
     "pysr-virial-bounded-fundamental-plane": {
       "at": "2026-12-21T11:41:11Z",
@@ -13630,7 +13642,10 @@
     "2843": "/sky-hunt-itf-links-2026-12",
     "2844": "/mpc309-itf-bug-and-rescued-tnos",
     "2845": "/pysr-asteroseismic-cn-alpha-dnu-law",
-    "2846": "/pysr-virial-bounded-fundamental-plane"
+    "2846": "/pysr-virial-bounded-fundamental-plane",
+    "2847": "/pysr-universal-gravitational-equilibrium-law",
+    "2848": "/pysr-asteroseismic-scale-height-law",
+    "2849": "/pysr-quasar-virial-wind-corona-law"
   },
   "verifications": {
     "jws059": [

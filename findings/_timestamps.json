@@ -5716,6 +5716,10 @@
       "at": "2026-12-13T07:55:56Z",
       "sha": "ea791e0"
     },
+    "s14-437-subaru-cfht": {
+      "at": "2026-12-21T02:32:32Z",
+      "sha": "ea54041"
+    },
     "s2023-u1-subaru-2008": {
       "at": "2026-12-21T00:52:31Z",
       "sha": "f32aea1"
@@ -8941,6 +8945,10 @@
     "gct-archive-407-tnos/gct0351-rubin-x05-sixth-opposition-recovery": {
       "at": "2026-12-20T12:16:29Z",
       "sha": "cb5c133"
+    },
+    "gct-archive-407-tnos/gct0352-subaru-march-2016": {
+      "at": "2026-12-21T02:32:32Z",
+      "sha": "ea54041"
     },
     "gct0010/decam-2014-ps1": {
       "at": "2026-12-16T23:17:48Z",
@@ -13256,7 +13264,9 @@
     "2756": "/toi-7526-b",
     "2757": "/m31-j004638-two-dimmings",
     "2758": "/pysr-exoplanet-thermal-mr-law#followup-metallicity-and-lofo-giant-extension",
-    "2759": "/toi-4761-b"
+    "2759": "/toi-4761-b",
+    "2760": "/s14-437-subaru-cfht",
+    "2761": "/pysr-linear-rossby-spindown-law"
   },
   "verifications": {
     "jws059": [

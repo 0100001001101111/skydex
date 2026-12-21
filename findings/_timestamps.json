@@ -412,6 +412,10 @@
       "at": "2026-12-15T19:31:51Z",
       "sha": "1f77983"
     },
+    "bolometric-coronal-xray-saturation-law": {
+      "at": "2026-12-21T22:58:16Z",
+      "sha": "4bfccf4"
+    },
     "boscon-wd01": {
       "at": "2026-12-13T14:59:09Z",
       "sha": "4939df9"
@@ -6163,6 +6167,10 @@
     "stardiscovery-tess-eb-batch1": {
       "at": "2026-12-12T13:28:27Z",
       "sha": "39f4921"
+    },
+    "starspot-convective-cliff-law": {
+      "at": "2026-12-21T22:57:35Z",
+      "sha": "0b83d5a"
     },
     "subaru-decam-43-h476281": {
       "at": "2026-12-14T23:26:11Z",
@@ -13831,7 +13839,9 @@
     "2870": "/tic-45918514",
     "2871": "/hv17020",
     "2872": "/tyc-901-644-1-dark-companion-uv#followup-joint-mass-light-and-rvs-forecast",
-    "2873": "/roman-1020-two-date-tno-candidate-pd025a"
+    "2873": "/roman-1020-two-date-tno-candidate-pd025a",
+    "2874": "/bolometric-coronal-xray-saturation-law",
+    "2875": "/starspot-convective-cliff-law"
   },
   "verifications": {
     "jws059": [

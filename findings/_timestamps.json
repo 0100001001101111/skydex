@@ -9590,13 +9590,41 @@
       "at": "2026-12-19T00:57:27Z",
       "sha": "dd23c38"
     },
+    "pysr-asteroseismic-scale-height-law/power-law-transfer-and-grid-scatter": {
+      "at": "2026-12-21T17:56:30Z",
+      "sha": "91f25ab"
+    },
+    "pysr-exoplanet-thermal-mr-law/host-luminosity-and-transit-selection": {
+      "at": "2026-12-21T17:56:30Z",
+      "sha": "91f25ab"
+    },
     "pysr-exoplanet-thermal-mr-law/metallicity-and-lofo-giant-extension": {
       "at": "2026-12-21T02:27:01Z",
       "sha": "205d0cf"
     },
+    "pysr-gr-neutron-star-ilovelove-pade-law/random-eos-and-twin-star-test": {
+      "at": "2026-12-21T17:56:30Z",
+      "sha": "91f25ab"
+    },
+    "pysr-linear-rossby-spindown-law/unseen-clusters-and-epoch-bootstrap": {
+      "at": "2026-12-21T17:56:30Z",
+      "sha": "91f25ab"
+    },
+    "pysr-quasar-virial-wind-corona-law/fwhm-slope-ablation": {
+      "at": "2026-12-21T17:56:30Z",
+      "sha": "91f25ab"
+    },
+    "pysr-snia-two-component-dust-law/bias-corrections-and-mass-step": {
+      "at": "2026-12-21T17:56:30Z",
+      "sha": "91f25ab"
+    },
     "pysr-snia-two-component-dust-law/c5-eiv-bbc-flight-certification": {
       "at": "2026-12-21T06:04:50Z",
       "sha": "7727d7c"
+    },
+    "pysr-universal-gravitational-equilibrium-law/luminosity-radius-baseline": {
+      "at": "2026-12-21T17:56:30Z",
+      "sha": "91f25ab"
     },
     "rave-j040618-giant-roche-limit/dr4-sb1-roche-class-test": {
       "at": "2026-12-12T06:29:58Z",
@@ -10169,6 +10197,10 @@
     "tno-d54946-h441856/sensitivity-to-2014-astrometry": {
       "at": "2026-12-21T01:56:06Z",
       "sha": "89c1f2b"
+    },
+    "tobit-pysr-hi-outer-disk-law/gradient-term-and-selection": {
+      "at": "2026-12-21T17:56:30Z",
+      "sha": "91f25ab"
     },
     "toi-4336-a-b-jwst/toi-4336-a-b-background-check": {
       "at": "2026-12-11T15:57:12Z",
@@ -10878,11 +10910,32 @@
     "pm-1-23-orbital-period-decrease/asas-baseline-and-companion-test": [
       "findings/followups/pm-1-23-orbital-period-decrease/assets/asas-baseline-and-companion-test/scores.png"
     ],
+    "pysr-asteroseismic-scale-height-law/power-law-transfer-and-grid-scatter": [
+      "findings/followups/pysr-asteroseismic-scale-height-law/assets/power-law-transfer-and-grid-scatter/figure.webp"
+    ],
+    "pysr-exoplanet-thermal-mr-law/host-luminosity-and-transit-selection": [
+      "findings/followups/pysr-exoplanet-thermal-mr-law/assets/host-luminosity-and-transit-selection/figure.webp"
+    ],
     "pysr-exoplanet-thermal-mr-law/metallicity-and-lofo-giant-extension": [
       "findings/followups/pysr-exoplanet-thermal-mr-law/assets/metallicity-and-lofo-giant-extension/lofo_metallicity_figure.webp"
     ],
+    "pysr-gr-neutron-star-ilovelove-pade-law/random-eos-and-twin-star-test": [
+      "findings/followups/pysr-gr-neutron-star-ilovelove-pade-law/assets/random-eos-and-twin-star-test/figure.webp"
+    ],
+    "pysr-linear-rossby-spindown-law/unseen-clusters-and-epoch-bootstrap": [
+      "findings/followups/pysr-linear-rossby-spindown-law/assets/unseen-clusters-and-epoch-bootstrap/figure.webp"
+    ],
+    "pysr-quasar-virial-wind-corona-law/fwhm-slope-ablation": [
+      "findings/followups/pysr-quasar-virial-wind-corona-law/assets/fwhm-slope-ablation/figure.webp"
+    ],
+    "pysr-snia-two-component-dust-law/bias-corrections-and-mass-step": [
+      "findings/followups/pysr-snia-two-component-dust-law/assets/bias-corrections-and-mass-step/figure.webp"
+    ],
     "pysr-snia-two-component-dust-law/c5-eiv-bbc-flight-certification": [
       "findings/followups/pysr-snia-two-component-dust-law/assets/c5-eiv-bbc-flight-certification/c5_eiv_bbc_flight_cert.webp"
+    ],
+    "pysr-universal-gravitational-equilibrium-law/luminosity-radius-baseline": [
+      "findings/followups/pysr-universal-gravitational-equilibrium-law/assets/luminosity-radius-baseline/figure.webp"
     ],
     "rl00js0/independent-remeasurement-and-orbit": [
       "findings/followups/rl00js0/assets/independent-remeasurement-and-orbit/figure.webp"
@@ -11098,6 +11151,9 @@
     ],
     "tic-369602295-eclipses/dasch-plates": [
       "findings/followups/tic-369602295-eclipses/assets/dasch-plates/dasch_eclipse_search.png"
+    ],
+    "tobit-pysr-hi-outer-disk-law/gradient-term-and-selection": [
+      "findings/followups/tobit-pysr-hi-outer-disk-law/assets/gradient-term-and-selection/figure.webp"
     ],
     "tootie-dec2014-c33/decam-trail-remeasurement": [
       "findings/followups/tootie-dec2014-c33/assets/decam-trail-remeasurement/march10-trails.webp"
@@ -13673,7 +13729,8 @@
     "2851": "/tyche-2026-decam-ps1-five-dr10only-group-udgs",
     "2852": "/ursa-minor-ii-euclid-ufss1-gemini-gmos-gaia-dr4-6d",
     "2853": "/euclid-edfn-j180107-supernova",
-    "2854": "/elg-65-j181010#followup-lens-light-and-parallax-sensitivity"
+    "2854": "/elg-65-j181010#followup-lens-light-and-parallax-sensitivity",
+    "2855": "/pysr-asteroseismic-scale-height-law#followup-power-law-transfer-and-grid-scatter"
   },
   "verifications": {
     "jws059": [

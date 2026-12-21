@@ -8754,6 +8754,10 @@
       "at": "2026-12-20T15:53:07Z",
       "sha": "570f8bd"
     },
+    "gaia-dr4-hot-jupiter-outer-giant-companions/toi4201-rv-sensitivity": {
+      "at": "2026-12-21T11:35:26Z",
+      "sha": "fe3f8b8"
+    },
     "gaia-dr4-hot-jupiter-outer-giant-companions/toi4492-rvs-inner-orbit-alias": {
       "at": "2026-12-21T07:13:23Z",
       "sha": "b702617"
@@ -13489,7 +13493,8 @@
     "2810": "/decam-dtn0021",
     "2811": "/gaia-dr4-appeals-court-326354-kill-4720-wall",
     "2812": "/gaia-dr4-helium-flash-trgb-engulfment-wall",
-    "2813": "/gaia-dr4-hot-jupiter-outer-giant-companions#followup-hd63454-hip91258-joint-orbit-audit"
+    "2813": "/gaia-dr4-hot-jupiter-outer-giant-companions#followup-hd63454-hip91258-joint-orbit-audit",
+    "2814": "/gaia-dr4-hot-jupiter-outer-giant-companions#followup-toi4201-rv-sensitivity"
   },
   "verifications": {
     "jws059": [

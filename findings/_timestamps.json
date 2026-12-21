@@ -7264,6 +7264,10 @@
       "at": "2026-12-13T22:29:02Z",
       "sha": "1391a07"
     },
+    "tyche-2026-cf4-multi-tracer-void-dipole-hubble-audit": {
+      "at": "2026-12-21T21:02:46Z",
+      "sha": "c824168"
+    },
     "tyche-2026-decam-ps1-five-2mrs-elliptical-tidal-shells": {
       "at": "2026-12-21T15:42:09Z",
       "sha": "f59e14d"
@@ -13785,7 +13789,8 @@
     "2863": "/ps1-bootes-2013",
     "2864": "/tyche-2026-sdss-dr18-ls-dr10-j1615-einstein-spiral",
     "2865": "/tyc-901-644-1-dark-companion-uv",
-    "2866": "/hv17020"
+    "2866": "/hv17020",
+    "2867": "/tyche-2026-cf4-multi-tracer-void-dipole-hubble-audit"
   },
   "verifications": {
     "jws059": [

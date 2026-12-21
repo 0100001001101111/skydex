@@ -8246,6 +8246,10 @@
       "at": "2026-12-16T21:23:36Z",
       "sha": "f3f1213"
     },
+    "elg-65-j181010/lens-light-and-parallax-sensitivity": {
+      "at": "2026-12-21T17:46:46Z",
+      "sha": "33e67e0"
+    },
     "elg-7-j110718/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -10574,6 +10578,9 @@
     ],
     "elg-64-j193251/rvs-asassn-and-solar-gap": [
       "findings/followups/elg-64-j193251/assets/rvs-asassn-and-solar-gap/audit.webp"
+    ],
+    "elg-65-j181010/lens-light-and-parallax-sensitivity": [
+      "findings/followups/elg-65-j181010/assets/lens-light-and-parallax-sensitivity/audit.webp"
     ],
     "els25a/els25a-independent-check": [
       "findings/followups/els25a/assets/els25a-independent-check/phi_400kyr.webp"
@@ -13665,7 +13672,8 @@
     "2850": "/toi-797-c-d",
     "2851": "/tyche-2026-decam-ps1-five-dr10only-group-udgs",
     "2852": "/ursa-minor-ii-euclid-ufss1-gemini-gmos-gaia-dr4-6d",
-    "2853": "/euclid-edfn-j180107-supernova"
+    "2853": "/euclid-edfn-j180107-supernova",
+    "2854": "/elg-65-j181010#followup-lens-light-and-parallax-sensitivity"
   },
   "verifications": {
     "jws059": [

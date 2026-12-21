@@ -1268,6 +1268,10 @@
       "at": "2026-12-14T11:43:06Z",
       "sha": "346a55f"
     },
+    "euclid-dr1-gaia-dr4-u44-a002-twin-quasars": {
+      "at": "2026-12-21T12:28:46Z",
+      "sha": "7aa1274"
+    },
     "euclid-dr1-gaia-white-dwarfs-strong-h2-absorption": {
       "at": "2026-12-20T23:01:08Z",
       "sha": "4cbc80a"
@@ -13524,7 +13528,8 @@
     "2817": "/gaia-dr4-hot-jupiter-outer-giant-companions#followup-toi5293-dr4-companion-audit",
     "2818": "/tyche-2026-wallaby-lsdr10-isolated-hi-dark-galaxies",
     "2819": "/seven-live-rubin-and-archival-tno-discoveries-dec-2026",
-    "2820": "/m31-wise-untimely-lpv-census"
+    "2820": "/m31-wise-untimely-lpv-census",
+    "2821": "/euclid-dr1-gaia-dr4-u44-a002-twin-quasars"
   },
   "verifications": {
     "jws059": [

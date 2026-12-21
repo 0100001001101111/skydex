@@ -2500,6 +2500,10 @@
       "at": "2026-12-12T00:12:10Z",
       "sha": "f31a40e"
     },
+    "gaia-dr4-helium-flash-trgb-engulfment-wall": {
+      "at": "2026-12-21T10:46:27Z",
+      "sha": "75acb98"
+    },
     "gaia-dr4-hip18880-wide-bh-candidate": {
       "at": "2026-12-21T10:41:04Z",
       "sha": "fa192ec"
@@ -13479,7 +13483,8 @@
     "2808": "/gaia-dr4-spectro-bh-null-and-refutations",
     "2809": "/decam-dtn0020",
     "2810": "/decam-dtn0021",
-    "2811": "/gaia-dr4-appeals-court-326354-kill-4720-wall"
+    "2811": "/gaia-dr4-appeals-court-326354-kill-4720-wall",
+    "2812": "/gaia-dr4-helium-flash-trgb-engulfment-wall"
   },
   "verifications": {
     "jws059": [

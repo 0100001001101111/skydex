@@ -1,11 +1,12 @@
 ---
 id: mifflin-decam-subaru-links
-name: Two DECam precoveries and one Subaru linkage
+name: 3 candidate links from DECam and Subaru
 batch_count: 3
 short_description: DECam images extend two candidate orbits back to 2013. Six Subaru tracks may belong to a third object.
 claim: Two proposed associations include earlier DECam images, and a third joins six previously reported Subaru tracks across two years.
 claim_type: precovery and linkage
 kind: Outer Solar System candidates
+status: candidate
 uat:
 - 1705
 - 215
@@ -261,3 +262,7 @@ We fitted the moving sources against nearby Gaia reference stars and compared th
 ## Discussion
 
 The table gives the typical angular separation between measurements and fitted positions. Predicting the 2013 nights from later data alone gives much larger errors of 19.0″ for 86a and 7.7″ for OH-9682. The measured motion supports both associations, but the early positions were selected retrospectively. Independent observations would test them further. The claim concerns these links and earlier detections. Discovery priority and formal designations remain open.
+
+## Corrections
+
+20 December 2026. The original title described the full sample, but the site added “+ 2” to it. The revised title and candidate label clarify the total of three proposed links. All positions, fits and conclusions are unchanged.

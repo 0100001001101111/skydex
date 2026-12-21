@@ -8702,6 +8702,10 @@
       "at": "2026-12-20T15:53:07Z",
       "sha": "570f8bd"
     },
+    "gaia-dr4-hot-jupiter-outer-giant-companions/toi4492-rvs-inner-orbit-alias": {
+      "at": "2026-12-21T07:13:23Z",
+      "sha": "b702617"
+    },
     "gaia-dr4-hr-6266/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -13406,7 +13410,8 @@
     "2787": "/ngc-7250-hsc-85058936-fading#followup-multiband-hst-and-archive-audit",
     "2788": "/rubin-x05-cosmos-11-provisional-asteroids-and-2024-rn188",
     "2789": "/toi-5953-b",
-    "2790": "/pysr-snia-two-component-dust-law#followup-c5-eiv-bbc-flight-certification"
+    "2790": "/pysr-snia-two-component-dust-law#followup-c5-eiv-bbc-flight-certification",
+    "2792": "/gaia-dr4-hot-jupiter-outer-giant-companions#followup-toi4492-rvs-inner-orbit-alias"
   },
   "verifications": {
     "jws059": [

@@ -1,8 +1,9 @@
 ---
 id: s14-437-subaru-cfht
 name: S14_437
-short_description: Four nights of Subaru and CFHT images trace a candidate about 40 AU from the Sun.
-claim: Four Subaru positions and two CFHT detections can be linked by a bound heliocentric orbit over 32.85 days in 2014.
+short_description: A second sighting three years later traces a likely object beyond Neptune across 11 nights.
+claim: Fourteen Subaru and CFHT positions on 11 nights link this trans-Neptunian candidate across two oppositions, with a radial RMS
+  of 0.056″ over 1,219.61 days.
 claim_type: candidate linkage
 kind: Trans-Neptunian object candidate
 status: candidate
@@ -13,112 +14,133 @@ discoverer: James Mifflin (@JM12344321)
 discovered_date: '2026-12-19'
 viewer: solar-orbit
 coords:
-  ra_deg: 15.343612506209
-  dec_deg: 6.432470345477
-  epoch_mjd: 56864.555467743055
+  ra_deg: 15.348368995261
+  dec_deg: 6.434726464827
+  epoch_mjd: 56862.588578113726
 identifiers:
 - S14_437
 images:
-  cutout: findings/assets/s14-437-subaru-cfht/cfht.png
+  cutout: findings/assets/s14-437-subaru-cfht/2017.png
   crosshair: false
 viewer_data:
   el:
-    a: 51.13652433502839
-    e: 0.3611229952161312
-    i: 1.3740809203960793
-    node: 190.9426552756269
-    peri: 111.10023091173485
-    n: 0.0026953009493628577
+    a: 44.16335362972067
+    e: 0.09157141997095541
+    i: 1.3805314711580152
+    node: 190.9638446404275
+    peri: 202.75192875808105
+    n: 0.0033582344034741632
     epoch: 2456865.291900065
-    M0: 37.19779459285054
+    M0: 344.6331033226865
   obs_jd:
+  - 2456863.088578114
   - 2456865.055467743
   - 2456865.0578937326
   - 2456866.038315625
   - 2456866.0407408797
   - 2456892.048362556
   - 2456897.9099372425
+  - 2456957.910492308
+  - 2456980.702282787
+  - 2456980.769592368
+  - 2456986.718874452
+  - 2457039.774271406
+  - 2458080.8439490683
+  - 2458082.6986850137
 summary_rows:
-- label: Measured arc
-  value: 32.85 days
-  dim: 6 positions on 4 nights in 2014
-- label: Held-out source
-  value: 0.306″ from forecast
-  dim: 28 August, CFHT MegaCam
-- label: Distance in trial fits
-  value: 40.14–40.53 AU
-  dim: The displayed orbit is one example
+- label: Observed span
+  value: 1,219.61 days
+  dim: 24 July 2014 to 25 November 2017
+- label: Measured positions
+  value: 14 on 11 nights
+  dim: 10 CFHT and 4 Subaru
+- label: Missing night test
+  value: 0.135″ worst miss
+  dim: Omit each night and fit the rest
 reproduce:
-  command: python3 findings/code/s14-437-subaru-cfht/verify.py de440s.bsp
+  command: python3 findings/followups/decam-etno-psdn01/code/rubin-rl00jyk-orbit-test/replay.py de440s.bsp findings/code/s14-437-subaru-cfht/extension
   files:
-  - path: findings/code/s14-437-subaru-cfht/positions.csv
-    label: Six measured positions with UTC midpoints and archive frame IDs
   - path: findings/code/s14-437-subaru-cfht/astrometry.psv
-    label: ADES table for independent fitting with local tracklet labels
+    label: 14 positions in ADES table form for orbit fitting
+  - path: findings/code/s14-437-subaru-cfht/extension/positions.csv
+    label: 14 positions in the updated fit with UTC midpoints and frame IDs
+  - path: findings/code/s14-437-subaru-cfht/extension/exposures.csv
+    label: Image sources, filters, star calibration and detector coordinates
+  - path: findings/code/s14-437-subaru-cfht/extension/controls.csv
+    label: Comparison with other images at the same sky positions
+  - path: findings/code/s14-437-subaru-cfht/extension/forecast.csv
+    label: Original forecasts for the November 2017 CFHT exposures
+  - path: findings/code/s14-437-subaru-cfht/extension/design.json
+    label: Saved first-season state, fitting choices and updated orbit
+  - path: findings/code/s14-437-subaru-cfht/extension/residuals.csv
+    label: Fit and prediction errors by position for every test
+  - path: findings/code/s14-437-subaru-cfht/extension/sensitivity.csv
+    label: Orbit changes when individual nights or all Subaru data are omitted
+  - path: findings/code/s14-437-subaru-cfht/extension/notes.txt
+    label: Measurement details, column definitions and limitations
+  - path: findings/code/s14-437-subaru-cfht/positions.csv
+    label: Original 2014 analysis. Six measured positions with UTC midpoints and archive frame IDs
   - path: findings/code/s14-437-subaru-cfht/selection.csv
-    label: Twelve predictions tested in the second CFHT image
+    label: Original 2014 analysis. Twelve predictions tested in the second CFHT image
   - path: findings/code/s14-437-subaru-cfht/image-checks.csv
-    label: CFHT source and same-sky comparisons on the other date
+    label: Original 2014 analysis. CFHT source and same-sky comparisons on the other date
   - path: findings/code/s14-437-subaru-cfht/design.json
-    label: Example orbit, saved forecast, station data and fit weights
+    label: Original 2014 analysis. Example orbit, saved forecast, station data and fit weights
   - path: findings/code/s14-437-subaru-cfht/verify.py
-    label: Recalculate residuals and repeat the velocity tests
-  data_inputs: Subaru Suprime-Cam frames and CFHT MegaCam products in positions.csv. JPL DE440s, astropy, astropy-iers-data, jplephem, pyerfa,
-    scipy, numpy, Python 3.11+ and a C compiler. Run from a full SkyDex checkout.
+    label: Original 2014 analysis. Recalculate residuals and repeat the velocity tests
+  data_inputs: Run in a full SkyDex checkout with the JPL DE440s ephemeris, Python 3.11+, NumPy, SciPy, astropy, astropy-iers-data,
+    jplephem, pyerfa and a C compiler. The replay starts at the measured positions.
 credit:
-  observed_by: Subaru Telescope, National Astronomical Observatory of Japan, Suprime-Cam (T09). Canada-France-Hawaii Telescope, MegaPrime/MegaCam
-    (568).
-  measured_by: James Mifflin, archival reductions with Gaia reference stars. The image panel uses CFHT data from the Canadian Astronomy Data
-    Centre.
+  observed_by: Subaru Telescope, NAOJ, Suprime-Cam (T09). CFHT MegaPrime/MegaCam (568), QSO Team, PI B. Gladman. Supplementary checks
+    with Blanco DECam (W84).
+  measured_by: James Mifflin with AI assistance. CFHT reductions use Gaia DR3. The Subaru data record a Gaia calibration with the release
+    unspecified. The panel shows CFHT data from CADC.
   found_by: James Mifflin with AI assistance, including OpenAI Codex for independent fitting, pixel checks, comparisons and writing.
 data:
   survey: Subaru Suprime-Cam and CFHT MegaCam
-  release: 2014 archival data. Subaru SUPA01474747, SUPA01474757, SUPA01477087 and SUPA01477097. CFHT 1734905p and 1736283p, HDU 2.
-  usage_rules: Credit to the observing teams, the Subaru and CFHT staff, NAOJ, CADC, and the CEA/DAPNIA and CFHT MegaPrime partnership. We
-    acknowledge the cultural significance of Maunakea to Native Hawaiians.
+  release: 2014–2017 archival images. CFHT programs 14BP05 and 17BC09. The exposures table identifies each frame and detector.
+  usage_rules: Credit to the observing teams, the Subaru and CFHT staff, NAOJ, CADC, and the CEA/DAPNIA and CFHT MegaPrime partnership.
+    We acknowledge the cultural significance of Maunakea to Native Hawaiians. Reference data from ESA Gaia and DPAC. Supplementary checks
+    used the Legacy Surveys DR10 and DECam program 2014B-0404 through NSF NOIRLab.
 known_check:
   date: '2026-12-20'
   sources:
   - MPC Distant, MPCORB and Isolated Tracklet File
   - JPL Small-Body Database
-  - IMCCE SkyBoT at four epochs
+  - IMCCE SkyBoT at four earlier epochs
   - SkyDex public positions and GCT catalog
-  result: No convincing identification. The nearest nominal distant path was 2013 UB17, at least 480″ away. No ITF row fell within 1,200″
-    of three sampled paths from 17 July to 8 September 2014. Short arcs, uncertain elements and unpublished reports limit these tests.
+  result: No convincing match in the screened data. Nearest nominal distant objects at the endpoints were 2013 UB17 at 471″ and 2013
+    SM106 at 511″. These tests do not exclude uncertain or unpublished orbits.
 reported_to: not yet
 ---
 
 ## Plain-language summary
 
-A faint dot appears in Subaru images on two nights in July. Its motion matches two more detections at a second telescope in August. Its motion suggests an object about 40 times as far from the Sun as Earth.
+A faint object seen near Uranus in 2014 turned up again in two telescope images from November 2017. Its motion fits a body orbiting the Sun about 40 times farther out than Earth.
 
 ## Introduction
 
-The July images came from a search near Uranus. I tested whether a body orbiting the Sun could explain the motion across both telescopes.
+The first six measurements spanned only 33 days. Several very different orbits fit that short stretch, so the key test was whether the object would reappear years later with the predicted motion.
 
 ## Methods
 
-The first near-circular prediction missed. I tested a wider set of bound solutions using four July measurements and possible sources on 22 August, saving twelve forecasts before checking the 28 August image. Eleven fell on the detector and one passed the position, shape and brightness checks.
-
-I also measured each CFHT sky position on the opposite date. The table gives point-source scores in units of local image scatter.
-
-| CFHT image | At 22 August position | At 28 August position |
-| --- | ---: | ---: |
-| 22 August | 9.15 | −3.22 |
-| 28 August | 0.87 | 11.62 |
+I extended the first season from July 2014 through January 2015 using Canada-France-Hawaii Telescope (CFHT) images and saved a forecast before examining the two 2017 images. The spots I found were 1.43″ and 1.38″ from the forecast, with nearly the same offset, and moved 95″ between exposures. I calibrated the CFHT images against Gaia DR3, remeasured the original August positions and left two lower-contrast first-season detections out of the final fit.
 
 ## Results
 
-The 28 August source was **0.306″ from the saved forecast**. Its approximate magnitude was 23.82, compared with 23.85 on 22 August. The illustrated orbit fits all six positions to 0.050″ radial RMS.
+**Fourteen positions on 11 nights fit one orbit over 1,219.61 days.** The root mean square sky error is 0.056″, with a largest error of 0.123″. Omitting each November 2017 night and predicting it from the other 13 positions gave the following results.
 
-A separate test varied velocity along the nominal Sun–object direction in 0.25 km/s steps from −4.5 to +4.5 km/s. The 36 bound fits placed the source 40.14–40.53 AU from the Sun. Refitting with one CFHT night omitted predicted the missing source within 0.35″ throughout the bound grid.
+| Night omitted | CFHT image | Prediction error |
+| --- | --- | ---: |
+| 23 November 2017 | 2229388p | 0.051″ |
+| 25 November 2017 | 2229790p | 0.040″ |
+
+The nominal heliocentric orbit has a semimajor axis of 44.16 AU, eccentricity 0.092 and inclination 1.38°. Omitting any one night kept the fitted semimajor axis between 44.162 and 44.167 AU. This measures sensitivity to individual nights, and other errors may be larger.
 
 ## Discussion
 
-**One observing season leaves the orbit poorly determined.** The grid spans semimajor axes of about 44 to over 900 AU, and freely fitted shorter arcs can give unbound solutions. The grid describes sensitivity to an assumption, without assigning confidence limits.
-
-The 22 August comparison at the later position falls outside the local reference-star polygon. In 34 of 554 displaced trials, at least one aperture scored as high as the successful fixed forecast before the other selection tests. Those trials share sky and include stars, so the fraction cannot be interpreted as a false-alarm probability. A second season of matching motion would provide the decisive check.
+Both 2017 positions fall outside the area enclosed by the local calibration stars. Expanding the calibration field changed them by 0.007″ and 0.047″, and the 23 November source was absent at its former position on 25 November. Two fainter DECam detections in 2017 remain supplementary, and a weak September 2018 signal falls short of establishing a third opposition.
 
 ## Reproduction details
 
-The positions table gives UTC midpoints and ICRS degrees. The JM14 labels in the PSV are local references. The example orbit and forecast are distinct saved states. The script repeats the orbital calculations with the [Mifflin DE440s routines](https://github.com/macrogrants/skydex/blob/main/findings/followups/decam-etno-psdn01/code/rubin-rl00jyk-orbit-test/replay.py) and [gravity integrator](https://github.com/macrogrants/skydex/blob/main/findings/code/mifflin-decam-subaru-links/gravity.c). The velocity test uses the July covariance, including a shared nightly term, and an assumed 0.085″ per coordinate for CFHT. The saved forecast replays to within 0.002″ of the originally recorded miss. The image measurements and selection diagnostics are supplied as inputs.
+The image panels are centered separately on the measured positions, with native pixels and 2″ scale bars. The [orbit replay](https://github.com/macrogrants/skydex/blob/main/findings/followups/decam-etno-psdn01/code/rubin-rl00jyk-orbit-test/replay.py) repeats the fitted and omitted-night tests. These are retrospective tests of the selected association. The original six-position analysis remains available separately.

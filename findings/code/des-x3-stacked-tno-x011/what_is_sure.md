@@ -57,7 +57,7 @@ On each: both halves of the night show it; it moves (added along the reversed mo
 
 ## The year 2036: a narrow pass
 
-- The region where X011 can be on 2036-12-01 (95 %) is **0.196 degrees long**; the check's limit for an orbit good for ten years was 0.2.
+- The region where X011 can be on 2036-12-01 (95 %) is **0.194 degrees long**; the check's limit for an orbit good for ten years was 0.2. (Corrected 2026-12-21: the 0.196 first given here, and the other 2036 figures of this file, were computed for 2036-11-01 through a mistyped date; they were not computed again and should differ by a per cent or so.)
 - **It needs the error common to a night that the fit itself asks for**, 0.069 arcsec: at 0.02 the region is 0.156, at 0.067 0.195; it would reach 0.2 at about 0.072 arcsec.
 - **It needs nearly every night**: with any one of 10 of the 19 nights left out it is over 0.2 (worst 0.268, without 2015-11-18; best 0.158). The 22 positions sent alone give 0.212; 2014 alone 0.58.
 - Each night left out is foretold by the rest: 19 of 19 inside the 99 % region.

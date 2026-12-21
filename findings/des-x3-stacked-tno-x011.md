@@ -51,7 +51,7 @@ summary_rows:
     value: "3 of 3 claimed confirmed · followed to 25: found 16, missed 0"
     dim: "7 could not decide (too shallow or too noisy), 1 open, 1 clouded; each region committed before the images were fetched"
   - label: 2036
-    value: "region 0.196° long (limit 0.2°)"
+    value: "region 0.194° long on 2036-12-01 (limit 0.2°)"
     dim: "narrow: 0.158 to 0.268° with one night left out; needs the 0.069″ night error the fit asks for"
   - label: MPC
     value: "positions submitted 2026-12-21 UTC"
@@ -153,7 +153,7 @@ A first search claimed three nights. A second session, with separately written p
 | Nights of 2015 tried | 7: 5 found, 2 undecided |
 | Chance a found night is false or another body | 1 in 100 |
 | Orbit about the Sun (95 %) | a 67.12 (67.08 to 67.17) au, e 0.340, i 29.86°, perihelion 44.27 (44.25 to 44.29) au |
-| 2036 region | 0.196° long |
+| 2036 region | 0.194° long on 2036-12-01 (first posted as 0.196°, which was for 2036-11-01) |
 | V (assumed colours) | about 25.2 |
 
 The first night of 2015 found was foretold from 2014 alone; X011 lay 0.45″ from the centre of the region. Undecided, being too shallow or too noisy for a body this faint: 2013-08-12, 2014-07-13, 2014-08-28, 2014-10-30, 2014-11-04, 2015-11-02, 2015-11-12; open: 2014-10-12; clouded: 2014-10-31. The weakest night found, 2014-07-16, is not needed by the orbit.
@@ -163,3 +163,8 @@ The first night of 2015 found was foretold from 2014 alone; X011 lay 0.45″ fro
 The orbit rests on two seasons. A perihelion of 44 au, beyond Neptune's close reach, and a tilt of 30° make it a detached-looking orbit; its resonances were not tested. Its 2036 region passes the 0.2° limit narrowly: leaving out any one of 10 of its 19 nights, or a night error larger than about 0.072″ instead of the 0.069″ the fit asks for, takes it over. A third season would settle it.
 
 X011 was looked for at given places, never found blind a second time; one session both checked and followed it, and no third has looked. The survey's own team has the same images and may know it; its published tables do not list it. Every night and doubt is in `what_is_sure.md`.
+
+## Correction, 2026-12-21
+
+The 2036 figures first posted here were computed for 2036-11-01, not for 2036-12-01 as labelled: a date mistyped in our code (MJD 64998 where 65028 was meant). On 2036-12-01 the region is 0.194° long, not 0.196°. The figures with one night left out (0.158 to 0.268°) and with a larger night error were not computed again; they belong to 2036-11-01 and should change by a per cent or so. The conclusion is unchanged: a narrow pass under 0.2°.
+

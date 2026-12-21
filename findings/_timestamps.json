@@ -5840,6 +5840,10 @@
       "at": "2026-12-11T01:27:20Z",
       "sha": "a2ec6ab"
     },
+    "rubin-alert-dipole-cool-white-dwarf-candidates": {
+      "at": "2026-12-21T21:44:41Z",
+      "sha": "de94c6a"
+    },
     "rubin-at2026aouc-transient": {
       "at": "2026-12-20T20:42:38Z",
       "sha": "11e932d"
@@ -13811,7 +13815,8 @@
     "2865": "/tyc-901-644-1-dark-companion-uv",
     "2866": "/hv17020",
     "2867": "/tyche-2026-cf4-multi-tracer-void-dipole-hubble-audit",
-    "2868": "/2cxo-j185753-024010"
+    "2868": "/2cxo-j185753-024010",
+    "2869": "/rubin-alert-dipole-cool-white-dwarf-candidates"
   },
   "verifications": {
     "jws059": [

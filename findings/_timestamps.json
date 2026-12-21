@@ -4188,6 +4188,10 @@
       "at": "2026-12-21T02:21:52Z",
       "sha": "38f40f4"
     },
+    "pysr-snia-two-component-dust-law": {
+      "at": "2026-12-21T05:03:55Z",
+      "sha": "8e0eacd"
+    },
     "quasar-varstrometry-gaia-dr4": {
       "at": "2026-12-13T21:00:40Z",
       "sha": "8aa4226"
@@ -8978,6 +8982,10 @@
       "at": "2026-12-15T13:35:11Z",
       "sha": "eef6c37"
     },
+    "gaia-mond-wide-binaries/pysr-triple-diagnostic-and-shifted-sky-confirm": {
+      "at": "2026-12-21T05:03:29Z",
+      "sha": "e51cff9"
+    },
     "gaia-troi-00948-eclipse-source/ztf-dr24-eclipses": {
       "at": "2026-12-09T23:27:21Z",
       "sha": "273fcf8"
@@ -10488,6 +10496,9 @@
     ],
     "gaia-mond-wide-binaries/dr4-200pc-aqual-flame-eccentricity-audit": [
       "findings/followups/gaia-mond-wide-binaries/assets/dr4-200pc-aqual-flame-eccentricity-audit/figure.webp"
+    ],
+    "gaia-mond-wide-binaries/pysr-triple-diagnostic-and-shifted-sky-confirm": [
+      "findings/followups/gaia-mond-wide-binaries/assets/pysr-triple-diagnostic-and-shifted-sky-confirm/gaia_dr4_wb_followup.webp"
     ],
     "gaia-troi-00948-eclipse-source/ztf-dr24-eclipses": [
       "findings/followups/gaia-troi-00948-eclipse-source/assets/ztf-dr24-eclipses/eclipses.png"
@@ -13340,7 +13351,9 @@
     "2776": "/tyc-9020-02110-1-ellipsoidal-high-mass-function",
     "2777": "/gaia-dr4-five-warm-toi-outer-giants",
     "2778": "/wisea-j020533-monotonic-clagn-turnon",
-    "2779": "/594913-ztf-recovery"
+    "2779": "/594913-ztf-recovery",
+    "2780": "/pysr-snia-two-component-dust-law",
+    "2781": "/gaia-mond-wide-binaries#followup-pysr-triple-diagnostic-and-shifted-sky-confirm"
   },
   "verifications": {
     "jws059": [

@@ -5812,6 +5812,10 @@
       "at": "2026-12-16T06:57:51Z",
       "sha": "2005f56"
     },
+    "skyhunt-g057": {
+      "at": "2026-12-21T00:57:37Z",
+      "sha": "e70e893"
+    },
     "skyhunt-g194-g113": {
       "at": "2026-12-19T05:12:42Z",
       "sha": "9ab3185"
@@ -13164,7 +13168,8 @@
     "2735": "/tobit-pysr-hi-outer-disk-law",
     "2736": "/mifflin-decam-subaru-links",
     "2737": "/mifflin-decam-subaru-links",
-    "2738": "/s2023-u1-subaru-2008"
+    "2738": "/s2023-u1-subaru-2008",
+    "2739": "/skyhunt-g057"
   },
   "verifications": {
     "jws059": [

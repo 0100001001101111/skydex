@@ -2488,6 +2488,10 @@
       "at": "2026-12-12T00:12:10Z",
       "sha": "f31a40e"
     },
+    "gaia-dr4-hip18880-wide-bh-candidate": {
+      "at": "2026-12-21T10:41:04Z",
+      "sha": "fa192ec"
+    },
     "gaia-dr4-hip65407d-hr2562bc-hd45652-astrometry": {
       "at": "2026-12-19T16:50:12Z",
       "sha": "25ae7e4"
@@ -2743,6 +2747,10 @@
     "gaia-dr4-southern-quasar-time-delays-h0": {
       "at": "2026-12-18T20:46:35Z",
       "sha": "4c36349"
+    },
+    "gaia-dr4-spectro-bh-null-and-refutations": {
+      "at": "2026-12-21T10:40:47Z",
+      "sha": "1cbb2ae"
     },
     "gaia-dr4-supp-3541072618542895232": {
       "at": "2026-12-12T19:19:44Z",
@@ -13454,7 +13462,9 @@
     "2802": "/tic-92350382-02#followup-gaia-dr4-and-triceratops",
     "2804": "/vultur-tidal-dark-companion-candidates",
     "2805": "/sfjc-archival-tno-precoveries",
-    "2806": "/decam-dtn0019"
+    "2806": "/decam-dtn0019",
+    "2807": "/gaia-dr4-hip18880-wide-bh-candidate",
+    "2808": "/gaia-dr4-spectro-bh-null-and-refutations"
   },
   "verifications": {
     "jws059": [

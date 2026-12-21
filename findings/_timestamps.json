@@ -804,6 +804,10 @@
       "at": "2026-12-19T16:29:20Z",
       "sha": "c3e4d1e"
     },
+    "des-x3-stacked-tnos-x008-z003": {
+      "at": "2026-12-21T15:51:39Z",
+      "sha": "dd53945"
+    },
     "des-x3-stacked-tnos-y004-y002": {
       "at": "2026-12-20T19:57:01Z",
       "sha": "57f05d3"
@@ -13616,7 +13620,8 @@
     "2837": "/toi-4451-b",
     "2838": "/rubin-lsstcam-16-dec21-tns-transients",
     "2839": "/tic-287927016-01",
-    "2840": "/tyche-2026-decam-ps1-five-2mrs-elliptical-tidal-shells"
+    "2840": "/tyche-2026-decam-ps1-five-2mrs-elliptical-tidal-shells",
+    "2841": "/des-x3-stacked-tnos-x008-z003"
   },
   "verifications": {
     "jws059": [

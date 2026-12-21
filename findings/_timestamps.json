@@ -3724,6 +3724,10 @@
       "at": "2026-12-11T03:54:25Z",
       "sha": "c6304d8"
     },
+    "m31-j004638-two-dimmings": {
+      "at": "2026-12-21T02:27:28Z",
+      "sha": "404680e"
+    },
     "m31-m33-three-massive-star-episodic-events": {
       "at": "2026-12-19T15:31:35Z",
       "sha": "4d1c35e"
@@ -6824,6 +6828,10 @@
       "at": "2026-12-18T14:51:19Z",
       "sha": "4f2d33a"
     },
+    "toi-7526-b": {
+      "at": "2026-12-21T02:26:58Z",
+      "sha": "b3d3c22"
+    },
     "toi-7695-b": {
       "at": "2026-12-16T14:30:19Z",
       "sha": "1f2d3ef"
@@ -9282,6 +9290,10 @@
       "at": "2026-12-19T00:57:27Z",
       "sha": "dd23c38"
     },
+    "pysr-exoplanet-thermal-mr-law/metallicity-and-lofo-giant-extension": {
+      "at": "2026-12-21T02:27:01Z",
+      "sha": "205d0cf"
+    },
     "rave-j040618-giant-roche-limit/dr4-sb1-roche-class-test": {
       "at": "2026-12-12T06:29:58Z",
       "sha": "71d3f38"
@@ -10536,6 +10548,9 @@
     ],
     "pm-1-23-orbital-period-decrease/asas-baseline-and-companion-test": [
       "findings/followups/pm-1-23-orbital-period-decrease/assets/asas-baseline-and-companion-test/scores.png"
+    ],
+    "pysr-exoplanet-thermal-mr-law/metallicity-and-lofo-giant-extension": [
+      "findings/followups/pysr-exoplanet-thermal-mr-law/assets/metallicity-and-lofo-giant-extension/lofo_metallicity_figure.webp"
     ],
     "rl00js0/independent-remeasurement-and-orbit": [
       "findings/followups/rl00js0/assets/independent-remeasurement-and-orbit/figure.webp"
@@ -13233,7 +13248,10 @@
     "2746": "/d31-subaru-2008",
     "2753": "/decam-etno-psdn01#followup-rubin-rl00jyk-orbit-test",
     "2754": "/pysr-linear-rossby-spindown-law",
-    "2755": "/p9518-subaru-2007-2008"
+    "2755": "/p9518-subaru-2007-2008",
+    "2756": "/toi-7526-b",
+    "2757": "/m31-j004638-two-dimmings",
+    "2758": "/pysr-exoplanet-thermal-mr-law#followup-metallicity-and-lofo-giant-extension"
   },
   "verifications": {
     "jws059": [

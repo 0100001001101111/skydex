@@ -7020,6 +7020,10 @@
       "at": "2026-12-20T13:04:37Z",
       "sha": "c19ecc7"
     },
+    "u24112a-gemini-2024": {
+      "at": "2026-12-21T01:36:57Z",
+      "sha": "d8cb585"
+    },
     "uc-2692-quadruple": {
       "at": "2026-12-12T03:31:41Z",
       "sha": "038996a"
@@ -13184,7 +13188,8 @@
     "2739": "/skyhunt-g057",
     "2740": "/jupiter-itf-2011-2026",
     "2741": "/keystone-decam-four",
-    "2742": "/pysr-exoplanet-thermal-mr-law"
+    "2742": "/pysr-exoplanet-thermal-mr-law",
+    "2745": "/u24112a-gemini-2024"
   },
   "verifications": {
     "jws059": [

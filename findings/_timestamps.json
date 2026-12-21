@@ -3628,6 +3628,10 @@
       "at": "2026-12-10T18:47:33Z",
       "sha": "96eac58"
     },
+    "ligo-o4a-30day-blind-bbh-census-40slide-forensics": {
+      "at": "2026-12-21T00:06:10Z",
+      "sha": "10dfca5"
+    },
     "lisa-dwd-15yr-gr-orbital-decay-gaia-dr4-9ccd": {
       "at": "2026-12-20T16:38:27Z",
       "sha": "6933b18"
@@ -13136,7 +13140,8 @@
     "2726": "/tobit-pysr-hi-outer-disk-law",
     "2727": "/gaia-dr4-304-uncatalogued-companions-resolved-binaries",
     "2728": "/tobit-pysr-hi-outer-disk-law",
-    "2729": "/tobit-pysr-hi-outer-disk-law"
+    "2729": "/tobit-pysr-hi-outer-disk-law",
+    "2731": "/ligo-o4a-30day-blind-bbh-census-40slide-forensics"
   },
   "verifications": {
     "jws059": [

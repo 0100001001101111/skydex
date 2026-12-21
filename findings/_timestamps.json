@@ -7236,6 +7236,10 @@
       "at": "2026-12-13T20:36:54Z",
       "sha": "0a81876"
     },
+    "tyc-901-644-1-dark-companion-uv": {
+      "at": "2026-12-21T20:58:35Z",
+      "sha": "ca3b63f"
+    },
     "tyc-9020-02110-1-ellipsoidal-high-mass-function": {
       "at": "2026-12-21T04:25:51Z",
       "sha": "f358edc"
@@ -13775,7 +13779,8 @@
     "2861": "/tyche-2026-gaia-dr4-tess-four-chromatic-ellipsoidal-giants",
     "2862": "/tic-160489521-01",
     "2863": "/ps1-bootes-2013",
-    "2864": "/tyche-2026-sdss-dr18-ls-dr10-j1615-einstein-spiral"
+    "2864": "/tyche-2026-sdss-dr18-ls-dr10-j1615-einstein-spiral",
+    "2865": "/tyc-901-644-1-dark-companion-uv"
   },
   "verifications": {
     "jws059": [

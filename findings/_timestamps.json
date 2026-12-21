@@ -9922,6 +9922,10 @@
       "at": "2026-12-13T20:31:18Z",
       "sha": "e1162f2"
     },
+    "tic-186937636-01/gaia-dr4-and-triceratops": {
+      "at": "2026-12-21T09:31:08Z",
+      "sha": "d38929c"
+    },
     "tic-201816114-transit-candidate/independent-recovery": {
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
@@ -9969,6 +9973,10 @@
     "tic-424431647-01/independent-recovery": {
       "at": "2026-12-13T06:37:50Z",
       "sha": "fa79917"
+    },
+    "tic-92350382-02/gaia-dr4-and-triceratops": {
+      "at": "2026-12-21T09:31:06Z",
+      "sha": "d99aa18"
     },
     "tic-99363286-beer-compact-binary/gaia-g-amplitude-halves": {
       "at": "2026-12-16T04:47:35Z",
@@ -13437,7 +13445,9 @@
     "2795": "/mpc705-four-unmirrored-tnos",
     "2797": "/gaia-dr4-1328877935244212608-dark-companion",
     "2798": "/tic-186937636-01",
-    "2799": "/tic-92350382-02"
+    "2799": "/tic-92350382-02",
+    "2801": "/tic-186937636-01#followup-gaia-dr4-and-triceratops",
+    "2802": "/tic-92350382-02#followup-gaia-dr4-and-triceratops"
   },
   "verifications": {
     "jws059": [

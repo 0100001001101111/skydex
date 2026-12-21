@@ -192,6 +192,10 @@
       "at": "2026-12-21T03:17:35Z",
       "sha": "b75d3d9"
     },
+    "594913-ztf-recovery": {
+      "at": "2026-12-21T04:39:01Z",
+      "sha": "0ec84ea"
+    },
     "5xmm-j231833-cv-candidate": {
       "at": "2026-12-21T04:23:18Z",
       "sha": "fbbc93b"
@@ -13335,7 +13339,8 @@
     "2775": "/5xmm-j231833-cv-candidate",
     "2776": "/tyc-9020-02110-1-ellipsoidal-high-mass-function",
     "2777": "/gaia-dr4-five-warm-toi-outer-giants",
-    "2778": "/wisea-j020533-monotonic-clagn-turnon"
+    "2778": "/wisea-j020533-monotonic-clagn-turnon",
+    "2779": "/594913-ztf-recovery"
   },
   "verifications": {
     "jws059": [

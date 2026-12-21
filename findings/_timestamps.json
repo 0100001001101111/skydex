@@ -5896,6 +5896,10 @@
       "at": "2026-12-11T20:46:53Z",
       "sha": "3d3bcd1"
     },
+    "seven-live-rubin-and-archival-tno-discoveries-dec-2026": {
+      "at": "2026-12-21T12:22:40Z",
+      "sha": "bea9b40"
+    },
     "seven-multi-opp-detached-and-high-i-tnos-decam": {
       "at": "2026-12-20T07:10:20Z",
       "sha": "02b8277"
@@ -13514,7 +13518,8 @@
     "2815": "/pysr-virial-bounded-fundamental-plane",
     "2816": "/pysr-asteroseismic-cn-alpha-dnu-law",
     "2817": "/gaia-dr4-hot-jupiter-outer-giant-companions#followup-toi5293-dr4-companion-audit",
-    "2818": "/tyche-2026-wallaby-lsdr10-isolated-hi-dark-galaxies"
+    "2818": "/tyche-2026-wallaby-lsdr10-isolated-hi-dark-galaxies",
+    "2819": "/seven-live-rubin-and-archival-tno-discoveries-dec-2026"
   },
   "verifications": {
     "jws059": [

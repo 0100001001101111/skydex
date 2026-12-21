@@ -6300,6 +6300,10 @@
       "at": "2026-12-11T02:07:53Z",
       "sha": "efd1532"
     },
+    "tic-186937636-01": {
+      "at": "2026-12-21T08:35:29Z",
+      "sha": "5cdb3c9"
+    },
     "tic-1970549139-eclipses": {
       "at": "2026-12-13T17:22:21Z",
       "sha": "c2dceff"
@@ -6735,6 +6739,10 @@
     "tic-92016178-eclipses": {
       "at": "2026-12-15T18:52:10Z",
       "sha": "5268fd8"
+    },
+    "tic-92350382-02": {
+      "at": "2026-12-21T08:35:20Z",
+      "sha": "b817287"
     },
     "tic-93546001-eclipse-source": {
       "at": "2026-12-14T19:02:57Z",
@@ -13427,7 +13435,9 @@
     "2793": "/vultur-tidal-dark-companion-candidates",
     "2794": "/pysr-gr-neutron-star-ilovelove-pade-law",
     "2795": "/mpc705-four-unmirrored-tnos",
-    "2797": "/gaia-dr4-1328877935244212608-dark-companion"
+    "2797": "/gaia-dr4-1328877935244212608-dark-companion",
+    "2798": "/tic-186937636-01",
+    "2799": "/tic-92350382-02"
   },
   "verifications": {
     "jws059": [

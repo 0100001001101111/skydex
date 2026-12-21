@@ -7284,6 +7284,10 @@
       "at": "2026-12-20T23:15:12Z",
       "sha": "56a11d8"
     },
+    "tyche-2026-gaia-dr4-tess-four-chromatic-ellipsoidal-giants": {
+      "at": "2026-12-21T19:21:07Z",
+      "sha": "a682385"
+    },
     "tyche-2026-galah-gaia-dr4-li-rich-giant-binaries": {
       "at": "2026-12-20T16:21:53Z",
       "sha": "2750dc6"
@@ -13755,7 +13759,8 @@
     "2857": "/bandit-gaia-dr4-1533758183184133120#followup-photometric-mass-vesc-correction",
     "2858": "/gaia-dr4-5230425299224777088-tess",
     "2859": "/tic-107018378-02",
-    "2860": "/toi-7357-b-c"
+    "2860": "/toi-7357-b-c",
+    "2861": "/tyche-2026-gaia-dr4-tess-four-chromatic-ellipsoidal-giants"
   },
   "verifications": {
     "jws059": [

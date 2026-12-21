@@ -776,6 +776,10 @@
       "at": "2026-12-14T20:07:46Z",
       "sha": "53c9585"
     },
+    "des-x3-stacked-tno-x011": {
+      "at": "2026-12-21T04:02:11Z",
+      "sha": "655f050"
+    },
     "des-x3-stacked-tnos-x003-x004": {
       "at": "2026-12-19T16:29:20Z",
       "sha": "c3e4d1e"
@@ -5863,6 +5867,10 @@
     "skyhunt-g194-g113": {
       "at": "2026-12-19T05:12:42Z",
       "sha": "9ab3185"
+    },
+    "skyhunt-gaia-545313928648169728": {
+      "at": "2026-12-21T04:02:39Z",
+      "sha": "651bf6a"
     },
     "smash-dr2-gaia-dr4-outer-magellanic-satellite-limits": {
       "at": "2026-12-20T21:31:24Z",
@@ -13295,7 +13303,9 @@
     "2767": "/523727-2014-nw65-companion",
     "2768": "/s14-437-subaru-cfht",
     "2769": "/523727-2014-nw65-companion",
-    "2770": "/523727-2014-nw65-companion"
+    "2770": "/523727-2014-nw65-companion",
+    "2771": "/des-x3-stacked-tno-x011",
+    "2772": "/skyhunt-gaia-545313928648169728"
   },
   "verifications": {
     "jws059": [

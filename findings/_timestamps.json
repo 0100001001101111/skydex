@@ -7212,6 +7212,10 @@
       "at": "2026-12-20T12:20:24Z",
       "sha": "8972d9f"
     },
+    "tyche-2026-ps1-des-gaia-dr4-mw-satellites-null": {
+      "at": "2026-12-21T14:28:56Z",
+      "sha": "69cc89c"
+    },
     "tyche-2026-self-lensing-bh-sb1-null": {
       "at": "2026-12-20T12:56:02Z",
       "sha": "a532419"
@@ -13561,7 +13565,8 @@
     "2826": "/s-2023-u-1-subaru-2008",
     "2827": "/mpc-itf-kids-309-ra-hour-overflow",
     "2828": "/gaia-dr4-ms-tidal-circularization-age-kraft-break",
-    "2829": "/rubin-x05-com1-edfs-b66-retrograde-polar-comet"
+    "2829": "/rubin-x05-com1-edfs-b66-retrograde-polar-comet",
+    "2830": "/tyche-2026-ps1-des-gaia-dr4-mw-satellites-null"
   },
   "verifications": {
     "jws059": [

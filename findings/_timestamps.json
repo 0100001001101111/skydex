@@ -4036,6 +4036,10 @@
       "at": "2026-12-16T06:30:52Z",
       "sha": "09cc83e"
     },
+    "orphan-ward-outer-solar-system-links": {
+      "at": "2026-12-21T05:08:58Z",
+      "sha": "087dfbc"
+    },
     "orthogon-ch1b-catwise-dark-hpm-limits": {
       "at": "2026-12-13T10:03:27Z",
       "sha": "c10a1eb"
@@ -5751,6 +5755,10 @@
     "rx-j2030-5-4751-misassigned-46-day-orbit": {
       "at": "2026-12-13T07:55:56Z",
       "sha": "ea791e0"
+    },
+    "s-2023-u-1-subaru-2008": {
+      "at": "2026-12-21T05:08:58Z",
+      "sha": "087dfbc"
     },
     "s14-437-subaru-cfht": {
       "at": "2026-12-21T02:32:32Z",
@@ -9678,6 +9686,10 @@
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
     },
+    "rubin-discoveries-decam-precoveries/orphan-ward-earlier-positions": {
+      "at": "2026-12-21T05:08:58Z",
+      "sha": "087dfbc"
+    },
     "rubin-dp2-four-large-tnos/gct-catalogue-cross-identification": {
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
@@ -9693,6 +9705,10 @@
     "rubin-dp2-four-large-tnos/rubin-c-decam-epoch-check": {
       "at": "2026-12-21T01:56:06Z",
       "sha": "89c1f2b"
+    },
+    "rubin-fink-146-tno-recoveries/2025-nr549-subaru-magellan": {
+      "at": "2026-12-21T05:08:58Z",
+      "sha": "087dfbc"
     },
     "sdss-j023012-quintuple/sdss-j023012-quintuple-binding-and-reflex": {
       "at": "2026-12-13T20:45:34Z",
@@ -13353,7 +13369,8 @@
     "2778": "/wisea-j020533-monotonic-clagn-turnon",
     "2779": "/594913-ztf-recovery",
     "2780": "/pysr-snia-two-component-dust-law",
-    "2781": "/gaia-mond-wide-binaries#followup-pysr-triple-diagnostic-and-shifted-sky-confirm"
+    "2781": "/gaia-mond-wide-binaries#followup-pysr-triple-diagnostic-and-shifted-sky-confirm",
+    "2782": "/orphan-ward-outer-solar-system-links"
   },
   "verifications": {
     "jws059": [

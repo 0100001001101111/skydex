@@ -5084,6 +5084,10 @@
       "at": "2026-12-19T06:24:42Z",
       "sha": "9eaf12e"
     },
+    "roman-j173322-grism": {
+      "at": "2026-12-21T00:06:50Z",
+      "sha": "336189f"
+    },
     "roman-j173416p731800-lens-candidate": {
       "at": "2026-12-12T01:07:20Z",
       "sha": "f688799"
@@ -13141,7 +13145,8 @@
     "2727": "/gaia-dr4-304-uncatalogued-companions-resolved-binaries",
     "2728": "/tobit-pysr-hi-outer-disk-law",
     "2729": "/tobit-pysr-hi-outer-disk-law",
-    "2731": "/ligo-o4a-30day-blind-bbh-census-40slide-forensics"
+    "2731": "/ligo-o4a-30day-blind-bbh-census-40slide-forensics",
+    "2732": "/roman-j173322-grism"
   },
   "verifications": {
     "jws059": [

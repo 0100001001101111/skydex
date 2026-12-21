@@ -6844,6 +6844,10 @@
       "at": "2026-12-17T14:50:14Z",
       "sha": "76c1398"
     },
+    "toi-5953-b": {
+      "at": "2026-12-21T06:05:26Z",
+      "sha": "d028b0b"
+    },
     "toi-5991-b": {
       "at": "2026-12-19T18:53:55Z",
       "sha": "5ab8404"
@@ -9394,6 +9398,10 @@
       "at": "2026-12-21T02:27:01Z",
       "sha": "205d0cf"
     },
+    "pysr-snia-two-component-dust-law/c5-eiv-bbc-flight-certification": {
+      "at": "2026-12-21T06:04:50Z",
+      "sha": "7727d7c"
+    },
     "rave-j040618-giant-roche-limit/dr4-sb1-roche-class-test": {
       "at": "2026-12-12T06:29:58Z",
       "sha": "71d3f38"
@@ -10665,6 +10673,9 @@
     ],
     "pysr-exoplanet-thermal-mr-law/metallicity-and-lofo-giant-extension": [
       "findings/followups/pysr-exoplanet-thermal-mr-law/assets/metallicity-and-lofo-giant-extension/lofo_metallicity_figure.webp"
+    ],
+    "pysr-snia-two-component-dust-law/c5-eiv-bbc-flight-certification": [
+      "findings/followups/pysr-snia-two-component-dust-law/assets/c5-eiv-bbc-flight-certification/c5_eiv_bbc_flight_cert.webp"
     ],
     "rl00js0/independent-remeasurement-and-orbit": [
       "findings/followups/rl00js0/assets/independent-remeasurement-and-orbit/figure.webp"
@@ -13393,7 +13404,9 @@
     "2782": "/orphan-ward-outer-solar-system-links",
     "2783": "/gaia-dr4-rvs-rsg-faint-state-spectroscopy-non-specificity",
     "2787": "/ngc-7250-hsc-85058936-fading#followup-multiband-hst-and-archive-audit",
-    "2788": "/rubin-x05-cosmos-11-provisional-asteroids-and-2024-rn188"
+    "2788": "/rubin-x05-cosmos-11-provisional-asteroids-and-2024-rn188",
+    "2789": "/toi-5953-b",
+    "2790": "/pysr-snia-two-component-dust-law#followup-c5-eiv-bbc-flight-certification"
   },
   "verifications": {
     "jws059": [

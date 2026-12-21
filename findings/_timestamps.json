@@ -4316,6 +4316,10 @@
       "at": "2026-12-18T14:51:29Z",
       "sha": "a01e0c1"
     },
+    "roman-1007-kepler-field-1p96h-eclipsing-binary": {
+      "at": "2026-12-21T12:58:45Z",
+      "sha": "61519c7"
+    },
     "roman-1007-pointings-roman-only-proper-motion-candidates": {
       "at": "2026-12-18T14:50:10Z",
       "sha": "aba633c"
@@ -4459,6 +4463,10 @@
     "roman-1054-bulge-ir-variables-wfi02-05": {
       "at": "2026-12-12T18:45:33Z",
       "sha": "6be34f0"
+    },
+    "roman-1054-bulge-ir-variables-wfi06-18": {
+      "at": "2026-12-21T12:58:52Z",
+      "sha": "8a2869c"
     },
     "roman-1054-gc-ebs": {
       "at": "2026-12-17T12:20:46Z",
@@ -13534,7 +13542,9 @@
     "2819": "/seven-live-rubin-and-archival-tno-discoveries-dec-2026",
     "2820": "/m31-wise-untimely-lpv-census",
     "2821": "/euclid-dr1-gaia-dr4-u44-a002-twin-quasars",
-    "2822": "/gaia-dr4-high-mass-function-ellipsoidal-giants"
+    "2822": "/gaia-dr4-high-mass-function-ellipsoidal-giants",
+    "2823": "/roman-1007-kepler-field-1p96h-eclipsing-binary",
+    "2824": "/roman-1054-bulge-ir-variables-wfi06-18"
   },
   "verifications": {
     "jws059": [

@@ -7236,6 +7236,10 @@
       "at": "2026-12-21T15:42:09Z",
       "sha": "f59e14d"
     },
+    "tyche-2026-decam-ps1-five-dr10only-group-udgs": {
+      "at": "2026-12-21T17:19:43Z",
+      "sha": "848d984"
+    },
     "tyche-2026-desi-erass1-quiescent-xbongs": {
       "at": "2026-12-21T04:10:25Z",
       "sha": "7524cda"
@@ -13650,7 +13654,8 @@
     "2847": "/pysr-universal-gravitational-equilibrium-law",
     "2848": "/pysr-asteroseismic-scale-height-law",
     "2849": "/pysr-quasar-virial-wind-corona-law",
-    "2850": "/toi-797-c-d"
+    "2850": "/toi-797-c-d",
+    "2851": "/tyche-2026-decam-ps1-five-dr10only-group-udgs"
   },
   "verifications": {
     "jws059": [

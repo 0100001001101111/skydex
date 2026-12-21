@@ -6396,6 +6396,10 @@
       "at": "2026-12-15T15:35:39Z",
       "sha": "fd4092d"
     },
+    "tic-160489521-01": {
+      "at": "2026-12-21T19:41:56Z",
+      "sha": "48cb876"
+    },
     "tic-161663730-01": {
       "at": "2026-12-18T00:36:07Z",
       "sha": "ed26c50"
@@ -13760,7 +13764,8 @@
     "2858": "/gaia-dr4-5230425299224777088-tess",
     "2859": "/tic-107018378-02",
     "2860": "/toi-7357-b-c",
-    "2861": "/tyche-2026-gaia-dr4-tess-four-chromatic-ellipsoidal-giants"
+    "2861": "/tyche-2026-gaia-dr4-tess-four-chromatic-ellipsoidal-giants",
+    "2862": "/tic-160489521-01"
   },
   "verifications": {
     "jws059": [

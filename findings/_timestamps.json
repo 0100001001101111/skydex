@@ -3388,6 +3388,10 @@
       "at": "2026-12-12T20:51:30Z",
       "sha": "cc3a04e"
     },
+    "jupiter-itf-2011-2026": {
+      "at": "2026-12-21T01:09:28Z",
+      "sha": "b6cb70f"
+    },
     "jws059": {
       "at": "2026-12-13T21:51:47Z",
       "sha": "1d6241e"
@@ -3563,6 +3567,10 @@
     "kepler-transit-shape-null-limits": {
       "at": "2026-12-14T22:01:05Z",
       "sha": "9fcc21d"
+    },
+    "keystone-decam-four": {
+      "at": "2026-12-21T01:09:09Z",
+      "sha": "43f069b"
     },
     "kic-12022718-gaia-dr4-2135326455312216576-triple": {
       "at": "2026-12-20T15:33:05Z",
@@ -13169,7 +13177,9 @@
     "2736": "/mifflin-decam-subaru-links",
     "2737": "/mifflin-decam-subaru-links",
     "2738": "/s2023-u1-subaru-2008",
-    "2739": "/skyhunt-g057"
+    "2739": "/skyhunt-g057",
+    "2740": "/jupiter-itf-2011-2026",
+    "2741": "/keystone-decam-four"
   },
   "verifications": {
     "jws059": [

@@ -7056,6 +7056,10 @@
       "at": "2026-12-09T18:32:35Z",
       "sha": "9f43bb3"
     },
+    "toi-797-c-d": {
+      "at": "2026-12-21T17:17:18Z",
+      "sha": "5bb9288"
+    },
     "toi-863-b": {
       "at": "2026-12-16T20:22:07Z",
       "sha": "ca36e1b"
@@ -13645,7 +13649,8 @@
     "2846": "/pysr-virial-bounded-fundamental-plane",
     "2847": "/pysr-universal-gravitational-equilibrium-law",
     "2848": "/pysr-asteroseismic-scale-height-law",
-    "2849": "/pysr-quasar-virial-wind-corona-law"
+    "2849": "/pysr-quasar-virial-wind-corona-law",
+    "2850": "/toi-797-c-d"
   },
   "verifications": {
     "jws059": [

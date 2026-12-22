@@ -3776,6 +3776,14 @@
       "at": "2026-12-10T18:47:33Z",
       "sha": "96eac58"
     },
+    "ligo-o4-eccentric-precessing-blindspot": {
+      "at": "2026-12-22T00:18:58Z",
+      "sha": "2716f0d"
+    },
+    "ligo-o4-subsolar-pbh-search": {
+      "at": "2026-12-22T00:19:09Z",
+      "sha": "61d5119"
+    },
     "ligo-o4a-30day-blind-bbh-census-40slide-forensics": {
       "at": "2026-12-21T00:06:10Z",
       "sha": "10dfca5"
@@ -6284,6 +6292,10 @@
       "at": "2026-12-20T15:07:05Z",
       "sha": "4723bf2"
     },
+    "tess-northern-equatorial-kilonova-limit": {
+      "at": "2026-12-22T00:18:53Z",
+      "sha": "e09f387"
+    },
     "tess-novel-photometric-candidates-2026": {
       "at": "2026-12-13T08:35:26Z",
       "sha": "6f5ef53"
@@ -6331,6 +6343,10 @@
     "tess-validated-exoplanets-2026-12-19": {
       "at": "2026-12-19T04:17:48Z",
       "sha": "240d598"
+    },
+    "tess-whole-archive-self-lensing-bh-limit": {
+      "at": "2026-12-22T00:19:13Z",
+      "sha": "43c1fe6"
     },
     "tess-ztf-p9c0002": {
       "at": "2026-12-10T22:44:34Z",
@@ -13861,7 +13877,11 @@
     "2877": "/carina-ii-iii-vlt-flames-hr21-gaia-dr4-6d",
     "2878": "/gaia-dr4-1328877935244212608-dark-companion#followup-lamost-epoch-refits-and-dark-mass",
     "2879": "/eso-vst-kids-dr5-precoveries-etno-2026-ds89-and-dwarf-2014-sv349",
-    "2880": "/vultur-tidal-dark-companion-candidates"
+    "2880": "/vultur-tidal-dark-companion-candidates",
+    "2881": "/ligo-o4-eccentric-precessing-blindspot",
+    "2882": "/ligo-o4-subsolar-pbh-search",
+    "2883": "/tess-northern-equatorial-kilonova-limit",
+    "2884": "/tess-whole-archive-self-lensing-bh-limit"
   },
   "verifications": {
     "jws059": [

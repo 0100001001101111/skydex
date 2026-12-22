@@ -5644,6 +5644,10 @@
       "at": "2026-12-22T16:38:35Z",
       "sha": "c0eed59"
     },
+    "roman-j210514-072018": {
+      "at": "2026-12-22T21:08:58Z",
+      "sha": "6b8a742"
+    },
     "roman-kepler-bright-point-sources-gaia-orphans": {
       "at": "2026-12-18T14:56:45Z",
       "sha": "8247513"
@@ -14653,7 +14657,8 @@
     "3027": "/jupiter-saturn-itf-2003-2026",
     "3028": "/rubin-2026-de92-fmg1070-20yr-cfht-decam-precovery",
     "3029": "/wdj1350p2555-eclipsing-white-dwarf",
-    "3030": "/jupiter-saturn-itf-2003-2026"
+    "3030": "/jupiter-saturn-itf-2003-2026",
+    "3031": "/roman-j210514-072018"
   },
   "verifications": {
     "jws059": [

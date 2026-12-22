@@ -284,6 +284,10 @@
       "at": "2026-12-16T06:14:27Z",
       "sha": "8df8025"
     },
+    "archival-tnos-matched-to-rubin-designations": {
+      "at": "2026-12-22T04:05:00Z",
+      "sha": "d2746c1"
+    },
     "asas-j091029-4855-single-lined-dark-companion": {
       "at": "2026-12-18T07:11:09Z",
       "sha": "00ce777"
@@ -3671,6 +3675,10 @@
     "jwst-two-high-ionization-uv-emitters": {
       "at": "2026-12-14T11:47:35Z",
       "sha": "15c3ad2"
+    },
+    "jwst-uranus-inner-moons-jpl-ura184-perdita-s2025u1": {
+      "at": "2026-12-22T04:05:20Z",
+      "sha": "e80b911"
     },
     "jwst-venus-a1689-arc41a-t1t2": {
       "at": "2026-12-15T14:45:26Z",
@@ -7659,6 +7667,10 @@
     "wallaby-four-isolated-hi-dark-halos": {
       "at": "2026-12-17T11:19:32Z",
       "sha": "42fc992"
+    },
+    "wasp-121b-tres-1b-period-change-clock-errors": {
+      "at": "2026-12-22T04:04:35Z",
+      "sha": "395306a"
     },
     "wd-0121-429-gaia-dr4-tess-magnetic-double-white-dwarf": {
       "at": "2026-12-19T20:02:45Z",
@@ -13988,7 +14000,11 @@
     "2907": "/fashi-alfalfa-position-dependence#followup-kwon-recovery",
     "2908": "/m33-rsg-optical-infrared-fade#followup-lco-ztf-partial-recovery",
     "2909": "/mpc-itf-stripe82-ra-reflection#followup-2013-re124-sdss-precovery",
-    "2910": "/m33-rsg-optical-infrared-fade#followup-spherex-infrared-recovery"
+    "2910": "/m33-rsg-optical-infrared-fade#followup-spherex-infrared-recovery",
+    "2911": "/wasp-121b-tres-1b-period-change-clock-errors",
+    "2912": "/jwst-uranus-inner-moons-jpl-ura184-perdita-s2025u1",
+    "2913": "/archival-tnos-matched-to-rubin-designations",
+    "2914": "/tic-209451163-duotransit"
   },
   "verifications": {
     "jws059": [

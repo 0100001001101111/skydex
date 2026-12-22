@@ -2580,6 +2580,10 @@
       "at": "2026-12-19T15:32:08Z",
       "sha": "44245ee"
     },
+    "gaia-dr4-eclipse-photocenter-jupiter-audits": {
+      "at": "2026-12-22T20:10:50Z",
+      "sha": "8f4b0ff"
+    },
     "gaia-dr4-eclipsing-triple-photocentre-response": {
       "at": "2026-12-18T07:59:58Z",
       "sha": "e6d77f3"
@@ -14625,7 +14629,8 @@
     "3018": "/jupiter-saturn-itf-2003-2026",
     "3020": "/roman-kepler-pixel-transit-host-reassignment",
     "3021": "/ligo-o4abc-tensor-core-continuous-gw-survey",
-    "3022": "/fermi-lat-lattice-blind-pulsar-survey"
+    "3022": "/fermi-lat-lattice-blind-pulsar-survey",
+    "3023": "/gaia-dr4-eclipse-photocenter-jupiter-audits"
   },
   "verifications": {
     "jws059": [

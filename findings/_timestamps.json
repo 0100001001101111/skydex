@@ -6464,6 +6464,10 @@
       "at": "2026-12-13T00:55:24Z",
       "sha": "9b5c843"
     },
+    "spherex-dr1-lotss-dr3-racs-cosmic-dipole-verdict": {
+      "at": "2026-12-22T20:22:08Z",
+      "sha": "dbe6eee"
+    },
     "spherex-dr1-qr3-comet-volatiles-outbursts": {
       "at": "2026-12-22T17:01:24Z",
       "sha": "32a600a"
@@ -14636,7 +14640,8 @@
     "3022": "/fermi-lat-lattice-blind-pulsar-survey",
     "3023": "/gaia-dr4-eclipse-photocenter-jupiter-audits",
     "3024": "/sdss-dr20-compact-binaries-vlass41-racs-radio-transients",
-    "3025": "/mpc705-four-unmirrored-tnos"
+    "3025": "/mpc705-four-unmirrored-tnos",
+    "3026": "/spherex-dr1-lotss-dr3-racs-cosmic-dipole-verdict"
   },
   "verifications": {
     "jws059": [

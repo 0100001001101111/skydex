@@ -6916,6 +6916,10 @@
       "at": "2026-12-19T12:27:30Z",
       "sha": "9e012df"
     },
+    "tic-282901810-transit-candidate": {
+      "at": "2026-12-22T18:03:50Z",
+      "sha": "3116e3b"
+    },
     "tic-285004850-01": {
       "at": "2026-12-18T00:34:23Z",
       "sha": "5c03b7f"
@@ -7147,6 +7151,10 @@
     "tic-435680606-vultur-confirmation": {
       "at": "2026-12-11T03:34:51Z",
       "sha": "84efbf7"
+    },
+    "tic-447960604-transit-candidate": {
+      "at": "2026-12-22T18:03:50Z",
+      "sha": "3116e3b"
     },
     "tic-450056815": {
       "at": "2026-12-12T15:49:54Z",
@@ -14477,7 +14485,8 @@
     "2981": "/jupiter-itf-2011-2026#followup-as09c2b-cfht-decam",
     "2982": "/ligo-o4-waveoptics-lensing-smmf-subsolar-survey",
     "2983": "/euclid-dr1-deep-survey-faint-lens-candidates",
-    "2984": "/tyche-2026-roman-pid1043-strong-lens-null"
+    "2984": "/tyche-2026-roman-pid1043-strong-lens-null",
+    "2985": "/tic-282901810-transit-candidate"
   },
   "verifications": {
     "jws059": [

@@ -14652,7 +14652,8 @@
     "3026": "/spherex-dr1-lotss-dr3-racs-cosmic-dipole-verdict",
     "3027": "/jupiter-saturn-itf-2003-2026",
     "3028": "/rubin-2026-de92-fmg1070-20yr-cfht-decam-precovery",
-    "3029": "/wdj1350p2555-eclipsing-white-dwarf"
+    "3029": "/wdj1350p2555-eclipsing-white-dwarf",
+    "3030": "/jupiter-saturn-itf-2003-2026"
   },
   "verifications": {
     "jws059": [

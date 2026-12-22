@@ -1964,6 +1964,10 @@
       "at": "2026-12-19T08:11:00Z",
       "sha": "5d1a1d2"
     },
+    "gaia-dr4-23m-rvs-emission-dpac-bug-dib-map": {
+      "at": "2026-12-22T23:32:33Z",
+      "sha": "fa05461"
+    },
     "gaia-dr4-277802646532785920": {
       "at": "2026-12-15T15:07:04Z",
       "sha": "abcc1c1"
@@ -14799,7 +14803,8 @@
     "3059": "/wdj1433p1600-eclipsing-white-dwarf-candidate",
     "3060": "/hst-roman-22yr-cosmos-proper-motions-halo-wds-bds",
     "3061": "/gaia-dr4-allsky-variability-induced-movers-cepheids",
-    "3062": "/wdj1350p2555-eclipsing-white-dwarf"
+    "3062": "/wdj1350p2555-eclipsing-white-dwarf",
+    "3063": "/gaia-dr4-23m-rvs-emission-dpac-bug-dib-map"
   },
   "verifications": {
     "jws059": [

@@ -928,6 +928,10 @@
       "at": "2026-12-13T14:28:30Z",
       "sha": "df848af"
     },
+    "dja26u01-uranus-zone-high-inclination-centaur-9p4yr": {
+      "at": "2026-12-22T01:46:52Z",
+      "sha": "3518c0f"
+    },
     "dr11-gaia-dr4-milky-way-satellite-search-limits": {
       "at": "2026-12-20T08:37:05Z",
       "sha": "7cc149e"
@@ -13902,7 +13906,8 @@
     "2886": "/pantheon-plus-repeat-variance",
     "2887": "/fashi-alfalfa-position-dependence",
     "2890": "/tyche-2026-o4b-june2024-5model-bbh-search-null",
-    "2891": "/fashi-alfalfa-position-dependence"
+    "2891": "/fashi-alfalfa-position-dependence",
+    "2892": "/dja26u01-uranus-zone-high-inclination-centaur-9p4yr"
   },
   "verifications": {
     "jws059": [

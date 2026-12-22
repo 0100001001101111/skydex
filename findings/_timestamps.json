@@ -512,6 +512,10 @@
       "at": "2026-12-09T20:49:20Z",
       "sha": "c414758"
     },
+    "cepheid-resonance-circle-law": {
+      "at": "2026-12-22T16:47:38Z",
+      "sha": "34f5ab6"
+    },
     "chandra-j004215-410649": {
       "at": "2026-12-13T15:44:29Z",
       "sha": "5306d77"
@@ -2271,6 +2275,10 @@
     "gaia-dr4-835750921556098560-extreme-supersolar-outer-halo-runaway": {
       "at": "2026-12-16T20:42:55Z",
       "sha": "f8bd80c"
+    },
+    "gaia-dr4-867734477859253760-nearby-m-dwarf-eclipsing-binaries": {
+      "at": "2026-12-22T16:47:21Z",
+      "sha": "f8c7a69"
     },
     "gaia-dr4-870745967190617344": {
       "at": "2026-12-12T23:46:12Z",
@@ -5415,6 +5423,10 @@
     "roman-j165702p341042-supernova-candidate": {
       "at": "2026-12-22T16:38:41Z",
       "sha": "7c208cf"
+    },
+    "roman-j165707p340936-supernova-candidate": {
+      "at": "2026-12-22T16:47:54Z",
+      "sha": "0628a2c"
     },
     "roman-j173322-grism": {
       "at": "2026-12-21T00:06:50Z",
@@ -14207,6 +14219,9 @@
     "2923": "/desi-source-redshifts-five-euclid-lenses",
     "2924": "/roman-j165702p341042-supernova-candidate",
     "2925": "/roman-j184203p430251-supernova-candidate",
+    "2929": "/roman-j165707p340936-supernova-candidate",
+    "2935": "/cepheid-resonance-circle-law",
+    "2940": "/gaia-dr4-867734477859253760-nearby-m-dwarf-eclipsing-binaries",
     "2973": "/decam-tno-t5b210"
   },
   "verifications": {

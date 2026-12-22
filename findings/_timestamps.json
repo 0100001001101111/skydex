@@ -100,6 +100,10 @@
       "at": "2026-12-15T20:16:10Z",
       "sha": "b2bcd2f"
     },
+    "2025-vn47-decam-precovery": {
+      "at": "2026-12-22T03:56:53Z",
+      "sha": "095329d"
+    },
     "2025-xn6-earth-quasi-satellite": {
       "at": "2026-12-15T01:08:17Z",
       "sha": "9d1b378"
@@ -8510,6 +8514,10 @@
       "at": "2026-12-16T05:42:39Z",
       "sha": "52c6be1"
     },
+    "fashi-alfalfa-position-dependence/kwon-recovery": {
+      "at": "2026-12-22T03:56:41Z",
+      "sha": "99964c4"
+    },
     "fashi-zoa-465-galaxies/unqueried-catalogue-crossmatch": {
       "at": "2026-12-10T02:02:15Z",
       "sha": "352b0f2"
@@ -9641,6 +9649,10 @@
     "lspm-j2310-2652-modulation/gaia-dr4-pre-ztf-recovery": {
       "at": "2026-12-16T05:55:12Z",
       "sha": "194a8d5"
+    },
+    "m33-rsg-optical-infrared-fade/lco-ztf-partial-recovery": {
+      "at": "2026-12-22T03:56:45Z",
+      "sha": "e17db60"
     },
     "macs0416-system6/live-mast-hst-jwst-audit": {
       "at": "2026-12-15T22:07:03Z",
@@ -10797,6 +10809,9 @@
     "euclid-dr1-j1355-6908-achromatic-dual-qso/sir-psf-gate6-self-audit": [
       "findings/followups/euclid-dr1-j1355-6908-achromatic-dual-qso/assets/sir-psf-gate6-self-audit/j1355_sir_psf_audit.webp"
     ],
+    "fashi-alfalfa-position-dependence/kwon-recovery": [
+      "findings/followups/fashi-alfalfa-position-dependence/assets/kwon-recovery/recovery.png"
+    ],
     "four-bright-rubin-kbo-decam-recoveries/bp17-subaru-hsc-4opp-upgrade": [
       "findings/followups/four-bright-rubin-kbo-decam-recoveries/assets/bp17-subaru-hsc-4opp-upgrade/residuals_3facility.webp"
     ],
@@ -11030,6 +11045,9 @@
     ],
     "lspm-j2310-2652-modulation/gaia-dr4-pre-ztf-recovery": [
       "findings/followups/lspm-j2310-2652-modulation/assets/gaia-dr4-pre-ztf-recovery/gaia-phase.svg"
+    ],
+    "m33-rsg-optical-infrared-fade/lco-ztf-partial-recovery": [
+      "findings/followups/m33-rsg-optical-infrared-fade/assets/lco-ztf-partial-recovery/recovery.png"
     ],
     "macs0416-system6/live-mast-hst-jwst-audit": [
       "findings/followups/macs0416-system6/assets/live-mast-hst-jwst-audit/figure.webp"
@@ -13951,7 +13969,10 @@
     "2902": "/m31-wise-untimely-lpv-census",
     "2903": "/sky-hunt-itf-links-2026-12",
     "2904": "/tic-209451163-duotransit",
-    "2905": "/tess-occ-488-kreusa-20231130"
+    "2905": "/tess-occ-488-kreusa-20231130",
+    "2906": "/2025-vn47-decam-precovery",
+    "2907": "/fashi-alfalfa-position-dependence#followup-kwon-recovery",
+    "2908": "/m33-rsg-optical-infrared-fade#followup-lco-ztf-partial-recovery"
   },
   "verifications": {
     "jws059": [

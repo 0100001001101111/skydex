@@ -1592,6 +1592,10 @@
       "at": "2026-12-22T17:02:06Z",
       "sha": "34ed113"
     },
+    "fermi-xmm-viterbi-intermittent-timing-survey": {
+      "at": "2026-12-22T18:37:21Z",
+      "sha": "c1447b1"
+    },
     "first-census-black-hole-binaries-within-490-light-years": {
       "at": "2026-12-11T20:41:11Z",
       "sha": "64f3be6"
@@ -14506,7 +14510,9 @@
     "2990": "/wdj0416-4002",
     "2991": "/wdj1832-0856",
     "2992": "/gaia-dr4-gating-bias-conf2-bh-and-gams-audit",
-    "2993": "/tic-149628034-01"
+    "2993": "/tic-149628034-01",
+    "2994": "/gaia-dr4-allsky-epoch-astrometry-photometry-survey",
+    "2995": "/fermi-xmm-viterbi-intermittent-timing-survey"
   },
   "verifications": {
     "jws059": [

@@ -6328,6 +6328,10 @@
       "at": "2026-12-13T08:35:26Z",
       "sha": "6f5ef53"
     },
+    "tess-occ-488-kreusa-20231130": {
+      "at": "2026-12-22T03:34:10Z",
+      "sha": "666bd34"
+    },
     "tess-pc-20-hidden-ebs": {
       "at": "2026-12-17T18:54:32Z",
       "sha": "a7aac0d"
@@ -13946,7 +13950,8 @@
     "2900": "/sky-hunt-itf-links-2026-12",
     "2902": "/m31-wise-untimely-lpv-census",
     "2903": "/sky-hunt-itf-links-2026-12",
-    "2904": "/tic-209451163-duotransit"
+    "2904": "/tic-209451163-duotransit",
+    "2905": "/tess-occ-488-kreusa-20231130"
   },
   "verifications": {
     "jws059": [

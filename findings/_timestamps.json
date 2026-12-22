@@ -6544,6 +6544,10 @@
       "at": "2026-12-19T16:09:13Z",
       "sha": "e05bdab"
     },
+    "tic-209451163-duotransit": {
+      "at": "2026-12-22T03:28:10Z",
+      "sha": "a03d52a"
+    },
     "tic-212347535": {
       "at": "2026-12-15T19:08:48Z",
       "sha": "f697d4f"
@@ -13941,7 +13945,8 @@
     "2899": "/gaia-dr4-wide-binary-angular-harmonics-holdout",
     "2900": "/sky-hunt-itf-links-2026-12",
     "2902": "/m31-wise-untimely-lpv-census",
-    "2903": "/sky-hunt-itf-links-2026-12"
+    "2903": "/sky-hunt-itf-links-2026-12",
+    "2904": "/tic-209451163-duotransit"
   },
   "verifications": {
     "jws059": [

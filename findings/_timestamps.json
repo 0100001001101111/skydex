@@ -8348,6 +8348,10 @@
       "at": "2026-12-10T08:24:07Z",
       "sha": "d737ee7"
     },
+    "xrism-resolve-3p53kev-alp-swift-rings-nustar-cpds-audit": {
+      "at": "2026-12-22T22:52:10Z",
+      "sha": "268702f"
+    },
     "xte-j1858-034-wrong-gaia-counterpart": {
       "at": "2026-12-13T16:34:08Z",
       "sha": "1f12c44"
@@ -14760,7 +14764,8 @@
     "3050": "/tic-45918514#followup-albireo-emission-wings",
     "3051": "/2qz-j1302-0149",
     "3052": "/magnetic-white-dwarf-periods-gaia-dr4-ztf-atlas",
-    "3053": "/j0750-0828"
+    "3053": "/j0750-0828",
+    "3054": "/xrism-resolve-3p53kev-alp-swift-rings-nustar-cpds-audit"
   },
   "verifications": {
     "jws059": [

@@ -7032,6 +7032,10 @@
       "at": "2026-12-18T14:19:57Z",
       "sha": "4f801cf"
     },
+    "toi-4315-b": {
+      "at": "2026-12-22T02:42:38Z",
+      "sha": "e4de1bc"
+    },
     "toi-4336-a-b-jwst": {
       "at": "2026-12-10T18:46:59Z",
       "sha": "3e3ba78"
@@ -13923,7 +13927,8 @@
     "2893": "/tic-178938417-eclipse-spacing",
     "2894": "/m33-rsg-optical-infrared-fade",
     "2895": "/m33-rsg-optical-infrared-fade",
-    "2896": "/koi-3184-d"
+    "2896": "/koi-3184-d",
+    "2897": "/toi-4315-b"
   },
   "verifications": {
     "jws059": [

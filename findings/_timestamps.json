@@ -14598,7 +14598,8 @@
     "3010": "/decam-dtn0022",
     "3011": "/ceers-ddt-106279-wd-t-dwarf",
     "3012": "/wdj0937-4211",
-    "3014": "/euclid-desi-j174417-lens-candidate"
+    "3014": "/euclid-desi-j174417-lens-candidate",
+    "3015": "/roman-gaia-dr4-exoplanet-companion-imaging"
   },
   "verifications": {
     "jws059": [

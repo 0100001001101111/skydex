@@ -3652,6 +3652,10 @@
       "at": "2026-12-22T16:58:31Z",
       "sha": "0d2dddc"
     },
+    "hst-roman-22yr-cosmos-proper-motions-halo-wds-bds": {
+      "at": "2026-12-22T23:11:13Z",
+      "sha": "80e6dfc"
+    },
     "hst-uvis-ten-disjoint-mosaics-lyc-null": {
       "at": "2026-12-16T21:10:48Z",
       "sha": "44ad2c2"
@@ -14782,7 +14786,8 @@
     "3056": "/spherex-dr1-allsky-102band-glrt-level2-audit",
     "3057": "/gct-archive-407-tnos",
     "3058": "/wdj1832-0856",
-    "3059": "/wdj1433p1600-eclipsing-white-dwarf-candidate"
+    "3059": "/wdj1433p1600-eclipsing-white-dwarf-candidate",
+    "3060": "/hst-roman-22yr-cosmos-proper-motions-halo-wds-bds"
   },
   "verifications": {
     "jws059": [

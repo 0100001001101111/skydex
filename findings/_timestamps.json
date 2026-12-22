@@ -524,6 +524,10 @@
       "at": "2026-12-22T16:47:38Z",
       "sha": "34f5ab6"
     },
+    "cfht-2025-nm669-20p87yr-148au-extreme-tno-precovery": {
+      "at": "2026-12-22T19:02:24Z",
+      "sha": "fc5474b"
+    },
     "chandra-j004215-410649": {
       "at": "2026-12-13T15:44:29Z",
       "sha": "5306d77"
@@ -14573,7 +14577,8 @@
     "3005": "/magnetic-white-dwarf-periods-gaia-dr4-ztf-atlas",
     "3006": "/tyche-2026-jwst-venus14-z14-frontier-null",
     "3007": "/gaia-dr4-5347192265877799168",
-    "3008": "/gaia-dr4-missed-microlensing"
+    "3008": "/gaia-dr4-missed-microlensing",
+    "3009": "/cfht-2025-nm669-20p87yr-148au-extreme-tno-precovery"
   },
   "verifications": {
     "jws059": [

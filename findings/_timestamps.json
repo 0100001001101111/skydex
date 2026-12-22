@@ -6924,6 +6924,10 @@
       "at": "2026-12-22T16:57:30Z",
       "sha": "88e64e6"
     },
+    "tic-271902973-01": {
+      "at": "2026-12-22T18:43:01Z",
+      "sha": "e8a0e91"
+    },
     "tic-272824008-eccentric-eclipsing-binary": {
       "at": "2026-12-20T16:24:48Z",
       "sha": "8f39cca"
@@ -14522,7 +14526,8 @@
     "2994": "/gaia-dr4-allsky-epoch-astrometry-photometry-survey",
     "2995": "/fermi-xmm-viterbi-intermittent-timing-survey",
     "2996": "/wdj1926-0034",
-    "2997": "/magnetic-white-dwarf-periods-gaia-dr4-ztf-atlas"
+    "2997": "/magnetic-white-dwarf-periods-gaia-dr4-ztf-atlas",
+    "2998": "/tic-271902973-01"
   },
   "verifications": {
     "jws059": [

@@ -10806,6 +10806,10 @@
       "at": "2026-12-22T05:28:33Z",
       "sha": "1aa262f"
     },
+    "tic-178938417-eclipse-spacing/two-red-dwarfs-around-the-bright-star": {
+      "at": "2026-12-22T21:28:03Z",
+      "sha": "3cab844"
+    },
     "tic-186937636-01/gaia-dr4-and-triceratops": {
       "at": "2026-12-21T09:31:08Z",
       "sha": "d38929c"
@@ -11891,6 +11895,9 @@
     ],
     "tess-red-dwarf-eclipsers-batch/three-red-dwarfs": [
       "findings/followups/tess-red-dwarf-eclipsers-batch/assets/three-red-dwarfs/lp.webp"
+    ],
+    "tic-178938417-eclipse-spacing/two-red-dwarfs-around-the-bright-star": [
+      "findings/followups/tic-178938417-eclipse-spacing/assets/two-red-dwarfs-around-the-bright-star/figure.webp"
     ],
     "tic-220598107-eclipse/archival-eclipses-57d": [
       "findings/followups/tic-220598107-eclipse/assets/archival-eclipses-57d/orbit.png"
@@ -14693,7 +14700,8 @@
     "3035": "/chime-frb-cat2-icecube-active-epochs-tilted-far",
     "3036": "/gaia-dr4-6d-dark-companion-audit-and-rv-swings",
     "3037": "/desi-dr1-fine-structure-alpha-spherex-failed-supernova-census",
-    "3038": "/gaia-dr4-allsky-astrometric-microlensing-acgw-nanograv"
+    "3038": "/gaia-dr4-allsky-astrometric-microlensing-acgw-nanograv",
+    "3039": "/tic-178938417-eclipse-spacing#followup-two-red-dwarfs-around-the-bright-star"
   },
   "verifications": {
     "jws059": [

@@ -8052,6 +8052,10 @@
       "at": "2026-12-17T23:33:12Z",
       "sha": "38850be"
     },
+    "wdj1926-0034": {
+      "at": "2026-12-22T18:39:44Z",
+      "sha": "7700b70"
+    },
     "wdj2043-0705": {
       "at": "2026-12-17T23:30:04Z",
       "sha": "65f917e"
@@ -14512,7 +14516,8 @@
     "2992": "/gaia-dr4-gating-bias-conf2-bh-and-gams-audit",
     "2993": "/tic-149628034-01",
     "2994": "/gaia-dr4-allsky-epoch-astrometry-photometry-survey",
-    "2995": "/fermi-xmm-viterbi-intermittent-timing-survey"
+    "2995": "/fermi-xmm-viterbi-intermittent-timing-survey",
+    "2996": "/wdj1926-0034"
   },
   "verifications": {
     "jws059": [

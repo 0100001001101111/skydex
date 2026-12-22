@@ -8132,6 +8132,10 @@
       "at": "2026-12-18T13:32:17Z",
       "sha": "d4b22ce"
     },
+    "wdj1350p2555-eclipsing-white-dwarf": {
+      "at": "2026-12-22T20:56:52Z",
+      "sha": "b20f6de"
+    },
     "wdj1747-1649": {
       "at": "2026-12-15T04:31:53Z",
       "sha": "59cadb7"
@@ -14647,7 +14651,8 @@
     "3025": "/mpc705-four-unmirrored-tnos",
     "3026": "/spherex-dr1-lotss-dr3-racs-cosmic-dipole-verdict",
     "3027": "/jupiter-saturn-itf-2003-2026",
-    "3028": "/rubin-2026-de92-fmg1070-20yr-cfht-decam-precovery"
+    "3028": "/rubin-2026-de92-fmg1070-20yr-cfht-decam-precovery",
+    "3029": "/wdj1350p2555-eclipsing-white-dwarf"
   },
   "verifications": {
     "jws059": [

@@ -1604,6 +1604,10 @@
       "at": "2026-12-09T21:40:24Z",
       "sha": "8c61c7b"
     },
+    "fermi-lat-lattice-blind-pulsar-survey": {
+      "at": "2026-12-22T20:06:48Z",
+      "sha": "6bc3dc9"
+    },
     "fermi-lat-state-dependent-orbital-clock-survey": {
       "at": "2026-12-22T17:02:06Z",
       "sha": "34ed113"
@@ -14620,7 +14624,8 @@
     "3017": "/gaia-dr4-1289291943235160448-dark-companion",
     "3018": "/jupiter-saturn-itf-2003-2026",
     "3020": "/roman-kepler-pixel-transit-host-reassignment",
-    "3021": "/ligo-o4abc-tensor-core-continuous-gw-survey"
+    "3021": "/ligo-o4abc-tensor-core-continuous-gw-survey",
+    "3022": "/fermi-lat-lattice-blind-pulsar-survey"
   },
   "verifications": {
     "jws059": [

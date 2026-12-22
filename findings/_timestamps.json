@@ -6524,6 +6524,10 @@
       "at": "2026-12-09T21:42:23Z",
       "sha": "2a695aa"
     },
+    "spherex-dr1-allsky-102band-glrt-level2-audit": {
+      "at": "2026-12-22T22:56:19Z",
+      "sha": "03a1e82"
+    },
     "spherex-dr1-cepheus-ob3-variable-ice-protostars": {
       "at": "2026-12-13T00:55:24Z",
       "sha": "9b5c843"
@@ -14770,7 +14774,8 @@
     "3052": "/magnetic-white-dwarf-periods-gaia-dr4-ztf-atlas",
     "3053": "/j0750-0828",
     "3054": "/xrism-resolve-3p53kev-alp-swift-rings-nustar-cpds-audit",
-    "3055": "/galaxy-dust-colour-nitrogen-law"
+    "3055": "/galaxy-dust-colour-nitrogen-law",
+    "3056": "/spherex-dr1-allsky-102band-glrt-level2-audit"
   },
   "verifications": {
     "jws059": [

@@ -14609,7 +14609,8 @@
     "3014": "/euclid-desi-j174417-lens-candidate",
     "3015": "/roman-gaia-dr4-exoplanet-companion-imaging",
     "3016": "/jupiter-saturn-itf-2003-2026",
-    "3017": "/gaia-dr4-1289291943235160448-dark-companion"
+    "3017": "/gaia-dr4-1289291943235160448-dark-companion",
+    "3018": "/jupiter-saturn-itf-2003-2026"
   },
   "verifications": {
     "jws059": [

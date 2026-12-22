@@ -10898,6 +10898,10 @@
       "at": "2026-12-13T06:37:50Z",
       "sha": "fa79917"
     },
+    "tic-45918514/albireo-emission-wings": {
+      "at": "2026-12-22T22:40:03Z",
+      "sha": "9575ef8"
+    },
     "tic-45918514/cool-star-orbit-and-emission-blending": {
       "at": "2026-12-22T22:06:25Z",
       "sha": "290d20a"
@@ -11945,6 +11949,11 @@
     ],
     "tic-369602295-eclipses/dasch-plates": [
       "findings/followups/tic-369602295-eclipses/assets/dasch-plates/dasch_eclipse_search.png"
+    ],
+    "tic-45918514/albireo-emission-wings": [
+      "findings/followups/tic-45918514/assets/albireo-emission-wings/phase.webp",
+      "findings/followups/tic-45918514/assets/albireo-emission-wings/scan.webp",
+      "findings/followups/tic-45918514/assets/albireo-emission-wings/tests.webp"
     ],
     "tic-45918514/cool-star-orbit-and-emission-blending": [
       "findings/followups/tic-45918514/assets/cool-star-orbit-and-emission-blending/control.webp",
@@ -14747,7 +14756,8 @@
     "3046": "/high-latitude-nsc-decam-parallax-null",
     "3047": "/tic-45918514#followup-cool-star-orbit-and-emission-blending",
     "3048": "/gaia-dr4-2283891946759932032-dark-companion",
-    "3049": "/gaia-dr4-5614271989676116352-dark-companion"
+    "3049": "/gaia-dr4-5614271989676116352-dark-companion",
+    "3050": "/tic-45918514#followup-albireo-emission-wings"
   },
   "verifications": {
     "jws059": [

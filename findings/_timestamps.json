@@ -4028,6 +4028,10 @@
       "at": "2026-12-22T16:58:10Z",
       "sha": "fa21381"
     },
+    "ligo-o4abc-tensor-core-continuous-gw-survey": {
+      "at": "2026-12-22T20:03:31Z",
+      "sha": "a8c5124"
+    },
     "ligo-o4c-s251112cm-pbh-eccentric-survey": {
       "at": "2026-12-22T17:03:34Z",
       "sha": "d1bde93"
@@ -14615,7 +14619,8 @@
     "3016": "/jupiter-saturn-itf-2003-2026",
     "3017": "/gaia-dr4-1289291943235160448-dark-companion",
     "3018": "/jupiter-saturn-itf-2003-2026",
-    "3020": "/roman-kepler-pixel-transit-host-reassignment"
+    "3020": "/roman-kepler-pixel-transit-host-reassignment",
+    "3021": "/ligo-o4abc-tensor-core-continuous-gw-survey"
   },
   "verifications": {
     "jws059": [

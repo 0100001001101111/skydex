@@ -544,6 +544,10 @@
       "at": "2026-12-16T03:42:00Z",
       "sha": "1acb054"
     },
+    "chime-frb-cat2-icecube-active-epochs-tilted-far": {
+      "at": "2026-12-22T21:18:21Z",
+      "sha": "fbe9bd0"
+    },
     "chime-period-audit": {
       "at": "2026-12-12T05:21:21Z",
       "sha": "64e85cc"
@@ -8148,6 +8152,10 @@
       "at": "2026-12-22T20:56:52Z",
       "sha": "b20f6de"
     },
+    "wdj1434p1133-eclipse-candidate": {
+      "at": "2026-12-22T21:18:28Z",
+      "sha": "e128ff6"
+    },
     "wdj1747-1649": {
       "at": "2026-12-15T04:31:53Z",
       "sha": "59cadb7"
@@ -14668,7 +14676,9 @@
     "3030": "/jupiter-saturn-itf-2003-2026",
     "3031": "/roman-j210514-072018",
     "3032": "/gaia-dr4-epoch-astrometry-rv-wide-binary-mond-verdict",
-    "3033": "/gaia-dr4-5614271989676116352-dark-companion"
+    "3033": "/gaia-dr4-5614271989676116352-dark-companion",
+    "3034": "/wdj1434p1133-eclipse-candidate",
+    "3035": "/chime-frb-cat2-icecube-active-epochs-tilted-far"
   },
   "verifications": {
     "jws059": [

@@ -1316,6 +1316,10 @@
       "at": "2026-12-11T18:19:12Z",
       "sha": "4a99ed2"
     },
+    "euclid-dr1-deep-survey-faint-lens-candidates": {
+      "at": "2026-12-22T17:39:27Z",
+      "sha": "0b97300"
+    },
     "euclid-dr1-des-j0248-3955-dspl": {
       "at": "2026-12-12T15:52:39Z",
       "sha": "6649637"
@@ -14467,7 +14471,8 @@
     "2978": "/gw240602-001317-imbh-candidate",
     "2979": "/gct-archive-407-tnos",
     "2981": "/jupiter-itf-2011-2026#followup-as09c2b-cfht-decam",
-    "2982": "/ligo-o4-waveoptics-lensing-smmf-subsolar-survey"
+    "2982": "/ligo-o4-waveoptics-lensing-smmf-subsolar-survey",
+    "2983": "/euclid-dr1-deep-survey-faint-lens-candidates"
   },
   "verifications": {
     "jws059": [

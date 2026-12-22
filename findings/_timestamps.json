@@ -6712,6 +6712,10 @@
       "at": "2026-12-19T18:56:27Z",
       "sha": "01f9400"
     },
+    "tic-149628034-01": {
+      "at": "2026-12-22T18:36:37Z",
+      "sha": "d97f862"
+    },
     "tic-154844593-transit-candidate": {
       "at": "2026-12-11T00:09:46Z",
       "sha": "b64f036"
@@ -14501,7 +14505,8 @@
     "2989": "/2qz-j1302-0149",
     "2990": "/wdj0416-4002",
     "2991": "/wdj1832-0856",
-    "2992": "/gaia-dr4-gating-bias-conf2-bh-and-gams-audit"
+    "2992": "/gaia-dr4-gating-bias-conf2-bh-and-gams-audit",
+    "2993": "/tic-149628034-01"
   },
   "verifications": {
     "jws059": [

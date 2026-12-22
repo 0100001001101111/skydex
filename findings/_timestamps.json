@@ -656,6 +656,10 @@
       "at": "2026-12-18T22:41:23Z",
       "sha": "2535631"
     },
+    "decam-deep-hdu39-61-batch": {
+      "at": "2026-12-22T05:15:20Z",
+      "sha": "56953f9"
+    },
     "decam-deep-hdu4-10-mba-batch": {
       "at": "2026-12-14T15:45:31Z",
       "sha": "a3196cc"
@@ -1960,6 +1964,10 @@
       "at": "2026-12-12T18:02:25Z",
       "sha": "2c24851"
     },
+    "gaia-dr4-3d-triple-architecture-zlk-transition": {
+      "at": "2026-12-22T05:14:38Z",
+      "sha": "d8cfcf4"
+    },
     "gaia-dr4-4037665327298357120": {
       "at": "2026-12-11T03:54:45Z",
       "sha": "93e7317"
@@ -2675,6 +2683,10 @@
     "gaia-dr4-mass-ratio-reversal-3": {
       "at": "2026-12-11T03:54:15Z",
       "sha": "bac999e"
+    },
+    "gaia-dr4-mass-transfer-conservation-bifurcation-bss-wd": {
+      "at": "2026-12-22T05:14:31Z",
+      "sha": "df86d4c"
     },
     "gaia-dr4-metalpoor-halo-ultrawide-siblings-null": {
       "at": "2026-12-20T21:36:06Z",
@@ -6775,6 +6787,10 @@
     "tic-339398136-01": {
       "at": "2026-12-17T03:39:23Z",
       "sha": "7ccaf8d"
+    },
+    "tic-339809752-gaia-dr4-eclipse-timing": {
+      "at": "2026-12-22T05:15:04Z",
+      "sha": "9fb4db8"
     },
     "tic-343247662-white-dwarf-eclipse-candidate": {
       "at": "2026-12-16T01:36:01Z",
@@ -13610,6 +13626,7 @@
     "2389": "/gaia-dr4-desi-sylgr-6d-stream-bend",
     "2390": "/gaia-dr4-epoch-timedomain-gw-null",
     "2405": "/gaia-dr4-desi-j1700-hvs-and-allsky-census",
+    "2407": "/three-more-triples-gaia-dr4-outer-orbit-timing",
     "2408": "/gaia-dr4-three-non-vcc-ellipsoidal-compact-companions#followup-hot-companion-test-and-third-bodies",
     "2409": "/toi-5608-b",
     "2410": "/toi-4611-b",
@@ -13989,6 +14006,7 @@
     "2885": "/eso-vst-kids-dr5-tno-precoveries-2026-dd90-2015-kg465-2019-ge185",
     "2886": "/pantheon-plus-repeat-variance",
     "2887": "/fashi-alfalfa-position-dependence",
+    "2888": "/decam-deep-hdu39-61-batch",
     "2890": "/tyche-2026-o4b-june2024-5model-bbh-search-null",
     "2891": "/fashi-alfalfa-position-dependence",
     "2892": "/dja26u01-uranus-zone-high-inclination-centaur-9p4yr",
@@ -14000,6 +14018,7 @@
     "2898": "/toi-714-b-c",
     "2899": "/gaia-dr4-wide-binary-angular-harmonics-holdout",
     "2900": "/sky-hunt-itf-links-2026-12",
+    "2901": "/gaia-dr4-3d-triple-architecture-zlk-transition",
     "2902": "/m31-wise-untimely-lpv-census",
     "2903": "/sky-hunt-itf-links-2026-12",
     "2904": "/tic-209451163-duotransit",
@@ -14015,6 +14034,7 @@
     "2914": "/tic-209451163-duotransit",
     "2915": "/horizon1-2025nk560-2015ky418-mpc608-forensics",
     "2916": "/sfjc-archival-tno-precoveries",
+    "2917": "/gaia-dr4-mass-transfer-conservation-bifurcation-bss-wd",
     "2918": "/igwn-o4bc-113h-multiphysics-bbh-null-and-s240813d-audit"
   },
   "verifications": {

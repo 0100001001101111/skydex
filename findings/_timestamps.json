@@ -3744,6 +3744,10 @@
       "at": "2026-12-10T14:51:15Z",
       "sha": "4ce5cce"
     },
+    "koi-3184-d": {
+      "at": "2026-12-22T02:34:48Z",
+      "sha": "48fd5f9"
+    },
     "koi-5901-01": {
       "at": "2026-12-18T14:23:16Z",
       "sha": "b507e6d"
@@ -13918,7 +13922,8 @@
     "2892": "/dja26u01-uranus-zone-high-inclination-centaur-9p4yr",
     "2893": "/tic-178938417-eclipse-spacing",
     "2894": "/m33-rsg-optical-infrared-fade",
-    "2895": "/m33-rsg-optical-infrared-fade"
+    "2895": "/m33-rsg-optical-infrared-fade",
+    "2896": "/koi-3184-d"
   },
   "verifications": {
     "jws059": [

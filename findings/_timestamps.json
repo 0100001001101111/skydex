@@ -14487,7 +14487,8 @@
     "2983": "/euclid-dr1-deep-survey-faint-lens-candidates",
     "2984": "/tyche-2026-roman-pid1043-strong-lens-null",
     "2985": "/tic-282901810-transit-candidate",
-    "2986": "/gct-archive-407-tnos"
+    "2986": "/gct-archive-407-tnos",
+    "2987": "/catwise2020-pm-zeropoint-audit"
   },
   "verifications": {
     "jws059": [

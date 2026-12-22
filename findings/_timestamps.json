@@ -1496,6 +1496,10 @@
       "at": "2026-12-20T13:36:51Z",
       "sha": "4656671"
     },
+    "fashi-alfalfa-position-dependence": {
+      "at": "2026-12-22T00:39:42Z",
+      "sha": "bce8995"
+    },
     "fashi-dr2-lsdr10-hi-udgs-and-dark-halos": {
       "at": "2026-12-19T15:37:57Z",
       "sha": "4d17976"
@@ -4255,6 +4259,10 @@
     "p9518-subaru-2007-2008": {
       "at": "2026-12-21T02:24:22Z",
       "sha": "b858d3c"
+    },
+    "pantheon-plus-repeat-variance": {
+      "at": "2026-12-22T00:39:15Z",
+      "sha": "9cb2a1a"
     },
     "parallax-crn-kbo-f4-tno2-4opp": {
       "at": "2026-12-17T00:24:27Z",
@@ -13886,7 +13894,9 @@
     "2882": "/ligo-o4-subsolar-pbh-search",
     "2883": "/tess-northern-equatorial-kilonova-limit",
     "2884": "/tess-whole-archive-self-lensing-bh-limit",
-    "2885": "/eso-vst-kids-dr5-tno-precoveries-2026-dd90-2015-kg465-2019-ge185"
+    "2885": "/eso-vst-kids-dr5-tno-precoveries-2026-dd90-2015-kg465-2019-ge185",
+    "2886": "/pantheon-plus-repeat-variance",
+    "2887": "/fashi-alfalfa-position-dependence"
   },
   "verifications": {
     "jws059": [

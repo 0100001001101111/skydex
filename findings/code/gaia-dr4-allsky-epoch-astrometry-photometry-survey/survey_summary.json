@@ -102,19 +102,34 @@
     "matched_dec2026_blackholeatlas": 2,
     "visually_demoted_edge_eccentricity_artifacts": 4,
     "visually_verified_unpublished_dark_companions": 6,
-    "headline_gdwarf_candidate": {
+    "headline_metalpoor_candidate": {
       "source_id": 4574055683941436288,
       "twomass_id": "2MASS 17194583+2642480",
-      "M1_ref_Msun": 0.95,
-      "M2_opt_range_Msun": [
-        4.04,
-        4.52
+      "desi_dr1_targetid": 2305843043292433439,
+      "desi_dr1_mjd": 59744.29,
+      "desi_dr1_obs_date": "2022-06-14",
+      "desi_dr1_rv_kms": -131.43,
+      "desi_dr1_rv_err_kms": 0.68,
+      "desi_dr1_feh": -1.70,
+      "desi_dr1_alphafe": 0.37,
+      "desi_dr1_teff_K": 5768.1,
+      "desi_dr1_logg": 4.41,
+      "M1_ref_Msun": 0.75,
+      "M1_sensitivity_range_Msun": [
+        0.75,
+        0.95
       ],
-      "M2_cetin95_floor_Msun": 2.45,
-      "M2_cetin95_at_12000d_Msun": 34.0,
+      "M2_opt_Msun": 4.52,
+      "M2_opt_range_Msun": [
+        4.52,
+        4.78
+      ],
+      "M2_cetin95_floor_Msun": 2.26,
       "P_opt_d": 3489.8,
       "e_opt": 0.349,
       "a0_mas": 5.938,
+      "orbital_phase_coverage_fraction": 0.548,
+      "predicted_rv_semiamplitude_kms_over_sini": 22.4,
       "dchi2_scaled": 10129.5,
       "jk2_dchi2": 8882.2,
       "s_orb": 1.0,
@@ -124,18 +139,34 @@
   },
   "photometry_funnel": {
     "confirmed_unique_multi_survey_systems": 14,
-    "uncataloged_eclipsing_white_dwarfs": 4,
+    "uncataloged_eclipsing_white_dwarfs": 3,
+    "prior_period_eclipsing_white_dwarfs": 1,
     "period_corrected_field_eclipsing_binaries": 2,
     "known_eclipsing_wd_blind_recoveries": 5,
     "visually_demoted_aperiodic_or_alias_dippers": 3,
-    "headline_dwd_candidate": {
+    "prior_period_wd_eclipse_confirmation": {
       "source_id": 4409006786607484672,
-      "P_d": 0.17060291,
-      "P_hr": 4.094,
-      "primary_eclipse_duration_min": 6.1,
-      "primary_eclipse_peak_depth_pct": 91,
-      "secondary_eclipse_depth_pct": 52,
-      "ellipsoidal_modulation_pct": 10,
+      "wdj_name": "WDJ161752.97+015840.92",
+      "prior_catalog_credit": "Jocelyn Legault (@joce), Skydex PR 2340 (2026-12-19), P = 0.08530153 d",
+      "P_d": 0.08530146,
+      "P_min": 122.8341,
+      "P_hr": 2.047,
+      "eclipse_fwhm_min": 5.0,
+      "faint_points_within_3min": [
+        13,
+        15
+      ],
+      "reflection_cos1": {
+        "ztf_g": [-0.030, 0.005],
+        "ztf_r": [-0.085, 0.005],
+        "ztf_i": [-0.114, 0.014],
+        "gaia_G": [-0.065, 0.002],
+        "gaia_BP": [-0.058, 0.024],
+        "gaia_RP": [-0.081, 0.039]
+      },
+      "residual_4p09h_alias_gaia_G_cos": [0.001, 0.002],
+      "companion_radius_lower_limit_Rsun": [0.074, 0.101],
+      "classification": "irradiated_bd_or_low_mass_mdwarf_candidate",
       "bp_rp": -0.258,
       "mg_abs": 9.16
     }

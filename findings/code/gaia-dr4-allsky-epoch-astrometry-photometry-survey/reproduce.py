@@ -58,8 +58,8 @@ def main() -> int:
     gt205 = [r for r in in_win if float(r["P_true_d"]) > 205.0]
     rec_gt205 = [r for r in gt205 if r["recovered"] == "true"]
     assert len(in_win) == 15 and len(rec_win) == 13, f"Expected 13/15 BH controls, got {len(rec_win)}/{len(in_win)}"
-    assert len(gt170) == 13 and len(rec_gt170) == 13, f"Expected 13/13 BH controls for P>170d"
-    assert len(gt205) == 12 and len(rec_gt205) == 12, f"Expected 12/12 BH controls for P>205d"
+    assert len(gt170) == 13 and len(rec_gt170) == 13, "Expected 13/13 BH controls for P>170d"
+    assert len(gt205) == 12 and len(rec_gt205) == 12, "Expected 12/12 BH controls for P>205d"
 
     openorbit = [r for r in controls if r["source_id"] == "1960994248163670912"][0]
     rel_err = abs(float(openorbit["P_rec_d"]) - float(openorbit["P_true_d"])) / float(openorbit["P_true_d"])
@@ -84,18 +84,29 @@ def main() -> int:
             f"Mass-function check mismatch for {row['source_id']}: {m2_check:.2f} vs {m2_reported:.2f}"
         )
 
-    # Verify headline G-dwarf candidate
-    gdwarf = [r for r in unpub_dark if r["source_id"] == "4574055683941436288"][0]
-    assert float(gdwarf["M2_cetin95_Msun"]) == 2.45
-    assert float(gdwarf["dchi2_scaled"]) > 10000.0
-    assert int(gdwarf["n_nbrs_4arcsec"]) == 0
+    # Verify headline metal-poor dark-companion candidate (DESI DR1 MWS [Fe/H] = -1.70)
+    mp_cand = [r for r in unpub_dark if r["source_id"] == "4574055683941436288"][0]
+    assert float(mp_cand["M1_ref_Msun"]) == 0.75
+    assert float(mp_cand["M2_cetin95_Msun"]) == 2.26
+    assert abs(float(mp_cand["rv_kms"]) - (-131.4)) <= 0.1
+    f_m_mp = ((float(mp_cand["a0_mas"]) / float(mp_cand["plx9_mas"])) ** 3) / ((float(mp_cand["P_opt_d"]) / 365.25) ** 2)
+    m2_075 = solve_companion_mass(f_m_mp, 0.75)
+    m2_095 = solve_companion_mass(f_m_mp, 0.95)
+    assert abs(m2_075 - float(mp_cand["M2_opt_Msun"])) < 0.02, f"Expected M2~4.52, got {m2_075:.3f}"
+    assert 4.75 <= m2_095 <= 4.82, f"Expected M2(M1=0.95)~4.78, got {m2_095:.3f}"
+    assert float(mp_cand["dchi2_scaled"]) > 10000.0
+    assert int(mp_cand["n_nbrs_4arcsec"]) == 0
 
     # Verify multi-survey narrow eclipsing binary catalog
     uncat_wds = [r for r in eclipses if r["final_status"] == "uncataloged_wd_eclipser"]
+    prior_wds = [r for r in eclipses if r["final_status"] == "prior_period_wd_eclipser"]
     corr_ebs = [r for r in eclipses if r["final_status"] == "period_corrected_field_eb"]
     known_wds = [r for r in eclipses if r["final_status"] == "known_wd_eb_recovery"]
     demoted = [r for r in eclipses if r["final_status"] == "demoted_aperiodic_alias"]
-    assert len(uncat_wds) == 4
+    assert len(uncat_wds) == 3
+    assert len(prior_wds) == 1
+    assert prior_wds[0]["source_id"] == "4409006786607484672"
+    assert abs(float(prior_wds[0]["P_d"]) - 0.08530146) < 1e-7
     assert len(corr_ebs) == 2
     assert len(known_wds) == 5
     assert len(demoted) == 3
@@ -119,8 +130,9 @@ def main() -> int:
         f"ALL CHECKS PASSED: {cov['epoch_photometry_allsky']['sources_total']:,} epoch-photometry sources, "
         f"{cov['epoch_astrometry_golden_sample_allsky']['sources_total_g_lt_16']:,} epoch-astrometry sources, "
         f"13/15 (13/13 P>170d; 12/12 P>205d) blind BH controls + OpenOrbit BH 32 ({rel_err*100:.3f}% period error), "
-        f"6 unpublished dark companions, 4 uncataloged eclipsing WDs, 2 period-corrected EBs, "
-        f"0/98 joint shuffled nulls, {len(webps)} WebP plates <= 150 KB."
+        f"6 unpublished dark companions (4574055683941436288 M2={m2_075:.2f}-{m2_095:.2f} Msun, floor >=2.26 Msun), "
+        f"3 uncataloged eclipsing WDs + 1 prior-period WD eclipse (4409006786607484672 at P=2.047 hr; PR 2340), "
+        f"2 period-corrected EBs, 0/98 joint shuffled nulls, {len(webps)} WebP plates <= 150 KB."
     )
     return 0
 

@@ -2220,6 +2220,10 @@
       "at": "2026-12-13T03:34:40Z",
       "sha": "f87ac2d"
     },
+    "gaia-dr4-5614271989676116352-dark-companion": {
+      "at": "2026-12-22T21:16:51Z",
+      "sha": "abce5e1"
+    },
     "gaia-dr4-5620089711849774080-ellipsoidal-massgap-bh-candidate": {
       "at": "2026-12-16T10:45:59Z",
       "sha": "3783200"
@@ -14663,7 +14667,8 @@
     "3029": "/wdj1350p2555-eclipsing-white-dwarf",
     "3030": "/jupiter-saturn-itf-2003-2026",
     "3031": "/roman-j210514-072018",
-    "3032": "/gaia-dr4-epoch-astrometry-rv-wide-binary-mond-verdict"
+    "3032": "/gaia-dr4-epoch-astrometry-rv-wide-binary-mond-verdict",
+    "3033": "/gaia-dr4-5614271989676116352-dark-companion"
   },
   "verifications": {
     "jws059": [

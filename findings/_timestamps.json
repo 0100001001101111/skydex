@@ -3400,6 +3400,10 @@
       "at": "2026-12-16T21:07:35Z",
       "sha": "13a6b4f"
     },
+    "horizon1-2025nk560-2015ky418-mpc608-forensics": {
+      "at": "2026-12-22T04:52:22Z",
+      "sha": "e9eddf3"
+    },
     "hot-subdwarf-binary-candidates-gaia-dr4-ztf": {
       "at": "2026-12-15T08:08:40Z",
       "sha": "ab1beff"
@@ -14005,6 +14009,7 @@
     "2912": "/jwst-uranus-inner-moons-jpl-ura184-perdita-s2025u1",
     "2913": "/archival-tnos-matched-to-rubin-designations",
     "2914": "/tic-209451163-duotransit",
+    "2915": "/horizon1-2025nk560-2015ky418-mpc608-forensics",
     "2916": "/sfjc-archival-tno-precoveries"
   },
   "verifications": {

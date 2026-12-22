@@ -8200,6 +8200,10 @@
       "at": "2026-12-22T20:56:52Z",
       "sha": "b20f6de"
     },
+    "wdj1433p1600-eclipsing-white-dwarf-candidate": {
+      "at": "2026-12-22T23:06:22Z",
+      "sha": "e4b7c32"
+    },
     "wdj1434p1133-eclipse-candidate": {
       "at": "2026-12-22T21:18:28Z",
       "sha": "e128ff6"
@@ -14777,7 +14781,8 @@
     "3055": "/galaxy-dust-colour-nitrogen-law",
     "3056": "/spherex-dr1-allsky-102band-glrt-level2-audit",
     "3057": "/gct-archive-407-tnos",
-    "3058": "/wdj1832-0856"
+    "3058": "/wdj1832-0856",
+    "3059": "/wdj1433p1600-eclipsing-white-dwarf-candidate"
   },
   "verifications": {
     "jws059": [

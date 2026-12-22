@@ -14040,7 +14040,8 @@
     "2916": "/sfjc-archival-tno-precoveries",
     "2917": "/gaia-dr4-mass-transfer-conservation-bifurcation-bss-wd",
     "2918": "/igwn-o4bc-113h-multiphysics-bbh-null-and-s240813d-audit",
-    "2919": "/gdr4-desi-j1656p3458-milky-way-satellite-candidate"
+    "2919": "/gdr4-desi-j1656p3458-milky-way-satellite-candidate",
+    "2920": "/2025-vn47-decam-precovery"
   },
   "verifications": {
     "jws059": [

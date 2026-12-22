@@ -936,6 +936,10 @@
       "at": "2026-12-16T12:20:39Z",
       "sha": "2eec121"
     },
+    "desi-source-redshifts-five-euclid-lenses": {
+      "at": "2026-12-22T16:36:01Z",
+      "sha": "6a740d0"
+    },
     "desi-thirteen-strong-lens-candidates": {
       "at": "2026-12-13T14:22:34Z",
       "sha": "be6553f"
@@ -14187,7 +14191,8 @@
     "2917": "/gaia-dr4-mass-transfer-conservation-bifurcation-bss-wd",
     "2918": "/igwn-o4bc-113h-multiphysics-bbh-null-and-s240813d-audit",
     "2919": "/gdr4-desi-j1656p3458-milky-way-satellite-candidate",
-    "2920": "/2025-vn47-decam-precovery"
+    "2920": "/2025-vn47-decam-precovery",
+    "2923": "/desi-source-redshifts-five-euclid-lenses"
   },
   "verifications": {
     "jws059": [

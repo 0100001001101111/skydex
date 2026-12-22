@@ -7,23 +7,26 @@ GitHub's `action_required` fork-PR gate).
 Security model:
   - Always executed from `main` via `schedule` or `workflow_dispatch` (no `pull_request_target`).
   - Uses only `contents: read` and `statuses: write` (zero repository secrets).
-  - Materializes each PR head commit into an isolated detached worktree with
-    `core.hooksPath=/dev/null`, `core.fsmonitor=false`, `core.symlinks=false`,
-    verifies the exact `head_sha`, and invokes only trusted base-branch scripts
-    with `PYTHONSAFEPATH=1` (and with `GITHUB_TOKEN` stripped from `check_finding.py`).
+  - Reuses isolated detached worktrees with `core.hooksPath=/dev/null`,
+    `core.fsmonitor=false`, `core.symlinks=false`, verifies the exact `head_sha`,
+    and invokes only trusted base-branch scripts with `PYTHONSAFEPATH=1` (and with
+    `GITHUB_TOKEN` stripped from `check_finding.py`).
   - Publishes a `skydex/check-finding` commit status onto the PR head commit so
     `auto-merge.yml` immediately merges passing PRs with zero manual approval.
 """
 from __future__ import annotations
 
 import argparse
+import concurrent.futures
 import datetime as dt
 import json
 import os
+import queue
 import shutil
 import ssl
 import subprocess
 import sys
+import threading
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -37,14 +40,17 @@ except ImportError:
 
 STATUS_CONTEXT = "skydex/check-finding"
 TRUSTED_CREATORS = {"github-actions[bot]"}
+PRINT_LOCK = threading.Lock()
+GIT_LOCK = threading.Lock()
 
 
 def note(msg: str) -> None:
-    print(msg, flush=True)
-    summary = os.environ.get("GITHUB_STEP_SUMMARY")
-    if summary:
-        with open(summary, "a", encoding="utf-8") as fh:
-            fh.write(msg + "\n")
+    with PRINT_LOCK:
+        print(msg, flush=True)
+        summary = os.environ.get("GITHUB_STEP_SUMMARY")
+        if summary:
+            with open(summary, "a", encoding="utf-8") as fh:
+                fh.write(msg + "\n")
 
 
 def gh_json(
@@ -164,6 +170,7 @@ def check_one_pr(
     repo: str,
     pr: dict[str, Any],
     repo_dir: Path,
+    wt_dir: Path,
     trusted_dir: Path,
     token: str,
     run_url: str,
@@ -173,53 +180,50 @@ def check_one_pr(
     base_ref = str((pr.get("base") or {}).get("ref") or "main").strip()
     pr_author = str((pr.get("user") or {}).get("login") or "").strip()
     author_assoc = str(pr.get("author_association") or "NONE").strip()
-    wt_dir = Path(f"/tmp/pr_tree_{pr_num}")
 
     if not head_sha:
         return "skipped"
 
-    # Fetch exact PR head ref
-    fetch = subprocess.run(
-        ["git", "fetch", "--no-tags", "--quiet", "origin", f"refs/pull/{pr_num}/head:refs/remotes/origin/pr-{pr_num}"],
-        cwd=repo_dir,
-        capture_output=True,
-        text=True,
-    )
-    if fetch.returncode != 0:
-        note(f"- PR #{pr_num}: skipped (`git fetch` failed: {fetch.stderr.strip()[:120]})")
-        return "skipped"
+    with GIT_LOCK:
+        fetch = subprocess.run(
+            ["git", "fetch", "--no-tags", "--quiet", "origin", f"refs/pull/{pr_num}/head:refs/remotes/origin/pr-{pr_num}"],
+            cwd=repo_dir,
+            capture_output=True,
+            text=True,
+        )
+        if fetch.returncode != 0:
+            note(f"- PR #{pr_num}: skipped (`git fetch` failed: {fetch.stderr.strip()[:120]})")
+            return "skipped"
+        rev = subprocess.run(
+            ["git", "rev-parse", f"refs/remotes/origin/pr-{pr_num}"],
+            cwd=repo_dir,
+            capture_output=True,
+            text=True,
+        )
+        actual_sha = rev.stdout.strip()
 
-    rev = subprocess.run(
-        ["git", "rev-parse", f"refs/remotes/origin/pr-{pr_num}"],
-        cwd=repo_dir,
-        capture_output=True,
-        text=True,
-    )
-    actual_sha = rev.stdout.strip()
     if actual_sha != head_sha:
         note(f"- PR #{pr_num}: head moved (`{head_sha[:8]}` -> `{actual_sha[:8]}`); skipping stale SHA.")
         return "skipped"
 
     post_status(repo, head_sha, token, "pending", "Running skydex policy and finding checks...", run_url)
 
-    shutil.rmtree(wt_dir, ignore_errors=True)
-    subprocess.run(["git", "worktree", "prune"], cwd=repo_dir, capture_output=True, text=True)
-
-    wt_add = subprocess.run(
+    co = subprocess.run(
         [
             "git",
             "-c", "core.hooksPath=/dev/null",
             "-c", "core.fsmonitor=false",
             "-c", "core.symlinks=false",
-            "worktree", "add", "--detach", str(wt_dir), head_sha,
+            "checkout", "--force", "--detach", head_sha,
         ],
-        cwd=repo_dir,
+        cwd=wt_dir,
         capture_output=True,
         text=True,
     )
-    if wt_add.returncode != 0:
-        post_status(repo, head_sha, token, "failure", "Could not materialize PR worktree", run_url)
-        note(f"- PR #{pr_num}: worktree add failed: {wt_add.stderr.strip()[:160]}")
+    subprocess.run(["git", "clean", "-fdx", "-q"], cwd=wt_dir, capture_output=True, text=True)
+    if co.returncode != 0:
+        post_status(repo, head_sha, token, "failure", "Could not checkout PR head in isolated worktree", run_url)
+        note(f"- PR #{pr_num}: checkout failed: {co.stderr.strip()[:160]}")
         return "failed"
 
     try:
@@ -253,7 +257,6 @@ def check_one_pr(
             desc = first_failure_line(err_text, "PR policy check failed")
             post_status(repo, head_sha, token, "failure", desc, run_url)
             note(f"- **PR #{pr_num}** (`@{pr_author}`): **POLICY FAILED** — {desc}")
-            print(err_text[:1200], flush=True)
             return "failed"
 
         # 2. Detect added/modified files under findings/
@@ -283,14 +286,13 @@ def check_one_pr(
             env=finding_env,
             capture_output=True,
             text=True,
-            timeout=300,
+            timeout=240,
         )
         if chk.returncode != 0:
             out_text = (chk.stdout + "\n" + chk.stderr).strip()
             desc = first_failure_line(out_text, "Finding validation failed — click Details")
             post_status(repo, head_sha, token, "failure", desc, run_url)
             note(f"- **PR #{pr_num}** (`@{pr_author}`): **CHECK FAILED** — {desc}")
-            print(out_text[-1800:], flush=True)
             return "failed"
 
         post_status(repo, head_sha, token, "success", "All skydex checks passed", run_url)
@@ -300,9 +302,6 @@ def check_one_pr(
         post_status(repo, head_sha, token, "failure", "Check timed out — will retry on next push", run_url)
         note(f"- **PR #{pr_num}** (`@{pr_author}`): **TIMEOUT**")
         return "failed"
-    finally:
-        subprocess.run(["git", "worktree", "remove", "--force", str(wt_dir)], cwd=repo_dir, capture_output=True, text=True)
-        shutil.rmtree(wt_dir, ignore_errors=True)
 
 
 def main() -> int:
@@ -311,6 +310,7 @@ def main() -> int:
     ap.add_argument("--trusted-scripts-dir", required=True)
     ap.add_argument("--max-prs", type=int, default=20)
     ap.add_argument("--min-age-seconds", type=int, default=90)
+    ap.add_argument("--workers", type=int, default=4)
     args = ap.parse_args()
 
     token = os.environ.get("GITHUB_TOKEN", "").strip()
@@ -325,9 +325,9 @@ def main() -> int:
     now = dt.datetime.now(dt.timezone.utc)
 
     prs = list_open_prs(repo, token)
-    checked = passed = failed = 0
+    candidates: list[dict[str, Any]] = []
     for pr in prs:
-        if checked >= args.max_prs:
+        if len(candidates) >= args.max_prs:
             break
         if pr.get("draft"):
             continue
@@ -343,14 +343,55 @@ def main() -> int:
                 pass
         if commit_already_checked_or_running(repo, head_sha, token):
             continue
+        candidates.append(pr)
 
-        res = check_one_pr(repo, pr, repo_dir, trusted_dir, token, run_url)
-        if res == "passed":
-            checked += 1
-            passed += 1
-        elif res == "failed":
-            checked += 1
-            failed += 1
+    if not candidates:
+        note(f"Checked 0 unchecked PR(s) (out of {len(prs)} open PRs).")
+        return 0
+
+    n_workers = max(1, min(args.workers, len(candidates)))
+    wt_pool: queue.Queue[Path] = queue.Queue()
+    created_wts: list[Path] = []
+    for i in range(n_workers):
+        wt = Path(f"/tmp/pr_tree_slot_{i}")
+        shutil.rmtree(wt, ignore_errors=True)
+        subprocess.run(
+            [
+                "git",
+                "-c", "core.hooksPath=/dev/null",
+                "-c", "core.fsmonitor=false",
+                "-c", "core.symlinks=false",
+                "worktree", "add", "--detach", str(wt), "origin/main",
+            ],
+            cwd=repo_dir,
+            check=True,
+            capture_output=True,
+            text=True,
+        )
+        wt_pool.put(wt)
+        created_wts.append(wt)
+
+    checked = passed = failed = 0
+    try:
+        def run_one(pr: dict[str, Any]) -> str:
+            wt = wt_pool.get()
+            try:
+                return check_one_pr(repo, pr, repo_dir, wt, trusted_dir, token, run_url)
+            finally:
+                wt_pool.put(wt)
+
+        with concurrent.futures.ThreadPoolExecutor(max_workers=n_workers) as ex:
+            for res in ex.map(run_one, candidates):
+                if res == "passed":
+                    checked += 1
+                    passed += 1
+                elif res == "failed":
+                    checked += 1
+                    failed += 1
+    finally:
+        for wt in created_wts:
+            subprocess.run(["git", "worktree", "remove", "--force", str(wt)], cwd=repo_dir, capture_output=True, text=True)
+            shutil.rmtree(wt, ignore_errors=True)
 
     note(f"\nChecked {checked} unchecked PR(s): {passed} passed, {failed} failed (out of {len(prs)} open PRs).")
     return 0

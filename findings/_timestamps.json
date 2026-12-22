@@ -2080,6 +2080,10 @@
       "at": "2026-12-12T18:02:25Z",
       "sha": "2c24851"
     },
+    "gaia-dr4-3d-icrs-binary-asteroids-phase-gr-yukawa": {
+      "at": "2026-12-22T23:36:35Z",
+      "sha": "860cd98"
+    },
     "gaia-dr4-3d-triple-architecture-zlk-transition": {
       "at": "2026-12-22T05:14:38Z",
       "sha": "d8cfcf4"
@@ -14804,7 +14808,8 @@
     "3060": "/hst-roman-22yr-cosmos-proper-motions-halo-wds-bds",
     "3061": "/gaia-dr4-allsky-variability-induced-movers-cepheids",
     "3062": "/wdj1350p2555-eclipsing-white-dwarf",
-    "3063": "/gaia-dr4-23m-rvs-emission-dpac-bug-dib-map"
+    "3063": "/gaia-dr4-23m-rvs-emission-dpac-bug-dib-map",
+    "3064": "/gaia-dr4-3d-icrs-binary-asteroids-phase-gr-yukawa"
   },
   "verifications": {
     "jws059": [

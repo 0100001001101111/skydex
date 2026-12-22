@@ -2,7 +2,7 @@
 id: jupiter-saturn-itf-2003-2026
 name: 4 candidate irregular satellites of Jupiter and Saturn — ITF linkages and additional archival astrometry
 batch_count: 4
-short_description: Old telescope images support four possible moons, two around Jupiter and two around Saturn.
+short_description: Four candidate moons of Jupiter and Saturn traced across 16–23 years of observations
 claim: Four candidate satellite orbits link 70 MPC Isolated Tracklet File positions to 30 additional archival measurements. Their joint radial RMS residuals range from 0.180″ to 0.316″.
 claim_type: recovery
 status: candidate
@@ -399,3 +399,5 @@ Two observations assigned to Taygete fall within 0.8″ of the J-B6419F predicti
 ## Corrections
 
 2026-12-22 · The title now starts with the numeral 4 so the page displays the batch size once. The four candidates and all measurements are unchanged.
+
+2026-12-22 · The short description now gives the approximate span of the observations for each candidate. The data and orbit fits are unchanged.

@@ -9918,6 +9918,10 @@
       "at": "2026-12-20T19:57:51Z",
       "sha": "265096a"
     },
+    "jupiter-itf-2011-2026/as09c2b-cfht-decam": {
+      "at": "2026-12-22T17:26:37Z",
+      "sha": "28acb3f"
+    },
     "kepler-603-hidden-giant/sap-timing": {
       "at": "2026-12-13T21:06:13Z",
       "sha": "53e36be"
@@ -11387,6 +11391,10 @@
     ],
     "j1019-6713-lens-candidate/sie-lens-modeling": [
       "findings/followups/j1019-6713-lens-candidate/assets/sie-lens-modeling/lens_comparison.webp"
+    ],
+    "jupiter-itf-2011-2026/as09c2b-cfht-decam": [
+      "findings/followups/jupiter-itf-2011-2026/assets/as09c2b-cfht-decam/case-k.png",
+      "findings/followups/jupiter-itf-2011-2026/assets/as09c2b-cfht-decam/cfht.webp"
     ],
     "kepler-603-hidden-giant/sap-timing": [
       "findings/followups/kepler-603-hidden-giant/assets/sap-timing/timing.png"
@@ -14453,7 +14461,8 @@
     "2976": "/gaia-dr4-allsky-epoch-astrometry-photometry-survey",
     "2977": "/gw240602-001317-imbh-candidate",
     "2978": "/gw240602-001317-imbh-candidate",
-    "2979": "/gct-archive-407-tnos"
+    "2979": "/gct-archive-407-tnos",
+    "2981": "/jupiter-itf-2011-2026#followup-as09c2b-cfht-decam"
   },
   "verifications": {
     "jws059": [

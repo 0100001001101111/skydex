@@ -2996,6 +2996,10 @@
       "at": "2026-12-11T20:59:01Z",
       "sha": "8403a26"
     },
+    "gaia-dr4-wide-binary-angular-harmonics-holdout": {
+      "at": "2026-12-22T02:55:35Z",
+      "sha": "b175d9d"
+    },
     "gaia-dr4-wide-triple-coherence": {
       "at": "2026-12-10T13:36:54Z",
       "sha": "22ea7da"
@@ -13933,7 +13937,8 @@
     "2895": "/m33-rsg-optical-infrared-fade",
     "2896": "/koi-3184-d",
     "2897": "/toi-4315-b",
-    "2898": "/toi-714-b-c"
+    "2898": "/toi-714-b-c",
+    "2899": "/gaia-dr4-wide-binary-angular-harmonics-holdout"
   },
   "verifications": {
     "jws059": [

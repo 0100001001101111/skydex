@@ -5640,6 +5640,10 @@
       "at": "2026-12-18T14:49:03Z",
       "sha": "537431a"
     },
+    "roman-kepler-pixel-transit-host-reassignment": {
+      "at": "2026-12-22T20:01:58Z",
+      "sha": "41d5e3b"
+    },
     "roman-kepler-tile-colour-changing-sources": {
       "at": "2026-12-18T14:49:22Z",
       "sha": "35a9f3a"
@@ -14610,7 +14614,8 @@
     "3015": "/roman-gaia-dr4-exoplanet-companion-imaging",
     "3016": "/jupiter-saturn-itf-2003-2026",
     "3017": "/gaia-dr4-1289291943235160448-dark-companion",
-    "3018": "/jupiter-saturn-itf-2003-2026"
+    "3018": "/jupiter-saturn-itf-2003-2026",
+    "3020": "/roman-kepler-pixel-transit-host-reassignment"
   },
   "verifications": {
     "jws059": [

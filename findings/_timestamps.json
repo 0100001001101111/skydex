@@ -2160,6 +2160,10 @@
       "at": "2026-12-17T11:16:16Z",
       "sha": "e31a6ca"
     },
+    "gaia-dr4-5347192265877799168": {
+      "at": "2026-12-22T18:59:00Z",
+      "sha": "d50b223"
+    },
     "gaia-dr4-5362426995896831104": {
       "at": "2026-12-11T22:02:56Z",
       "sha": "0955318"
@@ -2795,6 +2799,10 @@
     "gaia-dr4-misaligned-usp-hj-outer-giants": {
       "at": "2026-12-20T10:19:50Z",
       "sha": "16d64c1"
+    },
+    "gaia-dr4-missed-microlensing": {
+      "at": "2026-12-22T18:59:37Z",
+      "sha": "4f079ec"
     },
     "gaia-dr4-ms-tidal-circularization-age-kraft-break": {
       "at": "2026-12-21T13:31:21Z",
@@ -14563,7 +14571,9 @@
     "3003": "/wdj2257-5416",
     "3004": "/j1702-6058",
     "3005": "/magnetic-white-dwarf-periods-gaia-dr4-ztf-atlas",
-    "3006": "/tyche-2026-jwst-venus14-z14-frontier-null"
+    "3006": "/tyche-2026-jwst-venus14-z14-frontier-null",
+    "3007": "/gaia-dr4-5347192265877799168",
+    "3008": "/gaia-dr4-missed-microlensing"
   },
   "verifications": {
     "jws059": [

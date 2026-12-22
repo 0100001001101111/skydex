@@ -7724,6 +7724,10 @@
       "at": "2026-12-21T14:36:28Z",
       "sha": "71db77e"
     },
+    "tyche-2026-jwst-venus14-z14-frontier-null": {
+      "at": "2026-12-22T18:53:33Z",
+      "sha": "fd2a5a3"
+    },
     "tyche-2026-kilonovae-tess-null": {
       "at": "2026-12-20T12:20:24Z",
       "sha": "8972d9f"
@@ -14558,7 +14562,8 @@
     "3002": "/j1739-0749-gaia-26-day-signal",
     "3003": "/wdj2257-5416",
     "3004": "/j1702-6058",
-    "3005": "/magnetic-white-dwarf-periods-gaia-dr4-ztf-atlas"
+    "3005": "/magnetic-white-dwarf-periods-gaia-dr4-ztf-atlas",
+    "3006": "/tyche-2026-jwst-venus14-z14-frontier-null"
   },
   "verifications": {
     "jws059": [

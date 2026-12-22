@@ -3960,6 +3960,10 @@
       "at": "2026-12-22T00:19:09Z",
       "sha": "61d5119"
     },
+    "ligo-o4-waveoptics-lensing-smmf-subsolar-survey": {
+      "at": "2026-12-22T17:36:51Z",
+      "sha": "7241639"
+    },
     "ligo-o4a-30day-blind-bbh-census-40slide-forensics": {
       "at": "2026-12-21T00:06:10Z",
       "sha": "10dfca5"
@@ -14462,7 +14466,8 @@
     "2977": "/gw240602-001317-imbh-candidate",
     "2978": "/gw240602-001317-imbh-candidate",
     "2979": "/gct-archive-407-tnos",
-    "2981": "/jupiter-itf-2011-2026#followup-as09c2b-cfht-decam"
+    "2981": "/jupiter-itf-2011-2026#followup-as09c2b-cfht-decam",
+    "2982": "/ligo-o4-waveoptics-lensing-smmf-subsolar-survey"
   },
   "verifications": {
     "jws059": [

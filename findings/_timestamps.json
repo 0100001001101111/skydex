@@ -1312,6 +1312,10 @@
       "at": "2026-12-16T12:21:12Z",
       "sha": "c0a87bb"
     },
+    "euclid-desi-j174417-lens-candidate": {
+      "at": "2026-12-22T19:18:11Z",
+      "sha": "0afefec"
+    },
     "euclid-dr1-beta0-13-distant-tnos": {
       "at": "2026-12-11T19:49:22Z",
       "sha": "0ae3be5"
@@ -14593,7 +14597,8 @@
     "3009": "/cfht-2025-nm669-20p87yr-148au-extreme-tno-precovery",
     "3010": "/decam-dtn0022",
     "3011": "/ceers-ddt-106279-wd-t-dwarf",
-    "3012": "/wdj0937-4211"
+    "3012": "/wdj0937-4211",
+    "3014": "/euclid-desi-j174417-lens-candidate"
   },
   "verifications": {
     "jws059": [

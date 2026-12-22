@@ -6280,6 +6280,10 @@
       "at": "2026-12-20T21:35:38Z",
       "sha": "b1f7b8a"
     },
+    "sdss-dr20-compact-binaries-vlass41-racs-radio-transients": {
+      "at": "2026-12-22T20:17:31Z",
+      "sha": "6437edc"
+    },
     "sdss-galaxy-waste-heat-kardashev-iii-null": {
       "at": "2026-12-16T21:07:35Z",
       "sha": "13a6b4f"
@@ -14630,7 +14634,8 @@
     "3020": "/roman-kepler-pixel-transit-host-reassignment",
     "3021": "/ligo-o4abc-tensor-core-continuous-gw-survey",
     "3022": "/fermi-lat-lattice-blind-pulsar-survey",
-    "3023": "/gaia-dr4-eclipse-photocenter-jupiter-audits"
+    "3023": "/gaia-dr4-eclipse-photocenter-jupiter-audits",
+    "3024": "/sdss-dr20-compact-binaries-vlass41-racs-radio-transients"
   },
   "verifications": {
     "jws059": [

@@ -304,6 +304,14 @@ viewer_data:
 reproduce:
   command: python3 findings/code/jupiter-saturn-itf-2003-2026/audit.py
   files:
+  - path: findings/code/jupiter-saturn-itf-2003-2026/SEARCH.md
+    label: From tracklets to four orbits. The search, alternative fits and archive checks
+  - path: findings/code/jupiter-saturn-itf-2003-2026/known-matches.csv
+    label: ITF tracklets matching 81 known moons by planet and satellite
+  - path: findings/code/jupiter-saturn-itf-2003-2026/subsets.csv
+    label: Eight partial orbits and their predictions for the other ITF positions
+  - path: findings/code/jupiter-saturn-itf-2003-2026/subsets.py
+    label: Recompute the eight partial-orbit tests using replay.py
   - path: findings/code/jupiter-saturn-itf-2003-2026/NOTES.md
     label: Measurement methods, reproducibility and prior work
   - path: findings/code/jupiter-saturn-itf-2003-2026/catalog.csv
@@ -375,7 +383,9 @@ The Minor Planet Center’s Isolated Tracklet File (ITF) contains short sequence
 
 ## Methods
 
-I fitted each ITF linkage with PyRoOrb and DE440, then searched CFHT and DECam images at the predicted positions and rates of motion. I measured the source positions freely, using individual exposures for Jupiter and images aligned along the predicted motion for Saturn. The markers on the four CFHT frames show the ITF predictions for J-B6419F. The plot shows measured minus calculated positions after the joint fits.
+I searched within roughly two projected Hill radii of each giant planet and set aside 544 ITF tracklets matching 81 known moons. I linked tracks across seasons by their motion relative to the planet, fitted orbits with PyRoOrb and DE440 and withheld entire seasons as a check. I fitted centroids freely on individual CFHT and DECam images for Jupiter and on motion-aligned CFHT stacks for Saturn.
+
+[Full search methods and orbit tests](https://sso.fullnode.pro/n-sats/methods/)
 
 ## Results
 
@@ -401,3 +411,5 @@ Two observations assigned to Taygete fall within 0.8″ of the J-B6419F predicti
 2026-12-22 · The title now starts with the numeral 4 so the page displays the batch size once. The four candidates and all measurements are unchanged.
 
 2026-12-22 · The short description now gives the approximate span of the observations for each candidate. The data and orbit fits are unchanged.
+
+2026-12-22 · Added search methods and partial-orbit checks. Measurements and solutions unchanged.

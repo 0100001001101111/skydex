@@ -4348,6 +4348,10 @@
       "at": "2026-12-19T07:18:17Z",
       "sha": "0c84aae"
     },
+    "neon-oxygen-auroral-law": {
+      "at": "2026-12-22T23:25:52Z",
+      "sha": "e051d6f"
+    },
     "neptune-decam-moon-recovery": {
       "at": "2026-12-12T02:39:01Z",
       "sha": "a399807"
@@ -14751,6 +14755,7 @@
     "3016": "/jupiter-saturn-itf-2003-2026",
     "3017": "/gaia-dr4-1289291943235160448-dark-companion",
     "3018": "/jupiter-saturn-itf-2003-2026",
+    "3019": "/neon-oxygen-auroral-law",
     "3020": "/roman-kepler-pixel-transit-host-reassignment",
     "3021": "/ligo-o4abc-tensor-core-continuous-gw-survey",
     "3022": "/fermi-lat-lattice-blind-pulsar-survey",

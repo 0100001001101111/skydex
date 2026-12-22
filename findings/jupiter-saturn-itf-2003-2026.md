@@ -1,6 +1,6 @@
 ---
 id: jupiter-saturn-itf-2003-2026
-name: Four candidate irregular satellites of Jupiter and Saturn — ITF linkages and additional archival astrometry
+name: 4 candidate irregular satellites of Jupiter and Saturn — ITF linkages and additional archival astrometry
 batch_count: 4
 short_description: Old telescope images support four possible moons, two around Jupiter and two around Saturn.
 claim: Four candidate satellite orbits link 70 MPC Isolated Tracklet File positions to 30 additional archival measurements. Their joint radial RMS residuals range from 0.180″ to 0.316″.
@@ -395,3 +395,7 @@ Three solutions are retrograde. S-1567BD is prograde and most sensitive to remov
 Sam Deen reports that James Mifflin and Aditya Singh had already identified the two Jovian linkages between them. [Singh’s earlier trials](https://github.com/adonis-singh/jovian-candidate/blob/6a97daa0bfe4c1f4b19a18ff3c1d071b1dfd1c74/orbit/controls.json) include components of both, although neither shares ITF positions with [Mifflin’s four published cases](https://skydex.org/jupiter-itf-2011-2026). I make no claim to discovery priority.
 
 Two observations assigned to Taygete fall within 0.8″ of the J-B6419F prediction and remain excluded. The search used predicted positions, so small residuals alone cannot establish identity. A useful independent test would be a new night of observations at a different opposition, with the position and motion predicted in advance, especially for S-1567BD.
+
+## Corrections
+
+2026-12-22 · The title now starts with the numeral 4 so the page displays the batch size once. The four candidates and all measurements are unchanged.

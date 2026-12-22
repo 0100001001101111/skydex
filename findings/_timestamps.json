@@ -4276,6 +4276,10 @@
       "at": "2026-12-19T15:34:18Z",
       "sha": "14c7b1d"
     },
+    "multimessenger-spherex-euclid-tsz-gaia-erosita": {
+      "at": "2026-12-22T21:33:09Z",
+      "sha": "82f9071"
+    },
     "mwc-656-gaia-astrometric-limit": {
       "at": "2026-12-13T16:35:45Z",
       "sha": "b337126"
@@ -14701,7 +14705,8 @@
     "3036": "/gaia-dr4-6d-dark-companion-audit-and-rv-swings",
     "3037": "/desi-dr1-fine-structure-alpha-spherex-failed-supernova-census",
     "3038": "/gaia-dr4-allsky-astrometric-microlensing-acgw-nanograv",
-    "3039": "/tic-178938417-eclipse-spacing#followup-two-red-dwarfs-around-the-bright-star"
+    "3039": "/tic-178938417-eclipse-spacing#followup-two-red-dwarfs-around-the-bright-star",
+    "3040": "/multimessenger-spherex-euclid-tsz-gaia-erosita"
   },
   "verifications": {
     "jws059": [

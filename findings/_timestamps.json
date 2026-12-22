@@ -2656,6 +2656,10 @@
       "at": "2026-12-15T14:16:01Z",
       "sha": "b5f44ea"
     },
+    "gaia-dr4-exoplanet-host-companions-ruwe-audit": {
+      "at": "2026-12-22T23:47:52Z",
+      "sha": "1829288"
+    },
     "gaia-dr4-exotic-multiples": {
       "at": "2026-12-10T21:01:05Z",
       "sha": "d4b48b0"
@@ -14819,7 +14823,8 @@
     "3063": "/gaia-dr4-23m-rvs-emission-dpac-bug-dib-map",
     "3064": "/gaia-dr4-3d-icrs-binary-asteroids-phase-gr-yukawa",
     "3065": "/ogle-five-survey-binary-period-errors-desi-cgm",
-    "3066": "/gaia-dr4-4544223936318264448-dark-companion"
+    "3066": "/gaia-dr4-4544223936318264448-dark-companion",
+    "3067": "/gaia-dr4-exoplanet-host-companions-ruwe-audit"
   },
   "verifications": {
     "jws059": [

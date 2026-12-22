@@ -508,6 +508,10 @@
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
     },
+    "ceers-ddt-106279-wd-t-dwarf": {
+      "at": "2026-12-22T19:06:55Z",
+      "sha": "43d5b53"
+    },
     "cena-outer-halo-five-model-ippp-dwarf-limits": {
       "at": "2026-12-20T21:35:45Z",
       "sha": "8bf4e60"
@@ -791,6 +795,10 @@
     "decam-dtn0021": {
       "at": "2026-12-21T10:43:50Z",
       "sha": "d768b75"
+    },
+    "decam-dtn0022": {
+      "at": "2026-12-22T19:06:04Z",
+      "sha": "820c259"
     },
     "decam-etno-breal2": {
       "at": "2026-12-18T19:14:37Z",
@@ -8064,6 +8072,10 @@
       "at": "2026-12-16T04:45:32Z",
       "sha": "a87bb44"
     },
+    "wdj0937-4211": {
+      "at": "2026-12-22T19:06:49Z",
+      "sha": "ae9bdcb"
+    },
     "wdj1005-0324": {
       "at": "2026-12-17T23:33:09Z",
       "sha": "2a883c5"
@@ -14578,7 +14590,10 @@
     "3006": "/tyche-2026-jwst-venus14-z14-frontier-null",
     "3007": "/gaia-dr4-5347192265877799168",
     "3008": "/gaia-dr4-missed-microlensing",
-    "3009": "/cfht-2025-nm669-20p87yr-148au-extreme-tno-precovery"
+    "3009": "/cfht-2025-nm669-20p87yr-148au-extreme-tno-precovery",
+    "3010": "/decam-dtn0022",
+    "3011": "/ceers-ddt-106279-wd-t-dwarf",
+    "3012": "/wdj0937-4211"
   },
   "verifications": {
     "jws059": [

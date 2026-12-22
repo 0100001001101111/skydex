@@ -2648,6 +2648,10 @@
       "at": "2026-12-19T15:30:59Z",
       "sha": "57be612"
     },
+    "gaia-dr4-gating-bias-conf2-bh-and-gams-audit": {
+      "at": "2026-12-22T18:33:42Z",
+      "sha": "0c4e386"
+    },
     "gaia-dr4-grav-lens-nine-new-quasar-time-delays": {
       "at": "2026-12-17T11:15:58Z",
       "sha": "ff78d28"
@@ -14496,7 +14500,8 @@
     "2988": "/wdj2043-0705",
     "2989": "/2qz-j1302-0149",
     "2990": "/wdj0416-4002",
-    "2991": "/wdj1832-0856"
+    "2991": "/wdj1832-0856",
+    "2992": "/gaia-dr4-gating-bias-conf2-bh-and-gams-audit"
   },
   "verifications": {
     "jws059": [

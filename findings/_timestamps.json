@@ -14635,7 +14635,8 @@
     "3021": "/ligo-o4abc-tensor-core-continuous-gw-survey",
     "3022": "/fermi-lat-lattice-blind-pulsar-survey",
     "3023": "/gaia-dr4-eclipse-photocenter-jupiter-audits",
-    "3024": "/sdss-dr20-compact-binaries-vlass41-racs-radio-transients"
+    "3024": "/sdss-dr20-compact-binaries-vlass41-racs-radio-transients",
+    "3025": "/mpc705-four-unmirrored-tnos"
   },
   "verifications": {
     "jws059": [

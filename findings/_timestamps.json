@@ -14824,7 +14824,8 @@
     "3064": "/gaia-dr4-3d-icrs-binary-asteroids-phase-gr-yukawa",
     "3065": "/ogle-five-survey-binary-period-errors-desi-cgm",
     "3066": "/gaia-dr4-4544223936318264448-dark-companion",
-    "3067": "/gaia-dr4-exoplanet-host-companions-ruwe-audit"
+    "3067": "/gaia-dr4-exoplanet-host-companions-ruwe-audit",
+    "3068": "/wdj1434p1133-eclipse-candidate"
   },
   "verifications": {
     "jws059": [

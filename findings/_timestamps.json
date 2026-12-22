@@ -2332,6 +2332,10 @@
       "at": "2026-12-09T18:37:52Z",
       "sha": "0790e25"
     },
+    "gaia-dr4-6d-dark-companion-audit-and-rv-swings": {
+      "at": "2026-12-22T21:20:39Z",
+      "sha": "17f0085"
+    },
     "gaia-dr4-728670102601913728": {
       "at": "2026-12-09T15:39:52Z",
       "sha": "949a24d"
@@ -14678,7 +14682,8 @@
     "3032": "/gaia-dr4-epoch-astrometry-rv-wide-binary-mond-verdict",
     "3033": "/gaia-dr4-5614271989676116352-dark-companion",
     "3034": "/wdj1434p1133-eclipse-candidate",
-    "3035": "/chime-frb-cat2-icecube-active-epochs-tilted-far"
+    "3035": "/chime-frb-cat2-icecube-active-epochs-tilted-far",
+    "3036": "/gaia-dr4-6d-dark-companion-audit-and-rv-swings"
   },
   "verifications": {
     "jws059": [

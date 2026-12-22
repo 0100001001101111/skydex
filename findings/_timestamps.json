@@ -2148,6 +2148,10 @@
       "at": "2026-12-11T03:55:02Z",
       "sha": "e81dc40"
     },
+    "gaia-dr4-4544223936318264448-dark-companion": {
+      "at": "2026-12-22T23:43:45Z",
+      "sha": "e19a6a5"
+    },
     "gaia-dr4-4566717337182183936": {
       "at": "2026-12-17T12:20:07Z",
       "sha": "11c407b"
@@ -4463,6 +4467,10 @@
     "ogle-blg-ecl-165082-orbit": {
       "at": "2026-12-13T08:05:53Z",
       "sha": "1ba57e3"
+    },
+    "ogle-five-survey-binary-period-errors-desi-cgm": {
+      "at": "2026-12-22T23:43:10Z",
+      "sha": "c58ad55"
     },
     "ogle-hv2153-dpv-eclipse-amplitudes": {
       "at": "2026-12-18T08:00:26Z",
@@ -14809,7 +14817,9 @@
     "3061": "/gaia-dr4-allsky-variability-induced-movers-cepheids",
     "3062": "/wdj1350p2555-eclipsing-white-dwarf",
     "3063": "/gaia-dr4-23m-rvs-emission-dpac-bug-dib-map",
-    "3064": "/gaia-dr4-3d-icrs-binary-asteroids-phase-gr-yukawa"
+    "3064": "/gaia-dr4-3d-icrs-binary-asteroids-phase-gr-yukawa",
+    "3065": "/ogle-five-survey-binary-period-errors-desi-cgm",
+    "3066": "/gaia-dr4-4544223936318264448-dark-companion"
   },
   "verifications": {
     "jws059": [

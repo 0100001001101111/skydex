@@ -836,6 +836,10 @@
       "at": "2026-12-09T18:40:42Z",
       "sha": "7848a39"
     },
+    "decam-tno-t5b210": {
+      "at": "2026-12-22T16:38:28Z",
+      "sha": "2cdb955"
+    },
     "december-2026-15-unexplained-claims-forensic-audit": {
       "at": "2026-12-14T20:07:46Z",
       "sha": "53c9585"
@@ -5408,6 +5412,10 @@
       "at": "2026-12-19T06:24:42Z",
       "sha": "9eaf12e"
     },
+    "roman-j165702p341042-supernova-candidate": {
+      "at": "2026-12-22T16:38:41Z",
+      "sha": "7c208cf"
+    },
     "roman-j173322-grism": {
       "at": "2026-12-21T00:06:50Z",
       "sha": "336189f"
@@ -5431,6 +5439,10 @@
     "roman-j175114-290014-bulge-brightening-candidates": {
       "at": "2026-12-11T23:19:33Z",
       "sha": "06e92f4"
+    },
+    "roman-j184203p430251-supernova-candidate": {
+      "at": "2026-12-22T16:38:35Z",
+      "sha": "c0eed59"
     },
     "roman-kepler-bright-point-sources-gaia-orphans": {
       "at": "2026-12-18T14:56:45Z",
@@ -14192,7 +14204,10 @@
     "2918": "/igwn-o4bc-113h-multiphysics-bbh-null-and-s240813d-audit",
     "2919": "/gdr4-desi-j1656p3458-milky-way-satellite-candidate",
     "2920": "/2025-vn47-decam-precovery",
-    "2923": "/desi-source-redshifts-five-euclid-lenses"
+    "2923": "/desi-source-redshifts-five-euclid-lenses",
+    "2924": "/roman-j165702p341042-supernova-candidate",
+    "2925": "/roman-j184203p430251-supernova-candidate",
+    "2973": "/decam-tno-t5b210"
   },
   "verifications": {
     "jws059": [

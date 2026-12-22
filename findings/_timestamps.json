@@ -6168,6 +6168,10 @@
       "at": "2026-12-15T14:53:11Z",
       "sha": "a011ae6"
     },
+    "rubin-2026-de92-fmg1070-20yr-cfht-decam-precovery": {
+      "at": "2026-12-22T20:26:54Z",
+      "sha": "47b54c9"
+    },
     "rubin-alerce-cap25a": {
       "at": "2026-12-11T01:27:20Z",
       "sha": "a2ec6ab"
@@ -14641,7 +14645,9 @@
     "3023": "/gaia-dr4-eclipse-photocenter-jupiter-audits",
     "3024": "/sdss-dr20-compact-binaries-vlass41-racs-radio-transients",
     "3025": "/mpc705-four-unmirrored-tnos",
-    "3026": "/spherex-dr1-lotss-dr3-racs-cosmic-dipole-verdict"
+    "3026": "/spherex-dr1-lotss-dr3-racs-cosmic-dipole-verdict",
+    "3027": "/jupiter-saturn-itf-2003-2026",
+    "3028": "/rubin-2026-de92-fmg1070-20yr-cfht-decam-precovery"
   },
   "verifications": {
     "jws059": [

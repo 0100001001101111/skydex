@@ -3524,6 +3524,10 @@
       "at": "2026-12-13T21:20:54Z",
       "sha": "748c169"
     },
+    "heavy-fast-spinners": {
+      "at": "2026-12-22T21:39:25Z",
+      "sha": "e4968ee"
+    },
     "hermes-fashi-j050141": {
       "at": "2026-12-09T21:44:30Z",
       "sha": "b4e49f3"
@@ -3707,6 +3711,10 @@
     "j0748-2546-fuor-mid-ir-outburst": {
       "at": "2026-12-13T14:12:56Z",
       "sha": "791af06"
+    },
+    "j0750-0828": {
+      "at": "2026-12-22T21:40:03Z",
+      "sha": "806f130"
     },
     "j0821-2348-changing-look-agn-xray": {
       "at": "2026-12-13T14:15:19Z",
@@ -14706,7 +14714,9 @@
     "3037": "/desi-dr1-fine-structure-alpha-spherex-failed-supernova-census",
     "3038": "/gaia-dr4-allsky-astrometric-microlensing-acgw-nanograv",
     "3039": "/tic-178938417-eclipse-spacing#followup-two-red-dwarfs-around-the-bright-star",
-    "3040": "/multimessenger-spherex-euclid-tsz-gaia-erosita"
+    "3040": "/multimessenger-spherex-euclid-tsz-gaia-erosita",
+    "3041": "/heavy-fast-spinners",
+    "3042": "/j0750-0828"
   },
   "verifications": {
     "jws059": [

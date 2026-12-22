@@ -14452,7 +14452,8 @@
     "2975": "/gaia-dr4-hip11526-massive-faint-companion",
     "2976": "/gaia-dr4-allsky-epoch-astrometry-photometry-survey",
     "2977": "/gw240602-001317-imbh-candidate",
-    "2978": "/gw240602-001317-imbh-candidate"
+    "2978": "/gw240602-001317-imbh-candidate",
+    "2979": "/gct-archive-407-tnos"
   },
   "verifications": {
     "jws059": [

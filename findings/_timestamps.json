@@ -3896,6 +3896,10 @@
       "at": "2026-12-21T12:23:28Z",
       "sha": "d2191c9"
     },
+    "m33-rsg-optical-infrared-fade": {
+      "at": "2026-12-22T01:49:16Z",
+      "sha": "e084474"
+    },
     "m62-vla1-partner-star-first-velocities": {
       "at": "2026-12-11T20:52:04Z",
       "sha": "db7cd44"
@@ -6491,6 +6495,10 @@
     "tic-175399745-quadruple-eb": {
       "at": "2026-12-18T21:32:34Z",
       "sha": "a9c24f0"
+    },
+    "tic-178938417-eclipse-spacing": {
+      "at": "2026-12-22T01:49:20Z",
+      "sha": "b0197e1"
     },
     "tic-185167010-oscillations": {
       "at": "2026-12-10T23:12:35Z",
@@ -13907,7 +13915,9 @@
     "2887": "/fashi-alfalfa-position-dependence",
     "2890": "/tyche-2026-o4b-june2024-5model-bbh-search-null",
     "2891": "/fashi-alfalfa-position-dependence",
-    "2892": "/dja26u01-uranus-zone-high-inclination-centaur-9p4yr"
+    "2892": "/dja26u01-uranus-zone-high-inclination-centaur-9p4yr",
+    "2893": "/tic-178938417-eclipse-spacing",
+    "2894": "/m33-rsg-optical-infrared-fade"
   },
   "verifications": {
     "jws059": [

@@ -14486,7 +14486,8 @@
     "2982": "/ligo-o4-waveoptics-lensing-smmf-subsolar-survey",
     "2983": "/euclid-dr1-deep-survey-faint-lens-candidates",
     "2984": "/tyche-2026-roman-pid1043-strong-lens-null",
-    "2985": "/tic-282901810-transit-candidate"
+    "2985": "/tic-282901810-transit-candidate",
+    "2986": "/gct-archive-407-tnos"
   },
   "verifications": {
     "jws059": [

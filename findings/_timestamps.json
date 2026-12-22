@@ -3640,6 +3640,10 @@
       "at": "2026-12-22T16:59:40Z",
       "sha": "c8d0659"
     },
+    "hot-jupiter-16yr-transit-timing-gaia-dr4-romer-toi905": {
+      "at": "2026-12-22T23:53:06Z",
+      "sha": "73bfaaf"
+    },
     "hot-subdwarf-binary-candidates-gaia-dr4-ztf": {
       "at": "2026-12-15T08:08:40Z",
       "sha": "ab1beff"
@@ -14825,7 +14829,8 @@
     "3065": "/ogle-five-survey-binary-period-errors-desi-cgm",
     "3066": "/gaia-dr4-4544223936318264448-dark-companion",
     "3067": "/gaia-dr4-exoplanet-host-companions-ruwe-audit",
-    "3068": "/wdj1434p1133-eclipse-candidate"
+    "3068": "/wdj1434p1133-eclipse-candidate",
+    "3069": "/hot-jupiter-16yr-transit-timing-gaia-dr4-romer-toi905"
   },
   "verifications": {
     "jws059": [

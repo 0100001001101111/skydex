@@ -916,6 +916,10 @@
       "at": "2026-12-18T11:37:04Z",
       "sha": "fafb6da"
     },
+    "desi-dr1-fine-structure-alpha-spherex-failed-supernova-census": {
+      "at": "2026-12-22T21:26:01Z",
+      "sha": "844911c"
+    },
     "desi-dr1-five-misclassified-bal-quasars": {
       "at": "2026-12-13T10:54:31Z",
       "sha": "14a6f77"
@@ -2403,6 +2407,10 @@
     "gaia-dr4-accreted-halo-substellar-companions": {
       "at": "2026-12-16T21:10:26Z",
       "sha": "0d562e8"
+    },
+    "gaia-dr4-allsky-astrometric-microlensing-acgw-nanograv": {
+      "at": "2026-12-22T21:26:42Z",
+      "sha": "e7cb42c"
     },
     "gaia-dr4-allsky-epoch-astrometry-photometry-survey": {
       "at": "2026-12-22T17:05:27Z",
@@ -14683,7 +14691,9 @@
     "3033": "/gaia-dr4-5614271989676116352-dark-companion",
     "3034": "/wdj1434p1133-eclipse-candidate",
     "3035": "/chime-frb-cat2-icecube-active-epochs-tilted-far",
-    "3036": "/gaia-dr4-6d-dark-companion-audit-and-rv-swings"
+    "3036": "/gaia-dr4-6d-dark-companion-audit-and-rv-swings",
+    "3037": "/desi-dr1-fine-structure-alpha-spherex-failed-supernova-census",
+    "3038": "/gaia-dr4-allsky-astrometric-microlensing-acgw-nanograv"
   },
   "verifications": {
     "jws059": [

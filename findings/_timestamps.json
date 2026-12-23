@@ -1676,6 +1676,10 @@
       "at": "2026-12-13T21:22:18Z",
       "sha": "b419222"
     },
+    "five-hot-stars-oxygen-glows": {
+      "at": "2026-12-23T08:38:21Z",
+      "sha": "7971f8e"
+    },
     "five-multifacility-detached-outer-tnos-decam-cfht": {
       "at": "2026-12-18T22:03:02Z",
       "sha": "712d227"
@@ -15147,7 +15151,8 @@
     "3135": "/mpc-itf-tno-locks-d32128-3opp-and-gqxe1m5-h260156",
     "3136": "/v507-mon-fading-eclipses",
     "3137": "/gaia-dr4-772129433561390976-dark-companion",
-    "3138": "/decam-archival-supernova-candidates"
+    "3138": "/decam-archival-supernova-candidates",
+    "3139": "/five-hot-stars-oxygen-glows"
   },
   "verifications": {
     "jws059": [

@@ -8796,6 +8796,10 @@
       "at": "2026-12-18T00:35:12Z",
       "sha": "7424fad"
     },
+    "webb-roman-j174541-lens-candidate": {
+      "at": "2026-12-23T23:27:28Z",
+      "sha": "cb6be0b"
+    },
     "webb-roman-j174700-lens-candidate": {
       "at": "2026-12-23T23:10:18Z",
       "sha": "b243dcb"
@@ -15772,7 +15776,8 @@
     "3252": "/roman-1020-j102209p192655-dropout",
     "3253": "/webb-roman-j174700-lens-candidate",
     "3254": "/ngc-7250-hsc-85058936-fading#followup-timing-lbt-and-pulsation-test",
-    "3255": "/gaia-dr4-5620089711849774080-ellipsoidal-massgap-bh-candidate#followup-wobble-too-small-for-dark-companion"
+    "3255": "/gaia-dr4-5620089711849774080-ellipsoidal-massgap-bh-candidate#followup-wobble-too-small-for-dark-companion",
+    "3256": "/webb-roman-j174541-lens-candidate"
   },
   "verifications": {
     "jws059": [

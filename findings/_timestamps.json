@@ -1768,6 +1768,10 @@
       "at": "2026-12-22T00:39:42Z",
       "sha": "bce8995"
     },
+    "fashi-dr1-dark-galaxy-candidates-dr2-audit": {
+      "at": "2026-12-23T19:06:29Z",
+      "sha": "35eeee7"
+    },
     "fashi-dr2-lsdr10-hi-udgs-and-dark-halos": {
       "at": "2026-12-19T15:37:57Z",
       "sha": "4d17976"
@@ -9866,6 +9870,10 @@
       "at": "2026-12-10T15:27:51Z",
       "sha": "d4e4c18"
     },
+    "gaia-dr4-867734477859253760-nearby-m-dwarf-eclipsing-binaries/masses-and-sizes": {
+      "at": "2026-12-23T19:05:57Z",
+      "sha": "3e3b0de"
+    },
     "gaia-dr4-948585824160038912-ellipsoidal-dark-companion/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
@@ -12104,6 +12112,9 @@
     ],
     "gaia-dr4-6847340813826419200/lightcurve-extension-2026": [
       "findings/followups/gaia-dr4-6847340813826419200/assets/lightcurve-extension-2026/asassn_g_2017_2026.png"
+    ],
+    "gaia-dr4-867734477859253760-nearby-m-dwarf-eclipsing-binaries/masses-and-sizes": [
+      "findings/followups/gaia-dr4-867734477859253760-nearby-m-dwarf-eclipsing-binaries/assets/masses-and-sizes/orbits.webp"
     ],
     "gaia-dr4-accreted-halo-ctoi-census/ctoi-tess-asteroid-straylight-refutation": [
       "findings/followups/gaia-dr4-accreted-halo-ctoi-census/assets/ctoi-tess-asteroid-straylight-refutation/figure.webp"
@@ -15617,7 +15628,9 @@
     "3221": "/seoul-daylight-steps",
     "3222": "/hebrew-star-list-1392",
     "3223": "/carbon-white-dwarfs-turning-in-colour",
-    "3224": "/vvv-galactic-centre-star-faded-roman"
+    "3224": "/vvv-galactic-centre-star-faded-roman",
+    "3225": "/gaia-dr4-867734477859253760-nearby-m-dwarf-eclipsing-binaries#followup-masses-and-sizes",
+    "3226": "/fashi-dr1-dark-galaxy-candidates-dr2-audit"
   },
   "verifications": {
     "jws059": [

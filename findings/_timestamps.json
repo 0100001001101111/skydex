@@ -10858,6 +10858,10 @@
       "at": "2026-12-21T05:56:14Z",
       "sha": "4c95e2d"
     },
+    "ngc-7250-hsc-85058936-fading/timing-lbt-and-pulsation-test": {
+      "at": "2026-12-23T23:12:32Z",
+      "sha": "b0a056d"
+    },
     "ngc300-c5-fading-source/earlier-faint-state-2006-2023": {
       "at": "2026-12-23T08:19:10Z",
       "sha": "e85e189"
@@ -12438,6 +12442,9 @@
     ],
     "ngc-7250-hsc-85058936-fading/multiband-hst-and-archive-audit": [
       "findings/followups/ngc-7250-hsc-85058936-fading/assets/multiband-hst-and-archive-audit/audit.webp"
+    ],
+    "ngc-7250-hsc-85058936-fading/timing-lbt-and-pulsation-test": [
+      "findings/followups/ngc-7250-hsc-85058936-fading/assets/timing-lbt-and-pulsation-test/figure.webp"
     ],
     "ngc300-c5-fading-source/earlier-faint-state-2006-2023": [
       "findings/followups/ngc300-c5-fading-source/assets/earlier-faint-state-2006-2023/lightcurve.webp",
@@ -15756,7 +15763,8 @@
     "3250": "/sn-1987a-light-echo-roman-2026",
     "3251": "/2007-ck66-recovery",
     "3252": "/roman-1020-j102209p192655-dropout",
-    "3253": "/webb-roman-j174700-lens-candidate"
+    "3253": "/webb-roman-j174700-lens-candidate",
+    "3254": "/ngc-7250-hsc-85058936-fading#followup-timing-lbt-and-pulsation-test"
   },
   "verifications": {
     "jws059": [

@@ -4060,6 +4060,10 @@
       "at": "2026-12-16T03:25:49Z",
       "sha": "cf30dd8"
     },
+    "j2240-2241-stretched-red-dwarf": {
+      "at": "2026-12-23T18:01:50Z",
+      "sha": "eb62e7e"
+    },
     "jades-gs-bd-23-ers-yd9-moving-brown-dwarf": {
       "at": "2026-12-20T22:32:33Z",
       "sha": "a3f2781"
@@ -15585,7 +15589,8 @@
     "3213": "/gaia-dr4-6101159755902291968-dark-companion",
     "3214": "/tic-138825562-01",
     "3215": "/vvv-roman-faded-giants-galactic-centre",
-    "3216": "/gqrq1jp-decam-link"
+    "3216": "/gqrq1jp-decam-link",
+    "3217": "/j2240-2241-stretched-red-dwarf"
   },
   "verifications": {
     "jws059": [

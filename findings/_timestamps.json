@@ -536,6 +536,10 @@
       "at": "2026-12-22T19:02:24Z",
       "sha": "fc5474b"
     },
+    "cfht-wbl360c-faint-shift-and-stack-tno-and-24ccd-census": {
+      "at": "2026-12-23T05:00:25Z",
+      "sha": "f4722d0"
+    },
     "chandra-j004215-410649": {
       "at": "2026-12-13T15:44:29Z",
       "sha": "5306d77"
@@ -6919,6 +6923,10 @@
     "three-triples-gaia-dr4-outer-orbit-timing": {
       "at": "2026-12-19T09:09:35Z",
       "sha": "ae094a3"
+    },
+    "tic-102613566-red-dwarf-dipper": {
+      "at": "2026-12-23T05:00:19Z",
+      "sha": "923a8a6"
     },
     "tic-103943494-eclipsing-companion": {
       "at": "2026-12-12T00:19:07Z",
@@ -14957,7 +14965,9 @@
     "3107": "/harps-odd-elements-tc-pm-th-u-null",
     "3108": "/roman-j164117-363601-transit-like-eclipses#followup-cfht-subaru-membership-and-binary-cmd",
     "3109": "/star-lifting-sibling-limits",
-    "3110": "/roman-j052225-692108"
+    "3110": "/roman-j052225-692108",
+    "3111": "/cfht-wbl360c-faint-shift-and-stack-tno-and-24ccd-census",
+    "3112": "/tic-102613566-red-dwarf-dipper"
   },
   "verifications": {
     "jws059": [

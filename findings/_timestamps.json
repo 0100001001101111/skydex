@@ -6552,6 +6552,10 @@
       "at": "2026-12-23T02:15:34Z",
       "sha": "0d97f02"
     },
+    "sn-2020jfv-late-radio-emission": {
+      "at": "2026-12-23T02:48:56Z",
+      "sha": "6287632"
+    },
     "sn-2021kos-late-radio-brightening": {
       "at": "2026-12-23T02:32:34Z",
       "sha": "f7bcfcb"
@@ -14904,7 +14908,8 @@
     "3087": "/warm-pulsator-candidates",
     "3089": "/warm-side-pairs",
     "3090": "/sn-2019mof-late-radio-brightening",
-    "3091": "/sn-2021kos-late-radio-brightening"
+    "3091": "/sn-2021kos-late-radio-brightening",
+    "3092": "/sn-2020jfv-late-radio-emission"
   },
   "verifications": {
     "jws059": [

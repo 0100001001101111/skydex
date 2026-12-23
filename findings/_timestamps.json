@@ -7196,6 +7196,10 @@
       "at": "2026-12-19T09:09:35Z",
       "sha": "ae094a3"
     },
+    "three-wolf-rayet-stars-day-long-periods": {
+      "at": "2026-12-23T18:18:16Z",
+      "sha": "c7e61c2"
+    },
     "tic-102613566-red-dwarf-dipper": {
       "at": "2026-12-23T05:00:19Z",
       "sha": "923a8a6"
@@ -15590,7 +15594,8 @@
     "3214": "/tic-138825562-01",
     "3215": "/vvv-roman-faded-giants-galactic-centre",
     "3216": "/gqrq1jp-decam-link",
-    "3217": "/j2240-2241-stretched-red-dwarf"
+    "3217": "/j2240-2241-stretched-red-dwarf",
+    "3218": "/three-wolf-rayet-stars-day-long-periods"
   },
   "verifications": {
     "jws059": [

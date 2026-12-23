@@ -3404,6 +3404,10 @@
       "at": "2026-12-22T16:56:12Z",
       "sha": "5c17628"
     },
+    "gw250114-o4-ergoregion-instability-spindown-search": {
+      "at": "2026-12-23T01:28:59Z",
+      "sha": "fca832a"
+    },
     "gwosc-o3a-highq-hm-bbh-null": {
       "at": "2026-12-20T21:31:47Z",
       "sha": "93567ed"
@@ -4091,6 +4095,10 @@
     "lhs-1140-c-jwst": {
       "at": "2026-12-10T18:47:33Z",
       "sha": "96eac58"
+    },
+    "ligo-o1-o4c-coherent-gw-echoes-and-antichirp-limits": {
+      "at": "2026-12-23T01:28:02Z",
+      "sha": "b55ceaa"
     },
     "ligo-o4-eccentric-precessing-blindspot": {
       "at": "2026-12-22T00:18:58Z",
@@ -14851,7 +14859,9 @@
     "3071": "/lotss-dr3-stokes-v-pulsar-candidates-radio-stars",
     "3072": "/two-new-archival-cfht-megacam-tnos-wbl360-shift-and-stack",
     "3073": "/roman-j165559-335337",
-    "3074": "/wdj1350p2555-eclipsing-white-dwarf"
+    "3074": "/wdj1350p2555-eclipsing-white-dwarf",
+    "3075": "/ligo-o1-o4c-coherent-gw-echoes-and-antichirp-limits",
+    "3076": "/gw250114-o4-ergoregion-instability-spindown-search"
   },
   "verifications": {
     "jws059": [

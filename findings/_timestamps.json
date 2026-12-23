@@ -1772,6 +1772,10 @@
       "at": "2026-12-11T20:38:58Z",
       "sha": "d97543b"
     },
+    "gaia-dr3-118054327252408192-warm-dust": {
+      "at": "2026-12-23T01:39:23Z",
+      "sha": "0797fee"
+    },
     "gaia-dr3-133847437396606720-ir-excess": {
       "at": "2026-12-13T21:15:02Z",
       "sha": "6539632"
@@ -14863,7 +14867,8 @@
     "3075": "/ligo-o1-o4c-coherent-gw-echoes-and-antichirp-limits",
     "3076": "/gw250114-o4-ergoregion-instability-spindown-search",
     "3077": "/wdj1434p1133-eclipse-candidate",
-    "3078": "/ligo-o4abc-tensor-core-continuous-gw-survey"
+    "3078": "/ligo-o4abc-tensor-core-continuous-gw-survey",
+    "3079": "/gaia-dr3-118054327252408192-warm-dust"
   },
   "verifications": {
     "jws059": [

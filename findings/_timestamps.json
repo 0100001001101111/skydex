@@ -2520,6 +2520,10 @@
       "at": "2026-12-13T14:27:41Z",
       "sha": "b12e99c"
     },
+    "gaia-dr4-6101159755902291968-dark-companion": {
+      "at": "2026-12-23T17:34:21Z",
+      "sha": "e80b228"
+    },
     "gaia-dr4-6108504974611129088": {
       "at": "2026-12-15T15:07:24Z",
       "sha": "a90c374"
@@ -15565,7 +15569,8 @@
     "3209": "/shcg001-rubin-decam-subaru-tno",
     "3210": "/s5-hvs1-slow-rotation",
     "3211": "/decam-nea-a2",
-    "3212": "/mnic-v69-eclipses-come-and-go"
+    "3212": "/mnic-v69-eclipses-come-and-go",
+    "3213": "/gaia-dr4-6101159755902291968-dark-companion"
   },
   "verifications": {
     "jws059": [

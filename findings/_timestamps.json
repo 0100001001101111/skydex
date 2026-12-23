@@ -2708,6 +2708,10 @@
       "at": "2026-12-18T11:39:42Z",
       "sha": "7e56923"
     },
+    "gaia-dr4-five-binaries-tic-244168819": {
+      "at": "2026-12-23T04:48:35Z",
+      "sha": "73b9606"
+    },
     "gaia-dr4-five-ellipsoidal-dark-companions": {
       "at": "2026-12-15T08:33:32Z",
       "sha": "b4604d1"
@@ -3455,6 +3459,10 @@
     "halo-dark-companions-five-gaia-dr4": {
       "at": "2026-12-12T11:22:37Z",
       "sha": "eef3c33"
+    },
+    "harps-odd-elements-tc-pm-th-u-null": {
+      "at": "2026-12-23T04:52:03Z",
+      "sha": "304fa26"
     },
     "hd-102579-b-eclipses": {
       "at": "2026-12-10T18:42:40Z",
@@ -5664,6 +5672,10 @@
       "at": "2026-12-14T03:47:53Z",
       "sha": "9454e6d"
     },
+    "roman-j052225-692108": {
+      "at": "2026-12-23T04:51:51Z",
+      "sha": "63196d3"
+    },
     "roman-j052226-692032-hour-long-brightening": {
       "at": "2026-12-11T20:15:51Z",
       "sha": "7093691"
@@ -6659,6 +6671,10 @@
     "spt0411-euclid-pair": {
       "at": "2026-12-18T00:30:36Z",
       "sha": "a7124ee"
+    },
+    "star-lifting-sibling-limits": {
+      "at": "2026-12-23T04:51:57Z",
+      "sha": "0e78602"
     },
     "stardiscovery-tess-eb-batch1": {
       "at": "2026-12-12T13:28:27Z",
@@ -10662,6 +10678,10 @@
       "at": "2026-12-15T05:55:05Z",
       "sha": "2064c57"
     },
+    "roman-j164117-363601-transit-like-eclipses/cfht-subaru-membership-and-binary-cmd": {
+      "at": "2026-12-23T04:50:07Z",
+      "sha": "b57beb4"
+    },
     "roman-j173416p731800-lens-candidate/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
@@ -11988,6 +12008,9 @@
       "findings/followups/roman-j100117p022656-double-transient/assets/jwst-cosmosweb-rubin-audit/cutout_jwst_rgb.webp",
       "findings/followups/roman-j100117p022656-double-transient/assets/jwst-cosmosweb-rubin-audit/cutout_jwst_roman_overlay.webp",
       "findings/followups/roman-j100117p022656-double-transient/assets/jwst-cosmosweb-rubin-audit/fig_jwst_rubin_audit.webp"
+    ],
+    "roman-j164117-363601-transit-like-eclipses/cfht-subaru-membership-and-binary-cmd": [
+      "findings/followups/roman-j164117-363601-transit-like-eclipses/assets/cfht-subaru-membership-and-binary-cmd/diagnostic.webp"
     ],
     "roman-lmc-j052043-691331/two-fades": [
       "findings/followups/roman-lmc-j052043-691331/assets/two-fades/comparison.webp"
@@ -14929,7 +14952,12 @@
     "3093": "/roman-j110406-714003",
     "3094": "/tyc-8548-130-1-brown-dwarf-candidate",
     "3095": "/bd-29-2346-brown-dwarf-mass",
-    "3097": "/wdj0836p2258-eclipsing-brown-dwarf-candidate"
+    "3097": "/wdj0836p2258-eclipsing-brown-dwarf-candidate",
+    "3106": "/gaia-dr4-five-binaries-tic-244168819",
+    "3107": "/harps-odd-elements-tc-pm-th-u-null",
+    "3108": "/roman-j164117-363601-transit-like-eclipses#followup-cfht-subaru-membership-and-binary-cmd",
+    "3109": "/star-lifting-sibling-limits",
+    "3110": "/roman-j052225-692108"
   },
   "verifications": {
     "jws059": [

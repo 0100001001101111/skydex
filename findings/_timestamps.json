@@ -9710,6 +9710,10 @@
       "at": "2026-12-12T04:23:34Z",
       "sha": "e8654d2"
     },
+    "gaia-dr4-2283891946759932032-dark-companion/independent-orbit-refit": {
+      "at": "2026-12-23T23:31:07Z",
+      "sha": "3312a59"
+    },
     "gaia-dr4-23-lyn/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -12150,6 +12154,9 @@
     ],
     "gaia-dr4-1826385849976147840/independent-orbit-and-light-test": [
       "findings/followups/gaia-dr4-1826385849976147840/assets/independent-orbit-and-light-test/audit.webp"
+    ],
+    "gaia-dr4-2283891946759932032-dark-companion/independent-orbit-refit": [
+      "findings/followups/gaia-dr4-2283891946759932032-dark-companion/assets/independent-orbit-refit/refit.webp"
     ],
     "gaia-dr4-3158024448422975104-k5v-compact-remnant/catalogue-check-and-periastron-uncertainty": [
       "findings/followups/gaia-dr4-3158024448422975104-k5v-compact-remnant/assets/catalogue-check-and-periastron-uncertainty/figure.webp"
@@ -15777,7 +15784,8 @@
     "3253": "/webb-roman-j174700-lens-candidate",
     "3254": "/ngc-7250-hsc-85058936-fading#followup-timing-lbt-and-pulsation-test",
     "3255": "/gaia-dr4-5620089711849774080-ellipsoidal-massgap-bh-candidate#followup-wobble-too-small-for-dark-companion",
-    "3256": "/webb-roman-j174541-lens-candidate"
+    "3256": "/webb-roman-j174541-lens-candidate",
+    "3257": "/gaia-dr4-2283891946759932032-dark-companion#followup-independent-orbit-refit"
   },
   "verifications": {
     "jws059": [

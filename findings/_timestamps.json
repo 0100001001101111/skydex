@@ -2404,6 +2404,10 @@
       "at": "2026-12-11T21:16:36Z",
       "sha": "47a843c"
     },
+    "gaia-dr4-772129433561390976-dark-companion": {
+      "at": "2026-12-23T08:26:15Z",
+      "sha": "8d1758c"
+    },
     "gaia-dr4-826654730580393856": {
       "at": "2026-12-11T03:55:12Z",
       "sha": "1f6d7dc"
@@ -15137,7 +15141,8 @@
     "3133": "/ngc300-c5-fading-source#followup-earlier-faint-state-2006-2023",
     "3134": "/gaia-dr4-6497287883844626688-southern-wd-dimmers#followup-atlas-decam-tess-2013-2026",
     "3135": "/mpc-itf-tno-locks-d32128-3opp-and-gqxe1m5-h260156",
-    "3136": "/v507-mon-fading-eclipses"
+    "3136": "/v507-mon-fading-eclipses",
+    "3137": "/gaia-dr4-772129433561390976-dark-companion"
   },
   "verifications": {
     "jws059": [

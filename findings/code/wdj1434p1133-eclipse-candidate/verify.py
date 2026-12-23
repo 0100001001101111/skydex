@@ -8,6 +8,7 @@ from pathlib import Path
 from statistics import median, pstdev
 P, T0 = 0.057559084769070686, 2459374.7304376257          # found in the ZTF data alone; ATLAS played no part
 P2, T2 = 0.0575590966, 2459374.730378                     # ZTF and ATLAS fitted together (fit_eclipse.py); used only for Gaia and Pan-STARRS; every other time, the alerts included, uses the ZTF-only values
+PC, TC = 0.0575590970011329, 2458885.07495799             # ZTF catalogue of eclipsing white dwarfs, public site, data file of 2026-04-02
 CENTRE, WIDTH, END = -0.09, 2.27, 2460556.7               # ZTF-only fit: centre and width at half depth, minutes; last searched ZTF exposure
 H = Path(__file__).parent; read = lambda n: list(csv.DictReader((H/n).open()))
 
@@ -64,6 +65,7 @@ if __name__ == "__main__":
     h = [r for r in Z if abs(abs(r["min"])-P*720) < 1]; print(f"   half an orbit later: {lost(h)} of {len(h)} missing")
     for f in (.25, .5, .75): q = [r for r in Z if abs((r["min"]-CENTRE) % (P*1440)-f*P*1440) < WIDTH/2]; print(f"   ZTF at phase {f}: {lost(q)} of {len(q)} missing")
     print("ATLAS own normal level, its error, and scatter: " + ", ".join(f"{b} {r['normal']:.3g} +- {r['normal']*r['level']:.1g} microjansky ({100*r['s']:.0f}%)" for b in "co" for r in [next(q for q in A if q["band"] == b)]) + f"; {len(A)} exposures")
+    n = round((T2-TC)/PC); print(f"catalogue minus this entry: period {(PC-P2)*86400:+.5f} s, eclipse time {(TC+n*PC-T2)*1440:+.2f} min; half a ZTF exposure is 0.25 min")
     report(A, "ATLAS"); report(A, "ATLAS", .65)
     for b in "co": report([r for r in A if r["band"] == b], f"  ATLAS {b}")
     for o, n in ((0, "even"), (1, "odd")): report([r for r in A if r["cycle"] % 2 == o], f"  ATLAS {n} cycles")

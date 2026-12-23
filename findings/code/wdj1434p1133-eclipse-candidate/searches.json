@@ -3,6 +3,18 @@
  "date": "2026-12-21 and 2026-12-22 (EST)",
  "searches": [
   {
+   "service": "ZTF catalogue of eclipsing white dwarfs, public site",
+   "query": "janvanroestel.github.io/eclipsingWD-explorer, data file of 2026-04-02, position within 5 arcsec, 2026-12-22",
+   "result": "Listed as ZTFJ1434+1133, 0.1 arcsec away: period 0.0575590970011329 d, eclipse time 2458885.07495799, tag \"eclipsing\", not \"accreting\". The site shows no companion type or mass for single stars",
+   "date": "2026-12-22"
+  },
+  {
+   "service": "Zenodo record 15007293",
+   "query": "public page of the record, 2026-12-22",
+   "result": "\"A catalogue of eclipsing white dwarfs from the Zwicky Transient Facility\", version 0.9 of 2026-04-29: 1,348 systems whose companions are brown or red dwarfs; double white dwarfs are left out. The files, with companion masses and radii for 921 detached systems, are restricted and were not opened",
+   "date": "2026-12-22"
+  },
+  {
    "service": "VSX (AAVSO API)",
    "query": "cone, 18 arcsec",
    "result": "0 objects. Control NN Ser returned",
@@ -41,7 +53,7 @@
   {
    "service": "Zenodo records",
    "query": "Gaia id; WDJ name; J1434+1133 (three searches)",
-   "result": "0 records. Control returned 1",
+   "result": "0 records name this star. Control returned 1",
    "date": "2026-12-21"
   },
   {

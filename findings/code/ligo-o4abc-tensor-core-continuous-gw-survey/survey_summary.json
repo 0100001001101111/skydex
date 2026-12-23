@@ -577,5 +577,45 @@
       "n_sft_p20": 0,
       "gauss_expected_in_377B": 0.0388
     }
-  ]
+  ],
+  "binary_orbit_caveat_audit": {
+    "erratum_date": "2026-12-23",
+    "T_sft_isolated_s": 1800,
+    "sft_bin_width_hz": 0.00055556,
+    "bh50_fdot_min_hz_per_s": -3.585344e-09,
+    "bh50_fdot_max_hz_per_s": 3.599404e-09,
+    "bh50_dfdot_hz_per_s": 1.406017e-11,
+    "total_targets": 106,
+    "unaffected_targets": {
+      "total": 71,
+      "binary_demodulated_scox1": 1,
+      "isolated_young_snrs_ccos_pwne_gc": 55,
+      "isolated_magnetars": 9,
+      "isolated_gwtc_merger_remnants": 6
+    },
+    "isolated_kernel_binary_targets": {
+      "total": 35,
+      "gaia_bh_binaries": 3,
+      "xrb_bh_binaries": 17,
+      "ulx_accreting_binaries": 15,
+      "measured_orbit_audited": 18,
+      "unmeasured_or_incomplete_orbit": 17,
+      "by_orbit_status": {
+        "binary_demodulated": 1,
+        "binary_isolated_kernel_mild_o4_apastron": 1,
+        "binary_isolated_kernel_moderate": 1,
+        "binary_isolated_kernel_severe": 16,
+        "binary_isolated_kernel_unmeasured_orbit": 17,
+        "isolated_unaffected": 70
+      },
+      "pulsating_ns_ulx_ids": [
+        "NGC5907X1",
+        "NGC7793P13",
+        "NGC300X1",
+        "M51ULX7",
+        "NGC1313X2"
+      ]
+    },
+    "caveat_statement": "All 50 targets in the black-hole / remnant group were searched with the isolated-source 1800 s StackSlide kernel (512 linear +/-fdot templates, fddot = 0) without binary orbital demodulation. The 15 isolated targets in that group (9 magnetars + 6 GWTC merger remnants), all 55 young Galactic SNRs/CCOs/PWNe/Galactic Center, and binary-demodulated Scorpius X-1 (71/106 targets total) are unaffected. For the remaining 35 binary / accreting-binary targets (Gaia BH1-3, 17 X-ray black-hole binaries, and 15 extragalactic ULXs), quoted h_0^95% values apply only under the isolated-source hypothesis at those sky coordinates and are not valid binary-demodulated upper limits."
+  }
 }

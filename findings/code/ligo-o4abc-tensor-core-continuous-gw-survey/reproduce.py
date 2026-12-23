@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import csv
 import json
+import math
 from pathlib import Path
 import sys
 
@@ -120,6 +121,47 @@ def main() -> int:
     assert abs(min(bh_h95) - 1.155e-25) < 1e-27
     assert abs(max(bh_h95) - 1.386e-25) < 1e-27
 
+    # 9. Verify binary-orbit Doppler smearing audit (71 unaffected vs 35 isolated-kernel binaries)
+    with (HERE / "binary_orbit_doppler_audit.csv").open(encoding="utf-8") as f:
+        bin_audit = list(csv.DictReader(f))
+    assert len(bin_audit) == 35
+    unaffected = [r for r in catalog if r["orbit_status"] in ("binary_demodulated", "isolated_unaffected")]
+    caveated = [r for r in catalog if r["orbit_status"].startswith("binary_isolated_kernel_")]
+    assert len(unaffected) == 71 and len(caveated) == 35
+    assert sum(1 for r in unaffected if r["orbit_status"] == "binary_demodulated") == 1
+    assert sum(1 for r in unaffected if r["orbit_status"] == "isolated_unaffected") == 70
+    assert {r["id"] for r in caveated} == {r["id"] for r in bin_audit}
+
+    # Independently recompute K1 and 1800-s SFT orbital Doppler smearing from (P_orb, e, a_1 sin i)
+    c_m_s = 299792458.0
+    t_sft = float(d18["T_sft"])
+    measured = [r for r in bin_audit if r["P_orb_days"] != "N/A"]
+    assert len(measured) == 18
+    for row in measured:
+        p_s = float(row["P_orb_days"]) * 86400.0
+        ecc = float(row["eccentricity"])
+        asini_lts = float(row["asini_compact_lts"])
+        f_best = float(row["best_h95_hz"])
+        # K1 / c = 2*pi*(a_1 sin i) / (P_orb * sqrt(1 - e^2))
+        v_over_c = (2.0 * math.pi * asini_lts) / (p_s * math.sqrt(1.0 - ecc * ecc))
+        k1_kms = v_over_c * c_m_s / 1000.0
+        semi_100 = t_sft * 100.0 * v_over_c
+        pp_100 = 2.0 * semi_100
+        pp_fb = 2.0 * t_sft * f_best * v_over_c
+        assert abs(k1_kms - float(row["K1_kms"])) < 0.05, row["id"]
+        assert abs(semi_100 - float(row["df_orb_semi_100hz_bins"])) < 0.05, row["id"]
+        assert abs(pp_100 - float(row["df_orb_pp_100hz_bins"])) < 0.1, row["id"]
+        assert abs(pp_fb - float(row["df_orb_pp_fbest_bins"])) < 0.25, row["id"]
+
+    by_bin = {r["id"]: r for r in bin_audit}
+    assert abs(float(by_bin["GaiaBH1"]["df_orb_pp_100hz_bins"]) - 7.79) < 0.05
+    assert abs(float(by_bin["GaiaBH2"]["df_orb_pp_100hz_bins"]) - 3.63) < 0.05
+    assert abs(float(by_bin["GaiaBH3"]["o4_window_pp_100hz_bins"]) - 0.25) < 0.05
+    assert abs(float(by_bin["CygX1"]["df_orb_pp_100hz_bins"]) - 172.71) < 0.1
+    assert abs(float(by_bin["CygX3"]["df_orb_pp_100hz_bins"]) - 413.83) < 0.1
+    assert summary["binary_orbit_caveat_audit"]["unaffected_targets"]["total"] == 71
+    assert summary["binary_orbit_caveat_audit"]["isolated_kernel_binary_targets"]["total"] == 35
+
     print("PASS: LIGO O4a+O4b+O4c Tensor-Core Continuous-Wave Survey verified.")
     print(f"  Exposure     : {d18['hours_total']:.1f} det-hr (1800 s, {d18['nrow']} SFTs) / {d3['hours_total']:.1f} det-hr (300 s, {d3['nrow']} SFTs) over {span_days:.1f} d")
     print(f"  Templates    : {total_evals:,} ({total_evals / 1e12:.3f} Trillion) across 106 targets in {summary['total_sweep_wall_seconds']/60:.1f} min")
@@ -127,7 +169,8 @@ def main() -> int:
     print(f"  Controls     : 3/3 loud HW pulsars (Z=28.8-32.3, monotonic O4a->O4b->O4c) | 3/3 synthetic Sco X-1 (Z=26.0-46.1) | 0 line FPs")
     print(f"  Sco X-1 95%  : iso {float(best_iso['h95']):.3e} @ 370 Hz | jet(44deg) {float(best_jet['h95_jet_44deg']):.3e} @ 410 Hz | {float(best_tb['ratio_jet_TB35']):.2f}x TB_35km / {float(best_tb['ratio_jet_TB10']):.2f}x TB_10km @ 150 Hz")
     print(f"  55 SNRs      : {len(beat_sd)}/55 beat h_0^sd (Vela 0.050x, G347.3 0.067x, VelaJr 0.087x, CasA 0.102x, GC 0.440x)")
-    print(f"  50 BH Clouds : h_0^95% = {min(bh_h95):.3e} to {max(bh_h95):.3e} across mu_b in [4.14e-14, 1.24e-12] eV")
+    print(f"  50 BH/Remn.  : h_0^95% = {min(bh_h95):.3e} to {max(bh_h95):.3e} (15 isolated unaffected; 35 binaries isolated-kernel only)")
+    print(f"  Orbit Audit  : 71/106 unaffected (Sco X-1 + 55 SNRs + 9 magnetars + 6 GWTC) | 35/106 binary isolated-kernel caveat (18 orbits verified)")
     print(f"  Null Audit   : ON {uniq['on']['n_ge_8p0']} (max {uniq['on']['max_z']:.2f}) vs ORTH-1 {uniq['orth1']['n_ge_8p0']} (max {uniq['orth1']['max_z']:.2f}) & ORTH-2 {uniq['orth2']['n_ge_8p0']} (max {uniq['orth2']['max_z']:.2f}) -> p=1.0, 0 discoveries")
     return 0
 

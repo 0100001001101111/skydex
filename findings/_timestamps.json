@@ -15559,7 +15559,8 @@
     "3207": "/v1032-mon-eclipses-switched-on",
     "3208": "/decam-nea-a2",
     "3209": "/shcg001-rubin-decam-subaru-tno",
-    "3210": "/s5-hvs1-slow-rotation"
+    "3210": "/s5-hvs1-slow-rotation",
+    "3211": "/decam-nea-a2"
   },
   "verifications": {
     "jws059": [

@@ -8532,6 +8532,10 @@
       "at": "2026-12-19T15:32:52Z",
       "sha": "b6247ff"
     },
+    "vvv-roman-faded-giants-galactic-centre": {
+      "at": "2026-12-23T17:44:57Z",
+      "sha": "081fc3c"
+    },
     "vvv-virac2-six-gc-great-dimmers-and-wc9d": {
       "at": "2026-12-16T21:10:36Z",
       "sha": "ec10940"
@@ -15575,7 +15579,8 @@
     "3211": "/decam-nea-a2",
     "3212": "/mnic-v69-eclipses-come-and-go",
     "3213": "/gaia-dr4-6101159755902291968-dark-companion",
-    "3214": "/tic-138825562-01"
+    "3214": "/tic-138825562-01",
+    "3215": "/vvv-roman-faded-giants-galactic-centre"
   },
   "verifications": {
     "jws059": [

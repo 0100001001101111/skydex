@@ -3580,6 +3580,10 @@
       "at": "2026-12-12T01:03:43Z",
       "sha": "983dbfc"
     },
+    "gum-31-comet-shaped-dark-drop": {
+      "at": "2026-12-23T16:02:31Z",
+      "sha": "1819222"
+    },
     "gw240602-001317-imbh-candidate": {
       "at": "2026-12-22T16:56:12Z",
       "sha": "5c17628"
@@ -15461,7 +15465,8 @@
     "3195": "/tic-12360882-fading-eclipses",
     "3196": "/roman-1020-j102209p192655-dropout",
     "3197": "/roman-1020-j102209p192655-dropout#followup-stamp-orientation-and-hot-pixel",
-    "3198": "/fw-vul-fading-eclipses"
+    "3198": "/fw-vul-fading-eclipses",
+    "3199": "/gum-31-comet-shaped-dark-drop"
   },
   "verifications": {
     "jws059": [

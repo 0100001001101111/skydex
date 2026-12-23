@@ -1992,6 +1992,10 @@
       "at": "2026-12-23T19:15:18Z",
       "sha": "ea827ba"
     },
+    "gaia-dr3-6900334216267177600-dimming-dusty-star": {
+      "at": "2026-12-23T21:21:26Z",
+      "sha": "c6d37d8"
+    },
     "gaia-dr3-allwise-w3-screen-318425": {
       "at": "2026-12-17T13:13:32Z",
       "sha": "2f3137b"
@@ -15678,7 +15682,8 @@
     "3236": "/gaia-dr4-6101159755902291968-dark-companion",
     "3237": "/roman-j110406-714003",
     "3238": "/four-live-rubin-tnos-and-second-opp-locks-2026#followup-nvst7803-2025-2026-season",
-    "3239": "/shcg001-rubin-decam-subaru-tno"
+    "3239": "/shcg001-rubin-decam-subaru-tno",
+    "3240": "/gaia-dr3-6900334216267177600-dimming-dusty-star"
   },
   "verifications": {
     "jws059": [

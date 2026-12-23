@@ -1988,6 +1988,10 @@
       "at": "2026-12-14T18:46:44Z",
       "sha": "873efe3"
     },
+    "gaia-dr3-6392332562602474368-infrared-outburst": {
+      "at": "2026-12-23T19:15:18Z",
+      "sha": "ea827ba"
+    },
     "gaia-dr3-allwise-w3-screen-318425": {
       "at": "2026-12-17T13:13:32Z",
       "sha": "2f3137b"
@@ -6823,6 +6827,10 @@
     "sky-hunt-itf-links-2026-12": {
       "at": "2026-12-16T14:56:57Z",
       "sha": "da3aea4"
+    },
+    "skydex-a": {
+      "at": "2026-12-23T19:14:58Z",
+      "sha": "39d1709"
     },
     "skyhunt-g018-g013": {
       "at": "2026-12-19T00:19:58Z",
@@ -15630,7 +15638,9 @@
     "3223": "/carbon-white-dwarfs-turning-in-colour",
     "3224": "/vvv-galactic-centre-star-faded-roman",
     "3225": "/gaia-dr4-867734477859253760-nearby-m-dwarf-eclipsing-binaries#followup-masses-and-sizes",
-    "3226": "/fashi-dr1-dark-galaxy-candidates-dr2-audit"
+    "3226": "/fashi-dr1-dark-galaxy-candidates-dr2-audit",
+    "3227": "/skydex-a",
+    "3228": "/gaia-dr3-6392332562602474368-infrared-outburst"
   },
   "verifications": {
     "jws059": [

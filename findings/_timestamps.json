@@ -6988,6 +6988,10 @@
       "at": "2026-12-23T14:55:31Z",
       "sha": "c187d2c"
     },
+    "subaru-cfhqs0210a-distant-56au-dual-band-tno-and-r27-census": {
+      "at": "2026-12-23T19:33:24Z",
+      "sha": "eab1e0f"
+    },
     "subaru-decam-43-h476281": {
       "at": "2026-12-14T23:26:11Z",
       "sha": "dd73982"
@@ -15646,7 +15650,8 @@
     "3227": "/skydex-a",
     "3228": "/gaia-dr3-6392332562602474368-infrared-outburst",
     "3229": "/gaia-dr4-local-dark-subhalo-kinematics-0p78kpc",
-    "3230": "/skydex-a"
+    "3230": "/skydex-a",
+    "3231": "/subaru-cfhqs0210a-distant-56au-dual-band-tno-and-r27-census"
   },
   "verifications": {
     "jws059": [

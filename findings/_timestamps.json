@@ -9994,6 +9994,10 @@
       "at": "2026-12-12T21:33:09Z",
       "sha": "2dc3790"
     },
+    "gaia-dr4-bhoi-094-dormant-bh/halpha-hidden-be-star": {
+      "at": "2026-12-23T23:35:10Z",
+      "sha": "b3125d9"
+    },
     "gaia-dr4-bright-zp-shoes-cepheid-h0/allsky-20k-wb-ccd-gate-zp-and-h0": {
       "at": "2026-12-15T18:48:54Z",
       "sha": "c35f790"
@@ -11818,6 +11822,10 @@
       "at": "2026-12-15T23:17:53Z",
       "sha": "7016b52"
     },
+    "vlass-six-emerging-extragalactic-radio-transients/tde-or-jet-verdicts": {
+      "at": "2026-12-23T23:34:29Z",
+      "sha": "91a37f9"
+    },
     "vlt-muse-desi043-highz-dspl/live-eso-muse-lens-audit": {
       "at": "2026-12-15T22:07:03Z",
       "sha": "d011906"
@@ -12243,6 +12251,9 @@
     "gaia-dr4-bh-5256805503783961472/gaia-dr4-5256805503783961472-mass-rv-sensitivity": [
       "findings/followups/gaia-dr4-bh-5256805503783961472/assets/gaia-dr4-5256805503783961472-mass-rv-sensitivity/cutout.webp",
       "findings/followups/gaia-dr4-bh-5256805503783961472/assets/gaia-dr4-5256805503783961472-mass-rv-sensitivity/hero.webp"
+    ],
+    "gaia-dr4-bhoi-094-dormant-bh/halpha-hidden-be-star": [
+      "findings/followups/gaia-dr4-bhoi-094-dormant-bh/assets/halpha-hidden-be-star/figure.webp"
     ],
     "gaia-dr4-bright-zp-shoes-cepheid-h0/allsky-20k-wb-ccd-gate-zp-and-h0": [
       "findings/followups/gaia-dr4-bright-zp-shoes-cepheid-h0/assets/allsky-20k-wb-ccd-gate-zp-and-h0/figure.webp"
@@ -12841,6 +12852,9 @@
       "findings/followups/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/assets/gaia-dr4-chromaticity-and-uv-audit/fig2_period_mass_color_shift.webp",
       "findings/followups/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/assets/gaia-dr4-chromaticity-and-uv-audit/fig3_orbit_rv_rave_prediction.webp",
       "findings/followups/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/assets/gaia-dr4-chromaticity-and-uv-audit/fig4_multimessenger_alternatives.webp"
+    ],
+    "vlass-six-emerging-extragalactic-radio-transients/tde-or-jet-verdicts": [
+      "findings/followups/vlass-six-emerging-extragalactic-radio-transients/assets/tde-or-jet-verdicts/figure.webp"
     ],
     "vlt-muse-desi043-highz-dspl/live-eso-muse-lens-audit": [
       "findings/followups/vlt-muse-desi043-highz-dspl/assets/live-eso-muse-lens-audit/figure.webp"
@@ -15785,7 +15799,9 @@
     "3254": "/ngc-7250-hsc-85058936-fading#followup-timing-lbt-and-pulsation-test",
     "3255": "/gaia-dr4-5620089711849774080-ellipsoidal-massgap-bh-candidate#followup-wobble-too-small-for-dark-companion",
     "3256": "/webb-roman-j174541-lens-candidate",
-    "3257": "/gaia-dr4-2283891946759932032-dark-companion#followup-independent-orbit-refit"
+    "3257": "/gaia-dr4-2283891946759932032-dark-companion#followup-independent-orbit-refit",
+    "3258": "/vlass-six-emerging-extragalactic-radio-transients#followup-tde-or-jet-verdicts",
+    "3259": "/gaia-dr4-bhoi-094-dormant-bh#followup-halpha-hidden-be-star"
   },
   "verifications": {
     "jws059": [

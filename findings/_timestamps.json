@@ -8180,6 +8180,10 @@
       "at": "2026-12-23T01:55:31Z",
       "sha": "1a5841e"
     },
+    "warm-side-pairs": {
+      "at": "2026-12-23T01:57:41Z",
+      "sha": "5fb5c6f"
+    },
     "wasp-121b-tres-1b-period-change-clock-errors": {
       "at": "2026-12-22T04:04:35Z",
       "sha": "395306a"
@@ -14889,7 +14893,8 @@
     "3083": "/wdj1433p1600-eclipsing-white-dwarf-candidate",
     "3085": "/cool-fast-cycles",
     "3086": "/warm-fast-cycles",
-    "3087": "/warm-pulsator-candidates"
+    "3087": "/warm-pulsator-candidates",
+    "3089": "/warm-side-pairs"
   },
   "verifications": {
     "jws059": [

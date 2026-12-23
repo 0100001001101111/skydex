@@ -1704,6 +1704,10 @@
       "at": "2026-12-22T05:29:32Z",
       "sha": "5752cd5"
     },
+    "euclid-l015057-lensed-hidden-quasar": {
+      "at": "2026-12-23T16:38:08Z",
+      "sha": "071d6e3"
+    },
     "euclid-l2-ctio-stereoscopic-parallax-tno": {
       "at": "2026-12-11T23:40:39Z",
       "sha": "a022bc4"
@@ -15482,7 +15486,9 @@
     "3200": "/gaia-dr3-1758112534400771200-warm-dust",
     "3201": "/hd-319866-eclipses-on-and-off",
     "3202": "/decam-nea-b1",
-    "3203": "/decam-nea-a2"
+    "3203": "/decam-nea-a2",
+    "3204": "/euclid-l015057-lensed-hidden-quasar",
+    "3205": "/roman-j110406-714003"
   },
   "verifications": {
     "jws059": [

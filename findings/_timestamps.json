@@ -6896,6 +6896,10 @@
       "at": "2026-12-18T18:09:07Z",
       "sha": "6ec08e4"
     },
+    "sn-1987a-light-echo-roman-2026": {
+      "at": "2026-12-23T22:53:38Z",
+      "sha": "17dc5f9"
+    },
     "sn-2019bao-late-radio-brightening": {
       "at": "2026-12-15T23:18:39Z",
       "sha": "7a7eeb7"
@@ -15740,7 +15744,8 @@
     "3246": "/macs0416-system6#followup-two-phase-class-fit",
     "3247": "/at2021yky-delayed-ghz-radio-rebrightening#followup-inband-spectrum-archives",
     "3248": "/wdj1926-0034#followup-ps1-galex-ztf2026-phase-record",
-    "3249": "/gaia-dr4-blap-5934791272836350848"
+    "3249": "/gaia-dr4-blap-5934791272836350848",
+    "3250": "/sn-1987a-light-echo-roman-2026"
   },
   "verifications": {
     "jws059": [

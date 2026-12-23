@@ -1888,6 +1888,10 @@
       "at": "2026-12-11T03:55:09Z",
       "sha": "3a91f18"
     },
+    "gaia-dr4-1543235148784638336-dipper": {
+      "at": "2026-12-23T08:51:42Z",
+      "sha": "dad14c2"
+    },
     "gaia-dr4-1553105052348786176-supersolar-outer-halo-runaway": {
       "at": "2026-12-16T20:43:01Z",
       "sha": "61d8da4"
@@ -7028,6 +7032,10 @@
       "at": "2026-12-11T11:38:36Z",
       "sha": "c42a457"
     },
+    "tic-156880064-dipper": {
+      "at": "2026-12-23T08:51:42Z",
+      "sha": "dad14c2"
+    },
     "tic-158631654-gaia-dr4-2102510053312028928-triple": {
       "at": "2026-12-20T15:33:00Z",
       "sha": "30e5db1"
@@ -7107,6 +7115,10 @@
     "tic-219329329-vultur-confirmation": {
       "at": "2026-12-11T03:34:51Z",
       "sha": "84efbf7"
+    },
+    "tic-219603378-dipper": {
+      "at": "2026-12-23T08:51:42Z",
+      "sha": "dad14c2"
     },
     "tic-220598107-eclipse": {
       "at": "2026-12-10T21:37:51Z",
@@ -7388,6 +7400,10 @@
       "at": "2026-12-17T19:49:17Z",
       "sha": "73a0afc"
     },
+    "tic-376120543-dipper": {
+      "at": "2026-12-23T08:51:42Z",
+      "sha": "dad14c2"
+    },
     "tic-377783607-01": {
       "at": "2026-12-18T16:27:56Z",
       "sha": "34186c8"
@@ -7539,6 +7555,10 @@
     "tic-88459227-gaia-dr4-1003078204548479872-triple": {
       "at": "2026-12-20T23:40:33Z",
       "sha": "8b3137f"
+    },
+    "tic-90771069-dipper": {
+      "at": "2026-12-23T08:51:42Z",
+      "sha": "dad14c2"
     },
     "tic-92016178-eclipses": {
       "at": "2026-12-15T18:52:10Z",
@@ -8131,6 +8151,10 @@
     "v0831-car-period-alias": {
       "at": "2026-12-11T19:02:54Z",
       "sha": "2b52b93"
+    },
+    "v2162-cyg-oxygen-glow": {
+      "at": "2026-12-23T08:57:19Z",
+      "sha": "4129e3f"
     },
     "v2363-cyg-eclipse-timing-shift": {
       "at": "2026-12-14T15:02:58Z",
@@ -10893,6 +10917,14 @@
     "rubin-alerce-cap25a/2025-ns546-identification": {
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
+    },
+    "rubin-discoveries-decam-precoveries/2026ef124-decam-precovery-nights": {
+      "at": "2026-12-23T09:01:18Z",
+      "sha": "9bc1cc0"
+    },
+    "rubin-discoveries-decam-precoveries/2026gk27-decam-precovery-nights": {
+      "at": "2026-12-23T08:57:10Z",
+      "sha": "c4cc62c"
     },
     "rubin-discoveries-decam-precoveries/orphan-ward-earlier-positions": {
       "at": "2026-12-21T05:08:58Z",
@@ -15152,7 +15184,11 @@
     "3136": "/v507-mon-fading-eclipses",
     "3137": "/gaia-dr4-772129433561390976-dark-companion",
     "3138": "/decam-archival-supernova-candidates",
-    "3139": "/five-hot-stars-oxygen-glows"
+    "3139": "/five-hot-stars-oxygen-glows",
+    "3140": "/gaia-dr4-1543235148784638336-dipper",
+    "3141": "/v2162-cyg-oxygen-glow",
+    "3142": "/rubin-discoveries-decam-precoveries#followup-2026gk27-decam-precovery-nights",
+    "3143": "/rubin-discoveries-decam-precoveries#followup-2026ef124-decam-precovery-nights"
   },
   "verifications": {
     "jws059": [

@@ -6872,6 +6872,10 @@
       "at": "2026-12-21T22:57:35Z",
       "sha": "0b83d5a"
     },
+    "subaru-a1689a-ultra-deep-r27-shift-and-stack-tno-census": {
+      "at": "2026-12-23T14:55:31Z",
+      "sha": "c187d2c"
+    },
     "subaru-decam-43-h476281": {
       "at": "2026-12-14T23:26:11Z",
       "sha": "dd73982"
@@ -15431,7 +15435,10 @@
     "3188": "/tic-467261978-cepheus-dips",
     "3189": "/ztf-j194050-cygnus-x-eclipsing-binary#followup-tess-central-blend",
     "3190": "/venus-co2-rotational-raman-comb-espresso-harps-espadons",
-    "3191": "/decam-nea-c1"
+    "3191": "/decam-nea-c1",
+    "3192": "/decam-nea-c1",
+    "3193": "/sky-hunt-itf-links-2026-12",
+    "3194": "/subaru-a1689a-ultra-deep-r27-shift-and-stack-tno-census"
   },
   "verifications": {
     "jws059": [

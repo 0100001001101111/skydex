@@ -7640,6 +7640,10 @@
       "at": "2026-12-17T07:09:25Z",
       "sha": "28bb8c7"
     },
+    "tic-467261978-cepheus-dips": {
+      "at": "2026-12-23T12:18:16Z",
+      "sha": "646bce9"
+    },
     "tic-468900162-rapid-mdwarf-binaries": {
       "at": "2026-12-18T21:32:59Z",
       "sha": "535c58d"
@@ -11662,6 +11666,10 @@
       "at": "2026-12-13T20:58:28Z",
       "sha": "e7228ca"
     },
+    "ztf-j194050-cygnus-x-eclipsing-binary/tess-central-blend": {
+      "at": "2026-12-23T12:14:57Z",
+      "sha": "b6627ae"
+    },
     "ztf-j211151-cyg-rift-variable/tess-ps1-alias": {
       "at": "2026-12-13T21:09:17Z",
       "sha": "6853171"
@@ -15411,7 +15419,9 @@
     "3184": "/wallaby-four-isolated-hi-dark-halos#followup-j132506-channel-validity",
     "3185": "/sfjc-archival-tno-precoveries",
     "3186": "/two-new-subaru-suprime-cam-tnos-grb040916-shift-and-stack",
-    "3187": "/des-x3-stacked-tnos-w004-w005-w006"
+    "3187": "/des-x3-stacked-tnos-w004-w005-w006",
+    "3188": "/tic-467261978-cepheus-dips",
+    "3189": "/ztf-j194050-cygnus-x-eclipsing-binary#followup-tess-central-blend"
   },
   "verifications": {
     "jws059": [

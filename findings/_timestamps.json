@@ -14850,7 +14850,8 @@
     "3070": "/ztf-dr24-galactic-plane-344m-bh-microlensing-binaries",
     "3071": "/lotss-dr3-stokes-v-pulsar-candidates-radio-stars",
     "3072": "/two-new-archival-cfht-megacam-tnos-wbl360-shift-and-stack",
-    "3073": "/roman-j165559-335337"
+    "3073": "/roman-j165559-335337",
+    "3074": "/wdj1350p2555-eclipsing-white-dwarf"
   },
   "verifications": {
     "jws059": [

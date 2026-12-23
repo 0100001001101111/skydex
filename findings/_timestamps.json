@@ -1056,6 +1056,14 @@
       "at": "2026-12-23T09:14:37Z",
       "sha": "57d5a1e"
     },
+    "dso0009-2026df92-decam-hits-2014-precovery": {
+      "at": "2026-12-23T09:25:33Z",
+      "sha": "e54fc64"
+    },
+    "dso0010-2026dv91-decam-hits-2014-precovery": {
+      "at": "2026-12-23T09:30:07Z",
+      "sha": "fe6fdfd"
+    },
     "dso0012-kbo-decam-hits-2014": {
       "at": "2026-12-23T09:14:28Z",
       "sha": "c138b58"
@@ -1099,6 +1107,18 @@
     "dso0033-kbo-decam-m55-2019": {
       "at": "2026-12-23T09:19:29Z",
       "sha": "3d785e3"
+    },
+    "dso0034-tno-hsc-2019-2020-decam-2017": {
+      "at": "2026-12-23T09:34:59Z",
+      "sha": "9b6f61d"
+    },
+    "dso0035-fmg1071-hsc-decam-2016-2020": {
+      "at": "2026-12-23T09:29:57Z",
+      "sha": "83e4fb9"
+    },
+    "dso0041-fmg1347-decam-cosmos-2013": {
+      "at": "2026-12-23T09:29:47Z",
+      "sha": "a7dd191"
     },
     "dso0068-tno-hsc-decam-2014-2020": {
       "at": "2026-12-23T09:19:21Z",
@@ -2891,6 +2911,10 @@
     "gaia-dr4-grav-lens-nine-new-quasar-time-delays": {
       "at": "2026-12-17T11:15:58Z",
       "sha": "ff78d28"
+    },
+    "gaia-dr4-gravlens-euclid-dr1-audit": {
+      "at": "2026-12-23T09:36:43Z",
+      "sha": "d238d5e"
     },
     "gaia-dr4-hd34239-b": {
       "at": "2026-12-12T00:12:10Z",
@@ -5263,6 +5287,10 @@
     "roman-1091-j1000143p023847": {
       "at": "2026-12-22T16:57:44Z",
       "sha": "afaaa06"
+    },
+    "roman-1091-j1003000p020042": {
+      "at": "2026-12-23T09:34:45Z",
+      "sha": "b2daf78"
     },
     "roman-1092-binaries": {
       "at": "2026-12-17T12:20:46Z",
@@ -10238,6 +10266,10 @@
       "at": "2026-12-15T18:35:22Z",
       "sha": "bb450e2"
     },
+    "gct-archive-407-tnos/2026gp133-gct0562-decam-2018-nights": {
+      "at": "2026-12-23T09:25:26Z",
+      "sha": "60afc09"
+    },
     "gct-archive-407-tnos/gct0053-resonance-and-gct0516-retrograde-audit": {
       "at": "2026-12-19T05:58:25Z",
       "sha": "803b947"
@@ -11014,6 +11046,10 @@
       "at": "2026-12-22T05:30:03Z",
       "sha": "0d8b3c9"
     },
+    "rubin-2026-de92-fmg1070-20yr-cfht-decam-precovery/2026de92-decam-hits-2014-nights": {
+      "at": "2026-12-23T09:29:36Z",
+      "sha": "493fdec"
+    },
     "rubin-alerce-cap25a/2025-ns546-identification": {
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
@@ -11089,6 +11125,10 @@
     "sdss-j131232-einstein-spiral/dust-dipole-hsc-and-desi-audit": {
       "at": "2026-12-15T17:24:01Z",
       "sha": "5ab96c7"
+    },
+    "sfjc-archival-tno-precoveries/2026gz131-decam-2018-2019-nights": {
+      "at": "2026-12-23T09:29:29Z",
+      "sha": "ee2294a"
     },
     "sky-hunt-itf-links-2026-12/archive-tests-s252-l012-d001": {
       "at": "2026-12-21T01:56:06Z",
@@ -11205,6 +11245,10 @@
     "tess-decam-dtn0001/dtn0001-independent-gaia-dr4-and-ground": {
       "at": "2026-12-14T17:06:14Z",
       "sha": "9ae4e16"
+    },
+    "tess-decam-dtn0001/gp0001-vphas-2018-position": {
+      "at": "2026-12-23T09:29:22Z",
+      "sha": "dadedf5"
     },
     "tess-decam-dtn0002/dtn0002-sdss-2002-ps1-2011-2014-precovery": {
       "at": "2026-12-18T20:57:21Z",
@@ -15264,6 +15308,7 @@
     "3095": "/bd-29-2346-brown-dwarf-mass",
     "3096": "/xray-reverberation-em-echoes-ignition-gaia-dr4-signed-deflection",
     "3097": "/wdj0836p2258-eclipsing-brown-dwarf-candidate",
+    "3105": "/gaia-dr4-gravlens-euclid-dr1-audit",
     "3106": "/gaia-dr4-five-binaries-tic-244168819",
     "3107": "/harps-odd-elements-tc-pm-th-u-null",
     "3108": "/roman-j164117-363601-transit-like-eclipses#followup-cfht-subaru-membership-and-binary-cmd",
@@ -15328,7 +15373,18 @@
     "3168": "/dso0088-kbo-decam-hits-2014",
     "3169": "/dso0089-kbo-decam-2014-subaru-2016-2019",
     "3170": "/dso0090-kbo-decam-five-oppositions-2013-2023",
-    "3171": "/dso0091-kbo-decam-2014-subaru-2016-2019"
+    "3171": "/dso0091-kbo-decam-2014-subaru-2016-2019",
+    "3172": "/dso0009-2026df92-decam-hits-2014-precovery",
+    "3173": "/dso0010-2026dv91-decam-hits-2014-precovery",
+    "3174": "/dso0035-fmg1071-hsc-decam-2016-2020",
+    "3175": "/dso0041-fmg1347-decam-cosmos-2013",
+    "3176": "/gct-archive-407-tnos#followup-2026gp133-gct0562-decam-2018-nights",
+    "3177": "/rubin-2026-de92-fmg1070-20yr-cfht-decam-precovery#followup-2026de92-decam-hits-2014-nights",
+    "3178": "/sfjc-archival-tno-precoveries#followup-2026gz131-decam-2018-2019-nights",
+    "3179": "/tess-decam-dtn0001#followup-gp0001-vphas-2018-position",
+    "3180": "/dso0034-tno-hsc-2019-2020-decam-2017",
+    "3181": "/decam-nea-a3",
+    "3182": "/roman-1091-j1003000p020042"
   },
   "verifications": {
     "jws059": [

@@ -6768,6 +6768,10 @@
       "at": "2026-12-23T18:31:32Z",
       "sha": "82b8762"
     },
+    "seven-eso-paranal-kids-dr5-multi-opposition-tno-locks": {
+      "at": "2026-12-23T20:07:25Z",
+      "sha": "d815221"
+    },
     "seven-fields-diffuse-search-20261212": {
       "at": "2026-12-13T18:23:19Z",
       "sha": "54996e9"
@@ -15652,7 +15656,8 @@
     "3229": "/gaia-dr4-local-dark-subhalo-kinematics-0p78kpc",
     "3230": "/skydex-a",
     "3231": "/subaru-cfhqs0210a-distant-56au-dual-band-tno-and-r27-census",
-    "3232": "/skydex-a"
+    "3232": "/skydex-a",
+    "3233": "/seven-eso-paranal-kids-dr5-multi-opposition-tno-locks"
   },
   "verifications": {
     "jws059": [

@@ -8276,6 +8276,10 @@
       "at": "2026-12-18T22:22:43Z",
       "sha": "c419329"
     },
+    "wdj0836p2258-eclipsing-brown-dwarf-candidate": {
+      "at": "2026-12-23T03:39:34Z",
+      "sha": "ff2bb97"
+    },
     "wdj0850-5625-eclipse": {
       "at": "2026-12-16T04:45:32Z",
       "sha": "a87bb44"
@@ -14924,7 +14928,8 @@
     "3092": "/sn-2020jfv-late-radio-emission",
     "3093": "/roman-j110406-714003",
     "3094": "/tyc-8548-130-1-brown-dwarf-candidate",
-    "3095": "/bd-29-2346-brown-dwarf-mass"
+    "3095": "/bd-29-2346-brown-dwarf-mass",
+    "3097": "/wdj0836p2258-eclipsing-brown-dwarf-candidate"
   },
   "verifications": {
     "jws059": [

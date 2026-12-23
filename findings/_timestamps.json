@@ -7944,6 +7944,10 @@
       "at": "2026-12-23T00:42:26Z",
       "sha": "df61fe5"
     },
+    "two-new-subaru-suprime-cam-tnos-grb040916-shift-and-stack": {
+      "at": "2026-12-23T10:37:57Z",
+      "sha": "25991a1"
+    },
     "two-rubin-outer-classical-kbo-decam-recoveries": {
       "at": "2026-12-16T22:38:49Z",
       "sha": "350aacb"
@@ -15401,7 +15405,8 @@
     "3182": "/roman-1091-j1003000p020042",
     "3183": "/de-circini-1929-outburst#followup-dasch-century-search",
     "3184": "/wallaby-four-isolated-hi-dark-halos#followup-j132506-channel-validity",
-    "3185": "/sfjc-archival-tno-precoveries"
+    "3185": "/sfjc-archival-tno-precoveries",
+    "3186": "/two-new-subaru-suprime-cam-tnos-grb040916-shift-and-stack"
   },
   "verifications": {
     "jws059": [

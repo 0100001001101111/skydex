@@ -90,6 +90,8 @@ def numbers():
     M, M2 = float(S["wd_mass_used_msun"]), float(S["wd_mass_upper_msun"]); size = [math.pi*4.208*(a+b)**(1/3)*P**(2/3)*float(S["width_low95_min"])/(P*1440) for a in (M, M2) for b in (.03, .3)]
     add("radius_low", f"{min(size):.2f}", "smallest companion radius, solar radii"); add("radius_high", f"{max(size):.2f}", "the same for the heaviest pair")
     add("G_abs", f"{float(S['G'])+5*math.log10(float(S['parallax_mas'])/100):.1f}", "absolute G magnitude from the Gaia parallax, not corrected for dust"); add("bp_rp", f"{float(S['gaia_bp_rp']):.2f}", "Gaia BP-RP colour, not corrected for dust")
+    # the same eclipses in the ZTF catalogue of eclipsing white dwarfs, public site, data file of 2026-04-02
+    PC, TC = 0.119519497588199, 2458888.09971465; T1 = float(S["mid_eclipse_bjd_tdb"]); n = round((T1-TC)/PC); add("catalogue_period_diff", f"{(PC-float(S['period_h'])/24)*86400:+.4f}", "catalogue period minus ours, seconds"); add("catalogue_time_diff", f"{(TC+n*PC-T1)*1440:+.2f}", "catalogue eclipse time minus ours at our mid-eclipse, minutes; half a ZTF exposure is 0.25")
     # colours: extra light over a lone white dwarf fitted to the Pan-STARRS g and r magnitudes
     K = {r["band"]: r for r in read("colour_check.csv")}
     for b, r in K.items():

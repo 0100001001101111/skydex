@@ -1,9 +1,11 @@
 ---
 id: wdj1433p1600-eclipsing-white-dwarf-candidate
 name: "WDJ143325.88+160007.98 (Gaia DR3 1234396484456256768), eclipses in ZTF and ATLAS"
-short_description: "ZTF and ATLAS independently detected a white dwarf candidate vanishing every 2.87 hours behind a small, dark companion."
-claim: "ZTF finds the white dwarf candidate WDJ143325.88+160007.98 (G = 19.95) vanishing for 5.85 minutes every 2.868468 h, and ATLAS, which was not used to find them, independently shows the eclipses at the period and phase ZTF predicts: 135 of 161 ATLAS exposures in eclipse fall below half its normal light, against 17% outside, and the mean depth is 105 ± 4%. The companion is a candidate small red dwarf or brown dwarf: the eclipse length needs a radius of at least 0.08 to 0.10 solar radii, and no spectrum shows its type."
+short_description: "WITHDRAWN (2026-12-22): ZTF and ATLAS independently detected eclipses that were already listed in a 2026 ZTF catalogue"
+claim: "WITHDRAWN (2026-12-22) as not a new discovery: the eclipses of the white dwarf candidate WDJ143325.88+160007.98 (G = 19.95) every 2.868468 h are already listed in a public ZTF catalogue of eclipsing white dwarfs (April 2026, doi:10.5281/zenodo.15007293), which has priority; ATLAS independently shows them at the period and phase ZTF predicts: 135 of 161 ATLAS exposures in eclipse fall below half its normal light, against 17% outside, and the mean depth is 105 ± 4%. The companion is a candidate small red dwarf or brown dwarf: the eclipse, 5.85 minutes wide, needs a radius of at least 0.08 to 0.10 solar radii, and no spectrum shows its type."
 claim_type: new discovery
+status: withdrawn
+withdrawn: true
 kind: eclipsing-white-dwarf
 uat:
   - White dwarf stars
@@ -28,12 +30,15 @@ identifiers:
   - "WDJ143325.88+160007.98"
   - "ZTF19aavrutl"
 summary_rows:
+  - label: Withdrawn (2026-12-22)
+    value: "Already in a ZTF catalogue"
+    dim: "April 2026, doi:10.5281/zenodo.15007293. It has priority for the eclipses and the period"
   - label: Period
     value: "2.868468 h"
     dim: "From ZTF alone. Mid-eclipse BJD_TDB 2459393.78688, ± 0.04 min"
   - label: Instruments
     value: "ZTF and ATLAS"
-    dim: "ZTF found the eclipses; ATLAS shows them at the predicted times"
+    dim: "ATLAS shows the eclipses at the times ZTF predicts"
   - label: ATLAS in eclipse
     value: "135 of 161 exposures below half light"
     dim: "Outside eclipse 17%, from noise. Mean depth 105 ± 4% against ATLAS's own normal level"
@@ -88,15 +93,15 @@ reproduce:
 credit:
   observed_by: "ZTF; ATLAS"
   measured_by: "ZTF pipeline (ZTF light curves); Josh Ludan with AI agents (photometry on ATLAS and ZTF images)"
-  found_by: "Josh Ludan, with AI agents (Claude)"
+  found_by: "Eclipses and period: van Roestel (ZTF catalogue of eclipsing white dwarfs, 2026, doi:10.5281/zenodo.15007293). ATLAS detection and companion limits: Josh Ludan, with AI agents (Claude)"
 data:
   survey: "ZTF; ATLAS"
   release: "ZTF DR23 and public ZTF images; ATLAS public image archive"
   usage_rules: "Public data"
 known_check:
   date: "2026-12-22"
-  sources: ["Skydex", "VSX", "VizieR", "SIMBAD", "NASA ADS", "Gaia DR4", "Zenodo", "arXiv", "ALeRCE"]
-  result: "2026-12-22. No eclipse or claimed period is reported for this star in VSX (copy of 2026-10-18), 37 VizieR catalogues of variable stars, white dwarfs and binaries, ADS full text, Zenodo, the text of 48 papers, or Gaia DR4's variability classes and its tables of eclipsing binaries and compact companions. SIMBAD lists a white dwarf candidate. Five catalogues list it as a quasar candidate, from its colours (VII/298, J/ApJS/180/67, J/ApJS/219/39, J/MNRAS/396/223, J/MNRAS/450/3893), which its Gaia proper motion of 59 milliarcseconds a year rules out. The ALeRCE broker's automatic classes are cataclysmic variable or nova (0.27) and other periodic variable (0.82), without a period. On Skydex (main and open submissions at 17:20 EST), no entry holds it by id, name or position, including the two large white dwarf searches merged that day, ztf-dr24-hats-30m-compact-stars-survey (PR 2972) and gaia-dr4-allsky-epoch-astrometry-photometry-survey (PR 2976). Not checked: the ZTF Variability Archive (arXiv:2611.16166), which needs a login and may list automatic periods. Full log: findings/code/wdj1433p1600-eclipsing-white-dwarf-candidate/searches.json."
+  sources: ["ZTF catalogue of eclipsing white dwarfs (Zenodo 15007293)", "Skydex", "VSX", "VizieR", "SIMBAD", "NASA ADS", "Gaia DR4", "Zenodo", "arXiv", "ALeRCE"]
+  result: "2026-12-22. The eclipses and the period are already published: the ZTF catalogue of eclipsing white dwarfs (janvanroestel.github.io/eclipsingWD-explorer, online since 2026-03-31; doi:10.5281/zenodo.15007293, 2026-04-29) lists this star as ZTFJ1433+1600, period 0.1195195 d, eclipse time 2458888.09971, and has priority. The files with its companion masses are restricted and were not opened. VSX (copy of 2026-10-18), 37 VizieR catalogues of variable stars, white dwarfs and binaries, ADS full text, the text of 48 papers, and Gaia DR4's variability classes and its tables of eclipsing binaries and compact companions do not list them. SIMBAD lists a white dwarf candidate. Five catalogues list it as a quasar candidate, from its colours (VII/298, J/ApJS/180/67, J/ApJS/219/39, J/MNRAS/396/223, J/MNRAS/450/3893), which its Gaia proper motion of 59 milliarcseconds a year rules out. The ALeRCE broker's automatic classes are cataclysmic variable or nova (0.27) and other periodic variable (0.82), without a period. On Skydex (main and open submissions at 17:20 EST), no entry holds it by id, name or position, including the two large white dwarf searches merged that day, ztf-dr24-hats-30m-compact-stars-survey (PR 2972) and gaia-dr4-allsky-epoch-astrometry-photometry-survey (PR 2976). Not checked: the ZTF Variability Archive (arXiv:2611.16166), which needs a login and may list automatic periods. Full log: findings/code/wdj1433p1600-eclipsing-white-dwarf-candidate/searches.json."
 reported_to: "not yet"
 ---
 
@@ -106,11 +111,11 @@ Every 2.9 hours a faint star in Boötes, probably a white dwarf, drops out of si
 
 ## Introduction
 
-Brown dwarfs and the smallest red dwarfs have nearly the same size, and eclipses are the direct way to measure it. In a white dwarf this faint they are easily missed, because most exposures inside them record nothing.
+Eclipses measure the sizes of brown dwarfs and the smallest red dwarfs directly. **The eclipses and the period of this star are already published** in a public ZTF catalogue (van Roestel 2026, doi:10.5281/zenodo.15007293; janvanroestel.github.io/eclipsingWD-explorer, online since 31 March 2026), which has priority. We add the detection in ATLAS and limits on the companion from archival colours.
 
 ## Methods
 
-We searched public ZTF light curves of white dwarf candidates for short repeating dips, counting usable exposures that recorded nothing. Period, mid-eclipse time and width come from ZTF alone (March 2018 to September 2024). We then measured the star ourselves on 1,175 public ATLAS images (March 2016 to September 2026) to test whether it fades when predicted: every usable one in the core of predicted eclipses and a sample of the rest, chosen by time. We give no rate here for how often this ATLAS test confirms an ordinary white dwarf by mistake.
+Period, eclipse time and width come from our own fit of public ZTF light curves (2018 to 2024). We then measured the star on 1,175 public ATLAS images (2016 to 2026) to test whether it fades when predicted: every usable one in the core of predicted eclipses and a sample of the rest, chosen by time. We give no rate here for how often this ATLAS test confirms an ordinary white dwarf by mistake.
 
 ## Results
 
@@ -125,14 +130,16 @@ We searched public ZTF light curves of white dwarf candidates for short repeatin
 | ZTF light curve: faint or missing | 28 of 28 in eclipse, 46 of 965 outside |
 | ZTF images, measured by us: faint | 32 of 33 in eclipse, 0 of 27 at a control time |
 
-Three nearby stars on the same ATLAS images show no eclipse, nor does this star at 32 other orbital phases (mean loss at most 15%). Those leave out phases near half and quarter orbits; ZTF shows no eclipse there. Later ZTF alerts caught it faint in 3 more cycles, all on time.
+Three nearby stars on the same ATLAS images show no eclipse, nor does this star at 32 other orbital phases (mean loss at most 15%). Those leave out phases near half and quarter orbits; ZTF shows no eclipse there. The catalogue's period agrees with ours to about 0.001 s; its eclipse times are about 15 seconds earlier, as expected if they refer to the start of the exposure.
 
 ## Discussion
 
 The eclipse length needs a companion of at least 0.08 to 0.10 solar radii, for a white dwarf of 0.46 to 0.60 solar masses. Brown dwarfs and the smallest red dwarfs are that size. A larger red dwarf passing off-centre would give the same length, but it would show in i and z, where archival colours have no extra light (1 ± 6% and 6 ± 8%).
 
-The colours do not settle which of the two it is. WISE shows 273 ± 65% extra at 3.4 microns; the faintest red dwarfs (M9) would add about 320 to 640%, given the distance error. One weak y measurement is fainter than a lone white dwarf, which no companion can explain. The white dwarf is a candidate too, from its colours and distance: we have no spectrum. Survey images show no other source within 8 arcseconds.
+The colours do not settle which of the two it is. WISE shows 273 ± 65% extra at 3.4 microns; the faintest red dwarfs (M9) would add about 320 to 640%, given the distance error. One weak y measurement is fainter than a lone white dwarf, which no companion can explain. The catalogue lists only brown and red dwarf companions; its masses are in restricted files, so we can't see which it names here. The white dwarf is a candidate too, from its colours and distance: we have no spectrum. Survey images show no other source within 8 arcseconds.
 
 Fast g and z images of one eclipse on a 4-metre telescope would settle it: the shape limits both sizes, and a red dwarf still shines in z.
 
-From the same search: WDJ1350+2555 and WDJ1434+1133 (Skydex wdj1350p2555-eclipsing-white-dwarf, wdj1434p1133-eclipse-candidate), WDJ2122-0618, WDJ0734-0931, WDJ2158-1710, WDJ1826+3341 and WDJ1031+4611.
+## Corrections
+
+- **2026-12-22 (Withdrawn as a discovery):** the eclipses and the period were already listed in the public ZTF catalogue cited above, which has priority; the ATLAS measurements stand as independent confirmation.

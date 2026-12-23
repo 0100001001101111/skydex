@@ -3,6 +3,16 @@
  "date": "2026-12-21 and 2026-12-22 (EST)",
  "searches": [
   {
+   "service": "ZTF catalogue of eclipsing white dwarfs, public site",
+   "query": "janvanroestel.github.io/eclipsingWD-explorer, data file of 2026-04-02, position within 5 arcsec, 2026-12-22",
+   "result": "Listed as ZTFJ1433+1600, 0.2 arcsec away: period 0.119519497588199 d, eclipse time 2458888.09971465, tag \"eclipsing\", not \"accreting\". The site shows no companion type or mass for single stars"
+  },
+  {
+   "service": "Zenodo record 15007293",
+   "query": "public page of the record, 2026-12-22",
+   "result": "\"A catalogue of eclipsing white dwarfs from the Zwicky Transient Facility\", version 0.9 of 2026-04-29: 1,348 systems whose companions are brown or red dwarfs; double white dwarfs are left out. The files, with companion masses and radii for 921 detached systems, are restricted and were not opened"
+  },
+  {
    "service": "Skydex",
    "query": "main branch and the open pull requests at 17:20 EST, 2026-12-22, by Gaia id, J-name, ZTF name and position",
    "result": "No entry holds the star. The two large searches merged that day, ztf-dr24-hats-30m-compact-stars-survey and gaia-dr4-allsky-epoch-astrometry-photometry-survey, do not either. Control NN Ser found."
@@ -40,7 +50,7 @@
   {
    "service": "Text and tables of 48 papers on eclipsing, magnetic or variable white dwarfs and cataclysmic variables",
    "query": "Gaia id, names and coordinates, among them arXiv 1711.09691, 2404.02201, 2505.15895, 2607.27855, 2608.19493 and 2611.16166",
-   "result": "No match. arXiv 2505.15895 matches 63 systems to a ZTF eclipsing catalogue that is still in preparation; this star is not in its published table."
+   "result": "No match. arXiv 2505.15895 matches 63 systems to a ZTF eclipsing catalogue that was then in preparation; this star is not in its published table."
   },
   {
    "service": "ALeRCE broker, automatic classes and periods",
@@ -50,7 +60,7 @@
   {
    "service": "Zenodo records",
    "query": "Gaia DR3 id and full WDJ name, 2026-12-21",
-   "result": "0 records. The control search before returned a record; the one after timed out. By Gaia id only: the name search timed out."
+   "result": "0 records name this star. The control search before returned a record; the one after timed out. By Gaia id only: the name search timed out."
   },
   {
    "service": "ZTF Variability Archive (arXiv 2611.16166)",

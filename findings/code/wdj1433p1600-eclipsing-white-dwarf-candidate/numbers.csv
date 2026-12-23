@@ -53,6 +53,8 @@ radius_low,0.08,"smallest companion radius, solar radii"
 radius_high,0.10,the same for the heaviest pair
 G_abs,12.2,"absolute G magnitude from the Gaia parallax, not corrected for dust"
 bp_rp,0.27,"Gaia BP-RP colour, not corrected for dust"
+catalogue_period_diff,+0.0012,"catalogue period minus ours, seconds"
+catalogue_time_diff,-0.25,"catalogue eclipse time minus ours at our mid-eclipse, minutes; half a ZTF exposure is 0.25"
 extra_i,1,"extra light in i, percent of a lone white dwarf"
 extra_i_err,6,its error
 extra_z,6,"extra light in z, percent of a lone white dwarf"

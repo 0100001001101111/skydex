@@ -244,6 +244,10 @@
       "at": "2026-12-15T14:56:41Z",
       "sha": "266c38e"
     },
+    "act-dr6-planck-pr4-hawking-points-qr-polarization": {
+      "at": "2026-12-23T17:11:46Z",
+      "sha": "0faa1e4"
+    },
     "agu-maxi-daily-timing": {
       "at": "2026-12-12T05:21:21Z",
       "sha": "64e85cc"
@@ -1648,6 +1652,10 @@
       "at": "2026-12-22T21:42:54Z",
       "sha": "11c15a5"
     },
+    "euclid-dr1-optical-cosmic-string-bound": {
+      "at": "2026-12-23T16:58:38Z",
+      "sha": "22da01d"
+    },
     "euclid-dr1-qso-covar-crn-3-lensed-quasars": {
       "at": "2026-12-14T19:34:48Z",
       "sha": "0143a41"
@@ -1723,6 +1731,10 @@
     "euclid-q1-desi-j1758-edge-on-einstein-spiral": {
       "at": "2026-12-17T11:15:48Z",
       "sha": "091e90c"
+    },
+    "euclid-q2-bulge-microlensing-dark-lens-psf-census": {
+      "at": "2026-12-23T17:08:50Z",
+      "sha": "74dd29e"
     },
     "euclid-roman-edfn-white-dwarf-candidates": {
       "at": "2026-12-10T22:47:49Z",
@@ -2147,6 +2159,10 @@
     "gaia-dr4-23m-rvs-emission-dpac-bug-dib-map": {
       "at": "2026-12-22T23:32:33Z",
       "sha": "fa05461"
+    },
+    "gaia-dr4-26bh-horizon-cross-throat-ellis-wormhole-bounds": {
+      "at": "2026-12-23T17:12:17Z",
+      "sha": "d7742e9"
     },
     "gaia-dr4-277802646532785920": {
       "at": "2026-12-15T15:07:04Z",
@@ -3600,6 +3616,10 @@
       "at": "2026-12-23T16:02:31Z",
       "sha": "1819222"
     },
+    "gw231123-o4-wave-optics-ellis-wormhole-bounds": {
+      "at": "2026-12-23T17:10:15Z",
+      "sha": "195f8b0"
+    },
     "gw240602-001317-imbh-candidate": {
       "at": "2026-12-22T16:56:12Z",
       "sha": "5c17628"
@@ -4316,6 +4336,10 @@
       "at": "2026-12-23T01:28:02Z",
       "sha": "b55ceaa"
     },
+    "ligo-o1-o4c-inspiral-tidal-heating-siqm-eco-bounds": {
+      "at": "2026-12-23T16:59:11Z",
+      "sha": "b5604fa"
+    },
     "ligo-o4-eccentric-precessing-blindspot": {
       "at": "2026-12-22T00:18:58Z",
       "sha": "2716f0d"
@@ -4567,6 +4591,10 @@
     "multiepoch-xray-neowise-galaxy-coupling": {
       "at": "2026-12-19T15:34:18Z",
       "sha": "14c7b1d"
+    },
+    "multimessenger-eht-pta-icecube-xrism-exotic-spacetime-bounds": {
+      "at": "2026-12-23T17:11:16Z",
+      "sha": "5cb9ac4"
     },
     "multimessenger-spherex-euclid-tsz-gaia-erosita": {
       "at": "2026-12-22T21:33:09Z",
@@ -4887,6 +4915,10 @@
     "planet9-galactic-plane-exclusion-2026-12-11": {
       "at": "2026-12-11T04:15:42Z",
       "sha": "a267bd3"
+    },
+    "plato-lops2-gaia-dr4-companion-audit": {
+      "at": "2026-12-23T17:10:45Z",
+      "sha": "6013423"
     },
     "pm-1-23-orbital-period-decrease": {
       "at": "2026-12-15T01:50:51Z",
@@ -6624,6 +6656,10 @@
       "at": "2026-12-21T00:52:31Z",
       "sha": "f32aea1"
     },
+    "s5-hvs1-slow-rotation": {
+      "at": "2026-12-23T17:12:50Z",
+      "sha": "dcf6beb"
+    },
     "sadie-bd01-254": {
       "at": "2026-12-17T02:28:05Z",
       "sha": "69f77cf"
@@ -6719,6 +6755,10 @@
     "sgra-j174919-271137": {
       "at": "2026-12-21T21:20:43Z",
       "sha": "4c95ea1"
+    },
+    "shcg001-rubin-decam-subaru-tno": {
+      "at": "2026-12-23T17:12:57Z",
+      "sha": "ca250c7"
     },
     "sheu26-dual-galaxy-lensed-quasar-time-delays": {
       "at": "2026-12-20T11:49:07Z",
@@ -8328,6 +8368,10 @@
       "at": "2026-12-11T19:02:54Z",
       "sha": "2b52b93"
     },
+    "v1032-mon-eclipses-switched-on": {
+      "at": "2026-12-23T16:54:22Z",
+      "sha": "480bff6"
+    },
     "v2162-cyg-oxygen-glow": {
       "at": "2026-12-23T08:57:19Z",
       "sha": "4129e3f"
@@ -8416,9 +8460,17 @@
       "at": "2026-12-14T08:40:13Z",
       "sha": "7787807"
     },
+    "vlbi-gaia-dr4-jet-orthogonal-smbhb-survey": {
+      "at": "2026-12-23T17:09:46Z",
+      "sha": "5127fe8"
+    },
     "vlt-muse-desi043-highz-dspl": {
       "at": "2026-12-15T07:00:08Z",
       "sha": "feec527"
+    },
+    "vlti-gravity-gaia-dr4-calibrator-audit": {
+      "at": "2026-12-23T17:09:18Z",
+      "sha": "5634bb3"
     },
     "vrg52a": {
       "at": "2026-12-09T21:59:25Z",
@@ -15379,11 +15431,14 @@
     "3078": "/ligo-o4abc-tensor-core-continuous-gw-survey",
     "3079": "/gaia-dr3-118054327252408192-warm-dust",
     "3080": "/gaia-dr4-4384027428613452672-dark-companion",
+    "3081": "/act-dr6-planck-pr4-hawking-points-qr-polarization",
+    "3082": "/gaia-dr4-26bh-horizon-cross-throat-ellis-wormhole-bounds",
     "3083": "/wdj1433p1600-eclipsing-white-dwarf-candidate",
     "3084": "/fermi-chime-pbh-white-hole-bounce-bounds",
     "3085": "/cool-fast-cycles",
     "3086": "/warm-fast-cycles",
     "3087": "/warm-pulsator-candidates",
+    "3088": "/multimessenger-eht-pta-icecube-xrism-exotic-spacetime-bounds",
     "3089": "/warm-side-pairs",
     "3090": "/sn-2019mof-late-radio-brightening",
     "3091": "/sn-2021kos-late-radio-brightening",
@@ -15393,6 +15448,13 @@
     "3095": "/bd-29-2346-brown-dwarf-mass",
     "3096": "/xray-reverberation-em-echoes-ignition-gaia-dr4-signed-deflection",
     "3097": "/wdj0836p2258-eclipsing-brown-dwarf-candidate",
+    "3098": "/euclid-q2-bulge-microlensing-dark-lens-psf-census",
+    "3099": "/ligo-o1-o4c-inspiral-tidal-heating-siqm-eco-bounds",
+    "3100": "/euclid-dr1-optical-cosmic-string-bound",
+    "3101": "/plato-lops2-gaia-dr4-companion-audit",
+    "3102": "/gw231123-o4-wave-optics-ellis-wormhole-bounds",
+    "3103": "/vlbi-gaia-dr4-jet-orthogonal-smbhb-survey",
+    "3104": "/vlti-gravity-gaia-dr4-calibrator-audit",
     "3105": "/gaia-dr4-gravlens-euclid-dr1-audit",
     "3106": "/gaia-dr4-five-binaries-tic-244168819",
     "3107": "/harps-odd-elements-tc-pm-th-u-null",
@@ -15493,7 +15555,11 @@
     "3203": "/decam-nea-a2",
     "3204": "/euclid-l015057-lensed-hidden-quasar",
     "3205": "/roman-j110406-714003",
-    "3206": "/five-archival-cfht-megacam-kbos-scl2241-ecliptic-core"
+    "3206": "/five-archival-cfht-megacam-kbos-scl2241-ecliptic-core",
+    "3207": "/v1032-mon-eclipses-switched-on",
+    "3208": "/decam-nea-a2",
+    "3209": "/shcg001-rubin-decam-subaru-tno",
+    "3210": "/s5-hvs1-slow-rotation"
   },
   "verifications": {
     "jws059": [

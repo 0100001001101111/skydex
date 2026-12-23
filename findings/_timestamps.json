@@ -14978,7 +14978,8 @@
     "3112": "/tic-102613566-red-dwarf-dipper",
     "3113": "/lspm-j1604-4009-companion-hydrogen-limit",
     "3114": "/ingolstadt-1620-eclipse-timing",
-    "3115": "/asassn-24fw-gaia-dr4"
+    "3115": "/asassn-24fw-gaia-dr4",
+    "3116": "/gaia-dr4-23m-rvs-emission-dpac-bug-dib-map"
   },
   "verifications": {
     "jws059": [

@@ -2136,6 +2136,10 @@
       "at": "2026-12-17T12:20:00Z",
       "sha": "aae22a0"
     },
+    "gaia-dr4-4384027428613452672-dark-companion": {
+      "at": "2026-12-23T01:42:56Z",
+      "sha": "fde4435"
+    },
     "gaia-dr4-4404112795931977984": {
       "at": "2026-12-09T18:37:52Z",
       "sha": "0790e25"
@@ -14868,7 +14872,8 @@
     "3076": "/gw250114-o4-ergoregion-instability-spindown-search",
     "3077": "/wdj1434p1133-eclipse-candidate",
     "3078": "/ligo-o4abc-tensor-core-continuous-gw-survey",
-    "3079": "/gaia-dr3-118054327252408192-warm-dust"
+    "3079": "/gaia-dr3-118054327252408192-warm-dust",
+    "3080": "/gaia-dr4-4384027428613452672-dark-companion"
   },
   "verifications": {
     "jws059": [

@@ -7220,6 +7220,10 @@
       "at": "2026-12-18T00:55:20Z",
       "sha": "deb6382"
     },
+    "tic-138825562-01": {
+      "at": "2026-12-23T17:36:20Z",
+      "sha": "24a7d92"
+    },
     "tic-144537883-eclipsing-binary": {
       "at": "2026-12-13T23:57:49Z",
       "sha": "064733a"
@@ -15570,7 +15574,8 @@
     "3210": "/s5-hvs1-slow-rotation",
     "3211": "/decam-nea-a2",
     "3212": "/mnic-v69-eclipses-come-and-go",
-    "3213": "/gaia-dr4-6101159755902291968-dark-companion"
+    "3213": "/gaia-dr4-6101159755902291968-dark-companion",
+    "3214": "/tic-138825562-01"
   },
   "verifications": {
     "jws059": [

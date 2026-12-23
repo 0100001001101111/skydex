@@ -5700,6 +5700,10 @@
       "at": "2026-12-14T08:00:05Z",
       "sha": "d6e472d"
     },
+    "roman-j110406-714003": {
+      "at": "2026-12-23T02:56:37Z",
+      "sha": "c7f55bb"
+    },
     "roman-j143800-p1023-strong-lens": {
       "at": "2026-12-16T12:20:15Z",
       "sha": "9d8b303"
@@ -14909,7 +14913,8 @@
     "3089": "/warm-side-pairs",
     "3090": "/sn-2019mof-late-radio-brightening",
     "3091": "/sn-2021kos-late-radio-brightening",
-    "3092": "/sn-2020jfv-late-radio-emission"
+    "3092": "/sn-2020jfv-late-radio-emission",
+    "3093": "/roman-j110406-714003"
   },
   "verifications": {
     "jws059": [

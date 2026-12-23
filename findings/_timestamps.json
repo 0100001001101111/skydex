@@ -8796,6 +8796,10 @@
       "at": "2026-12-18T00:35:12Z",
       "sha": "7424fad"
     },
+    "webb-roman-25-changed-stars-galactic-centre": {
+      "at": "2026-12-23T23:44:37Z",
+      "sha": "e0365a0"
+    },
     "webb-roman-j174541-lens-candidate": {
       "at": "2026-12-23T23:27:28Z",
       "sha": "cb6be0b"
@@ -15801,7 +15805,8 @@
     "3256": "/webb-roman-j174541-lens-candidate",
     "3257": "/gaia-dr4-2283891946759932032-dark-companion#followup-independent-orbit-refit",
     "3258": "/vlass-six-emerging-extragalactic-radio-transients#followup-tde-or-jet-verdicts",
-    "3259": "/gaia-dr4-bhoi-094-dormant-bh#followup-halpha-hidden-be-star"
+    "3259": "/gaia-dr4-bhoi-094-dormant-bh#followup-halpha-hidden-be-star",
+    "3260": "/webb-roman-25-changed-stars-galactic-centre"
   },
   "verifications": {
     "jws059": [

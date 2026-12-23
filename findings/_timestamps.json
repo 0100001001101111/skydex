@@ -7132,6 +7132,10 @@
       "at": "2026-12-12T01:41:11Z",
       "sha": "7b8ad08"
     },
+    "tic-12360882-fading-eclipses": {
+      "at": "2026-12-23T15:29:17Z",
+      "sha": "b8a9c79"
+    },
     "tic-134813099-gaia-dr4-6151196331055251712-triple": {
       "at": "2026-12-20T15:32:59Z",
       "sha": "61cc8b8"
@@ -15438,7 +15442,8 @@
     "3191": "/decam-nea-c1",
     "3192": "/decam-nea-c1",
     "3193": "/sky-hunt-itf-links-2026-12",
-    "3194": "/subaru-a1689a-ultra-deep-r27-shift-and-stack-tno-census"
+    "3194": "/subaru-a1689a-ultra-deep-r27-shift-and-stack-tno-census",
+    "3195": "/tic-12360882-fading-eclipses"
   },
   "verifications": {
     "jws059": [

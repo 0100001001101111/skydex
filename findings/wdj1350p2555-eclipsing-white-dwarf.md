@@ -1,9 +1,11 @@
 ---
 id: wdj1350p2555-eclipsing-white-dwarf
 name: "WDJ135057.39+255554.50 (Gaia DR3 1450496114687715968), eclipses in ZTF and ATLAS"
-short_description: "ZTF and ATLAS independently detected eclipses of a white dwarf every 105.5 min, by a brown dwarf candidate."
-claim: "ZTF finds the white dwarf WDJ135057.39+255554.50 (G = 17.6) losing up to about a fifth of its light in dips 1.4 minutes wide every 1.758372 h, and ATLAS independently shows the same eclipses at the period and phase ZTF predicts (60 exposures on 60 nights, mean drop 13.9 ± 1.0%). The companion is a brown dwarf candidate: the eclipse lasts too long for a second white dwarf, and the infrared light leaves no room for a red dwarf."
+short_description: "WITHDRAWN (2026-12-22): ZTF and ATLAS independently detected white dwarf eclipses already listed in a 2026 ZTF catalogue"
+claim: "WITHDRAWN (2026-12-22) as not a new discovery: the eclipses of the white dwarf WDJ135057.39+255554.50 (G = 17.6) every 1.758372 h are already listed in a public ZTF catalogue of eclipsing white dwarfs (April 2026, doi:10.5281/zenodo.15007293), which has priority; ATLAS independently shows them at the period and phase ZTF predicts (60 exposures on 60 nights, mean drop 13.9 ± 1.0%). The dips are 1.4 minutes wide and take up to about a fifth of the light, and the companion is a brown dwarf candidate: the eclipse lasts too long for a second white dwarf, and the infrared light leaves no room for a red dwarf."
 claim_type: new discovery
+status: withdrawn
+withdrawn: true
 kind: eclipsing-white-dwarf
 uat:
   - White dwarf stars
@@ -31,6 +33,9 @@ identifiers:
   - "ZTF18acycqph"
   - "AllWISE J135057.34+255553.8"
 summary_rows:
+  - label: Withdrawn (2026-12-22)
+    value: "Already in a ZTF catalogue"
+    dim: "April 2026, doi:10.5281/zenodo.15007293. It has priority for the eclipses and the period"
   - label: Period
     value: "1.758372 h (105.502 min)"
     dim: "Mid-eclipse BJD_TDB 2459329.84426, ZTF and ATLAS together. Predictions are good to a few seconds"
@@ -39,7 +44,7 @@ summary_rows:
     dim: "60 exposures within 1 min of the mid-eclipse times ZTF predicts, on 60 nights from 2016 to 2026"
   - label: ZTF
     value: "26 of 26 points faint"
-    dim: "ZTF light curve, same window, 25 nights; the star was found here"
+    dim: "ZTF light curve, same window, 25 nights"
   - label: Eclipse
     value: "1.4 min wide, 22% deep"
     dim: "Width at half depth, 95% range 1.23 to 1.54 min. Partial, with the same depth in five filters"
@@ -92,15 +97,15 @@ reproduce:
 credit:
   observed_by: "ZTF; ATLAS"
   measured_by: "ZTF pipeline (ZTF light curves); ATLAS forced photometry server; Josh Ludan with AI agents (photometry on ATLAS and ZTF images)"
-  found_by: "Josh Ludan, with AI agents (Claude)"
+  found_by: "Eclipses and period: van Roestel (ZTF catalogue of eclipsing white dwarfs, 2026, doi:10.5281/zenodo.15007293). ATLAS detection and companion limits: Josh Ludan, with AI agents (Claude)"
 data:
   survey: "ZTF; ATLAS"
   release: "ZTF DR23 and public ZTF images; ATLAS public image archive and forced photometry server"
   usage_rules: "Public data"
 known_check:
   date: "2026-12-22"
-  sources: ["Skydex", "VSX", "VizieR", "SIMBAD", "NASA ADS", "Gaia DR4", "Zenodo", "arXiv"]
-  result: "2026-12-22. No eclipse or period is reported for this star in VSX, 37 VizieR catalogues of variable stars, white dwarfs and binaries, ADS full text by five name forms, Zenodo, or 48 papers on eclipsing and variable white dwarfs. Gaia DR4 classes it as a variable white dwarf, without a period; its tables of eclipsing binaries and compact companions do not list it. SIMBAD and LAMOST list a hydrogen (DA) white dwarf. On Skydex (main and open submissions at 14:13 EST), no entry holds it by id, name or position, including the two large white dwarf searches merged that day, ztf-dr24-hats-30m-compact-stars-survey (PR 2972) and gaia-dr4-allsky-epoch-astrometry-photometry-survey (PR 2976). Not checked: the ZTF Variability Archive (arXiv:2611.16166), which lists automatic periods behind a login. Full log: findings/code/wdj1350p2555-eclipsing-white-dwarf/searches.json."
+  sources: ["ZTF catalogue of eclipsing white dwarfs (Zenodo 15007293)", "Skydex", "VSX", "VizieR", "SIMBAD", "NASA ADS", "Gaia DR4", "Zenodo", "arXiv"]
+  result: "2026-12-22. The eclipses and the period are already published: the ZTF catalogue of eclipsing white dwarfs (janvanroestel.github.io/eclipsingWD-explorer, online since 2026-03-31; doi:10.5281/zenodo.15007293, 2026-04-29) lists this star as ZTFJ1350+2555, period 0.0732655 d, eclipse time 2459345.37635, and has priority. The files with its companion masses are restricted and were not opened. VSX, 37 VizieR catalogues of variable stars, white dwarfs and binaries, ADS full text by five name forms and 48 papers on eclipsing and variable white dwarfs do not list them. Gaia DR4 classes it as a variable white dwarf, without a period; its tables of eclipsing binaries and compact companions do not list it. SIMBAD and LAMOST list a hydrogen (DA) white dwarf. On Skydex (main and open submissions at 14:13 EST), no entry holds it by id, name or position, including the two large white dwarf searches merged that day, ztf-dr24-hats-30m-compact-stars-survey (PR 2972) and gaia-dr4-allsky-epoch-astrometry-photometry-survey (PR 2976). Not checked: the ZTF Variability Archive (arXiv:2611.16166), which lists automatic periods behind a login. Full log: findings/code/wdj1350p2555-eclipsing-white-dwarf/searches.json."
 reported_to: "not yet"
 ---
 
@@ -110,34 +115,36 @@ A white dwarf about 730 light-years away dims by up to about a fifth for just ov
 
 ## Introduction
 
-White dwarfs with dark companions and periods under two hours are rare, and show what survives being swallowed by a dying star.
+White dwarfs with dark companions and periods under two hours are rare. **The eclipses and the period of this star are already published** in a public ZTF catalogue (van Roestel 2026, doi:10.5281/zenodo.15007293; janvanroestel.github.io/eclipsingWD-explorer, online since 31 March 2026), which has priority. We add the detection in ATLAS, the eclipse's shape and limits on the companion's light.
 
 ## Methods
 
-We searched public ZTF light curves of 125,588 white dwarf candidates for short repeating dips. We then measured this star ourselves on public images from ATLAS, a separate telescope network, at the times ZTF predicts and around the orbit. This only tests a known period. Three nearby stars on the same exposures show no dip, nor does this star at 32 other orbital phases. Those leave out phases near half and quarter orbits; ZTF shows no eclipse there.
+We tested whether the star fades on public images from ATLAS, a separate telescope network, at the times our own fit of public ZTF light curves predicts, and at other phases. Three nearby stars on the same exposures show no dip, nor does this star at 32 other orbital phases. Those leave out phases near half and quarter orbits; ZTF shows no eclipse there.
 
 ## Results
 
-**ATLAS shows the eclipses.** Of 60 ATLAS exposures within a minute of predicted mid-eclipse, 39 are faint by more than twice the usual scatter, against 60 of 965 (6%) elsewhere. They average 13.9 ± 1.0% below the star's normal level in ATLAS (339 ± 1 μJy in cyan, 265 ± 1 μJy in orange).
+**ATLAS shows the eclipses.** Of 60 ATLAS exposures within a minute of predicted mid-eclipse, 39 are faint by more than twice the usual scatter, against 60 of 965 (6%) elsewhere. They average 13.9 ± 1.0% below the star's normal level in ATLAS.
 
 ATLAS's own forced photometry shows the same dip (11.9 ± 1.1% in 93 exposures, including these 60) but is noisier: the median drop per visit is 1.48 times the noise, just under the 1.5 our usual test asks for.
 
-On ZTF's own images the star is faint in 25 of 26 usable exposures during predicted eclipses and in 2 of 22 at a control time.
-
-**The depth is the same in every colour.** The few exposures per filter catch different parts of a V-shaped dip, so simple averages differ. Fitted with one shape, chosen after seeing the data, the depths agree:
+**The depth is the same in every colour.** Fitted with one shape, chosen after seeing the data, the depths agree:
 
 | Filter | g | r | i | ATLAS cyan | ATLAS orange |
 |---|---|---|---|---|---|
 | Light lost at mid-eclipse (%) | 21 ± 2 | 22 ± 2 | 22 ± 4 | 23 ± 2 | 22 ± 2 |
 
-The period is not a half, double or daily alias.
+The catalogue's period agrees with ours to 0.0003 s; its eclipse times are about 15 seconds earlier, as expected if they refer to the start of the exposure.
 
 ## Discussion
 
-A second white dwarf is unlikely: its eclipse would last 0.6 to 1.1 minutes at this depth, not 1.4. A dark object of 0.06 to 0.10 solar radii grazing the white dwarf fits. A red dwarf could be that size, but even the faintest (M9) would triple the K-band light, where UKIDSS shows 13 ± 16% extra. A brown dwarf fits best. Its mass is unmeasured; the sizes assume a white dwarf of about 0.4 solar masses.
+A second white dwarf is unlikely: its eclipse would last 0.6 to 1.1 minutes at this depth, not 1.4. A dark object of 0.06 to 0.10 solar radii grazing the white dwarf fits. A red dwarf could be that size, but even the faintest (M9) would triple the K-band light, where UKIDSS shows 13 ± 16% extra. A brown dwarf fits best. Its mass is unmeasured here; the sizes assume a white dwarf of about 0.4 solar masses. The catalogue lists only brown and red dwarf companions; its masses are in restricted files, so we can't see whether it already names a brown dwarf here.
 
-The stacked Pan-STARRS i image shows a double core, a stacking fault: eight single exposures and SDSS show one star. Gaia lists nothing else within 27 arcseconds, and the only neighbour we measured (4.1 arcseconds away, r = 23.3) could cause a dip of at most 3%. It also falls in the WISE beam, so the 72 ± 18% extra light at 3.4 micron says little about the companion.
+The stacked Pan-STARRS i image shows a double core, a stacking fault: eight single exposures and SDSS show one star. Gaia lists nothing else within 27 arcseconds, and the only neighbour we measured (4.1 arcseconds away, r = 23.3) could cause a dip of at most 3%. The 72 ± 18% extra light at 3.4 micron includes this neighbour.
 
 We give no rate here for how often this ATLAS test confirms an ordinary white dwarf by mistake.
 
 Spectra through one orbit would settle it: the white dwarf's hydrogen lines should swing by 25 to 60 km/s each way for a brown dwarf, by over 120 km/s for a second white dwarf.
+
+## Corrections
+
+- **2026-12-22 (Withdrawn as a discovery):** the eclipses and the period were already listed in the public ZTF catalogue cited above, which has priority; the ATLAS measurements stand as independent confirmation.

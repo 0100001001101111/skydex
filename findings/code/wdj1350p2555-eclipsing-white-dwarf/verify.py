@@ -2,11 +2,13 @@
 ztf_points.csv: ZTF DR23, flux relative to the band median. atlas_points.csv: the star's brightness as we measured it on public ATLAS images, in microjansky.
 atlas_official_points.csv: ATLAS's own forced photometry of the star on difference images (a deviation from a reference image), every filter, all orbital phases; usable exposures only.
 ztf_image_points.csv: the star's brightness as we measured it on ZTF's own images, near predicted eclipses, at a control time a quarter of an orbit away, and elsewhere (normal level).
-All use the period and mid-eclipse time found in the ZTF data alone; ATLAS played no part in them. Times are BJD_TDB at mid-exposure."""
+All use the period and mid-eclipse time we fitted to the ZTF data alone; ATLAS played no part in them. Times are BJD_TDB at mid-exposure."""
 import csv, math, random
 from pathlib import Path
 from statistics import median, pstdev
 P, T0, HALF = 0.07326549138358252, 2459329.844352774, 1.0      # days, BJD_TDB; half the search window in minutes
+P2, T2 = 0.0732654992, 2459329.84426                          # ZTF and ATLAS fitted together (fit_eclipse.py), as in the summary row
+PC, TC = 0.0732654964387645, 2459345.37635011                 # ZTF catalogue of eclipsing white dwarfs, public site, data file of 2026-04-02
 END = 2460533.7                                               # last ZTF exposure that was searched
 H = Path(__file__).parent; read = lambda n: list(csv.DictReader((H/n).open()))
 
@@ -102,6 +104,7 @@ if __name__ == "__main__":
         a = sum((x-m)*(r["y"]-y) for x, r in zip(c, q))/v; e = math.sqrt(sum((r["y"]-y-a*(x-m))**2 for x, r in zip(c, q))/(len(q)-2)/v); print(f"brighter opposite the eclipse than near it, ZTF {b}: {-200*a:.2f} +- {200*e:.2f}% of the light")
     print("ATLAS in time bins, as plotted: "+", ".join(f"{m:+.2f} min {y:.3f} +- {e:.3f} ({n})" for m, y, e, n in time_bins(A)))
     R = official(A); per_visit(R, "ATLAS's own forced photometry"); per_visit(A, "our ATLAS photometry")
+    n = round((T2-TC)/PC); print(f"catalogue minus this entry: period {(PC-P2)*86400:+.4f} s, eclipse time {(TC+n*PC-T2)*1440:+.2f} min; half a ZTF exposure is 0.25 min")
     ztf_images()
     C = load("atlas_comparison_points.csv", "flux_ujy", lambda r: r["gaia_dr3"])
     for g in sorted({r["star"] for r in C}): report([r for r in C if r["star"] == g], f"comparison star {g}")

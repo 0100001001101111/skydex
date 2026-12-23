@@ -3,6 +3,16 @@
  "date": "2026-12-22 (EST)",
  "searches": [
   {
+   "service": "ZTF catalogue of eclipsing white dwarfs, public site",
+   "query": "janvanroestel.github.io/eclipsingWD-explorer, data file of 2026-04-02, position within 5 arcsec, 2026-12-22",
+   "result": "Listed as ZTFJ1350+2555, 0.2 arcsec away: period 0.0732654964387645 d, eclipse time 2459345.37635011, tag \"eclipsing\", not \"accreting\". The site shows no companion type or mass for single stars"
+  },
+  {
+   "service": "Zenodo record 15007293",
+   "query": "public page of the record, 2026-12-22",
+   "result": "\"A catalogue of eclipsing white dwarfs from the Zwicky Transient Facility\", version 0.9 of 2026-04-29: 1,348 systems whose companions are brown or red dwarfs; double white dwarfs are left out. The files, with companion masses and radii for 921 detached systems, are restricted and were not opened"
+  },
+  {
    "service": "Skydex",
    "query": "main branch as of 2026-12-22 19:07 UTC (3,371 entries and follow-ups with their data files) and the 2 pull requests open at 19:13 UTC, by Gaia id, J-name, other names and position; before that, main at 16:48 and 17:13 UTC and the 50 pull requests open at about 16:55 UTC",
    "result": "0 matches. Includes PR 2972 (ztf-dr24-hats-30m-compact-stars-survey) and PR 2976 (gaia-dr4-allsky-epoch-astrometry-photometry-survey), both merged on 2026-12-22. Control NN Ser found"
@@ -56,7 +66,7 @@
   {
    "service": "Zenodo records",
    "query": "Gaia id; WDJ name",
-   "result": "0 records"
+   "result": "0 records name this star"
   },
   {
    "service": "Papers on eclipsing, variable and binary white dwarfs, 48 arXiv sources read as text, plus the tables of arXiv:2608.19493",

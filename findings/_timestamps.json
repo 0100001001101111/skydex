@@ -48,6 +48,10 @@
       "at": "2026-12-14T15:44:52Z",
       "sha": "9930d72"
     },
+    "2015-mb150-decam-recovery": {
+      "at": "2026-12-23T09:08:40Z",
+      "sha": "d866da8"
+    },
     "2016-fb59-decam-2017": {
       "at": "2026-12-11T02:14:13Z",
       "sha": "f042e42"
@@ -668,6 +672,18 @@
       "at": "2026-12-18T11:39:42Z",
       "sha": "7e56923"
     },
+    "d17n11-kbo-decam-2017": {
+      "at": "2026-12-23T09:15:20Z",
+      "sha": "5913b43"
+    },
+    "d17n31-kbo-decam-2017": {
+      "at": "2026-12-23T09:15:09Z",
+      "sha": "3d7adbf"
+    },
+    "d17s13-kbo-decam-2017": {
+      "at": "2026-12-23T09:14:58Z",
+      "sha": "363b4fd"
+    },
     "d31-subaru-2008": {
       "at": "2026-12-21T01:40:56Z",
       "sha": "715a6c0"
@@ -1031,6 +1047,86 @@
     "dr11-gaia-dr4-milky-way-satellite-search-limits": {
       "at": "2026-12-20T08:37:05Z",
       "sha": "7cc149e"
+    },
+    "dso0004-distant-comet-candidate": {
+      "at": "2026-12-23T09:14:47Z",
+      "sha": "b8c0f97"
+    },
+    "dso0008-kbo-decam-hits-2014": {
+      "at": "2026-12-23T09:14:37Z",
+      "sha": "57d5a1e"
+    },
+    "dso0012-kbo-decam-hits-2014": {
+      "at": "2026-12-23T09:14:28Z",
+      "sha": "c138b58"
+    },
+    "dso0013-kbo-decam-hits-2014": {
+      "at": "2026-12-23T09:14:19Z",
+      "sha": "2ba5408"
+    },
+    "dso0016-kbo-decam-m83-2020-2021": {
+      "at": "2026-12-23T09:14:09Z",
+      "sha": "6a1b4cf"
+    },
+    "dso0017-kbo-decam-m83-2019": {
+      "at": "2026-12-23T09:14:00Z",
+      "sha": "11bd5a8"
+    },
+    "dso0019-kbo-decam-wide12-2018": {
+      "at": "2026-12-23T09:13:52Z",
+      "sha": "12b0551"
+    },
+    "dso0021-kbo-decam-wide12-2018": {
+      "at": "2026-12-23T09:13:39Z",
+      "sha": "02071d0"
+    },
+    "dso0023-kbo-decam-abell2670-2014": {
+      "at": "2026-12-23T09:13:32Z",
+      "sha": "8d0f88b"
+    },
+    "dso0024-kbo-decam-abell2670-2014": {
+      "at": "2026-12-23T09:13:26Z",
+      "sha": "7ee072d"
+    },
+    "dso0029-kbo-decam-m2229-2014": {
+      "at": "2026-12-23T09:13:19Z",
+      "sha": "0550135"
+    },
+    "dso0030-kbo-decam-m0011-2014": {
+      "at": "2026-12-23T09:19:37Z",
+      "sha": "8bc4341"
+    },
+    "dso0033-kbo-decam-m55-2019": {
+      "at": "2026-12-23T09:19:29Z",
+      "sha": "3d785e3"
+    },
+    "dso0068-tno-hsc-decam-2014-2020": {
+      "at": "2026-12-23T09:19:21Z",
+      "sha": "40fcd45"
+    },
+    "dso0082-kbo-decam-m2229-2014": {
+      "at": "2026-12-23T09:19:14Z",
+      "sha": "5e50dad"
+    },
+    "dso0087-kbo-decam-hits-2014": {
+      "at": "2026-12-23T09:19:06Z",
+      "sha": "475a1a1"
+    },
+    "dso0088-kbo-decam-hits-2014": {
+      "at": "2026-12-23T09:18:59Z",
+      "sha": "9038fc4"
+    },
+    "dso0089-kbo-decam-2014-subaru-2016-2019": {
+      "at": "2026-12-23T09:18:52Z",
+      "sha": "f8fdf52"
+    },
+    "dso0090-kbo-decam-five-oppositions-2013-2023": {
+      "at": "2026-12-23T09:18:46Z",
+      "sha": "fbd08e6"
+    },
+    "dso0091-kbo-decam-2014-subaru-2016-2019": {
+      "at": "2026-12-23T09:18:39Z",
+      "sha": "7a35a50"
     },
     "eclipse-1488-cairo-delta-t": {
       "at": "2026-12-18T14:39:32Z",
@@ -10606,6 +10702,10 @@
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
     },
+    "roman-1020-j102209p192655-dropout/interloper-and-size-recheck": {
+      "at": "2026-12-23T09:13:45Z",
+      "sha": "9540eda"
+    },
     "roman-1020-j102209p192655-dropout/multiwavelength-unwise-and-felobal-audit": {
       "at": "2026-12-23T06:19:40Z",
       "sha": "766fb39"
@@ -10922,6 +11022,10 @@
       "at": "2026-12-23T09:01:18Z",
       "sha": "9bc1cc0"
     },
+    "rubin-discoveries-decam-precoveries/2026ft37-decam-precovery-nights": {
+      "at": "2026-12-23T09:08:52Z",
+      "sha": "34a5f71"
+    },
     "rubin-discoveries-decam-precoveries/2026gd22-decam-precovery-nights": {
       "at": "2026-12-23T09:04:19Z",
       "sha": "8c0b8c8"
@@ -10929,6 +11033,10 @@
     "rubin-discoveries-decam-precoveries/2026gk27-decam-precovery-nights": {
       "at": "2026-12-23T08:57:10Z",
       "sha": "c4cc62c"
+    },
+    "rubin-discoveries-decam-precoveries/2026gz25-decam-precovery-nights": {
+      "at": "2026-12-23T09:08:46Z",
+      "sha": "10d4708"
     },
     "rubin-discoveries-decam-precoveries/orphan-ward-earlier-positions": {
       "at": "2026-12-21T05:08:58Z",
@@ -15193,7 +15301,34 @@
     "3141": "/v2162-cyg-oxygen-glow",
     "3142": "/rubin-discoveries-decam-precoveries#followup-2026gk27-decam-precovery-nights",
     "3143": "/rubin-discoveries-decam-precoveries#followup-2026ef124-decam-precovery-nights",
-    "3144": "/rubin-discoveries-decam-precoveries#followup-2026gd22-decam-precovery-nights"
+    "3144": "/rubin-discoveries-decam-precoveries#followup-2026gd22-decam-precovery-nights",
+    "3145": "/rubin-discoveries-decam-precoveries#followup-2026ft37-decam-precovery-nights",
+    "3146": "/rubin-discoveries-decam-precoveries#followup-2026gz25-decam-precovery-nights",
+    "3147": "/2015-mb150-decam-recovery",
+    "3148": "/d17n11-kbo-decam-2017",
+    "3149": "/d17n31-kbo-decam-2017",
+    "3150": "/d17s13-kbo-decam-2017",
+    "3151": "/dso0004-distant-comet-candidate",
+    "3152": "/dso0008-kbo-decam-hits-2014",
+    "3153": "/dso0012-kbo-decam-hits-2014",
+    "3154": "/dso0013-kbo-decam-hits-2014",
+    "3155": "/dso0016-kbo-decam-m83-2020-2021",
+    "3156": "/dso0017-kbo-decam-m83-2019",
+    "3157": "/roman-1020-j102209p192655-dropout#followup-interloper-and-size-recheck",
+    "3158": "/dso0019-kbo-decam-wide12-2018",
+    "3159": "/dso0021-kbo-decam-wide12-2018",
+    "3160": "/dso0023-kbo-decam-abell2670-2014",
+    "3161": "/dso0024-kbo-decam-abell2670-2014",
+    "3162": "/dso0029-kbo-decam-m2229-2014",
+    "3163": "/dso0030-kbo-decam-m0011-2014",
+    "3164": "/dso0033-kbo-decam-m55-2019",
+    "3165": "/dso0068-tno-hsc-decam-2014-2020",
+    "3166": "/dso0082-kbo-decam-m2229-2014",
+    "3167": "/dso0087-kbo-decam-hits-2014",
+    "3168": "/dso0088-kbo-decam-hits-2014",
+    "3169": "/dso0089-kbo-decam-2014-subaru-2016-2019",
+    "3170": "/dso0090-kbo-decam-five-oppositions-2013-2023",
+    "3171": "/dso0091-kbo-decam-2014-subaru-2016-2019"
   },
   "verifications": {
     "jws059": [

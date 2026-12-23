@@ -3608,6 +3608,10 @@
       "at": "2026-12-13T08:23:16Z",
       "sha": "de8fac0"
     },
+    "gqrq1jp-decam-link": {
+      "at": "2026-12-23T17:51:19Z",
+      "sha": "e143410"
+    },
     "grb-251002a-tess-prompt-optical-flash": {
       "at": "2026-12-18T03:53:25Z",
       "sha": "5d4a6b6"
@@ -15580,7 +15584,8 @@
     "3212": "/mnic-v69-eclipses-come-and-go",
     "3213": "/gaia-dr4-6101159755902291968-dark-companion",
     "3214": "/tic-138825562-01",
-    "3215": "/vvv-roman-faded-giants-galactic-centre"
+    "3215": "/vvv-roman-faded-giants-galactic-centre",
+    "3216": "/gqrq1jp-decam-link"
   },
   "verifications": {
     "jws059": [

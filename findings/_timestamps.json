@@ -9498,6 +9498,10 @@
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
     },
+    "gaia-dr4-6497287883844626688-southern-wd-dimmers/atlas-decam-tess-2013-2026": {
+      "at": "2026-12-23T08:16:24Z",
+      "sha": "ecea900"
+    },
     "gaia-dr4-6648697438221047680/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -10445,6 +10449,10 @@
     "ngc-7250-hsc-85058936-fading/multiband-hst-and-archive-audit": {
       "at": "2026-12-21T05:56:14Z",
       "sha": "4c95e2d"
+    },
+    "ngc300-c5-fading-source/earlier-faint-state-2006-2023": {
+      "at": "2026-12-23T08:19:10Z",
+      "sha": "e85e189"
     },
     "ngc300-c5-fading-source/spitzer-jwst-muse-xagb-audit": {
       "at": "2026-12-23T06:19:40Z",
@@ -11702,6 +11710,9 @@
     "gaia-dr4-5869043054451259520/parallax-zp-fluxratio-and-retraction-audit": [
       "findings/followups/gaia-dr4-5869043054451259520/assets/parallax-zp-fluxratio-and-retraction-audit/diagnostic.webp"
     ],
+    "gaia-dr4-6497287883844626688-southern-wd-dimmers/atlas-decam-tess-2013-2026": [
+      "findings/followups/gaia-dr4-6497287883844626688-southern-wd-dimmers/assets/atlas-decam-tess-2013-2026/figure.webp"
+    ],
     "gaia-dr4-6790555608096181120-ellipsoidal-compact-companion/astrometric-wobble-white-dwarf-mass": [
       "findings/followups/gaia-dr4-6790555608096181120-ellipsoidal-compact-companion/assets/astrometric-wobble-white-dwarf-mass/figure.webp"
     ],
@@ -11940,6 +11951,10 @@
     ],
     "ngc-7250-hsc-85058936-fading/multiband-hst-and-archive-audit": [
       "findings/followups/ngc-7250-hsc-85058936-fading/assets/multiband-hst-and-archive-audit/audit.webp"
+    ],
+    "ngc300-c5-fading-source/earlier-faint-state-2006-2023": [
+      "findings/followups/ngc300-c5-fading-source/assets/earlier-faint-state-2006-2023/lightcurve.webp",
+      "findings/followups/ngc300-c5-fading-source/assets/earlier-faint-state-2006-2023/stamps.webp"
     ],
     "ngc300-c5-fading-source/spitzer-jwst-muse-xagb-audit": [
       "findings/followups/ngc300-c5-fading-source/assets/spitzer-jwst-muse-xagb-audit/diagnostic.webp"
@@ -15110,7 +15125,9 @@
     "3129": "/roman-prog1018-lmc-variables",
     "3130": "/roman-1400-three-lens-candidates",
     "3131": "/tic-102613566-red-dwarf-dipper#followup-ptf-tess-atlas-2009-2026",
-    "3132": "/j1332-3541-hypervelocity-white-dwarf-rhythm"
+    "3132": "/j1332-3541-hypervelocity-white-dwarf-rhythm",
+    "3133": "/ngc300-c5-fading-source#followup-earlier-faint-state-2006-2023",
+    "3134": "/gaia-dr4-6497287883844626688-southern-wd-dimmers#followup-atlas-decam-tess-2013-2026"
   },
   "verifications": {
     "jws059": [

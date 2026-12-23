@@ -9134,6 +9134,10 @@
       "at": "2026-12-11T02:22:58Z",
       "sha": "9853bb4"
     },
+    "at2021yky-delayed-ghz-radio-rebrightening/inband-spectrum-archives": {
+      "at": "2026-12-23T22:26:08Z",
+      "sha": "87f0670"
+    },
     "atlas-known-black-holes-neutron-stars-gaia-dr4/v6-recount-6954-entries-820-gaia-dr4-sources": {
       "at": "2026-12-17T07:56:56Z",
       "sha": "7315b6b"
@@ -11940,6 +11944,9 @@
     ],
     "asassn-21js-blue-photometry/century-plates": [
       "findings/followups/asassn-21js-blue-photometry/assets/century-plates/century_lightcurve.png"
+    ],
+    "at2021yky-delayed-ghz-radio-rebrightening/inband-spectrum-archives": [
+      "findings/followups/at2021yky-delayed-ghz-radio-rebrightening/assets/inband-spectrum-archives/radio.webp"
     ],
     "bd-11-557/orbit-parallax-and-mass-audit": [
       "findings/followups/bd-11-557/assets/orbit-parallax-and-mass-audit/audit.webp"
@@ -15711,7 +15718,8 @@
     "3242": "/roman-1089-j1200249m185601",
     "3243": "/roman-1089-j1202153m183844",
     "3244": "/five-eso-vista-w91-near-ir-tno-precoveries-and-sednoid-colors",
-    "3245": "/roman-j100117p022656-double-transient#followup-hst-rubin-two-light-curves"
+    "3245": "/roman-j100117p022656-double-transient#followup-hst-rubin-two-light-curves",
+    "3247": "/at2021yky-delayed-ghz-radio-rebrightening#followup-inband-spectrum-archives"
   },
   "verifications": {
     "jws059": [

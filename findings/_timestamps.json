@@ -584,6 +584,10 @@
       "at": "2026-12-15T02:54:44Z",
       "sha": "d424382"
     },
+    "cool-fast-cycles": {
+      "at": "2026-12-23T01:55:41Z",
+      "sha": "9875272"
+    },
     "corot-102631100-infrared-excess": {
       "at": "2026-12-10T21:43:52Z",
       "sha": "a57c85f"
@@ -8168,6 +8172,14 @@
       "at": "2026-12-17T11:19:32Z",
       "sha": "42fc992"
     },
+    "warm-fast-cycles": {
+      "at": "2026-12-23T01:56:45Z",
+      "sha": "9509a0c"
+    },
+    "warm-pulsator-candidates": {
+      "at": "2026-12-23T01:55:31Z",
+      "sha": "1a5841e"
+    },
     "wasp-121b-tres-1b-period-change-clock-errors": {
       "at": "2026-12-22T04:04:35Z",
       "sha": "395306a"
@@ -14874,7 +14886,10 @@
     "3078": "/ligo-o4abc-tensor-core-continuous-gw-survey",
     "3079": "/gaia-dr3-118054327252408192-warm-dust",
     "3080": "/gaia-dr4-4384027428613452672-dark-companion",
-    "3083": "/wdj1433p1600-eclipsing-white-dwarf-candidate"
+    "3083": "/wdj1433p1600-eclipsing-white-dwarf-candidate",
+    "3085": "/cool-fast-cycles",
+    "3086": "/warm-fast-cycles",
+    "3087": "/warm-pulsator-candidates"
   },
   "verifications": {
     "jws059": [

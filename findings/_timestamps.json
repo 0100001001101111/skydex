@@ -400,6 +400,10 @@
       "at": "2026-12-12T04:28:38Z",
       "sha": "d0b3bc7"
     },
+    "bd-29-2346-brown-dwarf-mass": {
+      "at": "2026-12-23T03:23:07Z",
+      "sha": "54fc684"
+    },
     "bd-38-3383-eclipse-timing-triples": {
       "at": "2026-12-11T19:02:32Z",
       "sha": "fa37b0c"
@@ -14919,7 +14923,8 @@
     "3091": "/sn-2021kos-late-radio-brightening",
     "3092": "/sn-2020jfv-late-radio-emission",
     "3093": "/roman-j110406-714003",
-    "3094": "/tyc-8548-130-1-brown-dwarf-candidate"
+    "3094": "/tyc-8548-130-1-brown-dwarf-candidate",
+    "3095": "/bd-29-2346-brown-dwarf-mass"
   },
   "verifications": {
     "jws059": [

@@ -11830,6 +11830,10 @@
       "at": "2026-12-23T06:19:40Z",
       "sha": "766fb39"
     },
+    "wdj1926-0034/ps1-galex-ztf2026-phase-record": {
+      "at": "2026-12-23T22:34:20Z",
+      "sha": "2d16769"
+    },
     "wh24-j151602-arc/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
@@ -12821,6 +12825,9 @@
     ],
     "wdj1926-0034/gaia-ztf-atlas-12yr-timing-audit": [
       "findings/followups/wdj1926-0034/assets/gaia-ztf-atlas-12yr-timing-audit/diagnostic.webp"
+    ],
+    "wdj1926-0034/ps1-galex-ztf2026-phase-record": [
+      "findings/followups/wdj1926-0034/assets/ps1-galex-ztf2026-phase-record/figure.webp"
     ],
     "wise-warm-dust-sun-like-stars/archival-plates": [
       "findings/followups/wise-warm-dust-sun-like-stars/assets/archival-plates/plates_lightcurves.png"
@@ -15727,7 +15734,8 @@
     "3244": "/five-eso-vista-w91-near-ir-tno-precoveries-and-sednoid-colors",
     "3245": "/roman-j100117p022656-double-transient#followup-hst-rubin-two-light-curves",
     "3246": "/macs0416-system6#followup-two-phase-class-fit",
-    "3247": "/at2021yky-delayed-ghz-radio-rebrightening#followup-inband-spectrum-archives"
+    "3247": "/at2021yky-delayed-ghz-radio-rebrightening#followup-inband-spectrum-archives",
+    "3248": "/wdj1926-0034#followup-ps1-galex-ztf2026-phase-record"
   },
   "verifications": {
     "jws059": [

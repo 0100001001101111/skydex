@@ -11158,6 +11158,10 @@
       "at": "2026-12-12T06:08:29Z",
       "sha": "adda697"
     },
+    "roman-j100117p022656-double-transient/hst-rubin-two-light-curves": {
+      "at": "2026-12-23T22:21:34Z",
+      "sha": "733f8d7"
+    },
     "roman-j100117p022656-double-transient/jwst-cosmosweb-rubin-audit": {
       "at": "2026-12-14T08:12:06Z",
       "sha": "415d4aa"
@@ -12589,6 +12593,9 @@
     ],
     "roman-j052226-692032-hour-long-brightening/second-search-moving-object-test": [
       "findings/followups/roman-j052226-692032-hour-long-brightening/assets/second-search-moving-object-test/halfshift_wfi04_d1_46793.png"
+    ],
+    "roman-j100117p022656-double-transient/hst-rubin-two-light-curves": [
+      "findings/followups/roman-j100117p022656-double-transient/assets/hst-rubin-two-light-curves/fig_two_supernovae.webp"
     ],
     "roman-j100117p022656-double-transient/jwst-cosmosweb-rubin-audit": [
       "findings/followups/roman-j100117p022656-double-transient/assets/jwst-cosmosweb-rubin-audit/cutout_jwst_f277w_24arcsec.webp",
@@ -15703,7 +15710,8 @@
     "3241": "/venus-co2-rotational-raman-comb-espresso-harps-espadons#followup-cochran-1981-venus-null-priority-resolution",
     "3242": "/roman-1089-j1200249m185601",
     "3243": "/roman-1089-j1202153m183844",
-    "3244": "/five-eso-vista-w91-near-ir-tno-precoveries-and-sednoid-colors"
+    "3244": "/five-eso-vista-w91-near-ir-tno-precoveries-and-sednoid-colors",
+    "3245": "/roman-j100117p022656-double-transient#followup-hst-rubin-two-light-curves"
   },
   "verifications": {
     "jws059": [

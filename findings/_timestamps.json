@@ -5372,6 +5372,10 @@
       "at": "2026-12-17T12:20:02Z",
       "sha": "cc8cda8"
     },
+    "roman-1089-j1200249m185601": {
+      "at": "2026-12-23T21:46:01Z",
+      "sha": "58ee6a8"
+    },
     "roman-1089-j1201572m191500": {
       "at": "2026-12-18T22:28:44Z",
       "sha": "3eebd03"
@@ -5379,6 +5383,10 @@
     "roman-1089-j1202098m184758": {
       "at": "2026-12-22T05:28:13Z",
       "sha": "0cb6d27"
+    },
+    "roman-1089-j1202153m183844": {
+      "at": "2026-12-23T21:45:56Z",
+      "sha": "ff7f30d"
     },
     "roman-1089-j1202551m191005": {
       "at": "2026-12-18T22:28:48Z",
@@ -15688,7 +15696,9 @@
     "3238": "/four-live-rubin-tnos-and-second-opp-locks-2026#followup-nvst7803-2025-2026-season",
     "3239": "/shcg001-rubin-decam-subaru-tno",
     "3240": "/gaia-dr3-6900334216267177600-dimming-dusty-star",
-    "3241": "/venus-co2-rotational-raman-comb-espresso-harps-espadons#followup-cochran-1981-venus-null-priority-resolution"
+    "3241": "/venus-co2-rotational-raman-comb-espresso-harps-espadons#followup-cochran-1981-venus-null-priority-resolution",
+    "3242": "/roman-1089-j1200249m185601",
+    "3243": "/roman-1089-j1202153m183844"
   },
   "verifications": {
     "jws059": [

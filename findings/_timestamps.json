@@ -1940,6 +1940,10 @@
       "at": "2026-12-10T10:20:17Z",
       "sha": "3cd46cb"
     },
+    "gaia-dr3-1758112534400771200-warm-dust": {
+      "at": "2026-12-23T16:17:32Z",
+      "sha": "cfd75ff"
+    },
     "gaia-dr3-2505629258438186496": {
       "at": "2026-12-11T16:13:45Z",
       "sha": "81e3c5c"
@@ -3695,6 +3699,10 @@
     "hd-28426-heavy-unseen-companion": {
       "at": "2026-12-13T20:44:19Z",
       "sha": "b567367"
+    },
+    "hd-319866-eclipses-on-and-off": {
+      "at": "2026-12-23T16:21:14Z",
+      "sha": "4d8859b"
     },
     "hd-341496-gaia-astrometric-giant-transit": {
       "at": "2026-12-13T06:14:37Z",
@@ -15466,7 +15474,9 @@
     "3196": "/roman-1020-j102209p192655-dropout",
     "3197": "/roman-1020-j102209p192655-dropout#followup-stamp-orientation-and-hot-pixel",
     "3198": "/fw-vul-fading-eclipses",
-    "3199": "/gum-31-comet-shaped-dark-drop"
+    "3199": "/gum-31-comet-shaped-dark-drop",
+    "3200": "/gaia-dr3-1758112534400771200-warm-dust",
+    "3201": "/hd-319866-eclipses-on-and-off"
   },
   "verifications": {
     "jws059": [

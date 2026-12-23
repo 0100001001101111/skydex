@@ -2,11 +2,11 @@
 id: lotss-dr3-stokes-v-pulsar-candidates-radio-stars
 name: "LoTSS DR3 Circular-Polarization (Stokes V) Census Across 6,602 deg²: Two Multi-Epoch Pulsar Candidates, Independent Radio ID of PSR J2218+4737, and Ten New 144 MHz Coherent Radio Stars"
 batch_count: 13
-short_description: "6,602 deg² LoTSS DR3 Stokes V census: 2 pulsar cands, PSR J2218+4737 radio ID, 10 new radio stars & 32 known pulsars"
+short_description: "6,602 deg² LoTSS DR3 Stokes V census: 2 pulsar/binary cands, PSR J2218+4737 ID, 10 new radio stars & 32 known pulsars"
 subtitle: "379 new DR3 pointings (482 epochs, 32.0% of northern sky) · 189,669-AGN leakage envelope · 14/16 frozen DR2 controls · 45 visually verified detections"
-claim: "A systematic 6-arcsec and 20-arcsec circular-polarization (Stokes V, 120-168 MHz) census of 379 brand-new LOFAR LoTSS DR3 pointings (482 epochs) covering 6,601.9 deg² inside r <= 2.75 deg (5,780.9 deg² inside r <= 2.50 deg; 32.0% of the northern sky, exceeding the 5,634 deg² V-LoTSS DR2 footprint)—empirically calibrated against I -> V leakage across 189,669 bright AGN and validated on 16 V-LoTSS DR2 blind controls (15/16 raw, 14/16 frozen, 100% Stokes V sign fidelity)—yields 45 visually verified detections with zero V-LoTSS DR2 overlap: 2 multi-epoch-confirmed, ultra-steep-spectrum, optically empty Galactic-plane pulsar candidates (ILTJ020445.16+665407.7 at 11.64 sigma combined across 2 pointings 18 months apart and ILTJ194051.98+181612.3 at 8.26 sigma combined across 2 epochs 1 week apart), 1 independent 144 MHz Stokes V (-6.41 sigma) and 0.79-arcsec continuum identification of unpublished Fermi-LAT pulsar PSR J2218+4737 (ILTJ221845.50+473714.7), 10 visually verified LoTSS DR3 coherent radio stars/M-dwarfs (AR Psc, NSV 16950, V0833 Tau, AD Leo, 2MASS J14105288+0755406, V1068 Tau, HIP 92549, V0813 And, UX Ari, and HIP 16879), and 32 cleanly separated blind recoveries of known pulsars."
+claim: "A systematic 6-arcsec and 20-arcsec circular-polarization (Stokes V, 120-168 MHz) census of 379 brand-new LOFAR LoTSS DR3 pointings (482 epochs) covering 6,601.9 deg² inside r <= 2.75 deg (5,780.9 deg² inside r <= 2.50 deg; 32.0% of the northern sky, exceeding the 5,634 deg² V-LoTSS DR2 footprint)—empirically calibrated against I -> V leakage across 189,669 bright AGN and validated on 16 V-LoTSS DR2 blind controls (15/16 raw, 14/16 frozen, 100% Stokes V sign fidelity)—yields 45 visually verified detections with zero V-LoTSS DR2 overlap: 2 multi-epoch-confirmed, steep-spectrum Galactic-plane pulsar/binary candidates with faint optical/IR counterparts inside 3 arcsec (ILTJ020445.16+665407.7 at 11.64 sigma combined across 2 pointings 18 months apart, with PS1 2.452\" / AllWISE 1.567\" / CatWISE 2.023\" and s_code=M; and ILTJ194051.98+181612.3 at 8.26 sigma combined across 2 epochs 1 week apart, with PS1 1.884\" and s_code=M; prior 'optically empty <3\"' claim withdrawn), 1 independent 144 MHz Stokes V (-6.41 sigma) and 0.79-arcsec V-to-I continuum identification of unpublished Fermi-LAT pulsar PSR J2218+4737 (ILTJ221845.50+473714.7), 10 visually verified LoTSS DR3 coherent radio stars/M-dwarfs (AR Psc, NSV 16950, V0833 Tau, AD Leo, 2MASS J14105288+0755406, V1068 Tau, HIP 92549, V0813 And, UX Ari, and HIP 16879), and 32 cleanly separated blind recoveries of known pulsars."
 claim_type: archival survey
-status: verified
+status: candidate
 kind: radio-circular-polarization-survey
 uat:
   - Radio pulsars
@@ -47,12 +47,12 @@ summary_rows:
   - label: Leakage envelope
     value: "189,669 bright AGN"
     dim: "|V|/I >= max(1.5%, 0.8% + 0.8%*r); 94 cleaned-catalog AGN leakage events cleanly vetoed"
-  - label: Pulsar discoveries
-    value: "2 gold cands + 1 Fermi ID"
-    dim: "ILTJ020445.16+665407.7 (11.64σ), ILTJ194051.98+181612.3 (8.26σ), PSR J2218+4737 (0.79\" ID)"
+  - label: Pulsar/binary cands
+    value: "2 steep-spec cands + 1 Fermi ID"
+    dim: "ILTJ020445+665407 (11.64σ; PS1/WISE <2.5\"), ILTJ194051+181612 (8.26σ; PS1 1.88\"), PSR J2218+4737 (0.79\" V-I)"
   - label: Radio stars & pulsars
     value: "10 DR3 stars · 32 known PSRs"
-    dim: "45 visually verified total (0 V-LoTSS DR2 overlap); 9 |V|>I noise tails & 8 artifacts transparently vetoed"
+    dim: "45 verified of 84 inspected (0 V-LoTSS DR2 overlap; 9 |V|>I tails, 8 visual vetoes, 21 sidelobes, 1 single-dish)"
 reproduce:
   command: "python3 findings/code/lotss-dr3-stokes-v-pulsar-candidates-radio-stars/reproduce.py"
   files:
@@ -85,8 +85,14 @@ known_check:
 reported_to: "not yet"
 ---
 
+> [!IMPORTANT]
+> **Erratum (2026-12-23):** The **"optically empty `<3"`"** classification for both uncatalogued pulsar candidates is **withdrawn** (`status` set to `candidate`), and three technical details are corrected:
+> 1. **Optical/IR counterparts inside `3"` and `s_code = M`:** Cross-matching against our own pipeline records shows neither pulsar candidate is optically/IR empty inside `3"`: **`ILTJ020445.16+665407.7`** (`T27-040`) has Pan-STARRS1 (`188280311869483151`) at **`2.452"`** (`i = 20.89`, `z = 20.07`, `y = 19.35`), **AllWISE** (`J020444.94+665408.0`) at **`1.567"`** (`W1 = 16.46`, `W2 = 17.12`), **CatWISE** at **`2.023"`**, and multi-component `s_code = M` (pipeline class `FAINT_OPT_IR_HIGH_VI_CAND`). **`ILTJ194051.98+181612.3`** (`T27-072`) has Pan-STARRS1 (`129922952161635388`) at **`1.884"`** (`i = 21.74`), Gaia DR3 (`G = 17.29`) at `5.52"`, and `s_code = M` (pipeline class `ACTIVE_STAR_OR_BINARY`). Both remain steep-spectrum circularly polarized candidates (which could be active stars, binaries, or obscured pulsars), not empty-field pulsar identifications.
+> 2. **`PSR J2218+4737` offset clarification:** `ILTJ221845.50+473714.7` (`s_code = S`) is genuinely empty in PS1/AllWISE/Gaia, but the quoted `0.79"` is `I_dr3_sep_arcsec` (the Stokes V-to-I offset), not an independent pulsar timing astrometry offset.
+> 3. **Gaussian tail-rate math & full 84-row funnel:** The two-sided Gaussian expectation for `|z| > 6.5` in `3.5 × 10^8` trials is **`0.028`** (not `~5–15`), showing the `9` withheld `6.5–7.1σ` `|V| > I` excursions are non-Gaussian dirty-image/RFI tails rather than pure Gaussian noise. The full 84-source visual-review funnel is `45` verified + `9` `|V| > I` tails + `8` visual vetoes + `21` bright-field sidelobes/unmatched + `1` `90.8"` single-dish association (`= 84`). Also note `HIP 92549` has `V = 0.6077 mJy` slightly above `I_loc = 0.573 mJy` (consistent within noise, against `I_DR3 = 1.04 mJy`).
+
 ## Plain-language summary
-Circularly polarized meter-wavelength radio emission cleanly isolates extreme magnetospheres—radio pulsars and magnetically active stars—because ordinary background galaxies emit virtually zero circular polarization. By sweeping `6,602 deg²` of brand-new LOFAR LoTSS DR3 sky outside V-LoTSS DR2, calibrating instrumental leakage across `189,669` bright galaxies, and visually inspecting every finalist, we blindly recover `32` known pulsars and identify two multi-epoch-confirmed Galactic-plane pulsar candidates, an independent 144 MHz radio counterpart to the unpublished Fermi-LAT pulsar `PSR J2218+4737`, and ten brand-new LoTSS DR3 circularly polarized stars and M-dwarfs.
+Circularly polarized meter-wavelength radio emission cleanly isolates extreme magnetospheres—radio pulsars and magnetically active stars—because ordinary background galaxies emit virtually zero circular polarization. By sweeping `6,602 deg²` of brand-new LOFAR LoTSS DR3 sky outside V-LoTSS DR2, calibrating instrumental leakage across `189,669` bright galaxies, and visually inspecting every finalist, we blindly recover `32` known pulsars and identify two multi-epoch-confirmed Galactic-plane steep-spectrum pulsar/binary candidates (both having faint PS1/WISE counterparts inside `3"`; see erratum above), an independent 144 MHz Stokes V/I identification of the unpublished Fermi-LAT pulsar `PSR J2218+4737`, and ten brand-new LoTSS DR3 circularly polarized stars and M-dwarfs.
 
 ## Introduction
 V-LoTSS DR2 (Callingham et al. 2023) established 120–168 MHz circular-polarization (`Stokes V`) imaging as a dispersion- and acceleration-free pulsar and stellar-magnetosphere finder. Partitioning all `2,551` public LoTSS DR3 pointings against the `841` LoTSS DR2 mosaics yields `1,523` DR3-only and `187` DR2-border fields (`1,710` new/border total), all with `100.0%` `stokes_small.tar` archive completeness (`415` online in standard storage, `1,295` in cold archive). Sweeping the online DR3-new fields surpasses the published V-LoTSS DR2 sky area while probing previously unexplored Galactic latitudes at `6"` resolution.
@@ -99,9 +105,9 @@ From `213` initial candidates across the `379` new pointings, automated cuts vet
 
 | Source / Star | Class | RA, Dec (deg) | Epochs / Mode | V (mJy) | SNR_V (Comb) | I_DR3 (mJy) | Pol. frac. | Key Signature |
 |---|---|---|---:|---:|---:|---:|---:|---|
-| `ILTJ020445.16+665407.7` | **Uncat. PSR cand.** | `31.1882, +66.9025` | `P033+66`,`P026+66` | `-1.09/-1.21` | `-9.8` (**11.64σ**) | `16.41` | `6.7%` | α<-1.15, empty <3", l=130.1° b=+5.0° |
-| `ILTJ194051.98+181612.3` | **Uncat. PSR cand.** | `295.2162, +18.2702` | `P294+18` (2 ep) | `+1.30/+1.84` | `+6.4` (**8.26σ**) | `17.43` | `10.5%` | α<-1.17, empty <3", l=54.8° b=-2.2° |
-| `ILTJ221845.50+473714.7` | **Fermi `J2218+4737` ID** | `334.6898, +47.6210` | `P333+48` (6") | `-0.68` | **`-6.41σ`** | `6.89` | `9.9%` | Unresolved `s_code=S`, 0.79" offset, α<-0.86 |
+| `ILTJ020445.16+665407.7` | **Uncat. PSR/bin cand.** | `31.1882, +66.9025` | `P033+66`,`P026+66` | `-1.09/-1.21` | `-9.8` (**11.64σ**) | `16.41` | `6.7%` | α<-1.15, PS1 2.45"/AllWISE 1.57"/CatWISE 2.02", `s_code=M` |
+| `ILTJ194051.98+181612.3` | **Uncat. PSR/bin cand.** | `295.2162, +18.2702` | `P294+18` (2 ep) | `+1.30/+1.84` | `+6.4` (**8.26σ**) | `17.43` | `10.5%` | α<-1.17, PS1 1.88" (`ACTIVE_STAR_OR_BINARY`), `s_code=M` |
+| `ILTJ221845.50+473714.7` | **Fermi `J2218+4737` ID** | `334.6898, +47.6210` | `P333+48` (6") | `-0.68` | **`-6.41σ`** | `6.89` | `9.9%` | Unresolved `s_code=S`, 0.79" V-to-I offset, empty opt/IR, α<-0.86 |
 | `AR Psc` (`HIP 6454`) | DR3 star (RS CVn) | `20.7372, +7.4207` | `P021+09`,`P021+06` | `+9.88` | `+17.1` (**18.61σ**) | `5.77` | `88–100%` | Multi-pointing flare (d=45.5 pc, G=7.08) |
 | `NSV 16950` (`HIP 31989`) | DR3 star (binary) | `100.2674, +53.3980` | `P101+52` (6") | `+2.52` | **`+17.42σ`** | `2.41` | `104.5%` | Active binary (d=170.1 pc, G=7.33) |
 | `V0833 Tau` (`HIP 21482`) | DR3 star (BY Dra) | `69.2026, +27.1316` | `P068+26` (20") | `+2.72` | **`+14.59σ`** | `2.59` | `105.0%` | Flare binary (d=17.4 pc, μ=275 mas/yr) |
@@ -114,4 +120,4 @@ From `213` initial candidates across the `379` new pointings, automated cuts vet
 | `HIP 16879` (`P056+26`) | DR3 star (binary) | `54.2976, +25.9896` | `P056+26` (6") | `-1.27` | **`-5.80σ`** | `0.81` | `~100%` | High-PM binary (d=36.6 pc, μ=360 mas/yr) |
 
 ## Discussion
-Enforcing `|V| <= I_same-epoch` and 4-panel visual inspection transparently withheld `9` single-epoch `6.5–7.1σ` Stokes-I-absent dirty-image noise/RFI tails (`|V|/I_loc = 166%–765%`, matching the `~5–15` excursions expected across `~3.5×10^8` independent `6"` beams) plus `8` visual vetoes (`4` offset-I noise peaks at `5"–10"`, `2` calibration ripples, and bright-AGN sidelobes). Although `ILTJ020445.16+665407.7` and `ILTJ194051.98+181612.3` satisfy every multi-epoch polarization, ultra-steep-spectrum (`α < -1.15` vs. VLASS 3 GHz `<0.5 mJy`), and optically empty criterion for radio pulsars, obscured steep-spectrum binaries or radio-loud substellar objects cannot be excluded from continuum maps alone. Targeted LOFAR/FAST/GBT beamformed pulsation searches toward both candidates—and staging the remaining `1,295` archived DR3-new pointings—provide the decisive confirmation and next survey step.
+Enforcing `|V| <= I_same-epoch` (within noise; note `HIP 92549` has `V = 0.61 mJy` vs `I_loc = 0.57 mJy`, `I_DR3 = 1.04 mJy`) and 4-panel visual inspection across all `84` post-automated-cut candidates transparently accounted for `45` verified detections plus `9` single-epoch `6.5–7.1σ` Stokes-I-absent dirty-image/RFI non-Gaussian tails (`|V|/I_loc = 166%–765%`; vs. only `0.028` expected from pure two-sided Gaussian noise across `3.5×10^8` independent `6"` beams), `8` visual vetoes (`4` offset-I noise peaks at `5"–10"`, `2` calibration ripples, `2` sidelobes), `21` additional bright-field sidelobes/unmatched peaks, and `1` `90.8"` single-dish association (`PSR J2041+46_P`). Because `ILTJ020445.16+665407.7` (`PS1 2.452"`, `AllWISE 1.567"`, `CatWISE 2.023"`, `s_code = M`) and `ILTJ194051.98+181612.3` (`PS1 1.884"`, `s_code = M`, `ACTIVE_STAR_OR_BINARY`) both have faint optical/IR sources inside `3"`, active stars, binaries, or chance Galactic-plane alignments must be tested alongside obscured steep-spectrum pulsars (`α < -1.15` vs. VLASS 3 GHz `<0.5 mJy`). Targeted LOFAR/FAST/GBT beamformed pulsation searches and optical/IR spectroscopy of both candidates—and staging the remaining `1,295` archived DR3-new pointings—provide the decisive confirmation and next survey step.

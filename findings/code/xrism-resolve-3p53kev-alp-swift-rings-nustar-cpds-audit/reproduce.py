@@ -59,7 +59,10 @@ def verify_xrism(summary: dict) -> None:
     assert cl["n_cluster_obs"] == 67 and abs(cl["total_cluster_exp_ms"] - 8.601) < 0.01
     assert abs(cl["twopeak_3531"]["z_joint"] - (-0.10)) < 0.01
     assert abs(cl["twopeak_max_joint_ev"] - 3514.0) < 0.1
-    assert abs(cl["twopeak_max_joint_z"] - 3.682) < 0.01  # K XVIII Hea w at 3514 eV
+    assert abs(cl["twopeak_max_joint_z"] - 3.682) < 0.01  # Targeted check: K XVIII Hea w at 3514 eV
+    # Erratum (2026-12-23): verify 500-trial shuffled-window blind-scan null quantiles
+    assert abs(xr["null_controls"]["fp_rate_window_ge4sig_pct"] - 16.8) < 0.1
+    assert abs(xr["null_controls"]["shuffled_95pct_max_z"] - 4.748) < 0.01
     assert xr["null_controls"]["real_gsr_n_pos_ge3sig"] == 0
     assert xr["null_controls"]["real_gsr_n_neg_le_m3sig"] == 0
     assert xr["inj_line_results"]["fwhm5.0_snr5.0"]["rec_ge3sig_pct"] == 98.0
@@ -104,13 +107,19 @@ def verify_swift(summary: dict) -> None:
 
     assert len(rows) == 182 and len(ok) == 180
     assert len(pos) == 12 and len(nulls) == 30 and len(sci) == 138
+    # Erratum (2026-12-23): verify exact 1/12 strict-gate positive-control pass (V404 Cyg 31403 only)
+    pos_pass = [r["target_id"] for r in pos if passes_strict(r)]
+    assert pos_pass == ["31403"], f"Expected only V404 Cyg (31403) to pass strict gates, got {pos_pass}"
+    assert summary["swift_xrt_dust_rings"]["n_pos_pass"] == len(pos_pass) == 1
     assert sum(passes_strict(r) for r in nulls) == 0, "Expected 0/30 high-|b| null FPs"
     assert sum(passes_strict(r) for r in sci) == 0, "Expected 0/138 low-|b| science detections"
 
     by_id = {r["target_id"]: r for r in ok}
-    assert abs(float(by_id["1126853"]["best_Z"]) - 29.28) < 0.01  # GRB 221009A
-    assert abs(float(by_id["31403"]["best_Z"]) - 26.47) < 0.01    # V404 Cyg
-    assert abs(float(by_id["234516"]["best_Z"]) - 6.88) < 0.01    # GRB 061019
+    assert abs(float(by_id["1126853"]["best_Z"]) - 29.28) < 0.01  # GRB 221009A (fails shift1=33.63)
+    assert float(by_id["1126853"]["shift1_best_Z"]) > float(by_id["1126853"]["best_Z"])
+    assert abs(float(by_id["31403"]["best_Z"]) - 26.47) < 0.01    # V404 Cyg (passes all strict gates)
+    assert abs(float(by_id["234516"]["best_Z"]) - 6.88) < 0.01    # GRB 061019 (fails heldout_Z=2.45 & shift1/2)
+    assert float(by_id["234516"]["heldout_Z"]) < 2.5
 
     sw = summary["swift_xrt_dust_rings"]
     eff = sw["inj_recovered"] / sw["inj_n"]
@@ -121,7 +130,8 @@ def verify_swift(summary: dict) -> None:
 
     print(
         f"[OK] Swift-XRT: {len(ok)}/{len(rows)} sightlines "
-        f"(pos={len(pos)}, high-|b| null FP=0/{len(nulls)}, low-|b| science=0/{len(sci)}), "
+        f"(strict pos-control pass={len(pos_pass)}/{len(pos)} [V404 Cyg only], "
+        f"high-|b| null FP=0/{len(nulls)}, low-|b| science=0/{len(sci)}), "
         f"inj recovery={sw['inj_recovered']}/{sw['inj_n']} ({eff*100:.1f}%), "
         f"95% CL f_ring < {f_ring_ul95_pct:.2f}%."
     )

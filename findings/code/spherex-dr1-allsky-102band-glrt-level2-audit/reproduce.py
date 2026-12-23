@@ -68,6 +68,9 @@ def main() -> int:
     assert allsky["sky_coverage_pct"] == 100.0
     assert allsky["total_pixels_scanned"] == 12288 * 512 * 512 == 3221225472
     assert allsky["total_valid_pixels"] == 3116316141
+    assert abs(allsky["mean_gpu_ms_per_tile_dual"] - 282.0) < 0.5
+    dual_gpu_min = allsky["n_tiles_ok"] * allsky["mean_gpu_ms_per_tile_dual"] / 60000.0
+    assert abs(dual_gpu_min - 57.75) < 0.2
     calc_allsky_null_pct = 100.0 * allsky["allsky_null_pix_gt8p5"] / allsky["total_valid_pixels"]
     assert abs(calc_allsky_null_pct - 0.016513) < 1e-5, calc_allsky_null_pct
 
@@ -105,6 +108,22 @@ def main() -> int:
     tot_rej = c_naive["REJECTED_CUBE_OR_NOISE"] + c_pos["REJECTED_CUBE_OR_NOISE"] + c_ctrl["REJECTED_CUBE_OR_NOISE"]
     assert (tot_gold, tot_silver, tot_bronze, tot_rej) == (9, 9, 4, 73)
 
+    # Erratum (2026-12-23): check strict two-pass same-template rule (p1>=3, p2>=3, r12>0)
+    # All 8 blind Gold rows pass; 6 Silver rows lack positive same-template 2-pass confirmation
+    blind_all = naive_blind + pos_rows
+    gold_blind = [r for r in blind_all if r["l2_verdict"] == "GOLD_2PASS_CONFIRMED"]
+    silver_blind = [r for r in blind_all if r["l2_verdict"] == "SILVER_2PASS_CONFIRMED"]
+    assert len(gold_blind) == 8
+    assert all(
+        float(r["l2_glrt_p1_same"]) >= 3.0 and float(r["l2_glrt_p2_same"]) >= 3.0 and float(r["l2_p12_corr"]) > 0.0
+        for r in gold_blind
+    )
+    silver_caveat_ids = sorted(
+        r["cand_id"] for r in silver_blind
+        if float(r["l2_glrt_p1_same"]) <= 0.0 or float(r["l2_glrt_p2_same"]) <= 0.0 or float(r["l2_p12_corr"]) <= 0.0
+    )
+    assert silver_caveat_ids == ["SPX_N_026", "SPX_N_041", "SPX_P_003", "SPX_P_016", "SPX_P_025", "SPX_P_029"]
+
     # Verify every blind row belongs strictly to the persistent/rejected verdict set (zero single-pass transients)
     allowed_verdicts = {"GOLD_2PASS_CONFIRMED", "SILVER_2PASS_CONFIRMED", "BRONZE_COMBINED", "REJECTED_CUBE_OR_NOISE"}
     n_transient = sum(1 for r in (naive_blind + pos_rows) if r["l2_verdict"] not in allowed_verdicts)
@@ -113,14 +132,15 @@ def main() -> int:
     print("SPHEREx DR1 All-Sky 102-Band GLRT & Native Level-2 Audit — Verification Summary")
     print("=" * 78)
     print(f"FP64 Parity (2,097,152 scores) : best={par['best_max_rel_err']:.2e}, raw={par['raw_max_rel_err_gt1']:.2e}, rob={par['rob_max_rel_err_gt1']:.2e}")
-    print(f"Pure GPU Speedup (NVIDIA L4)   : {spd['gpu_pixels_per_sec']:,.1f} pix/s ({calc_speedup_numba:,.1f}x Numba 1-core, {calc_speedup_scipy:,.1f}x SciPy NNLS)")
+    print(f"GPU Timing (NVIDIA L4)         : 19.6 ms/tile single-mode bench ({calc_speedup_numba:,.1f}x Numba) | {allsky['mean_gpu_ms_per_tile_dual']:.1f} ms/tile dual-mode prod ({dual_gpu_min:.1f} min GPU, {allsky['total_gpu_hours_L4']:.2f} GPU-hr e2e)")
     print(f"Synthetic Injections (8.5s)    : ELG={inj['ELG_LINE']['rec_frac_8p5']*100:.2f}%, TY={inj['TY_DWARF']['rec_frac_8p5']*100:.2f}%, ICE={inj['ICE_CO2']['rec_frac_8p5']*100:.2f}%")
     print(f"Null Calibration (8.5s)        : step=0.0000% (max={nul['step_stress_max_glrt']:.4f}s), shuf={calc_shuf:.4f}%, val={calc_val_null:.4f}%, allsky={calc_allsky_null_pct:.4f}%")
     print(f"Blind Positive Controls        : {n_ctrl_rec}/{len(ctrls)} recovered >= 7.5s")
     print(f"All-Sky Sweep                  : {allsky['n_tiles_ok']:,}/12,288 tiles ({allsky['sky_coverage_pct']:.1f}%), {allsky['total_pixels_scanned']:,} pix ({allsky['total_valid_pixels']:,} valid)")
-    print(f"Naive Top-GLRT Level-2 Audit   : {c_naive['REJECTED_CUBE_OR_NOISE']}/{len(naive_blind)} ({naive_rej_pct:.1f}%) rejected; {len(naive_blind)-c_naive['REJECTED_CUBE_OR_NOISE']}/{len(naive_blind)} ({naive_conf_pct:.1f}%) confirmed (4G, 3S)")
-    print(f"Positive-Core Level-2 Audit    : {c_pos['REJECTED_CUBE_OR_NOISE']}/{len(pos_rows)} ({pos_rej_pct:.1f}%) rejected; {len(pos_rows)-c_pos['REJECTED_CUBE_OR_NOISE']}/{len(pos_rows)} ({pos_conf_pct:.1f}%) confirmed (4G, 6S, 3B; {yield_ratio:.2f}x yield)")
-    print(f"Combined Level-2 Totals (N=95) : {tot_gold} Gold, {tot_silver} Silver, {tot_bronze} Bronze, {tot_rej} Rejected; {n_transient} single-pass transients")
+    print(f"Naive Top-GLRT Level-2 Audit   : {c_naive['REJECTED_CUBE_OR_NOISE']}/{len(naive_blind)} ({naive_rej_pct:.1f}%) rejected; {len(naive_blind)-c_naive['REJECTED_CUBE_OR_NOISE']}/{len(naive_blind)} ({naive_conf_pct:.1f}%) raw tier pass (4G, 3S*)")
+    print(f"Positive-Core Level-2 Audit    : {c_pos['REJECTED_CUBE_OR_NOISE']}/{len(pos_rows)} ({pos_rej_pct:.1f}%) rejected; {len(pos_rows)-c_pos['REJECTED_CUBE_OR_NOISE']}/{len(pos_rows)} ({pos_conf_pct:.1f}%) raw tier pass (4G, 6S*, 3B; {yield_ratio:.2f}x yield)")
+    print(f"Strict 2-Pass Caveat (Erratum) : 8/8 blind Gold pass (p1>=3, p2>=3, r12>0); 6/9 Silver lack strict 2-pass ({', '.join(silver_caveat_ids)})")
+    print(f"Combined Level-2 Totals (N=95) : {tot_gold} Gold, {tot_silver} Silver*, {tot_bronze} Bronze, {tot_rej} Rejected; {n_transient} single-pass transients")
     print("ALL ASSERTIONS PASSED.")
     return 0
 

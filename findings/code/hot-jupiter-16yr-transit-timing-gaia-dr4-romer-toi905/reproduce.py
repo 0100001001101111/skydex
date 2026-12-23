@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """
 Deterministic pure-stdlib verification script for the 15.8-year space-based
-hot Jupiter transit-timing survey, TOI-905 b companion discovery, Gaia DR4
-astrometric Rømer verification, and Gaia DR4 SB1 self-detection audit.
+hot Jupiter transit-timing survey, TOI-905 b unexplained timing trend (and
+2026-12-23 erratum checks), Gaia DR4 astrometric Rømer comparison, and
+Gaia DR4 SB1 self-detection audit.
 
 Run:
     python3 findings/code/hot-jupiter-16yr-transit-timing-gaia-dr4-romer-toi905/reproduce.py
@@ -136,9 +137,16 @@ def main() -> None:
     all_nulls = null_w12 + null_w4
     inj_fps = [x for x in all_nulls if (x.get("dbic_quad") or -999) > 10.0]
     assert len(all_nulls) == 40 and len(inj_fps) == 0
-    print(f"[PASS] Real-noise constant-period injections: 0/{len(all_nulls)} FPs (dBIC_quad > 10)")
+    # Erratum (2026-12-23): also audit failed -30 ms/yr decay injections & 1/201 perm floor
+    dec30_w12 = [x for x in summary["real_noise_injections"]["wasp12b_3p95yr_trials"] if x["label"] == "INJ_DECAY_30"][0]
+    dec30_w4 = [x for x in summary["real_noise_injections"]["wasp4b_7p95yr_trials"] if x["label"] == "INJ_DECAY_30"][0]
+    assert dec30_w12["verdict"] == "CONSTANT_PERIOD" and abs(dec30_w12["rec_snr"] - (-1.34)) < 0.05
+    assert dec30_w4["verdict"] == "CONSTANT_PERIOD" and abs(dec30_w4["rec_snr"] - (-2.08)) < 0.05
+    n_p005 = sum(1 for r in rows if r.get("p_perm") and float(r["p_perm"]) <= 0.0051)
+    assert n_p005 == 14, f"Expected 14/429 planets at p_perm=0.005 floor, got {n_p005}"
+    print(f"[PASS] Real-noise injections: 0/{len(all_nulls)} null FPs; -30 ms/yr decay missed on WASP-12 b ({dec30_w12['rec_snr']:+.2f}s) & WASP-4 b ({dec30_w4['rec_snr']:+.2f}s); {n_p005}/429 hit p_perm=0.005 floor")
 
-    # 4. Verify TOI-905 b 6.89-yr TESS S12-S102 discovery (individual timings + LOSO + Q*')
+    # 4. Verify TOI-905 b 6.89-yr TESS S12-S102 timing trend & S65-66 season-drop sensitivity
     t9 = summary["flagship_systems"]["TOI-905 b"]
     ind = t9["individual_transits"]
     assert len(ind) == 58 and len(t9["epoch_bins"]) == 10
@@ -158,8 +166,35 @@ def main() -> None:
     err_t9 = er_t9[2] * sc_t9
     snr_t9 = dpdt_t9 / err_t9
 
-    # Sector-binned peak-to-valley arch and LOSO verification
+    # Drop S65+S66 season on both 58 individual transits (jit=0 MLE) and 10 epoch_bins WLS
+    ind_no6566 = [x for x in ind if x["epoch_id"] not in ("TESS_S065_20sec", "TESS_S066_20sec")]
+    assert len(ind_no6566) == 46
+    b_no65, er_no65, _ = wls_fit(
+        [[1.0, x["E"] - E_med, 0.5 * (x["E"] - E_med) ** 2] for x in ind_no6566],
+        [(x["t_bjd"] - (T0_t9 + x["E"] * P_t9)) * 86400.0 for x in ind_no6566],
+        [x["sig_s"] for x in ind_no6566],
+    )
+    snr_no65_ind = b_no65[2] / er_no65[2]
+    assert abs(snr_no65_ind - (-3.55)) < 0.05, f"Unexpected individual no-S65/66 SNR: {snr_no65_ind}"
+
+    # Sector-binned peak-to-valley arch and season-drop verification
     bins_t9 = t9["epoch_bins"]
+    b_all_bin, er_all_bin, _ = wls_fit(
+        [[1.0, b["E_mid"] - E_med, 0.5 * (b["E_mid"] - E_med) ** 2] for b in bins_t9],
+        [b["oc_s"] for b in bins_t9],
+        [b["oc_err_s"] for b in bins_t9],
+    )
+    snr_all_bin = b_all_bin[2] / er_all_bin[2]
+    bins_no6566 = [b for b in bins_t9 if b["epoch_id"] not in ("TESS_S065_20sec", "TESS_S066_20sec")]
+    b_no65_bin, er_no65_bin, _ = wls_fit(
+        [[1.0, b["E_mid"] - E_med, 0.5 * (b["E_mid"] - E_med) ** 2] for b in bins_no6566],
+        [b["oc_s"] for b in bins_no6566],
+        [b["oc_err_s"] for b in bins_no6566],
+    )
+    snr_no65_bin = b_no65_bin[2] / er_no65_bin[2]
+    assert abs(snr_all_bin - (-5.41)) < 0.05
+    assert abs(snr_no65_bin - (-2.58)) < 0.05
+
     oc_vals = [b["oc_s"] for b in bins_t9]
     ptv_s = max(oc_vals) - min(oc_vals)
     loso_snrs = []
@@ -181,11 +216,10 @@ def main() -> None:
     qstar_implied = (27.0 * math.pi / 2.0) * (mp_msun / m_star) * (r_star_au / a_au) ** 5 / dpdt_dimless
     assert 15.0 < qstar_implied < 30.0
     assert abs(t9["qstar_val"] - 19.98) < 0.1
-    print(f"[PASS] TOI-905 b (N={len(ind)}, {len(bins_t9)} sectors, {t9['baseline_yr']:.2f} yr): "
-          f"dP/dt = {dpdt_t9:+.2f} +/- {err_t9:.2f} ms/yr ({snr_t9:+.2f} sigma; catalog {t9['dpdt_ms_yr']:+.2f} +/- {t9['dpdt_err_ms_yr']:.2f}, "
-          f"dBIC_quad=+{t9['dbic_quad']:.2f}, dBIC_sin=+{t9['dbic_sin']:.2f}), "
-          f"peak-to-valley = {ptv_s:.1f} s, sector-LOSO min |SNR| = {min(abs(s) for s in loso_snrs):.2f}, "
-          f"implied Q*' = {t9['qstar_val']:.1f} (Kepler-3rd check {qstar_implied:.1f}; DR4 RUWE = {t9['dr4_ruwe']:.3f})")
+    print(f"[PASS] TOI-905 b (N={len(ind)}, 5 seasons / {len(bins_t9)} sectors, companion retracted): "
+          f"full {snr_t9:+.2f}s -> {snr_no65_ind:+.2f}s w/o S65-66 (58 transits) and "
+          f"{snr_all_bin:+.2f}s -> {snr_no65_bin:+.2f}s w/o S65-66 (10 bins); "
+          f"ptv={ptv_s:.1f} s, Q*'={t9['qstar_val']:.1f}, RUWE={t9['dr4_ruwe']:.3f}")
 
     # 5. Verify Gaia DR4 nss_acceleration_astro Rømer predictions & SB1 self-detection filter
     acc_map = {r["pl_name"]: r for r in nss["nss_accel"]}
@@ -204,8 +238,8 @@ def main() -> None:
         assert abs(romer_chk - rec["romer_pred_ms_yr"]) < 0.6
         assert abs(rec["romer_pred_ms_yr"] - exp_pred) < 0.1
         assert abs(rec["obs_dpdt_ms_yr"] - exp_obs) < 0.1
-    print(f"[PASS] Gaia DR4 nss_acceleration_astro Rømer verification: {len(acc_map)} timed JerkColour hosts checked "
-          f"(HAT-P-7 b: pred 27.6 vs obs +24.5 ms/yr; KELT-20 b: 40.7 vs +56.0 ms/yr)")
+    print(f"[PASS] Gaia DR4 nss_acceleration_astro order-of-magnitude Rømer comparison: {len(acc_map)} timed JerkColour hosts checked "
+          f"(HAT-P-7 b: sky-plane 27.6 vs radial +24.5 ms/yr; KELT-20 b: 40.7 vs +56.0 ms/yr)")
 
     # Verify SB1 planet self-detection filter P_DR4 > max(20 d, 8 * P_pl)
     self_dets, outer_orbs = [], []

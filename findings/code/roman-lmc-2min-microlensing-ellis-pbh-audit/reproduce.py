@@ -29,6 +29,16 @@ def main() -> None:
     assert abs(float(r1["lnB_fs_ellis_vs_fspl"]) - (-11.1)) < 0.05
     assert float(r1["chi2_gengauss"]) < float(r1["chi2_fspl"])
 
+    # Erratum (2026-12-23): verify exact breakdown (1 excluded, 5 disfavored, 2 inconclusive)
+    n_excluded = sum(1 for r in cands if float(r["lnB_fs_ellis_vs_fspl"]) <= -10.0)
+    n_disfavored = sum(1 for r in cands if -10.0 < float(r["lnB_fs_ellis_vs_fspl"]) <= -2.0)
+    n_inconclusive = sum(1 for r in cands if float(r["lnB_fs_ellis_vs_fspl"]) > -2.0)
+    assert (n_excluded, n_disfavored, n_inconclusive) == (1, 5, 2)
+    lower_ellis_chi2 = [r["candidate_id"] for r in cands if float(r["chi2_fs_ellis"]) < float(r["chi2_fspl"])]
+    assert lower_ellis_chi2 == ["WFI09_86508", "WFI05_12522", "WFI02_15694"]
+    r6, r7 = cands[5], cands[6]
+    assert float(r6["lnB_fspl_vs_const"]) < 1.0 and float(r7["lnB_fspl_vs_const"]) < 1.0
+
     # Phase 1: 256-trial real-noise synthetic injection confusion matrix
     inj = list(csv.DictReader((HERE / "injection_confusion_matrix.csv").open()))
     assert len(inj) == 4
@@ -66,8 +76,9 @@ def main() -> None:
             assert abs(calc_r0_e - float(r["rate_ul95_k0_Ellis_per_star_yr"])) / calc_r0_e < 0.005
 
     print(
-        f"OK: Phase 1 audited {len(cands)}/8 Roman LMC candidates (0/8 favor Ellis 1/r^2 or 1/r^3; "
-        f"Rank 1 WFI04_49789 ln B = {float(r1['lnB_fs_ellis_vs_fspl']):.2f})"
+        f"OK: Phase 1 audited {len(cands)}/8 Roman LMC candidates (0/8 favor Ellis; "
+        f"{n_excluded} excluded [R1 ln B = {float(r1['lnB_fs_ellis_vs_fspl']):.2f}], "
+        f"{n_disfavored} disfavored, {n_inconclusive} inconclusive; lower FS_Ellis chi2 on {len(lower_ellis_chi2)}/8)"
     )
     print(
         "OK: 256 real-noise injections verified (0.0% false Ellis on 0/128 PSPL+FSPL; "

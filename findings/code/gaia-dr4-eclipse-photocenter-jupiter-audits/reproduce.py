@@ -4,9 +4,10 @@ Self-contained verification script for the three Gaia DR4 precision astrometric-
   1. Orbit-locked eclipses (172 period-conflict stars), inclination error calibration (N = 129),
      and six refuted eclipsing dark-companion candidates.
   2. Photocenter-RV consistency (393 high-mass pairs, 10,063 unbiased Orbital+SB1 pairs,
-     718 Orbital+SB2 controls) and the +0.05772 mas internal parallax shift in gaiadr4.nss_masses.
+     718 Orbital+SB2 controls) and confirmation of the documented +0.05772 mas parallax
+     correction in gaiadr4.nss_masses (ESA Gaia DR4 Documentation §11.9.2).
   3. Jupiter gravitational light-bending (gamma_PPN across 158 ecliptic files, 80,642 transits)
-     and forensic isolation of the 3-6 R_J trailing-only CCD recovery bias.
+     and near-planet 3-10 R_J trailing-vs-leading CCD glare residual audit.
 
 Runs offline using the compact CSV catalogs and audit_summary.json in this directory.
 """
@@ -177,16 +178,25 @@ def verify_part3(summary: dict) -> None:
     )
 
     print("Near-Jupiter inner transit diagnostics (recomputed from jupiter_inner_transits_lt15R.csv):")
+    trl_lead_diffs = {}
     for label, r0, r1 in [("0-3 R_J", 0, 3), ("3-6 R_J", 3, 6), ("6-10 R_J", 6, 10), ("10-15 R_J", 10, 15)]:
         m = clean & (bR >= r0) & (bR < r1)
         parts = []
+        side_stats = {}
         for tag, sm in [("All", np.ones_like(cos_a, bool)), ("Trailing(cos>+0.3)", cos_a > 0.3), ("Leading(cos<-0.3)", cos_a < -0.3)]:
             ms = m & sm
             w = 1.0 / (sig[ms] ** 2)
             est = float(np.sum(w * res[ms] * cos_a[ms]) / np.sum(w * cos_a[ms] ** 2))
             err = float(1.0 / math.sqrt(np.sum(w * cos_a[ms] ** 2)))
+            side_stats[tag] = (est, err)
             parts.append(f"{tag}: n={int(ms.sum())}, {est:+.4f}+/-{err:.4f} mas ({est/err:+.2f}s)")
-        print(f"  {label:9s} | " + " | ".join(parts))
+        diff = side_stats["Trailing(cos>+0.3)"][0] - side_stats["Leading(cos<-0.3)"][0]
+        diff_err = math.hypot(side_stats["Trailing(cos>+0.3)"][1], side_stats["Leading(cos<-0.3)"][1])
+        trl_lead_diffs[label] = diff / diff_err
+        print(f"  {label:9s} | " + " | ".join(parts) + f" | Trl-Lead: {diff:+.4f}+/-{diff_err:.4f} ({diff/diff_err:+.2f}s)")
+
+    assert abs(trl_lead_diffs["3-6 R_J"] - (-2.23)) < 0.05
+    assert abs(trl_lead_diffs["6-10 R_J"] - (-1.44)) < 0.05
 
     p3 = summary["part3_jupiter_light_bending_and_ccd_bias"]
     r10 = p3["gr_fits"]["rmin_10R"]["att_rad"]
@@ -207,7 +217,10 @@ def verify_part3(summary: dict) -> None:
         f"= {gamma_jup:.4f} +/- {tot_err:.4f} (total; z = {z_gr:+.2f}s vs GR)"
     )
     print(f"  B-mode tangential null: eps_tan = {t10['eps']:+.5f} +/- {t10['sig_eps_infl']:.5f} (z = {t10['eps']/t10['sig_eps_infl']:+.2f}s)")
-    print(f"  Precision gain vs radio VLBI (+/-0.037): {0.037 / tot_err:.1f}x tighter (conditional on AGIS attitude-absorption caveat)")
+    print(
+        f"  Precision gain vs radio VLBI: {0.037 / tot_err:.2f}x vs Li et al. (2022, arXiv:2111.14095, +/-0.037), "
+        f"{0.030 / tot_err:.2f}x vs Fomalont & Kopeikin (2003, +/-0.03) [conditional on AGIS attitude-absorption caveat]"
+    )
 
 
 def main() -> None:

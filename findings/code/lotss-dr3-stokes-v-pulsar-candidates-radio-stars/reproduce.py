@@ -102,14 +102,22 @@ def main() -> int:
     ar_psc_comb = math.sqrt(sum(float(ep["snr_V"]) ** 2 for ep in logs["AR Psc (ILTJ012256.89+072514.6)"]["epochs"]))
     assert abs(ar_psc_comb - 18.61) < 0.02
 
-    print("LoTSS DR3 Stokes V Census — Verification Summary")
-    print("=" * 56)
+    # 7. Erratum (2026-12-23) Gaussian tail expectation & HIP 92549 noise-margin check
+    gauss_gt6p5_expected = math.erfc(6.5 / math.sqrt(2.0)) * 3.5e8
+    assert abs(gauss_gt6p5_expected - 0.028) < 0.002, f"Unexpected Gaussian >6.5s count: {gauss_gt6p5_expected}"
+    hip92549 = [r for r in rows if r["counterpart_name"] == "HIP 92549"][0]
+    assert float(hip92549["V_mJy"]) > float(hip92549["I_loc_mJy"]) and float(hip92549["V_mJy"]) < float(hip92549["I_dr3_tot_mJy"])
+
+    print("LoTSS DR3 Stokes V Census — Verification Summary (With 2026-12-23 Erratum)")
+    print("=" * 72)
     print(f"New DR3 sky swept      : {inv['valid_dr3_new_pointings_swept']} pointings ({inv['valid_dr3_new_epochs_swept']} epochs)")
     print(f"Unique area (r<=2.50d) : {inv['unique_sky_area_r_le_2p50_deg2']:.1f} deg^2 ({frac_250:.1f}% of northern sky)")
     print(f"Unique area (r<=2.75d) : {inv['unique_sky_area_r_le_2p75_deg2']:.1f} deg^2 ({frac_275:.1f}% of northern sky; > 5,634 deg^2 V-LoTSS DR2)")
     print(f"Blind DR2 controls     : {len(raw_hits)}/16 raw ({100*len(raw_hits)/16:.1f}%), {len(frozen_hits)}/16 frozen ({100*len(frozen_hits)/16:.1f}%), {sign_matches}/{len(raw_hits)} sign match")
     print(f"Leakage calibration    : {n_low + n_high:,} bright AGN ({n_low:,} LOW 20\" + {n_high:,} HIGH 6\")")
-    print(f"Verified catalog       : {len(rows)} sources ({counts['UNCATALOGUED_PULSAR_CANDIDATE']} pulsar cands, {counts['UNPUBLISHED_FERMI_PSR_RADIO_ID']} Fermi PSR ID, {counts['DR3_COHERENT_RADIO_STAR']} DR3 radio stars, {counts['KNOWN_PULSAR_BLIND_RECOVERY']} known pulsars)")
+    print(f"84-row visual funnel   : {fun['visually_verified_detections']} verified + {fun['withheld_single_epoch_v_gt_i_noise_tails']} |V|>I tails + {fun['visual_cutout_vetoes_offset_ripples_sidelobes']} visual vetoes + {fun['additional_bright_field_sidelobes_and_unmatched']} sidelobes + 1 single-dish = {fun['post_automated_cuts_visual_review']}")
+    print(f"Gaussian >6.5s (3.5e8) : {gauss_gt6p5_expected:.4f} expected (confirming 9 withheld |V|>I tails are non-Gaussian)")
+    print(f"Verified catalog       : {len(rows)} sources ({counts['UNCATALOGUED_PULSAR_CANDIDATE']} steep-spec pulsar/binary cands [PS1/WISE <3\" disclosed], {counts['UNPUBLISHED_FERMI_PSR_RADIO_ID']} Fermi PSR V-to-I ID, {counts['DR3_COHERENT_RADIO_STAR']} DR3 radio stars, {counts['KNOWN_PULSAR_BLIND_RECOVERY']} known pulsars)")
     print("ALL CHECKS PASSED.")
     return 0
 

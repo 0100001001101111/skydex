@@ -1,8 +1,8 @@
 ---
 id: gw250114-o4-ergoregion-instability-spindown-search
 name: "Directed O4 Archival Search for Ergoregion-Instability Post-Merger Spin-Down Tones in GW250114 and Seven Loudest BBH Remnants"
-short_description: "First O4 search for horizonless ergoregion spin-down tones in GW250114 + 7 BBHs excludes Planck reflectors at 98.4% CL"
-subtitle: "GW250114 + 7 O4 BBHs · 8/8 merger controls · GW250114 E_rad < 3.14%–3.52% M_f c² · CL_s 98.4% CL (f_ECO < 0.69)"
+short_description: "O4 ergoregion spin-down search in GW250114 + 7 BBHs: excludes 300 s ECOs (98.4% CL) & 2.9 ks Planck ECOs (91.0% CL)"
+subtitle: "GW250114 + 7 O4 BBHs · 8/8 merger controls · GW250114 E_rad < 3.14%–3.52% M_f c² · CL_s 98.4% (300 s) / 91.0% (2.9 ks)"
 claim: "A pre-registered directed archival search of public LIGO O4a/O4b/O4c H1+L1 strain targeting GW250114_082203 (SNR 78.6, M_f,det = 68.1 M_sun, a_f = 0.68, D_L = 405 Mpc) and seven companion loudest/highest-spin O4 binary black hole remnants blindly recovers 8/8 merger positive controls (GW250114 H1-L1 CC = -467.5 sigma, dt_HL = +2.197 ms) and finds zero astrophysical falling-frequency (df/dt < 0) ergoregion-instability spin-down tones across immediate ([+2, +950 s]) and late re-locked ([+5600, +9440 s]) epochs after two independent forensic artifact audits. Real-noise synthetic Kerr spin-down injections establish the first single-remnant 90% CL exclusions below the 3.62% M_f c^2 perfect-reflector floor in GW250114 at tau = 30 s (E_rad < 3.14% M_f c^2, |R| < 0.99966) and tau = 3,000 s (h_0 = 4.84e-24, E_rad < 3.52% M_f c^2, |R| < 0.99973, directly probing Planck-scale compactness eps ~ 10^-40), while conservative 8-event CL_s synthesis excludes universal near-perfect-reflector remnants at 98.38% CL (f_ECO < 0.688) at 300 s, 96.63% CL (f_ECO < 0.800) at 900 s, 92.28% CL at 30 s, and 91.01% CL (f_ECO < 0.985) at 1,800–3,000 s."
 claim_type: null-result
 status: candidate
@@ -89,9 +89,12 @@ known_check:
 reported_to: "not yet"
 ---
 
+> [!IMPORTANT]
+> **Erratum (2026-12-23):** Surgical headline alignment only (all underlying data, physics, tables, and `reproduce.py` checks are unchanged). The original `short_description` stated "excludes Planck reflectors at 98.4% CL"; per the Introduction and `CL_s` table below, Planck-scale reflectors ($\epsilon \sim 10^{-40}$, $\tau_{\rm spin} \approx 2.9\times 10^3\,\mathrm{s}$) are excluded at **`91.01% CL`** (`f_ECO < 0.985`), whereas **`98.38% CL`** (`f_ECO < 0.688`) applies to the $\tau_{\rm spin} = 300\,\mathrm{s}$ macroscopic-reflector bin (best of 5 tested timescales; `100 s` gives `85.88% CL`).
+
 ## Plain-language summary
 
-If a spinning binary black hole merger leaves behind a horizonless exotic compact object or traversable wormhole with a nearly reflective surface rather than an event horizon, the ergoregion instability forces the remnant to shed spin via a slowly falling-frequency gravitational-wave tone lasting tens to thousands of seconds. Searching public LIGO O4 strain after GW250114—the loudest binary black hole merger ever observed—and seven companion O4 mergers, we recover all eight mergers blindly, find zero post-merger spin-down tones after resolving two artifacts, and exclude near-perfect Planck-scale reflectors at 90%–98.4% confidence.
+If a spinning binary black hole merger leaves behind a horizonless exotic compact object or traversable wormhole with a nearly reflective surface rather than an event horizon, the ergoregion instability forces the remnant to shed spin via a slowly falling-frequency gravitational-wave tone lasting tens to thousands of seconds. Searching public LIGO O4 strain after GW250114—the loudest binary black hole merger ever observed—and seven companion O4 mergers, we recover all eight mergers blindly, find zero post-merger spin-down tones after resolving two artifacts, and exclude universal near-perfect reflectors at `91.0% CL` for Planck-scale reflectors ($\tau_{\rm spin} \approx 2.9\text{ ks}$) and up to `98.4% CL` for $\tau_{\rm spin} = 300\text{ s}$ macroscopic reflectors (best of five tested timescales).
 
 ## Introduction
 

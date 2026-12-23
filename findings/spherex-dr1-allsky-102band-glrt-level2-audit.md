@@ -5,6 +5,7 @@ batch_count: 95
 short_description: "100% SPHEREx DR1 (3.221B pix, 1,655x GPU): 85.4% HiPS annulus-overshoot rejection & 2-pass ice/ULIRG/T-dwarf catalog"
 claim: "Using a parity-verified FP64 Jacobi-preconditioned 8x8 Warp-Cholesky + FP16 Tensor-Core GLRT matched-filter engine (13.40M pix/s on one NVIDIA L4 GPU; 1,655x vs. compiled 1-core Numba CPU and 9,488x vs. SciPy Fortran NNLS; max relative error 9.86e-5 vs. exact FP64 across 2.10M scores), we swept 100.0% of the SPHEREx DR1 All-Sky Spectral Cube (12,288/12,288 Norder5 tiles, 3,221,225,472 total / 3,116,316,141 valid 100-channel pixels across 0.753-4.988 um; 0.0000% +/-100-sigma detector-step FP rate, 0.0165% empirical all-sky null rate, and 92.7%/98.3%/95.7% synthetic recovery at 8.5 sigma). Mandatory two-pass forensic vetting (~200-400 d baseline) in native calibrated dr1/level2 and qr3/level2 exposures across 95 targets (48 naive-ranked blind, 44 positive-core blind, 3 positive controls) exposes a critical systematic trap in the DR1 HiPS visualization cube: naive top-GLRT point-source ranking suffers 85.4% (41/48) native Level-2 rejection (100% of 30-70 sigma empty-sky triggers) due to bright-star PSF/ghost overshoot into the 39-52 arcsec background annulus. Enforcing physical positive-core continuum gating doubles native Level-2 confirmation yield (29.5% vs. 14.6%; 13/44 vs. 7/48) and delivers blind all-sky two-pass recoveries of known T5.5-T8 brown dwarfs (2MASS J0415-0935, J0516-0445, J0937+2931, J0034+0523), buried ice-absorbed ULIRGs (IRAS 00188-0856 at z=0.1284, IRAS F05529-5731), an M74 (NGC 628) H II starburst knot, and newly characterized SPHEREx 2-pass H2O/CO2/CO ice spectra in Orion B, Chamaeleon I, Perseus, Taurus, and the LMC Bar."
 claim_type: archival survey
+status: candidate
 kind: all-sky-infrared-spectroscopy-survey
 uat:
   - "Infrared spectroscopy"
@@ -46,8 +47,8 @@ summary_rows:
     value: "12,288 / 12,288 tiles (100.0% sky)"
     dim: "3,221,225,472 total / 3,116,316,141 valid 100-ch pixels (9.26 L4 GPU-hr)"
   - label: gpu kernel & parity
-    value: "13.40M pix/s (1,655x Numba / 9,488x SciPy)"
-    dim: "max rel err 9.86e-5 (best) / 4.13e-4 (raw) vs. FP64 over 2.10M scores"
+    value: "13.40M pix/s bench · 282 ms/tile dual"
+    dim: "19.6 ms/tile single-mode kernel (1,655x Numba) · 282.0 ms/tile dual-mode GPU (57.8 min) · 9.86e-5 FP64 parity"
   - label: injections & nulls (8.5s)
     value: "92.7% ELG · 98.3% T/Y · 95.7% Ice"
     dim: "0.0000% +/-100s step FP; 0.0087% shuffled; 0.0165% all-sky null (3.12B pix)"
@@ -55,8 +56,8 @@ summary_rows:
     value: "85.4% (41/48) naive rejected -> 2.0x yield"
     dim: "positive-core gating yields 29.5% (13/44) Level-2 confirmation vs. 14.6% (7/48)"
   - label: native level-2 catalog
-    value: "9 Gold · 9 Silver · 4 Bronze · 73 Rejected"
-    dim: "95 targets vetted (48 naive + 44 pos-core + 3 controls); 0 single-pass transients"
+    value: "9 Gold · 9 Silver* · 4 Bronze · 73 Rej."
+    dim: "8 blind Gold pass strict 2-pass confirmation; 6 Silver lack strict same-template 2-pass (see erratum)"
 reproduce:
   command: "python3 findings/code/spherex-dr1-allsky-102band-glrt-level2-audit/reproduce.py"
   files:
@@ -87,6 +88,11 @@ known_check:
     - "Blind rediscoveries of known cataloged objects (2MASS J0415-0935, 2MASS J0516-0445, 2MASS J0937+2931, 2MASS J0034+0523, IRAS 00188-0856, IRAS F05529-5731, NGC 628/M74) explicitly separated from newly characterized SPHEREx 2-pass spectroscopic detections"
 ---
 
+> [!IMPORTANT]
+> **Erratum (2026-12-23):** Two clarifications align the prose with the bundled CSVs and `allsky_sweep_summary.json` (`status: candidate` added; the core `85.4%` HiPS annulus-overshoot finding and all `8` blind Gold two-pass detections remain intact):
+> 1. **Strict two-pass confirmation vs. Silver tier caveats:** The statement that "All entries below were ... independently confirmed across Pass 1 and Pass 2" does not hold uniformly for the `SILVER_2PASS_CONFIRMED` rows counted in the `7/48` naive and `13/44` positive-core totals. Specifically, six Silver entries in the bundled CSVs lack strict positive same-template two-pass confirmation (`p1 > 0, p2 > 0, r12 > 0`): `SPX_P_025` (`p1 = 9.05, p2 = 0.0` with `n_p2 = 47`), `SPX_N_026` (`p1 = 5.55, p2 = 6.10, r12 = -0.286`), `SPX_P_003` (`p1 = -1.32, p2 = -0.97`), `SPX_N_041` (`p1 = -0.14, p2 = 0.23`), `SPX_P_029` (`p1 = 1.20, p2 = -0.09`), and `SPX_P_016` (`p1 = 2.95, p2 = 1.79, r12 = -0.168`). Under a strict same-template two-pass rule (`p1 >= 3, p2 >= 3, r12 > 0`), all `8` blind Gold detections (`SPX_N_025/027/028/042`, `SPX_P_023/037/040/041`) plus `SPX_P_039` (`9.41 / 4.60, r12 = 0.117`) pass, alongside `CTRL_2MASS_0415`.
+> 2. **Dual-mode production GPU timing:** `19.565 ms/tile` (`4.0` kernel minutes) is the single-mode benchmark kernel only; `allsky_sweep_summary.json` records `mean_gpu_ms_per_tile_dual = 282.0 ms/tile` (`57.8 min` dual-mode GPU compute) and `2.713 s/tile` (`9.26` L4 GPU-hours) end-to-end including `3.94 TB` streaming.
+
 ## Method & GPU Matched-Filter Architecture
 
 Blind all-sky spectroscopy across SPHEREx DR1 (`0.753–4.988 µm`, `100` active channels excluding blank dichroic frames `50–51`) must suppress continuum curvature and inter-detector zero-point steps across the six linear variable filter arrays (D1–D6 at `1.11`, `1.65`, `2.44`, `3.83`, and `4.43 µm`). We swept `100.0%` of the DR1 All-Sky Spectral Cube (`12,288/12,288` `Norder5` tiles, `3.94 TB`, `3,221,225,472` total / `3,116,316,141` valid ≥60-channel pixels) with a dual-mode Generalized Likelihood Ratio Test (GLRT) matched filter.
@@ -95,7 +101,7 @@ At each pixel, an exact `K = 8` piecewise-band basis (six per-detector DC offset
 
 ## Benchmarks, Null Calibration & All-Sky Sweep
 
-- **FP64 Parity & Throughput:** Over `4,096 × 512 = 2,097,152` scores (`8%` random masks, `10^4.5` dynamic range, `±20×` steps), GPU scores match exact FP64 CPU to **`9.86 × 10⁻⁵`** max relative error on peak detections (`4.13 × 10⁻⁴` raw, `3.12 × 10⁻⁴` robust, `p99.9 = 1.37 × 10⁻⁴`). On one NVIDIA L4 GPU, kernel throughput reaches `19.565 ms/tile` (`13.40M pix/s`)—**`1,655×`** over compiled 1-core Numba FP64 CPU (`8,098 pix/s`), **`8,504×`** over NumPy FP64 (`1,576 pix/s`), and **`9,488×`** over SciPy Fortran NNLS (`1,412 pix/s`, 64 templates)—`4.0` kernel minutes for the full sky (`9.26` L4 GPU-hours including `3.94 TB` streaming).
+- **FP64 Parity & Throughput:** Over `4,096 × 512 = 2,097,152` scores (`8%` random masks, `10^4.5` dynamic range, `±20×` steps), GPU scores match exact FP64 CPU to **`9.86 × 10⁻⁵`** max relative error on peak detections (`4.13 × 10⁻⁴` raw, `3.12 × 10⁻⁴` robust, `p99.9 = 1.37 × 10⁻⁴`). On one NVIDIA L4 GPU, single-mode benchmark kernel throughput reaches `19.565 ms/tile` (`13.40M pix/s`, `4.0` kernel minutes for the full sky)—**`1,655×`** over compiled 1-core Numba FP64 CPU (`8,098 pix/s`), **`8,504×`** over NumPy FP64 (`1,576 pix/s`), and **`9,488×`** over SciPy Fortran NNLS (`1,412 pix/s`, 64 templates)—while full dual-mode production GPU compute is `282.0 ms/tile` (`57.8` GPU minutes; `2.713 s/tile` or `9.26` L4 GPU-hours end-to-end including `3.94 TB` streaming).
 - **Injections, Nulls & Controls:** Real-tile injections with `±20σ` detector steps (`N = 300`/class) recover **`92.67%`** (`ELG_LINE`), **`98.33%`** (`TY_DWARF`), and **`95.67%`** (`ICE_CO2`) at frozen `8.5σ` (`93.67% / 99.33% / 97.33%` at `7.5σ`). Null controls yield **`0.0000%`** FP under `±100σ` 6-band steps (`12,000` pix, `max = 0.0099σ`), **`0.0087%`** on band-shuffled residuals (`114,831` pix), **`0.0264%`** on validation nulls (`5.63M` pix), and **`0.0165%`** (`514,585 / 3,116,316,141` pix) across all `12,288` tiles (`969,361` clean peaks of `1,001,598`). Blind evaluation recovers **`10/13`** positive controls `≥ 7.5σ` (`Taurus Elias 16` `23.6σ`, `Cham I NIR38` `18.0σ`, `II Zw 40` `13.7σ`, `NGC 253` `13.5σ`, `2MASS J0415-0935` `11.7σ`, `Mrk 231` `11.3σ`, `NGC 7027` `11.1σ`, `M82` `10.2σ`, `Gl 570D` `9.8σ`, `ε Indi B` `7.6σ`; misses: faint Y2/Y4 dwarfs `WISE 1828+2650` `6.6σ`, `WISE 0855-0714` `5.4σ`, saturated `NGC 1068` `6.6σ`).
 
 ## Forensic Audit: HiPS Annulus Overshoot vs. Native Level-2 Vetting
@@ -107,7 +113,7 @@ We audited `95` targets (`48` naive top-GLRT blind, `44` positive-core blind, `3
 
 ## Verified Native Level-2 Two-Pass Catalog
 
-All entries below were blindly detected across `3.221B` pixels without prior catalogs and independently confirmed across Pass 1 and Pass 2. Blind rediscoveries of known objects are explicitly distinguished from newly characterized SPHEREx 2-pass detections:
+All entries below were blindly detected across `3.221B` pixels without prior catalogs. All **8 blind Gold** entries (`SPX_N_025/027/028/042`, `SPX_P_023/037/040/041`) are independently confirmed across Pass 1 and Pass 2 (`p1 >= 7.1, p2 >= 6.9, r12 >= 0.48`), whereas Silver/Bronze entries include cases with sparse P2 (`SPX_P_025`, `p2 = 0.0`) or negative `r12` (`SPX_N_026`, `r12 = -0.286`; see erratum above for full Silver-tier disclosure). Blind rediscoveries of known objects are explicitly distinguished from newly characterized SPHEREx detections:
 
 | ID | Class & Attribution | RA, Dec (`b`) | Cube | L2 (Comb / P1 / P2) | `r₁₂` | Identification & Verified Native Level-2 Signature | Tier |
 |---|---|---|---:|---|---:|---|---|
@@ -128,4 +134,4 @@ All entries below were blindly detected across `3.221B` pixels without prior cat
 
 ## Takeaway
 
-Piecewise-band continuum-nulled GPU matched filtering makes full-sky 100-band SPHEREx spectroscopy nearly instantaneous (`4.0` kernel minutes for `3.221B` pixels) with `< 10⁻⁴` FP64 parity and `0.0000%` detector-step leakage. Crucially, archival DR1 HiPS point-source searches without positive-core gating and independent Pass-1/Pass-2 native Level-2 verification suffer **`85.4%` bright-star annulus-overshoot contamination**; combining positive-core gating with native Level-2 confirmation cleanly recovers buried ULIRG ices, Galactic/LMC ice cores, high-PM T-dwarfs, and starburst emission knots.
+Piecewise-band continuum-nulled GPU matched filtering makes full-sky 100-band SPHEREx spectroscopy rapid (`4.0` single-mode benchmark kernel minutes / `57.8` dual-mode production GPU minutes for `3.221B` pixels) with `< 10⁻⁴` FP64 parity and `0.0000%` detector-step leakage. Crucially, archival DR1 HiPS point-source searches without positive-core gating and independent Pass-1/Pass-2 native Level-2 verification suffer **`85.4%` bright-star annulus-overshoot contamination**; combining positive-core gating with native Level-2 confirmation cleanly recovers buried ULIRG ices, Galactic/LMC ice cores, high-PM T-dwarfs, and starburst emission knots.

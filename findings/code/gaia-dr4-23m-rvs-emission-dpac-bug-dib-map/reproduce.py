@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Offline deterministic verification script for the Gaia DR4 22.92M-spectrum
-RVS tensor-core archival survey (emission-line accretors, DPAC inv_rv mis-shift
-bug, all-sky 3D 8620 A DIB map, and calibrated HVS/SB2 forensic audit).
+RVS tensor-core archival survey (emission-line accretors, documented inv_rv
+rv_invalid_reason bitmask audit, 14%-sky 2D 8620 A DIB map, and HVS/SB2 audit).
 
 Uses Python standard library only; reads the committed CSV/JSON tables in this
-directory and verifies all headline counts, rates, and physical diagnostics.
+directory and verifies all headline counts, rates, and 2026-12-23 erratum checks.
 """
 
 from __future__ import annotations
@@ -71,12 +71,18 @@ def main() -> int:
         f"SB2 flip={nl['sb2_flip_nulls']} (0.00000%)"
     )
 
-    # 2. DPAC inv_rv emission mis-shift bug verification
+    # 2. Documented Gaia DR4 RVS inv_rv bitmask verification (Erratum 2026-12-23)
     assert len(em_top30) == 30
     missed_from_top30 = [r for r in em_top30 if r["dpac_missed_bug"] == "True"]
     confirmed_from_top30 = [r for r in em_top30 if r["dpac_missed_bug"] == "False"]
     assert len(missed_from_top30) == len(dpac_missed) == 7
     assert len(confirmed_from_top30) == 23
+
+    # Verify bit 2^24 (emission-line flag) causality in rv_invalid_reason:
+    # all 23 DPAC-flagged emitters carry bit 2^24 (16777224); all 7 missed lack it
+    assert {int(r["rv_invalid_reason"]) for r in confirmed_from_top30} == {16777224}
+    assert all((int(r["rv_invalid_reason"]) & (1 << 24)) == 0 for r in missed_from_top30)
+    assert {int(r["rv_invalid_reason"]) for r in missed_from_top30} == {1048576, 8388608, 8388616}
 
     # Verify strict opposite-sign anti-correlation between dpac_rv_single_kms and em_v_kms
     n_anti = 0
@@ -89,11 +95,11 @@ def main() -> int:
         n_anti += 1
     assert n_anti == 7
 
-    print("\n=== 2. EMISSION ACCRETORS & DPAC inv_rv MIS-SHIFT BUG ===")
+    print("\n=== 2. EMISSION ACCRETORS & DOCUMENTED inv_rv BITMASK AUDIT ===")
     print(
         f"  Total above-continuum emitters: {summary['channels']['emission_accretors']['total_detections']} "
-        f"| Top-30 DPAC confirmed: {len(confirmed_from_top30)}/30 ({100*len(confirmed_from_top30)/30:.1f}%) "
-        f"| DPAC fraction_emission_lines=0.0: {len(dpac_missed)}/30 ({100*len(dpac_missed)/30:.1f}%)"
+        f"| Top-30 DPAC bit 2^24 set: {len(confirmed_from_top30)}/30 ({100*len(confirmed_from_top30)/30:.1f}%) "
+        f"| DPAC fraction_emission_lines=0.0 (no bit 2^24): {len(dpac_missed)}/30 ({100*len(dpac_missed)/30:.1f}%)"
     )
     print(f"  Opposite-sign check (em_v_kms * dpac_rv_single_kms < 0): {n_anti}/7 PASS")
     for r in dpac_missed:
@@ -128,8 +134,10 @@ def main() -> int:
         f"G={cool_sb2[0]['phot_g_mean_mag']}, BP-RP={cool_sb2[0]['bp_rp']}, dv={cool_sb2[0]['dv_kms']} km/s, SNR2={cool_sb2[0]['sb2_snr']})"
     )
 
-    # 4. All-sky 3D 8620 A DIB map verification
+    # 4. 14.01%-sky 2D 8620 A DIB map & unreported-null verification (Erratum 2026-12-23)
     assert len(dib_hpx) == 1722
+    sky_cov_pct = 100.0 * len(dib_hpx) / 12288.0
+    assert abs(sky_cov_pct - 14.01) < 0.02
     assert summary["channels"]["dib_8620_allsky_3d"]["n_warm_stars"] == 1_069_737
     total_warm_stars = sum(int(r["n_stars"]) for r in dib_hpx)
     assert total_warm_stars == 1_069_727  # +10 stars in sparse <5-star pixels = 1,069,737 total
@@ -140,6 +148,8 @@ def main() -> int:
     mid_b_raw = [float(r["ew_raw_mA"]) for r in dib_hpx if 15.0 <= abs(float(r["b_deg"])) < 35.0]
     hi_b_raw = [float(r["ew_raw_mA"]) for r in dib_hpx if abs(float(r["b_deg"])) >= 45.0]
     hi35_exc = [float(r["ew_excess_mA"]) for r in dib_hpx if abs(float(r["b_deg"])) >= 35.0]
+    hi35_std = statistics.stdev(hi35_exc)
+    assert abs(hi35_std - 6.76) < 0.05
 
     assert len(low_b_raw) == 484
     assert len(mid_b_raw) == 470
@@ -147,13 +157,25 @@ def main() -> int:
     assert len(dib_tomo) == 107
 
     dists = [float(r["dist_kpc"]) for r in dib_tomo]
+    ews = [float(r["dib_ew_mA"]) for r in dib_tomo]
+    md, me = statistics.mean(dists), statistics.mean(ews)
+    r_dist_ew = sum((a - md) * (b - me) for a, b in zip(dists, ews)) / math.sqrt(
+        sum((a - md) ** 2 for a in dists) * sum((b - me) ** 2 for b in ews)
+    )
+    assert abs(r_dist_ew - 0.052) < 0.005
+    assert nl["dib_inv_nulls_snr65"] == 458 and nl["hvs_flip_nulls"] == 2284
+    dib_null_rate = nl["dib_inv_nulls_snr65"] / nl["n_clean_null_spectra"]
+    dib_real_rate = 4829 / total_warm_stars
+    dib_implied_fp_pct = 100.0 * dib_null_rate / dib_real_rate
+    assert 19.0 < dib_implied_fp_pct < 21.0
+
     assert abs(statistics.median(hi_b_raw) - 109.38) < 0.05
     assert abs(statistics.median(low_b_raw) - 156.70) < 0.05
     assert abs(statistics.median(b2_exc) - 63.35) < 0.10
     assert abs(statistics.median(hi35_exc)) < 1.5
 
-    print("\n=== 4. ALL-SKY 3D 8620 A DIB MAP ===")
-    print(f"  Warm stars accumulated: {total_warm_stars:,} across {len(dib_hpx):,} HEALPix nside=32 pixels")
+    print("\n=== 4. 14.0%-SKY 2D 8620 A DIB MAP & NULL DISCLOSURES ===")
+    print(f"  Warm stars accumulated: {total_warm_stars:,} across {len(dib_hpx):,}/12,288 HEALPix nside=32 pixels ({sky_cov_pct:.2f}% sky)")
     print(
         f"  |b|<10 deg (N={len(low_b_raw)}): med raw={statistics.median(low_b_raw):.2f} mA, "
         f"med excess={statistics.median(low_b_exc):+.2f} mA, p90 excess={pctile(low_b_exc, 90):+.2f} mA"
@@ -162,9 +184,10 @@ def main() -> int:
     print(f"  15<=|b|<35 deg (N={len(mid_b_raw)}): med raw={statistics.median(mid_b_raw):.2f} mA")
     print(
         f"  |b|>=45 deg floor (N={len(hi_b_raw)}): {statistics.median(hi_b_raw):.2f} mA | "
-        f"|b|>=35 deg med excess={statistics.median(hi35_exc):+.2f} mA"
+        f"|b|>=35 deg med excess={statistics.median(hi35_exc):+.2f} mA, std={hi35_std:.2f} mA"
     )
-    print(f"  3D Parallax Tomography: N={len(dib_tomo)} sightlines (plx/err>3), d=[{min(dists):.2f}, {max(dists):.2f}] kpc")
+    print(f"  Parallax sightlines: N={len(dib_tomo)} (plx/err>3, d=[{min(dists):.2f}, {max(dists):.2f}] kpc, r(dist,EW)={r_dist_ew:+.3f})")
+    print(f"  Disclosed nulls: dib_inv_nulls_snr65={nl['dib_inv_nulls_snr65']} (~{dib_implied_fp_pct:.1f}% implied FP), hvs_flip_nulls={nl['hvs_flip_nulls']:,}")
     print("\nALL CHECKS PASSED.")
     return 0
 

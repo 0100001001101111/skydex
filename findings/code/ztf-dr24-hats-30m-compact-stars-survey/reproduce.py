@@ -66,10 +66,15 @@ def main() -> int:
         calc = inj["recovered"] / inj["tested"]
         assert abs(calc - inj["rate"]) < 1e-3, f"Injection mismatch: {inj['signal_class']}"
 
-    # Verify Tier-1 unpublished catalog integrity
-    assert len(tier1) == 12, f"Expected 12 Tier-1 unpublished discoveries, got {len(tier1)}"
+    # Verify archived 12-row catalog integrity (Erratum 2026-12-23: ZTF J1529+2928 is
+    # published spotted WD SDSS J152934.98+292801.9, Kilic et al. 2015 arXiv:1511.07320 -> 11 candidates)
+    assert len(tier1) == 12, f"Expected 12 archived rows, got {len(tier1)}"
     desigs = [r["designation"] for r in tier1]
     assert len(set(desigs)) == 12, "Duplicate designations in tier1_discoveries.csv"
+    known_reclassified = [r for r in tier1 if r["gaia_dr3_source_id"] == "1273456463234876288"]
+    assert len(known_reclassified) == 1 and known_reclassified[0]["designation"] == "ZTF J1529+2928"
+    remaining_candidates = [r for r in tier1 if r["gaia_dr3_source_id"] != "1273456463234876288"]
+    assert len(remaining_candidates) == 11
     for r in tier1:
         ra = float(r["ra_deg"])
         dec = float(r["dec_deg"])
@@ -90,8 +95,8 @@ def main() -> int:
 
     print(f"Total clean multi-band stars swept: {n_total:,} ({n_compact:,} compact + {n_broad:,} broad)")
     print(f"Calibrated time-shuffled null ({n_null:,} stars): max FP rate = {max_fp * 100:.4f}% (<0.10% gate)")
-    print(f"Blind controls: {sum(1 for r in blind_ctrls if r['verdict'] == 'PASS')}/14 PASS, 2 PARTIAL, 2 DIAGNOSED; {len(redisc)} landmark blind rediscoveries")
-    print(f"Visually verified unpublished Tier-1 discoveries: {len(tier1)} ({', '.join(desigs[:4])}, ...)")
+    print(f"Blind controls: {sum(1 for r in blind_ctrls if r['verdict'] == 'PASS')}/14 PASS, 2 PARTIAL, 2 DIAGNOSED; {len(redisc)} landmark blind rediscoveries + SDSS J1529+2928 (Kilic+2015)")
+    print(f"Remaining photometric candidates: {len(remaining_candidates)} (plus 1 reclassified known spotted WD in archived 12-row CSV)")
     print("ALL CHECKS PASSED")
     return 0
 

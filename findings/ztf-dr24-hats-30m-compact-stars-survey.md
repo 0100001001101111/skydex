@@ -1,12 +1,12 @@
 ---
 id: ztf-dr24-hats-30m-compact-stars-survey
-name: "ZTF DR24 HATS 30.24-Million-Star Multi-Channel Survey: Ultra-Compact White Dwarfs, Eclipsing WDs, Microlensing, and Permanent Fading"
-batch_count: 12
-short_description: "30.24M-star ZTF DR24 GPU search finds 12 unpublished compact WDs, eclipsing WDs, microlensing, and a +3.05m fade"
-subtitle: "30,241,152 ZTF DR24 stars · 267,309 Northern Gaia WDs/sdBs (100% of 12,364 partitions) · <0.047% null FP · 12 Tier-1 discoveries"
-claim: "A multi-channel GPU search of 30,241,152 clean multi-band stars in the 8-year ZTF DR24 Enhanced HATS archive—combining 267,309 Northern-sky (Dec > -30 deg) Gaia white dwarfs, hot subdwarfs, and compact binaries across 100% (12,364/12,364) of archive partitions with 29,973,843 broad-field stars across 320 partitions—calibrated to <0.047% empirical false-positive rate across 14,939 time-shuffled real stars and validated by blind recoveries of ZTF J1539+5027 (106.4 sigma), ZTF J2008+4449 (Gandalf), ZTF J1924+3104, ZTF J0139+5245, and ZTF J0328-1219, identifies 12 visually verified unpublished Tier-1 candidates: 6 ultra-compact coherent white dwarfs (4.80-54.53 min), 2 short-period ZZ Ceti pulsators (4.15 and 5.12 min), 2 deeply eclipsing isolated white dwarfs (+0.84 to +1.07 mag), 1 achromatic 2024 Galactic-plane gravitational microlensing event (-1.75 mag), and 1 permanent +3.05 mag multi-band fading star."
+name: "ZTF DR24 HATS 30.24-Million-Star Multi-Channel Survey: Short-Period Variable White Dwarfs, Eclipsing WDs, Microlensing, and Permanent Fading"
+batch_count: 11
+short_description: "30.24M-star ZTF DR24 GPU search: 11 candidate short-period/eclipsing WDs, microlensing, and a +3.05m fade"
+subtitle: "30,241,152 ZTF DR24 stars · 267,309 Northern Gaia WDs/sdBs (100% of 12,364 partitions) · <0.047% null FP · 11 candidates"
+claim: "A multi-channel GPU search of 30,241,152 clean multi-band stars in the 8-year ZTF DR24 Enhanced HATS archive—combining 267,309 Northern-sky (Dec > -30 deg) Gaia white dwarfs, hot subdwarfs, and compact binaries across 100% (12,364/12,364) of archive partitions with 29,973,843 broad-field stars across 320 partitions—calibrated to <0.047% empirical false-positive rate across 14,939 time-shuffled real stars and validated by blind recoveries of the known spotted white dwarf SDSS J152934.98+292801.9 (Kilic et al. 2015, arXiv:1511.07320), ZTF J1539+5027 (106.4 sigma), ZTF J2008+4449 (Gandalf), ZTF J1924+3104, ZTF J0139+5245, and ZTF J0328-1219, identifies 11 visually checked candidates with no published match found so far: 5 short-period variable white dwarfs of undetermined origin (4.80-54.53 min), 2 short-period ZZ Ceti pulsators (4.15 and 5.12 min), 2 deeply eclipsing isolated white dwarfs (+0.84 to +1.07 mag), 1 achromatic 2024 Galactic-plane gravitational microlensing event (-1.75 mag), and 1 permanent +3.05 mag multi-band fading star."
 claim_type: archival survey
-status: verified
+status: candidate
 kind: archival-survey
 uat:
   - White dwarf stars
@@ -27,7 +27,7 @@ images:
     - src: findings/assets/ztf-dr24-hats-30m-compact-stars-survey/survey_validation_and_calibration.webp
       label: "Survey scope (30.24M stars), blind LISA/debris controls, <0.047% time-shuffled null, and injection completeness"
     - src: findings/assets/ztf-dr24-hats-30m-compact-stars-survey/ultra_compact_wd_discoveries.webp
-      label: "Six unpublished ultra-compact coherent white dwarfs (P = 4.80-54.53 min) phase-folded across 8 years of ZTF DR24"
+      label: "Five short-period variable white dwarf candidates plus known spotted WD SDSS J1529+2928 (Kilic et al. 2015; P = 4.80-54.53 min) phase-folded across 8 years of ZTF DR24"
     - src: findings/assets/ztf-dr24-hats-30m-compact-stars-survey/eclipsing_wds_and_zz_ceti.webp
       label: "Deeply eclipsing isolated white dwarfs ZTF J1834+2234 and ZTF J0803+0744 plus two short-period ZZ Ceti pulsators"
     - src: findings/assets/ztf-dr24-hats-30m-compact-stars-survey/microlensing_and_fading_discoveries.webp
@@ -46,9 +46,9 @@ summary_rows:
   - label: Injections
     value: "100% const-P · 96.9% chirping DWD · 84.4% vanish"
     dim: "69.3% narrow WD transits (>=3 in-transit) · 52.8% symmetric self-lensing pulses"
-  - label: Tier-1 harvest
-    value: "12 visually verified unpublished candidates"
-    dim: "6 ultra-compact WDs, 2 ZZ Ceti, 2 deeply eclipsing WDs, 1 2024 microlensing event, 1 +3.05m fade"
+  - label: Candidate harvest
+    value: "11 visually checked candidates (+1 known WD)"
+    dim: "5 short-period variable WDs, 2 ZZ Ceti, 2 eclipsing WDs, 1 microlensing, 1 +3.05m fade; SDSS J1529+2928 credited to Kilic+2015"
 credit:
   observed_by: "Zwicky Transient Facility (ZTF DR24 Enhanced HATS Public Archive via IRSA/IPAC); ESA Gaia DR3/DR4"
   catalogs: "Gentile Fusillo et al. (2021) Gaia EDR3 WD catalog; Culpan et al. (2022) hot subdwarf catalog; Gaia DR4 compact/NSS tables"
@@ -66,15 +66,15 @@ known_check:
     - Chen et al. (2020) ZTF periodic variable catalog
     - Burdge et al. (2020) ZTF ultra-compact binary catalog
     - OpenAlex and arXiv literature search by coordinates and Gaia DR3 IDs
-  result: "Zero prior variability/period/event publications for all 12 Tier-1 candidates; independently recovered published ZTF J2008+4449 (Gandalf), ZTF J1924+3104, 46 VSX, 24 Gaia DR3 Variability, and 5 Chen+2020 systems."
+  result: "ZTF J1529+2928 (Gaia DR3 1273456463234876288, 38.15 min) is previously published spotted rotating white dwarf SDSS J152934.98+292801.9 (Kilic et al. 2015, arXiv:1511.07320) and has been moved to blind controls (see 2026-12-23 erratum), leaving 11 photometric candidates with no prior variability/period/event match found so far; also independently recovered published ZTF J2008+4449 (Gandalf), ZTF J1924+3104, 46 VSX, 24 Gaia DR3 Variability, and 5 Chen+2020 systems."
 reported_to: "not yet"
 reproduce:
   command: "python3 findings/code/ztf-dr24-hats-30m-compact-stars-survey/reproduce.py"
   files:
     - path: findings/code/ztf-dr24-hats-30m-compact-stars-survey/reproduce.py
-      label: Deterministic verification of sweep counts, null gate, blind controls, and Tier-1 tables
+      label: Deterministic verification of sweep counts, null gate, blind controls, and candidate tables
     - path: findings/code/ztf-dr24-hats-30m-compact-stars-survey/tier1_discoveries.csv
-      label: Complete catalog of 12 visually verified unpublished Tier-1 candidates
+      label: Archived 12-row catalog (11 candidates plus 1 previously published object, SDSS J1529+2928 / Kilic et al. 2015)
     - path: findings/code/ztf-dr24-hats-30m-compact-stars-survey/blind_controls_and_rediscoveries.csv
       label: All 14 blind real controls, 2 published blind rediscoveries, and 2 verified halo pulsators
     - path: findings/code/ztf-dr24-hats-30m-compact-stars-survey/survey_summary.json
@@ -85,9 +85,12 @@ reproduce:
   data_inputs: "Public anonymous S3 archive s3://ipac-irsa-ztf/ztf/enhanced/dr24/lc/hats/ cross-matched with Gaia DR3/DR4 compact-object catalogs."
 ---
 
+> [!IMPORTANT]
+> **Erratum (2026-12-23):** **`ZTF J1529+2928` (`Gaia DR3 1273456463234876288`, `38.15 min`) is not a new discovery.** It is **`SDSS J152934.98+292801.9`**, discovered and published by **Kilic et al. (2015, `arXiv:1511.07320`, *"A Dark Spot on a Massive White Dwarf"*)**, who identified the same `38 min` (`37.7 d^-1`) modulation as a dark spot on a massive rotating white dwarf and ruled out stellar/brown-dwarf binary companions with Gemini radial velocities. It is reclassified from the unpublished list to a blind control recovery, leaving **`11` photometric candidates** (`status` downgraded from `verified` to `candidate`). In addition, the remaining five short-period white dwarfs are relabeled **short-period variable white dwarfs** (rotation, pulsation, or orbital motion—and `2P` harmonics—remain open without spectroscopy).
+
 ## Plain-language summary
 
-Using 8 years of public Zwicky Transient Facility (ZTF DR24) multi-band light curves, we searched 30.24 million stars—including every Northern-sky Gaia white dwarf and hot subdwarf—for ultra-compact binaries, eclipsing white dwarfs, gravitational microlensing, and permanently fading stars. After null-rate calibration, blind control recovery, and visual inspection of every finalist, we report 12 unpublished candidates across all four regimes.
+Using 8 years of public Zwicky Transient Facility (ZTF DR24) multi-band light curves, we searched 30.24 million stars—including every Northern-sky Gaia white dwarf and hot subdwarf—for short-period variable white dwarfs, eclipsing white dwarfs, gravitational microlensing, and permanently fading stars. After null-rate calibration, blind control recovery (including previously published spotted white dwarf SDSS J1529+2928, Kilic et al. 2015), and visual inspection of every finalist, we report 11 photometric candidates across all four regimes.
 
 ## Introduction
 
@@ -99,16 +102,16 @@ We built a four-channel GPU engine streaming ZTF DR24 Parquet partitions from IR
 
 ## Results
 
-Vetting (alias removal, 4 arcsec deduplication, five-catalog VizieR/SIMBAD/arXiv cross-matching, FP64 phase-coherence/odd-even/Pdot/Paczynski-vs-flare tests, and visual inspection) blindly rediscovered ZTF J2008+4449 ("Gandalf", 6.5558 min) and ZTF J1924+3104 (17.9345 min) alongside 46 VSX, 24 Gaia DR3 Variability, and 5 Chen+2020 variables, plus 12 visually verified unpublished Tier-1 candidates:
+Vetting (alias removal, 4 arcsec deduplication, five-catalog VizieR/SIMBAD/arXiv cross-matching, FP64 phase-coherence/odd-even/Pdot/Paczynski-vs-flare tests, and visual inspection) blindly rediscovered ZTF J2008+4449 ("Gandalf", 6.5558 min), ZTF J1924+3104 (17.9345 min), and the published spotted rotating white dwarf **SDSS J152934.98+292801.9** (Kilic et al. 2015, `arXiv:1511.07320`; `38.1466 min`) alongside 46 VSX, 24 Gaia DR3 Variability, and 5 Chen+2020 variables, leaving 11 visually checked photometric candidates (table retains SDSS J1529+2928 explicitly marked as a known object):
 
 | Designation (Gaia DR3) | Class | Period / Timescale | Amp / Depth | G / M_G / BP-RP | N_clean | Key Signature |
 |---|---|---|---:|---|---:|---|
-| ZTF J2022+3744 (`2058001302926573568`) | Ultra-compact WD | 8.8580 min | 0.192g / 0.107r | 18.38 / 12.42 / +0.285 | 2,109 | GLS=0.464, g-r=0.992 |
-| ZTF J2140+2621 (`1800330065758985728`) | Ultra-compact WD | 4.7967 min | 0.054g / 0.041r | 17.50 / 10.43 / -0.280 | 2,849 | 27.1 kK hot WD, g-r=0.972 |
-| ZTF J0353+4315 (`231728432107379712`) | Ultra-compact WD | 26.4809 min | 0.278g / 0.293r | 19.16 / 11.36 / -0.177 | 3,116 | 1.05 Msun, achromatic |
-| ZTF J1529+2928 (`1273456463234876288`) | Ultra-compact WD | 38.1466 min | 0.078g / 0.065r | 17.49 / 12.78 / +0.086 | 1,838 | Isolated (<15"), 0.96 Msun |
-| ZTF J1616+5410 (`1428562506980546688`) | Ultra-compact WD | 47.6444 min | 0.085g / 0.048r | 18.24 / 13.38 / +0.385 | 3,842 | Odd/even asym (0.016/0.036m) |
-| ZTF J1144+3657 (`4032767376599796992`) | Ultra-compact WD | 54.5257 min | 0.211g / 0.593r | 19.91 / 13.01 / +0.363 | 4,030 | Sub-CV-min red-excess |
+| ZTF J2022+3744 (`2058001302926573568`) | Short-period var. WD | 8.8580 min | 0.192g / 0.107r | 18.38 / 12.42 / +0.285 | 2,109 | GLS=0.464, g-r=0.992 |
+| ZTF J2140+2621 (`1800330065758985728`) | Short-period var. WD | 4.7967 min | 0.054g / 0.041r | 17.50 / 10.43 / -0.280 | 2,849 | 27.1 kK hot WD, g-r=0.972 |
+| ZTF J0353+4315 (`231728432107379712`) | Short-period var. WD | 26.4809 min | 0.278g / 0.293r | 19.16 / 11.36 / -0.177 | 3,116 | 1.05 Msun, achromatic |
+| SDSS J1529+2928 (`1273456463234876288`) | **Known spotted WD (Kilic+2015)** | 38.1466 min | 0.078g / 0.065r | 17.49 / 12.78 / +0.086 | 1,838 | Blind recovery (`arXiv:1511.07320`), 0.96 Msun |
+| ZTF J1616+5410 (`1428562506980546688`) | Short-period var. WD | 47.6444 min | 0.085g / 0.048r | 18.24 / 13.38 / +0.385 | 3,842 | Odd/even asym (0.016/0.036m) |
+| ZTF J1144+3657 (`4032767376599796992`) | Short-period var. WD | 54.5257 min | 0.211g / 0.593r | 19.91 / 13.01 / +0.363 | 4,030 | Sub-CV-min red-excess |
 | ZTF J1748+3237 (`4598170069882787712`) | ZZ Ceti pulsator | 4.1538 min | 0.037g / 0.032r | 17.76 / 11.98 / +0.066 | 2,821 | 249.2 s coherent DAV |
 | ZTF J1637+4405 (`1405400126310361216`) | ZZ Ceti pulsator | 5.1169 min | 0.026g / 0.023r | 18.28 / 11.82 / -0.002 | 8,411 | 307.0 s DAV (multi-yr beat) |
 | ZTF J1834+2234 (`4535178803913348352`) | Eclipsing WD | 20–30m (18 nights) | +0.85 to +1.07m | 17.22 / 11.72 / -0.004 | 3,252 | 17-pt 20.8m & +1.07m g+r |
@@ -118,4 +121,4 @@ Vetting (alias removal, 4 arcsec deduplication, five-catalog VizieR/SIMBAD/arXiv
 
 ## Discussion
 
-Visual inspection and Gaia DR3 proper-motion checks rejected high-proper-motion ZTF aperture walk-offs (up to 1,490.9 mas/yr), single-bin harmonic spikes, saturated i-only stars, single-night glitches, overlapping field zero-point offsets, dwarf-nova outbursts, and random three-point cBLS alignments, while two broad-field halo SX Phe/HADS pulsators (ZTF J1509+3253 and ZTF J1604+1327) are archived separately. All 12 Tier-1 objects remain photometric candidates: ZTF J1834+2234 and ZTF J0803+0744 may have true periods that are integer sub-multiples of 3.069 d and 4.931 d, and phase-resolved spectroscopy of the short-period white dwarfs, high-speed eclipse photometry of the two eclipsers, and faint-state spectroscopy of ZTF J0136+6047 are the decisive next tests.
+Visual inspection and Gaia DR3 proper-motion checks rejected high-proper-motion ZTF aperture walk-offs (up to 1,490.9 mas/yr), single-bin harmonic spikes, saturated i-only stars, single-night glitches, overlapping field zero-point offsets, dwarf-nova outbursts, and random three-point cBLS alignments, while two broad-field halo SX Phe/HADS pulsators (ZTF J1509+3253 and ZTF J1604+1327) are archived separately. All 11 remaining objects are photometric candidates (after moving SDSS J1529+2928 to blind controls): ZTF J1834+2234 and ZTF J0803+0744 may have true periods that are integer sub-multiples of 3.069 d and 4.931 d, and phase-resolved spectroscopy of the short-period variable white dwarfs, high-speed eclipse photometry of the two eclipsers, and faint-state spectroscopy of ZTF J0136+6047 are the decisive next tests.

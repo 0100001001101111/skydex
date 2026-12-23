@@ -1,9 +1,9 @@
 ---
 id: roman-lmc-2min-microlensing-ellis-pbh-audit
-name: "Roman LMC 2-Minute Microlensing Audit: Ellis Wormhole Null and 18-Detector Ultra-Short PBH Limits"
-short_description: "Roman LMC 2-min audit rejects Ellis wormholes on 8/8 events; 18-detector sweep finds 0 new ultra-short PBH lenses"
-subtitle: "8/8 L2 scene-modeled audits (ln B < 0 vs FSPL) · 256 real-noise injections · 2.65M L4 light curves (4,418.9 star-yr)"
-claim: "An independent L2 simultaneous scene-modeling audit of all eight NASA Roman Space Telescope LMC 2-minute commissioning microlensing candidates from Rubin & Szapudi (2026, arXiv:2612.34368)—including Rank 1 WFI04_49789 (Roman J052226.92-692032.8), first discovered on Skydex by @pmcao—rules out Ellis drainhole wormhole (1/r^2) and 1/r^3 deflection in favor of standard finite-source lensing (FSPL) on 8/8 events (ln B < 0 for every candidate; ln B = -11.10 and wing flux -0.21 +/- 0.21% on Rank 1), calibrated by 256 real-noise injections (0.0% false Ellis rate on 0/128 standard lenses, 98.4%-100.0% Ellis recovery at delta-BIC > 10). A complementary 18-detector ultra-short sweep across 2,648,243 L4 light curves (38.74 million star-hours; 0 time-shuffled false alarms; 198 inverted dimmings) finds zero new ultra-short (FWHM < 2 hr) events and one L2-pixel-confirmed broad slow-variability candidate (WFI02 85144, FWHM = 4.45 hr), setting 95% CL rate bounds of < 9.4e-4 to 1.5e-3 star^-1 yr^-1 (FSPL) and < 1.2e-3 to 1.9e-3 star^-1 yr^-1 (Ellis) for t_E = 5-80 min."
+name: "Roman LMC 2-Minute Microlensing Audit: Ellis Lensing Excluded on 1/8 Events and 18-Detector Ultra-Short PBH Limits"
+short_description: "Roman LMC 2-min audit excludes Ellis lensing on 1/8 events (5 disfavored, 2 inconclusive); 0 new ultra-short PBHs"
+subtitle: "8 L2 scene-modeled audits (Ellis: 1 excluded, 5 disfavored, 2 inconclusive) · 256 injections · 2.65M L4 LCs"
+claim: "An independent L2 simultaneous scene-modeling audit of all eight NASA Roman Space Telescope LMC 2-minute commissioning microlensing candidates from Rubin & Szapudi (2026, arXiv:2612.34368)—including Rank 1 WFI04_49789 (Roman J052226.92-692032.8), first discovered on Skydex by @pmcao—finds 0/8 candidates favor Ellis drainhole wormhole (1/r^2) lensing over standard finite-source lensing (FSPL): 1 is excluded (Rank 1: ln B = -11.10, dchi2 = +17.65, wing flux -0.21 +/- 0.21%), 5 are disfavored by the Bayes factor (Ranks 2, 3, 4, 5, 8: ln B = -2.65 to -5.87, with FS_Ellis having lower chi2 than FSPL on Rank 4), and 2 are inconclusive (Ranks 6 and 7: ln B = -0.10 and -0.26, lower FS_Ellis chi2, and ln B(FSPL/Const) = 0.55 and 0.12; prior 'rejected on 8/8' wording withdrawn), calibrated by 256 real-noise injections (0.0% false Ellis rate on 0/128 standard lenses, 98.4%-100.0% Ellis recovery at delta-BIC > 10). A complementary 18-detector ultra-short sweep across 2,648,243 L4 light curves (38.74 million star-hours; 0 time-shuffled false alarms; 198 inverted dimmings) finds zero new ultra-short (FWHM < 2 hr) events and one L2-pixel-confirmed broad slow-variability candidate (WFI02 85144, FWHM = 4.45 hr), setting 95% CL rate bounds of < 9.4e-4 to 1.5e-3 star^-1 yr^-1 (FSPL) and < 1.2e-3 to 1.9e-3 star^-1 yr^-1 (Ellis) for t_E = 5-80 min."
 claim_type: archival survey
 status: candidate
 kind: microlensing-archival-survey
@@ -27,8 +27,8 @@ identifiers:
   - "Roman Program 1008 CAR-140"
 summary_rows:
   - label: Ellis 1/r^2 audit
-    value: "0 / 8 favor Ellis (all ln B < 0)"
-    dim: "Rank 1 WFI04_49789: ln B = -11.10 (dchi2 = +17.64), wing -0.21 +/- 0.21%"
+    value: "0/8 favor Ellis (1 excl., 5 disfav., 2 inconcl.)"
+    dim: "Rank 1 WFI04_49789: ln B = -11.10 (dchi2 = +17.65); R4/R6/R7 have lower FS_Ellis chi2; R6/R7 not established lenses"
   - label: injection matrix
     value: "0.0% false Ellis · 98.4%-100% power"
     dim: "256 real-noise injections (64 each: PSPL, FSPL, PS_Ellis, FS_Ellis)"
@@ -74,9 +74,17 @@ known_check:
 reported_to: "not yet"
 ---
 
+> [!IMPORTANT]
+> **Erratum (2026-12-23):** The headline statement that Ellis wormhole lensing is **"rejected on 8/8 events"** is **withdrawn** and aligned with our own results table (`candidates_ellis_audit.csv`):
+> - **`1` excluded:** Rank 1 (`WFI04_49789`, `ln B = -11.10`, `Δχ² = +17.65`).
+> - **`5` disfavored by Bayes factor:** Ranks 2, 3, 5, 8 (`ln B = -5.00` to `-5.87`, `Δχ² = +0.2` to `+3.9`, driven largely by prior volume) and Rank 4 (`ln B = -2.65`, where `FS_Ellis` actually has a *lower* `χ²` than `FSPL`: `454.65` vs. `456.11`).
+> - **`2` inconclusive:** Ranks 6 (`ln B = -0.10`, `FS_Ellis χ² = 146.53` vs. `FSPL 149.70`) and 7 (`ln B = -0.26`, `FS_Ellis χ² = 102.20` vs. `FSPL 110.42`), neither of which is an established lensing detection (`ln B(FSPL/Const) = 0.55` and `0.12`).
+>
+> Overall, `0/8` candidates favor Ellis lensing over `FSPL`, but only `1/8` excludes it decisively.
+
 ## Plain-language summary
 
-Using NASA's 2-minute Roman Space Telescope Large Magellanic Cloud commissioning observations, we tested whether any of the eight recently reported microlensing candidates exhibit the dimming wings predicted by an Ellis wormhole (`1/r^2` gravity) and searched 2.65 million light curves for ultra-short primordial black hole lenses. Zero candidates favor a wormhole over standard lensing or variability, and zero new events shorter than two hours are found.
+Using NASA's 2-minute Roman Space Telescope Large Magellanic Cloud commissioning observations, we tested whether any of the eight recently reported microlensing candidates exhibit the dimming wings predicted by an Ellis wormhole (`1/r^2` gravity) and searched 2.65 million light curves for ultra-short primordial black hole lenses. Zero candidates favor a wormhole over standard lensing (1 is excluded, 5 are disfavored, and 2 are inconclusive; see erratum above), and zero new events shorter than two hours are found.
 
 ## Introduction
 
@@ -88,7 +96,7 @@ In Phase 1, we extracted `DATA + DUMO` L2 ASDF cutouts (`1.27 TB`) and ran simul
 
 ## Results
 
-**0 of 8** candidates favor Ellis `1/r^2` or `1/r^3` over `FSPL` (`ln B < 0` for all 8/8), while the `256`-trial injection matrix confirms **`0.0%` false Ellis preference (`0/128`)** on standard `1/r` lenses and **`100.0%` (`PS_Ellis`) / `98.4%` (`FS_Ellis`)** recovery at `delta-BIC > 10`. On Rank 1 (`WFI04_49789` / `Roman J052226.92-692032.8`), `FS_Ellis` is rejected by `delta-chi^2 = +17.65` (`ln B = -11.10`) and `FS_1r3` by `delta-chi^2 = +360.33` (`ln B = -187.36`), with `[0.70–1.75 FWHM]` wing flux `-0.21% +/- 0.21%` (`z = -1.00`, ruling out the `-4.22%` point-source Ellis trough at `> 18 sigma`); a flat-topped `GenGauss` (`beta = 3.24`) beats `FSPL` by `delta-chi^2 = -3.56` (`k = 5`). Ranks 2, 3, 5, and 8 show positive wings (`+0.14%` to `+0.75%`), and non-lensing models match or beat `FSPL` on every single-visit fit.
+**0 of 8** candidates have evidence favoring Ellis `1/r^2` or `1/r^3` over `FSPL`, with **1 excluded** (Rank 1), **5 disfavored** (Ranks 2, 3, 4, 5, 8), and **2 inconclusive** (Ranks 6, 7, where `ln B(FSPL/Const) = 0.55` and `0.12` do not establish lensing, and `FS_Ellis` has lower `chi^2` than `FSPL` on Ranks 4, 6, and 7). The `256`-trial high-SNR injection matrix confirms **`0.0%` false Ellis preference (`0/128`)** on standard `1/r` lenses and **`100.0%` (`PS_Ellis`) / `98.4%` (`FS_Ellis`)** recovery at `delta-BIC > 10`. On Rank 1 (`WFI04_49789` / `Roman J052226.92-692032.8`), `FS_Ellis` is rejected by `delta-chi^2 = +17.65` (`ln B = -11.10`) and `FS_1r3` by `delta-chi^2 = +360.33` (`ln B = -187.36`), with `[0.70–1.75 FWHM]` wing flux `-0.21% +/- 0.21%` (`z = -1.00`, ruling out the `-4.22%` point-source Ellis trough at `> 18 sigma`); a flat-topped `GenGauss` (`beta = 3.24`) beats `FSPL` by `delta-chi^2 = -3.56` (`k = 5`). Ranks 2, 3, 5, and 8 show positive wings (`+0.14%` to `+0.75%`), and non-lensing models match or beat `FSPL` on every single-visit fit.
 
 | Candidate | Visit (`N`) | `FSPL` $\chi^2$ | `FS_Ellis` $\chi^2$ | `FS_1r3` $\chi^2$ | Best Non-Lens | $\ln B(\text{Ellis}/\text{FSPL})$ | Wing (`z`) |
 | :--- | ---: | ---: | ---: | ---: | :--- | ---: | ---: |

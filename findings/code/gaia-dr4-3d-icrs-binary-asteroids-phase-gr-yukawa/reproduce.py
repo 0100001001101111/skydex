@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Offline verifier for the Gaia DR4 Solar System Archive dynamics survey.
 
-Recomputes and verifies all headline counts, Keplerian binary cuts, split-epoch
-coherence statistics, solar-phase control calibrations, inverse-variance-weighted
-GR beta_PPN ensemble estimates, and Yukawa fifth-force 95% CL upper limits from
-the compact derived catalogs shipped in this directory.
+Recomputes and verifies all archived candidate counts, 2026-12-23 erratum
+diagnostics (photocentre wobble exceedances, Eris line-of-sight degeneracy,
+500-null upper bound), solar-phase control calibrations, inverse-variance-
+weighted GR beta_PPN ensemble estimates, and Yukawa fifth-force 95% CL upper
+limits from the compact derived catalogs shipped in this directory.
 """
 
 from __future__ import annotations
@@ -61,21 +62,37 @@ def main() -> None:
     assert kodai["status"] == "DPAC_DR4_718"
     assert abs(float(kodai["fstat"]) - 76.78) < 0.1
 
+    # Erratum (2026-12-23) independent audit assertions from raw rows
+    n_exceed_eq_albedo = sum(
+        1 for r in binaries if float(r["a_over_R"]) > 0.08974 * float(r["kepler_max_aR"])
+    )
+    n_exceed_half_sep = sum(
+        1 for r in binaries if float(r["a_over_R"]) > 0.50 * float(r["kepler_max_aR"])
+    )
+    assert n_exceed_eq_albedo == 117, f"Expected 117 equal-albedo exceedances, got {n_exceed_eq_albedo}"
+    assert n_exceed_half_sep == 25, f"Expected 25 half-separation exceedances, got {n_exceed_half_sep}"
+    assert abs(float(eris["rms0_mas"]) - 3.867) < 0.01
+    assert abs(float(eris["b_over_a"]) - 0.0254) < 0.001
+    null_p95 = 1.0 - 0.05 ** (1.0 / 500.0)
+    expected_fp_95 = null_p95 * 11150.0
+    assert abs(expected_fp_95 - 66.6) < 0.5
+
     p_beyond_split = sorted(float(r["best_P_d"]) for r in beyond_split)
     med_p = 0.5 * (p_beyond_split[len(p_beyond_split) // 2 - 1] + p_beyond_split[len(p_beyond_split) // 2])
 
-    print("=== 1. 3D Inertial ICRS Binary Asteroid Search ===")
+    print("=== 1. 3D Inertial ICRS Photocentre-Wobble Candidates (See 2026-12-23 Erratum) ===")
     print(f"Archive scope: {summary['archive_scope']['unique_ssos']:,} SSOs, "
           f"{summary['archive_scope']['ccd_observations']:,} CCD obs -> "
           f"{summary['archive_scope']['transit_epochs']:,} transits")
     print(f"500-null F-stat: med={summary['binary_asteroid_search']['null_f_median']:.2f}, "
           f"p99={summary['binary_asteroid_search']['null_f_p99']:.2f}, "
-          f"max={summary['binary_asteroid_search']['null_f_max']:.2f}")
-    print(f"Keplerian-vetted Gold (F>=20, a/R>=0.35): {len(binaries)} total")
-    print(f"  Johnston's Archive known:      {len(johnston)} (Eris-Dysnomia P={float(eris['best_P_d']):.2f} d, F={float(eris['fstat']):.1f}, a={float(eris['a_phot_km']):.0f} km, r_split={float(eris['r_split_mean']):+.2f})")
-    print(f"  Gaia DR4 DPAC-718 additional:  {len(dpac)} (lead: (6217) Kodai P={float(kodai['best_P_d']):.2f} d, F={float(kodai['fstat']):.1f})")
-    print(f"  Beyond DPAC-718:               {len(beyond)} ({len(beyond_split)} / {len(beyond)} = {100.0*len(beyond_split)/len(beyond):.1f}% split-epoch coherent r_split>=0.50, >=3 app)")
-    print(f"  Beyond DPAC-718 split-ver P:   {p_beyond_split[0]:.2f} - {p_beyond_split[-1]:.2f} d (median {med_p:.2f} d)")
+          f"max={summary['binary_asteroid_search']['null_f_max']:.2f} "
+          f"(95% upper bound allows ~{expected_fp_95:.1f} crossings in 11,150 objects)")
+    print(f"Unconfirmed wobble candidates (F>=20, a/R>=0.35): {len(binaries)} total")
+    print(f"  Johnston's Archive cross-matches: {len(johnston)} (2/11 match published periods; 9/11 wrong; Eris P={float(eris['best_P_d']):.2f} d real, a={float(eris['a_phot_km']):.0f} km unphysical at b/a={float(eris['b_over_a']):.4f} vs rms0={float(eris['rms0_mas']):.2f} mas)")
+    print(f"  Gaia DR4 DPAC-718 additional:     {len(dpac)} (lead: (6217) Kodai P={float(kodai['best_P_d']):.2f} d, F={float(kodai['fstat']):.1f})")
+    print(f"  Beyond DPAC-718 (unconfirmed):    {len(beyond)} (archived leaked r_split>=0.50 count={len(beyond_split)} withdrawn)")
+    print(f"  Photocentre bound check:          {n_exceed_eq_albedo}/157 exceed 0.08974*a_sep ({n_exceed_half_sep}/157 exceed 0.5*a_sep)")
 
     # 2. Verify Solar-Phase Control Calibration & Dark-Comet Search
     dc = summary["dark_comet_and_phase_systematic"]

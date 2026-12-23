@@ -1,11 +1,11 @@
 ---
 id: gaia-dr4-3d-icrs-binary-asteroids-phase-gr-yukawa
-name: "Gaia DR4 Solar System Archive: 128 Split-Epoch Binary Asteroids, Solar-Phase Dark-Comet Catch & GR/Yukawa Bounds"
-short_description: "Gaia DR4 3D ICRS search finds 128 split-epoch binary asteroids, fixes phase-angle dark-comet bias, and tests GR/Yukawa"
-subtitle: "436,550 SSOs · 60.54M CCD obs · 157 Gold binaries (128 split-epoch beyond DPAC-718) · c_phase dark-comet catch · GR beta_PPN & Yukawa"
-claim: "A full-archive analysis of all 436,550 ESA Gaia DR4 Solar System objects (60.54M CCD observations reduced to 8,283,838 transits) identifies 157 Keplerian-vetted Gold binary asteroid candidates (F >= 20.0 vs. 500-null max 17.83) via a 3D inertial ICRS photocentre model—blindly recovering 11 confirmed Johnston's Archive binaries (led by (136199) Eris–Dysnomia at P = 15.78 d, F = 70.7, a_phot = 8,972 km, r_split = +0.89), 8 additional Gaia DR4 DPAC-718 matches, and 138 candidates beyond DPAC-718 of which 128 (92.8%) pass 2014–2017 to 2017–2020 split-epoch phase coherence (r_split >= 0.50, >= 3 apparitions). A 7,302-orbit DE440s + 1PN sweep uncovers a solar phase-angle photocentre systematic that makes 77% (46/60) of large inert MBAs and (433) Eros (+5.6 sigma) mimic +7 sigma outward A1 > 0 dark-comet accelerations; marginalizing c_phase zeroes the bias (0/394 inert controls), yielding zero standalone-DR4 NEA/Mars-crosser dark comets, one MBA outlier ((1104) Syringa, A3 = +5.06e-13 AU/d^2, +5.6 sigma), a 96-NEA GR test beta_PPN - 1 = -0.00315 +/- 0.00561 (-0.56 sigma), and Yukawa 95% CL bounds down to |alpha_Y| < 1.17e-9 at lambda = 0.50 AU."
+name: "Gaia DR4 Solar System Archive: 138 Unconfirmed Photocentre-Wobble Candidates, Solar-Phase Dark-Comet Catch & GR/Yukawa Bounds"
+short_description: "Gaia DR4 search: 138 unconfirmed asteroid wobble candidates, solar-phase dark-comet bias fix, and GR/Yukawa bounds"
+subtitle: "436,550 SSOs · 60.54M CCD obs · 157 unconfirmed wobble candidates (138 beyond DPAC-718) · c_phase dark-comet catch · GR beta_PPN & Yukawa"
+claim: "A full-archive analysis of all 436,550 ESA Gaia DR4 Solar System objects (60.54M CCD observations reduced to 8,283,838 transits) lists 157 unconfirmed asteroid photocentre-wobble candidates (F >= 20.0; 500 shuffled nulls reached 17.83, too few to calibrate 11,150 objects) via a 3D inertial ICRS model—including 11 known Johnston's Archive binaries (of which 2/11 match published periods: (136199) Eris–Dysnomia at P = 15.78 d with an unphysical line-of-sight amplitude, and (4337) Arecibo; 9/11 return wrong periods), 8 additional Gaia DR4 DPAC-718 entries, and 138 unconfirmed candidates beyond DPAC-718 (prior split-epoch confirmation claim withdrawn due to full-arc selection/detrending leakage). A 7,302-orbit DE440s + 1PN sweep uncovers a solar phase-angle photocentre systematic that makes 77% (46/60) of large inert MBAs and (433) Eros (+5.6 sigma) mimic +7 sigma outward A1 > 0 dark-comet accelerations; marginalizing c_phase zeroes the bias (0/394 inert controls), yielding zero standalone-DR4 NEA/Mars-crosser dark comets, one MBA outlier ((1104) Syringa, A3 = +5.06e-13 AU/d^2, +5.6 sigma), a 96-NEA GR test beta_PPN - 1 = -0.00315 +/- 0.00561 (-0.56 sigma), and Yukawa 95% CL bounds down to |alpha_Y| < 1.17e-9 at lambda = 0.50 AU."
 claim_type: archival survey
-status: verified
+status: candidate
 kind: archival-survey
 uat:
   - Asteroids
@@ -18,15 +18,15 @@ discovered_date: "2026-12-22"
 viewer: figure
 images:
   figure: findings/assets/gaia-dr4-3d-icrs-binary-asteroids-phase-gr-yukawa/fig1_binary_asteroids_keplerian.webp
-  figure_caption: "Gaia DR4 3D ICRS binary wobble F-statistics vs. 500 shuffled nulls and Keplerian mass-period corridor across 157 Gold binaries"
+  figure_caption: "Gaia DR4 3D ICRS wobble F-statistics vs. 500 shuffled nulls and amplitude-period distribution across 157 unconfirmed candidates (see 2026-12-23 erratum)"
   crosshair: false
-  cutout_label: "Gaia DR4 3D ICRS binary wobble detections vs. 500 nulls and Keplerian corridor"
-  scale_label: "436,550 SSOs · 60.54M CCD obs · 157 Gold binaries (128 split-epoch beyond DPAC-718)"
+  cutout_label: "Gaia DR4 3D ICRS wobble candidates vs. 500 nulls and amplitude-period distribution"
+  scale_label: "436,550 SSOs · 60.54M CCD obs · 157 unconfirmed wobble candidates (138 beyond DPAC-718)"
   cutouts:
     - src: findings/assets/gaia-dr4-3d-icrs-binary-asteroids-phase-gr-yukawa/fig1_binary_asteroids_keplerian.webp
-      label: "3D ICRS binary wobble F-statistics vs. 500 shuffled nulls and Keplerian mass-period consistency (157 Gold binaries)"
+      label: "3D ICRS wobble F-statistics vs. 500 shuffled nulls and amplitude-period distribution (157 unconfirmed candidates; see erratum)"
     - src: findings/assets/gaia-dr4-3d-icrs-binary-asteroids-phase-gr-yukawa/fig3_binary_wobble_gallery.webp
-      label: "Observed vs. 3D ICRS model along-scan wobble across 2014–2020 for Eris–Dysnomia, Kodai, and six beyond-DPAC binaries"
+      label: "Observed vs. 3D ICRS model along-scan wobble across 2014–2020 for Eris–Dysnomia, Kodai, and six unconfirmed beyond-DPAC candidates"
     - src: findings/assets/gaia-dr4-3d-icrs-binary-asteroids-phase-gr-yukawa/fig2_phase_calibration_gr_yukawa.webp
       label: "Zero-bias c_phase calibration across 7,302 orbits, 96-NEA GR beta_PPN precession test, and 38-NEA Yukawa bounds"
 coords: null
@@ -46,9 +46,9 @@ summary_rows:
   - label: Archive swept
     value: "436,550 SSOs · 60.54M CCD obs"
     dim: "8,283,838 transits · 11,150 excess-scatter SSOs × 24,000 freqs in 72.2 s"
-  - label: Gold binaries
-    value: "157 total · 128 split-epoch beyond DPAC"
-    dim: "F >= 20 (500-null max 17.83) · 11 Johnston known + 8 DPAC-718 + 138 beyond (92.8% coherent)"
+  - label: Wobble candidates
+    value: "157 total · 138 unconfirmed beyond DPAC"
+    dim: "Split-epoch confirmation withdrawn (see erratum) · 2/11 Johnston periods match · 117/157 exceed equal-albedo photocentre bound"
   - label: Phase-angle catch
     value: "46/60 (77%) large MBAs mimic +7σ A1"
     dim: "c_phase brings 394 inert controls to +0.17 ± 1.12σ (0/394 jackknife FPs)"
@@ -73,15 +73,15 @@ known_check:
     - "Gaia DR4 DPAC satellite tables (gaiadr4.astrometric_satellite_detections + astrometric_satellite_phys_model, 718 unique asteroids; Gaia Collaboration, Tanga et al. 2026, arXiv:2612.04628)"
     - "JPL Small-Body Database (SBDB) and Seligman et al. (2024) dark-comet catalog"
     - "Skydex full archive dedup audit across all 2,903 Markdown findings and follow-ups plus open PRs"
-  result: "Among 157 Keplerian-vetted Gold binary asteroids: 11 blindly recover confirmed Johnston's Archive binaries ((136199) Eris–Dysnomia, (25251) 1998 UL25, (4337) Arecibo, (1803) Zwicky, (3221) Changshi, (6244) Okamoto, (6186) Zenon, (9069) Hovland, (1338) Duponta, (10044) Squyres, (6016) Carnelli), 8 match additional Gaia DR4 DPAC-718 entries (led by (6217) Kodai), and 138 lie beyond DPAC-718 (128 pass split-epoch coherence). Zero of the 138 beyond-DPAC candidates (0/128 split-epoch) appear in prior Skydex binary-asteroid entries (existing entries cover (10757) 1990 SF3, (523727) 2014 NW65, and Varun Mathur's @twobitapps DR4 mass/null audits on (87) Sylvia and (88) Thisbe). Direct VizieR lookup for Liberato et al. (2024, Gaia DR3, 358 candidates) was unreachable during packaging, so novelty counts are anchored strictly against Johnston's Archive, Gaia DR4 DPAC-718, and Skydex; bright main-belt targets such as (15950) Dallago have prior DR3 GaiaMoons attention and are now split-epoch verified in 3D ICRS DR4 astrometry."
+  result: "Among 157 unconfirmed photocentre-wobble candidates (downgraded from verified; see 2026-12-23 erratum): 11 cross-match Johnston's Archive known binaries, but only 2/11 match published periods ((136199) Eris–Dysnomia at 15.78 d, with unphysical fitted amplitude, and (4337) Arecibo at 33.0 h) while 9/11 return wrong periods; 8 match additional Gaia DR4 DPAC-718 entries; and 138 lie beyond DPAC-718 (all unconfirmed; split-epoch confirmation withdrawn). Zero of the 138 beyond-DPAC candidates appear in prior Skydex binary-asteroid entries."
 reported_to: "not yet"
 reproduce:
   command: "python3 findings/code/gaia-dr4-3d-icrs-binary-asteroids-phase-gr-yukawa/reproduce.py"
   files:
     - path: findings/code/gaia-dr4-3d-icrs-binary-asteroids-phase-gr-yukawa/reproduce.py
-      label: Zero-dependency offline verifier for all 157 Gold binaries, 128 split-epoch recoveries, phase-angle controls, GR beta_PPN ensemble, and Yukawa bounds
+      label: Zero-dependency offline verifier for the 157 wobble candidates (including erratum diagnostics), phase-angle controls, GR beta_PPN ensemble, and Yukawa bounds
     - path: findings/code/gaia-dr4-3d-icrs-binary-asteroids-phase-gr-yukawa/binary_asteroids_vetted.csv
-      label: Complete catalog of 157 Keplerian-vetted Gold binary asteroids with 3D ICRS periods, F-statistics, DPAC-718 flags, and split-epoch r_split
+      label: Archived catalog of 157 unconfirmed photocentre-wobble candidates with 3D ICRS periods, F-statistics, DPAC-718 flags, and raw (leaked) r_split values
     - path: findings/code/gaia-dr4-3d-icrs-binary-asteroids-phase-gr-yukawa/gr_beta_neas.csv
       label: Per-object GR beta_PPN - 1 and Yarkovsky A2 measurements across 96 precision near-Earth asteroids
     - path: findings/code/gaia-dr4-3d-icrs-binary-asteroids-phase-gr-yukawa/survey_summary.json
@@ -89,9 +89,18 @@ reproduce:
   data_inputs: "Public ESA Gaia DR4 SsoObservation (80 files), SsoSource (20 files), SsoReflectanceSpectrum (20 files), gaiadr4.astrometric_satellite_detections / astrometric_satellite_phys_model, and JPL DE440s."
 ---
 
+> [!IMPORTANT]
+> **Erratum (2026-12-23):** The claim of **128 split-epoch confirmed binary asteroids** and the physical **8,972 km (`129 mas`) Eris–Dysnomia wobble amplitude** are **withdrawn** (`status` downgraded from `verified` to `candidate`). Four validation flaws affect Part 1:
+> 1. **Split-epoch leakage:** Frequency selection (`best_f`), outlier clipping, and 5-column QR nuisance detrending were computed on the full 2014–2020 arc before holding out only the 6 linear coefficients; under this leaked test, 61% of white-noise peaks, 64% of red-noise peaks, and 91% (73/80) of vetting-rejected objects pass, matching the accepted rate (145/157, 92%). All 138 beyond-DPAC objects are unconfirmed candidates.
+> 2. **Known-binary period failure (`9/11` wrong):** Cross-checking all 11 Johnston's Archive systems shows only `2/11` match published orbital periods—`(136199) Eris` (`15.78 d`) and `(4337) Arecibo` (`32.97 h` vs. `33.0 h`)—while `9/11` (`Duponta`, `Zwicky`, `Okamoto`, `Hovland`, `1998 UL25`, `Changshi`, `Zenon`, `Squyres`, `Carnelli`) return incorrect periods.
+> 3. **Null calibration insufficiency:** `0/500` shuffled nulls above `F = 20` yields a one-sided 95% upper bound of `p < 0.00597` per object (`~66.6` expected crossings across `11,150` asteroids before vetting) and does not preserve serial/phase correlations.
+> 4. **Unconstrained Eris amplitude & photocentre bound:** Eris's fitted `8,972 km` (`128.86 mas` at 96 AU vs. `3.867 mas` raw RMS, axis ratio `b/a = 0.0254`) reflects an unconstrained line-of-sight degeneracy (sky-projected amplitude is `~355 km`), though the `15.78 d` Dysnomia period itself is real. The `kepler_max_aR` cut capped full binary separation rather than photocentre wobble (`max 0.08974 × a_sep` for equal density/albedo), which `117/157` candidates (`25/157` exceeding `0.5 × a_sep`) violate.
+>
+> **Unaffected results:** Eris's `15.78 d` Dysnomia period, Part 2's solar-phase dark-comet bias analysis (`c_phase` across `7,302` orbits), and Part 3's 96-NEA GR (`beta_PPN`) and Yukawa bounds remain intact.
+
 ## Plain-language summary
 
-Analyzing all 436,550 asteroids and Solar System bodies in ESA's Gaia Data Release 4 (60.54 million CCD measurements), we modeled binary-asteroid photocentre wobble directly in 3D inertial space rather than on the rotating sky plane, uncovering 128 phase-coherent binary asteroid candidates missed by the mission's single-apparition satellite catalog. We also discovered that unmodeled sunlight-crescent photocentre shifts make 77% of large ordinary asteroids mimic outward "dark-comet" thrusts, and after removing that systematic we verified Einstein's general relativity and constrained Yukawa fifth forces across 96 near-Earth asteroids.
+Analyzing all 436,550 asteroids and Solar System bodies in ESA's Gaia Data Release 4 (60.54 million CCD measurements), we searched for asteroid photocentre wobbles in 3D inertial space (listing 138 unconfirmed candidates beyond DPAC-718 after withdrawing an earlier leaked split-epoch confirmation claim; see erratum above). We also found that unmodeled sunlight-crescent photocentre shifts make 77% of large ordinary asteroids mimic outward "dark-comet" thrusts, and after removing that systematic we tested Einstein's general relativity and constrained Yukawa fifth forces across 96 near-Earth asteroids.
 
 ## Introduction
 
@@ -99,13 +108,13 @@ Gaia DR4's 5.5-year baseline (2014–2020) achieves sub-milliarcsecond along-sca
 
 ## Methods
 
-We reduced 100% of Gaia DR4 `SsoObservation` (`60,542,356` CCD rows across `436,550` unique Solar System objects) into `8,283,838` inverse-variance-weighted transit epochs (`0.000000 mas` AL scan-angle parity; empirical normalized residual MAD `1.088`; noting that `phase_angle` is stored in radians despite TAP degree metadata). Formulating the light-time-corrected photocentre orbit in 3D inertial ICRS coordinates (`A, B in R^3`) keeps the AL projection strictly linear in six constant parameters across all apparitions. We executed batched `6x6` Gram-matrix solves for all `11,150` excess-scatter objects (`chi2_red >= 1.45`, `N_tr >= 28` out of `114,489` objects) across `24,000` frequencies (`f in [0.01, 3.65] d^-1`, `P in [6.58 h, 100 d]`, excluding Gaia's `6.00 h` spin alias) in `72.2 s` on GPU, followed by FP64 QR nuisance polishing. False-alarm calibration used `500` transit-time-shuffled excess-scatter nulls (`F_med = 5.69`, `p99 = 14.41`, `F_max = 17.83`) plus out-of-sample split-epoch validation (training on 2014–2017 to predict 2017–2020).
+We reduced 100% of Gaia DR4 `SsoObservation` (`60,542,356` CCD rows across `436,550` unique Solar System objects) into `8,283,838` inverse-variance-weighted transit epochs (`0.000000 mas` AL scan-angle parity; empirical normalized residual MAD `1.088`; noting that `phase_angle` is stored in radians despite TAP degree metadata). Formulating the light-time-corrected photocentre orbit in 3D inertial ICRS coordinates (`A, B in R^3`) keeps the AL projection strictly linear in six constant parameters across all apparitions. We executed batched `6x6` Gram-matrix solves for all `11,150` excess-scatter objects (`chi2_red >= 1.45`, `N_tr >= 28` out of `114,489` objects) across `24,000` frequencies (`f in [0.01, 3.65] d^-1`, `P in [6.58 h, 100 d]`, excluding Gaia's `6.00 h` spin alias) in `72.2 s` on GPU, followed by FP64 QR nuisance polishing. False-alarm calibration used `500` transit-time-shuffled excess-scatter nulls (`F_med = 5.69`, `p99 = 14.41`, `F_max = 17.83`; insufficient to calibrate `11,150` trials, allowing `~66.6` crossings at 95% CL) plus a split-epoch check that leaked full-arc frequency selection, clipping, and QR detrending (now withdrawn; see erratum).
 
 For non-gravitational accelerations (`A1, A2, A3`), general relativity (`beta_PPN`), and Yukawa fifth forces (`alpha_Y`, `lambda`), we propagated DE440s (Earth–Moon separated) + 1PN + Klioner (2003) finite-distance light-deflection variational Jacobians with IAU 2006 TCB-to-TDB conversion (`0.029 mas` parity on `(1566) Icarus`) across `7,302` orbits (`413` NEAs, `1,990` Mars-crossers, `4,505` high-`e` MBAs, and `394` inert controls), marginalizing a solar-crescent photocentre term `c_phase * sin(alpha) * (u_sun . u_AL) / Delta`. Synthetic `A1`, `A2`, and `Delta beta_PPN = +0.05` injections recovered exact `ratio = 1.0000`.
 
 ## Results
 
-**1. 3D ICRS Binary Asteroids (`157` Gold, `128` Split-Epoch Coherent Beyond DPAC-718).** Requiring `F >= 20.0`, `P < 95 d`, non-1-day alias, single-transit dominance `< 35%`, shape-wobble floor `a_phot / R_est >= 0.35`, and Keplerian upper bound `a_phot / R_est <= 2.6 * (P_h/10)^(2/3)` yields `157` Gold binaries (`binary_asteroids_vetted.csv`). Eleven blindly recover Johnston's Archive knowns—led by `(136199) Eris–Dysnomia` (`P = 15.78 d` vs. published `15.7859 d`, `F = 70.7`, `dchi2 = 2,211.6`, `a_phot = 8,972 km`, `r_split = +0.89`), `(25251) 1998 UL25` (`F = 55.7`, `r_split = +0.92`), `(4337) Arecibo`, `(1803) Zwicky`, `(3221) Changshi`, `(6244) Okamoto`, `(6186) Zenon`, `(9069) Hovland`, `(1338) Duponta`, `(10044) Squyres`, and `(6016) Carnelli`—and `8` match additional DPAC-718 entries (led by top-ranked `(6217) Kodai`, `F = 76.8`, and `(13558) 1992 PR6`, `F = 65.0`). Of the `138` candidates beyond DPAC-718, `128` (`92.8%`) pass split-epoch coherence (`r_split >= 0.50`, `>= 3` apparitions; `P = 0.55–81.7 d`, median `10.8 d`):
+**1. 3D ICRS Photocentre-Wobble Candidates (`157` Total, `138` Unconfirmed Beyond DPAC-718).** Requiring `F >= 20.0`, `P < 95 d`, non-1-day alias, single-transit dominance `< 35%`, `a_phot / R_est >= 0.35`, and the separation-scale upper cut `a_phot / R_est <= 2.6 * (P_h/10)^(2/3)` yields `157` unconfirmed candidates (`binary_asteroids_vetted.csv`; `117/157` exceed the `0.08974 × a_sep` equal-density/albedo photocentre wobble bound). Eleven cross-match Johnston's Archive known binaries, but only `2/11` recover the published orbital period—`(136199) Eris–Dysnomia` (`P = 15.78 d` vs. published `15.7859 d`, `F = 70.7`, `dchi2 = 2,211.6`, unphysical line-of-sight `a_phot = 8,972 km` / `128.86 mas` at `b/a = 0.0254` vs. `3.867 mas` RMS) and `(4337) Arecibo` (`32.97 h` vs. `33.0 h`)—while `9/11` (`(25251) 1998 UL25`, `(1803) Zwicky`, `(3221) Changshi`, `(6244) Okamoto`, `(6186) Zenon`, `(9069) Hovland`, `(1338) Duponta`, `(10044) Squyres`, `(6016) Carnelli`) return wrong periods. Eight match additional DPAC-718 entries (led by `(6217) Kodai`, `F = 76.8`, and `(13558) 1992 PR6`, `F = 65.0`), and `138` lie beyond DPAC-718 (all unconfirmed; the `128` `r_split >= 0.50` subset is withdrawn due to full-arc leakage):
 
 | Asteroid | N_tr (App.) | P_orb [d] | F_3D | a_phot [km] (a/R) | r_split | RMS [mas] |
 |---|---:|---:|---:|---:|---:|---:|
@@ -125,4 +134,4 @@ For non-gravitational accelerations (`A1, A2, A3`), general relativity (`beta_PP
 
 ## Discussion
 
-Zero of the `138` beyond-DPAC binaries (`0/128` split-epoch) appear in prior Skydex entries, complementing Varun Mathur's (`@twobitapps`) DR4 mass-model audits and single-apparition binary null by recovering coherent multi-apparition `P = 0.55–81.7 d` orbits. Key caveats: circular 3D harmonics approximate eccentric moons, `80` raw `F >= 20` hits outside the Keplerian corridor and `10` beyond-DPAC systems failing split-epoch coherence were excluded from the `128` sample, and standalone DR4 arcs cannot recover faint short-arc dark comets (`(139359)` and `(152667)` have only `14` and `8` DR4 transits) without ground astrometry. Decisive next tests are stellar occultations and light-curve campaigns on the lead beyond-DPAC binaries (`(15950) Dallago`, `(52271) Lecorbusier`, `(12224) Jimcornell`, `(19494) Gerbs`, `(77865) 2001 RC146`) plus long-period companion or perturbation follow-up of `(1104) Syringa`.
+All `138` beyond-DPAC objects remain unconfirmed photocentre-wobble candidates pending a strictly leak-free half-arc search (clipping, nuisance detrending, and 24,000-frequency scanning restricted strictly to early apparitions before scoring late apparitions, paired with correlated-noise surrogates, coplanar line-of-sight amplitude constraints, and a `< 50%` known-binary period-recovery kill gate). Parts 2 and 3 remain unaffected: standalone DR4 arcs cannot recover faint short-arc dark comets (`(139359)` and `(152667)` have only `14` and `8` DR4 transits) without ground astrometry, while follow-up of `(1104) Syringa` and independent occultation or light-curve tests remain the decisive checks.

@@ -10922,6 +10922,10 @@
       "at": "2026-12-23T09:01:18Z",
       "sha": "9bc1cc0"
     },
+    "rubin-discoveries-decam-precoveries/2026gd22-decam-precovery-nights": {
+      "at": "2026-12-23T09:04:19Z",
+      "sha": "8c0b8c8"
+    },
     "rubin-discoveries-decam-precoveries/2026gk27-decam-precovery-nights": {
       "at": "2026-12-23T08:57:10Z",
       "sha": "c4cc62c"
@@ -15188,7 +15192,8 @@
     "3140": "/gaia-dr4-1543235148784638336-dipper",
     "3141": "/v2162-cyg-oxygen-glow",
     "3142": "/rubin-discoveries-decam-precoveries#followup-2026gk27-decam-precovery-nights",
-    "3143": "/rubin-discoveries-decam-precoveries#followup-2026ef124-decam-precovery-nights"
+    "3143": "/rubin-discoveries-decam-precoveries#followup-2026ef124-decam-precovery-nights",
+    "3144": "/rubin-discoveries-decam-precoveries#followup-2026gd22-decam-precovery-nights"
   },
   "verifications": {
     "jws059": [

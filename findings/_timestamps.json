@@ -10834,6 +10834,10 @@
       "at": "2026-12-17T23:33:17Z",
       "sha": "ab83195"
     },
+    "sdss-j123646-434917-white-dwarf-dimmed-15pct/atlas-and-archives-1952-2026": {
+      "at": "2026-12-23T05:57:17Z",
+      "sha": "e7bc79d"
+    },
     "sdss-j131232-einstein-spiral/desi-1p5arcsec-fiber-closes-lens": {
       "at": "2026-12-15T18:48:54Z",
       "sha": "c35f790"
@@ -12064,6 +12068,9 @@
     ],
     "sdss-j123646-434917-white-dwarf-dimmed-15pct/2012-dimming": [
       "findings/followups/sdss-j123646-434917-white-dwarf-dimmed-15pct/assets/2012-dimming/figure.webp"
+    ],
+    "sdss-j123646-434917-white-dwarf-dimmed-15pct/atlas-and-archives-1952-2026": [
+      "findings/followups/sdss-j123646-434917-white-dwarf-dimmed-15pct/assets/atlas-and-archives-1952-2026/figure.webp"
     ],
     "sdss-j131232-einstein-spiral/desi-1p5arcsec-fiber-closes-lens": [
       "findings/followups/sdss-j131232-einstein-spiral/assets/desi-1p5arcsec-fiber-closes-lens/figure.webp"
@@ -14979,7 +14986,8 @@
     "3113": "/lspm-j1604-4009-companion-hydrogen-limit",
     "3114": "/ingolstadt-1620-eclipse-timing",
     "3115": "/asassn-24fw-gaia-dr4",
-    "3116": "/gaia-dr4-23m-rvs-emission-dpac-bug-dib-map"
+    "3116": "/gaia-dr4-23m-rvs-emission-dpac-bug-dib-map",
+    "3117": "/sdss-j123646-434917-white-dwarf-dimmed-15pct#followup-atlas-and-archives-1952-2026"
   },
   "verifications": {
     "jws059": [

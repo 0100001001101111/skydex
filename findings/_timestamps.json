@@ -24,6 +24,10 @@
       "at": "2026-12-14T23:38:24Z",
       "sha": "31748bb"
     },
+    "2007-ck66-recovery": {
+      "at": "2026-12-23T22:59:54Z",
+      "sha": "4f17c7d"
+    },
     "2010-lu108-dark-comet-candidate": {
       "at": "2026-12-11T04:50:23Z",
       "sha": "038c8e3"
@@ -15745,7 +15749,8 @@
     "3247": "/at2021yky-delayed-ghz-radio-rebrightening#followup-inband-spectrum-archives",
     "3248": "/wdj1926-0034#followup-ps1-galex-ztf2026-phase-record",
     "3249": "/gaia-dr4-blap-5934791272836350848",
-    "3250": "/sn-1987a-light-echo-roman-2026"
+    "3250": "/sn-1987a-light-echo-roman-2026",
+    "3251": "/2007-ck66-recovery"
   },
   "verifications": {
     "jws059": [

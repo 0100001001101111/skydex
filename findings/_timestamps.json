@@ -1852,6 +1852,10 @@
       "at": "2026-12-18T18:09:07Z",
       "sha": "6ec08e4"
     },
+    "fw-vul-fading-eclipses": {
+      "at": "2026-12-23T15:45:36Z",
+      "sha": "befa6ce"
+    },
     "g-62-34-b": {
       "at": "2026-12-12T04:30:09Z",
       "sha": "33de835"
@@ -15456,7 +15460,8 @@
     "3194": "/subaru-a1689a-ultra-deep-r27-shift-and-stack-tno-census",
     "3195": "/tic-12360882-fading-eclipses",
     "3196": "/roman-1020-j102209p192655-dropout",
-    "3197": "/roman-1020-j102209p192655-dropout#followup-stamp-orientation-and-hot-pixel"
+    "3197": "/roman-1020-j102209p192655-dropout#followup-stamp-orientation-and-hot-pixel",
+    "3198": "/fw-vul-fading-eclipses"
   },
   "verifications": {
     "jws059": [

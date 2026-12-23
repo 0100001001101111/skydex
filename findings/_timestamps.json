@@ -14873,7 +14873,8 @@
     "3077": "/wdj1434p1133-eclipse-candidate",
     "3078": "/ligo-o4abc-tensor-core-continuous-gw-survey",
     "3079": "/gaia-dr3-118054327252408192-warm-dust",
-    "3080": "/gaia-dr4-4384027428613452672-dark-companion"
+    "3080": "/gaia-dr4-4384027428613452672-dark-companion",
+    "3083": "/wdj1433p1600-eclipsing-white-dwarf-candidate"
   },
   "verifications": {
     "jws059": [

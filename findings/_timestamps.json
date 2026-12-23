@@ -15645,7 +15645,8 @@
     "3226": "/fashi-dr1-dark-galaxy-candidates-dr2-audit",
     "3227": "/skydex-a",
     "3228": "/gaia-dr3-6392332562602474368-infrared-outburst",
-    "3229": "/gaia-dr4-local-dark-subhalo-kinematics-0p78kpc"
+    "3229": "/gaia-dr4-local-dark-subhalo-kinematics-0p78kpc",
+    "3230": "/skydex-a"
   },
   "verifications": {
     "jws059": [

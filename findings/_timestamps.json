@@ -1796,6 +1796,10 @@
       "at": "2026-12-14T08:33:31Z",
       "sha": "5f666d1"
     },
+    "five-archival-cfht-megacam-kbos-scl2241-ecliptic-core": {
+      "at": "2026-12-23T16:42:29Z",
+      "sha": "a4940d9"
+    },
     "five-extreme-detached-tnos-decam-multifacility": {
       "at": "2026-12-18T18:55:00Z",
       "sha": "95c73c6"
@@ -15488,7 +15492,8 @@
     "3202": "/decam-nea-b1",
     "3203": "/decam-nea-a2",
     "3204": "/euclid-l015057-lensed-hidden-quasar",
-    "3205": "/roman-j110406-714003"
+    "3205": "/roman-j110406-714003",
+    "3206": "/five-archival-cfht-megacam-kbos-scl2241-ecliptic-core"
   },
   "verifications": {
     "jws059": [

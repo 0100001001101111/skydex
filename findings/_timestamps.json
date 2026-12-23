@@ -1820,6 +1820,10 @@
       "at": "2026-12-23T16:42:29Z",
       "sha": "a4940d9"
     },
+    "five-eso-vista-w91-near-ir-tno-precoveries-and-sednoid-colors": {
+      "at": "2026-12-23T21:48:50Z",
+      "sha": "3cd4761"
+    },
     "five-extreme-detached-tnos-decam-multifacility": {
       "at": "2026-12-18T18:55:00Z",
       "sha": "95c73c6"
@@ -15698,7 +15702,8 @@
     "3240": "/gaia-dr3-6900334216267177600-dimming-dusty-star",
     "3241": "/venus-co2-rotational-raman-comb-espresso-harps-espadons#followup-cochran-1981-venus-null-priority-resolution",
     "3242": "/roman-1089-j1200249m185601",
-    "3243": "/roman-1089-j1202153m183844"
+    "3243": "/roman-1089-j1202153m183844",
+    "3244": "/five-eso-vista-w91-near-ir-tno-precoveries-and-sednoid-colors"
   },
   "verifications": {
     "jws059": [

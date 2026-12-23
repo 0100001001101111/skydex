@@ -3804,6 +3804,10 @@
       "at": "2026-12-22T21:39:25Z",
       "sha": "e4968ee"
     },
+    "hebrew-star-list-1392": {
+      "at": "2026-12-23T18:31:25Z",
+      "sha": "1d5615d"
+    },
     "hermes-fashi-j050141": {
       "at": "2026-12-09T21:44:30Z",
       "sha": "b4e49f3"
@@ -6743,6 +6747,10 @@
     "sdssv-euclid-six-lowz-little-red-dots": {
       "at": "2026-12-15T08:33:46Z",
       "sha": "0d2e00b"
+    },
+    "seoul-daylight-steps": {
+      "at": "2026-12-23T18:31:32Z",
+      "sha": "82b8762"
     },
     "seven-fields-diffuse-search-20261212": {
       "at": "2026-12-13T18:23:19Z",
@@ -15597,7 +15605,9 @@
     "3217": "/j2240-2241-stretched-red-dwarf",
     "3218": "/three-wolf-rayet-stars-day-long-periods",
     "3219": "/decam-dtn0019",
-    "3220": "/shcg001-rubin-decam-subaru-tno"
+    "3220": "/shcg001-rubin-decam-subaru-tno",
+    "3221": "/seoul-daylight-steps",
+    "3222": "/hebrew-star-list-1392"
   },
   "verifications": {
     "jws059": [

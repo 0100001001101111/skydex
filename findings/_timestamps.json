@@ -3072,6 +3072,10 @@
       "at": "2026-12-11T20:50:43Z",
       "sha": "c576c71"
     },
+    "gaia-dr4-local-dark-subhalo-kinematics-0p78kpc": {
+      "at": "2026-12-23T19:21:20Z",
+      "sha": "6081a5b"
+    },
     "gaia-dr4-long-dimming-giant": {
       "at": "2026-12-12T00:05:51Z",
       "sha": "f097941"
@@ -15640,7 +15644,8 @@
     "3225": "/gaia-dr4-867734477859253760-nearby-m-dwarf-eclipsing-binaries#followup-masses-and-sizes",
     "3226": "/fashi-dr1-dark-galaxy-candidates-dr2-audit",
     "3227": "/skydex-a",
-    "3228": "/gaia-dr3-6392332562602474368-infrared-outburst"
+    "3228": "/gaia-dr3-6392332562602474368-infrared-outburst",
+    "3229": "/gaia-dr4-local-dark-subhalo-kinematics-0p78kpc"
   },
   "verifications": {
     "jws059": [

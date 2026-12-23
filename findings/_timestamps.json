@@ -2364,6 +2364,10 @@
       "at": "2026-12-22T23:43:45Z",
       "sha": "e19a6a5"
     },
+    "gaia-dr4-4557113343632888704-dark-companion": {
+      "at": "2026-12-23T20:15:26Z",
+      "sha": "3e49afd"
+    },
     "gaia-dr4-4566717337182183936": {
       "at": "2026-12-17T12:20:07Z",
       "sha": "11c407b"
@@ -15662,7 +15666,8 @@
     "3231": "/subaru-cfhqs0210a-distant-56au-dual-band-tno-and-r27-census",
     "3232": "/skydex-a",
     "3233": "/seven-eso-paranal-kids-dr5-multi-opposition-tno-locks",
-    "3234": "/gaia-dr4-sb1-tess-eclipses"
+    "3234": "/gaia-dr4-sb1-tess-eclipses",
+    "3235": "/gaia-dr4-4557113343632888704-dark-companion"
   },
   "verifications": {
     "jws059": [

@@ -872,6 +872,10 @@
       "at": "2026-12-22T16:56:32Z",
       "sha": "0078053"
     },
+    "decam-nea-c1": {
+      "at": "2026-12-23T13:42:08Z",
+      "sha": "aa6dbc9"
+    },
     "decam-nea-onenight-2020": {
       "at": "2026-12-20T15:22:21Z",
       "sha": "608e1c6"
@@ -15426,7 +15430,8 @@
     "3187": "/des-x3-stacked-tnos-w004-w005-w006",
     "3188": "/tic-467261978-cepheus-dips",
     "3189": "/ztf-j194050-cygnus-x-eclipsing-binary#followup-tess-central-blend",
-    "3190": "/venus-co2-rotational-raman-comb-espresso-harps-espadons"
+    "3190": "/venus-co2-rotational-raman-comb-espresso-harps-espadons",
+    "3191": "/decam-nea-c1"
   },
   "verifications": {
     "jws059": [

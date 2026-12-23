@@ -4716,6 +4716,10 @@
       "at": "2026-12-21T19:56:56Z",
       "sha": "edeb9d9"
     },
+    "psr-j1036-8317-companion-ellipsoidal": {
+      "at": "2026-12-23T06:09:25Z",
+      "sha": "eb82536"
+    },
     "psr-j1213-4415-spider-counterpart": {
       "at": "2026-12-16T02:12:27Z",
       "sha": "ddf121d"
@@ -7872,6 +7876,10 @@
       "at": "2026-12-12T16:32:32Z",
       "sha": "47950ce"
     },
+    "tyc-7797-2531-1": {
+      "at": "2026-12-23T06:24:07Z",
+      "sha": "9bd8548"
+    },
     "tyc-8150-4177-1-quadruple": {
       "at": "2026-12-12T04:03:17Z",
       "sha": "707fd49"
@@ -9226,6 +9234,10 @@
       "at": "2026-12-21T23:17:16Z",
       "sha": "8ce7ffb"
     },
+    "gaia-dr4-142-table-archive-schema-audit/live-esa-xml-tap-g13-verification": {
+      "at": "2026-12-23T06:19:40Z",
+      "sha": "766fb39"
+    },
     "gaia-dr4-16762089125252736/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -9317,6 +9329,10 @@
     "gaia-dr4-3976098620318789888-fast-white-dwarf/paradigma-candidates-check": {
       "at": "2026-12-12T22:04:08Z",
       "sha": "82c0b75"
+    },
+    "gaia-dr4-4037665327298357120/raw-al-astrometry-and-lens-mass-audit": {
+      "at": "2026-12-23T06:19:40Z",
+      "sha": "766fb39"
     },
     "gaia-dr4-4072589080760933376/dasch-plates": {
       "at": "2026-12-11T02:28:54Z",
@@ -9441,6 +9457,10 @@
     "gaia-dr4-5868997497779715968/tess-s99-s102-eclipses-refined-ephemeris": {
       "at": "2026-12-14T22:07:54Z",
       "sha": "9c45cd8"
+    },
+    "gaia-dr4-5869043054451259520/parallax-zp-fluxratio-and-retraction-audit": {
+      "at": "2026-12-23T06:19:40Z",
+      "sha": "766fb39"
     },
     "gaia-dr4-5931796001411431808-stripped-giant-dark-companion/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
@@ -9986,6 +10006,10 @@
       "at": "2026-12-19T08:36:40Z",
       "sha": "8fead85"
     },
+    "gaia-dr4-voparquet-tperiastron-schema-audit/live-esa-cdn-tap-bh3-verification": {
+      "at": "2026-12-23T06:19:40Z",
+      "sha": "766fb39"
+    },
     "gaia-dr4-wd-1637969311150054528/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -10262,6 +10286,10 @@
       "at": "2026-12-15T09:42:26Z",
       "sha": "f28be0d"
     },
+    "hv17020/archival-tracks": {
+      "at": "2026-12-23T06:24:14Z",
+      "sha": "a336436"
+    },
     "hvs-survey-lmc-origin-dr4/hvs6-flight-time": {
       "at": "2026-12-15T05:20:44Z",
       "sha": "4cb09ad"
@@ -10338,6 +10366,10 @@
       "at": "2026-12-22T03:59:40Z",
       "sha": "640b84c"
     },
+    "mpc309-itf-bug-and-rescued-tnos/live-itf-horizons-noirlab-verification": {
+      "at": "2026-12-23T06:19:40Z",
+      "sha": "766fb39"
+    },
     "ngc-3621-hsc-44261340-fade/archive-sweep-2004-2013": {
       "at": "2026-12-19T03:23:03Z",
       "sha": "06c1ca2"
@@ -10389,6 +10421,10 @@
     "ngc-7250-hsc-85058936-fading/multiband-hst-and-archive-audit": {
       "at": "2026-12-21T05:56:14Z",
       "sha": "4c95e2d"
+    },
+    "ngc300-c5-fading-source/spitzer-jwst-muse-xagb-audit": {
+      "at": "2026-12-23T06:19:40Z",
+      "sha": "766fb39"
     },
     "ngc4941-dwarf-satellite-candidate/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
@@ -10489,6 +10525,10 @@
     "rl00k8m/gct-catalogue-cross-identification": {
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
+    },
+    "roman-1020-j102209p192655-dropout/multiwavelength-unwise-and-felobal-audit": {
+      "at": "2026-12-23T06:19:40Z",
+      "sha": "766fb39"
     },
     "roman-1020-kbo-candidates/057-059-distance-column": {
       "at": "2026-12-13T02:45:54Z",
@@ -11294,6 +11334,10 @@
       "at": "2026-12-22T05:29:52Z",
       "sha": "9f59dff"
     },
+    "wdj1926-0034/gaia-ztf-atlas-12yr-timing-audit": {
+      "at": "2026-12-23T06:19:40Z",
+      "sha": "766fb39"
+    },
     "wh24-j151602-arc/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
@@ -11582,6 +11626,9 @@
     "gaia-dr4-3976098620318789888-fast-white-dwarf/paradigma-candidates-check": [
       "findings/followups/gaia-dr4-3976098620318789888-fast-white-dwarf/assets/paradigma-candidates-check/figure.jpg"
     ],
+    "gaia-dr4-4037665327298357120/raw-al-astrometry-and-lens-mass-audit": [
+      "findings/followups/gaia-dr4-4037665327298357120/assets/raw-al-astrometry-and-lens-mass-audit/diagnostic.webp"
+    ],
     "gaia-dr4-4072589080760933376/dasch-plates": [
       "findings/followups/gaia-dr4-4072589080760933376/assets/dasch-plates/dasch_eclipses.png"
     ],
@@ -11615,6 +11662,9 @@
     ],
     "gaia-dr4-5868997497779715968/tess-s99-s102-eclipses-refined-ephemeris": [
       "findings/followups/gaia-dr4-5868997497779715968/assets/tess-s99-s102-eclipses-refined-ephemeris/figure.webp"
+    ],
+    "gaia-dr4-5869043054451259520/parallax-zp-fluxratio-and-retraction-audit": [
+      "findings/followups/gaia-dr4-5869043054451259520/assets/parallax-zp-fluxratio-and-retraction-audit/diagnostic.webp"
     ],
     "gaia-dr4-6790555608096181120-ellipsoidal-compact-companion/astrometric-wobble-white-dwarf-mass": [
       "findings/followups/gaia-dr4-6790555608096181120-ellipsoidal-compact-companion/assets/astrometric-wobble-white-dwarf-mass/figure.webp"
@@ -11767,6 +11817,9 @@
     "hip-90717-ca-ii-335d/forecast-2027": [
       "findings/followups/hip-90717-ca-ii-335d/assets/forecast-2027/forecast.webp"
     ],
+    "hv17020/archival-tracks": [
+      "findings/followups/hv17020/assets/archival-tracks/track-stacks.png"
+    ],
     "hvs-survey-lmc-origin-dr4/hvs6-flight-time": [
       "findings/followups/hvs-survey-lmc-origin-dr4/assets/hvs6-flight-time/flight.png"
     ],
@@ -11852,6 +11905,9 @@
     "ngc-7250-hsc-85058936-fading/multiband-hst-and-archive-audit": [
       "findings/followups/ngc-7250-hsc-85058936-fading/assets/multiband-hst-and-archive-audit/audit.webp"
     ],
+    "ngc300-c5-fading-source/spitzer-jwst-muse-xagb-audit": [
+      "findings/followups/ngc300-c5-fading-source/assets/spitzer-jwst-muse-xagb-audit/diagnostic.webp"
+    ],
     "ogle-smc-ecl-04567-deepening-eclipses/later-tess-field": [
       "findings/followups/ogle-smc-ecl-04567-deepening-eclipses/assets/later-tess-field/fold.png"
     ],
@@ -11887,6 +11943,9 @@
     ],
     "rl00js0/independent-remeasurement-and-orbit": [
       "findings/followups/rl00js0/assets/independent-remeasurement-and-orbit/figure.webp"
+    ],
+    "roman-1020-j102209p192655-dropout/multiwavelength-unwise-and-felobal-audit": [
+      "findings/followups/roman-1020-j102209p192655-dropout/assets/multiwavelength-unwise-and-felobal-audit/diagnostic.webp"
     ],
     "roman-1020-kbo-candidates/binary-candidate": [
       "findings/followups/roman-1020-kbo-candidates/assets/binary-candidate/sh-r1020-007_stack.webp"
@@ -12223,6 +12282,9 @@
     ],
     "wdj125340-5003-eclipsing-wd-mdwarf-binary/gaia-ccd-egress": [
       "findings/followups/wdj125340-5003-eclipsing-wd-mdwarf-binary/assets/gaia-ccd-egress/egress.png"
+    ],
+    "wdj1926-0034/gaia-ztf-atlas-12yr-timing-audit": [
+      "findings/followups/wdj1926-0034/assets/gaia-ztf-atlas-12yr-timing-audit/diagnostic.webp"
     ],
     "wise-warm-dust-sun-like-stars/archival-plates": [
       "findings/followups/wise-warm-dust-sun-like-stars/assets/archival-plates/plates_lightcurves.png"
@@ -14988,7 +15050,13 @@
     "3115": "/asassn-24fw-gaia-dr4",
     "3116": "/gaia-dr4-23m-rvs-emission-dpac-bug-dib-map",
     "3117": "/sdss-j123646-434917-white-dwarf-dimmed-15pct#followup-atlas-and-archives-1952-2026",
-    "3118": "/tic-295882857"
+    "3118": "/tic-295882857",
+    "3119": "/gaia-dr3-118054327252408192-warm-dust",
+    "3120": "/psr-j1036-8317-companion-ellipsoidal",
+    "3121": "/asassn-24fw-gaia-dr4",
+    "3122": "/gaia-dr4-142-table-archive-schema-audit#followup-live-esa-xml-tap-g13-verification",
+    "3123": "/hv17020#followup-archival-tracks",
+    "3124": "/tyc-7797-2531-1"
   },
   "verifications": {
     "jws059": [

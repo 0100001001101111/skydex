@@ -480,6 +480,10 @@
       "at": "2026-12-13T13:49:42Z",
       "sha": "acee049"
     },
+    "carbon-white-dwarfs-turning-in-colour": {
+      "at": "2026-12-23T18:34:55Z",
+      "sha": "67cc078"
+    },
     "carina-ii-iii-vlt-flames-hr21-gaia-dr4-6d": {
       "at": "2026-12-21T23:15:40Z",
       "sha": "d080a53"
@@ -15607,7 +15611,8 @@
     "3219": "/decam-dtn0019",
     "3220": "/shcg001-rubin-decam-subaru-tno",
     "3221": "/seoul-daylight-steps",
-    "3222": "/hebrew-star-list-1392"
+    "3222": "/hebrew-star-list-1392",
+    "3223": "/carbon-white-dwarfs-turning-in-colour"
   },
   "verifications": {
     "jws059": [

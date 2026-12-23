@@ -8308,6 +8308,10 @@
       "at": "2026-12-15T14:40:21Z",
       "sha": "a6e5f6e"
     },
+    "venus-co2-rotational-raman-comb-espresso-harps-espadons": {
+      "at": "2026-12-23T12:34:23Z",
+      "sha": "25913ee"
+    },
     "vlass-askap-extragalactic-radio-variables": {
       "at": "2026-12-19T07:55:25Z",
       "sha": "eebfaf9"
@@ -15421,7 +15425,8 @@
     "3186": "/two-new-subaru-suprime-cam-tnos-grb040916-shift-and-stack",
     "3187": "/des-x3-stacked-tnos-w004-w005-w006",
     "3188": "/tic-467261978-cepheus-dips",
-    "3189": "/ztf-j194050-cygnus-x-eclipsing-binary#followup-tess-central-blend"
+    "3189": "/ztf-j194050-cygnus-x-eclipsing-binary#followup-tess-central-blend",
+    "3190": "/venus-co2-rotational-raman-comb-espresso-harps-espadons"
   },
   "verifications": {
     "jws059": [

@@ -2728,6 +2728,10 @@
       "at": "2026-12-17T06:53:32Z",
       "sha": "2ffea44"
     },
+    "gaia-dr4-blap-5934791272836350848": {
+      "at": "2026-12-23T22:40:05Z",
+      "sha": "eba38f8"
+    },
     "gaia-dr4-blended-2plus2-check": {
       "at": "2026-12-11T19:02:04Z",
       "sha": "ea513dd"
@@ -15735,7 +15739,8 @@
     "3245": "/roman-j100117p022656-double-transient#followup-hst-rubin-two-light-curves",
     "3246": "/macs0416-system6#followup-two-phase-class-fit",
     "3247": "/at2021yky-delayed-ghz-radio-rebrightening#followup-inband-spectrum-archives",
-    "3248": "/wdj1926-0034#followup-ps1-galex-ztf2026-phase-record"
+    "3248": "/wdj1926-0034#followup-ps1-galex-ztf2026-phase-record",
+    "3249": "/gaia-dr4-blap-5934791272836350848"
   },
   "verifications": {
     "jws059": [

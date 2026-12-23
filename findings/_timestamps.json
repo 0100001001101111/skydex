@@ -10766,6 +10766,10 @@
       "at": "2026-12-15T22:07:03Z",
       "sha": "d011906"
     },
+    "macs0416-system6/two-phase-class-fit": {
+      "at": "2026-12-23T22:28:20Z",
+      "sha": "297378b"
+    },
     "mm-sip-crn-gaia-dr4-5-orbits/independent-epoch-and-velocity-tests": {
       "at": "2026-12-15T04:59:13Z",
       "sha": "d835e59"
@@ -12363,6 +12367,9 @@
     ],
     "macs0416-system6/live-mast-hst-jwst-audit": [
       "findings/followups/macs0416-system6/assets/live-mast-hst-jwst-audit/figure.webp"
+    ],
+    "macs0416-system6/two-phase-class-fit": [
+      "findings/followups/macs0416-system6/assets/two-phase-class-fit/figure.webp"
     ],
     "mm-sip-crn-gaia-dr4-5-orbits/independent-epoch-and-velocity-tests": [
       "findings/followups/mm-sip-crn-gaia-dr4-5-orbits/assets/independent-epoch-and-velocity-tests/audit.webp"
@@ -15719,6 +15726,7 @@
     "3243": "/roman-1089-j1202153m183844",
     "3244": "/five-eso-vista-w91-near-ir-tno-precoveries-and-sednoid-colors",
     "3245": "/roman-j100117p022656-double-transient#followup-hst-rubin-two-light-curves",
+    "3246": "/macs0416-system6#followup-two-phase-class-fit",
     "3247": "/at2021yky-delayed-ghz-radio-rebrightening#followup-inband-spectrum-archives"
   },
   "verifications": {

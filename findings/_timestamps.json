@@ -7840,6 +7840,10 @@
       "at": "2026-12-12T04:03:17Z",
       "sha": "707fd49"
     },
+    "tyc-8548-130-1-brown-dwarf-candidate": {
+      "at": "2026-12-23T03:06:01Z",
+      "sha": "ff72709"
+    },
     "tyc-8656-1674-1-eclipsing-binary-theia-1934": {
       "at": "2026-12-15T03:48:15Z",
       "sha": "49bf4a4"
@@ -14914,7 +14918,8 @@
     "3090": "/sn-2019mof-late-radio-brightening",
     "3091": "/sn-2021kos-late-radio-brightening",
     "3092": "/sn-2020jfv-late-radio-emission",
-    "3093": "/roman-j110406-714003"
+    "3093": "/roman-j110406-714003",
+    "3094": "/tyc-8548-130-1-brown-dwarf-candidate"
   },
   "verifications": {
     "jws059": [

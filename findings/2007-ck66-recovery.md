@@ -95,7 +95,7 @@ The Minor Planet Center lists four positions of 2007 CK66, all from CFHT images 
 ## Methods
 The orbit from the Subaru and DECam catalogues gave the places where the object should be in older and newer images. I measured it again on the images themselves, one exposure at a time, tying each one to Gaia DR3 stars on the same detector. A position is kept only if the object is seen in that exposure alone with a signal-to-noise ratio of at least 4. The Subaru positions come from my own reduction of the exposures; for 17 of the 24 I repeated the measurement on the image and the two agree within 0.04 arcsec.
 
-Three positions of 2003 April 27, blended with a star, and one of 2023 April 17, beside a bright star, are left out. One DECam position that I had from a catalogue turned out to be false on the image and is out as well.
+Three positions of 2003 April 27, blended with a star, and one of 2023 April 17, beside a bright star, are left out. One DECam position that I had from a catalogue turned out to be false on the image and is out as well. Three more CFHT images are not used: 2005 February 15 (g, S/N 12), where the source coincides with a fixed object; one of 2011 February 2 (r, S/N 11), with only nine Gaia stars to tie it; and 2014 February 1 (z), where nothing is seen.
 
 The orbit is fitted with Find_Orb (JPL DE440) to my 53 positions only. The 2007 positions are kept aside as a test. To check the resonance I integrated the best orbit and 100 others allowed by the errors for 10 million years with the giant planets.
 
@@ -106,7 +106,8 @@ The orbit is fitted with Find_Orb (JPL DE440) to my 53 positions only. The 2007 
 | 2005 | CFHT, g and i | 2 | 6 | 7 to 10 |
 | 2005–2006 | CFHT, r and z | 4 | 6 | 5 to 14 |
 | 2011 | CFHT, r | 1 | 4 | 9 to 14 |
-| 2016 to 2018 | DECam, g, r and i | 4 | 5 | 6 to 11 |
+| 2016 to 2018 | DECam, g, r and i | 3 | 4 | 7 to 11 |
+| 2019 (15 December 2018) | DECam, g | 1 | 1 | 5.5 |
 | 2020 | Subaru, g, r, i, z and y | 9 | 24 | 9 to 74 |
 | 2020 | DECam, i | 1 | 1 | 12 |
 | 2021 | DECam, i | 1 | 1 | 10 |
@@ -116,15 +117,18 @@ All 53 positions fit one orbit with an rms of 0.07 arcsec. Its barycentric eleme
 
 **Test on 2007.** The orbit gives the place of the object on the discovery images to 0.02 arcsec. I measured those four images on Gaia stars, and the mean of the four is 0.05 arcsec from the prediction (one of them is 0.15 arcsec off). The published positions are 0.6 arcsec away; they were reduced with the USNO-B1.0 catalogue, and the shift is the same in all four images.
 
-**Test on other people's data.** Two unidentified tracklets in the MPC file belong to 2007 CK66. The Kitt Peak one of 2004 falls 0.2 and 0.5 arcsec from the orbit, in a year for which I had no data. The Subaru one of 2020 January 21 was reported before this work and comes in part from the same exposures I used; its four positions are within 0.33 arcsec of the orbit fitted without that night.
+**Test on other people's data.** Two unidentified tracklets in the MPC file belong to 2007 CK66. The Kitt Peak one of 2004 falls 0.2 and 0.5 arcsec from the orbit, in a year for which I had no data. The Subaru one of 2020 January 21 was reported before this work. Two of its four positions come from the same exposures I used, and all four are within 0.34 arcsec of the orbit fitted without that night. Since I have other Subaru nights just before and after, it checks the season and is not independent evidence like the 2004 one.
 
-**Resonance.** All 101 orbits stay in the 3:1 resonance with Neptune for the whole integration. The resonant angle swings by about 164 degrees on either side of 180, and the perihelion never comes below 34.7 au.
+**Resonance.** All 101 orbits stay in the 3:1 resonance with Neptune for the whole integration. The resonant angle swings by about 164 degrees on either side of 180 in the typical orbit and by 169 in the best one, so the swing is very wide, and the perihelion never comes below 34.7 au.
 
 The object is now 35.0 au from the Sun, just past perihelion, at about V 23.5. It should reach V 23.3 at opposition in March 2027. Its absolute magnitude is about 7.9.
 
 ## Discussion
-The weakest point is the recent part of the arc. The positions of 2016 to 2025 alone miss the 2007 place by 1.1 arcsec, three times the expected error, while the whole arc fits it to 0.05 arcsec. The position of 2016 January 10 lies 0.2 arcsec from the orbit, probably because of a faint neighbour, and I kept it.
+The weakest point is the recent part of the arc. The positions of 2016 to 2025 alone miss the 2007 place by 1.2 arcsec, about three times the expected error, while the whole arc fits it to 0.05 arcsec. The position of 2016 January 10 lies 0.2 arcsec from the orbit, probably because of a faint neighbour, and I kept it.
 
 Colours come from different cameras and years, so the absolute magnitude is uncertain by about 0.1.
 
 The positions were sent to the Minor Planet Center on 2026 December 23, and there is no decision yet. The search, the measurements and the checks were run with AI agents (Claude and Gemini) under my direction. The agreement between two AI systems is not an independent confirmation; the 2004 Kitt Peak tracklet and the 2007 images are.
+
+## Corrections
+- 2026-12-24: the night of 2018 December 15 now has its own row in the table (it belongs to the 2019 season); three CFHT images left out of the fit are listed; the miss of the 2016 to 2025 orbit is 1.2 arcsec, not 1.1; the wording on the 2020 tracklet and on the resonance is more precise. Positions and orbit are unchanged.

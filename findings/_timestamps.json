@@ -8556,6 +8556,10 @@
       "at": "2026-12-19T15:32:52Z",
       "sha": "b6247ff"
     },
+    "vvv-galactic-centre-star-faded-roman": {
+      "at": "2026-12-23T18:51:19Z",
+      "sha": "d4fe89f"
+    },
     "vvv-roman-faded-giants-galactic-centre": {
       "at": "2026-12-23T17:44:57Z",
       "sha": "081fc3c"
@@ -15612,7 +15616,8 @@
     "3220": "/shcg001-rubin-decam-subaru-tno",
     "3221": "/seoul-daylight-steps",
     "3222": "/hebrew-star-list-1392",
-    "3223": "/carbon-white-dwarfs-turning-in-colour"
+    "3223": "/carbon-white-dwarfs-turning-in-colour",
+    "3224": "/vvv-galactic-centre-star-faded-roman"
   },
   "verifications": {
     "jws059": [

@@ -5152,6 +5152,10 @@
       "at": "2026-12-10T23:29:16Z",
       "sha": "3c8fbe8"
     },
+    "roman-1400-three-lens-candidates": {
+      "at": "2026-12-23T07:47:23Z",
+      "sha": "a028b31"
+    },
     "roman-4prog-competing-model-lens-search": {
       "at": "2026-12-20T21:31:26Z",
       "sha": "21d7ec9"
@@ -11054,6 +11058,10 @@
       "at": "2026-12-22T05:28:54Z",
       "sha": "281d501"
     },
+    "tic-102613566-red-dwarf-dipper/ptf-tess-atlas-2009-2026": {
+      "at": "2026-12-23T07:51:04Z",
+      "sha": "44fda58"
+    },
     "tic-154844593-transit-candidate/independent-recovery": {
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
@@ -12194,6 +12202,9 @@
     ],
     "tess-red-dwarf-eclipsers-batch/three-red-dwarfs": [
       "findings/followups/tess-red-dwarf-eclipsers-batch/assets/three-red-dwarfs/lp.webp"
+    ],
+    "tic-102613566-red-dwarf-dipper/ptf-tess-atlas-2009-2026": [
+      "findings/followups/tic-102613566-red-dwarf-dipper/assets/ptf-tess-atlas-2009-2026/figure.webp"
     ],
     "tic-178938417-eclipse-spacing/two-red-dwarfs-around-the-bright-star": [
       "findings/followups/tic-178938417-eclipse-spacing/assets/two-red-dwarfs-around-the-bright-star/figure.webp"
@@ -15092,7 +15103,9 @@
     "3125": "/css-j120035-3-035530-fading-eclipses",
     "3127": "/roman-1020-j102209p192655-dropout#followup-resolved-l2-l3-morphology-and-interloper-audit",
     "3128": "/racs-vlass-j135259-2141-rising-radio-source#followup-optical-source-2020",
-    "3129": "/roman-prog1018-lmc-variables"
+    "3129": "/roman-prog1018-lmc-variables",
+    "3130": "/roman-1400-three-lens-candidates",
+    "3131": "/tic-102613566-red-dwarf-dipper#followup-ptf-tess-atlas-2009-2026"
   },
   "verifications": {
     "jws059": [

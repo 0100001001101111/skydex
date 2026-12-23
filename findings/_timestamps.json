@@ -616,6 +616,10 @@
       "at": "2026-12-15T14:38:48Z",
       "sha": "9349567"
     },
+    "css-j120035-3-035530-fading-eclipses": {
+      "at": "2026-12-23T06:53:39Z",
+      "sha": "ee44dbe"
+    },
     "cwise-five-t-dwarfs-spherex-methane": {
       "at": "2026-12-18T11:39:42Z",
       "sha": "7e56923"
@@ -1631,6 +1635,10 @@
     "fermi-4fgl-dr4-antistar-candidates": {
       "at": "2026-12-09T21:40:24Z",
       "sha": "8c61c7b"
+    },
+    "fermi-chime-pbh-white-hole-bounce-bounds": {
+      "at": "2026-12-23T06:29:05Z",
+      "sha": "96f7fb5"
     },
     "fermi-lat-lattice-blind-pulsar-survey": {
       "at": "2026-12-22T20:06:48Z",
@@ -6152,6 +6160,10 @@
       "at": "2026-12-16T21:42:42Z",
       "sha": "237e549"
     },
+    "roman-prog1018-lmc-variables": {
+      "at": "2026-12-23T07:29:14Z",
+      "sha": "c1c9e7e"
+    },
     "roman-program-1054-bulge-cepheid-feasibility-limits": {
       "at": "2026-12-13T01:56:13Z",
       "sha": "87e5267"
@@ -8508,6 +8520,10 @@
       "at": "2026-12-10T08:24:07Z",
       "sha": "d737ee7"
     },
+    "xray-reverberation-em-echoes-ignition-gaia-dr4-signed-deflection": {
+      "at": "2026-12-23T06:28:49Z",
+      "sha": "3568a9d"
+    },
     "xrism-resolve-3p53kev-alp-swift-rings-nustar-cpds-audit": {
       "at": "2026-12-22T22:52:10Z",
       "sha": "268702f"
@@ -10510,6 +10526,10 @@
       "at": "2026-12-21T17:56:30Z",
       "sha": "91f25ab"
     },
+    "racs-vlass-j135259-2141-rising-radio-source/optical-source-2020": {
+      "at": "2026-12-23T07:24:27Z",
+      "sha": "138df5f"
+    },
     "rave-j040618-giant-roche-limit/dr4-sb1-roche-class-test": {
       "at": "2026-12-12T06:29:58Z",
       "sha": "71d3f38"
@@ -10529,6 +10549,10 @@
     "roman-1020-j102209p192655-dropout/multiwavelength-unwise-and-felobal-audit": {
       "at": "2026-12-23T06:19:40Z",
       "sha": "766fb39"
+    },
+    "roman-1020-j102209p192655-dropout/resolved-l2-l3-morphology-and-interloper-audit": {
+      "at": "2026-12-23T06:53:32Z",
+      "sha": "7c3fc98"
     },
     "roman-1020-kbo-candidates/057-059-distance-column": {
       "at": "2026-12-13T02:45:54Z",
@@ -11941,11 +11965,17 @@
     "pysr-universal-gravitational-equilibrium-law/luminosity-radius-baseline": [
       "findings/followups/pysr-universal-gravitational-equilibrium-law/assets/luminosity-radius-baseline/figure.webp"
     ],
+    "racs-vlass-j135259-2141-rising-radio-source/optical-source-2020": [
+      "findings/followups/racs-vlass-j135259-2141-rising-radio-source/assets/optical-source-2020/radio-optical.webp"
+    ],
     "rl00js0/independent-remeasurement-and-orbit": [
       "findings/followups/rl00js0/assets/independent-remeasurement-and-orbit/figure.webp"
     ],
     "roman-1020-j102209p192655-dropout/multiwavelength-unwise-and-felobal-audit": [
       "findings/followups/roman-1020-j102209p192655-dropout/assets/multiwavelength-unwise-and-felobal-audit/diagnostic.webp"
+    ],
+    "roman-1020-j102209p192655-dropout/resolved-l2-l3-morphology-and-interloper-audit": [
+      "findings/followups/roman-1020-j102209p192655-dropout/assets/resolved-l2-l3-morphology-and-interloper-audit/diagnostic.webp"
     ],
     "roman-1020-kbo-candidates/binary-candidate": [
       "findings/followups/roman-1020-kbo-candidates/assets/binary-candidate/sh-r1020-007_stack.webp"
@@ -15027,6 +15057,7 @@
     "3079": "/gaia-dr3-118054327252408192-warm-dust",
     "3080": "/gaia-dr4-4384027428613452672-dark-companion",
     "3083": "/wdj1433p1600-eclipsing-white-dwarf-candidate",
+    "3084": "/fermi-chime-pbh-white-hole-bounce-bounds",
     "3085": "/cool-fast-cycles",
     "3086": "/warm-fast-cycles",
     "3087": "/warm-pulsator-candidates",
@@ -15037,6 +15068,7 @@
     "3093": "/roman-j110406-714003",
     "3094": "/tyc-8548-130-1-brown-dwarf-candidate",
     "3095": "/bd-29-2346-brown-dwarf-mass",
+    "3096": "/xray-reverberation-em-echoes-ignition-gaia-dr4-signed-deflection",
     "3097": "/wdj0836p2258-eclipsing-brown-dwarf-candidate",
     "3106": "/gaia-dr4-five-binaries-tic-244168819",
     "3107": "/harps-odd-elements-tc-pm-th-u-null",
@@ -15056,7 +15088,11 @@
     "3121": "/asassn-24fw-gaia-dr4",
     "3122": "/gaia-dr4-142-table-archive-schema-audit#followup-live-esa-xml-tap-g13-verification",
     "3123": "/hv17020#followup-archival-tracks",
-    "3124": "/tyc-7797-2531-1"
+    "3124": "/tyc-7797-2531-1",
+    "3125": "/css-j120035-3-035530-fading-eclipses",
+    "3127": "/roman-1020-j102209p192655-dropout#followup-resolved-l2-l3-morphology-and-interloper-audit",
+    "3128": "/racs-vlass-j135259-2141-rising-radio-source#followup-optical-source-2020",
+    "3129": "/roman-prog1018-lmc-variables"
   },
   "verifications": {
     "jws059": [

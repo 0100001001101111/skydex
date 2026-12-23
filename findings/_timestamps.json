@@ -4536,6 +4536,10 @@
       "at": "2026-12-14T17:22:23Z",
       "sha": "512c3eb"
     },
+    "mnic-v69-eclipses-come-and-go": {
+      "at": "2026-12-23T17:28:24Z",
+      "sha": "92a1198"
+    },
     "mpc-archival-linkage-candidates": {
       "at": "2026-12-11T03:53:28Z",
       "sha": "b3d7ebb"
@@ -15560,7 +15564,8 @@
     "3208": "/decam-nea-a2",
     "3209": "/shcg001-rubin-decam-subaru-tno",
     "3210": "/s5-hvs1-slow-rotation",
-    "3211": "/decam-nea-a2"
+    "3211": "/decam-nea-a2",
+    "3212": "/mnic-v69-eclipses-come-and-go"
   },
   "verifications": {
     "jws059": [

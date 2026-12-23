@@ -10774,9 +10774,17 @@
       "at": "2026-12-23T06:19:40Z",
       "sha": "766fb39"
     },
+    "roman-1020-j102209p192655-dropout/reply-near-infrared-and-lookalikes": {
+      "at": "2026-12-23T15:37:36Z",
+      "sha": "d90254a"
+    },
     "roman-1020-j102209p192655-dropout/resolved-l2-l3-morphology-and-interloper-audit": {
       "at": "2026-12-23T06:53:32Z",
       "sha": "7c3fc98"
+    },
+    "roman-1020-j102209p192655-dropout/stamp-orientation-and-hot-pixel": {
+      "at": "2026-12-23T15:37:29Z",
+      "sha": "fe31a71"
     },
     "roman-1020-kbo-candidates/057-059-distance-column": {
       "at": "2026-12-13T02:45:54Z",
@@ -12254,6 +12262,9 @@
     ],
     "roman-1020-j102209p192655-dropout/resolved-l2-l3-morphology-and-interloper-audit": [
       "findings/followups/roman-1020-j102209p192655-dropout/assets/resolved-l2-l3-morphology-and-interloper-audit/diagnostic.webp"
+    ],
+    "roman-1020-j102209p192655-dropout/stamp-orientation-and-hot-pixel": [
+      "findings/followups/roman-1020-j102209p192655-dropout/assets/stamp-orientation-and-hot-pixel/dots_explained.webp"
     ],
     "roman-1020-kbo-candidates/binary-candidate": [
       "findings/followups/roman-1020-kbo-candidates/assets/binary-candidate/sh-r1020-007_stack.webp"
@@ -15443,7 +15454,9 @@
     "3192": "/decam-nea-c1",
     "3193": "/sky-hunt-itf-links-2026-12",
     "3194": "/subaru-a1689a-ultra-deep-r27-shift-and-stack-tno-census",
-    "3195": "/tic-12360882-fading-eclipses"
+    "3195": "/tic-12360882-fading-eclipses",
+    "3196": "/roman-1020-j102209p192655-dropout",
+    "3197": "/roman-1020-j102209p192655-dropout#followup-stamp-orientation-and-hot-pixel"
   },
   "verifications": {
     "jws059": [

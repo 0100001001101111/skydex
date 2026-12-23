@@ -8796,6 +8796,10 @@
       "at": "2026-12-18T00:35:12Z",
       "sha": "7424fad"
     },
+    "webb-roman-j174700-lens-candidate": {
+      "at": "2026-12-23T23:10:18Z",
+      "sha": "b243dcb"
+    },
     "wh24-j151602-arc": {
       "at": "2026-12-12T04:00:52Z",
       "sha": "814337f"
@@ -15751,7 +15755,8 @@
     "3249": "/gaia-dr4-blap-5934791272836350848",
     "3250": "/sn-1987a-light-echo-roman-2026",
     "3251": "/2007-ck66-recovery",
-    "3252": "/roman-1020-j102209p192655-dropout"
+    "3252": "/roman-1020-j102209p192655-dropout",
+    "3253": "/webb-roman-j174700-lens-candidate"
   },
   "verifications": {
     "jws059": [

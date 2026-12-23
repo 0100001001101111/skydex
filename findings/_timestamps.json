@@ -4232,6 +4232,10 @@
       "at": "2026-12-11T21:04:43Z",
       "sha": "3ae68ca"
     },
+    "lspm-j1604-4009-companion-hydrogen-limit": {
+      "at": "2026-12-23T05:08:20Z",
+      "sha": "0ac97de"
+    },
     "lspm-j2310-2652-modulation": {
       "at": "2026-12-16T04:13:40Z",
       "sha": "384d61b"
@@ -14967,7 +14971,8 @@
     "3109": "/star-lifting-sibling-limits",
     "3110": "/roman-j052225-692108",
     "3111": "/cfht-wbl360c-faint-shift-and-stack-tno-and-24ccd-census",
-    "3112": "/tic-102613566-red-dwarf-dipper"
+    "3112": "/tic-102613566-red-dwarf-dipper",
+    "3113": "/lspm-j1604-4009-companion-hydrogen-limit"
   },
   "verifications": {
     "jws059": [

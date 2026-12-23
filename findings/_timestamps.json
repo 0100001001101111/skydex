@@ -680,6 +680,10 @@
       "at": "2026-12-12T15:43:04Z",
       "sha": "9aaab86"
     },
+    "decam-archival-supernova-candidates": {
+      "at": "2026-12-23T08:31:31Z",
+      "sha": "c98abd4"
+    },
     "decam-archive-tnos-mpc-2026-11-15": {
       "at": "2026-12-09T21:45:51Z",
       "sha": "fe54837"
@@ -15142,7 +15146,8 @@
     "3134": "/gaia-dr4-6497287883844626688-southern-wd-dimmers#followup-atlas-decam-tess-2013-2026",
     "3135": "/mpc-itf-tno-locks-d32128-3opp-and-gqxe1m5-h260156",
     "3136": "/v507-mon-fading-eclipses",
-    "3137": "/gaia-dr4-772129433561390976-dark-companion"
+    "3137": "/gaia-dr4-772129433561390976-dark-companion",
+    "3138": "/decam-archival-supernova-candidates"
   },
   "verifications": {
     "jws059": [

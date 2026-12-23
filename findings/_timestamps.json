@@ -864,6 +864,10 @@
       "at": "2026-12-13T05:35:24Z",
       "sha": "34580f4"
     },
+    "decam-nea-a2": {
+      "at": "2026-12-23T16:34:31Z",
+      "sha": "e17e499"
+    },
     "decam-nea-a3": {
       "at": "2026-12-20T14:12:13Z",
       "sha": "b24466e"
@@ -15476,7 +15480,9 @@
     "3198": "/fw-vul-fading-eclipses",
     "3199": "/gum-31-comet-shaped-dark-drop",
     "3200": "/gaia-dr3-1758112534400771200-warm-dust",
-    "3201": "/hd-319866-eclipses-on-and-off"
+    "3201": "/hd-319866-eclipses-on-and-off",
+    "3202": "/decam-nea-b1",
+    "3203": "/decam-nea-a2"
   },
   "verifications": {
     "jws059": [

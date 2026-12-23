@@ -5700,6 +5700,10 @@
       "at": "2026-12-12T00:22:53Z",
       "sha": "1df321a"
     },
+    "roman-j165559-335337": {
+      "at": "2026-12-23T00:44:12Z",
+      "sha": "5153041"
+    },
     "roman-j165625p340813-transient": {
       "at": "2026-12-19T06:24:42Z",
       "sha": "9eaf12e"
@@ -14845,7 +14849,8 @@
     "3069": "/hot-jupiter-16yr-transit-timing-gaia-dr4-romer-toi905",
     "3070": "/ztf-dr24-galactic-plane-344m-bh-microlensing-binaries",
     "3071": "/lotss-dr3-stokes-v-pulsar-candidates-radio-stars",
-    "3072": "/two-new-archival-cfht-megacam-tnos-wbl360-shift-and-stack"
+    "3072": "/two-new-archival-cfht-megacam-tnos-wbl360-shift-and-stack",
+    "3073": "/roman-j165559-335337"
   },
   "verifications": {
     "jws059": [

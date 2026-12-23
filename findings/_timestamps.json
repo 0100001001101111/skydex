@@ -3824,6 +3824,10 @@
       "at": "2026-12-11T21:01:59Z",
       "sha": "c5734ea"
     },
+    "j1332-3541-hypervelocity-white-dwarf-rhythm": {
+      "at": "2026-12-23T08:04:28Z",
+      "sha": "7851baf"
+    },
     "j133451-tic-link": {
       "at": "2026-12-13T17:22:30Z",
       "sha": "6703dce"
@@ -15105,7 +15109,8 @@
     "3128": "/racs-vlass-j135259-2141-rising-radio-source#followup-optical-source-2020",
     "3129": "/roman-prog1018-lmc-variables",
     "3130": "/roman-1400-three-lens-candidates",
-    "3131": "/tic-102613566-red-dwarf-dipper#followup-ptf-tess-atlas-2009-2026"
+    "3131": "/tic-102613566-red-dwarf-dipper#followup-ptf-tess-atlas-2009-2026",
+    "3132": "/j1332-3541-hypervelocity-white-dwarf-rhythm"
   },
   "verifications": {
     "jws059": [

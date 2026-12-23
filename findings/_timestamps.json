@@ -9854,6 +9854,10 @@
       "at": "2026-12-16T18:04:14Z",
       "sha": "f3287ef"
     },
+    "gaia-dr4-5620089711849774080-ellipsoidal-massgap-bh-candidate/wobble-too-small-for-dark-companion": {
+      "at": "2026-12-23T23:18:03Z",
+      "sha": "df06291"
+    },
     "gaia-dr4-5750619883999186176/orbit-and-parallax-hold-host-below-main-sequence": {
       "at": "2026-12-18T06:15:29Z",
       "sha": "5facc4c"
@@ -12185,6 +12189,9 @@
     ],
     "gaia-dr4-5620089711849774080-ellipsoidal-massgap-bh-candidate/lighter-giant-and-unproven-darkness": [
       "findings/followups/gaia-dr4-5620089711849774080-ellipsoidal-massgap-bh-candidate/assets/lighter-giant-and-unproven-darkness/figure.webp"
+    ],
+    "gaia-dr4-5620089711849774080-ellipsoidal-massgap-bh-candidate/wobble-too-small-for-dark-companion": [
+      "findings/followups/gaia-dr4-5620089711849774080-ellipsoidal-massgap-bh-candidate/assets/wobble-too-small-for-dark-companion/figure.webp"
     ],
     "gaia-dr4-5750619883999186176/orbit-and-parallax-hold-host-below-main-sequence": [
       "findings/followups/gaia-dr4-5750619883999186176/assets/orbit-and-parallax-hold-host-below-main-sequence/audit.webp"
@@ -15764,7 +15771,8 @@
     "3251": "/2007-ck66-recovery",
     "3252": "/roman-1020-j102209p192655-dropout",
     "3253": "/webb-roman-j174700-lens-candidate",
-    "3254": "/ngc-7250-hsc-85058936-fading#followup-timing-lbt-and-pulsation-test"
+    "3254": "/ngc-7250-hsc-85058936-fading#followup-timing-lbt-and-pulsation-test",
+    "3255": "/gaia-dr4-5620089711849774080-ellipsoidal-massgap-bh-candidate#followup-wobble-too-small-for-dark-companion"
   },
   "verifications": {
     "jws059": [

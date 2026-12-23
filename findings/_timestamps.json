@@ -9054,6 +9054,10 @@
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
     },
+    "de-circini-1929-outburst/dasch-century-search": {
+      "at": "2026-12-23T09:57:20Z",
+      "sha": "a960079"
+    },
     "decam-ai-tno-list-audit-510/c321-c227-independent-nsc-links": {
       "at": "2026-12-14T17:06:04Z",
       "sha": "3fe3947"
@@ -11578,6 +11582,10 @@
       "at": "2026-12-17T21:30:04Z",
       "sha": "09dba4e"
     },
+    "wallaby-four-isolated-hi-dark-halos/j132506-channel-validity": {
+      "at": "2026-12-23T09:57:14Z",
+      "sha": "e38b3b2"
+    },
     "wd-1917-386/speckle-paper-check": {
       "at": "2026-12-10T00:09:16Z",
       "sha": "01813a1"
@@ -11741,6 +11749,9 @@
     ],
     "cwise-j061548-vanishing-midir-source/preprint-still-detected-2019-2020": [
       "findings/followups/cwise-j061548-vanishing-midir-source/assets/preprint-still-detected-2019-2020/figure.webp"
+    ],
+    "de-circini-1929-outburst/dasch-century-search": [
+      "findings/followups/de-circini-1929-outburst/assets/dasch-century-search/century-search.webp"
     ],
     "decam-etno-psdn01/archive-precovery-audit": [
       "findings/followups/decam-etno-psdn01/assets/archive-precovery-audit/fig_psdn01_precovery.png"
@@ -12547,6 +12558,9 @@
     ],
     "vultur-tidal-dark-companion-candidates/tic-210071950-gas-disc-and-checked-amplitudes": [
       "findings/followups/vultur-tidal-dark-companion-candidates/assets/tic-210071950-gas-disc-and-checked-amplitudes/figure.webp"
+    ],
+    "wallaby-four-isolated-hi-dark-halos/j132506-channel-validity": [
+      "findings/followups/wallaby-four-isolated-hi-dark-halos/assets/j132506-channel-validity/noise.png"
     ],
     "wdj125340-5003-eclipsing-wd-mdwarf-binary/gaia-ccd-egress": [
       "findings/followups/wdj125340-5003-eclipsing-wd-mdwarf-binary/assets/gaia-ccd-egress/egress.png"
@@ -15384,7 +15398,9 @@
     "3179": "/tess-decam-dtn0001#followup-gp0001-vphas-2018-position",
     "3180": "/dso0034-tno-hsc-2019-2020-decam-2017",
     "3181": "/decam-nea-a3",
-    "3182": "/roman-1091-j1003000p020042"
+    "3182": "/roman-1091-j1003000p020042",
+    "3183": "/de-circini-1929-outburst#followup-dasch-century-search",
+    "3184": "/wallaby-four-isolated-hi-dark-halos#followup-j132506-channel-validity"
   },
   "verifications": {
     "jws059": [

@@ -129,7 +129,9 @@ Rubin spotted a faint object that appears to orbit the Sun in the opposite direc
 
 ## Introduction
 
-Could an earlier sighting extend the 16-day track of RDC0001 enough to test its orbit and look for cometary activity? For this first study in *The Long Arc*, I used 18 of the 19 positions in my earlier [Rubin Finds entry 498](https://www.pyroorb.net/rubin-finds?q=RDC0001), keeping the additional June 26 measurement outside both fits.
+For this first study in *The Long Arc*, I used 18 of the 19 positions in my earlier Rubin Finds entry 498 to test whether Euclid could extend the 16-day arc of RDC0001. The June 26 measurement stays outside both fits.
+
+[Fit the 31 Rubin and Euclid positions in PyRoOrb](https://sso.fullnode.pro/orbit-fit/tno-s/rdc0001) · [Inspect the images and the separate DECam trial](https://sso.fullnode.pro/tno-s/rdc0001/)
 
 ## Methods
 

@@ -17217,7 +17217,8 @@
     "3542": "/2mass-j01265503-4817220",
     "3543": "/bd-plus20-1726",
     "3544": "/2014-lq28-mutual-orbit",
-    "3545": "/tess-archive-distant-object-candidates"
+    "3545": "/tess-archive-distant-object-candidates",
+    "3546": "/spherex-spiff-m31-halo-lpv-candidates"
   },
   "verifications": {
     "jws059": [

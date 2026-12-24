@@ -4692,6 +4692,10 @@
       "at": "2026-12-19T15:38:14Z",
       "sha": "0f0d3d7"
     },
+    "lmc-carbon-star-j055752-deep-fade": {
+      "at": "2026-12-24T18:09:44Z",
+      "sha": "8f99aab"
+    },
     "lofar-dr3-j0902-4534-orc": {
       "at": "2026-12-14T14:48:21Z",
       "sha": "f3d5f0e"
@@ -8243,6 +8247,10 @@
     "tic-406406338-eclipsing-companion": {
       "at": "2026-12-12T10:45:20Z",
       "sha": "8c9721d"
+    },
+    "tic-407997371-01": {
+      "at": "2026-12-24T18:09:09Z",
+      "sha": "27a508d"
     },
     "tic-415156807-ground-confirmed": {
       "at": "2026-12-24T09:59:51Z",
@@ -17001,7 +17009,9 @@
     "3501": "/lyd-1",
     "3502": "/ngc-253-j004717-star-listed-as-quasar",
     "3504": "/jupiter-irregulars-itf-2003-2026",
-    "3505": "/asassn-v-j183007-cepheid-swing-changes"
+    "3505": "/asassn-v-j183007-cepheid-swing-changes",
+    "3506": "/tic-407997371-01",
+    "3507": "/lmc-carbon-star-j055752-deep-fade"
   },
   "verifications": {
     "jws059": [

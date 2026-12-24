@@ -5116,6 +5116,10 @@
       "at": "2026-12-20T10:19:35Z",
       "sha": "641c352"
     },
+    "rare-occultation-interferometric-companion-trilogy": {
+      "at": "2026-12-24T05:16:07Z",
+      "sha": "b9809dd"
+    },
     "rave-j040618-giant-roche-limit": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
@@ -16126,7 +16130,8 @@
     "3328": "/v0654-cas-eclipses-switched-on",
     "3329": "/6dfgs-wrong-quasar-redshifts",
     "3330": "/gaia-dr4-1289291943235160448-dark-companion#followup-gaia-refit-cfht-epochs",
-    "3331": "/pg-0812-482#followup-zero-points-and-pulsations"
+    "3331": "/pg-0812-482#followup-zero-points-and-pulsations",
+    "3332": "/rare-occultation-interferometric-companion-trilogy"
   },
   "verifications": {
     "jws059": [

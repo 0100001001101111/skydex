@@ -7264,6 +7264,10 @@
       "at": "2026-12-13T20:48:40Z",
       "sha": "2923249"
     },
+    "spicy-90858-gray-recurring-fades": {
+      "at": "2026-12-24T11:57:54Z",
+      "sha": "016f739"
+    },
     "spt0411-euclid-pair": {
       "at": "2026-12-18T00:30:36Z",
       "sha": "a7124ee"
@@ -16722,7 +16726,8 @@
     "3440": "/gaia-dr4-3650696298653138432-dark-companion",
     "3441": "/decam-dtn0026",
     "3442": "/gaia-dr4-833357383526148864-dark-companion",
-    "3443": "/ztf21aaoeqai-unreported-optical-radio-transient#followup-mosfit-model-comparison"
+    "3443": "/ztf21aaoeqai-unreported-optical-radio-transient#followup-mosfit-model-comparison",
+    "3444": "/spicy-90858-gray-recurring-fades"
   },
   "verifications": {
     "jws059": [

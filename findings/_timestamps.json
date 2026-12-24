@@ -5052,6 +5052,10 @@
       "at": "2026-12-24T17:24:03Z",
       "sha": "ba5925c"
     },
+    "nine-white-dwarfs-moving-companion-lines": {
+      "at": "2026-12-24T18:53:42Z",
+      "sha": "a205be6"
+    },
     "nirps-nir-laser-line-search": {
       "at": "2026-12-12T08:50:10Z",
       "sha": "99c671b"
@@ -17031,7 +17035,9 @@
     "3508": "/jmrd-jovian-moons-2001-2026",
     "3509": "/five-binaries-eclipses-changed-century",
     "3510": "/tic-333640020",
-    "3511": "/rubin-nine-supernova-candidates-2026"
+    "3511": "/rubin-nine-supernova-candidates-2026",
+    "3512": "/nine-white-dwarfs-moving-companion-lines",
+    "3513": "/jmrd-jovian-moons-2001-2026"
   },
   "verifications": {
     "jws059": [

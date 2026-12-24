@@ -7,7 +7,7 @@ import csv, json, sys
 import numpy as np
 import orbit
 
-BIAS, MG_HOST, M1_REF = -0.056314, 9.12, 0.51   # DR4 tentative_parallax_bias (mas); absolute G; host mass (Msun)
+BIAS, MG_HOST, M1_REF = -0.056314, 9.12, 0.51
 csv.field_size_limit(10**8)
 
 # MS G-band absolute magnitude -> mass (Pecaut & Mamajek style, solar metallicity)
@@ -22,6 +22,12 @@ def m2dark(fm,m1):
     m2=np.full_like(fm,1.); 
     for _ in range(200): m2=(fm*(m1+m2)**2)**(1/3)
     return m2
+def siglnf(A,w,p,bias,k):
+    """1-sigma error of ln(mass function) from the linear parameters (parallax and Thiele-Innes terms) at fixed P, e, Tp."""
+    C=np.linalg.pinv((A*w[:,None]).T@(A*w[:,None]))*k; g=np.zeros(len(p)); g[2]=-3/(p[2]-bias); a0=orbit.campbell(*p[5:9])[0]
+    for j in range(5,9):
+        q=p.copy(); h=1e-4*a0; q[j]+=h; g[j]=3*np.log(orbit.campbell(*q[5:9])[0]/a0)/h
+    return float(np.sqrt(g@C@g))
 def floor(d,o,bias,M1,n=9000,seed=1):
     """Lightest dark companion allowed at 2 and 3 sigma over all orbits with P<300 yr (profile likelihood explored by MCMC)."""
     rng=np.random.default_rng(seed); w=1/d['s']; k=max(1.,o['chi2']/(len(w)-12)); S=[]
@@ -29,7 +35,7 @@ def floor(d,o,bias,M1,n=9000,seed=1):
         P,e,Tp=np.exp(q[0]),q[1],q[2]
         if not(0<=e<.99 and .5<P<300): return np.inf,None
         A=np.hstack([orbit.base(d),orbit.orbit_cols(d,P,e,Tp)]); p,c=orbit.lsq(A,d['y'],w); a,i=orbit.campbell(*p[5:9]); pc=p[2]-bias
-        return c/k,((a/pc)**3/P**2 if pc>0 else np.inf,P,e,i)
+        return c/k,((a/pc)**3/P**2 if pc>0 else np.inf,P,e,i,siglnf(A,w,p,bias,k) if pc>0 else 0.)
     starts=[(np.log(o['P']),o['e'],o['Tp'])]
     for P0,e0 in((30,.6),(80,.8)):
         b=min(((ev((np.log(P0),e0,t))[0],t) for t in np.arange(-12,12,.25))); starts.append((np.log(P0),e0,b[1]))
@@ -43,7 +49,7 @@ def floor(d,o,bias,M1,n=9000,seed=1):
             if x: S.append((c,)+x)
     S=np.array(S); m=S[:,0].min(); out={}
     for s,dc in((1,1),(2,4),(3,9)):
-        g=S[S[:,0]<m+dc]; out[f'f{s}']=float(g[:,1].min()); out[f'P{s}']=[float(g[:,2].min()),float(g[:,2].max())]
+        g=S[S[:,0]<m+dc]; out[f'f{s}']=float((g[:,1]*np.exp(-g[:,5]*np.sqrt(m+dc-g[:,0]))).min()); out[f'P{s}']=[float(g[:,2].min()),float(g[:,2].max())]
     b=S[S[:,0].argmin()]; out.update(fbest=float(b[1]),Pbest=float(b[2]),ebest=float(b[3]),ibest=float(b[4]))
     for s in(1,2,3): out[f'A{s}']=(out[f'f{s}']/M1)**(1/3); out[f'M{s}']=float(m2dark(np.array([out[f'f{s}']]),np.array([M1]))[0])
     out['Mbest']=float(m2dark(np.array([out['fbest']]),np.array([M1]))[0]); out['lim']=float(amrf_max(M1,1)); return out
@@ -63,7 +69,7 @@ def light(*ms):
 
 
 def posterior(d, n=40000, burn=10000):
-    """MCMC over log P, e, Tp (P < 300 yr, e < 0.99; linear terms at their best fit), four starts, thinned by 20."""
+    """MCMC over log P, e, Tp (P < 300 yr, e < 0.99; linear terms drawn from their errors), four starts, thinned by 20."""
     rng, w, S, C = np.random.default_rng(4), 1 / d["s"], [], []
     k = max(1., orbit.fit(d)["chi2"] / (len(w) - 12))
     def ev(q):
@@ -71,8 +77,11 @@ def posterior(d, n=40000, burn=10000):
         if not (0 <= e < .99 and .5 < P < 300 and abs(Tp) < P):
             return np.inf, None
         p, c = orbit.lsq(np.hstack([orbit.base(d), orbit.orbit_cols(d, P, e, Tp)]), d["y"], w)
-        a, i = orbit.campbell(*p[5:9]); pc = p[2] - BIAS
-        return c / k, np.r_[(a / pc) ** 3 / P**2, P, e, Tp, i, pc]
+        return c / k, (P, e, Tp, p)
+    def draw(P, e, Tp, p):  # linear parameters from their Gaussian errors at this P, e, Tp
+        A = np.hstack([orbit.base(d), orbit.orbit_cols(d, P, e, Tp)]) * w[:, None]
+        u = rng.multivariate_normal(p, np.linalg.pinv(A.T @ A) * k, method="svd"); a, i = orbit.campbell(*u[5:9]); pc = max(u[2] - BIAS, 1e-3)
+        return np.r_[(a / pc) ** 3 / P**2, P, e, Tp, i, pc]
     for P0, e0 in ((15, .75), (30, .85), (80, .9), (150, .95)):
         t0 = min((ev((np.log(P0), e0, t))[0], t) for t in np.arange(-6, 6, .05))[1]
         q = np.array([np.log(P0), e0, t0]); c, x = ev(q); V = np.diag([.05, .02, .03]) ** 2; ch = []
@@ -84,7 +93,7 @@ def posterior(d, n=40000, burn=10000):
                 q, c, x = u, cu, xu
             ch.append(q)
             if j >= burn and j % 20 == 0:
-                S.append(x); C.append(c)
+                S.append(draw(*x)); C.append(c)
     return np.array(S), np.array(C)
 
 

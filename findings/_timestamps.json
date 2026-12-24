@@ -11246,6 +11246,10 @@
       "at": "2026-12-24T06:33:44Z",
       "sha": "fbba162"
     },
+    "pm-1-23-orbital-period-decrease/velocities-and-joint-model": {
+      "at": "2026-12-24T07:45:22Z",
+      "sha": "8ac7479"
+    },
     "psr-j1213-4415-spider-counterpart/tess-swift-heated-companion": {
       "at": "2026-12-24T05:31:14Z",
       "sha": "0904559"
@@ -12913,6 +12917,9 @@
     ],
     "pm-1-23-orbital-period-decrease/harvard-plates-century-decay": [
       "findings/followups/pm-1-23-orbital-period-decrease/assets/harvard-plates-century-decay/figure.png"
+    ],
+    "pm-1-23-orbital-period-decrease/velocities-and-joint-model": [
+      "findings/followups/pm-1-23-orbital-period-decrease/assets/velocities-and-joint-model/figure.png"
     ],
     "psr-j1213-4415-spider-counterpart/tess-swift-heated-companion": [
       "findings/followups/psr-j1213-4415-spider-counterpart/assets/tess-swift-heated-companion/figure.webp"
@@ -16355,7 +16362,8 @@
     "3367": "/v907-scorpii-eclipses-keep-growing",
     "3368": "/tic-290163406-tic-341625957-delta-scuti",
     "3369": "/tyc-8557-81-1",
-    "3370": "/tic-167692429-eclipses-ending"
+    "3370": "/tic-167692429-eclipses-ending",
+    "3371": "/pm-1-23-orbital-period-decrease#followup-velocities-and-joint-model"
   },
   "verifications": {
     "jws059": [

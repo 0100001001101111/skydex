@@ -12546,6 +12546,10 @@
       "at": "2026-12-13T20:59:01Z",
       "sha": "e780015"
     },
+    "ztf21aaoeqai-unreported-optical-radio-transient/mosfit-model-comparison": {
+      "at": "2026-12-24T11:55:48Z",
+      "sha": "1ec0fb0"
+    },
     "ztf21aaoeqai-unreported-optical-radio-transient/radio-brightening-2026": {
       "at": "2026-12-19T01:59:43Z",
       "sha": "4e736d2"
@@ -13632,6 +13636,10 @@
     ],
     "ztf-oph-j182542-eclipsing-hot-subdwarf-candidate/tess-sector-80": [
       "findings/followups/ztf-oph-j182542-eclipsing-hot-subdwarf-candidate/assets/tess-sector-80/maps.jpg"
+    ],
+    "ztf21aaoeqai-unreported-optical-radio-transient/mosfit-model-comparison": [
+      "findings/followups/ztf21aaoeqai-unreported-optical-radio-transient/assets/mosfit-model-comparison/model-fits.webp",
+      "findings/followups/ztf21aaoeqai-unreported-optical-radio-transient/assets/mosfit-model-comparison/redshift-and-speed.webp"
     ],
     "ztf21aaoeqai-unreported-optical-radio-transient/radio-brightening-2026": [
       "findings/followups/ztf21aaoeqai-unreported-optical-radio-transient/assets/radio-brightening-2026/radio-and-flare.webp"
@@ -16713,7 +16721,8 @@
     "3439": "/v2173-cygni-swing-tripled",
     "3440": "/gaia-dr4-3650696298653138432-dark-companion",
     "3441": "/decam-dtn0026",
-    "3442": "/gaia-dr4-833357383526148864-dark-companion"
+    "3442": "/gaia-dr4-833357383526148864-dark-companion",
+    "3443": "/ztf21aaoeqai-unreported-optical-radio-transient#followup-mosfit-model-comparison"
   },
   "verifications": {
     "jws059": [

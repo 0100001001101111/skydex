@@ -2244,6 +2244,10 @@
       "at": "2026-12-22T23:32:33Z",
       "sha": "fa05461"
     },
+    "gaia-dr4-2579907518071813120-dark-companion": {
+      "at": "2026-12-24T10:37:53Z",
+      "sha": "8355cf4"
+    },
     "gaia-dr4-26bh-horizon-cross-throat-ellis-wormhole-bounds": {
       "at": "2026-12-23T17:12:17Z",
       "sha": "d7742e9"
@@ -16625,7 +16629,8 @@
     "3419": "/gaia-dr4-tess-426-eclipsing-triples",
     "3420": "/tic-330951195-planet-candidate",
     "3421": "/nsvs-5728856-beat-getting-longer",
-    "3422": "/gaia-dr4-tess-426-eclipsing-triples"
+    "3422": "/gaia-dr4-tess-426-eclipsing-triples",
+    "3423": "/gaia-dr4-2579907518071813120-dark-companion"
   },
   "verifications": {
     "jws059": [

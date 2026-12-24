@@ -4984,6 +4984,10 @@
       "at": "2026-12-12T02:39:01Z",
       "sha": "a399807"
     },
+    "ngc-253-j004717-star-listed-as-quasar": {
+      "at": "2026-12-24T17:35:44Z",
+      "sha": "cc16b7a"
+    },
     "ngc-253-luminous-star-dimmed": {
       "at": "2026-12-24T09:42:29Z",
       "sha": "6b2ac02"
@@ -16990,7 +16994,8 @@
     "3498": "/v505-hydrae-beats-take-turns",
     "3499": "/jupiter-irregulars-itf-2003-2026",
     "3500": "/ngc6822-vst-new-variables-scheve",
-    "3501": "/lyd-1"
+    "3501": "/lyd-1",
+    "3502": "/ngc-253-j004717-star-listed-as-quasar"
   },
   "verifications": {
     "jws059": [

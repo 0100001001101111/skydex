@@ -1,7 +1,7 @@
 ---
 id: 2014-jr80-mutual-orbit
 name: "2014 JR80: two icy worlds that circle each other every 103 days"
-short_description: "A pair beyond Neptune, 23,000 km apart, found by Hubble this year and weighed with archive images from 2020 and 2021"
+short_description: "Two icy worlds beyond Neptune that circle each other every 103 days"
 claim: "The two components of the trans-Neptunian binary (556068) 2014 JR80, discovered by Proudfoot et al. (CBET 5739), orbit each other in 103.02 ± 0.02 days with a semi-major axis of 23,140 ± 120 km and an eccentricity of 0.293 ± 0.009, which gives a system mass of (9.25 ± 0.15) × 10^19 kg."
 claim_type: mutual orbit
 kind: trans-neptunian-object

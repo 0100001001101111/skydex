@@ -12770,6 +12770,10 @@
       "at": "2026-12-10T00:09:16Z",
       "sha": "01813a1"
     },
+    "wdj0629-2805/skymapper-panstarrs-clock-test": {
+      "at": "2026-12-24T21:39:44Z",
+      "sha": "6fb4fd4"
+    },
     "wdj1203-0351-dark-compact-companion-candidate/companion-1p3-msun-upper-limit": {
       "at": "2026-12-24T06:53:54Z",
       "sha": "2167b4d"
@@ -17128,7 +17132,8 @@
     "3525": "/tic-375035131#followup-harmonic-refit-and-holdout",
     "3526": "/tmo0003-tess-decam-tno-candidate",
     "3527": "/tyc-8586-3216-1",
-    "3528": "/the-long-arc-rdc0001"
+    "3528": "/the-long-arc-rdc0001",
+    "3529": "/wdj0629-2805#followup-skymapper-panstarrs-clock-test"
   },
   "verifications": {
     "jws059": [

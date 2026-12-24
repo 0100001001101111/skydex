@@ -9818,6 +9818,10 @@
       "at": "2026-12-21T23:17:16Z",
       "sha": "8ce7ffb"
     },
+    "gaia-dr4-1334427239149680128/orbit-holds-giant-pulsation-mass": {
+      "at": "2026-12-24T06:09:10Z",
+      "sha": "d1033ff"
+    },
     "gaia-dr4-142-table-archive-schema-audit/live-esa-xml-tap-g13-verification": {
       "at": "2026-12-23T06:19:40Z",
       "sha": "766fb39"
@@ -12435,6 +12439,9 @@
     "gaia-dr4-1328877935244212608-dark-companion/lamost-epoch-refits-and-dark-mass": [
       "findings/followups/gaia-dr4-1328877935244212608-dark-companion/assets/lamost-epoch-refits-and-dark-mass/orbit.webp",
       "findings/followups/gaia-dr4-1328877935244212608-dark-companion/assets/lamost-epoch-refits-and-dark-mass/velocities.webp"
+    ],
+    "gaia-dr4-1334427239149680128/orbit-holds-giant-pulsation-mass": [
+      "findings/followups/gaia-dr4-1334427239149680128/assets/orbit-holds-giant-pulsation-mass/orbit_check.webp"
     ],
     "gaia-dr4-1826385849976147840/independent-orbit-and-light-test": [
       "findings/followups/gaia-dr4-1826385849976147840/assets/independent-orbit-and-light-test/audit.webp"
@@ -16224,7 +16231,8 @@
     "3344": "/ztf-cluster-dimming-1843141341993171968#followup-hot-dust-within-tenth-au",
     "3345": "/minute-flares-rate-by-galactic-latitude-rubin-dp2",
     "3346": "/swift-j0931-red-giant-feeds-dense-object",
-    "3347": "/two-nearby-wd-ns-candidate-orbits-confirmed-from-ground#followup-host-mass-hidden-light-age-test"
+    "3347": "/two-nearby-wd-ns-candidate-orbits-confirmed-from-ground#followup-host-mass-hidden-light-age-test",
+    "3348": "/gaia-dr4-1334427239149680128#followup-orbit-holds-giant-pulsation-mass"
   },
   "verifications": {
     "jws059": [

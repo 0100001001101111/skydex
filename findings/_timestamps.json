@@ -9016,6 +9016,10 @@
       "at": "2026-12-24T13:44:50Z",
       "sha": "af522dd"
     },
+    "v505-hydrae-beats-take-turns": {
+      "at": "2026-12-24T17:18:08Z",
+      "sha": "b6ac7d3"
+    },
     "v507-mon-fading-eclipses": {
       "at": "2026-12-23T08:22:29Z",
       "sha": "7066d9b"
@@ -16969,7 +16973,9 @@
     "3493": "/omega-cen-residual-xray-census-post-trapum",
     "3494": "/roman1049-m08",
     "3495": "/omega-cen-tidal-debris-rr-lyrae-pair-dr4",
-    "3496": "/omega-cen-nsc-dr2-variables-vetted-32"
+    "3496": "/omega-cen-nsc-dr2-variables-vetted-32",
+    "3497": "/sky-hunt-itf-links-2026-12",
+    "3498": "/v505-hydrae-beats-take-turns"
   },
   "verifications": {
     "jws059": [

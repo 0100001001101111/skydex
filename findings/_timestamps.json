@@ -11186,6 +11186,10 @@
       "at": "2026-12-19T00:57:27Z",
       "sha": "dd23c38"
     },
+    "pm-1-23-orbital-period-decrease/harvard-plates-century-decay": {
+      "at": "2026-12-24T06:33:44Z",
+      "sha": "fbba162"
+    },
     "psr-j1213-4415-spider-counterpart/tess-swift-heated-companion": {
       "at": "2026-12-24T05:31:14Z",
       "sha": "0904559"
@@ -12834,6 +12838,9 @@
     ],
     "pm-1-23-orbital-period-decrease/asas-baseline-and-companion-test": [
       "findings/followups/pm-1-23-orbital-period-decrease/assets/asas-baseline-and-companion-test/scores.png"
+    ],
+    "pm-1-23-orbital-period-decrease/harvard-plates-century-decay": [
+      "findings/followups/pm-1-23-orbital-period-decrease/assets/harvard-plates-century-decay/figure.png"
     ],
     "psr-j1213-4415-spider-counterpart/tess-swift-heated-companion": [
       "findings/followups/psr-j1213-4415-spider-counterpart/assets/tess-swift-heated-companion/figure.webp"
@@ -16255,7 +16262,8 @@
     "3348": "/gaia-dr4-1334427239149680128#followup-orbit-holds-giant-pulsation-mass",
     "3349": "/decam-gaia-faint-l-dwarf-companions",
     "3350": "/wdj0316p7435-two-fades",
-    "3352": "/decam-dtn0023"
+    "3352": "/decam-dtn0023",
+    "3353": "/pm-1-23-orbital-period-decrease#followup-harvard-plates-century-decay"
   },
   "verifications": {
     "jws059": [

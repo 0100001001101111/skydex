@@ -2464,6 +2464,10 @@
       "at": "2026-12-19T03:29:54Z",
       "sha": "7bb8375"
     },
+    "gaia-dr4-4762746409139644800-dark-companion": {
+      "at": "2026-12-24T09:11:45Z",
+      "sha": "be59485"
+    },
     "gaia-dr4-4798783250633738496": {
       "at": "2026-12-13T03:34:40Z",
       "sha": "f87ac2d"
@@ -2671,6 +2675,10 @@
     "gaia-dr4-6847340813826419200": {
       "at": "2026-12-09T18:37:52Z",
       "sha": "0790e25"
+    },
+    "gaia-dr4-6849842748239227008-dark-companion": {
+      "at": "2026-12-24T09:11:52Z",
+      "sha": "8bc90a1"
     },
     "gaia-dr4-6d-dark-companion-audit-and-rv-swings": {
       "at": "2026-12-22T21:20:39Z",
@@ -16494,7 +16502,9 @@
     "3393": "/desi-lens-galaxy-redshifts",
     "3394": "/gaia-dr4-heavy-sb1-light-test",
     "3395": "/fashi-alfalfa-position-dependence#followup-kwon-arecibo-spectra",
-    "3396": "/gaia-dr4-5098635773927579904-dark-companion"
+    "3396": "/gaia-dr4-5098635773927579904-dark-companion",
+    "3397": "/gaia-dr4-6849842748239227008-dark-companion",
+    "3398": "/gaia-dr4-4762746409139644800-dark-companion"
   },
   "verifications": {
     "jws059": [

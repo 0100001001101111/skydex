@@ -5168,6 +5168,10 @@
       "at": "2026-12-11T10:37:30Z",
       "sha": "7ea9b82"
     },
+    "planck-dust-map-supernova-host-leakage-h0": {
+      "at": "2026-12-24T11:28:31Z",
+      "sha": "44d7c8a"
+    },
     "planck-pr4-act-dr6-hi4pi-birefringence-dust-stratification": {
       "at": "2026-12-17T13:46:05Z",
       "sha": "3e34d71"
@@ -5247,6 +5251,10 @@
     "quasar-varstrometry-gaia-dr4": {
       "at": "2026-12-13T21:00:40Z",
       "sha": "8aa4226"
+    },
+    "quintuplet-emission-line-star-faded": {
+      "at": "2026-12-24T11:28:50Z",
+      "sha": "40ceaee"
     },
     "qx-cas-eclipses-came-and-went": {
       "at": "2026-12-24T05:47:00Z",
@@ -16673,7 +16681,9 @@
     "3431": "/white-dwarf-companions-fast-stars",
     "3432": "/shcg002-subaru-decam-tno",
     "3433": "/desi-dr1-new-lensed-quasars",
-    "3434": "/aw-microscopii-pulse-almost-gone"
+    "3434": "/aw-microscopii-pulse-almost-gone",
+    "3435": "/quintuplet-emission-line-star-faded",
+    "3436": "/planck-dust-map-supernova-host-leakage-h0"
   },
   "verifications": {
     "jws059": [

@@ -3264,6 +3264,10 @@
       "at": "2026-12-18T08:37:26Z",
       "sha": "9850920"
     },
+    "gaia-dr4-red-dwarf-eclipsing-pairs-masses": {
+      "at": "2026-12-24T06:40:11Z",
+      "sha": "0bc8d5a"
+    },
     "gaia-dr4-red-giant-planets-missing-wobble": {
       "at": "2026-12-24T04:54:39Z",
       "sha": "18e5db1"
@@ -16263,7 +16267,8 @@
     "3349": "/decam-gaia-faint-l-dwarf-companions",
     "3350": "/wdj0316p7435-two-fades",
     "3352": "/decam-dtn0023",
-    "3353": "/pm-1-23-orbital-period-decrease#followup-harvard-plates-century-decay"
+    "3353": "/pm-1-23-orbital-period-decrease#followup-harvard-plates-century-decay",
+    "3354": "/gaia-dr4-red-dwarf-eclipsing-pairs-masses"
   },
   "verifications": {
     "jws059": [

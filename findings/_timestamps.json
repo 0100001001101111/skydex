@@ -9874,6 +9874,10 @@
       "at": "2026-12-13T21:36:12Z",
       "sha": "65b6674"
     },
+    "gaia-dr4-5230425299224777088-tess/event-is-gaia19bcm": {
+      "at": "2026-12-24T01:41:13Z",
+      "sha": "6a496ef"
+    },
     "gaia-dr4-5266565932888683904/j2239-calcium": {
       "at": "2026-12-09T23:44:32Z",
       "sha": "dec414d"
@@ -10490,6 +10494,10 @@
       "at": "2026-12-15T21:02:52Z",
       "sha": "9c58737"
     },
+    "gaia-dr4-two-changing-look-quasars/lead-quasar-is-at-2018lza": {
+      "at": "2026-12-24T01:41:08Z",
+      "sha": "42f477f"
+    },
     "gaia-dr4-two-new-subparsec-flybys/galactic-orbit-and-binary-test": {
       "at": "2026-12-12T03:32:19Z",
       "sha": "1e8cb89"
@@ -10509,6 +10517,10 @@
     "gaia-dr4-uncatalogued-wide-companions/wbc6-decoy-epoch-novelty-checks": {
       "at": "2026-12-18T22:29:24Z",
       "sha": "a1f6622"
+    },
+    "gaia-dr4-unlisted-transients/catalogue-row-is-at-2016jjs": {
+      "at": "2026-12-24T01:41:02Z",
+      "sha": "846e563"
     },
     "gaia-dr4-unlisted-transients/luminous-type-ii-host-near-z005": {
       "at": "2026-12-24T00:39:46Z",
@@ -11354,6 +11366,10 @@
       "at": "2026-12-19T06:24:25Z",
       "sha": "74f2aba"
     },
+    "roman-wfi-25-vetted-tns-transients/at2026aock-near-2012-supernova": {
+      "at": "2026-12-24T01:41:32Z",
+      "sha": "c279e1f"
+    },
     "roman-wfi-four-strong-lenses/sersic-5band-and-euclid-redteam-audit": {
       "at": "2026-12-15T17:24:01Z",
       "sha": "5ab96c7"
@@ -11870,6 +11886,10 @@
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
     },
+    "tyche-2026-gaia-dr4-neowise-massive-star-ejections/gsc-03721-00728-gaia-alert": {
+      "at": "2026-12-24T01:42:03Z",
+      "sha": "f624c88"
+    },
     "ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/gaia-dr4-chromaticity-and-uv-audit": {
       "at": "2026-12-14T18:53:21Z",
       "sha": "953c505"
@@ -11885,6 +11905,10 @@
     "venus-co2-rotational-raman-comb-espresso-harps-espadons/cochran-1981-venus-null-priority-resolution": {
       "at": "2026-12-23T21:35:50Z",
       "sha": "b961799"
+    },
+    "vlass-askap-extragalactic-radio-variables/at2021out-in-mrk-296": {
+      "at": "2026-12-24T01:41:57Z",
+      "sha": "6264ff2"
     },
     "vlass-j1828-4043-radio-synchrotron-transient/askap-j1828-mid2": {
       "at": "2026-12-16T03:02:54Z",
@@ -12001,6 +12025,10 @@
     "ztf-auriga-five-new-variables/tess-ps1-wise": {
       "at": "2026-12-13T20:58:28Z",
       "sha": "e7228ca"
+    },
+    "ztf-dr24-galactic-plane-344m-bh-microlensing-binaries/five-events-are-gaia-alerts": {
+      "at": "2026-12-24T01:41:51Z",
+      "sha": "13c8ab8"
     },
     "ztf-j194050-cygnus-x-eclipsing-binary/tess-central-blend": {
       "at": "2026-12-23T12:14:57Z",
@@ -15909,7 +15937,14 @@
     "3277": "/ngc-7793-luminous-blue-variable-candidate",
     "3278": "/gaia-dr4-j0839-4758-hypervelocity-star#followup-nir-ground-parallax-inflated-wd",
     "3279": "/linear-3791103-slow-beat-faded",
-    "3280": "/decam-archival-supernova-candidates#followup-hydrogen-rich-superluminous-test"
+    "3280": "/decam-archival-supernova-candidates#followup-hydrogen-rich-superluminous-test",
+    "3281": "/gaia-dr4-5230425299224777088-tess#followup-event-is-gaia19bcm",
+    "3282": "/gaia-dr4-two-changing-look-quasars#followup-lead-quasar-is-at-2018lza",
+    "3283": "/gaia-dr4-unlisted-transients#followup-catalogue-row-is-at-2016jjs",
+    "3284": "/roman-wfi-25-vetted-tns-transients#followup-at2026aock-near-2012-supernova",
+    "3285": "/tyche-2026-gaia-dr4-neowise-massive-star-ejections#followup-gsc-03721-00728-gaia-alert",
+    "3286": "/vlass-askap-extragalactic-radio-variables#followup-at2021out-in-mrk-296",
+    "3287": "/ztf-dr24-galactic-plane-344m-bh-microlensing-binaries#followup-five-events-are-gaia-alerts"
   },
   "verifications": {
     "jws059": [

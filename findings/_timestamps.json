@@ -9954,6 +9954,10 @@
       "at": "2026-12-12T22:04:08Z",
       "sha": "82c0b75"
     },
+    "gaia-dr4-5614271989676116352-dark-companion/ground-epochs-test": {
+      "at": "2026-12-24T04:08:40Z",
+      "sha": "888f403"
+    },
     "gaia-dr4-5620089711849774080-ellipsoidal-massgap-bh-candidate/lighter-giant-and-unproven-darkness": {
       "at": "2026-12-16T18:04:14Z",
       "sha": "f3287ef"
@@ -12365,6 +12369,9 @@
     ],
     "gaia-dr4-5589555964705650048-ellipsoidal-binary/paradigma-candidates-check": [
       "findings/followups/gaia-dr4-5589555964705650048-ellipsoidal-binary/assets/paradigma-candidates-check/figure.jpg"
+    ],
+    "gaia-dr4-5614271989676116352-dark-companion/ground-epochs-test": [
+      "findings/followups/gaia-dr4-5614271989676116352-dark-companion/assets/ground-epochs-test/positions.webp"
     ],
     "gaia-dr4-5620089711849774080-ellipsoidal-massgap-bh-candidate/lighter-giant-and-unproven-darkness": [
       "findings/followups/gaia-dr4-5620089711849774080-ellipsoidal-massgap-bh-candidate/assets/lighter-giant-and-unproven-darkness/figure.webp"
@@ -16039,7 +16046,8 @@
     "3313": "/gaia-dr4-4360749599221880320-dark-companion",
     "3314": "/izanamisia-probable-isolated-black-hole-gaia-dr4#followup-neighbour-test-galactic-mass-imaging",
     "3315": "/tic-184653008-01",
-    "3316": "/tyc-9020-02110-1-ellipsoidal-high-mass-function#followup-stripped-giant-gas-disk"
+    "3316": "/tyc-9020-02110-1-ellipsoidal-high-mass-function#followup-stripped-giant-gas-disk",
+    "3317": "/gaia-dr4-5614271989676116352-dark-companion#followup-ground-epochs-test"
   },
   "verifications": {
     "jws059": [

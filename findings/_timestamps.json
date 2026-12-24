@@ -8696,6 +8696,10 @@
       "at": "2026-12-14T15:02:58Z",
       "sha": "2189256"
     },
+    "v377-andromedae-second-eclipse-wanders": {
+      "at": "2026-12-24T08:50:16Z",
+      "sha": "d49ec16"
+    },
     "v507-mon-fading-eclipses": {
       "at": "2026-12-23T08:22:29Z",
       "sha": "7066d9b"
@@ -16443,7 +16447,8 @@
     "3385": "/tic-158589156",
     "3386": "/mpc-itf-stripe82-ra-reflection#followup-four-earlier-outer-orbits",
     "3387": "/pantheon-plus-repeat-variance#followup-unite-velocity-variance",
-    "3388": "/gaia-dr4-high-rv-signal-audit"
+    "3388": "/gaia-dr4-high-rv-signal-audit",
+    "3389": "/v377-andromedae-second-eclipse-wanders"
   },
   "verifications": {
     "jws059": [

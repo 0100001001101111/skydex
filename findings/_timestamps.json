@@ -1108,6 +1108,10 @@
       "at": "2026-12-22T01:46:52Z",
       "sha": "3518c0f"
     },
+    "dk-pyxidis-eclipses-traded-depths": {
+      "at": "2026-12-24T08:14:23Z",
+      "sha": "8ed4fa5"
+    },
     "dr11-gaia-dr4-milky-way-satellite-search-limits": {
       "at": "2026-12-20T08:37:05Z",
       "sha": "7cc149e"
@@ -16397,7 +16401,8 @@
     "3375": "/stony-asteroid-size-color",
     "3376": "/minute-flares-rate-by-galactic-latitude-rubin-dp2",
     "3377": "/pm-1-23-orbital-period-decrease#followup-gaia-spectra",
-    "3379": "/macs0600-c01"
+    "3379": "/macs0600-c01",
+    "3380": "/dk-pyxidis-eclipses-traded-depths"
   },
   "verifications": {
     "jws059": [

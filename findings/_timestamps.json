@@ -4988,6 +4988,10 @@
       "at": "2026-12-19T02:18:32Z",
       "sha": "d8ee5ef"
     },
+    "outer-solar-system-decam-euclid-survey": {
+      "at": "2026-12-24T05:35:59Z",
+      "sha": "bc08005"
+    },
     "outer-sso-517717-347449": {
       "at": "2026-12-17T12:19:44Z",
       "sha": "b111365"
@@ -16162,7 +16166,8 @@
     "3333": "/asassn-v-j203353-old-beat-returns",
     "3334": "/ngc-3621-hsc-44261340-fade#followup-red-star-census",
     "3335": "/ngc-7250-hsc-85058936-fading#followup-second-red-source-faded",
-    "3336": "/psr-j1213-4415-spider-counterpart#followup-tess-swift-heated-companion"
+    "3336": "/psr-j1213-4415-spider-counterpart#followup-tess-swift-heated-companion",
+    "3337": "/outer-solar-system-decam-euclid-survey"
   },
   "verifications": {
     "jws059": [

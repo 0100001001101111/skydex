@@ -7196,6 +7196,10 @@
       "at": "2026-12-13T20:48:59Z",
       "sha": "5029f1e"
     },
+    "sdss2-type-ii-candidates-that-are-quasars": {
+      "at": "2026-12-24T19:11:01Z",
+      "sha": "314ddfc"
+    },
     "sdss5-mwm-eleven-heavy-ncapture-cemp-stars": {
       "at": "2026-12-17T11:19:25Z",
       "sha": "5d87aab"
@@ -17047,7 +17051,8 @@
     "3512": "/nine-white-dwarfs-moving-companion-lines",
     "3513": "/jmrd-jovian-moons-2001-2026",
     "3514": "/gaia-dr4-escaping-stars-falling-inward",
-    "3515": "/gaia-dr4-substellar-orbits-velocity-test"
+    "3515": "/gaia-dr4-substellar-orbits-velocity-test",
+    "3516": "/sdss2-type-ii-candidates-that-are-quasars"
   },
   "verifications": {
     "jws059": [

@@ -7340,6 +7340,10 @@
       "at": "2026-12-11T07:10:30Z",
       "sha": "69f23ce"
     },
+    "tic-115551601-01": {
+      "at": "2026-12-24T04:56:16Z",
+      "sha": "739fdc7"
+    },
     "tic-121288508-eclipsing-companion": {
       "at": "2026-12-12T01:41:11Z",
       "sha": "7b8ad08"
@@ -16075,7 +16079,8 @@
     "3319": "/tic-154488592-01",
     "3320": "/ogle-2016-blg-0357#followup-refit-controls-galactic-odds",
     "3321": "/gaia-dr4-red-giant-planets-missing-wobble",
-    "3322": "/j0920-1933-new-nuclear-radio-source"
+    "3322": "/j0920-1933-new-nuclear-radio-source",
+    "3323": "/tic-115551601-01"
   },
   "verifications": {
     "jws059": [

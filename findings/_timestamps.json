@@ -11066,6 +11066,10 @@
       "at": "2026-12-21T05:56:14Z",
       "sha": "4c95e2d"
     },
+    "ngc-7250-hsc-85058936-fading/second-red-source-faded": {
+      "at": "2026-12-24T05:28:31Z",
+      "sha": "1ea5182"
+    },
     "ngc-7250-hsc-85058936-fading/timing-lbt-and-pulsation-test": {
       "at": "2026-12-23T23:12:32Z",
       "sha": "b0a056d"
@@ -12732,6 +12736,9 @@
     ],
     "ngc-7250-hsc-85058936-fading/multiband-hst-and-archive-audit": [
       "findings/followups/ngc-7250-hsc-85058936-fading/assets/multiband-hst-and-archive-audit/audit.webp"
+    ],
+    "ngc-7250-hsc-85058936-fading/second-red-source-faded": [
+      "findings/followups/ngc-7250-hsc-85058936-fading/assets/second-red-source-faded/figure.webp"
     ],
     "ngc-7250-hsc-85058936-fading/timing-lbt-and-pulsation-test": [
       "findings/followups/ngc-7250-hsc-85058936-fading/assets/timing-lbt-and-pulsation-test/figure.webp"
@@ -16146,7 +16153,8 @@
     "3331": "/pg-0812-482#followup-zero-points-and-pulsations",
     "3332": "/rare-occultation-interferometric-companion-trilogy",
     "3333": "/asassn-v-j203353-old-beat-returns",
-    "3334": "/ngc-3621-hsc-44261340-fade#followup-red-star-census"
+    "3334": "/ngc-3621-hsc-44261340-fade#followup-red-star-census",
+    "3335": "/ngc-7250-hsc-85058936-fading#followup-second-red-source-faded"
   },
   "verifications": {
     "jws059": [

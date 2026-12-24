@@ -6956,6 +6956,10 @@
       "at": "2026-12-12T21:13:58Z",
       "sha": "2578ec5"
     },
+    "roman1049-m08": {
+      "at": "2026-12-24T16:36:55Z",
+      "sha": "5c9eaaa"
+    },
     "rr-lyrae-companions-068-mode": {
       "at": "2026-12-15T17:45:10Z",
       "sha": "fe0f490"
@@ -16953,7 +16957,8 @@
     "3490": "/soho-c2-comet-candidates-2011-2026",
     "3491": "/soho-c2-comet-candidates-2011-2026",
     "3492": "/l-subdwarf-companion-j0542-4125",
-    "3493": "/omega-cen-residual-xray-census-post-trapum"
+    "3493": "/omega-cen-residual-xray-census-post-trapum",
+    "3494": "/roman1049-m08"
   },
   "verifications": {
     "jws059": [

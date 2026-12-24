@@ -9168,6 +9168,10 @@
       "at": "2026-12-11T20:44:15Z",
       "sha": "05c7129"
     },
+    "white-dwarf-companions-fast-stars": {
+      "at": "2026-12-24T11:03:27Z",
+      "sha": "cd3c3bc"
+    },
     "white-dwarf-escape-dynamics": {
       "at": "2026-12-17T05:01:36Z",
       "sha": "3bc8bbb"
@@ -16645,7 +16649,8 @@
     "3427": "/mpc-itf-stripe82-ra-reflection#followup-2013-re124-sdss-precovery",
     "3428": "/m33-rsg-optical-infrared-fade",
     "3429": "/tic-178938417-eclipse-spacing",
-    "3430": "/fashi-alfalfa-position-dependence#followup-kwon-arecibo-spectra"
+    "3430": "/fashi-alfalfa-position-dependence#followup-kwon-arecibo-spectra",
+    "3431": "/white-dwarf-companions-fast-stars"
   },
   "verifications": {
     "jws059": [

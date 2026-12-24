@@ -7172,6 +7172,10 @@
       "at": "2026-12-22T03:34:10Z",
       "sha": "666bd34"
     },
+    "tess-occ-888-parysatis-20241222": {
+      "at": "2026-12-24T00:47:52Z",
+      "sha": "675dcb6"
+    },
     "tess-pc-20-hidden-ebs": {
       "at": "2026-12-17T18:54:32Z",
       "sha": "a7aac0d"
@@ -15858,7 +15862,8 @@
     "3268": "/two-galactic-centre-stars-dimmed-and-returning",
     "3269": "/tyc-7662-1647-1-swing-grows-and-collapses",
     "3270": "/gaia-dr4-unlisted-transients#followup-luminous-type-ii-host-near-z005",
-    "3271": "/gaia-dr4-long-dimming-giant#followup-repeated-fading-since-1896-and-new-onset"
+    "3271": "/gaia-dr4-long-dimming-giant#followup-repeated-fading-since-1896-and-new-onset",
+    "3272": "/tess-occ-888-parysatis-20241222"
   },
   "verifications": {
     "jws059": [

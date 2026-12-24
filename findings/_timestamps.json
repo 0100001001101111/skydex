@@ -8944,6 +8944,10 @@
       "at": "2026-12-23T12:34:23Z",
       "sha": "25913ee"
     },
+    "venus-jcmt-2022-2025-phosphine-null-fourier-audit": {
+      "at": "2026-12-24T13:13:02Z",
+      "sha": "e4409c5"
+    },
     "vlass-askap-extragalactic-radio-variables": {
       "at": "2026-12-19T07:55:25Z",
       "sha": "eebfaf9"
@@ -12581,6 +12585,10 @@
     "xmm38a/gct-catalogue-cross-identification": {
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
+    },
+    "xmm38a/rubin-dec15-ps1-vista-audit": {
+      "at": "2026-12-24T13:13:51Z",
+      "sha": "a54f005"
     },
     "xmm40d/gct-catalogue-cross-identification": {
       "at": "2026-12-16T08:15:16Z",
@@ -16817,7 +16825,9 @@
     "3459": "/gaia-dr4-tess-74-pairs-changing-eclipses",
     "3460": "/white-dwarfs-opposite-colours",
     "3461": "/tic-405610537-01",
-    "3462": "/gaia-dr3-6505057483979425024-dusty-red-dwarf"
+    "3462": "/gaia-dr3-6505057483979425024-dusty-red-dwarf",
+    "3464": "/venus-jcmt-2022-2025-phosphine-null-fourier-audit",
+    "3465": "/xmm38a#followup-rubin-dec15-ps1-vista-audit"
   },
   "verifications": {
     "jws059": [

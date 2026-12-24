@@ -7352,6 +7352,10 @@
       "at": "2026-12-23T22:53:38Z",
       "sha": "17dc5f9"
     },
+    "sn-2011ja-candidate-light-echo": {
+      "at": "2026-12-24T23:18:05Z",
+      "sha": "72409d5"
+    },
     "sn-2019bao-late-radio-brightening": {
       "at": "2026-12-15T23:18:39Z",
       "sha": "7a7eeb7"
@@ -7379,6 +7383,10 @@
     "sn-2023ohb-hot-iron-lines": {
       "at": "2026-12-24T12:13:01Z",
       "sha": "5a1ac8c"
+    },
+    "sn-2023rve-pre-explosion-source": {
+      "at": "2026-12-24T23:18:05Z",
+      "sha": "72409d5"
     },
     "sn-2024rjq-late-radio-detection": {
       "at": "2026-12-17T03:59:43Z",
@@ -17182,7 +17190,8 @@
     "3535": "/gaia-dr4-1627721240008525184-dark-companion#followup-scan-angle-test",
     "3536": "/gaia-dr4-1627721240008525184-dark-companion#followup-scan-angle-test",
     "3537": "/wdj0357-3322#followup-ztf-pixel-check",
-    "3538": "/gaia-dr3-6900334216267177600-dimming-dusty-star"
+    "3538": "/gaia-dr3-6900334216267177600-dimming-dusty-star",
+    "3539": "/sn-2011ja-candidate-light-echo"
   },
   "verifications": {
     "jws059": [

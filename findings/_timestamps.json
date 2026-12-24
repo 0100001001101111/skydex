@@ -4432,6 +4432,10 @@
       "at": "2026-12-14T07:13:15Z",
       "sha": "23b13cf"
     },
+    "kmtnet-short-lenses-crossing-giants": {
+      "at": "2026-12-24T08:59:26Z",
+      "sha": "5f7d235"
+    },
     "koi-190-retrograde-third-star": {
       "at": "2026-12-10T14:51:15Z",
       "sha": "4ce5cce"
@@ -16443,12 +16447,14 @@
     "3380": "/dk-pyxidis-eclipses-traded-depths",
     "3381": "/gaia-dr4-5657994653655153408-dark-companion",
     "3382": "/v627-peg-1905-superoutburst",
+    "3383": "/kmtnet-short-lenses-crossing-giants",
     "3384": "/v542-lyrae-eclipses-changing",
     "3385": "/tic-158589156",
     "3386": "/mpc-itf-stripe82-ra-reflection#followup-four-earlier-outer-orbits",
     "3387": "/pantheon-plus-repeat-variance#followup-unite-velocity-variance",
     "3388": "/gaia-dr4-high-rv-signal-audit",
-    "3389": "/v377-andromedae-second-eclipse-wanders"
+    "3389": "/v377-andromedae-second-eclipse-wanders",
+    "3390": "/tic-290163406-tic-341625957-delta-scuti"
   },
   "verifications": {
     "jws059": [

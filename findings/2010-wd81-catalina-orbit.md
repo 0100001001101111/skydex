@@ -9,7 +9,7 @@ uat:
   - Trans-Neptunian objects
   - Orbit determination
 moving: true
-discoverer: "Ella Puerto (@eagnespuerto), P. Hodgson"
+discoverer: "Ella Puerto (@eagnespuerto), Pixel Hodgson"
 discovered_date: "2026-11-29"
 viewer: solar-orbit
 images:

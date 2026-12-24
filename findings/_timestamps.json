@@ -7084,6 +7084,10 @@
       "at": "2026-12-20T17:39:22Z",
       "sha": "0470272"
     },
+    "rubin-nine-supernova-candidates-2026": {
+      "at": "2026-12-24T18:40:50Z",
+      "sha": "c59baf4"
+    },
     "rubin-x05-com1-edfs-b66-retrograde-polar-comet": {
       "at": "2026-12-21T13:59:26Z",
       "sha": "fce5f9f"
@@ -8115,6 +8119,10 @@
     "tic-330951195-planet-candidate": {
       "at": "2026-12-24T10:35:14Z",
       "sha": "ad0619c"
+    },
+    "tic-333640020": {
+      "at": "2026-12-24T18:41:08Z",
+      "sha": "79f8e3a"
     },
     "tic-333716609": {
       "at": "2026-12-14T04:10:28Z",
@@ -17021,7 +17029,9 @@
     "3506": "/tic-407997371-01",
     "3507": "/lmc-carbon-star-j055752-deep-fade",
     "3508": "/jmrd-jovian-moons-2001-2026",
-    "3509": "/five-binaries-eclipses-changed-century"
+    "3509": "/five-binaries-eclipses-changed-century",
+    "3510": "/tic-333640020",
+    "3511": "/rubin-nine-supernova-candidates-2026"
   },
   "verifications": {
     "jws059": [

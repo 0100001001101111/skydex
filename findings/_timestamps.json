@@ -11258,6 +11258,10 @@
       "at": "2026-12-19T00:57:27Z",
       "sha": "dd23c38"
     },
+    "pm-1-23-orbital-period-decrease/gaia-spectra": {
+      "at": "2026-12-24T08:02:47Z",
+      "sha": "4bee27f"
+    },
     "pm-1-23-orbital-period-decrease/harvard-plates-century-decay": {
       "at": "2026-12-24T06:33:44Z",
       "sha": "fbba162"
@@ -12930,6 +12934,9 @@
     ],
     "pm-1-23-orbital-period-decrease/asas-baseline-and-companion-test": [
       "findings/followups/pm-1-23-orbital-period-decrease/assets/asas-baseline-and-companion-test/scores.png"
+    ],
+    "pm-1-23-orbital-period-decrease/gaia-spectra": [
+      "findings/followups/pm-1-23-orbital-period-decrease/assets/gaia-spectra/figure.png"
     ],
     "pm-1-23-orbital-period-decrease/harvard-plates-century-decay": [
       "findings/followups/pm-1-23-orbital-period-decrease/assets/harvard-plates-century-decay/figure.png"
@@ -16383,7 +16390,9 @@
     "3372": "/ay-muscae-eclipses-are-back",
     "3373": "/wasp-80b-wasp-17b-hats-6b-period-change-claims",
     "3374": "/gct0515",
-    "3375": "/stony-asteroid-size-color"
+    "3375": "/stony-asteroid-size-color",
+    "3376": "/minute-flares-rate-by-galactic-latitude-rubin-dp2",
+    "3377": "/pm-1-23-orbital-period-decrease#followup-gaia-spectra"
   },
   "verifications": {
     "jws059": [

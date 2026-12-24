@@ -7716,6 +7716,10 @@
       "at": "2026-12-21T15:34:19Z",
       "sha": "cfae56c"
     },
+    "tic-290163406-tic-341625957-delta-scuti": {
+      "at": "2026-12-24T07:27:06Z",
+      "sha": "0791305"
+    },
     "tic-29261958-two-detached-eclipsing-binaries": {
       "at": "2026-12-15T21:36:11Z",
       "sha": "fe1877f"
@@ -16344,7 +16348,9 @@
     "3364": "/wdj1203-0351-dark-compact-companion-candidate#followup-companion-1p3-msun-upper-limit",
     "3365": "/ngc-3621-hsc-44261340-fade#followup-vlass-radio-alma-co-and-2008-limits",
     "3366": "/css-j211550-loud-and-quiet-beats",
-    "3367": "/v907-scorpii-eclipses-keep-growing"
+    "3367": "/v907-scorpii-eclipses-keep-growing",
+    "3368": "/tic-290163406-tic-341625957-delta-scuti",
+    "3369": "/tyc-8557-81-1"
   },
   "verifications": {
     "jws059": [

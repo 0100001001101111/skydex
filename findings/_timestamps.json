@@ -3236,6 +3236,10 @@
       "at": "2026-12-18T08:37:26Z",
       "sha": "9850920"
     },
+    "gaia-dr4-red-giant-planets-missing-wobble": {
+      "at": "2026-12-24T04:54:39Z",
+      "sha": "18e5db1"
+    },
     "gaia-dr4-rotating-wd-8065408": {
       "at": "2026-12-10T21:22:51Z",
       "sha": "0fcab1f"
@@ -4071,6 +4075,10 @@
     "j0821-2348-changing-look-agn-xray": {
       "at": "2026-12-13T14:15:19Z",
       "sha": "baf86a1"
+    },
+    "j0920-1933-new-nuclear-radio-source": {
+      "at": "2026-12-24T04:54:33Z",
+      "sha": "d811f10"
     },
     "j0933-chandra": {
       "at": "2026-12-15T10:15:41Z",
@@ -16065,7 +16073,9 @@
     "3317": "/gaia-dr4-5614271989676116352-dark-companion#followup-ground-epochs-test",
     "3318": "/decam-archival-supernova-candidates-2",
     "3319": "/tic-154488592-01",
-    "3320": "/ogle-2016-blg-0357#followup-refit-controls-galactic-odds"
+    "3320": "/ogle-2016-blg-0357#followup-refit-controls-galactic-odds",
+    "3321": "/gaia-dr4-red-giant-planets-missing-wobble",
+    "3322": "/j0920-1933-new-nuclear-radio-source"
   },
   "verifications": {
     "jws059": [

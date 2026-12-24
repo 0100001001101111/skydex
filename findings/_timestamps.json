@@ -2136,6 +2136,10 @@
       "at": "2026-12-16T20:43:01Z",
       "sha": "61d8da4"
     },
+    "gaia-dr4-1555858435622996864-dark-companion": {
+      "at": "2026-12-24T11:46:22Z",
+      "sha": "6a907d9"
+    },
     "gaia-dr4-159946613624145408-probable-neutron-star-impostor": {
       "at": "2026-12-11T21:07:41Z",
       "sha": "c46642f"
@@ -8815,6 +8819,10 @@
     "v2162-cyg-oxygen-glow": {
       "at": "2026-12-23T08:57:19Z",
       "sha": "4129e3f"
+    },
+    "v2173-cygni-swing-tripled": {
+      "at": "2026-12-24T11:45:59Z",
+      "sha": "1b3bace"
     },
     "v2363-cyg-eclipse-timing-shift": {
       "at": "2026-12-14T15:02:58Z",
@@ -16688,7 +16696,9 @@
     "3434": "/aw-microscopii-pulse-almost-gone",
     "3435": "/quintuplet-emission-line-star-faded",
     "3436": "/planck-dust-map-supernova-host-leakage-h0",
-    "3437": "/young-white-dwarf-red-dwarf-ngc-3532"
+    "3437": "/young-white-dwarf-red-dwarf-ngc-3532",
+    "3438": "/gaia-dr4-1555858435622996864-dark-companion",
+    "3439": "/v2173-cygni-swing-tripled"
   },
   "verifications": {
     "jws059": [

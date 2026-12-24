@@ -896,6 +896,10 @@
       "at": "2026-12-24T06:30:27Z",
       "sha": "79be359"
     },
+    "decam-dtn0026": {
+      "at": "2026-12-24T11:54:28Z",
+      "sha": "6520ab6"
+    },
     "decam-etno-breal2": {
       "at": "2026-12-18T19:14:37Z",
       "sha": "8900952"
@@ -2356,6 +2360,10 @@
       "at": "2026-12-24T06:47:45Z",
       "sha": "fc65781"
     },
+    "gaia-dr4-3650696298653138432-dark-companion": {
+      "at": "2026-12-24T11:53:21Z",
+      "sha": "2a24e78"
+    },
     "gaia-dr4-3686630125355192832-retrograde-supersolar-inner-galaxy-ejecta": {
       "at": "2026-12-16T20:42:42Z",
       "sha": "b42360e"
@@ -2719,6 +2727,10 @@
     "gaia-dr4-826654730580393856": {
       "at": "2026-12-11T03:55:12Z",
       "sha": "1f6d7dc"
+    },
+    "gaia-dr4-833357383526148864-dark-companion": {
+      "at": "2026-12-24T11:54:18Z",
+      "sha": "d9f02f7"
     },
     "gaia-dr4-835750921556098560-extreme-supersolar-outer-halo-runaway": {
       "at": "2026-12-16T20:42:55Z",
@@ -16698,7 +16710,10 @@
     "3436": "/planck-dust-map-supernova-host-leakage-h0",
     "3437": "/young-white-dwarf-red-dwarf-ngc-3532",
     "3438": "/gaia-dr4-1555858435622996864-dark-companion",
-    "3439": "/v2173-cygni-swing-tripled"
+    "3439": "/v2173-cygni-swing-tripled",
+    "3440": "/gaia-dr4-3650696298653138432-dark-companion",
+    "3441": "/decam-dtn0026",
+    "3442": "/gaia-dr4-833357383526148864-dark-companion"
   },
   "verifications": {
     "jws059": [

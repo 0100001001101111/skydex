@@ -4352,6 +4352,10 @@
       "at": "2026-12-10T14:51:15Z",
       "sha": "4ce5cce"
     },
+    "koi-2677-koi-5833-gaia-dr4-eccentric-binaries": {
+      "at": "2026-12-24T02:44:30Z",
+      "sha": "3573112"
+    },
     "koi-3184-d": {
       "at": "2026-12-22T02:34:48Z",
       "sha": "48fd5f9"
@@ -15954,7 +15958,8 @@
     "3286": "/vlass-askap-extragalactic-radio-variables#followup-at2021out-in-mrk-296",
     "3287": "/ztf-dr24-galactic-plane-344m-bh-microlensing-binaries#followup-five-events-are-gaia-alerts",
     "3288": "/vy-octantis-changes-its-beat",
-    "3289": "/m94-massive-star-listed-as-quasar"
+    "3289": "/m94-massive-star-listed-as-quasar",
+    "3290": "/koi-2677-koi-5833-gaia-dr4-eccentric-binaries"
   },
   "verifications": {
     "jws059": [

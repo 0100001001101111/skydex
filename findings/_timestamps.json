@@ -10470,6 +10470,10 @@
       "at": "2026-12-18T22:29:24Z",
       "sha": "a1f6622"
     },
+    "gaia-dr4-unlisted-transients/luminous-type-ii-host-near-z005": {
+      "at": "2026-12-24T00:39:46Z",
+      "sha": "75ee0ce"
+    },
     "gaia-dr4-vcc-tess-ellipsoidal-confirmations/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
@@ -12343,6 +12347,9 @@
     "gaia-dr4-uncatalogued-wide-companions/wb7-framework-transition-candidate": [
       "findings/followups/gaia-dr4-uncatalogued-wide-companions/assets/wb7-framework-transition-candidate/cutouts.jpg",
       "findings/followups/gaia-dr4-uncatalogued-wide-companions/assets/wb7-framework-transition-candidate/gravity_figure.jpg"
+    ],
+    "gaia-dr4-unlisted-transients/luminous-type-ii-host-near-z005": [
+      "findings/followups/gaia-dr4-unlisted-transients/assets/luminous-type-ii-host-near-z005/figure.webp"
     ],
     "gaia-dr4-wide-triple-coherence/independent-reproduction-and-code-rerun": [
       "findings/followups/gaia-dr4-wide-triple-coherence/assets/independent-reproduction-and-code-rerun/corotation_audit.webp"
@@ -15842,7 +15849,8 @@
     "3266": "/roman-j175132-fourteenfold-brightening",
     "3267": "/at2020arh-off-nuclear-radio-turn-on#followup-supernova-with-expanding-radio-shell",
     "3268": "/two-galactic-centre-stars-dimmed-and-returning",
-    "3269": "/tyc-7662-1647-1-swing-grows-and-collapses"
+    "3269": "/tyc-7662-1647-1-swing-grows-and-collapses",
+    "3270": "/gaia-dr4-unlisted-transients#followup-luminous-type-ii-host-near-z005"
   },
   "verifications": {
     "jws059": [

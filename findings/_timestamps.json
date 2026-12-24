@@ -404,6 +404,10 @@
       "at": "2026-12-18T14:39:32Z",
       "sha": "fb745fd"
     },
+    "aw-microscopii-pulse-almost-gone": {
+      "at": "2026-12-24T11:11:46Z",
+      "sha": "f5826b8"
+    },
     "ay-muscae-eclipses-are-back": {
       "at": "2026-12-24T07:53:54Z",
       "sha": "3fc2fb5"
@@ -1051,6 +1055,10 @@
     "desi-dr1-laser-line-search": {
       "at": "2026-12-13T13:52:45Z",
       "sha": "3a58912"
+    },
+    "desi-dr1-new-lensed-quasars": {
+      "at": "2026-12-24T11:11:12Z",
+      "sha": "7a252a1"
     },
     "desi-dr1-seven-lowz-little-red-dots": {
       "at": "2026-12-17T11:15:53Z",
@@ -16663,7 +16671,9 @@
     "3429": "/tic-178938417-eclipse-spacing",
     "3430": "/fashi-alfalfa-position-dependence#followup-kwon-arecibo-spectra",
     "3431": "/white-dwarf-companions-fast-stars",
-    "3432": "/shcg002-subaru-decam-tno"
+    "3432": "/shcg002-subaru-decam-tno",
+    "3433": "/desi-dr1-new-lensed-quasars",
+    "3434": "/aw-microscopii-pulse-almost-gone"
   },
   "verifications": {
     "jws059": [

@@ -4176,6 +4176,10 @@
       "at": "2026-12-23T23:57:29Z",
       "sha": "f444720"
     },
+    "hubble-tension-distance-growing-cepheid-error": {
+      "at": "2026-12-24T16:00:58Z",
+      "sha": "0a7a041"
+    },
     "hv17020": {
       "at": "2026-12-21T21:01:23Z",
       "sha": "63e493a"
@@ -5100,9 +5104,17 @@
       "at": "2026-12-15T00:12:33Z",
       "sha": "7f6045d"
     },
+    "omega-cen-gaia-dr3-eclipsing-binaries-dr4-audit": {
+      "at": "2026-12-24T15:59:11Z",
+      "sha": "2818ba1"
+    },
     "omega-cen-gaia-dr4-fast-core-stars-spurious": {
       "at": "2026-12-13T21:39:36Z",
       "sha": "f5e7311"
+    },
+    "omega-cen-hi-cloud-gass-null": {
+      "at": "2026-12-24T16:01:05Z",
+      "sha": "7342642"
     },
     "omega-cen-nsc-dr2-variables-vetted-32": {
       "at": "2026-12-18T15:36:35Z",
@@ -16890,7 +16902,10 @@
     "3477": "/gaia-dr4-569056434844861440-dark-companion",
     "3478": "/sky-hunt-itf-links-2026-12",
     "3479": "/brundibar-six-asteroid-association",
-    "3480": "/ztf-archival-plutino-candidate-zls0003"
+    "3480": "/ztf-archival-plutino-candidate-zls0003",
+    "3481": "/omega-cen-gaia-dr3-eclipsing-binaries-dr4-audit",
+    "3484": "/omega-cen-hi-cloud-gass-null",
+    "3487": "/hubble-tension-distance-growing-cepheid-error"
   },
   "verifications": {
     "jws059": [

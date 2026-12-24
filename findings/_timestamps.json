@@ -3080,6 +3080,10 @@
       "at": "2026-12-21T12:38:55Z",
       "sha": "3141d54"
     },
+    "gaia-dr4-high-rv-signal-audit": {
+      "at": "2026-12-24T08:38:08Z",
+      "sha": "232c9e8"
+    },
     "gaia-dr4-hip11526-massive-faint-companion": {
       "at": "2026-12-22T16:59:54Z",
       "sha": "9e65c70"
@@ -7512,6 +7516,10 @@
       "at": "2026-12-23T08:51:42Z",
       "sha": "dad14c2"
     },
+    "tic-158589156": {
+      "at": "2026-12-24T08:37:50Z",
+      "sha": "8c0c162"
+    },
     "tic-158631654-gaia-dr4-2102510053312028928-triple": {
       "at": "2026-12-20T15:33:00Z",
       "sha": "30e5db1"
@@ -11130,6 +11138,10 @@
       "at": "2026-12-22T03:59:40Z",
       "sha": "640b84c"
     },
+    "mpc-itf-stripe82-ra-reflection/four-earlier-outer-orbits": {
+      "at": "2026-12-24T08:37:32Z",
+      "sha": "978241b"
+    },
     "mpc309-itf-bug-and-rescued-tnos/live-itf-horizons-noirlab-verification": {
       "at": "2026-12-23T06:19:40Z",
       "sha": "766fb39"
@@ -11265,6 +11277,10 @@
     "omega-cen-gaia-dr4-fast-core-stars-spurious/ocs-paper-h-joint-context": {
       "at": "2026-12-18T15:36:18Z",
       "sha": "c14c17d"
+    },
+    "pantheon-plus-repeat-variance/unite-velocity-variance": {
+      "at": "2026-12-24T08:37:25Z",
+      "sha": "e378402"
     },
     "pbt08-tno-candidate/gct-catalogue-cross-identification": {
       "at": "2026-12-16T08:15:16Z",
@@ -12871,6 +12887,9 @@
     "mpc-itf-stripe82-ra-reflection/2013-re124-sdss-precovery": [
       "findings/followups/mpc-itf-stripe82-ra-reflection/assets/2013-re124-sdss-precovery/stacks.webp"
     ],
+    "mpc-itf-stripe82-ra-reflection/four-earlier-outer-orbits": [
+      "findings/followups/mpc-itf-stripe82-ra-reflection/assets/four-earlier-outer-orbits/earlier.webp"
+    ],
     "ngc-3621-hsc-44261340-fade/archive-sweep-2004-2013": [
       "findings/followups/ngc-3621-hsc-44261340-fade/assets/archive-sweep-2004-2013/eso.webp",
       "findings/followups/ngc-3621-hsc-44261340-fade/assets/archive-sweep-2004-2013/noirlab.webp",
@@ -12948,6 +12967,9 @@
     ],
     "ogle-smc-ecl-04567-deepening-eclipses/later-tess-field": [
       "findings/followups/ogle-smc-ecl-04567-deepening-eclipses/assets/later-tess-field/fold.png"
+    ],
+    "pantheon-plus-repeat-variance/unite-velocity-variance": [
+      "findings/followups/pantheon-plus-repeat-variance/assets/unite-velocity-variance/unite.png"
     ],
     "pg-0812-482/zero-points-and-pulsations": [
       "findings/followups/pg-0812-482/assets/zero-points-and-pulsations/figure.webp"
@@ -16417,7 +16439,11 @@
     "3380": "/dk-pyxidis-eclipses-traded-depths",
     "3381": "/gaia-dr4-5657994653655153408-dark-companion",
     "3382": "/v627-peg-1905-superoutburst",
-    "3384": "/v542-lyrae-eclipses-changing"
+    "3384": "/v542-lyrae-eclipses-changing",
+    "3385": "/tic-158589156",
+    "3386": "/mpc-itf-stripe82-ra-reflection#followup-four-earlier-outer-orbits",
+    "3387": "/pantheon-plus-repeat-variance#followup-unite-velocity-variance",
+    "3388": "/gaia-dr4-high-rv-signal-audit"
   },
   "verifications": {
     "jws059": [

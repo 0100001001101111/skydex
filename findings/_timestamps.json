@@ -8564,6 +8564,10 @@
       "at": "2026-12-18T11:37:07Z",
       "sha": "8f00209"
     },
+    "v0654-cas-eclipses-switched-on": {
+      "at": "2026-12-24T05:09:54Z",
+      "sha": "803b975"
+    },
     "v0831-car-period-alias": {
       "at": "2026-12-11T19:02:54Z",
       "sha": "2b52b93"
@@ -16100,7 +16104,8 @@
     "3324": "/euclid-dr1-einstein-rings-strong-lenses",
     "3325": "/multi-mission-archival-space-surveys",
     "3326": "/space-rubin-2026-supernova-catalog",
-    "3327": "/multi-mission-uv-optical-stellar-flare-census"
+    "3327": "/multi-mission-uv-optical-stellar-flare-census",
+    "3328": "/v0654-cas-eclipses-switched-on"
   },
   "verifications": {
     "jws059": [

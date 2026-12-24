@@ -3692,6 +3692,10 @@
       "at": "2026-12-12T22:28:44Z",
       "sha": "8a318b5"
     },
+    "gct0515": {
+      "at": "2026-12-24T07:59:09Z",
+      "sha": "22f8378"
+    },
     "gct0516": {
       "at": "2026-12-12T22:28:44Z",
       "sha": "8a318b5"
@@ -8851,6 +8855,10 @@
     "wasp-121b-tres-1b-period-change-clock-errors": {
       "at": "2026-12-22T04:04:35Z",
       "sha": "395306a"
+    },
+    "wasp-80b-wasp-17b-hats-6b-period-change-claims": {
+      "at": "2026-12-24T07:58:44Z",
+      "sha": "cff2075"
     },
     "wd-0121-429-gaia-dr4-tess-magnetic-double-white-dwarf": {
       "at": "2026-12-19T20:02:45Z",
@@ -16368,7 +16376,9 @@
     "3369": "/tyc-8557-81-1",
     "3370": "/tic-167692429-eclipses-ending",
     "3371": "/pm-1-23-orbital-period-decrease#followup-velocities-and-joint-model",
-    "3372": "/ay-muscae-eclipses-are-back"
+    "3372": "/ay-muscae-eclipses-are-back",
+    "3373": "/wasp-80b-wasp-17b-hats-6b-period-change-claims",
+    "3374": "/gct0515"
   },
   "verifications": {
     "jws059": [

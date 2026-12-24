@@ -208,6 +208,10 @@
       "at": "2026-12-17T23:31:56Z",
       "sha": "8e290b3"
     },
+    "3i-atlas-optical-forbidden-fe1-espresso-uves": {
+      "at": "2026-12-24T12:26:47Z",
+      "sha": "a63c7fb"
+    },
     "4257263f": {
       "at": "2026-12-09T15:54:27Z",
       "sha": "2d00c43"
@@ -16780,7 +16784,8 @@
     "3450": "/v627-peg-1905-superoutburst",
     "3451": "/at-2024rma-not-a-nova",
     "3452": "/decam-dtn0005",
-    "3453": "/four-white-dwarfs-moving-companion-lines"
+    "3453": "/four-white-dwarfs-moving-companion-lines",
+    "3454": "/3i-atlas-optical-forbidden-fe1-espresso-uves"
   },
   "verifications": {
     "jws059": [

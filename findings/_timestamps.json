@@ -12977,7 +12977,9 @@
       "findings/followups/mpc-itf-stripe82-ra-reflection/assets/2013-re124-sdss-precovery/stacks.webp"
     ],
     "mpc-itf-stripe82-ra-reflection/four-earlier-outer-orbits": [
-      "findings/followups/mpc-itf-stripe82-ra-reflection/assets/four-earlier-outer-orbits/earlier.webp"
+      "findings/followups/mpc-itf-stripe82-ra-reflection/assets/four-earlier-outer-orbits/earlier.webp",
+      "findings/followups/mpc-itf-stripe82-ra-reflection/assets/four-earlier-outer-orbits/four-orbits.webp",
+      "findings/followups/mpc-itf-stripe82-ra-reflection/assets/four-earlier-outer-orbits/tk115-track.webp"
     ],
     "ngc-3621-hsc-44261340-fade/archive-sweep-2004-2013": [
       "findings/followups/ngc-3621-hsc-44261340-fade/assets/archive-sweep-2004-2013/eso.webp",
@@ -16553,7 +16555,10 @@
     "3405": "/fashi-alfalfa-position-dependence",
     "3406": "/tic-415156807-ground-confirmed",
     "3407": "/triple-white-dwarf-candidate-j0247-2218",
-    "3408": "/sss-j2142-4021-fast-beat-took-over"
+    "3408": "/sss-j2142-4021-fast-beat-took-over",
+    "3409": "/mpc-itf-stripe82-ra-reflection#followup-four-earlier-outer-orbits",
+    "3410": "/pantheon-plus-repeat-variance",
+    "3411": "/gaia-dr4-high-rv-signal-audit"
   },
   "verifications": {
     "jws059": [

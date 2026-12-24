@@ -380,6 +380,10 @@
       "at": "2026-12-16T04:38:14Z",
       "sha": "3141927"
     },
+    "at-2024rma-not-a-nova": {
+      "at": "2026-12-24T12:13:01Z",
+      "sha": "5a1ac8c"
+    },
     "at-2026anfj-rubin-nuclear-transient": {
       "at": "2026-12-13T09:12:58Z",
       "sha": "9796f2c"
@@ -7188,6 +7192,14 @@
       "at": "2026-12-16T04:20:45Z",
       "sha": "b63143c"
     },
+    "sn-2021ued-sn-2025aghl-one-core": {
+      "at": "2026-12-24T12:13:01Z",
+      "sha": "5a1ac8c"
+    },
+    "sn-2023ohb-hot-iron-lines": {
+      "at": "2026-12-24T12:13:01Z",
+      "sha": "5a1ac8c"
+    },
     "sn-2024rjq-late-radio-detection": {
       "at": "2026-12-17T03:59:43Z",
       "sha": "4a20880"
@@ -7320,6 +7332,10 @@
       "at": "2026-12-14T09:03:19Z",
       "sha": "c728586"
     },
+    "supernovae-with-a-wrong-year": {
+      "at": "2026-12-24T12:13:01Z",
+      "sha": "5a1ac8c"
+    },
     "swift-fermi-lensed-grb-optical-depth": {
       "at": "2026-12-13T01:41:00Z",
       "sha": "3286496"
@@ -7339,6 +7355,10 @@
     "taurus-tic-118893274": {
       "at": "2026-12-12T17:52:35Z",
       "sha": "8406b42"
+    },
+    "tde-2025alrm-did-not-repeat": {
+      "at": "2026-12-24T12:13:01Z",
+      "sha": "5a1ac8c"
     },
     "technosignature-claims-scorecard-2026": {
       "at": "2026-12-13T13:55:48Z",
@@ -7504,6 +7524,10 @@
       "at": "2026-12-10T22:44:34Z",
       "sha": "caa4985"
     },
+    "thirteen-false-supernovae": {
+      "at": "2026-12-24T12:13:01Z",
+      "sha": "5a1ac8c"
+    },
     "thirteen-multi-opp-archival-tno-locks-cfht-decam": {
       "at": "2026-12-20T17:32:59Z",
       "sha": "23b596e"
@@ -7527,6 +7551,10 @@
     "three-gaia-white-dwarf-dipper-lookalikes-are-eclipsing-binaries": {
       "at": "2026-12-12T01:03:35Z",
       "sha": "efb9085"
+    },
+    "three-hidden-second-supernovae": {
+      "at": "2026-12-24T12:13:01Z",
+      "sha": "5a1ac8c"
     },
     "three-live-rubin-cosmos-tnos-dec-2026": {
       "at": "2026-12-19T19:46:56Z",
@@ -16745,7 +16773,8 @@
     "3447": "/2014-jr80-mutual-orbit",
     "3448": "/at-2023ljj-supernova-from-first-light",
     "3449": "/2014-jr80-mutual-orbit",
-    "3450": "/v627-peg-1905-superoutburst"
+    "3450": "/v627-peg-1905-superoutburst",
+    "3451": "/at-2024rma-not-a-nova"
   },
   "verifications": {
     "jws059": [

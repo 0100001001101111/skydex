@@ -10498,6 +10498,10 @@
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
     },
+    "gaia-dr4-ns-6729036970456625408/velocity-stack-parallax-bias": {
+      "at": "2026-12-24T06:44:32Z",
+      "sha": "f34a52a"
+    },
     "gaia-dr4-ns-candidates-10/dr4-dark-companion-scorecard-1319279645410447744": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -12608,6 +12612,9 @@
     ],
     "gaia-dr4-magnetic-wd-3446528/tess-ztf-clock": [
       "findings/followups/gaia-dr4-magnetic-wd-3446528/assets/tess-ztf-clock/wd-maps.png"
+    ],
+    "gaia-dr4-ns-6729036970456625408/velocity-stack-parallax-bias": [
+      "findings/followups/gaia-dr4-ns-6729036970456625408/assets/velocity-stack-parallax-bias/checks.webp"
     ],
     "gaia-dr4-quadrupole-sgwb-shear-systematics/belt-contrast-and-degree-ten-limits": [
       "findings/followups/gaia-dr4-quadrupole-sgwb-shear-systematics/assets/belt-contrast-and-degree-ten-limits/audit.webp"
@@ -16273,7 +16280,9 @@
     "3352": "/decam-dtn0023",
     "3353": "/pm-1-23-orbital-period-decrease#followup-harvard-plates-century-decay",
     "3354": "/gaia-dr4-red-dwarf-eclipsing-pairs-masses",
-    "3355": "/nsvs-1908490-eclipses-switched-on"
+    "3355": "/nsvs-1908490-eclipses-switched-on",
+    "3356": "/gaia-dr4-2769988000201399168-dark-companion",
+    "3357": "/gaia-dr4-ns-6729036970456625408#followup-velocity-stack-parallax-bias"
   },
   "verifications": {
     "jws059": [

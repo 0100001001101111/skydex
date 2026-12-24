@@ -5024,6 +5024,10 @@
       "at": "2026-12-22T23:25:52Z",
       "sha": "e051d6f"
     },
+    "neowise-j105154-153153": {
+      "at": "2026-12-24T22:02:09Z",
+      "sha": "4bb9935"
+    },
     "neptune-decam-moon-recovery": {
       "at": "2026-12-12T02:39:01Z",
       "sha": "a399807"
@@ -17138,7 +17142,8 @@
     "3527": "/tyc-8586-3216-1",
     "3528": "/the-long-arc-rdc0001",
     "3529": "/wdj0629-2805#followup-skymapper-panstarrs-clock-test",
-    "3530": "/gaia-dr4-3347159243176899456-periodic-dipper"
+    "3530": "/gaia-dr4-3347159243176899456-periodic-dipper",
+    "3531": "/neowise-j105154-153153"
   },
   "verifications": {
     "jws059": [

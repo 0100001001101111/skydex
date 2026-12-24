@@ -10862,6 +10862,10 @@
       "at": "2026-12-17T07:54:48Z",
       "sha": "c6a6e27"
     },
+    "izanamisia-probable-isolated-black-hole-gaia-dr4/neighbour-test-galactic-mass-imaging": {
+      "at": "2026-12-24T03:58:41Z",
+      "sha": "5776d50"
+    },
     "j1013-0148/projection-test": {
       "at": "2026-12-20T12:45:56Z",
       "sha": "8e4b37f"
@@ -12543,6 +12547,9 @@
     ],
     "hvs-survey-lmc-origin-dr4/hvs6-flight-time": [
       "findings/followups/hvs-survey-lmc-origin-dr4/assets/hvs6-flight-time/flight.png"
+    ],
+    "izanamisia-probable-isolated-black-hole-gaia-dr4/neighbour-test-galactic-mass-imaging": [
+      "findings/followups/izanamisia-probable-isolated-black-hole-gaia-dr4/assets/neighbour-test-galactic-mass-imaging/figure.webp"
     ],
     "j1013-0148/projection-test": [
       "findings/followups/j1013-0148/assets/projection-test/projection.png"
@@ -16018,7 +16025,8 @@
     "3310": "/cool-fast-cycles",
     "3311": "/first-j0911-5158-vanished-dwarf-galaxy-radio#followup-rosat-1990-soft-xray-host",
     "3312": "/tyc-8557-81-1",
-    "3313": "/gaia-dr4-4360749599221880320-dark-companion"
+    "3313": "/gaia-dr4-4360749599221880320-dark-companion",
+    "3314": "/izanamisia-probable-isolated-black-hole-gaia-dr4#followup-neighbour-test-galactic-mass-imaging"
   },
   "verifications": {
     "jws059": [

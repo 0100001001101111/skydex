@@ -2088,6 +2088,10 @@
       "at": "2026-12-23T19:15:18Z",
       "sha": "ea827ba"
     },
+    "gaia-dr3-6505057483979425024-dusty-red-dwarf": {
+      "at": "2026-12-24T12:53:26Z",
+      "sha": "907f2fb"
+    },
     "gaia-dr3-6900334216267177600-dimming-dusty-star": {
       "at": "2026-12-23T21:21:26Z",
       "sha": "c6d37d8"
@@ -16812,7 +16816,8 @@
     "3458": "/stardiscovery-tess-eb-batch1#followup-correction-eclipse-depths",
     "3459": "/gaia-dr4-tess-74-pairs-changing-eclipses",
     "3460": "/white-dwarfs-opposite-colours",
-    "3461": "/tic-405610537-01"
+    "3461": "/tic-405610537-01",
+    "3462": "/gaia-dr3-6505057483979425024-dusty-red-dwarf"
   },
   "verifications": {
     "jws059": [

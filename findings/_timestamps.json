@@ -1924,6 +1924,10 @@
       "at": "2026-12-23T16:42:29Z",
       "sha": "a4940d9"
     },
+    "five-binaries-eclipses-changed-century": {
+      "at": "2026-12-24T18:27:20Z",
+      "sha": "f7025bc"
+    },
     "five-dwarf-novae-tess-outbursts": {
       "at": "2026-12-24T15:45:58Z",
       "sha": "94adff4"
@@ -17016,7 +17020,8 @@
     "3505": "/asassn-v-j183007-cepheid-swing-changes",
     "3506": "/tic-407997371-01",
     "3507": "/lmc-carbon-star-j055752-deep-fade",
-    "3508": "/jmrd-jovian-moons-2001-2026"
+    "3508": "/jmrd-jovian-moons-2001-2026",
+    "3509": "/five-binaries-eclipses-changed-century"
   },
   "verifications": {
     "jws059": [

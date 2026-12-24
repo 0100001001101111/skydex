@@ -4696,6 +4696,10 @@
       "at": "2026-12-24T05:01:23Z",
       "sha": "27a6432"
     },
+    "multi-mission-uv-optical-stellar-flare-census": {
+      "at": "2026-12-24T05:07:47Z",
+      "sha": "9ce0dd6"
+    },
     "multiepoch-xray-neowise-galaxy-coupling": {
       "at": "2026-12-19T15:34:18Z",
       "sha": "14c7b1d"
@@ -16095,7 +16099,8 @@
     "3323": "/tic-115551601-01",
     "3324": "/euclid-dr1-einstein-rings-strong-lenses",
     "3325": "/multi-mission-archival-space-surveys",
-    "3326": "/space-rubin-2026-supernova-catalog"
+    "3326": "/space-rubin-2026-supernova-catalog",
+    "3327": "/multi-mission-uv-optical-stellar-flare-census"
   },
   "verifications": {
     "jws059": [

@@ -4680,6 +4680,10 @@
       "at": "2026-12-11T20:52:04Z",
       "sha": "db7cd44"
     },
+    "m83-ngc-4449-bright-stars-that-changed": {
+      "at": "2026-12-24T10:53:12Z",
+      "sha": "324b307"
+    },
     "m94-massive-star-listed-as-quasar": {
       "at": "2026-12-24T02:04:55Z",
       "sha": "48c3519"
@@ -16630,7 +16634,8 @@
     "3420": "/tic-330951195-planet-candidate",
     "3421": "/nsvs-5728856-beat-getting-longer",
     "3422": "/gaia-dr4-tess-426-eclipsing-triples",
-    "3423": "/gaia-dr4-2579907518071813120-dark-companion"
+    "3423": "/gaia-dr4-2579907518071813120-dark-companion",
+    "3424": "/m83-ngc-4449-bright-stars-that-changed"
   },
   "verifications": {
     "jws059": [

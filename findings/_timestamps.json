@@ -8128,6 +8128,10 @@
       "at": "2026-12-17T12:19:44Z",
       "sha": "b111365"
     },
+    "two-galactic-centre-stars-dimmed-and-returning": {
+      "at": "2026-12-24T00:17:29Z",
+      "sha": "9d68ce8"
+    },
     "two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly": {
       "at": "2026-12-11T20:43:22Z",
       "sha": "2676028"
@@ -15832,7 +15836,8 @@
     "3264": "/tic-429286485",
     "3265": "/2007-ck66-recovery",
     "3266": "/roman-j175132-fourteenfold-brightening",
-    "3267": "/at2020arh-off-nuclear-radio-turn-on#followup-supernova-with-expanding-radio-shell"
+    "3267": "/at2020arh-off-nuclear-radio-turn-on#followup-supernova-with-expanding-radio-shell",
+    "3268": "/two-galactic-centre-stars-dimmed-and-returning"
   },
   "verifications": {
     "jws059": [

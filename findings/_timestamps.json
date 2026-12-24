@@ -632,6 +632,10 @@
       "at": "2026-12-15T14:38:48Z",
       "sha": "9349567"
     },
+    "css-j0125-2507-one-fast-beat-replaced-another": {
+      "at": "2026-12-24T00:53:33Z",
+      "sha": "4aaf01e"
+    },
     "css-j120035-3-035530-fading-eclipses": {
       "at": "2026-12-23T06:53:39Z",
       "sha": "ee44dbe"
@@ -15863,7 +15867,8 @@
     "3269": "/tyc-7662-1647-1-swing-grows-and-collapses",
     "3270": "/gaia-dr4-unlisted-transients#followup-luminous-type-ii-host-near-z005",
     "3271": "/gaia-dr4-long-dimming-giant#followup-repeated-fading-since-1896-and-new-onset",
-    "3272": "/tess-occ-888-parysatis-20241222"
+    "3272": "/tess-occ-888-parysatis-20241222",
+    "3273": "/css-j0125-2507-one-fast-beat-replaced-another"
   },
   "verifications": {
     "jws059": [

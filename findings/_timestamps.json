@@ -5024,6 +5024,10 @@
       "at": "2026-12-13T01:58:38Z",
       "sha": "236c639"
     },
+    "ngc6822-vst-new-variables-scheve": {
+      "at": "2026-12-24T17:24:03Z",
+      "sha": "ba5925c"
+    },
     "nirps-nir-laser-line-search": {
       "at": "2026-12-12T08:50:10Z",
       "sha": "99c671b"
@@ -16980,7 +16984,8 @@
     "3496": "/omega-cen-nsc-dr2-variables-vetted-32",
     "3497": "/sky-hunt-itf-links-2026-12",
     "3498": "/v505-hydrae-beats-take-turns",
-    "3499": "/jupiter-irregulars-itf-2003-2026"
+    "3499": "/jupiter-irregulars-itf-2003-2026",
+    "3500": "/ngc6822-vst-new-variables-scheve"
   },
   "verifications": {
     "jws059": [

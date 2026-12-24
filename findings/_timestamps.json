@@ -10258,6 +10258,10 @@
       "at": "2026-12-11T13:57:12Z",
       "sha": "ddc7606"
     },
+    "gaia-dr4-long-dimming-giant/repeated-fading-since-1896-and-new-onset": {
+      "at": "2026-12-24T00:43:43Z",
+      "sha": "7922a92"
+    },
     "gaia-dr4-magnetic-wd-3446528/tess-ztf-clock": {
       "at": "2026-12-13T21:36:38Z",
       "sha": "7c5fcda"
@@ -12313,6 +12317,9 @@
     ],
     "gaia-dr4-kirkwood-yarkovsky-spin-shadows/independent-archive-and-family-halo-audit": [
       "findings/followups/gaia-dr4-kirkwood-yarkovsky-spin-shadows/assets/independent-archive-and-family-halo-audit/fig_kirkwood_audit.webp"
+    ],
+    "gaia-dr4-long-dimming-giant/repeated-fading-since-1896-and-new-onset": [
+      "findings/followups/gaia-dr4-long-dimming-giant/assets/repeated-fading-since-1896-and-new-onset/figure.webp"
     ],
     "gaia-dr4-magnetic-wd-3446528/tess-ztf-clock": [
       "findings/followups/gaia-dr4-magnetic-wd-3446528/assets/tess-ztf-clock/wd-maps.png"
@@ -15850,7 +15857,8 @@
     "3267": "/at2020arh-off-nuclear-radio-turn-on#followup-supernova-with-expanding-radio-shell",
     "3268": "/two-galactic-centre-stars-dimmed-and-returning",
     "3269": "/tyc-7662-1647-1-swing-grows-and-collapses",
-    "3270": "/gaia-dr4-unlisted-transients#followup-luminous-type-ii-host-near-z005"
+    "3270": "/gaia-dr4-unlisted-transients#followup-luminous-type-ii-host-near-z005",
+    "3271": "/gaia-dr4-long-dimming-giant#followup-repeated-fading-since-1896-and-new-onset"
   },
   "verifications": {
     "jws059": [

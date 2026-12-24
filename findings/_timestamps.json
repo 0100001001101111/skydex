@@ -11050,6 +11050,10 @@
       "at": "2026-12-12T08:15:58Z",
       "sha": "7df81ec"
     },
+    "ogle-2016-blg-0357/refit-controls-galactic-odds": {
+      "at": "2026-12-24T04:48:44Z",
+      "sha": "eed99d2"
+    },
     "ogle-2017-blg-0074/mathur-2026-audit": {
       "at": "2026-12-12T04:23:49Z",
       "sha": "dbab891"
@@ -12674,6 +12678,9 @@
     ],
     "ngc300-c5-fading-source/spitzer-jwst-muse-xagb-audit": [
       "findings/followups/ngc300-c5-fading-source/assets/spitzer-jwst-muse-xagb-audit/diagnostic.webp"
+    ],
+    "ogle-2016-blg-0357/refit-controls-galactic-odds": [
+      "findings/followups/ogle-2016-blg-0357/assets/refit-controls-galactic-odds/figure.webp"
     ],
     "ogle-smc-ecl-04567-deepening-eclipses/later-tess-field": [
       "findings/followups/ogle-smc-ecl-04567-deepening-eclipses/assets/later-tess-field/fold.png"
@@ -16057,7 +16064,8 @@
     "3316": "/tyc-9020-02110-1-ellipsoidal-high-mass-function#followup-stripped-giant-gas-disk",
     "3317": "/gaia-dr4-5614271989676116352-dark-companion#followup-ground-epochs-test",
     "3318": "/decam-archival-supernova-candidates-2",
-    "3319": "/tic-154488592-01"
+    "3319": "/tic-154488592-01",
+    "3320": "/ogle-2016-blg-0357#followup-refit-controls-galactic-odds"
   },
   "verifications": {
     "jws059": [

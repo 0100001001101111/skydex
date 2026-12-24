@@ -2360,6 +2360,10 @@
       "at": "2026-12-17T12:20:00Z",
       "sha": "aae22a0"
     },
+    "gaia-dr4-4360749599221880320-dark-companion": {
+      "at": "2026-12-24T03:49:39Z",
+      "sha": "47c6f5f"
+    },
     "gaia-dr4-4384027428613452672-dark-companion": {
       "at": "2026-12-23T01:42:56Z",
       "sha": "fde4435"
@@ -8311,6 +8315,10 @@
     "tyc-8548-130-1-brown-dwarf-candidate": {
       "at": "2026-12-23T03:06:01Z",
       "sha": "ff72709"
+    },
+    "tyc-8557-81-1": {
+      "at": "2026-12-24T03:49:20Z",
+      "sha": "5f38ee5"
     },
     "tyc-8656-1674-1-eclipsing-binary-theia-1934": {
       "at": "2026-12-15T03:48:15Z",
@@ -16008,7 +16016,9 @@
     "3308": "/j0750-0828",
     "3309": "/wdj1926-0034",
     "3310": "/cool-fast-cycles",
-    "3311": "/first-j0911-5158-vanished-dwarf-galaxy-radio#followup-rosat-1990-soft-xray-host"
+    "3311": "/first-j0911-5158-vanished-dwarf-galaxy-radio#followup-rosat-1990-soft-xray-host",
+    "3312": "/tyc-8557-81-1",
+    "3313": "/gaia-dr4-4360749599221880320-dark-companion"
   },
   "verifications": {
     "jws059": [

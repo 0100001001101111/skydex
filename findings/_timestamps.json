@@ -4348,6 +4348,10 @@
       "at": "2026-12-20T22:32:33Z",
       "sha": "a3f2781"
     },
+    "jmrd-jovian-moons-2001-2026": {
+      "at": "2026-12-24T18:16:40Z",
+      "sha": "04020f9"
+    },
     "jmrd258": {
       "at": "2026-12-17T11:43:50Z",
       "sha": "205951d"
@@ -17011,7 +17015,8 @@
     "3504": "/jupiter-irregulars-itf-2003-2026",
     "3505": "/asassn-v-j183007-cepheid-swing-changes",
     "3506": "/tic-407997371-01",
-    "3507": "/lmc-carbon-star-j055752-deep-fade"
+    "3507": "/lmc-carbon-star-j055752-deep-fade",
+    "3508": "/jmrd-jovian-moons-2001-2026"
   },
   "verifications": {
     "jws059": [

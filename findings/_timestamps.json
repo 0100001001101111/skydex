@@ -8124,6 +8124,10 @@
       "at": "2026-12-18T04:47:01Z",
       "sha": "9605abd"
     },
+    "tic-405610537-01": {
+      "at": "2026-12-24T12:51:47Z",
+      "sha": "5b15057"
+    },
     "tic-406406338-eclipsing-companion": {
       "at": "2026-12-12T10:45:20Z",
       "sha": "8c9721d"
@@ -9291,6 +9295,10 @@
     "white-dwarf-periodic-candidates-gaia-dr4-ztf-tess": {
       "at": "2026-12-18T14:21:37Z",
       "sha": "59fbce6"
+    },
+    "white-dwarfs-opposite-colours": {
+      "at": "2026-12-24T12:52:12Z",
+      "sha": "920dfab"
     },
     "wise-j191837-excess": {
       "at": "2026-12-13T17:59:59Z",
@@ -16802,7 +16810,9 @@
     "3456": "/gct-archive-407-tnos",
     "3457": "/gaia-dr4-6479177729040887424-dark-companion",
     "3458": "/stardiscovery-tess-eb-batch1#followup-correction-eclipse-depths",
-    "3459": "/gaia-dr4-tess-74-pairs-changing-eclipses"
+    "3459": "/gaia-dr4-tess-74-pairs-changing-eclipses",
+    "3460": "/white-dwarfs-opposite-colours",
+    "3461": "/tic-405610537-01"
   },
   "verifications": {
     "jws059": [

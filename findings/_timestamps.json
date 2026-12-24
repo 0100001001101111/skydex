@@ -2752,6 +2752,10 @@
       "at": "2026-12-24T13:46:11Z",
       "sha": "1c5e048"
     },
+    "gaia-dr4-6131166214195933696-dark-companion": {
+      "at": "2026-12-24T23:59:00Z",
+      "sha": "d1af8b3"
+    },
     "gaia-dr4-6211778390953898752": {
       "at": "2026-12-11T03:54:28Z",
       "sha": "224741b"
@@ -17233,7 +17237,8 @@
     "3546": "/spherex-spiff-m31-halo-lpv-candidates",
     "3547": "/gaia-2018134493102158336-deep-recurrence#followup-shallow-second-eclipse",
     "3548": "/omega-cen-imbh-bondi-efficiency-limit",
-    "3549": "/milky-way-satellite-plane-symmetry-test"
+    "3549": "/milky-way-satellite-plane-symmetry-test",
+    "3550": "/gaia-dr4-6131166214195933696-dark-companion"
   },
   "verifications": {
     "jws059": [

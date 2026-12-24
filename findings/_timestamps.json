@@ -10270,6 +10270,10 @@
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
     },
+    "gaia-dr4-j0839-4758-hypervelocity-star/nir-ground-parallax-inflated-wd": {
+      "at": "2026-12-24T01:26:55Z",
+      "sha": "708f2e6"
+    },
     "gaia-dr4-j0839-4758-hypervelocity-star/raw-dr4-sed-snr-deep-audit": {
       "at": "2026-12-15T05:55:05Z",
       "sha": "2064c57"
@@ -12338,6 +12342,9 @@
     ],
     "gaia-dr4-hot-jupiter-outer-giant-companions/hg4-pma-26yr-census": [
       "findings/followups/gaia-dr4-hot-jupiter-outer-giant-companions/assets/hg4-pma-26yr-census/figure.webp"
+    ],
+    "gaia-dr4-j0839-4758-hypervelocity-star/nir-ground-parallax-inflated-wd": [
+      "findings/followups/gaia-dr4-j0839-4758-hypervelocity-star/assets/nir-ground-parallax-inflated-wd/figure.webp"
     ],
     "gaia-dr4-kirkwood-yarkovsky-spin-shadows/independent-archive-and-family-halo-audit": [
       "findings/followups/gaia-dr4-kirkwood-yarkovsky-spin-shadows/assets/independent-archive-and-family-halo-audit/fig_kirkwood_audit.webp"
@@ -15888,7 +15895,8 @@
     "3274": "/tic-129864050-01",
     "3275": "/tic-352146955-01",
     "3276": "/gaia-dr4-2769988000201399168-dark-companion",
-    "3277": "/ngc-7793-luminous-blue-variable-candidate"
+    "3277": "/ngc-7793-luminous-blue-variable-candidate",
+    "3278": "/gaia-dr4-j0839-4758-hypervelocity-star#followup-nir-ground-parallax-inflated-wd"
   },
   "verifications": {
     "jws059": [

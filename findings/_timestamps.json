@@ -4724,6 +4724,10 @@
       "at": "2026-12-16T06:00:59Z",
       "sha": "0d7726c"
     },
+    "ngc-7793-luminous-blue-variable-candidate": {
+      "at": "2026-12-24T01:10:13Z",
+      "sha": "1d35c8a"
+    },
     "ngc1567-se-brightness-break": {
       "at": "2026-12-15T23:23:32Z",
       "sha": "3a11407"
@@ -15883,7 +15887,8 @@
     "3273": "/css-j0125-2507-one-fast-beat-replaced-another",
     "3274": "/tic-129864050-01",
     "3275": "/tic-352146955-01",
-    "3276": "/gaia-dr4-2769988000201399168-dark-companion"
+    "3276": "/gaia-dr4-2769988000201399168-dark-companion",
+    "3277": "/ngc-7793-luminous-blue-variable-candidate"
   },
   "verifications": {
     "jws059": [

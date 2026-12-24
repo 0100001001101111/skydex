@@ -372,6 +372,10 @@
       "at": "2026-12-17T05:14:40Z",
       "sha": "99dd3e9"
     },
+    "at-2023ljj-supernova-from-first-light": {
+      "at": "2026-12-24T12:03:04Z",
+      "sha": "817b0ab"
+    },
     "at-2023mhs-radio-brightening": {
       "at": "2026-12-16T04:38:14Z",
       "sha": "3141927"
@@ -16738,7 +16742,8 @@
     "3444": "/spicy-90858-gray-recurring-fades",
     "3445": "/2026-eb130-decam-precovery",
     "3446": "/shcg002-subaru-decam-tno",
-    "3447": "/2014-jr80-mutual-orbit"
+    "3447": "/2014-jr80-mutual-orbit",
+    "3448": "/at-2023ljj-supernova-from-first-light"
   },
   "verifications": {
     "jws059": [

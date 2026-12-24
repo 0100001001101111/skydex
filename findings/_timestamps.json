@@ -36,6 +36,10 @@
       "at": "2026-12-14T21:12:55Z",
       "sha": "70e5ef0"
     },
+    "2014-jr80-mutual-orbit": {
+      "at": "2026-12-24T12:01:58Z",
+      "sha": "77148da"
+    },
     "2015-dr370-precovery": {
       "at": "2026-12-12T00:19:09Z",
       "sha": "1429d3b"
@@ -16733,7 +16737,8 @@
     "3443": "/ztf21aaoeqai-unreported-optical-radio-transient#followup-mosfit-model-comparison",
     "3444": "/spicy-90858-gray-recurring-fades",
     "3445": "/2026-eb130-decam-precovery",
-    "3446": "/shcg002-subaru-decam-tno"
+    "3446": "/shcg002-subaru-decam-tno",
+    "3447": "/2014-jr80-mutual-orbit"
   },
   "verifications": {
     "jws059": [

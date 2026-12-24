@@ -2396,6 +2396,10 @@
       "at": "2026-12-12T02:51:57Z",
       "sha": "723faf6"
     },
+    "gaia-dr4-3347159243176899456-periodic-dipper": {
+      "at": "2026-12-24T21:57:33Z",
+      "sha": "5057a98"
+    },
     "gaia-dr4-3401898906303342848": {
       "at": "2026-12-11T03:54:38Z",
       "sha": "a099f50"
@@ -17133,7 +17137,8 @@
     "3526": "/tmo0003-tess-decam-tno-candidate",
     "3527": "/tyc-8586-3216-1",
     "3528": "/the-long-arc-rdc0001",
-    "3529": "/wdj0629-2805#followup-skymapper-panstarrs-clock-test"
+    "3529": "/wdj0629-2805#followup-skymapper-panstarrs-clock-test",
+    "3530": "/gaia-dr4-3347159243176899456-periodic-dipper"
   },
   "verifications": {
     "jws059": [

@@ -29,7 +29,7 @@ viewer_data:
         points: [[0, 0], [0, 0], [0.0013, 0.0013], [0.0014, 0.0014], [0.0031, 0.0031], [0.0047, 0.0047], [0.0059, 0.0059], [0.0068, 0.0068], [0.0082, 0.0082], [0.0107, 0.0107], [0.0108, 0.0108], [0.0113, 0.0113], [0.0126, 0.0126], [0.0137, 0.0137], [0.0148, 0.0148], [0.0157, 0.0157], [0.018, 0.018], [0.0194, 0.0194], [0.0211, 0.0211], [0.0215, 0.0215], [0.0227, 0.0227], [0.0242, 0.0242], [0.0251, 0.0251], [0.0261, 0.0261], [0.0263, 0.0263], [0.0269, 0.0269], [0.0334, 0.0334], [0.0546, 0.0546], [0.086, 0.086], [0.0983, 0.0983], [0.1052, 0.1052], [0.1092, 0.1092], [0.1155, 0.1155]]
 images:
   cutout: findings/assets/planck-dust-map-supernova-host-leakage-h0/maps.webp
-  cutout_label: "Reddening maps, 90 arcmin wide, north up, east left. Circles mark the supernovae"
+  cutout_label: "Left SFD, right Planck tau353. 90 arcmin wide, N up, E left. Circles: supernovae"
   crosshair: false
   fov_arcsec: null
 coords:

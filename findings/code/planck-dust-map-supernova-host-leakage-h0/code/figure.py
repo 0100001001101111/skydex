@@ -19,7 +19,8 @@ plt.rcParams.update({"font.family": ["Helvetica", "Arial", "DejaVu Sans"], "text
 sn = pantheon().drop_duplicates("CID").set_index("CID")
 grid = np.linspace(-HALF, HALF, 181)
 dx, dy = np.meshgrid(grid, grid)
-fig, axes = plt.subplots(2, 2, figsize=(7, 7.75), dpi=130)
+# Skydex crops pictures to a frame between 1.04 and 1.13 wide: keep this shape and a 2% margin.
+fig, axes = plt.subplots(2, 2, figsize=(7.8, 7.2), dpi=130)
 for row, (cid, host) in zip(axes, (("2011fe", "Messier 101"), ("2012fr", "NGC 1365"))):
     centre = SkyCoord(sn.RA[cid], sn.DEC[cid], unit="deg")
     p = centre.spherical_offsets_by(dx * u.arcmin, dy * u.arcmin).galactic
@@ -34,13 +35,14 @@ for row, (cid, host) in zip(axes, (("2011fe", "Messier 101"), ("2012fr", "NGC 13
         for side in ax.spines.values():
             side.set(color="#c2c2c2", linewidth=0.8)
         if cid == "2011fe":
-            ax.set_title(title, fontsize=13, pad=8)
+            ax.text(0.04, 0.955, title, transform=ax.transAxes, va="top", fontsize=14, weight="bold",
+                    bbox=dict(fc="white", ec="none", alpha=0.9, pad=3))
     row[0].set_ylabel(f"SN {cid} in {host}", fontsize=13, color=INK, labelpad=8)
 axes[1, 0].plot([40, 10], [38, 38], color=INK, lw=1.5)
 axes[1, 0].text(25, 34.5, "30 arcmin", ha="center", va="top", fontsize=10.5, color=MUTED)
-fig.subplots_adjust(left=0.055, right=0.985, top=0.955, bottom=0.115, wspace=0.03, hspace=0.03)
-bar = fig.colorbar(im, cax=fig.add_axes([0.2, 0.068, 0.64, 0.018]), orientation="horizontal", ticks=[0, 0.05, 0.1, 0.15], extend="max")
+fig.subplots_adjust(left=0.065, right=0.875, top=0.939, bottom=0.061, wspace=0.03, hspace=0.03)
+bar = fig.colorbar(im, cax=fig.add_axes([0.887, 0.2, 0.016, 0.6]), ticks=[0, 0.05, 0.1, 0.15], extend="max")
 bar.outline.set_visible(False)
 bar.ax.tick_params(labelsize=10.5, colors=MUTED, length=0)
-fig.text(0.52, 0.008, "Reddening blamed on Milky Way dust, E(B\u2212V) in magnitudes", ha="center", fontsize=11, color=MUTED)
+fig.text(0.965, 0.5, "E(B\u2212V) blamed on Milky Way dust (mag)", rotation=90, ha="center", va="center", fontsize=11, color=MUTED)
 fig.savefig(sys.argv[1], pil_kwargs={"quality": 88})

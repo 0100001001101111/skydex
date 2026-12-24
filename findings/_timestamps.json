@@ -5104,6 +5104,10 @@
       "at": "2026-12-15T00:12:33Z",
       "sha": "7f6045d"
     },
+    "omega-cen-fast-ehb-stars-gaia-refutation": {
+      "at": "2026-12-24T16:03:13Z",
+      "sha": "781d212"
+    },
     "omega-cen-gaia-dr3-eclipsing-binaries-dr4-audit": {
       "at": "2026-12-24T15:59:11Z",
       "sha": "2818ba1"
@@ -5120,9 +5124,21 @@
       "at": "2026-12-18T15:36:35Z",
       "sha": "a00c960"
     },
+    "omega-cen-outskirts-erass3-xray-null": {
+      "at": "2026-12-24T16:03:06Z",
+      "sha": "d147f08"
+    },
     "omega-cen-residual-xray-census-post-trapum": {
       "at": "2026-12-18T15:36:22Z",
       "sha": "cbdadb7"
+    },
+    "omega-cen-rotation-measure-gas-limit": {
+      "at": "2026-12-24T16:02:58Z",
+      "sha": "221e048"
+    },
+    "omega-cen-rr-lyrae-century-period-changes-dr4": {
+      "at": "2026-12-24T16:02:51Z",
+      "sha": "bb062f5"
     },
     "openiti-historical-astrophysics-catalog": {
       "at": "2026-12-18T14:39:32Z",
@@ -8955,6 +8971,10 @@
     "v2363-cyg-eclipse-timing-shift": {
       "at": "2026-12-14T15:02:58Z",
       "sha": "2189256"
+    },
+    "v2896-cyg-eclipses-switched-on": {
+      "at": "2026-12-24T16:02:44Z",
+      "sha": "98d7d53"
     },
     "v345-lac-tess-eclipsing-binary-candidates": {
       "at": "2026-12-24T10:35:14Z",
@@ -16904,8 +16924,14 @@
     "3479": "/brundibar-six-asteroid-association",
     "3480": "/ztf-archival-plutino-candidate-zls0003",
     "3481": "/omega-cen-gaia-dr3-eclipsing-binaries-dr4-audit",
+    "3482": "/ocs-ds01-omega-cen-cv-candidate",
+    "3483": "/omega-cen-fast-ehb-stars-gaia-refutation",
     "3484": "/omega-cen-hi-cloud-gass-null",
-    "3487": "/hubble-tension-distance-growing-cepheid-error"
+    "3485": "/omega-cen-outskirts-erass3-xray-null",
+    "3486": "/omega-cen-rotation-measure-gas-limit",
+    "3487": "/hubble-tension-distance-growing-cepheid-error",
+    "3488": "/omega-cen-rr-lyrae-century-period-changes-dr4",
+    "3489": "/v2896-cyg-eclipses-switched-on"
   },
   "verifications": {
     "jws059": [

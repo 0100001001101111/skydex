@@ -8824,6 +8824,10 @@
       "at": "2026-12-18T22:23:07Z",
       "sha": "1a61221"
     },
+    "wdj0316p7435-two-fades": {
+      "at": "2026-12-24T06:22:43Z",
+      "sha": "81a3783"
+    },
     "wdj0357-3322": {
       "at": "2026-12-17T23:32:34Z",
       "sha": "9e92879"
@@ -16237,7 +16241,8 @@
     "3346": "/swift-j0931-red-giant-feeds-dense-object",
     "3347": "/two-nearby-wd-ns-candidate-orbits-confirmed-from-ground#followup-host-mass-hidden-light-age-test",
     "3348": "/gaia-dr4-1334427239149680128#followup-orbit-holds-giant-pulsation-mass",
-    "3349": "/decam-gaia-faint-l-dwarf-companions"
+    "3349": "/decam-gaia-faint-l-dwarf-companions",
+    "3350": "/wdj0316p7435-two-fades"
   },
   "verifications": {
     "jws059": [

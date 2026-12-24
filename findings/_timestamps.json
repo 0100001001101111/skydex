@@ -7372,6 +7372,10 @@
       "at": "2026-12-22T18:36:37Z",
       "sha": "d97f862"
     },
+    "tic-154488592-01": {
+      "at": "2026-12-24T04:13:32Z",
+      "sha": "432f597"
+    },
     "tic-154844593-transit-candidate": {
       "at": "2026-12-11T00:09:46Z",
       "sha": "b64f036"
@@ -16052,7 +16056,8 @@
     "3315": "/tic-184653008-01",
     "3316": "/tyc-9020-02110-1-ellipsoidal-high-mass-function#followup-stripped-giant-gas-disk",
     "3317": "/gaia-dr4-5614271989676116352-dark-companion#followup-ground-epochs-test",
-    "3318": "/decam-archival-supernova-candidates-2"
+    "3318": "/decam-archival-supernova-candidates-2",
+    "3319": "/tic-154488592-01"
   },
   "verifications": {
     "jws059": [

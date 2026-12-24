@@ -9170,6 +9170,10 @@
       "at": "2026-12-11T02:22:58Z",
       "sha": "9853bb4"
     },
+    "at2020arh-off-nuclear-radio-turn-on/supernova-with-expanding-radio-shell": {
+      "at": "2026-12-24T00:07:32Z",
+      "sha": "261b71a"
+    },
     "at2021yky-delayed-ghz-radio-rebrightening/inband-spectrum-archives": {
       "at": "2026-12-23T22:26:08Z",
       "sha": "87f0670"
@@ -12008,6 +12012,9 @@
     ],
     "asassn-21js-blue-photometry/century-plates": [
       "findings/followups/asassn-21js-blue-photometry/assets/century-plates/century_lightcurve.png"
+    ],
+    "at2020arh-off-nuclear-radio-turn-on/supernova-with-expanding-radio-shell": [
+      "findings/followups/at2020arh-off-nuclear-radio-turn-on/assets/supernova-with-expanding-radio-shell/figure.webp"
     ],
     "at2021yky-delayed-ghz-radio-rebrightening/inband-spectrum-archives": [
       "findings/followups/at2021yky-delayed-ghz-radio-rebrightening/assets/inband-spectrum-archives/radio.webp"
@@ -15824,7 +15831,8 @@
     "3263": "/wh24-j151602-arc",
     "3264": "/tic-429286485",
     "3265": "/2007-ck66-recovery",
-    "3266": "/roman-j175132-fourteenfold-brightening"
+    "3266": "/roman-j175132-fourteenfold-brightening",
+    "3267": "/at2020arh-off-nuclear-radio-turn-on#followup-supernova-with-expanding-radio-shell"
   },
   "verifications": {
     "jws059": [

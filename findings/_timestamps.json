@@ -17191,7 +17191,8 @@
     "3536": "/gaia-dr4-1627721240008525184-dark-companion#followup-scan-angle-test",
     "3537": "/wdj0357-3322#followup-ztf-pixel-check",
     "3538": "/gaia-dr3-6900334216267177600-dimming-dusty-star",
-    "3539": "/sn-2011ja-candidate-light-echo"
+    "3539": "/sn-2011ja-candidate-light-echo",
+    "3540": "/m31-wise-untimely-lpv-census"
   },
   "verifications": {
     "jws059": [

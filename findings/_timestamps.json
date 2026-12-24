@@ -4640,6 +4640,10 @@
       "at": "2026-12-13T03:36:17Z",
       "sha": "df22f15"
     },
+    "macs0600-c01": {
+      "at": "2026-12-24T08:13:29Z",
+      "sha": "d2e82ba"
+    },
     "magnetic-white-dwarf-periods-gaia-dr4-ztf-atlas": {
       "at": "2026-12-22T18:41:25Z",
       "sha": "0a8dfcd"
@@ -16392,7 +16396,8 @@
     "3374": "/gct0515",
     "3375": "/stony-asteroid-size-color",
     "3376": "/minute-flares-rate-by-galactic-latitude-rubin-dp2",
-    "3377": "/pm-1-23-orbital-period-decrease#followup-gaia-spectra"
+    "3377": "/pm-1-23-orbital-period-decrease#followup-gaia-spectra",
+    "3379": "/macs0600-c01"
   },
   "verifications": {
     "jws059": [

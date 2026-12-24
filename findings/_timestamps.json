@@ -10330,6 +10330,10 @@
       "at": "2026-12-23T20:52:43Z",
       "sha": "05680e9"
     },
+    "gaia-2018134493102158336-deep-recurrence/shallow-second-eclipse": {
+      "at": "2026-12-24T23:51:19Z",
+      "sha": "7d995f2"
+    },
     "gaia-bh-4041396/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -17218,7 +17222,8 @@
     "3543": "/bd-plus20-1726",
     "3544": "/2014-lq28-mutual-orbit",
     "3545": "/tess-archive-distant-object-candidates",
-    "3546": "/spherex-spiff-m31-halo-lpv-candidates"
+    "3546": "/spherex-spiff-m31-halo-lpv-candidates",
+    "3547": "/gaia-2018134493102158336-deep-recurrence#followup-shallow-second-eclipse"
   },
   "verifications": {
     "jws059": [

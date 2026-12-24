@@ -4600,6 +4600,10 @@
       "at": "2026-12-11T18:37:15Z",
       "sha": "07c8bb3"
     },
+    "l-subdwarf-companion-j0542-4125": {
+      "at": "2026-12-24T16:34:18Z",
+      "sha": "6ff54d3"
+    },
     "lamost-dr11-four-lowz-little-red-dots": {
       "at": "2026-12-19T15:32:18Z",
       "sha": "472674f"
@@ -16946,7 +16950,10 @@
     "3487": "/hubble-tension-distance-growing-cepheid-error",
     "3488": "/omega-cen-rr-lyrae-century-period-changes-dr4",
     "3489": "/v2896-cyg-eclipses-switched-on",
-    "3490": "/soho-c2-comet-candidates-2011-2026"
+    "3490": "/soho-c2-comet-candidates-2011-2026",
+    "3491": "/soho-c2-comet-candidates-2011-2026",
+    "3492": "/l-subdwarf-companion-j0542-4125",
+    "3493": "/omega-cen-residual-xray-census-post-trapum"
   },
   "verifications": {
     "jws059": [

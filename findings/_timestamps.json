@@ -3080,6 +3080,10 @@
       "at": "2026-12-19T13:28:29Z",
       "sha": "f7a564c"
     },
+    "gaia-dr4-escaping-stars-falling-inward": {
+      "at": "2026-12-24T19:03:38Z",
+      "sha": "6c04bd3"
+    },
     "gaia-dr4-euclid-planet-nine-exclusion": {
       "at": "2026-12-15T14:16:01Z",
       "sha": "b5f44ea"
@@ -3507,6 +3511,10 @@
     "gaia-dr4-spectro-bh-null-and-refutations": {
       "at": "2026-12-21T10:40:47Z",
       "sha": "1cbb2ae"
+    },
+    "gaia-dr4-substellar-orbits-velocity-test": {
+      "at": "2026-12-24T19:04:14Z",
+      "sha": "e29ab5e"
     },
     "gaia-dr4-supp-3541072618542895232": {
       "at": "2026-12-12T19:19:44Z",
@@ -17037,7 +17045,9 @@
     "3510": "/tic-333640020",
     "3511": "/rubin-nine-supernova-candidates-2026",
     "3512": "/nine-white-dwarfs-moving-companion-lines",
-    "3513": "/jmrd-jovian-moons-2001-2026"
+    "3513": "/jmrd-jovian-moons-2001-2026",
+    "3514": "/gaia-dr4-escaping-stars-falling-inward",
+    "3515": "/gaia-dr4-substellar-orbits-velocity-test"
   },
   "verifications": {
     "jws059": [

@@ -2488,6 +2488,10 @@
       "at": "2026-12-16T15:41:16Z",
       "sha": "6f3466c"
     },
+    "gaia-dr4-5098635773927579904-dark-companion": {
+      "at": "2026-12-24T09:10:39Z",
+      "sha": "8eb61e6"
+    },
     "gaia-dr4-515860825344762880": {
       "at": "2026-12-16T15:41:44Z",
       "sha": "7df19d1"
@@ -16489,7 +16493,8 @@
     "3392": "/linear-15621227-second-beat-took-over",
     "3393": "/desi-lens-galaxy-redshifts",
     "3394": "/gaia-dr4-heavy-sb1-light-test",
-    "3395": "/fashi-alfalfa-position-dependence#followup-kwon-arecibo-spectra"
+    "3395": "/fashi-alfalfa-position-dependence#followup-kwon-arecibo-spectra",
+    "3396": "/gaia-dr4-5098635773927579904-dark-companion"
   },
   "verifications": {
     "jws059": [

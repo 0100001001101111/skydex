@@ -12398,6 +12398,10 @@
       "at": "2026-12-13T22:48:05Z",
       "sha": "4290910"
     },
+    "tic-209451163-duotransit/full-frame-dips-and-periods": {
+      "at": "2026-12-24T20:29:06Z",
+      "sha": "58826a4"
+    },
     "tic-219329329-transit-candidate/independent-recovery": {
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
@@ -12481,6 +12485,10 @@
     "tic-45918514/cool-star-orbit-and-emission-blending": {
       "at": "2026-12-22T22:06:25Z",
       "sha": "290d20a"
+    },
+    "tic-466169044-01/secondary-eclipse-limit": {
+      "at": "2026-12-24T20:29:06Z",
+      "sha": "58826a4"
     },
     "tic-651059545-eclipse-candidate/decam-eclipse-localization": {
       "at": "2026-12-22T05:29:47Z",
@@ -17089,7 +17097,8 @@
     "3518": "/jmrd-jovian-moons-2001-2026",
     "3519": "/2010-wd81-catalina-orbit",
     "3520": "/gaia-dr4-4467194522497545984-dark-companion",
-    "3521": "/tic-158589156#followup-independent-seven-sector-photometry"
+    "3521": "/tic-158589156#followup-independent-seven-sector-photometry",
+    "3522": "/tic-209451163-duotransit#followup-full-frame-dips-and-periods"
   },
   "verifications": {
     "jws059": [

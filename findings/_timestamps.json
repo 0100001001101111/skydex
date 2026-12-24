@@ -11050,6 +11050,10 @@
       "at": "2026-12-19T01:04:16Z",
       "sha": "7cdb5a8"
     },
+    "ngc-3621-hsc-44261340-fade/field-census-and-period-test": {
+      "at": "2026-12-24T05:56:30Z",
+      "sha": "c02c975"
+    },
     "ngc-3621-hsc-44261340-fade/herschel-pacs-2011": {
       "at": "2026-12-19T01:31:19Z",
       "sha": "f0a0c9b"
@@ -11073,6 +11077,10 @@
     "ngc-3621-hsc-44261340-fade/vlt-spitzer-jwst-bolometric-collapse": {
       "at": "2026-12-19T00:00:21Z",
       "sha": "4f9c7e6"
+    },
+    "ngc-7250-hsc-85058936-fading/field-census-control": {
+      "at": "2026-12-24T05:56:30Z",
+      "sha": "c02c975"
     },
     "ngc-7250-hsc-85058936-fading/multiband-hst-and-archive-audit": {
       "at": "2026-12-21T05:56:14Z",
@@ -12736,6 +12744,9 @@
       "findings/followups/ngc-3621-hsc-44261340-fade/assets/faint-counterpart-and-motion/counterpart.webp",
       "findings/followups/ngc-3621-hsc-44261340-fade/assets/faint-counterpart-and-motion/motion.webp"
     ],
+    "ngc-3621-hsc-44261340-fade/field-census-and-period-test": [
+      "findings/followups/ngc-3621-hsc-44261340-fade/assets/field-census-and-period-test/figure.webp"
+    ],
     "ngc-3621-hsc-44261340-fade/herschel-pacs-2011": [
       "findings/followups/ngc-3621-hsc-44261340-fade/assets/herschel-pacs-2011/figure.png"
     ],
@@ -12753,6 +12764,9 @@
     ],
     "ngc-3621-hsc-44261340-fade/siding-spring-frame-index": [
       "findings/followups/ngc-3621-hsc-44261340-fade/assets/siding-spring-frame-index/coverage.webp"
+    ],
+    "ngc-7250-hsc-85058936-fading/field-census-control": [
+      "findings/followups/ngc-7250-hsc-85058936-fading/assets/field-census-control/figure.webp"
     ],
     "ngc-7250-hsc-85058936-fading/multiband-hst-and-archive-audit": [
       "findings/followups/ngc-7250-hsc-85058936-fading/assets/multiband-hst-and-archive-audit/audit.webp"
@@ -16187,7 +16201,8 @@
     "3339": "/gaia-dr4-867734477859253760-nearby-m-dwarf-eclipsing-binaries",
     "3340": "/qx-cas-eclipses-came-and-went",
     "3341": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole#followup-interferometry-test-and-spm4",
-    "3342": "/minute-flares-rate-by-galactic-latitude-rubin-dp2"
+    "3342": "/minute-flares-rate-by-galactic-latitude-rubin-dp2",
+    "3343": "/ngc-3621-hsc-44261340-fade#followup-field-census-and-period-test"
   },
   "verifications": {
     "jws059": [

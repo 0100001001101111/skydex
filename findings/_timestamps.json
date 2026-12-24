@@ -884,6 +884,10 @@
       "at": "2026-12-16T06:09:36Z",
       "sha": "c61de8f"
     },
+    "decam-gaia-faint-l-dwarf-companions": {
+      "at": "2026-12-24T06:10:00Z",
+      "sha": "c644551"
+    },
     "decam-lsdr10-five-model-lv-resolved-dwarf-limits": {
       "at": "2026-12-18T11:36:44Z",
       "sha": "e05b9c4"
@@ -16232,7 +16236,8 @@
     "3345": "/minute-flares-rate-by-galactic-latitude-rubin-dp2",
     "3346": "/swift-j0931-red-giant-feeds-dense-object",
     "3347": "/two-nearby-wd-ns-candidate-orbits-confirmed-from-ground#followup-host-mass-hidden-light-age-test",
-    "3348": "/gaia-dr4-1334427239149680128#followup-orbit-holds-giant-pulsation-mass"
+    "3348": "/gaia-dr4-1334427239149680128#followup-orbit-holds-giant-pulsation-mass",
+    "3349": "/decam-gaia-faint-l-dwarf-companions"
   },
   "verifications": {
     "jws059": [

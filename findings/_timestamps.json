@@ -7988,9 +7988,17 @@
       "at": "2026-12-12T10:45:20Z",
       "sha": "8c9721d"
     },
+    "tic-415156807-ground-confirmed": {
+      "at": "2026-12-24T09:59:51Z",
+      "sha": "f9c3c49"
+    },
     "tic-416879437-6d-cycle": {
       "at": "2026-12-13T03:06:59Z",
       "sha": "1085901"
+    },
+    "tic-422106434-ground-confirmed": {
+      "at": "2026-12-24T09:59:51Z",
+      "sha": "f9c3c49"
     },
     "tic-424431647-01": {
       "at": "2026-12-11T04:50:27Z",
@@ -8015,6 +8023,10 @@
     "tic-429286485": {
       "at": "2026-12-23T23:49:50Z",
       "sha": "c5ce574"
+    },
+    "tic-430806628-ground-confirmed": {
+      "at": "2026-12-24T09:59:51Z",
+      "sha": "f9c3c49"
     },
     "tic-435680606-vultur-confirmation": {
       "at": "2026-12-11T03:34:51Z",
@@ -8351,6 +8363,10 @@
     "trappist-1-gaia-dr4-joint-outer-planet-limits": {
       "at": "2026-12-15T17:13:01Z",
       "sha": "dec38c7"
+    },
+    "triple-white-dwarf-candidate-j0247-2218": {
+      "at": "2026-12-24T09:59:09Z",
+      "sha": "2f1cde2"
     },
     "trojan-24485-2000-yl102": {
       "at": "2026-12-17T12:19:44Z",
@@ -16530,7 +16546,9 @@
     "3402": "/tic-178938417-eclipse-spacing#followup-two-red-dwarfs-around-the-bright-star",
     "3403": "/ngc-253-luminous-star-dimmed",
     "3404": "/j1812-1926-decade-opaque-occultation#followup-mid-infrared-fade-and-2011-dip",
-    "3405": "/fashi-alfalfa-position-dependence"
+    "3405": "/fashi-alfalfa-position-dependence",
+    "3406": "/tic-415156807-ground-confirmed",
+    "3407": "/triple-white-dwarf-candidate-j0247-2218"
   },
   "verifications": {
     "jws059": [

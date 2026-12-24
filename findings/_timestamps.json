@@ -4640,6 +4640,10 @@
       "at": "2026-12-21T00:44:34Z",
       "sha": "fabfc81"
     },
+    "minute-flares-rate-by-galactic-latitude-rubin-dp2": {
+      "at": "2026-12-24T05:55:37Z",
+      "sha": "b4ada8e"
+    },
     "mm-sip-crn-gaia-dr4-5-orbits": {
       "at": "2026-12-14T17:22:23Z",
       "sha": "512c3eb"
@@ -16182,7 +16186,8 @@
     "3338": "/decam-dtn0004",
     "3339": "/gaia-dr4-867734477859253760-nearby-m-dwarf-eclipsing-binaries",
     "3340": "/qx-cas-eclipses-came-and-went",
-    "3341": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole#followup-interferometry-test-and-spm4"
+    "3341": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole#followup-interferometry-test-and-spm4",
+    "3342": "/minute-flares-rate-by-galactic-latitude-rubin-dp2"
   },
   "verifications": {
     "jws059": [

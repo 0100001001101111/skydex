@@ -10890,6 +10890,10 @@
       "at": "2026-12-22T03:59:35Z",
       "sha": "efa9d46"
     },
+    "m62-vla1-partner-star-first-velocities/resolved-spectra-orbit": {
+      "at": "2026-12-24T02:54:25Z",
+      "sha": "7b8efa2"
+    },
     "macs0416-system6/live-mast-hst-jwst-audit": {
       "at": "2026-12-15T22:07:03Z",
       "sha": "d011906"
@@ -12544,6 +12548,9 @@
     ],
     "m33-rsg-optical-infrared-fade/spherex-infrared-recovery": [
       "findings/followups/m33-rsg-optical-infrared-fade/assets/spherex-infrared-recovery/recovery.png"
+    ],
+    "m62-vla1-partner-star-first-velocities/resolved-spectra-orbit": [
+      "findings/followups/m62-vla1-partner-star-first-velocities/assets/resolved-spectra-orbit/orbit.webp"
     ],
     "macs0416-system6/live-mast-hst-jwst-audit": [
       "findings/followups/macs0416-system6/assets/live-mast-hst-jwst-audit/figure.webp"
@@ -15959,7 +15966,8 @@
     "3287": "/ztf-dr24-galactic-plane-344m-bh-microlensing-binaries#followup-five-events-are-gaia-alerts",
     "3288": "/vy-octantis-changes-its-beat",
     "3289": "/m94-massive-star-listed-as-quasar",
-    "3290": "/koi-2677-koi-5833-gaia-dr4-eccentric-binaries"
+    "3290": "/koi-2677-koi-5833-gaia-dr4-eccentric-binaries",
+    "3291": "/m62-vla1-partner-star-first-velocities#followup-resolved-spectra-orbit"
   },
   "verifications": {
     "jws059": [

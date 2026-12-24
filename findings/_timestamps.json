@@ -8080,6 +8080,10 @@
       "at": "2026-12-13T05:19:12Z",
       "sha": "db5fdcc"
     },
+    "tic-77226882-01": {
+      "at": "2026-12-24T09:27:08Z",
+      "sha": "2c0a083"
+    },
     "tic-83624200-eclipse-timing": {
       "at": "2026-12-12T04:48:39Z",
       "sha": "1635ee6"
@@ -16510,6 +16514,7 @@
     "3397": "/gaia-dr4-6849842748239227008-dark-companion",
     "3398": "/gaia-dr4-4762746409139644800-dark-companion",
     "3399": "/sfjc-archival-tno-precoveries",
+    "3400": "/tic-77226882-01",
     "3401": "/wdj1608p3305-fades-2020-2021"
   },
   "verifications": {

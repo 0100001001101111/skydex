@@ -12178,6 +12178,10 @@
       "at": "2026-12-13T20:58:28Z",
       "sha": "e7228ca"
     },
+    "ztf-cluster-dimming-1843141341993171968/hot-dust-within-tenth-au": {
+      "at": "2026-12-24T05:58:18Z",
+      "sha": "52247b4"
+    },
     "ztf-dr24-galactic-plane-344m-bh-microlensing-binaries/five-events-are-gaia-alerts": {
       "at": "2026-12-24T01:41:51Z",
       "sha": "13c8ab8"
@@ -13212,6 +13216,9 @@
     ],
     "ztf-auriga-five-new-variables/tess-ps1-wise": [
       "findings/followups/ztf-auriga-five-new-variables/assets/tess-ps1-wise/eclipsers.jpg"
+    ],
+    "ztf-cluster-dimming-1843141341993171968/hot-dust-within-tenth-au": [
+      "findings/followups/ztf-cluster-dimming-1843141341993171968/assets/hot-dust-within-tenth-au/figure.webp"
     ],
     "ztf-j211151-cyg-rift-variable/tess-ps1-alias": [
       "findings/followups/ztf-j211151-cyg-rift-variable/assets/tess-ps1-alias/j211151.png"
@@ -16202,7 +16209,8 @@
     "3340": "/qx-cas-eclipses-came-and-went",
     "3341": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole#followup-interferometry-test-and-spm4",
     "3342": "/minute-flares-rate-by-galactic-latitude-rubin-dp2",
-    "3343": "/ngc-3621-hsc-44261340-fade#followup-field-census-and-period-test"
+    "3343": "/ngc-3621-hsc-44261340-fade#followup-field-census-and-period-test",
+    "3344": "/ztf-cluster-dimming-1843141341993171968#followup-hot-dust-within-tenth-au"
   },
   "verifications": {
     "jws059": [

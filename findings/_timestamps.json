@@ -12178,6 +12178,10 @@
       "at": "2026-12-10T00:09:16Z",
       "sha": "01813a1"
     },
+    "wdj1203-0351-dark-compact-companion-candidate/companion-1p3-msun-upper-limit": {
+      "at": "2026-12-24T06:53:54Z",
+      "sha": "2167b4d"
+    },
     "wdj125340-5003-eclipsing-wd-mdwarf-binary/gaia-ccd-egress": {
       "at": "2026-12-22T05:29:52Z",
       "sha": "9f59dff"
@@ -13278,6 +13282,9 @@
     ],
     "wallaby-four-isolated-hi-dark-halos/j132506-channel-validity": [
       "findings/followups/wallaby-four-isolated-hi-dark-halos/assets/j132506-channel-validity/noise.png"
+    ],
+    "wdj1203-0351-dark-compact-companion-candidate/companion-1p3-msun-upper-limit": [
+      "findings/followups/wdj1203-0351-dark-compact-companion-candidate/assets/companion-1p3-msun-upper-limit/orbit-and-mass.png"
     ],
     "wdj125340-5003-eclipsing-wd-mdwarf-binary/gaia-ccd-egress": [
       "findings/followups/wdj125340-5003-eclipsing-wd-mdwarf-binary/assets/gaia-ccd-egress/egress.png"
@@ -16309,8 +16316,10 @@
     "3358": "/gaia-dr4-2063403654534294784-dark-companion",
     "3359": "/gaia-dr4-1627721240008525184-dark-companion",
     "3360": "/tic-274809983-01",
+    "3361": "/decam-dtn0004",
     "3362": "/gaia-dr4-3613605854438077568-dark-companion",
-    "3363": "/gaia-dr4-5369309453349923456#followup-pulsation-mass-and-parallax-offset"
+    "3363": "/gaia-dr4-5369309453349923456#followup-pulsation-mass-and-parallax-offset",
+    "3364": "/wdj1203-0351-dark-compact-companion-candidate#followup-companion-1p3-msun-upper-limit"
   },
   "verifications": {
     "jws059": [

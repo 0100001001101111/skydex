@@ -7008,6 +7008,10 @@
       "at": "2026-12-19T15:34:42Z",
       "sha": "e166206"
     },
+    "space-rubin-2026-supernova-catalog": {
+      "at": "2026-12-24T05:04:17Z",
+      "sha": "000f854"
+    },
     "spherex-c-type-asteroid-hydration-band": {
       "at": "2026-12-11T20:58:05Z",
       "sha": "1e6b98e"
@@ -16090,7 +16094,8 @@
     "3322": "/j0920-1933-new-nuclear-radio-source",
     "3323": "/tic-115551601-01",
     "3324": "/euclid-dr1-einstein-rings-strong-lenses",
-    "3325": "/multi-mission-archival-space-surveys"
+    "3325": "/multi-mission-archival-space-surveys",
+    "3326": "/space-rubin-2026-supernova-catalog"
   },
   "verifications": {
     "jws059": [

@@ -4852,6 +4852,10 @@
       "at": "2026-12-12T02:39:01Z",
       "sha": "a399807"
     },
+    "ngc-253-luminous-star-dimmed": {
+      "at": "2026-12-24T09:42:29Z",
+      "sha": "6b2ac02"
+    },
     "ngc-3621-hsc-44261340-fade": {
       "at": "2026-12-16T05:38:28Z",
       "sha": "efa97dd"
@@ -16516,7 +16520,8 @@
     "3399": "/sfjc-archival-tno-precoveries",
     "3400": "/tic-77226882-01",
     "3401": "/wdj1608p3305-fades-2020-2021",
-    "3402": "/tic-178938417-eclipse-spacing#followup-two-red-dwarfs-around-the-bright-star"
+    "3402": "/tic-178938417-eclipse-spacing#followup-two-red-dwarfs-around-the-bright-star",
+    "3403": "/ngc-253-luminous-star-dimmed"
   },
   "verifications": {
     "jws059": [

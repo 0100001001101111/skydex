@@ -404,6 +404,10 @@
       "at": "2026-12-18T14:39:32Z",
       "sha": "fb745fd"
     },
+    "ay-muscae-eclipses-are-back": {
+      "at": "2026-12-24T07:53:54Z",
+      "sha": "3fc2fb5"
+    },
     "bandit-gaia-dr4-1533758183184133120": {
       "at": "2026-12-18T18:09:07Z",
       "sha": "6ec08e4"
@@ -16363,7 +16367,8 @@
     "3368": "/tic-290163406-tic-341625957-delta-scuti",
     "3369": "/tyc-8557-81-1",
     "3370": "/tic-167692429-eclipses-ending",
-    "3371": "/pm-1-23-orbital-period-decrease#followup-velocities-and-joint-model"
+    "3371": "/pm-1-23-orbital-period-decrease#followup-velocities-and-joint-model",
+    "3372": "/ay-muscae-eclipses-are-back"
   },
   "verifications": {
     "jws059": [

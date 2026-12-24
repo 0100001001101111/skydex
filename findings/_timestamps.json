@@ -12030,6 +12030,10 @@
       "at": "2026-12-14T18:53:21Z",
       "sha": "953c505"
     },
+    "ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/interferometry-test-and-spm4": {
+      "at": "2026-12-24T05:49:19Z",
+      "sha": "4f9846b"
+    },
     "ucac4-300-080651-vlt-uves-ap-creu/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
@@ -13144,6 +13148,9 @@
       "findings/followups/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/assets/gaia-dr4-chromaticity-and-uv-audit/fig2_period_mass_color_shift.webp",
       "findings/followups/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/assets/gaia-dr4-chromaticity-and-uv-audit/fig3_orbit_rv_rave_prediction.webp",
       "findings/followups/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/assets/gaia-dr4-chromaticity-and-uv-audit/fig4_multimessenger_alternatives.webp"
+    ],
+    "ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/interferometry-test-and-spm4": [
+      "findings/followups/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/assets/interferometry-test-and-spm4/figure.webp"
     ],
     "vlass-six-emerging-extragalactic-radio-transients/tde-or-jet-verdicts": [
       "findings/followups/vlass-six-emerging-extragalactic-radio-transients/assets/tde-or-jet-verdicts/figure.webp"
@@ -16173,7 +16180,8 @@
     "3336": "/psr-j1213-4415-spider-counterpart#followup-tess-swift-heated-companion",
     "3337": "/outer-solar-system-decam-euclid-survey",
     "3339": "/gaia-dr4-867734477859253760-nearby-m-dwarf-eclipsing-binaries",
-    "3340": "/qx-cas-eclipses-came-and-went"
+    "3340": "/qx-cas-eclipses-came-and-went",
+    "3341": "/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole#followup-interferometry-test-and-spm4"
   },
   "verifications": {
     "jws059": [

@@ -9316,6 +9316,10 @@
       "at": "2026-12-13T16:34:08Z",
       "sha": "1f12c44"
     },
+    "young-white-dwarf-red-dwarf-ngc-3532": {
+      "at": "2026-12-24T11:40:51Z",
+      "sha": "cbc9589"
+    },
     "ztf-aql-j201029-dwarf-nova-candidate": {
       "at": "2026-12-11T15:56:45Z",
       "sha": "f55c7fa"
@@ -16683,7 +16687,8 @@
     "3433": "/desi-dr1-new-lensed-quasars",
     "3434": "/aw-microscopii-pulse-almost-gone",
     "3435": "/quintuplet-emission-line-star-faded",
-    "3436": "/planck-dust-map-supernova-host-leakage-h0"
+    "3436": "/planck-dust-map-supernova-host-leakage-h0",
+    "3437": "/young-white-dwarf-red-dwarf-ngc-3532"
   },
   "verifications": {
     "jws059": [

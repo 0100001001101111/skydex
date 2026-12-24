@@ -1,9 +1,9 @@
 ---
 id: v627-peg-1905-superoutburst
-name: V627 Pegasi erupted in 1905, on Harvard plates
-short_description: A rarely erupting dwarf nova had an unrecorded outburst in August 1905, 37 years before the first known one
-claim: Five Harvard plates from 1905 August 9–24 show V627 Peg at photographic magnitude 9.5–10.9, with no image on plates from August 6 and September 1; this outburst, 37 years before the earliest one on record (1942), is not in the published history of the star.
-claim_type: precovery
+name: V627 Pegasi's 1905 eruption on Harvard plates, independently confirmed
+short_description: Independent check of V627 Peg's August 1905 outburst on Harvard plates, first reported by S. Premkrishna
+claim: An independent, blind re-measurement of five Harvard plates from 1905 August 9–24 confirms the outburst of V627 Peg first reported by Premkrishna (2026-12-22), and Gaia proper motions place the source on V627 Peg rather than its 2.6″ neighbour.
+claim_type: confirmation
 kind: Dwarf nova superoutburst (WZ Sge type)
 uat:
 - Dwarf novae
@@ -101,17 +101,18 @@ known_check:
   - Hudec, ATel 2619 (Sonneberg plates 1928–2004)
   - VSNET-alert and vsnet-chat archives 2010–2021, AAVSO VSX remarks and forum, BAA VSS Circular 189, IBVS, ATels, CBETs
   - DataCite, Zenodo, Skydex findings, follow-ups and open and closed pull requests
-  result: Published outbursts are 1942 (Hudec, Sonneberg plates), 2010, 2014 and 2021. No earlier outburst was found in these sources; Hudec's search started in 1928.
+  - "Premkrishna 2026, github.com/ShrishPremkrishna/harvard-plate-eruptions (paper.tex): first report of 1905, found after merge"
+  result: "The 1905 outburst was first reported by Shrish Premkrishna on 2026-12-22 (github.com/ShrishPremkrishna/harvard-plate-eruptions, rated 'likely'). We found it independently. Our prior search did not cover GitHub repositories, so we saw that report only after this entry merged. Other published outbursts: 1942 (Hudec, Sonneberg plates), 2010, 2014 and 2021."
 reported_to: not yet
 ---
 
 ## Plain-language summary
 
-V627 Pegasi is a pair of stars in which a white dwarf pulls gas from a tiny companion. Every few years to decades the gas disk flares up and the system brightens several hundred times for a few weeks. Old glass plates at Harvard show such a flare in August 1905, 37 years before the earliest one known.
+V627 Pegasi is a pair of stars in which a white dwarf pulls gas from a tiny companion. Every few years to decades the gas disk flares up and the system brightens several hundred times for a few weeks. Old glass plates at Harvard show such a flare in August 1905, 37 years before the next one known. Shrish Premkrishna reported it first, two days before us; our independent check confirms it.
 
 ## Introduction
 
-V627 Peg is a nearby WZ Sge-type dwarf nova (Gaia parallax 10.1 mas). Its known superoutbursts are in 1942, found on Sonneberg plates by [Hudec (ATel 2619)](https://ui.adsabs.harvard.edu/abs/2010ATel.2619....1H/abstract), and in 2010, 2014 and 2021 ([Kato 2015](https://arxiv.org/abs/1507.07659); [Tampo et al. 2023](https://arxiv.org/abs/2303.17960)). Hudec's plate search covered 1928–2004, so the years before 1928 were not checked.
+V627 Peg is a nearby WZ Sge-type dwarf nova (Gaia parallax 10.1 mas). Its known superoutbursts are in 1942, found on Sonneberg plates by [Hudec (ATel 2619)](https://ui.adsabs.harvard.edu/abs/2010ATel.2619....1H/abstract), and in 2010, 2014 and 2021 ([Kato 2015](https://arxiv.org/abs/1507.07659); [Tampo et al. 2023](https://arxiv.org/abs/2303.17960)). Hudec's plate search covered 1928–2004. [Premkrishna (2026)](https://github.com/ShrishPremkrishna/harvard-plate-eruptions) first reported the 1905 outburst in a DASCH census of WZ Sge-type stars and rated it likely. This entry is an independent check of it.
 
 ## Methods
 

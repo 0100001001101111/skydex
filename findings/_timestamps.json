@@ -1528,6 +1528,10 @@
       "at": "2026-12-11T23:45:11Z",
       "sha": "cb6cfc0"
     },
+    "euclid-dr1-einstein-rings-strong-lenses": {
+      "at": "2026-12-24T04:58:05Z",
+      "sha": "9ae31a7"
+    },
     "euclid-dr1-einstein-spirals-dspl-spectroscopy": {
       "at": "2026-12-19T08:36:04Z",
       "sha": "90322d5"
@@ -16080,7 +16084,8 @@
     "3320": "/ogle-2016-blg-0357#followup-refit-controls-galactic-odds",
     "3321": "/gaia-dr4-red-giant-planets-missing-wobble",
     "3322": "/j0920-1933-new-nuclear-radio-source",
-    "3323": "/tic-115551601-01"
+    "3323": "/tic-115551601-01",
+    "3324": "/euclid-dr1-einstein-rings-strong-lenses"
   },
   "verifications": {
     "jws059": [

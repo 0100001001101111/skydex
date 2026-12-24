@@ -4352,6 +4352,10 @@
       "at": "2026-12-12T20:51:30Z",
       "sha": "cc3a04e"
     },
+    "jupiter-irregulars-itf-2003-2026": {
+      "at": "2026-12-24T17:20:01Z",
+      "sha": "7342471"
+    },
     "jupiter-itf-2011-2026": {
       "at": "2026-12-21T01:09:28Z",
       "sha": "b6cb70f"
@@ -16975,7 +16979,8 @@
     "3495": "/omega-cen-tidal-debris-rr-lyrae-pair-dr4",
     "3496": "/omega-cen-nsc-dr2-variables-vetted-32",
     "3497": "/sky-hunt-itf-links-2026-12",
-    "3498": "/v505-hydrae-beats-take-turns"
+    "3498": "/v505-hydrae-beats-take-turns",
+    "3499": "/jupiter-irregulars-itf-2003-2026"
   },
   "verifications": {
     "jws059": [

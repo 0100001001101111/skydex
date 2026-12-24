@@ -11114,6 +11114,10 @@
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
     },
+    "pg-0812-482/zero-points-and-pulsations": {
+      "at": "2026-12-24T05:14:49Z",
+      "sha": "c18cb54"
+    },
     "pm-1-23-orbital-period-decrease/asas-baseline-and-companion-test": {
       "at": "2026-12-19T00:57:27Z",
       "sha": "dd23c38"
@@ -12727,6 +12731,9 @@
     ],
     "ogle-smc-ecl-04567-deepening-eclipses/later-tess-field": [
       "findings/followups/ogle-smc-ecl-04567-deepening-eclipses/assets/later-tess-field/fold.png"
+    ],
+    "pg-0812-482/zero-points-and-pulsations": [
+      "findings/followups/pg-0812-482/assets/zero-points-and-pulsations/figure.webp"
     ],
     "pm-1-23-orbital-period-decrease/asas-baseline-and-companion-test": [
       "findings/followups/pm-1-23-orbital-period-decrease/assets/asas-baseline-and-companion-test/scores.png"
@@ -16118,7 +16125,8 @@
     "3327": "/multi-mission-uv-optical-stellar-flare-census",
     "3328": "/v0654-cas-eclipses-switched-on",
     "3329": "/6dfgs-wrong-quasar-redshifts",
-    "3330": "/gaia-dr4-1289291943235160448-dark-companion#followup-gaia-refit-cfht-epochs"
+    "3330": "/gaia-dr4-1289291943235160448-dark-companion#followup-gaia-refit-cfht-epochs",
+    "3331": "/pg-0812-482#followup-zero-points-and-pulsations"
   },
   "verifications": {
     "jws059": [

@@ -12470,6 +12470,10 @@
       "at": "2026-12-13T06:37:50Z",
       "sha": "fa79917"
     },
+    "tic-375035131/harmonic-refit-and-holdout": {
+      "at": "2026-12-24T21:09:55Z",
+      "sha": "e58c5f6"
+    },
     "tic-415156807-ground-confirmed/star-page-links-and-next-eclipses": {
       "at": "2026-12-24T10:15:47Z",
       "sha": "c9ec76c"
@@ -17108,7 +17112,8 @@
     "3521": "/tic-158589156#followup-independent-seven-sector-photometry",
     "3522": "/tic-209451163-duotransit#followup-full-frame-dips-and-periods",
     "3523": "/cwise-j155603-770647-euclid-dr1-walker",
-    "3524": "/hip-7743-b-candidate"
+    "3524": "/hip-7743-b-candidate",
+    "3525": "/tic-375035131#followup-harmonic-refit-and-holdout"
   },
   "verifications": {
     "jws059": [

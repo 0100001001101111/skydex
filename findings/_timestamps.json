@@ -7412,6 +7412,10 @@
       "at": "2026-12-22T01:49:20Z",
       "sha": "b0197e1"
     },
+    "tic-184653008-01": {
+      "at": "2026-12-24T04:05:04Z",
+      "sha": "6a27cc9"
+    },
     "tic-185167010-oscillations": {
       "at": "2026-12-10T23:12:35Z",
       "sha": "687b1f7"
@@ -11918,6 +11922,10 @@
       "at": "2026-12-21T22:20:54Z",
       "sha": "d753825"
     },
+    "tyc-9020-02110-1-ellipsoidal-high-mass-function/stripped-giant-gas-disk": {
+      "at": "2026-12-24T04:05:43Z",
+      "sha": "311e241"
+    },
     "tyc-9155-1507-1/gaia-epoch-astrometry-and-timing-limit": {
       "at": "2026-12-15T17:31:21Z",
       "sha": "9a1bced"
@@ -13013,6 +13021,9 @@
     ],
     "tyc-901-644-1-dark-companion-uv/joint-mass-light-and-rvs-forecast": [
       "findings/followups/tyc-901-644-1-dark-companion-uv/assets/joint-mass-light-and-rvs-forecast/audit.webp"
+    ],
+    "tyc-9020-02110-1-ellipsoidal-high-mass-function/stripped-giant-gas-disk": [
+      "findings/followups/tyc-9020-02110-1-ellipsoidal-high-mass-function/assets/stripped-giant-gas-disk/figure.webp"
     ],
     "tyc-9155-1507-1/gaia-epoch-astrometry-and-timing-limit": [
       "findings/followups/tyc-9155-1507-1/assets/gaia-epoch-astrometry-and-timing-limit/figure.webp"
@@ -16026,7 +16037,9 @@
     "3311": "/first-j0911-5158-vanished-dwarf-galaxy-radio#followup-rosat-1990-soft-xray-host",
     "3312": "/tyc-8557-81-1",
     "3313": "/gaia-dr4-4360749599221880320-dark-companion",
-    "3314": "/izanamisia-probable-isolated-black-hole-gaia-dr4#followup-neighbour-test-galactic-mass-imaging"
+    "3314": "/izanamisia-probable-isolated-black-hole-gaia-dr4#followup-neighbour-test-galactic-mass-imaging",
+    "3315": "/tic-184653008-01",
+    "3316": "/tyc-9020-02110-1-ellipsoidal-high-mass-function#followup-stripped-giant-gas-disk"
   },
   "verifications": {
     "jws059": [

@@ -4552,6 +4552,10 @@
       "at": "2026-12-11T20:52:04Z",
       "sha": "db7cd44"
     },
+    "m94-massive-star-listed-as-quasar": {
+      "at": "2026-12-24T02:04:55Z",
+      "sha": "48c3519"
+    },
     "machine-checked-mass-floors": {
       "at": "2026-12-13T08:17:17Z",
       "sha": "fe9a3f7"
@@ -15949,7 +15953,8 @@
     "3285": "/tyche-2026-gaia-dr4-neowise-massive-star-ejections#followup-gsc-03721-00728-gaia-alert",
     "3286": "/vlass-askap-extragalactic-radio-variables#followup-at2021out-in-mrk-296",
     "3287": "/ztf-dr24-galactic-plane-344m-bh-microlensing-binaries#followup-five-events-are-gaia-alerts",
-    "3288": "/vy-octantis-changes-its-beat"
+    "3288": "/vy-octantis-changes-its-beat",
+    "3289": "/m94-massive-star-listed-as-quasar"
   },
   "verifications": {
     "jws059": [

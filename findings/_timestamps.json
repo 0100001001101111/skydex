@@ -8692,6 +8692,10 @@
       "at": "2026-12-23T08:22:29Z",
       "sha": "7066d9b"
     },
+    "v542-lyrae-eclipses-changing": {
+      "at": "2026-12-24T08:32:29Z",
+      "sha": "04de6be"
+    },
     "v627-peg-1905-superoutburst": {
       "at": "2026-12-24T08:24:20Z",
       "sha": "cfa5224"
@@ -16412,7 +16416,8 @@
     "3379": "/macs0600-c01",
     "3380": "/dk-pyxidis-eclipses-traded-depths",
     "3381": "/gaia-dr4-5657994653655153408-dark-companion",
-    "3382": "/v627-peg-1905-superoutburst"
+    "3382": "/v627-peg-1905-superoutburst",
+    "3384": "/v542-lyrae-eclipses-changing"
   },
   "verifications": {
     "jws059": [

@@ -4948,6 +4948,10 @@
       "at": "2026-12-24T06:42:23Z",
       "sha": "302aa84"
     },
+    "nsvs-5728856-beat-getting-longer": {
+      "at": "2026-12-24T10:35:50Z",
+      "sha": "281b366"
+    },
     "ny-cam-interacting": {
       "at": "2026-12-12T15:49:12Z",
       "sha": "4eb734a"
@@ -7872,6 +7876,10 @@
       "at": "2026-12-20T15:33:10Z",
       "sha": "c18c48a"
     },
+    "tic-330951195-planet-candidate": {
+      "at": "2026-12-24T10:35:14Z",
+      "sha": "ad0619c"
+    },
     "tic-333716609": {
       "at": "2026-12-14T04:10:28Z",
       "sha": "ff1a446"
@@ -8019,6 +8027,10 @@
     "tic-422106434-ground-confirmed": {
       "at": "2026-12-24T09:59:51Z",
       "sha": "f9c3c49"
+    },
+    "tic-422223672-planet-candidate": {
+      "at": "2026-12-24T10:35:14Z",
+      "sha": "ad0619c"
     },
     "tic-424431647-01": {
       "at": "2026-12-11T04:50:27Z",
@@ -8771,6 +8783,10 @@
     "v2363-cyg-eclipse-timing-shift": {
       "at": "2026-12-14T15:02:58Z",
       "sha": "2189256"
+    },
+    "v345-lac-tess-eclipsing-binary-candidates": {
+      "at": "2026-12-24T10:35:14Z",
+      "sha": "ad0619c"
     },
     "v377-andromedae-second-eclipse-wanders": {
       "at": "2026-12-24T08:50:16Z",
@@ -16606,7 +16622,10 @@
     "3416": "/ngc-7793-luminous-cool-star-dimmed",
     "3417": "/ultracool-white-dwarf-pair-j0538-2152",
     "3418": "/gaia-dr4-tess-426-eclipsing-triples",
-    "3419": "/gaia-dr4-tess-426-eclipsing-triples"
+    "3419": "/gaia-dr4-tess-426-eclipsing-triples",
+    "3420": "/tic-330951195-planet-candidate",
+    "3421": "/nsvs-5728856-beat-getting-longer",
+    "3422": "/gaia-dr4-tess-426-eclipsing-triples"
   },
   "verifications": {
     "jws059": [

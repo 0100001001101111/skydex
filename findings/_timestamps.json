@@ -7312,6 +7312,10 @@
       "at": "2026-12-23T15:29:17Z",
       "sha": "b8a9c79"
     },
+    "tic-129864050-01": {
+      "at": "2026-12-24T00:57:18Z",
+      "sha": "1674c64"
+    },
     "tic-134813099-gaia-dr4-6151196331055251712-triple": {
       "at": "2026-12-20T15:32:59Z",
       "sha": "61cc8b8"
@@ -7667,6 +7671,10 @@
     "tic-350733750-b": {
       "at": "2026-12-13T09:33:46Z",
       "sha": "4c1ac43"
+    },
+    "tic-352146955-01": {
+      "at": "2026-12-24T00:57:11Z",
+      "sha": "4647a6f"
     },
     "tic-353151196-gaia-dr4-4515264384911734016-triple": {
       "at": "2026-12-20T23:40:30Z",
@@ -15868,7 +15876,9 @@
     "3270": "/gaia-dr4-unlisted-transients#followup-luminous-type-ii-host-near-z005",
     "3271": "/gaia-dr4-long-dimming-giant#followup-repeated-fading-since-1896-and-new-onset",
     "3272": "/tess-occ-888-parysatis-20241222",
-    "3273": "/css-j0125-2507-one-fast-beat-replaced-another"
+    "3273": "/css-j0125-2507-one-fast-beat-replaced-another",
+    "3274": "/tic-129864050-01",
+    "3275": "/tic-352146955-01"
   },
   "verifications": {
     "jws059": [

@@ -124,6 +124,10 @@
       "at": "2026-12-13T21:43:37Z",
       "sha": "8fb428b"
     },
+    "2026-eb130-decam-precovery": {
+      "at": "2026-12-24T11:59:42Z",
+      "sha": "d04c4b3"
+    },
     "2026-ee138": {
       "at": "2026-12-14T13:06:04Z",
       "sha": "43d3cbe"
@@ -16727,7 +16731,9 @@
     "3441": "/decam-dtn0026",
     "3442": "/gaia-dr4-833357383526148864-dark-companion",
     "3443": "/ztf21aaoeqai-unreported-optical-radio-transient#followup-mosfit-model-comparison",
-    "3444": "/spicy-90858-gray-recurring-fades"
+    "3444": "/spicy-90858-gray-recurring-fades",
+    "3445": "/2026-eb130-decam-precovery",
+    "3446": "/shcg002-subaru-decam-tno"
   },
   "verifications": {
     "jws059": [

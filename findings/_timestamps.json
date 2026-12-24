@@ -7044,6 +7044,18 @@
       "at": "2026-12-23T17:12:57Z",
       "sha": "ca250c7"
     },
+    "shcg002-subaru-decam-tno": {
+      "at": "2026-12-24T11:07:25Z",
+      "sha": "f333fe5"
+    },
+    "shcg003-subaru-decam-vst-extreme-tno": {
+      "at": "2026-12-24T11:07:25Z",
+      "sha": "f333fe5"
+    },
+    "shcg004-subaru-decam-tno": {
+      "at": "2026-12-24T11:07:25Z",
+      "sha": "f333fe5"
+    },
     "sheu26-dual-galaxy-lensed-quasar-time-delays": {
       "at": "2026-12-20T11:49:07Z",
       "sha": "6a0f3e4"
@@ -16650,7 +16662,8 @@
     "3428": "/m33-rsg-optical-infrared-fade",
     "3429": "/tic-178938417-eclipse-spacing",
     "3430": "/fashi-alfalfa-position-dependence#followup-kwon-arecibo-spectra",
-    "3431": "/white-dwarf-companions-fast-stars"
+    "3431": "/white-dwarf-companions-fast-stars",
+    "3432": "/shcg002-subaru-decam-tno"
   },
   "verifications": {
     "jws059": [

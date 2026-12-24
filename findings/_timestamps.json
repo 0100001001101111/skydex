@@ -8692,6 +8692,10 @@
       "at": "2026-12-23T08:22:29Z",
       "sha": "7066d9b"
     },
+    "v627-peg-1905-superoutburst": {
+      "at": "2026-12-24T08:24:20Z",
+      "sha": "cfa5224"
+    },
     "v907-scorpii-eclipses-keep-growing": {
       "at": "2026-12-24T07:18:19Z",
       "sha": "f800dfc"
@@ -16407,7 +16411,8 @@
     "3377": "/pm-1-23-orbital-period-decrease#followup-gaia-spectra",
     "3379": "/macs0600-c01",
     "3380": "/dk-pyxidis-eclipses-traded-depths",
-    "3381": "/gaia-dr4-5657994653655153408-dark-companion"
+    "3381": "/gaia-dr4-5657994653655153408-dark-companion",
+    "3382": "/v627-peg-1905-superoutburst"
   },
   "verifications": {
     "jws059": [

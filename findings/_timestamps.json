@@ -2116,6 +2116,10 @@
       "at": "2026-12-11T21:07:41Z",
       "sha": "c46642f"
     },
+    "gaia-dr4-1627721240008525184-dark-companion": {
+      "at": "2026-12-24T06:46:35Z",
+      "sha": "3a54f3d"
+    },
     "gaia-dr4-16762089125252736": {
       "at": "2026-12-11T06:41:25Z",
       "sha": "614e2f8"
@@ -2179,6 +2183,10 @@
     "gaia-dr4-2061184560884198784": {
       "at": "2026-12-17T12:21:08Z",
       "sha": "2520e83"
+    },
+    "gaia-dr4-2063403654534294784-dark-companion": {
+      "at": "2026-12-24T06:45:57Z",
+      "sha": "92bebbc"
     },
     "gaia-dr4-2080412755816404224-accelerating-white-dwarf": {
       "at": "2026-12-12T18:02:25Z",
@@ -2311,6 +2319,10 @@
     "gaia-dr4-3604705445250272384": {
       "at": "2026-12-17T12:20:07Z",
       "sha": "11c407b"
+    },
+    "gaia-dr4-3613605854438077568-dark-companion": {
+      "at": "2026-12-24T06:47:45Z",
+      "sha": "fc65781"
     },
     "gaia-dr4-3686630125355192832-retrograde-supersolar-inner-galaxy-ejecta": {
       "at": "2026-12-16T20:42:42Z",
@@ -7676,6 +7688,10 @@
       "at": "2026-12-20T16:24:48Z",
       "sha": "8f39cca"
     },
+    "tic-274809983-01": {
+      "at": "2026-12-24T06:46:53Z",
+      "sha": "ada1f0e"
+    },
     "tic-279215008-01": {
       "at": "2026-12-19T12:27:30Z",
       "sha": "9e012df"
@@ -10033,6 +10049,10 @@
     "gaia-dr4-5369309453349923456/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
+    },
+    "gaia-dr4-5369309453349923456/pulsation-mass-and-parallax-offset": {
+      "at": "2026-12-24T06:47:17Z",
+      "sha": "13d0691"
     },
     "gaia-dr4-5369309453349923456/starhorse-xp-tess-nested-audit": {
       "at": "2026-12-15T15:07:52Z",
@@ -12511,6 +12531,9 @@
     ],
     "gaia-dr4-5266565932888683904/j2239-calcium": [
       "findings/followups/gaia-dr4-5266565932888683904/assets/j2239-calcium/ca_lines.png"
+    ],
+    "gaia-dr4-5369309453349923456/pulsation-mass-and-parallax-offset": [
+      "findings/followups/gaia-dr4-5369309453349923456/assets/pulsation-mass-and-parallax-offset/checks.webp"
     ],
     "gaia-dr4-5369309453349923456/starhorse-xp-tess-nested-audit": [
       "findings/followups/gaia-dr4-5369309453349923456/assets/starhorse-xp-tess-nested-audit/audit_figure.webp"
@@ -16282,7 +16305,12 @@
     "3354": "/gaia-dr4-red-dwarf-eclipsing-pairs-masses",
     "3355": "/nsvs-1908490-eclipses-switched-on",
     "3356": "/gaia-dr4-2769988000201399168-dark-companion",
-    "3357": "/gaia-dr4-ns-6729036970456625408#followup-velocity-stack-parallax-bias"
+    "3357": "/gaia-dr4-ns-6729036970456625408#followup-velocity-stack-parallax-bias",
+    "3358": "/gaia-dr4-2063403654534294784-dark-companion",
+    "3359": "/gaia-dr4-1627721240008525184-dark-companion",
+    "3360": "/tic-274809983-01",
+    "3362": "/gaia-dr4-3613605854438077568-dark-companion",
+    "3363": "/gaia-dr4-5369309453349923456#followup-pulsation-mass-and-parallax-offset"
   },
   "verifications": {
     "jws059": [

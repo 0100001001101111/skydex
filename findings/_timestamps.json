@@ -324,6 +324,10 @@
       "at": "2026-12-22T05:29:37Z",
       "sha": "3e980f6"
     },
+    "asassn-v-j203353-old-beat-returns": {
+      "at": "2026-12-24T05:27:24Z",
+      "sha": "25d26af"
+    },
     "asteroid-10757-1990-sf3-binary-candidate": {
       "at": "2026-12-16T20:20:57Z",
       "sha": "0da133d"
@@ -11046,6 +11050,10 @@
       "at": "2026-12-19T01:18:02Z",
       "sha": "6b6957c"
     },
+    "ngc-3621-hsc-44261340-fade/red-star-census": {
+      "at": "2026-12-24T05:26:50Z",
+      "sha": "069720d"
+    },
     "ngc-3621-hsc-44261340-fade/siding-spring-frame-index": {
       "at": "2026-12-20T05:38:55Z",
       "sha": "b70c00a"
@@ -12713,6 +12721,11 @@
     ],
     "ngc-3621-hsc-44261340-fade/plates-xray-host": [
       "findings/followups/ngc-3621-hsc-44261340-fade/assets/plates-xray-host/figure.png"
+    ],
+    "ngc-3621-hsc-44261340-fade/red-star-census": [
+      "findings/followups/ngc-3621-hsc-44261340-fade/assets/red-star-census/before-after.webp",
+      "findings/followups/ngc-3621-hsc-44261340-fade/assets/red-star-census/red-star-faders.webp",
+      "findings/followups/ngc-3621-hsc-44261340-fade/assets/red-star-census/second-star.webp"
     ],
     "ngc-3621-hsc-44261340-fade/siding-spring-frame-index": [
       "findings/followups/ngc-3621-hsc-44261340-fade/assets/siding-spring-frame-index/coverage.webp"
@@ -16131,7 +16144,9 @@
     "3329": "/6dfgs-wrong-quasar-redshifts",
     "3330": "/gaia-dr4-1289291943235160448-dark-companion#followup-gaia-refit-cfht-epochs",
     "3331": "/pg-0812-482#followup-zero-points-and-pulsations",
-    "3332": "/rare-occultation-interferometric-companion-trilogy"
+    "3332": "/rare-occultation-interferometric-companion-trilogy",
+    "3333": "/asassn-v-j203353-old-beat-returns",
+    "3334": "/ngc-3621-hsc-44261340-fade#followup-red-star-census"
   },
   "verifications": {
     "jws059": [

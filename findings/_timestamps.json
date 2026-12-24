@@ -3476,6 +3476,10 @@
       "at": "2026-12-24T10:23:34Z",
       "sha": "8b8cbde"
     },
+    "gaia-dr4-tess-74-pairs-changing-eclipses": {
+      "at": "2026-12-24T12:49:11Z",
+      "sha": "f55ccb8"
+    },
     "gaia-dr4-tess-compact-object-survey": {
       "at": "2026-12-22T16:57:07Z",
       "sha": "8465235"
@@ -16797,7 +16801,8 @@
     "3455": "/planck-dust-map-supernova-host-leakage-h0",
     "3456": "/gct-archive-407-tnos",
     "3457": "/gaia-dr4-6479177729040887424-dark-companion",
-    "3458": "/stardiscovery-tess-eb-batch1#followup-correction-eclipse-depths"
+    "3458": "/stardiscovery-tess-eb-batch1#followup-correction-eclipse-depths",
+    "3459": "/gaia-dr4-tess-74-pairs-changing-eclipses"
   },
   "verifications": {
     "jws059": [

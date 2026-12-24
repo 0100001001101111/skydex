@@ -4872,6 +4872,10 @@
       "at": "2026-12-24T01:10:13Z",
       "sha": "1d35c8a"
     },
+    "ngc-7793-luminous-cool-star-dimmed": {
+      "at": "2026-12-24T10:17:42Z",
+      "sha": "f00875c"
+    },
     "ngc1567-se-brightness-break": {
       "at": "2026-12-15T23:23:32Z",
       "sha": "3a11407"
@@ -8715,6 +8719,10 @@
     "ultrablue-wd-candidate-orion-roman": {
       "at": "2026-12-18T14:48:41Z",
       "sha": "01705af"
+    },
+    "ultracool-white-dwarf-pair-j0538-2152": {
+      "at": "2026-12-24T10:18:02Z",
+      "sha": "c23c608"
     },
     "unwise-14yr-high-latitude-proper-motion-survey": {
       "at": "2026-12-22T17:04:21Z",
@@ -16586,7 +16594,9 @@
     "3412": "/gaia-dr4-heavy-sb1-light-test",
     "3413": "/roman-1400-j0225409m044643",
     "3414": "/tyc-7060-1284-1#followup-joint-positions-velocities",
-    "3415": "/tic-415156807-ground-confirmed#followup-star-page-links-and-next-eclipses"
+    "3415": "/tic-415156807-ground-confirmed#followup-star-page-links-and-next-eclipses",
+    "3416": "/ngc-7793-luminous-cool-star-dimmed",
+    "3417": "/ultracool-white-dwarf-pair-j0538-2152"
   },
   "verifications": {
     "jws059": [

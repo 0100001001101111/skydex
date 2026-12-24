@@ -7584,6 +7584,10 @@
       "at": "2026-12-13T08:36:08Z",
       "sha": "1f35cff"
     },
+    "tess-archive-distant-object-candidates": {
+      "at": "2026-12-24T23:42:45Z",
+      "sha": "b40c6fd"
+    },
     "tess-cvz-extended-kilonova-null": {
       "at": "2026-12-18T11:11:53Z",
       "sha": "b952dce"
@@ -17212,7 +17216,8 @@
     "3541": "/2mass-j10302767-3124042",
     "3542": "/2mass-j01265503-4817220",
     "3543": "/bd-plus20-1726",
-    "3544": "/2014-lq28-mutual-orbit"
+    "3544": "/2014-lq28-mutual-orbit",
+    "3545": "/tess-archive-distant-object-candidates"
   },
   "verifications": {
     "jws059": [

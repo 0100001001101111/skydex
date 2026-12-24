@@ -1088,6 +1088,10 @@
       "at": "2026-12-16T12:20:39Z",
       "sha": "2eec121"
     },
+    "desi-lens-galaxy-redshifts": {
+      "at": "2026-12-24T09:08:06Z",
+      "sha": "ee3e0b9"
+    },
     "desi-source-redshifts-five-euclid-lenses": {
       "at": "2026-12-22T16:36:01Z",
       "sha": "6a740d0"
@@ -3072,6 +3076,10 @@
       "at": "2026-12-12T00:12:10Z",
       "sha": "f31a40e"
     },
+    "gaia-dr4-heavy-sb1-light-test": {
+      "at": "2026-12-24T09:09:26Z",
+      "sha": "1c472d7"
+    },
     "gaia-dr4-helium-flash-trgb-engulfment-wall": {
       "at": "2026-12-21T10:46:27Z",
       "sha": "75acb98"
@@ -4527,6 +4535,10 @@
     "ligo-o4c-s251112cm-pbh-eccentric-survey": {
       "at": "2026-12-22T17:03:34Z",
       "sha": "d1bde93"
+    },
+    "linear-15621227-second-beat-took-over": {
+      "at": "2026-12-24T09:07:43Z",
+      "sha": "db63508"
     },
     "linear-3791103-slow-beat-faded": {
       "at": "2026-12-24T01:30:02Z",
@@ -9850,9 +9862,17 @@
       "at": "2026-12-16T05:42:39Z",
       "sha": "52c6be1"
     },
+    "fashi-alfalfa-position-dependence/kwon-arecibo-spectra": {
+      "at": "2026-12-24T09:08:58Z",
+      "sha": "9587751"
+    },
     "fashi-alfalfa-position-dependence/kwon-recovery": {
       "at": "2026-12-22T03:56:41Z",
       "sha": "99964c4"
+    },
+    "fashi-alfalfa-position-dependence/wallaby-offset-test": {
+      "at": "2026-12-24T09:08:58Z",
+      "sha": "9587751"
     },
     "fashi-zoa-465-galaxies/unqueried-catalogue-crossmatch": {
       "at": "2026-12-10T02:02:15Z",
@@ -12567,8 +12587,18 @@
     "euclid-dr1-j1355-6908-achromatic-dual-qso/sir-psf-gate6-self-audit": [
       "findings/followups/euclid-dr1-j1355-6908-achromatic-dual-qso/assets/sir-psf-gate6-self-audit/j1355_sir_psf_audit.webp"
     ],
+    "fashi-alfalfa-position-dependence/kwon-arecibo-spectra": [
+      "findings/followups/fashi-alfalfa-position-dependence/assets/kwon-arecibo-spectra/hydrogen.webp",
+      "findings/followups/fashi-alfalfa-position-dependence/assets/kwon-arecibo-spectra/profiles.png",
+      "findings/followups/fashi-alfalfa-position-dependence/assets/kwon-arecibo-spectra/spectra.webp"
+    ],
     "fashi-alfalfa-position-dependence/kwon-recovery": [
       "findings/followups/fashi-alfalfa-position-dependence/assets/kwon-recovery/recovery.png"
+    ],
+    "fashi-alfalfa-position-dependence/wallaby-offset-test": [
+      "findings/followups/fashi-alfalfa-position-dependence/assets/wallaby-offset-test/offsets.png",
+      "findings/followups/fashi-alfalfa-position-dependence/assets/wallaby-offset-test/positions.webp",
+      "findings/followups/fashi-alfalfa-position-dependence/assets/wallaby-offset-test/vectors.webp"
     ],
     "first-j0911-5158-vanished-dwarf-galaxy-radio/rosat-1990-soft-xray-host": [
       "findings/followups/first-j0911-5158-vanished-dwarf-galaxy-radio/assets/rosat-1990-soft-xray-host/figure.webp"
@@ -16455,7 +16485,11 @@
     "3388": "/gaia-dr4-high-rv-signal-audit",
     "3389": "/v377-andromedae-second-eclipse-wanders",
     "3390": "/tic-290163406-tic-341625957-delta-scuti",
-    "3391": "/wasp-80b-wasp-17b-hats-6b-period-change-claims"
+    "3391": "/wasp-80b-wasp-17b-hats-6b-period-change-claims",
+    "3392": "/linear-15621227-second-beat-took-over",
+    "3393": "/desi-lens-galaxy-redshifts",
+    "3394": "/gaia-dr4-heavy-sb1-light-test",
+    "3395": "/fashi-alfalfa-position-dependence#followup-kwon-arecibo-spectra"
   },
   "verifications": {
     "jws059": [

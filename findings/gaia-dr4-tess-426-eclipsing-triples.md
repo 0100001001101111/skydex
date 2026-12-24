@@ -10,7 +10,7 @@ uat:
   - Eclipsing binary stars
   - Astrometric binary stars
 moving: false
-discoverer: "Antoine Boubée (@Ekeichi), with Claude (Anthropic)"
+discoverer: "Antoine Boubée (@Ekeichi)"
 discovered_date: "2026-12-20"
 viewer: data-plot
 viewer_data:
@@ -64,8 +64,8 @@ reproduce:
   data_inputs: "Gaia DR4 nss_two_body_orbit and eclipsing-binary tables (ESA Gaia Archive); TESS SPOC and QLP light curves (MAST)"
 credit:
   observed_by: "ESA Gaia; NASA TESS"
-  measured_by: "Gaia DPAC (outer orbits); eclipse times measured by Antoine Boubée with Claude (Anthropic)"
-  found_by: "Antoine Boubée, with Claude (Anthropic). 163 of the systems have earlier reports by others, named per system in the catalogue; see Known check."
+  measured_by: "Gaia DPAC (outer orbits); eclipse times measured by Antoine Boubée, with AI-assisted code (Claude)"
+  found_by: "Antoine Boubée. 163 of the systems have earlier reports by others, named per system in the catalogue; see Known check."
 data:
   survey: "Gaia; TESS"
   release: "Gaia DR4; TESS light curves available in December 2026"
@@ -91,3 +91,6 @@ The 426 candidates include about 41 expected by chance, and the 153 in the stric
 
 ## Discussion
 These are candidates: the least secure ones, outside the stricter tier, need more eclipse times. What the amplitude says about the masses depends on which star dominates Gaia's light, so I quote none here. The comparison with Roberts shares the TESS data and Gaia orbits, so it tests the measurements and not the signal itself. Some very recent reports may be missing from the known-object check. New eclipse times at an outer phase not yet covered are the decisive test for each system.
+
+## Corrections
+- 2026-12-24: credit lines reworded; the use of AI-assisted code is now stated under "measured by". No change to the data or results.

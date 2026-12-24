@@ -10,7 +10,7 @@ uat:
   - Red giant stars
   - Astrometric binary stars
 moving: false
-discoverer: "Antoine Boubée (@Ekeichi), with Claude (Anthropic)"
+discoverer: "Antoine Boubée (@Ekeichi)"
 discovered_date: "2026-12-19"
 viewer: data-plot
 viewer_data:
@@ -62,8 +62,8 @@ reproduce:
   data_inputs: "Gaia DR4 nss_two_body_orbit and epoch data (ESA Gaia Archive); TESS SPOC and QLP light curves (MAST)"
 credit:
   observed_by: "ESA Gaia; NASA TESS"
-  measured_by: "Gaia DPAC (outer orbit); eclipse times measured by Antoine Boubée with Claude (Anthropic)"
-  found_by: "Antoine Boubée, with Claude (Anthropic)"
+  measured_by: "Gaia DPAC (outer orbit); eclipse times measured by Antoine Boubée, with AI-assisted code (Claude)"
+  found_by: "Antoine Boubée"
 data:
   survey: "Gaia; TESS"
   release: "Gaia DR4; TESS Sectors 6, 71, 72, 98 and a January 2026 light curve labelled Sector 1751"
@@ -89,3 +89,6 @@ Gaia's orbit fits the times with chi-square 156 for 164 degrees of freedom, agai
 
 ## Discussion
 The times fall in only three groups (2018, 2023 and 2025-26), and much of the evidence comes from the slope inside each group. The masses of the two eclipsing stars are only roughly known (about 1.3 and 1.0), because the giant gives 98% of the light. Five eclipses are missing from Sector 98 close to the date when the giant should pass in front of the pair, but scattered light hides the start, so I do not claim an occultation. The next one is predicted for 2028 March 19 ± 5 days. Eclipse times in 2027-2028, or blue spectra showing the pair moving opposite to the giant, would confirm or refute the triple.
+
+## Corrections
+- 2026-12-24: credit lines reworded; the use of AI-assisted code is now stated under "measured by". No change to the data or results.

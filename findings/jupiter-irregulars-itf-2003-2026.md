@@ -2,7 +2,7 @@
 id: jupiter-irregulars-itf-2003-2026
 name: 3 candidate irregular satellites of Jupiter — ITF linkages and archival astrometry
 batch_count: 3
-short_description: Three possible moons of Jupiter traced across more than two decades of observations
+short_description: MoonSearch II — Three candidate moons of Jupiter traced over more than two decades
 claim: Three retrograde orbits around Jupiter link 42 ITF measurements and 33 archival positions. Joint radial RMS residuals range from 0.229″ to 0.293″.
 claim_type: recovery
 status: candidate
@@ -282,28 +282,48 @@ reported_to: MPC Identifications · received 24 December 2026 UTC · JW-174BF7 1
 
 ## Plain-language summary
 
-Three sets of faint moving points near Jupiter may trace the paths of three small moons. Images taken as early as 2003 let us test where each proposed moon should have been many years before the observations that first linked it.
+A faint point moved across three images of the same star field in 43 minutes. Observations made years later predicted its path. It is one of three possible moons of Jupiter traced back to 2003.
 
 ## Introduction
 
-The Minor Planet Center’s Isolated Tracklet File (ITF) contains short sequences of observations without an assigned orbit. I looked for sequences that could trace retrograde paths around Jupiter, then tested those paths in telescope archives.
+[MoonSearch I](https://skydex.org/jupiter-saturn-itf-2003-2026) examined four candidates around Jupiter and Saturn. Here I test three additional retrograde orbits around Jupiter using the Minor Planet Center’s Isolated Tracklet File (ITF) and telescope archives. The [catalogue of all seven candidates](https://sso.fullnode.pro/n-sats/) brings together 112 ITF positions and 63 archival measurements.
 
 ## Methods
 
-I fitted the ITF positions and searched CFHT and DECam images near the predicted positions and rates, allowing the measured centres to move freely. I used Jupiter Fitter to include the separate gravitational effects of six moons and Jupiter’s oblateness, checked the extended arcs in PyRoOrb and withheld each observing season in turn. The images show the point-source response in one field over 43 minutes on 27 February 2003, with markers at the measured positions of JW-174BF7. The plot shows observed minus calculated positions after all three joint fits.
+I searched CFHT and DECam images using predicted positions and rates, then fitted the source centres freely. I developed Jupiter Fitter to model Jupiter’s oblateness and the individual gravitational effects of Io, Europa, Ganymede, Callisto, Himalia and Amalthea. I checked each extended arc in PyRoOrb.
+
+The markers show the measured centres of JW-174BF7 in three filtered CFHT images from 27 February 2003. The search prediction used 16 ITF positions and one position from a 2017 DECam stack. The plot shows measured positions minus predictions from the three joint fits.
+
+[Observations and orbit tests](https://sso.fullnode.pro/n-sats/methods/#dec24)
 
 ## Results
 
-The 42 ITF measurements and 33 archival positions span 21.77–22.95 years. The links open the images, measurements, limitations and interactive orbit fits.
+The arcs span 21.77–22.95 years. Forecast measures how well the ITF-only orbit predicts all archival positions, including the DECam position used in the CFHT search. Joint gives the residuals after fitting all positions. Worst season gives the largest error across seasons, each predicted from a fit to the others. All three columns report radial RMS in arcseconds from Jupiter Fitter.
 
-| Candidate | ITF + archive | Period | Inclination | Fit RMS | Worst omitted season |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| [J-FE07F9](https://sso.fullnode.pro/n-sats/j-fe07f9/) | 13 + 20 | 666.3 d | 164.23° | 0.229″ | 0.339″ |
-| [JW-174BF7](https://sso.fullnode.pro/n-sats/jw-174bf7/) | 16 + 4 | 746.8 d | 164.27° | 0.293″ | 0.442″ |
-| [J-A4CE1C](https://sso.fullnode.pro/n-sats/j-a4ce1c/) | 13 + 9 | 689.1 d | 166.46° | 0.263″ | 0.631″ |
+| Candidate | ITF + archive | Forecast | Joint | Worst season | Period | Inclination |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| [J-FE07F9](https://sso.fullnode.pro/n-sats/j-fe07f9/) | 13 + 20 | 0.266 | 0.229 | 0.339 | 666.3 d | 164.23° |
+| [JW-174BF7](https://sso.fullnode.pro/n-sats/jw-174bf7/) | 16 + 4 | 0.822 | 0.293 | 0.442 | 746.8 d | 164.27° |
+| [J-A4CE1C](https://sso.fullnode.pro/n-sats/j-a4ce1c/) | 13 + 9 | 0.483 | 0.263 | 0.631 | 689.1 d | 166.46° |
 
 For JW-174BF7 the signal is stronger in each image at its own predicted position than at either of the other two positions. The measured displacement agrees with the prediction to 0.25″.
 
+How much did the gravity model matter? I repeated the [season tests](https://github.com/macrogrants/skydex/blob/main/findings/code/jupiter-irregulars-itf-2003-2026/seasons.csv) in Jupiter Fitter with the Jupiter system treated as one point mass. I also ran PyRoOrb 0.9.5 with its own weights. The largest seasonal RMS can occur in different years for different models.
+
+| Candidate | Point mass | PyRoOrb | Jupiter Fitter |
+| --- | ---: | ---: | ---: |
+| J-FE07F9 | 0.330″ | 0.335″ | 0.339″ |
+| JW-174BF7 | 0.624″ | 0.601″ | 0.442″ |
+| J-A4CE1C | 0.577″ | 0.547″ | 0.631″ |
+
+For JW-174BF7, Jupiter Fitter reduced the error in all five seasons relative to the point mass. The largest gain came in 2017, from 0.624″ to 0.381″ on a single stacked position. PyRoOrb gave a lower worst-season error than Jupiter Fitter for the other two candidates.
+
 ## Discussion
 
-All three remain candidates. J-FE07F9 ends in a single sighting, JW-174BF7 shows a night-to-night offset in 2010, and J-A4CE1C has only two ITF nights per apparition. Nine archival positions come from images stacked along predicted tracks, so the selection and measurements are partly dependent. Positions predicted in advance for a new observing season would provide the strongest test. MPC has acknowledged receipt of the ITF links. No discovery priority is claimed.
+J-FE07F9 has one measurement on its last night, JW-174BF7 shows a night-to-night offset in 2010, and J-A4CE1C has only two ITF nights per apparition. Nine archival positions come from images stacked along predicted tracks. I started the refits from the joint solutions, so the tests measure consistency on the selected orbits. MPC acknowledged receipt of the ITF links. All three remain candidates. I make no claim to discovery priority.
+
+I welcome independent fits and collaborators who can test predictions recorded before examining another season of images.
+
+## Corrections
+
+2026-12-24 · Linked both MoonSearch studies and the catalogue, clarified the image markers and added the ITF forecasts and model comparison from the published data. All measurements and orbits are unchanged.

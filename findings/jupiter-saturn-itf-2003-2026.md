@@ -2,7 +2,7 @@
 id: jupiter-saturn-itf-2003-2026
 name: 4 candidate irregular satellites of Jupiter and Saturn — ITF linkages and additional archival astrometry
 batch_count: 4
-short_description: Four candidate moons of Jupiter and Saturn traced across 16–23 years of observations
+short_description: MoonSearch I — Four candidate moons of Jupiter and Saturn traced across 16–23 years of observations
 claim: Four candidate satellite orbits link 70 MPC Isolated Tracklet File positions to 30 additional archival measurements. Their joint radial RMS residuals range from 0.180″ to 0.316″.
 claim_type: recovery
 status: candidate
@@ -381,30 +381,36 @@ In four images taken over 12 minutes in September 2009, a faint point moved 2.88
 
 The Minor Planet Center’s Isolated Tracklet File (ITF) contains short sequences of moving objects whose identities remain uncertain. Can observations years apart describe one body orbiting a giant planet, and can that orbit predict where it appears in other images?
 
+This study covers two candidates at each planet. [MoonSearch II](https://skydex.org/jupiter-irregulars-itf-2003-2026) tests three more around Jupiter. The [catalogue of all seven candidates](https://sso.fullnode.pro/n-sats/) brings together 112 ITF positions and 63 archival measurements.
+
 ## Methods
 
 I searched within roughly two projected Hill radii of each giant planet and set aside 544 ITF tracklets matching 81 known moons. I linked tracks across seasons by their motion relative to the planet, fitted orbits with PyRoOrb and DE440 and withheld entire seasons as a check. I fitted centroids freely on individual CFHT and DECam images for Jupiter and on motion-aligned CFHT stacks for Saturn.
+
+The markers on the four CFHT images show where the ITF orbit predicted J-B6419F would appear. The plot shows measured positions minus predictions from the joint fits for all four candidates.
 
 [Full search methods and orbit tests](https://sso.fullnode.pro/n-sats/methods/)
 
 ## Results
 
-The archival measurements extend J-B6419F back to 2009 and MLJ03 to 2003. The table gives radial RMS errors in arcseconds for the archive positions predicted from ITF alone, the joint fit to all positions and the worst prediction for a season omitted from the fit.
+The archival measurements extend J-B6419F back to 2009 and MLJ03 to 2003. Forecast measures how well the ITF-only orbit predicts the archival positions. Joint gives the residuals after fitting all positions. Worst season gives the largest error across seasons, each predicted from a fit to the others. All three columns report radial RMS in arcseconds.
 
-| Candidate and images | Planet | Years | ITF + archive | Forecast | Joint | Worst season |
-|---|---|---|---:|---:|---:|---:|
-| [J-B6419F](https://sso.fullnode.pro/n-sats/j-b6419f/) | Jupiter | 2009–2026 | 16 + 17 | 0.236 | 0.180 | 0.344 |
-| [MLJ03](https://sso.fullnode.pro/n-sats/mlj03/) | Jupiter | 2003–2026 | 21 + 10 | 0.326 | 0.259 | 0.462 |
-| [S-1567BD](https://sso.fullnode.pro/n-sats/s-1567bd/) | Saturn | 2006–2023 | 21 + 2 | 0.097 | 0.316 | 3.701 |
-| [S-D9FEAB](https://sso.fullnode.pro/n-sats/s-d9feab/) | Saturn | 2007–2023 | 12 + 1 | 0.335 | 0.223 | 0.344 |
+| Candidate | ITF + archive | Forecast | Joint | Worst season | Planet | Years |
+| --- | ---: | ---: | ---: | ---: | --- | --- |
+| [J-B6419F](https://sso.fullnode.pro/n-sats/j-b6419f/) | 16 + 17 | 0.236 | 0.180 | 0.344 | Jupiter | 2009–2026 |
+| [MLJ03](https://sso.fullnode.pro/n-sats/mlj03/) | 21 + 10 | 0.326 | 0.259 | 0.462 | Jupiter | 2003–2026 |
+| [S-1567BD](https://sso.fullnode.pro/n-sats/s-1567bd/) | 21 + 2 | 0.097 | 0.316 | 3.701 | Saturn | 2006–2023 |
+| [S-D9FEAB](https://sso.fullnode.pro/n-sats/s-d9feab/) | 12 + 1 | 0.335 | 0.223 | 0.344 | Saturn | 2007–2023 |
 
-Three solutions are retrograde. S-1567BD is prograde and most sensitive to removing a season. Both Saturn candidates gain only one archival night each. For S-1567BD the two positions come from alternating subsets of the same sequence, and the late half alone is weak.
+Three solutions are retrograde. For the prograde candidate S-1567BD, six ITF positions in August 2023 help predict the two archival positions that month to 0.097″ RMS. With all eight positions withheld, the earlier seasons predict them to only 3.701″ RMS. Each Saturn candidate gains just one archival night. The two S-1567BD positions come from alternating frames of the same sequence, and the signal in the second half alone is weak.
 
 ## Discussion
 
 Sam Deen reports that James Mifflin and Aditya Singh had already identified the two Jovian linkages between them. [Singh’s earlier trials](https://github.com/adonis-singh/jovian-candidate/blob/6a97daa0bfe4c1f4b19a18ff3c1d071b1dfd1c74/orbit/controls.json) include components of both, although neither shares ITF positions with [Mifflin’s four published cases](https://skydex.org/jupiter-itf-2011-2026). I make no claim to discovery priority.
 
-Two observations assigned to Taygete fall within 0.8″ of the J-B6419F prediction and remain excluded. The search used predicted positions, so small residuals alone cannot establish identity. A useful independent test would be a new night of observations at a different opposition, with the position and motion predicted in advance, especially for S-1567BD.
+Two observations assigned to Taygete fall within 0.8″ of the J-B6419F prediction and remain excluded. The search used predicted positions, so small residuals alone cannot establish identity.
+
+I welcome independent orbit checks and collaborators with images from other oppositions. For S-1567BD in particular, we could record a prediction of position and motion before examining a new night of images.
 
 ## Corrections
 
@@ -413,3 +419,5 @@ Two observations assigned to Taygete fall within 0.8″ of the J-B6419F predicti
 2026-12-22 · The short description now gives the approximate span of the observations for each candidate. The data and orbit fits are unchanged.
 
 2026-12-22 · Added search methods and partial-orbit checks. Measurements and solutions unchanged.
+
+2026-12-24 · Linked both MoonSearch studies and the catalogue, identified the image markers and aligned the prediction tables. All measurements and orbits are unchanged.

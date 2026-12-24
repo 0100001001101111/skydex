@@ -4908,6 +4908,10 @@
       "at": "2026-12-21T00:44:34Z",
       "sha": "fabfc81"
     },
+    "milky-way-satellite-plane-symmetry-test": {
+      "at": "2026-12-24T23:52:19Z",
+      "sha": "b1bbbb8"
+    },
     "minute-flares-rate-by-galactic-latitude-rubin-dp2": {
       "at": "2026-12-24T05:55:37Z",
       "sha": "b4ada8e"
@@ -5207,6 +5211,10 @@
     "omega-cen-hi-cloud-gass-null": {
       "at": "2026-12-24T16:01:05Z",
       "sha": "7342642"
+    },
+    "omega-cen-imbh-bondi-efficiency-limit": {
+      "at": "2026-12-24T23:52:44Z",
+      "sha": "50bb131"
     },
     "omega-cen-nsc-dr2-variables-vetted-32": {
       "at": "2026-12-18T15:36:35Z",
@@ -17223,7 +17231,9 @@
     "3544": "/2014-lq28-mutual-orbit",
     "3545": "/tess-archive-distant-object-candidates",
     "3546": "/spherex-spiff-m31-halo-lpv-candidates",
-    "3547": "/gaia-2018134493102158336-deep-recurrence#followup-shallow-second-eclipse"
+    "3547": "/gaia-2018134493102158336-deep-recurrence#followup-shallow-second-eclipse",
+    "3548": "/omega-cen-imbh-bondi-efficiency-limit",
+    "3549": "/milky-way-satellite-plane-symmetry-test"
   },
   "verifications": {
     "jws059": [

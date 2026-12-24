@@ -2560,6 +2560,10 @@
       "at": "2026-12-16T16:07:38Z",
       "sha": "bf4e005"
     },
+    "gaia-dr4-5657994653655153408-dark-companion": {
+      "at": "2026-12-24T08:19:37Z",
+      "sha": "a01a326"
+    },
     "gaia-dr4-5714152755501738368": {
       "at": "2026-12-10T07:39:34Z",
       "sha": "a90c68b"
@@ -16402,7 +16406,8 @@
     "3376": "/minute-flares-rate-by-galactic-latitude-rubin-dp2",
     "3377": "/pm-1-23-orbital-period-decrease#followup-gaia-spectra",
     "3379": "/macs0600-c01",
-    "3380": "/dk-pyxidis-eclipses-traded-depths"
+    "3380": "/dk-pyxidis-eclipses-traded-depths",
+    "3381": "/gaia-dr4-5657994653655153408-dark-companion"
   },
   "verifications": {
     "jws059": [

@@ -8676,6 +8676,10 @@
       "at": "2026-12-16T21:10:36Z",
       "sha": "ec10940"
     },
+    "vy-octantis-changes-its-beat": {
+      "at": "2026-12-24T01:48:09Z",
+      "sha": "a800677"
+    },
     "wallaby-dr2-lsdr10-south-hi-udgs-and-dark-audit": {
       "at": "2026-12-20T10:20:16Z",
       "sha": "eacc521"
@@ -15944,7 +15948,8 @@
     "3284": "/roman-wfi-25-vetted-tns-transients#followup-at2026aock-near-2012-supernova",
     "3285": "/tyche-2026-gaia-dr4-neowise-massive-star-ejections#followup-gsc-03721-00728-gaia-alert",
     "3286": "/vlass-askap-extragalactic-radio-variables#followup-at2021out-in-mrk-296",
-    "3287": "/ztf-dr24-galactic-plane-344m-bh-microlensing-binaries#followup-five-events-are-gaia-alerts"
+    "3287": "/ztf-dr24-galactic-plane-344m-bh-microlensing-binaries#followup-five-events-are-gaia-alerts",
+    "3288": "/vy-octantis-changes-its-beat"
   },
   "verifications": {
     "jws059": [

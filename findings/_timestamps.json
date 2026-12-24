@@ -1912,6 +1912,10 @@
       "at": "2026-12-23T16:42:29Z",
       "sha": "a4940d9"
     },
+    "five-dwarf-novae-tess-outbursts": {
+      "at": "2026-12-24T15:45:58Z",
+      "sha": "94adff4"
+    },
     "five-eso-vista-w91-near-ir-tno-precoveries-and-sednoid-colors": {
       "at": "2026-12-23T21:48:50Z",
       "sha": "3cd4761"
@@ -4243,6 +4247,10 @@
     "j0509-2054-vanishing-binary-companion": {
       "at": "2026-12-13T14:10:30Z",
       "sha": "db4bd43"
+    },
+    "j065845-dwarf-nova-warm-companion-period-gap": {
+      "at": "2026-12-24T15:46:15Z",
+      "sha": "264e561"
     },
     "j0748-2546-fuor-mid-ir-outburst": {
       "at": "2026-12-13T14:12:56Z",
@@ -9451,6 +9459,10 @@
     "ztf-aql-j201029-dwarf-nova-candidate": {
       "at": "2026-12-11T15:56:45Z",
       "sha": "f55c7fa"
+    },
+    "ztf-archival-plutino-candidate-zls0003": {
+      "at": "2026-12-24T15:45:39Z",
+      "sha": "b2ca6bb"
     },
     "ztf-auriga-eccentric-eclipsing-binary": {
       "at": "2026-12-12T21:37:21Z",
@@ -16871,11 +16883,14 @@
     "3469": "/gaia-dr4-6122571984637038720-dark-companion",
     "3470": "/gaia-dr4-3720802809307364736-dark-companion",
     "3471": "/rubin-dp2-four-large-tnos#followup-tess-han-candidate-6-dp2-u001",
+    "3472": "/j065845-dwarf-nova-warm-companion-period-gap",
+    "3473": "/five-dwarf-novae-tess-outbursts",
     "3475": "/shcg002-subaru-decam-tno",
     "3476": "/gaia-dr4-1708536306722167424-dark-companion",
     "3477": "/gaia-dr4-569056434844861440-dark-companion",
     "3478": "/sky-hunt-itf-links-2026-12",
-    "3479": "/brundibar-six-asteroid-association"
+    "3479": "/brundibar-six-asteroid-association",
+    "3480": "/ztf-archival-plutino-candidate-zls0003"
   },
   "verifications": {
     "jws059": [

@@ -4312,6 +4312,10 @@
       "at": "2026-12-22T18:45:53Z",
       "sha": "ba8e9fa"
     },
+    "j180536-eclipsing-dwarf-nova-83-minutes": {
+      "at": "2026-12-24T17:10:33Z",
+      "sha": "835ff94"
+    },
     "j1812-1926-decade-opaque-occultation": {
       "at": "2026-12-13T14:11:45Z",
       "sha": "3420799"
@@ -16933,6 +16937,7 @@
     "3460": "/white-dwarfs-opposite-colours",
     "3461": "/tic-405610537-01",
     "3462": "/gaia-dr3-6505057483979425024-dusty-red-dwarf",
+    "3463": "/j180536-eclipsing-dwarf-nova-83-minutes",
     "3464": "/venus-jcmt-2022-2025-phosphine-null-fourier-audit",
     "3465": "/xmm38a#followup-rubin-dec15-ps1-vista-audit",
     "3466": "/at-2018maf-eclipsing-dwarf-nova-period-gap",

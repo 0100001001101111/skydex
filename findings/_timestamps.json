@@ -9926,6 +9926,10 @@
       "at": "2026-12-13T21:08:32Z",
       "sha": "314ce3c"
     },
+    "gaia-dr4-5415437921806122880-repeat-fade/star-localized-dust": {
+      "at": "2026-12-24T02:55:41Z",
+      "sha": "97d969b"
+    },
     "gaia-dr4-5589555964705650048-ellipsoidal-binary/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
@@ -10901,6 +10905,10 @@
     "macs0416-system6/two-phase-class-fit": {
       "at": "2026-12-23T22:28:20Z",
       "sha": "297378b"
+    },
+    "mct-0413-4029/sudden-drops-slow-recoveries": {
+      "at": "2026-12-24T02:55:47Z",
+      "sha": "473b14f"
     },
     "mm-sip-crn-gaia-dr4-5-orbits/independent-epoch-and-velocity-tests": {
       "at": "2026-12-15T04:59:13Z",
@@ -12325,6 +12333,9 @@
     "gaia-dr4-5398325771365454336-eclipsing-wd-mdwarf/tess-timing": [
       "findings/followups/gaia-dr4-5398325771365454336-eclipsing-wd-mdwarf/assets/tess-timing/539832.jpg"
     ],
+    "gaia-dr4-5415437921806122880-repeat-fade/star-localized-dust": [
+      "findings/followups/gaia-dr4-5415437921806122880-repeat-fade/assets/star-localized-dust/figure.webp"
+    ],
     "gaia-dr4-5589555964705650048-ellipsoidal-binary/paradigma-candidates-check": [
       "findings/followups/gaia-dr4-5589555964705650048-ellipsoidal-binary/assets/paradigma-candidates-check/figure.jpg"
     ],
@@ -12557,6 +12568,9 @@
     ],
     "macs0416-system6/two-phase-class-fit": [
       "findings/followups/macs0416-system6/assets/two-phase-class-fit/figure.webp"
+    ],
+    "mct-0413-4029/sudden-drops-slow-recoveries": [
+      "findings/followups/mct-0413-4029/assets/sudden-drops-slow-recoveries/figure.webp"
     ],
     "mm-sip-crn-gaia-dr4-5-orbits/independent-epoch-and-velocity-tests": [
       "findings/followups/mm-sip-crn-gaia-dr4-5-orbits/assets/independent-epoch-and-velocity-tests/audit.webp"
@@ -15967,7 +15981,9 @@
     "3288": "/vy-octantis-changes-its-beat",
     "3289": "/m94-massive-star-listed-as-quasar",
     "3290": "/koi-2677-koi-5833-gaia-dr4-eccentric-binaries",
-    "3291": "/m62-vla1-partner-star-first-velocities#followup-resolved-spectra-orbit"
+    "3291": "/m62-vla1-partner-star-first-velocities#followup-resolved-spectra-orbit",
+    "3292": "/mct-0413-4029#followup-sudden-drops-slow-recoveries",
+    "3293": "/gaia-dr4-5415437921806122880-repeat-fade#followup-star-localized-dust"
   },
   "verifications": {
     "jws059": [

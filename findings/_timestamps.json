@@ -4140,6 +4140,10 @@
       "at": "2026-12-11T06:31:22Z",
       "sha": "588ecb9"
     },
+    "hip-7743-b-candidate": {
+      "at": "2026-12-24T20:55:31Z",
+      "sha": "8dcd692"
+    },
     "hip-90717-ca-ii-335d": {
       "at": "2026-12-20T14:55:12Z",
       "sha": "1ad5e20"
@@ -17103,7 +17107,8 @@
     "3520": "/gaia-dr4-4467194522497545984-dark-companion",
     "3521": "/tic-158589156#followup-independent-seven-sector-photometry",
     "3522": "/tic-209451163-duotransit#followup-full-frame-dips-and-periods",
-    "3523": "/cwise-j155603-770647-euclid-dr1-walker"
+    "3523": "/cwise-j155603-770647-euclid-dr1-walker",
+    "3524": "/hip-7743-b-candidate"
   },
   "verifications": {
     "jws059": [

@@ -11122,6 +11122,10 @@
       "at": "2026-12-20T19:57:51Z",
       "sha": "265096a"
     },
+    "j1812-1926-decade-opaque-occultation/mid-infrared-fade-and-2011-dip": {
+      "at": "2026-12-24T09:48:51Z",
+      "sha": "249606d"
+    },
     "jupiter-itf-2011-2026/as09c2b-cfht-decam": {
       "at": "2026-12-22T17:26:37Z",
       "sha": "28acb3f"
@@ -12905,6 +12909,9 @@
     ],
     "j1019-6713-lens-candidate/sie-lens-modeling": [
       "findings/followups/j1019-6713-lens-candidate/assets/sie-lens-modeling/lens_comparison.webp"
+    ],
+    "j1812-1926-decade-opaque-occultation/mid-infrared-fade-and-2011-dip": [
+      "findings/followups/j1812-1926-decade-opaque-occultation/assets/mid-infrared-fade-and-2011-dip/figure.webp"
     ],
     "jupiter-itf-2011-2026/as09c2b-cfht-decam": [
       "findings/followups/jupiter-itf-2011-2026/assets/as09c2b-cfht-decam/case-k.png",
@@ -16521,7 +16528,8 @@
     "3400": "/tic-77226882-01",
     "3401": "/wdj1608p3305-fades-2020-2021",
     "3402": "/tic-178938417-eclipse-spacing#followup-two-red-dwarfs-around-the-bright-star",
-    "3403": "/ngc-253-luminous-star-dimmed"
+    "3403": "/ngc-253-luminous-star-dimmed",
+    "3404": "/j1812-1926-decade-opaque-occultation#followup-mid-infrared-fade-and-2011-dip"
   },
   "verifications": {
     "jws059": [

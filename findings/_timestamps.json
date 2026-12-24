@@ -11918,6 +11918,10 @@
       "at": "2026-12-13T06:14:05Z",
       "sha": "fbefe54"
     },
+    "two-nearby-wd-ns-candidate-orbits-confirmed-from-ground/host-mass-hidden-light-age-test": {
+      "at": "2026-12-24T06:06:22Z",
+      "sha": "0ff3541"
+    },
     "tyc-1477-344-1/archival-rv-check": {
       "at": "2026-12-10T01:20:52Z",
       "sha": "f891ec6"
@@ -13111,6 +13115,9 @@
     ],
     "two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly/bd09-2310-3body-etv-confirmation": [
       "findings/followups/two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly/assets/bd09-2310-3body-etv-confirmation/figure.webp"
+    ],
+    "two-nearby-wd-ns-candidate-orbits-confirmed-from-ground/host-mass-hidden-light-age-test": [
+      "findings/followups/two-nearby-wd-ns-candidate-orbits-confirmed-from-ground/assets/host-mass-hidden-light-age-test/figure.webp"
     ],
     "tyc-1477-344-1/archival-rv-check": [
       "findings/followups/tyc-1477-344-1/assets/archival-rv-check/tyc1477_rv_epochs.png"
@@ -16216,7 +16223,8 @@
     "3343": "/ngc-3621-hsc-44261340-fade#followup-field-census-and-period-test",
     "3344": "/ztf-cluster-dimming-1843141341993171968#followup-hot-dust-within-tenth-au",
     "3345": "/minute-flares-rate-by-galactic-latitude-rubin-dp2",
-    "3346": "/swift-j0931-red-giant-feeds-dense-object"
+    "3346": "/swift-j0931-red-giant-feeds-dense-object",
+    "3347": "/two-nearby-wd-ns-candidate-orbits-confirmed-from-ground#followup-host-mass-hidden-light-age-test"
   },
   "verifications": {
     "jws059": [

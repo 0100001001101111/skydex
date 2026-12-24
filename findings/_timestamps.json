@@ -2184,6 +2184,10 @@
       "at": "2026-12-11T06:41:25Z",
       "sha": "614e2f8"
     },
+    "gaia-dr4-1708536306722167424-dark-companion": {
+      "at": "2026-12-24T15:04:13Z",
+      "sha": "f8b9e39"
+    },
     "gaia-dr4-1768914166695591296": {
       "at": "2026-12-10T07:40:02Z",
       "sha": "be0dc35"
@@ -2631,6 +2635,10 @@
     "gaia-dr4-5657994653655153408-dark-companion": {
       "at": "2026-12-24T08:19:37Z",
       "sha": "a01a326"
+    },
+    "gaia-dr4-569056434844861440-dark-companion": {
+      "at": "2026-12-24T15:04:03Z",
+      "sha": "3d57526"
     },
     "gaia-dr4-5714152755501738368": {
       "at": "2026-12-10T07:39:34Z",
@@ -16858,7 +16866,10 @@
     "3468": "/rs-ophiuchi-1914",
     "3469": "/gaia-dr4-6122571984637038720-dark-companion",
     "3470": "/gaia-dr4-3720802809307364736-dark-companion",
-    "3471": "/rubin-dp2-four-large-tnos#followup-tess-han-candidate-6-dp2-u001"
+    "3471": "/rubin-dp2-four-large-tnos#followup-tess-han-candidate-6-dp2-u001",
+    "3475": "/shcg002-subaru-decam-tno",
+    "3476": "/gaia-dr4-1708536306722167424-dark-companion",
+    "3477": "/gaia-dr4-569056434844861440-dark-companion"
   },
   "verifications": {
     "jws059": [

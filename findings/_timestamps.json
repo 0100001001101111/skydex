@@ -7132,6 +7132,10 @@
       "at": "2026-12-13T01:41:00Z",
       "sha": "3286496"
     },
+    "swift-j0931-red-giant-feeds-dense-object": {
+      "at": "2026-12-24T06:04:25Z",
+      "sha": "c650e57"
+    },
     "sylvia-gravity-missing-from-gaia-dr4-asteroid-orbits": {
       "at": "2026-12-11T20:49:55Z",
       "sha": "09e6bd2"
@@ -16211,7 +16215,8 @@
     "3342": "/minute-flares-rate-by-galactic-latitude-rubin-dp2",
     "3343": "/ngc-3621-hsc-44261340-fade#followup-field-census-and-period-test",
     "3344": "/ztf-cluster-dimming-1843141341993171968#followup-hot-dust-within-tenth-au",
-    "3345": "/minute-flares-rate-by-galactic-latitude-rubin-dp2"
+    "3345": "/minute-flares-rate-by-galactic-latitude-rubin-dp2",
+    "3346": "/swift-j0931-red-giant-feeds-dense-object"
   },
   "verifications": {
     "jws059": [

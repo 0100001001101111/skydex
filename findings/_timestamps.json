@@ -12082,9 +12082,21 @@
       "at": "2026-12-13T06:37:50Z",
       "sha": "fa79917"
     },
+    "tic-415156807-ground-confirmed/star-page-links-and-next-eclipses": {
+      "at": "2026-12-24T10:15:47Z",
+      "sha": "c9ec76c"
+    },
+    "tic-422106434-ground-confirmed/star-page-links-and-next-eclipses": {
+      "at": "2026-12-24T10:15:47Z",
+      "sha": "c9ec76c"
+    },
     "tic-424431647-01/independent-recovery": {
       "at": "2026-12-13T06:37:50Z",
       "sha": "fa79917"
+    },
+    "tic-430806628-ground-confirmed/star-page-links-and-next-eclipses": {
+      "at": "2026-12-24T10:15:47Z",
+      "sha": "c9ec76c"
     },
     "tic-45918514/albireo-emission-wings": {
       "at": "2026-12-22T22:40:03Z",
@@ -16573,7 +16585,8 @@
     "3411": "/gaia-dr4-high-rv-signal-audit",
     "3412": "/gaia-dr4-heavy-sb1-light-test",
     "3413": "/roman-1400-j0225409m044643",
-    "3414": "/tyc-7060-1284-1#followup-joint-positions-velocities"
+    "3414": "/tyc-7060-1284-1#followup-joint-positions-velocities",
+    "3415": "/tic-415156807-ground-confirmed#followup-star-page-links-and-next-eclipses"
   },
   "verifications": {
     "jws059": [

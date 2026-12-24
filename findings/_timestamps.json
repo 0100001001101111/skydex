@@ -12014,6 +12014,10 @@
       "at": "2026-12-21T01:56:06Z",
       "sha": "89c1f2b"
     },
+    "rubin-dp2-four-large-tnos/tess-han-candidate-6-dp2-u001": {
+      "at": "2026-12-24T13:59:58Z",
+      "sha": "4bcdae0"
+    },
     "rubin-fink-146-tno-recoveries/2025-nr549-subaru-magellan": {
       "at": "2026-12-21T05:08:58Z",
       "sha": "087dfbc"
@@ -13527,6 +13531,9 @@
     "rubin-dp2-four-large-tnos/gout-jwu001": [
       "findings/followups/rubin-dp2-four-large-tnos/assets/gout-jwu001/JWU001_2026-12-12_01.webp",
       "findings/followups/rubin-dp2-four-large-tnos/assets/gout-jwu001/JWU001_2026-12-12_02.webp"
+    ],
+    "rubin-dp2-four-large-tnos/tess-han-candidate-6-dp2-u001": [
+      "findings/followups/rubin-dp2-four-large-tnos/assets/tess-han-candidate-6-dp2-u001/comparison.png"
     ],
     "sdss-j023012-quintuple/sdss-j023012-quintuple-binding-and-reflex": [
       "findings/followups/sdss-j023012-quintuple/assets/sdss-j023012-quintuple-binding-and-reflex/figure.webp"
@@ -16850,7 +16857,8 @@
     "3465": "/xmm38a#followup-rubin-dec15-ps1-vista-audit",
     "3468": "/rs-ophiuchi-1914",
     "3469": "/gaia-dr4-6122571984637038720-dark-companion",
-    "3470": "/gaia-dr4-3720802809307364736-dark-companion"
+    "3470": "/gaia-dr4-3720802809307364736-dark-companion",
+    "3471": "/rubin-dp2-four-large-tnos#followup-tess-han-candidate-6-dp2-u001"
   },
   "verifications": {
     "jws059": [

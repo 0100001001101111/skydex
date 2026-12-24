@@ -2524,6 +2524,10 @@
       "at": "2026-12-13T06:02:01Z",
       "sha": "1e85848"
     },
+    "gaia-dr4-4467194522497545984-dark-companion": {
+      "at": "2026-12-24T19:55:22Z",
+      "sha": "0cf2505"
+    },
     "gaia-dr4-4511290951726598656": {
       "at": "2026-12-11T16:27:55Z",
       "sha": "c1b7cfc"
@@ -17059,7 +17063,8 @@
     "3516": "/sdss2-type-ii-candidates-that-are-quasars",
     "3517": "/2010-wd81-catalina-orbit",
     "3518": "/jmrd-jovian-moons-2001-2026",
-    "3519": "/2010-wd81-catalina-orbit"
+    "3519": "/2010-wd81-catalina-orbit",
+    "3520": "/gaia-dr4-4467194522497545984-dark-companion"
   },
   "verifications": {
     "jws059": [

@@ -7700,6 +7700,10 @@
       "at": "2026-12-10T22:44:34Z",
       "sha": "caa4985"
     },
+    "the-long-arc-rdc0001": {
+      "at": "2026-12-24T21:32:09Z",
+      "sha": "d8bbe81"
+    },
     "thirteen-false-supernovae": {
       "at": "2026-12-24T12:13:01Z",
       "sha": "5a1ac8c"
@@ -17123,7 +17127,8 @@
     "3524": "/hip-7743-b-candidate",
     "3525": "/tic-375035131#followup-harmonic-refit-and-holdout",
     "3526": "/tmo0003-tess-decam-tno-candidate",
-    "3527": "/tyc-8586-3216-1"
+    "3527": "/tyc-8586-3216-1",
+    "3528": "/the-long-arc-rdc0001"
   },
   "verifications": {
     "jws059": [

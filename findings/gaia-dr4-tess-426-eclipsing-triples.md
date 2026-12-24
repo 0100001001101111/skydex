@@ -74,7 +74,7 @@ known_check:
   date: "2026-12-24"
   sources: ["Multiple Star Catalog (2026-06)", "VSX", "WDS", "SB9", "Triple-star lists from Kepler, Gaia DR3 and TESS timing (Borkovits et al. 2016, 2026; Czavalinga et al. 2023; Mitnyan et al. 2024)", "SIMBAD references (mirror with data to 2026-10-14; 377 of 426 found)", "Zenodo and arXiv lists of Gaia DR4 triples: Badul, Doos, Islam, Roberts, Taubenheim", "Skydex repository, all entries before 2026-12-20 16:21 UTC, by identifier"]
   result: "32 systems were already listed as multiple stars. 110 more were reported as triples from Gaia DR4 and eclipse timing before this catalogue, most of them by Roberts (doi:10.5281/zenodo.25149326) and Islam (arXiv:2612.32025); 12 more are among the candidates of Doos, and 9 more have a paper on period changes or a possible companion. For the other 263, no earlier report was found, but Roberts had already published a timing amplitude for 61 of them without keeping them as candidates. The eclipses themselves are often already known: those of TIC 460795140 are in VSX (WISE J103425.2-642927)."
-reported_to: "Zenodo doi:10.5281/zenodo.25456684 (2026-12-20, not peer reviewed; its count of new systems was too high and is corrected here)"
+reported_to: "Zenodo doi:10.5281/zenodo.25456684 (2026-12-20, not peer reviewed; its count of new systems was too high); corrected in version 2, doi:10.5281/zenodo.25597508 (2026-12-24)"
 ---
 
 ## Plain-language summary
@@ -94,3 +94,4 @@ These are candidates: the least secure ones, outside the stricter tier, need mor
 
 ## Corrections
 - 2026-12-24: credit lines reworded; the use of AI-assisted code is now stated under "measured by". No change to the data or results.
+- 2026-12-24: DOI of version 2 of the Zenodo paper added. No change to the data or results.

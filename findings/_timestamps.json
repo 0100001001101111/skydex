@@ -11134,6 +11134,10 @@
       "at": "2026-12-20T05:38:55Z",
       "sha": "b70c00a"
     },
+    "ngc-3621-hsc-44261340-fade/vlass-radio-alma-co-and-2008-limits": {
+      "at": "2026-12-24T06:56:19Z",
+      "sha": "70ffcd7"
+    },
     "ngc-3621-hsc-44261340-fade/vlt-spitzer-jwst-bolometric-collapse": {
       "at": "2026-12-19T00:00:21Z",
       "sha": "4f9c7e6"
@@ -11153,6 +11157,10 @@
     "ngc-7250-hsc-85058936-fading/timing-lbt-and-pulsation-test": {
       "at": "2026-12-23T23:12:32Z",
       "sha": "b0a056d"
+    },
+    "ngc-7250-hsc-85058936-fading/vlass-radio-focas-and-outburst-limits": {
+      "at": "2026-12-24T06:56:19Z",
+      "sha": "70ffcd7"
     },
     "ngc300-c5-fading-source/earlier-faint-state-2006-2023": {
       "at": "2026-12-23T08:19:10Z",
@@ -12850,6 +12858,9 @@
     "ngc-3621-hsc-44261340-fade/siding-spring-frame-index": [
       "findings/followups/ngc-3621-hsc-44261340-fade/assets/siding-spring-frame-index/coverage.webp"
     ],
+    "ngc-3621-hsc-44261340-fade/vlass-radio-alma-co-and-2008-limits": [
+      "findings/followups/ngc-3621-hsc-44261340-fade/assets/vlass-radio-alma-co-and-2008-limits/vlass_alma_ngc3621.webp"
+    ],
     "ngc-7250-hsc-85058936-fading/field-census-control": [
       "findings/followups/ngc-7250-hsc-85058936-fading/assets/field-census-control/figure.webp"
     ],
@@ -12861,6 +12872,9 @@
     ],
     "ngc-7250-hsc-85058936-fading/timing-lbt-and-pulsation-test": [
       "findings/followups/ngc-7250-hsc-85058936-fading/assets/timing-lbt-and-pulsation-test/figure.webp"
+    ],
+    "ngc-7250-hsc-85058936-fading/vlass-radio-focas-and-outburst-limits": [
+      "findings/followups/ngc-7250-hsc-85058936-fading/assets/vlass-radio-focas-and-outburst-limits/vlass_focas_ngc7250.webp"
     ],
     "ngc300-c5-fading-source/earlier-faint-state-2006-2023": [
       "findings/followups/ngc300-c5-fading-source/assets/earlier-faint-state-2006-2023/lightcurve.webp",
@@ -16319,7 +16333,8 @@
     "3361": "/decam-dtn0004",
     "3362": "/gaia-dr4-3613605854438077568-dark-companion",
     "3363": "/gaia-dr4-5369309453349923456#followup-pulsation-mass-and-parallax-offset",
-    "3364": "/wdj1203-0351-dark-compact-companion-candidate#followup-companion-1p3-msun-upper-limit"
+    "3364": "/wdj1203-0351-dark-compact-companion-candidate#followup-companion-1p3-msun-upper-limit",
+    "3365": "/ngc-3621-hsc-44261340-fade#followup-vlass-radio-alma-co-and-2008-limits"
   },
   "verifications": {
     "jws059": [

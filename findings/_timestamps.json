@@ -8260,6 +8260,10 @@
       "at": "2026-12-12T16:32:32Z",
       "sha": "47950ce"
     },
+    "tyc-7662-1647-1-swing-grows-and-collapses": {
+      "at": "2026-12-24T00:35:31Z",
+      "sha": "2cdb063"
+    },
     "tyc-7797-2531-1": {
       "at": "2026-12-23T06:24:07Z",
       "sha": "9bd8548"
@@ -15837,7 +15841,8 @@
     "3265": "/2007-ck66-recovery",
     "3266": "/roman-j175132-fourteenfold-brightening",
     "3267": "/at2020arh-off-nuclear-radio-turn-on#followup-supernova-with-expanding-radio-shell",
-    "3268": "/two-galactic-centre-stars-dimmed-and-returning"
+    "3268": "/two-galactic-centre-stars-dimmed-and-returning",
+    "3269": "/tyc-7662-1647-1-swing-grows-and-collapses"
   },
   "verifications": {
     "jws059": [

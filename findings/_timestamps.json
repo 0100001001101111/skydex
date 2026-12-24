@@ -4692,6 +4692,10 @@
       "at": "2026-12-21T07:56:40Z",
       "sha": "900dde3"
     },
+    "multi-mission-archival-space-surveys": {
+      "at": "2026-12-24T05:01:23Z",
+      "sha": "27a6432"
+    },
     "multiepoch-xray-neowise-galaxy-coupling": {
       "at": "2026-12-19T15:34:18Z",
       "sha": "14c7b1d"
@@ -16085,7 +16089,8 @@
     "3321": "/gaia-dr4-red-giant-planets-missing-wobble",
     "3322": "/j0920-1933-new-nuclear-radio-source",
     "3323": "/tic-115551601-01",
-    "3324": "/euclid-dr1-einstein-rings-strong-lenses"
+    "3324": "/euclid-dr1-einstein-rings-strong-lenses",
+    "3325": "/multi-mission-archival-space-surveys"
   },
   "verifications": {
     "jws059": [

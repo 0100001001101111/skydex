@@ -356,6 +356,14 @@
       "at": "2026-12-14T22:40:35Z",
       "sha": "666d41a"
     },
+    "at-2018maf-eclipsing-dwarf-nova-period-gap": {
+      "at": "2026-12-24T16:32:08Z",
+      "sha": "4648bfd"
+    },
+    "at-2020acpv-dwarf-nova-82-minute-pulse": {
+      "at": "2026-12-24T16:31:48Z",
+      "sha": "e08cebe"
+    },
     "at-2020bgf-2026-optical-brightening": {
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
@@ -7291,6 +7299,10 @@
     "snia-host-models-hubble-tension-audit": {
       "at": "2026-12-18T11:36:57Z",
       "sha": "74cdc48"
+    },
+    "soho-c2-comet-candidates-2011-2026": {
+      "at": "2026-12-24T16:31:27Z",
+      "sha": "0134429"
     },
     "soho-c2-kreutz-candidate-20261104": {
       "at": "2026-12-09T22:24:16Z",
@@ -16911,6 +16923,8 @@
     "3462": "/gaia-dr3-6505057483979425024-dusty-red-dwarf",
     "3464": "/venus-jcmt-2022-2025-phosphine-null-fourier-audit",
     "3465": "/xmm38a#followup-rubin-dec15-ps1-vista-audit",
+    "3466": "/at-2018maf-eclipsing-dwarf-nova-period-gap",
+    "3467": "/at-2020acpv-dwarf-nova-82-minute-pulse",
     "3468": "/rs-ophiuchi-1914",
     "3469": "/gaia-dr4-6122571984637038720-dark-companion",
     "3470": "/gaia-dr4-3720802809307364736-dark-companion",
@@ -16931,7 +16945,8 @@
     "3486": "/omega-cen-rotation-measure-gas-limit",
     "3487": "/hubble-tension-distance-growing-cepheid-error",
     "3488": "/omega-cen-rr-lyrae-century-period-changes-dr4",
-    "3489": "/v2896-cyg-eclipses-switched-on"
+    "3489": "/v2896-cyg-eclipses-switched-on",
+    "3490": "/soho-c2-comet-candidates-2011-2026"
   },
   "verifications": {
     "jws059": [

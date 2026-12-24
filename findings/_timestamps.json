@@ -872,6 +872,18 @@
       "at": "2026-12-22T19:06:04Z",
       "sha": "820c259"
     },
+    "decam-dtn0023": {
+      "at": "2026-12-24T06:30:27Z",
+      "sha": "79be359"
+    },
+    "decam-dtn0024": {
+      "at": "2026-12-24T06:30:27Z",
+      "sha": "79be359"
+    },
+    "decam-dtn0025": {
+      "at": "2026-12-24T06:30:27Z",
+      "sha": "79be359"
+    },
     "decam-etno-breal2": {
       "at": "2026-12-18T19:14:37Z",
       "sha": "8900952"
@@ -16242,7 +16254,8 @@
     "3347": "/two-nearby-wd-ns-candidate-orbits-confirmed-from-ground#followup-host-mass-hidden-light-age-test",
     "3348": "/gaia-dr4-1334427239149680128#followup-orbit-holds-giant-pulsation-mass",
     "3349": "/decam-gaia-faint-l-dwarf-companions",
-    "3350": "/wdj0316p7435-two-fades"
+    "3350": "/wdj0316p7435-two-fades",
+    "3352": "/decam-dtn0023"
   },
   "verifications": {
     "jws059": [

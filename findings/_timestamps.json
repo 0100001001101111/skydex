@@ -12226,6 +12226,10 @@
       "at": "2026-12-20T14:32:03Z",
       "sha": "af5a539"
     },
+    "tyc-7060-1284-1/joint-positions-velocities": {
+      "at": "2026-12-24T10:14:07Z",
+      "sha": "47a58eb"
+    },
     "tyc-7113-457-1/dr4-giant-mass-and-eclipse-clock": {
       "at": "2026-12-16T19:03:48Z",
       "sha": "8604080"
@@ -13424,6 +13428,10 @@
     ],
     "tyc-6174-522-1-dark-partner/companion-light-and-primary-mass": [
       "findings/followups/tyc-6174-522-1-dark-partner/assets/companion-light-and-primary-mass/figure.webp"
+    ],
+    "tyc-7060-1284-1/joint-positions-velocities": [
+      "findings/followups/tyc-7060-1284-1/assets/joint-positions-velocities/joint.webp",
+      "findings/followups/tyc-7060-1284-1/assets/joint-positions-velocities/sky-orbit.webp"
     ],
     "tyc-7113-457-1/dr4-giant-mass-and-eclipse-clock": [
       "findings/followups/tyc-7113-457-1/assets/dr4-giant-mass-and-eclipse-clock/audit.webp"
@@ -16564,7 +16572,8 @@
     "3410": "/pantheon-plus-repeat-variance",
     "3411": "/gaia-dr4-high-rv-signal-audit",
     "3412": "/gaia-dr4-heavy-sb1-light-test",
-    "3413": "/roman-1400-j0225409m044643"
+    "3413": "/roman-1400-j0225409m044643",
+    "3414": "/tyc-7060-1284-1#followup-joint-positions-velocities"
   },
   "verifications": {
     "jws059": [

@@ -5152,6 +5152,10 @@
       "at": "2026-12-24T16:02:51Z",
       "sha": "bb062f5"
     },
+    "omega-cen-tidal-debris-rr-lyrae-pair-dr4": {
+      "at": "2026-12-24T16:44:55Z",
+      "sha": "8145cc7"
+    },
     "openiti-historical-astrophysics-catalog": {
       "at": "2026-12-18T14:39:32Z",
       "sha": "fb745fd"
@@ -16958,7 +16962,8 @@
     "3491": "/soho-c2-comet-candidates-2011-2026",
     "3492": "/l-subdwarf-companion-j0542-4125",
     "3493": "/omega-cen-residual-xray-census-post-trapum",
-    "3494": "/roman1049-m08"
+    "3494": "/roman1049-m08",
+    "3495": "/omega-cen-tidal-debris-rr-lyrae-pair-dr4"
   },
   "verifications": {
     "jws059": [

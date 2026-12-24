@@ -648,6 +648,10 @@
       "at": "2026-12-23T06:53:39Z",
       "sha": "ee44dbe"
     },
+    "css-j211550-loud-and-quiet-beats": {
+      "at": "2026-12-24T06:59:46Z",
+      "sha": "64af59e"
+    },
     "cwise-five-t-dwarfs-spherex-methane": {
       "at": "2026-12-18T11:39:42Z",
       "sha": "7e56923"
@@ -16334,7 +16338,8 @@
     "3362": "/gaia-dr4-3613605854438077568-dark-companion",
     "3363": "/gaia-dr4-5369309453349923456#followup-pulsation-mass-and-parallax-offset",
     "3364": "/wdj1203-0351-dark-compact-companion-candidate#followup-companion-1p3-msun-upper-limit",
-    "3365": "/ngc-3621-hsc-44261340-fade#followup-vlass-radio-alma-co-and-2008-limits"
+    "3365": "/ngc-3621-hsc-44261340-fade#followup-vlass-radio-alma-co-and-2008-limits",
+    "3366": "/css-j211550-loud-and-quiet-beats"
   },
   "verifications": {
     "jws059": [

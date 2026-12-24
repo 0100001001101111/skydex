@@ -15994,7 +15994,10 @@
     "3301": "/wdj0152-2326",
     "3302": "/wdj0357-3322",
     "3303": "/warm-side-pairs",
-    "3304": "/warm-fast-cycles"
+    "3304": "/warm-fast-cycles",
+    "3305": "/warm-pulsator-candidates",
+    "3306": "/wdj1919-1102",
+    "3307": "/heavy-fast-spinners"
   },
   "verifications": {
     "jws059": [

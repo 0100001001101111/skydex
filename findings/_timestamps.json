@@ -11138,6 +11138,10 @@
       "at": "2026-12-19T00:57:27Z",
       "sha": "dd23c38"
     },
+    "psr-j1213-4415-spider-counterpart/tess-swift-heated-companion": {
+      "at": "2026-12-24T05:31:14Z",
+      "sha": "0904559"
+    },
     "pysr-asteroseismic-scale-height-law/power-law-transfer-and-grid-scatter": {
       "at": "2026-12-21T17:56:30Z",
       "sha": "91f25ab"
@@ -12761,6 +12765,9 @@
     ],
     "pm-1-23-orbital-period-decrease/asas-baseline-and-companion-test": [
       "findings/followups/pm-1-23-orbital-period-decrease/assets/asas-baseline-and-companion-test/scores.png"
+    ],
+    "psr-j1213-4415-spider-counterpart/tess-swift-heated-companion": [
+      "findings/followups/psr-j1213-4415-spider-counterpart/assets/tess-swift-heated-companion/figure.webp"
     ],
     "pysr-asteroseismic-scale-height-law/power-law-transfer-and-grid-scatter": [
       "findings/followups/pysr-asteroseismic-scale-height-law/assets/power-law-transfer-and-grid-scatter/figure.webp"
@@ -16154,7 +16161,8 @@
     "3332": "/rare-occultation-interferometric-companion-trilogy",
     "3333": "/asassn-v-j203353-old-beat-returns",
     "3334": "/ngc-3621-hsc-44261340-fade#followup-red-star-census",
-    "3335": "/ngc-7250-hsc-85058936-fading#followup-second-red-source-faded"
+    "3335": "/ngc-7250-hsc-85058936-fading#followup-second-red-source-faded",
+    "3336": "/psr-j1213-4415-spider-counterpart#followup-tess-swift-heated-companion"
   },
   "verifications": {
     "jws059": [

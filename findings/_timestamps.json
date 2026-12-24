@@ -6892,6 +6892,10 @@
       "at": "2026-12-15T17:45:10Z",
       "sha": "fe0f490"
     },
+    "rs-ophiuchi-1914": {
+      "at": "2026-12-24T13:44:50Z",
+      "sha": "af522dd"
+    },
     "rsg-dwarf-irregulars-dimming-null": {
       "at": "2026-12-17T15:39:23Z",
       "sha": "394f89e"
@@ -8896,6 +8900,10 @@
       "at": "2026-12-23T16:54:22Z",
       "sha": "480bff6"
     },
+    "v1405-centauri-1939": {
+      "at": "2026-12-24T13:44:50Z",
+      "sha": "af522dd"
+    },
     "v2162-cyg-oxygen-glow": {
       "at": "2026-12-23T08:57:19Z",
       "sha": "4129e3f"
@@ -8915,6 +8923,10 @@
     "v377-andromedae-second-eclipse-wanders": {
       "at": "2026-12-24T08:50:16Z",
       "sha": "d49ec16"
+    },
+    "v407-cygni-1946": {
+      "at": "2026-12-24T13:44:50Z",
+      "sha": "af522dd"
     },
     "v507-mon-fading-eclipses": {
       "at": "2026-12-23T08:22:29Z",
@@ -16827,7 +16839,8 @@
     "3461": "/tic-405610537-01",
     "3462": "/gaia-dr3-6505057483979425024-dusty-red-dwarf",
     "3464": "/venus-jcmt-2022-2025-phosphine-null-fourier-audit",
-    "3465": "/xmm38a#followup-rubin-dec15-ps1-vista-audit"
+    "3465": "/xmm38a#followup-rubin-dec15-ps1-vista-audit",
+    "3468": "/rs-ophiuchi-1914"
   },
   "verifications": {
     "jws059": [

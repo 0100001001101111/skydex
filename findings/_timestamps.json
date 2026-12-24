@@ -9346,6 +9346,10 @@
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
     },
+    "decam-archival-supernova-candidates/hydrogen-rich-superluminous-test": {
+      "at": "2026-12-24T01:37:59Z",
+      "sha": "a6ae241"
+    },
     "decam-archive-tnos-mpc-2026-11-15/gct-catalogue-cross-identification": {
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
@@ -12106,6 +12110,9 @@
     ],
     "de-circini-1929-outburst/dasch-century-search": [
       "findings/followups/de-circini-1929-outburst/assets/dasch-century-search/century-search.webp"
+    ],
+    "decam-archival-supernova-candidates/hydrogen-rich-superluminous-test": [
+      "findings/followups/decam-archival-supernova-candidates/assets/hydrogen-rich-superluminous-test/figure.webp"
     ],
     "decam-etno-psdn01/archive-precovery-audit": [
       "findings/followups/decam-etno-psdn01/assets/archive-precovery-audit/fig_psdn01_precovery.png"
@@ -15901,7 +15908,8 @@
     "3276": "/gaia-dr4-2769988000201399168-dark-companion",
     "3277": "/ngc-7793-luminous-blue-variable-candidate",
     "3278": "/gaia-dr4-j0839-4758-hypervelocity-star#followup-nir-ground-parallax-inflated-wd",
-    "3279": "/linear-3791103-slow-beat-faded"
+    "3279": "/linear-3791103-slow-beat-faded",
+    "3280": "/decam-archival-supernova-candidates#followup-hydrogen-rich-superluminous-test"
   },
   "verifications": {
     "jws059": [

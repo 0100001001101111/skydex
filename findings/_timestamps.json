@@ -736,6 +736,10 @@
       "at": "2026-12-11T09:34:53Z",
       "sha": "01bf850"
     },
+    "cwise-j155603-770647-euclid-dr1-walker": {
+      "at": "2026-12-24T20:51:21Z",
+      "sha": "66aed3e"
+    },
     "cwise-j202138-562826": {
       "at": "2026-12-12T00:19:07Z",
       "sha": "b87fa36"
@@ -17098,7 +17102,8 @@
     "3519": "/2010-wd81-catalina-orbit",
     "3520": "/gaia-dr4-4467194522497545984-dark-companion",
     "3521": "/tic-158589156#followup-independent-seven-sector-photometry",
-    "3522": "/tic-209451163-duotransit#followup-full-frame-dips-and-periods"
+    "3522": "/tic-209451163-duotransit#followup-full-frame-dips-and-periods",
+    "3523": "/cwise-j155603-770647-euclid-dr1-walker"
   },
   "verifications": {
     "jws059": [

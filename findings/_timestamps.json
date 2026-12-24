@@ -2396,6 +2396,10 @@
       "at": "2026-12-16T20:42:42Z",
       "sha": "b42360e"
     },
+    "gaia-dr4-3720802809307364736-dark-companion": {
+      "at": "2026-12-24T13:47:30Z",
+      "sha": "d9f6dfa"
+    },
     "gaia-dr4-3757501346346401664-fast-white-dwarf": {
       "at": "2026-12-12T18:00:51Z",
       "sha": "2874830"
@@ -2691,6 +2695,10 @@
     "gaia-dr4-6108504974611129088": {
       "at": "2026-12-15T15:07:24Z",
       "sha": "a90c374"
+    },
+    "gaia-dr4-6122571984637038720-dark-companion": {
+      "at": "2026-12-24T13:46:11Z",
+      "sha": "1c5e048"
     },
     "gaia-dr4-6211778390953898752": {
       "at": "2026-12-11T03:54:28Z",
@@ -16840,7 +16848,9 @@
     "3462": "/gaia-dr3-6505057483979425024-dusty-red-dwarf",
     "3464": "/venus-jcmt-2022-2025-phosphine-null-fourier-audit",
     "3465": "/xmm38a#followup-rubin-dec15-ps1-vista-audit",
-    "3468": "/rs-ophiuchi-1914"
+    "3468": "/rs-ophiuchi-1914",
+    "3469": "/gaia-dr4-6122571984637038720-dark-companion",
+    "3470": "/gaia-dr4-3720802809307364736-dark-companion"
   },
   "verifications": {
     "jws059": [

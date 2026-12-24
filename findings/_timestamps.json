@@ -520,6 +520,10 @@
       "at": "2026-12-13T13:49:42Z",
       "sha": "acee049"
     },
+    "brundibar-six-asteroid-association": {
+      "at": "2026-12-24T15:16:49Z",
+      "sha": "e794941"
+    },
     "carbon-white-dwarfs-turning-in-colour": {
       "at": "2026-12-23T18:34:55Z",
       "sha": "67cc078"
@@ -16870,7 +16874,8 @@
     "3475": "/shcg002-subaru-decam-tno",
     "3476": "/gaia-dr4-1708536306722167424-dark-companion",
     "3477": "/gaia-dr4-569056434844861440-dark-companion",
-    "3478": "/sky-hunt-itf-links-2026-12"
+    "3478": "/sky-hunt-itf-links-2026-12",
+    "3479": "/brundibar-six-asteroid-association"
   },
   "verifications": {
     "jws059": [

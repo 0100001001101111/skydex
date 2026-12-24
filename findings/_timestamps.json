@@ -12701,6 +12701,7 @@
       "findings/followups/fashi-alfalfa-position-dependence/assets/kwon-arecibo-spectra/spectra.webp"
     ],
     "fashi-alfalfa-position-dependence/kwon-recovery": [
+      "findings/followups/fashi-alfalfa-position-dependence/assets/kwon-recovery/radio-pairs.webp",
       "findings/followups/fashi-alfalfa-position-dependence/assets/kwon-recovery/recovery.png"
     ],
     "fashi-alfalfa-position-dependence/wallaby-offset-test": [
@@ -13013,9 +13014,11 @@
       "findings/followups/lspm-j2310-2652-modulation/assets/gaia-dr4-pre-ztf-recovery/gaia-phase.svg"
     ],
     "m33-rsg-optical-infrared-fade/lco-ztf-partial-recovery": [
+      "findings/followups/m33-rsg-optical-infrared-fade/assets/lco-ztf-partial-recovery/m33-difference.webp",
       "findings/followups/m33-rsg-optical-infrared-fade/assets/lco-ztf-partial-recovery/recovery.png"
     ],
     "m33-rsg-optical-infrared-fade/spherex-infrared-recovery": [
+      "findings/followups/m33-rsg-optical-infrared-fade/assets/spherex-infrared-recovery/infrared-visits.webp",
       "findings/followups/m33-rsg-optical-infrared-fade/assets/spherex-infrared-recovery/recovery.png"
     ],
     "m62-vla1-partner-star-first-velocities/resolved-spectra-orbit": [
@@ -13034,6 +13037,7 @@
       "findings/followups/mm-sip-crn-gaia-dr4-5-orbits/assets/independent-epoch-and-velocity-tests/audit.webp"
     ],
     "mpc-itf-stripe82-ra-reflection/2013-re124-sdss-precovery": [
+      "findings/followups/mpc-itf-stripe82-ra-reflection/assets/2013-re124-sdss-precovery/re124-track.webp",
       "findings/followups/mpc-itf-stripe82-ra-reflection/assets/2013-re124-sdss-precovery/stacks.webp"
     ],
     "mpc-itf-stripe82-ra-reflection/four-earlier-outer-orbits": [
@@ -16635,7 +16639,13 @@
     "3421": "/nsvs-5728856-beat-getting-longer",
     "3422": "/gaia-dr4-tess-426-eclipsing-triples",
     "3423": "/gaia-dr4-2579907518071813120-dark-companion",
-    "3424": "/m83-ngc-4449-bright-stars-that-changed"
+    "3424": "/m83-ngc-4449-bright-stars-that-changed",
+    "3425": "/gaia-dr4-heavy-sb1-light-test",
+    "3426": "/2025-vn47-decam-precovery",
+    "3427": "/mpc-itf-stripe82-ra-reflection#followup-2013-re124-sdss-precovery",
+    "3428": "/m33-rsg-optical-infrared-fade",
+    "3429": "/tic-178938417-eclipse-spacing",
+    "3430": "/fashi-alfalfa-position-dependence#followup-kwon-arecibo-spectra"
   },
   "verifications": {
     "jws059": [

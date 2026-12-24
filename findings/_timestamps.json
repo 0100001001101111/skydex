@@ -7508,6 +7508,10 @@
       "at": "2026-12-13T05:19:12Z",
       "sha": "db5fdcc"
     },
+    "tic-167692429-eclipses-ending": {
+      "at": "2026-12-24T07:35:10Z",
+      "sha": "52ea02d"
+    },
     "tic-175399745-quadruple-eb": {
       "at": "2026-12-18T21:32:34Z",
       "sha": "a9c24f0"
@@ -16350,7 +16354,8 @@
     "3366": "/css-j211550-loud-and-quiet-beats",
     "3367": "/v907-scorpii-eclipses-keep-growing",
     "3368": "/tic-290163406-tic-341625957-delta-scuti",
-    "3369": "/tyc-8557-81-1"
+    "3369": "/tyc-8557-81-1",
+    "3370": "/tic-167692429-eclipses-ending"
   },
   "verifications": {
     "jws059": [

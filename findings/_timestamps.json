@@ -7196,6 +7196,10 @@
       "at": "2026-12-18T00:30:36Z",
       "sha": "a7124ee"
     },
+    "sss-j2142-4021-fast-beat-took-over": {
+      "at": "2026-12-24T10:00:39Z",
+      "sha": "b752029"
+    },
     "star-lifting-sibling-limits": {
       "at": "2026-12-23T04:51:57Z",
       "sha": "0e78602"
@@ -16548,7 +16552,8 @@
     "3404": "/j1812-1926-decade-opaque-occultation#followup-mid-infrared-fade-and-2011-dip",
     "3405": "/fashi-alfalfa-position-dependence",
     "3406": "/tic-415156807-ground-confirmed",
-    "3407": "/triple-white-dwarf-candidate-j0247-2218"
+    "3407": "/triple-white-dwarf-candidate-j0247-2218",
+    "3408": "/sss-j2142-4021-fast-beat-took-over"
   },
   "verifications": {
     "jws059": [

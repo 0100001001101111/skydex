@@ -9032,6 +9032,10 @@
       "at": "2026-12-22T21:18:28Z",
       "sha": "e128ff6"
     },
+    "wdj1608p3305-fades-2020-2021": {
+      "at": "2026-12-24T09:25:57Z",
+      "sha": "8834be0"
+    },
     "wdj1747-1649": {
       "at": "2026-12-15T04:31:53Z",
       "sha": "59cadb7"
@@ -16505,7 +16509,8 @@
     "3396": "/gaia-dr4-5098635773927579904-dark-companion",
     "3397": "/gaia-dr4-6849842748239227008-dark-companion",
     "3398": "/gaia-dr4-4762746409139644800-dark-companion",
-    "3399": "/sfjc-archival-tno-precoveries"
+    "3399": "/sfjc-archival-tno-precoveries",
+    "3401": "/wdj1608p3305-fades-2020-2021"
   },
   "verifications": {
     "jws059": [

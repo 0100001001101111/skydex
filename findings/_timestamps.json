@@ -10382,6 +10382,10 @@
       "at": "2026-12-23T06:19:40Z",
       "sha": "766fb39"
     },
+    "gaia-dr4-1627721240008525184-dark-companion/scan-angle-test": {
+      "at": "2026-12-24T22:19:43Z",
+      "sha": "fc0d828"
+    },
     "gaia-dr4-16762089125252736/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -10430,6 +10434,10 @@
       "at": "2026-12-12T04:23:34Z",
       "sha": "e8654d2"
     },
+    "gaia-dr4-2063403654534294784-dark-companion/scan-angle-test": {
+      "at": "2026-12-24T22:19:43Z",
+      "sha": "fc0d828"
+    },
     "gaia-dr4-2283891946759932032-dark-companion/independent-orbit-refit": {
       "at": "2026-12-23T23:31:07Z",
       "sha": "3312a59"
@@ -10437,6 +10445,10 @@
     "gaia-dr4-23-lyn/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
+    },
+    "gaia-dr4-2769988000201399168-dark-companion/scan-angle-test": {
+      "at": "2026-12-24T22:19:43Z",
+      "sha": "fc0d828"
     },
     "gaia-dr4-309743008344194816/tess-eclipsing-inner-binary-triple": {
       "at": "2026-12-16T23:31:46Z",
@@ -10469,6 +10481,10 @@
     "gaia-dr4-3529448096281322368/mathur-2026-audit": {
       "at": "2026-12-12T04:23:46Z",
       "sha": "46084a3"
+    },
+    "gaia-dr4-3613605854438077568-dark-companion/scan-angle-test": {
+      "at": "2026-12-24T22:19:43Z",
+      "sha": "fc0d828"
     },
     "gaia-dr4-3788606324138190848-eclipse-period/paradigma-candidates-check": {
       "at": "2026-12-12T22:04:08Z",
@@ -10517,6 +10533,10 @@
     "gaia-dr4-4511290951726598656/prior-art-izanamisia-ulens-0826": {
       "at": "2026-12-18T23:37:23Z",
       "sha": "66b3e29"
+    },
+    "gaia-dr4-4557113343632888704-dark-companion/scan-angle-test": {
+      "at": "2026-12-24T22:19:43Z",
+      "sha": "fc0d828"
     },
     "gaia-dr4-45715567475322496/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
@@ -10637,6 +10657,10 @@
     "gaia-dr4-5931796001411431808-stripped-giant-dark-companion/roche-flux-and-astrometry-deep-audit": {
       "at": "2026-12-15T05:55:05Z",
       "sha": "2064c57"
+    },
+    "gaia-dr4-6101159755902291968-dark-companion/scan-angle-test": {
+      "at": "2026-12-24T22:19:43Z",
+      "sha": "fc0d828"
     },
     "gaia-dr4-6308812594204740352/technosignature-claims-scorecard": {
       "at": "2026-12-13T13:55:48Z",
@@ -17146,7 +17170,8 @@
     "3531": "/neowise-j105154-153153",
     "3532": "/the-long-arc-rdc0001",
     "3533": "/gaia-dr3-6900334216267177600-dimming-dusty-star",
-    "3534": "/neowise-j105154-153153"
+    "3534": "/neowise-j105154-153153",
+    "3535": "/gaia-dr4-1627721240008525184-dark-companion#followup-scan-angle-test"
   },
   "verifications": {
     "jws059": [

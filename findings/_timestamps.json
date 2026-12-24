@@ -232,6 +232,10 @@
       "at": "2026-12-21T04:23:18Z",
       "sha": "fbbc93b"
     },
+    "6dfgs-wrong-quasar-redshifts": {
+      "at": "2026-12-24T05:10:45Z",
+      "sha": "a02d70b"
+    },
     "82347d3c": {
       "at": "2026-12-09T15:54:27Z",
       "sha": "2d00c43"
@@ -16105,7 +16109,8 @@
     "3325": "/multi-mission-archival-space-surveys",
     "3326": "/space-rubin-2026-supernova-catalog",
     "3327": "/multi-mission-uv-optical-stellar-flare-census",
-    "3328": "/v0654-cas-eclipses-switched-on"
+    "3328": "/v0654-cas-eclipses-switched-on",
+    "3329": "/6dfgs-wrong-quasar-redshifts"
   },
   "verifications": {
     "jws059": [

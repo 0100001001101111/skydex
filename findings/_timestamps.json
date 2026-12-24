@@ -4860,6 +4860,10 @@
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
     },
+    "nsvs-1908490-eclipses-switched-on": {
+      "at": "2026-12-24T06:42:23Z",
+      "sha": "302aa84"
+    },
     "ny-cam-interacting": {
       "at": "2026-12-12T15:49:12Z",
       "sha": "4eb734a"
@@ -16268,7 +16272,8 @@
     "3350": "/wdj0316p7435-two-fades",
     "3352": "/decam-dtn0023",
     "3353": "/pm-1-23-orbital-period-decrease#followup-harvard-plates-century-decay",
-    "3354": "/gaia-dr4-red-dwarf-eclipsing-pairs-masses"
+    "3354": "/gaia-dr4-red-dwarf-eclipsing-pairs-masses",
+    "3355": "/nsvs-1908490-eclipses-switched-on"
   },
   "verifications": {
     "jws059": [

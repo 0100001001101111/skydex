@@ -8456,6 +8456,10 @@
       "at": "2026-12-14T23:33:54Z",
       "sha": "efc4add"
     },
+    "tmo0003-tess-decam-tno-candidate": {
+      "at": "2026-12-24T21:17:53Z",
+      "sha": "90d1d61"
+    },
     "tno-candidate-drfv8pv": {
       "at": "2026-12-11T03:53:28Z",
       "sha": "b3d7ebb"
@@ -8839,6 +8843,10 @@
     "tyc-8557-81-1": {
       "at": "2026-12-24T03:49:20Z",
       "sha": "5f38ee5"
+    },
+    "tyc-8586-3216-1": {
+      "at": "2026-12-24T21:17:47Z",
+      "sha": "9b9ae03"
     },
     "tyc-8656-1674-1-eclipsing-binary-theia-1934": {
       "at": "2026-12-15T03:48:15Z",
@@ -17113,7 +17121,9 @@
     "3522": "/tic-209451163-duotransit#followup-full-frame-dips-and-periods",
     "3523": "/cwise-j155603-770647-euclid-dr1-walker",
     "3524": "/hip-7743-b-candidate",
-    "3525": "/tic-375035131#followup-harmonic-refit-and-holdout"
+    "3525": "/tic-375035131#followup-harmonic-refit-and-holdout",
+    "3526": "/tmo0003-tess-decam-tno-candidate",
+    "3527": "/tyc-8586-3216-1"
   },
   "verifications": {
     "jws059": [

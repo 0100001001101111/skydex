@@ -4436,6 +4436,10 @@
       "at": "2026-12-22T17:03:34Z",
       "sha": "d1bde93"
     },
+    "linear-3791103-slow-beat-faded": {
+      "at": "2026-12-24T01:30:02Z",
+      "sha": "e94956b"
+    },
     "lisa-dwd-15yr-gr-orbital-decay-gaia-dr4-9ccd": {
       "at": "2026-12-20T16:38:27Z",
       "sha": "6933b18"
@@ -15896,7 +15900,8 @@
     "3275": "/tic-352146955-01",
     "3276": "/gaia-dr4-2769988000201399168-dark-companion",
     "3277": "/ngc-7793-luminous-blue-variable-candidate",
-    "3278": "/gaia-dr4-j0839-4758-hypervelocity-star#followup-nir-ground-parallax-inflated-wd"
+    "3278": "/gaia-dr4-j0839-4758-hypervelocity-star#followup-nir-ground-parallax-inflated-wd",
+    "3279": "/linear-3791103-slow-beat-faded"
   },
   "verifications": {
     "jws059": [

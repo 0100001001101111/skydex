@@ -1960,6 +1960,10 @@
       "at": "2026-12-19T23:36:53Z",
       "sha": "6e4a516"
     },
+    "four-white-dwarfs-moving-companion-lines": {
+      "at": "2026-12-24T12:23:26Z",
+      "sha": "0c219ed"
+    },
     "frb-20200511c-20211128e": {
       "at": "2026-12-12T20:44:53Z",
       "sha": "420005a"
@@ -16775,7 +16779,8 @@
     "3449": "/2014-jr80-mutual-orbit",
     "3450": "/v627-peg-1905-superoutburst",
     "3451": "/at-2024rma-not-a-nova",
-    "3452": "/decam-dtn0005"
+    "3452": "/decam-dtn0005",
+    "3453": "/four-white-dwarfs-moving-companion-lines"
   },
   "verifications": {
     "jws059": [

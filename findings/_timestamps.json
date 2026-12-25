@@ -1924,6 +1924,10 @@
       "at": "2026-12-22T18:37:21Z",
       "sha": "c1447b1"
     },
+    "ff490-dx90-orbit": {
+      "at": "2026-12-25T00:31:29Z",
+      "sha": "710db42"
+    },
     "first-census-black-hole-binaries-within-490-light-years": {
       "at": "2026-12-11T20:41:11Z",
       "sha": "64f3be6"
@@ -17292,6 +17296,7 @@
     "3552": "/gaia-dr4-4570685268486095744-dark-companion",
     "3553": "/hst-f814w-faders-infrared-219",
     "3554": "/thirteen-archival-cfht-megacam-kbos-scl2241-full-mosaic",
+    "3555": "/ff490-dx90-orbit",
     "3556": "/six-bright-dwarf-and-extreme-tnos-decam-cfht#followup-lk15-decam-2018",
     "3557": "/pantheon-plus-repeat-variance#followup-unite-external-weights"
   },

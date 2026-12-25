@@ -12298,6 +12298,10 @@
       "at": "2026-12-19T00:00:21Z",
       "sha": "4f9c7e6"
     },
+    "ngc-7250-hsc-85058936-fading/blue-source-10081": {
+      "at": "2026-12-25T17:41:01Z",
+      "sha": "bfde970"
+    },
     "ngc-7250-hsc-85058936-fading/field-census-control": {
       "at": "2026-12-24T05:56:30Z",
       "sha": "c02c975"
@@ -12306,9 +12310,17 @@
       "at": "2026-12-21T05:56:14Z",
       "sha": "4c95e2d"
     },
+    "ngc-7250-hsc-85058936-fading/saturated-column": {
+      "at": "2026-12-25T17:41:01Z",
+      "sha": "bfde970"
+    },
     "ngc-7250-hsc-85058936-fading/second-red-source-faded": {
       "at": "2026-12-24T05:28:31Z",
       "sha": "1ea5182"
+    },
+    "ngc-7250-hsc-85058936-fading/star-b-deblending": {
+      "at": "2026-12-25T17:41:01Z",
+      "sha": "bfde970"
     },
     "ngc-7250-hsc-85058936-fading/timing-lbt-and-pulsation-test": {
       "at": "2026-12-23T23:12:32Z",
@@ -14245,14 +14257,23 @@
     "ngc-3621-hsc-44261340-fade/vlass-radio-alma-co-and-2008-limits": [
       "findings/followups/ngc-3621-hsc-44261340-fade/assets/vlass-radio-alma-co-and-2008-limits/vlass_alma_ngc3621.webp"
     ],
+    "ngc-7250-hsc-85058936-fading/blue-source-10081": [
+      "findings/followups/ngc-7250-hsc-85058936-fading/assets/blue-source-10081/blue.png"
+    ],
     "ngc-7250-hsc-85058936-fading/field-census-control": [
       "findings/followups/ngc-7250-hsc-85058936-fading/assets/field-census-control/figure.webp"
     ],
     "ngc-7250-hsc-85058936-fading/multiband-hst-and-archive-audit": [
       "findings/followups/ngc-7250-hsc-85058936-fading/assets/multiband-hst-and-archive-audit/audit.webp"
     ],
+    "ngc-7250-hsc-85058936-fading/saturated-column": [
+      "findings/followups/ngc-7250-hsc-85058936-fading/assets/saturated-column/columns.png"
+    ],
     "ngc-7250-hsc-85058936-fading/second-red-source-faded": [
       "findings/followups/ngc-7250-hsc-85058936-fading/assets/second-red-source-faded/figure.webp"
+    ],
+    "ngc-7250-hsc-85058936-fading/star-b-deblending": [
+      "findings/followups/ngc-7250-hsc-85058936-fading/assets/star-b-deblending/star-b.png"
     ],
     "ngc-7250-hsc-85058936-fading/timing-lbt-and-pulsation-test": [
       "findings/followups/ngc-7250-hsc-85058936-fading/assets/timing-lbt-and-pulsation-test/figure.webp"
@@ -18124,7 +18145,8 @@
     "3739": "/gaia-dr4-4467194522497545984-dark-companion",
     "3740": "/sadie-bd01-254#followup-gaia-velocities-confirm-binary",
     "3741": "/gaia-dr4-five-faint-red-dwarf-dark-companions",
-    "3742": "/hst-f814w-faders-infrared-219"
+    "3742": "/hst-f814w-faders-infrared-219",
+    "3743": "/ngc-7250-hsc-85058936-fading#followup-blue-source-10081"
   },
   "verifications": {
     "jws059": [

@@ -10024,6 +10024,10 @@
       "at": "2026-12-13T03:34:15Z",
       "sha": "e1d9dff"
     },
+    "wiseu-j095529-383538-cold-brown-dwarf-candidate": {
+      "at": "2026-12-25T12:25:55Z",
+      "sha": "27ee290"
+    },
     "wiseu-j102835-493252-hidden-cold-dwarf": {
       "at": "2026-12-25T08:50:38Z",
       "sha": "ec54557"
@@ -18049,7 +18053,8 @@
     "3720": "/supernova-precursor-flares-sn-2025uue-sn-2025xhp",
     "3721": "/wiseu-j102835-493252-hidden-cold-dwarf",
     "3722": "/h15s001",
-    "3723": "/sfjc-archival-tno-precoveries"
+    "3723": "/sfjc-archival-tno-precoveries",
+    "3724": "/wiseu-j095529-383538-cold-brown-dwarf-candidate"
   },
   "verifications": {
     "jws059": [

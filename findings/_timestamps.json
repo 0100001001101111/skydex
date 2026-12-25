@@ -9484,6 +9484,10 @@
       "at": "2026-12-11T18:10:21Z",
       "sha": "3e77b36"
     },
+    "uranus-gamma-ring-arc-jwst-2023-2026": {
+      "at": "2026-12-25T13:13:14Z",
+      "sha": "16697ca"
+    },
     "uranus-hidden-moon-limits-jwst-2025": {
       "at": "2026-12-25T09:01:56Z",
       "sha": "11b631f"
@@ -18069,7 +18073,9 @@
     "3724": "/wiseu-j095529-383538-cold-brown-dwarf-candidate",
     "3725": "/gaia-dr4-3613605854438077568-dark-companion#followup-archive-position-test",
     "3726": "/decam-dtn0027",
-    "3727": "/hess-j1731-347-neutron-star-not-light"
+    "3727": "/hess-j1731-347-neutron-star-not-light",
+    "3729": "/uranus-gamma-ring-arc-jwst-2023-2026",
+    "3730": "/uranus-ring-waves-jwst-2025"
   },
   "verifications": {
     "jws059": [

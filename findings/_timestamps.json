@@ -1084,6 +1084,10 @@
       "at": "2026-12-20T19:57:01Z",
       "sha": "57f05d3"
     },
+    "des17e1gy-supernova-behind-galaxy": {
+      "at": "2026-12-25T08:57:47Z",
+      "sha": "7cf2f51"
+    },
     "desi-2305843022006328308": {
       "at": "2026-12-09T18:37:52Z",
       "sha": "0790e25"
@@ -17875,7 +17879,8 @@
     "3687": "/galaxy-nuclei-changing-hendrik",
     "3688": "/giant-arc-vanishes-in-new-data",
     "3689": "/planet-y-tilted-kuiper-belt-retest",
-    "3690": "/exoplanet-archive-default-transit-times-wrong-clock"
+    "3690": "/exoplanet-archive-default-transit-times-wrong-clock",
+    "3691": "/des17e1gy-supernova-behind-galaxy"
   },
   "verifications": {
     "jws059": [

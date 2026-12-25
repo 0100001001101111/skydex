@@ -72,6 +72,10 @@
       "at": "2026-12-11T02:14:13Z",
       "sha": "f042e42"
     },
+    "2016-ga369-2026-dl67": {
+      "at": "2026-12-25T05:35:05Z",
+      "sha": "c7f1499"
+    },
     "2017-ht119": {
       "at": "2026-12-09T06:12:33Z",
       "sha": "361e2db"
@@ -143,6 +147,10 @@
     "2026-ee138": {
       "at": "2026-12-14T13:06:04Z",
       "sha": "43d3cbe"
+    },
+    "2026-ep148": {
+      "at": "2026-12-25T05:35:26Z",
+      "sha": "49addf3"
     },
     "2026-ew129-decam-2017": {
       "at": "2026-12-11T02:12:16Z",
@@ -1155,6 +1163,10 @@
     "desi-hsc-two-inclined-disk-spectroscopic-lens-candidates": {
       "at": "2026-12-20T10:20:15Z",
       "sha": "97954bd"
+    },
+    "desi-inverse-ladder-survey-test": {
+      "at": "2026-12-25T05:34:45Z",
+      "sha": "1ade2ea"
     },
     "desi-j1014-7123": {
       "at": "2026-12-17T12:21:08Z",
@@ -3876,6 +3888,10 @@
       "at": "2026-12-22T22:54:25Z",
       "sha": "dd97206"
     },
+    "galaxy-nuclei-changing-hendrik": {
+      "at": "2026-12-25T05:35:49Z",
+      "sha": "2c6c9a6"
+    },
     "gc-eruptive-16yr-baseline-candidate": {
       "at": "2026-12-13T03:07:56Z",
       "sha": "6fdb965"
@@ -4827,6 +4843,10 @@
     "long-eclipse-star-ngc-1502": {
       "at": "2026-12-25T01:09:24Z",
       "sha": "912b9fc"
+    },
+    "long-stellar-outbursts-hendrik": {
+      "at": "2026-12-25T05:36:35Z",
+      "sha": "b3f6122"
     },
     "lotss-dr3-five-megaparsec-grgs": {
       "at": "2026-12-17T12:19:44Z",
@@ -17603,8 +17623,13 @@
     "3611": "/tess-archive-distant-object-candidates",
     "3613": "/vanished-stars-hendrik",
     "3614": "/at-2019njt-late-radio-flare-hendrik",
+    "3615": "/2026-ep148",
+    "3617": "/2016-ga369-2026-dl67",
+    "3618": "/desi-inverse-ladder-survey-test",
     "3619": "/gaia-dr4-giant-orbital-parallaxes",
-    "3620": "/alfalfa-lsdr10-hi-udgs-and-dark-halos#followup-agc-219134-stream"
+    "3620": "/alfalfa-lsdr10-hi-udgs-and-dark-halos#followup-agc-219134-stream",
+    "3621": "/galaxy-nuclei-changing-hendrik",
+    "3622": "/long-stellar-outbursts-hendrik"
   },
   "verifications": {
     "jws059": [

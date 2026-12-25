@@ -9572,6 +9572,10 @@
       "at": "2026-12-24T10:35:14Z",
       "sha": "ad0619c"
     },
+    "v357-cyg-four-northern-dual-mode-rr-lyrae": {
+      "at": "2026-12-25T18:20:51Z",
+      "sha": "9b2aeca"
+    },
     "v377-andromedae-second-eclipse-wanders": {
       "at": "2026-12-24T08:50:16Z",
       "sha": "d49ec16"
@@ -18157,7 +18161,8 @@
     "3743": "/ngc-7250-hsc-85058936-fading#followup-blue-source-10081",
     "3744": "/ztf-archival-plutino-candidate-zls0013",
     "3745": "/ztf-archival-plutino-candidate-zls0013",
-    "3746": "/ztf-j194159-cygnus-x-eclipsing-binary#followup-main-star-eclipses-period-open"
+    "3746": "/ztf-j194159-cygnus-x-eclipsing-binary#followup-main-star-eclipses-period-open",
+    "3747": "/v357-cyg-four-northern-dual-mode-rr-lyrae"
   },
   "verifications": {
     "jws059": [

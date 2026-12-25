@@ -2824,6 +2824,10 @@
       "at": "2026-12-16T16:07:38Z",
       "sha": "bf4e005"
     },
+    "gaia-dr4-5652543721681115776-mdwarf-wd-binary": {
+      "at": "2026-12-25T19:05:29Z",
+      "sha": "a97c88e"
+    },
     "gaia-dr4-5657994653655153408-dark-companion": {
       "at": "2026-12-24T08:19:37Z",
       "sha": "a01a326"
@@ -18177,7 +18181,8 @@
     "3747": "/v357-cyg-four-northern-dual-mode-rr-lyrae",
     "3748": "/three-coias-two-night-tnos-archival-arcs",
     "3749": "/little-red-dot-candidates-ztf-variability",
-    "3750": "/tyc-3585-111-1-polar-circumbinary-bd"
+    "3750": "/tyc-3585-111-1-polar-circumbinary-bd",
+    "3751": "/gaia-dr4-5652543721681115776-mdwarf-wd-binary"
   },
   "verifications": {
     "jws059": [

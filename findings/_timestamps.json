@@ -2332,6 +2332,10 @@
       "at": "2026-12-10T19:40:59Z",
       "sha": "fcf019c"
     },
+    "gaia-dr4-2038130658229961984-dark-companion": {
+      "at": "2026-12-25T07:06:13Z",
+      "sha": "79b5d6b"
+    },
     "gaia-dr4-2061184560884198784": {
       "at": "2026-12-17T12:21:08Z",
       "sha": "2520e83"
@@ -17715,7 +17719,8 @@
     "3638": "/peyton-survey-3-radio-sky",
     "3639": "/v345-lac-tess-eclipsing-binary-candidates",
     "3640": "/four-archival-asteroid-precoveries",
-    "3641": "/sadie-bd01-254#followup-gaia-velocities-confirm-binary"
+    "3641": "/sadie-bd01-254#followup-gaia-velocities-confirm-binary",
+    "3642": "/gaia-dr4-2038130658229961984-dark-companion"
   },
   "verifications": {
     "jws059": [

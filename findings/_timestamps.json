@@ -11202,6 +11202,10 @@
       "at": "2026-12-24T22:19:43Z",
       "sha": "fc0d828"
     },
+    "gaia-dr4-4570685268486095744-dark-companion/three-sun-limit-holds-in-tests": {
+      "at": "2026-12-25T22:21:28Z",
+      "sha": "ba9045f"
+    },
     "gaia-dr4-45715567475322496/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -18326,7 +18330,8 @@
     "3787": "/neptune-16-1",
     "3789": "/hst-f814w-faders-infrared-219",
     "3790": "/gaia-dr4-microlensing-bh-vim-harmonic-audit#followup-arawnisia-moving-blend",
-    "3791": "/rubin-itf-paired-photometry"
+    "3791": "/rubin-itf-paired-photometry",
+    "3792": "/gaia-dr4-4570685268486095744-dark-companion#followup-three-sun-limit-holds-in-tests"
   },
   "verifications": {
     "jws059": [

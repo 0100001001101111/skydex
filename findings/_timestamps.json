@@ -13246,6 +13246,10 @@
       "at": "2026-12-23T12:14:57Z",
       "sha": "b6627ae"
     },
+    "ztf-j194244-cyg-3h-variable/tess-settles-the-period": {
+      "at": "2026-12-25T06:23:55Z",
+      "sha": "e917944"
+    },
     "ztf-j211151-cyg-rift-variable/tess-ps1-alias": {
       "at": "2026-12-13T21:09:17Z",
       "sha": "6853171"
@@ -17664,7 +17668,8 @@
     "3629": "/hidden-companions-eclipses-hendrik",
     "3630": "/hd-103794-brightening-hendrik",
     "3632": "/variable-nebulae-young-stars-hendrik",
-    "3633": "/two-bulge-stars-dimmed-2017-2019-hendrik"
+    "3633": "/two-bulge-stars-dimmed-2017-2019-hendrik",
+    "3636": "/ztf-j194244-cyg-3h-variable#followup-tess-settles-the-period"
   },
   "verifications": {
     "jws059": [

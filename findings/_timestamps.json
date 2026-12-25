@@ -7560,6 +7560,10 @@
       "at": "2026-12-23T04:51:57Z",
       "sha": "0e78602"
     },
+    "star-reddened-twice-fine-dust": {
+      "at": "2026-12-25T01:09:00Z",
+      "sha": "1f3c7c9"
+    },
     "stardiscovery-tess-eb-batch1": {
       "at": "2026-12-12T13:28:27Z",
       "sha": "39f4921"
@@ -9599,6 +9603,10 @@
     "white-dwarfs-opposite-colours": {
       "at": "2026-12-24T12:52:12Z",
       "sha": "920dfab"
+    },
+    "wide-binaries-extra-gravity-line-of-sight": {
+      "at": "2026-12-25T01:08:24Z",
+      "sha": "0acdea4"
     },
     "wise-j191837-excess": {
       "at": "2026-12-13T17:59:59Z",
@@ -17349,7 +17357,9 @@
     "3564": "/vv-274-triple-active-nuclei",
     "3565": "/hd-208068-wide-wd-candidate",
     "3566": "/desi-j1502-hydrogen-only-star-candidate",
-    "3568": "/kic-7505473-t-dwarf-companion"
+    "3567": "/wide-binaries-extra-gravity-line-of-sight",
+    "3568": "/kic-7505473-t-dwarf-companion",
+    "3571": "/star-reddened-twice-fine-dust"
   },
   "verifications": {
     "jws059": [

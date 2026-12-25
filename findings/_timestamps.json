@@ -10486,6 +10486,10 @@
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
     },
+    "elg-11-j092614/period-confirmed-masses-from-light": {
+      "at": "2026-12-25T11:23:48Z",
+      "sha": "e6e852c"
+    },
     "elg-13-j013147/true-period-51-days": {
       "at": "2026-12-25T08:28:39Z",
       "sha": "1244ffb"
@@ -17985,7 +17989,8 @@
     "3706": "/2004-nt33-companion#followup-jwst-gaia-dr4-chord-test",
     "3707": "/gaia-dr4-508036189508423296#followup-sizes-and-mismatched-ages",
     "3708": "/gaia-dr4-425081198286054144#followup-two-evolved-near-twins",
-    "3709": "/nea-designation-identifications-2026"
+    "3709": "/nea-designation-identifications-2026",
+    "3710": "/elg-11-j092614#followup-period-confirmed-masses-from-light"
   },
   "verifications": {
     "jws059": [

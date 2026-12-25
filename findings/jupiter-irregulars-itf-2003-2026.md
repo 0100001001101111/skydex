@@ -3,7 +3,7 @@ id: jupiter-irregulars-itf-2003-2026
 name: 3 candidate irregular satellites of Jupiter — ITF linkages and archival astrometry
 batch_count: 3
 short_description: MoonSearch II — Three candidate moons of Jupiter traced over more than two decades
-claim: Three retrograde orbits around Jupiter link 42 ITF measurements and 33 archival positions. Joint radial RMS residuals range from 0.229″ to 0.293″.
+claim: Three candidate retrograde orbits around Jupiter link 42 ITF positions to 40 archival measurements dating back to 2002. Joint radial RMS residuals range from 0.229″ to 0.275″.
 claim_type: recovery
 status: candidate
 kind: Jovian irregular satellite candidates
@@ -58,8 +58,8 @@ summary_rows:
   value: 33 positions · 0.229″ RMS
   dim: 18 nights · 7 seasons · 22.95 yr
 - label: JW-174BF7
-  value: 20 positions · 0.293″ RMS
-  dim: 9 nights · 5 seasons · 21.84 yr
+  value: 27 positions · 0.275″ RMS
+  dim: 12 nights · 6 seasons · 22.97 yr
 - label: J-A4CE1C
   value: 22 positions · 0.263″ RMS
   dim: 11 nights · 6 seasons · 21.77 yr
@@ -141,46 +141,60 @@ viewer_data:
     - label: JW-174BF7
       color: '#ffc766'
       points:
-      - - -0.013384
-        - -0.094015
-      - - 0.035676
-        - -0.155913
-      - - -0.211642
-        - 0.058716
-      - - -0.345275
-        - -0.040208
-      - - -0.61972
-        - -0.056624
-      - - -0.213971
-        - 0.080867
-      - - 0.475142
-        - 0.149012
-      - - 0.405816
-        - -0.179767
-      - - 0.245113
-        - -0.149274
-      - - 0.087561
-        - 0.083864
-      - - 0.246102
-        - 0.368833
-      - - 0.043859
-        - -0.025839
-      - - -0.306716
-        - 0.060335
-      - - -0.059341
-        - -0.021385
-      - - 0.17707
-        - -0.084355
-      - - 0.273173
-        - 0.007387
-      - - 0.055924
-        - -0.0881
-      - - -0.020206
-        - -0.186567
-      - - -0.200859
-        - 0.110738
-      - - -0.067746
-        - 0.105234
+      - - 0.175411
+        - -0.00163
+      - - -0.053886
+        - 0.144643
+      - - -0.27179
+        - 0.216707
+      - - -0.103259
+        - -0.055653
+      - - 0.165887
+        - 0.104106
+      - - 0.007493
+        - -0.062617
+      - - 0.05654
+        - -0.124525
+      - - -0.190792
+        - 0.090094
+      - - -0.364735
+        - 0.003018
+      - - -0.63919
+        - -0.013382
+      - - -0.233447
+        - 0.12412
+      - - 0.455294
+        - 0.192882
+      - - 0.385962
+        - -0.135887
+      - - 0.225253
+        - -0.105385
+      - - 0.027266
+        - -0.058969
+      - - -0.014551
+        - 0.046584
+      - - -0.011672
+        - 0.04888
+      - - 0.195067
+        - 0.472102
+      - - -0.007174
+        - 0.077425
+      - - -0.357564
+        - 0.163122
+      - - -0.110186
+        - 0.081396
+      - - 0.183443
+        - -0.04093
+      - - 0.279545
+        - 0.050804
+      - - 0.062221
+        - -0.045834
+      - - -0.01391
+        - -0.144309
+      - - -0.195571
+        - 0.117972
+      - - -0.062458
+        - 0.112444
     - label: J-A4CE1C
       color: '#d6a1ff'
       points:
@@ -231,99 +245,88 @@ viewer_data:
 reproduce:
   command: null
   files:
-  - path: findings/code/jupiter-irregulars-itf-2003-2026/NOTES.md
-    label: How to check the three orbits, motion controls and limitations
-  - path: findings/code/jupiter-irregulars-itf-2003-2026/catalog.csv
-    label: Three candidates, orbital elements, prediction errors and links
-  - path: findings/code/jupiter-irregulars-itf-2003-2026/observations.csv
-    label: All 75 measured directions, photometry, weights and residuals
-  - path: findings/code/jupiter-irregulars-itf-2003-2026/orbits.json
-    label: Joint states, covariances, orbital elements and ITF starting states
-  - path: findings/code/jupiter-irregulars-itf-2003-2026/tracks.csv
-    label: 20 ITF tracklets with original observation IDs and MPC receipt times
-  - path: findings/code/jupiter-irregulars-itf-2003-2026/J-FE07F9.txt
-    label: J-FE07F9 · 33 observations in MPC80 format
-  - path: findings/code/jupiter-irregulars-itf-2003-2026/JW-174BF7.txt
-    label: JW-174BF7 · 20 observations in MPC80 format
-  - path: findings/code/jupiter-irregulars-itf-2003-2026/J-A4CE1C.txt
-    label: J-A4CE1C · 22 observations in MPC80 format
-  - path: findings/code/jupiter-irregulars-itf-2003-2026/seasons.csv
-    label: 18 omitted-season predictions with both solvers and the singles test
-  - path: findings/code/jupiter-irregulars-itf-2003-2026/frames.csv
-    label: 65 candidate–exposure pairs, 57 distinct images and their archive sources
-  - path: findings/code/jupiter-irregulars-itf-2003-2026/cutouts.csv
-    label: Sky registration and measured coordinates for the three CFHT panels
-  - path: findings/code/jupiter-irregulars-itf-2003-2026/motion.csv
-    label: JW-174BF7 · on-time and off-time response matrix
-  - path: findings/code/jupiter-irregulars-itf-2003-2026/nearest.csv
-    label: Nearest nominal satellite directions for all 75 positions
-  - path: findings/code/jupiter-irregulars-itf-2003-2026/comparisons.csv
-    label: Cross-checks against other candidate orbits and measurements
+  - path: findings/code/jupiter-irregulars-itf-2003-2026/2026-12-25/NOTES.md
+    label: Measurement methods, caveats, attribution and earlier release
+  - path: findings/code/jupiter-irregulars-itf-2003-2026/2026-12-25/catalog.csv
+    label: Revised catalogue with image galleries and interactive orbit fits
+  - path: findings/code/jupiter-irregulars-itf-2003-2026/2026-12-25/subaru.csv
+    label: 7 Subaru measurements with frame links and programme identifiers
+  - path: findings/code/jupiter-irregulars-itf-2003-2026/2026-12-25/observations.csv
+    label: 82 positions with photometry, weights and residuals
+  - path: findings/code/jupiter-irregulars-itf-2003-2026/2026-12-25/seasons.csv
+    label: 19 omitted seasons and model comparisons
+  - path: findings/code/jupiter-irregulars-itf-2003-2026/2026-12-25/orbits.json
+    label: ITF and joint states, formal covariances and orbital elements
+  - path: findings/code/jupiter-irregulars-itf-2003-2026/2026-12-25/J-FE07F9.psv
+    label: J-FE07F9 · 33 positions in ADES 2022 with available errors
+  - path: findings/code/jupiter-irregulars-itf-2003-2026/2026-12-25/JW-174BF7.psv
+    label: JW-174BF7 · 27 positions in ADES 2022 with available errors
+  - path: findings/code/jupiter-irregulars-itf-2003-2026/2026-12-25/J-A4CE1C.psv
+    label: J-A4CE1C · 22 positions in ADES 2022 with available errors
   repo: null
-  data_inputs: Open each text file with Jupiter selected in PyRoOrb. NOTES.md gives the membership checks, model, uncertainty and tests. The CSV files give the original image identifiers and precision astrometry.
+  data_inputs: Use the 25 December 2026 tables together. The ADES files contain measured positions. The CSV gives fit coordinates and adopted weights. The notes link to the previous release for the original CFHT and DECam exposures and tests.
 credit:
-  observed_by: Contributors to MPC stations 269, 304, 568, 807 and T09. The CFHT MegaCam and CTIO Blanco DECam teams are credited by programme in frames.csv.
-  measured_by: The original observers measured the ITF positions. Anton Sibilev measured 33 additional positions with software developed with OpenAI Codex.
-  found_by: Anton Sibilev (@Recoil77), ITF linkage and archival recovery with OpenAI Codex. Related Jovian work by Sam Deen and collaborators, James Mifflin and Aditya Singh. No priority claim.
+  observed_by: Original MPC contributors and observing teams at CFHT, CTIO Blanco and Subaru. The frame manifests give programme and exposure identifiers.
+  measured_by: Original MPC contributors measured the 42 ITF positions. Anton Sibilev measured the 40 archival positions with software developed with OpenAI Codex.
+  found_by: Anton Sibilev (@Recoil77), ITF linkage and archival recovery with OpenAI Codex. Maia K. (@thunkii) reports earlier tracklets from Aditya Singh and precoveries from Sam Deen for j17W59b. Related Jovian work by James Mifflin and Jovian Moon Hunt. No priority claim.
 data:
-  survey: MPC Isolated Tracklet File, CFHT MegaCam via CADC and CTIO Blanco DECam via NOIRLab
-  release: Archival images from 2003–2022 and ITF astrometry through January 2026. Membership checked on 24 December 2026.
-  usage_rules: Public archival exposures. Credit the original observers and programmes, CFHT, CADC and NOIRLab. The three CFHT images show processed point-source responses from programme 03AC17.
+  survey: MPC Isolated Tracklet File, CFHT MegaCam via CADC, CTIO Blanco DECam via NOIRLab and Subaru Suprime-Cam and Hyper Suprime-Cam via SMOKA
+  release: Public archive images from 2002–2022 and ITF positions through January 2026. Membership checked on 25 December 2026.
+  usage_rules: Public archival exposures. Credit the original observers and programmes, CFHT, CADC and NOIRLab. The three CFHT images show processed point-source responses from programme 03AC17. Based in part on data collected at Subaru Telescope and obtained from the SMOKA, which is operated by the Astronomy Data Center, National Astronomical Observatory of Japan.
 known_check:
-  date: '2026-12-24'
+  date: '2026-12-25'
   sources:
   - MPC ITF and assigned satellite observations
   - JPL and MPC nominal ephemerides and local orbit fits
   - SkyDex findings, follow-ups and open pull requests
   - Jovian Moon Hunt and available Mifflin and Singh measurements
-  result: No matching linkage found in the material checked. Two pairs in JW-174BF7 can each fit S/2010 J 5 separately. Adding both pairs to its 15 positions gives 19.045″ RMS. Unpublished links and uncertain orbits remain possible.
+  - Jovian Moon Hunt astrometry and SkyDex discussion on j17W59b
+  result: Jovian Moon Hunt lists all three. Three further DECam positions for j17W59b remain outside the fit. Two JW-174BF7 pairs fit S/2010 J 5 separately, but adding both to its 15 positions gives 19.045″ RMS. The comparison cannot establish novelty.
 reported_to: MPC Identifications · received 24 December 2026 UTC · JW-174BF7 16:47:05 · J-FE07F9 16:47:11 · J-A4CE1C 16:47:15
 ---
 
 ## Plain-language summary
 
-A faint point moved across three images of the same star field in 43 minutes. Observations made years later predicted its path. It is one of three possible moons of Jupiter traced back to 2003.
+Two nights of Subaru images trace a possible moon of Jupiter back to January 2002. An orbit fitted without that season predicts the five early positions to about three tenths of an arcsecond.
 
 ## Introduction
 
-[MoonSearch I](https://skydex.org/jupiter-saturn-itf-2003-2026) examined four candidates around Jupiter and Saturn. Here I test three additional retrograde orbits around Jupiter using the Minor Planet Center’s Isolated Tracklet File (ITF) and telescope archives. The [catalogue of all seven candidates](https://sso.fullnode.pro/n-sats/) brings together 112 ITF positions and 63 archival measurements.
+Here I test three retrograde candidates using the Minor Planet Center’s Isolated Tracklet File (ITF). Together with [MoonSearch I](https://skydex.org/jupiter-saturn-itf-2003-2026), the [seven candidates](https://sso.fullnode.pro/n-sats/) have 112 ITF and 80 archival positions.
 
 ## Methods
 
-I searched CFHT and DECam images using predicted positions and rates, then fitted the source centres freely. I developed Jupiter Fitter to model Jupiter’s oblateness and the individual gravitational effects of Io, Europa, Ganymede, Callisto, Himalia and Amalthea. I checked each extended arc in PyRoOrb.
+I used orbital predictions to locate sources in CFHT, DECam and [Subaru images](https://sso.fullnode.pro/n-sats/methods/#dec25), then fitted their centres freely. Jupiter Fitter resolves Jupiter’s oblateness and the gravity of Io, Europa, Ganymede, Callisto, Himalia and Amalthea.
 
-The markers show the measured centres of JW-174BF7 in three filtered CFHT images from 27 February 2003. The search prediction used 16 ITF positions and one position from a 2017 DECam stack. The plot shows measured positions minus predictions from the three joint fits.
-
-[Observations and orbit tests](https://sso.fullnode.pro/n-sats/methods/#dec24)
+The gallery marks the measured centres of JW-174BF7 in three CFHT images from 27 February 2003. The search used 16 ITF positions and one 2017 DECam stack. The plot shows observed minus calculated positions after the joint fits.
 
 ## Results
 
-The arcs span 21.77–22.95 years. Forecast measures how well the ITF-only orbit predicts all archival positions, including the DECam position used in the CFHT search. Joint gives the residuals after fitting all positions. Worst season gives the largest error across seasons, each predicted from a fit to the others. All three columns report radial RMS in arcseconds from Jupiter Fitter.
+Forecast tests the ITF orbit against all archival positions. Joint includes every position. Worst season gives the largest prediction error when refitting without one season at a time. All three report radial RMS in arcseconds.
 
 | Candidate | ITF + archive | Forecast | Joint | Worst season | Period | Inclination |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | [J-FE07F9](https://sso.fullnode.pro/n-sats/j-fe07f9/) | 13 + 20 | 0.266 | 0.229 | 0.339 | 666.3 d | 164.23° |
-| [JW-174BF7](https://sso.fullnode.pro/n-sats/jw-174bf7/) | 16 + 4 | 0.822 | 0.293 | 0.442 | 746.8 d | 164.27° |
+| [JW-174BF7](https://sso.fullnode.pro/n-sats/jw-174bf7/) | 16 + 11 | 1.383 | 0.275 | 0.433 | 746.8 d | 164.27° |
 | [J-A4CE1C](https://sso.fullnode.pro/n-sats/j-a4ce1c/) | 13 + 9 | 0.483 | 0.263 | 0.631 | 689.1 d | 166.46° |
 
-For JW-174BF7 the signal is stronger in each image at its own predicted position than at either of the other two positions. The measured displacement agrees with the prediction to 0.25″.
-
-How much did the gravity model matter? I repeated the [season tests](https://github.com/macrogrants/skydex/blob/main/findings/code/jupiter-irregulars-itf-2003-2026/seasons.csv) in Jupiter Fitter with the Jupiter system treated as one point mass. I also ran PyRoOrb 0.9.5 with its own weights. The largest seasonal RMS can occur in different years for different models.
+For JW-174BF7 I added five Subaru measurements from January 2002 and two from February 2017. I repeated each season test with the Jupiter system replaced by one point mass at its barycentre, keeping the weights fixed. PyRoOrb 0.9.4 uses the web fit’s own weights. The table gives each model’s worst season.
 
 | Candidate | Point mass | PyRoOrb | Jupiter Fitter |
 | --- | ---: | ---: | ---: |
-| J-FE07F9 | 0.330″ | 0.335″ | 0.339″ |
-| JW-174BF7 | 0.624″ | 0.601″ | 0.442″ |
-| J-A4CE1C | 0.577″ | 0.547″ | 0.631″ |
+| J-FE07F9 | 0.330″ | 0.329″ | 0.339″ |
+| JW-174BF7 | 0.428″ | 0.426″ | 0.433″ |
+| J-A4CE1C | 0.577″ | 0.583″ | 0.631″ |
 
-For JW-174BF7, Jupiter Fitter reduced the error in all five seasons relative to the point mass. The largest gain came in 2017, from 0.624″ to 0.381″ on a single stacked position. PyRoOrb gave a lower worst-season error than Jupiter Fitter for the other two candidates.
+Jupiter Fitter improved four of six seasons for JW-174BF7 relative to the point mass. The 2017 error fell from 0.131″ to 0.055″. The worst season, 2010, retained a night-to-night offset. The 2002 field is crowded.
 
 ## Discussion
 
-J-FE07F9 has one measurement on its last night, JW-174BF7 shows a night-to-night offset in 2010, and J-A4CE1C has only two ITF nights per apparition. Nine archival positions come from images stacked along predicted tracks. I started the refits from the joint solutions, so the tests measure consistency on the selected orbits. MPC acknowledged receipt of the ITF links. All three remain candidates. I make no claim to discovery priority.
+[Maia K. (@thunkii) reports](https://skydex.org/jupiter-irregulars-itf-2003-2026#discussion) that Aditya Singh had shared tracklets for j17W59b (J-FE07F9) with their group and Sam Deen supplied precoveries. Our 2010 and 2022 positions extend that coverage. I checked [three further DECam positions](https://sso.fullnode.pro/n-sats/j-fe07f9/#j17W59b) from Jovian Moon Hunt. They agree within 0.332″ but remain outside the fit because the signals are weak or sensitive to background subtraction.
 
-I welcome independent fits and collaborators who can test predictions recorded before examining another season of images.
+Nine positions come from stacks along predicted paths. The tests are conditional on the selected orbits. I make no priority claim and welcome independent predictions for new seasons.
 
 ## Corrections
 
 2026-12-24 · Linked both MoonSearch studies and the catalogue, clarified the image markers and added the ITF forecasts and model comparison from the published data. All measurements and orbits are unchanged.
+
+2026-12-25 · Added seven Subaru positions for JW-174BF7, extending the arc to 2002. Repeated the season tests, matched the PyRoOrb comparison to the website and credited earlier work on j17W59b.

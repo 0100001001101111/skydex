@@ -11118,6 +11118,10 @@
       "at": "2026-12-16T23:31:46Z",
       "sha": "235534a"
     },
+    "gaia-dr4-3112602038233556736/binary-signs-hold-in-harder-test": {
+      "at": "2026-12-25T23:32:10Z",
+      "sha": "77945ef"
+    },
     "gaia-dr4-3158024448422975104-k5v-compact-remnant/catalogue-check-and-periastron-uncertainty": {
       "at": "2026-12-20T18:59:12Z",
       "sha": "d84db07"
@@ -18389,7 +18393,8 @@
     "3800": "/roman-cosmos-distant-object-ct1#followup-roman-cosmos-turning-track",
     "3801": "/makemake-methane-recurrence#followup-makemake-sky-test",
     "3802": "/gaia-dr4-microlensing-bh-vim-harmonic-audit#followup-arawnisia-two-epochs",
-    "3803": "/ngc-6503-red-source"
+    "3803": "/ngc-6503-red-source",
+    "3804": "/gaia-dr4-3112602038233556736#followup-binary-signs-hold-in-harder-test"
   },
   "verifications": {
     "jws059": [

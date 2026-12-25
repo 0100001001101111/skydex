@@ -1004,6 +1004,14 @@
       "at": "2026-12-24T11:54:28Z",
       "sha": "6520ab6"
     },
+    "decam-dtn0027": {
+      "at": "2026-12-25T12:41:45Z",
+      "sha": "d6add2d"
+    },
+    "decam-dtn0028": {
+      "at": "2026-12-25T12:41:45Z",
+      "sha": "d6add2d"
+    },
     "decam-etno-breal2": {
       "at": "2026-12-18T19:14:37Z",
       "sha": "8900952"
@@ -18059,7 +18067,8 @@
     "3722": "/h15s001",
     "3723": "/sfjc-archival-tno-precoveries",
     "3724": "/wiseu-j095529-383538-cold-brown-dwarf-candidate",
-    "3725": "/gaia-dr4-3613605854438077568-dark-companion#followup-archive-position-test"
+    "3725": "/gaia-dr4-3613605854438077568-dark-companion#followup-archive-position-test",
+    "3726": "/decam-dtn0027"
   },
   "verifications": {
     "jws059": [

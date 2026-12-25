@@ -8868,6 +8868,10 @@
       "at": "2026-12-11T15:56:57Z",
       "sha": "f9b99f9"
     },
+    "tic-429034844-triple": {
+      "at": "2026-12-25T22:31:31Z",
+      "sha": "3fd1160"
+    },
     "tic-429286485": {
       "at": "2026-12-23T23:49:50Z",
       "sha": "c5ce574"
@@ -18345,7 +18349,8 @@
     "3792": "/gaia-dr4-4570685268486095744-dark-companion#followup-three-sun-limit-holds-in-tests",
     "3793": "/tic-456769317-two-giant-planets#followup-masses-checked-and-future-transits",
     "3794": "/ngc-253-hsc-73317313-fade",
-    "3795": "/roman-1400-xmm-lss-tnos"
+    "3795": "/roman-1400-xmm-lss-tnos",
+    "3796": "/tic-429034844-triple"
   },
   "verifications": {
     "jws059": [

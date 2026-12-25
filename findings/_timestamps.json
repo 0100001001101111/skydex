@@ -8152,6 +8152,10 @@
       "at": "2026-12-18T13:28:56Z",
       "sha": "9ae2bf4"
     },
+    "three-coias-two-night-tnos-archival-arcs": {
+      "at": "2026-12-25T18:48:16Z",
+      "sha": "8886ca3"
+    },
     "three-eso-vista-w91-near-ir-tno-locks-and-video-census": {
       "at": "2026-12-25T01:16:07Z",
       "sha": "75d950d"
@@ -18162,7 +18166,8 @@
     "3744": "/ztf-archival-plutino-candidate-zls0013",
     "3745": "/ztf-archival-plutino-candidate-zls0013",
     "3746": "/ztf-j194159-cygnus-x-eclipsing-binary#followup-main-star-eclipses-period-open",
-    "3747": "/v357-cyg-four-northern-dual-mode-rr-lyrae"
+    "3747": "/v357-cyg-four-northern-dual-mode-rr-lyrae",
+    "3748": "/three-coias-two-night-tnos-archival-arcs"
   },
   "verifications": {
     "jws059": [

@@ -10974,6 +10974,10 @@
       "at": "2026-12-11T17:01:47Z",
       "sha": "9aa813e"
     },
+    "gaia-dr4-425081198286054144/two-evolved-near-twins": {
+      "at": "2026-12-25T10:49:49Z",
+      "sha": "5251a59"
+    },
     "gaia-dr4-428578779134815744/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -17975,7 +17979,8 @@
     "3704": "/rare-earth-stars-century-rotation-harvard-plates",
     "3705": "/tic-330951195-planet-candidate#followup-interactive-3d-galactic-map",
     "3706": "/2004-nt33-companion#followup-jwst-gaia-dr4-chord-test",
-    "3707": "/gaia-dr4-508036189508423296#followup-sizes-and-mismatched-ages"
+    "3707": "/gaia-dr4-508036189508423296#followup-sizes-and-mismatched-ages",
+    "3708": "/gaia-dr4-425081198286054144#followup-two-evolved-near-twins"
   },
   "verifications": {
     "jws059": [

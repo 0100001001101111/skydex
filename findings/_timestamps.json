@@ -11826,6 +11826,10 @@
       "at": "2026-12-18T15:36:18Z",
       "sha": "c14c17d"
     },
+    "pantheon-plus-repeat-variance/unite-external-weights": {
+      "at": "2026-12-25T00:30:23Z",
+      "sha": "11e2ec1"
+    },
     "pantheon-plus-repeat-variance/unite-velocity-variance": {
       "at": "2026-12-24T08:37:25Z",
       "sha": "e378402"
@@ -12329,6 +12333,10 @@
     "sfjc-archival-tno-precoveries/2026gz131-decam-2018-2019-nights": {
       "at": "2026-12-23T09:29:29Z",
       "sha": "ee2294a"
+    },
+    "six-bright-dwarf-and-extreme-tnos-decam-cfht/lk15-decam-2018": {
+      "at": "2026-12-25T00:30:28Z",
+      "sha": "832f67e"
     },
     "sky-hunt-itf-links-2026-12/archive-tests-s252-l012-d001": {
       "at": "2026-12-21T01:56:06Z",
@@ -13626,6 +13634,9 @@
     "ogle-smc-ecl-04567-deepening-eclipses/later-tess-field": [
       "findings/followups/ogle-smc-ecl-04567-deepening-eclipses/assets/later-tess-field/fold.png"
     ],
+    "pantheon-plus-repeat-variance/unite-external-weights": [
+      "findings/followups/pantheon-plus-repeat-variance/assets/unite-external-weights/weights.png"
+    ],
     "pantheon-plus-repeat-variance/unite-velocity-variance": [
       "findings/followups/pantheon-plus-repeat-variance/assets/unite-velocity-variance/unite.png"
     ],
@@ -13884,6 +13895,10 @@
     ],
     "sdss-j131232-einstein-spiral/dust-dipole-hsc-and-desi-audit": [
       "findings/followups/sdss-j131232-einstein-spiral/assets/dust-dipole-hsc-and-desi-audit/figure.webp"
+    ],
+    "six-bright-dwarf-and-extreme-tnos-decam-cfht/lk15-decam-2018": [
+      "findings/followups/six-bright-dwarf-and-extreme-tnos-decam-cfht/assets/lk15-decam-2018/evidence.webp",
+      "findings/followups/six-bright-dwarf-and-extreme-tnos-decam-cfht/assets/lk15-decam-2018/motion.webp"
     ],
     "southern-cvz-high-eccentricity-detached-ebs/corrected-t0-timing-and-eccentricity": [
       "findings/followups/southern-cvz-high-eccentricity-detached-ebs/assets/corrected-t0-timing-and-eccentricity/figure.webp"
@@ -17276,7 +17291,9 @@
     "3550": "/gaia-dr4-6131166214195933696-dark-companion",
     "3552": "/gaia-dr4-4570685268486095744-dark-companion",
     "3553": "/hst-f814w-faders-infrared-219",
-    "3554": "/thirteen-archival-cfht-megacam-kbos-scl2241-full-mosaic"
+    "3554": "/thirteen-archival-cfht-megacam-kbos-scl2241-full-mosaic",
+    "3556": "/six-bright-dwarf-and-extreme-tnos-decam-cfht#followup-lk15-decam-2018",
+    "3557": "/pantheon-plus-repeat-variance#followup-unite-external-weights"
   },
   "verifications": {
     "jws059": [

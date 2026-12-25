@@ -10462,6 +10462,10 @@
       "at": "2026-12-15T05:37:00Z",
       "sha": "73856de"
     },
+    "gaia-dr4-1842873159934811136/fade-colour-changed": {
+      "at": "2026-12-25T00:36:07Z",
+      "sha": "815473d"
+    },
     "gaia-dr4-1904898294485587456/ztf-release-check": {
       "at": "2026-12-22T05:28:23Z",
       "sha": "520bc52"
@@ -17298,7 +17302,8 @@
     "3554": "/thirteen-archival-cfht-megacam-kbos-scl2241-full-mosaic",
     "3555": "/ff490-dx90-orbit",
     "3556": "/six-bright-dwarf-and-extreme-tnos-decam-cfht#followup-lk15-decam-2018",
-    "3557": "/pantheon-plus-repeat-variance#followup-unite-external-weights"
+    "3557": "/pantheon-plus-repeat-variance#followup-unite-external-weights",
+    "3558": "/gaia-dr4-1842873159934811136#followup-fade-colour-changed"
   },
   "verifications": {
     "jws059": [

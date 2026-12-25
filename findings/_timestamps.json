@@ -4864,6 +4864,10 @@
       "at": "2026-12-24T10:53:12Z",
       "sha": "324b307"
     },
+    "m83-ngc-4449-stars-listed-as-quasars": {
+      "at": "2026-12-25T00:43:00Z",
+      "sha": "bf27c33"
+    },
     "m83-spirits-14akj-optical": {
       "at": "2026-12-25T00:27:12Z",
       "sha": "0d68678"
@@ -17308,7 +17312,8 @@
     "3555": "/ff490-dx90-orbit",
     "3556": "/six-bright-dwarf-and-extreme-tnos-decam-cfht#followup-lk15-decam-2018",
     "3557": "/pantheon-plus-repeat-variance#followup-unite-external-weights",
-    "3558": "/gaia-dr4-1842873159934811136#followup-fade-colour-changed"
+    "3558": "/gaia-dr4-1842873159934811136#followup-fade-colour-changed",
+    "3559": "/m83-ngc-4449-stars-listed-as-quasars"
   },
   "verifications": {
     "jws059": [

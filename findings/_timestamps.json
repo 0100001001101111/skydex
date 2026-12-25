@@ -164,6 +164,10 @@
       "at": "2026-12-12T00:20:43Z",
       "sha": "e283c53"
     },
+    "2026-gc24-vst-decam": {
+      "at": "2026-12-25T03:36:53Z",
+      "sha": "07e411d"
+    },
     "2026-hz21": {
       "at": "2026-12-14T10:45:45Z",
       "sha": "92c00ab"
@@ -1891,6 +1895,10 @@
     "fashi-dr1-dark-galaxy-candidates-dr2-audit": {
       "at": "2026-12-23T19:06:29Z",
       "sha": "35eeee7"
+    },
+    "fashi-dr2-flux-errors-and-snr": {
+      "at": "2026-12-25T03:36:34Z",
+      "sha": "2f321b3"
     },
     "fashi-dr2-lsdr10-hi-udgs-and-dark-halos": {
       "at": "2026-12-19T15:37:57Z",
@@ -8852,6 +8860,10 @@
       "at": "2026-12-23T10:37:57Z",
       "sha": "25991a1"
     },
+    "two-rr-lyrae-second-beat-led-for-a-while": {
+      "at": "2026-12-25T03:35:36Z",
+      "sha": "245b202"
+    },
     "two-rubin-outer-classical-kbo-decam-recoveries": {
       "at": "2026-12-16T22:38:49Z",
       "sha": "350aacb"
@@ -11078,6 +11090,10 @@
       "at": "2026-12-19T15:41:11Z",
       "sha": "ca04a58"
     },
+    "gaia-dr4-heavy-sb1-light-test/light-from-both-sides": {
+      "at": "2026-12-25T03:35:54Z",
+      "sha": "d497170"
+    },
     "gaia-dr4-hot-jupiter-outer-giant-companions/hd63454-hip91258-joint-orbit-audit": {
       "at": "2026-12-21T11:06:23Z",
       "sha": "77c3a18"
@@ -11929,6 +11945,10 @@
     "pantheon-plus-repeat-variance/unite-external-weights": {
       "at": "2026-12-25T00:30:23Z",
       "sha": "11e2ec1"
+    },
+    "pantheon-plus-repeat-variance/unite-light-curve-errors": {
+      "at": "2026-12-25T03:36:13Z",
+      "sha": "526b1f2"
     },
     "pantheon-plus-repeat-variance/unite-velocity-variance": {
       "at": "2026-12-24T08:37:25Z",
@@ -13464,6 +13484,14 @@
     "gaia-dr4-galah-dr4-4clock-escaped-cluster-siblings/erass1-xray-and-3pot-confirmation-ngc2451b": [
       "findings/followups/gaia-dr4-galah-dr4-4clock-escaped-cluster-siblings/assets/erass1-xray-and-3pot-confirmation-ngc2451b/figure.webp"
     ],
+    "gaia-dr4-heavy-sb1-light-test/light-from-both-sides": [
+      "findings/followups/gaia-dr4-heavy-sb1-light-test/assets/light-from-both-sides/controls.webp",
+      "findings/followups/gaia-dr4-heavy-sb1-light-test/assets/light-from-both-sides/forecast.webp",
+      "findings/followups/gaia-dr4-heavy-sb1-light-test/assets/light-from-both-sides/infrared.webp",
+      "findings/followups/gaia-dr4-heavy-sb1-light-test/assets/light-from-both-sides/paired.webp",
+      "findings/followups/gaia-dr4-heavy-sb1-light-test/assets/light-from-both-sides/sky.webp",
+      "findings/followups/gaia-dr4-heavy-sb1-light-test/assets/light-from-both-sides/story.webp"
+    ],
     "gaia-dr4-hot-jupiter-outer-giant-companions/hg4-pma-26yr-census": [
       "findings/followups/gaia-dr4-hot-jupiter-outer-giant-companions/assets/hg4-pma-26yr-census/figure.webp"
     ],
@@ -13740,6 +13768,13 @@
     ],
     "pantheon-plus-repeat-variance/unite-external-weights": [
       "findings/followups/pantheon-plus-repeat-variance/assets/unite-external-weights/weights.png"
+    ],
+    "pantheon-plus-repeat-variance/unite-light-curve-errors": [
+      "findings/followups/pantheon-plus-repeat-variance/assets/unite-light-curve-errors/changes.webp",
+      "findings/followups/pantheon-plus-repeat-variance/assets/unite-light-curve-errors/matrix.webp",
+      "findings/followups/pantheon-plus-repeat-variance/assets/unite-light-curve-errors/paired.webp",
+      "findings/followups/pantheon-plus-repeat-variance/assets/unite-light-curve-errors/sky.webp",
+      "findings/followups/pantheon-plus-repeat-variance/assets/unite-light-curve-errors/story.webp"
     ],
     "pantheon-plus-repeat-variance/unite-velocity-variance": [
       "findings/followups/pantheon-plus-repeat-variance/assets/unite-velocity-variance/unite.png"
@@ -17426,7 +17461,12 @@
     "3581": "/sdss-j110409-434507-desi-bal-wind-emergence",
     "3582": "/gaia-dr4-colour-factor-time-mismatch",
     "3583": "/gaia-dr4-3878686077691287936-ellipsoidal-compact-companion#followup-mass-lock-error-budget",
-    "3584": "/tic-311464712-01"
+    "3584": "/tic-311464712-01",
+    "3585": "/two-rr-lyrae-second-beat-led-for-a-while",
+    "3586": "/2026-gc24-vst-decam",
+    "3587": "/fashi-dr2-flux-errors-and-snr",
+    "3589": "/gaia-dr4-heavy-sb1-light-test#followup-light-from-both-sides",
+    "3590": "/pantheon-plus-repeat-variance#followup-unite-light-curve-errors"
   },
   "verifications": {
     "jws059": [

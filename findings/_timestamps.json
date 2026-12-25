@@ -840,6 +840,10 @@
       "at": "2026-12-12T15:43:04Z",
       "sha": "9aaab86"
     },
+    "decam-archival-kbo-east0001": {
+      "at": "2026-12-25T22:04:01Z",
+      "sha": "214cb45"
+    },
     "decam-archival-supernova-candidates": {
       "at": "2026-12-23T08:31:31Z",
       "sha": "c98abd4"
@@ -18291,7 +18295,8 @@
     "3780": "/tno-2015-gd59-wide-companion-hst-cfht#followup-mutual-orbit-elements",
     "3781": "/gaia-083726-001811-candidate-triple#followup-white-dwarf-member-and-1999-position",
     "3782": "/m31-wise-untimely-lpv-census",
-    "3783": "/sky-hunt-itf-links-2026-12"
+    "3783": "/sky-hunt-itf-links-2026-12",
+    "3784": "/decam-archival-kbo-east0001"
   },
   "verifications": {
     "jws059": [

@@ -1968,6 +1968,10 @@
       "at": "2026-12-24T18:27:20Z",
       "sha": "f7025bc"
     },
+    "five-binaries-with-turning-orbits": {
+      "at": "2026-12-25T05:02:19Z",
+      "sha": "5c27269"
+    },
     "five-dwarf-novae-tess-outbursts": {
       "at": "2026-12-24T15:45:58Z",
       "sha": "94adff4"
@@ -17563,7 +17567,8 @@
     "3603": "/gaia-dr4-heavy-sb1-light-test#followup-orbital-line-widths",
     "3604": "/pantheon-plus-repeat-variance#followup-unite-delensing-variance",
     "3605": "/tic-138825562-01#followup-gaia-velocities-low-mass",
-    "3606": "/ztf-galactic-plane-dimming-candidates-hendrik"
+    "3606": "/ztf-galactic-plane-dimming-candidates-hendrik",
+    "3607": "/five-binaries-with-turning-orbits"
   },
   "verifications": {
     "jws059": [

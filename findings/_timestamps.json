@@ -496,6 +496,10 @@
       "at": "2026-12-24T11:11:46Z",
       "sha": "f5826b8"
     },
+    "aw-tno-001": {
+      "at": "2026-12-25T23:57:27Z",
+      "sha": "ab6b91b"
+    },
     "ay-muscae-eclipses-are-back": {
       "at": "2026-12-24T07:53:54Z",
       "sha": "3fc2fb5"
@@ -18401,6 +18405,7 @@
     "3765": "/gaia-dr4-active-tois-multiplicity-triage",
     "3766": "/gaia-dr4-confirmed-transiting-hosts-audit",
     "3767": "/hip-11000-b",
+    "3768": "/aw-tno-001",
     "3769": "/two-oxygen-glows",
     "3770": "/jades-171147-hidden-galaxy",
     "3771": "/a2744-dec-2023-transient-candidate",

@@ -5772,6 +5772,10 @@
       "at": "2026-12-20T10:19:35Z",
       "sha": "641c352"
     },
+    "rare-earth-stars-century-rotation-harvard-plates": {
+      "at": "2026-12-25T09:29:25Z",
+      "sha": "d19ab9a"
+    },
     "rare-occultation-interferometric-companion-trilogy": {
       "at": "2026-12-24T05:16:07Z",
       "sha": "b9809dd"
@@ -17935,7 +17939,8 @@
     "3699": "/asteroid-station-time-offsets",
     "3700": "/cold-brown-dwarfs-milky-way-plane-wise-images",
     "3701": "/gaia-4288183244850920192-white-dwarf-lensing-2024",
-    "3702": "/msh-15-52-carbon-monoxide-ejecta-knots"
+    "3702": "/msh-15-52-carbon-monoxide-ejecta-knots",
+    "3704": "/rare-earth-stars-century-rotation-harvard-plates"
   },
   "verifications": {
     "jws059": [

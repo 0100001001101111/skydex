@@ -5440,6 +5440,10 @@
       "at": "2026-12-15T00:32:34Z",
       "sha": "d098fa4"
     },
+    "ngc-6503-red-source": {
+      "at": "2026-12-25T23:19:30Z",
+      "sha": "21d765e"
+    },
     "ngc-6946-hsc-21042694-fade": {
       "at": "2026-12-25T04:15:21Z",
       "sha": "aaa3b95"
@@ -18384,7 +18388,8 @@
     "3799": "/neptune-16-1",
     "3800": "/roman-cosmos-distant-object-ct1#followup-roman-cosmos-turning-track",
     "3801": "/makemake-methane-recurrence#followup-makemake-sky-test",
-    "3802": "/gaia-dr4-microlensing-bh-vim-harmonic-audit#followup-arawnisia-two-epochs"
+    "3802": "/gaia-dr4-microlensing-bh-vim-harmonic-audit#followup-arawnisia-two-epochs",
+    "3803": "/ngc-6503-red-source"
   },
   "verifications": {
     "jws059": [

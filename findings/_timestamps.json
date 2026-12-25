@@ -4908,6 +4908,10 @@
       "at": "2026-12-21T12:23:28Z",
       "sha": "d2191c9"
     },
+    "m33-hubble-webb-changed-stars": {
+      "at": "2026-12-25T04:23:21Z",
+      "sha": "35ef926"
+    },
     "m33-rsg-optical-infrared-fade": {
       "at": "2026-12-22T01:49:16Z",
       "sha": "e084474"
@@ -17506,7 +17510,8 @@
     "3594": "/gaia-dr4-tess-four-ellipsoidal-compact-binaries#followup-starspots-change-the-wave",
     "3595": "/ux-scl-dusty-star-blanco-1",
     "3596": "/m74-1293-infrared-pair",
-    "3597": "/hd-7977-missed-the-solar-system"
+    "3597": "/hd-7977-missed-the-solar-system",
+    "3598": "/m33-hubble-webb-changed-stars"
   },
   "verifications": {
     "jws059": [

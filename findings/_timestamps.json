@@ -9416,6 +9416,14 @@
       "at": "2026-12-11T18:10:21Z",
       "sha": "3e77b36"
     },
+    "uranus-hidden-moon-limits-jwst-2025": {
+      "at": "2026-12-25T09:01:56Z",
+      "sha": "11b631f"
+    },
+    "uranus-ring-waves-jwst-2025": {
+      "at": "2026-12-25T09:01:23Z",
+      "sha": "4e7832b"
+    },
     "uranus-subaru-2008-2024": {
       "at": "2026-12-21T00:36:39Z",
       "sha": "bc73457"
@@ -9883,6 +9891,10 @@
     "white-dwarfs-eclipsed-by-likely-brown-dwarfs": {
       "at": "2026-12-25T00:58:39Z",
       "sha": "086cd67"
+    },
+    "white-dwarfs-gaia-caught-switching-off": {
+      "at": "2026-12-25T09:02:49Z",
+      "sha": "caf6639"
     },
     "white-dwarfs-opposite-colours": {
       "at": "2026-12-24T12:52:12Z",
@@ -10973,6 +10985,10 @@
     "gaia-dr4-495742648772328576/tess-season-test": {
       "at": "2026-12-13T21:36:12Z",
       "sha": "65b6674"
+    },
+    "gaia-dr4-515860825344762880/weak-second-eclipse-19-days": {
+      "at": "2026-12-25T09:02:17Z",
+      "sha": "c35cd4f"
     },
     "gaia-dr4-5230425299224777088-tess/event-is-gaia19bcm": {
       "at": "2026-12-24T01:41:13Z",
@@ -17885,7 +17901,11 @@
     "3689": "/planet-y-tilted-kuiper-belt-retest",
     "3690": "/exoplanet-archive-default-transit-times-wrong-clock",
     "3691": "/des17e1gy-supernova-behind-galaxy",
-    "3692": "/century-test-ellipsoidal-companions-harvard-plates"
+    "3692": "/century-test-ellipsoidal-companions-harvard-plates",
+    "3693": "/uranus-ring-waves-jwst-2025",
+    "3694": "/uranus-hidden-moon-limits-jwst-2025",
+    "3695": "/white-dwarfs-gaia-caught-switching-off",
+    "3696": "/gaia-dr4-515860825344762880#followup-weak-second-eclipse-19-days"
   },
   "verifications": {
     "jws059": [

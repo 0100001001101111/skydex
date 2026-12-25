@@ -10150,6 +10150,10 @@
       "at": "2026-12-17T09:23:01Z",
       "sha": "a21e093"
     },
+    "2004-nt33-companion/jwst-gaia-dr4-chord-test": {
+      "at": "2026-12-25T09:45:36Z",
+      "sha": "22128a5"
+    },
     "2006-rh120-2020-cd3-minimoon-returns/capture-frame-check": {
       "at": "2026-12-15T05:23:59Z",
       "sha": "06ab5ff"
@@ -17965,7 +17969,8 @@
     "3701": "/gaia-4288183244850920192-white-dwarf-lensing-2024",
     "3702": "/msh-15-52-carbon-monoxide-ejecta-knots",
     "3704": "/rare-earth-stars-century-rotation-harvard-plates",
-    "3705": "/tic-330951195-planet-candidate#followup-interactive-3d-galactic-map"
+    "3705": "/tic-330951195-planet-candidate#followup-interactive-3d-galactic-map",
+    "3706": "/2004-nt33-companion#followup-jwst-gaia-dr4-chord-test"
   },
   "verifications": {
     "jws059": [

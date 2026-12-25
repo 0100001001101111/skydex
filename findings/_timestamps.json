@@ -10394,6 +10394,10 @@
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
     },
+    "elg-13-j013147/true-period-51-days": {
+      "at": "2026-12-25T08:28:39Z",
+      "sha": "1244ffb"
+    },
     "elg-2-j141627/technosignature-claims-scorecard": {
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
@@ -17815,7 +17819,8 @@
     "3667": "/decam-gaia-faint-l-dwarf-companions",
     "3668": "/gaia-dr3-6055427493901807104-two-long-eclipses",
     "3669": "/gaia-dr4-6338423851089642752-dark-companion",
-    "3670": "/red-supergiant-fadings-harvard-plates"
+    "3670": "/red-supergiant-fadings-harvard-plates",
+    "3671": "/elg-13-j013147#followup-true-period-51-days"
   },
   "verifications": {
     "jws059": [

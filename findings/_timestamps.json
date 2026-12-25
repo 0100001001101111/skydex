@@ -2744,6 +2744,10 @@
       "at": "2026-12-24T09:10:39Z",
       "sha": "8eb61e6"
     },
+    "gaia-dr4-513892394595822464-pulsating-escape-candidate": {
+      "at": "2026-12-25T19:13:26Z",
+      "sha": "2689366"
+    },
     "gaia-dr4-515860825344762880": {
       "at": "2026-12-16T15:41:44Z",
       "sha": "7df19d1"
@@ -18188,7 +18192,8 @@
     "3750": "/tyc-3585-111-1-polar-circumbinary-bd",
     "3751": "/gaia-dr4-5652543721681115776-mdwarf-wd-binary",
     "3752": "/tic-121288508-eclipsing-companion#followup-companion-is-a-small-star",
-    "3753": "/three-coias-two-night-tnos-archival-arcs"
+    "3753": "/three-coias-two-night-tnos-archival-arcs",
+    "3754": "/gaia-dr4-513892394595822464-pulsating-escape-candidate"
   },
   "verifications": {
     "jws059": [

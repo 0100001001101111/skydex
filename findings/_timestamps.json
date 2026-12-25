@@ -5456,6 +5456,10 @@
       "at": "2026-12-13T10:46:20Z",
       "sha": "682431b"
     },
+    "pulsar-jerk-constant-xi-audit": {
+      "at": "2026-12-25T00:47:56Z",
+      "sha": "418ed61"
+    },
     "pysr-asteroseismic-cn-alpha-dnu-law": {
       "at": "2026-12-21T11:41:03Z",
       "sha": "bb25dbf"
@@ -17313,7 +17317,8 @@
     "3556": "/six-bright-dwarf-and-extreme-tnos-decam-cfht#followup-lk15-decam-2018",
     "3557": "/pantheon-plus-repeat-variance#followup-unite-external-weights",
     "3558": "/gaia-dr4-1842873159934811136#followup-fade-colour-changed",
-    "3559": "/m83-ngc-4449-stars-listed-as-quasars"
+    "3559": "/m83-ngc-4449-stars-listed-as-quasars",
+    "3560": "/pulsar-jerk-constant-xi-audit"
   },
   "verifications": {
     "jws059": [

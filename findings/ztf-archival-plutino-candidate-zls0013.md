@@ -152,7 +152,7 @@ Hundreds of bodies are known on such orbits; this is one more, not a new kind. I
 
 ## Methods
 
-One night of ZTF was added along every motion a body between 28 and 120 au can have: 77 motions in this portion of sky, 4,635 in the whole field. The path was followed to other ZTF nights, and its place reckoned for archival pictures of other telescopes before each was opened. A second session measured those pictures again. All software was written and run by AI agents directed by the poster.
+One night of ZTF was added along a grid of the motions that a bound body between 28 and 120 au, going forward around the Sun, can have: 77 motions in this portion of sky, 4,635 in the whole field. The path was followed to other ZTF nights, and its place reckoned for archival pictures of other telescopes before each was opened. A second session measured those pictures again. All software was written and run by AI agents directed by the poster.
 
 ## Results
 
@@ -175,4 +175,4 @@ Only two nights, 15 and 18 October 2015, have two or more pictures. No third was
 
 Another search holds back the places of some 110 bodies, so somebody may have this one already.
 
-It can be seen now, until about the end of March 2027, at r 22.3 to 22.5, with a telescope of 2 m or more. Every test and doubt is in `what_is_sure.md`.
+It can be seen now, until about the end of March 2027, at r 22.3 to 22.5, with a telescope of about 2 m or more (a rule of thumb, not reckoned). Every test and doubt is in `what_is_sure.md`.

@@ -8884,6 +8884,10 @@
       "at": "2026-12-24T09:27:08Z",
       "sha": "2c0a083"
     },
+    "tic-81729154-roap-candidate": {
+      "at": "2026-12-25T19:15:51Z",
+      "sha": "67fe069"
+    },
     "tic-83624200-eclipse-timing": {
       "at": "2026-12-12T04:48:39Z",
       "sha": "1635ee6"
@@ -18193,7 +18197,8 @@
     "3751": "/gaia-dr4-5652543721681115776-mdwarf-wd-binary",
     "3752": "/tic-121288508-eclipsing-companion#followup-companion-is-a-small-star",
     "3753": "/three-coias-two-night-tnos-archival-arcs",
-    "3754": "/gaia-dr4-513892394595822464-pulsating-escape-candidate"
+    "3754": "/gaia-dr4-513892394595822464-pulsating-escape-candidate",
+    "3755": "/tic-81729154-roap-candidate"
   },
   "verifications": {
     "jws059": [

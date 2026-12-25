@@ -284,6 +284,10 @@
       "at": "2026-12-12T06:59:30Z",
       "sha": "32ed887"
     },
+    "a2744-dec-2023-transient-candidate": {
+      "at": "2026-12-25T21:05:44Z",
+      "sha": "c0feb4b"
+    },
     "accreted-halo-exoplanet-census-2026": {
       "at": "2026-12-15T14:56:41Z",
       "sha": "266c38e"
@@ -4647,6 +4651,10 @@
     "j2240-2241-stretched-red-dwarf": {
       "at": "2026-12-23T18:01:50Z",
       "sha": "eb62e7e"
+    },
+    "jades-171147-hidden-galaxy": {
+      "at": "2026-12-25T21:05:19Z",
+      "sha": "b36b42d"
     },
     "jades-gs-bd-23-ers-yd9-moving-brown-dwarf": {
       "at": "2026-12-20T22:32:33Z",
@@ -9228,6 +9236,10 @@
       "at": "2026-12-23T10:37:57Z",
       "sha": "25991a1"
     },
+    "two-oxygen-glows": {
+      "at": "2026-12-25T21:05:51Z",
+      "sha": "fb9a1d0"
+    },
     "two-rr-lyrae-second-beat-led-for-a-while": {
       "at": "2026-12-25T03:35:36Z",
       "sha": "245b202"
@@ -10027,6 +10039,10 @@
     "webb-roman-j174700-lens-candidate": {
       "at": "2026-12-23T23:10:18Z",
       "sha": "b243dcb"
+    },
+    "webb-three-cluster-fields": {
+      "at": "2026-12-25T21:05:38Z",
+      "sha": "83d5a6a"
     },
     "wh24-j151602-arc": {
       "at": "2026-12-12T04:00:52Z",
@@ -18246,7 +18262,11 @@
     "3764": "/gaia-dr4-lmc-smc-point-mass-lens-null",
     "3765": "/gaia-dr4-active-tois-multiplicity-triage",
     "3766": "/gaia-dr4-confirmed-transiting-hosts-audit",
-    "3767": "/hip-11000-b"
+    "3767": "/hip-11000-b",
+    "3769": "/two-oxygen-glows",
+    "3770": "/jades-171147-hidden-galaxy",
+    "3771": "/a2744-dec-2023-transient-candidate",
+    "3772": "/webb-three-cluster-fields"
   },
   "verifications": {
     "jws059": [

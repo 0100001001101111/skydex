@@ -316,6 +316,10 @@
       "at": "2026-12-09T18:31:46Z",
       "sha": "b2cb2bb"
     },
+    "alpha-centauri-passes-to-2050": {
+      "at": "2026-12-25T09:06:50Z",
+      "sha": "0cf2ada"
+    },
     "alpha-circini-dark-orbit-rv": {
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
@@ -9888,6 +9892,10 @@
       "at": "2026-12-18T14:21:37Z",
       "sha": "59fbce6"
     },
+    "white-dwarf-weighed-by-bent-light": {
+      "at": "2026-12-25T09:07:19Z",
+      "sha": "1385db0"
+    },
     "white-dwarfs-eclipsed-by-likely-brown-dwarfs": {
       "at": "2026-12-25T00:58:39Z",
       "sha": "086cd67"
@@ -17905,7 +17913,9 @@
     "3693": "/uranus-ring-waves-jwst-2025",
     "3694": "/uranus-hidden-moon-limits-jwst-2025",
     "3695": "/white-dwarfs-gaia-caught-switching-off",
-    "3696": "/gaia-dr4-515860825344762880#followup-weak-second-eclipse-19-days"
+    "3696": "/gaia-dr4-515860825344762880#followup-weak-second-eclipse-19-days",
+    "3697": "/white-dwarf-weighed-by-bent-light",
+    "3698": "/alpha-centauri-passes-to-2050"
   },
   "verifications": {
     "jws059": [

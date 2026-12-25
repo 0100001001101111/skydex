@@ -5728,6 +5728,10 @@
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
     },
+    "red-supergiant-fadings-harvard-plates": {
+      "at": "2026-12-25T08:24:19Z",
+      "sha": "50181b9"
+    },
     "repsolda-wobble-interpretation": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
@@ -17810,7 +17814,8 @@
     "3666": "/desi-j1502-hydrogen-only-star-candidate",
     "3667": "/decam-gaia-faint-l-dwarf-companions",
     "3668": "/gaia-dr3-6055427493901807104-two-long-eclipses",
-    "3669": "/gaia-dr4-6338423851089642752-dark-companion"
+    "3669": "/gaia-dr4-6338423851089642752-dark-companion",
+    "3670": "/red-supergiant-fadings-harvard-plates"
   },
   "verifications": {
     "jws059": [

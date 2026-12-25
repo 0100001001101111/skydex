@@ -8924,6 +8924,10 @@
       "at": "2026-12-17T12:19:44Z",
       "sha": "b111365"
     },
+    "two-bulge-stars-dimmed-2017-2019-hendrik": {
+      "at": "2026-12-25T06:18:28Z",
+      "sha": "ea3cfd3"
+    },
     "two-galactic-centre-stars-dimmed-and-returning": {
       "at": "2026-12-24T00:17:29Z",
       "sha": "9d68ce8"
@@ -9371,6 +9375,10 @@
     "vanished-stars-hendrik": {
       "at": "2026-12-25T05:31:57Z",
       "sha": "a07b6ac"
+    },
+    "variable-nebulae-young-stars-hendrik": {
+      "at": "2026-12-25T06:18:33Z",
+      "sha": "a0a98d9"
     },
     "venus-co2-rotational-raman-comb-espresso-harps-espadons": {
       "at": "2026-12-23T12:34:23Z",
@@ -17654,7 +17662,9 @@
     "3625": "/tic-137479581-01#followup-gaia-velocities-mass-limit",
     "3628": "/marion-survey-small-planets",
     "3629": "/hidden-companions-eclipses-hendrik",
-    "3630": "/hd-103794-brightening-hendrik"
+    "3630": "/hd-103794-brightening-hendrik",
+    "3632": "/variable-nebulae-young-stars-hendrik",
+    "3633": "/two-bulge-stars-dimmed-2017-2019-hendrik"
   },
   "verifications": {
     "jws059": [

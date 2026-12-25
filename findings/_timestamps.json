@@ -1148,6 +1148,10 @@
       "at": "2026-12-16T12:20:39Z",
       "sha": "2eec121"
     },
+    "desi-j1502-hydrogen-only-star-candidate": {
+      "at": "2026-12-25T01:07:15Z",
+      "sha": "519b924"
+    },
     "desi-lens-galaxy-redshifts": {
       "at": "2026-12-24T09:08:06Z",
       "sha": "ee3e0b9"
@@ -4631,6 +4635,10 @@
     "kic-6448982-neutron-star-candidate": {
       "at": "2026-12-13T16:28:35Z",
       "sha": "b46da1a"
+    },
+    "kic-7505473-t-dwarf-companion": {
+      "at": "2026-12-25T01:08:05Z",
+      "sha": "0881bc1"
     },
     "kic-7879399-eclipse-timing": {
       "at": "2026-12-14T07:13:15Z",
@@ -17339,7 +17347,9 @@
     "3562": "/tess-archive-distant-object-candidates",
     "3563": "/white-dwarfs-eclipsed-by-likely-brown-dwarfs",
     "3564": "/vv-274-triple-active-nuclei",
-    "3565": "/hd-208068-wide-wd-candidate"
+    "3565": "/hd-208068-wide-wd-candidate",
+    "3566": "/desi-j1502-hydrogen-only-star-candidate",
+    "3568": "/kic-7505473-t-dwarf-companion"
   },
   "verifications": {
     "jws059": [

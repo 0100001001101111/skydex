@@ -7280,6 +7280,10 @@
       "at": "2026-12-09T18:42:04Z",
       "sha": "44c535f"
     },
+    "sdss-j110409-434507-desi-bal-wind-emergence": {
+      "at": "2026-12-25T02:51:11Z",
+      "sha": "82b689e"
+    },
     "sdss-j111505-204845-grg": {
       "at": "2026-12-09T21:38:55Z",
       "sha": "2eac961"
@@ -17406,7 +17410,8 @@
     "3577": "/nine-carbon-stars-hiding-in-soot",
     "3578": "/tess-archive-distant-object-candidates",
     "3579": "/gaia-dr4-6131166214195933696-dark-companion#followup-ultraviolet-excess-no-eclipses",
-    "3580": "/kepler-field-long-period-eclipsing-binaries-tess"
+    "3580": "/kepler-field-long-period-eclipsing-binaries-tess",
+    "3581": "/sdss-j110409-434507-desi-bal-wind-emergence"
   },
   "verifications": {
     "jws059": [

@@ -8676,6 +8676,10 @@
       "at": "2026-12-11T04:50:40Z",
       "sha": "ea80972"
     },
+    "tic-360528858-roap-candidate": {
+      "at": "2026-12-25T19:18:46Z",
+      "sha": "c91f0af"
+    },
     "tic-366972961-gaia-dr4-2280705669439649920-triple": {
       "at": "2026-12-20T15:33:31Z",
       "sha": "f735d15"
@@ -18198,7 +18202,8 @@
     "3752": "/tic-121288508-eclipsing-companion#followup-companion-is-a-small-star",
     "3753": "/three-coias-two-night-tnos-archival-arcs",
     "3754": "/gaia-dr4-513892394595822464-pulsating-escape-candidate",
-    "3755": "/tic-81729154-roap-candidate"
+    "3755": "/tic-81729154-roap-candidate",
+    "3756": "/tic-360528858-roap-candidate"
   },
   "verifications": {
     "jws059": [

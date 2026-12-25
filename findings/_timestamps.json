@@ -3048,6 +3048,10 @@
       "at": "2026-12-16T21:10:26Z",
       "sha": "0d562e8"
     },
+    "gaia-dr4-active-tois-multiplicity-triage": {
+      "at": "2026-12-25T20:45:08Z",
+      "sha": "19dc44e"
+    },
     "gaia-dr4-allsky-astrometric-microlensing-acgw-nanograv": {
       "at": "2026-12-22T21:26:42Z",
       "sha": "e7cb42c"
@@ -3159,6 +3163,10 @@
     "gaia-dr4-compact-object-claims-audit": {
       "at": "2026-12-11T20:37:57Z",
       "sha": "c4f956b"
+    },
+    "gaia-dr4-confirmed-transiting-hosts-audit": {
+      "at": "2026-12-25T20:45:43Z",
+      "sha": "fba9ceb"
     },
     "gaia-dr4-cosmic-dipole-extinction-law": {
       "at": "2026-12-16T20:33:14Z",
@@ -18235,7 +18243,9 @@
     "3761": "/gaia-crf4-m31-m33-massive-stars",
     "3762": "/gaia-dr4-lyra-centaurus-aquarius-halo-structures",
     "3763": "/harvard-plates-four-bh-outbursts",
-    "3764": "/gaia-dr4-lmc-smc-point-mass-lens-null"
+    "3764": "/gaia-dr4-lmc-smc-point-mass-lens-null",
+    "3765": "/gaia-dr4-active-tois-multiplicity-triage",
+    "3766": "/gaia-dr4-confirmed-transiting-hosts-audit"
   },
   "verifications": {
     "jws059": [

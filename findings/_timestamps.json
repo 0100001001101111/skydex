@@ -5028,6 +5028,10 @@
       "at": "2026-12-16T05:34:22Z",
       "sha": "8f8676e"
     },
+    "marion-4-habitable-zone-planets": {
+      "at": "2026-12-25T06:44:32Z",
+      "sha": "5d4bdba"
+    },
     "marion-survey-small-planets": {
       "at": "2026-12-25T05:11:37Z",
       "sha": "6ab1096"
@@ -5524,9 +5528,25 @@
       "at": "2026-12-09T18:31:46Z",
       "sha": "b2cb2bb"
     },
+    "peyton-survey-1-gaia-stars": {
+      "at": "2026-12-25T06:43:40Z",
+      "sha": "fbbdc18"
+    },
+    "peyton-survey-1-roman-galaxies": {
+      "at": "2026-12-25T06:43:34Z",
+      "sha": "a24e072"
+    },
+    "peyton-survey-2-euclid-rings": {
+      "at": "2026-12-25T06:43:53Z",
+      "sha": "9e01b06"
+    },
     "peyton-survey-3-radio-sky": {
       "at": "2026-12-25T05:03:42Z",
       "sha": "98fb671"
+    },
+    "peyton-survey-4-euclid-bent-galaxies": {
+      "at": "2026-12-25T06:43:46Z",
+      "sha": "7a3a08a"
     },
     "pg-0812-482": {
       "at": "2026-12-18T20:49:29Z",
@@ -17665,9 +17685,11 @@
     "3609": "/marion-survey-small-planets",
     "3610": "/tess-archive-distant-object-candidates",
     "3611": "/tess-archive-distant-object-candidates",
+    "3612": "/peyton-survey-2-euclid-rings",
     "3613": "/vanished-stars-hendrik",
     "3614": "/at-2019njt-late-radio-flare-hendrik",
     "3615": "/2026-ep148",
+    "3616": "/peyton-survey-4-euclid-bent-galaxies",
     "3617": "/2016-ga369-2026-dl67",
     "3618": "/desi-inverse-ladder-survey-test",
     "3619": "/gaia-dr4-giant-orbital-parallaxes",
@@ -17675,14 +17697,19 @@
     "3621": "/galaxy-nuclei-changing-hendrik",
     "3622": "/long-stellar-outbursts-hendrik",
     "3623": "/roman-wfi-supernova-candidates-hendrik",
+    "3624": "/peyton-survey-1-gaia-stars",
     "3625": "/tic-137479581-01#followup-gaia-velocities-mass-limit",
+    "3626": "/marion-4-habitable-zone-planets",
+    "3627": "/peyton-survey-1-roman-galaxies",
     "3628": "/marion-survey-small-planets",
     "3629": "/hidden-companions-eclipses-hendrik",
     "3630": "/hd-103794-brightening-hendrik",
     "3632": "/variable-nebulae-young-stars-hendrik",
     "3633": "/two-bulge-stars-dimmed-2017-2019-hendrik",
     "3636": "/ztf-j194244-cyg-3h-variable#followup-tess-settles-the-period",
-    "3637": "/four-archival-asteroid-precoveries"
+    "3637": "/four-archival-asteroid-precoveries",
+    "3638": "/peyton-survey-3-radio-sky",
+    "3639": "/v345-lac-tess-eclipsing-binary-candidates"
   },
   "verifications": {
     "jws059": [

@@ -5212,6 +5212,10 @@
       "at": "2026-12-21T07:56:40Z",
       "sha": "900dde3"
     },
+    "msh-15-52-carbon-monoxide-ejecta-knots": {
+      "at": "2026-12-25T09:26:30Z",
+      "sha": "5128080"
+    },
     "multi-mission-archival-space-surveys": {
       "at": "2026-12-24T05:01:23Z",
       "sha": "27a6432"
@@ -17930,7 +17934,8 @@
     "3698": "/alpha-centauri-passes-to-2050",
     "3699": "/asteroid-station-time-offsets",
     "3700": "/cold-brown-dwarfs-milky-way-plane-wise-images",
-    "3701": "/gaia-4288183244850920192-white-dwarf-lensing-2024"
+    "3701": "/gaia-4288183244850920192-white-dwarf-lensing-2024",
+    "3702": "/msh-15-52-carbon-monoxide-ejecta-knots"
   },
   "verifications": {
     "jws059": [

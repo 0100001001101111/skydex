@@ -8256,6 +8256,10 @@
       "at": "2026-12-18T09:40:59Z",
       "sha": "323d084"
     },
+    "tic-311464712-01": {
+      "at": "2026-12-25T03:32:33Z",
+      "sha": "8e6747d"
+    },
     "tic-316249183-eb-location": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
@@ -17421,7 +17425,8 @@
     "3580": "/kepler-field-long-period-eclipsing-binaries-tess",
     "3581": "/sdss-j110409-434507-desi-bal-wind-emergence",
     "3582": "/gaia-dr4-colour-factor-time-mismatch",
-    "3583": "/gaia-dr4-3878686077691287936-ellipsoidal-compact-companion#followup-mass-lock-error-budget"
+    "3583": "/gaia-dr4-3878686077691287936-ellipsoidal-compact-companion#followup-mass-lock-error-budget",
+    "3584": "/tic-311464712-01"
   },
   "verifications": {
     "jws059": [

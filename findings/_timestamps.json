@@ -12726,6 +12726,10 @@
       "at": "2026-12-23T07:51:04Z",
       "sha": "44fda58"
     },
+    "tic-137479581-01/gaia-velocities-mass-limit": {
+      "at": "2026-12-25T05:44:01Z",
+      "sha": "8ee5362"
+    },
     "tic-138825562-01/gaia-velocities-low-mass": {
       "at": "2026-12-25T04:42:12Z",
       "sha": "39ad807"
@@ -12845,6 +12849,10 @@
     "tic-430806628-ground-confirmed/star-page-links-and-next-eclipses": {
       "at": "2026-12-24T10:15:47Z",
       "sha": "c9ec76c"
+    },
+    "tic-454244928-01/gaia-velocities-mass-open": {
+      "at": "2026-12-25T05:44:01Z",
+      "sha": "8ee5362"
     },
     "tic-45918514/albireo-emission-wings": {
       "at": "2026-12-22T22:40:03Z",
@@ -17634,7 +17642,8 @@
     "3620": "/alfalfa-lsdr10-hi-udgs-and-dark-halos#followup-agc-219134-stream",
     "3621": "/galaxy-nuclei-changing-hendrik",
     "3622": "/long-stellar-outbursts-hendrik",
-    "3623": "/roman-wfi-supernova-candidates-hendrik"
+    "3623": "/roman-wfi-supernova-candidates-hendrik",
+    "3625": "/tic-137479581-01#followup-gaia-velocities-mass-limit"
   },
   "verifications": {
     "jws059": [

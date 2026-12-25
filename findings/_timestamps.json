@@ -12670,6 +12670,10 @@
       "at": "2026-12-23T07:51:04Z",
       "sha": "44fda58"
     },
+    "tic-138825562-01/gaia-velocities-low-mass": {
+      "at": "2026-12-25T04:42:12Z",
+      "sha": "39ad807"
+    },
     "tic-154844593-transit-candidate/independent-recovery": {
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
@@ -17553,7 +17557,8 @@
     "3601": "/2026-gc24-vst-decam#followup-gc24-ps1-skymapper",
     "3602": "/fashi-dr2-flux-errors-and-snr#followup-hiradio-widths",
     "3603": "/gaia-dr4-heavy-sb1-light-test#followup-orbital-line-widths",
-    "3604": "/pantheon-plus-repeat-variance#followup-unite-delensing-variance"
+    "3604": "/pantheon-plus-repeat-variance#followup-unite-delensing-variance",
+    "3605": "/tic-138825562-01#followup-gaia-velocities-low-mass"
   },
   "verifications": {
     "jws059": [

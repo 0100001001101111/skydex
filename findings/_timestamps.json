@@ -17788,7 +17788,9 @@
     "3655": "/gaia-dr3-1848805991537033728-strongly-variable-warm-dust",
     "3656": "/gaia-dr3-6009182309712770560-warm-dust-fast-star",
     "3657": "/gaia-dr3-605640416515087616-hot-dust-high-latitude",
-    "3658": "/gaia-dr3-6865315286324246400-hot-dust-quiet-star"
+    "3658": "/gaia-dr3-6865315286324246400-hot-dust-quiet-star",
+    "3659": "/tyc-901-644-1-dark-companion-uv",
+    "3660": "/tess-archive-distant-object-candidates"
   },
   "verifications": {
     "jws059": [

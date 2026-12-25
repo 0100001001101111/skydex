@@ -7892,6 +7892,10 @@
       "at": "2026-12-25T00:50:43Z",
       "sha": "09f0fd4"
     },
+    "supernova-precursor-flares-sn-2025uue-sn-2025xhp": {
+      "at": "2026-12-25T11:46:28Z",
+      "sha": "b2e6c4c"
+    },
     "supernovae-with-a-wrong-year": {
       "at": "2026-12-24T12:13:01Z",
       "sha": "5a1ac8c"
@@ -18037,7 +18041,8 @@
     "3716": "/2021-dr15",
     "3717": "/cneos-22-two-glm-pulses",
     "3718": "/gaia-dr4-microlensing-bh-vim-harmonic-audit#followup-arawnisia-narrowing-image",
-    "3719": "/farout-faint-images"
+    "3719": "/farout-faint-images",
+    "3720": "/supernova-precursor-flares-sn-2025uue-sn-2025xhp"
   },
   "verifications": {
     "jws059": [

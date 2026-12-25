@@ -13098,6 +13098,10 @@
       "at": "2026-12-13T21:05:10Z",
       "sha": "c5b38a0"
     },
+    "tic-238868282-eclipses/host-weighed-companion-is-normal": {
+      "at": "2026-12-25T15:13:21Z",
+      "sha": "bca6146"
+    },
     "tic-238891168/twelve-sector-eclipse-search": {
       "at": "2026-12-24T20:23:04Z",
       "sha": "6aef766"
@@ -18100,7 +18104,8 @@
     "3732": "/wdj2120p1432-red-swing-79-minutes",
     "3733": "/ngc-300-j005513-star-listed-as-quasar",
     "3734": "/tic-456769317-two-giant-planets",
-    "3735": "/hip-11000-b"
+    "3735": "/hip-11000-b",
+    "3736": "/tic-238868282-eclipses#followup-host-weighed-companion-is-normal"
   },
   "verifications": {
     "jws059": [

@@ -4616,6 +4616,10 @@
       "at": "2026-12-13T21:47:53Z",
       "sha": "49ca413"
     },
+    "kepler-field-long-period-eclipsing-binaries-tess": {
+      "at": "2026-12-25T02:42:38Z",
+      "sha": "f4df24d"
+    },
     "kepler-j190631-384031": {
       "at": "2026-12-11T11:06:15Z",
       "sha": "ac47395"
@@ -17401,7 +17405,8 @@
     "3576": "/gaia-dr4-5343665685410154112-dark-companion",
     "3577": "/nine-carbon-stars-hiding-in-soot",
     "3578": "/tess-archive-distant-object-candidates",
-    "3579": "/gaia-dr4-6131166214195933696-dark-companion#followup-ultraviolet-excess-no-eclipses"
+    "3579": "/gaia-dr4-6131166214195933696-dark-companion#followup-ultraviolet-excess-no-eclipses",
+    "3580": "/kepler-field-long-period-eclipsing-binaries-tess"
   },
   "verifications": {
     "jws059": [

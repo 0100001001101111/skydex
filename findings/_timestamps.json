@@ -5192,6 +5192,10 @@
       "at": "2026-12-24T22:02:09Z",
       "sha": "4bb9935"
     },
+    "neowise-v2-epoch-association-forensics-and-gaia-dr4-asteroid-thermal-contrast": {
+      "at": "2026-12-25T07:38:41Z",
+      "sha": "da7e4a1"
+    },
     "neptune-decam-moon-recovery": {
       "at": "2026-12-12T02:39:01Z",
       "sha": "a399807"
@@ -17747,7 +17751,8 @@
     "3646": "/majipoor-tic7907570-dr4-eclipsing-brown-dwarf#followup-second-eclipse-is-tidal-wave",
     "3647": "/kids-epoch-asteroid-positions",
     "3648": "/tgv-secondary-eclipse-phase",
-    "3649": "/ngc-1851e-atnf-position"
+    "3649": "/ngc-1851e-atnf-position",
+    "3650": "/neowise-v2-epoch-association-forensics-and-gaia-dr4-asteroid-thermal-contrast"
   },
   "verifications": {
     "jws059": [

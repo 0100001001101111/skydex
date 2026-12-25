@@ -4988,6 +4988,10 @@
       "at": "2026-12-16T05:34:22Z",
       "sha": "8f8676e"
     },
+    "marion-survey-small-planets": {
+      "at": "2026-12-25T05:11:37Z",
+      "sha": "6ab1096"
+    },
     "massive-star-episodic-ejections-cross-hr": {
       "at": "2026-12-17T11:19:20Z",
       "sha": "830a1e1"
@@ -17573,7 +17577,8 @@
     "3605": "/tic-138825562-01#followup-gaia-velocities-low-mass",
     "3606": "/ztf-galactic-plane-dimming-candidates-hendrik",
     "3607": "/five-binaries-with-turning-orbits",
-    "3608": "/peyton-survey-3-radio-sky"
+    "3608": "/peyton-survey-3-radio-sky",
+    "3609": "/marion-survey-small-planets"
   },
   "verifications": {
     "jws059": [

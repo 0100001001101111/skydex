@@ -11018,6 +11018,10 @@
       "at": "2026-12-13T21:36:12Z",
       "sha": "65b6674"
     },
+    "gaia-dr4-508036189508423296/sizes-and-mismatched-ages": {
+      "at": "2026-12-25T09:58:06Z",
+      "sha": "408d0ce"
+    },
     "gaia-dr4-515860825344762880/weak-second-eclipse-19-days": {
       "at": "2026-12-25T09:02:17Z",
       "sha": "c35cd4f"
@@ -17970,7 +17974,8 @@
     "3702": "/msh-15-52-carbon-monoxide-ejecta-knots",
     "3704": "/rare-earth-stars-century-rotation-harvard-plates",
     "3705": "/tic-330951195-planet-candidate#followup-interactive-3d-galactic-map",
-    "3706": "/2004-nt33-companion#followup-jwst-gaia-dr4-chord-test"
+    "3706": "/2004-nt33-companion#followup-jwst-gaia-dr4-chord-test",
+    "3707": "/gaia-dr4-508036189508423296#followup-sizes-and-mismatched-ages"
   },
   "verifications": {
     "jws059": [

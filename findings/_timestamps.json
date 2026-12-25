@@ -11938,6 +11938,10 @@
       "at": "2026-12-23T22:28:20Z",
       "sha": "297378b"
     },
+    "majipoor-tic7907570-dr4-eclipsing-brown-dwarf/second-eclipse-is-tidal-wave": {
+      "at": "2026-12-25T07:25:09Z",
+      "sha": "7c7a9ae"
+    },
     "mct-0413-4029/sudden-drops-slow-recoveries": {
       "at": "2026-12-24T02:55:47Z",
       "sha": "473b14f"
@@ -17727,7 +17731,8 @@
     "3642": "/gaia-dr4-2038130658229961984-dark-companion",
     "3643": "/peyton-survey-3-radio-sky",
     "3644": "/m33-foreground-movers-hubble-webb",
-    "3645": "/m33-foreground-movers-hubble-webb"
+    "3645": "/m33-foreground-movers-hubble-webb",
+    "3646": "/majipoor-tic7907570-dr4-eclipsing-brown-dwarf#followup-second-eclipse-is-tidal-wave"
   },
   "verifications": {
     "jws059": [

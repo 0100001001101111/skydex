@@ -4036,6 +4036,10 @@
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
     },
+    "hd-103794-brightening-hendrik": {
+      "at": "2026-12-25T06:03:24Z",
+      "sha": "e5fe956"
+    },
     "hd-107693-zeta-aurigae-giant-eclipse": {
       "at": "2026-12-13T06:14:44Z",
       "sha": "51c5516"
@@ -4203,6 +4207,10 @@
     "hi-uv-extended-disk-multiwavelength-couplings": {
       "at": "2026-12-18T11:35:34Z",
       "sha": "4d98f52"
+    },
+    "hidden-companions-eclipses-hendrik": {
+      "at": "2026-12-25T06:02:36Z",
+      "sha": "6af8397"
     },
     "high-inclination-centaur-sdo-decam-2018": {
       "at": "2026-12-20T06:44:15Z",
@@ -17644,7 +17652,9 @@
     "3622": "/long-stellar-outbursts-hendrik",
     "3623": "/roman-wfi-supernova-candidates-hendrik",
     "3625": "/tic-137479581-01#followup-gaia-velocities-mass-limit",
-    "3628": "/marion-survey-small-planets"
+    "3628": "/marion-survey-small-planets",
+    "3629": "/hidden-companions-eclipses-hendrik",
+    "3630": "/hd-103794-brightening-hendrik"
   },
   "verifications": {
     "jws059": [

@@ -2116,6 +2116,10 @@
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
     },
+    "gaia-4288183244850920192-white-dwarf-lensing-2024": {
+      "at": "2026-12-25T09:18:37Z",
+      "sha": "57f50cf"
+    },
     "gaia-atlas-ztf-white-dwarf-fades": {
       "at": "2026-12-16T04:53:19Z",
       "sha": "eaea3ed"
@@ -17925,7 +17929,8 @@
     "3697": "/white-dwarf-weighed-by-bent-light",
     "3698": "/alpha-centauri-passes-to-2050",
     "3699": "/asteroid-station-time-offsets",
-    "3700": "/cold-brown-dwarfs-milky-way-plane-wise-images"
+    "3700": "/cold-brown-dwarfs-milky-way-plane-wise-images",
+    "3701": "/gaia-4288183244850920192-white-dwarf-lensing-2024"
   },
   "verifications": {
     "jws059": [

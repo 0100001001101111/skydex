@@ -7824,6 +7824,10 @@
       "at": "2026-12-18T13:28:56Z",
       "sha": "9ae2bf4"
     },
+    "three-eso-vista-w91-near-ir-tno-locks-and-video-census": {
+      "at": "2026-12-25T01:16:07Z",
+      "sha": "75d950d"
+    },
     "three-extreme-mid-ir-optical-transients": {
       "at": "2026-12-13T14:16:31Z",
       "sha": "f485d89"
@@ -17369,7 +17373,8 @@
     "3568": "/kic-7505473-t-dwarf-companion",
     "3569": "/giant-flicker-gravity-temperature-law",
     "3570": "/long-eclipse-star-ngc-1502",
-    "3571": "/star-reddened-twice-fine-dust"
+    "3571": "/star-reddened-twice-fine-dust",
+    "3572": "/three-eso-vista-w91-near-ir-tno-locks-and-video-census"
   },
   "verifications": {
     "jws059": [

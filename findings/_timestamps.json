@@ -11686,6 +11686,10 @@
       "at": "2026-12-19T14:22:12Z",
       "sha": "eb994cf"
     },
+    "gaia-dr4-toi1130-d-and-hj-population-models/positions-and-velocities-check": {
+      "at": "2026-12-25T11:36:24Z",
+      "sha": "5e5a6be"
+    },
     "gaia-dr4-toi2158d-toi5027c-toi3362c-3d-orbits/fov-bidirectional-confirmation-toi3362-toi5027": {
       "at": "2026-12-19T15:41:20Z",
       "sha": "c4b511e"
@@ -13935,6 +13939,9 @@
     ],
     "gaia-dr4-three-non-vcc-ellipsoidal-compact-companions/hot-companion-test-and-third-bodies": [
       "findings/followups/gaia-dr4-three-non-vcc-ellipsoidal-compact-companions/assets/hot-companion-test-and-third-bodies/figure.webp"
+    ],
+    "gaia-dr4-toi1130-d-and-hj-population-models/positions-and-velocities-check": [
+      "findings/followups/gaia-dr4-toi1130-d-and-hj-population-models/assets/positions-and-velocities-check/figure.webp"
     ],
     "gaia-dr4-toi2158d-toi5027c-toi3362c-3d-orbits/fov-bidirectional-confirmation-toi3362-toi5027": [
       "findings/followups/gaia-dr4-toi2158d-toi5027c-toi3362c-3d-orbits/assets/fov-bidirectional-confirmation-toi3362-toi5027/figure.webp"
@@ -17995,7 +18002,8 @@
     "3708": "/gaia-dr4-425081198286054144#followup-two-evolved-near-twins",
     "3709": "/nea-designation-identifications-2026",
     "3710": "/elg-11-j092614#followup-period-confirmed-masses-from-light",
-    "3711": "/gaia-dr4-5752490050199587328-dark-companion"
+    "3711": "/gaia-dr4-5752490050199587328-dark-companion",
+    "3713": "/gaia-dr4-toi1130-d-and-hj-population-models#followup-positions-and-velocities-check"
   },
   "verifications": {
     "jws059": [

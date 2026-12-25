@@ -4192,6 +4192,10 @@
       "at": "2026-12-11T16:26:44Z",
       "sha": "572ae56"
     },
+    "hd-200143-b": {
+      "at": "2026-12-25T15:33:44Z",
+      "sha": "2258f58"
+    },
     "hd-208068-wide-wd-candidate": {
       "at": "2026-12-25T00:59:29Z",
       "sha": "16f326e"
@@ -18110,7 +18114,8 @@
     "3734": "/tic-456769317-two-giant-planets",
     "3735": "/hip-11000-b",
     "3736": "/tic-238868282-eclipses#followup-host-weighed-companion-is-normal",
-    "3737": "/hip-116374-b"
+    "3737": "/hip-116374-b",
+    "3738": "/hd-200143-b"
   },
   "verifications": {
     "jws059": [

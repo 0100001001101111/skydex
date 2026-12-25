@@ -9236,6 +9236,10 @@
       "at": "2026-12-20T18:56:32Z",
       "sha": "f31cc30"
     },
+    "tyc-3585-111-1-polar-circumbinary-bd": {
+      "at": "2026-12-25T19:04:36Z",
+      "sha": "57f74fb"
+    },
     "tyc-3669-1329-1-eccentric-triple-link": {
       "at": "2026-12-13T07:25:00Z",
       "sha": "ec8bc85"
@@ -18172,7 +18176,8 @@
     "3746": "/ztf-j194159-cygnus-x-eclipsing-binary#followup-main-star-eclipses-period-open",
     "3747": "/v357-cyg-four-northern-dual-mode-rr-lyrae",
     "3748": "/three-coias-two-night-tnos-archival-arcs",
-    "3749": "/little-red-dot-candidates-ztf-variability"
+    "3749": "/little-red-dot-candidates-ztf-variability",
+    "3750": "/tyc-3585-111-1-polar-circumbinary-bd"
   },
   "verifications": {
     "jws059": [

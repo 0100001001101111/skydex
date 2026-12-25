@@ -5252,6 +5252,10 @@
       "at": "2026-12-19T15:37:35Z",
       "sha": "5f0ece2"
     },
+    "nea-designation-identifications-2026": {
+      "at": "2026-12-25T11:12:32Z",
+      "sha": "ea43b7c"
+    },
     "nearby-cool-pairs-20261212": {
       "at": "2026-12-13T18:23:19Z",
       "sha": "54996e9"
@@ -17980,7 +17984,8 @@
     "3705": "/tic-330951195-planet-candidate#followup-interactive-3d-galactic-map",
     "3706": "/2004-nt33-companion#followup-jwst-gaia-dr4-chord-test",
     "3707": "/gaia-dr4-508036189508423296#followup-sizes-and-mismatched-ages",
-    "3708": "/gaia-dr4-425081198286054144#followup-two-evolved-near-twins"
+    "3708": "/gaia-dr4-425081198286054144#followup-two-evolved-near-twins",
+    "3709": "/nea-designation-identifications-2026"
   },
   "verifications": {
     "jws059": [

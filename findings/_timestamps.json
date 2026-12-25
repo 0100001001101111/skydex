@@ -4292,6 +4292,10 @@
       "at": "2026-12-21T21:01:23Z",
       "sha": "63e493a"
     },
+    "hv209-gp207": {
+      "at": "2026-12-25T04:33:56Z",
+      "sha": "3a65536"
+    },
     "hvs-survey-lmc-origin-dr4": {
       "at": "2026-12-11T23:32:27Z",
       "sha": "6492eae"
@@ -9974,6 +9978,10 @@
       "at": "2026-12-12T05:22:02Z",
       "sha": "cb6e593"
     },
+    "2026-gc24-vst-decam/gc24-ps1-skymapper": {
+      "at": "2026-12-25T04:33:35Z",
+      "sha": "d59a469"
+    },
     "2026-rf64-mars-l5-trojan/short-step-mars-control": {
       "at": "2026-12-15T05:23:59Z",
       "sha": "06ab5ff"
@@ -10481,6 +10489,10 @@
     "fashi-alfalfa-position-dependence/wallaby-offset-test": {
       "at": "2026-12-24T09:08:58Z",
       "sha": "9587751"
+    },
+    "fashi-dr2-flux-errors-and-snr/hiradio-widths": {
+      "at": "2026-12-25T04:33:28Z",
+      "sha": "f7eb205"
     },
     "fashi-zoa-465-galaxies/unqueried-catalogue-crossmatch": {
       "at": "2026-12-10T02:02:15Z",
@@ -11125,6 +11137,10 @@
     "gaia-dr4-heavy-sb1-light-test/light-from-both-sides": {
       "at": "2026-12-25T03:35:54Z",
       "sha": "d497170"
+    },
+    "gaia-dr4-heavy-sb1-light-test/orbital-line-widths": {
+      "at": "2026-12-25T04:34:19Z",
+      "sha": "b5785fd"
     },
     "gaia-dr4-hot-jupiter-outer-giant-companions/hd63454-hip91258-joint-orbit-audit": {
       "at": "2026-12-21T11:06:23Z",
@@ -11977,6 +11993,10 @@
     "omega-cen-gaia-dr4-fast-core-stars-spurious/ocs-paper-h-joint-context": {
       "at": "2026-12-18T15:36:18Z",
       "sha": "c14c17d"
+    },
+    "pantheon-plus-repeat-variance/unite-delensing-variance": {
+      "at": "2026-12-25T04:34:13Z",
+      "sha": "f6bf32d"
     },
     "pantheon-plus-repeat-variance/unite-external-weights": {
       "at": "2026-12-25T00:30:23Z",
@@ -13187,6 +13207,10 @@
     "2022-tw58/neptune-resonance-both-directions": [
       "findings/followups/2022-tw58/assets/neptune-resonance-both-directions/resonance.png"
     ],
+    "2026-gc24-vst-decam/gc24-ps1-skymapper": [
+      "findings/followups/2026-gc24-vst-decam/assets/gc24-ps1-skymapper/paths.webp",
+      "findings/followups/2026-gc24-vst-decam/assets/gc24-ps1-skymapper/sky.webp"
+    ],
     "allsky-3-erosita-dark-tdes-gaia-dr4/host-subtracted-flares-tde-shock-fits": [
       "findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/assets/host-subtracted-flares-tde-shock-fits/corner_J064449.webp",
       "findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/assets/host-subtracted-flares-tde-shock-fits/corner_J145622.webp",
@@ -13373,6 +13397,10 @@
       "findings/followups/fashi-alfalfa-position-dependence/assets/wallaby-offset-test/positions.webp",
       "findings/followups/fashi-alfalfa-position-dependence/assets/wallaby-offset-test/vectors.webp"
     ],
+    "fashi-dr2-flux-errors-and-snr/hiradio-widths": [
+      "findings/followups/fashi-dr2-flux-errors-and-snr/assets/hiradio-widths/spectrum.webp",
+      "findings/followups/fashi-dr2-flux-errors-and-snr/assets/hiradio-widths/widths.webp"
+    ],
     "first-j0911-5158-vanished-dwarf-galaxy-radio/rosat-1990-soft-xray-host": [
       "findings/followups/first-j0911-5158-vanished-dwarf-galaxy-radio/assets/rosat-1990-soft-xray-host/figure.webp"
     ],
@@ -13527,6 +13555,10 @@
       "findings/followups/gaia-dr4-heavy-sb1-light-test/assets/light-from-both-sides/paired.webp",
       "findings/followups/gaia-dr4-heavy-sb1-light-test/assets/light-from-both-sides/sky.webp",
       "findings/followups/gaia-dr4-heavy-sb1-light-test/assets/light-from-both-sides/story.webp"
+    ],
+    "gaia-dr4-heavy-sb1-light-test/orbital-line-widths": [
+      "findings/followups/gaia-dr4-heavy-sb1-light-test/assets/orbital-line-widths/spans.webp",
+      "findings/followups/gaia-dr4-heavy-sb1-light-test/assets/orbital-line-widths/widths.webp"
     ],
     "gaia-dr4-hot-jupiter-outer-giant-companions/hg4-pma-26yr-census": [
       "findings/followups/gaia-dr4-hot-jupiter-outer-giant-companions/assets/hg4-pma-26yr-census/figure.webp"
@@ -13801,6 +13833,10 @@
     ],
     "ogle-smc-ecl-04567-deepening-eclipses/later-tess-field": [
       "findings/followups/ogle-smc-ecl-04567-deepening-eclipses/assets/later-tess-field/fold.png"
+    ],
+    "pantheon-plus-repeat-variance/unite-delensing-variance": [
+      "findings/followups/pantheon-plus-repeat-variance/assets/unite-delensing-variance/goods-s.webp",
+      "findings/followups/pantheon-plus-repeat-variance/assets/unite-delensing-variance/variance.webp"
     ],
     "pantheon-plus-repeat-variance/unite-external-weights": [
       "findings/followups/pantheon-plus-repeat-variance/assets/unite-external-weights/weights.png"
@@ -17512,7 +17548,12 @@
     "3596": "/m74-1293-infrared-pair",
     "3597": "/hd-7977-missed-the-solar-system",
     "3598": "/m33-hubble-webb-changed-stars",
-    "3599": "/jmrd-jovian-moons-2001-2026"
+    "3599": "/jmrd-jovian-moons-2001-2026",
+    "3600": "/hv209-gp207",
+    "3601": "/2026-gc24-vst-decam#followup-gc24-ps1-skymapper",
+    "3602": "/fashi-dr2-flux-errors-and-snr#followup-hiradio-widths",
+    "3603": "/gaia-dr4-heavy-sb1-light-test#followup-orbital-line-widths",
+    "3604": "/pantheon-plus-repeat-variance#followup-unite-delensing-variance"
   },
   "verifications": {
     "jws059": [

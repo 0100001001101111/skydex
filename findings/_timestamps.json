@@ -10794,6 +10794,10 @@
       "at": "2026-12-24T22:19:43Z",
       "sha": "fc0d828"
     },
+    "gaia-dr4-6131166214195933696-dark-companion/ultraviolet-excess-no-eclipses": {
+      "at": "2026-12-25T02:40:37Z",
+      "sha": "45ff2b4"
+    },
     "gaia-dr4-6308812594204740352/technosignature-claims-scorecard": {
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
@@ -17396,7 +17400,8 @@
     "3575": "/tess-archive-distant-object-candidates",
     "3576": "/gaia-dr4-5343665685410154112-dark-companion",
     "3577": "/nine-carbon-stars-hiding-in-soot",
-    "3578": "/tess-archive-distant-object-candidates"
+    "3578": "/tess-archive-distant-object-candidates",
+    "3579": "/gaia-dr4-6131166214195933696-dark-companion#followup-ultraviolet-excess-no-eclipses"
   },
   "verifications": {
     "jws059": [

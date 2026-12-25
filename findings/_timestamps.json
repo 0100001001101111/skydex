@@ -3252,6 +3252,10 @@
       "at": "2026-12-22T18:33:42Z",
       "sha": "0c4e386"
     },
+    "gaia-dr4-giant-orbital-parallaxes": {
+      "at": "2026-12-25T05:34:24Z",
+      "sha": "5429d8e"
+    },
     "gaia-dr4-grav-lens-nine-new-quasar-time-delays": {
       "at": "2026-12-17T11:15:58Z",
       "sha": "ff78d28"
@@ -10034,6 +10038,10 @@
       "at": "2026-12-12T04:23:49Z",
       "sha": "dbab891"
     },
+    "alfalfa-lsdr10-hi-udgs-and-dark-halos/agc-219134-stream": {
+      "at": "2026-12-25T05:33:41Z",
+      "sha": "04f422e"
+    },
     "allsky-3-erosita-dark-tdes-gaia-dr4/host-subtracted-flares-tde-shock-fits": {
       "at": "2026-12-15T05:23:31Z",
       "sha": "a78b829"
@@ -13238,6 +13246,10 @@
     "2026-gc24-vst-decam/gc24-ps1-skymapper": [
       "findings/followups/2026-gc24-vst-decam/assets/gc24-ps1-skymapper/paths.webp",
       "findings/followups/2026-gc24-vst-decam/assets/gc24-ps1-skymapper/sky.webp"
+    ],
+    "alfalfa-lsdr10-hi-udgs-and-dark-halos/agc-219134-stream": [
+      "findings/followups/alfalfa-lsdr10-hi-udgs-and-dark-halos/assets/agc-219134-stream/field.webp",
+      "findings/followups/alfalfa-lsdr10-hi-udgs-and-dark-halos/assets/agc-219134-stream/spectra.webp"
     ],
     "allsky-3-erosita-dark-tdes-gaia-dr4/host-subtracted-flares-tde-shock-fits": [
       "findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/assets/host-subtracted-flares-tde-shock-fits/corner_J064449.webp",
@@ -17590,7 +17602,9 @@
     "3610": "/tess-archive-distant-object-candidates",
     "3611": "/tess-archive-distant-object-candidates",
     "3613": "/vanished-stars-hendrik",
-    "3614": "/at-2019njt-late-radio-flare-hendrik"
+    "3614": "/at-2019njt-late-radio-flare-hendrik",
+    "3619": "/gaia-dr4-giant-orbital-parallaxes",
+    "3620": "/alfalfa-lsdr10-hi-udgs-and-dark-halos#followup-agc-219134-stream"
   },
   "verifications": {
     "jws059": [

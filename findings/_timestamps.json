@@ -9328,6 +9328,10 @@
       "at": "2026-12-15T14:40:21Z",
       "sha": "a6e5f6e"
     },
+    "vanished-stars-hendrik": {
+      "at": "2026-12-25T05:31:57Z",
+      "sha": "a07b6ac"
+    },
     "venus-co2-rotational-raman-comb-espresso-harps-espadons": {
       "at": "2026-12-23T12:34:23Z",
       "sha": "25913ee"
@@ -17580,7 +17584,8 @@
     "3608": "/peyton-survey-3-radio-sky",
     "3609": "/marion-survey-small-planets",
     "3610": "/tess-archive-distant-object-candidates",
-    "3611": "/tess-archive-distant-object-candidates"
+    "3611": "/tess-archive-distant-object-candidates",
+    "3613": "/vanished-stars-hendrik"
   },
   "verifications": {
     "jws059": [

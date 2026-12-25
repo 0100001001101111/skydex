@@ -5184,6 +5184,10 @@
       "at": "2026-12-18T15:36:54Z",
       "sha": "97103a3"
     },
+    "ogiebo-survey-giant-planets": {
+      "at": "2026-12-25T00:39:26Z",
+      "sha": "f4e1a80"
+    },
     "ogle-2016-blg-0357": {
       "at": "2026-12-12T03:26:43Z",
       "sha": "c730a62"
@@ -17297,6 +17301,7 @@
     "3548": "/omega-cen-imbh-bondi-efficiency-limit",
     "3549": "/milky-way-satellite-plane-symmetry-test",
     "3550": "/gaia-dr4-6131166214195933696-dark-companion",
+    "3551": "/ogiebo-survey-giant-planets",
     "3552": "/gaia-dr4-4570685268486095744-dark-companion",
     "3553": "/hst-f814w-faders-infrared-219",
     "3554": "/thirteen-archival-cfht-megacam-kbos-scl2241-full-mosaic",

@@ -4732,6 +4732,10 @@
       "at": "2026-12-14T07:13:15Z",
       "sha": "23b13cf"
     },
+    "kids-epoch-asteroid-positions": {
+      "at": "2026-12-25T07:31:32Z",
+      "sha": "5ada622"
+    },
     "kmtnet-short-lenses-crossing-giants": {
       "at": "2026-12-24T08:59:26Z",
       "sha": "5f7d235"
@@ -5191,6 +5195,10 @@
     "neptune-decam-moon-recovery": {
       "at": "2026-12-12T02:39:01Z",
       "sha": "a399807"
+    },
+    "ngc-1851e-atnf-position": {
+      "at": "2026-12-25T07:31:21Z",
+      "sha": "2b76e7e"
     },
     "ngc-253-hsc-73317313-fade": {
       "at": "2026-12-25T00:27:12Z",
@@ -7943,6 +7951,10 @@
     "tess-ztf-p9c0002": {
       "at": "2026-12-10T22:44:34Z",
       "sha": "caa4985"
+    },
+    "tgv-secondary-eclipse-phase": {
+      "at": "2026-12-25T07:31:27Z",
+      "sha": "49e7948"
     },
     "the-long-arc-rdc0001": {
       "at": "2026-12-24T21:32:09Z",
@@ -17732,7 +17744,10 @@
     "3643": "/peyton-survey-3-radio-sky",
     "3644": "/m33-foreground-movers-hubble-webb",
     "3645": "/m33-foreground-movers-hubble-webb",
-    "3646": "/majipoor-tic7907570-dr4-eclipsing-brown-dwarf#followup-second-eclipse-is-tidal-wave"
+    "3646": "/majipoor-tic7907570-dr4-eclipsing-brown-dwarf#followup-second-eclipse-is-tidal-wave",
+    "3647": "/kids-epoch-asteroid-positions",
+    "3648": "/tgv-secondary-eclipse-phase",
+    "3649": "/ngc-1851e-atnf-position"
   },
   "verifications": {
     "jws059": [

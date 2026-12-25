@@ -4336,6 +4336,10 @@
       "at": "2026-12-25T15:00:46Z",
       "sha": "d7f1578"
     },
+    "hip-116374-b": {
+      "at": "2026-12-25T15:28:03Z",
+      "sha": "95fdee8"
+    },
     "hip-16212-septuple": {
       "at": "2026-12-13T02:12:31Z",
       "sha": "d5979d5"
@@ -18105,7 +18109,8 @@
     "3733": "/ngc-300-j005513-star-listed-as-quasar",
     "3734": "/tic-456769317-two-giant-planets",
     "3735": "/hip-11000-b",
-    "3736": "/tic-238868282-eclipses#followup-host-weighed-companion-is-normal"
+    "3736": "/tic-238868282-eclipses#followup-host-weighed-companion-is-normal",
+    "3737": "/hip-116374-b"
   },
   "verifications": {
     "jws059": [

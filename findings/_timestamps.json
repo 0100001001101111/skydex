@@ -4976,6 +4976,10 @@
       "at": "2026-12-20T16:38:27Z",
       "sha": "6933b18"
     },
+    "little-red-dot-candidates-ztf-variability": {
+      "at": "2026-12-25T18:49:49Z",
+      "sha": "e89729c"
+    },
     "lmc-bar-four-massive-star-episodic-events": {
       "at": "2026-12-19T15:38:14Z",
       "sha": "0f0d3d7"
@@ -18167,7 +18171,8 @@
     "3745": "/ztf-archival-plutino-candidate-zls0013",
     "3746": "/ztf-j194159-cygnus-x-eclipsing-binary#followup-main-star-eclipses-period-open",
     "3747": "/v357-cyg-four-northern-dual-mode-rr-lyrae",
-    "3748": "/three-coias-two-night-tnos-archival-arcs"
+    "3748": "/three-coias-two-night-tnos-archival-arcs",
+    "3749": "/little-red-dot-candidates-ztf-variability"
   },
   "verifications": {
     "jws059": [

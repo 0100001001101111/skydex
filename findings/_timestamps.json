@@ -2640,6 +2640,10 @@
       "at": "2026-12-17T11:16:16Z",
       "sha": "e31a6ca"
     },
+    "gaia-dr4-5343665685410154112-dark-companion": {
+      "at": "2026-12-25T02:14:24Z",
+      "sha": "8188ae8"
+    },
     "gaia-dr4-5347192265877799168": {
       "at": "2026-12-22T18:59:00Z",
       "sha": "d50b223"
@@ -17385,7 +17389,8 @@
     "3572": "/three-eso-vista-w91-near-ir-tno-locks-and-video-census",
     "3573": "/tyc-67-354-1-eblm-eclipsing-binary#followup-second-eclipse-and-radius",
     "3574": "/tno-2015-gd59-wide-companion-hst-cfht",
-    "3575": "/tess-archive-distant-object-candidates"
+    "3575": "/tess-archive-distant-object-candidates",
+    "3576": "/gaia-dr4-5343665685410154112-dark-companion"
   },
   "verifications": {
     "jws059": [

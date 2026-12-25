@@ -18245,7 +18245,8 @@
     "3763": "/harvard-plates-four-bh-outbursts",
     "3764": "/gaia-dr4-lmc-smc-point-mass-lens-null",
     "3765": "/gaia-dr4-active-tois-multiplicity-triage",
-    "3766": "/gaia-dr4-confirmed-transiting-hosts-audit"
+    "3766": "/gaia-dr4-confirmed-transiting-hosts-audit",
+    "3767": "/hip-11000-b"
   },
   "verifications": {
     "jws059": [

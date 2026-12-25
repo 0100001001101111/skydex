@@ -10634,6 +10634,10 @@
       "at": "2026-12-12T22:04:08Z",
       "sha": "82c0b75"
     },
+    "gaia-dr4-3878686077691287936-ellipsoidal-compact-companion/mass-lock-error-budget": {
+      "at": "2026-12-25T03:10:52Z",
+      "sha": "b35a5a6"
+    },
     "gaia-dr4-3976098620318789888-fast-white-dwarf/paradigma-candidates-check": {
       "at": "2026-12-12T22:04:08Z",
       "sha": "82c0b75"
@@ -17416,7 +17420,8 @@
     "3579": "/gaia-dr4-6131166214195933696-dark-companion#followup-ultraviolet-excess-no-eclipses",
     "3580": "/kepler-field-long-period-eclipsing-binaries-tess",
     "3581": "/sdss-j110409-434507-desi-bal-wind-emergence",
-    "3582": "/gaia-dr4-colour-factor-time-mismatch"
+    "3582": "/gaia-dr4-colour-factor-time-mismatch",
+    "3583": "/gaia-dr4-3878686077691287936-ellipsoidal-compact-companion#followup-mass-lock-error-budget"
   },
   "verifications": {
     "jws059": [

@@ -12582,6 +12582,10 @@
       "at": "2026-12-21T05:08:58Z",
       "sha": "087dfbc"
     },
+    "sadie-bd01-254/gaia-velocities-confirm-binary": {
+      "at": "2026-12-25T06:58:02Z",
+      "sha": "e015f78"
+    },
     "sdss-j023012-quintuple/sdss-j023012-quintuple-binding-and-reflex": {
       "at": "2026-12-13T20:45:34Z",
       "sha": "d02bf50"
@@ -17710,7 +17714,8 @@
     "3637": "/four-archival-asteroid-precoveries",
     "3638": "/peyton-survey-3-radio-sky",
     "3639": "/v345-lac-tess-eclipsing-binary-candidates",
-    "3640": "/four-archival-asteroid-precoveries"
+    "3640": "/four-archival-asteroid-precoveries",
+    "3641": "/sadie-bd01-254#followup-gaia-velocities-confirm-binary"
   },
   "verifications": {
     "jws059": [

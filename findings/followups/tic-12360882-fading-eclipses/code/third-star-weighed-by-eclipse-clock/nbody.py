@@ -4,6 +4,7 @@ from scipy.optimize import least_squares
 from multiprocessing import Pool
 G=2.959122082855911e-4;AUday=.005775518;T0=2600.
 ev=pd.read_csv('events.csv').sort_values('btjd');J=json.load(open('tilt.json'));te=ev.btjd.values;se=ev.second.values;ee=np.hypot(ev.terr.values,.0003);tt=np.array(J['t']);ti=np.array(J['tilt']);ei=np.hypot(J['tilt_err'],.04);oi=np.argsort(tt)
+TC=np.array(J['cov']);DT=np.diag(np.r_[np.ones(7),-180/np.pi/np.sin(np.radians(ti))]);TC=DT@TC@DT;CT=TC[7:,7:]+np.eye(15)*.04**2;LT=np.linalg.inv(np.linalg.cholesky(CT))   # tilts in degrees with their shared errors (the size ratio moves all of them together)
 TP=2457936.875-2457000-9.16722  # Gaia DR4 periastron time, BTJD (counted from J2017.5, the DR4 reference epoch)
 # parameters: P1,phase time,ecosw1,esinw1,tilt1,node1-node3 | mu=m3/(m1+m2), P3,e3,i3,w3(photocentre),Tp3 | q
 NM=['P1','tc','ecw1','esw1','i1','dnode','mu','P3','e3','i3','w3','Tp3'];M12=5.;Q=.95
@@ -44,7 +45,7 @@ def model(p,flip=0,tq=te,ts=tt,exact=False,M=M12):
 def res(p,flip=0,gaia=True,gp=GP):
     try:o,inc=model(p,flip)
     except Exception:return np.full(len(te)+len(tt)+1+(5 if gaia else 0),1e3)
-    x=np.minimum(inc,180-inc);r=np.r_[(o-te)/ee,(x-ti)/ei,(p[3]+.1024)/.008]
+    x=np.minimum(inc,180-inc);r=np.r_[(o-te)/ee,LT@(x-ti),(p[3]+.1024)/.008]
     return np.r_[r,[(p[i]-a)/b for i,a,b in gp]] if gaia else r
 XS=np.array([1e-4,.001,.001,.005,.05,3,.02,1,.05,3,8,5]);LO=np.array([4.9,-9e9,-.6,-.6,60,-800,.0,100,0,0,-800,-9e9]);HI=np.array([5.05,9e9,0,.6,120,800,3,900,.9,180,800,9e9])
 def fit(p,flip,gaia=True,gp=GP,nf=120,loss='soft_l1'):

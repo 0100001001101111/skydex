@@ -12,7 +12,7 @@ def mass(M):
     import nbody as N;N.M12=M;f=lambda p:res2(p,M)
     r=least_squares(f,x0,x_scale=XS,bounds=(LO,HI),loss='soft_l1',f_scale=3,max_nfev=40,diff_step=1e-6);return M,2*r.cost,r.x[6],float(mutual(r.x))
 def res2(p,M):
-    o,inc=model(p,f0,M=M);x=np.minimum(inc,180-inc);return np.r_[(o-te)/ee,(x-ti)/ei,(p[3]+.1024)/.008,[(p[i]-a)/b for i,a,b in GP]]
+    o,inc=model(p,f0,M=M);x=np.minimum(inc,180-inc);return np.r_[(o-te)/ee,LT@(x-ti),(p[3]+.1024)/.008,[(p[i]-a)/b for i,a,b in GP]]
 if __name__=='__main__':
     J_=[(P,s,mu) for P in(240,280,310,340,370,410,460) for s in(0,.17,.33,.5,.67,.83) for mu in(.16,)]
     with Pool(14) as q:B=sorted(q.map(blind,J_,chunksize=1));O['mass']=q.map(mass,[3.,4.,6.,7.])

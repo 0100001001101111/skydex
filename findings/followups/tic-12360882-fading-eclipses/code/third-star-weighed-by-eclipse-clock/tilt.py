@@ -2,10 +2,12 @@
 import numpy as np,pandas as pd,json
 from scipy.optimize import least_squares
 P=4.97319159;C=(.4442,.7466)
-mu,wg=np.polynomial.legendre.leggauss(30);rr=(mu+1)/2;wg=wg/2
+tn,tw=np.polynomial.legendre.leggauss(24)
 def loss(z,k,u1,u2=.2):
-    z=np.abs(z)[:,None];r=rr[None];c=(r*r+z*z-k*k)/(2*r*np.maximum(z,1e-9));a=np.where(z>=r+k,0,np.where(k>=z+r,np.pi,np.where((r>=z+k)|(z<1e-9),0,np.arccos(np.clip(c,-1,1)))));m=np.sqrt(1-r*r);I=1-u1*(1-m)-u2*(1-m)**2
-    return (a*2*r*I*wg).sum(1)/(np.pi*(1-u1/3-u2/6))
+    """light hidden from a disc of radius 1 by a dark disc of radius k at distance z; nodes follow the hidden region"""
+    z=np.abs(z);lo=np.clip(np.abs(z-k),0,1);hi=np.clip(z+k,0,1);F=lambda r:(lambda m:np.pi*((1-u1-u2)*r*r+(u1+2*u2)*2/3*(1-m**3)-u2/2*(1-m**4)))(np.sqrt(np.clip(1-r*r,0,1)))
+    c0=np.where(k>z,F(np.minimum(np.maximum(k-z,0),1)),0);h=((hi-lo)/2)[:,None];th=tn*np.pi/2;r=((hi+lo)/2)[:,None]+h*np.sin(th);c=(r*r+(z*z)[:,None]-k*k)/(2*r*np.maximum(z,1e-9)[:,None]);a=np.arccos(np.clip(c,-1,1));m=np.sqrt(np.clip(1-r*r,0,1))
+    return (c0+np.where(hi>lo,(2*a*r*(1-u1*(1-m)-u2*(1-m)**2)*h*np.cos(th)*np.pi/2*tw).sum(1),0))/(np.pi*(1-u1/3-u2/6))
 def light(x,h,p,cosi,b):   # x days from mid-eclipse; h=0 primary (star 1 hidden)
     s,k,ec,es=p[:4];r1=s/(1+k);r2=s-r1;e2=ec*ec+es*es;sg=1 if h==0 else -1;d=(1-e2)/(1+sg*es);v=2*np.pi/P*(1+sg*es)/np.sqrt(1-e2)   # distance and sideways speed (in a) at conjunction
     z=np.sqrt((d*cosi)**2+(v*x)**2);J=p[4+b];L2=J*k*k;return 1-(loss(z/r1,k,U[b])/(1+L2) if h==0 else L2*loss(z/r2,1/k,U[b])/(1+L2))
@@ -60,4 +62,4 @@ if __name__=='__main__':
     i=np.degrees(np.arccos(p[7:22]));ei=np.degrees(er[7:22]);
     for nm,t,a,b in zip(['S%d'%s for s in SEC]+YR,tT+tZ,i,ei):print(nm,'%.2f tilt %.2f+-%.2f'%(year(t),a,b))
     print('scales',p[22:].round(3));m=res(p,T,Z)
-    json.dump(dict(p=p.tolist(),err=er.tolist(),t=tT+tZ,tilt=i.tolist(),tilt_err=ei.tolist(),misfit=2*best.cost,n=n),open('tilt.json','w'),indent=1)
+    json.dump(dict(p=p.tolist(),err=er.tolist(),t=tT+tZ,tilt=i.tolist(),tilt_err=ei.tolist(),misfit=2*best.cost,n=n,cov=cv[:22,:22].tolist()),open('tilt.json','w'),indent=1)

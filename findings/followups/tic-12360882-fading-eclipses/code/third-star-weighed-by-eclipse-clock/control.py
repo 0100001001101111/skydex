@@ -8,7 +8,7 @@ def one(a):
     else:x[7]=val;gp=[(7,val,.005*val)];c,y,_=fit(x,f,True,gp,60)
     return kind,val,c,y.tolist()
 if __name__=='__main__':
-    O={};A=np.c_[ev.cycle.values,se==0,se==1].astype(float);w=1/ee;co=np.linalg.lstsq(A*w[:,None],te*w,rcond=None)[0];O['no_third_times']=float((((te-A@co)/ee)**2).sum());m=np.average(ti,weights=1/ei**2);O['no_third_tilt']=float((((ti-m)/ei)**2).sum());print(O)
+    O={};A=np.c_[ev.cycle.values,se==0,se==1].astype(float);w=1/ee;co=np.linalg.lstsq(A*w[:,None],te*w,rcond=None)[0];O['no_third_times']=float((((te-A@co)/ee)**2).sum());u=LT@np.ones(15);m=(u@(LT@ti))/(u@u);O['no_third_tilt']=float(((LT@(ti-m))**2).sum());print(O)
     seen=[];T=[]
     for c,f,x in R:
         k=(f,round(mutual(np.array(x))/15),round(x[4]>90))

@@ -25,10 +25,12 @@ def folded(L,keys,ph,exc=.075,hw=.3,bw=.0105):
         m=np.median(Y[w]);R.append((X[w].mean(),np.mean(Y[w][abs(Y[w]-m)<5*1.4826*np.median(abs(Y[w]-m))+1e-9]),Y[w].std(ddof=1)/w.sum()**.5))
     return np.array(R),n
 mu,wg=np.polynomial.legendre.leggauss(40);rr=(mu+1)/2;wg=wg/2
-def loss(z,k,u1,u2):
-    """light lost by a limb-darkened disc of radius 1 behind an opaque disc of radius k at distance z (units of the disc)"""
-    z=np.abs(z)[:,None];r=rr[None];c=(r*r+z*z-k*k)/(2*r*np.maximum(z,1e-9));a=np.where(z>=r+k,0,np.where(k>=z+r,np.pi,np.where((r>=z+k)|(z<1e-9),0,np.arccos(np.clip(c,-1,1)))));m=np.sqrt(1-r*r);I=1-u1*(1-m)-u2*(1-m)**2
-    return (a*2*r*I*wg).sum(1)/(np.pi*(1-u1/3-u2/6))
+tn,tw=np.polynomial.legendre.leggauss(24)
+def loss(z,k,u1,u2=.2):
+    """light hidden from a disc of radius 1 by a dark disc of radius k at distance z; nodes follow the hidden region"""
+    z=np.abs(z);lo=np.clip(np.abs(z-k),0,1);hi=np.clip(z+k,0,1);F=lambda r:(lambda m:np.pi*((1-u1-u2)*r*r+(u1+2*u2)*2/3*(1-m**3)-u2/2*(1-m**4)))(np.sqrt(np.clip(1-r*r,0,1)))
+    c0=np.where(k>z,F(np.minimum(np.maximum(k-z,0),1)),0);h=((hi-lo)/2)[:,None];th=tn*np.pi/2;r=((hi+lo)/2)[:,None]+h*np.sin(th);c=(r*r+(z*z)[:,None]-k*k)/(2*r*np.maximum(z,1e-9)[:,None]);a=np.arccos(np.clip(c,-1,1));m=np.sqrt(np.clip(1-r*r,0,1))
+    return (c0+np.where(hi>lo,(2*a*r*(1-u1*(1-m)-u2*(1-m)**2)*h*np.cos(th)*np.pi/2*tw).sum(1),0))/(np.pi*(1-u1/3-u2/6))
 def model(x,exp,k,b,aR,J,u,uc,second):
     q=(x[:,None]+exp*np.linspace(-.42,.42,7)[None]).ravel();ci=b/aR;th=2*np.pi*q/P;z=aR*np.sqrt(np.sin(th)**2+(ci*np.cos(th))**2);lum=J*k*k
     l=(lum*loss(z/k,1/k,*uc) if second else loss(z,k,*u))/(1+lum);return 1-l.reshape(len(x),-1).mean(1)

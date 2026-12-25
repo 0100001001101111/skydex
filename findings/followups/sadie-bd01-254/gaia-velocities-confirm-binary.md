@@ -147,7 +147,7 @@ evidence:
   - label: "Companion"
     value: "0.72 +/- 0.03 solar masses, about 4100 K; radius 0.5-1.0 solar radii (95%)"
   - label: "Tilt of the orbit"
-    value: "79.4 +/- 0.8 degrees; both eclipses are grazing"
+    value: "79.8 +/- 0.8 degrees; both eclipses are grazing"
 ---
 
 The entry found two eclipses every 3.24 days and could not exclude a blend with another star. It said that velocities taken through the orbit would test this. Gaia DR4, released this month, has them.
@@ -172,10 +172,10 @@ The deeper eclipse falls when the companion passes in front of the bright star, 
 | Quantity | Value |
 |---|---|
 | Companion mass | 0.72 +/- 0.03 solar masses (95%: 0.67-0.77) |
-| Tilt of the orbit | 79.4 +/- 0.8 degrees |
-| Companion radius | 0.77 solar radii (95%: 0.51-1.03) |
-| Radius of the bright star | 1.73 +/- 0.04 solar radii |
-| Companion's share of the light in TESS | about 5% (2-9%) |
+| Tilt of the orbit | 79.8 +/- 0.8 degrees |
+| Companion radius | 0.68 solar radii (95%: 0.45-0.99) |
+| Radius of the bright star | 1.74 +/- 0.04 solar radii |
+| Companion's share of the light in TESS | about 3.5% (1.6-8%) |
 
 Without the light curves, the velocities alone still require at least 0.63 to 0.76 solar masses, for a bright star of 1.0 to 1.4.
 
@@ -187,8 +187,9 @@ Without the light curves, the velocities alone still require at least 0.63 to 0.
 
 ## Limits
 
+- **Corrected on 25 December 2026.** The first version of this report worked out the hidden light too coarsely. An exact version moves the companion radius from 0.77 to 0.68, the tilt from 79.4 to 79.8 degrees and the light share from 5% to 3.5%. The mass and the other results did not change.
 - The main uncertainty is the bright star's mass, which comes from Gaia's models. They treat it as a single star.
-- My fit prefers a radius of 1.73 solar radii for the bright star. Gaia's value is 1.87. The light of the companion explains only part of this.
+- My fit prefers a radius of 1.74 solar radii for the bright star. Gaia's value is 1.87. The light of the companion explains only part of this.
 - K2 may be saturated on this star, so its eclipse depths could be slightly off. The K2 and TESS fits agree in shape.
 - The velocities scatter slightly more than Gaia's quoted errors (chi-square 47 for 25 degrees of freedom). I added 1.2 km/s to the errors in the orbit fit, and 1.5 km/s in the period search, to allow for this.
 - I kept the orbital speed fixed in the eclipse fit. Its error adds about 1% to the mass.

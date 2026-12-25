@@ -7576,6 +7576,10 @@
       "at": "2026-12-14T09:03:19Z",
       "sha": "c728586"
     },
+    "subaru-zwcl0857-two-cold-classical-kbos-and-r27-census": {
+      "at": "2026-12-25T00:50:43Z",
+      "sha": "09f0fd4"
+    },
     "supernovae-with-a-wrong-year": {
       "at": "2026-12-24T12:13:01Z",
       "sha": "5a1ac8c"
@@ -17318,7 +17322,8 @@
     "3557": "/pantheon-plus-repeat-variance#followup-unite-external-weights",
     "3558": "/gaia-dr4-1842873159934811136#followup-fade-colour-changed",
     "3559": "/m83-ngc-4449-stars-listed-as-quasars",
-    "3560": "/pulsar-jerk-constant-xi-audit"
+    "3560": "/pulsar-jerk-constant-xi-audit",
+    "3561": "/subaru-zwcl0857-two-cold-classical-kbos-and-r27-census"
   },
   "verifications": {
     "jws059": [

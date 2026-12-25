@@ -11306,6 +11306,10 @@
       "at": "2026-12-23T23:18:03Z",
       "sha": "df06291"
     },
+    "gaia-dr4-5622490972222910080/eight-sectors-small-star-less-likely": {
+      "at": "2026-12-25T22:57:23Z",
+      "sha": "44d849d"
+    },
     "gaia-dr4-5750619883999186176/orbit-and-parallax-hold-host-below-main-sequence": {
       "at": "2026-12-18T06:15:29Z",
       "sha": "5facc4c"
@@ -18351,7 +18355,8 @@
     "3794": "/ngc-253-hsc-73317313-fade",
     "3795": "/roman-1400-xmm-lss-tnos",
     "3796": "/tic-429034844-triple",
-    "3797": "/hst-f814w-faders-infrared-219"
+    "3797": "/hst-f814w-faders-infrared-219",
+    "3798": "/gaia-dr4-5622490972222910080#followup-eight-sectors-small-star-less-likely"
   },
   "verifications": {
     "jws059": [

@@ -11982,6 +11982,10 @@
       "at": "2026-12-23T22:28:20Z",
       "sha": "297378b"
     },
+    "majipoor-tic165413845-tyc1979-dr4-eccentric-eb/ztf-clock-and-metal-poor-star": {
+      "at": "2026-12-25T07:55:58Z",
+      "sha": "ca74487"
+    },
     "majipoor-tic7907570-dr4-eclipsing-brown-dwarf/second-eclipse-is-tidal-wave": {
       "at": "2026-12-25T07:25:09Z",
       "sha": "7c7a9ae"
@@ -17790,7 +17794,8 @@
     "3657": "/gaia-dr3-605640416515087616-hot-dust-high-latitude",
     "3658": "/gaia-dr3-6865315286324246400-hot-dust-quiet-star",
     "3659": "/tyc-901-644-1-dark-companion-uv",
-    "3660": "/tess-archive-distant-object-candidates"
+    "3660": "/tess-archive-distant-object-candidates",
+    "3661": "/majipoor-tic165413845-tyc1979-dr4-eccentric-eb#followup-ztf-clock-and-metal-poor-star"
   },
   "verifications": {
     "jws059": [

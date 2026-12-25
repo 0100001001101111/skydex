@@ -9840,6 +9840,10 @@
       "at": "2026-12-22T16:59:45Z",
       "sha": "af29a70"
     },
+    "ztf-galactic-plane-dimming-candidates-hendrik": {
+      "at": "2026-12-25T04:56:55Z",
+      "sha": "8b265f7"
+    },
     "ztf-j0313-5206-onset": {
       "at": "2026-12-16T05:57:23Z",
       "sha": "8273d04"
@@ -17558,7 +17562,8 @@
     "3602": "/fashi-dr2-flux-errors-and-snr#followup-hiradio-widths",
     "3603": "/gaia-dr4-heavy-sb1-light-test#followup-orbital-line-widths",
     "3604": "/pantheon-plus-repeat-variance#followup-unite-delensing-variance",
-    "3605": "/tic-138825562-01#followup-gaia-velocities-low-mass"
+    "3605": "/tic-138825562-01#followup-gaia-velocities-low-mass",
+    "3606": "/ztf-galactic-plane-dimming-candidates-hendrik"
   },
   "verifications": {
     "jws059": [

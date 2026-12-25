@@ -8572,6 +8572,10 @@
       "at": "2026-12-24T21:17:53Z",
       "sha": "90d1d61"
     },
+    "tno-2015-gd59-wide-companion-hst-cfht": {
+      "at": "2026-12-25T01:27:01Z",
+      "sha": "dae5819"
+    },
     "tno-candidate-drfv8pv": {
       "at": "2026-12-11T03:53:28Z",
       "sha": "b3d7ebb"
@@ -17379,7 +17383,8 @@
     "3570": "/long-eclipse-star-ngc-1502",
     "3571": "/star-reddened-twice-fine-dust",
     "3572": "/three-eso-vista-w91-near-ir-tno-locks-and-video-census",
-    "3573": "/tyc-67-354-1-eblm-eclipsing-binary#followup-second-eclipse-and-radius"
+    "3573": "/tyc-67-354-1-eblm-eclipsing-binary#followup-second-eclipse-and-radius",
+    "3574": "/tno-2015-gd59-wide-companion-hst-cfht"
   },
   "verifications": {
     "jws059": [

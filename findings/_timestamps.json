@@ -4212,6 +4212,10 @@
       "at": "2026-12-16T12:20:50Z",
       "sha": "d14f7dc"
     },
+    "hst-f814w-faders-infrared-219": {
+      "at": "2026-12-25T00:27:12Z",
+      "sha": "0d68678"
+    },
     "hst-go18004-go17730-highz-lyc-leakers-audit": {
       "at": "2026-12-19T20:29:38Z",
       "sha": "758cab0"
@@ -4856,6 +4860,10 @@
       "at": "2026-12-24T10:53:12Z",
       "sha": "324b307"
     },
+    "m83-spirits-14akj-optical": {
+      "at": "2026-12-25T00:27:12Z",
+      "sha": "0d68678"
+    },
     "m94-massive-star-listed-as-quasar": {
       "at": "2026-12-24T02:04:55Z",
       "sha": "48c3519"
@@ -5048,6 +5056,10 @@
       "at": "2026-12-12T02:39:01Z",
       "sha": "a399807"
     },
+    "ngc-253-hsc-73317313-fade": {
+      "at": "2026-12-25T00:27:12Z",
+      "sha": "0d68678"
+    },
     "ngc-253-j004717-star-listed-as-quasar": {
       "at": "2026-12-24T17:35:44Z",
       "sha": "cc16b7a"
@@ -5059,6 +5071,10 @@
     "ngc-3621-hsc-44261340-fade": {
       "at": "2026-12-16T05:38:28Z",
       "sha": "efa97dd"
+    },
+    "ngc-4395-hsc-23257348-nova": {
+      "at": "2026-12-25T00:27:12Z",
+      "sha": "0d68678"
     },
     "ngc-6326-hen-2-161-period-corrections": {
       "at": "2026-12-15T00:32:34Z",
@@ -7743,6 +7759,10 @@
     "the-long-arc-rdc0001": {
       "at": "2026-12-24T21:32:09Z",
       "sha": "d8bbe81"
+    },
+    "thirteen-archival-cfht-megacam-kbos-scl2241-full-mosaic": {
+      "at": "2026-12-25T00:27:30Z",
+      "sha": "78cb01e"
     },
     "thirteen-false-supernovae": {
       "at": "2026-12-24T12:13:01Z",
@@ -11714,6 +11734,10 @@
       "at": "2026-12-19T01:18:02Z",
       "sha": "6b6957c"
     },
+    "ngc-3621-hsc-44261340-fade/recovery-and-infrared-astrometry": {
+      "at": "2026-12-25T00:27:12Z",
+      "sha": "0d68678"
+    },
     "ngc-3621-hsc-44261340-fade/red-star-census": {
       "at": "2026-12-24T05:26:50Z",
       "sha": "069720d"
@@ -13555,6 +13579,13 @@
     ],
     "ngc-3621-hsc-44261340-fade/plates-xray-host": [
       "findings/followups/ngc-3621-hsc-44261340-fade/assets/plates-xray-host/figure.png"
+    ],
+    "ngc-3621-hsc-44261340-fade/recovery-and-infrared-astrometry": [
+      "findings/followups/ngc-3621-hsc-44261340-fade/assets/recovery-and-infrared-astrometry/f01.webp",
+      "findings/followups/ngc-3621-hsc-44261340-fade/assets/recovery-and-infrared-astrometry/f02.webp",
+      "findings/followups/ngc-3621-hsc-44261340-fade/assets/recovery-and-infrared-astrometry/f03.webp",
+      "findings/followups/ngc-3621-hsc-44261340-fade/assets/recovery-and-infrared-astrometry/f04.webp",
+      "findings/followups/ngc-3621-hsc-44261340-fade/assets/recovery-and-infrared-astrometry/f05.webp"
     ],
     "ngc-3621-hsc-44261340-fade/red-star-census": [
       "findings/followups/ngc-3621-hsc-44261340-fade/assets/red-star-census/before-after.webp",
@@ -17243,7 +17274,9 @@
     "3548": "/omega-cen-imbh-bondi-efficiency-limit",
     "3549": "/milky-way-satellite-plane-symmetry-test",
     "3550": "/gaia-dr4-6131166214195933696-dark-companion",
-    "3552": "/gaia-dr4-4570685268486095744-dark-companion"
+    "3552": "/gaia-dr4-4570685268486095744-dark-companion",
+    "3553": "/hst-f814w-faders-infrared-219",
+    "3554": "/thirteen-archival-cfht-megacam-kbos-scl2241-full-mosaic"
   },
   "verifications": {
     "jws059": [

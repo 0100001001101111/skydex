@@ -388,6 +388,10 @@
       "at": "2026-12-17T12:47:34Z",
       "sha": "e586e46"
     },
+    "asteroid-station-time-offsets": {
+      "at": "2026-12-25T09:11:18Z",
+      "sha": "cca6ab6"
+    },
     "astral-1": {
       "at": "2026-12-14T22:40:35Z",
       "sha": "666d41a"
@@ -691,6 +695,10 @@
     "clarke-exobelt-opacity-limits-kepler-tess": {
       "at": "2026-12-11T21:20:55Z",
       "sha": "05100ac"
+    },
+    "cold-brown-dwarfs-milky-way-plane-wise-images": {
+      "at": "2026-12-25T09:12:06Z",
+      "sha": "5c04a84"
     },
     "cold-ism-ifu-multiwavelength-galaxy-couplings": {
       "at": "2026-12-17T11:20:48Z",
@@ -17915,7 +17923,9 @@
     "3695": "/white-dwarfs-gaia-caught-switching-off",
     "3696": "/gaia-dr4-515860825344762880#followup-weak-second-eclipse-19-days",
     "3697": "/white-dwarf-weighed-by-bent-light",
-    "3698": "/alpha-centauri-passes-to-2050"
+    "3698": "/alpha-centauri-passes-to-2050",
+    "3699": "/asteroid-station-time-offsets",
+    "3700": "/cold-brown-dwarfs-milky-way-plane-wise-images"
   },
   "verifications": {
     "jws059": [

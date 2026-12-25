@@ -3496,6 +3496,10 @@
       "at": "2026-12-11T20:50:43Z",
       "sha": "c576c71"
     },
+    "gaia-dr4-lmc-smc-point-mass-lens-null": {
+      "at": "2026-12-25T20:25:30Z",
+      "sha": "8dc7326"
+    },
     "gaia-dr4-local-dark-subhalo-kinematics-0p78kpc": {
       "at": "2026-12-23T19:21:20Z",
       "sha": "6081a5b"
@@ -3511,6 +3515,10 @@
     "gaia-dr4-lower-mass-gap-bh-candidate-and-eclipsing-triple": {
       "at": "2026-12-19T10:02:30Z",
       "sha": "93a2908"
+    },
+    "gaia-dr4-lyra-centaurus-aquarius-halo-structures": {
+      "at": "2026-12-25T20:25:41Z",
+      "sha": "dae0fd3"
     },
     "gaia-dr4-magnetic-wd-3446528": {
       "at": "2026-12-10T21:22:36Z",
@@ -4159,6 +4167,10 @@
     "harps-odd-elements-tc-pm-th-u-null": {
       "at": "2026-12-23T04:52:03Z",
       "sha": "304fa26"
+    },
+    "harvard-plates-four-bh-outbursts": {
+      "at": "2026-12-25T20:25:36Z",
+      "sha": "f4a262d"
     },
     "hd-102579-b-eclipses": {
       "at": "2026-12-10T18:42:40Z",
@@ -18220,7 +18232,10 @@
     "3758": "/gaia-dr4-rr-lyrae-check-two-new-streams",
     "3759": "/jwst-n1-abell2744-nov2026-transient",
     "3760": "/hip-11000-b",
-    "3761": "/gaia-crf4-m31-m33-massive-stars"
+    "3761": "/gaia-crf4-m31-m33-massive-stars",
+    "3762": "/gaia-dr4-lyra-centaurus-aquarius-halo-structures",
+    "3763": "/harvard-plates-four-bh-outbursts",
+    "3764": "/gaia-dr4-lmc-smc-point-mass-lens-null"
   },
   "verifications": {
     "jws059": [

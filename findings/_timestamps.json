@@ -10986,6 +10986,10 @@
       "at": "2026-12-12T04:23:46Z",
       "sha": "46084a3"
     },
+    "gaia-dr4-3613605854438077568-dark-companion/archive-position-test": {
+      "at": "2026-12-25T12:34:13Z",
+      "sha": "0e5d86e"
+    },
     "gaia-dr4-3613605854438077568-dark-companion/scan-angle-test": {
       "at": "2026-12-24T22:19:43Z",
       "sha": "fc0d828"
@@ -18054,7 +18058,8 @@
     "3721": "/wiseu-j102835-493252-hidden-cold-dwarf",
     "3722": "/h15s001",
     "3723": "/sfjc-archival-tno-precoveries",
-    "3724": "/wiseu-j095529-383538-cold-brown-dwarf-candidate"
+    "3724": "/wiseu-j095529-383538-cold-brown-dwarf-candidate",
+    "3725": "/gaia-dr4-3613605854438077568-dark-companion#followup-archive-position-test"
   },
   "verifications": {
     "jws059": [

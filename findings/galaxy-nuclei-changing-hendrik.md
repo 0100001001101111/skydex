@@ -1,9 +1,9 @@
 ---
 id: galaxy-nuclei-changing-hendrik
-name: '23 galaxy nuclei that switched on, faded or flared (lead: WISEA J015707.75+133717.4)'
-batch_count: 23
-short_description: 'Giant black holes changing within years: 17 infrared rises and flares, 6 with changed broad hydrogen lines'
-claim: Candidates from two archival searches. In NEOWISE data from 2014 to 2024, 17 galaxy nuclei brightened at 4.6 µm by factors of 2.3 to 9.2. The lead, the merging galaxy WISEA J015707.75+133717.4 (RA 29.28231, Dec +13.62150, z = 0.125), has risen steadily since about 2016 to 3.9 times its quiet level. In six further nuclei, SDSS, DESI and SDSS-V spectra show broad Halpha strongly weakened (four) or strengthened (two) within 12 to 23 years. No report of these changes was found. Tidal disruption, dust echoes and changing accretion are candidate explanations. TNS was not checked directly.
+name: '22 galaxy nuclei that switched on, faded or flared (lead: WISEA J015707.75+133717.4)'
+batch_count: 22
+short_description: 'Giant black holes changing within years: 17 infrared rises and flares, 5 with changed broad hydrogen lines'
+claim: Candidates from two archival searches. In NEOWISE data from 2014 to 2024, 17 galaxy nuclei brightened at 4.6 µm by factors of 2.3 to 9.2. The lead, the merging galaxy WISEA J015707.75+133717.4 (RA 29.28231, Dec +13.62150, z = 0.125), has risen steadily since about 2016 to 3.9 times its quiet level. In five further nuclei, SDSS, DESI and SDSS-V spectra show broad Halpha strongly weakened (three) or strengthened (two) within 12 to 23 years. No report of these changes was found. Tidal disruption, dust echoes and changing accretion are candidate explanations. TNS was not checked directly.
 claim_type: new discovery
 status: candidate
 kind: changing-galactic-nuclei
@@ -52,7 +52,6 @@ identifiers:
 - WISEA J152159.64+033335.1
 - WISEA J125148.91+520026.8
 - WISEA J095342.24+140358.1
-- WISEA J112250.01+003031.0
 - WISEA J032402.12-002448.6
 - WISEA J112526.85+070520.3
 - 2MASX J01570777+1337172
@@ -67,8 +66,8 @@ summary_rows:
 - label: 15 infrared flares
   value: W2 ×2.3 to ×9.2
   dim: most decline again by 2024; peak years 2015 to 2024
-- label: 4 broad-line fades
-  value: Halpha down to 3-21% of the first value
+- label: 3 broad-line fades
+  value: Halpha down to 3-17% of the first value
   dim: z = 0.08 to 0.24
 - label: 2 broad-line rises
   value: Halpha ×3.2 and ×5.7
@@ -80,7 +79,7 @@ summary_rows:
   value: TNS not checked directly; no new spectra
   dim: NEOWISE ends in mid-2024
 viewer_data:
-  export_pill: 23 changing galaxy nuclei · lead J015707.75+133717.4 (W2 ×3.9)
+  export_pill: 22 changing galaxy nuclei · lead J015707.75+133717.4 (W2 ×3.9)
   plot:
     mode: timeseries
     x_label: Year
@@ -527,7 +526,7 @@ known_check:
   - Flaires (Necker et al. 2025), MIRONG (Jiang et al. 2021), Hammerstein et al. 2023, Masterson et al. 2024 and other lists of flares and changing-look nuclei
   - Milliquas
   - Gaia alerts
-  result: The galaxies are catalogued, and five of the six spectral cases are known active nuclei (the sixth, J152159.64+033335.1, only as a galaxy). No report of the changes was found. ZTF alerts exist for J112250.01+003031.0, J032402.12-002448.6, J112526.85+070520.3, J044249.89+012227.3, J111719.44+491927.9 and J012741.15-115417.3. TNS refused access (403), so earlier reports there are possible. SIMBAD could not be reached for the six spectral cases.
+  result: The galaxies are catalogued, and four of the five spectral cases are known active nuclei (the fifth, J152159.64+033335.1, only as a galaxy). No report of the changes was found for the 22 nuclei. The change in a 23rd, J112250.01+003031.0, was already listed in the supplement to arXiv 2605.24429 (see Corrections). ZTF alerts exist for J112250.01+003031.0, J032402.12-002448.6, J112526.85+070520.3, J044249.89+012227.3, J111719.44+491927.9 and J012741.15-115417.3. TNS refused access (403), so earlier reports there are possible. SIMBAD could not be reached for the spectral cases.
 reported_to: not yet
 ---
 
@@ -536,7 +535,7 @@ reported_to: not yet
 - **Null control.** Among nuclei without earlier AGN colours, the search finds 995 flares, and 56 in the same light curves mirrored in time.
 - **Known events recovered.** 89, among them AT 2019qiz and AT 2022fpx.
 - **Independent rebuild.** The NEOWISE light curves here were computed again from the public files on 2026-12-25 and give the same factors.
-- **Broad lines.** Five of the six cases rest on three spectra from different instruments, J095342.24+140358.1 on two. The narrow lines hardly change. A test on 180 unchanged pairs gave one false alarm.
+- **Broad lines.** Four of the five cases rest on three spectra from different instruments, J095342.24+140358.1 on two. The narrow lines hardly change. A test on 180 unchanged pairs gave one false alarm.
 
 ## Measured
 ### Infrared (NEOWISE, 3.4 and 4.6 µm)
@@ -568,7 +567,7 @@ Factors are relative to the quiet level. L is the increase of νLν at 4.6 µm i
 | J152159.64+033335.1 | 230.49849 +3.55974 | 0.078 | 5720 (55708, SDSS) → 1079 (59683, DESI) → 741 (60111, SDSS-V) |
 | J125148.91+520026.8 | 192.95389 +52.00745 | 0.122 | 10537 (52381, SDSS) → 1439 (59655, DESI) → 1788 (60661, SDSS-V) |
 | J095342.24+140358.1 | 148.42599 +14.06611 | 0.238 | 1641 (54139, SDSS) → 47 (60646, SDSS-V) |
-| J112250.01+003031.0 | 170.70827 +0.50857 | 0.206 | 1645 (51614, SDSS) → 296 (59646, DESI) → 346 (59676, SDSS-V) |
+| J112250.01+003031.0 | 170.70827 +0.50857 | 0.206 | 1645 (51614, SDSS) → 296 (59646, DESI) → 346 (59676, SDSS-V); already known, not counted (see Corrections) |
 | J032402.12-002448.6 | 51.00889 -0.41355 | 0.225 | 170 (52647, SDSS) → 713 (59623, DESI) → 971 (59970, SDSS-V) |
 | J112526.85+070520.3 | 171.36192 +7.08902 | 0.096 | 562 (53116, SDSS) → 1415 (59624, DESI) → 1810 (60681, SDSS-V) |
 
@@ -582,7 +581,7 @@ The fits have no individual error bars in the source tables. Flux calibration be
 
 ## Confidence
 Judgment calls, not computed probabilities.
-- **The changes are real:** high for all 23.
+- **The changes are real:** high for all 22.
 - **Not reported before:** medium, because TNS was not checked directly.
 - **Which mechanism is at work:** open in every case.
 
@@ -600,4 +599,4 @@ Judgment calls, not computed probabilities.
 - `pipeline/fetch_neowise.py` rebuilds the NEOWISE light curves from the public files.
 
 ## Corrections
-- None yet.
+- 2026-12-25: J112250.01+003031.0 is no longer counted as new. Its fading was already published as J112250.00+003030.9 in the supplementary data (Zenodo 10.5281/zenodo.21827419, August 2026) to "Changing-look Active Galactic Nuclei from SDSS, LAMOST and DESI Surveys" (arXiv 2605.24429). The other spectral cases are not among the 45 objects shown there. The measurements stay in the tables. The count changes from 23 to 22.

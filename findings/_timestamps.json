@@ -17820,7 +17820,14 @@
     "3668": "/gaia-dr3-6055427493901807104-two-long-eclipses",
     "3669": "/gaia-dr4-6338423851089642752-dark-companion",
     "3670": "/red-supergiant-fadings-harvard-plates",
-    "3671": "/elg-13-j013147#followup-true-period-51-days"
+    "3671": "/elg-13-j013147#followup-true-period-51-days",
+    "3672": "/vv-274-triple-active-nuclei",
+    "3673": "/kic-7505473-t-dwarf-companion",
+    "3674": "/wide-binaries-extra-gravity-line-of-sight",
+    "3675": "/giant-flicker-gravity-temperature-law",
+    "3676": "/long-eclipse-star-ngc-1502",
+    "3677": "/white-dwarfs-eclipsed-by-likely-brown-dwarfs",
+    "3678": "/minute-flares-rate-by-galactic-latitude-rubin-dp2"
   },
   "verifications": {
     "jws059": [

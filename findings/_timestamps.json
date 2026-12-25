@@ -13346,6 +13346,10 @@
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
     },
+    "tno-2015-gd59-wide-companion-hst-cfht/mutual-orbit-elements": {
+      "at": "2026-12-25T21:38:55Z",
+      "sha": "730d184"
+    },
     "tno-candidate-hk7q1lz/gct-catalogue-cross-identification": {
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
@@ -18276,7 +18280,8 @@
     "3771": "/a2744-dec-2023-transient-candidate",
     "3772": "/webb-three-cluster-fields",
     "3773": "/wdj1919-1102#followup-flickers-and-fades-without-colour",
-    "3777": "/jmrd-jovian-moons-2001-2026#followup-jmrd241-jcc8sep"
+    "3777": "/jmrd-jovian-moons-2001-2026#followup-jmrd241-jcc8sep",
+    "3780": "/tno-2015-gd59-wide-companion-hst-cfht#followup-mutual-orbit-elements"
   },
   "verifications": {
     "jws059": [

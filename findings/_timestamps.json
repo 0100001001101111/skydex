@@ -316,6 +316,10 @@
       "at": "2026-12-16T20:11:57Z",
       "sha": "a51a313"
     },
+    "apogee-brackett-velocity-tail": {
+      "at": "2026-12-25T03:37:40Z",
+      "sha": "05e5489"
+    },
     "aqr33a": {
       "at": "2026-12-10T11:54:18Z",
       "sha": "df3714b"
@@ -356,6 +360,10 @@
       "at": "2026-12-24T05:27:24Z",
       "sha": "25d26af"
     },
+    "askap-j1448-6856-earlier-optical-high-state": {
+      "at": "2026-12-25T03:37:11Z",
+      "sha": "e7a59e6"
+    },
     "asteroid-10757-1990-sf3-binary-candidate": {
       "at": "2026-12-16T20:20:57Z",
       "sha": "0da133d"
@@ -383,6 +391,10 @@
     "at-2020bgf-2026-optical-brightening": {
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
+    },
+    "at-2021jve-radio-infrared-flare": {
+      "at": "2026-12-25T03:37:18Z",
+      "sha": "5164751"
     },
     "at-2022czy-radio-brightening": {
       "at": "2026-12-16T03:33:24Z",
@@ -17465,8 +17477,11 @@
     "3585": "/two-rr-lyrae-second-beat-led-for-a-while",
     "3586": "/2026-gc24-vst-decam",
     "3587": "/fashi-dr2-flux-errors-and-snr",
+    "3588": "/apogee-brackett-velocity-tail",
     "3589": "/gaia-dr4-heavy-sb1-light-test#followup-light-from-both-sides",
-    "3590": "/pantheon-plus-repeat-variance#followup-unite-light-curve-errors"
+    "3590": "/pantheon-plus-repeat-variance#followup-unite-light-curve-errors",
+    "3591": "/at-2021jve-radio-infrared-flare",
+    "3592": "/askap-j1448-6856-earlier-optical-high-state"
   },
   "verifications": {
     "jws059": [

@@ -2992,6 +2992,10 @@
       "at": "2026-12-11T03:56:28Z",
       "sha": "dfbab63"
     },
+    "gaia-dr4-colour-factor-time-mismatch": {
+      "at": "2026-12-25T02:58:49Z",
+      "sha": "f6a2f35"
+    },
     "gaia-dr4-comovers-to-spectroscopic-ultracool-dwarfs": {
       "at": "2026-12-11T23:08:51Z",
       "sha": "1342d37"
@@ -17411,7 +17415,8 @@
     "3578": "/tess-archive-distant-object-candidates",
     "3579": "/gaia-dr4-6131166214195933696-dark-companion#followup-ultraviolet-excess-no-eclipses",
     "3580": "/kepler-field-long-period-eclipsing-binaries-tess",
-    "3581": "/sdss-j110409-434507-desi-bal-wind-emergence"
+    "3581": "/sdss-j110409-434507-desi-bal-wind-emergence",
+    "3582": "/gaia-dr4-colour-factor-time-mismatch"
   },
   "verifications": {
     "jws059": [

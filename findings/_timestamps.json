@@ -2560,6 +2560,10 @@
       "at": "2026-12-17T12:20:07Z",
       "sha": "11c407b"
     },
+    "gaia-dr4-4570685268486095744-dark-companion": {
+      "at": "2026-12-25T00:22:19Z",
+      "sha": "0c0a457"
+    },
     "gaia-dr4-45715567475322496": {
       "at": "2026-12-11T06:41:28Z",
       "sha": "b7a9412"
@@ -17238,7 +17242,8 @@
     "3547": "/gaia-2018134493102158336-deep-recurrence#followup-shallow-second-eclipse",
     "3548": "/omega-cen-imbh-bondi-efficiency-limit",
     "3549": "/milky-way-satellite-plane-symmetry-test",
-    "3550": "/gaia-dr4-6131166214195933696-dark-companion"
+    "3550": "/gaia-dr4-6131166214195933696-dark-companion",
+    "3552": "/gaia-dr4-4570685268486095744-dark-companion"
   },
   "verifications": {
     "jws059": [

@@ -2192,6 +2192,10 @@
       "at": "2026-12-25T07:50:29Z",
       "sha": "5ec47ee"
     },
+    "gaia-dr3-6055427493901807104-two-long-eclipses": {
+      "at": "2026-12-25T08:15:19Z",
+      "sha": "8e65266"
+    },
     "gaia-dr3-605640416515087616-hot-dust-high-latitude": {
       "at": "2026-12-25T07:50:24Z",
       "sha": "f39e596"
@@ -17800,7 +17804,8 @@
     "3663": "/tic-311464712-01",
     "3664": "/v345-lac-tess-eclipsing-binary-candidates",
     "3666": "/desi-j1502-hydrogen-only-star-candidate",
-    "3667": "/decam-gaia-faint-l-dwarf-companions"
+    "3667": "/decam-gaia-faint-l-dwarf-companions",
+    "3668": "/gaia-dr3-6055427493901807104-two-long-eclipses"
   },
   "verifications": {
     "jws059": [

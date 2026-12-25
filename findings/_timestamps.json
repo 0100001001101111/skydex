@@ -4232,6 +4232,10 @@
       "at": "2026-12-09T21:44:30Z",
       "sha": "b4e49f3"
     },
+    "hess-j1731-347-neutron-star-not-light": {
+      "at": "2026-12-25T08:50:18Z",
+      "sha": "b41efe6"
+    },
     "hestia-anomalous-ir-excess-k-dwarfs": {
       "at": "2026-12-11T03:53:31Z",
       "sha": "f10e18e"
@@ -4487,6 +4491,10 @@
     "j133451-tic-link": {
       "at": "2026-12-13T17:22:30Z",
       "sha": "6703dce"
+    },
+    "j165552-tidal-disruption-candidate-hendrik": {
+      "at": "2026-12-25T08:51:25Z",
+      "sha": "94c20cf"
     },
     "j1702-6058": {
       "at": "2026-12-22T18:45:40Z",
@@ -7292,6 +7300,10 @@
       "at": "2026-12-12T00:18:58Z",
       "sha": "8130221"
     },
+    "roman-xmm-lss-598-supernova-candidates": {
+      "at": "2026-12-25T08:51:16Z",
+      "sha": "d1fbae5"
+    },
     "roman-xray-optically-dark-and-dual-agn": {
       "at": "2026-12-18T14:49:44Z",
       "sha": "d8e714a"
@@ -9911,6 +9923,10 @@
     "wisea-j093730-obscured-agn-candidate": {
       "at": "2026-12-13T03:34:15Z",
       "sha": "e1d9dff"
+    },
+    "wiseu-j102835-493252-hidden-cold-dwarf": {
+      "at": "2026-12-25T08:50:38Z",
+      "sha": "ec54557"
     },
     "wolf-1455-ag-dor-five-body": {
       "at": "2026-12-11T19:02:27Z",
@@ -17833,7 +17849,11 @@
     "3677": "/white-dwarfs-eclipsed-by-likely-brown-dwarfs",
     "3678": "/minute-flares-rate-by-galactic-latitude-rubin-dp2",
     "3679": "/hd-7977-missed-the-solar-system",
-    "3680": "/kepler-sunlike-superflares-double-cosmic-ray-hits"
+    "3680": "/kepler-sunlike-superflares-double-cosmic-ray-hits",
+    "3681": "/wiseu-j102835-493252-hidden-cold-dwarf",
+    "3682": "/hess-j1731-347-neutron-star-not-light",
+    "3683": "/j165552-tidal-disruption-candidate-hendrik",
+    "3684": "/roman-xmm-lss-598-supernova-candidates"
   },
   "verifications": {
     "jws059": [

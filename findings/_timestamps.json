@@ -13602,6 +13602,10 @@
       "at": "2026-12-23T12:14:57Z",
       "sha": "b6627ae"
     },
+    "ztf-j194159-cygnus-x-eclipsing-binary/main-star-eclipses-period-open": {
+      "at": "2026-12-25T18:07:49Z",
+      "sha": "3aaee0a"
+    },
     "ztf-j194244-cyg-3h-variable/tess-settles-the-period": {
       "at": "2026-12-25T06:23:55Z",
       "sha": "e917944"
@@ -18152,7 +18156,8 @@
     "3742": "/hst-f814w-faders-infrared-219",
     "3743": "/ngc-7250-hsc-85058936-fading#followup-blue-source-10081",
     "3744": "/ztf-archival-plutino-candidate-zls0013",
-    "3745": "/ztf-archival-plutino-candidate-zls0013"
+    "3745": "/ztf-archival-plutino-candidate-zls0013",
+    "3746": "/ztf-j194159-cygnus-x-eclipsing-binary#followup-main-star-eclipses-period-open"
   },
   "verifications": {
     "jws059": [

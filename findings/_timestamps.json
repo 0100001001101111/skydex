@@ -2156,9 +2156,17 @@
       "at": "2026-12-10T10:20:17Z",
       "sha": "3cd46cb"
     },
+    "gaia-dr3-1542771017438944768-deep-irregular-dips": {
+      "at": "2026-12-25T07:49:55Z",
+      "sha": "76f2a6f"
+    },
     "gaia-dr3-1758112534400771200-warm-dust": {
       "at": "2026-12-23T16:17:32Z",
       "sha": "cfd75ff"
+    },
+    "gaia-dr3-1848805991537033728-strongly-variable-warm-dust": {
+      "at": "2026-12-25T07:50:35Z",
+      "sha": "68d884f"
     },
     "gaia-dr3-2505629258438186496": {
       "at": "2026-12-11T16:13:45Z",
@@ -2172,6 +2180,22 @@
       "at": "2026-12-14T18:46:44Z",
       "sha": "873efe3"
     },
+    "gaia-dr3-4498863485336982272-luminous-variable-dust": {
+      "at": "2026-12-25T07:50:00Z",
+      "sha": "57333f8"
+    },
+    "gaia-dr3-5998117099570465152-recurrent-infrared-outbursts": {
+      "at": "2026-12-25T07:50:41Z",
+      "sha": "a0ece2c"
+    },
+    "gaia-dr3-6009182309712770560-warm-dust-fast-star": {
+      "at": "2026-12-25T07:50:29Z",
+      "sha": "5ec47ee"
+    },
+    "gaia-dr3-605640416515087616-hot-dust-high-latitude": {
+      "at": "2026-12-25T07:50:24Z",
+      "sha": "f39e596"
+    },
     "gaia-dr3-6392332562602474368-infrared-outburst": {
       "at": "2026-12-23T19:15:18Z",
       "sha": "ea827ba"
@@ -2179,6 +2203,10 @@
     "gaia-dr3-6505057483979425024-dusty-red-dwarf": {
       "at": "2026-12-24T12:53:26Z",
       "sha": "907f2fb"
+    },
+    "gaia-dr3-6865315286324246400-hot-dust-quiet-star": {
+      "at": "2026-12-25T07:50:18Z",
+      "sha": "341205a"
     },
     "gaia-dr3-6900334216267177600-dimming-dusty-star": {
       "at": "2026-12-23T21:21:26Z",
@@ -17753,7 +17781,14 @@
     "3648": "/tgv-secondary-eclipse-phase",
     "3649": "/ngc-1851e-atnf-position",
     "3650": "/neowise-v2-epoch-association-forensics-and-gaia-dr4-asteroid-thermal-contrast",
-    "3651": "/marion-survey-small-planets"
+    "3651": "/marion-survey-small-planets",
+    "3652": "/gaia-dr3-4498863485336982272-luminous-variable-dust",
+    "3653": "/gaia-dr3-5998117099570465152-recurrent-infrared-outbursts",
+    "3654": "/gaia-dr3-1542771017438944768-deep-irregular-dips",
+    "3655": "/gaia-dr3-1848805991537033728-strongly-variable-warm-dust",
+    "3656": "/gaia-dr3-6009182309712770560-warm-dust-fast-star",
+    "3657": "/gaia-dr3-605640416515087616-hot-dust-high-latitude",
+    "3658": "/gaia-dr3-6865315286324246400-hot-dust-quiet-star"
   },
   "verifications": {
     "jws059": [

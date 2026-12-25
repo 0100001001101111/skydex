@@ -12822,6 +12822,10 @@
       "at": "2026-12-20T14:32:03Z",
       "sha": "af5a539"
     },
+    "tyc-67-354-1-eblm-eclipsing-binary/second-eclipse-and-radius": {
+      "at": "2026-12-25T01:19:13Z",
+      "sha": "f4a27d0"
+    },
     "tyc-7060-1284-1/joint-positions-velocities": {
       "at": "2026-12-24T10:14:07Z",
       "sha": "47a58eb"
@@ -17374,7 +17378,8 @@
     "3569": "/giant-flicker-gravity-temperature-law",
     "3570": "/long-eclipse-star-ngc-1502",
     "3571": "/star-reddened-twice-fine-dust",
-    "3572": "/three-eso-vista-w91-near-ir-tno-locks-and-video-census"
+    "3572": "/three-eso-vista-w91-near-ir-tno-locks-and-video-census",
+    "3573": "/tyc-67-354-1-eblm-eclipsing-binary#followup-second-eclipse-and-radius"
   },
   "verifications": {
     "jws059": [

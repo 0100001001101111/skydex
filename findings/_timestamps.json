@@ -2032,6 +2032,10 @@
       "at": "2026-12-15T18:20:27Z",
       "sha": "0ee12bb"
     },
+    "four-archival-asteroid-precoveries": {
+      "at": "2026-12-25T06:36:48Z",
+      "sha": "d7153df"
+    },
     "four-bright-rubin-kbo-decam-recoveries": {
       "at": "2026-12-16T21:59:12Z",
       "sha": "5e0a28d"
@@ -7956,6 +7960,10 @@
       "at": "2026-12-24T12:13:01Z",
       "sha": "5a1ac8c"
     },
+    "three-itf-asteroid-arc-extensions": {
+      "at": "2026-12-25T06:36:48Z",
+      "sha": "d7153df"
+    },
     "three-live-rubin-cosmos-tnos-dec-2026": {
       "at": "2026-12-19T19:46:56Z",
       "sha": "aff244e"
@@ -11909,6 +11917,10 @@
     "mm-sip-crn-gaia-dr4-5-orbits/independent-epoch-and-velocity-tests": {
       "at": "2026-12-15T04:59:13Z",
       "sha": "d835e59"
+    },
+    "mpc-itf-28-main-belt-identifications/l03407-two-earlier-nights": {
+      "at": "2026-12-25T06:36:48Z",
+      "sha": "d7153df"
     },
     "mpc-itf-outer-ss-2026-12-10/gct-catalogue-cross-identification": {
       "at": "2026-12-16T08:15:16Z",
@@ -17669,7 +17681,8 @@
     "3630": "/hd-103794-brightening-hendrik",
     "3632": "/variable-nebulae-young-stars-hendrik",
     "3633": "/two-bulge-stars-dimmed-2017-2019-hendrik",
-    "3636": "/ztf-j194244-cyg-3h-variable#followup-tess-settles-the-period"
+    "3636": "/ztf-j194244-cyg-3h-variable#followup-tess-settles-the-period",
+    "3637": "/four-archival-asteroid-precoveries"
   },
   "verifications": {
     "jws059": [

@@ -628,6 +628,10 @@
       "at": "2026-12-11T07:15:01Z",
       "sha": "345a8f7"
     },
+    "century-test-ellipsoidal-companions-harvard-plates": {
+      "at": "2026-12-25T09:00:27Z",
+      "sha": "490f58b"
+    },
     "cep-ob3b-yso-j22572702": {
       "at": "2026-12-09T20:49:20Z",
       "sha": "c414758"
@@ -17880,7 +17884,8 @@
     "3688": "/giant-arc-vanishes-in-new-data",
     "3689": "/planet-y-tilted-kuiper-belt-retest",
     "3690": "/exoplanet-archive-default-transit-times-wrong-clock",
-    "3691": "/des17e1gy-supernova-behind-galaxy"
+    "3691": "/des17e1gy-supernova-behind-galaxy",
+    "3692": "/century-test-ellipsoidal-companions-harvard-plates"
   },
   "verifications": {
     "jws059": [

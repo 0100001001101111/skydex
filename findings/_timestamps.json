@@ -5340,6 +5340,10 @@
       "at": "2026-12-24T09:42:29Z",
       "sha": "6b2ac02"
     },
+    "ngc-300-j005513-star-listed-as-quasar": {
+      "at": "2026-12-25T14:18:55Z",
+      "sha": "d9f784e"
+    },
     "ngc-3621-hsc-44261340-fade": {
       "at": "2026-12-16T05:38:28Z",
       "sha": "efa97dd"
@@ -8795,6 +8799,10 @@
     "tic-454244928-01": {
       "at": "2026-12-19T05:50:46Z",
       "sha": "7b34d1f"
+    },
+    "tic-456769317-two-giant-planets": {
+      "at": "2026-12-25T14:19:43Z",
+      "sha": "f57740d"
     },
     "tic-45918514": {
       "at": "2026-12-21T22:52:07Z",
@@ -18085,7 +18093,9 @@
     "3729": "/uranus-gamma-ring-arc-jwst-2023-2026",
     "3730": "/uranus-ring-waves-jwst-2025",
     "3731": "/tic-12360882-fading-eclipses#followup-third-star-weighed-by-eclipse-clock",
-    "3732": "/wdj2120p1432-red-swing-79-minutes"
+    "3732": "/wdj2120p1432-red-swing-79-minutes",
+    "3733": "/ngc-300-j005513-star-listed-as-quasar",
+    "3734": "/tic-456769317-two-giant-planets"
   },
   "verifications": {
     "jws059": [

@@ -1912,6 +1912,10 @@
       "at": "2026-12-14T09:03:26Z",
       "sha": "3644be1"
     },
+    "exoplanet-archive-default-transit-times-wrong-clock": {
+      "at": "2026-12-25T08:56:56Z",
+      "sha": "a728e7d"
+    },
     "fairall-0867-changing-look-sy19-to-sy12": {
       "at": "2026-12-20T13:36:51Z",
       "sha": "4656671"
@@ -17870,7 +17874,8 @@
     "3686": "/roman-j021930-newborn-supernova",
     "3687": "/galaxy-nuclei-changing-hendrik",
     "3688": "/giant-arc-vanishes-in-new-data",
-    "3689": "/planet-y-tilted-kuiper-belt-retest"
+    "3689": "/planet-y-tilted-kuiper-belt-retest",
+    "3690": "/exoplanet-archive-default-transit-times-wrong-clock"
   },
   "verifications": {
     "jws059": [

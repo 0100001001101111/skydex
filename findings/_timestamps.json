@@ -3316,6 +3316,10 @@
       "at": "2026-12-15T08:33:32Z",
       "sha": "b4604d1"
     },
+    "gaia-dr4-five-faint-red-dwarf-dark-companions": {
+      "at": "2026-12-25T16:39:07Z",
+      "sha": "fa7c5af"
+    },
     "gaia-dr4-five-uncataloged-dual-quasars": {
       "at": "2026-12-13T10:51:51Z",
       "sha": "88cbd8e"
@@ -18117,7 +18121,8 @@
     "3737": "/hip-116374-b",
     "3738": "/hd-200143-b",
     "3739": "/gaia-dr4-4467194522497545984-dark-companion",
-    "3740": "/sadie-bd01-254#followup-gaia-velocities-confirm-binary"
+    "3740": "/sadie-bd01-254#followup-gaia-velocities-confirm-binary",
+    "3741": "/gaia-dr4-five-faint-red-dwarf-dark-companions"
   },
   "verifications": {
     "jws059": [

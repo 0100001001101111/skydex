@@ -4016,6 +4016,10 @@
       "at": "2026-12-11T16:26:44Z",
       "sha": "572ae56"
     },
+    "hd-208068-wide-wd-candidate": {
+      "at": "2026-12-25T00:59:29Z",
+      "sha": "16f326e"
+    },
     "hd-209767": {
       "at": "2026-12-11T17:56:57Z",
       "sha": "0a06bb5"
@@ -9340,6 +9344,10 @@
       "at": "2026-12-11T02:54:09Z",
       "sha": "78d0e2f"
     },
+    "vv-274-triple-active-nuclei": {
+      "at": "2026-12-25T00:59:12Z",
+      "sha": "84245ca"
+    },
     "vvv-decaps-gaia-dr4-bulge-lmc-cluster-benchmark-and-null": {
       "at": "2026-12-19T15:32:52Z",
       "sha": "b6247ff"
@@ -9575,6 +9583,10 @@
     "white-dwarf-periodic-candidates-gaia-dr4-ztf-tess": {
       "at": "2026-12-18T14:21:37Z",
       "sha": "59fbce6"
+    },
+    "white-dwarfs-eclipsed-by-likely-brown-dwarfs": {
+      "at": "2026-12-25T00:58:39Z",
+      "sha": "086cd67"
     },
     "white-dwarfs-opposite-colours": {
       "at": "2026-12-24T12:52:12Z",
@@ -17324,7 +17336,10 @@
     "3559": "/m83-ngc-4449-stars-listed-as-quasars",
     "3560": "/pulsar-jerk-constant-xi-audit",
     "3561": "/subaru-zwcl0857-two-cold-classical-kbos-and-r27-census",
-    "3562": "/tess-archive-distant-object-candidates"
+    "3562": "/tess-archive-distant-object-candidates",
+    "3563": "/white-dwarfs-eclipsed-by-likely-brown-dwarfs",
+    "3564": "/vv-274-triple-active-nuclei",
+    "3565": "/hd-208068-wide-wd-candidate"
   },
   "verifications": {
     "jws059": [

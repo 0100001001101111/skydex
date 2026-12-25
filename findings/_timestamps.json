@@ -9220,6 +9220,10 @@
       "at": "2026-12-18T11:37:07Z",
       "sha": "8f00209"
     },
+    "ux-scl-dusty-star-blanco-1": {
+      "at": "2026-12-25T04:14:18Z",
+      "sha": "9206145"
+    },
     "v0654-cas-eclipses-switched-on": {
       "at": "2026-12-24T05:09:54Z",
       "sha": "803b975"
@@ -17487,7 +17491,8 @@
     "3591": "/at-2021jve-radio-infrared-flare",
     "3592": "/askap-j1448-6856-earlier-optical-high-state",
     "3593": "/kepler-field-long-period-eclipsing-binaries-tess",
-    "3594": "/gaia-dr4-tess-four-ellipsoidal-compact-binaries#followup-starspots-change-the-wave"
+    "3594": "/gaia-dr4-tess-four-ellipsoidal-compact-binaries#followup-starspots-change-the-wave",
+    "3595": "/ux-scl-dusty-star-blanco-1"
   },
   "verifications": {
     "jws059": [

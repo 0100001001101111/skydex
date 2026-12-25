@@ -13022,6 +13022,10 @@
       "at": "2026-12-23T07:51:04Z",
       "sha": "44fda58"
     },
+    "tic-12360882-fading-eclipses/third-star-weighed-by-eclipse-clock": {
+      "at": "2026-12-25T13:57:39Z",
+      "sha": "04b7fae"
+    },
     "tic-137479581-01/gaia-velocities-mass-limit": {
       "at": "2026-12-25T05:44:01Z",
       "sha": "8ee5362"
@@ -18075,7 +18079,8 @@
     "3726": "/decam-dtn0027",
     "3727": "/hess-j1731-347-neutron-star-not-light",
     "3729": "/uranus-gamma-ring-arc-jwst-2023-2026",
-    "3730": "/uranus-ring-waves-jwst-2025"
+    "3730": "/uranus-ring-waves-jwst-2025",
+    "3731": "/tic-12360882-fading-eclipses#followup-third-star-weighed-by-eclipse-clock"
   },
   "verifications": {
     "jws059": [

@@ -3996,6 +3996,10 @@
       "at": "2026-12-12T16:27:59Z",
       "sha": "55cada0"
     },
+    "giant-arc-vanishes-in-new-data": {
+      "at": "2026-12-25T08:53:55Z",
+      "sha": "c7d9565"
+    },
     "giant-flicker-gravity-temperature-law": {
       "at": "2026-12-25T01:09:47Z",
       "sha": "a34f660"
@@ -5636,6 +5640,10 @@
       "at": "2026-12-17T13:46:05Z",
       "sha": "3e34d71"
     },
+    "planet-y-tilted-kuiper-belt-retest": {
+      "at": "2026-12-25T08:54:36Z",
+      "sha": "c86aaa4"
+    },
     "planet9-galactic-plane-exclusion-2026-12-11": {
       "at": "2026-12-11T04:15:42Z",
       "sha": "a267bd3"
@@ -6627,6 +6635,10 @@
     "roman-hst-cosmos-faint-proper-motion-candidates": {
       "at": "2026-12-11T23:05:28Z",
       "sha": "d95b212"
+    },
+    "roman-j021930-newborn-supernova": {
+      "at": "2026-12-25T08:52:55Z",
+      "sha": "daa460a"
     },
     "roman-j033008-07-524751-2": {
       "at": "2026-12-12T15:02:43Z",
@@ -17853,7 +17865,12 @@
     "3681": "/wiseu-j102835-493252-hidden-cold-dwarf",
     "3682": "/hess-j1731-347-neutron-star-not-light",
     "3683": "/j165552-tidal-disruption-candidate-hendrik",
-    "3684": "/roman-xmm-lss-598-supernova-candidates"
+    "3684": "/roman-xmm-lss-598-supernova-candidates",
+    "3685": "/roman-wfi-lens-candidates-hendrik",
+    "3686": "/roman-j021930-newborn-supernova",
+    "3687": "/galaxy-nuclei-changing-hendrik",
+    "3688": "/giant-arc-vanishes-in-new-data",
+    "3689": "/planet-y-tilted-kuiper-belt-retest"
   },
   "verifications": {
     "jws059": [

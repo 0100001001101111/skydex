@@ -4744,6 +4744,10 @@
       "at": "2026-12-16T20:21:06Z",
       "sha": "5a1326c"
     },
+    "jwst-n1-abell2744-nov2026-transient": {
+      "at": "2026-12-25T20:03:17Z",
+      "sha": "76cde5c"
+    },
     "jwst-nircam-goods-s-37617": {
       "at": "2026-12-15T05:17:48Z",
       "sha": "bb3f6ba"
@@ -18209,7 +18213,8 @@
     "3755": "/tic-81729154-roap-candidate",
     "3756": "/tic-360528858-roap-candidate",
     "3757": "/jupiter-irregulars-itf-2003-2026",
-    "3758": "/gaia-dr4-rr-lyrae-check-two-new-streams"
+    "3758": "/gaia-dr4-rr-lyrae-check-two-new-streams",
+    "3759": "/jwst-n1-abell2744-nov2026-transient"
   },
   "verifications": {
     "jws059": [

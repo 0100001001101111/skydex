@@ -384,6 +384,10 @@
       "at": "2026-12-24T16:32:08Z",
       "sha": "4648bfd"
     },
+    "at-2019njt-late-radio-flare-hendrik": {
+      "at": "2026-12-25T05:32:52Z",
+      "sha": "2e99b67"
+    },
     "at-2020acpv-dwarf-nova-82-minute-pulse": {
       "at": "2026-12-24T16:31:48Z",
       "sha": "e08cebe"
@@ -17585,7 +17589,8 @@
     "3609": "/marion-survey-small-planets",
     "3610": "/tess-archive-distant-object-candidates",
     "3611": "/tess-archive-distant-object-candidates",
-    "3613": "/vanished-stars-hendrik"
+    "3613": "/vanished-stars-hendrik",
+    "3614": "/at-2019njt-late-radio-flare-hendrik"
   },
   "verifications": {
     "jws059": [

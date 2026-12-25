@@ -5148,6 +5148,10 @@
       "at": "2026-12-24T17:24:03Z",
       "sha": "ba5925c"
     },
+    "nine-carbon-stars-hiding-in-soot": {
+      "at": "2026-12-25T02:20:07Z",
+      "sha": "3587ede"
+    },
     "nine-white-dwarfs-moving-companion-lines": {
       "at": "2026-12-24T18:53:42Z",
       "sha": "a205be6"
@@ -17390,7 +17394,8 @@
     "3573": "/tyc-67-354-1-eblm-eclipsing-binary#followup-second-eclipse-and-radius",
     "3574": "/tno-2015-gd59-wide-companion-hst-cfht",
     "3575": "/tess-archive-distant-object-candidates",
-    "3576": "/gaia-dr4-5343665685410154112-dark-companion"
+    "3576": "/gaia-dr4-5343665685410154112-dark-companion",
+    "3577": "/nine-carbon-stars-hiding-in-soot"
   },
   "verifications": {
     "jws059": [

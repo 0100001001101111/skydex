@@ -10934,6 +10934,10 @@
       "at": "2026-12-23T20:52:43Z",
       "sha": "05680e9"
     },
+    "gaia-083726-001811-candidate-triple/white-dwarf-member-and-1999-position": {
+      "at": "2026-12-25T21:42:09Z",
+      "sha": "28baa50"
+    },
     "gaia-2018134493102158336-deep-recurrence/shallow-second-eclipse": {
       "at": "2026-12-24T23:51:19Z",
       "sha": "7d995f2"
@@ -13957,6 +13961,9 @@
     ],
     "four-live-rubin-tnos-and-second-opp-locks-2026/nvst7803-2025-2026-season": [
       "findings/followups/four-live-rubin-tnos-and-second-opp-locks-2026/assets/nvst7803-2025-2026-season/alerts.webp"
+    ],
+    "gaia-083726-001811-candidate-triple/white-dwarf-member-and-1999-position": [
+      "findings/followups/gaia-083726-001811-candidate-triple/assets/white-dwarf-member-and-1999-position/figure.webp"
     ],
     "gaia-dr3-1376763865657488512/wise-offset-template-test": [
       "findings/followups/gaia-dr3-1376763865657488512/assets/wise-offset-template-test/offset.webp"
@@ -18281,7 +18288,8 @@
     "3772": "/webb-three-cluster-fields",
     "3773": "/wdj1919-1102#followup-flickers-and-fades-without-colour",
     "3777": "/jmrd-jovian-moons-2001-2026#followup-jmrd241-jcc8sep",
-    "3780": "/tno-2015-gd59-wide-companion-hst-cfht#followup-mutual-orbit-elements"
+    "3780": "/tno-2015-gd59-wide-companion-hst-cfht#followup-mutual-orbit-elements",
+    "3781": "/gaia-083726-001811-candidate-triple#followup-white-dwarf-member-and-1999-position"
   },
   "verifications": {
     "jws059": [

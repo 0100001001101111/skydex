@@ -13018,6 +13018,10 @@
       "at": "2026-12-15T17:31:21Z",
       "sha": "9a1bced"
     },
+    "tic-330951195-planet-candidate/interactive-3d-galactic-map": {
+      "at": "2026-12-25T09:31:35Z",
+      "sha": "8c023db"
+    },
     "tic-333640020/pixel-check-and-unlisted-epochs": {
       "at": "2026-12-24T20:23:04Z",
       "sha": "6aef766"
@@ -13050,17 +13054,33 @@
       "at": "2026-12-24T21:09:55Z",
       "sha": "e58c5f6"
     },
+    "tic-415156807-ground-confirmed/interactive-3d-galactic-map": {
+      "at": "2026-12-25T09:31:35Z",
+      "sha": "8c023db"
+    },
     "tic-415156807-ground-confirmed/star-page-links-and-next-eclipses": {
       "at": "2026-12-24T10:15:47Z",
       "sha": "c9ec76c"
+    },
+    "tic-422106434-ground-confirmed/interactive-3d-galactic-map": {
+      "at": "2026-12-25T09:31:35Z",
+      "sha": "8c023db"
     },
     "tic-422106434-ground-confirmed/star-page-links-and-next-eclipses": {
       "at": "2026-12-24T10:15:47Z",
       "sha": "c9ec76c"
     },
+    "tic-422223672-planet-candidate/interactive-3d-galactic-map": {
+      "at": "2026-12-25T09:31:35Z",
+      "sha": "8c023db"
+    },
     "tic-424431647-01/independent-recovery": {
       "at": "2026-12-13T06:37:50Z",
       "sha": "fa79917"
+    },
+    "tic-430806628-ground-confirmed/interactive-3d-galactic-map": {
+      "at": "2026-12-25T09:31:35Z",
+      "sha": "8c023db"
     },
     "tic-430806628-ground-confirmed/star-page-links-and-next-eclipses": {
       "at": "2026-12-24T10:15:47Z",
@@ -13289,6 +13309,10 @@
     "ucac4-552-104998/reply-to-hunt-audit": {
       "at": "2026-12-24T23:24:17Z",
       "sha": "da5d511"
+    },
+    "v345-lac-tess-eclipsing-binary-candidates/interactive-3d-galactic-map": {
+      "at": "2026-12-25T09:31:35Z",
+      "sha": "8c023db"
     },
     "venus-co2-rotational-raman-comb-espresso-harps-espadons/cochran-1981-venus-null-priority-resolution": {
       "at": "2026-12-23T21:35:50Z",
@@ -17940,7 +17964,8 @@
     "3700": "/cold-brown-dwarfs-milky-way-plane-wise-images",
     "3701": "/gaia-4288183244850920192-white-dwarf-lensing-2024",
     "3702": "/msh-15-52-carbon-monoxide-ejecta-knots",
-    "3704": "/rare-earth-stars-century-rotation-harvard-plates"
+    "3704": "/rare-earth-stars-century-rotation-harvard-plates",
+    "3705": "/tic-330951195-planet-candidate#followup-interactive-3d-galactic-map"
   },
   "verifications": {
     "jws059": [

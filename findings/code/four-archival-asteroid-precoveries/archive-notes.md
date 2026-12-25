@@ -6,7 +6,7 @@ Four filings report measurements of known asteroids on 13 nights. The observatio
 
 Save the two CSVs and `verify-archive.py` together. Run `python3 verify-archive.py` with Python 3.9 or newer. It checks file hashes, unique products, night membership, control ranks and flags. It makes no network requests.
 
-The public tables contain the exposure inventory and measurement diagnostics. Coordinates still in the MPC validation queue are omitted. The summary gives orbit residuals as reported statistics. Check the proposed astrometry by measuring the underlying public exposures independently.
+If `positions.csv` is present, the script selects its `Parallax` rows and joins them on object, UTC midpoint, station and duration. It then checks a digest of all 34 reported positions, uncertainties, correlations, catalogues and matching fields. Literal text precision matters. You can also pass one or more position CSV paths on the command line. A successful check establishes consistency with the filed values. It cannot independently validate the underlying image measurements.
 
 ## Find an exposure
 

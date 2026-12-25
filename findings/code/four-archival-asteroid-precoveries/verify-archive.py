@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 HERE = Path(__file__).resolve().parent
-# Hash the position fields only, in the precise text form used for filing.
+# Hash the publicly reported fields only, in the precise text form used for filing.
 COLUMNS = 'object utc station ra_deg dec_deg rmsRA rmsDec rmsCorr astCat exp'.split()
 POSITIONS_HASH = '5bfa0dc13e57a3099f8db59b0a3c3d6c5db343fb612a30a02cf00ba0377b6543'
 TABLE_HASHES = {

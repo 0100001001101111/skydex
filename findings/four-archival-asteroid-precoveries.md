@@ -66,12 +66,20 @@ viewer_data:
     label: 2026 HT
     color: '#ed86ab'
 reproduce:
-  command: python3 findings/code/four-archival-asteroid-precoveries/verify-archive.py
+  command: python3 findings/code/four-archival-asteroid-precoveries/check.py
   files:
   - path: findings/code/four-archival-asteroid-precoveries/summary.csv
     label: Arc lengths, row counts, residuals and assignment status
   - path: findings/code/four-archival-asteroid-precoveries/date-omissions.csv
     label: Prediction errors after removing each added UTC date
+  - path: findings/code/four-archival-asteroid-precoveries/check.py
+    label: Verify row counts, residuals and time spans offline
+  - path: findings/code/four-archival-asteroid-precoveries/positions.csv
+    label: Positions and signed residuals, without clipping
+  - path: findings/code/four-archival-asteroid-precoveries/orbits.json
+    label: Fitted states, observatory constants and omission results
+  - path: findings/code/four-archival-asteroid-precoveries/orbit_check.py
+    label: Compute directions and refit with JPL DE440s
   - path: findings/code/four-archival-asteroid-precoveries/archive-evidence.csv
     label: 34 public exposures and individual measurement checks
   - path: findings/code/four-archival-asteroid-precoveries/archive-controls.csv

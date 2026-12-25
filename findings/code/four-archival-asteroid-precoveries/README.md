@@ -15,12 +15,21 @@ For these two faint cases the original uncertainty stress test allowed a shared 
 
 Reference rows are from the MPC observation service. The comparison fit assigns a common 1″ working scale in each coordinate, so every position has equal weight. The measurement uncertainties apply to the image reduction and do not enter this particular diagnostic.
 
+## Recompute the fits
 
-## Reading the orbit checks
+Use Python 3.10 or newer. From this directory run `python3 check.py` for a standard-library recalculation of the counts, spans and residual summaries. For the dynamics, use NumPy, SciPy, Astropy with its Earth orientation tables, jplephem and the [JPL DE440s kernel](https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp). Supply the local file path. The program verifies the kernel checksum and makes no network requests.
 
-[summary.csv](summary.csv) reports the two spans, the number of observations and root mean square error per coordinate from all 220 positions. [date-omissions.csv](date-omissions.csv) gives the largest angular error for each added date after all observations on that date were removed and the rest refitted. The trials started from the selected solution. The archive table gives diagnostics from the original weighted checks separately.
+```sh
+python3 orbit_check.py /path/to/de440s.bsp --refit --omit-dates
+```
 
-The fit used topocentric directions with geometric light time, planetary and lunar perturbations from [JPL DE440s](https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp) and the leading solar relativistic term. Plot orbits show the shapes of the fitted osculating ellipses. Exact positions awaiting validation are omitted from the public attachments. The orbit test is a reported result. The exposure list enables independent measurement of the original data. Use the table verifier only to check the published inventory and ranks.
+The script without optional switches propagates the supplied states. Refitting begins at the same solution. The omission test fits the remaining data after removing every measurement on one UTC date, repeating for each added date. The number in [date-omissions.csv](date-omissions.csv) is the largest two-dimensional error on that date. A date is an observing group here. These are conditional tests after selection. A small error does not establish a unique link or calibrate the chance of a false match.
+
+[positions.csv](positions.csv) gives UTC, MPC station code, right ascension and declination in degrees, the working scale in arcseconds, and signed observed-minus-computed east and north residuals in arcseconds. RMS is the square root of the sum of both squared residual components divided by twice the observation count. All retained observations contribute without clipping. Additional decimal places preserve conversions.
+
+[orbits.json](orbits.json) lists the six heliocentric Cartesian components in ICRF axes, AU and AU/day at the stated JD TDB, plus J2000 ecliptic osculating elements in AU and degrees. Each station triple is east longitude in degrees, ρ cos φ and ρ sin φ from [MPC observatory codes](https://www.minorplanetcenter.net/iau/lists/ObsCodes.html). The trajectory uses the Sun, eight planets, the Moon and Pluto with [DE440 system masses](https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/gm_de440.tpc), separate Earth and Moon, leading solar relativistic acceleration, geometric light time and a topocentric observer. Linear corrections neglect relativistic derivatives. We omit asteroid perturbations, light bending and survey debiasing. Small differences from other orbit codes and Earth orientation tables are expected. Reproduction tolerances of 0.02″ per component and 0.1″ in the largest omission error are software checks, separate from the scientific uncertainties.
+
+For the new rows, `rmsRA` is the east uncertainty including the cosine of declination, `rmsDec` is north, both in arcseconds. `rmsCorr` is their dimensionless correlation. `astCat` gives the astrometric catalogue and `exp` the duration in seconds. Blank fields are not applicable to the reference-table extract.
 
 ## Sources and credit
 

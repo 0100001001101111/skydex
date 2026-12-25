@@ -12230,6 +12230,10 @@
       "at": "2026-12-24T09:48:51Z",
       "sha": "249606d"
     },
+    "jmrd-jovian-moons-2001-2026/jmrd241-jcc8sep": {
+      "at": "2026-12-25T21:22:03Z",
+      "sha": "49f0524"
+    },
     "jupiter-itf-2011-2026/as09c2b-cfht-decam": {
       "at": "2026-12-22T17:26:37Z",
       "sha": "28acb3f"
@@ -18271,7 +18275,8 @@
     "3770": "/jades-171147-hidden-galaxy",
     "3771": "/a2744-dec-2023-transient-candidate",
     "3772": "/webb-three-cluster-fields",
-    "3773": "/wdj1919-1102#followup-flickers-and-fades-without-colour"
+    "3773": "/wdj1919-1102#followup-flickers-and-fades-without-colour",
+    "3777": "/jmrd-jovian-moons-2001-2026#followup-jmrd241-jcc8sep"
   },
   "verifications": {
     "jws059": [

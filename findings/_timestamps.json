@@ -11342,6 +11342,10 @@
       "at": "2026-12-15T01:23:25Z",
       "sha": "b1fd41a"
     },
+    "gaia-dr4-tess-four-ellipsoidal-compact-binaries/starspots-change-the-wave": {
+      "at": "2026-12-25T04:10:09Z",
+      "sha": "db34391"
+    },
     "gaia-dr4-thisbe-mass-too-high-no-new-binary-asteroids/v4-formal-significance-li-2023-credited": {
       "at": "2026-12-17T07:57:51Z",
       "sha": "d8d3d05"
@@ -17482,7 +17486,8 @@
     "3590": "/pantheon-plus-repeat-variance#followup-unite-light-curve-errors",
     "3591": "/at-2021jve-radio-infrared-flare",
     "3592": "/askap-j1448-6856-earlier-optical-high-state",
-    "3593": "/kepler-field-long-period-eclipsing-binaries-tess"
+    "3593": "/kepler-field-long-period-eclipsing-binaries-tess",
+    "3594": "/gaia-dr4-tess-four-ellipsoidal-compact-binaries#followup-starspots-change-the-wave"
   },
   "verifications": {
     "jws059": [

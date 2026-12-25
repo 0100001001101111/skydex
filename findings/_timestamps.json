@@ -13086,6 +13086,10 @@
       "at": "2026-12-23T07:51:04Z",
       "sha": "44fda58"
     },
+    "tic-121288508-eclipsing-companion/companion-is-a-small-star": {
+      "at": "2026-12-25T19:08:01Z",
+      "sha": "b274ce9"
+    },
     "tic-12360882-fading-eclipses/third-star-weighed-by-eclipse-clock": {
       "at": "2026-12-25T13:57:39Z",
       "sha": "04b7fae"
@@ -18182,7 +18186,8 @@
     "3748": "/three-coias-two-night-tnos-archival-arcs",
     "3749": "/little-red-dot-candidates-ztf-variability",
     "3750": "/tyc-3585-111-1-polar-circumbinary-bd",
-    "3751": "/gaia-dr4-5652543721681115776-mdwarf-wd-binary"
+    "3751": "/gaia-dr4-5652543721681115776-mdwarf-wd-binary",
+    "3752": "/tic-121288508-eclipsing-companion#followup-companion-is-a-small-star"
   },
   "verifications": {
     "jws059": [

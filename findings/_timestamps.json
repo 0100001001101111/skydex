@@ -144,6 +144,10 @@
       "at": "2026-12-13T21:43:37Z",
       "sha": "8fb428b"
     },
+    "2026-dy92": {
+      "at": "2026-12-25T23:42:18Z",
+      "sha": "7a8ecb8"
+    },
     "2026-eb130-decam-precovery": {
       "at": "2026-12-24T11:59:42Z",
       "sha": "d04c4b3"
@@ -10894,6 +10898,10 @@
       "at": "2026-12-14T17:55:54Z",
       "sha": "ceab011"
     },
+    "euclid-dr1-cosmos-18-tnos/ecos09-subaru-2016": {
+      "at": "2026-12-25T23:40:42Z",
+      "sha": "0e0b556"
+    },
     "euclid-dr1-cosmos-18-tnos/euclid-jwst-second-opposition": {
       "at": "2026-12-16T05:44:45Z",
       "sha": "8e3b411"
@@ -11742,6 +11750,10 @@
       "at": "2026-12-11T18:57:51Z",
       "sha": "ad19d6b"
     },
+    "gaia-dr4-microlensing-bh-vim-harmonic-audit/arawnisia-lens-geometry": {
+      "at": "2026-12-25T23:42:35Z",
+      "sha": "0e433cd"
+    },
     "gaia-dr4-microlensing-bh-vim-harmonic-audit/arawnisia-moving-blend": {
       "at": "2026-12-25T22:11:44Z",
       "sha": "455c133"
@@ -12345,6 +12357,10 @@
     "majipoor-tic7907570-dr4-eclipsing-brown-dwarf/second-eclipse-is-tidal-wave": {
       "at": "2026-12-25T07:25:09Z",
       "sha": "7c7a9ae"
+    },
+    "makemake-methane-recurrence/makemake-gas-profile": {
+      "at": "2026-12-25T23:41:32Z",
+      "sha": "c139051"
     },
     "makemake-methane-recurrence/makemake-sky-test": {
       "at": "2026-12-25T22:59:37Z",
@@ -13602,6 +13618,10 @@
       "at": "2026-12-24T23:24:17Z",
       "sha": "da5d511"
     },
+    "uranus-subaru-2008-2024/uranus-period-pair": {
+      "at": "2026-12-25T23:41:27Z",
+      "sha": "db808dd"
+    },
     "v345-lac-tess-eclipsing-binary-candidates/interactive-3d-galactic-map": {
       "at": "2026-12-25T09:31:35Z",
       "sha": "8c023db"
@@ -13993,6 +14013,10 @@
     "els25a/vst-omegacam-2017": [
       "findings/followups/els25a/assets/vst-omegacam-2017/vst_detection.png"
     ],
+    "euclid-dr1-cosmos-18-tnos/ecos09-subaru-2016": [
+      "findings/followups/euclid-dr1-cosmos-18-tnos/assets/ecos09-subaru-2016/path.webp",
+      "findings/followups/euclid-dr1-cosmos-18-tnos/assets/ecos09-subaru-2016/tests.webp"
+    ],
     "euclid-dr1-j1020-6928-radio-dual-qso/vlass-sir-gate6-self-audit": [
       "findings/followups/euclid-dr1-j1020-6928-radio-dual-qso/assets/vlass-sir-gate6-self-audit/j1020_vlass_sir_audit.webp"
     ],
@@ -14194,6 +14218,10 @@
     "gaia-dr4-magnetic-wd-3446528/tess-ztf-clock": [
       "findings/followups/gaia-dr4-magnetic-wd-3446528/assets/tess-ztf-clock/wd-maps.png"
     ],
+    "gaia-dr4-microlensing-bh-vim-harmonic-audit/arawnisia-lens-geometry": [
+      "findings/followups/gaia-dr4-microlensing-bh-vim-harmonic-audit/assets/arawnisia-lens-geometry/comparison.webp",
+      "findings/followups/gaia-dr4-microlensing-bh-vim-harmonic-audit/assets/arawnisia-lens-geometry/event.webp"
+    ],
     "gaia-dr4-microlensing-bh-vim-harmonic-audit/arawnisia-moving-blend": [
       "findings/followups/gaia-dr4-microlensing-bh-vim-harmonic-audit/assets/arawnisia-moving-blend/profiles.webp",
       "findings/followups/gaia-dr4-microlensing-bh-vim-harmonic-audit/assets/arawnisia-moving-blend/test.webp"
@@ -14367,6 +14395,10 @@
     ],
     "macs0416-system6/two-phase-class-fit": [
       "findings/followups/macs0416-system6/assets/two-phase-class-fit/figure.webp"
+    ],
+    "makemake-methane-recurrence/makemake-gas-profile": [
+      "findings/followups/makemake-methane-recurrence/assets/makemake-gas-profile/core.webp",
+      "findings/followups/makemake-methane-recurrence/assets/makemake-gas-profile/growth.webp"
     ],
     "makemake-methane-recurrence/makemake-sky-test": [
       "findings/followups/makemake-methane-recurrence/assets/makemake-sky-test/detector.webp",
@@ -14907,6 +14939,10 @@
     ],
     "ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/interferometry-test-and-spm4": [
       "findings/followups/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/assets/interferometry-test-and-spm4/figure.webp"
+    ],
+    "uranus-subaru-2008-2024/uranus-period-pair": [
+      "findings/followups/uranus-subaru-2008-2024/assets/uranus-period-pair/drift.webp",
+      "findings/followups/uranus-subaru-2008-2024/assets/uranus-period-pair/phase.webp"
     ],
     "vlass-six-emerging-extragalactic-radio-transients/tde-or-jet-verdicts": [
       "findings/followups/vlass-six-emerging-extragalactic-radio-transients/assets/tde-or-jet-verdicts/figure.webp"
@@ -18394,7 +18430,12 @@
     "3801": "/makemake-methane-recurrence#followup-makemake-sky-test",
     "3802": "/gaia-dr4-microlensing-bh-vim-harmonic-audit#followup-arawnisia-two-epochs",
     "3803": "/ngc-6503-red-source",
-    "3804": "/gaia-dr4-3112602038233556736#followup-binary-signs-hold-in-harder-test"
+    "3804": "/gaia-dr4-3112602038233556736#followup-binary-signs-hold-in-harder-test",
+    "3805": "/euclid-dr1-cosmos-18-tnos#followup-ecos09-subaru-2016",
+    "3806": "/2026-dy92",
+    "3807": "/makemake-methane-recurrence#followup-makemake-gas-profile",
+    "3808": "/uranus-subaru-2008-2024#followup-uranus-period-pair",
+    "3809": "/gaia-dr4-microlensing-bh-vim-harmonic-audit#followup-arawnisia-lens-geometry"
   },
   "verifications": {
     "jws059": [

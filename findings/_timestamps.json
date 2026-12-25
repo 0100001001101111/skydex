@@ -3632,6 +3632,10 @@
       "at": "2026-12-10T21:22:51Z",
       "sha": "0fcab1f"
     },
+    "gaia-dr4-rr-lyrae-check-two-new-streams": {
+      "at": "2026-12-25T19:47:01Z",
+      "sha": "8c5e5ac"
+    },
     "gaia-dr4-rrl-outer-halo-streams-null": {
       "at": "2026-12-19T15:33:16Z",
       "sha": "5ab4ffd"
@@ -18204,7 +18208,8 @@
     "3754": "/gaia-dr4-513892394595822464-pulsating-escape-candidate",
     "3755": "/tic-81729154-roap-candidate",
     "3756": "/tic-360528858-roap-candidate",
-    "3757": "/jupiter-irregulars-itf-2003-2026"
+    "3757": "/jupiter-irregulars-itf-2003-2026",
+    "3758": "/gaia-dr4-rr-lyrae-check-two-new-streams"
   },
   "verifications": {
     "jws059": [

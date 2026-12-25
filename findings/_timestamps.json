@@ -4912,6 +4912,10 @@
       "at": "2026-12-11T20:52:04Z",
       "sha": "db7cd44"
     },
+    "m74-1293-infrared-pair": {
+      "at": "2026-12-25T04:15:21Z",
+      "sha": "aaa3b95"
+    },
     "m83-ngc-4449-bright-stars-that-changed": {
       "at": "2026-12-24T10:53:12Z",
       "sha": "324b307"
@@ -5139,6 +5143,10 @@
     "ngc-6326-hen-2-161-period-corrections": {
       "at": "2026-12-15T00:32:34Z",
       "sha": "d098fa4"
+    },
+    "ngc-6946-hsc-21042694-fade": {
+      "at": "2026-12-25T04:15:21Z",
+      "sha": "aaa3b95"
     },
     "ngc-7250-hsc-85058936-fading": {
       "at": "2026-12-16T06:00:59Z",
@@ -17492,7 +17500,8 @@
     "3592": "/askap-j1448-6856-earlier-optical-high-state",
     "3593": "/kepler-field-long-period-eclipsing-binaries-tess",
     "3594": "/gaia-dr4-tess-four-ellipsoidal-compact-binaries#followup-starspots-change-the-wave",
-    "3595": "/ux-scl-dusty-star-blanco-1"
+    "3595": "/ux-scl-dusty-star-blanco-1",
+    "3596": "/m74-1293-infrared-pair"
   },
   "verifications": {
     "jws059": [

@@ -2196,6 +2196,10 @@
       "at": "2026-12-11T20:38:58Z",
       "sha": "d97543b"
     },
+    "gaia-crf4-m31-m33-massive-stars": {
+      "at": "2026-12-25T20:24:40Z",
+      "sha": "a74bdcc"
+    },
     "gaia-dr3-118054327252408192-warm-dust": {
       "at": "2026-12-23T01:39:23Z",
       "sha": "0797fee"
@@ -18215,7 +18219,8 @@
     "3757": "/jupiter-irregulars-itf-2003-2026",
     "3758": "/gaia-dr4-rr-lyrae-check-two-new-streams",
     "3759": "/jwst-n1-abell2744-nov2026-transient",
-    "3760": "/hip-11000-b"
+    "3760": "/hip-11000-b",
+    "3761": "/gaia-crf4-m31-m33-massive-stars"
   },
   "verifications": {
     "jws059": [

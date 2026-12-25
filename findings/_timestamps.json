@@ -4740,6 +4740,10 @@
       "at": "2026-12-22T17:01:00Z",
       "sha": "62e9301"
     },
+    "kepler-sunlike-superflares-double-cosmic-ray-hits": {
+      "at": "2026-12-25T08:49:18Z",
+      "sha": "390f1f0"
+    },
     "kepler-transit-shape-null-limits": {
       "at": "2026-12-14T22:01:05Z",
       "sha": "9fcc21d"
@@ -17828,7 +17832,8 @@
     "3676": "/long-eclipse-star-ngc-1502",
     "3677": "/white-dwarfs-eclipsed-by-likely-brown-dwarfs",
     "3678": "/minute-flares-rate-by-galactic-latitude-rubin-dp2",
-    "3679": "/hd-7977-missed-the-solar-system"
+    "3679": "/hd-7977-missed-the-solar-system",
+    "3680": "/kepler-sunlike-superflares-double-cosmic-ray-hits"
   },
   "verifications": {
     "jws059": [

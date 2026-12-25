@@ -7552,6 +7552,10 @@
       "at": "2026-12-17T06:56:50Z",
       "sha": "441eb3b"
     },
+    "rubin-itf-paired-photometry": {
+      "at": "2026-12-25T22:13:03Z",
+      "sha": "db90331"
+    },
     "rubin-lsstcam-16-dec21-tns-transients": {
       "at": "2026-12-21T15:14:23Z",
       "sha": "3f23a4a"
@@ -18321,7 +18325,8 @@
     "3786": "/makemake-methane-recurrence",
     "3787": "/neptune-16-1",
     "3789": "/hst-f814w-faders-infrared-219",
-    "3790": "/gaia-dr4-microlensing-bh-vim-harmonic-audit#followup-arawnisia-moving-blend"
+    "3790": "/gaia-dr4-microlensing-bh-vim-harmonic-audit#followup-arawnisia-moving-blend",
+    "3791": "/rubin-itf-paired-photometry"
   },
   "verifications": {
     "jws059": [

@@ -13602,6 +13602,10 @@
       "at": "2026-12-22T05:29:52Z",
       "sha": "9f59dff"
     },
+    "wdj1919-1102/flickers-and-fades-without-colour": {
+      "at": "2026-12-25T21:16:12Z",
+      "sha": "d9a6efd"
+    },
     "wdj1926-0034/gaia-ztf-atlas-12yr-timing-audit": {
       "at": "2026-12-23T06:19:40Z",
       "sha": "766fb39"
@@ -18266,7 +18270,8 @@
     "3769": "/two-oxygen-glows",
     "3770": "/jades-171147-hidden-galaxy",
     "3771": "/a2744-dec-2023-transient-candidate",
-    "3772": "/webb-three-cluster-fields"
+    "3772": "/webb-three-cluster-fields",
+    "3773": "/wdj1919-1102#followup-flickers-and-fades-without-colour"
   },
   "verifications": {
     "jws059": [

@@ -13342,6 +13342,10 @@
       "at": "2026-12-25T05:44:01Z",
       "sha": "8ee5362"
     },
+    "tic-456769317-two-giant-planets/masses-checked-and-future-transits": {
+      "at": "2026-12-25T22:23:38Z",
+      "sha": "c7fb503"
+    },
     "tic-45918514/albireo-emission-wings": {
       "at": "2026-12-22T22:40:03Z",
       "sha": "9575ef8"
@@ -14762,6 +14766,9 @@
     ],
     "tic-369602295-eclipses/dasch-plates": [
       "findings/followups/tic-369602295-eclipses/assets/dasch-plates/dasch_eclipse_search.png"
+    ],
+    "tic-456769317-two-giant-planets/masses-checked-and-future-transits": [
+      "findings/followups/tic-456769317-two-giant-planets/assets/masses-checked-and-future-transits/figure.webp"
     ],
     "tic-45918514/albireo-emission-wings": [
       "findings/followups/tic-45918514/assets/albireo-emission-wings/phase.webp",
@@ -18331,7 +18338,9 @@
     "3789": "/hst-f814w-faders-infrared-219",
     "3790": "/gaia-dr4-microlensing-bh-vim-harmonic-audit#followup-arawnisia-moving-blend",
     "3791": "/rubin-itf-paired-photometry",
-    "3792": "/gaia-dr4-4570685268486095744-dark-companion#followup-three-sun-limit-holds-in-tests"
+    "3792": "/gaia-dr4-4570685268486095744-dark-companion#followup-three-sun-limit-holds-in-tests",
+    "3793": "/tic-456769317-two-giant-planets#followup-masses-checked-and-future-transits",
+    "3794": "/ngc-253-hsc-73317313-fade"
   },
   "verifications": {
     "jws059": [

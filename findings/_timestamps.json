@@ -11742,6 +11742,10 @@
       "at": "2026-12-25T11:42:01Z",
       "sha": "d22664a"
     },
+    "gaia-dr4-microlensing-bh-vim-harmonic-audit/arawnisia-two-epochs": {
+      "at": "2026-12-25T22:59:32Z",
+      "sha": "0a12b83"
+    },
     "gaia-dr4-ns-3068726065385555072/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -12334,6 +12338,10 @@
       "at": "2026-12-25T07:25:09Z",
       "sha": "7c7a9ae"
     },
+    "makemake-methane-recurrence/makemake-sky-test": {
+      "at": "2026-12-25T22:59:37Z",
+      "sha": "e91c24d"
+    },
     "mct-0413-4029/sudden-drops-slow-recoveries": {
       "at": "2026-12-24T02:55:47Z",
       "sha": "473b14f"
@@ -12753,6 +12761,10 @@
     "roman-cosmos-distant-object-ct1/companion-limit": {
       "at": "2026-12-12T02:37:29Z",
       "sha": "14b838a"
+    },
+    "roman-cosmos-distant-object-ct1/roman-cosmos-turning-track": {
+      "at": "2026-12-25T22:59:14Z",
+      "sha": "3f78aea"
     },
     "roman-cosmos-distant-object-ct1/third-epoch-search-null": {
       "at": "2026-12-11T19:21:56Z",
@@ -14182,6 +14194,10 @@
       "findings/followups/gaia-dr4-microlensing-bh-vim-harmonic-audit/assets/arawnisia-narrowing-image/light.webp",
       "findings/followups/gaia-dr4-microlensing-bh-vim-harmonic-audit/assets/arawnisia-narrowing-image/width.webp"
     ],
+    "gaia-dr4-microlensing-bh-vim-harmonic-audit/arawnisia-two-epochs": [
+      "findings/followups/gaia-dr4-microlensing-bh-vim-harmonic-audit/assets/arawnisia-two-epochs/blink.webp",
+      "findings/followups/gaia-dr4-microlensing-bh-vim-harmonic-audit/assets/arawnisia-two-epochs/controls.webp"
+    ],
     "gaia-dr4-ns-6729036970456625408/velocity-stack-parallax-bias": [
       "findings/followups/gaia-dr4-ns-6729036970456625408/assets/velocity-stack-parallax-bias/checks.webp"
     ],
@@ -14343,6 +14359,10 @@
     ],
     "macs0416-system6/two-phase-class-fit": [
       "findings/followups/macs0416-system6/assets/two-phase-class-fit/figure.webp"
+    ],
+    "makemake-methane-recurrence/makemake-sky-test": [
+      "findings/followups/makemake-methane-recurrence/assets/makemake-sky-test/detector.webp",
+      "findings/followups/makemake-methane-recurrence/assets/makemake-sky-test/steps.webp"
     ],
     "mct-0413-4029/sudden-drops-slow-recoveries": [
       "findings/followups/mct-0413-4029/assets/sudden-drops-slow-recoveries/figure.webp"
@@ -14640,6 +14660,10 @@
     ],
     "roman-cosmos-distant-object-ct1/companion-limit": [
       "findings/followups/roman-cosmos-distant-object-ct1/assets/companion-limit/ct1_companion_stacks.webp"
+    ],
+    "roman-cosmos-distant-object-ct1/roman-cosmos-turning-track": [
+      "findings/followups/roman-cosmos-distant-object-ct1/assets/roman-cosmos-turning-track/blink.webp",
+      "findings/followups/roman-cosmos-distant-object-ct1/assets/roman-cosmos-turning-track/motion.webp"
     ],
     "roman-j034145-472204-sn/psf-photometry-prism-and-sn-modeling": [
       "findings/followups/roman-j034145-472204-sn/assets/psf-photometry-prism-and-sn-modeling/phase0_psf_prism.webp",
@@ -18356,7 +18380,11 @@
     "3795": "/roman-1400-xmm-lss-tnos",
     "3796": "/tic-429034844-triple",
     "3797": "/hst-f814w-faders-infrared-219",
-    "3798": "/gaia-dr4-5622490972222910080#followup-eight-sectors-small-star-less-likely"
+    "3798": "/gaia-dr4-5622490972222910080#followup-eight-sectors-small-star-less-likely",
+    "3799": "/neptune-16-1",
+    "3800": "/roman-cosmos-distant-object-ct1#followup-roman-cosmos-turning-track",
+    "3801": "/makemake-methane-recurrence#followup-makemake-sky-test",
+    "3802": "/gaia-dr4-microlensing-bh-vim-harmonic-audit#followup-arawnisia-two-epochs"
   },
   "verifications": {
     "jws059": [

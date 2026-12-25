@@ -5480,6 +5480,10 @@
       "at": "2026-12-09T18:31:46Z",
       "sha": "b2cb2bb"
     },
+    "peyton-survey-3-radio-sky": {
+      "at": "2026-12-25T05:03:42Z",
+      "sha": "98fb671"
+    },
     "pg-0812-482": {
       "at": "2026-12-18T20:49:29Z",
       "sha": "527e836"
@@ -17568,7 +17572,8 @@
     "3604": "/pantheon-plus-repeat-variance#followup-unite-delensing-variance",
     "3605": "/tic-138825562-01#followup-gaia-velocities-low-mass",
     "3606": "/ztf-galactic-plane-dimming-candidates-hendrik",
-    "3607": "/five-binaries-with-turning-orbits"
+    "3607": "/five-binaries-with-turning-orbits",
+    "3608": "/peyton-survey-3-radio-sky"
   },
   "verifications": {
     "jws059": [

@@ -84,6 +84,10 @@
       "at": "2026-12-15T09:21:31Z",
       "sha": "08cc2c8"
     },
+    "2021-dr15": {
+      "at": "2026-12-25T11:43:43Z",
+      "sha": "a33f3d1"
+    },
     "2022-oc-ztf": {
       "at": "2026-12-13T20:33:48Z",
       "sha": "837b69e"
@@ -699,6 +703,10 @@
     "clarke-exobelt-opacity-limits-kepler-tess": {
       "at": "2026-12-11T21:20:55Z",
       "sha": "05100ac"
+    },
+    "cneos-22-two-glm-pulses": {
+      "at": "2026-12-25T11:43:27Z",
+      "sha": "1c2ef82"
     },
     "cold-brown-dwarfs-milky-way-plane-wise-images": {
       "at": "2026-12-25T09:12:06Z",
@@ -1943,6 +1951,10 @@
     "fairall-0867-changing-look-sy19-to-sy12": {
       "at": "2026-12-20T13:36:51Z",
       "sha": "4656671"
+    },
+    "farout-faint-images": {
+      "at": "2026-12-25T11:43:11Z",
+      "sha": "9e3b270"
     },
     "fashi-alfalfa-position-dependence": {
       "at": "2026-12-22T00:39:42Z",
@@ -5123,6 +5135,10 @@
     "majipoor-toi7602-outer-sub-saturn": {
       "at": "2026-12-16T21:14:20Z",
       "sha": "89d3d5f"
+    },
+    "makemake-mk2-orbit": {
+      "at": "2026-12-25T11:42:42Z",
+      "sha": "4e3eb1d"
     },
     "marbles-decam-201403": {
       "at": "2026-12-16T05:34:22Z",
@@ -11538,6 +11554,10 @@
       "at": "2026-12-11T18:57:51Z",
       "sha": "ad19d6b"
     },
+    "gaia-dr4-microlensing-bh-vim-harmonic-audit/arawnisia-narrowing-image": {
+      "at": "2026-12-25T11:42:01Z",
+      "sha": "d22664a"
+    },
     "gaia-dr4-ns-3068726065385555072/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -13922,6 +13942,10 @@
     ],
     "gaia-dr4-magnetic-wd-3446528/tess-ztf-clock": [
       "findings/followups/gaia-dr4-magnetic-wd-3446528/assets/tess-ztf-clock/wd-maps.png"
+    ],
+    "gaia-dr4-microlensing-bh-vim-harmonic-audit/arawnisia-narrowing-image": [
+      "findings/followups/gaia-dr4-microlensing-bh-vim-harmonic-audit/assets/arawnisia-narrowing-image/light.webp",
+      "findings/followups/gaia-dr4-microlensing-bh-vim-harmonic-audit/assets/arawnisia-narrowing-image/width.webp"
     ],
     "gaia-dr4-ns-6729036970456625408/velocity-stack-parallax-bias": [
       "findings/followups/gaia-dr4-ns-6729036970456625408/assets/velocity-stack-parallax-bias/checks.webp"
@@ -18008,7 +18032,12 @@
     "3710": "/elg-11-j092614#followup-period-confirmed-masses-from-light",
     "3711": "/gaia-dr4-5752490050199587328-dark-companion",
     "3713": "/gaia-dr4-toi1130-d-and-hj-population-models#followup-positions-and-velocities-check",
-    "3714": "/batse-short-grb-qpo-model-sensitivity-audit"
+    "3714": "/batse-short-grb-qpo-model-sensitivity-audit",
+    "3715": "/makemake-mk2-orbit",
+    "3716": "/2021-dr15",
+    "3717": "/cneos-22-two-glm-pulses",
+    "3718": "/gaia-dr4-microlensing-bh-vim-harmonic-audit#followup-arawnisia-narrowing-image",
+    "3719": "/farout-faint-images"
   },
   "verifications": {
     "jws059": [

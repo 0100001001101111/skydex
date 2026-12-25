@@ -3896,6 +3896,10 @@
       "at": "2026-12-12T16:27:59Z",
       "sha": "55cada0"
     },
+    "giant-flicker-gravity-temperature-law": {
+      "at": "2026-12-25T01:09:47Z",
+      "sha": "a34f660"
+    },
     "gj-1128-gaia-dr4-cold-jupiter": {
       "at": "2026-12-16T12:47:14Z",
       "sha": "66a6ace"
@@ -4767,6 +4771,10 @@
     "lofar-dr3-j0902-4534-orc": {
       "at": "2026-12-14T14:48:21Z",
       "sha": "f3d5f0e"
+    },
+    "long-eclipse-star-ngc-1502": {
+      "at": "2026-12-25T01:09:24Z",
+      "sha": "912b9fc"
     },
     "lotss-dr3-five-megaparsec-grgs": {
       "at": "2026-12-17T12:19:44Z",
@@ -17359,6 +17367,8 @@
     "3566": "/desi-j1502-hydrogen-only-star-candidate",
     "3567": "/wide-binaries-extra-gravity-line-of-sight",
     "3568": "/kic-7505473-t-dwarf-companion",
+    "3569": "/giant-flicker-gravity-temperature-law",
+    "3570": "/long-eclipse-star-ngc-1502",
     "3571": "/star-reddened-twice-fine-dust"
   },
   "verifications": {

@@ -428,7 +428,7 @@ The entry says that three eclipsing pairs circle a third star. Its author also p
 
 | Star, sector | Dates | Late against the steady clock (min) | Distance from the published model (min) | Error of that model (min) |
 |---|---|---|---|---|
-| TIC 101816646, 110 | Oct-Nov 2026 | 11.3 | -0.7 | 2.6 |
+| TIC 101816646, 110 | Nov 2026 | 11.3 | -0.7 | 2.6 |
 | TIC 101816646, 111 | Nov-Dec 2026 | 11.2 (forecast: 13.3) | -1.9 | 2.6 |
 | TIC 265237996, 7 | Jan 2019 | -11.2 | -2.6 | 4.1 |
 

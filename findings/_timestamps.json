@@ -13650,6 +13650,14 @@
       "at": "2026-12-24T20:23:04Z",
       "sha": "6aef766"
     },
+    "tic-158631654-gaia-dr4-2102510053312028928-triple/qlp-clock-faults-traced": {
+      "at": "2026-12-26T10:59:43Z",
+      "sha": "5d3cb63"
+    },
+    "tic-158631654-gaia-dr4-2102510053312028928-triple/tilted-triple-and-lighter-second-star": {
+      "at": "2026-12-26T10:59:43Z",
+      "sha": "5d3cb63"
+    },
     "tic-159848948-two-detached-eclipsing-binaries/tic252889860-tess": {
       "at": "2026-12-22T05:28:33Z",
       "sha": "1aa262f"
@@ -19005,7 +19013,8 @@
     "3922": "/lmcn-1923-09a",
     "3923": "/spherex-j160650.2-521220",
     "3924": "/epic-247409339-second-planet-candidate",
-    "3925": "/gaia-dr4-5601383548728752128-black-hole-candidate"
+    "3925": "/gaia-dr4-5601383548728752128-black-hole-candidate",
+    "3926": "/tic-158631654-gaia-dr4-2102510053312028928-triple#followup-qlp-clock-faults-traced"
   },
   "verifications": {
     "jws059": [

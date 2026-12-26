@@ -11614,6 +11614,10 @@
       "at": "2026-12-26T04:18:14Z",
       "sha": "f39595a"
     },
+    "decam-gaia-faint-l-dwarf-companions/public-mocadb-spherex": {
+      "at": "2026-12-26T21:58:31Z",
+      "sha": "f91b4af"
+    },
     "decam-n1-nr22/gct-catalogue-cross-identification": {
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
@@ -19985,7 +19989,8 @@
     "4093": "/francis-1",
     "4094": "/c-2026-s1-euclid-july-2025-precovery",
     "4095": "/two-gaia-dr4-sb2-eclipse-confirmations",
-    "4096": "/2026-gg131-decam-2013-2023"
+    "4096": "/2026-gg131-decam-2013-2023",
+    "4097": "/decam-gaia-faint-l-dwarf-companions#followup-public-mocadb-spherex"
   },
   "verifications": {
     "jws059": [

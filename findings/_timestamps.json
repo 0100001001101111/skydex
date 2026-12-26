@@ -12946,6 +12946,10 @@
       "at": "2026-12-24T03:58:41Z",
       "sha": "5776d50"
     },
+    "j0509-2054-vanishing-binary-companion/72-minute-cycle": {
+      "at": "2026-12-26T14:32:59Z",
+      "sha": "6050c0e"
+    },
     "j1013-0148/projection-test": {
       "at": "2026-12-20T12:45:56Z",
       "sha": "8e4b37f"
@@ -15113,6 +15117,9 @@
     ],
     "izanamisia-probable-isolated-black-hole-gaia-dr4/neighbour-test-galactic-mass-imaging": [
       "findings/followups/izanamisia-probable-isolated-black-hole-gaia-dr4/assets/neighbour-test-galactic-mass-imaging/figure.webp"
+    ],
+    "j0509-2054-vanishing-binary-companion/72-minute-cycle": [
+      "findings/followups/j0509-2054-vanishing-binary-companion/assets/72-minute-cycle/figure.webp"
     ],
     "j1013-0148/projection-test": [
       "findings/followups/j1013-0148/assets/projection-test/projection.png"
@@ -19378,7 +19385,10 @@
     "3975": "/v991-her",
     "3976": "/sdss-dr20-compact-binaries-vlass41-racs-radio-transients#followup-j1532-5426-star-type",
     "3977": "/cool-fast-cycles",
-    "3978": "/tic-333716609#followup-older-eclipse-seasons"
+    "3978": "/tic-333716609#followup-older-eclipse-seasons",
+    "3979": "/wdj2043-0705",
+    "3980": "/gaia-dr4-4658179202940367360",
+    "3981": "/j0509-2054-vanishing-binary-companion#followup-72-minute-cycle"
   },
   "verifications": {
     "jws059": [

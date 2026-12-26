@@ -5328,6 +5328,10 @@
       "at": "2026-12-23T17:28:24Z",
       "sha": "92a1198"
     },
+    "moonsearch-iii-jupiter-2003-2026": {
+      "at": "2026-12-26T02:50:00Z",
+      "sha": "dc1167d"
+    },
     "mpc-archival-linkage-candidates": {
       "at": "2026-12-11T03:53:28Z",
       "sha": "b3d7ebb"
@@ -18585,7 +18589,8 @@
     "3836": "/uc-415-quadruple",
     "3837": "/tess-69-sector-kilonova-search-null",
     "3839": "/at2021yky-delayed-ghz-radio-rebrightening",
-    "3840": "/u1-jovian-link"
+    "3840": "/u1-jovian-link",
+    "3841": "/moonsearch-iii-jupiter-2003-2026"
   },
   "verifications": {
     "jws059": [

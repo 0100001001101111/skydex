@@ -5512,6 +5512,10 @@
       "at": "2026-12-20T21:35:59Z",
       "sha": "6ddaa14"
     },
+    "lsdr10-ngc0857-outer-tidal-shell": {
+      "at": "2026-12-26T15:21:22Z",
+      "sha": "bb34029"
+    },
     "lsdr10-pgc127800-tidal-shell-umbrella": {
       "at": "2026-12-26T07:57:00Z",
       "sha": "fe43410"
@@ -19501,7 +19505,8 @@
     "4003": "/epic-211955090-planet-candidate",
     "4004": "/gaia-dr4-white-dwarf-brightenings",
     "4005": "/gaia-binary-orbit-turning-sense",
-    "4006": "/lsdr10-pgc127800-tidal-shell-umbrella"
+    "4006": "/lsdr10-pgc127800-tidal-shell-umbrella",
+    "4007": "/lsdr10-ngc0857-outer-tidal-shell"
   },
   "verifications": {
     "jws059": [

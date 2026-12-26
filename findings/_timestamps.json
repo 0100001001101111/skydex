@@ -2432,6 +2432,10 @@
       "at": "2026-12-25T07:50:00Z",
       "sha": "57333f8"
     },
+    "gaia-dr3-5989145703171514240-dipper": {
+      "at": "2026-12-26T17:02:11Z",
+      "sha": "f238ac7"
+    },
     "gaia-dr3-5998117099570465152-recurrent-infrared-outbursts": {
       "at": "2026-12-25T07:50:41Z",
       "sha": "a0ece2c"
@@ -11786,6 +11790,10 @@
       "at": "2026-12-15T18:48:20Z",
       "sha": "329e893"
     },
+    "gaia-dr4-100pc-dyson-audit-dippers/asassn-neowise-tess-gaia-4498941035267186304": {
+      "at": "2026-12-26T17:02:11Z",
+      "sha": "f238ac7"
+    },
     "gaia-dr4-1289291943235160448-dark-companion/gaia-refit-cfht-epochs": {
       "at": "2026-12-24T05:13:39Z",
       "sha": "91e87dc"
@@ -19550,7 +19558,8 @@
     "4016": "/makemake-moon-mass",
     "4017": "/aw-lyn-lost-its-fast-beat",
     "4018": "/roman-1400-xmm-lss-tnos",
-    "4019": "/tic-456769317-two-giant-planets"
+    "4019": "/tic-456769317-two-giant-planets",
+    "4020": "/gaia-dr3-5989145703171514240-dipper"
   },
   "verifications": {
     "jws059": [

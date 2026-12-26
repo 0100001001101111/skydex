@@ -2276,6 +2276,10 @@
       "at": "2026-12-25T09:18:37Z",
       "sha": "57f50cf"
     },
+    "gaia-afterglow-190205": {
+      "at": "2026-12-26T14:06:50Z",
+      "sha": "5163483"
+    },
     "gaia-atlas-ztf-white-dwarf-fades": {
       "at": "2026-12-16T04:53:19Z",
       "sha": "eaea3ed"
@@ -10580,6 +10584,10 @@
       "at": "2026-12-25T09:02:49Z",
       "sha": "caf6639"
     },
+    "white-dwarfs-hubble-ultraviolet-in-step": {
+      "at": "2026-12-26T14:06:42Z",
+      "sha": "fa0c447"
+    },
     "white-dwarfs-opposite-colours": {
       "at": "2026-12-24T12:52:12Z",
       "sha": "920dfab"
@@ -12473,6 +12481,10 @@
     "gaia-dr4-supp-3541072618542895232/three-epoch-orbits-and-flux-limits": {
       "at": "2026-12-15T01:23:25Z",
       "sha": "b1fd41a"
+    },
+    "gaia-dr4-tess-four-ellipsoidal-compact-binaries/gaia-sees-the-wobble": {
+      "at": "2026-12-26T14:06:11Z",
+      "sha": "66c2d40"
     },
     "gaia-dr4-tess-four-ellipsoidal-compact-binaries/starspots-change-the-wave": {
       "at": "2026-12-25T04:10:09Z",
@@ -14932,6 +14944,9 @@
     ],
     "gaia-dr4-supp-3541072618542895232/three-epoch-orbits-and-flux-limits": [
       "findings/followups/gaia-dr4-supp-3541072618542895232/assets/three-epoch-orbits-and-flux-limits/orbits.webp"
+    ],
+    "gaia-dr4-tess-four-ellipsoidal-compact-binaries/gaia-sees-the-wobble": [
+      "findings/followups/gaia-dr4-tess-four-ellipsoidal-compact-binaries/assets/gaia-sees-the-wobble/figure.webp"
     ],
     "gaia-dr4-three-bright-ellipsoidal-compact-companions/tidal-signal-needs-lighter-giants": [
       "findings/followups/gaia-dr4-three-bright-ellipsoidal-compact-companions/assets/tidal-signal-needs-lighter-giants/figure.webp"
@@ -19276,7 +19291,10 @@
     "3954": "/supernovae-that-changed-late",
     "3955": "/tic-447960604-transit-candidate#followup-sector-35-start",
     "3956": "/decam-2025-four-distant-worlds",
-    "3957": "/yaqui-stream-velocity"
+    "3957": "/yaqui-stream-velocity",
+    "3958": "/gaia-afterglow-190205",
+    "3959": "/white-dwarfs-hubble-ultraviolet-in-step",
+    "3960": "/gaia-dr4-tess-four-ellipsoidal-compact-binaries#followup-gaia-sees-the-wobble"
   },
   "verifications": {
     "jws059": [

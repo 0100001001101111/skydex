@@ -5188,6 +5188,10 @@
       "at": "2026-12-20T21:35:59Z",
       "sha": "6ddaa14"
     },
+    "lsdr10-pgc127800-tidal-shell-umbrella": {
+      "at": "2026-12-26T07:57:00Z",
+      "sha": "fe43410"
+    },
     "lsdr10-ps1-five-southern-lsb-udgs": {
       "at": "2026-12-19T15:31:31Z",
       "sha": "649c8c2"
@@ -18812,7 +18816,8 @@
     "3887": "/tyc-3634-177-1-przybylski-cousins",
     "3888": "/toi-1238-gaia-dr4-outer-giant",
     "3889": "/tic-134813099-gaia-dr4-6151196331055251712-triple#followup-third-star-gives-half-the-light",
-    "3890": "/tic-2232963-gaia-dr4-180991433684864000-triple#followup-third-star-is-the-bright-one"
+    "3890": "/tic-2232963-gaia-dr4-180991433684864000-triple#followup-third-star-is-the-bright-one",
+    "3892": "/lsdr10-pgc127800-tidal-shell-umbrella"
   },
   "verifications": {
     "jws059": [

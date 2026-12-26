@@ -884,6 +884,10 @@
       "at": "2026-12-22T05:29:42Z",
       "sha": "329042c"
     },
+    "decam-2025-four-distant-worlds": {
+      "at": "2026-12-26T13:35:26Z",
+      "sha": "5946caf"
+    },
     "decam-ai-tno-list-audit-510": {
       "at": "2026-12-12T15:43:04Z",
       "sha": "9aaab86"
@@ -19266,7 +19270,8 @@
     "3952": "/gaia-dr4-142-table-archive-schema-audit",
     "3953": "/j183210-173432",
     "3954": "/supernovae-that-changed-late",
-    "3955": "/tic-447960604-transit-candidate#followup-sector-35-start"
+    "3955": "/tic-447960604-transit-candidate#followup-sector-35-start",
+    "3956": "/decam-2025-four-distant-worlds"
   },
   "verifications": {
     "jws059": [

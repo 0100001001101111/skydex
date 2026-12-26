@@ -1716,6 +1716,10 @@
       "at": "2026-12-26T08:42:56Z",
       "sha": "cc25f1c"
     },
+    "epic-211955090-planet-candidate": {
+      "at": "2026-12-26T15:11:12Z",
+      "sha": "9b26ccd"
+    },
     "epic-212035392-second-planet-candidate": {
       "at": "2026-12-26T14:42:23Z",
       "sha": "986934a"
@@ -19485,7 +19489,8 @@
     "3999": "/ngc-6326-hen-2-161-period-corrections",
     "4000": "/wdj1647-3709",
     "4001": "/hudf-z6-f336w-retest",
-    "4002": "/dwarfs-too-faint-for-their-distance"
+    "4002": "/dwarfs-too-faint-for-their-distance",
+    "4003": "/epic-211955090-planet-candidate"
   },
   "verifications": {
     "jws059": [

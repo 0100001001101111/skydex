@@ -748,6 +748,10 @@
       "at": "2026-12-11T21:20:55Z",
       "sha": "05100ac"
     },
+    "close-white-dwarf-pairs-euclid-gaia-dr4": {
+      "at": "2026-12-26T14:57:18Z",
+      "sha": "306144a"
+    },
     "cneos-22-two-glm-pulses": {
       "at": "2026-12-25T11:43:27Z",
       "sha": "1c2ef82"
@@ -2131,6 +2135,14 @@
     "fashi-zoa-pps-5spirals": {
       "at": "2026-12-17T12:19:44Z",
       "sha": "b111365"
+    },
+    "fast-white-dwarf-rate": {
+      "at": "2026-12-26T14:55:28Z",
+      "sha": "8cfeb0d"
+    },
+    "fast-white-dwarf-speeds": {
+      "at": "2026-12-26T14:56:05Z",
+      "sha": "3d0dcff"
     },
     "fermi-4fgl-dr4-antistar-candidates": {
       "at": "2026-12-09T21:40:24Z",
@@ -19449,7 +19461,10 @@
     "3991": "/warm-fast-cycles",
     "3992": "/cool-waves-on-schedule",
     "3993": "/wdj0923-1544",
-    "3994": "/gaia-dr4-eight-overweight-stars"
+    "3994": "/gaia-dr4-eight-overweight-stars",
+    "3995": "/fast-white-dwarf-rate",
+    "3996": "/fast-white-dwarf-speeds",
+    "3997": "/close-white-dwarf-pairs-euclid-gaia-dr4"
   },
   "verifications": {
     "jws059": [

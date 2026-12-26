@@ -13538,6 +13538,10 @@
       "at": "2026-12-13T21:05:10Z",
       "sha": "c5b38a0"
     },
+    "tic-2232963-gaia-dr4-180991433684864000-triple/third-star-is-the-bright-one": {
+      "at": "2026-12-26T07:12:02Z",
+      "sha": "dfb1a16"
+    },
     "tic-238868282-eclipses/host-weighed-companion-is-normal": {
       "at": "2026-12-25T15:13:21Z",
       "sha": "bca6146"
@@ -13554,6 +13558,10 @@
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
     },
+    "tic-268944177-gaia-dr4-2014955323917666944-triple/third-star-is-the-bright-one": {
+      "at": "2026-12-26T07:12:02Z",
+      "sha": "dfb1a16"
+    },
     "tic-274809983-01/phase-curve-mass-limit": {
       "at": "2026-12-24T20:23:04Z",
       "sha": "6aef766"
@@ -13561,6 +13569,10 @@
     "tic-299941037-m-dwarf-eclipsing-binary/third-star-timing-and-gaia": {
       "at": "2026-12-15T17:31:21Z",
       "sha": "9a1bced"
+    },
+    "tic-326639768-gaia-dr4-2017581782317411968-triple/third-star-is-the-bright-one": {
+      "at": "2026-12-26T07:12:02Z",
+      "sha": "dfb1a16"
     },
     "tic-330951195-planet-candidate/interactive-3d-galactic-map": {
       "at": "2026-12-25T09:31:35Z",
@@ -18799,7 +18811,8 @@
     "3886": "/gaia-dr4-4040991173822849664-eclipsing-giant#followup-second-eclipse-confirmed",
     "3887": "/tyc-3634-177-1-przybylski-cousins",
     "3888": "/toi-1238-gaia-dr4-outer-giant",
-    "3889": "/tic-134813099-gaia-dr4-6151196331055251712-triple#followup-third-star-gives-half-the-light"
+    "3889": "/tic-134813099-gaia-dr4-6151196331055251712-triple#followup-third-star-gives-half-the-light",
+    "3890": "/tic-2232963-gaia-dr4-180991433684864000-triple#followup-third-star-is-the-bright-one"
   },
   "verifications": {
     "jws059": [

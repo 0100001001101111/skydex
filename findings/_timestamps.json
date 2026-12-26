@@ -3880,6 +3880,10 @@
       "at": "2026-12-26T05:42:47Z",
       "sha": "e08c601"
     },
+    "gaia-dr4-nearest-stars-dynamics-359-audit": {
+      "at": "2026-12-26T15:38:26Z",
+      "sha": "6a3b003"
+    },
     "gaia-dr4-negative-thetae-microlens-signflip": {
       "at": "2026-12-19T21:28:05Z",
       "sha": "afab8ef"
@@ -3959,6 +3963,10 @@
     "gaia-dr4-red-giant-planets-missing-wobble": {
       "at": "2026-12-24T04:54:39Z",
       "sha": "18e5db1"
+    },
+    "gaia-dr4-resolved-pair-orbit-480-census": {
+      "at": "2026-12-26T15:38:33Z",
+      "sha": "72263ae"
     },
     "gaia-dr4-rotating-wd-8065408": {
       "at": "2026-12-10T21:22:51Z",
@@ -19516,7 +19524,9 @@
     "4006": "/lsdr10-pgc127800-tidal-shell-umbrella",
     "4007": "/lsdr10-ngc0857-outer-tidal-shell",
     "4008": "/epic-210951256-planet-candidate",
-    "4009": "/gaia-dr4-coplanar-polar-circumbinary-bds"
+    "4009": "/gaia-dr4-coplanar-polar-circumbinary-bds",
+    "4010": "/gaia-dr4-resolved-pair-orbit-480-census",
+    "4011": "/gaia-dr4-nearest-stars-dynamics-359-audit"
   },
   "verifications": {
     "jws059": [

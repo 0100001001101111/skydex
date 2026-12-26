@@ -3464,6 +3464,10 @@
       "at": "2026-12-25T20:45:43Z",
       "sha": "fba9ceb"
     },
+    "gaia-dr4-coplanar-polar-circumbinary-bds": {
+      "at": "2026-12-26T15:36:58Z",
+      "sha": "eb1a4bf"
+    },
     "gaia-dr4-cosmic-dipole-extinction-law": {
       "at": "2026-12-16T20:33:14Z",
       "sha": "48fa72f"
@@ -19511,7 +19515,8 @@
     "4005": "/gaia-binary-orbit-turning-sense",
     "4006": "/lsdr10-pgc127800-tidal-shell-umbrella",
     "4007": "/lsdr10-ngc0857-outer-tidal-shell",
-    "4008": "/epic-210951256-planet-candidate"
+    "4008": "/epic-210951256-planet-candidate",
+    "4009": "/gaia-dr4-coplanar-polar-circumbinary-bds"
   },
   "verifications": {
     "jws059": [

@@ -10164,6 +10164,10 @@
       "at": "2026-12-25T21:05:38Z",
       "sha": "83d5a6a"
     },
+    "weywot-relative-colour": {
+      "at": "2026-12-26T03:08:29Z",
+      "sha": "72ad97f"
+    },
     "wh24-j151602-arc": {
       "at": "2026-12-12T04:00:52Z",
       "sha": "814337f"
@@ -18628,7 +18632,8 @@
     "3845": "/decam-four-bright-tnos",
     "3846": "/euclid-dr1-cosmos-18-tnos#followup-ecos09-decam-season",
     "3847": "/2026-dy92#followup-dy92-chile-fit",
-    "3848": "/chiminigagua-moon#followup-chiminigagua-nine-dates"
+    "3848": "/chiminigagua-moon#followup-chiminigagua-nine-dates",
+    "3849": "/weywot-relative-colour"
   },
   "verifications": {
     "jws059": [

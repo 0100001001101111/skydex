@@ -8328,6 +8328,10 @@
       "at": "2026-12-12T13:28:27Z",
       "sha": "39f4921"
     },
+    "stars-probably-torn-apart-by-black-holes": {
+      "at": "2026-12-26T11:34:24Z",
+      "sha": "139726a"
+    },
     "starspot-convective-cliff-law": {
       "at": "2026-12-21T22:57:35Z",
       "sha": "0b83d5a"
@@ -19138,7 +19142,8 @@
     "3932": "/dark-companions-of-seven-eclipsing-white-dwarfs-weighed-with-keck-spectra",
     "3933": "/gaia-dr4-colour-factor-time-mismatch",
     "3934": "/hot-jupiter-tilted-orbits-companion-stars",
-    "3935": "/epic-248727170-earth-size-candidate"
+    "3935": "/epic-248727170-earth-size-candidate",
+    "3936": "/stars-probably-torn-apart-by-black-holes"
   },
   "verifications": {
     "jws059": [

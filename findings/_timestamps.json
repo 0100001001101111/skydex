@@ -7736,6 +7736,10 @@
       "at": "2026-12-20T07:10:20Z",
       "sha": "02b8277"
     },
+    "seven-supernovae-rising-in-tess": {
+      "at": "2026-12-26T00:00:21Z",
+      "sha": "1947ae0"
+    },
     "sfjc-archival-tno-precoveries": {
       "at": "2026-12-18T12:54:13Z",
       "sha": "222d195"
@@ -18440,7 +18444,8 @@
     "3806": "/2026-dy92",
     "3807": "/makemake-methane-recurrence#followup-makemake-gas-profile",
     "3808": "/uranus-subaru-2008-2024#followup-uranus-period-pair",
-    "3809": "/gaia-dr4-microlensing-bh-vim-harmonic-audit#followup-arawnisia-lens-geometry"
+    "3809": "/gaia-dr4-microlensing-bh-vim-harmonic-audit#followup-arawnisia-lens-geometry",
+    "3810": "/seven-supernovae-rising-in-tess"
   },
   "verifications": {
     "jws059": [

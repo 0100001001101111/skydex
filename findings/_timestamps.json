@@ -520,6 +520,10 @@
       "at": "2026-12-18T14:39:32Z",
       "sha": "fb745fd"
     },
+    "aw-lyn-lost-its-fast-beat": {
+      "at": "2026-12-26T16:52:22Z",
+      "sha": "ea3cdf9"
+    },
     "aw-microscopii-pulse-almost-gone": {
       "at": "2026-12-24T11:11:46Z",
       "sha": "f5826b8"
@@ -19543,7 +19547,9 @@
     "4013": "/fast-line-widths-hubble-constant-drift",
     "4014": "/tno-2015-gd59-wide-companion-hst-cfht",
     "4015": "/2mass-j18525795-0717358",
-    "4016": "/makemake-moon-mass"
+    "4016": "/makemake-moon-mass",
+    "4017": "/aw-lyn-lost-its-fast-beat",
+    "4018": "/roman-1400-xmm-lss-tnos"
   },
   "verifications": {
     "jws059": [

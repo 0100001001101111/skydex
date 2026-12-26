@@ -19500,7 +19500,8 @@
     "4002": "/dwarfs-too-faint-for-their-distance",
     "4003": "/epic-211955090-planet-candidate",
     "4004": "/gaia-dr4-white-dwarf-brightenings",
-    "4005": "/gaia-binary-orbit-turning-sense"
+    "4005": "/gaia-binary-orbit-turning-sense",
+    "4006": "/lsdr10-pgc127800-tidal-shell-umbrella"
   },
   "verifications": {
     "jws059": [

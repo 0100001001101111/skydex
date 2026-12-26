@@ -13570,6 +13570,10 @@
       "at": "2026-12-24T10:15:47Z",
       "sha": "c9ec76c"
     },
+    "tic-447960604-transit-candidate/second-set-of-dips": {
+      "at": "2026-12-26T05:09:47Z",
+      "sha": "4d195a3"
+    },
     "tic-454244928-01/gaia-velocities-mass-open": {
       "at": "2026-12-25T05:44:01Z",
       "sha": "8ee5362"
@@ -15062,6 +15066,9 @@
     ],
     "tic-369602295-eclipses/dasch-plates": [
       "findings/followups/tic-369602295-eclipses/assets/dasch-plates/dasch_eclipse_search.png"
+    ],
+    "tic-447960604-transit-candidate/second-set-of-dips": [
+      "findings/followups/tic-447960604-transit-candidate/assets/second-set-of-dips/six_dips.png"
     ],
     "tic-456769317-two-giant-planets/masses-checked-and-future-transits": [
       "findings/followups/tic-456769317-two-giant-planets/assets/masses-checked-and-future-transits/figure.webp"
@@ -18711,7 +18718,8 @@
     "3864": "/seven-l-dwarf-candidates-galactic-plane",
     "3865": "/u1-jovian-link",
     "3866": "/toi-1238-gaia-dr4-outer-giant",
-    "3867": "/hd-56161-asteroseismic-red-giant-eclipses#followup-the-period-is-75-days"
+    "3867": "/hd-56161-asteroseismic-red-giant-eclipses#followup-the-period-is-75-days",
+    "3869": "/tic-447960604-transit-candidate#followup-second-set-of-dips"
   },
   "verifications": {
     "jws059": [

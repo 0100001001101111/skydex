@@ -8032,6 +8032,10 @@
       "at": "2026-12-25T11:46:28Z",
       "sha": "b2e6c4c"
     },
+    "supernovae-that-were-something-else": {
+      "at": "2026-12-26T01:02:26Z",
+      "sha": "9f4c573"
+    },
     "supernovae-with-a-wrong-year": {
       "at": "2026-12-24T12:13:01Z",
       "sha": "5a1ac8c"
@@ -18465,7 +18469,8 @@
     "3811": "/decam-deep-aug23-hdu1-5-batch",
     "3812": "/gaia-dr4-3340527779312131584#followup-companion-is-brown-dwarf-sized",
     "3813": "/gaia23clq-star-behind-crab-nebula-dust",
-    "3814": "/galaxy-centers-that-flared-in-infrared"
+    "3814": "/galaxy-centers-that-flared-in-infrared",
+    "3815": "/supernovae-that-were-something-else"
   },
   "verifications": {
     "jws059": [

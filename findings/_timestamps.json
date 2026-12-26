@@ -4884,6 +4884,10 @@
       "at": "2026-12-13T14:11:45Z",
       "sha": "3420799"
     },
+    "j183210-173432": {
+      "at": "2026-12-26T13:26:54Z",
+      "sha": "9a9cb16"
+    },
     "j184629-secondary-timing": {
       "at": "2026-12-13T17:22:59Z",
       "sha": "1b8f8fa"
@@ -19248,7 +19252,8 @@
     "3949": "/j0750-0828",
     "3950": "/breakthrough-listen-mirrored-comparison-scans",
     "3951": "/wdj1321-1301",
-    "3952": "/gaia-dr4-142-table-archive-schema-audit"
+    "3952": "/gaia-dr4-142-table-archive-schema-audit",
+    "3953": "/j183210-173432"
   },
   "verifications": {
     "jws059": [

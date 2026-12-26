@@ -10602,6 +10602,10 @@
       "at": "2026-12-17T07:56:56Z",
       "sha": "7315b6b"
     },
+    "ay-muscae-eclipses-are-back/third-star-lights-and-clock": {
+      "at": "2026-12-26T03:38:36Z",
+      "sha": "d1e41fb"
+    },
     "bandit-gaia-dr4-1533758183184133120/photometric-mass-vesc-correction": {
       "at": "2026-12-21T18:05:20Z",
       "sha": "ee101a4"
@@ -18640,7 +18644,8 @@
     "3848": "/chiminigagua-moon#followup-chiminigagua-nine-dates",
     "3849": "/weywot-relative-colour",
     "3850": "/css-j211550-loud-and-quiet-beats",
-    "3851": "/tic-253929998-eclipsing-binary"
+    "3851": "/tic-253929998-eclipsing-binary",
+    "3852": "/ay-muscae-eclipses-are-back#followup-third-star-lights-and-clock"
   },
   "verifications": {
     "jws059": [

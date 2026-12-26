@@ -11210,6 +11210,10 @@
       "at": "2026-12-18T07:46:14Z",
       "sha": "d41c59d"
     },
+    "four-compact-triples-gaia-dr4-tess-timing/gaia-orbits-miss-the-pair-swing": {
+      "at": "2026-12-26T09:45:39Z",
+      "sha": "58ca090"
+    },
     "four-live-rubin-tnos-and-second-opp-locks-2026/nvst7803-2025-2026-season": {
       "at": "2026-12-23T20:52:43Z",
       "sha": "05680e9"
@@ -18877,7 +18881,9 @@
     "3905": "/peyton-survey-1-roman-galaxies",
     "3906": "/epic-211506851-two-more-planet-candidates",
     "3907": "/peyton-survey-1-gaia-stars",
-    "3908": "/gct-archive-407-tnos"
+    "3908": "/gct-archive-407-tnos",
+    "3909": "/2016-ga369-2026-dl67",
+    "3910": "/four-compact-triples-gaia-dr4-tess-timing#followup-gaia-orbits-miss-the-pair-swing"
   },
   "verifications": {
     "jws059": [

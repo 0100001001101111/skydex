@@ -8048,6 +8048,10 @@
       "at": "2026-12-17T11:19:25Z",
       "sha": "5d87aab"
     },
+    "sdssj1004-4112-image-c-low": {
+      "at": "2026-12-26T13:07:22Z",
+      "sha": "d6ed5c3"
+    },
     "sdssv-euclid-six-lowz-little-red-dots": {
       "at": "2026-12-15T08:33:46Z",
       "sha": "0d2e00b"
@@ -19226,7 +19230,8 @@
     "3943": "/dark-galaxy-candidates-clustering-fast",
     "3944": "/wise-j0458-6434ab-radio-brown-dwarf-pair",
     "3945": "/outbursts-forgotten-on-harvard-plates",
-    "3946": "/miras-whose-pulse-changed"
+    "3946": "/miras-whose-pulse-changed",
+    "3947": "/sdssj1004-4112-image-c-low"
   },
   "verifications": {
     "jws059": [

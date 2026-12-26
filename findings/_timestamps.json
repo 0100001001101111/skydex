@@ -228,6 +228,14 @@
       "at": "2026-12-11T21:19:55Z",
       "sha": "639324d"
     },
+    "2mass-j16350982-4342364": {
+      "at": "2026-12-26T01:28:54Z",
+      "sha": "715e477"
+    },
+    "2mass-j18083208-1725549": {
+      "at": "2026-12-26T01:28:54Z",
+      "sha": "715e477"
+    },
     "2mass-j18563071-5821438": {
       "at": "2026-12-12T06:03:07Z",
       "sha": "e0f7442"
@@ -18489,7 +18497,8 @@
     "3815": "/supernovae-that-were-something-else",
     "3816": "/gaia-dr4-6211778390953898752#followup-eclipse-times-show-the-third-star",
     "3817": "/makemake-methane-recurrence#followup-makemake-branch-test",
-    "3818": "/tic-56130899-hidden-dwarf-nova"
+    "3818": "/tic-56130899-hidden-dwarf-nova",
+    "3819": "/2mass-j16350982-4342364"
   },
   "verifications": {
     "jws059": [

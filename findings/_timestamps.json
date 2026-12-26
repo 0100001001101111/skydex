@@ -9652,6 +9652,10 @@
       "at": "2026-12-24T09:59:51Z",
       "sha": "f9c3c49"
     },
+    "tic-432012467-changing-dips": {
+      "at": "2026-12-26T23:45:41Z",
+      "sha": "6de35a3"
+    },
     "tic-435680606-vultur-confirmation": {
       "at": "2026-12-11T03:34:51Z",
       "sha": "84efbf7"
@@ -20051,7 +20055,8 @@
     "4107": "/gaia-dr4-bright-zp-shoes-cepheid-h0#followup-ten-of-twelve-known-binaries",
     "4108": "/gaia-dr4-six-hierarchical-eclipsing-triples#followup-clocks-with-asas-sn",
     "4109": "/wasp-166-15d",
-    "4110": "/h310801-h360032-subaru-tno"
+    "4110": "/h310801-h360032-subaru-tno",
+    "4111": "/tic-432012467-changing-dips"
   },
   "verifications": {
     "jws059": [

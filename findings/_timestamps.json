@@ -9136,6 +9136,10 @@
       "at": "2026-12-13T08:30:24Z",
       "sha": "1e32133"
     },
+    "toi-1238-gaia-dr4-outer-giant": {
+      "at": "2026-12-26T05:01:14Z",
+      "sha": "5ff7709"
+    },
     "toi-1692-b-c": {
       "at": "2026-12-16T16:10:15Z",
       "sha": "942637a"
@@ -18700,7 +18704,9 @@
     "3861": "/ogiebo-survey-giant-planets",
     "3862": "/u1-jovian-link",
     "3863": "/peyton-survey-3-radio-sky",
-    "3864": "/seven-l-dwarf-candidates-galactic-plane"
+    "3864": "/seven-l-dwarf-candidates-galactic-plane",
+    "3865": "/u1-jovian-link",
+    "3866": "/toi-1238-gaia-dr4-outer-giant"
   },
   "verifications": {
     "jws059": [

@@ -5172,6 +5172,10 @@
       "at": "2026-12-16T20:21:06Z",
       "sha": "5a1326c"
     },
+    "jwst-mirror-dents-dated": {
+      "at": "2026-12-26T17:19:49Z",
+      "sha": "7ecd3a6"
+    },
     "jwst-n1-abell2744-nov2026-transient": {
       "at": "2026-12-25T20:03:17Z",
       "sha": "76cde5c"
@@ -9591,6 +9595,10 @@
     "tic-99363286-beer-compact-binary": {
       "at": "2026-12-14T23:33:54Z",
       "sha": "efc4add"
+    },
+    "titan-nitrogen-raman-lines": {
+      "at": "2026-12-26T17:19:23Z",
+      "sha": "cab75ad"
     },
     "tmo0003-tess-decam-tno-candidate": {
       "at": "2026-12-24T21:17:53Z",
@@ -19575,7 +19583,9 @@
     "4021": "/ztf-j0136-6047",
     "4022": "/old-eclipsing-stars-that-stopped",
     "4023": "/young-white-dwarfs-outward-neighbours",
-    "4024": "/decam-2025-four-distant-worlds"
+    "4024": "/decam-2025-four-distant-worlds",
+    "4025": "/titan-nitrogen-raman-lines",
+    "4026": "/jwst-mirror-dents-dated"
   },
   "verifications": {
     "jws059": [

@@ -5480,6 +5480,10 @@
       "at": "2026-12-25T04:15:21Z",
       "sha": "aaa3b95"
     },
+    "m81-luminous-stars-that-changed": {
+      "at": "2026-12-26T12:08:02Z",
+      "sha": "5f5ed2d"
+    },
     "m83-ngc-4449-bright-stars-that-changed": {
       "at": "2026-12-24T10:53:12Z",
       "sha": "324b307"
@@ -19201,7 +19205,8 @@
     "3938": "/epic-212677128-earth-size-candidate",
     "3939": "/sixteen-white-dwarfs-eclipsed-gaia-decam-tess",
     "3940": "/gaia-dr4-fuv-bright-binaries-fast-rotation",
-    "3941": "/stars-that-feed-hidden-companions"
+    "3941": "/stars-that-feed-hidden-companions",
+    "3942": "/m81-luminous-stars-that-changed"
   },
   "verifications": {
     "jws059": [

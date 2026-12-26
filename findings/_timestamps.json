@@ -13470,6 +13470,14 @@
       "at": "2026-12-22T05:28:54Z",
       "sha": "281d501"
     },
+    "three-more-triples-gaia-dr4-outer-orbit-timing/forecast-passed-and-slow-drift": {
+      "at": "2026-12-26T08:11:24Z",
+      "sha": "324709e"
+    },
+    "three-triples-gaia-dr4-outer-orbit-timing/eclipse-clock-confirmed": {
+      "at": "2026-12-26T08:11:24Z",
+      "sha": "324709e"
+    },
     "tic-102613566-red-dwarf-dipper/ptf-tess-atlas-2009-2026": {
       "at": "2026-12-23T07:51:04Z",
       "sha": "44fda58"
@@ -18817,7 +18825,8 @@
     "3888": "/toi-1238-gaia-dr4-outer-giant",
     "3889": "/tic-134813099-gaia-dr4-6151196331055251712-triple#followup-third-star-gives-half-the-light",
     "3890": "/tic-2232963-gaia-dr4-180991433684864000-triple#followup-third-star-is-the-bright-one",
-    "3892": "/lsdr10-pgc127800-tidal-shell-umbrella"
+    "3892": "/lsdr10-pgc127800-tidal-shell-umbrella",
+    "3893": "/three-more-triples-gaia-dr4-outer-orbit-timing#followup-forecast-passed-and-slow-drift"
   },
   "verifications": {
     "jws059": [

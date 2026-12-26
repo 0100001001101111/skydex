@@ -5588,6 +5588,10 @@
       "at": "2026-12-24T05:55:37Z",
       "sha": "b4ada8e"
     },
+    "miras-whose-pulse-changed": {
+      "at": "2026-12-26T12:58:47Z",
+      "sha": "371dd4f"
+    },
     "mm-sip-crn-gaia-dr4-5-orbits": {
       "at": "2026-12-14T17:22:23Z",
       "sha": "512c3eb"
@@ -19221,7 +19225,8 @@
     "3942": "/m81-luminous-stars-that-changed",
     "3943": "/dark-galaxy-candidates-clustering-fast",
     "3944": "/wise-j0458-6434ab-radio-brown-dwarf-pair",
-    "3945": "/outbursts-forgotten-on-harvard-plates"
+    "3945": "/outbursts-forgotten-on-harvard-plates",
+    "3946": "/miras-whose-pulse-changed"
   },
   "verifications": {
     "jws059": [

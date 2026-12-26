@@ -2148,6 +2148,10 @@
       "at": "2026-12-17T12:19:44Z",
       "sha": "b111365"
     },
+    "fast-line-widths-hubble-constant-drift": {
+      "at": "2026-12-26T16:19:58Z",
+      "sha": "1617a86"
+    },
     "fast-white-dwarf-rate": {
       "at": "2026-12-26T14:55:28Z",
       "sha": "8cfeb0d"
@@ -19527,7 +19531,8 @@
     "4009": "/gaia-dr4-coplanar-polar-circumbinary-bds",
     "4010": "/gaia-dr4-resolved-pair-orbit-480-census",
     "4011": "/gaia-dr4-nearest-stars-dynamics-359-audit",
-    "4012": "/lsdr10-ngc0857-outer-tidal-shell"
+    "4012": "/lsdr10-ngc0857-outer-tidal-shell",
+    "4013": "/fast-line-widths-hubble-constant-drift"
   },
   "verifications": {
     "jws059": [

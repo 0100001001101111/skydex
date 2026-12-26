@@ -1064,6 +1064,14 @@
       "at": "2026-12-25T12:41:45Z",
       "sha": "d6add2d"
     },
+    "decam-dtn0032": {
+      "at": "2026-12-26T11:21:12Z",
+      "sha": "78e6646"
+    },
+    "decam-dtn0033": {
+      "at": "2026-12-26T11:21:12Z",
+      "sha": "78e6646"
+    },
     "decam-etno-breal2": {
       "at": "2026-12-18T19:14:37Z",
       "sha": "8900952"
@@ -19015,7 +19023,8 @@
     "3924": "/epic-247409339-second-planet-candidate",
     "3925": "/gaia-dr4-5601383548728752128-black-hole-candidate",
     "3926": "/tic-158631654-gaia-dr4-2102510053312028928-triple#followup-qlp-clock-faults-traced",
-    "3927": "/u1-jovian-link"
+    "3927": "/u1-jovian-link",
+    "3929": "/decam-dtn0032"
   },
   "verifications": {
     "jws059": [

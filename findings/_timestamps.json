@@ -1664,6 +1664,14 @@
       "at": "2026-12-13T17:21:43Z",
       "sha": "812db9d"
     },
+    "epic-211506851-two-more-planet-candidates": {
+      "at": "2026-12-26T08:42:56Z",
+      "sha": "cc25f1c"
+    },
+    "epic-212229602-second-planet-candidate": {
+      "at": "2026-12-26T08:42:33Z",
+      "sha": "ba30abc"
+    },
     "epic-212422536-b-c": {
       "at": "2026-12-21T15:04:09Z",
       "sha": "a920bcd"
@@ -1671,6 +1679,10 @@
     "epic-212560750-hot-super-earth-candidate": {
       "at": "2026-12-26T08:36:49Z",
       "sha": "5008db5"
+    },
+    "epic-212660162-two-planet-candidates": {
+      "at": "2026-12-26T08:42:39Z",
+      "sha": "4dd7225"
     },
     "erass-j064449-gaia-dr4-decam-tde": {
       "at": "2026-12-14T10:36:00Z",
@@ -18848,7 +18860,10 @@
     "3896": "/euclid-dr1-j033954-603623-cluster-arc",
     "3897": "/marion-survey-small-planets",
     "3898": "/epic-212560750-hot-super-earth-candidate",
-    "3899": "/three-more-triples-gaia-dr4-outer-orbit-timing#followup-forecast-passed-and-slow-drift"
+    "3899": "/three-more-triples-gaia-dr4-outer-orbit-timing#followup-forecast-passed-and-slow-drift",
+    "3900": "/epic-212660162-two-planet-candidates",
+    "3901": "/epic-212229602-second-planet-candidate",
+    "3902": "/epic-211506851-two-more-planet-candidates"
   },
   "verifications": {
     "jws059": [

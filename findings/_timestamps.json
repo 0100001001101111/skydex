@@ -19532,7 +19532,8 @@
     "4010": "/gaia-dr4-resolved-pair-orbit-480-census",
     "4011": "/gaia-dr4-nearest-stars-dynamics-359-audit",
     "4012": "/lsdr10-ngc0857-outer-tidal-shell",
-    "4013": "/fast-line-widths-hubble-constant-drift"
+    "4013": "/fast-line-widths-hubble-constant-drift",
+    "4014": "/tno-2015-gd59-wide-companion-hst-cfht"
   },
   "verifications": {
     "jws059": [

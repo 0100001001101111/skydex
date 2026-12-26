@@ -2348,6 +2348,10 @@
       "at": "2026-12-24T12:23:26Z",
       "sha": "0c219ed"
     },
+    "francis-1": {
+      "at": "2026-12-26T21:38:38Z",
+      "sha": "39b1048"
+    },
     "frb-20200511c-20211128e": {
       "at": "2026-12-12T20:44:53Z",
       "sha": "420005a"
@@ -19936,7 +19940,8 @@
     "4089": "/fashi-dr1-dark-galaxy-candidates-dr2-audit#followup-clock-stretch",
     "4090": "/2026-ek137-precovery",
     "4091": "/tic-55093314-01",
-    "4092": "/hd-245040-red-giant-eclipsing-triple#followup-giant-hides-the-pair"
+    "4092": "/hd-245040-red-giant-eclipsing-triple#followup-giant-hides-the-pair",
+    "4093": "/francis-1"
   },
   "verifications": {
     "jws059": [

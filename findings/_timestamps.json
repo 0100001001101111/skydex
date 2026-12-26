@@ -316,6 +316,10 @@
       "at": "2026-12-15T14:56:41Z",
       "sha": "266c38e"
     },
+    "achlys-hubble-prism": {
+      "at": "2026-12-26T10:16:41Z",
+      "sha": "7225d4e"
+    },
     "act-dr6-planck-pr4-hawking-points-qr-polarization": {
       "at": "2026-12-23T17:11:46Z",
       "sha": "0faa1e4"
@@ -10886,6 +10890,10 @@
       "at": "2026-12-21T01:56:06Z",
       "sha": "89c1f2b"
     },
+    "decam-four-bright-tnos/dc93-neptune": {
+      "at": "2026-12-26T10:15:56Z",
+      "sha": "ed1c4c4"
+    },
     "decam-four-bright-tnos/ht28-gap": {
       "at": "2026-12-26T04:18:14Z",
       "sha": "f39595a"
@@ -11217,6 +11225,10 @@
     "four-bright-rubin-kbo-decam-recoveries/bp17-subaru-hsc-4opp-upgrade": {
       "at": "2026-12-18T07:46:14Z",
       "sha": "d41c59d"
+    },
+    "four-bright-rubin-kbo-decam-recoveries/md350-six-years": {
+      "at": "2026-12-26T10:16:13Z",
+      "sha": "49f5af1"
     },
     "four-compact-triples-gaia-dr4-tess-timing/gaia-orbits-miss-the-pair-swing": {
       "at": "2026-12-26T09:45:39Z",
@@ -14249,6 +14261,10 @@
     "decam-etno-psdn01/archive-precovery-audit": [
       "findings/followups/decam-etno-psdn01/assets/archive-precovery-audit/fig_psdn01_precovery.png"
     ],
+    "decam-four-bright-tnos/dc93-neptune": [
+      "findings/followups/decam-four-bright-tnos/assets/dc93-neptune/fields.webp",
+      "findings/followups/decam-four-bright-tnos/assets/dc93-neptune/resonance.webp"
+    ],
     "decam-four-bright-tnos/ht28-gap": [
       "findings/followups/decam-four-bright-tnos/assets/ht28-gap/june.webp",
       "findings/followups/decam-four-bright-tnos/assets/ht28-gap/test.webp"
@@ -14394,6 +14410,10 @@
     ],
     "four-bright-rubin-kbo-decam-recoveries/bp17-subaru-hsc-4opp-upgrade": [
       "findings/followups/four-bright-rubin-kbo-decam-recoveries/assets/bp17-subaru-hsc-4opp-upgrade/residuals_3facility.webp"
+    ],
+    "four-bright-rubin-kbo-decam-recoveries/md350-six-years": [
+      "findings/followups/four-bright-rubin-kbo-decam-recoveries/assets/md350-six-years/first.webp",
+      "findings/followups/four-bright-rubin-kbo-decam-recoveries/assets/md350-six-years/second.webp"
     ],
     "four-live-rubin-tnos-and-second-opp-locks-2026/nvst7803-2025-2026-season": [
       "findings/followups/four-live-rubin-tnos-and-second-opp-locks-2026/assets/nvst7803-2025-2026-season/alerts.webp"
@@ -18895,7 +18915,10 @@
     "3911": "/gaia-dr4-sb2-tess-eclipses",
     "3912": "/kepler-sunlike-superflares-double-cosmic-ray-hits",
     "3913": "/gct-archive-407-tnos",
-    "3915": "/epic-211506851-two-more-planet-candidates"
+    "3915": "/epic-211506851-two-more-planet-candidates",
+    "3916": "/achlys-hubble-prism",
+    "3917": "/decam-four-bright-tnos#followup-dc93-neptune",
+    "3918": "/four-bright-rubin-kbo-decam-recoveries#followup-md350-six-years"
   },
   "verifications": {
     "jws059": [

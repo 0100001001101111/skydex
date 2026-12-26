@@ -11022,6 +11022,10 @@
       "at": "2026-12-26T03:05:57Z",
       "sha": "9c8ee93"
     },
+    "euclid-dr1-cosmos-18-tnos/ecos09-earlier-seasons": {
+      "at": "2026-12-26T04:17:18Z",
+      "sha": "385b44a"
+    },
     "euclid-dr1-cosmos-18-tnos/ecos09-infrared": {
       "at": "2026-12-26T02:12:27Z",
       "sha": "291671f"
@@ -14176,6 +14180,10 @@
     "euclid-dr1-cosmos-18-tnos/ecos09-decam-season": [
       "findings/followups/euclid-dr1-cosmos-18-tnos/assets/ecos09-decam-season/controls.webp",
       "findings/followups/euclid-dr1-cosmos-18-tnos/assets/ecos09-decam-season/sky.webp"
+    ],
+    "euclid-dr1-cosmos-18-tnos/ecos09-earlier-seasons": [
+      "findings/followups/euclid-dr1-cosmos-18-tnos/assets/ecos09-earlier-seasons/fixed.webp",
+      "findings/followups/euclid-dr1-cosmos-18-tnos/assets/ecos09-earlier-seasons/moving.webp"
     ],
     "euclid-dr1-cosmos-18-tnos/ecos09-infrared": [
       "findings/followups/euclid-dr1-cosmos-18-tnos/assets/ecos09-infrared/signal.webp",
@@ -18651,7 +18659,8 @@
     "3851": "/tic-253929998-eclipsing-binary",
     "3852": "/ay-muscae-eclipses-are-back#followup-third-star-lights-and-clock",
     "3853": "/racs-vlass-j135259-2141-rising-radio-source",
-    "3854": "/bd-29-2346-brown-dwarf-mass#followup-periastron-seen-in-2016"
+    "3854": "/bd-29-2346-brown-dwarf-mass#followup-periastron-seen-in-2016",
+    "3855": "/euclid-dr1-cosmos-18-tnos#followup-ecos09-earlier-seasons"
   },
   "verifications": {
     "jws059": [

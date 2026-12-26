@@ -772,6 +772,10 @@
       "at": "2026-12-23T01:55:41Z",
       "sha": "9875272"
     },
+    "cool-waves-on-schedule": {
+      "at": "2026-12-26T14:53:10Z",
+      "sha": "e9ca65b"
+    },
     "corot-102631100-infrared-excess": {
       "at": "2026-12-10T21:43:52Z",
       "sha": "a57c85f"
@@ -3535,6 +3539,10 @@
     "gaia-dr4-eight-accreted-halo-substellar-companions": {
       "at": "2026-12-19T15:33:47Z",
       "sha": "932f373"
+    },
+    "gaia-dr4-eight-overweight-stars": {
+      "at": "2026-12-26T14:53:27Z",
+      "sha": "75c8222"
     },
     "gaia-dr4-eleven-lensed-quasar-time-delays-h0": {
       "at": "2026-12-19T20:16:06Z",
@@ -10519,6 +10527,10 @@
     "wdj0850-5625-eclipse": {
       "at": "2026-12-16T04:45:32Z",
       "sha": "a87bb44"
+    },
+    "wdj0923-1544": {
+      "at": "2026-12-26T14:53:03Z",
+      "sha": "fbef42a"
     },
     "wdj0923-7326": {
       "at": "2026-12-26T14:26:13Z",
@@ -19434,7 +19446,10 @@
     "3988": "/gaia-dr4-spin-white-dwarf-age",
     "3989": "/wdj1841-5249",
     "3990": "/wdj0220-6133",
-    "3991": "/warm-fast-cycles"
+    "3991": "/warm-fast-cycles",
+    "3992": "/cool-waves-on-schedule",
+    "3993": "/wdj0923-1544",
+    "3994": "/gaia-dr4-eight-overweight-stars"
   },
   "verifications": {
     "jws059": [

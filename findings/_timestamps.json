@@ -8344,6 +8344,10 @@
       "at": "2026-12-26T11:34:24Z",
       "sha": "139726a"
     },
+    "stars-that-feed-hidden-companions": {
+      "at": "2026-12-26T11:51:29Z",
+      "sha": "0e03f5e"
+    },
     "starspot-convective-cliff-law": {
       "at": "2026-12-21T22:57:35Z",
       "sha": "0b83d5a"
@@ -19196,7 +19200,8 @@
     "3937": "/stardiscovery-tess-eb-batch1",
     "3938": "/epic-212677128-earth-size-candidate",
     "3939": "/sixteen-white-dwarfs-eclipsed-gaia-decam-tess",
-    "3940": "/gaia-dr4-fuv-bright-binaries-fast-rotation"
+    "3940": "/gaia-dr4-fuv-bright-binaries-fast-rotation",
+    "3941": "/stars-that-feed-hidden-companions"
   },
   "verifications": {
     "jws059": [

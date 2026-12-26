@@ -1712,6 +1712,10 @@
       "at": "2026-12-26T10:52:32Z",
       "sha": "8b69dd5"
     },
+    "epic-248727170-earth-size-candidate": {
+      "at": "2026-12-26T11:31:56Z",
+      "sha": "967ad65"
+    },
     "erass-j064449-gaia-dr4-decam-tde": {
       "at": "2026-12-14T10:36:00Z",
       "sha": "d6187bd"
@@ -4667,6 +4671,10 @@
     "hot-jupiter-16yr-transit-timing-gaia-dr4-romer-toi905": {
       "at": "2026-12-22T23:53:06Z",
       "sha": "73bfaaf"
+    },
+    "hot-jupiter-tilted-orbits-companion-stars": {
+      "at": "2026-12-26T11:32:01Z",
+      "sha": "1905379"
     },
     "hot-subdwarf-binary-candidates-gaia-dr4-ztf": {
       "at": "2026-12-15T08:08:40Z",
@@ -19128,7 +19136,9 @@
     "3930": "/gaia-dr4-1972391373387368064-double-dip",
     "3931": "/eight-white-dwarfs-that-faded-or-dropped-gaia-ztf-decam",
     "3932": "/dark-companions-of-seven-eclipsing-white-dwarfs-weighed-with-keck-spectra",
-    "3933": "/gaia-dr4-colour-factor-time-mismatch"
+    "3933": "/gaia-dr4-colour-factor-time-mismatch",
+    "3934": "/hot-jupiter-tilted-orbits-companion-stars",
+    "3935": "/epic-248727170-earth-size-candidate"
   },
   "verifications": {
     "jws059": [

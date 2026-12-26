@@ -8500,6 +8500,10 @@
       "at": "2026-12-23T22:53:38Z",
       "sha": "17dc5f9"
     },
+    "sn-2008bk-webb-2026-source": {
+      "at": "2026-12-26T22:12:14Z",
+      "sha": "3279d04"
+    },
     "sn-2011ja-candidate-light-echo": {
       "at": "2026-12-24T23:18:05Z",
       "sha": "72409d5"
@@ -19996,7 +20000,8 @@
     "4096": "/2026-gg131-decam-2013-2023",
     "4097": "/decam-gaia-faint-l-dwarf-companions#followup-public-mocadb-spherex",
     "4098": "/saturn-irregular-moon-candidate-2004-2023",
-    "4099": "/gaia-dr4-tess-426-eclipsing-triples#followup-third-star-eclipses"
+    "4099": "/gaia-dr4-tess-426-eclipsing-triples#followup-third-star-eclipses",
+    "4100": "/sn-2008bk-webb-2026-source"
   },
   "verifications": {
     "jws059": [

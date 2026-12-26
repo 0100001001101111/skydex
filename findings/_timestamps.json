@@ -10216,6 +10216,10 @@
       "at": "2026-12-13T16:31:15Z",
       "sha": "348afed"
     },
+    "v991-her": {
+      "at": "2026-12-26T14:27:16Z",
+      "sha": "9e0ff10"
+    },
     "van-maanen-2-dr4-orbit-perspective-artefact": {
       "at": "2026-12-15T14:40:21Z",
       "sha": "a6e5f6e"
@@ -10487,6 +10491,10 @@
     "wdj0850-5625-eclipse": {
       "at": "2026-12-16T04:45:32Z",
       "sha": "a87bb44"
+    },
+    "wdj0923-7326": {
+      "at": "2026-12-26T14:26:13Z",
+      "sha": "70b5b46"
     },
     "wdj0937-4211": {
       "at": "2026-12-22T19:06:49Z",
@@ -13694,6 +13702,10 @@
       "at": "2026-12-25T06:58:02Z",
       "sha": "e015f78"
     },
+    "sdss-dr20-compact-binaries-vlass41-racs-radio-transients/j1532-5426-star-type": {
+      "at": "2026-12-26T14:26:38Z",
+      "sha": "973dd41"
+    },
     "sdss-j023012-quintuple/sdss-j023012-quintuple-binding-and-reflex": {
       "at": "2026-12-13T20:45:34Z",
       "sha": "d02bf50"
@@ -15525,6 +15537,9 @@
     ],
     "rubin-dp2-four-large-tnos/tess-han-candidate-6-dp2-u001": [
       "findings/followups/rubin-dp2-four-large-tnos/assets/tess-han-candidate-6-dp2-u001/comparison.png"
+    ],
+    "sdss-dr20-compact-binaries-vlass41-racs-radio-transients/j1532-5426-star-type": [
+      "findings/followups/sdss-dr20-compact-binaries-vlass41-racs-radio-transients/assets/j1532-5426-star-type/figure.webp"
     ],
     "sdss-j023012-quintuple/sdss-j023012-quintuple-binding-and-reflex": [
       "findings/followups/sdss-j023012-quintuple/assets/sdss-j023012-quintuple-binding-and-reflex/figure.webp"
@@ -19351,7 +19366,11 @@
     "3970": "/j1946-2708",
     "3971": "/gaia-dr4-10pc-table-accelerations",
     "3972": "/fashi-dr2-hidden-oh-megamasers",
-    "3973": "/gaia-dr4-asteroid-blue-red-magnitudes"
+    "3973": "/gaia-dr4-asteroid-blue-red-magnitudes",
+    "3974": "/wdj0923-7326",
+    "3975": "/v991-her",
+    "3976": "/sdss-dr20-compact-binaries-vlass41-racs-radio-transients#followup-j1532-5426-star-type",
+    "3977": "/cool-fast-cycles"
   },
   "verifications": {
     "jws059": [

@@ -4184,6 +4184,10 @@
       "at": "2026-12-13T09:32:27Z",
       "sha": "a341103"
     },
+    "gct0714": {
+      "at": "2026-12-26T09:52:55Z",
+      "sha": "ce61f32"
+    },
     "gdr4-desi-j1656p3458-milky-way-satellite-candidate": {
       "at": "2026-12-22T05:18:47Z",
       "sha": "bac4ca1"
@@ -18889,7 +18893,8 @@
     "3909": "/2016-ga369-2026-dl67",
     "3910": "/four-compact-triples-gaia-dr4-tess-timing#followup-gaia-orbits-miss-the-pair-swing",
     "3911": "/gaia-dr4-sb2-tess-eclipses",
-    "3912": "/kepler-sunlike-superflares-double-cosmic-ray-hits"
+    "3912": "/kepler-sunlike-superflares-double-cosmic-ray-hits",
+    "3913": "/gct-archive-407-tnos"
   },
   "verifications": {
     "jws059": [

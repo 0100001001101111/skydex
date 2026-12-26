@@ -3572,6 +3572,10 @@
       "at": "2026-12-19T15:31:55Z",
       "sha": "ad762d2"
     },
+    "gaia-dr4-fuv-bright-binaries-fast-rotation": {
+      "at": "2026-12-26T11:41:53Z",
+      "sha": "191e970"
+    },
     "gaia-dr4-gaia1-stream-empty-void": {
       "at": "2026-12-15T11:43:12Z",
       "sha": "a302171"
@@ -8111,6 +8115,10 @@
     "six-bright-dwarf-and-extreme-tnos-decam-cfht": {
       "at": "2026-12-19T19:15:56Z",
       "sha": "80160a9"
+    },
+    "sixteen-white-dwarfs-eclipsed-gaia-decam-tess": {
+      "at": "2026-12-26T11:42:11Z",
+      "sha": "c05f94f"
     },
     "skb1601": {
       "at": "2026-12-13T09:36:42Z",
@@ -19153,7 +19161,9 @@
     "3935": "/epic-248727170-earth-size-candidate",
     "3936": "/stars-probably-torn-apart-by-black-holes",
     "3937": "/stardiscovery-tess-eb-batch1",
-    "3938": "/epic-212677128-earth-size-candidate"
+    "3938": "/epic-212677128-earth-size-candidate",
+    "3939": "/sixteen-white-dwarfs-eclipsed-gaia-decam-tess",
+    "3940": "/gaia-dr4-fuv-bright-binaries-fast-rotation"
   },
   "verifications": {
     "jws059": [

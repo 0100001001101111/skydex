@@ -956,6 +956,10 @@
       "at": "2026-12-19T15:34:31Z",
       "sha": "7273454"
     },
+    "decam-ds78-retrograde": {
+      "at": "2026-12-26T04:18:55Z",
+      "sha": "10cb836"
+    },
     "decam-dtn0004": {
       "at": "2026-12-15T17:05:39Z",
       "sha": "963d4b0"
@@ -10774,6 +10778,10 @@
       "at": "2026-12-21T01:56:06Z",
       "sha": "89c1f2b"
     },
+    "decam-four-bright-tnos/ht28-gap": {
+      "at": "2026-12-26T04:18:14Z",
+      "sha": "f39595a"
+    },
     "decam-n1-nr22/gct-catalogue-cross-identification": {
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
@@ -12193,6 +12201,10 @@
     "gct-archive-407-tnos/gct0053-resonance-and-gct0516-retrograde-audit": {
       "at": "2026-12-19T05:58:25Z",
       "sha": "803b947"
+    },
+    "gct-archive-407-tnos/gct0065-panstarrs": {
+      "at": "2026-12-26T04:18:20Z",
+      "sha": "a03d410"
     },
     "gct-archive-407-tnos/gct0351-rubin-x05-sixth-opposition-recovery": {
       "at": "2026-12-20T12:16:29Z",
@@ -14081,6 +14093,10 @@
     "decam-etno-psdn01/archive-precovery-audit": [
       "findings/followups/decam-etno-psdn01/assets/archive-precovery-audit/fig_psdn01_precovery.png"
     ],
+    "decam-four-bright-tnos/ht28-gap": [
+      "findings/followups/decam-four-bright-tnos/assets/ht28-gap/june.webp",
+      "findings/followups/decam-four-bright-tnos/assets/ht28-gap/test.webp"
+    ],
     "decam-n1-nr22/nscn-v3x-0043-independent": [
       "findings/followups/decam-n1-nr22/assets/nscn-v3x-0043-independent/2013-03-11_r.webp",
       "findings/followups/decam-n1-nr22/assets/nscn-v3x-0043-independent/2017-01-28_i.webp",
@@ -14467,6 +14483,10 @@
     ],
     "gct-archive-407-tnos/gct0053-resonance-and-gct0516-retrograde-audit": [
       "findings/followups/gct-archive-407-tnos/assets/gct0053-resonance-and-gct0516-retrograde-audit/gct-diagnostics.webp"
+    ],
+    "gct-archive-407-tnos/gct0065-panstarrs": [
+      "findings/followups/gct-archive-407-tnos/assets/gct0065-panstarrs/checks.webp",
+      "findings/followups/gct-archive-407-tnos/assets/gct0065-panstarrs/moving.webp"
     ],
     "gct-archive-407-tnos/gct0351-rubin-x05-sixth-opposition-recovery": [
       "findings/followups/gct-archive-407-tnos/assets/gct0351-rubin-x05-sixth-opposition-recovery/gct0351_rubin_cutouts.webp"
@@ -18660,7 +18680,10 @@
     "3852": "/ay-muscae-eclipses-are-back#followup-third-star-lights-and-clock",
     "3853": "/racs-vlass-j135259-2141-rising-radio-source",
     "3854": "/bd-29-2346-brown-dwarf-mass#followup-periastron-seen-in-2016",
-    "3855": "/euclid-dr1-cosmos-18-tnos#followup-ecos09-earlier-seasons"
+    "3855": "/euclid-dr1-cosmos-18-tnos#followup-ecos09-earlier-seasons",
+    "3856": "/decam-ds78-retrograde",
+    "3858": "/gct-archive-407-tnos#followup-gct0065-panstarrs",
+    "3859": "/decam-four-bright-tnos#followup-ht28-gap"
   },
   "verifications": {
     "jws059": [

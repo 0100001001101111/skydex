@@ -5940,6 +5940,10 @@
       "at": "2026-12-13T21:57:43Z",
       "sha": "d209d79"
     },
+    "ogle-smc-cep-2046": {
+      "at": "2026-12-26T14:09:37Z",
+      "sha": "6aaa024"
+    },
     "ogle-smc-ecl-01095-eclipse-drift": {
       "at": "2026-12-13T18:21:27Z",
       "sha": "b15da2e"
@@ -19294,7 +19298,9 @@
     "3957": "/yaqui-stream-velocity",
     "3958": "/gaia-afterglow-190205",
     "3959": "/white-dwarfs-hubble-ultraviolet-in-step",
-    "3960": "/gaia-dr4-tess-four-ellipsoidal-compact-binaries#followup-gaia-sees-the-wobble"
+    "3960": "/gaia-dr4-tess-four-ellipsoidal-compact-binaries#followup-gaia-sees-the-wobble",
+    "3961": "/ogle-smc-cep-2046",
+    "3962": "/wdj1926-0034"
   },
   "verifications": {
     "jws059": [

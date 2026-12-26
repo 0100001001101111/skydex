@@ -5340,6 +5340,10 @@
       "at": "2026-12-17T11:19:20Z",
       "sha": "830a1e1"
     },
+    "maxwell-survey-small-planets": {
+      "at": "2026-12-26T08:18:14Z",
+      "sha": "7ca7cdd"
+    },
     "mct-0413-4029": {
       "at": "2026-12-10T03:11:52Z",
       "sha": "cc34d9e"
@@ -18826,7 +18830,9 @@
     "3889": "/tic-134813099-gaia-dr4-6151196331055251712-triple#followup-third-star-gives-half-the-light",
     "3890": "/tic-2232963-gaia-dr4-180991433684864000-triple#followup-third-star-is-the-bright-one",
     "3892": "/lsdr10-pgc127800-tidal-shell-umbrella",
-    "3893": "/three-more-triples-gaia-dr4-outer-orbit-timing#followup-forecast-passed-and-slow-drift"
+    "3893": "/three-more-triples-gaia-dr4-outer-orbit-timing#followup-forecast-passed-and-slow-drift",
+    "3894": "/2026-eb130-decam-precovery",
+    "3895": "/maxwell-survey-small-planets"
   },
   "verifications": {
     "jws059": [

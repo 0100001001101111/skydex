@@ -1724,6 +1724,10 @@
       "at": "2026-12-22T19:18:11Z",
       "sha": "0afefec"
     },
+    "euclid-desi-thirteen-obscured-quasars": {
+      "at": "2026-12-26T05:41:48Z",
+      "sha": "4a0f95b"
+    },
     "euclid-dr1-beta0-13-distant-tnos": {
       "at": "2026-12-11T19:49:22Z",
       "sha": "0ae3be5"
@@ -3628,6 +3632,10 @@
       "at": "2026-12-19T15:31:22Z",
       "sha": "888c329"
     },
+    "gaia-dr4-mw-lmc-dark-subhalo-wake-limits": {
+      "at": "2026-12-26T05:42:47Z",
+      "sha": "e08c601"
+    },
     "gaia-dr4-negative-thetae-microlens-signflip": {
       "at": "2026-12-19T21:28:05Z",
       "sha": "afab8ef"
@@ -4095,6 +4103,10 @@
     "galaxy-nuclei-changing-hendrik": {
       "at": "2026-12-25T05:35:49Z",
       "sha": "2c6c9a6"
+    },
+    "galex-5ms-fast-uv-microbursts": {
+      "at": "2026-12-26T05:42:23Z",
+      "sha": "e4c9893"
     },
     "gc-eruptive-16yr-baseline-candidate": {
       "at": "2026-12-13T03:07:56Z",
@@ -4804,6 +4816,10 @@
       "at": "2026-12-15T19:47:00Z",
       "sha": "e73b98a"
     },
+    "jwst-fgs-subkm-kbo-fresnel-occultation-limit": {
+      "at": "2026-12-26T05:43:17Z",
+      "sha": "cc947c3"
+    },
     "jwst-hst-54-planet-bvoc-refutation": {
       "at": "2026-12-09T18:32:35Z",
       "sha": "9f43bb3"
@@ -4823,6 +4839,14 @@
     "jwst-k2-18b-nine-visit-ttv-3d-dynamics": {
       "at": "2026-12-18T23:21:19Z",
       "sha": "b257d06"
+    },
+    "jwst-l2-micrometeoroid-impacts": {
+      "at": "2026-12-26T05:42:29Z",
+      "sha": "bab6a6b"
+    },
+    "jwst-little-red-dots-variability-limit": {
+      "at": "2026-12-26T05:42:17Z",
+      "sha": "ae14dfb"
     },
     "jwst-lp890-9c-secular-tdv-3d-architecture": {
       "at": "2026-12-19T19:26:05Z",
@@ -5099,6 +5123,10 @@
     "lmc-carbon-star-j055752-deep-fade": {
       "at": "2026-12-24T18:09:44Z",
       "sha": "8f99aab"
+    },
+    "local-bubble-3d-magnetic-tomography": {
+      "at": "2026-12-26T05:42:52Z",
+      "sha": "e6b41c4"
     },
     "lofar-dr3-j0902-4534-orc": {
       "at": "2026-12-14T14:48:21Z",
@@ -5899,6 +5927,10 @@
     "ps1-bootes-2013": {
       "at": "2026-12-21T19:56:56Z",
       "sha": "edeb9d9"
+    },
+    "ps1-galactic-plane-dwarf-planet-census": {
+      "at": "2026-12-26T05:42:12Z",
+      "sha": "2bd5fc1"
     },
     "psr-j1036-8317-companion-ellipsoidal": {
       "at": "2026-12-23T06:09:25Z",
@@ -8083,6 +8115,10 @@
     "subaru-zwcl0857-two-cold-classical-kbos-and-r27-census": {
       "at": "2026-12-25T00:50:43Z",
       "sha": "09f0fd4"
+    },
+    "sunside-impactor-defense-benchmark-suite": {
+      "at": "2026-12-26T05:42:58Z",
+      "sha": "55190e8"
     },
     "supernova-precursor-flares-sn-2025uue-sn-2025xhp": {
       "at": "2026-12-25T11:46:28Z",
@@ -10391,6 +10427,10 @@
     "ztf-dr24-hats-30m-compact-stars-survey": {
       "at": "2026-12-22T16:59:45Z",
       "sha": "af29a70"
+    },
+    "ztf-dr24-three-presupernova-outbursts": {
+      "at": "2026-12-26T05:41:54Z",
+      "sha": "5707856"
     },
     "ztf-galactic-plane-dimming-candidates-hendrik": {
       "at": "2026-12-25T04:56:55Z",
@@ -18723,7 +18763,17 @@
     "3869": "/tic-447960604-transit-candidate#followup-second-set-of-dips",
     "3870": "/decam-ds78-retrograde",
     "3871": "/marion-survey-small-planets",
-    "3872": "/marion-4-habitable-zone-planets"
+    "3872": "/marion-4-habitable-zone-planets",
+    "3874": "/jwst-l2-micrometeoroid-impacts",
+    "3875": "/ztf-dr24-three-presupernova-outbursts",
+    "3876": "/euclid-desi-thirteen-obscured-quasars",
+    "3877": "/galex-5ms-fast-uv-microbursts",
+    "3878": "/jwst-little-red-dots-variability-limit",
+    "3879": "/ps1-galactic-plane-dwarf-planet-census",
+    "3880": "/sunside-impactor-defense-benchmark-suite",
+    "3881": "/local-bubble-3d-magnetic-tomography",
+    "3882": "/gaia-dr4-mw-lmc-dark-subhalo-wake-limits",
+    "3883": "/jwst-fgs-subkm-kbo-fresnel-occultation-limit"
   },
   "verifications": {
     "jws059": [

@@ -2044,6 +2044,10 @@
       "at": "2026-12-25T00:31:29Z",
       "sha": "710db42"
     },
+    "fifteen-outbursting-stars-two-telescopes": {
+      "at": "2026-12-26T01:36:40Z",
+      "sha": "b57958e"
+    },
     "first-census-black-hole-binaries-within-490-light-years": {
       "at": "2026-12-11T20:41:11Z",
       "sha": "64f3be6"
@@ -18498,7 +18502,9 @@
     "3816": "/gaia-dr4-6211778390953898752#followup-eclipse-times-show-the-third-star",
     "3817": "/makemake-methane-recurrence#followup-makemake-branch-test",
     "3818": "/tic-56130899-hidden-dwarf-nova",
-    "3819": "/2mass-j16350982-4342364"
+    "3819": "/2mass-j16350982-4342364",
+    "3820": "/gaia-dr4-five-faint-red-dwarf-dark-companions",
+    "3821": "/fifteen-outbursting-stars-two-telescopes"
   },
   "verifications": {
     "jws059": [

@@ -1668,6 +1668,10 @@
       "at": "2026-12-21T15:04:09Z",
       "sha": "a920bcd"
     },
+    "epic-212560750-hot-super-earth-candidate": {
+      "at": "2026-12-26T08:36:49Z",
+      "sha": "5008db5"
+    },
     "erass-j064449-gaia-dr4-decam-tde": {
       "at": "2026-12-14T10:36:00Z",
       "sha": "d6187bd"
@@ -18838,7 +18842,8 @@
     "3894": "/2026-eb130-decam-precovery",
     "3895": "/maxwell-survey-small-planets",
     "3896": "/euclid-dr1-j033954-603623-cluster-arc",
-    "3897": "/marion-survey-small-planets"
+    "3897": "/marion-survey-small-planets",
+    "3898": "/epic-212560750-hot-super-earth-candidate"
   },
   "verifications": {
     "jws059": [

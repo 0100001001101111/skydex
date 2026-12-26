@@ -12918,6 +12918,10 @@
       "at": "2026-12-26T20:23:45Z",
       "sha": "3aba829"
     },
+    "gaia-dr4-tess-426-eclipsing-triples/third-star-eclipses": {
+      "at": "2026-12-26T22:09:35Z",
+      "sha": "bdf05fd"
+    },
     "gaia-dr4-tess-four-ellipsoidal-compact-binaries/gaia-sees-the-wobble": {
       "at": "2026-12-26T14:06:11Z",
       "sha": "66c2d40"
@@ -19991,7 +19995,8 @@
     "4095": "/two-gaia-dr4-sb2-eclipse-confirmations",
     "4096": "/2026-gg131-decam-2013-2023",
     "4097": "/decam-gaia-faint-l-dwarf-companions#followup-public-mocadb-spherex",
-    "4098": "/saturn-irregular-moon-candidate-2004-2023"
+    "4098": "/saturn-irregular-moon-candidate-2004-2023",
+    "4099": "/gaia-dr4-tess-426-eclipsing-triples#followup-third-star-eclipses"
   },
   "verifications": {
     "jws059": [

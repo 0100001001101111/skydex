@@ -4012,6 +4012,10 @@
       "at": "2026-12-21T10:40:47Z",
       "sha": "1cbb2ae"
     },
+    "gaia-dr4-spin-white-dwarf-age": {
+      "at": "2026-12-26T14:44:16Z",
+      "sha": "c308572"
+    },
     "gaia-dr4-substellar-orbits-velocity-test": {
       "at": "2026-12-24T19:04:14Z",
       "sha": "e29ab5e"
@@ -19414,7 +19418,8 @@
     "3984": "/epic-212035392-second-planet-candidate",
     "3985": "/magnetic-white-dwarf-periods-gaia-dr4-ztf-atlas",
     "3986": "/gaia-dr4-5568058450791837312",
-    "3987": "/gaia-dr4-5797927780548228992"
+    "3987": "/gaia-dr4-5797927780548228992",
+    "3988": "/gaia-dr4-spin-white-dwarf-age"
   },
   "verifications": {
     "jws059": [

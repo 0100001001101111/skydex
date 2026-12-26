@@ -12130,6 +12130,10 @@
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
     },
+    "gaia-dr4-23m-rvs-emission-dpac-bug-dib-map/emission-flag-is-bit-3": {
+      "at": "2026-12-26T23:02:09Z",
+      "sha": "044dccb"
+    },
     "gaia-dr4-2769988000201399168-dark-companion/scan-angle-test": {
       "at": "2026-12-24T22:19:43Z",
       "sha": "fc0d828"
@@ -12501,6 +12505,10 @@
     "gaia-dr4-bright-zp-shoes-cepheid-h0/allsky-20k-wb-ccd-gate-zp-and-h0": {
       "at": "2026-12-15T18:48:54Z",
       "sha": "c35f790"
+    },
+    "gaia-dr4-bright-zp-shoes-cepheid-h0/ten-of-twelve-known-binaries": {
+      "at": "2026-12-26T23:01:57Z",
+      "sha": "b955cd5"
     },
     "gaia-dr4-bright-zp-shoes-cepheid-h0/wide-binary-6sigma-zp-reframe": {
       "at": "2026-12-15T17:24:01Z",
@@ -12901,6 +12909,10 @@
     "gaia-dr4-sb2-heartbeats/earlier-listing-hd-82126": {
       "at": "2026-12-11T19:15:07Z",
       "sha": "be7cd78"
+    },
+    "gaia-dr4-self-lensing-2027-2029-ephemeris-catalog/dr4-velocities-fix-the-branch": {
+      "at": "2026-12-26T23:01:08Z",
+      "sha": "22f5db3"
     },
     "gaia-dr4-sextuple-and-new-quintuples/correction-gaia-dr4-sextuple-and-new-quintuples": {
       "at": "2026-12-12T04:09:14Z",
@@ -13441,6 +13453,10 @@
     "makemake-methane-recurrence/makemake-sky-test": {
       "at": "2026-12-25T22:59:37Z",
       "sha": "e91c24d"
+    },
+    "massive-star-episodic-ejections-cross-hr/four-catalogue-positions": {
+      "at": "2026-12-26T23:01:02Z",
+      "sha": "b6574db"
     },
     "mct-0413-4029/sudden-drops-slow-recoveries": {
       "at": "2026-12-24T02:55:47Z",
@@ -14337,6 +14353,10 @@
     "tess-red-dwarf-eclipsers-batch/three-red-dwarfs": {
       "at": "2026-12-22T05:28:54Z",
       "sha": "281d501"
+    },
+    "tess-validated-exoplanets-2026-12-19/toi-6722-gaia-period": {
+      "at": "2026-12-26T23:02:03Z",
+      "sha": "a3c7c51"
     },
     "three-more-triples-gaia-dr4-outer-orbit-timing/forecast-passed-and-slow-drift": {
       "at": "2026-12-26T08:11:24Z",
@@ -20011,7 +20031,12 @@
     "4099": "/gaia-dr4-tess-426-eclipsing-triples#followup-third-star-eclipses",
     "4100": "/sn-2008bk-webb-2026-source",
     "4101": "/gaia-dr4-tess-74-pairs-changing-eclipses#followup-asas-sn-depth-history",
-    "4102": "/cassiopeia-1612-schedir"
+    "4102": "/cassiopeia-1612-schedir",
+    "4103": "/gaia-dr4-self-lensing-2027-2029-ephemeris-catalog#followup-dr4-velocities-fix-the-branch",
+    "4104": "/massive-star-episodic-ejections-cross-hr#followup-four-catalogue-positions",
+    "4105": "/gaia-dr4-23m-rvs-emission-dpac-bug-dib-map#followup-emission-flag-is-bit-3",
+    "4106": "/tess-validated-exoplanets-2026-12-19#followup-toi-6722-gaia-period",
+    "4107": "/gaia-dr4-bright-zp-shoes-cepheid-h0#followup-ten-of-twelve-known-binaries"
   },
   "verifications": {
     "jws059": [

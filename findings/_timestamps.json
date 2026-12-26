@@ -244,6 +244,10 @@
       "at": "2026-12-26T01:28:54Z",
       "sha": "715e477"
     },
+    "2mass-j18525795-0717358": {
+      "at": "2026-12-26T16:30:27Z",
+      "sha": "a96cabe"
+    },
     "2mass-j18563071-5821438": {
       "at": "2026-12-12T06:03:07Z",
       "sha": "e0f7442"
@@ -5679,6 +5683,10 @@
     "makemake-mk2-orbit": {
       "at": "2026-12-25T11:42:42Z",
       "sha": "4e3eb1d"
+    },
+    "makemake-moon-mass": {
+      "at": "2026-12-26T16:30:58Z",
+      "sha": "f259e9b"
     },
     "marbles-decam-201403": {
       "at": "2026-12-16T05:34:22Z",
@@ -19533,7 +19541,9 @@
     "4011": "/gaia-dr4-nearest-stars-dynamics-359-audit",
     "4012": "/lsdr10-ngc0857-outer-tidal-shell",
     "4013": "/fast-line-widths-hubble-constant-drift",
-    "4014": "/tno-2015-gd59-wide-companion-hst-cfht"
+    "4014": "/tno-2015-gd59-wide-companion-hst-cfht",
+    "4015": "/2mass-j18525795-0717358",
+    "4016": "/makemake-moon-mass"
   },
   "verifications": {
     "jws059": [

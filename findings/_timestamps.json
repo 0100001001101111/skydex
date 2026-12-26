@@ -1068,6 +1068,10 @@
       "at": "2026-12-16T06:09:36Z",
       "sha": "c61de8f"
     },
+    "decam-four-bright-tnos": {
+      "at": "2026-12-26T03:06:29Z",
+      "sha": "36e3a30"
+    },
     "decam-gaia-faint-l-dwarf-companions": {
       "at": "2026-12-24T06:10:00Z",
       "sha": "c644551"
@@ -10502,6 +10506,10 @@
       "at": "2026-12-15T05:23:59Z",
       "sha": "06ab5ff"
     },
+    "2026-dy92/dy92-chile-fit": {
+      "at": "2026-12-26T03:05:51Z",
+      "sha": "7768c1a"
+    },
     "2026-dy92/dy92-decam-2014": {
       "at": "2026-12-26T02:11:17Z",
       "sha": "e63f862"
@@ -10673,6 +10681,10 @@
     "chandra-j004215-410649/september-baseline": {
       "at": "2026-12-13T21:02:36Z",
       "sha": "81cf007"
+    },
+    "chiminigagua-moon/chiminigagua-nine-dates": {
+      "at": "2026-12-26T03:06:59Z",
+      "sha": "b27e79b"
     },
     "ckb0801/nsc-decam-catalogue-precovery": {
       "at": "2026-12-16T08:15:16Z",
@@ -10989,6 +11001,10 @@
     "eso-espresso-harps-40star-laser-limits/barycentric-lock-and-orbital-doppler-scope": {
       "at": "2026-12-14T17:55:54Z",
       "sha": "ceab011"
+    },
+    "euclid-dr1-cosmos-18-tnos/ecos09-decam-season": {
+      "at": "2026-12-26T03:05:57Z",
+      "sha": "9c8ee93"
     },
     "euclid-dr1-cosmos-18-tnos/ecos09-infrared": {
       "at": "2026-12-26T02:12:27Z",
@@ -13955,6 +13971,10 @@
     "2022-tw58/neptune-resonance-both-directions": [
       "findings/followups/2022-tw58/assets/neptune-resonance-both-directions/resonance.png"
     ],
+    "2026-dy92/dy92-chile-fit": [
+      "findings/followups/2026-dy92/assets/dy92-chile-fit/forecast.webp",
+      "findings/followups/2026-dy92/assets/dy92-chile-fit/motion.webp"
+    ],
     "2026-dy92/dy92-decam-2014": [
       "findings/followups/2026-dy92/assets/dy92-decam-2014/blink.webp",
       "findings/followups/2026-dy92/assets/dy92-decam-2014/stack.webp"
@@ -14021,6 +14041,10 @@
     ],
     "cep-ob3b-yso-j22572702/ztf-2026-january": [
       "findings/followups/cep-ob3b-yso-j22572702/assets/ztf-2026-january/lightcurve.png"
+    ],
+    "chiminigagua-moon/chiminigagua-nine-dates": [
+      "findings/followups/chiminigagua-moon/assets/chiminigagua-nine-dates/forecast.webp",
+      "findings/followups/chiminigagua-moon/assets/chiminigagua-nine-dates/moon.webp"
     ],
     "cwise-j061548-vanishing-midir-source/deblended-lightcurve-spitzer-ukidss-higal": [
       "findings/followups/cwise-j061548-vanishing-midir-source/assets/deblended-lightcurve-spitzer-ukidss-higal/lightcurve.webp"
@@ -14132,6 +14156,10 @@
     ],
     "els25a/vst-omegacam-2017": [
       "findings/followups/els25a/assets/vst-omegacam-2017/vst_detection.png"
+    ],
+    "euclid-dr1-cosmos-18-tnos/ecos09-decam-season": [
+      "findings/followups/euclid-dr1-cosmos-18-tnos/assets/ecos09-decam-season/controls.webp",
+      "findings/followups/euclid-dr1-cosmos-18-tnos/assets/ecos09-decam-season/sky.webp"
     ],
     "euclid-dr1-cosmos-18-tnos/ecos09-infrared": [
       "findings/followups/euclid-dr1-cosmos-18-tnos/assets/ecos09-infrared/signal.webp",
@@ -18596,7 +18624,11 @@
     "3840": "/u1-jovian-link",
     "3841": "/moonsearch-iii-jupiter-2003-2026",
     "3842": "/fw-vul-fading-eclipses#followup-velocities-back-the-third-star",
-    "3843": "/at2022sfe-late-ghz-radio-detection"
+    "3843": "/at2022sfe-late-ghz-radio-detection",
+    "3845": "/decam-four-bright-tnos",
+    "3846": "/euclid-dr1-cosmos-18-tnos#followup-ecos09-decam-season",
+    "3847": "/2026-dy92#followup-dy92-chile-fit",
+    "3848": "/chiminigagua-moon#followup-chiminigagua-nine-dates"
   },
   "verifications": {
     "jws059": [

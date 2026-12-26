@@ -1688,6 +1688,10 @@
       "at": "2026-12-26T08:42:39Z",
       "sha": "4dd7225"
     },
+    "epic-228872473-second-planet-candidate": {
+      "at": "2026-12-26T10:32:02Z",
+      "sha": "657e81a"
+    },
     "erass-j064449-gaia-dr4-decam-tde": {
       "at": "2026-12-14T10:36:00Z",
       "sha": "d6187bd"
@@ -18918,7 +18922,9 @@
     "3915": "/epic-211506851-two-more-planet-candidates",
     "3916": "/achlys-hubble-prism",
     "3917": "/decam-four-bright-tnos#followup-dc93-neptune",
-    "3918": "/four-bright-rubin-kbo-decam-recoveries#followup-md350-six-years"
+    "3918": "/four-bright-rubin-kbo-decam-recoveries#followup-md350-six-years",
+    "3919": "/sfjc-archival-tno-precoveries",
+    "3920": "/epic-228872473-second-planet-candidate"
   },
   "verifications": {
     "jws059": [

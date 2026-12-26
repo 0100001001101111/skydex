@@ -13478,6 +13478,10 @@
       "at": "2026-12-25T13:57:39Z",
       "sha": "04b7fae"
     },
+    "tic-134813099-gaia-dr4-6151196331055251712-triple/third-star-gives-half-the-light": {
+      "at": "2026-12-26T06:44:03Z",
+      "sha": "a8737b0"
+    },
     "tic-137479581-01/gaia-velocities-mass-limit": {
       "at": "2026-12-25T05:44:01Z",
       "sha": "8ee5362"
@@ -18794,7 +18798,8 @@
     "3885": "/tic-229071119-eclipsing-binary",
     "3886": "/gaia-dr4-4040991173822849664-eclipsing-giant#followup-second-eclipse-confirmed",
     "3887": "/tyc-3634-177-1-przybylski-cousins",
-    "3888": "/toi-1238-gaia-dr4-outer-giant"
+    "3888": "/toi-1238-gaia-dr4-outer-giant",
+    "3889": "/tic-134813099-gaia-dr4-6151196331055251712-triple#followup-third-star-gives-half-the-light"
   },
   "verifications": {
     "jws059": [

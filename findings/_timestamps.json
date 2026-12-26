@@ -11394,6 +11394,10 @@
       "at": "2026-12-23T06:19:40Z",
       "sha": "766fb39"
     },
+    "gaia-dr4-4040991173822849664-eclipsing-giant/second-eclipse-confirmed": {
+      "at": "2026-12-26T06:13:54Z",
+      "sha": "ffe1b6d"
+    },
     "gaia-dr4-4072589080760933376/dasch-plates": {
       "at": "2026-12-11T02:28:54Z",
       "sha": "7f30e0f"
@@ -18783,7 +18787,8 @@
     "3882": "/gaia-dr4-mw-lmc-dark-subhalo-wake-limits",
     "3883": "/jwst-fgs-subkm-kbo-fresnel-occultation-limit",
     "3884": "/hd-341496-gaia-astrometric-giant-transit#followup-older-eclipses-and-star-sizes",
-    "3885": "/tic-229071119-eclipsing-binary"
+    "3885": "/tic-229071119-eclipsing-binary",
+    "3886": "/gaia-dr4-4040991173822849664-eclipsing-giant#followup-second-eclipse-confirmed"
   },
   "verifications": {
     "jws059": [

@@ -4016,6 +4016,10 @@
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
     },
+    "gaia23clq-star-behind-crab-nebula-dust": {
+      "at": "2026-12-26T00:28:20Z",
+      "sha": "9d51006"
+    },
     "gaia24bux-early-rise": {
       "at": "2026-12-10T01:13:46Z",
       "sha": "916b65f"
@@ -18455,7 +18459,8 @@
     "3809": "/gaia-dr4-microlensing-bh-vim-harmonic-audit#followup-arawnisia-lens-geometry",
     "3810": "/seven-supernovae-rising-in-tess",
     "3811": "/decam-deep-aug23-hdu1-5-batch",
-    "3812": "/gaia-dr4-3340527779312131584#followup-companion-is-brown-dwarf-sized"
+    "3812": "/gaia-dr4-3340527779312131584#followup-companion-is-brown-dwarf-sized",
+    "3813": "/gaia23clq-star-behind-crab-nebula-dust"
   },
   "verifications": {
     "jws059": [

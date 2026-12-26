@@ -872,6 +872,10 @@
       "at": "2026-12-22T16:57:11Z",
       "sha": "59c911e"
     },
+    "decam-deep-aug23-hdu1-5-batch": {
+      "at": "2026-12-26T00:03:22Z",
+      "sha": "b9432aa"
+    },
     "decam-deep-hdu11-14-mba-batch": {
       "at": "2026-12-14T15:45:38Z",
       "sha": "e154f5f"
@@ -18445,7 +18449,8 @@
     "3807": "/makemake-methane-recurrence#followup-makemake-gas-profile",
     "3808": "/uranus-subaru-2008-2024#followup-uranus-period-pair",
     "3809": "/gaia-dr4-microlensing-bh-vim-harmonic-audit#followup-arawnisia-lens-geometry",
-    "3810": "/seven-supernovae-rising-in-tess"
+    "3810": "/seven-supernovae-rising-in-tess",
+    "3811": "/decam-deep-aug23-hdu1-5-batch"
   },
   "verifications": {
     "jws059": [

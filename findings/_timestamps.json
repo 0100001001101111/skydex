@@ -6080,6 +6080,10 @@
       "at": "2026-12-15T00:12:33Z",
       "sha": "7f6045d"
     },
+    "old-eclipsing-stars-that-stopped": {
+      "at": "2026-12-26T17:04:13Z",
+      "sha": "e1e8648"
+    },
     "omega-cen-fast-ehb-stars-gaia-refutation": {
       "at": "2026-12-24T16:03:13Z",
       "sha": "781d212"
@@ -10900,6 +10904,10 @@
       "at": "2026-12-24T11:40:51Z",
       "sha": "cbc9589"
     },
+    "young-white-dwarfs-outward-neighbours": {
+      "at": "2026-12-26T17:04:02Z",
+      "sha": "20521d5"
+    },
     "ztf-aql-j201029-dwarf-nova-candidate": {
       "at": "2026-12-11T15:56:45Z",
       "sha": "f55c7fa"
@@ -10947,6 +10955,10 @@
     "ztf-galactic-plane-dimming-candidates-hendrik": {
       "at": "2026-12-25T04:56:55Z",
       "sha": "8b265f7"
+    },
+    "ztf-j0136-6047": {
+      "at": "2026-12-26T17:04:24Z",
+      "sha": "0354842"
     },
     "ztf-j0313-5206-onset": {
       "at": "2026-12-16T05:57:23Z",
@@ -19559,7 +19571,10 @@
     "4017": "/aw-lyn-lost-its-fast-beat",
     "4018": "/roman-1400-xmm-lss-tnos",
     "4019": "/tic-456769317-two-giant-planets",
-    "4020": "/gaia-dr3-5989145703171514240-dipper"
+    "4020": "/gaia-dr3-5989145703171514240-dipper",
+    "4021": "/ztf-j0136-6047",
+    "4022": "/old-eclipsing-stars-that-stopped",
+    "4023": "/young-white-dwarfs-outward-neighbours"
   },
   "verifications": {
     "jws059": [

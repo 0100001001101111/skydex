@@ -12342,6 +12342,10 @@
       "at": "2026-12-12T04:08:38Z",
       "sha": "e35432a"
     },
+    "hd-56161-asteroseismic-red-giant-eclipses/the-period-is-75-days": {
+      "at": "2026-12-26T05:06:38Z",
+      "sha": "dff4c9f"
+    },
     "hd-57375/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -18706,7 +18710,8 @@
     "3863": "/peyton-survey-3-radio-sky",
     "3864": "/seven-l-dwarf-candidates-galactic-plane",
     "3865": "/u1-jovian-link",
-    "3866": "/toi-1238-gaia-dr4-outer-giant"
+    "3866": "/toi-1238-gaia-dr4-outer-giant",
+    "3867": "/hd-56161-asteroseismic-red-giant-eclipses#followup-the-period-is-75-days"
   },
   "verifications": {
     "jws059": [

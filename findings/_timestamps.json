@@ -8416,6 +8416,10 @@
       "at": "2026-12-25T11:46:28Z",
       "sha": "b2e6c4c"
     },
+    "supernovae-that-changed-late": {
+      "at": "2026-12-26T13:32:12Z",
+      "sha": "c46e604"
+    },
     "supernovae-that-were-something-else": {
       "at": "2026-12-26T01:02:26Z",
       "sha": "9f4c573"
@@ -19253,7 +19257,8 @@
     "3950": "/breakthrough-listen-mirrored-comparison-scans",
     "3951": "/wdj1321-1301",
     "3952": "/gaia-dr4-142-table-archive-schema-audit",
-    "3953": "/j183210-173432"
+    "3953": "/j183210-173432",
+    "3954": "/supernovae-that-changed-late"
   },
   "verifications": {
     "jws059": [

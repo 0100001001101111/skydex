@@ -5908,6 +5908,10 @@
       "at": "2026-12-25T06:43:46Z",
       "sha": "7a3a08a"
     },
+    "peyton-survey-5-euclid-rings": {
+      "at": "2026-12-26T08:47:42Z",
+      "sha": "0189e06"
+    },
     "pg-0812-482": {
       "at": "2026-12-18T20:49:29Z",
       "sha": "527e836"
@@ -8907,6 +8911,10 @@
     "tic-360528858-roap-candidate": {
       "at": "2026-12-25T19:18:46Z",
       "sha": "c91f0af"
+    },
+    "tic-365050914-triple": {
+      "at": "2026-12-26T08:47:19Z",
+      "sha": "998c4f5"
     },
     "tic-366972961-gaia-dr4-2280705669439649920-triple": {
       "at": "2026-12-20T15:33:31Z",
@@ -18863,7 +18871,9 @@
     "3899": "/three-more-triples-gaia-dr4-outer-orbit-timing#followup-forecast-passed-and-slow-drift",
     "3900": "/epic-212660162-two-planet-candidates",
     "3901": "/epic-212229602-second-planet-candidate",
-    "3902": "/epic-211506851-two-more-planet-candidates"
+    "3902": "/epic-211506851-two-more-planet-candidates",
+    "3903": "/tic-365050914-triple",
+    "3904": "/peyton-survey-5-euclid-rings"
   },
   "verifications": {
     "jws059": [

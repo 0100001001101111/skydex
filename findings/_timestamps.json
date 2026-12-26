@@ -5620,6 +5620,10 @@
       "at": "2026-12-25T00:39:26Z",
       "sha": "f4e1a80"
     },
+    "ogiebo-survey-iv-giant-planets": {
+      "at": "2026-12-26T04:29:33Z",
+      "sha": "5390f6b"
+    },
     "ogle-2016-blg-0357": {
       "at": "2026-12-12T03:26:43Z",
       "sha": "c730a62"
@@ -18688,7 +18692,8 @@
     "3856": "/decam-ds78-retrograde",
     "3857": "/rr245-companion-test",
     "3858": "/gct-archive-407-tnos#followup-gct0065-panstarrs",
-    "3859": "/decam-four-bright-tnos#followup-ht28-gap"
+    "3859": "/decam-four-bright-tnos#followup-ht28-gap",
+    "3861": "/ogiebo-survey-giant-planets"
   },
   "verifications": {
     "jws059": [

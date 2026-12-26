@@ -1704,6 +1704,10 @@
       "at": "2026-12-26T08:42:39Z",
       "sha": "4dd7225"
     },
+    "epic-212677128-earth-size-candidate": {
+      "at": "2026-12-26T11:35:26Z",
+      "sha": "33f4d37"
+    },
     "epic-228872473-second-planet-candidate": {
       "at": "2026-12-26T10:32:02Z",
       "sha": "657e81a"
@@ -13638,6 +13642,10 @@
       "at": "2026-12-12T05:57:32Z",
       "sha": "8e0752b"
     },
+    "stardiscovery-tess-eb-batch1/correction-earlier-records": {
+      "at": "2026-12-26T11:35:31Z",
+      "sha": "71b4e20"
+    },
     "stardiscovery-tess-eb-batch1/correction-eclipse-depths": {
       "at": "2026-12-24T12:47:09Z",
       "sha": "231b362"
@@ -19143,7 +19151,9 @@
     "3933": "/gaia-dr4-colour-factor-time-mismatch",
     "3934": "/hot-jupiter-tilted-orbits-companion-stars",
     "3935": "/epic-248727170-earth-size-candidate",
-    "3936": "/stars-probably-torn-apart-by-black-holes"
+    "3936": "/stars-probably-torn-apart-by-black-holes",
+    "3937": "/stardiscovery-tess-eb-batch1",
+    "3938": "/epic-212677128-earth-size-candidate"
   },
   "verifications": {
     "jws059": [

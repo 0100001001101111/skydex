@@ -11398,6 +11398,10 @@
       "at": "2026-12-25T02:40:37Z",
       "sha": "45ff2b4"
     },
+    "gaia-dr4-6211778390953898752/eclipse-times-show-the-third-star": {
+      "at": "2026-12-26T01:08:32Z",
+      "sha": "30c8fd9"
+    },
     "gaia-dr4-6308812594204740352/technosignature-claims-scorecard": {
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
@@ -18470,7 +18474,8 @@
     "3812": "/gaia-dr4-3340527779312131584#followup-companion-is-brown-dwarf-sized",
     "3813": "/gaia23clq-star-behind-crab-nebula-dust",
     "3814": "/galaxy-centers-that-flared-in-infrared",
-    "3815": "/supernovae-that-were-something-else"
+    "3815": "/supernovae-that-were-something-else",
+    "3816": "/gaia-dr4-6211778390953898752#followup-eclipse-times-show-the-third-star"
   },
   "verifications": {
     "jws059": [

@@ -2100,6 +2100,10 @@
       "at": "2026-12-25T03:36:34Z",
       "sha": "2f321b3"
     },
+    "fashi-dr2-hidden-oh-megamasers": {
+      "at": "2026-12-26T14:24:55Z",
+      "sha": "4deb414"
+    },
     "fashi-dr2-lsdr10-hi-udgs-and-dark-halos": {
       "at": "2026-12-19T15:37:57Z",
       "sha": "4d17976"
@@ -2427,6 +2431,10 @@
     "gaia-dr4-100pc-dyson-audit-dippers": {
       "at": "2026-12-14T02:21:29Z",
       "sha": "082a4fd"
+    },
+    "gaia-dr4-10pc-table-accelerations": {
+      "at": "2026-12-26T14:24:04Z",
+      "sha": "d142e39"
     },
     "gaia-dr4-1105691059219319936-new-dipper-candidate-census": {
       "at": "2026-12-11T21:18:04Z",
@@ -3315,6 +3323,10 @@
     "gaia-dr4-appeals-court-326354-kill-4720-wall": {
       "at": "2026-12-21T10:43:38Z",
       "sha": "296e4b4"
+    },
+    "gaia-dr4-asteroid-blue-red-magnitudes": {
+      "at": "2026-12-26T14:24:48Z",
+      "sha": "150adc7"
     },
     "gaia-dr4-astrometric-eclipses": {
       "at": "2026-12-11T07:27:34Z",
@@ -19336,7 +19348,10 @@
     "3967": "/wdj2044-0713",
     "3968": "/sx-phe-timing-orbits",
     "3969": "/gaia-dr4-4658179202940367360",
-    "3970": "/j1946-2708"
+    "3970": "/j1946-2708",
+    "3971": "/gaia-dr4-10pc-table-accelerations",
+    "3972": "/fashi-dr2-hidden-oh-megamasers",
+    "3973": "/gaia-dr4-asteroid-blue-red-magnitudes"
   },
   "verifications": {
     "jws059": [

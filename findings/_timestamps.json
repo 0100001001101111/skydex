@@ -4864,6 +4864,10 @@
       "at": "2026-12-11T21:01:59Z",
       "sha": "c5734ea"
     },
+    "j113315-612546": {
+      "at": "2026-12-26T14:16:29Z",
+      "sha": "43b0d8c"
+    },
     "j1332-3541-hypervelocity-white-dwarf-rhythm": {
       "at": "2026-12-23T08:04:28Z",
       "sha": "7851baf"
@@ -8263,6 +8267,10 @@
     "snia-host-models-hubble-tension-audit": {
       "at": "2026-12-18T11:36:57Z",
       "sha": "74cdc48"
+    },
+    "soan-stream-length": {
+      "at": "2026-12-26T14:17:10Z",
+      "sha": "7294355"
     },
     "soho-c2-comet-candidates-2011-2026": {
       "at": "2026-12-24T16:31:27Z",
@@ -19310,7 +19318,10 @@
     "3961": "/ogle-smc-cep-2046",
     "3962": "/wdj1926-0034",
     "3963": "/two-stars-went-dark",
-    "3964": "/wd-0816-310"
+    "3964": "/wd-0816-310",
+    "3965": "/j113315-612546",
+    "3966": "/soan-stream-length",
+    "3967": "/wdj2044-0713"
   },
   "verifications": {
     "jws059": [

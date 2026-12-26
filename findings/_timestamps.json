@@ -188,6 +188,10 @@
       "at": "2026-12-25T03:36:53Z",
       "sha": "07e411d"
     },
+    "2026-gg131-decam-2013-2023": {
+      "at": "2026-12-26T21:51:50Z",
+      "sha": "0978efe"
+    },
     "2026-hz21": {
       "at": "2026-12-14T10:45:45Z",
       "sha": "92c00ab"
@@ -19980,7 +19984,8 @@
     "4092": "/hd-245040-red-giant-eclipsing-triple#followup-giant-hides-the-pair",
     "4093": "/francis-1",
     "4094": "/c-2026-s1-euclid-july-2025-precovery",
-    "4095": "/two-gaia-dr4-sb2-eclipse-confirmations"
+    "4095": "/two-gaia-dr4-sb2-eclipse-confirmations",
+    "4096": "/2026-gg131-decam-2013-2023"
   },
   "verifications": {
     "jws059": [

@@ -7568,6 +7568,10 @@
       "at": "2026-12-15T17:45:10Z",
       "sha": "fe0f490"
     },
+    "rr245-companion-test": {
+      "at": "2026-12-26T04:19:46Z",
+      "sha": "8aad6da"
+    },
     "rs-ophiuchi-1914": {
       "at": "2026-12-24T13:44:50Z",
       "sha": "af522dd"
@@ -18682,6 +18686,7 @@
     "3854": "/bd-29-2346-brown-dwarf-mass#followup-periastron-seen-in-2016",
     "3855": "/euclid-dr1-cosmos-18-tnos#followup-ecos09-earlier-seasons",
     "3856": "/decam-ds78-retrograde",
+    "3857": "/rr245-companion-test",
     "3858": "/gct-archive-407-tnos#followup-gct0065-panstarrs",
     "3859": "/decam-four-bright-tnos#followup-ht28-gap"
   },

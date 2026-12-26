@@ -8616,6 +8616,10 @@
       "at": "2026-12-13T18:21:27Z",
       "sha": "b15da2e"
     },
+    "tic-253929998-eclipsing-binary": {
+      "at": "2026-12-26T03:28:07Z",
+      "sha": "69bdaaa"
+    },
     "tic-256563947-period-correction": {
       "at": "2026-12-12T20:44:26Z",
       "sha": "f309a98"
@@ -18635,7 +18639,8 @@
     "3847": "/2026-dy92#followup-dy92-chile-fit",
     "3848": "/chiminigagua-moon#followup-chiminigagua-nine-dates",
     "3849": "/weywot-relative-colour",
-    "3850": "/css-j211550-loud-and-quiet-beats"
+    "3850": "/css-j211550-loud-and-quiet-beats",
+    "3851": "/tic-253929998-eclipsing-binary"
   },
   "verifications": {
     "jws059": [

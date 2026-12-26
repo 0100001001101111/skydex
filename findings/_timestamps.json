@@ -8960,6 +8960,10 @@
       "at": "2026-12-18T21:32:59Z",
       "sha": "535c58d"
     },
+    "tic-56130899-hidden-dwarf-nova": {
+      "at": "2026-12-26T01:19:17Z",
+      "sha": "360ea1a"
+    },
     "tic-61710094-01": {
       "at": "2026-12-19T16:09:18Z",
       "sha": "562eb1c"
@@ -18484,7 +18488,8 @@
     "3814": "/galaxy-centers-that-flared-in-infrared",
     "3815": "/supernovae-that-were-something-else",
     "3816": "/gaia-dr4-6211778390953898752#followup-eclipse-times-show-the-third-star",
-    "3817": "/makemake-methane-recurrence#followup-makemake-branch-test"
+    "3817": "/makemake-methane-recurrence#followup-makemake-branch-test",
+    "3818": "/tic-56130899-hidden-dwarf-nova"
   },
   "verifications": {
     "jws059": [

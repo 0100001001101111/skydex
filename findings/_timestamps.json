@@ -1692,6 +1692,10 @@
       "at": "2026-12-26T10:32:02Z",
       "sha": "657e81a"
     },
+    "epic-247409339-second-planet-candidate": {
+      "at": "2026-12-26T10:52:32Z",
+      "sha": "8b69dd5"
+    },
     "erass-j064449-gaia-dr4-decam-tde": {
       "at": "2026-12-14T10:36:00Z",
       "sha": "d6187bd"
@@ -18995,7 +18999,8 @@
     "3920": "/epic-228872473-second-planet-candidate",
     "3921": "/lmcn-2024-04a-1950",
     "3922": "/lmcn-1923-09a",
-    "3923": "/spherex-j160650.2-521220"
+    "3923": "/spherex-j160650.2-521220",
+    "3924": "/epic-247409339-second-planet-candidate"
   },
   "verifications": {
     "jws059": [

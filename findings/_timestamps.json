@@ -1708,6 +1708,10 @@
       "at": "2026-12-20T14:44:05Z",
       "sha": "bcc9113"
     },
+    "epic-210951256-planet-candidate": {
+      "at": "2026-12-26T15:27:15Z",
+      "sha": "2278ea9"
+    },
     "epic-211407700": {
       "at": "2026-12-13T17:21:43Z",
       "sha": "812db9d"
@@ -19506,7 +19510,8 @@
     "4004": "/gaia-dr4-white-dwarf-brightenings",
     "4005": "/gaia-binary-orbit-turning-sense",
     "4006": "/lsdr10-pgc127800-tidal-shell-umbrella",
-    "4007": "/lsdr10-ngc0857-outer-tidal-shell"
+    "4007": "/lsdr10-ngc0857-outer-tidal-shell",
+    "4008": "/epic-210951256-planet-candidate"
   },
   "verifications": {
     "jws059": [

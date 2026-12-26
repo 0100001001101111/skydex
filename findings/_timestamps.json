@@ -4044,6 +4044,10 @@
       "at": "2026-12-20T05:34:22Z",
       "sha": "556f794"
     },
+    "galaxy-centers-that-flared-in-infrared": {
+      "at": "2026-12-26T00:45:58Z",
+      "sha": "a59c424"
+    },
     "galaxy-dust-colour-nitrogen-law": {
       "at": "2026-12-22T22:54:25Z",
       "sha": "dd97206"
@@ -18460,7 +18464,8 @@
     "3810": "/seven-supernovae-rising-in-tess",
     "3811": "/decam-deep-aug23-hdu1-5-batch",
     "3812": "/gaia-dr4-3340527779312131584#followup-companion-is-brown-dwarf-sized",
-    "3813": "/gaia23clq-star-behind-crab-nebula-dust"
+    "3813": "/gaia23clq-star-behind-crab-nebula-dust",
+    "3814": "/galaxy-centers-that-flared-in-infrared"
   },
   "verifications": {
     "jws059": [

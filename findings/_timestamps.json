@@ -12390,6 +12390,10 @@
       "at": "2026-12-25T07:25:09Z",
       "sha": "7c7a9ae"
     },
+    "makemake-methane-recurrence/makemake-branch-test": {
+      "at": "2026-12-26T01:16:48Z",
+      "sha": "208083e"
+    },
     "makemake-methane-recurrence/makemake-gas-profile": {
       "at": "2026-12-25T23:41:32Z",
       "sha": "c139051"
@@ -14427,6 +14431,10 @@
     ],
     "macs0416-system6/two-phase-class-fit": [
       "findings/followups/macs0416-system6/assets/two-phase-class-fit/figure.webp"
+    ],
+    "makemake-methane-recurrence/makemake-branch-test": [
+      "findings/followups/makemake-methane-recurrence/assets/makemake-branch-test/models.webp",
+      "findings/followups/makemake-methane-recurrence/assets/makemake-branch-test/worlds.webp"
     ],
     "makemake-methane-recurrence/makemake-gas-profile": [
       "findings/followups/makemake-methane-recurrence/assets/makemake-gas-profile/core.webp",
@@ -18475,7 +18483,8 @@
     "3813": "/gaia23clq-star-behind-crab-nebula-dust",
     "3814": "/galaxy-centers-that-flared-in-infrared",
     "3815": "/supernovae-that-were-something-else",
-    "3816": "/gaia-dr4-6211778390953898752#followup-eclipse-times-show-the-third-star"
+    "3816": "/gaia-dr4-6211778390953898752#followup-eclipse-times-show-the-third-star",
+    "3817": "/makemake-methane-recurrence#followup-makemake-branch-test"
   },
   "verifications": {
     "jws059": [

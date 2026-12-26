@@ -3780,6 +3780,10 @@
       "at": "2026-12-11T05:06:49Z",
       "sha": "922e16d"
     },
+    "gaia-dr4-sb2-tess-eclipses": {
+      "at": "2026-12-26T09:47:09Z",
+      "sha": "cdbb469"
+    },
     "gaia-dr4-sdss-dr19-dissolved-cluster-audit": {
       "at": "2026-12-17T11:32:30Z",
       "sha": "caa3762"
@@ -18883,7 +18887,9 @@
     "3907": "/peyton-survey-1-gaia-stars",
     "3908": "/gct-archive-407-tnos",
     "3909": "/2016-ga369-2026-dl67",
-    "3910": "/four-compact-triples-gaia-dr4-tess-timing#followup-gaia-orbits-miss-the-pair-swing"
+    "3910": "/four-compact-triples-gaia-dr4-tess-timing#followup-gaia-orbits-miss-the-pair-swing",
+    "3911": "/gaia-dr4-sb2-tess-eclipses",
+    "3912": "/kepler-sunlike-superflares-double-cosmic-ray-hits"
   },
   "verifications": {
     "jws059": [

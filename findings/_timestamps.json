@@ -1448,6 +1448,10 @@
       "at": "2026-12-23T09:18:39Z",
       "sha": "7a35a50"
     },
+    "dwarfs-too-faint-for-their-distance": {
+      "at": "2026-12-26T15:07:16Z",
+      "sha": "a818327"
+    },
     "eclipse-1488-cairo-delta-t": {
       "at": "2026-12-18T14:39:32Z",
       "sha": "fb745fd"
@@ -4811,6 +4815,10 @@
     "hubble-tension-distance-growing-cepheid-error": {
       "at": "2026-12-24T16:00:58Z",
       "sha": "0a7a041"
+    },
+    "hudf-z6-f336w-retest": {
+      "at": "2026-12-26T15:06:43Z",
+      "sha": "f5fda84"
     },
     "hv17020": {
       "at": "2026-12-21T21:01:23Z",
@@ -10591,6 +10599,10 @@
     "wdj1608p3305-fades-2020-2021": {
       "at": "2026-12-24T09:25:57Z",
       "sha": "8834be0"
+    },
+    "wdj1647-3709": {
+      "at": "2026-12-26T15:06:49Z",
+      "sha": "9c07825"
     },
     "wdj1747-1649": {
       "at": "2026-12-15T04:31:53Z",
@@ -19469,7 +19481,11 @@
     "3995": "/fast-white-dwarf-rate",
     "3996": "/fast-white-dwarf-speeds",
     "3997": "/close-white-dwarf-pairs-euclid-gaia-dr4",
-    "3998": "/two-gaia-dr4-sb2-tess-eclipsers"
+    "3998": "/two-gaia-dr4-sb2-tess-eclipsers",
+    "3999": "/ngc-6326-hen-2-161-period-corrections",
+    "4000": "/wdj1647-3709",
+    "4001": "/hudf-z6-f336w-retest",
+    "4002": "/dwarfs-too-faint-for-their-distance"
   },
   "verifications": {
     "jws059": [

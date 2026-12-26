@@ -680,6 +680,10 @@
       "at": "2026-12-22T16:57:20Z",
       "sha": "c0feffb"
     },
+    "cassiopeia-1612-schedir": {
+      "at": "2026-12-26T22:51:42Z",
+      "sha": "37dd7c0"
+    },
     "catwise-gaia-dr4-desi-dipole-dissection": {
       "at": "2026-12-17T06:39:19Z",
       "sha": "d30d5d0"
@@ -12926,6 +12930,10 @@
       "at": "2026-12-26T22:09:35Z",
       "sha": "bdf05fd"
     },
+    "gaia-dr4-tess-74-pairs-changing-eclipses/asas-sn-depth-history": {
+      "at": "2026-12-26T22:50:52Z",
+      "sha": "f94a7b5"
+    },
     "gaia-dr4-tess-four-ellipsoidal-compact-binaries/gaia-sees-the-wobble": {
       "at": "2026-12-26T14:06:11Z",
       "sha": "66c2d40"
@@ -20001,7 +20009,9 @@
     "4097": "/decam-gaia-faint-l-dwarf-companions#followup-public-mocadb-spherex",
     "4098": "/saturn-irregular-moon-candidate-2004-2023",
     "4099": "/gaia-dr4-tess-426-eclipsing-triples#followup-third-star-eclipses",
-    "4100": "/sn-2008bk-webb-2026-source"
+    "4100": "/sn-2008bk-webb-2026-source",
+    "4101": "/gaia-dr4-tess-74-pairs-changing-eclipses#followup-asas-sn-depth-history",
+    "4102": "/cassiopeia-1612-schedir"
   },
   "verifications": {
     "jws059": [

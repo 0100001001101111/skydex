@@ -19526,7 +19526,8 @@
     "4008": "/epic-210951256-planet-candidate",
     "4009": "/gaia-dr4-coplanar-polar-circumbinary-bds",
     "4010": "/gaia-dr4-resolved-pair-orbit-480-census",
-    "4011": "/gaia-dr4-nearest-stars-dynamics-359-audit"
+    "4011": "/gaia-dr4-nearest-stars-dynamics-359-audit",
+    "4012": "/lsdr10-ngc0857-outer-tidal-shell"
   },
   "verifications": {
     "jws059": [

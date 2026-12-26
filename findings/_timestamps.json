@@ -11182,6 +11182,10 @@
       "at": "2026-12-26T00:18:55Z",
       "sha": "5e94ce6"
     },
+    "gaia-dr4-3347159243176899456-periodic-dipper/every-cycle-fades-but-clock-slips": {
+      "at": "2026-12-26T01:52:11Z",
+      "sha": "f405f92"
+    },
     "gaia-dr4-3401898906303342848/composite-giant-with-be-companion": {
       "at": "2026-12-11T08:14:20Z",
       "sha": "40e4c39"
@@ -18509,7 +18513,9 @@
     "3819": "/2mass-j16350982-4342364",
     "3820": "/gaia-dr4-five-faint-red-dwarf-dark-companions",
     "3821": "/fifteen-outbursting-stars-two-telescopes",
-    "3822": "/bd-06-1124-eccentric-eclipsing-binary#followup-orbit-turns-as-relativity-predicts"
+    "3822": "/bd-06-1124-eccentric-eclipsing-binary#followup-orbit-turns-as-relativity-predicts",
+    "3823": "/tess-ffi-79k-glade-galaxies-kilonova-null",
+    "3824": "/gaia-dr4-3347159243176899456-periodic-dipper#followup-every-cycle-fades-but-clock-slips"
   },
   "verifications": {
     "jws059": [

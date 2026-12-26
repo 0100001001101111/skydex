@@ -9736,6 +9736,10 @@
       "at": "2026-12-14T22:46:15Z",
       "sha": "593e1f4"
     },
+    "two-stars-went-dark": {
+      "at": "2026-12-26T14:13:49Z",
+      "sha": "dd3ae50"
+    },
     "tyc-1068-2128-1-neutron-star-candidate": {
       "at": "2026-12-15T22:50:43Z",
       "sha": "560cc46"
@@ -10379,6 +10383,10 @@
     "wd-0618-134": {
       "at": "2026-12-11T10:38:12Z",
       "sha": "bc6674a"
+    },
+    "wd-0816-310": {
+      "at": "2026-12-26T14:13:41Z",
+      "sha": "faba7fd"
     },
     "wd-1126-222-later-brightening-source": {
       "at": "2026-12-10T18:42:40Z",
@@ -19300,7 +19308,9 @@
     "3959": "/white-dwarfs-hubble-ultraviolet-in-step",
     "3960": "/gaia-dr4-tess-four-ellipsoidal-compact-binaries#followup-gaia-sees-the-wobble",
     "3961": "/ogle-smc-cep-2046",
-    "3962": "/wdj1926-0034"
+    "3962": "/wdj1926-0034",
+    "3963": "/two-stars-went-dark",
+    "3964": "/wd-0816-310"
   },
   "verifications": {
     "jws059": [

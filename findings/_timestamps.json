@@ -4228,6 +4228,10 @@
       "at": "2026-12-11T20:59:01Z",
       "sha": "8403a26"
     },
+    "gaia-dr4-white-dwarf-brightenings": {
+      "at": "2026-12-26T15:13:49Z",
+      "sha": "941427f"
+    },
     "gaia-dr4-white-dwarfs-beside-brighter-stars": {
       "at": "2026-12-26T14:34:03Z",
       "sha": "75c4bfe"
@@ -19490,7 +19494,8 @@
     "4000": "/wdj1647-3709",
     "4001": "/hudf-z6-f336w-retest",
     "4002": "/dwarfs-too-faint-for-their-distance",
-    "4003": "/epic-211955090-planet-candidate"
+    "4003": "/epic-211955090-planet-candidate",
+    "4004": "/gaia-dr4-white-dwarf-brightenings"
   },
   "verifications": {
     "jws059": [

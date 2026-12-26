@@ -11070,6 +11070,10 @@
       "at": "2026-12-23T20:52:43Z",
       "sha": "05680e9"
     },
+    "fw-vul-fading-eclipses/velocities-back-the-third-star": {
+      "at": "2026-12-26T02:51:50Z",
+      "sha": "4975352"
+    },
     "gaia-083726-001811-candidate-triple/white-dwarf-member-and-1999-position": {
       "at": "2026-12-25T21:42:09Z",
       "sha": "28baa50"
@@ -18590,7 +18594,8 @@
     "3837": "/tess-69-sector-kilonova-search-null",
     "3839": "/at2021yky-delayed-ghz-radio-rebrightening",
     "3840": "/u1-jovian-link",
-    "3841": "/moonsearch-iii-jupiter-2003-2026"
+    "3841": "/moonsearch-iii-jupiter-2003-2026",
+    "3842": "/fw-vul-fading-eclipses#followup-velocities-back-the-third-star"
   },
   "verifications": {
     "jws059": [

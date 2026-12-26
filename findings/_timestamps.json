@@ -9776,6 +9776,10 @@
       "at": "2026-12-25T06:18:28Z",
       "sha": "ea3cfd3"
     },
+    "two-gaia-dr4-sb2-tess-eclipsers": {
+      "at": "2026-12-26T14:58:56Z",
+      "sha": "5fd6c05"
+    },
     "two-galactic-centre-stars-dimmed-and-returning": {
       "at": "2026-12-24T00:17:29Z",
       "sha": "9d68ce8"
@@ -19464,7 +19468,8 @@
     "3994": "/gaia-dr4-eight-overweight-stars",
     "3995": "/fast-white-dwarf-rate",
     "3996": "/fast-white-dwarf-speeds",
-    "3997": "/close-white-dwarf-pairs-euclid-gaia-dr4"
+    "3997": "/close-white-dwarf-pairs-euclid-gaia-dr4",
+    "3998": "/two-gaia-dr4-sb2-tess-eclipsers"
   },
   "verifications": {
     "jws059": [

@@ -872,6 +872,10 @@
       "at": "2026-12-26T11:26:24Z",
       "sha": "8e6c1a6"
     },
+    "dark-galaxy-candidates-clustering-fast": {
+      "at": "2026-12-26T12:24:18Z",
+      "sha": "6fd0202"
+    },
     "de-circini-1929-outburst": {
       "at": "2026-12-22T05:29:42Z",
       "sha": "329042c"
@@ -10548,6 +10552,10 @@
       "at": "2026-12-25T01:08:24Z",
       "sha": "0acdea4"
     },
+    "wise-j0458-6434ab-radio-brown-dwarf-pair": {
+      "at": "2026-12-26T12:25:07Z",
+      "sha": "55cce35"
+    },
     "wise-j191837-excess": {
       "at": "2026-12-13T17:59:59Z",
       "sha": "a61052d"
@@ -19206,7 +19214,9 @@
     "3939": "/sixteen-white-dwarfs-eclipsed-gaia-decam-tess",
     "3940": "/gaia-dr4-fuv-bright-binaries-fast-rotation",
     "3941": "/stars-that-feed-hidden-companions",
-    "3942": "/m81-luminous-stars-that-changed"
+    "3942": "/m81-luminous-stars-that-changed",
+    "3943": "/dark-galaxy-candidates-clustering-fast",
+    "3944": "/wise-j0458-6434ab-radio-brown-dwarf-pair"
   },
   "verifications": {
     "jws059": [

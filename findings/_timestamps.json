@@ -708,6 +708,10 @@
       "at": "2026-12-12T05:21:21Z",
       "sha": "64e85cc"
     },
+    "chiminigagua-moon": {
+      "at": "2026-12-26T02:11:51Z",
+      "sha": "d1e3322"
+    },
     "ckb0801": {
       "at": "2026-12-14T13:46:05Z",
       "sha": "2add7f1"
@@ -2127,6 +2131,10 @@
     "four-live-rubin-tnos-and-second-opp-locks-2026": {
       "at": "2026-12-20T12:02:12Z",
       "sha": "f9d794d"
+    },
+    "four-older-tno-tracks": {
+      "at": "2026-12-26T02:13:03Z",
+      "sha": "87f8a5c"
     },
     "four-opp-dwarf-planet-2023-fs54-decam": {
       "at": "2026-12-19T23:36:53Z",
@@ -10462,6 +10470,10 @@
       "at": "2026-12-15T05:23:59Z",
       "sha": "06ab5ff"
     },
+    "2026-dy92/dy92-decam-2014": {
+      "at": "2026-12-26T02:11:17Z",
+      "sha": "e63f862"
+    },
     "2026-ew129-decam-2017/correction-2026-ew129-decam-2017": {
       "at": "2026-12-12T05:22:02Z",
       "sha": "cb6e593"
@@ -10941,6 +10953,10 @@
     "eso-espresso-harps-40star-laser-limits/barycentric-lock-and-orbital-doppler-scope": {
       "at": "2026-12-14T17:55:54Z",
       "sha": "ceab011"
+    },
+    "euclid-dr1-cosmos-18-tnos/ecos09-infrared": {
+      "at": "2026-12-26T02:12:27Z",
+      "sha": "291671f"
     },
     "euclid-dr1-cosmos-18-tnos/ecos09-subaru-2016": {
       "at": "2026-12-25T23:40:42Z",
@@ -13899,6 +13915,10 @@
     "2022-tw58/neptune-resonance-both-directions": [
       "findings/followups/2022-tw58/assets/neptune-resonance-both-directions/resonance.png"
     ],
+    "2026-dy92/dy92-decam-2014": [
+      "findings/followups/2026-dy92/assets/dy92-decam-2014/blink.webp",
+      "findings/followups/2026-dy92/assets/dy92-decam-2014/stack.webp"
+    ],
     "2026-gc24-vst-decam/gc24-ps1-skymapper": [
       "findings/followups/2026-gc24-vst-decam/assets/gc24-ps1-skymapper/paths.webp",
       "findings/followups/2026-gc24-vst-decam/assets/gc24-ps1-skymapper/sky.webp"
@@ -14072,6 +14092,10 @@
     ],
     "els25a/vst-omegacam-2017": [
       "findings/followups/els25a/assets/vst-omegacam-2017/vst_detection.png"
+    ],
+    "euclid-dr1-cosmos-18-tnos/ecos09-infrared": [
+      "findings/followups/euclid-dr1-cosmos-18-tnos/assets/ecos09-infrared/signal.webp",
+      "findings/followups/euclid-dr1-cosmos-18-tnos/assets/ecos09-infrared/vis.webp"
     ],
     "euclid-dr1-cosmos-18-tnos/ecos09-subaru-2016": [
       "findings/followups/euclid-dr1-cosmos-18-tnos/assets/ecos09-subaru-2016/path.webp",
@@ -18516,7 +18540,11 @@
     "3822": "/bd-06-1124-eccentric-eclipsing-binary#followup-orbit-turns-as-relativity-predicts",
     "3823": "/tess-ffi-79k-glade-galaxies-kilonova-null",
     "3824": "/gaia-dr4-3347159243176899456-periodic-dipper#followup-every-cycle-fades-but-clock-slips",
-    "3825": "/at2020arh-off-nuclear-radio-turn-on"
+    "3825": "/at2020arh-off-nuclear-radio-turn-on",
+    "3826": "/chiminigagua-moon",
+    "3827": "/2026-dy92#followup-dy92-decam-2014",
+    "3828": "/four-older-tno-tracks",
+    "3829": "/euclid-dr1-cosmos-18-tnos#followup-ecos09-infrared"
   },
   "verifications": {
     "jws059": [

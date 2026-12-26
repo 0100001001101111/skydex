@@ -656,6 +656,10 @@
       "at": "2026-12-24T15:16:49Z",
       "sha": "e794941"
     },
+    "c-2026-s1-euclid-july-2025-precovery": {
+      "at": "2026-12-26T21:43:04Z",
+      "sha": "136bdb8"
+    },
     "carbon-white-dwarfs-turning-in-colour": {
       "at": "2026-12-23T18:34:55Z",
       "sha": "67cc078"
@@ -4608,9 +4612,25 @@
       "at": "2026-12-25T12:20:01Z",
       "sha": "06d1f12"
     },
+    "h455837-h503922-two-jupiter-trojans": {
+      "at": "2026-12-26T21:43:04Z",
+      "sha": "136bdb8"
+    },
+    "h502281-scattered-disc-candidate": {
+      "at": "2026-12-26T21:43:04Z",
+      "sha": "136bdb8"
+    },
     "h502983-detached-tno-57-au": {
       "at": "2026-12-26T18:25:28Z",
       "sha": "c17a0e5"
+    },
+    "h504026-h501126-two-tno-links": {
+      "at": "2026-12-26T21:43:04Z",
+      "sha": "136bdb8"
+    },
+    "h504321-centaur-candidate": {
+      "at": "2026-12-26T21:43:04Z",
+      "sha": "136bdb8"
     },
     "halo-dark-companions-five-gaia-dr4": {
       "at": "2026-12-12T11:22:37Z",
@@ -8252,6 +8272,10 @@
       "at": "2026-12-17T02:28:05Z",
       "sha": "69f77cf"
     },
+    "saturn-irregular-moon-candidate-2004-2023": {
+      "at": "2026-12-26T21:43:04Z",
+      "sha": "136bdb8"
+    },
     "saturn-prometheus-pandora-jpl-sat415-departure": {
       "at": "2026-12-22T16:56:27Z",
       "sha": "48c4a2d"
@@ -11365,6 +11389,10 @@
     "atlas-known-black-holes-neutron-stars-gaia-dr4/v6-recount-6954-entries-820-gaia-dr4-sources": {
       "at": "2026-12-17T07:56:56Z",
       "sha": "7315b6b"
+    },
+    "aw-tno-001/paul-friend-independent-link": {
+      "at": "2026-12-26T21:43:04Z",
+      "sha": "136bdb8"
     },
     "ay-muscae-eclipses-are-back/third-star-lights-and-clock": {
       "at": "2026-12-26T03:38:36Z",
@@ -14997,6 +15025,11 @@
     ],
     "at2021yky-delayed-ghz-radio-rebrightening/inband-spectrum-archives": [
       "findings/followups/at2021yky-delayed-ghz-radio-rebrightening/assets/inband-spectrum-archives/radio.webp"
+    ],
+    "aw-tno-001/paul-friend-independent-link": [
+      "findings/followups/aw-tno-001/assets/paul-friend-independent-link/2019-10-23.webp",
+      "findings/followups/aw-tno-001/assets/paul-friend-independent-link/2019-10-27.webp",
+      "findings/followups/aw-tno-001/assets/paul-friend-independent-link/2019-10-31.webp"
     ],
     "bd-11-557/orbit-parallax-and-mass-audit": [
       "findings/followups/bd-11-557/assets/orbit-parallax-and-mass-audit/audit.webp"
@@ -19941,7 +19974,8 @@
     "4090": "/2026-ek137-precovery",
     "4091": "/tic-55093314-01",
     "4092": "/hd-245040-red-giant-eclipsing-triple#followup-giant-hides-the-pair",
-    "4093": "/francis-1"
+    "4093": "/francis-1",
+    "4094": "/c-2026-s1-euclid-july-2025-precovery"
   },
   "verifications": {
     "jws059": [

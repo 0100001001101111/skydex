@@ -14030,6 +14030,10 @@
       "at": "2026-12-24T20:23:04Z",
       "sha": "6aef766"
     },
+    "tic-333716609/older-eclipse-seasons": {
+      "at": "2026-12-26T14:30:26Z",
+      "sha": "2176e70"
+    },
     "tic-339809752-gaia-dr4-eclipse-timing/light-comes-from-the-pair": {
       "at": "2026-12-26T08:39:11Z",
       "sha": "8604190"
@@ -15605,6 +15609,9 @@
     ],
     "tic-299941037-m-dwarf-eclipsing-binary/third-star-timing-and-gaia": [
       "findings/followups/tic-299941037-m-dwarf-eclipsing-binary/assets/third-star-timing-and-gaia/figure.webp"
+    ],
+    "tic-333716609/older-eclipse-seasons": [
+      "findings/followups/tic-333716609/assets/older-eclipse-seasons/figure.webp"
     ],
     "tic-369602295-eclipses/dasch-plates": [
       "findings/followups/tic-369602295-eclipses/assets/dasch-plates/dasch_eclipse_search.png"
@@ -19370,7 +19377,8 @@
     "3974": "/wdj0923-7326",
     "3975": "/v991-her",
     "3976": "/sdss-dr20-compact-binaries-vlass41-racs-radio-transients#followup-j1532-5426-star-type",
-    "3977": "/cool-fast-cycles"
+    "3977": "/cool-fast-cycles",
+    "3978": "/tic-333716609#followup-older-eclipse-seasons"
   },
   "verifications": {
     "jws059": [

@@ -5520,6 +5520,10 @@
       "at": "2026-12-22T18:41:25Z",
       "sha": "0a8dfcd"
     },
+    "magnetic-white-dwarfs-that-change-as-they-turn": {
+      "at": "2026-12-26T13:15:17Z",
+      "sha": "1f719e9"
+    },
     "majipoor-dr4-sb1-three-brown-dwarf-tois": {
       "at": "2026-12-16T19:55:54Z",
       "sha": "7dff5a9"
@@ -19231,7 +19235,8 @@
     "3944": "/wise-j0458-6434ab-radio-brown-dwarf-pair",
     "3945": "/outbursts-forgotten-on-harvard-plates",
     "3946": "/miras-whose-pulse-changed",
-    "3947": "/sdssj1004-4112-image-c-low"
+    "3947": "/sdssj1004-4112-image-c-low",
+    "3948": "/magnetic-white-dwarfs-that-change-as-they-turn"
   },
   "verifications": {
     "jws059": [

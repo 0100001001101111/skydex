@@ -1704,6 +1704,10 @@
       "at": "2026-12-26T08:42:56Z",
       "sha": "cc25f1c"
     },
+    "epic-212035392-second-planet-candidate": {
+      "at": "2026-12-26T14:42:23Z",
+      "sha": "986934a"
+    },
     "epic-212229602-second-planet-candidate": {
       "at": "2026-12-26T08:42:33Z",
       "sha": "ba30abc"
@@ -3056,6 +3060,10 @@
       "at": "2026-12-17T12:20:07Z",
       "sha": "11c407b"
     },
+    "gaia-dr4-5568058450791837312": {
+      "at": "2026-12-26T14:43:00Z",
+      "sha": "03e06c6"
+    },
     "gaia-dr4-5589555964705650048-ellipsoidal-binary": {
       "at": "2026-12-12T18:02:25Z",
       "sha": "2c24851"
@@ -3115,6 +3123,10 @@
     "gaia-dr4-5788346533133183744-compact-remnant-binary": {
       "at": "2026-12-19T03:30:05Z",
       "sha": "5e13bfb"
+    },
+    "gaia-dr4-5797927780548228992": {
+      "at": "2026-12-26T14:42:53Z",
+      "sha": "a332cd0"
     },
     "gaia-dr4-5805568321200905728": {
       "at": "2026-12-09T18:37:52Z",
@@ -19398,7 +19410,11 @@
     "3980": "/gaia-dr4-4658179202940367360",
     "3981": "/j0509-2054-vanishing-binary-companion#followup-72-minute-cycle",
     "3982": "/gaia-dr4-white-dwarfs-beside-brighter-stars",
-    "3983": "/desi-single-fiber-lens-list-audit"
+    "3983": "/desi-single-fiber-lens-list-audit",
+    "3984": "/epic-212035392-second-planet-candidate",
+    "3985": "/magnetic-white-dwarf-periods-gaia-dr4-ztf-atlas",
+    "3986": "/gaia-dr4-5568058450791837312",
+    "3987": "/gaia-dr4-5797927780548228992"
   },
   "verifications": {
     "jws059": [

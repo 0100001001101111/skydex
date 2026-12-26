@@ -8604,6 +8604,10 @@
       "at": "2026-12-20T07:19:47Z",
       "sha": "e90562b"
     },
+    "tic-229071119-eclipsing-binary": {
+      "at": "2026-12-26T06:11:05Z",
+      "sha": "e580974"
+    },
     "tic-229715396-01": {
       "at": "2026-12-19T01:27:30Z",
       "sha": "3d2c80a"
@@ -18778,7 +18782,8 @@
     "3881": "/local-bubble-3d-magnetic-tomography",
     "3882": "/gaia-dr4-mw-lmc-dark-subhalo-wake-limits",
     "3883": "/jwst-fgs-subkm-kbo-fresnel-occultation-limit",
-    "3884": "/hd-341496-gaia-astrometric-giant-transit#followup-older-eclipses-and-star-sizes"
+    "3884": "/hd-341496-gaia-astrometric-giant-transit#followup-older-eclipses-and-star-sizes",
+    "3885": "/tic-229071119-eclipsing-binary"
   },
   "verifications": {
     "jws059": [

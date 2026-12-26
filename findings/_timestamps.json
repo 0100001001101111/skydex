@@ -10016,6 +10016,10 @@
       "at": "2026-12-25T06:18:28Z",
       "sha": "ea3cfd3"
     },
+    "two-gaia-dr4-sb2-eclipse-confirmations": {
+      "at": "2026-12-26T21:47:44Z",
+      "sha": "621496f"
+    },
     "two-gaia-dr4-sb2-tess-eclipsers": {
       "at": "2026-12-26T14:58:56Z",
       "sha": "5fd6c05"
@@ -19975,7 +19979,8 @@
     "4091": "/tic-55093314-01",
     "4092": "/hd-245040-red-giant-eclipsing-triple#followup-giant-hides-the-pair",
     "4093": "/francis-1",
-    "4094": "/c-2026-s1-euclid-july-2025-precovery"
+    "4094": "/c-2026-s1-euclid-july-2025-precovery",
+    "4095": "/two-gaia-dr4-sb2-eclipse-confirmations"
   },
   "verifications": {
     "jws059": [

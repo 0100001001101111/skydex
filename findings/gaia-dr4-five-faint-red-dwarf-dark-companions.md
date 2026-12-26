@@ -168,7 +168,7 @@ Five faint red stars, about 900 to 2,500 light-years away, are each being pulled
 DR4's main orbit tables mostly cover stars brighter than G = 16.5, so many fainter wobbling stars have no published orbit. We searched for dark companions among them. These five passed every test we fixed in advance, but their minimum masses are too low for a page each.
 
 ## Methods
-The first, second and fourth stars in the table come from a finished search of 13,913 stars. The third and fifth come from a search of stars with G = 19-20 and parallax 1.5-15 mas that was still running when this page was written; its first 15,321 stars had been checked.
+The first, second and fourth stars in the table come from a finished search of 13,913 stars. The third and fifth come from a search that covered G = 19-20 at parallax 1.5-15 mas, and G = 17.5-19 at parallax 0.7-1.5 mas within 10 degrees of the Galactic plane. That search was still running when this page was first written and has since finished: 65,210 stars were processed, 33,879 passed the data-quality cuts and were fitted, and no further candidate passed every check.
 
 We fitted raw epoch astrometry using DR4's tentative parallax bias. The lightest dark companion on any orbit with P < 300 yr had to exceed the equal-mass main-sequence pair limit by 5%. That had to survive refits on odd and even transits, without each year, and after removing up to eight influential visits. The orbit also had to beat models with extra scan-angle terms, because partly resolved pairs can mimic orbits.
 

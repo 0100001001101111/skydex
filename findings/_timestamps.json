@@ -8456,6 +8456,10 @@
       "at": "2026-12-24T06:04:25Z",
       "sha": "c650e57"
     },
+    "sx-phe-timing-orbits": {
+      "at": "2026-12-26T14:17:58Z",
+      "sha": "890879a"
+    },
     "sylvia-gravity-missing-from-gaia-dr4-asteroid-orbits": {
       "at": "2026-12-11T20:49:55Z",
       "sha": "09e6bd2"
@@ -19321,7 +19325,8 @@
     "3964": "/wd-0816-310",
     "3965": "/j113315-612546",
     "3966": "/soan-stream-length",
-    "3967": "/wdj2044-0713"
+    "3967": "/wdj2044-0713",
+    "3968": "/sx-phe-timing-orbits"
   },
   "verifications": {
     "jws059": [

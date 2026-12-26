@@ -10546,6 +10546,10 @@
       "at": "2026-12-21T18:05:20Z",
       "sha": "ee101a4"
     },
+    "bd-06-1124-eccentric-eclipsing-binary/orbit-turns-as-relativity-predicts": {
+      "at": "2026-12-26T01:42:27Z",
+      "sha": "757e1ec"
+    },
     "bd-11-557/orbit-parallax-and-mass-audit": {
       "at": "2026-12-15T05:18:47Z",
       "sha": "2e12a82"
@@ -18504,7 +18508,8 @@
     "3818": "/tic-56130899-hidden-dwarf-nova",
     "3819": "/2mass-j16350982-4342364",
     "3820": "/gaia-dr4-five-faint-red-dwarf-dark-companions",
-    "3821": "/fifteen-outbursting-stars-two-telescopes"
+    "3821": "/fifteen-outbursting-stars-two-telescopes",
+    "3822": "/bd-06-1124-eccentric-eclipsing-binary#followup-orbit-turns-as-relativity-predicts"
   },
   "verifications": {
     "jws059": [

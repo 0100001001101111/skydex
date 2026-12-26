@@ -13606,6 +13606,10 @@
       "at": "2026-12-24T20:23:04Z",
       "sha": "6aef766"
     },
+    "tic-339809752-gaia-dr4-eclipse-timing/light-comes-from-the-pair": {
+      "at": "2026-12-26T08:39:11Z",
+      "sha": "8604190"
+    },
     "tic-345216299-gaia-dr4-1997600598028502400-triple/sector-85-recovery": {
       "at": "2026-12-22T05:29:58Z",
       "sha": "8083c29"
@@ -18843,7 +18847,8 @@
     "3895": "/maxwell-survey-small-planets",
     "3896": "/euclid-dr1-j033954-603623-cluster-arc",
     "3897": "/marion-survey-small-planets",
-    "3898": "/epic-212560750-hot-super-earth-candidate"
+    "3898": "/epic-212560750-hot-super-earth-candidate",
+    "3899": "/three-more-triples-gaia-dr4-outer-orbit-timing#followup-forecast-passed-and-slow-drift"
   },
   "verifications": {
     "jws059": [

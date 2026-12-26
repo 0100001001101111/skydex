@@ -11094,6 +11094,38 @@
       "at": "2026-12-14T17:06:21Z",
       "sha": "4cccc5b"
     },
+    "decam-dtn0004/dtn0004-more-positions-20261226": {
+      "at": "2026-12-26T11:45:23Z",
+      "sha": "4b4c48a"
+    },
+    "decam-dtn0005/dtn0005-more-positions-20261226": {
+      "at": "2026-12-26T11:45:23Z",
+      "sha": "4b4c48a"
+    },
+    "decam-dtn0013/dtn0013-vst-second-telescope": {
+      "at": "2026-12-26T11:45:23Z",
+      "sha": "4b4c48a"
+    },
+    "decam-dtn0016/dtn0016-more-positions-20261226": {
+      "at": "2026-12-26T11:45:23Z",
+      "sha": "4b4c48a"
+    },
+    "decam-dtn0021/dtn0021-more-positions-20261226": {
+      "at": "2026-12-26T11:45:23Z",
+      "sha": "4b4c48a"
+    },
+    "decam-dtn0023/dtn0023-more-positions-20261226": {
+      "at": "2026-12-26T11:45:23Z",
+      "sha": "4b4c48a"
+    },
+    "decam-dtn0024/dtn0024-more-positions-20261226": {
+      "at": "2026-12-26T11:45:23Z",
+      "sha": "4b4c48a"
+    },
+    "decam-dtn0025/dtn0025-more-positions-20261226": {
+      "at": "2026-12-26T11:45:23Z",
+      "sha": "4b4c48a"
+    },
     "decam-etno-psdn01/archive-precovery-audit": {
       "at": "2026-12-11T04:29:53Z",
       "sha": "e6fda6f"
@@ -19152,6 +19184,7 @@
     "3925": "/gaia-dr4-5601383548728752128-black-hole-candidate",
     "3926": "/tic-158631654-gaia-dr4-2102510053312028928-triple#followup-qlp-clock-faults-traced",
     "3927": "/u1-jovian-link",
+    "3928": "/decam-dtn0004#followup-dtn0004-more-positions-20261226",
     "3929": "/decam-dtn0032",
     "3930": "/gaia-dr4-1972391373387368064-double-dip",
     "3931": "/eight-white-dwarfs-that-faded-or-dropped-gaia-ztf-decam",

@@ -18693,7 +18693,9 @@
     "3857": "/rr245-companion-test",
     "3858": "/gct-archive-407-tnos#followup-gct0065-panstarrs",
     "3859": "/decam-four-bright-tnos#followup-ht28-gap",
-    "3861": "/ogiebo-survey-giant-planets"
+    "3861": "/ogiebo-survey-giant-planets",
+    "3862": "/u1-jovian-link",
+    "3863": "/peyton-survey-3-radio-sky"
   },
   "verifications": {
     "jws059": [

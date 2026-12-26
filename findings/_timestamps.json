@@ -10704,6 +10704,10 @@
       "at": "2026-12-13T16:34:08Z",
       "sha": "1f12c44"
     },
+    "yaqui-stream-velocity": {
+      "at": "2026-12-26T13:44:24Z",
+      "sha": "e56197e"
+    },
     "young-white-dwarf-red-dwarf-ngc-3532": {
       "at": "2026-12-24T11:40:51Z",
       "sha": "cbc9589"
@@ -19271,7 +19275,8 @@
     "3953": "/j183210-173432",
     "3954": "/supernovae-that-changed-late",
     "3955": "/tic-447960604-transit-candidate#followup-sector-35-start",
-    "3956": "/decam-2025-four-distant-worlds"
+    "3956": "/decam-2025-four-distant-worlds",
+    "3957": "/yaqui-stream-velocity"
   },
   "verifications": {
     "jws059": [

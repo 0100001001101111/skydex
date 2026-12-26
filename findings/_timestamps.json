@@ -868,6 +868,10 @@
       "at": "2026-12-21T01:40:56Z",
       "sha": "715a6c0"
     },
+    "dark-companions-of-seven-eclipsing-white-dwarfs-weighed-with-keck-spectra": {
+      "at": "2026-12-26T11:26:24Z",
+      "sha": "8e6c1a6"
+    },
     "de-circini-1929-outburst": {
       "at": "2026-12-22T05:29:42Z",
       "sha": "329042c"
@@ -19024,7 +19028,9 @@
     "3925": "/gaia-dr4-5601383548728752128-black-hole-candidate",
     "3926": "/tic-158631654-gaia-dr4-2102510053312028928-triple#followup-qlp-clock-faults-traced",
     "3927": "/u1-jovian-link",
-    "3929": "/decam-dtn0032"
+    "3929": "/decam-dtn0032",
+    "3932": "/dark-companions-of-seven-eclipsing-white-dwarfs-weighed-with-keck-spectra",
+    "3933": "/gaia-dr4-colour-factor-time-mismatch"
   },
   "verifications": {
     "jws059": [

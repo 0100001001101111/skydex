@@ -14022,6 +14022,10 @@
       "at": "2026-12-26T05:09:47Z",
       "sha": "4d195a3"
     },
+    "tic-447960604-transit-candidate/sector-35-start": {
+      "at": "2026-12-26T13:33:07Z",
+      "sha": "c1bb6a3"
+    },
     "tic-454244928-01/gaia-velocities-mass-open": {
       "at": "2026-12-25T05:44:01Z",
       "sha": "8ee5362"
@@ -15525,6 +15529,9 @@
     ],
     "tic-447960604-transit-candidate/second-set-of-dips": [
       "findings/followups/tic-447960604-transit-candidate/assets/second-set-of-dips/six_dips.png"
+    ],
+    "tic-447960604-transit-candidate/sector-35-start": [
+      "findings/followups/tic-447960604-transit-candidate/assets/sector-35-start/figure.webp"
     ],
     "tic-456769317-two-giant-planets/masses-checked-and-future-transits": [
       "findings/followups/tic-456769317-two-giant-planets/assets/masses-checked-and-future-transits/figure.webp"
@@ -19258,7 +19265,8 @@
     "3951": "/wdj1321-1301",
     "3952": "/gaia-dr4-142-table-archive-schema-audit",
     "3953": "/j183210-173432",
-    "3954": "/supernovae-that-changed-late"
+    "3954": "/supernovae-that-changed-late",
+    "3955": "/tic-447960604-transit-candidate#followup-sector-35-start"
   },
   "verifications": {
     "jws059": [

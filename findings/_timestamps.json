@@ -12378,6 +12378,10 @@
       "at": "2026-12-12T04:23:49Z",
       "sha": "dbab891"
     },
+    "hd-341496-gaia-astrometric-giant-transit/older-eclipses-and-star-sizes": {
+      "at": "2026-12-26T05:44:28Z",
+      "sha": "b4965cb"
+    },
     "hd-40397-530d-rv-planet-candidate/correction-hd-40397-530d-rv-planet-candidate": {
       "at": "2026-12-12T04:08:38Z",
       "sha": "e35432a"
@@ -18773,7 +18777,8 @@
     "3880": "/sunside-impactor-defense-benchmark-suite",
     "3881": "/local-bubble-3d-magnetic-tomography",
     "3882": "/gaia-dr4-mw-lmc-dark-subhalo-wake-limits",
-    "3883": "/jwst-fgs-subkm-kbo-fresnel-occultation-limit"
+    "3883": "/jwst-fgs-subkm-kbo-fresnel-occultation-limit",
+    "3884": "/hd-341496-gaia-astrometric-giant-transit#followup-older-eclipses-and-star-sizes"
   },
   "verifications": {
     "jws059": [

@@ -2916,6 +2916,10 @@
       "at": "2026-12-13T03:34:40Z",
       "sha": "f87ac2d"
     },
+    "gaia-dr4-5601383548728752128-black-hole-candidate": {
+      "at": "2026-12-26T10:54:17Z",
+      "sha": "d7526fb"
+    },
     "gaia-dr4-5614271989676116352-dark-companion": {
       "at": "2026-12-22T21:16:51Z",
       "sha": "abce5e1"
@@ -19000,7 +19004,8 @@
     "3921": "/lmcn-2024-04a-1950",
     "3922": "/lmcn-1923-09a",
     "3923": "/spherex-j160650.2-521220",
-    "3924": "/epic-247409339-second-planet-candidate"
+    "3924": "/epic-247409339-second-planet-candidate",
+    "3925": "/gaia-dr4-5601383548728752128-black-hole-candidate"
   },
   "verifications": {
     "jws059": [

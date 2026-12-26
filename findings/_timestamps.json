@@ -10618,6 +10618,10 @@
       "at": "2026-12-15T05:18:47Z",
       "sha": "2e12a82"
     },
+    "bd-29-2346-brown-dwarf-mass/periastron-seen-in-2016": {
+      "at": "2026-12-26T04:16:06Z",
+      "sha": "f548e2f"
+    },
     "bd-48-95-neutron-star-candidate/v6-direct-refit-limits-giant-mass-caveat": {
       "at": "2026-12-17T07:56:03Z",
       "sha": "a814bbb"
@@ -18646,7 +18650,8 @@
     "3850": "/css-j211550-loud-and-quiet-beats",
     "3851": "/tic-253929998-eclipsing-binary",
     "3852": "/ay-muscae-eclipses-are-back#followup-third-star-lights-and-clock",
-    "3853": "/racs-vlass-j135259-2141-rising-radio-source"
+    "3853": "/racs-vlass-j135259-2141-rising-radio-source",
+    "3854": "/bd-29-2346-brown-dwarf-mass#followup-periastron-seen-in-2016"
   },
   "verifications": {
     "jws059": [

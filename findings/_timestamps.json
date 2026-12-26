@@ -11146,6 +11146,10 @@
       "at": "2026-12-20T18:59:12Z",
       "sha": "d84db07"
     },
+    "gaia-dr4-3340527779312131584/companion-is-brown-dwarf-sized": {
+      "at": "2026-12-26T00:18:55Z",
+      "sha": "5e94ce6"
+    },
     "gaia-dr4-3401898906303342848/composite-giant-with-be-companion": {
       "at": "2026-12-11T08:14:20Z",
       "sha": "40e4c39"
@@ -18450,7 +18454,8 @@
     "3808": "/uranus-subaru-2008-2024#followup-uranus-period-pair",
     "3809": "/gaia-dr4-microlensing-bh-vim-harmonic-audit#followup-arawnisia-lens-geometry",
     "3810": "/seven-supernovae-rising-in-tess",
-    "3811": "/decam-deep-aug23-hdu1-5-batch"
+    "3811": "/decam-deep-aug23-hdu1-5-batch",
+    "3812": "/gaia-dr4-3340527779312131584#followup-companion-is-brown-dwarf-sized"
   },
   "verifications": {
     "jws059": [

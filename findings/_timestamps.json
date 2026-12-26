@@ -7792,6 +7792,10 @@
       "at": "2026-12-11T20:46:53Z",
       "sha": "3d3bcd1"
     },
+    "seven-l-dwarf-candidates-galactic-plane": {
+      "at": "2026-12-26T04:57:05Z",
+      "sha": "38a29c8"
+    },
     "seven-live-rubin-and-archival-tno-discoveries-dec-2026": {
       "at": "2026-12-21T12:22:40Z",
       "sha": "bea9b40"
@@ -18695,7 +18699,8 @@
     "3859": "/decam-four-bright-tnos#followup-ht28-gap",
     "3861": "/ogiebo-survey-giant-planets",
     "3862": "/u1-jovian-link",
-    "3863": "/peyton-survey-3-radio-sky"
+    "3863": "/peyton-survey-3-radio-sky",
+    "3864": "/seven-l-dwarf-candidates-galactic-plane"
   },
   "verifications": {
     "jws059": [

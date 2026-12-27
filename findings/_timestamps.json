@@ -10420,6 +10420,10 @@
       "at": "2026-12-18T04:47:01Z",
       "sha": "9605abd"
     },
+    "tic-405406938-01": {
+      "at": "2026-12-27T22:28:22Z",
+      "sha": "30ad9c9"
+    },
     "tic-405610537-01": {
       "at": "2026-12-24T12:51:47Z",
       "sha": "5b15057"
@@ -21899,7 +21903,8 @@
     "4519": "/lsdr10-sdss-ps1-three-2mrs-tidal-features",
     "4520": "/v1032-mon-eclipses-switched-on#followup-eclipse-times-jumped-january-2025",
     "4521": "/magnetic-white-dwarf-lines-between-exposures",
-    "4522": "/j1121-1039-colour#followup-spectra-two-dips"
+    "4522": "/j1121-1039-colour#followup-spectra-two-dips",
+    "4523": "/tic-405406938-01"
   },
   "verifications": {
     "jws059": [

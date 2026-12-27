@@ -2132,6 +2132,10 @@
       "at": "2026-12-16T05:41:31Z",
       "sha": "5f795fa"
     },
+    "euclid-j024502-444702-lensed-arc-candidate": {
+      "at": "2026-12-27T05:33:42Z",
+      "sha": "6e242d2"
+    },
     "euclid-j0250-5601": {
       "at": "2026-12-22T05:29:32Z",
       "sha": "5752cd5"
@@ -20337,7 +20341,8 @@
     "4171": "/j1121-1039-colour",
     "4172": "/j1559-6326-red",
     "4173": "/gaia-dr4-2147472313583736704#followup-hidden-ultraviolet-light",
-    "4174": "/gaia-dr4-4637526573201659264-uv-eclipse"
+    "4174": "/gaia-dr4-4637526573201659264-uv-eclipse",
+    "4175": "/euclid-j024502-444702-lensed-arc-candidate"
   },
   "verifications": {
     "jws059": [

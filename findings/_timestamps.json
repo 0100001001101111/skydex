@@ -2376,6 +2376,10 @@
       "at": "2026-12-09T21:40:24Z",
       "sha": "8c61c7b"
     },
+    "fermi-4fgl-xray-radio-ir-crossover-law": {
+      "at": "2026-12-27T21:36:47Z",
+      "sha": "8833f07"
+    },
     "fermi-chime-pbh-white-hole-bounce-bounds": {
       "at": "2026-12-23T06:29:05Z",
       "sha": "96f7fb5"
@@ -21740,7 +21744,9 @@
     "4487": "/aw-lyn-lost-its-fast-beat",
     "4488": "/ceers-ddt-106279-wd-t-dwarf",
     "4489": "/no-coming-star-merger-in-376395-pairs",
-    "4490": "/s44-01-decam-webb-tno"
+    "4490": "/s44-01-decam-webb-tno",
+    "4491": "/close-white-dwarf-pairs-euclid-gaia-dr4",
+    "4492": "/fermi-4fgl-xray-radio-ir-crossover-law"
   },
   "verifications": {
     "jws059": [

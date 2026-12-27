@@ -6212,6 +6212,10 @@
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
     },
+    "nsv30-21-year-eclipse-hendrik": {
+      "at": "2026-12-27T04:54:15Z",
+      "sha": "16111f4"
+    },
     "nsvs-1908490-eclipses-switched-on": {
       "at": "2026-12-24T06:42:23Z",
       "sha": "302aa84"
@@ -20275,7 +20279,8 @@
     "4157": "/roman-j021930-newborn-supernova",
     "4158": "/symbiotic-eclipse-2026-hendrik",
     "4159": "/tic-265143271-probable-eclipsing-binary-m-dwarf-search-null",
-    "4160": "/desi-j1502-hydrogen-only-star-candidate"
+    "4160": "/desi-j1502-hydrogen-only-star-candidate",
+    "4161": "/nsv30-21-year-eclipse-hendrik"
   },
   "verifications": {
     "jws059": [

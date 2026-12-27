@@ -1,0 +1,2 @@
+true 1.84: extra chi2 of the truth: median 0.0, 84% 1.4, 95% 3.8; real data 2.0; share as large 0.09 of 150 60
+true 1.95: extra chi2 of the truth: median 0.0, 84% 1.1, 95% 3.8; real data 0.9; share as large 0.17 of 150 97

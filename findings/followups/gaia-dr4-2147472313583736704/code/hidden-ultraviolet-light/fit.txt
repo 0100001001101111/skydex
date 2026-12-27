@@ -1,0 +1,18 @@
+m2 0.70 extra 251.1 chi2 362.0 (passes 246.4/74, speeds 115.4/34) P 7.3 e 0.16 tp 2015.0 tilt 128 plx 0.570 | speed 2024 -32.9 2027 -28.9
+m2 0.85 extra 133.8 chi2 244.8 (passes 169.1/74, speeds 75.7/34) P 8.0 e 0.16 tp 2014.7 tilt 131 plx 0.559 | speed 2024 -29.6 2027 -31.7
+m2 1.00 extra 74.9 chi2 185.8 (passes 134.8/74, speeds 51.0/34) P 8.6 e 0.16 tp 2014.4 tilt 134 plx 0.553 | speed 2024 -26.2 2027 -32.9
+m2 1.20 extra 35.3 chi2 146.2 (passes 112.3/74, speeds 34.0/34) P 9.5 e 0.16 tp 2023.7 tilt 136 plx 0.548 | speed 2024 -21.4 2027 -32.9
+m2 1.40 extra 16.4 chi2 127.3 (passes 101.7/74, speeds 25.6/34) P 10.4 e 0.16 tp 2024.6 tilt 136 plx 0.545 | speed 2024 -18.4 2027 -31.1
+m2 1.55 extra 8.8 chi2 119.7 (passes 97.4/74, speeds 22.3/34) P 11.3 e 0.15 tp 2025.5 tilt 137 plx 0.544 | speed 2024 -18.1 2027 -27.7
+m2 1.75 extra 3.4 chi2 114.3 (passes 94.2/74, speeds 20.1/34) P 12.7 e 0.15 tp 2014.4 tilt 137 plx 0.543 | speed 2024 -19.3 2027 -21.0
+m2 1.95 extra 0.9 chi2 111.8 (passes 92.7/74, speeds 19.1/34) P 14.2 e 0.16 tp 2014.8 tilt 137 plx 0.543 | speed 2024 -20.9 2027 -17.0
+m2 2.10 extra 0.1 chi2 111.1 (passes 92.1/74, speeds 18.9/34) P 15.7 e 0.18 tp 2015.1 tilt 137 plx 0.542 | speed 2024 -22.1 2027 -16.9
+m2 2.41 extra 0.0 chi2 110.9 (passes 91.8/74, speeds 19.1/34) P 19.3 e 0.24 tp 2034.8 tilt 137 plx 0.542 | speed 2024 -23.8 2027 -19.2
+m2 2.80 extra 1.1 chi2 112.1 (passes 92.3/74, speeds 19.8/34) P 25.3 e 0.34 tp 2015.9 tilt 137 plx 0.542 | speed 2024 -25.2 2027 -21.7
+m2 3.30 extra 3.2 chi2 114.1 (passes 93.2/74, speeds 20.9/34) P 37.3 e 0.46 tp 2016.2 tilt 137 plx 0.542 | speed 2024 -26.3 2027 -23.6
+m2 4.00 extra 6.1 chi2 117.0 (passes 94.5/74, speeds 22.5/34) P 72.0 e 0.64 tp 2016.3 tilt 137 plx 0.542 | speed 2024 -27.1 2027 -25.1
+m2 5.00 extra 9.5 chi2 120.4 (passes 96.1/74, speeds 24.3/34) P 360.7 e 0.87 tp 2016.5 tilt 137 plx 0.542 | speed 2024 -27.8 2027 -26.2
+m2 7.00 extra 16.4 chi2 127.4 (passes 100.5/74, speeds 26.9/34) P 1096.6 e 0.93 tp 2016.4 tilt 138 plx 0.541 | speed 2024 -28.2 2027 -26.7
+m2 10.00 extra 28.3 chi2 139.2 (passes 108.4/74, speeds 30.8/34) P 1096.6 e 0.93 tp 2016.2 tilt 140 plx 0.541 | speed 2024 -28.6 2027 -26.9
+m2 15.00 extra 45.0 chi2 155.9 (passes 119.7/74, speeds 36.2/34) P 1096.6 e 0.92 tp 2015.9 tilt 141 plx 0.542 | speed 2024 -29.0 2027 -27.3
+95% 1.73 to 3.44; 99.7% 1.55 to 4.78 22

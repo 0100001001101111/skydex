@@ -644,6 +644,10 @@
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
     },
+    "ben-verga-saturn-latitude": {
+      "at": "2026-12-27T18:51:27Z",
+      "sha": "892d936"
+    },
     "binary-evolution-pulsators-gaia-dr4": {
       "at": "2026-12-15T19:31:51Z",
       "sha": "1f77983"
@@ -21530,7 +21534,9 @@
     "4428": "/omicron-piscium-companion",
     "4429": "/roman-lmc-short-brightening-event-search#followup-wfi17-602-transit-like",
     "4430": "/a763-field-tnos-landi",
-    "4431": "/2mass-j16293509-2436104"
+    "4431": "/2mass-j16293509-2436104",
+    "4432": "/decam-archive-32-tnos-landi",
+    "4433": "/ben-verga-saturn-latitude"
   },
   "verifications": {
     "jws059": [

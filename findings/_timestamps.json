@@ -2508,6 +2508,10 @@
       "at": "2026-12-15T18:20:27Z",
       "sha": "0ee12bb"
     },
+    "flares-in-galaxy-centers-2014-2020": {
+      "at": "2026-12-27T23:58:08Z",
+      "sha": "5df98c3"
+    },
     "four-archival-asteroid-precoveries": {
       "at": "2026-12-25T06:36:48Z",
       "sha": "d7153df"
@@ -21992,7 +21996,8 @@
     "4539": "/galaxy-center-flare-and-switch-rates#followup-about-5-in-100-quasars-halved-or-doubled-a-line",
     "4540": "/ninety-seven-technology-searches#followup-no-industrial-gas-in-webb-spectra",
     "4541": "/ninety-seven-technology-searches",
-    "4542": "/tic-181958251-eclipsing-binary#followup-blended-visits-spoil-gaia-orbit"
+    "4542": "/tic-181958251-eclipsing-binary#followup-blended-visits-spoil-gaia-orbit",
+    "4543": "/flares-in-galaxy-centers-2014-2020"
   },
   "verifications": {
     "jws059": [

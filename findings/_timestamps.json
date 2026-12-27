@@ -15414,6 +15414,10 @@
       "at": "2026-12-22T05:30:14Z",
       "sha": "13ea34e"
     },
+    "tess-qlp-single-duo-transit-candidates-hendrik/two-have-small-stars-one-stays-a-planet-candidate": {
+      "at": "2026-12-27T19:28:06Z",
+      "sha": "cfc77eb"
+    },
     "tess-red-dwarf-eclipsers-batch/gaia-resolved-pair": {
       "at": "2026-12-22T05:28:44Z",
       "sha": "c62fd66"
@@ -21579,7 +21583,8 @@
     "4442": "/jupiter-saturn-itf-2003-2026",
     "4443": "/helium-stars-outside-wolf-rayet-catalog",
     "4444": "/tartu-juno-plate-1995-midpoint",
-    "4445": "/applause-plate-archive-wrong-times"
+    "4445": "/applause-plate-archive-wrong-times",
+    "4446": "/tess-qlp-single-duo-transit-candidates-hendrik#followup-two-have-small-stars-one-stays-a-planet-candidate"
   },
   "verifications": {
     "jws059": [

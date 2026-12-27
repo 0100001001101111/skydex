@@ -8740,6 +8740,10 @@
       "at": "2026-12-26T21:43:04Z",
       "sha": "136bdb8"
     },
+    "saturn-irregular-moon-candidate-2019-2023": {
+      "at": "2026-12-27T15:24:34Z",
+      "sha": "0afb4de"
+    },
     "saturn-prometheus-pandora-jpl-sat415-departure": {
       "at": "2026-12-22T16:56:27Z",
       "sha": "48c4a2d"
@@ -21362,7 +21366,9 @@
     "4384": "/gaia-dr4-dark-companions-third-stars",
     "4385": "/desi-sky-zodiacal-dust-motion",
     "4386": "/tess-chime-fast-radio-bursts-no-light",
-    "4387": "/tess-20s-sub10min-compact-binary-survey#followup-lp-787-49-clock-follows-the-orbit"
+    "4387": "/tess-20s-sub10min-compact-binary-survey#followup-lp-787-49-clock-follows-the-orbit",
+    "4388": "/ngc-1309-luminous-source-fade",
+    "4389": "/saturn-irregular-moon-candidate-2019-2023"
   },
   "verifications": {
     "jws059": [

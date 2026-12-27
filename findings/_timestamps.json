@@ -13554,6 +13554,10 @@
       "at": "2026-12-19T05:58:25Z",
       "sha": "803b947"
     },
+    "gct-archive-407-tnos/gct0065-brightness-variation": {
+      "at": "2026-12-27T08:05:50Z",
+      "sha": "ec73665"
+    },
     "gct-archive-407-tnos/gct0065-panstarrs": {
       "at": "2026-12-26T04:18:20Z",
       "sha": "a03d410"
@@ -16031,6 +16035,9 @@
     ],
     "gct-archive-407-tnos/gct0053-resonance-and-gct0516-retrograde-audit": [
       "findings/followups/gct-archive-407-tnos/assets/gct0053-resonance-and-gct0516-retrograde-audit/gct-diagnostics.webp"
+    ],
+    "gct-archive-407-tnos/gct0065-brightness-variation": [
+      "findings/followups/gct-archive-407-tnos/assets/gct0065-brightness-variation/lightcurve.webp"
     ],
     "gct-archive-407-tnos/gct0065-panstarrs": [
       "findings/followups/gct-archive-407-tnos/assets/gct0065-panstarrs/checks.webp",
@@ -20657,7 +20664,8 @@
     "4237": "/gaia-dr4-3423557983998844288-eclipse-refutation#followup-hidden-pair-passes-in-front",
     "4238": "/gaia-dr4-3423557983998844288-eclipse-refutation#followup-hidden-pair-passes-in-front",
     "4239": "/minute-hot-subdwarfs",
-    "4240": "/two-periodic-white-dwarfs"
+    "4240": "/two-periodic-white-dwarfs",
+    "4243": "/gct-archive-407-tnos#followup-gct0065-brightness-variation"
   },
   "verifications": {
     "jws059": [

@@ -7,7 +7,7 @@ claim_type: measurement
 kind: candidate optical nebulosity
 uat: ["Nebulae", "Interstellar medium", "Young stellar objects"]
 moving: false
-discoverer: "Tomi (@Tomiblanchard), with OpenAI Codex"
+discoverer: "Tomi Blanchard (@Tomiblanchard)"
 discovered_date: "2026-12-27"
 viewer: data-plot
 images:
@@ -54,8 +54,8 @@ reproduce:
   data_inputs: "Run in a clean directory with Python 3.12, numpy, astropy, requests, scipy and Pillow. The script queries the Legacy Surveys viewer and CDS HiPS2FITS. FITS files are cached locally."
 credit:
   observed_by: "DECaPS2/DOE/FNAL/DECam/CTIO/NOIRLab/NSF/AURA (Blanco 4 m), VPHAS+ (J. Drew and team, ESO VST/OmegaCAM), DSS2 (STScI, UK Schmidt Telescope)."
-  measured_by: "OpenAI Codex performed the image analysis and checks at Tomi's request."
-  found_by: "Tomi (@Tomiblanchard) initiated the search. Codex selected this feature during an AI-assisted inspection of archival fields."
+  measured_by: "OpenAI Codex performed the image analysis and checks at Tomi Blanchard’s request."
+  found_by: "Tomi Blanchard (@Tomiblanchard) initiated the search. Codex selected this feature during an AI-assisted inspection of archival fields."
 data:
   survey: "DECaPS2, VPHAS+, DSS2"
   release: "DECaPS2 i image, model and residual via Legacy Surveys viewer. ESO VPHAS+ DR4 i and DSS2 red and NIR via CDS HiPS2FITS."
@@ -96,3 +96,7 @@ Units differ by layer. Median absolute deviation (MAD) describes local variation
 ## Discussion
 
 The survey model reproduces much of the structure, and residuals can include imperfect stellar fits or background structure. The [NED match](https://ned.ipac.caltech.edu/byname?objname=WISEA%20J085544.18-441845.4) corresponds to the known infrared source. Neither physical association with SPICY 1992 nor a distinct new nebula is established. A useful next test would fit stellar profiles in independent higher-resolution exposures and examine whether diffuse light remains between resolved sources.
+
+## Corrections
+
+2026-12-27 — Updated the author display name to Tomi Blanchard. The analysis credits still describe the AI assistance. The measurements and interpretation are unchanged.

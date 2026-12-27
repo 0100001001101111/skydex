@@ -8776,6 +8776,26 @@
       "at": "2026-12-21T04:02:39Z",
       "sha": "651bf6a"
     },
+    "slltnn2": {
+      "at": "2026-12-27T09:19:20Z",
+      "sha": "de56efe"
+    },
+    "slltnn27": {
+      "at": "2026-12-27T09:19:20Z",
+      "sha": "de56efe"
+    },
+    "slltnn29": {
+      "at": "2026-12-27T09:19:20Z",
+      "sha": "de56efe"
+    },
+    "slltnn5": {
+      "at": "2026-12-27T09:19:20Z",
+      "sha": "de56efe"
+    },
+    "slltnr16": {
+      "at": "2026-12-27T09:19:20Z",
+      "sha": "de56efe"
+    },
     "smash-dr2-gaia-dr4-outer-magellanic-satellite-limits": {
       "at": "2026-12-20T21:31:24Z",
       "sha": "a5ef597"
@@ -20783,7 +20803,8 @@
     "4271": "/gaia-periodic-fields#followup-five-period-comparisons",
     "4272": "/unnamed-infrared-line-5-658-microns",
     "4273": "/gaia-four-block-periods",
-    "4274": "/exoplanet-archive-default-transit-times-wrong-clock"
+    "4274": "/exoplanet-archive-default-transit-times-wrong-clock",
+    "4275": "/slltnn2"
   },
   "verifications": {
     "jws059": [

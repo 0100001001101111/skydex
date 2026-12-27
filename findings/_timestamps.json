@@ -4908,6 +4908,10 @@
       "at": "2026-12-27T14:50:16Z",
       "sha": "efad958"
     },
+    "harvard-plate-dates-and-times": {
+      "at": "2026-12-27T17:20:36Z",
+      "sha": "4453855"
+    },
     "harvard-plates-four-bh-outbursts": {
       "at": "2026-12-25T20:25:36Z",
       "sha": "f4a262d"
@@ -21473,7 +21477,8 @@
     "4411": "/saturn-irregular-moon-candidate-b-2005-2023",
     "4412": "/roman-lmc-short-period-variable-candidates#followup-rlmcv-08-006039-second-date",
     "4413": "/gaia-dr4-quasar-dipole-survey-calibration-null",
-    "4414": "/six-stars-faded-away-hendrik#followup-ophiuchus-star-back-since-2020-with-slow-waves"
+    "4414": "/six-stars-faded-away-hendrik#followup-ophiuchus-star-back-since-2020-with-slow-waves",
+    "4415": "/harvard-plate-dates-and-times"
   },
   "verifications": {
     "jws059": [

@@ -7468,6 +7468,10 @@
       "at": "2026-12-24T10:10:53Z",
       "sha": "2c310ba"
     },
+    "roman-1400-t-dwarfs-proper-motion": {
+      "at": "2026-12-27T19:49:34Z",
+      "sha": "e91506d"
+    },
     "roman-1400-three-lens-candidates": {
       "at": "2026-12-23T07:47:23Z",
       "sha": "a028b31"
@@ -21610,7 +21614,9 @@
     "4449": "/seven-plate-cameras-wrong-times",
     "4450": "/tic-380462981-complex-periodic-variable",
     "4451": "/gaia-dr4-5459692474547170560-eclipsing-pair",
-    "4452": "/cb54-herbig-haro-candidate-j070427-162137"
+    "4452": "/cb54-herbig-haro-candidate-j070427-162137",
+    "4453": "/roman-1400-t-dwarfs-proper-motion",
+    "4454": "/lsdr10-sdss-ngc3580-ugc2375-tidal-streams"
   },
   "verifications": {
     "jws059": [

@@ -9420,6 +9420,10 @@
       "at": "2026-12-17T05:51:19Z",
       "sha": "0724b09"
     },
+    "tic-265143271-probable-eclipsing-binary-m-dwarf-search-null": {
+      "at": "2026-12-27T04:49:23Z",
+      "sha": "6369566"
+    },
     "tic-268944177-gaia-dr4-2014955323917666944-triple": {
       "at": "2026-12-20T15:33:47Z",
       "sha": "29f5158"
@@ -20269,7 +20273,8 @@
     "4155": "/kic-9632829-self-lensing-binaries#followup-gaia-velocity-and-kepler-pulse-audit",
     "4156": "/vela-glider",
     "4157": "/roman-j021930-newborn-supernova",
-    "4158": "/symbiotic-eclipse-2026-hendrik"
+    "4158": "/symbiotic-eclipse-2026-hendrik",
+    "4159": "/tic-265143271-probable-eclipsing-binary-m-dwarf-search-null"
   },
   "verifications": {
     "jws059": [

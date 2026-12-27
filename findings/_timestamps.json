@@ -20805,7 +20805,8 @@
     "4273": "/gaia-four-block-periods",
     "4274": "/exoplanet-archive-default-transit-times-wrong-clock",
     "4275": "/slltnn2",
-    "4276": "/2mass-j16293509-2436104"
+    "4276": "/2mass-j16293509-2436104",
+    "4277": "/gct0065-two-candidate-periods"
   },
   "verifications": {
     "jws059": [

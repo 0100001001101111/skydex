@@ -12686,6 +12686,10 @@
       "at": "2026-12-11T21:32:57Z",
       "sha": "14ed02e"
     },
+    "gaia-dr4-4310876271511486208-eclipsing-1291d/wise-confirms-the-second-eclipse": {
+      "at": "2026-12-27T08:58:45Z",
+      "sha": "c829894"
+    },
     "gaia-dr4-4404112795931977984/century-plates": {
       "at": "2026-12-11T03:08:49Z",
       "sha": "5d424b1"
@@ -12697,6 +12701,10 @@
     "gaia-dr4-4511290951726598656/prior-art-izanamisia-ulens-0826": {
       "at": "2026-12-18T23:37:23Z",
       "sha": "66b3e29"
+    },
+    "gaia-dr4-4514970437344875392-eclipsing-7-6yr/the-2015-eclipse-was-real": {
+      "at": "2026-12-27T08:58:45Z",
+      "sha": "c829894"
     },
     "gaia-dr4-452586203209558528-eclipsing-324d/brightness-alone-gives-the-gaia-orbit": {
       "at": "2026-12-27T01:32:46Z",
@@ -20747,7 +20755,9 @@
     "4261": "/tyc-6531-1988-1-circumbinary",
     "4262": "/asas-180735-5929-probable-nova-of-2007",
     "4263": "/francis-1",
-    "4264": "/gct0065-two-candidate-periods"
+    "4264": "/gct0065-two-candidate-periods",
+    "4265": "/peyton-survey-1-gaia-stars",
+    "4266": "/gaia-dr4-4310876271511486208-eclipsing-1291d#followup-wise-confirms-the-second-eclipse"
   },
   "verifications": {
     "jws059": [

@@ -8548,6 +8548,10 @@
       "at": "2026-12-26T00:00:21Z",
       "sha": "1947ae0"
     },
+    "seventeen-cold-brown-dwarfs-near-the-milky-way": {
+      "at": "2026-12-27T06:22:59Z",
+      "sha": "735aba5"
+    },
     "sfjc-archival-tno-precoveries": {
       "at": "2026-12-18T12:54:13Z",
       "sha": "222d195"
@@ -11247,6 +11251,10 @@
     "wisea-j093730-obscured-agn-candidate": {
       "at": "2026-12-13T03:34:15Z",
       "sha": "e1d9dff"
+    },
+    "wiseu-j081601-194048-cold-brown-dwarf-candidate": {
+      "at": "2026-12-27T06:22:14Z",
+      "sha": "953dcf8"
     },
     "wiseu-j095529-383538-cold-brown-dwarf-candidate": {
       "at": "2026-12-25T12:25:55Z",
@@ -20399,7 +20407,9 @@
     "4185": "/giant-arc-vanishes-in-new-data",
     "4186": "/warm-dust-switches-hendrik",
     "4187": "/vanished-giant-2022-hendrik",
-    "4188": "/hd-22877-almost-no-hydrogen"
+    "4188": "/hd-22877-almost-no-hydrogen",
+    "4189": "/wiseu-j081601-194048-cold-brown-dwarf-candidate",
+    "4190": "/seventeen-cold-brown-dwarfs-near-the-milky-way"
   },
   "verifications": {
     "jws059": [

@@ -2916,6 +2916,10 @@
       "at": "2026-12-26T11:29:37Z",
       "sha": "7b550cf"
     },
+    "gaia-dr4-2059892158021156992": {
+      "at": "2026-12-27T22:56:12Z",
+      "sha": "682fee5"
+    },
     "gaia-dr4-2060157037251649152-eclipsing-652d": {
       "at": "2026-12-26T11:29:15Z",
       "sha": "0a01d63"
@@ -21943,7 +21947,8 @@
     "4528": "/hd-95872-b-gaia-dr4-true-mass",
     "4529": "/orcus-vanth-jwst-resolved-water-ice-contrast",
     "4530": "/tic-432012467-changing-dips#followup-dips-keep-time-no-spinning-star-wave",
-    "4531": "/gaia-dr4-4205710316447046656"
+    "4531": "/gaia-dr4-4205710316447046656",
+    "4532": "/gaia-dr4-2059892158021156992"
   },
   "verifications": {
     "jws059": [

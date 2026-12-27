@@ -13870,6 +13870,10 @@
       "at": "2026-12-19T01:31:19Z",
       "sha": "f0a0c9b"
     },
+    "ngc-3621-hsc-44261340-fade/more-fading-does-not-show-a-collapse": {
+      "at": "2026-12-27T07:20:12Z",
+      "sha": "baba586"
+    },
     "ngc-3621-hsc-44261340-fade/multiband-fade-and-dust-models": {
       "at": "2026-12-19T00:23:17Z",
       "sha": "95b0feb"
@@ -20495,7 +20499,8 @@
     "4198": "/rubin-long-plateau-hendrik",
     "4200": "/gaia-dr4-4858371279004216192#followup-light-of-the-companion",
     "4201": "/gaia-dr4-unreported-supernovae",
-    "4202": "/peyton-survey-3-radio-sky"
+    "4202": "/peyton-survey-3-radio-sky",
+    "4203": "/2mass-j18083208-1725549"
   },
   "verifications": {
     "jws059": [

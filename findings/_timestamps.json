@@ -15574,6 +15574,10 @@
       "at": "2026-12-26T07:12:02Z",
       "sha": "dfb1a16"
     },
+    "tic-231295289-eclipses-switched-on/three-star-model-next-eclipse-29-december": {
+      "at": "2026-12-27T20:15:05Z",
+      "sha": "9728c88"
+    },
     "tic-238868282-eclipses/host-weighed-companion-is-normal": {
       "at": "2026-12-25T15:13:21Z",
       "sha": "bca6146"
@@ -21631,7 +21635,8 @@
     "4454": "/lsdr10-sdss-ngc3580-ugc2375-tidal-streams",
     "4455": "/tic-4994176-eclipsing-binary",
     "4456": "/old-novae-line-near-4-5-microns",
-    "4457": "/bright-infrared-eruptions-in-no-list"
+    "4457": "/bright-infrared-eruptions-in-no-list",
+    "4458": "/tic-231295289-eclipses-switched-on#followup-three-star-model-next-eclipse-29-december"
   },
   "verifications": {
     "jws059": [

@@ -264,6 +264,10 @@
       "at": "2026-12-26T16:30:27Z",
       "sha": "a96cabe"
     },
+    "2mass-j18560410-0633269": {
+      "at": "2026-12-27T20:19:26Z",
+      "sha": "409715a"
+    },
     "2mass-j18563071-5821438": {
       "at": "2026-12-12T06:03:07Z",
       "sha": "e0f7442"
@@ -21636,7 +21640,9 @@
     "4455": "/tic-4994176-eclipsing-binary",
     "4456": "/old-novae-line-near-4-5-microns",
     "4457": "/bright-infrared-eruptions-in-no-list",
-    "4458": "/tic-231295289-eclipses-switched-on#followup-three-star-model-next-eclipse-29-december"
+    "4458": "/tic-231295289-eclipses-switched-on#followup-three-star-model-next-eclipse-29-december",
+    "4459": "/2mass-j18560410-0633269",
+    "4460": "/decam-archive-32-tnos-landi"
   },
   "verifications": {
     "jws059": [

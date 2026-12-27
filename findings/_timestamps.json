@@ -9336,6 +9336,10 @@
       "at": "2026-12-24T23:42:45Z",
       "sha": "b40c6fd"
     },
+    "tess-chime-fast-radio-bursts-no-light": {
+      "at": "2026-12-27T15:18:22Z",
+      "sha": "c098420"
+    },
     "tess-cvz-extended-kilonova-null": {
       "at": "2026-12-18T11:11:53Z",
       "sha": "b952dce"
@@ -21349,7 +21353,8 @@
     "4382": "/sdss-sky-fibres-storm-glow",
     "4383": "/ngc-253-hsc-73317313-fade",
     "4384": "/gaia-dr4-dark-companions-third-stars",
-    "4385": "/desi-sky-zodiacal-dust-motion"
+    "4385": "/desi-sky-zodiacal-dust-motion",
+    "4386": "/tess-chime-fast-radio-bursts-no-light"
   },
   "verifications": {
     "jws059": [

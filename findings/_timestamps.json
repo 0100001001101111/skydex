@@ -4216,6 +4216,10 @@
       "at": "2026-12-11T20:53:06Z",
       "sha": "d1d6dd9"
     },
+    "gaia-dr4-quasar-dipole-survey-calibration-null": {
+      "at": "2026-12-27T17:14:42Z",
+      "sha": "1a87f18"
+    },
     "gaia-dr4-r136-post-dr3-runaway-expansion": {
       "at": "2026-12-18T08:37:26Z",
       "sha": "9850920"
@@ -15162,6 +15166,10 @@
       "at": "2026-12-25T00:30:28Z",
       "sha": "832f67e"
     },
+    "six-stars-faded-away-hendrik/ophiuchus-star-back-since-2020-with-slow-waves": {
+      "at": "2026-12-27T17:14:36Z",
+      "sha": "66bbd54"
+    },
     "sky-hunt-itf-links-2026-12/archive-tests-s252-l012-d001": {
       "at": "2026-12-21T01:56:06Z",
       "sha": "89c1f2b"
@@ -21463,7 +21471,9 @@
     "4409": "/galaxy-center-flare-and-switch-rates#followup-about-5-in-100-quasars-halved-or-doubled-a-line",
     "4410": "/j1828-unequal-eclipses",
     "4411": "/saturn-irregular-moon-candidate-b-2005-2023",
-    "4412": "/roman-lmc-short-period-variable-candidates#followup-rlmcv-08-006039-second-date"
+    "4412": "/roman-lmc-short-period-variable-candidates#followup-rlmcv-08-006039-second-date",
+    "4413": "/gaia-dr4-quasar-dipole-survey-calibration-null",
+    "4414": "/six-stars-faded-away-hendrik#followup-ophiuchus-star-back-since-2020-with-slow-waves"
   },
   "verifications": {
     "jws059": [

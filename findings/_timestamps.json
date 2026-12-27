@@ -3276,6 +3276,10 @@
       "at": "2026-12-09T20:52:25Z",
       "sha": "39bb8f6"
     },
+    "gaia-dr4-5279415444251353344": {
+      "at": "2026-12-27T14:58:43Z",
+      "sha": "84544ff"
+    },
     "gaia-dr4-5292011728629544320": {
       "at": "2026-12-11T16:27:55Z",
       "sha": "c1b7cfc"
@@ -21262,7 +21266,8 @@
     "4367": "/blue-stragglers-extra-h-alpha-light",
     "4368": "/euclid-type-ia-supernovae-without-a-galaxy",
     "4369": "/gwtc-6-weak-triggers-four-pipelines",
-    "4370": "/gaia-dr4-fourteen-microlensing-candidates"
+    "4370": "/gaia-dr4-fourteen-microlensing-candidates",
+    "4371": "/gaia-dr4-5279415444251353344"
   },
   "verifications": {
     "jws059": [

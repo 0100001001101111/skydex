@@ -14990,6 +14990,10 @@
       "at": "2026-12-17T20:38:12Z",
       "sha": "934cb32"
     },
+    "roman-lmc-short-period-variable-candidates/rlmcv-08-006039-second-date": {
+      "at": "2026-12-27T17:08:08Z",
+      "sha": "a4b42ad"
+    },
     "roman-lmc-short-period-variable-candidates/rlmcv-17-049829-pulse-comparison": {
       "at": "2026-12-13T22:50:33Z",
       "sha": "87d6ec6"
@@ -21458,7 +21462,8 @@
     "4408": "/five-year-eclipse-ztf19aasilxd-hendrik#followup-a-dip-in-the-middle-of-the-bright-phase",
     "4409": "/galaxy-center-flare-and-switch-rates#followup-about-5-in-100-quasars-halved-or-doubled-a-line",
     "4410": "/j1828-unequal-eclipses",
-    "4411": "/saturn-irregular-moon-candidate-b-2005-2023"
+    "4411": "/saturn-irregular-moon-candidate-b-2005-2023",
+    "4412": "/roman-lmc-short-period-variable-candidates#followup-rlmcv-08-006039-second-date"
   },
   "verifications": {
     "jws059": [

@@ -6908,6 +6908,14 @@
       "at": "2026-12-27T15:52:29Z",
       "sha": "00280ad"
     },
+    "precovery-2026-hd28": {
+      "at": "2026-12-27T15:55:31Z",
+      "sha": "dd7635a"
+    },
+    "precovery-2026-ho17": {
+      "at": "2026-12-27T15:55:09Z",
+      "sha": "2ab6cb4"
+    },
     "ps1-bootes-2013": {
       "at": "2026-12-21T19:56:56Z",
       "sha": "edeb9d9"
@@ -21400,7 +21408,9 @@
     "4394": "/ninety-seven-technology-searches#followup-fading-stars-lose-more-blue-light",
     "4395": "/gaia-periodic-fields",
     "4396": "/nsv30-21-year-eclipse-hendrik#followup-twenty-one-years-not-forty-two",
-    "4398": "/precovery-2025-mz348"
+    "4398": "/precovery-2025-mz348",
+    "4399": "/precovery-2026-ho17",
+    "4400": "/precovery-2026-hd28"
   },
   "verifications": {
     "jws059": [

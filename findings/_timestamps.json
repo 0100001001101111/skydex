@@ -9412,6 +9412,10 @@
       "at": "2026-12-19T09:09:35Z",
       "sha": "ae094a3"
     },
+    "three-white-dwarf-colour-cycles": {
+      "at": "2026-12-27T12:56:57Z",
+      "sha": "98f18e9"
+    },
     "three-white-dwarfs-changing-zeeman-patterns-hendrik": {
       "at": "2026-12-27T07:33:09Z",
       "sha": "de1fdcf"
@@ -21028,7 +21032,8 @@
     "4323": "/tic-156880064-dipper#followup-dips-return-every-41-days",
     "4324": "/gaia-four-block-periods",
     "4325": "/gaia-2062595376051254016-waveform",
-    "4326": "/minute-hot-subdwarfs"
+    "4326": "/minute-hot-subdwarfs",
+    "4327": "/three-white-dwarf-colour-cycles"
   },
   "verifications": {
     "jws059": [

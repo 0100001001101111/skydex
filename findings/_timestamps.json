@@ -8360,6 +8360,10 @@
       "at": "2026-12-25T22:13:03Z",
       "sha": "db90331"
     },
+    "rubin-long-plateau-hendrik": {
+      "at": "2026-12-27T06:52:28Z",
+      "sha": "d1095b3"
+    },
     "rubin-lsstcam-16-dec21-tns-transients": {
       "at": "2026-12-21T15:14:23Z",
       "sha": "3f23a4a"
@@ -20448,7 +20452,8 @@
     "4194": "/tic-231295289-eclipses-switched-on",
     "4195": "/tic-231295289-eclipses-switched-on",
     "4196": "/twin-red-dwarfs-future-flyby",
-    "4197": "/ucac4-237-008148-flyby-corrected-for-companion"
+    "4197": "/ucac4-237-008148-flyby-corrected-for-companion",
+    "4198": "/rubin-long-plateau-hendrik"
   },
   "verifications": {
     "jws059": [

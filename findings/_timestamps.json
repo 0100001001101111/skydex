@@ -20987,7 +20987,8 @@
     "4310": "/hip-93326-two-transits",
     "4311": "/galaxy-center-flare-and-switch-rates",
     "4312": "/hd-157785-22d",
-    "4313": "/sfjc-archival-tno-precoveries"
+    "4313": "/sfjc-archival-tno-precoveries",
+    "4314": "/gaia-dr4-tess-four-ellipsoidal-compact-binaries#followup-far-ultraviolet-temperature-limit"
   },
   "verifications": {
     "jws059": [

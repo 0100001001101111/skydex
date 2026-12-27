@@ -964,6 +964,10 @@
       "at": "2026-12-24T04:12:15Z",
       "sha": "ca84eff"
     },
+    "decam-archive-32-tnos-landi": {
+      "at": "2026-12-27T08:07:17Z",
+      "sha": "01dccea"
+    },
     "decam-archive-tnos-mpc-2026-11-15": {
       "at": "2026-12-09T21:45:51Z",
       "sha": "fe54837"
@@ -20665,6 +20669,8 @@
     "4238": "/gaia-dr4-3423557983998844288-eclipse-refutation#followup-hidden-pair-passes-in-front",
     "4239": "/minute-hot-subdwarfs",
     "4240": "/two-periodic-white-dwarfs",
+    "4241": "/decam-archive-32-tnos-landi",
+    "4242": "/ninety-seven-technology-searches",
     "4243": "/gct-archive-407-tnos#followup-gct0065-brightness-variation"
   },
   "verifications": {

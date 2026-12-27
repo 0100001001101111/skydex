@@ -9836,6 +9836,10 @@
       "at": "2026-12-24T07:35:10Z",
       "sha": "52ea02d"
     },
+    "tic-168553269-complex-periodic-variable": {
+      "at": "2026-12-27T20:22:26Z",
+      "sha": "b73d99d"
+    },
     "tic-175399745-quadruple-eb": {
       "at": "2026-12-18T21:32:34Z",
       "sha": "a9c24f0"
@@ -21642,7 +21646,8 @@
     "4457": "/bright-infrared-eruptions-in-no-list",
     "4458": "/tic-231295289-eclipses-switched-on#followup-three-star-model-next-eclipse-29-december",
     "4459": "/2mass-j18560410-0633269",
-    "4460": "/decam-archive-32-tnos-landi"
+    "4460": "/decam-archive-32-tnos-landi",
+    "4461": "/tic-168553269-complex-periodic-variable"
   },
   "verifications": {
     "jws059": [

@@ -412,6 +412,10 @@
       "at": "2026-12-25T03:37:40Z",
       "sha": "05e5489"
     },
+    "applause-plate-archive-wrong-times": {
+      "at": "2026-12-27T18:55:49Z",
+      "sha": "27183fd"
+    },
     "aqr33a": {
       "at": "2026-12-10T11:54:18Z",
       "sha": "df3714b"
@@ -15626,6 +15630,10 @@
       "at": "2026-12-26T13:33:07Z",
       "sha": "c1bb6a3"
     },
+    "tic-448567661-four-dips/gaia-saw-the-star-dip-and-it-is-no-star": {
+      "at": "2026-12-27T18:55:20Z",
+      "sha": "5022188"
+    },
     "tic-454244928-01/gaia-velocities-mass-open": {
       "at": "2026-12-25T05:44:01Z",
       "sha": "8ee5362"
@@ -21536,7 +21544,9 @@
     "4430": "/a763-field-tnos-landi",
     "4431": "/2mass-j16293509-2436104",
     "4432": "/decam-archive-32-tnos-landi",
-    "4433": "/ben-verga-saturn-latitude"
+    "4433": "/ben-verga-saturn-latitude",
+    "4434": "/applause-plate-archive-wrong-times",
+    "4435": "/tic-448567661-four-dips#followup-gaia-saw-the-star-dip-and-it-is-no-star"
   },
   "verifications": {
     "jws059": [

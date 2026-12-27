@@ -6520,6 +6520,10 @@
       "at": "2026-12-13T08:05:53Z",
       "sha": "1ba57e3"
     },
+    "ogle-eclipsing-cataclysmic-candidates": {
+      "at": "2026-12-27T14:37:07Z",
+      "sha": "8f4e1e6"
+    },
     "ogle-five-survey-binary-period-errors-desi-cgm": {
       "at": "2026-12-22T23:43:10Z",
       "sha": "c58ad55"
@@ -21196,7 +21200,8 @@
     "4353": "/tglc-times-are-for-the-chip-centre",
     "4354": "/ogle-pairs-changing-eclipses",
     "4355": "/el-ara-v0345-sgr",
-    "4356": "/gaia-four-block-periods#followup-j0630-1808-two-frequencies"
+    "4356": "/gaia-four-block-periods#followup-j0630-1808-two-frequencies",
+    "4357": "/ogle-eclipsing-cataclysmic-candidates"
   },
   "verifications": {
     "jws059": [

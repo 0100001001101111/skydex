@@ -15290,6 +15290,10 @@
       "at": "2026-12-21T05:08:58Z",
       "sha": "087dfbc"
     },
+    "rubin-x05-com1-edfs-b66-retrograde-polar-comet/decam-precovery-2025": {
+      "at": "2026-12-27T21:43:16Z",
+      "sha": "d4ebf26"
+    },
     "sadie-bd01-254/gaia-velocities-confirm-binary": {
       "at": "2026-12-25T06:58:02Z",
       "sha": "e015f78"
@@ -17360,6 +17364,9 @@
     ],
     "rubin-dp2-four-large-tnos/tess-han-candidate-6-dp2-u001": [
       "findings/followups/rubin-dp2-four-large-tnos/assets/tess-han-candidate-6-dp2-u001/comparison.png"
+    ],
+    "rubin-x05-com1-edfs-b66-retrograde-polar-comet/decam-precovery-2025": [
+      "findings/followups/rubin-x05-com1-edfs-b66-retrograde-polar-comet/assets/decam-precovery-2025/decam.webp"
     ],
     "sdss-dr20-compact-binaries-vlass41-racs-radio-transients/j1532-5426-star-type": [
       "findings/followups/sdss-dr20-compact-binaries-vlass41-racs-radio-transients/assets/j1532-5426-star-type/figure.webp"
@@ -21747,7 +21754,10 @@
     "4490": "/s44-01-decam-webb-tno",
     "4491": "/close-white-dwarf-pairs-euclid-gaia-dr4",
     "4492": "/fermi-4fgl-xray-radio-ir-crossover-law",
-    "4493": "/cool-fast-cycles"
+    "4493": "/cool-fast-cycles",
+    "4494": "/cool-waves-on-schedule",
+    "4495": "/helium-stars-outside-wolf-rayet-catalog",
+    "4496": "/rubin-x05-com1-edfs-b66-retrograde-polar-comet#followup-decam-precovery-2025"
   },
   "verifications": {
     "jws059": [

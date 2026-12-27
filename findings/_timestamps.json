@@ -10416,6 +10416,10 @@
       "at": "2026-12-18T21:32:59Z",
       "sha": "535c58d"
     },
+    "tic-4994176-eclipsing-binary": {
+      "at": "2026-12-27T19:53:25Z",
+      "sha": "3b2d872"
+    },
     "tic-55093314-01": {
       "at": "2026-12-26T21:28:27Z",
       "sha": "4cea613"
@@ -21616,7 +21620,8 @@
     "4451": "/gaia-dr4-5459692474547170560-eclipsing-pair",
     "4452": "/cb54-herbig-haro-candidate-j070427-162137",
     "4453": "/roman-1400-t-dwarfs-proper-motion",
-    "4454": "/lsdr10-sdss-ngc3580-ugc2375-tidal-streams"
+    "4454": "/lsdr10-sdss-ngc3580-ugc2375-tidal-streams",
+    "4455": "/tic-4994176-eclipsing-binary"
   },
   "verifications": {
     "jws059": [

@@ -5980,6 +5980,10 @@
       "at": "2026-12-24T05:55:37Z",
       "sha": "b4ada8e"
     },
+    "minute-hot-subdwarfs": {
+      "at": "2026-12-27T05:42:21Z",
+      "sha": "efa16aa"
+    },
     "miras-whose-pulse-changed": {
       "at": "2026-12-26T12:58:47Z",
       "sha": "371dd4f"
@@ -10207,6 +10211,10 @@
     "two-more-gaia-dr4-sb2-tess-eclipsers": {
       "at": "2026-12-26T20:53:50Z",
       "sha": "056ef65"
+    },
+    "two-multifrequency-fields": {
+      "at": "2026-12-27T05:42:15Z",
+      "sha": "6487e80"
     },
     "two-nearby-wd-ns-candidate-orbits-confirmed-from-ground": {
       "at": "2026-12-12T15:33:14Z",
@@ -20348,7 +20356,9 @@
     "4174": "/gaia-dr4-4637526573201659264-uv-eclipse",
     "4175": "/euclid-j024502-444702-lensed-arc-candidate",
     "4176": "/j0248-6054-outer-arc",
-    "4177": "/vela-glider"
+    "4177": "/vela-glider",
+    "4178": "/minute-hot-subdwarfs",
+    "4179": "/two-multifrequency-fields"
   },
   "verifications": {
     "jws059": [

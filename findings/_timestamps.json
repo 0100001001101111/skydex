@@ -15746,6 +15746,10 @@
       "at": "2026-12-24T01:41:51Z",
       "sha": "13c8ab8"
     },
+    "ztf-galactic-plane-dimming-candidates-hendrik/eclipse-under-way-now-shallower-in-infrared": {
+      "at": "2026-12-27T14:09:20Z",
+      "sha": "6073277"
+    },
     "ztf-j194050-cygnus-x-eclipsing-binary/tess-central-blend": {
       "at": "2026-12-23T12:14:57Z",
       "sha": "b6627ae"
@@ -21106,7 +21110,8 @@
     "4337": "/ngc-1309-luminous-source-fade",
     "4338": "/gaia-periodic-fields#followup-wdj0008-2541-not-a-blap",
     "4339": "/gaia-dr4-life-m-dwarf-companion-limits#followup-two-listed-pulls",
-    "4340": "/new-horizons-voyager-pioneer-star-passes"
+    "4340": "/new-horizons-voyager-pioneer-star-passes",
+    "4342": "/ztf-galactic-plane-dimming-candidates-hendrik#followup-eclipse-under-way-now-shallower-in-infrared"
   },
   "verifications": {
     "jws059": [

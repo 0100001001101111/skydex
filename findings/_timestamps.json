@@ -704,6 +704,10 @@
       "at": "2026-12-13T13:49:42Z",
       "sha": "acee049"
     },
+    "bright-stars-gone-since-1900": {
+      "at": "2026-12-27T19:36:56Z",
+      "sha": "faa1e8d"
+    },
     "brundibar-six-asteroid-association": {
       "at": "2026-12-24T15:16:49Z",
       "sha": "e794941"
@@ -21589,7 +21593,8 @@
     "4444": "/tartu-juno-plate-1995-midpoint",
     "4445": "/applause-plate-archive-wrong-times",
     "4446": "/tess-qlp-single-duo-transit-candidates-hendrik#followup-two-have-small-stars-one-stays-a-planet-candidate",
-    "4447": "/likely-six-solar-mass-black-hole"
+    "4447": "/likely-six-solar-mass-black-hole",
+    "4448": "/bright-stars-gone-since-1900"
   },
   "verifications": {
     "jws059": [

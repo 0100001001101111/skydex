@@ -6672,6 +6672,10 @@
       "at": "2026-12-25T06:43:34Z",
       "sha": "a24e072"
     },
+    "peyton-survey-10-lens-candidates-reticulum": {
+      "at": "2026-12-27T11:56:25Z",
+      "sha": "c8ea148"
+    },
     "peyton-survey-2-euclid-rings": {
       "at": "2026-12-25T06:43:53Z",
       "sha": "9e01b06"
@@ -20993,7 +20997,8 @@
     "4312": "/hd-157785-22d",
     "4313": "/sfjc-archival-tno-precoveries",
     "4314": "/gaia-dr4-tess-four-ellipsoidal-compact-binaries#followup-far-ultraviolet-temperature-limit",
-    "4315": "/2mass-j18083208-1725549"
+    "4315": "/2mass-j18083208-1725549",
+    "4316": "/peyton-survey-10-lens-candidates-reticulum"
   },
   "verifications": {
     "jws059": [

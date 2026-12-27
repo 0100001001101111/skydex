@@ -4500,6 +4500,10 @@
       "at": "2026-12-10T18:13:46Z",
       "sha": "69c6a93"
     },
+    "gct-neptune-resonances": {
+      "at": "2026-12-27T02:05:08Z",
+      "sha": "1facdf5"
+    },
     "gct0010": {
       "at": "2026-12-11T03:54:48Z",
       "sha": "2cf86b1"
@@ -20108,7 +20112,8 @@
     "4124": "/gaia-dr4-colour-factor-time-mismatch#followup-contact-binary-and-constant-star-controls",
     "4125": "/gaia-dr4-452586203209558528-eclipsing-324d#followup-brightness-alone-gives-the-gaia-orbit",
     "4126": "/gaia-dr4-4152421080966024704-disc-eclipses#followup-four-earlier-eclipses-2015-2018",
-    "4127": "/gaia-dr4-colour-factor-time-mismatch"
+    "4127": "/gaia-dr4-colour-factor-time-mismatch",
+    "4128": "/gct-archive-407-tnos"
   },
   "verifications": {
     "jws059": [

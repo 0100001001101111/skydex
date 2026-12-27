@@ -4880,6 +4880,10 @@
       "at": "2026-12-11T17:56:57Z",
       "sha": "0a06bb5"
     },
+    "hd-219428-b": {
+      "at": "2026-12-27T13:48:09Z",
+      "sha": "3fb45d5"
+    },
     "hd-221202-eclipses-returning": {
       "at": "2026-12-26T18:23:38Z",
       "sha": "6150c89"
@@ -4963,6 +4967,10 @@
     "hd-80960-14d": {
       "at": "2026-12-27T08:48:14Z",
       "sha": "5051679"
+    },
+    "hd-96683-b": {
+      "at": "2026-12-27T13:47:53Z",
+      "sha": "1d11899"
     },
     "hd-97841-ab-b": {
       "at": "2026-12-09T09:41:51Z",
@@ -6263,6 +6271,10 @@
     "neptune-decam-moon-recovery": {
       "at": "2026-12-12T02:39:01Z",
       "sha": "a399807"
+    },
+    "ngc-1309-luminous-source-fade": {
+      "at": "2026-12-27T13:48:57Z",
+      "sha": "3b6e6f0"
     },
     "ngc-1851e-atnf-position": {
       "at": "2026-12-25T07:31:21Z",
@@ -21068,7 +21080,12 @@
     "4329": "/gaia-dr4-3217197621607274496-dipper#followup-small-dips-repeat-with-the-spin",
     "4330": "/compact-hierarchical-triples-tess-gaia-dr4#followup-outer-period",
     "4331": "/peyton-survey-11-moving-stars-reticulum",
-    "4332": "/two-young-stars-nearly-vanished-2026-hendrik#followup-spins-in-6-days-and-flared-in-2020"
+    "4332": "/two-young-stars-nearly-vanished-2026-hendrik#followup-spins-in-6-days-and-flared-in-2020",
+    "4333": "/hd-219428-b",
+    "4334": "/hd-96683-b",
+    "4335": "/hip-116374-b",
+    "4336": "/dreams-01870706",
+    "4337": "/ngc-1309-luminous-source-fade"
   },
   "verifications": {
     "jws059": [

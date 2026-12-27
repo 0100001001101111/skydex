@@ -5412,6 +5412,10 @@
       "at": "2026-12-26T19:29:25Z",
       "sha": "b68949e"
     },
+    "j2309-0004-heavy-companion": {
+      "at": "2026-12-27T14:28:41Z",
+      "sha": "97189d6"
+    },
     "jades-171147-hidden-galaxy": {
       "at": "2026-12-25T21:05:19Z",
       "sha": "b36b42d"
@@ -21156,7 +21160,8 @@
     "4347": "/gaia-dr4-white-dwarfs-round-orbits",
     "4348": "/tic-448567661-four-dips",
     "4349": "/tic-219605936",
-    "4350": "/gaia-dr4-brightest-stars-bad-fortnight"
+    "4350": "/gaia-dr4-brightest-stars-bad-fortnight",
+    "4351": "/j2309-0004-heavy-companion"
   },
   "verifications": {
     "jws059": [

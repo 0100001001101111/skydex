@@ -1412,6 +1412,10 @@
       "at": "2026-12-27T05:43:50Z",
       "sha": "985ead8"
     },
+    "dreams-seven-periodic-fields": {
+      "at": "2026-12-27T08:45:17Z",
+      "sha": "70abdb1"
+    },
     "dso0004-distant-comet-candidate": {
       "at": "2026-12-23T09:14:47Z",
       "sha": "b8c0f97"
@@ -4480,6 +4484,10 @@
       "at": "2026-12-09T06:12:33Z",
       "sha": "361e2db"
     },
+    "gaia-periodic-fields": {
+      "at": "2026-12-27T08:45:35Z",
+      "sha": "9f76f64"
+    },
     "gaia-roman-ir-excess-195": {
       "at": "2026-12-18T14:48:22Z",
       "sha": "8353ef2"
@@ -4499,6 +4507,10 @@
     "gaia-troi-00948-eclipse-source": {
       "at": "2026-12-09T19:01:04Z",
       "sha": "8bcae57"
+    },
+    "gaia-white-dwarf-period-tests": {
+      "at": "2026-12-27T08:46:15Z",
+      "sha": "c4ddba4"
     },
     "gaia-ztf-j0526-5934-moderate-chirp": {
       "at": "2026-12-18T08:00:13Z",
@@ -20705,7 +20717,10 @@
     "4251": "/gaia-dr4-2074708077180885504-eclipsing-865d#followup-two-equal-giants-and-an-eclipse-in-1998",
     "4252": "/peyton-survey-8-strange-galaxies-reticulum",
     "4253": "/j230641-244055-white-dwarf-clock",
-    "4254": "/decam-archive-32-tnos-landi"
+    "4254": "/decam-archive-32-tnos-landi",
+    "4255": "/dreams-seven-periodic-fields",
+    "4256": "/gaia-periodic-fields",
+    "4257": "/gaia-white-dwarf-period-tests"
   },
   "verifications": {
     "jws059": [

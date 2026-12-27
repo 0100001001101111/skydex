@@ -340,6 +340,10 @@
       "at": "2026-12-25T21:05:44Z",
       "sha": "c0feb4b"
     },
+    "a763-field-tnos-landi": {
+      "at": "2026-12-27T17:35:10Z",
+      "sha": "881c09b"
+    },
     "accreted-halo-exoplanet-census-2026": {
       "at": "2026-12-15T14:56:41Z",
       "sha": "266c38e"
@@ -21478,7 +21482,8 @@
     "4412": "/roman-lmc-short-period-variable-candidates#followup-rlmcv-08-006039-second-date",
     "4413": "/gaia-dr4-quasar-dipole-survey-calibration-null",
     "4414": "/six-stars-faded-away-hendrik#followup-ophiuchus-star-back-since-2020-with-slow-waves",
-    "4415": "/harvard-plate-dates-and-times"
+    "4415": "/harvard-plate-dates-and-times",
+    "4416": "/a763-field-tnos-landi"
   },
   "verifications": {
     "jws059": [

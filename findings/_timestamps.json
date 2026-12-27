@@ -12290,6 +12290,10 @@
       "at": "2026-12-24T22:19:43Z",
       "sha": "fc0d828"
     },
+    "gaia-dr4-2147472313583736704/hidden-ultraviolet-light": {
+      "at": "2026-12-27T05:16:31Z",
+      "sha": "4fa7449"
+    },
     "gaia-dr4-2283891946759932032-dark-companion/independent-orbit-refit": {
       "at": "2026-12-23T23:31:07Z",
       "sha": "3312a59"
@@ -20327,7 +20331,8 @@
     "4169": "/j1239-3811-116s",
     "4170": "/j2019-2007-irradiation",
     "4171": "/j1121-1039-colour",
-    "4172": "/j1559-6326-red"
+    "4172": "/j1559-6326-red",
+    "4173": "/gaia-dr4-2147472313583736704#followup-hidden-ultraviolet-light"
   },
   "verifications": {
     "jws059": [

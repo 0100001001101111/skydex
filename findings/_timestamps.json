@@ -8176,6 +8176,10 @@
       "at": "2026-12-13T01:02:32Z",
       "sha": "8f2526c"
     },
+    "roman-lmc-double-mode-dsct-2": {
+      "at": "2026-12-27T19:03:14Z",
+      "sha": "676c28b"
+    },
     "roman-lmc-extreme-f158-f213-unknown-objects": {
       "at": "2026-12-18T14:48:44Z",
       "sha": "f3d54d0"
@@ -21556,7 +21560,9 @@
     "4434": "/applause-plate-archive-wrong-times",
     "4435": "/tic-448567661-four-dips#followup-gaia-saw-the-star-dip-and-it-is-no-star",
     "4436": "/wd-j1624-j1804-eclipse-candidates",
-    "4437": "/wd-j1834-6752-irregular-dimming"
+    "4437": "/wd-j1834-6752-irregular-dimming",
+    "4438": "/decam-archive-32-tnos-landi",
+    "4439": "/roman-lmc-double-mode-dsct-2"
   },
   "verifications": {
     "jws059": [

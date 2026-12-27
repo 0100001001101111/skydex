@@ -12546,6 +12546,10 @@
       "at": "2026-12-25T00:36:07Z",
       "sha": "815473d"
     },
+    "gaia-dr4-1856986495503036416/the-eclipse-lasts-longer": {
+      "at": "2026-12-27T10:19:09Z",
+      "sha": "592a64d"
+    },
     "gaia-dr4-1904898294485587456/ztf-release-check": {
       "at": "2026-12-22T05:28:23Z",
       "sha": "520bc52"
@@ -20838,7 +20842,8 @@
     "4290": "/tic-458388454-planet-candidate",
     "4291": "/gaia-white-dwarf-period-tests",
     "4292": "/gaia-four-block-periods",
-    "4293": "/novae-a-year-milky-way-andromeda"
+    "4293": "/novae-a-year-milky-way-andromeda",
+    "4294": "/gaia-dr4-1856986495503036416#followup-the-eclipse-lasts-longer"
   },
   "verifications": {
     "jws059": [

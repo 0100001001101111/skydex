@@ -13010,6 +13010,10 @@
       "at": "2026-12-27T00:29:19Z",
       "sha": "28591b5"
     },
+    "gaia-dr4-tic34040424-precessing-eclipsing-triple/eclipses-2014-2026-blind-test": {
+      "at": "2026-12-27T01:00:35Z",
+      "sha": "9d618fb"
+    },
     "gaia-dr4-toi1130-d-and-hj-population-models/positions-and-velocities-check": {
       "at": "2026-12-25T11:36:24Z",
       "sha": "5e5a6be"
@@ -20078,7 +20082,8 @@
     "4115": "/gaia-dr4-tic134100174-disappearing-eclipses-quadruple#followup-eclipse-season-2015-2023",
     "4116": "/j184300-034753-flare-forecast-2028",
     "4119": "/ogiebo-survey-v-giant-planets",
-    "4121": "/gaia-dr4-binary-asteroid-pole-folding"
+    "4121": "/gaia-dr4-binary-asteroid-pole-folding",
+    "4122": "/gaia-dr4-tic34040424-precessing-eclipsing-triple#followup-eclipses-2014-2026-blind-test"
   },
   "verifications": {
     "jws059": [

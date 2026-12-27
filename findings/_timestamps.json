@@ -10656,6 +10656,10 @@
       "at": "2026-12-27T06:50:55Z",
       "sha": "2a91afb"
     },
+    "two-blue-pulsator-candidates-gaia-ztf-tess": {
+      "at": "2026-12-27T16:13:03Z",
+      "sha": "a18ecdd"
+    },
     "two-bulge-stars-dimmed-2017-2019-hendrik": {
       "at": "2026-12-25T06:18:28Z",
       "sha": "ea3cfd3"
@@ -21416,7 +21420,8 @@
     "4398": "/precovery-2025-mz348",
     "4399": "/precovery-2026-ho17",
     "4400": "/precovery-2026-hd28",
-    "4401": "/two-giants-blue-outbursts-hendrik#followup-first-outburst-complete-no-repeat-since-2014"
+    "4401": "/two-giants-blue-outbursts-hendrik#followup-first-outburst-complete-no-repeat-since-2014",
+    "4402": "/two-blue-pulsator-candidates-gaia-ztf-tess"
   },
   "verifications": {
     "jws059": [

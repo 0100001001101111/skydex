@@ -2424,6 +2424,10 @@
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
     },
+    "gaia-2062595376051254016-waveform": {
+      "at": "2026-12-27T05:03:46Z",
+      "sha": "77dbe98"
+    },
     "gaia-3427396997566485504-rv-model": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
@@ -5163,6 +5167,10 @@
     "j113315-612546": {
       "at": "2026-12-26T14:16:29Z",
       "sha": "43b0d8c"
+    },
+    "j1239-3811-116s": {
+      "at": "2026-12-27T05:04:37Z",
+      "sha": "fdd1602"
     },
     "j1332-3541-hypervelocity-white-dwarf-rhythm": {
       "at": "2026-12-23T08:04:28Z",
@@ -20302,7 +20310,9 @@
     "4164": "/keck-iron-poor-giant-j1203",
     "4165": "/andromeda-cfht-37-distant-candidates",
     "4166": "/tic-265143271-probable-eclipsing-binary-m-dwarf-search-null",
-    "4167": "/ogiebo-survey-giant-planets"
+    "4167": "/ogiebo-survey-giant-planets",
+    "4168": "/gaia-2062595376051254016-waveform",
+    "4169": "/j1239-3811-116s"
   },
   "verifications": {
     "jws059": [

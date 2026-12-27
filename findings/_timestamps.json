@@ -20500,7 +20500,8 @@
     "4200": "/gaia-dr4-4858371279004216192#followup-light-of-the-companion",
     "4201": "/gaia-dr4-unreported-supernovae",
     "4202": "/peyton-survey-3-radio-sky",
-    "4203": "/2mass-j18083208-1725549"
+    "4203": "/2mass-j18083208-1725549",
+    "4204": "/minute-hot-subdwarfs"
   },
   "verifications": {
     "jws059": [

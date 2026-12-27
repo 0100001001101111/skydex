@@ -9312,6 +9312,10 @@
       "at": "2026-12-24T10:00:39Z",
       "sha": "b752029"
     },
+    "star-groups-travel-together": {
+      "at": "2026-12-27T20:29:48Z",
+      "sha": "6e75e8a"
+    },
     "star-lifting-sibling-limits": {
       "at": "2026-12-23T04:51:57Z",
       "sha": "0e78602"
@@ -9788,6 +9792,10 @@
       "at": "2026-12-27T05:52:46Z",
       "sha": "1f35cba"
     },
+    "tic-154424475-eclipses": {
+      "at": "2026-12-27T20:29:12Z",
+      "sha": "3c8ee43"
+    },
     "tic-154488592-01": {
       "at": "2026-12-24T04:13:32Z",
       "sha": "432f597"
@@ -9888,6 +9896,10 @@
       "at": "2026-12-13T21:45:38Z",
       "sha": "86b8da3"
     },
+    "tic-206327745-vanishing-eclipses": {
+      "at": "2026-12-27T20:30:23Z",
+      "sha": "21133d0"
+    },
     "tic-206497169-eclipsing-companion": {
       "at": "2026-12-12T12:47:47Z",
       "sha": "2d0b507"
@@ -9959,6 +9971,10 @@
     "tic-231696754-eclipsing-companion": {
       "at": "2026-12-12T12:47:47Z",
       "sha": "2d0b507"
+    },
+    "tic-232615051-eclipses": {
+      "at": "2026-12-27T20:29:59Z",
+      "sha": "06b34aa"
     },
     "tic-233210692-eclipse-host": {
       "at": "2026-12-19T20:58:28Z",
@@ -10227,6 +10243,10 @@
     "tic-360528858-roap-candidate": {
       "at": "2026-12-25T19:18:46Z",
       "sha": "c91f0af"
+    },
+    "tic-364590247-true-period": {
+      "at": "2026-12-27T20:30:10Z",
+      "sha": "2ddfec5"
     },
     "tic-365050914-triple": {
       "at": "2026-12-26T08:47:19Z",
@@ -21652,7 +21672,12 @@
     "4459": "/2mass-j18560410-0633269",
     "4460": "/decam-archive-32-tnos-landi",
     "4461": "/tic-168553269-complex-periodic-variable",
-    "4462": "/canopus-nearest-future-supernova"
+    "4462": "/canopus-nearest-future-supernova",
+    "4463": "/tic-206327745-vanishing-eclipses",
+    "4464": "/tic-364590247-true-period",
+    "4465": "/tic-232615051-eclipses",
+    "4466": "/tic-154424475-eclipses",
+    "4467": "/star-groups-travel-together"
   },
   "verifications": {
     "jws059": [

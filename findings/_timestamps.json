@@ -2560,6 +2560,10 @@
       "at": "2026-12-18T18:09:07Z",
       "sha": "6ec08e4"
     },
+    "future-brightest-stars-hd-179939": {
+      "at": "2026-12-27T23:17:42Z",
+      "sha": "3e0928f"
+    },
     "fw-vul-fading-eclipses": {
       "at": "2026-12-23T15:45:36Z",
       "sha": "befa6ce"
@@ -7063,6 +7067,10 @@
     "pm-1-23-orbital-period-decrease": {
       "at": "2026-12-15T01:50:51Z",
       "sha": "c2c4a03"
+    },
+    "poss2-plate-dates-and-times": {
+      "at": "2026-12-27T23:16:43Z",
+      "sha": "ac136d3"
     },
     "post-csc-chandra-nearby-galaxy-hlx-null-and-mcg0203061-x1": {
       "at": "2026-12-17T01:57:20Z",
@@ -21957,7 +21965,9 @@
     "4531": "/gaia-dr4-4205710316447046656",
     "4532": "/gaia-dr4-2059892158021156992",
     "4533": "/seven-plate-cameras-wrong-times",
-    "4534": "/galaxy-center-flare-and-switch-rates"
+    "4534": "/galaxy-center-flare-and-switch-rates",
+    "4535": "/poss2-plate-dates-and-times",
+    "4536": "/future-brightest-stars-hd-179939"
   },
   "verifications": {
     "jws059": [

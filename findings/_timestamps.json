@@ -13554,6 +13554,10 @@
       "at": "2026-12-19T03:29:35Z",
       "sha": "40a4602"
     },
+    "kic-9632829-self-lensing-binaries/gaia-velocity-and-kepler-pulse-audit": {
+      "at": "2026-12-27T04:40:18Z",
+      "sha": "b047515"
+    },
     "lens-first-silent-lensed-grb-search/full54-allsky-extension": {
       "at": "2026-12-14T20:59:59Z",
       "sha": "9ddd049"
@@ -15797,6 +15801,10 @@
     ],
     "kepler-603-hidden-giant/sap-timing": [
       "findings/followups/kepler-603-hidden-giant/assets/sap-timing/timing.png"
+    ],
+    "kic-9632829-self-lensing-binaries/gaia-velocity-and-kepler-pulse-audit": [
+      "findings/followups/kic-9632829-self-lensing-binaries/assets/gaia-velocity-and-kepler-pulse-audit/diagnostic.png",
+      "findings/followups/kic-9632829-self-lensing-binaries/assets/gaia-velocity-and-kepler-pulse-audit/pixels.png"
     ],
     "lens-first-silent-lensed-grb-search/full54-allsky-extension": [
       "findings/followups/lens-first-silent-lensed-grb-search/assets/full54-allsky-extension/fig_full54_extension.webp"
@@ -20249,7 +20257,8 @@
     "4151": "/roman-gaia-crossmatches-and-searches-19",
     "4152": "/euclid-j101734-672502-m81-dwarf-candidate",
     "4153": "/peyton-survey-7-roman-strange-galaxies",
-    "4154": "/gaia-dr4-277802646532785920#followup-weight-limit-and-speed-test"
+    "4154": "/gaia-dr4-277802646532785920#followup-weight-limit-and-speed-test",
+    "4155": "/kic-9632829-self-lensing-binaries#followup-gaia-velocity-and-kepler-pulse-audit"
   },
   "verifications": {
     "jws059": [

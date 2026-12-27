@@ -15846,6 +15846,10 @@
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
     },
+    "tic-364590247-true-period/masses-confirmed-heavy-solution-excluded": {
+      "at": "2026-12-27T23:25:20Z",
+      "sha": "95a1f4b"
+    },
     "tic-365050914-triple/ztf-sees-the-same-turning-orbit": {
       "at": "2026-12-27T21:18:58Z",
       "sha": "40c61cd"
@@ -21975,7 +21979,9 @@
     "4534": "/galaxy-center-flare-and-switch-rates",
     "4535": "/poss2-plate-dates-and-times",
     "4536": "/future-brightest-stars-hd-179939",
-    "4537": "/kic-9632829-self-lensing-binaries#followup-joint-model-and-verdict"
+    "4537": "/kic-9632829-self-lensing-binaries#followup-joint-model-and-verdict",
+    "4538": "/tic-364590247-true-period#followup-masses-confirmed-heavy-solution-excluded",
+    "4539": "/galaxy-center-flare-and-switch-rates#followup-about-5-in-100-quasars-halved-or-doubled-a-line"
   },
   "verifications": {
     "jws059": [

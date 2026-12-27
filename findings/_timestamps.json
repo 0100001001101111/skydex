@@ -15022,6 +15022,10 @@
       "at": "2026-12-17T20:38:12Z",
       "sha": "934cb32"
     },
+    "roman-lmc-short-brightening-event-search/wfi17-602-transit-like": {
+      "at": "2026-12-27T18:39:37Z",
+      "sha": "ed0e583"
+    },
     "roman-lmc-short-period-variable-candidates/rlmcv-08-006039-second-date": {
       "at": "2026-12-27T17:08:08Z",
       "sha": "a4b42ad"
@@ -21523,7 +21527,8 @@
     "4425": "/asas-180735-5929-probable-nova-of-2007",
     "4426": "/sunlike-dust-burst-hendrik#followup-star-changed-too-and-dust-is-still-there",
     "4427": "/harvard-plate-dates-and-times",
-    "4428": "/omicron-piscium-companion"
+    "4428": "/omicron-piscium-companion",
+    "4429": "/roman-lmc-short-brightening-event-search#followup-wfi17-602-transit-like"
   },
   "verifications": {
     "jws059": [

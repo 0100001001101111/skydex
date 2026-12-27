@@ -460,6 +460,10 @@
       "at": "2026-12-16T20:20:57Z",
       "sha": "0da133d"
     },
+    "asteroid-32965-1996-px4": {
+      "at": "2026-12-27T14:50:32Z",
+      "sha": "25a5aed"
+    },
     "asteroid-area-to-mass-census-2026": {
       "at": "2026-12-13T16:29:37Z",
       "sha": "66e1607"
@@ -4843,6 +4847,10 @@
     "harps-odd-elements-tc-pm-th-u-null": {
       "at": "2026-12-23T04:52:03Z",
       "sha": "304fa26"
+    },
+    "harvard-fa-plate-times-1949-1954": {
+      "at": "2026-12-27T14:50:16Z",
+      "sha": "efad958"
     },
     "harvard-plates-four-bh-outbursts": {
       "at": "2026-12-25T20:25:36Z",
@@ -21232,7 +21240,9 @@
     "4361": "/spicy-90858-gray-recurring-fades#followup-a-second-star-half-an-arcsecond-away",
     "4362": "/gaia-alerts-late-hydrogen",
     "4363": "/sn-2008bk-webb-2026-source",
-    "4364": "/massive-white-dwarfs-pulsate-less"
+    "4364": "/massive-white-dwarfs-pulsate-less",
+    "4365": "/asteroid-32965-1996-px4",
+    "4366": "/harvard-fa-plate-times-1949-1954"
   },
   "verifications": {
     "jws059": [

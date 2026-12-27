@@ -5128,6 +5128,10 @@
       "at": "2026-12-11T08:55:30Z",
       "sha": "898492c"
     },
+    "j0248-6054-outer-arc": {
+      "at": "2026-12-27T05:37:42Z",
+      "sha": "091a47d"
+    },
     "j050740-bright-state-waveform": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
@@ -20342,7 +20346,9 @@
     "4172": "/j1559-6326-red",
     "4173": "/gaia-dr4-2147472313583736704#followup-hidden-ultraviolet-light",
     "4174": "/gaia-dr4-4637526573201659264-uv-eclipse",
-    "4175": "/euclid-j024502-444702-lensed-arc-candidate"
+    "4175": "/euclid-j024502-444702-lensed-arc-candidate",
+    "4176": "/j0248-6054-outer-arc",
+    "4177": "/vela-glider"
   },
   "verifications": {
     "jws059": [

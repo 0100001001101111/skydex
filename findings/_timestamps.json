@@ -9248,6 +9248,10 @@
       "at": "2026-12-22T18:36:37Z",
       "sha": "d97f862"
     },
+    "tic-152289240-01": {
+      "at": "2026-12-27T05:52:46Z",
+      "sha": "1f35cba"
+    },
     "tic-154488592-01": {
       "at": "2026-12-24T04:13:32Z",
       "sha": "432f597"
@@ -20377,7 +20381,8 @@
     "4179": "/two-multifrequency-fields",
     "4180": "/two-periodic-white-dwarfs",
     "4181": "/dreams-01870706",
-    "4182": "/gaia-dr4-1979834822280900224#followup-companion-shines"
+    "4182": "/gaia-dr4-1979834822280900224#followup-companion-shines",
+    "4183": "/tic-152289240-01"
   },
   "verifications": {
     "jws059": [

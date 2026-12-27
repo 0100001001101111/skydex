@@ -724,6 +724,10 @@
       "at": "2026-12-26T21:43:04Z",
       "sha": "136bdb8"
     },
+    "canopus-nearest-future-supernova": {
+      "at": "2026-12-27T20:26:18Z",
+      "sha": "04bba9f"
+    },
     "carbon-white-dwarfs-turning-in-colour": {
       "at": "2026-12-23T18:34:55Z",
       "sha": "67cc078"
@@ -21647,7 +21651,8 @@
     "4458": "/tic-231295289-eclipses-switched-on#followup-three-star-model-next-eclipse-29-december",
     "4459": "/2mass-j18560410-0633269",
     "4460": "/decam-archive-32-tnos-landi",
-    "4461": "/tic-168553269-complex-periodic-variable"
+    "4461": "/tic-168553269-complex-periodic-variable",
+    "4462": "/canopus-nearest-future-supernova"
   },
   "verifications": {
     "jws059": [

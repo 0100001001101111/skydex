@@ -4528,6 +4528,10 @@
       "at": "2026-12-11T20:47:50Z",
       "sha": "0c74c09"
     },
+    "gaia-false-quasar-redshift-stars": {
+      "at": "2026-12-27T14:38:58Z",
+      "sha": "1cbc7a3"
+    },
     "gaia-four-block-periods": {
       "at": "2026-12-27T09:00:44Z",
       "sha": "801d3cf"
@@ -21201,7 +21205,8 @@
     "4354": "/ogle-pairs-changing-eclipses",
     "4355": "/el-ara-v0345-sgr",
     "4356": "/gaia-four-block-periods#followup-j0630-1808-two-frequencies",
-    "4357": "/ogle-eclipsing-cataclysmic-candidates"
+    "4357": "/ogle-eclipsing-cataclysmic-candidates",
+    "4358": "/gaia-false-quasar-redshift-stars"
   },
   "verifications": {
     "jws059": [

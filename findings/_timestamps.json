@@ -10212,6 +10212,10 @@
       "at": "2026-12-17T12:19:44Z",
       "sha": "b111365"
     },
+    "twin-red-dwarfs-future-flyby": {
+      "at": "2026-12-27T06:50:55Z",
+      "sha": "2a91afb"
+    },
     "two-bulge-stars-dimmed-2017-2019-hendrik": {
       "at": "2026-12-25T06:18:28Z",
       "sha": "ea3cfd3"
@@ -10583,6 +10587,10 @@
     "ucac4-121-008559-red-source": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
+    },
+    "ucac4-237-008148-flyby-corrected-for-companion": {
+      "at": "2026-12-27T06:50:49Z",
+      "sha": "bfe477e"
     },
     "ucac4-300-080651-vlt-uves-ap-creu": {
       "at": "2026-12-15T03:56:25Z",
@@ -20438,7 +20446,9 @@
     "4192": "/dusty-giants-century-hendrik",
     "4193": "/gaia-dr4-6108504974611129088#followup-weight-with-corrected-parallax",
     "4194": "/tic-231295289-eclipses-switched-on",
-    "4195": "/tic-231295289-eclipses-switched-on"
+    "4195": "/tic-231295289-eclipses-switched-on",
+    "4196": "/twin-red-dwarfs-future-flyby",
+    "4197": "/ucac4-237-008148-flyby-corrected-for-companion"
   },
   "verifications": {
     "jws059": [

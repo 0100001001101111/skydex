@@ -9224,6 +9224,10 @@
       "at": "2026-12-26T05:42:58Z",
       "sha": "55190e8"
     },
+    "supergiants-same-variability-ten-years-apart": {
+      "at": "2026-12-27T15:05:09Z",
+      "sha": "3a058d8"
+    },
     "supernova-precursor-flares-sn-2025uue-sn-2025xhp": {
       "at": "2026-12-25T11:46:28Z",
       "sha": "b2e6c4c"
@@ -14453,6 +14457,10 @@
     "nine-white-dwarfs-minute-periods-hendrik/five-white-dwarf-waveforms": {
       "at": "2026-12-27T08:59:48Z",
       "sha": "c6875c3"
+    },
+    "ninety-seven-technology-searches/no-star-missing-on-schedule": {
+      "at": "2026-12-27T15:04:54Z",
+      "sha": "ec82c49"
     },
     "nscn-v3-0182-0191-0196/nsc-decam-catalogue-precovery": {
       "at": "2026-12-16T08:15:16Z",
@@ -21291,7 +21299,9 @@
     "4373": "/slltne3",
     "4374": "/roman-cosmos-distant-object-ct1#followup-program-1091-dec15-third-epoch",
     "4375": "/mirror-star-nuggets-desi-null",
-    "4376": "/kepler-pulsation-clocks-gaia-dr4"
+    "4376": "/kepler-pulsation-clocks-gaia-dr4",
+    "4377": "/supergiants-same-variability-ten-years-apart",
+    "4378": "/ninety-seven-technology-searches#followup-no-star-missing-on-schedule"
   },
   "verifications": {
     "jws059": [

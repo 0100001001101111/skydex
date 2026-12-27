@@ -1408,6 +1408,10 @@
       "at": "2026-12-26T14:34:51Z",
       "sha": "4208011"
     },
+    "desi-sky-zodiacal-dust-motion": {
+      "at": "2026-12-27T15:16:29Z",
+      "sha": "622c4f9"
+    },
     "desi-source-redshifts-five-euclid-lenses": {
       "at": "2026-12-22T16:36:01Z",
       "sha": "6a740d0"
@@ -21344,7 +21348,8 @@
     "4381": "/ogle-delta-scuti-timing-orbits",
     "4382": "/sdss-sky-fibres-storm-glow",
     "4383": "/ngc-253-hsc-73317313-fade",
-    "4384": "/gaia-dr4-dark-companions-third-stars"
+    "4384": "/gaia-dr4-dark-companions-third-stars",
+    "4385": "/desi-sky-zodiacal-dust-motion"
   },
   "verifications": {
     "jws059": [

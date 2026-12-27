@@ -4832,6 +4832,10 @@
       "at": "2026-12-27T14:54:48Z",
       "sha": "372e621"
     },
+    "h-alpha-side-of-close-pairs-gaia-dr4": {
+      "at": "2026-12-27T15:00:10Z",
+      "sha": "ae8c622"
+    },
     "h15s001": {
       "at": "2026-12-25T12:20:01Z",
       "sha": "06d1f12"
@@ -6207,6 +6211,10 @@
     "miras-whose-pulse-changed": {
       "at": "2026-12-26T12:58:47Z",
       "sha": "371dd4f"
+    },
+    "mirror-star-nuggets-desi-null": {
+      "at": "2026-12-27T15:02:04Z",
+      "sha": "6d4ad2c"
     },
     "mm-sip-crn-gaia-dr4-5-orbits": {
       "at": "2026-12-14T17:22:23Z",
@@ -14742,6 +14750,10 @@
       "at": "2026-12-12T02:37:29Z",
       "sha": "14b838a"
     },
+    "roman-cosmos-distant-object-ct1/program-1091-dec15-third-epoch": {
+      "at": "2026-12-27T15:00:51Z",
+      "sha": "7023557"
+    },
     "roman-cosmos-distant-object-ct1/roman-cosmos-turning-track": {
       "at": "2026-12-25T22:59:14Z",
       "sha": "3f78aea"
@@ -16930,6 +16942,9 @@
     ],
     "roman-cosmos-distant-object-ct1/companion-limit": [
       "findings/followups/roman-cosmos-distant-object-ct1/assets/companion-limit/ct1_companion_stacks.webp"
+    ],
+    "roman-cosmos-distant-object-ct1/program-1091-dec15-third-epoch": [
+      "findings/followups/roman-cosmos-distant-object-ct1/assets/program-1091-dec15-third-epoch/ct1_p1091_third_epoch.webp"
     ],
     "roman-cosmos-distant-object-ct1/roman-cosmos-turning-track": [
       "findings/followups/roman-cosmos-distant-object-ct1/assets/roman-cosmos-turning-track/blink.webp",
@@ -21267,7 +21282,11 @@
     "4368": "/euclid-type-ia-supernovae-without-a-galaxy",
     "4369": "/gwtc-6-weak-triggers-four-pipelines",
     "4370": "/gaia-dr4-fourteen-microlensing-candidates",
-    "4371": "/gaia-dr4-5279415444251353344"
+    "4371": "/gaia-dr4-5279415444251353344",
+    "4372": "/h-alpha-side-of-close-pairs-gaia-dr4",
+    "4373": "/slltne3",
+    "4374": "/roman-cosmos-distant-object-ct1#followup-program-1091-dec15-third-epoch",
+    "4375": "/mirror-star-nuggets-desi-null"
   },
   "verifications": {
     "jws059": [

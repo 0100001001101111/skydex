@@ -3644,6 +3644,10 @@
       "at": "2026-12-15T08:34:55Z",
       "sha": "11657df"
     },
+    "gaia-dr4-brightest-stars-bad-fortnight": {
+      "at": "2026-12-27T14:26:46Z",
+      "sha": "aa0909f"
+    },
     "gaia-dr4-cepheid-mira-crowding-hubble-audit": {
       "at": "2026-12-16T21:10:23Z",
       "sha": "ffaee33"
@@ -21151,7 +21155,8 @@
     "4346": "/lspm-j0426-2443-jet-knot",
     "4347": "/gaia-dr4-white-dwarfs-round-orbits",
     "4348": "/tic-448567661-four-dips",
-    "4349": "/tic-219605936"
+    "4349": "/tic-219605936",
+    "4350": "/gaia-dr4-brightest-stars-bad-fortnight"
   },
   "verifications": {
     "jws059": [

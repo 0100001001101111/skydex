@@ -5,7 +5,7 @@ title: "Gaia DR4 3423557983998844288: the eclipse is real, and its speed shows t
 kind: follow-up
 author: Avi Agola (@Phytonking), with Claude (Anthropic)
 date: 2026-12-27
-summary: "The TESS dip comes from this star, and it happened once in five sectors. But the body crossed the star at about 92 km/s, and the outer orbit gives only 58 to 67. So it also moves around a partner. One of the two is a red dwarf. The partner can still be a white dwarf."
+summary: "The TESS dip comes from this star, and it happened once in five sectors. But the body crossed the star at about 92 km/s, and the outer orbit gives only 58 to 67. So it also moves around a partner. One of the two is probably a red dwarf. The partner can still be a white dwarf."
 reproduce:
   command: cd findings/followups/gaia-dr4-3423557983998844288-eclipse-refutation/code/hidden-pair-passes-in-front && sh fetch.sh && python3 where.py && python3 lc.py && python3 weak.py && python3 repeat.py && python3 shape.py && python3 pairs.py
   files:
@@ -344,7 +344,7 @@ The missing 25 to 35 km/s is easy to explain. The dark body also circles a close
 
 The entry explains the 5 hours with a path 0.85 from the centre of the star, in units of both radii together. But this is 1.07 radii of the star. The small body would then cover only a part of itself on the edge, and the dip would be only 1.7% deep. If 0.85 is meant in radii of the star alone, the dip would last 8.2 hours. So one body in the outer orbit does not work.
 
-**The body is a red dwarf.** In my fit its radius is 0.38 to 0.46 Suns, if the path runs 0.8 to 0.9 star radii from the centre. Paths further out fit just as well. Then the body is larger, up to 0.67 Suns for a path at 1.1. That is still a small normal star.
+**The body is probably a red dwarf.** In my fit its radius is 0.38 to 0.46 Suns, if the path runs 0.8 to 0.9 star radii from the centre. Paths further out fit just as well. Then the body is larger, for example 0.67 Suns for a path at 1.1. That is still a small normal star. I did not test paths beyond 1.1, so 0.67 is not a firm upper limit.
 
 **The partner can still be a white dwarf.** The entry removes the star from the list of compact companions. This is right for one compact body. But the pair can contain one. With the parallax offset that Gaia DR4 lists (-0.063 mas), the companion has less weight than in the entry:
 
@@ -371,7 +371,11 @@ The data do not choose between a white dwarf of about 0.64 Suns and a normal sta
 - I assumed that only one body crosses the star. The entry sees a flat bottom of 1.6 hours. In my data the bottom is round: the dip is 1 point less deep 0.75 hours from the middle. Darkening at the edge of the star explains this.
 - The limit for stable periods is a rule of thumb.
 
+## Corrections
+
+- 2026-12-27: The first version said that the body is a red dwarf. The dip shows only that it is a small normal star, and a red dwarf is the most probable case. I also added that 0.67 Suns is not a firm upper limit, and that the next passage can come up to two weeks earlier.
+
 ## Next steps
 
 - Search for the pair directly. A red dwarf close to a white dwarf often shows a small regular change of light, or emission lines that move within days.
-- Watch the next passage. The period is 1031 days, so the next one comes about 15 June 2027, with an error of about 8 days. But then the star is close to the Sun in the sky, so it can hardly be seen. The one after that is about 11 April 2030. The dip will look different, because the pair will be at another point of its orbit. This would prove the pair.
+- Watch the next passage. The period is 1031 days, so the next one comes about 15 June 2027, with an error of about 8 days (up to two weeks earlier with the period from the Gaia speeds, 1024 days). But then the star is close to the Sun in the sky, so it can hardly be seen. The one after that is about 11 April 2030. The dip will look different, because the pair will be at another point of its orbit. This would prove the pair.

@@ -11914,6 +11914,10 @@
       "at": "2026-12-15T05:23:59Z",
       "sha": "06ab5ff"
     },
+    "2015-hb195-precovery/neptune-10-3-resonance": {
+      "at": "2026-12-27T15:09:51Z",
+      "sha": "0cad485"
+    },
     "2016-fb59-decam-2017/correction-2016-fb59-decam-2017": {
       "at": "2026-12-12T05:23:08Z",
       "sha": "fa1239a"
@@ -11954,6 +11958,10 @@
       "at": "2026-12-27T06:29:02Z",
       "sha": "1e66573"
     },
+    "2025-ne552-precovery/neptune-7-3-resonance": {
+      "at": "2026-12-27T15:09:51Z",
+      "sha": "0cad485"
+    },
     "2025-nm236/season-holdouts-and-massless-saturn": {
       "at": "2026-12-15T05:33:29Z",
       "sha": "86d2e11"
@@ -11977,6 +11985,10 @@
     "2026-ew129-decam-2017/correction-2026-ew129-decam-2017": {
       "at": "2026-12-12T05:22:02Z",
       "sha": "cb6e593"
+    },
+    "2026-fz35-precovery/neptune-5-2-resonance": {
+      "at": "2026-12-27T15:09:51Z",
+      "sha": "0cad485"
     },
     "2026-gc24-vst-decam/gc24-ps1-skymapper": {
       "at": "2026-12-25T04:33:35Z",
@@ -15186,6 +15198,10 @@
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
     },
+    "symbiotic-eclipse-2026-hendrik/eclipses-on-harvard-plates-since-1928": {
+      "at": "2026-12-27T15:10:19Z",
+      "sha": "b929084"
+    },
     "tess-decam-dtn0001/dtn0001-g-r-colour-gaia-spectra": {
       "at": "2026-12-26T19:37:40Z",
       "sha": "f8cf30a"
@@ -15929,6 +15945,9 @@
       "findings/followups/2010-lu108-dark-comet-candidate/assets/joint-refit-and-coma-limits/lu108_ztf_20200702.webp",
       "findings/followups/2010-lu108-dark-comet-candidate/assets/joint-refit-and-coma-limits/lu108_ztf_20200704.webp"
     ],
+    "2015-hb195-precovery/neptune-10-3-resonance": [
+      "findings/followups/2015-hb195-precovery/assets/neptune-10-3-resonance/figure.webp"
+    ],
     "2017-ht119/resonance-and-archive-search": [
       "findings/followups/2017-ht119/assets/resonance-and-archive-search/resonance_archive.png"
     ],
@@ -15955,6 +15974,9 @@
       "findings/followups/2025-ne552-precovery/assets/ne552-palomar-2009/palomar.webp",
       "findings/followups/2025-ne552-precovery/assets/ne552-palomar-2009/surveys.webp"
     ],
+    "2025-ne552-precovery/neptune-7-3-resonance": [
+      "findings/followups/2025-ne552-precovery/assets/neptune-7-3-resonance/figure.webp"
+    ],
     "2026-dy92/dy92-chile-fit": [
       "findings/followups/2026-dy92/assets/dy92-chile-fit/forecast.webp",
       "findings/followups/2026-dy92/assets/dy92-chile-fit/motion.webp"
@@ -15962,6 +15984,9 @@
     "2026-dy92/dy92-decam-2014": [
       "findings/followups/2026-dy92/assets/dy92-decam-2014/blink.webp",
       "findings/followups/2026-dy92/assets/dy92-decam-2014/stack.webp"
+    ],
+    "2026-fz35-precovery/neptune-5-2-resonance": [
+      "findings/followups/2026-fz35-precovery/assets/neptune-5-2-resonance/figure.webp"
     ],
     "2026-gc24-vst-decam/gc24-ps1-skymapper": [
       "findings/followups/2026-gc24-vst-decam/assets/gc24-ps1-skymapper/paths.webp",
@@ -21301,7 +21326,9 @@
     "4375": "/mirror-star-nuggets-desi-null",
     "4376": "/kepler-pulsation-clocks-gaia-dr4",
     "4377": "/supergiants-same-variability-ten-years-apart",
-    "4378": "/ninety-seven-technology-searches#followup-no-star-missing-on-schedule"
+    "4378": "/ninety-seven-technology-searches#followup-no-star-missing-on-schedule",
+    "4379": "/2015-hb195-precovery#followup-neptune-10-3-resonance",
+    "4380": "/symbiotic-eclipse-2026-hendrik#followup-eclipses-on-harvard-plates-since-1928"
   },
   "verifications": {
     "jws059": [

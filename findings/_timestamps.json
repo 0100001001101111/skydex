@@ -8780,6 +8780,10 @@
       "at": "2026-12-27T15:24:34Z",
       "sha": "0afb4de"
     },
+    "saturn-irregular-moon-candidate-b-2005-2023": {
+      "at": "2026-12-27T17:06:41Z",
+      "sha": "c9896b8"
+    },
     "saturn-prometheus-pandora-jpl-sat415-departure": {
       "at": "2026-12-22T16:56:27Z",
       "sha": "48c4a2d"
@@ -21453,7 +21457,8 @@
     "4407": "/ninety-seven-technology-searches#followup-no-dimmed-neighborhood-within-650-light-years",
     "4408": "/five-year-eclipse-ztf19aasilxd-hendrik#followup-a-dip-in-the-middle-of-the-bright-phase",
     "4409": "/galaxy-center-flare-and-switch-rates#followup-about-5-in-100-quasars-halved-or-doubled-a-line",
-    "4410": "/j1828-unequal-eclipses"
+    "4410": "/j1828-unequal-eclipses",
+    "4411": "/saturn-irregular-moon-candidate-b-2005-2023"
   },
   "verifications": {
     "jws059": [

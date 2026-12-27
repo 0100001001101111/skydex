@@ -1412,6 +1412,10 @@
       "at": "2026-12-26T14:34:51Z",
       "sha": "4208011"
     },
+    "desi-sky-fibres-two-lunar-eclipses": {
+      "at": "2026-12-27T16:34:57Z",
+      "sha": "33f6cb9"
+    },
     "desi-sky-zodiacal-dust-motion": {
       "at": "2026-12-27T15:16:29Z",
       "sha": "622c4f9"
@@ -21432,7 +21436,9 @@
     "4402": "/two-blue-pulsator-candidates-gaia-ztf-tess",
     "4403": "/five-eclipse-period-checks",
     "4404": "/two-blue-pulsator-candidates-gaia-ztf-tess",
-    "4405": "/ninety-seven-technology-searches#followup-no-dimmed-neighborhood-within-650-light-years"
+    "4405": "/ninety-seven-technology-searches#followup-no-dimmed-neighborhood-within-650-light-years",
+    "4406": "/desi-sky-fibres-two-lunar-eclipses",
+    "4407": "/ninety-seven-technology-searches#followup-no-dimmed-neighborhood-within-650-light-years"
   },
   "verifications": {
     "jws059": [

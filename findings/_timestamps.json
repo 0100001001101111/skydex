@@ -4792,6 +4792,10 @@
       "at": "2026-12-15T06:14:44Z",
       "sha": "8616b83"
     },
+    "hd-22877-almost-no-hydrogen": {
+      "at": "2026-12-27T06:21:26Z",
+      "sha": "d3f183d"
+    },
     "hd-241325": {
       "at": "2026-12-09T20:37:21Z",
       "sha": "1929413"
@@ -10723,6 +10727,10 @@
     "van-maanen-2-dr4-orbit-perspective-artefact": {
       "at": "2026-12-15T14:40:21Z",
       "sha": "a6e5f6e"
+    },
+    "vanished-giant-2022-hendrik": {
+      "at": "2026-12-27T06:20:43Z",
+      "sha": "61ec08e"
     },
     "vanished-stars-hendrik": {
       "at": "2026-12-25T05:31:57Z",
@@ -20389,7 +20397,9 @@
     "4183": "/tic-152289240-01",
     "4184": "/gaia-dr4-2147472313583736704#followup-hidden-ultraviolet-light",
     "4185": "/giant-arc-vanishes-in-new-data",
-    "4186": "/warm-dust-switches-hendrik"
+    "4186": "/warm-dust-switches-hendrik",
+    "4187": "/vanished-giant-2022-hendrik",
+    "4188": "/hd-22877-almost-no-hydrogen"
   },
   "verifications": {
     "jws059": [

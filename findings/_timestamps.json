@@ -2392,6 +2392,10 @@
       "at": "2026-12-24T15:45:58Z",
       "sha": "94adff4"
     },
+    "five-eclipse-period-checks": {
+      "at": "2026-12-27T16:15:20Z",
+      "sha": "c9d1546"
+    },
     "five-eso-vista-w91-near-ir-tno-precoveries-and-sednoid-colors": {
       "at": "2026-12-23T21:48:50Z",
       "sha": "3cd4761"
@@ -21421,7 +21425,8 @@
     "4399": "/precovery-2026-ho17",
     "4400": "/precovery-2026-hd28",
     "4401": "/two-giants-blue-outbursts-hendrik#followup-first-outburst-complete-no-repeat-since-2014",
-    "4402": "/two-blue-pulsator-candidates-gaia-ztf-tess"
+    "4402": "/two-blue-pulsator-candidates-gaia-ztf-tess",
+    "4403": "/five-eclipse-period-checks"
   },
   "verifications": {
     "jws059": [

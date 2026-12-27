@@ -15222,6 +15222,10 @@
       "at": "2026-12-27T15:10:19Z",
       "sha": "b929084"
     },
+    "tess-20s-sub10min-compact-binary-survey/lp-787-49-clock-follows-the-orbit": {
+      "at": "2026-12-27T15:20:30Z",
+      "sha": "e83e3d4"
+    },
     "tess-decam-dtn0001/dtn0001-g-r-colour-gaia-spectra": {
       "at": "2026-12-26T19:37:40Z",
       "sha": "f8cf30a"
@@ -17111,6 +17115,9 @@
     ],
     "spherex-wd-j180159-draco-debris-disk/euclid-dr1-and-neowise-pm-lock": [
       "findings/followups/spherex-wd-j180159-draco-debris-disk/assets/euclid-dr1-and-neowise-pm-lock/euclid_neowise_triple_lock.webp"
+    ],
+    "tess-20s-sub10min-compact-binary-survey/lp-787-49-clock-follows-the-orbit": [
+      "findings/followups/tess-20s-sub10min-compact-binary-survey/assets/lp-787-49-clock-follows-the-orbit/figure.webp"
     ],
     "tess-decam-dtn0001/dtn0001-g-r-colour-gaia-spectra": [
       "findings/followups/tess-decam-dtn0001/assets/dtn0001-g-r-colour-gaia-spectra/dtn0001-colour.webp"
@@ -21354,7 +21361,8 @@
     "4383": "/ngc-253-hsc-73317313-fade",
     "4384": "/gaia-dr4-dark-companions-third-stars",
     "4385": "/desi-sky-zodiacal-dust-motion",
-    "4386": "/tess-chime-fast-radio-bursts-no-light"
+    "4386": "/tess-chime-fast-radio-bursts-no-light",
+    "4387": "/tess-20s-sub10min-compact-binary-survey#followup-lp-787-49-clock-follows-the-orbit"
   },
   "verifications": {
     "jws059": [

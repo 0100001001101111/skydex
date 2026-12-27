@@ -4256,6 +4256,10 @@
       "at": "2026-12-21T10:40:47Z",
       "sha": "1cbb2ae"
     },
+    "gaia-dr4-spherex-6012744383779376640-compact-binaries": {
+      "at": "2026-12-27T11:36:19Z",
+      "sha": "4622192"
+    },
     "gaia-dr4-spherex-channel0-cl2-falsification-audit": {
       "at": "2026-12-27T10:39:41Z",
       "sha": "ca9b525"
@@ -13530,6 +13534,10 @@
       "at": "2026-12-26T22:50:52Z",
       "sha": "f94a7b5"
     },
+    "gaia-dr4-tess-four-ellipsoidal-compact-binaries/far-ultraviolet-temperature-limit": {
+      "at": "2026-12-27T11:36:13Z",
+      "sha": "4344707"
+    },
     "gaia-dr4-tess-four-ellipsoidal-compact-binaries/gaia-sees-the-wobble": {
       "at": "2026-12-26T14:06:11Z",
       "sha": "66c2d40"
@@ -20944,6 +20952,7 @@
     "4295": "/how-often-bright-giants-go-dark",
     "4296": "/asas-180735-5929-probable-nova-of-2007#followup-faint-in-1975-bright-by-1995",
     "4297": "/fashi-alfalfa-position-dependence#followup-offset-changes-with-declination",
+    "4298": "/gaia-dr4-spherex-6012744383779376640-compact-binaries",
     "4299": "/gaia-dr4-spherex-channel0-cl2-falsification-audit",
     "4300": "/epic-211387292-planet-candidate",
     "4301": "/old-eclipsing-stars-that-stopped#followup-v344-cen-is-still-fading",
@@ -20951,7 +20960,8 @@
     "4303": "/gaia-dr4-2870538750879109504-dusty-episode#followup-very-small-grains-since-2012",
     "4304": "/exoplanet-archive-default-transit-times-wrong-clock",
     "4305": "/clofine-nebula-survey-oxygen-glows",
-    "4306": "/6562-takoyaki-binary-candidate"
+    "4306": "/6562-takoyaki-binary-candidate",
+    "4307": "/gaia-dr4-tess-four-ellipsoidal-compact-binaries#followup-far-ultraviolet-temperature-limit"
   },
   "verifications": {
     "jws059": [

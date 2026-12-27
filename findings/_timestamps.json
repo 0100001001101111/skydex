@@ -5260,6 +5260,10 @@
       "at": "2026-12-27T05:37:42Z",
       "sha": "091a47d"
     },
+    "j0406-2517-galaxy-flare-2016": {
+      "at": "2026-12-27T14:10:52Z",
+      "sha": "08f70e7"
+    },
     "j050740-bright-state-waveform": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
@@ -21111,6 +21115,7 @@
     "4338": "/gaia-periodic-fields#followup-wdj0008-2541-not-a-blap",
     "4339": "/gaia-dr4-life-m-dwarf-companion-limits#followup-two-listed-pulls",
     "4340": "/new-horizons-voyager-pioneer-star-passes",
+    "4341": "/j0406-2517-galaxy-flare-2016",
     "4342": "/ztf-galactic-plane-dimming-candidates-hendrik#followup-eclipse-under-way-now-shallower-in-infrared"
   },
   "verifications": {

@@ -33,6 +33,10 @@ reproduce:
       label: "Output of ctl.py"
     - path: findings/followups/gaia-dr4-tic134100174-disappearing-eclipses-quadruple/code/eclipse-season-2015-2023/gaia.py
       label: "Check against Gaia brightness epochs (not run, server error)"
+    - path: findings/followups/gaia-dr4-tic134100174-disappearing-eclipses-quadruple/code/eclipse-season-2015-2023/gaia_epochs.csv
+      label: "Gaia DR4 brightness visits"
+    - path: findings/followups/gaia-dr4-tic134100174-disappearing-eclipses-quadruple/code/eclipse-season-2015-2023/gaia.txt
+      label: "Output of gaia.py"
     - path: findings/followups/gaia-dr4-tic134100174-disappearing-eclipses-quadruple/code/eclipse-season-2015-2023/plot3.py
       label: "Plot data"
     - path: findings/followups/gaia-dr4-tic134100174-disappearing-eclipses-quadruple/code/eclipse-season-2015-2023/nss_multiple_orbits.csv
@@ -261,6 +265,7 @@ The entry had to choose 89.50 degrees by hand to meet the TESS eclipses. The fit
 - **Other solutions.** Ten starts of the fit, with different tilts, lead to one good solution. The best other one has a misfit of 1,553 against 806.
 - **False dips.** ASAS-SN has 2,317 good images. All dips deeper than 0.16 mag are the forecast eclipses. Six other nights show 0.10 to 0.15 mag at other times. Five of these are one or two images of a single camera (bo) in 2023 and 2024. I take them as bad images.
 - **ASAS-3.** Its 679 good images show no eclipse at the forecast phase, and the model has none then. Five nights are 0.1 to 0.3 mag faint, at five different phases, and the measured dimming changes with the aperture. I take them as bad images too.
+- **Gaia brightness visits.** Gaia DR4 has 114 visits from August 2014 to January 2020. In the final model none of them falls into an eclipse, and no visit shows a real one. Two visits of 8 August 2014 look 0.07 and 0.05 mag faint in G. But their errors are 50 to 100 times larger than normal, and the blue and red light of the same visits is normal. They are measuring errors.
 - **Program.** A step three times smaller changes the positions by less than 0.003 solar radii.
 
 ## Limits
@@ -270,10 +275,13 @@ The entry had to choose 89.50 degrees by hand to meet the TESS eclipses. The fit
 - The begin of the season comes from the model. No image shows it directly.
 - The sizes of the stars and the distances in the three TESS eclipses are from the entry. I did not measure the TESS data again.
 - The date of the next season assumes three point masses. The candidate fourth star is too far away to matter by then.
-- I wanted to check Gaia's own brightness epochs, but the archive gave server errors. The entry says that they contain no real eclipses.
+- Gaia's visits are a weak test. The star is in eclipse only about 2% of the time in the season, so 114 visits (many of them close together) can easily miss all eclipses.
 
 ## Next steps
 
 - Replace the steady drift in the entry by the three-body curve, and close the question of Sector 10.
 - Fit the TESS images, the Gaia epochs and ASAS-SN together.
-- Look at the Gaia brightness epochs with the new eclipse times. They wander by hours, so a fixed period can miss an eclipse.
+
+## Corrections
+
+- 2026-12-27: I added the check of the Gaia brightness visits. The archive server gave errors when I first wrote this report. The other results did not change.

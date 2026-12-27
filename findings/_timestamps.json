@@ -7024,6 +7024,10 @@
       "at": "2026-12-13T10:46:20Z",
       "sha": "682431b"
     },
+    "published-leaking-galaxies-webb-distances": {
+      "at": "2026-12-27T21:01:18Z",
+      "sha": "7503ec4"
+    },
     "pulsar-jerk-constant-xi-audit": {
       "at": "2026-12-25T00:47:56Z",
       "sha": "418ed61"
@@ -21698,7 +21702,8 @@
     "4469": "/potomac-star-stream-speed",
     "4470": "/tic-245082930",
     "4471": "/tic-206327745-vanishing-eclipses#followup-three-star-model-and-asas-sn-dips",
-    "4472": "/saturn-irregular-moon-candidate-c-2004-2023"
+    "4472": "/saturn-irregular-moon-candidate-c-2004-2023",
+    "4473": "/published-leaking-galaxies-webb-distances"
   },
   "verifications": {
     "jws059": [

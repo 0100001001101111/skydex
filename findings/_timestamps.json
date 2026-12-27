@@ -15094,6 +15094,10 @@
       "at": "2026-12-13T20:31:18Z",
       "sha": "e1162f2"
     },
+    "tic-156880064-dipper/dips-return-every-41-days": {
+      "at": "2026-12-27T12:44:40Z",
+      "sha": "51c6874"
+    },
     "tic-158589156/independent-seven-sector-photometry": {
       "at": "2026-12-24T20:23:04Z",
       "sha": "6aef766"
@@ -21020,7 +21024,8 @@
     "4319": "/s-2023-s-7-s-22-2004-2020-sightings",
     "4320": "/gaia-dr4-2020115469437304960-deep-fading#followup-repeats-every-six-days",
     "4321": "/five-stars-temporary-infrared-glows",
-    "4322": "/100-outer-solar-system-finds"
+    "4322": "/100-outer-solar-system-finds",
+    "4323": "/tic-156880064-dipper#followup-dips-return-every-41-days"
   },
   "verifications": {
     "jws059": [

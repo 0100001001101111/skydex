@@ -15622,6 +15622,10 @@
       "at": "2026-12-16T22:49:20Z",
       "sha": "8e7d3a9"
     },
+    "two-giants-blue-outbursts-hendrik/first-outburst-complete-no-repeat-since-2014": {
+      "at": "2026-12-27T16:03:23Z",
+      "sha": "e606638"
+    },
     "two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly/bd09-2310-3body-etv-confirmation": {
       "at": "2026-12-13T06:14:05Z",
       "sha": "fbefe54"
@@ -21411,7 +21415,8 @@
     "4397": "/saturn-irregular-moon-candidate-2019-2023",
     "4398": "/precovery-2025-mz348",
     "4399": "/precovery-2026-ho17",
-    "4400": "/precovery-2026-hd28"
+    "4400": "/precovery-2026-hd28",
+    "4401": "/two-giants-blue-outbursts-hendrik#followup-first-outburst-complete-no-repeat-since-2014"
   },
   "verifications": {
     "jws059": [

@@ -5920,6 +5920,10 @@
       "at": "2026-12-19T15:32:18Z",
       "sha": "472674f"
     },
+    "landolt-standards-sa114-750-sa95-190": {
+      "at": "2026-12-27T21:54:36Z",
+      "sha": "f88f478"
+    },
     "lens-first-silent-lensed-grb-search": {
       "at": "2026-12-14T16:30:57Z",
       "sha": "863288c"
@@ -7147,6 +7151,10 @@
     "red-supergiant-fadings-harvard-plates": {
       "at": "2026-12-25T08:24:19Z",
       "sha": "50181b9"
+    },
+    "red-supergiants-listed-for-a-fade-2000-2009": {
+      "at": "2026-12-27T21:54:13Z",
+      "sha": "eddf98d"
     },
     "repeated-outbursts-hendrik": {
       "at": "2026-12-27T07:27:21Z",
@@ -12594,6 +12602,10 @@
       "at": "2026-12-09T23:43:55Z",
       "sha": "5e074f3"
     },
+    "desi-j1502-hydrogen-only-star-candidate/iron-in-the-other-15-candidates": {
+      "at": "2026-12-27T21:54:54Z",
+      "sha": "8441ee9"
+    },
     "dusty-giants-century-hendrik/the-fades-have-almost-no-colour": {
       "at": "2026-12-27T09:25:47Z",
       "sha": "cafe8b5"
@@ -13997,6 +14009,10 @@
     "gaia-dr4-solar-acceleration-systematics/degree-ten-acceleration-and-redshift": {
       "at": "2026-12-16T18:27:36Z",
       "sha": "f66e4ec"
+    },
+    "gaia-dr4-substellar-orbits-velocity-test/orbits-that-are-not-there": {
+      "at": "2026-12-27T21:54:54Z",
+      "sha": "8441ee9"
     },
     "gaia-dr4-supp-3541072618542895232/three-epoch-orbits-and-flux-limits": {
       "at": "2026-12-15T01:23:25Z",
@@ -16190,6 +16206,10 @@
       "at": "2026-12-27T11:18:32Z",
       "sha": "af59457"
     },
+    "white-dwarfs-gaia-caught-switching-off/nineteen-clocks-confirmed": {
+      "at": "2026-12-27T21:54:54Z",
+      "sha": "8441ee9"
+    },
     "wise-j195159-ir-excess-fade-hendrik/technosignature-claims-scorecard": {
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
@@ -16444,6 +16464,10 @@
       "findings/followups/decam-n1-nr22/assets/nscn-v3x-0043-independent/2025-03-29_r.webp",
       "findings/followups/decam-n1-nr22/assets/nscn-v3x-0043-independent/2025-03-30_i.webp",
       "findings/followups/decam-n1-nr22/assets/nscn-v3x-0043-independent/2025-04-25_r.webp"
+    ],
+    "desi-j1502-hydrogen-only-star-candidate/iron-in-the-other-15-candidates": [
+      "findings/followups/desi-j1502-hydrogen-only-star-candidate/assets/iron-in-the-other-15-candidates/iron-appears.webp",
+      "findings/followups/desi-j1502-hydrogen-only-star-candidate/assets/iron-in-the-other-15-candidates/mean-iron.webp"
     ],
     "elg-1-j155337/dyson-atlas-wise-photometry": [
       "findings/followups/elg-1-j155337/assets/dyson-atlas-wise-photometry/residuals.png"
@@ -16811,6 +16835,12 @@
     ],
     "gaia-dr4-solar-acceleration-systematics/degree-ten-acceleration-and-redshift": [
       "findings/followups/gaia-dr4-solar-acceleration-systematics/assets/degree-ten-acceleration-and-redshift/audit.webp"
+    ],
+    "gaia-dr4-substellar-orbits-velocity-test/orbits-that-are-not-there": [
+      "findings/followups/gaia-dr4-substellar-orbits-velocity-test/assets/orbits-that-are-not-there/hero.webp",
+      "findings/followups/gaia-dr4-substellar-orbits-velocity-test/assets/orbits-that-are-not-there/signs.webp",
+      "findings/followups/gaia-dr4-substellar-orbits-velocity-test/assets/orbits-that-are-not-there/stack.webp",
+      "findings/followups/gaia-dr4-substellar-orbits-velocity-test/assets/orbits-that-are-not-there/sweep.webp"
     ],
     "gaia-dr4-supp-3541072618542895232/three-epoch-orbits-and-flux-limits": [
       "findings/followups/gaia-dr4-supp-3541072618542895232/assets/three-epoch-orbits-and-flux-limits/orbits.webp"
@@ -17675,6 +17705,10 @@
       "findings/followups/white-dwarf-weighed-by-bent-light/assets/companions-neighbours-and-more-lenses/sky-2022.webp",
       "findings/followups/white-dwarf-weighed-by-bent-light/assets/companions-neighbours-and-more-lenses/sky-2024.webp",
       "findings/followups/white-dwarf-weighed-by-bent-light/assets/companions-neighbours-and-more-lenses/tests.webp"
+    ],
+    "white-dwarfs-gaia-caught-switching-off/nineteen-clocks-confirmed": [
+      "findings/followups/white-dwarfs-gaia-caught-switching-off/assets/nineteen-clocks-confirmed/eclipses.webp",
+      "findings/followups/white-dwarfs-gaia-caught-switching-off/assets/nineteen-clocks-confirmed/timing-and-mass.webp"
     ],
     "wise-warm-dust-sun-like-stars/archival-plates": [
       "findings/followups/wise-warm-dust-sun-like-stars/assets/archival-plates/plates_lightcurves.png"
@@ -21827,7 +21861,10 @@
     "4508": "/grb-250118b-tess-optical",
     "4509": "/roman-1400-xmm-lss-tnos#followup-s084-909-day-arc",
     "4510": "/gaia-dr4-ylgr-stream-kink-spur#followup-ylgr-crossing-velocities",
-    "4511": "/gaia-dr4-tess-giant-planet-sizes"
+    "4511": "/gaia-dr4-tess-giant-planet-sizes",
+    "4512": "/desi-j1502-hydrogen-only-star-candidate",
+    "4513": "/landolt-standards-sa114-750-sa95-190",
+    "4514": "/red-supergiants-listed-for-a-fade-2000-2009"
   },
   "verifications": {
     "jws059": [

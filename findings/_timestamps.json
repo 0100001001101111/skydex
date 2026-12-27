@@ -6720,6 +6720,10 @@
       "at": "2026-12-24T16:44:55Z",
       "sha": "8145cc7"
     },
+    "omicron-piscium-companion": {
+      "at": "2026-12-27T18:37:27Z",
+      "sha": "a609d88"
+    },
     "openiti-historical-astrophysics-catalog": {
       "at": "2026-12-18T14:39:32Z",
       "sha": "fb745fd"
@@ -21518,7 +21522,8 @@
     "4424": "/at2024qor-nuclear-flare-xray-dust-echo",
     "4425": "/asas-180735-5929-probable-nova-of-2007",
     "4426": "/sunlike-dust-burst-hendrik#followup-star-changed-too-and-dust-is-still-there",
-    "4427": "/harvard-plate-dates-and-times"
+    "4427": "/harvard-plate-dates-and-times",
+    "4428": "/omicron-piscium-companion"
   },
   "verifications": {
     "jws059": [

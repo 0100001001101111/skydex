@@ -4820,6 +4820,10 @@
       "at": "2026-12-17T11:18:51Z",
       "sha": "5377591"
     },
+    "gwtc-6-weak-triggers-four-pipelines": {
+      "at": "2026-12-27T14:54:48Z",
+      "sha": "372e621"
+    },
     "h15s001": {
       "at": "2026-12-25T12:20:01Z",
       "sha": "06d1f12"
@@ -21252,7 +21256,8 @@
     "4365": "/asteroid-32965-1996-px4",
     "4366": "/harvard-fa-plate-times-1949-1954",
     "4367": "/blue-stragglers-extra-h-alpha-light",
-    "4368": "/euclid-type-ia-supernovae-without-a-galaxy"
+    "4368": "/euclid-type-ia-supernovae-without-a-galaxy",
+    "4369": "/gwtc-6-weak-triggers-four-pipelines"
   },
   "verifications": {
     "jws059": [

@@ -312,6 +312,10 @@
       "at": "2026-12-24T05:10:45Z",
       "sha": "a02d70b"
     },
+    "71-tau-companion-orbit": {
+      "at": "2026-12-27T04:17:37Z",
+      "sha": "a4eee22"
+    },
     "82347d3c": {
       "at": "2026-12-09T15:54:27Z",
       "sha": "2d00c43"
@@ -14610,6 +14614,10 @@
       "at": "2026-12-24T20:23:04Z",
       "sha": "6aef766"
     },
+    "tic-287927016-01/prior-art-credit": {
+      "at": "2026-12-27T04:18:47Z",
+      "sha": "7bf2bec"
+    },
     "tic-299941037-m-dwarf-eclipsing-binary/third-star-timing-and-gaia": {
       "at": "2026-12-15T17:31:21Z",
       "sha": "9a1bced"
@@ -14741,6 +14749,10 @@
     "tic-92350382-02/gaia-dr4-and-triceratops": {
       "at": "2026-12-21T09:31:06Z",
       "sha": "d99aa18"
+    },
+    "tic-92350382-02/prior-art-credit": {
+      "at": "2026-12-27T04:18:47Z",
+      "sha": "7bf2bec"
     },
     "tic-99363286-beer-compact-binary/gaia-g-amplitude-halves": {
       "at": "2026-12-16T04:47:35Z",
@@ -19560,6 +19572,7 @@
     "3471": "/rubin-dp2-four-large-tnos#followup-tess-han-candidate-6-dp2-u001",
     "3472": "/j065845-dwarf-nova-warm-companion-period-gap",
     "3473": "/five-dwarf-novae-tess-outbursts",
+    "3474": "/tic-287927016-01#followup-prior-art-credit",
     "3475": "/shcg002-subaru-decam-tno",
     "3476": "/gaia-dr4-1708536306722167424-dark-companion",
     "3477": "/gaia-dr4-569056434844861440-dark-companion",
@@ -20099,6 +20112,7 @@
     "4030": "/asteroid-pair-236777-2025-nn272",
     "4031": "/gaia-dr4-nearest-stars-dynamics-359-audit",
     "4032": "/huya-moon-period",
+    "4033": "/71-tau-companion-orbit",
     "4034": "/epic-250158388-planet-candidate",
     "4035": "/three-gaia-dr4-sb2-tess-eclipsers",
     "4036": "/epic-249709885-planet-candidate",

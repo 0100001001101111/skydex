@@ -2252,6 +2252,10 @@
       "at": "2026-12-16T06:19:42Z",
       "sha": "197c4c4"
     },
+    "euclid-type-ia-supernovae-without-a-galaxy": {
+      "at": "2026-12-27T14:53:00Z",
+      "sha": "9e5a05e"
+    },
     "euclid-vis-58931-l2-mover": {
       "at": "2026-12-14T09:03:26Z",
       "sha": "3644be1"
@@ -21247,7 +21251,8 @@
     "4364": "/massive-white-dwarfs-pulsate-less",
     "4365": "/asteroid-32965-1996-px4",
     "4366": "/harvard-fa-plate-times-1949-1954",
-    "4367": "/blue-stragglers-extra-h-alpha-light"
+    "4367": "/blue-stragglers-extra-h-alpha-light",
+    "4368": "/euclid-type-ia-supernovae-without-a-galaxy"
   },
   "verifications": {
     "jws059": [

@@ -9788,6 +9788,10 @@
       "at": "2026-12-23T08:51:42Z",
       "sha": "dad14c2"
     },
+    "tic-91456407": {
+      "at": "2026-12-27T02:56:59Z",
+      "sha": "e59eb89"
+    },
     "tic-92016178-eclipses": {
       "at": "2026-12-15T18:52:10Z",
       "sha": "5268fd8"
@@ -20130,7 +20134,8 @@
     "4130": "/nsc-dr2-fast-star-motions",
     "4131": "/kic-9632829-self-lensing-binaries",
     "4132": "/nsc-dr2-fast-star-motions",
-    "4133": "/hd-221202-eclipses-returning#followup-own-three-star-fit-and-old-light"
+    "4133": "/hd-221202-eclipses-returning#followup-own-three-star-fit-and-old-light",
+    "4134": "/tic-91456407"
   },
   "verifications": {
     "jws059": [

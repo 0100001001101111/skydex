@@ -6988,6 +6988,10 @@
       "at": "2026-12-17T01:57:17Z",
       "sha": "5c08061"
     },
+    "potomac-star-stream-speed": {
+      "at": "2026-12-27T20:51:26Z",
+      "sha": "c61cbae"
+    },
     "precovery-2025-mz348": {
       "at": "2026-12-27T15:52:29Z",
       "sha": "00280ad"
@@ -10007,6 +10011,10 @@
     "tic-244210624-01": {
       "at": "2026-12-19T09:48:37Z",
       "sha": "ccf2eba"
+    },
+    "tic-245082930": {
+      "at": "2026-12-27T20:51:42Z",
+      "sha": "368dc4e"
     },
     "tic-24978854-transit-candidate": {
       "at": "2026-12-11T00:08:51Z",
@@ -15585,6 +15593,10 @@
     "tic-203332157-mid-ir-excess/neowise-10yr-lightcurve": {
       "at": "2026-12-13T22:48:05Z",
       "sha": "4290910"
+    },
+    "tic-206327745-vanishing-eclipses/three-star-model-and-asas-sn-dips": {
+      "at": "2026-12-27T20:52:32Z",
+      "sha": "fe6142b"
     },
     "tic-209451163-duotransit/full-frame-dips-and-periods": {
       "at": "2026-12-24T20:29:06Z",
@@ -21678,7 +21690,10 @@
     "4465": "/tic-232615051-eclipses",
     "4466": "/tic-154424475-eclipses",
     "4467": "/star-groups-travel-together",
-    "4468": "/unnamed-infrared-line-5-658-microns"
+    "4468": "/unnamed-infrared-line-5-658-microns",
+    "4469": "/potomac-star-stream-speed",
+    "4470": "/tic-245082930",
+    "4471": "/tic-206327745-vanishing-eclipses#followup-three-star-model-and-asas-sn-dips"
   },
   "verifications": {
     "jws059": [

@@ -5068,6 +5068,10 @@
       "at": "2026-12-21T05:32:21Z",
       "sha": "a051e68"
     },
+    "hd-71251-83d": {
+      "at": "2026-12-27T18:01:58Z",
+      "sha": "90d18ea"
+    },
     "hd-7977-missed-the-solar-system": {
       "at": "2026-12-25T04:16:33Z",
       "sha": "f251fc2"
@@ -10223,6 +10227,10 @@
     "tic-392385763-01": {
       "at": "2026-12-22T16:57:25Z",
       "sha": "5a22318"
+    },
+    "tic-394350365-14d": {
+      "at": "2026-12-27T18:01:46Z",
+      "sha": "dadc09e"
     },
     "tic-396004353-circumbinary-etv-candidate": {
       "at": "2026-12-13T20:49:05Z",
@@ -21494,7 +21502,9 @@
     "4416": "/a763-field-tnos-landi",
     "4417": "/lsdr10-sdss-ngc3580-ugc2375-tidal-streams",
     "4418": "/vanished-giant-2022-hendrik#followup-still-there-and-equally-faint-from-red-to-infrared",
-    "4419": "/lsdr10-sdss-ngc3580-ugc2375-tidal-streams"
+    "4419": "/lsdr10-sdss-ngc3580-ugc2375-tidal-streams",
+    "4420": "/hd-71251-83d",
+    "4421": "/tic-394350365-14d"
   },
   "verifications": {
     "jws059": [

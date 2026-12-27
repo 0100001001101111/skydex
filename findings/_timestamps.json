@@ -6492,6 +6492,10 @@
       "at": "2026-12-27T03:36:08Z",
       "sha": "1064462"
     },
+    "peyton-survey-7-roman-strange-galaxies": {
+      "at": "2026-12-27T04:32:11Z",
+      "sha": "5df58b0"
+    },
     "pg-0812-482": {
       "at": "2026-12-18T20:49:29Z",
       "sha": "527e836"
@@ -20239,7 +20243,8 @@
     "4149": "/gaia23apy-ngc253-brightening",
     "4150": "/edge-on-slow-rotators-misread-bars",
     "4151": "/roman-gaia-crossmatches-and-searches-19",
-    "4152": "/euclid-j101734-672502-m81-dwarf-candidate"
+    "4152": "/euclid-j101734-672502-m81-dwarf-candidate",
+    "4153": "/peyton-survey-7-roman-strange-galaxies"
   },
   "verifications": {
     "jws059": [

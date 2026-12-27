@@ -6636,6 +6636,10 @@
       "at": "2026-12-27T04:32:11Z",
       "sha": "5df58b0"
     },
+    "peyton-survey-8-strange-galaxies-reticulum": {
+      "at": "2026-12-27T08:35:41Z",
+      "sha": "df56fc7"
+    },
     "pg-0812-482": {
       "at": "2026-12-18T20:49:29Z",
       "sha": "527e836"
@@ -20698,7 +20702,8 @@
     "4248": "/euclid-dr1-j050856-304140-double-arc",
     "4249": "/gaia-dr4-5601383548728752128-black-hole-candidate#followup-separate-positions-one-body-or-two",
     "4250": "/j184300-034753-flare-forecast-2028",
-    "4251": "/gaia-dr4-2074708077180885504-eclipsing-865d#followup-two-equal-giants-and-an-eclipse-in-1998"
+    "4251": "/gaia-dr4-2074708077180885504-eclipsing-865d#followup-two-equal-giants-and-an-eclipse-in-1998",
+    "4252": "/peyton-survey-8-strange-galaxies-reticulum"
   },
   "verifications": {
     "jws059": [

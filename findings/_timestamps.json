@@ -10040,6 +10040,10 @@
       "at": "2026-12-25T14:19:43Z",
       "sha": "f57740d"
     },
+    "tic-458388454-planet-candidate": {
+      "at": "2026-12-27T10:05:50Z",
+      "sha": "1ee17f6"
+    },
     "tic-45918514": {
       "at": "2026-12-21T22:52:07Z",
       "sha": "00b6c0b"
@@ -20830,7 +20834,8 @@
     "4286": "/hd-22877-almost-no-hydrogen",
     "4287": "/gaia-dr4-4204095103883846784-giant-two-fades#followup-one-curve-fits-both-fades",
     "4288": "/tic-163618403-01",
-    "4289": "/galaxy-center-flare-and-switch-rates"
+    "4289": "/galaxy-center-flare-and-switch-rates",
+    "4290": "/tic-458388454-planet-candidate"
   },
   "verifications": {
     "jws059": [

@@ -4448,9 +4448,21 @@
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
     },
+    "gaia20bsc-ngc2403-brightening": {
+      "at": "2026-12-27T04:08:29Z",
+      "sha": "9c3a876"
+    },
     "gaia20cgf-at-2020jvp": {
       "at": "2026-12-27T03:35:03Z",
       "sha": "6780ebf"
+    },
+    "gaia22cbg-ngc253-brightening": {
+      "at": "2026-12-27T04:08:35Z",
+      "sha": "34981d2"
+    },
+    "gaia23apy-ngc253-brightening": {
+      "at": "2026-12-27T04:09:28Z",
+      "sha": "cdabf46"
     },
     "gaia23clq-star-behind-crab-nebula-dust": {
       "at": "2026-12-26T00:28:20Z",
@@ -8707,6 +8719,10 @@
     "spicy-90858-gray-recurring-fades": {
       "at": "2026-12-24T11:57:54Z",
       "sha": "016f739"
+    },
+    "spirits-17fe-webb-2026": {
+      "at": "2026-12-27T04:08:41Z",
+      "sha": "51900cc"
     },
     "spt0411-euclid-pair": {
       "at": "2026-12-18T00:30:36Z",
@@ -20186,7 +20202,11 @@
     "4142": "/five-tno-links-coias",
     "4143": "/hydrogen-gas-core-collapse-supernova-hosts",
     "4144": "/gaia-dr4-5601383548728752128-black-hole-candidate#followup-harvard-pipeline-positions",
-    "4145": "/maxwell-survey-small-planets"
+    "4145": "/maxwell-survey-small-planets",
+    "4146": "/spirits-17fe-webb-2026",
+    "4147": "/gaia22cbg-ngc253-brightening",
+    "4148": "/gaia20bsc-ngc2403-brightening",
+    "4149": "/gaia23apy-ngc253-brightening"
   },
   "verifications": {
     "jws059": [

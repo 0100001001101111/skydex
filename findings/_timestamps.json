@@ -14358,6 +14358,10 @@
       "at": "2026-12-24T05:14:49Z",
       "sha": "c18cb54"
     },
+    "planet-y-tilted-kuiper-belt-retest/independent-replication": {
+      "at": "2026-12-27T13:09:37Z",
+      "sha": "ccf0f17"
+    },
     "pm-1-23-orbital-period-decrease/asas-baseline-and-companion-test": {
       "at": "2026-12-19T00:57:27Z",
       "sha": "dd23c38"
@@ -16566,6 +16570,9 @@
     ],
     "pg-0812-482/zero-points-and-pulsations": [
       "findings/followups/pg-0812-482/assets/zero-points-and-pulsations/figure.webp"
+    ],
+    "planet-y-tilted-kuiper-belt-retest/independent-replication": [
+      "findings/followups/planet-y-tilted-kuiper-belt-retest/assets/independent-replication/figure.webp"
     ],
     "pm-1-23-orbital-period-decrease/asas-baseline-and-companion-test": [
       "findings/followups/pm-1-23-orbital-period-decrease/assets/asas-baseline-and-companion-test/scores.png"
@@ -21033,7 +21040,8 @@
     "4324": "/gaia-four-block-periods",
     "4325": "/gaia-2062595376051254016-waveform",
     "4326": "/minute-hot-subdwarfs",
-    "4327": "/three-white-dwarf-colour-cycles"
+    "4327": "/three-white-dwarf-colour-cycles",
+    "4328": "/planet-y-tilted-kuiper-belt-retest#followup-independent-replication"
   },
   "verifications": {
     "jws059": [

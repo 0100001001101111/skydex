@@ -21025,7 +21025,10 @@
     "4320": "/gaia-dr4-2020115469437304960-deep-fading#followup-repeats-every-six-days",
     "4321": "/five-stars-temporary-infrared-glows",
     "4322": "/100-outer-solar-system-finds",
-    "4323": "/tic-156880064-dipper#followup-dips-return-every-41-days"
+    "4323": "/tic-156880064-dipper#followup-dips-return-every-41-days",
+    "4324": "/gaia-four-block-periods",
+    "4325": "/gaia-2062595376051254016-waveform",
+    "4326": "/minute-hot-subdwarfs"
   },
   "verifications": {
     "jws059": [

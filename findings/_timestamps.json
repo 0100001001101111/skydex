@@ -5948,6 +5948,10 @@
       "at": "2026-12-11T21:12:46Z",
       "sha": "f9049a1"
     },
+    "lspm-j0426-2443-jet-knot": {
+      "at": "2026-12-27T14:21:44Z",
+      "sha": "2e75c34"
+    },
     "lspm-j0841-5809-black-hole-mimic-cool-white-dwarf": {
       "at": "2026-12-11T21:04:43Z",
       "sha": "3ae68ca"
@@ -21131,7 +21135,8 @@
     "4342": "/ztf-galactic-plane-dimming-candidates-hendrik#followup-eclipse-under-way-now-shallower-in-infrared",
     "4343": "/at-2016aqe-luminous-nuclear-flare",
     "4344": "/gaia16azv",
-    "4345": "/gaia-dr4-bright-stars-missing-main-table"
+    "4345": "/gaia-dr4-bright-stars-missing-main-table",
+    "4346": "/lspm-j0426-2443-jet-knot"
   },
   "verifications": {
     "jws059": [

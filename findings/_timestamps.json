@@ -3500,6 +3500,10 @@
       "at": "2026-12-24T23:59:00Z",
       "sha": "d1af8b3"
     },
+    "gaia-dr4-6205812337783120768": {
+      "at": "2026-12-27T21:45:18Z",
+      "sha": "61864cb"
+    },
     "gaia-dr4-6211778390953898752": {
       "at": "2026-12-11T03:54:28Z",
       "sha": "224741b"
@@ -21757,7 +21761,10 @@
     "4493": "/cool-fast-cycles",
     "4494": "/cool-waves-on-schedule",
     "4495": "/helium-stars-outside-wolf-rayet-catalog",
-    "4496": "/rubin-x05-com1-edfs-b66-retrograde-polar-comet#followup-decam-precovery-2025"
+    "4496": "/rubin-x05-com1-edfs-b66-retrograde-polar-comet#followup-decam-precovery-2025",
+    "4497": "/gaia-dr4-6205812337783120768",
+    "4498": "/desi-single-fiber-lens-list-audit",
+    "4499": "/tess-chime-fast-radio-bursts-no-light"
   },
   "verifications": {
     "jws059": [

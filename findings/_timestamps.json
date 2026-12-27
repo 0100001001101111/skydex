@@ -5920,6 +5920,10 @@
       "at": "2026-12-22T17:03:34Z",
       "sha": "d1bde93"
     },
+    "likely-six-solar-mass-black-hole": {
+      "at": "2026-12-27T19:32:01Z",
+      "sha": "8a9db28"
+    },
     "linear-15621227-second-beat-took-over": {
       "at": "2026-12-24T09:07:43Z",
       "sha": "db63508"
@@ -21584,7 +21588,8 @@
     "4443": "/helium-stars-outside-wolf-rayet-catalog",
     "4444": "/tartu-juno-plate-1995-midpoint",
     "4445": "/applause-plate-archive-wrong-times",
-    "4446": "/tess-qlp-single-duo-transit-candidates-hendrik#followup-two-have-small-stars-one-stays-a-planet-candidate"
+    "4446": "/tess-qlp-single-duo-transit-candidates-hendrik#followup-two-have-small-stars-one-stays-a-planet-candidate",
+    "4447": "/likely-six-solar-mass-black-hole"
   },
   "verifications": {
     "jws059": [

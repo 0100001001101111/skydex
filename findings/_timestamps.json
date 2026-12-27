@@ -13278,6 +13278,10 @@
       "at": "2026-12-24T23:24:17Z",
       "sha": "da5d511"
     },
+    "hd-221202-eclipses-returning/own-three-star-fit-and-old-light": {
+      "at": "2026-12-27T02:49:43Z",
+      "sha": "43b1e3b"
+    },
     "hd-22781-b-and-six-gaia-dr4-true-masses/hunt-audit": {
       "at": "2026-12-15T07:10:27Z",
       "sha": "4f6aad3"
@@ -20125,7 +20129,8 @@
     "4129": "/ogle-smc-cep-2046",
     "4130": "/nsc-dr2-fast-star-motions",
     "4131": "/kic-9632829-self-lensing-binaries",
-    "4132": "/nsc-dr2-fast-star-motions"
+    "4132": "/nsc-dr2-fast-star-motions",
+    "4133": "/hd-221202-eclipses-returning#followup-own-three-star-fit-and-old-light"
   },
   "verifications": {
     "jws059": [

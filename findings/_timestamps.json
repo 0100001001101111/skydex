@@ -4324,6 +4324,10 @@
       "at": "2026-12-27T10:39:41Z",
       "sha": "ca9b525"
     },
+    "gaia-dr4-spherex-wave2-super-chandrasekhar-heroes": {
+      "at": "2026-12-27T15:35:12Z",
+      "sha": "68c290c"
+    },
     "gaia-dr4-spin-white-dwarf-age": {
       "at": "2026-12-26T14:44:16Z",
       "sha": "c308572"
@@ -4499,6 +4503,10 @@
     "gaia-dr4-voparquet-tperiastron-schema-audit": {
       "at": "2026-12-19T03:30:02Z",
       "sha": "4066809"
+    },
+    "gaia-dr4-wave2-uv-giant-audit-and-rvs-refutations": {
+      "at": "2026-12-27T15:35:06Z",
+      "sha": "18245dd"
     },
     "gaia-dr4-wd-1637969311150054528": {
       "at": "2026-12-11T15:57:05Z",
@@ -14498,6 +14506,10 @@
       "at": "2026-12-27T08:59:48Z",
       "sha": "c6875c3"
     },
+    "ninety-seven-technology-searches/fading-stars-lose-more-blue-light": {
+      "at": "2026-12-27T15:35:00Z",
+      "sha": "ad338ad"
+    },
     "ninety-seven-technology-searches/no-star-missing-on-schedule": {
       "at": "2026-12-27T15:04:54Z",
       "sha": "ec82c49"
@@ -21373,8 +21385,11 @@
     "4387": "/tess-20s-sub10min-compact-binary-survey#followup-lp-787-49-clock-follows-the-orbit",
     "4388": "/ngc-1309-luminous-source-fade",
     "4389": "/saturn-irregular-moon-candidate-2019-2023",
+    "4390": "/gaia-dr4-wave2-uv-giant-audit-and-rvs-refutations",
+    "4391": "/gaia-dr4-spherex-wave2-super-chandrasekhar-heroes",
     "4392": "/3i-atlas-optical-forbidden-fe1-espresso-uves",
-    "4393": "/cdds32-b-75-minute-dips"
+    "4393": "/cdds32-b-75-minute-dips",
+    "4394": "/ninety-seven-technology-searches#followup-fading-stars-lose-more-blue-light"
   },
   "verifications": {
     "jws059": [

@@ -5448,6 +5448,10 @@
       "at": "2026-12-13T14:11:45Z",
       "sha": "3420799"
     },
+    "j1828-unequal-eclipses": {
+      "at": "2026-12-27T16:53:48Z",
+      "sha": "e95ce3f"
+    },
     "j183210-173432": {
       "at": "2026-12-26T13:26:54Z",
       "sha": "9a9cb16"
@@ -21448,7 +21452,8 @@
     "4406": "/desi-sky-fibres-two-lunar-eclipses",
     "4407": "/ninety-seven-technology-searches#followup-no-dimmed-neighborhood-within-650-light-years",
     "4408": "/five-year-eclipse-ztf19aasilxd-hendrik#followup-a-dip-in-the-middle-of-the-bright-phase",
-    "4409": "/galaxy-center-flare-and-switch-rates#followup-about-5-in-100-quasars-halved-or-doubled-a-line"
+    "4409": "/galaxy-center-flare-and-switch-rates#followup-about-5-in-100-quasars-halved-or-doubled-a-line",
+    "4410": "/j1828-unequal-eclipses"
   },
   "verifications": {
     "jws059": [

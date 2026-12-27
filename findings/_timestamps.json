@@ -6576,6 +6576,10 @@
       "at": "2026-12-13T08:05:53Z",
       "sha": "1ba57e3"
     },
+    "ogle-delta-scuti-timing-orbits": {
+      "at": "2026-12-27T15:11:52Z",
+      "sha": "13d6bf1"
+    },
     "ogle-eclipsing-cataclysmic-candidates": {
       "at": "2026-12-27T14:37:07Z",
       "sha": "8f4e1e6"
@@ -8795,6 +8799,10 @@
     "sdss-j170059-hot-wd-reflection-binary": {
       "at": "2026-12-13T20:48:59Z",
       "sha": "5029f1e"
+    },
+    "sdss-sky-fibres-storm-glow": {
+      "at": "2026-12-27T15:12:45Z",
+      "sha": "f06aafa"
     },
     "sdss2-type-ii-candidates-that-are-quasars": {
       "at": "2026-12-24T19:11:01Z",
@@ -21328,7 +21336,9 @@
     "4377": "/supergiants-same-variability-ten-years-apart",
     "4378": "/ninety-seven-technology-searches#followup-no-star-missing-on-schedule",
     "4379": "/2015-hb195-precovery#followup-neptune-10-3-resonance",
-    "4380": "/symbiotic-eclipse-2026-hendrik#followup-eclipses-on-harvard-plates-since-1928"
+    "4380": "/symbiotic-eclipse-2026-hendrik#followup-eclipses-on-harvard-plates-since-1928",
+    "4381": "/ogle-delta-scuti-timing-orbits",
+    "4382": "/sdss-sky-fibres-storm-glow"
   },
   "verifications": {
     "jws059": [

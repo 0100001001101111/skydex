@@ -4480,6 +4480,10 @@
       "at": "2026-12-26T14:34:03Z",
       "sha": "75c4bfe"
     },
+    "gaia-dr4-white-dwarfs-round-orbits": {
+      "at": "2026-12-27T14:23:18Z",
+      "sha": "a99a106"
+    },
     "gaia-dr4-wide-binary-angular-harmonics-holdout": {
       "at": "2026-12-22T02:55:35Z",
       "sha": "b175d9d"
@@ -21136,7 +21140,8 @@
     "4343": "/at-2016aqe-luminous-nuclear-flare",
     "4344": "/gaia16azv",
     "4345": "/gaia-dr4-bright-stars-missing-main-table",
-    "4346": "/lspm-j0426-2443-jet-knot"
+    "4346": "/lspm-j0426-2443-jet-knot",
+    "4347": "/gaia-dr4-white-dwarfs-round-orbits"
   },
   "verifications": {
     "jws059": [

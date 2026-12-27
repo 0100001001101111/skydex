@@ -12998,6 +12998,10 @@
       "at": "2026-12-19T14:22:12Z",
       "sha": "eb994cf"
     },
+    "gaia-dr4-tic134100174-disappearing-eclipses-quadruple/eclipse-season-2015-2023": {
+      "at": "2026-12-27T00:29:19Z",
+      "sha": "28591b5"
+    },
     "gaia-dr4-toi1130-d-and-hj-population-models/positions-and-velocities-check": {
       "at": "2026-12-25T11:36:24Z",
       "sha": "5e5a6be"
@@ -20062,7 +20066,8 @@
     "4110": "/h310801-h360032-subaru-tno",
     "4111": "/tic-432012467-changing-dips",
     "4112": "/h310801-h360032-subaru-tno",
-    "4113": "/compact-hierarchical-triples-tess-gaia-dr4#followup-eclipses-before-tess"
+    "4113": "/compact-hierarchical-triples-tess-gaia-dr4#followup-eclipses-before-tess",
+    "4115": "/gaia-dr4-tic134100174-disappearing-eclipses-quadruple#followup-eclipse-season-2015-2023"
   },
   "verifications": {
     "jws059": [

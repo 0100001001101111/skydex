@@ -12514,6 +12514,10 @@
       "at": "2026-12-24T22:19:43Z",
       "sha": "fc0d828"
     },
+    "gaia-dr4-2074708077180885504-eclipsing-865d/two-equal-giants-and-an-eclipse-in-1998": {
+      "at": "2026-12-27T08:27:32Z",
+      "sha": "70cbda9"
+    },
     "gaia-dr4-2147472313583736704/hidden-ultraviolet-light": {
       "at": "2026-12-27T05:16:31Z",
       "sha": "4fa7449"
@@ -20692,7 +20696,9 @@
     "4246": "/two-periodic-white-dwarfs",
     "4247": "/2mass-j18083208-1725549",
     "4248": "/euclid-dr1-j050856-304140-double-arc",
-    "4249": "/gaia-dr4-5601383548728752128-black-hole-candidate#followup-separate-positions-one-body-or-two"
+    "4249": "/gaia-dr4-5601383548728752128-black-hole-candidate#followup-separate-positions-one-body-or-two",
+    "4250": "/j184300-034753-flare-forecast-2028",
+    "4251": "/gaia-dr4-2074708077180885504-eclipsing-865d#followup-two-equal-giants-and-an-eclipse-in-1998"
   },
   "verifications": {
     "jws059": [

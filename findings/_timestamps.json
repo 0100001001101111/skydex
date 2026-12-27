@@ -1572,6 +1572,10 @@
       "at": "2026-12-26T11:29:15Z",
       "sha": "0a01d63"
     },
+    "el-ara-v0345-sgr": {
+      "at": "2026-12-27T14:35:44Z",
+      "sha": "c1a661f"
+    },
     "eleven-multi-opp-archival-tno-locks-cfht-decam": {
       "at": "2026-12-20T16:11:43Z",
       "sha": "a1972a6"
@@ -13810,6 +13814,10 @@
       "at": "2026-12-15T01:08:01Z",
       "sha": "6a4ad58"
     },
+    "gaia-four-block-periods/j0630-1808-two-frequencies": {
+      "at": "2026-12-27T14:35:26Z",
+      "sha": "ebc7982"
+    },
     "gaia-mond-wide-binaries/dr4-200pc-aqual-flame-eccentricity-audit": {
       "at": "2026-12-15T13:35:11Z",
       "sha": "eef6c37"
@@ -16387,6 +16395,9 @@
     ],
     "gaia-dr4-wide-triple-coherence/independent-reproduction-and-code-rerun": [
       "findings/followups/gaia-dr4-wide-triple-coherence/assets/independent-reproduction-and-code-rerun/corotation_audit.webp"
+    ],
+    "gaia-four-block-periods/j0630-1808-two-frequencies": [
+      "findings/followups/gaia-four-block-periods/assets/j0630-1808-two-frequencies/figure.webp"
     ],
     "gaia-mond-wide-binaries/dr4-200pc-aqual-flame-eccentricity-audit": [
       "findings/followups/gaia-mond-wide-binaries/assets/dr4-200pc-aqual-flame-eccentricity-audit/figure.webp"
@@ -21183,7 +21194,9 @@
     "4351": "/j2309-0004-heavy-companion",
     "4352": "/six-white-dwarfs-light-past-hydrogen-red-limit",
     "4353": "/tglc-times-are-for-the-chip-centre",
-    "4354": "/ogle-pairs-changing-eclipses"
+    "4354": "/ogle-pairs-changing-eclipses",
+    "4355": "/el-ara-v0345-sgr",
+    "4356": "/gaia-four-block-periods#followup-j0630-1808-two-frequencies"
   },
   "verifications": {
     "jws059": [

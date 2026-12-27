@@ -21764,7 +21764,8 @@
     "4496": "/rubin-x05-com1-edfs-b66-retrograde-polar-comet#followup-decam-precovery-2025",
     "4497": "/gaia-dr4-6205812337783120768",
     "4498": "/desi-single-fiber-lens-list-audit",
-    "4499": "/tess-chime-fast-radio-bursts-no-light"
+    "4499": "/tess-chime-fast-radio-bursts-no-light",
+    "4500": "/desi-sky-zodiacal-dust-motion"
   },
   "verifications": {
     "jws059": [

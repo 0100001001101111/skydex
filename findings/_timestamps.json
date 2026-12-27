@@ -480,6 +480,10 @@
       "at": "2026-12-13T16:29:37Z",
       "sha": "66e1607"
     },
+    "asteroid-colours-follow-spin": {
+      "at": "2026-12-27T21:58:01Z",
+      "sha": "0a012e5"
+    },
     "asteroid-pair-236777-2025-nn272": {
       "at": "2026-12-26T17:45:24Z",
       "sha": "c8ce982"
@@ -21870,7 +21874,8 @@
     "4513": "/landolt-standards-sa114-750-sa95-190",
     "4514": "/red-supergiants-listed-for-a-fade-2000-2009",
     "4515": "/blue-stragglers-extra-h-alpha-light",
-    "4516": "/magnetic-white-dwarf-lines-between-exposures"
+    "4516": "/magnetic-white-dwarf-lines-between-exposures",
+    "4517": "/asteroid-colours-follow-spin"
   },
   "verifications": {
     "jws059": [

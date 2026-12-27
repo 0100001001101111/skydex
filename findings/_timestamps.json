@@ -12242,6 +12242,10 @@
       "at": "2026-12-11T02:28:54Z",
       "sha": "7f30e0f"
     },
+    "gaia-dr4-4152421080966024704-disc-eclipses/four-earlier-eclipses-2015-2018": {
+      "at": "2026-12-27T01:58:51Z",
+      "sha": "7c7097a"
+    },
     "gaia-dr4-4156593143486667904/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -20102,7 +20106,8 @@
     "4122": "/gaia-dr4-tic34040424-precessing-eclipsing-triple#followup-eclipses-2014-2026-blind-test",
     "4123": "/gaia-dr4-unreported-supernovae",
     "4124": "/gaia-dr4-colour-factor-time-mismatch#followup-contact-binary-and-constant-star-controls",
-    "4125": "/gaia-dr4-452586203209558528-eclipsing-324d#followup-brightness-alone-gives-the-gaia-orbit"
+    "4125": "/gaia-dr4-452586203209558528-eclipsing-324d#followup-brightness-alone-gives-the-gaia-orbit",
+    "4126": "/gaia-dr4-4152421080966024704-disc-eclipses#followup-four-earlier-eclipses-2015-2018"
   },
   "verifications": {
     "jws059": [

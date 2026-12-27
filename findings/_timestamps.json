@@ -2520,6 +2520,10 @@
       "at": "2026-12-26T14:06:50Z",
       "sha": "5163483"
     },
+    "gaia-alerts-late-hydrogen": {
+      "at": "2026-12-27T14:46:22Z",
+      "sha": "ce85193"
+    },
     "gaia-atlas-ztf-white-dwarf-fades": {
       "at": "2026-12-16T04:53:19Z",
       "sha": "eaea3ed"
@@ -6127,6 +6131,10 @@
     "massive-star-episodic-ejections-cross-hr": {
       "at": "2026-12-17T11:19:20Z",
       "sha": "830a1e1"
+    },
+    "massive-white-dwarfs-pulsate-less": {
+      "at": "2026-12-27T14:48:08Z",
+      "sha": "1d9ff78"
     },
     "maxwell-survey-small-planets": {
       "at": "2026-12-26T08:18:14Z",
@@ -21221,7 +21229,10 @@
     "4358": "/gaia-false-quasar-redshift-stars",
     "4359": "/slltne3",
     "4360": "/gaia-false-quasar-redshift-luminous-stars",
-    "4361": "/spicy-90858-gray-recurring-fades#followup-a-second-star-half-an-arcsecond-away"
+    "4361": "/spicy-90858-gray-recurring-fades#followup-a-second-star-half-an-arcsecond-away",
+    "4362": "/gaia-alerts-late-hydrogen",
+    "4363": "/sn-2008bk-webb-2026-source",
+    "4364": "/massive-white-dwarfs-pulsate-less"
   },
   "verifications": {
     "jws059": [

@@ -11526,6 +11526,10 @@
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
     },
+    "compact-hierarchical-triples-tess-gaia-dr4/eclipses-before-tess": {
+      "at": "2026-12-27T00:18:33Z",
+      "sha": "1d2ab74"
+    },
     "corot-102631100-infrared-excess/technosignature-claims-scorecard": {
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
@@ -20057,7 +20061,8 @@
     "4109": "/wasp-166-15d",
     "4110": "/h310801-h360032-subaru-tno",
     "4111": "/tic-432012467-changing-dips",
-    "4112": "/h310801-h360032-subaru-tno"
+    "4112": "/h310801-h360032-subaru-tno",
+    "4113": "/compact-hierarchical-triples-tess-gaia-dr4#followup-eclipses-before-tess"
   },
   "verifications": {
     "jws059": [

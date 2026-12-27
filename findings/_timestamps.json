@@ -6240,6 +6240,10 @@
       "at": "2026-12-24T08:13:29Z",
       "sha": "d2e82ba"
     },
+    "magnetic-white-dwarf-lines-between-exposures": {
+      "at": "2026-12-27T21:56:21Z",
+      "sha": "4730efa"
+    },
     "magnetic-white-dwarf-pairs-hendrik": {
       "at": "2026-12-27T07:29:24Z",
       "sha": "38851aa"
@@ -21864,7 +21868,9 @@
     "4511": "/gaia-dr4-tess-giant-planet-sizes",
     "4512": "/desi-j1502-hydrogen-only-star-candidate",
     "4513": "/landolt-standards-sa114-750-sa95-190",
-    "4514": "/red-supergiants-listed-for-a-fade-2000-2009"
+    "4514": "/red-supergiants-listed-for-a-fade-2000-2009",
+    "4515": "/blue-stragglers-extra-h-alpha-light",
+    "4516": "/magnetic-white-dwarf-lines-between-exposures"
   },
   "verifications": {
     "jws059": [

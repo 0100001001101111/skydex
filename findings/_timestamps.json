@@ -1404,6 +1404,10 @@
       "at": "2026-12-20T08:37:05Z",
       "sha": "7cc149e"
     },
+    "dreams-01870706": {
+      "at": "2026-12-27T05:43:50Z",
+      "sha": "985ead8"
+    },
     "dso0004-distant-comet-candidate": {
       "at": "2026-12-23T09:14:47Z",
       "sha": "b8c0f97"
@@ -10232,6 +10236,10 @@
       "at": "2026-12-25T21:05:51Z",
       "sha": "fb9a1d0"
     },
+    "two-periodic-white-dwarfs": {
+      "at": "2026-12-27T05:43:30Z",
+      "sha": "a61678b"
+    },
     "two-rr-lyrae-second-beat-led-for-a-while": {
       "at": "2026-12-25T03:35:36Z",
       "sha": "245b202"
@@ -12278,6 +12286,10 @@
       "at": "2026-12-22T05:28:23Z",
       "sha": "520bc52"
     },
+    "gaia-dr4-1979834822280900224/companion-shines": {
+      "at": "2026-12-27T05:44:44Z",
+      "sha": "457b3d2"
+    },
     "gaia-dr4-201704622143041152/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -12541,6 +12553,10 @@
     "gaia-dr4-5589555964705650048-ellipsoidal-binary/paradigma-candidates-check": {
       "at": "2026-12-12T22:04:08Z",
       "sha": "82c0b75"
+    },
+    "gaia-dr4-5597869062894792192/companion-shines": {
+      "at": "2026-12-27T05:44:44Z",
+      "sha": "457b3d2"
     },
     "gaia-dr4-5601383548728752128-black-hole-candidate/harvard-pipeline-positions": {
       "at": "2026-12-27T03:58:06Z",
@@ -20358,7 +20374,10 @@
     "4176": "/j0248-6054-outer-arc",
     "4177": "/vela-glider",
     "4178": "/minute-hot-subdwarfs",
-    "4179": "/two-multifrequency-fields"
+    "4179": "/two-multifrequency-fields",
+    "4180": "/two-periodic-white-dwarfs",
+    "4181": "/dreams-01870706",
+    "4182": "/gaia-dr4-1979834822280900224#followup-companion-shines"
   },
   "verifications": {
     "jws059": [

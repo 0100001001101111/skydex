@@ -12558,6 +12558,10 @@
       "at": "2026-12-12T04:23:49Z",
       "sha": "dbab891"
     },
+    "gaia-dr4-colour-factor-time-mismatch/contact-binary-and-constant-star-controls": {
+      "at": "2026-12-27T01:28:06Z",
+      "sha": "21bb5a3"
+    },
     "gaia-dr4-dark-1507664470155950464/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -15459,6 +15463,9 @@
     ],
     "gaia-dr4-bright-zp-shoes-cepheid-h0/allsky-20k-wb-ccd-gate-zp-and-h0": [
       "findings/followups/gaia-dr4-bright-zp-shoes-cepheid-h0/assets/allsky-20k-wb-ccd-gate-zp-and-h0/figure.webp"
+    ],
+    "gaia-dr4-colour-factor-time-mismatch/contact-binary-and-constant-star-controls": [
+      "findings/followups/gaia-dr4-colour-factor-time-mismatch/assets/contact-binary-and-constant-star-controls/figure.webp"
     ],
     "gaia-dr4-disk-collapse-4153472/poss-plates": [
       "findings/followups/gaia-dr4-disk-collapse-4153472/assets/poss-plates/poss_plates.png"
@@ -20084,7 +20091,8 @@
     "4119": "/ogiebo-survey-v-giant-planets",
     "4121": "/gaia-dr4-binary-asteroid-pole-folding",
     "4122": "/gaia-dr4-tic34040424-precessing-eclipsing-triple#followup-eclipses-2014-2026-blind-test",
-    "4123": "/gaia-dr4-unreported-supernovae"
+    "4123": "/gaia-dr4-unreported-supernovae",
+    "4124": "/gaia-dr4-colour-factor-time-mismatch#followup-contact-binary-and-constant-star-controls"
   },
   "verifications": {
     "jws059": [

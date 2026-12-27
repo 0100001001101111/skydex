@@ -8868,6 +8868,10 @@
       "at": "2026-12-27T17:06:41Z",
       "sha": "c9896b8"
     },
+    "saturn-irregular-moon-candidate-c-2004-2023": {
+      "at": "2026-12-27T20:57:51Z",
+      "sha": "d834897"
+    },
     "saturn-prometheus-pandora-jpl-sat415-departure": {
       "at": "2026-12-22T16:56:27Z",
       "sha": "48c4a2d"
@@ -21693,7 +21697,8 @@
     "4468": "/unnamed-infrared-line-5-658-microns",
     "4469": "/potomac-star-stream-speed",
     "4470": "/tic-245082930",
-    "4471": "/tic-206327745-vanishing-eclipses#followup-three-star-model-and-asas-sn-dips"
+    "4471": "/tic-206327745-vanishing-eclipses#followup-three-star-model-and-asas-sn-dips",
+    "4472": "/saturn-irregular-moon-candidate-c-2004-2023"
   },
   "verifications": {
     "jws059": [

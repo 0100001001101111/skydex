@@ -4476,6 +4476,10 @@
       "at": "2026-12-11T20:47:50Z",
       "sha": "0c74c09"
     },
+    "gaia-four-block-periods": {
+      "at": "2026-12-27T09:00:44Z",
+      "sha": "801d3cf"
+    },
     "gaia-gc-ejecta-count-test-preregistered": {
       "at": "2026-12-18T15:36:27Z",
       "sha": "ff24523"
@@ -13590,6 +13594,10 @@
       "at": "2026-12-21T05:03:29Z",
       "sha": "e51cff9"
     },
+    "gaia-periodic-fields/five-period-comparisons": {
+      "at": "2026-12-27T09:00:33Z",
+      "sha": "27d83cc"
+    },
     "gaia-troi-00948-eclipse-source/ztf-dr24-eclipses": {
       "at": "2026-12-09T23:27:21Z",
       "sha": "273fcf8"
@@ -14129,6 +14137,10 @@
     "ngc4941-dwarf-satellite-candidate/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
+    },
+    "nine-white-dwarfs-minute-periods-hendrik/five-white-dwarf-waveforms": {
+      "at": "2026-12-27T08:59:48Z",
+      "sha": "c6875c3"
     },
     "nscn-v3-0182-0191-0196/nsc-decam-catalogue-precovery": {
       "at": "2026-12-16T08:15:16Z",
@@ -16091,6 +16103,9 @@
     "gaia-mond-wide-binaries/pysr-triple-diagnostic-and-shifted-sky-confirm": [
       "findings/followups/gaia-mond-wide-binaries/assets/pysr-triple-diagnostic-and-shifted-sky-confirm/gaia_dr4_wb_followup.webp"
     ],
+    "gaia-periodic-fields/five-period-comparisons": [
+      "findings/followups/gaia-periodic-fields/assets/five-period-comparisons/folds.webp"
+    ],
     "gaia-troi-00948-eclipse-source/ztf-dr24-eclipses": [
       "findings/followups/gaia-troi-00948-eclipse-source/assets/ztf-dr24-eclipses/eclipses.png"
     ],
@@ -16338,6 +16353,9 @@
     ],
     "ngc300-c5-fading-source/spitzer-jwst-muse-xagb-audit": [
       "findings/followups/ngc300-c5-fading-source/assets/spitzer-jwst-muse-xagb-audit/diagnostic.webp"
+    ],
+    "nine-white-dwarfs-minute-periods-hendrik/five-white-dwarf-waveforms": [
+      "findings/followups/nine-white-dwarfs-minute-periods-hendrik/assets/five-white-dwarf-waveforms/folds.webp"
     ],
     "ogle-2016-blg-0357/refit-controls-galactic-odds": [
       "findings/followups/ogle-2016-blg-0357/assets/refit-controls-galactic-odds/figure.webp"
@@ -20757,7 +20775,12 @@
     "4263": "/francis-1",
     "4264": "/gct0065-two-candidate-periods",
     "4265": "/peyton-survey-1-gaia-stars",
-    "4266": "/gaia-dr4-4310876271511486208-eclipsing-1291d#followup-wise-confirms-the-second-eclipse"
+    "4266": "/gaia-dr4-4310876271511486208-eclipsing-1291d#followup-wise-confirms-the-second-eclipse",
+    "4267": "/gaia-white-dwarf-period-tests",
+    "4268": "/eleven-nova-like-eruptions-2007-2021",
+    "4269": "/gaia-four-block-periods",
+    "4270": "/nine-white-dwarfs-minute-periods-hendrik#followup-five-white-dwarf-waveforms",
+    "4271": "/gaia-periodic-fields#followup-five-period-comparisons"
   },
   "verifications": {
     "jws059": [

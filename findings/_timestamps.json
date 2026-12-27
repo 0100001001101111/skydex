@@ -6048,6 +6048,10 @@
       "at": "2026-12-19T15:31:31Z",
       "sha": "649c8c2"
     },
+    "lsdr10-sdss-ngc3580-ugc2375-tidal-streams": {
+      "at": "2026-12-27T17:40:36Z",
+      "sha": "10c1de7"
+    },
     "lsdr10-southern-cluster-outer-halo-lsb-udgs": {
       "at": "2026-12-19T15:34:25Z",
       "sha": "65a44c7"
@@ -21483,7 +21487,8 @@
     "4413": "/gaia-dr4-quasar-dipole-survey-calibration-null",
     "4414": "/six-stars-faded-away-hendrik#followup-ophiuchus-star-back-since-2020-with-slow-waves",
     "4415": "/harvard-plate-dates-and-times",
-    "4416": "/a763-field-tnos-landi"
+    "4416": "/a763-field-tnos-landi",
+    "4417": "/lsdr10-sdss-ngc3580-ugc2375-tidal-streams"
   },
   "verifications": {
     "jws059": [

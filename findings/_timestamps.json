@@ -244,6 +244,10 @@
       "at": "2026-12-11T21:19:55Z",
       "sha": "639324d"
     },
+    "2mass-j16293509-2436104": {
+      "at": "2026-12-27T03:35:03Z",
+      "sha": "6780ebf"
+    },
     "2mass-j16350982-4342364": {
       "at": "2026-12-26T01:28:54Z",
       "sha": "715e477"
@@ -4440,6 +4444,10 @@
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
     },
+    "gaia20cgf-at-2020jvp": {
+      "at": "2026-12-27T03:35:03Z",
+      "sha": "6780ebf"
+    },
     "gaia23clq-star-behind-crab-nebula-dust": {
       "at": "2026-12-26T00:28:20Z",
       "sha": "9d51006"
@@ -6451,6 +6459,10 @@
     "peyton-survey-5-euclid-rings": {
       "at": "2026-12-26T08:47:42Z",
       "sha": "0189e06"
+    },
+    "peyton-survey-6-radio-lobes": {
+      "at": "2026-12-27T03:36:08Z",
+      "sha": "1064462"
     },
     "pg-0812-482": {
       "at": "2026-12-18T20:49:29Z",
@@ -10460,6 +10472,10 @@
       "at": "2026-12-24T10:18:02Z",
       "sha": "c23c608"
     },
+    "unnamed-infrared-line-5-658-microns": {
+      "at": "2026-12-27T03:35:03Z",
+      "sha": "6780ebf"
+    },
     "unwise-14yr-high-latitude-proper-motion-survey": {
       "at": "2026-12-22T17:04:21Z",
       "sha": "3a6d331"
@@ -13461,6 +13477,10 @@
     "j1812-1926-decade-opaque-occultation/mid-infrared-fade-and-2011-dip": {
       "at": "2026-12-24T09:48:51Z",
       "sha": "249606d"
+    },
+    "j230641-244055-white-dwarf-clock/forecast-for-14-november-2026": {
+      "at": "2026-12-27T03:35:03Z",
+      "sha": "6780ebf"
     },
     "jmrd-jovian-moons-2001-2026/jmrd241-jcc8sep": {
       "at": "2026-12-25T21:22:03Z",
@@ -20145,9 +20165,11 @@
     "4133": "/hd-221202-eclipses-returning#followup-own-three-star-fit-and-old-light",
     "4134": "/tic-91456407",
     "4135": "/h455837-h503922-two-jupiter-trojans",
+    "4136": "/2mass-j16293509-2436104",
     "4137": "/an-cam-third-star#followup-gaia-acceleration-and-harvard-plates",
     "4138": "/saturn-irregular-moon-candidate-2004-2023",
-    "4139": "/tic-339908175-01"
+    "4139": "/tic-339908175-01",
+    "4140": "/peyton-survey-6-radio-lobes"
   },
   "verifications": {
     "jws059": [

@@ -4840,6 +4840,10 @@
       "at": "2026-12-10T09:39:21Z",
       "sha": "5c3b70b"
     },
+    "hd-157785-22d": {
+      "at": "2026-12-27T11:43:47Z",
+      "sha": "7814959"
+    },
     "hd-162635": {
       "at": "2026-12-12T15:43:27Z",
       "sha": "de1b826"
@@ -5032,6 +5036,10 @@
       "at": "2026-12-13T02:12:31Z",
       "sha": "d5979d5"
     },
+    "hip-28304-two-transits": {
+      "at": "2026-12-27T11:43:26Z",
+      "sha": "751cecb"
+    },
     "hip-39330-gaia-dr4-epoch-null": {
       "at": "2026-12-18T17:13:31Z",
       "sha": "4447b64"
@@ -5055,6 +5063,10 @@
     "hip-90717-ca-ii-335d": {
       "at": "2026-12-20T14:55:12Z",
       "sha": "1ad5e20"
+    },
+    "hip-93326-two-transits": {
+      "at": "2026-12-27T11:43:55Z",
+      "sha": "8e3a339"
     },
     "hip-99770-gaia-dr4-astrometric-bend": {
       "at": "2026-12-15T03:56:21Z",
@@ -13714,6 +13726,10 @@
       "at": "2026-12-26T20:26:22Z",
       "sha": "11ae695"
     },
+    "galaxy-center-flare-and-switch-rates/warm-dust-followed-in-27-quasars": {
+      "at": "2026-12-27T11:43:17Z",
+      "sha": "c8ae0b0"
+    },
     "gct-archive-407-tnos/2026gp133-gct0562-decam-2018-nights": {
       "at": "2026-12-23T09:25:26Z",
       "sha": "60afc09"
@@ -20966,7 +20982,12 @@
     "4305": "/clofine-nebula-survey-oxygen-glows",
     "4306": "/6562-takoyaki-binary-candidate",
     "4307": "/gaia-dr4-tess-four-ellipsoidal-compact-binaries#followup-far-ultraviolet-temperature-limit",
-    "4308": "/gaia-dr4-1972391373387368064-double-dip#followup-tess-saw-both-dips"
+    "4308": "/gaia-dr4-1972391373387368064-double-dip#followup-tess-saw-both-dips",
+    "4309": "/hip-28304-two-transits",
+    "4310": "/hip-93326-two-transits",
+    "4311": "/galaxy-center-flare-and-switch-rates",
+    "4312": "/hd-157785-22d",
+    "4313": "/sfjc-archival-tno-precoveries"
   },
   "verifications": {
     "jws059": [

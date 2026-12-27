@@ -14606,6 +14606,10 @@
       "at": "2026-12-27T04:40:18Z",
       "sha": "b047515"
     },
+    "kic-9632829-self-lensing-binaries/joint-model-and-verdict": {
+      "at": "2026-12-27T23:22:30Z",
+      "sha": "a593051"
+    },
     "lens-first-silent-lensed-grb-search/full54-allsky-extension": {
       "at": "2026-12-14T20:59:59Z",
       "sha": "9ddd049"
@@ -17083,6 +17087,9 @@
     "kic-9632829-self-lensing-binaries/gaia-velocity-and-kepler-pulse-audit": [
       "findings/followups/kic-9632829-self-lensing-binaries/assets/gaia-velocity-and-kepler-pulse-audit/diagnostic.png",
       "findings/followups/kic-9632829-self-lensing-binaries/assets/gaia-velocity-and-kepler-pulse-audit/pixels.png"
+    ],
+    "kic-9632829-self-lensing-binaries/joint-model-and-verdict": [
+      "findings/followups/kic-9632829-self-lensing-binaries/assets/joint-model-and-verdict/figure.webp"
     ],
     "lens-first-silent-lensed-grb-search/full54-allsky-extension": [
       "findings/followups/lens-first-silent-lensed-grb-search/assets/full54-allsky-extension/fig_full54_extension.webp"
@@ -21967,7 +21974,8 @@
     "4533": "/seven-plate-cameras-wrong-times",
     "4534": "/galaxy-center-flare-and-switch-rates",
     "4535": "/poss2-plate-dates-and-times",
-    "4536": "/future-brightest-stars-hd-179939"
+    "4536": "/future-brightest-stars-hd-179939",
+    "4537": "/kic-9632829-self-lensing-binaries#followup-joint-model-and-verdict"
   },
   "verifications": {
     "jws059": [

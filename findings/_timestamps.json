@@ -11514,6 +11514,10 @@
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
     },
+    "2025-ne552-precovery/ne552-palomar-2009": {
+      "at": "2026-12-27T06:29:02Z",
+      "sha": "1e66573"
+    },
     "2025-nm236/season-holdouts-and-massless-saturn": {
       "at": "2026-12-15T05:33:29Z",
       "sha": "86d2e11"
@@ -15314,6 +15318,10 @@
     ],
     "2022-tw58/neptune-resonance-both-directions": [
       "findings/followups/2022-tw58/assets/neptune-resonance-both-directions/resonance.png"
+    ],
+    "2025-ne552-precovery/ne552-palomar-2009": [
+      "findings/followups/2025-ne552-precovery/assets/ne552-palomar-2009/palomar.webp",
+      "findings/followups/2025-ne552-precovery/assets/ne552-palomar-2009/surveys.webp"
     ],
     "2026-dy92/dy92-chile-fit": [
       "findings/followups/2026-dy92/assets/dy92-chile-fit/forecast.webp",
@@ -20409,7 +20417,8 @@
     "4187": "/vanished-giant-2022-hendrik",
     "4188": "/hd-22877-almost-no-hydrogen",
     "4189": "/wiseu-j081601-194048-cold-brown-dwarf-candidate",
-    "4190": "/seventeen-cold-brown-dwarfs-near-the-milky-way"
+    "4190": "/seventeen-cold-brown-dwarfs-near-the-milky-way",
+    "4191": "/2025-ne552-precovery#followup-ne552-palomar-2009"
   },
   "verifications": {
     "jws059": [

@@ -15386,6 +15386,10 @@
       "at": "2026-12-24T06:06:22Z",
       "sha": "0ff3541"
     },
+    "two-young-stars-nearly-vanished-2026-hendrik/spins-in-6-days-and-flared-in-2020": {
+      "at": "2026-12-27T13:39:12Z",
+      "sha": "2353cc5"
+    },
     "tyc-1477-344-1/archival-rv-check": {
       "at": "2026-12-10T01:20:52Z",
       "sha": "f891ec6"
@@ -21063,7 +21067,8 @@
     "4328": "/planet-y-tilted-kuiper-belt-retest#followup-independent-replication",
     "4329": "/gaia-dr4-3217197621607274496-dipper#followup-small-dips-repeat-with-the-spin",
     "4330": "/compact-hierarchical-triples-tess-gaia-dr4#followup-outer-period",
-    "4331": "/peyton-survey-11-moving-stars-reticulum"
+    "4331": "/peyton-survey-11-moving-stars-reticulum",
+    "4332": "/two-young-stars-nearly-vanished-2026-hendrik#followup-spins-in-6-days-and-flared-in-2020"
   },
   "verifications": {
     "jws059": [

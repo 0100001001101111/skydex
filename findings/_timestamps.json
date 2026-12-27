@@ -12038,6 +12038,10 @@
       "at": "2026-12-27T00:18:33Z",
       "sha": "1d2ab74"
     },
+    "compact-hierarchical-triples-tess-gaia-dr4/outer-period": {
+      "at": "2026-12-27T13:11:36Z",
+      "sha": "d720443"
+    },
     "corot-102631100-infrared-excess/technosignature-claims-scorecard": {
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
@@ -12721,6 +12725,10 @@
     "gaia-dr4-3158024448422975104-k5v-compact-remnant/catalogue-check-and-periastron-uncertainty": {
       "at": "2026-12-20T18:59:12Z",
       "sha": "d84db07"
+    },
+    "gaia-dr4-3217197621607274496-dipper/small-dips-repeat-with-the-spin": {
+      "at": "2026-12-27T13:11:13Z",
+      "sha": "54f18a7"
     },
     "gaia-dr4-3340527779312131584/companion-is-brown-dwarf-sized": {
       "at": "2026-12-26T00:18:55Z",
@@ -15845,6 +15853,9 @@
     "chiminigagua-moon/chiminigagua-nine-dates": [
       "findings/followups/chiminigagua-moon/assets/chiminigagua-nine-dates/forecast.webp",
       "findings/followups/chiminigagua-moon/assets/chiminigagua-nine-dates/moon.webp"
+    ],
+    "compact-hierarchical-triples-tess-gaia-dr4/outer-period": [
+      "findings/followups/compact-hierarchical-triples-tess-gaia-dr4/assets/outer-period/figure.webp"
     ],
     "cwise-j061548-vanishing-midir-source/deblended-lightcurve-spitzer-ukidss-higal": [
       "findings/followups/cwise-j061548-vanishing-midir-source/assets/deblended-lightcurve-spitzer-ukidss-higal/lightcurve.webp"
@@ -21041,7 +21052,9 @@
     "4325": "/gaia-2062595376051254016-waveform",
     "4326": "/minute-hot-subdwarfs",
     "4327": "/three-white-dwarf-colour-cycles",
-    "4328": "/planet-y-tilted-kuiper-belt-retest#followup-independent-replication"
+    "4328": "/planet-y-tilted-kuiper-belt-retest#followup-independent-replication",
+    "4329": "/gaia-dr4-3217197621607274496-dipper#followup-small-dips-repeat-with-the-spin",
+    "4330": "/compact-hierarchical-triples-tess-gaia-dr4#followup-outer-period"
   },
   "verifications": {
     "jws059": [

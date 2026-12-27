@@ -5120,6 +5120,10 @@
       "at": "2026-12-23T18:31:25Z",
       "sha": "1d5615d"
     },
+    "helium-stars-outside-wolf-rayet-catalog": {
+      "at": "2026-12-27T19:16:52Z",
+      "sha": "cf4b84d"
+    },
     "hermes-fashi-j050141": {
       "at": "2026-12-09T21:44:30Z",
       "sha": "b4e49f3"
@@ -21568,7 +21572,8 @@
     "4438": "/decam-archive-32-tnos-landi",
     "4439": "/roman-lmc-double-mode-dsct-2",
     "4440": "/seven-plate-cameras-wrong-times",
-    "4442": "/jupiter-saturn-itf-2003-2026"
+    "4442": "/jupiter-saturn-itf-2003-2026",
+    "4443": "/helium-stars-outside-wolf-rayet-catalog"
   },
   "verifications": {
     "jws059": [

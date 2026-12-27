@@ -14238,6 +14238,10 @@
       "at": "2026-12-22T05:28:18Z",
       "sha": "862500a"
     },
+    "old-eclipsing-stars-that-stopped/v344-cen-is-still-fading": {
+      "at": "2026-12-27T10:46:04Z",
+      "sha": "7b1ce0b"
+    },
     "omega-cen-gaia-dr4-fast-core-stars-spurious/ocs-paper-h-joint-context": {
       "at": "2026-12-18T15:36:18Z",
       "sha": "c14c17d"
@@ -20888,7 +20892,8 @@
     "4296": "/asas-180735-5929-probable-nova-of-2007#followup-faint-in-1975-bright-by-1995",
     "4297": "/fashi-alfalfa-position-dependence#followup-offset-changes-with-declination",
     "4299": "/gaia-dr4-spherex-channel0-cl2-falsification-audit",
-    "4300": "/epic-211387292-planet-candidate"
+    "4300": "/epic-211387292-planet-candidate",
+    "4301": "/old-eclipsing-stars-that-stopped#followup-v344-cen-is-still-fading"
   },
   "verifications": {
     "jws059": [

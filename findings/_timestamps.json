@@ -12698,6 +12698,10 @@
       "at": "2026-12-11T17:01:47Z",
       "sha": "9aa813e"
     },
+    "gaia-dr4-4204095103883846784-giant-two-fades/one-curve-fits-both-fades": {
+      "at": "2026-12-27T09:53:03Z",
+      "sha": "e893c06"
+    },
     "gaia-dr4-425081198286054144/two-evolved-near-twins": {
       "at": "2026-12-25T10:49:49Z",
       "sha": "5251a59"
@@ -20818,7 +20822,9 @@
     "4282": "/gaia20cgf-at-2020jvp",
     "4283": "/gaia-white-dwarf-period-tests",
     "4284": "/gaia-four-block-periods",
-    "4285": "/gaia-periodic-fields"
+    "4285": "/gaia-periodic-fields",
+    "4286": "/hd-22877-almost-no-hydrogen",
+    "4287": "/gaia-dr4-4204095103883846784-giant-two-fades#followup-one-curve-fits-both-fades"
   },
   "verifications": {
     "jws059": [

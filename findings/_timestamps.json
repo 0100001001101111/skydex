@@ -8900,6 +8900,10 @@
       "at": "2026-12-24T05:04:17Z",
       "sha": "000f854"
     },
+    "sparc-efe-covariance-rebinning-halo-benchmark": {
+      "at": "2026-12-27T11:17:32Z",
+      "sha": "e2222ec"
+    },
     "spherex-c-type-asteroid-hydration-band": {
       "at": "2026-12-11T20:58:05Z",
       "sha": "1e6b98e"
@@ -12402,6 +12406,10 @@
       "at": "2026-12-16T05:42:39Z",
       "sha": "52c6be1"
     },
+    "exoplanet-archive-default-transit-times-wrong-clock/clock-checks-and-correction-table": {
+      "at": "2026-12-27T11:18:32Z",
+      "sha": "af59457"
+    },
     "fashi-alfalfa-position-dependence/kwon-arecibo-spectra": {
       "at": "2026-12-24T09:08:58Z",
       "sha": "9587751"
@@ -12637,6 +12645,10 @@
     "gaia-dr4-277802646532785920/weight-limit-and-speed-test": {
       "at": "2026-12-27T04:35:34Z",
       "sha": "71199b2"
+    },
+    "gaia-dr4-2870538750879109504-dusty-episode/very-small-grains-since-2012": {
+      "at": "2026-12-27T11:16:36Z",
+      "sha": "0b5c491"
     },
     "gaia-dr4-309743008344194816/tess-eclipsing-inner-binary-triple": {
       "at": "2026-12-16T23:31:46Z",
@@ -13857,6 +13869,10 @@
     "hd-67065-hd-39660-dark-companions/light-fractions-do-not-exclude-twins": {
       "at": "2026-12-11T19:25:30Z",
       "sha": "6055129"
+    },
+    "hd-7977-missed-the-solar-system/old-plates-and-third-body": {
+      "at": "2026-12-27T11:18:32Z",
+      "sha": "af59457"
     },
     "hd-97841-ab-b/preprint-eclipse-timing-refit": {
       "at": "2026-12-13T17:14:00Z",
@@ -15538,6 +15554,10 @@
       "at": "2026-12-19T07:07:16Z",
       "sha": "27f5f6b"
     },
+    "white-dwarf-weighed-by-bent-light/companions-neighbours-and-more-lenses": {
+      "at": "2026-12-27T11:18:32Z",
+      "sha": "af59457"
+    },
     "wise-j195159-ir-excess-fade-hendrik/technosignature-claims-scorecard": {
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
@@ -15889,6 +15909,9 @@
     ],
     "euclid-dr1-m81-three-resolved-dwarfs/subaru-hsc-ufd1-detection": [
       "findings/followups/euclid-dr1-m81-three-resolved-dwarfs/assets/subaru-hsc-ufd1-detection/figure.webp"
+    ],
+    "exoplanet-archive-default-transit-times-wrong-clock/clock-checks-and-correction-table": [
+      "findings/followups/exoplanet-archive-default-transit-times-wrong-clock/assets/clock-checks-and-correction-table/figure.webp"
     ],
     "fashi-alfalfa-position-dependence/kwon-arecibo-spectra": [
       "findings/followups/fashi-alfalfa-position-dependence/assets/kwon-arecibo-spectra/hydrogen.webp",
@@ -16243,6 +16266,10 @@
     ],
     "hd-22877-almost-no-hydrogen/dust-probably-changed-since-1996": [
       "findings/followups/hd-22877-almost-no-hydrogen/assets/dust-probably-changed-since-1996/dust.webp"
+    ],
+    "hd-7977-missed-the-solar-system/old-plates-and-third-body": [
+      "findings/followups/hd-7977-missed-the-solar-system/assets/old-plates-and-third-body/century.webp",
+      "findings/followups/hd-7977-missed-the-solar-system/assets/old-plates-and-third-body/chart.webp"
     ],
     "hd-97841-ab-b/preprint-eclipse-timing-refit": [
       "findings/followups/hd-97841-ab-b/assets/preprint-eclipse-timing-refit/figure.webp"
@@ -16950,6 +16977,13 @@
     ],
     "wdj1926-0034/ps1-galex-ztf2026-phase-record": [
       "findings/followups/wdj1926-0034/assets/ps1-galex-ztf2026-phase-record/figure.webp"
+    ],
+    "white-dwarf-weighed-by-bent-light/companions-neighbours-and-more-lenses": [
+      "findings/followups/white-dwarf-weighed-by-bent-light/assets/companions-neighbours-and-more-lenses/sky-2018.webp",
+      "findings/followups/white-dwarf-weighed-by-bent-light/assets/companions-neighbours-and-more-lenses/sky-2019.webp",
+      "findings/followups/white-dwarf-weighed-by-bent-light/assets/companions-neighbours-and-more-lenses/sky-2022.webp",
+      "findings/followups/white-dwarf-weighed-by-bent-light/assets/companions-neighbours-and-more-lenses/sky-2024.webp",
+      "findings/followups/white-dwarf-weighed-by-bent-light/assets/companions-neighbours-and-more-lenses/tests.webp"
     ],
     "wise-warm-dust-sun-like-stars/archival-plates": [
       "findings/followups/wise-warm-dust-sun-like-stars/assets/archival-plates/plates_lightcurves.png"
@@ -20893,7 +20927,10 @@
     "4297": "/fashi-alfalfa-position-dependence#followup-offset-changes-with-declination",
     "4299": "/gaia-dr4-spherex-channel0-cl2-falsification-audit",
     "4300": "/epic-211387292-planet-candidate",
-    "4301": "/old-eclipsing-stars-that-stopped#followup-v344-cen-is-still-fading"
+    "4301": "/old-eclipsing-stars-that-stopped#followup-v344-cen-is-still-fading",
+    "4302": "/sparc-efe-covariance-rebinning-halo-benchmark",
+    "4303": "/gaia-dr4-2870538750879109504-dusty-episode#followup-very-small-grains-since-2012",
+    "4304": "/exoplanet-archive-default-transit-times-wrong-clock"
   },
   "verifications": {
     "jws059": [

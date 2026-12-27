@@ -3896,6 +3896,10 @@
       "at": "2026-12-19T15:31:55Z",
       "sha": "ad762d2"
     },
+    "gaia-dr4-fourteen-microlensing-candidates": {
+      "at": "2026-12-27T14:56:44Z",
+      "sha": "eed7c6b"
+    },
     "gaia-dr4-fuv-bright-binaries-fast-rotation": {
       "at": "2026-12-26T11:41:53Z",
       "sha": "191e970"
@@ -21257,7 +21261,8 @@
     "4366": "/harvard-fa-plate-times-1949-1954",
     "4367": "/blue-stragglers-extra-h-alpha-light",
     "4368": "/euclid-type-ia-supernovae-without-a-galaxy",
-    "4369": "/gwtc-6-weak-triggers-four-pipelines"
+    "4369": "/gwtc-6-weak-triggers-four-pipelines",
+    "4370": "/gaia-dr4-fourteen-microlensing-candidates"
   },
   "verifications": {
     "jws059": [

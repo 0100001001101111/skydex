@@ -2136,6 +2136,10 @@
       "at": "2026-12-18T22:35:05Z",
       "sha": "3e95659"
     },
+    "euclid-four-transients-hendrik": {
+      "at": "2026-12-27T07:26:59Z",
+      "sha": "4cc9f5b"
+    },
     "euclid-gaia-wide-white-dwarf-pairs": {
       "at": "2026-12-16T05:41:31Z",
       "sha": "5f795fa"
@@ -5988,6 +5992,10 @@
       "at": "2026-12-27T04:56:34Z",
       "sha": "2d14690"
     },
+    "microlens-mass-gaia17ddp-hendrik": {
+      "at": "2026-12-27T07:25:44Z",
+      "sha": "92f852b"
+    },
     "mifflin-decam-subaru-links": {
       "at": "2026-12-21T00:44:34Z",
       "sha": "fabfc81"
@@ -6236,6 +6244,10 @@
       "at": "2026-12-24T18:53:42Z",
       "sha": "a205be6"
     },
+    "nine-young-stars-outburst-hendrik": {
+      "at": "2026-12-27T07:26:10Z",
+      "sha": "d5f2b7c"
+    },
     "ninety-seven-technology-searches": {
       "at": "2026-12-27T07:04:58Z",
       "sha": "015c761"
@@ -6299,6 +6311,10 @@
     "nsvs-5728856-beat-getting-longer": {
       "at": "2026-12-24T10:35:50Z",
       "sha": "281b366"
+    },
+    "nuclei-infrared-flares-hendrik": {
+      "at": "2026-12-27T07:26:03Z",
+      "sha": "2811c1f"
     },
     "ny-cam-interacting": {
       "at": "2026-12-12T15:49:12Z",
@@ -6715,6 +6731,10 @@
     "red-supergiant-fadings-harvard-plates": {
       "at": "2026-12-25T08:24:19Z",
       "sha": "50181b9"
+    },
+    "repeated-outbursts-hendrik": {
+      "at": "2026-12-27T07:27:21Z",
+      "sha": "b57d104"
     },
     "repsolda-wobble-interpretation": {
       "at": "2026-12-10T18:42:40Z",
@@ -8624,6 +8644,10 @@
       "at": "2026-12-19T19:15:56Z",
       "sha": "80160a9"
     },
+    "six-stars-faded-away-hendrik": {
+      "at": "2026-12-27T07:25:37Z",
+      "sha": "e732f8d"
+    },
     "sixteen-white-dwarfs-eclipsed-gaia-decam-tess": {
       "at": "2026-12-26T11:42:11Z",
       "sha": "c05f94f"
@@ -8895,6 +8919,10 @@
     "subaru-zwcl0857-two-cold-classical-kbos-and-r27-census": {
       "at": "2026-12-25T00:50:43Z",
       "sha": "09f0fd4"
+    },
+    "sunlike-dust-burst-hendrik": {
+      "at": "2026-12-27T07:26:17Z",
+      "sha": "4fa3050"
     },
     "sunside-impactor-defense-benchmark-suite": {
       "at": "2026-12-26T05:42:58Z",
@@ -9239,6 +9267,10 @@
     "tic-121288508-eclipsing-companion": {
       "at": "2026-12-12T01:41:11Z",
       "sha": "7b8ad08"
+    },
+    "tic-121711740-low-mass-eclipsing-binary-hendrik": {
+      "at": "2026-12-27T07:25:19Z",
+      "sha": "35d6600"
     },
     "tic-122332462-single-transit": {
       "at": "2026-12-26T18:24:08Z",
@@ -10303,6 +10335,10 @@
     "two-stars-went-dark": {
       "at": "2026-12-26T14:13:49Z",
       "sha": "dd3ae50"
+    },
+    "two-young-stars-nearly-vanished-2026-hendrik": {
+      "at": "2026-12-27T07:25:14Z",
+      "sha": "22abeb1"
     },
     "tyc-1068-2128-1-neutron-star-candidate": {
       "at": "2026-12-15T22:50:43Z",
@@ -20501,7 +20537,16 @@
     "4201": "/gaia-dr4-unreported-supernovae",
     "4202": "/peyton-survey-3-radio-sky",
     "4203": "/2mass-j18083208-1725549",
-    "4204": "/minute-hot-subdwarfs"
+    "4204": "/minute-hot-subdwarfs",
+    "4205": "/tic-121711740-low-mass-eclipsing-binary-hendrik",
+    "4206": "/two-young-stars-nearly-vanished-2026-hendrik",
+    "4207": "/microlens-mass-gaia17ddp-hendrik",
+    "4208": "/sunlike-dust-burst-hendrik",
+    "4209": "/six-stars-faded-away-hendrik",
+    "4210": "/nine-young-stars-outburst-hendrik",
+    "4211": "/nuclei-infrared-flares-hendrik",
+    "4212": "/euclid-four-transients-hendrik",
+    "4213": "/repeated-outbursts-hendrik"
   },
   "verifications": {
     "jws059": [

@@ -6684,6 +6684,14 @@
       "at": "2026-12-27T11:56:25Z",
       "sha": "c8ea148"
     },
+    "peyton-survey-11-moving-stars-reticulum": {
+      "at": "2026-12-27T13:37:33Z",
+      "sha": "f2adc96"
+    },
+    "peyton-survey-11-new-lights-reticulum": {
+      "at": "2026-12-27T13:37:33Z",
+      "sha": "f2adc96"
+    },
     "peyton-survey-2-euclid-rings": {
       "at": "2026-12-25T06:43:53Z",
       "sha": "9e01b06"
@@ -21054,7 +21062,8 @@
     "4327": "/three-white-dwarf-colour-cycles",
     "4328": "/planet-y-tilted-kuiper-belt-retest#followup-independent-replication",
     "4329": "/gaia-dr4-3217197621607274496-dipper#followup-small-dips-repeat-with-the-spin",
-    "4330": "/compact-hierarchical-triples-tess-gaia-dr4#followup-outer-period"
+    "4330": "/compact-hierarchical-triples-tess-gaia-dr4#followup-outer-period",
+    "4331": "/peyton-survey-11-moving-stars-reticulum"
   },
   "verifications": {
     "jws059": [

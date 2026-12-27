@@ -6144,6 +6144,10 @@
       "at": "2026-12-27T17:40:36Z",
       "sha": "10c1de7"
     },
+    "lsdr10-sdss-ps1-three-2mrs-tidal-features": {
+      "at": "2026-12-27T22:15:13Z",
+      "sha": "986d06d"
+    },
     "lsdr10-southern-cluster-outer-halo-lsb-udgs": {
       "at": "2026-12-19T15:34:25Z",
       "sha": "65a44c7"
@@ -16106,6 +16110,10 @@
       "at": "2026-12-25T23:41:27Z",
       "sha": "db808dd"
     },
+    "v1032-mon-eclipses-switched-on/eclipse-times-jumped-january-2025": {
+      "at": "2026-12-27T22:15:46Z",
+      "sha": "ff0c73f"
+    },
     "v345-lac-tess-eclipsing-binary-candidates/interactive-3d-galactic-map": {
       "at": "2026-12-25T09:31:35Z",
       "sha": "8c023db"
@@ -21880,7 +21888,9 @@
     "4515": "/blue-stragglers-extra-h-alpha-light",
     "4516": "/magnetic-white-dwarf-lines-between-exposures",
     "4517": "/asteroid-colours-follow-spin",
-    "4518": "/akari-list-gaps-milky-way-center"
+    "4518": "/akari-list-gaps-milky-way-center",
+    "4519": "/lsdr10-sdss-ps1-three-2mrs-tidal-features",
+    "4520": "/v1032-mon-eclipses-switched-on#followup-eclipse-times-jumped-january-2025"
   },
   "verifications": {
     "jws059": [

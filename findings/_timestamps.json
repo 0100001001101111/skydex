@@ -1516,6 +1516,10 @@
       "at": "2026-12-13T00:11:55Z",
       "sha": "d994c1e"
     },
+    "edge-on-slow-rotators-misread-bars": {
+      "at": "2026-12-27T04:13:56Z",
+      "sha": "267687a"
+    },
     "eggr-199-orbit-interpretation": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
@@ -20206,7 +20210,8 @@
     "4146": "/spirits-17fe-webb-2026",
     "4147": "/gaia22cbg-ngc253-brightening",
     "4148": "/gaia20bsc-ngc2403-brightening",
-    "4149": "/gaia23apy-ngc253-brightening"
+    "4149": "/gaia23apy-ngc253-brightening",
+    "4150": "/edge-on-slow-rotators-misread-bars"
   },
   "verifications": {
     "jws059": [

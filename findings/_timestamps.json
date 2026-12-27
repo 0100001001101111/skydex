@@ -12274,6 +12274,10 @@
       "at": "2026-12-18T23:37:23Z",
       "sha": "66b3e29"
     },
+    "gaia-dr4-452586203209558528-eclipsing-324d/brightness-alone-gives-the-gaia-orbit": {
+      "at": "2026-12-27T01:32:46Z",
+      "sha": "7f277f1"
+    },
     "gaia-dr4-4557113343632888704-dark-companion/scan-angle-test": {
       "at": "2026-12-24T22:19:43Z",
       "sha": "fc0d828"
@@ -20092,7 +20096,8 @@
     "4121": "/gaia-dr4-binary-asteroid-pole-folding",
     "4122": "/gaia-dr4-tic34040424-precessing-eclipsing-triple#followup-eclipses-2014-2026-blind-test",
     "4123": "/gaia-dr4-unreported-supernovae",
-    "4124": "/gaia-dr4-colour-factor-time-mismatch#followup-contact-binary-and-constant-star-controls"
+    "4124": "/gaia-dr4-colour-factor-time-mismatch#followup-contact-binary-and-constant-star-controls",
+    "4125": "/gaia-dr4-452586203209558528-eclipsing-324d#followup-brightness-alone-gives-the-gaia-orbit"
   },
   "verifications": {
     "jws059": [

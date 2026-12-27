@@ -6576,6 +6576,10 @@
       "at": "2026-12-12T08:50:10Z",
       "sha": "99c671b"
     },
+    "no-coming-star-merger-in-376395-pairs": {
+      "at": "2026-12-27T21:33:01Z",
+      "sha": "2b5188a"
+    },
     "no-numbered-asteroid-missing-since-2000": {
       "at": "2026-12-27T21:22:17Z",
       "sha": "8d19763"
@@ -21729,7 +21733,9 @@
     "4484": "/asteroid-pair-236777-2025-nn272",
     "4485": "/no-numbered-asteroid-missing-since-2000",
     "4486": "/at-2016aqe-luminous-nuclear-flare",
-    "4487": "/aw-lyn-lost-its-fast-beat"
+    "4487": "/aw-lyn-lost-its-fast-beat",
+    "4488": "/ceers-ddt-106279-wd-t-dwarf",
+    "4489": "/no-coming-star-merger-in-376395-pairs"
   },
   "verifications": {
     "jws059": [

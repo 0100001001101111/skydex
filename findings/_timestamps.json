@@ -10896,6 +10896,10 @@
       "at": "2026-12-17T11:19:32Z",
       "sha": "42fc992"
     },
+    "warm-dust-switches-hendrik": {
+      "at": "2026-12-27T06:17:30Z",
+      "sha": "2445837"
+    },
     "warm-fast-cycles": {
       "at": "2026-12-23T01:56:45Z",
       "sha": "9509a0c"
@@ -20384,7 +20388,8 @@
     "4182": "/gaia-dr4-1979834822280900224#followup-companion-shines",
     "4183": "/tic-152289240-01",
     "4184": "/gaia-dr4-2147472313583736704#followup-hidden-ultraviolet-light",
-    "4185": "/giant-arc-vanishes-in-new-data"
+    "4185": "/giant-arc-vanishes-in-new-data",
+    "4186": "/warm-dust-switches-hendrik"
   },
   "verifications": {
     "jws059": [

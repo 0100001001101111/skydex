@@ -8944,6 +8944,10 @@
       "at": "2026-12-20T07:10:20Z",
       "sha": "02b8277"
     },
+    "seven-plate-cameras-wrong-times": {
+      "at": "2026-12-27T19:05:58Z",
+      "sha": "1fd06ad"
+    },
     "seven-supernovae-rising-in-tess": {
       "at": "2026-12-26T00:00:21Z",
       "sha": "1947ae0"
@@ -21562,7 +21566,8 @@
     "4436": "/wd-j1624-j1804-eclipse-candidates",
     "4437": "/wd-j1834-6752-irregular-dimming",
     "4438": "/decam-archive-32-tnos-landi",
-    "4439": "/roman-lmc-double-mode-dsct-2"
+    "4439": "/roman-lmc-double-mode-dsct-2",
+    "4440": "/seven-plate-cameras-wrong-times"
   },
   "verifications": {
     "jws059": [

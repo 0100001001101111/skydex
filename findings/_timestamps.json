@@ -8844,6 +8844,10 @@
       "at": "2026-12-27T07:25:37Z",
       "sha": "e732f8d"
     },
+    "six-white-dwarfs-light-past-hydrogen-red-limit": {
+      "at": "2026-12-27T14:30:26Z",
+      "sha": "ac16e26"
+    },
     "sixteen-white-dwarfs-eclipsed-gaia-decam-tess": {
       "at": "2026-12-26T11:42:11Z",
       "sha": "c05f94f"
@@ -21161,7 +21165,8 @@
     "4348": "/tic-448567661-four-dips",
     "4349": "/tic-219605936",
     "4350": "/gaia-dr4-brightest-stars-bad-fortnight",
-    "4351": "/j2309-0004-heavy-companion"
+    "4351": "/j2309-0004-heavy-companion",
+    "4352": "/six-white-dwarfs-light-past-hydrogen-red-limit"
   },
   "verifications": {
     "jws059": [

@@ -12598,6 +12598,10 @@
       "at": "2026-12-22T05:28:23Z",
       "sha": "520bc52"
     },
+    "gaia-dr4-1972391373387368064-double-dip/tess-saw-both-dips": {
+      "at": "2026-12-27T11:40:31Z",
+      "sha": "5ff4c6d"
+    },
     "gaia-dr4-1979834822280900224/companion-shines": {
       "at": "2026-12-27T05:44:44Z",
       "sha": "457b3d2"
@@ -20961,7 +20965,8 @@
     "4304": "/exoplanet-archive-default-transit-times-wrong-clock",
     "4305": "/clofine-nebula-survey-oxygen-glows",
     "4306": "/6562-takoyaki-binary-candidate",
-    "4307": "/gaia-dr4-tess-four-ellipsoidal-compact-binaries#followup-far-ultraviolet-temperature-limit"
+    "4307": "/gaia-dr4-tess-four-ellipsoidal-compact-binaries#followup-far-ultraviolet-temperature-limit",
+    "4308": "/gaia-dr4-1972391373387368064-double-dip#followup-tess-saw-both-dips"
   },
   "verifications": {
     "jws059": [

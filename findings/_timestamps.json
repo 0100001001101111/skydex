@@ -2336,6 +2336,10 @@
       "at": "2026-12-18T10:49:20Z",
       "sha": "706b572"
     },
+    "five-tno-links-coias": {
+      "at": "2026-12-27T03:47:21Z",
+      "sha": "60d8735"
+    },
     "fl16y-chandra-counts": {
       "at": "2026-12-15T18:20:27Z",
       "sha": "0ee12bb"
@@ -20170,7 +20174,8 @@
     "4138": "/saturn-irregular-moon-candidate-2004-2023",
     "4139": "/tic-339908175-01",
     "4140": "/peyton-survey-6-radio-lobes",
-    "4141": "/marion-4-habitable-zone-planets"
+    "4141": "/marion-4-habitable-zone-planets",
+    "4142": "/five-tno-links-coias"
   },
   "verifications": {
     "jws059": [

@@ -11418,6 +11418,10 @@
       "at": "2026-12-12T04:23:34Z",
       "sha": "e8654d2"
     },
+    "an-cam-third-star/gaia-acceleration-and-harvard-plates": {
+      "at": "2026-12-27T03:24:41Z",
+      "sha": "39a2391"
+    },
     "aqr33a/gct-catalogue-cross-identification": {
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
@@ -20136,7 +20140,9 @@
     "4132": "/nsc-dr2-fast-star-motions",
     "4133": "/hd-221202-eclipses-returning#followup-own-three-star-fit-and-old-light",
     "4134": "/tic-91456407",
-    "4135": "/h455837-h503922-two-jupiter-trojans"
+    "4135": "/h455837-h503922-two-jupiter-trojans",
+    "4137": "/an-cam-third-star#followup-gaia-acceleration-and-harvard-plates",
+    "4138": "/saturn-irregular-moon-candidate-2004-2023"
   },
   "verifications": {
     "jws059": [

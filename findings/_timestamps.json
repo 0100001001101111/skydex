@@ -12726,6 +12726,10 @@
       "at": "2026-12-24T03:25:27Z",
       "sha": "a734c0d"
     },
+    "five-year-eclipse-ztf19aasilxd-hendrik/a-dip-in-the-middle-of-the-bright-phase": {
+      "at": "2026-12-27T16:41:51Z",
+      "sha": "758e55e"
+    },
     "four-bright-rubin-kbo-decam-recoveries/bp17-subaru-hsc-4opp-upgrade": {
       "at": "2026-12-18T07:46:14Z",
       "sha": "d41c59d"
@@ -13993,6 +13997,10 @@
     "galah-dr4-twelve-extreme-ree-ap-candidates/tic-453557701-tess-doublet": {
       "at": "2026-12-26T20:26:22Z",
       "sha": "11ae695"
+    },
+    "galaxy-center-flare-and-switch-rates/about-5-in-100-quasars-halved-or-doubled-a-line": {
+      "at": "2026-12-27T16:41:47Z",
+      "sha": "207763c"
     },
     "galaxy-center-flare-and-switch-rates/warm-dust-followed-in-27-quasars": {
       "at": "2026-12-27T11:43:17Z",
@@ -21438,7 +21446,9 @@
     "4404": "/two-blue-pulsator-candidates-gaia-ztf-tess",
     "4405": "/ninety-seven-technology-searches#followup-no-dimmed-neighborhood-within-650-light-years",
     "4406": "/desi-sky-fibres-two-lunar-eclipses",
-    "4407": "/ninety-seven-technology-searches#followup-no-dimmed-neighborhood-within-650-light-years"
+    "4407": "/ninety-seven-technology-searches#followup-no-dimmed-neighborhood-within-650-light-years",
+    "4408": "/five-year-eclipse-ztf19aasilxd-hendrik#followup-a-dip-in-the-middle-of-the-bright-phase",
+    "4409": "/galaxy-center-flare-and-switch-rates#followup-about-5-in-100-quasars-halved-or-doubled-a-line"
   },
   "verifications": {
     "jws059": [

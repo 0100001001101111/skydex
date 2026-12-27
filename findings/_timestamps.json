@@ -6184,6 +6184,10 @@
       "at": "2026-12-26T04:29:33Z",
       "sha": "5390f6b"
     },
+    "ogiebo-survey-v-giant-planets": {
+      "at": "2026-12-27T00:48:29Z",
+      "sha": "3dfbc89"
+    },
     "ogle-2016-blg-0357": {
       "at": "2026-12-12T03:26:43Z",
       "sha": "c730a62"
@@ -20068,7 +20072,8 @@
     "4112": "/h310801-h360032-subaru-tno",
     "4113": "/compact-hierarchical-triples-tess-gaia-dr4#followup-eclipses-before-tess",
     "4115": "/gaia-dr4-tic134100174-disappearing-eclipses-quadruple#followup-eclipse-season-2015-2023",
-    "4116": "/j184300-034753-flare-forecast-2028"
+    "4116": "/j184300-034753-flare-forecast-2028",
+    "4119": "/ogiebo-survey-v-giant-planets"
   },
   "verifications": {
     "jws059": [

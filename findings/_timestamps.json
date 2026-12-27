@@ -11842,6 +11842,10 @@
       "at": "2026-12-12T04:23:49Z",
       "sha": "dbab891"
     },
+    "2mass-j18083208-1725549/on-its-way-down-in-2010-and-2012": {
+      "at": "2026-12-27T11:54:05Z",
+      "sha": "c004710"
+    },
     "alfalfa-lsdr10-hi-udgs-and-dark-halos/agc-219134-stream": {
       "at": "2026-12-25T05:33:41Z",
       "sha": "04f422e"
@@ -20988,7 +20992,8 @@
     "4311": "/galaxy-center-flare-and-switch-rates",
     "4312": "/hd-157785-22d",
     "4313": "/sfjc-archival-tno-precoveries",
-    "4314": "/gaia-dr4-tess-four-ellipsoidal-compact-binaries#followup-far-ultraviolet-temperature-limit"
+    "4314": "/gaia-dr4-tess-four-ellipsoidal-compact-binaries#followup-far-ultraviolet-temperature-limit",
+    "4315": "/2mass-j18083208-1725549"
   },
   "verifications": {
     "jws059": [

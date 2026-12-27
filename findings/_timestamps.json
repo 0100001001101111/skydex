@@ -1,5 +1,9 @@
 {
   "findings": {
+    "100-outer-solar-system-finds": {
+      "at": "2026-12-27T12:42:15Z",
+      "sha": "08db5d8"
+    },
     "1h-1249-637-gaia-dr4-astrometric-orbit": {
       "at": "2026-12-13T21:46:05Z",
       "sha": "4e40e8c"
@@ -21015,7 +21019,8 @@
     "4318": "/eleven-nova-like-eruptions-2007-2021",
     "4319": "/s-2023-s-7-s-22-2004-2020-sightings",
     "4320": "/gaia-dr4-2020115469437304960-deep-fading#followup-repeats-every-six-days",
-    "4321": "/five-stars-temporary-infrared-glows"
+    "4321": "/five-stars-temporary-infrared-glows",
+    "4322": "/100-outer-solar-system-finds"
   },
   "verifications": {
     "jws059": [

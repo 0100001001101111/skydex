@@ -2312,6 +2312,10 @@
       "at": "2026-12-23T16:42:29Z",
       "sha": "a4940d9"
     },
+    "five-asteroids-comet-activity-hendrik": {
+      "at": "2026-12-27T07:30:26Z",
+      "sha": "ffbcadb"
+    },
     "five-binaries-eclipses-changed-century": {
       "at": "2026-12-24T18:27:20Z",
       "sha": "f7025bc"
@@ -2364,9 +2368,17 @@
       "at": "2026-12-18T10:49:20Z",
       "sha": "706b572"
     },
+    "five-supernovae-late-light-hendrik": {
+      "at": "2026-12-27T07:31:28Z",
+      "sha": "0d37a11"
+    },
     "five-tno-links-coias": {
       "at": "2026-12-27T03:47:21Z",
       "sha": "60d8735"
+    },
+    "five-year-eclipse-ztf19aasilxd-hendrik": {
+      "at": "2026-12-27T07:31:11Z",
+      "sha": "c726276"
     },
     "fl16y-chandra-counts": {
       "at": "2026-12-15T18:20:27Z",
@@ -2395,6 +2407,14 @@
     "four-opp-dwarf-planet-2023-fs54-decam": {
       "at": "2026-12-19T23:36:53Z",
       "sha": "6e4a516"
+    },
+    "four-red-dwarf-flares-rubin-hendrik": {
+      "at": "2026-12-27T07:34:00Z",
+      "sha": "5d96250"
+    },
+    "four-white-dwarf-binaries-desi-hendrik": {
+      "at": "2026-12-27T07:29:48Z",
+      "sha": "c357760"
     },
     "four-white-dwarfs-moving-companion-lines": {
       "at": "2026-12-24T12:23:26Z",
@@ -5920,6 +5940,10 @@
       "at": "2026-12-24T08:13:29Z",
       "sha": "d2e82ba"
     },
+    "magnetic-white-dwarf-pairs-hendrik": {
+      "at": "2026-12-27T07:29:24Z",
+      "sha": "38851aa"
+    },
     "magnetic-white-dwarf-periods-gaia-dr4-ztf-atlas": {
       "at": "2026-12-22T18:41:25Z",
       "sha": "0a8dfcd"
@@ -5995,6 +6019,10 @@
     "microlens-mass-gaia17ddp-hendrik": {
       "at": "2026-12-27T07:25:44Z",
       "sha": "92f852b"
+    },
+    "microlenses-asassn-17ht-ztf19abixqvu-hendrik": {
+      "at": "2026-12-27T07:31:35Z",
+      "sha": "d6cc499"
     },
     "mifflin-decam-subaru-links": {
       "at": "2026-12-21T00:44:34Z",
@@ -6239,6 +6267,14 @@
     "nine-carbon-stars-hiding-in-soot": {
       "at": "2026-12-25T02:20:07Z",
       "sha": "3587ede"
+    },
+    "nine-nebulae-around-stars-hendrik": {
+      "at": "2026-12-27T07:28:51Z",
+      "sha": "e0ccae2"
+    },
+    "nine-white-dwarfs-minute-periods-hendrik": {
+      "at": "2026-12-27T07:29:17Z",
+      "sha": "813b995"
     },
     "nine-white-dwarfs-moving-companion-lines": {
       "at": "2026-12-24T18:53:42Z",
@@ -6727,6 +6763,10 @@
     "rave-j040618-giant-roche-limit": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
+    },
+    "red-quasars-spherex-hendrik": {
+      "at": "2026-12-27T07:28:09Z",
+      "sha": "cd80dcd"
     },
     "red-supergiant-fadings-harvard-plates": {
       "at": "2026-12-25T08:24:19Z",
@@ -8352,6 +8392,10 @@
       "at": "2026-12-15T14:53:11Z",
       "sha": "a011ae6"
     },
+    "rubin-170050503699857416-fast-dip-hendrik": {
+      "at": "2026-12-27T07:32:21Z",
+      "sha": "7fb1bee"
+    },
     "rubin-2026-de92-fmg1070-20yr-cfht-decam-precovery": {
       "at": "2026-12-22T20:26:54Z",
       "sha": "47b54c9"
@@ -8643,6 +8687,10 @@
     "six-bright-dwarf-and-extreme-tnos-decam-cfht": {
       "at": "2026-12-19T19:15:56Z",
       "sha": "80160a9"
+    },
+    "six-galaxies-extended-line-gas-hendrik": {
+      "at": "2026-12-27T07:33:17Z",
+      "sha": "85a2fa9"
     },
     "six-stars-faded-away-hendrik": {
       "at": "2026-12-27T07:25:37Z",
@@ -8988,6 +9036,10 @@
       "at": "2026-12-26T20:21:44Z",
       "sha": "50eb08c"
     },
+    "ten-nuclei-glowing-iron-hendrik": {
+      "at": "2026-12-27T07:28:16Z",
+      "sha": "f8c5b72"
+    },
     "tess-1230-uncovered-galaxies-kilonova-null": {
       "at": "2026-12-19T11:46:36Z",
       "sha": "b584f25"
@@ -9228,6 +9280,10 @@
       "at": "2026-12-20T09:59:14Z",
       "sha": "463cab9"
     },
+    "three-nuclei-switching-on-hendrik": {
+      "at": "2026-12-27T07:31:53Z",
+      "sha": "c30b4a5"
+    },
     "three-rubin-etno-highi-kbo-decam-recoveries": {
       "at": "2026-12-16T07:23:33Z",
       "sha": "781b873"
@@ -9239,6 +9295,10 @@
     "three-triples-gaia-dr4-outer-orbit-timing": {
       "at": "2026-12-19T09:09:35Z",
       "sha": "ae094a3"
+    },
+    "three-white-dwarfs-changing-zeeman-patterns-hendrik": {
+      "at": "2026-12-27T07:33:09Z",
+      "sha": "de1fdcf"
     },
     "three-wolf-rayet-stars-day-long-periods": {
       "at": "2026-12-23T18:18:16Z",
@@ -10272,6 +10332,14 @@
       "at": "2026-12-25T06:18:28Z",
       "sha": "ea3cfd3"
     },
+    "two-deep-co-absorption-galaxies-hendrik": {
+      "at": "2026-12-27T07:33:36Z",
+      "sha": "75fea95"
+    },
+    "two-eclipsing-white-dwarfs-hendrik": {
+      "at": "2026-12-27T07:29:54Z",
+      "sha": "d04adef"
+    },
     "two-gaia-dr4-sb2-eclipse-confirmations": {
       "at": "2026-12-26T21:47:44Z",
       "sha": "621496f"
@@ -10283,6 +10351,10 @@
     "two-galactic-centre-stars-dimmed-and-returning": {
       "at": "2026-12-24T00:17:29Z",
       "sha": "9d68ce8"
+    },
+    "two-giants-blue-outbursts-hendrik": {
+      "at": "2026-12-27T07:28:59Z",
+      "sha": "dca95f2"
     },
     "two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly": {
       "at": "2026-12-11T20:43:22Z",
@@ -10335,6 +10407,10 @@
     "two-stars-went-dark": {
       "at": "2026-12-26T14:13:49Z",
       "sha": "dd3ae50"
+    },
+    "two-white-dwarfs-months-long-dimming-hendrik": {
+      "at": "2026-12-27T07:31:04Z",
+      "sha": "aff4ba9"
     },
     "two-young-stars-nearly-vanished-2026-hendrik": {
       "at": "2026-12-27T07:25:14Z",
@@ -14773,6 +14849,10 @@
     "tic-138825562-01/gaia-velocities-low-mass": {
       "at": "2026-12-25T04:42:12Z",
       "sha": "39ad807"
+    },
+    "tic-144537883-eclipsing-binary/the-fainter-star-is-eclipsed": {
+      "at": "2026-12-27T07:30:56Z",
+      "sha": "bef102c"
     },
     "tic-154844593-transit-candidate/independent-recovery": {
       "at": "2026-12-11T10:12:42Z",
@@ -20546,7 +20626,27 @@
     "4210": "/nine-young-stars-outburst-hendrik",
     "4211": "/nuclei-infrared-flares-hendrik",
     "4212": "/euclid-four-transients-hendrik",
-    "4213": "/repeated-outbursts-hendrik"
+    "4213": "/repeated-outbursts-hendrik",
+    "4214": "/ten-nuclei-glowing-iron-hendrik",
+    "4215": "/red-quasars-spherex-hendrik",
+    "4216": "/two-giants-blue-outbursts-hendrik",
+    "4217": "/nine-nebulae-around-stars-hendrik",
+    "4218": "/magnetic-white-dwarf-pairs-hendrik",
+    "4219": "/nine-white-dwarfs-minute-periods-hendrik",
+    "4220": "/two-eclipsing-white-dwarfs-hendrik",
+    "4221": "/four-white-dwarf-binaries-desi-hendrik",
+    "4222": "/five-asteroids-comet-activity-hendrik",
+    "4223": "/five-year-eclipse-ztf19aasilxd-hendrik",
+    "4224": "/two-white-dwarfs-months-long-dimming-hendrik",
+    "4225": "/microlenses-asassn-17ht-ztf19abixqvu-hendrik",
+    "4226": "/five-supernovae-late-light-hendrik",
+    "4227": "/three-nuclei-switching-on-hendrik",
+    "4228": "/tic-144537883-eclipsing-binary#followup-the-fainter-star-is-eclipsed",
+    "4229": "/rubin-170050503699857416-fast-dip-hendrik",
+    "4230": "/six-galaxies-extended-line-gas-hendrik",
+    "4231": "/two-deep-co-absorption-galaxies-hendrik",
+    "4232": "/three-white-dwarfs-changing-zeeman-patterns-hendrik",
+    "4233": "/four-red-dwarf-flares-rubin-hendrik"
   },
   "verifications": {
     "jws059": [

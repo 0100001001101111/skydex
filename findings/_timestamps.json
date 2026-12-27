@@ -12094,6 +12094,10 @@
       "at": "2026-12-09T23:43:55Z",
       "sha": "5e074f3"
     },
+    "dusty-giants-century-hendrik/the-fades-have-almost-no-colour": {
+      "at": "2026-12-27T09:25:47Z",
+      "sha": "cafe8b5"
+    },
     "elg-1-j155337/dyson-atlas-wise-photometry": {
       "at": "2026-12-12T19:36:32Z",
       "sha": "e8ff0a4"
@@ -20806,7 +20810,8 @@
     "4274": "/exoplanet-archive-default-transit-times-wrong-clock",
     "4275": "/slltnn2",
     "4276": "/2mass-j16293509-2436104",
-    "4277": "/gct0065-two-candidate-periods"
+    "4277": "/gct0065-two-candidate-periods",
+    "4278": "/dusty-giants-century-hendrik#followup-the-fades-have-almost-no-colour"
   },
   "verifications": {
     "jws059": [

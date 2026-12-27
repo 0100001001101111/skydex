@@ -8840,6 +8840,10 @@
       "at": "2026-12-11T20:49:55Z",
       "sha": "09e6bd2"
     },
+    "symbiotic-eclipse-2026-hendrik": {
+      "at": "2026-12-27T04:47:25Z",
+      "sha": "dd02dd7"
+    },
     "tabby-q13-coverage": {
       "at": "2026-12-22T05:29:15Z",
       "sha": "0fd0c74"
@@ -20264,7 +20268,8 @@
     "4154": "/gaia-dr4-277802646532785920#followup-weight-limit-and-speed-test",
     "4155": "/kic-9632829-self-lensing-binaries#followup-gaia-velocity-and-kepler-pulse-audit",
     "4156": "/vela-glider",
-    "4157": "/roman-j021930-newborn-supernova"
+    "4157": "/roman-j021930-newborn-supernova",
+    "4158": "/symbiotic-eclipse-2026-hendrik"
   },
   "verifications": {
     "jws059": [

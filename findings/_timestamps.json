@@ -14830,6 +14830,10 @@
       "at": "2026-12-27T16:28:15Z",
       "sha": "868d4f4"
     },
+    "ninety-seven-technology-searches/no-industrial-gas-in-webb-spectra": {
+      "at": "2026-12-27T23:35:53Z",
+      "sha": "4a31c02"
+    },
     "ninety-seven-technology-searches/no-star-missing-on-schedule": {
       "at": "2026-12-27T15:04:54Z",
       "sha": "ec82c49"
@@ -21981,7 +21985,8 @@
     "4536": "/future-brightest-stars-hd-179939",
     "4537": "/kic-9632829-self-lensing-binaries#followup-joint-model-and-verdict",
     "4538": "/tic-364590247-true-period#followup-masses-confirmed-heavy-solution-excluded",
-    "4539": "/galaxy-center-flare-and-switch-rates#followup-about-5-in-100-quasars-halved-or-doubled-a-line"
+    "4539": "/galaxy-center-flare-and-switch-rates#followup-about-5-in-100-quasars-halved-or-doubled-a-line",
+    "4540": "/ninety-seven-technology-searches#followup-no-industrial-gas-in-webb-spectra"
   },
   "verifications": {
     "jws059": [

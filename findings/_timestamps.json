@@ -1508,6 +1508,10 @@
       "at": "2026-12-23T09:18:39Z",
       "sha": "7a35a50"
     },
+    "dusty-giants-century-hendrik": {
+      "at": "2026-12-27T06:30:15Z",
+      "sha": "04bea69"
+    },
     "dwarfs-too-faint-for-their-distance": {
       "at": "2026-12-26T15:07:16Z",
       "sha": "a818327"
@@ -20418,7 +20422,8 @@
     "4188": "/hd-22877-almost-no-hydrogen",
     "4189": "/wiseu-j081601-194048-cold-brown-dwarf-candidate",
     "4190": "/seventeen-cold-brown-dwarfs-near-the-milky-way",
-    "4191": "/2025-ne552-precovery#followup-ne552-palomar-2009"
+    "4191": "/2025-ne552-precovery#followup-ne552-palomar-2009",
+    "4192": "/dusty-giants-century-hendrik"
   },
   "verifications": {
     "jws059": [

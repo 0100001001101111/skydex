@@ -3500,6 +3500,10 @@
       "at": "2026-12-13T02:01:17Z",
       "sha": "e7d897b"
     },
+    "gaia-dr4-binary-asteroid-pole-folding": {
+      "at": "2026-12-27T00:57:52Z",
+      "sha": "a290bdf"
+    },
     "gaia-dr4-binary-spin-orbit-obliquity": {
       "at": "2026-12-13T02:49:12Z",
       "sha": "7c369cc"
@@ -20073,7 +20077,8 @@
     "4113": "/compact-hierarchical-triples-tess-gaia-dr4#followup-eclipses-before-tess",
     "4115": "/gaia-dr4-tic134100174-disappearing-eclipses-quadruple#followup-eclipse-season-2015-2023",
     "4116": "/j184300-034753-flare-forecast-2028",
-    "4119": "/ogiebo-survey-v-giant-planets"
+    "4119": "/ogiebo-survey-v-giant-planets",
+    "4121": "/gaia-dr4-binary-asteroid-pole-folding"
   },
   "verifications": {
     "jws059": [

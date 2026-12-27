@@ -14530,6 +14530,10 @@
       "at": "2026-12-27T15:35:00Z",
       "sha": "ad338ad"
     },
+    "ninety-seven-technology-searches/no-dimmed-neighborhood-within-650-light-years": {
+      "at": "2026-12-27T16:28:15Z",
+      "sha": "868d4f4"
+    },
     "ninety-seven-technology-searches/no-star-missing-on-schedule": {
       "at": "2026-12-27T15:04:54Z",
       "sha": "ec82c49"
@@ -21426,7 +21430,9 @@
     "4400": "/precovery-2026-hd28",
     "4401": "/two-giants-blue-outbursts-hendrik#followup-first-outburst-complete-no-repeat-since-2014",
     "4402": "/two-blue-pulsator-candidates-gaia-ztf-tess",
-    "4403": "/five-eclipse-period-checks"
+    "4403": "/five-eclipse-period-checks",
+    "4404": "/two-blue-pulsator-candidates-gaia-ztf-tess",
+    "4405": "/ninety-seven-technology-searches#followup-no-dimmed-neighborhood-within-650-light-years"
   },
   "verifications": {
     "jws059": [

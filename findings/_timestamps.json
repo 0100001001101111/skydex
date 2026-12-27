@@ -564,6 +564,10 @@
       "at": "2026-12-19T07:55:20Z",
       "sha": "97a5d9e"
     },
+    "at2024qor-nuclear-flare-xray-dust-echo": {
+      "at": "2026-12-27T18:14:35Z",
+      "sha": "8450920"
+    },
     "atlas-known-black-holes-neutron-stars-gaia-dr4": {
       "at": "2026-12-13T21:37:55Z",
       "sha": "a3a5b05"
@@ -21506,7 +21510,8 @@
     "4420": "/hd-71251-83d",
     "4421": "/tic-394350365-14d",
     "4422": "/cdds32-b-75-minute-dips",
-    "4423": "/gaia-dr4-4570685268486095744-dark-companion"
+    "4423": "/gaia-dr4-4570685268486095744-dark-companion",
+    "4424": "/at2024qor-nuclear-flare-xray-dust-echo"
   },
   "verifications": {
     "jws059": [

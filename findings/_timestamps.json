@@ -20835,7 +20835,9 @@
     "4287": "/gaia-dr4-4204095103883846784-giant-two-fades#followup-one-curve-fits-both-fades",
     "4288": "/tic-163618403-01",
     "4289": "/galaxy-center-flare-and-switch-rates",
-    "4290": "/tic-458388454-planet-candidate"
+    "4290": "/tic-458388454-planet-candidate",
+    "4291": "/gaia-white-dwarf-period-tests",
+    "4292": "/gaia-four-block-periods"
   },
   "verifications": {
     "jws059": [

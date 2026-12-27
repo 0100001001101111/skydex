@@ -3760,6 +3760,10 @@
       "at": "2026-12-11T20:49:04Z",
       "sha": "a8e2468"
     },
+    "gaia-dr4-dark-companions-third-stars": {
+      "at": "2026-12-27T15:14:42Z",
+      "sha": "4665476"
+    },
     "gaia-dr4-desi-corbor-serpens-stream": {
       "at": "2026-12-15T08:35:23Z",
       "sha": "5ba33f7"
@@ -21338,7 +21342,9 @@
     "4379": "/2015-hb195-precovery#followup-neptune-10-3-resonance",
     "4380": "/symbiotic-eclipse-2026-hendrik#followup-eclipses-on-harvard-plates-since-1928",
     "4381": "/ogle-delta-scuti-timing-orbits",
-    "4382": "/sdss-sky-fibres-storm-glow"
+    "4382": "/sdss-sky-fibres-storm-glow",
+    "4383": "/ngc-253-hsc-73317313-fade",
+    "4384": "/gaia-dr4-dark-companions-third-stars"
   },
   "verifications": {
     "jws059": [

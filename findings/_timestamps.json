@@ -364,6 +364,10 @@
       "at": "2026-12-12T05:21:21Z",
       "sha": "64e85cc"
     },
+    "akari-list-gaps-milky-way-center": {
+      "at": "2026-12-27T22:04:46Z",
+      "sha": "668d0b7"
+    },
     "alfalfa-lsdr10-hi-udgs-and-dark-halos": {
       "at": "2026-12-19T15:30:52Z",
       "sha": "07c6f89"
@@ -21875,7 +21879,8 @@
     "4514": "/red-supergiants-listed-for-a-fade-2000-2009",
     "4515": "/blue-stragglers-extra-h-alpha-light",
     "4516": "/magnetic-white-dwarf-lines-between-exposures",
-    "4517": "/asteroid-colours-follow-spin"
+    "4517": "/asteroid-colours-follow-spin",
+    "4518": "/akari-list-gaps-milky-way-center"
   },
   "verifications": {
     "jws059": [

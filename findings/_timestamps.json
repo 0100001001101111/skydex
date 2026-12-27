@@ -14534,6 +14534,10 @@
       "at": "2026-12-24T03:58:41Z",
       "sha": "5776d50"
     },
+    "j0406-2517-galaxy-flare-2016/atlas-light-curve": {
+      "at": "2026-12-27T22:34:56Z",
+      "sha": "a754c2f"
+    },
     "j0509-2054-vanishing-binary-companion/72-minute-cycle": {
       "at": "2026-12-26T14:32:59Z",
       "sha": "6050c0e"
@@ -17018,6 +17022,9 @@
     ],
     "izanamisia-probable-isolated-black-hole-gaia-dr4/neighbour-test-galactic-mass-imaging": [
       "findings/followups/izanamisia-probable-isolated-black-hole-gaia-dr4/assets/neighbour-test-galactic-mass-imaging/figure.webp"
+    ],
+    "j0406-2517-galaxy-flare-2016/atlas-light-curve": [
+      "findings/followups/j0406-2517-galaxy-flare-2016/assets/atlas-light-curve/figure.webp"
     ],
     "j0509-2054-vanishing-binary-companion/72-minute-cycle": [
       "findings/followups/j0509-2054-vanishing-binary-companion/assets/72-minute-cycle/figure.webp"
@@ -21914,7 +21921,9 @@
     "4522": "/j1121-1039-colour#followup-spectra-two-dips",
     "4523": "/tic-405406938-01",
     "4524": "/j1716p2202-galaxy-flare-2018",
-    "4525": "/alemran-2019-sr228-and-2000-qv28-2025-pt25"
+    "4525": "/alemran-2019-sr228-and-2000-qv28-2025-pt25",
+    "4526": "/j0406-2517-galaxy-flare-2016#followup-atlas-light-curve",
+    "4527": "/helium-stars-outside-wolf-rayet-catalog"
   },
   "verifications": {
     "jws059": [

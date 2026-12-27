@@ -5,6 +5,7 @@ short_description: "A possible four-star system, where two of the stars probably
 claim: "TIC 265143271 is a candidate quadruple star, with probable eclipses every 1.57866 d, twice the period SPOC reported, and two other orbits in Gaia DR4 (8.879 d and 766.5 d). It turned up in a TESS search of 7,780 M dwarfs that found no planet candidate."
 claim_type: measurement
 kind: eclipsing-binary
+topic: stars
 uat: ["Eclipsing binary stars", "Multiple stars", "M dwarf stars", "Transit photometry"]
 moving: false
 discoverer: "Maxim Brochin (@brochin5671)"
@@ -14,7 +15,7 @@ viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 120
-  survey: auto
+  survey: dss2
 
 coords:
   ra_deg: 297.561799
@@ -38,7 +39,7 @@ summary_rows:
     dim: "lower limits, half an orbit apart"
   - label: other orbits
     value: "8.8790 ± 0.0003 d and 766.5 ± 6.9 d"
-    dim: "Gaia DR4"
+    dim: "Gaia DR4 · its position data give 779.9 ± 2.3 d for the wide one"
   - label: wide companion
     value: "2.26 ± 0.15 solar masses, 0.21 ± 0.03 of the primary's light"
     dim: "Gaia DR4 · too heavy for its light to be one normal star"
@@ -220,3 +221,6 @@ The planet search recovered 76 of 143 known planets and 554 of 714 injected tran
 
 ## Discussion
 The eclipses are not yet tied to the wide companion, and an eclipse timing test was inconclusive. I could not find Pawar et al. (2027), which the TESS EB catalogue cites and which may already give this period. Radial velocities that show the 1.58 d pair moving on the 766.5 d orbit would settle it. The full null result is in the linked repository.
+
+## Corrections
+- 2026-12-27: set the topic to stars, changed the sky image, and added Gaia's second value for the wide orbit.

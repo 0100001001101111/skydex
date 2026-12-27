@@ -308,6 +308,10 @@
       "at": "2026-12-21T04:23:18Z",
       "sha": "fbbc93b"
     },
+    "6562-takoyaki-binary-candidate": {
+      "at": "2026-12-27T11:21:28Z",
+      "sha": "d79331a"
+    },
     "6dfgs-wrong-quasar-redshifts": {
       "at": "2026-12-24T05:10:45Z",
       "sha": "a02d70b"
@@ -20946,7 +20950,8 @@
     "4302": "/sparc-efe-covariance-rebinning-halo-benchmark",
     "4303": "/gaia-dr4-2870538750879109504-dusty-episode#followup-very-small-grains-since-2012",
     "4304": "/exoplanet-archive-default-transit-times-wrong-clock",
-    "4305": "/clofine-nebula-survey-oxygen-glows"
+    "4305": "/clofine-nebula-survey-oxygen-glows",
+    "4306": "/6562-takoyaki-binary-candidate"
   },
   "verifications": {
     "jws059": [

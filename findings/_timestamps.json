@@ -5464,6 +5464,10 @@
       "at": "2026-12-14T07:13:15Z",
       "sha": "23b13cf"
     },
+    "kic-9632829-self-lensing-binaries": {
+      "at": "2026-12-27T02:47:32Z",
+      "sha": "e6315ab"
+    },
     "kids-epoch-asteroid-positions": {
       "at": "2026-12-25T07:31:32Z",
       "sha": "5ada622"
@@ -20119,7 +20123,9 @@
     "4127": "/gaia-dr4-colour-factor-time-mismatch",
     "4128": "/gct-archive-407-tnos",
     "4129": "/ogle-smc-cep-2046",
-    "4130": "/nsc-dr2-fast-star-motions"
+    "4130": "/nsc-dr2-fast-star-motions",
+    "4131": "/kic-9632829-self-lensing-binaries",
+    "4132": "/nsc-dr2-fast-star-motions"
   },
   "verifications": {
     "jws059": [

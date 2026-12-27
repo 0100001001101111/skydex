@@ -4616,6 +4616,10 @@
       "at": "2026-12-10T20:57:03Z",
       "sha": "48f6edc"
     },
+    "gct0065-two-candidate-periods": {
+      "at": "2026-12-27T08:54:54Z",
+      "sha": "1524e5a"
+    },
     "gct0084": {
       "at": "2026-12-11T03:54:58Z",
       "sha": "52f69ff"
@@ -20742,7 +20746,8 @@
     "4260": "/tic-276154967-circumbinary",
     "4261": "/tyc-6531-1988-1-circumbinary",
     "4262": "/asas-180735-5929-probable-nova-of-2007",
-    "4263": "/francis-1"
+    "4263": "/francis-1",
+    "4264": "/gct0065-two-candidate-periods"
   },
   "verifications": {
     "jws059": [

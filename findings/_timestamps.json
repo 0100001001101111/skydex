@@ -12534,6 +12534,10 @@
       "at": "2026-12-19T08:11:10Z",
       "sha": "831f311"
     },
+    "gaia-dr4-4858371279004216192/light-of-the-companion": {
+      "at": "2026-12-27T07:01:02Z",
+      "sha": "de8f884"
+    },
     "gaia-dr4-495742648772328576/tess-season-test": {
       "at": "2026-12-13T21:36:12Z",
       "sha": "65b6674"
@@ -12645,6 +12649,10 @@
     "gaia-dr4-5805568321200905728/mathur-2026-audit": {
       "at": "2026-12-12T04:23:46Z",
       "sha": "46084a3"
+    },
+    "gaia-dr4-585288662443369344/light-of-the-companion": {
+      "at": "2026-12-27T07:01:02Z",
+      "sha": "de8f884"
     },
     "gaia-dr4-5868997497779715968/tess-s99-s102-eclipses-refined-ephemeris": {
       "at": "2026-12-14T22:07:54Z",
@@ -20453,7 +20461,8 @@
     "4195": "/tic-231295289-eclipses-switched-on",
     "4196": "/twin-red-dwarfs-future-flyby",
     "4197": "/ucac4-237-008148-flyby-corrected-for-companion",
-    "4198": "/rubin-long-plateau-hendrik"
+    "4198": "/rubin-long-plateau-hendrik",
+    "4200": "/gaia-dr4-4858371279004216192#followup-light-of-the-companion"
   },
   "verifications": {
     "jws059": [

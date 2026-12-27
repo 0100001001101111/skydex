@@ -5044,6 +5044,10 @@
       "at": "2026-12-11T21:11:29Z",
       "sha": "2f1f49d"
     },
+    "hydrogen-gas-core-collapse-supernova-hosts": {
+      "at": "2026-12-27T03:50:10Z",
+      "sha": "beeaf9c"
+    },
     "hz-hosts-300k-hephaistos-f": {
       "at": "2026-12-09T18:32:35Z",
       "sha": "9f43bb3"
@@ -20175,7 +20179,8 @@
     "4139": "/tic-339908175-01",
     "4140": "/peyton-survey-6-radio-lobes",
     "4141": "/marion-4-habitable-zone-planets",
-    "4142": "/five-tno-links-coias"
+    "4142": "/five-tno-links-coias",
+    "4143": "/hydrogen-gas-core-collapse-supernova-hosts"
   },
   "verifications": {
     "jws059": [

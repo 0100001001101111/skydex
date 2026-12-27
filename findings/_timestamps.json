@@ -5148,6 +5148,10 @@
       "at": "2026-12-27T08:48:14Z",
       "sha": "5051679"
     },
+    "hd-95872-b-gaia-dr4-true-mass": {
+      "at": "2026-12-27T22:45:08Z",
+      "sha": "6e6dbc6"
+    },
     "hd-96683-b": {
       "at": "2026-12-27T13:47:53Z",
       "sha": "1d11899"
@@ -21923,7 +21927,8 @@
     "4524": "/j1716p2202-galaxy-flare-2018",
     "4525": "/alemran-2019-sr228-and-2000-qv28-2025-pt25",
     "4526": "/j0406-2517-galaxy-flare-2016#followup-atlas-light-curve",
-    "4527": "/helium-stars-outside-wolf-rayet-catalog"
+    "4527": "/helium-stars-outside-wolf-rayet-catalog",
+    "4528": "/hd-95872-b-gaia-dr4-true-mass"
   },
   "verifications": {
     "jws059": [

@@ -8864,6 +8864,10 @@
       "at": "2026-12-21T00:52:31Z",
       "sha": "f32aea1"
     },
+    "s44-01-decam-webb-tno": {
+      "at": "2026-12-27T21:35:16Z",
+      "sha": "d098d2a"
+    },
     "s5-hvs1-slow-rotation": {
       "at": "2026-12-23T17:12:50Z",
       "sha": "dcf6beb"
@@ -21735,7 +21739,8 @@
     "4486": "/at-2016aqe-luminous-nuclear-flare",
     "4487": "/aw-lyn-lost-its-fast-beat",
     "4488": "/ceers-ddt-106279-wd-t-dwarf",
-    "4489": "/no-coming-star-merger-in-376395-pairs"
+    "4489": "/no-coming-star-merger-in-376395-pairs",
+    "4490": "/s44-01-decam-webb-tno"
   },
   "verifications": {
     "jws059": [

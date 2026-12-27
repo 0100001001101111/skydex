@@ -1260,6 +1260,10 @@
       "at": "2026-12-14T19:23:12Z",
       "sha": "bcc819b"
     },
+    "desi-dr1-asteroids-in-fibres": {
+      "at": "2026-12-27T01:38:48Z",
+      "sha": "e0d3f00"
+    },
     "desi-dr1-eight-heavy-ncapture-cemp-stars": {
       "at": "2026-12-19T15:31:19Z",
       "sha": "08e2a07"
@@ -20093,6 +20097,7 @@
     "4115": "/gaia-dr4-tic134100174-disappearing-eclipses-quadruple#followup-eclipse-season-2015-2023",
     "4116": "/j184300-034753-flare-forecast-2028",
     "4119": "/ogiebo-survey-v-giant-planets",
+    "4120": "/desi-dr1-asteroids-in-fibres",
     "4121": "/gaia-dr4-binary-asteroid-pole-folding",
     "4122": "/gaia-dr4-tic34040424-precessing-eclipsing-triple#followup-eclipses-2014-2026-blind-test",
     "4123": "/gaia-dr4-unreported-supernovae",

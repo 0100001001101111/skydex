@@ -3196,6 +3196,10 @@
       "at": "2026-12-26T11:29:37Z",
       "sha": "7b550cf"
     },
+    "gaia-dr4-4205710316447046656": {
+      "at": "2026-12-27T22:54:01Z",
+      "sha": "4ef582e"
+    },
     "gaia-dr4-425081198286054144": {
       "at": "2026-12-16T15:40:43Z",
       "sha": "1453aa0"
@@ -21938,7 +21942,8 @@
     "4527": "/helium-stars-outside-wolf-rayet-catalog",
     "4528": "/hd-95872-b-gaia-dr4-true-mass",
     "4529": "/orcus-vanth-jwst-resolved-water-ice-contrast",
-    "4530": "/tic-432012467-changing-dips#followup-dips-keep-time-no-spinning-star-wave"
+    "4530": "/tic-432012467-changing-dips#followup-dips-keep-time-no-spinning-star-wave",
+    "4531": "/gaia-dr4-4205710316447046656"
   },
   "verifications": {
     "jws059": [

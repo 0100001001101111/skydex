@@ -12558,6 +12558,10 @@
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
     },
+    "gaia-dr4-3423557983998844288-eclipse-refutation/hidden-pair-passes-in-front": {
+      "at": "2026-12-27T07:57:58Z",
+      "sha": "82c2d55"
+    },
     "gaia-dr4-3431838195613276416/tess-widths": {
       "at": "2026-12-13T21:34:18Z",
       "sha": "222b715"
@@ -20649,7 +20653,8 @@
     "4233": "/four-red-dwarf-flares-rubin-hendrik",
     "4234": "/2mass-j16293509-2436104",
     "4235": "/ztf-j054613-330912-160-second-flashes",
-    "4236": "/five-tno-links-coias"
+    "4236": "/five-tno-links-coias",
+    "4237": "/gaia-dr4-3423557983998844288-eclipse-refutation#followup-hidden-pair-passes-in-front"
   },
   "verifications": {
     "jws059": [

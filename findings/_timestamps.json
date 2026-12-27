@@ -5528,6 +5528,10 @@
       "at": "2026-12-22T18:45:40Z",
       "sha": "ebc2efc"
     },
+    "j1716p2202-galaxy-flare-2018": {
+      "at": "2026-12-27T22:30:30Z",
+      "sha": "21c3d98"
+    },
     "j1739-0749-gaia-26-day-signal": {
       "at": "2026-12-22T18:45:53Z",
       "sha": "ba8e9fa"
@@ -21904,7 +21908,8 @@
     "4520": "/v1032-mon-eclipses-switched-on#followup-eclipse-times-jumped-january-2025",
     "4521": "/magnetic-white-dwarf-lines-between-exposures",
     "4522": "/j1121-1039-colour#followup-spectra-two-dips",
-    "4523": "/tic-405406938-01"
+    "4523": "/tic-405406938-01",
+    "4524": "/j1716p2202-galaxy-flare-2018"
   },
   "verifications": {
     "jws059": [

@@ -21505,7 +21505,8 @@
     "4419": "/lsdr10-sdss-ngc3580-ugc2375-tidal-streams",
     "4420": "/hd-71251-83d",
     "4421": "/tic-394350365-14d",
-    "4422": "/cdds32-b-75-minute-dips"
+    "4422": "/cdds32-b-75-minute-dips",
+    "4423": "/gaia-dr4-4570685268486095744-dark-companion"
   },
   "verifications": {
     "jws059": [

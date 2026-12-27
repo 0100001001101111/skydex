@@ -4,7 +4,7 @@ def add(q,m,years,gaia):
     o,z,z2=resid(q,2.,m,CFG,True);t=np.array(years,float);V=star(q,2.,m,t)[2]+z2[0]
     T=np.r_[tr,t];Y=np.r_[yr,V];S=np.array(list(sv)+['APOG']*len(t),dtype=object);E=np.r_[R.rv_err_kms.values,np.full(len(t),.08)];a=[ta,s,c,pf,ya,ea]
     if gaia:   # same scans again 5 years later, up to 2025.0
-        t2=ta+5;k=t2<2025.05;e_,n_,_=star(q,2.,m,t2);y=q[6]*(e_*s+n_*c)+q[6]*pf+np.c_[s,c,s*(t2-TR),c*(t2-TR)]@z;a=[np.r_[u,w[k]] for u,w in zip(a,(t2,s,c,pf,y,ea))]
+        t2=ta+5;k=t2<2025.05;e_,n_,_=star(q,2.,m,t2);y=q[6]*(e_*s+n_*c)+(q[6]+ZP)*pf+np.c_[s,c,s*(t2-TR),c*(t2-TR)]@z;a=[np.r_[u,w[k]] for u,w in zip(a,(t2,s,c,pf,y,ea))]
     return {**CFG,'data':(*a,T,Y,S,E)}
 def job(a):
     nm,m,C,st,seed=a

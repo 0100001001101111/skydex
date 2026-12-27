@@ -28,6 +28,6 @@ the others 252 in the Gaia DR4 binary tables 33 | speed changes (p<0.001) 18 | m
 269  3773642825582214528  10.55 -0.44  0.16  False   0.86    6.19  0.04  0.28
              source_id         gm      ruwe        rva  rvp        rvg   nrv  vbroad  nss
 0  2147472313583736704  11.901225  1.343591  10.616913  0.0  11.887383  25.0     NaN    2
-extra light if the giant is 0.33 mag fainter: share 0.26, absolute NUV 10.94 = one normal star of 0.94 or two of 0.90 Suns (total 1.80)
-extra light if the giant is 0.51 mag fainter: share 0.37, absolute NUV 10.55 = one normal star of 0.97 or two of 0.92 Suns (total 1.84)
-extra light if the giant is 0.73 mag fainter: share 0.49, absolute NUV 10.26 = one normal star of 0.99 or two of 0.94 Suns (total 1.88)
+extra light if the giant is 0.33 mag fainter: share 0.26, absolute NUV 11.15 = one normal star of 0.93 or two of 0.89 Suns (total 1.78)
+extra light if the giant is 0.51 mag fainter: share 0.37, absolute NUV 10.76 = one normal star of 0.96 or two of 0.91 Suns (total 1.82)
+extra light if the giant is 0.73 mag fainter: share 0.49, absolute NUV 10.47 = one normal star of 0.97 or two of 0.93 Suns (total 1.85)

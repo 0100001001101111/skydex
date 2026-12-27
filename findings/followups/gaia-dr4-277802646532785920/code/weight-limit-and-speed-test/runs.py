@@ -21,7 +21,7 @@ def sim(a):
     import fit
     q,m2,S,seed=a;g=np.random.default_rng(seed);o,z,z2=resid(q,2.,m2,CFG,True);E,N,_=star(q,2.,m2,ta);y0,r0=fit.ya.copy(),fit.yr.copy()
     er=np.where(sv=='GAIA',R.rv_err_kms,np.hypot(R.rv_err_kms,CFG['rj']))
-    fit.ya=q[6]*(E*s+N*c)+q[6]*pf+np.c_[s,c,s*(ta-TR),c*(ta-TR)]@z+g.normal(size=len(ta))*ea;fit.yr=star(q,2.,m2,tr)[2]+z2[0]+z2[1]*(sv=='GAIA')+g.normal(size=len(tr))*er
+    fit.ya=q[6]*(E*s+N*c)+(q[6]+ZP)*pf+np.c_[s,c,s*(ta-TR),c*(ta-TR)]@z+g.normal(size=len(ta))*ea;fit.yr=star(q,2.,m2,tr)[2]+z2[0]+z2[1]*(sv=='GAIA')+g.normal(size=len(tr))*er
     c0=[warm((m,[S[m],q] if m!=m2 else [q],CFG,None))[2] for m in(m2,3.6,6.,12.,28.)];fit.ya,fit.yr=y0,r0;return c0
 if __name__=='__main__':
     t0=time.time();k=sys.argv[1]

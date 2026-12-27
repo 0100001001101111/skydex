@@ -11,7 +11,7 @@ def warm(a):
         if 2*r.cost<b[0]:b=(2*r.cost,r.x)
     return m,yr_,v,b[0]
 if __name__=='__main__':
-    t0=time.time();ms=(1.75,1.95,2.1,2.41,2.8,3.3)
+    t0=time.time();ms=(1.4,1.55,1.75,1.95,2.1,2.41)
     with mp.Pool(6) as po:
         r=profile(po,ns=2);c0=min(x[2] for x in r);S={float(x[1]):x[3] for x in r};X=list(S.values())
         for y in(2024.,2027.,2028.):

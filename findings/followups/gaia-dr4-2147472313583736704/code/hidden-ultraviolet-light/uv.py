@@ -18,7 +18,7 @@ a=B(D.mass.values,D.mh.values);k=ok.copy()
 for _ in range(6):
     pd_=np.linalg.lstsq(a[k],m[k],rcond=None)[0];rr=(m-a@pd_).values;sd=1.4826*np.median(abs(rr[k]));k=ok&(abs(rr)<4*sd)
 print('dwarfs: M_NUV = %.2f %+.1f (M-0.95) %+.1f (M-0.95)^2 %+.2f [M/H], scatter %.2f'%(*pd_,sd),'n',k.sum(),'mass range',D.mass.min(),D.mass.max())
-dm=5*np.log10(1000/.5426)-5;tot=21.089-rn*E-dm;tot2=20.736-rn*E-dm;print('target absolute NUV: deep image %.2f, short image %.2f (Sun 10.16 in the tables of Willmer 2018)'%(tot,tot2))
+dm=5*np.log10(1000/(.5426+.0541))-5;tot=21.089-rn*E-dm;tot2=20.736-rn*E-dm;print('target absolute NUV: deep image %.2f, short image %.2f (Sun 10.16 in the tables of Willmer 2018)'%(tot,tot2))
 f=lambda M,h:10**(-.4*(B(np.atleast_1d(M).astype(float),np.full(np.size(M),h))@pd_))
 g=np.random.default_rng(1);res=g.choice(r[use],200000);giant=10**(-.4*(p[0]+res+(11.901-rg*E)-dm))
 for h in(.25,0.,-.3):

@@ -1,7 +1,7 @@
 """How heavy is the unseen body? Gaia DR4 acceleration and jerk plus the Harvard pipeline positions. One Kepler orbit."""
 import numpy as np,sys,json,time,multiprocessing as mp
 from scipy.optimize import least_squares
-D2=np.pi/180;M1=.95;PLX=2.5388;TR=2017.5
+D2=np.pi/180;M1=.95;PLX=2.5388+.0643;TR=2017.5
 TG=np.linspace(2014.57,2020.05,45);U=TG-TR
 DR4=dict(pos=(((116.70149122978-116.70148181379713)*np.cos(28.12136*D2)*3.6e6),(-28.12136460173557+28.12136382195962)*3.6e6),pm=(19.7472,-2.1111),acc=(-1.07132,-1.38313),jrk=(-.39050,.15902))
 PM3=(21.12317,.03916)   # DR3 straight path, epoch 2016.0: plate offsets are measured from it

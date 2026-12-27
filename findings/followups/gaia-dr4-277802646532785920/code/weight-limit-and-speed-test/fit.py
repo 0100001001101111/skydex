@@ -5,7 +5,8 @@ IN='../../../../code/gaia-dr4-277802646532785920/'
 A=pd.read_csv(f'{IN}epoch_al.csv');R=pd.read_csv(f'{IN}epoch_rv.csv');TR=2017.5
 ta=A.epoch_yr.values;s,c=np.sin(A.scan_angle_rad.values),np.cos(A.scan_angle_rad.values);pf=A.parallax_factor.values;ya=A.pos_al_mas.values;ea=A.pos_al_err_cal_mas.values
 tr=R.epoch_yr.values;yr=R.rv_kms.values;sv=R.survey.str[:4].values
-CFG=dict(aj=.0,rj=.12,gz=1.0,plx=(.7328,.03),drop=())
+ZP=-0.0593   # parallax offset of Gaia DR4 for this star; q[6] is the corrected parallax
+CFG=dict(aj=.0,rj=.12,gz=1.0,plx=(.7328-ZP,.03),drop=())
 def orb(q,m1,t):
     lP,k,h,tp,ci,Om=q[:6];P=np.exp(lP);e=np.hypot(k,h);w=np.arctan2(h,k);M=2*np.pi*(t-tp)/P;M=np.mod(M+np.pi,2*np.pi)-np.pi;E=M+.85*e*np.sign(np.sin(M))
     for _ in range(12):E=E-np.clip((E-e*np.sin(E)-M)/(1-e*np.cos(E)),-1,1)
@@ -18,7 +19,7 @@ def resid(q,m1,m2,C,full=False):
     ta,s,c,pf,ya,ea,tr,yr,sv,re=C.get('data') or (globals()['ta'],globals()['s'],globals()['c'],globals()['pf'],globals()['ya'],globals()['ea'],globals()['tr'],globals()['yr'],globals()['sv'],R.rv_err_kms.values)
     P,e=np.exp(q[0]),np.hypot(q[1],q[2])
     if np.exp(q[0])>C.get('pmax',1e9) or e>.96 or abs(q[4])>1 or q[0]>7 or q[0]<1.3 or not .4<q[6]<1.1:return np.full(len(ta)+len(tr)+3,1e2)
-    E,N,_=star(q,m1,m2,ta);pl=q[6];W=1/np.hypot(ea,C['aj']);y=(ya-pl*(E*s+N*c)-pl*pf)*W;M=np.c_[s,c,s*(ta-TR),c*(ta-TR)]*W[:,None];z=np.linalg.lstsq(M,y,rcond=None)[0];ra=y-M@z
+    E,N,_=star(q,m1,m2,ta);pl=q[6];W=1/np.hypot(ea,C['aj']);y=(ya-pl*(E*s+N*c)-(pl+ZP)*pf)*W;M=np.c_[s,c,s*(ta-TR),c*(ta-TR)]*W[:,None];z=np.linalg.lstsq(M,y,rcond=None)[0];ra=y-M@z
     use=np.array([v not in C['drop'] for v in sv]);er=np.where(sv=='GAIA',re,np.hypot(re,C['rj']));v=star(q,m1,m2,tr)[2];w=use/er
     for y0 in C.get('noyr',()):w=w*(np.abs(tr-y0)>.4)
     G=np.c_[np.ones(len(tr)),sv=='GAIA',tr>2022]*w[:,None];y2=(yr-v)*w;G2=np.r_[G,[[0,1/C['gz'],0],[0,0,1/C.get('dz',1e-4)]]];z2=np.linalg.lstsq(G2,np.r_[y2,0,0],rcond=None)[0];rr=(np.r_[y2,0,0]-G2@z2)

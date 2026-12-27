@@ -5,7 +5,7 @@ title: "Neutron star candidate Gaia DR4 2147472313583736704: extra ultraviolet l
 kind: follow-up
 author: Avi Agola (@Phytonking), with Claude (Anthropic)
 date: 2026-12-27
-summary: "The entry calls the companion dark. But the giant is about 0.5 mag brighter in the ultraviolet than similar giants. One normal star of 0.97 Suns or two of 0.92 would explain it. The orbit allows such a pair (1.84 Suns together), so no neutron star is needed."
+summary: "The entry calls the companion dark. But the giant is about 0.5 mag brighter in the ultraviolet than similar giants. Two normal stars of 0.91 Suns would explain it. Together they have 1.82 Suns, and with the corrected parallax the orbit needs 1.8. So no neutron star is needed."
 reproduce:
   command: cd findings/followups/gaia-dr4-2147472313583736704/code/hidden-ultraviolet-light && python3 fit.py && python3 uv.py && python3 uv2.py && python3 lightcurve.py && python3 runs.py sim && python3 force.py
   files:
@@ -362,18 +362,25 @@ evidence:
   - label: "Deeper GALEX image, not used in the entry"
     value: "NUV 21.09 +- 0.08 (1616 s); entry: 20.74 +- 0.23 (141 s)"
   - label: "Normal stars that would give the extra light"
-    value: "One of 0.97 Suns, or two of 0.92 (1.84 together)"
+    value: "One of 0.96 Suns, or two of 0.91 (1.82 together)"
   - label: "Weight from my own orbit fit"
-    value: "1.73 to 3.45 Suns (95%); entry: at least 1.73"
-  - label: "Cost of 1.84 Suns in the orbit fit"
-    value: "2.0 in chi2; simulations reach this in 9% of cases"
+    value: "1.40 to 2.54 Suns (95%), best near 1.8; entry: 2.41"
+  - label: "Cost of 2.41 Suns in the orbit fit"
+    value: "2.9 in chi2; simulations reach this in 3% of cases"
 ---
 
 The entry says that a red giant circles a dark body of 2.41 Suns, maybe a neutron star. It uses the faint ultraviolet light to exclude normal stars above 1.04 Suns, and pairs of equal normal stars above 1.95 Suns. It says that a pair of 1.73 to 1.95 Suns is still possible. I tested the weight and the ultraviolet light.
 
 ## Findings
 
-**The weight holds.** I fitted the entry's 74 Gaia passes and 34 speeds with my own program. For a giant of 1.07 Suns the unseen side has 1.73 to 3.45 Suns (95%), and the best value is about 2.2 to 2.4. The entry has the same lower limit.
+**The weight is lower than claimed.** I fitted the entry's 74 Gaia passes and 34 speeds with my own program. The result depends on the parallax. Gaia parallaxes have a small known offset, and Gaia DR4 lists it for each star. Here the parallax is 0.543 mas and the offset is -0.054 mas.
+
+| Parallax used | Best weight (Suns) | 95% range |
+|---|---|---|
+| Raw | 2.2 to 2.4 | 1.73 to 3.45 |
+| **With the Gaia DR4 offset** | **1.8** | **1.40 to 2.54** |
+
+This is for a giant of 1.07 Suns. The entry has 2.41 and at least 1.73. My fit gives the same with the raw parallax, so the entry most likely left the offset out. The offset is real: in 157 other binaries with light companions at small parallax, the raw value makes orbits 16% too large, and the corrected value makes them right (see my follow-up on Gaia DR4 5597869062894792192).
 
 **There is a better ultraviolet image.** The entry uses a GALEX exposure of 141 seconds (20.74 +- 0.23 mag). The same catalogue has one of 1616 seconds. It gives 21.09 +- 0.08 mag.
 
@@ -391,21 +398,21 @@ So the star is 0.51 mag brighter than expected. Only about 5% of the similar gia
 
 | Assumed excess (mag) | One normal star | Two equal stars, together |
 |---|---|---|
-| 0.33 | 0.94 Suns | 1.80 Suns |
-| 0.51 | 0.97 Suns | 1.84 Suns |
-| 0.73 | 0.99 Suns | 1.88 Suns |
+| 0.33 | 0.93 Suns | 1.78 Suns |
+| 0.51 | 0.96 Suns | 1.82 Suns |
+| 0.73 | 0.97 Suns | 1.85 Suns |
 
-The pair falls into the gap that the entry left open. In the orbit fit, 1.84 Suns costs only 2.0 in chi2. I made 150 data sets with a true weight of 1.84 Suns. The cost was as large as this in 9% of them.
+The orbit and the ultraviolet light are separate tests, and both point to about 1.8 Suns. The entry's 2.41 Suns costs 2.9 in chi2. I made 150 data sets with a true weight of 2.41 Suns. The cost was as large as this in 3% of them.
 
 So three pictures fit all data:
 
-- Two normal stars of about 0.92 Suns each, and nothing dark.
-- One normal star of about 0.97 Suns with a white dwarf or a neutron star. For 2.41 Suns in total, the dark body has 1.44 Suns.
+- Two normal stars of about 0.91 Suns each, and nothing dark.
+- One normal star of about 0.96 Suns with a dark body. For 1.8 Suns in total, the dark body has about 0.85 Suns. That is a white dwarf.
 - One dark body, and a giant that is unusually active and bright in the ultraviolet.
 
-The data do not choose between them. But a neutron star is not needed.
+The data do not choose between them. But a neutron star is not needed, and the first two pictures also explain the ultraviolet light.
 
-**The entry's limits for normal stars are about right.** With my real stars instead of the entry's limits, one star of 1.05 Suns or a pair of 1.95 Suns fits the faint light with a chance of only 4 to 6%.
+**The entry's limits for normal stars are about right.** With my real stars instead of the entry's limits, one star of 1.05 Suns or a pair of 1.95 Suns fits the faint light with a chance of only 2 to 3%.
 
 **The 12-day signal is not lasting.** The entry asks if a 12-day change in one TESS sector is real. I searched 14 years of ASAS-SN data. The highest peak near 12 days is 2.2 mmag, no more than other noise peaks. A made-up signal of the TESS size (9.8 parts in a thousand) comes out at 9.4 mmag. So the signal is from the instrument, or it was there only for a time.
 
@@ -417,19 +424,19 @@ The data do not choose between them. But a neutron star is not needed.
 - **Neighbours.** The closest Gaia neighbour is 6 arcsec away and has G = 20.5. It is far too faint to matter, unless it is very blue. Its colour is red.
 - **Other assumptions in the orbit fit.** The table shows the limits in Suns.
 
-| Change | 95% range | Cost of 1.84 Suns |
+| Change | 95% range | Cost of 1.8 Suns |
 |---|---|---|
-| Giant of 1.04 Suns | 1.71 to 3.43 | 1.7 |
-| Giant of 1.20 Suns | 1.82 to 3.55 | 3.5 |
-| Giant of 1.34 Suns | 1.92 to 3.69 | 5.3 |
-| Extra error of 0.02 mas for each pass | 1.69 to 3.66 | 1.6 |
-| Extra error of 0.04 mas for each pass | 1.56 to 4.18 | 0.8 |
-| Parallax of Gaia DR3 | 1.73 to 3.43 | 1.9 |
+| Giant of 1.04 Suns | 1.38 to 2.52 | 0.0 |
+| Giant of 1.20 Suns | 1.48 to 2.67 | 0.0 |
+| Giant of 1.34 Suns | 1.55 to 2.78 | 0.4 |
+| Extra error of 0.02 mas for each pass | 1.37 to 2.67 | 0.0 |
+| Extra error of 0.04 mas for each pass | 1.29 to 2.98 | 0.0 |
+| Parallax of Gaia DR3, with an offset of -0.035 | 1.40 to 2.55 | 0.0 |
 
 ## Limits
 
 - The excess is not proof of a hidden star. About 5% of similar giants have one as large. Of the 18 brightest, 4 are in the Gaia DR4 binary tables, against 33 of the 252 others. This difference is not significant.
-- If the giant has 1.34 Suns, the upper end of the entry's range, a pair of 1.84 Suns fits poorly.
+- The offset is an average for stars of this kind. For one star it can differ a little.
 - The deep GALEX value has quality flag 8. No giant of my sample has this flag, so I could not test its effect. The short image has no flag and also shows the excess.
 - The weights of the dwarfs come from Gaia models. The ultraviolet light of dwarfs of the same weight scatters by 0.6 mag. This changes the weights in the table by about 0.04 Suns per star.
 - I did not check the single Gaia passes against the archive, because its server did not answer.
@@ -438,4 +445,8 @@ The data do not choose between them. But a neutron star is not needed.
 
 - Take a spectrum in the blue and near ultraviolet (below 4000 Angstrom). A hidden star of 0.9 to 1.0 Suns gives only a few percent of the light at visible wavelengths, but about a third at the GALEX wavelength.
 - Look for lines of a second star that move within days or weeks. A close pair of normal stars would show them.
-- A speed in 2027 helps only in part. A value near -28 km/s would favour less than 2 Suns. A value near -19 fits 2.41 Suns best, but 1.95 Suns costs only 1.3 more.
+- A speed in 2027 helps only in part. A value near -28 km/s would favour less than 1.8 Suns. A value near -19 fits 1.8 to 1.95 Suns best, but 1.55 Suns costs only 1 more.
+
+## Corrections
+
+- 2026-12-27: The first version said that the weight of the entry holds (1.73 to 3.45 Suns). This was my mistake. I had used the raw Gaia parallax without its offset. With the offset the range is 1.40 to 2.54 Suns. The ultraviolet part changed only slightly, because the star is 9% closer.

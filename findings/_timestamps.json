@@ -3636,6 +3636,10 @@
       "at": "2026-12-20T21:31:49Z",
       "sha": "f0616be"
     },
+    "gaia-dr4-bright-stars-missing-main-table": {
+      "at": "2026-12-27T14:19:49Z",
+      "sha": "016df49"
+    },
     "gaia-dr4-bright-zp-shoes-cepheid-h0": {
       "at": "2026-12-15T08:34:55Z",
       "sha": "11657df"
@@ -21126,7 +21130,8 @@
     "4341": "/j0406-2517-galaxy-flare-2016",
     "4342": "/ztf-galactic-plane-dimming-candidates-hendrik#followup-eclipse-under-way-now-shallower-in-infrared",
     "4343": "/at-2016aqe-luminous-nuclear-flare",
-    "4344": "/gaia16azv"
+    "4344": "/gaia16azv",
+    "4345": "/gaia-dr4-bright-stars-missing-main-table"
   },
   "verifications": {
     "jws059": [

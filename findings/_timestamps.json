@@ -6272,6 +6272,10 @@
       "at": "2026-12-12T02:39:01Z",
       "sha": "a399807"
     },
+    "new-horizons-voyager-pioneer-star-passes": {
+      "at": "2026-12-27T14:01:32Z",
+      "sha": "0a969d5"
+    },
     "ngc-1309-luminous-source-fade": {
       "at": "2026-12-27T13:48:57Z",
       "sha": "3b6e6f0"
@@ -21101,7 +21105,8 @@
     "4336": "/dreams-01870706",
     "4337": "/ngc-1309-luminous-source-fade",
     "4338": "/gaia-periodic-fields#followup-wdj0008-2541-not-a-blap",
-    "4339": "/gaia-dr4-life-m-dwarf-companion-limits#followup-two-listed-pulls"
+    "4339": "/gaia-dr4-life-m-dwarf-companion-limits#followup-two-listed-pulls",
+    "4340": "/new-horizons-voyager-pioneer-star-passes"
   },
   "verifications": {
     "jws059": [

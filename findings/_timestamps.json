@@ -6704,6 +6704,10 @@
       "at": "2026-12-26T17:04:13Z",
       "sha": "e1e8648"
     },
+    "old-novae-line-near-4-5-microns": {
+      "at": "2026-12-27T19:58:12Z",
+      "sha": "1c692ca"
+    },
     "omega-cen-fast-ehb-stars-gaia-refutation": {
       "at": "2026-12-24T16:03:13Z",
       "sha": "781d212"
@@ -21621,7 +21625,8 @@
     "4452": "/cb54-herbig-haro-candidate-j070427-162137",
     "4453": "/roman-1400-t-dwarfs-proper-motion",
     "4454": "/lsdr10-sdss-ngc3580-ugc2375-tidal-streams",
-    "4455": "/tic-4994176-eclipsing-binary"
+    "4455": "/tic-4994176-eclipsing-binary",
+    "4456": "/old-novae-line-near-4-5-microns"
   },
   "verifications": {
     "jws059": [

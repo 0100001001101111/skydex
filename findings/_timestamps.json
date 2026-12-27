@@ -9668,6 +9668,10 @@
       "at": "2026-12-23T08:51:42Z",
       "sha": "dad14c2"
     },
+    "tic-219605936": {
+      "at": "2026-12-27T14:25:09Z",
+      "sha": "6a72a3f"
+    },
     "tic-220598107-eclipse": {
       "at": "2026-12-10T21:37:51Z",
       "sha": "5c21b59"
@@ -10127,6 +10131,10 @@
     "tic-447960604-transit-candidate": {
       "at": "2026-12-22T18:03:50Z",
       "sha": "3116e3b"
+    },
+    "tic-448567661-four-dips": {
+      "at": "2026-12-27T14:25:15Z",
+      "sha": "7775fd9"
     },
     "tic-450056815": {
       "at": "2026-12-12T15:49:54Z",
@@ -21141,7 +21149,9 @@
     "4344": "/gaia16azv",
     "4345": "/gaia-dr4-bright-stars-missing-main-table",
     "4346": "/lspm-j0426-2443-jet-knot",
-    "4347": "/gaia-dr4-white-dwarfs-round-orbits"
+    "4347": "/gaia-dr4-white-dwarfs-round-orbits",
+    "4348": "/tic-448567661-four-dips",
+    "4349": "/tic-219605936"
   },
   "verifications": {
     "jws059": [

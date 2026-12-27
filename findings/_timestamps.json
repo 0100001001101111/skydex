@@ -6532,6 +6532,10 @@
       "at": "2026-12-13T21:57:43Z",
       "sha": "d209d79"
     },
+    "ogle-pairs-changing-eclipses": {
+      "at": "2026-12-27T14:33:26Z",
+      "sha": "a0c86dd"
+    },
     "ogle-smc-cep-2046": {
       "at": "2026-12-26T14:09:37Z",
       "sha": "6aaa024"
@@ -21178,7 +21182,8 @@
     "4350": "/gaia-dr4-brightest-stars-bad-fortnight",
     "4351": "/j2309-0004-heavy-companion",
     "4352": "/six-white-dwarfs-light-past-hydrogen-red-limit",
-    "4353": "/tglc-times-are-for-the-chip-centre"
+    "4353": "/tglc-times-are-for-the-chip-centre",
+    "4354": "/ogle-pairs-changing-eclipses"
   },
   "verifications": {
     "jws059": [

@@ -12650,6 +12650,10 @@
       "at": "2026-12-24T22:19:43Z",
       "sha": "fc0d828"
     },
+    "gaia-dr4-6108504974611129088/weight-with-corrected-parallax": {
+      "at": "2026-12-27T06:33:05Z",
+      "sha": "cbe1169"
+    },
     "gaia-dr4-6131166214195933696-dark-companion/ultraviolet-excess-no-eclipses": {
       "at": "2026-12-25T02:40:37Z",
       "sha": "45ff2b4"
@@ -12885,6 +12889,10 @@
     "gaia-dr4-dark-6866819590026820736/mathur-2026-audit": {
       "at": "2026-12-12T04:23:46Z",
       "sha": "46084a3"
+    },
+    "gaia-dr4-dark-compact-tier-a-11/corrected-weights-and-ultraviolet": {
+      "at": "2026-12-27T06:33:05Z",
+      "sha": "cbe1169"
     },
     "gaia-dr4-desi-serpens24-halo-stream/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
@@ -20423,7 +20431,8 @@
     "4189": "/wiseu-j081601-194048-cold-brown-dwarf-candidate",
     "4190": "/seventeen-cold-brown-dwarfs-near-the-milky-way",
     "4191": "/2025-ne552-precovery#followup-ne552-palomar-2009",
-    "4192": "/dusty-giants-century-hendrik"
+    "4192": "/dusty-giants-century-hendrik",
+    "4193": "/gaia-dr4-6108504974611129088#followup-weight-with-corrected-parallax"
   },
   "verifications": {
     "jws059": [

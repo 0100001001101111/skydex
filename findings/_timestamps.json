@@ -744,6 +744,10 @@
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
     },
+    "cdds32-b-75-minute-dips": {
+      "at": "2026-12-27T15:33:12Z",
+      "sha": "562b68b"
+    },
     "ceers-ddt-106279-wd-t-dwarf": {
       "at": "2026-12-22T19:06:55Z",
       "sha": "43d5b53"
@@ -21369,7 +21373,8 @@
     "4387": "/tess-20s-sub10min-compact-binary-survey#followup-lp-787-49-clock-follows-the-orbit",
     "4388": "/ngc-1309-luminous-source-fade",
     "4389": "/saturn-irregular-moon-candidate-2019-2023",
-    "4392": "/3i-atlas-optical-forbidden-fe1-espresso-uves"
+    "4392": "/3i-atlas-optical-forbidden-fe1-espresso-uves",
+    "4393": "/cdds32-b-75-minute-dips"
   },
   "verifications": {
     "jws059": [

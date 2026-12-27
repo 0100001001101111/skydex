@@ -12254,6 +12254,10 @@
       "at": "2026-12-24T22:19:43Z",
       "sha": "fc0d828"
     },
+    "gaia-dr4-277802646532785920/weight-limit-and-speed-test": {
+      "at": "2026-12-27T04:35:34Z",
+      "sha": "71199b2"
+    },
     "gaia-dr4-309743008344194816/tess-eclipsing-inner-binary-triple": {
       "at": "2026-12-16T23:31:46Z",
       "sha": "235534a"
@@ -20244,7 +20248,8 @@
     "4150": "/edge-on-slow-rotators-misread-bars",
     "4151": "/roman-gaia-crossmatches-and-searches-19",
     "4152": "/euclid-j101734-672502-m81-dwarf-candidate",
-    "4153": "/peyton-survey-7-roman-strange-galaxies"
+    "4153": "/peyton-survey-7-roman-strange-galaxies",
+    "4154": "/gaia-dr4-277802646532785920#followup-weight-limit-and-speed-test"
   },
   "verifications": {
     "jws059": [

@@ -5184,6 +5184,10 @@
       "at": "2026-12-25T06:02:36Z",
       "sha": "6af8397"
     },
+    "hidden-heartbeats-32-of-116-kepler-pairs": {
+      "at": "2026-12-27T21:12:09Z",
+      "sha": "d9bf7aa"
+    },
     "high-inclination-centaur-sdo-decam-2018": {
       "at": "2026-12-20T06:44:15Z",
       "sha": "0245e7b"
@@ -21706,7 +21710,9 @@
     "4473": "/published-leaking-galaxies-webb-distances",
     "4474": "/wdj1321-1301",
     "4475": "/2mass-j18525795-0717358",
-    "4476": "/tic-206327745-vanishing-eclipses"
+    "4476": "/tic-206327745-vanishing-eclipses",
+    "4477": "/gaia-dr4-5279415444251353344",
+    "4478": "/hidden-heartbeats-32-of-116-kepler-pairs"
   },
   "verifications": {
     "jws059": [

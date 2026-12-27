@@ -13406,6 +13406,10 @@
       "at": "2026-12-11T13:57:12Z",
       "sha": "ddc7606"
     },
+    "gaia-dr4-life-m-dwarf-companion-limits/two-listed-pulls": {
+      "at": "2026-12-27T13:59:49Z",
+      "sha": "ca09ac3"
+    },
     "gaia-dr4-long-dimming-giant/repeated-fading-since-1896-and-new-onset": {
       "at": "2026-12-24T00:43:43Z",
       "sha": "7922a92"
@@ -13761,6 +13765,10 @@
     "gaia-periodic-fields/five-period-comparisons": {
       "at": "2026-12-27T09:00:33Z",
       "sha": "27d83cc"
+    },
+    "gaia-periodic-fields/wdj0008-2541-not-a-blap": {
+      "at": "2026-12-27T13:59:54Z",
+      "sha": "8dff860"
     },
     "gaia-troi-00948-eclipse-source/ztf-dr24-eclipses": {
       "at": "2026-12-09T23:27:21Z",
@@ -16242,6 +16250,9 @@
     "gaia-dr4-kirkwood-yarkovsky-spin-shadows/independent-archive-and-family-halo-audit": [
       "findings/followups/gaia-dr4-kirkwood-yarkovsky-spin-shadows/assets/independent-archive-and-family-halo-audit/fig_kirkwood_audit.webp"
     ],
+    "gaia-dr4-life-m-dwarf-companion-limits/two-listed-pulls": [
+      "findings/followups/gaia-dr4-life-m-dwarf-companion-limits/assets/two-listed-pulls/figure.webp"
+    ],
     "gaia-dr4-long-dimming-giant/repeated-fading-since-1896-and-new-onset": [
       "findings/followups/gaia-dr4-long-dimming-giant/assets/repeated-fading-since-1896-and-new-onset/figure.webp"
     ],
@@ -16321,6 +16332,9 @@
     ],
     "gaia-periodic-fields/five-period-comparisons": [
       "findings/followups/gaia-periodic-fields/assets/five-period-comparisons/folds.webp"
+    ],
+    "gaia-periodic-fields/wdj0008-2541-not-a-blap": [
+      "findings/followups/gaia-periodic-fields/assets/wdj0008-2541-not-a-blap/figure.webp"
     ],
     "gaia-troi-00948-eclipse-source/ztf-dr24-eclipses": [
       "findings/followups/gaia-troi-00948-eclipse-source/assets/ztf-dr24-eclipses/eclipses.png"
@@ -21085,7 +21099,9 @@
     "4334": "/hd-96683-b",
     "4335": "/hip-116374-b",
     "4336": "/dreams-01870706",
-    "4337": "/ngc-1309-luminous-source-fade"
+    "4337": "/ngc-1309-luminous-source-fade",
+    "4338": "/gaia-periodic-fields#followup-wdj0008-2541-not-a-blap",
+    "4339": "/gaia-dr4-life-m-dwarf-companion-limits#followup-two-listed-pulls"
   },
   "verifications": {
     "jws059": [

@@ -2032,6 +2032,10 @@
       "at": "2026-12-11T19:25:11Z",
       "sha": "6328297"
     },
+    "euclid-dr1-j050856-304140-double-arc": {
+      "at": "2026-12-27T08:21:40Z",
+      "sha": "aad5649"
+    },
     "euclid-dr1-j0605-3042-orthogonal-polar-structure-galaxies": {
       "at": "2026-12-20T00:12:22Z",
       "sha": "11e3254"
@@ -12758,6 +12762,10 @@
       "at": "2026-12-27T03:58:06Z",
       "sha": "c686e72"
     },
+    "gaia-dr4-5601383548728752128-black-hole-candidate/separate-positions-one-body-or-two": {
+      "at": "2026-12-27T08:21:24Z",
+      "sha": "bf0d01c"
+    },
     "gaia-dr4-5614271989676116352-dark-companion/ground-epochs-test": {
       "at": "2026-12-24T04:08:40Z",
       "sha": "888f403"
@@ -15857,6 +15865,9 @@
     ],
     "gaia-dr4-5589555964705650048-ellipsoidal-binary/paradigma-candidates-check": [
       "findings/followups/gaia-dr4-5589555964705650048-ellipsoidal-binary/assets/paradigma-candidates-check/figure.jpg"
+    ],
+    "gaia-dr4-5601383548728752128-black-hole-candidate/separate-positions-one-body-or-two": [
+      "findings/followups/gaia-dr4-5601383548728752128-black-hole-candidate/assets/separate-positions-one-body-or-two/figure.webp"
     ],
     "gaia-dr4-5614271989676116352-dark-companion/ground-epochs-test": [
       "findings/followups/gaia-dr4-5614271989676116352-dark-companion/assets/ground-epochs-test/positions.webp"
@@ -20679,7 +20690,9 @@
     "4244": "/shcg008-decam-hot-classical-kbo",
     "4245": "/minute-hot-subdwarfs",
     "4246": "/two-periodic-white-dwarfs",
-    "4247": "/2mass-j18083208-1725549"
+    "4247": "/2mass-j18083208-1725549",
+    "4248": "/euclid-dr1-j050856-304140-double-arc",
+    "4249": "/gaia-dr4-5601383548728752128-black-hole-candidate#followup-separate-positions-one-body-or-two"
   },
   "verifications": {
     "jws059": [

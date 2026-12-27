@@ -9488,6 +9488,10 @@
       "at": "2026-12-22T05:15:04Z",
       "sha": "9fb4db8"
     },
+    "tic-339908175-01": {
+      "at": "2026-12-27T03:27:52Z",
+      "sha": "f5d8d30"
+    },
     "tic-343247662-white-dwarf-eclipse-candidate": {
       "at": "2026-12-16T01:36:01Z",
       "sha": "d338dd9"
@@ -20142,7 +20146,8 @@
     "4134": "/tic-91456407",
     "4135": "/h455837-h503922-two-jupiter-trojans",
     "4137": "/an-cam-third-star#followup-gaia-acceleration-and-harvard-plates",
-    "4138": "/saturn-irregular-moon-candidate-2004-2023"
+    "4138": "/saturn-irregular-moon-candidate-2004-2023",
+    "4139": "/tic-339908175-01"
   },
   "verifications": {
     "jws059": [

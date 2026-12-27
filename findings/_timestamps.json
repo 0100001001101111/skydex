@@ -9380,6 +9380,10 @@
       "at": "2026-12-10T22:44:34Z",
       "sha": "caa4985"
     },
+    "tglc-times-are-for-the-chip-centre": {
+      "at": "2026-12-27T14:31:32Z",
+      "sha": "fae4639"
+    },
     "tgv-secondary-eclipse-phase": {
       "at": "2026-12-25T07:31:27Z",
       "sha": "49e7948"
@@ -15198,6 +15202,10 @@
       "at": "2026-12-26T10:59:43Z",
       "sha": "5d3cb63"
     },
+    "tic-158631654-gaia-dr4-2102510053312028928-triple/qlp-sectors-83-85-105": {
+      "at": "2026-12-27T14:31:32Z",
+      "sha": "fae4639"
+    },
     "tic-158631654-gaia-dr4-2102510053312028928-triple/tilted-triple-and-lighter-second-star": {
       "at": "2026-12-26T10:59:43Z",
       "sha": "5d3cb63"
@@ -16990,6 +16998,9 @@
     ],
     "tic-102613566-red-dwarf-dipper/ptf-tess-atlas-2009-2026": [
       "findings/followups/tic-102613566-red-dwarf-dipper/assets/ptf-tess-atlas-2009-2026/figure.webp"
+    ],
+    "tic-158631654-gaia-dr4-2102510053312028928-triple/qlp-sectors-83-85-105": [
+      "findings/followups/tic-158631654-gaia-dr4-2102510053312028928-triple/assets/qlp-sectors-83-85-105/figure.webp"
     ],
     "tic-167692429-eclipses-ending/unequal-radii-grazing-return": [
       "findings/followups/tic-167692429-eclipses-ending/assets/unequal-radii-grazing-return/figure.webp"
@@ -21166,7 +21177,8 @@
     "4349": "/tic-219605936",
     "4350": "/gaia-dr4-brightest-stars-bad-fortnight",
     "4351": "/j2309-0004-heavy-companion",
-    "4352": "/six-white-dwarfs-light-past-hydrogen-red-limit"
+    "4352": "/six-white-dwarfs-light-past-hydrogen-red-limit",
+    "4353": "/tglc-times-are-for-the-chip-centre"
   },
   "verifications": {
     "jws059": [

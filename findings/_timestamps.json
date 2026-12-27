@@ -368,6 +368,10 @@
       "at": "2026-12-27T22:04:46Z",
       "sha": "668d0b7"
     },
+    "alemran-2019-sr228-and-2000-qv28-2025-pt25": {
+      "at": "2026-12-27T22:32:51Z",
+      "sha": "6bdc570"
+    },
     "alfalfa-lsdr10-hi-udgs-and-dark-halos": {
       "at": "2026-12-19T15:30:52Z",
       "sha": "07c6f89"
@@ -21909,7 +21913,8 @@
     "4521": "/magnetic-white-dwarf-lines-between-exposures",
     "4522": "/j1121-1039-colour#followup-spectra-two-dips",
     "4523": "/tic-405406938-01",
-    "4524": "/j1716p2202-galaxy-flare-2018"
+    "4524": "/j1716p2202-galaxy-flare-2018",
+    "4525": "/alemran-2019-sr228-and-2000-qv28-2025-pt25"
   },
   "verifications": {
     "jws059": [

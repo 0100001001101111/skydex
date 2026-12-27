@@ -6144,6 +6144,10 @@
       "at": "2026-12-19T15:32:06Z",
       "sha": "a84d461"
     },
+    "nsc-dr2-fast-star-motions": {
+      "at": "2026-12-27T02:38:06Z",
+      "sha": "a5f1a20"
+    },
     "nsc-dr2-mba-candidate-nscm001": {
       "at": "2026-12-12T03:09:18Z",
       "sha": "1a5601e"
@@ -20114,7 +20118,8 @@
     "4126": "/gaia-dr4-4152421080966024704-disc-eclipses#followup-four-earlier-eclipses-2015-2018",
     "4127": "/gaia-dr4-colour-factor-time-mismatch",
     "4128": "/gct-archive-407-tnos",
-    "4129": "/ogle-smc-cep-2046"
+    "4129": "/ogle-smc-cep-2046",
+    "4130": "/nsc-dr2-fast-star-motions"
   },
   "verifications": {
     "jws059": [

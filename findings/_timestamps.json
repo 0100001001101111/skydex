@@ -4524,6 +4524,10 @@
       "at": "2026-12-20T05:34:22Z",
       "sha": "556f794"
     },
+    "galaxy-center-flare-and-switch-rates": {
+      "at": "2026-12-27T07:04:58Z",
+      "sha": "015c761"
+    },
     "galaxy-centers-that-flared-in-infrared": {
       "at": "2026-12-26T00:45:58Z",
       "sha": "a59c424"
@@ -5007,6 +5011,10 @@
     "hot-subdwarf-binary-candidates-gaia-dr4-ztf": {
       "at": "2026-12-15T08:08:40Z",
       "sha": "ab1beff"
+    },
+    "how-often-bright-giants-go-dark": {
+      "at": "2026-12-27T07:04:58Z",
+      "sha": "015c761"
     },
     "hr8077-hr9107-companions-seen": {
       "at": "2026-12-26T17:24:13Z",
@@ -6228,6 +6236,10 @@
       "at": "2026-12-24T18:53:42Z",
       "sha": "a205be6"
     },
+    "ninety-seven-technology-searches": {
+      "at": "2026-12-27T07:04:58Z",
+      "sha": "015c761"
+    },
     "nirps-nir-laser-line-search": {
       "at": "2026-12-12T08:50:10Z",
       "sha": "99c671b"
@@ -6243,6 +6255,10 @@
     "northern-tess-ztf-kilonova-search-42-84mpc": {
       "at": "2026-12-19T15:32:06Z",
       "sha": "a84d461"
+    },
+    "novae-a-year-milky-way-andromeda": {
+      "at": "2026-12-27T07:04:58Z",
+      "sha": "015c761"
     },
     "nsc-dr2-fast-star-motions": {
       "at": "2026-12-27T02:38:06Z",
@@ -11626,6 +11642,10 @@
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
     },
+    "asas-180735-5929-probable-nova-of-2007/no-x-rays-from-2006-to-2009": {
+      "at": "2026-12-27T07:04:58Z",
+      "sha": "015c761"
+    },
     "asas-j091029-4855-single-lined-dark-companion/orbit-size-and-ultraviolet-checks": {
       "at": "2026-12-18T19:09:23Z",
       "sha": "35aec05"
@@ -13330,6 +13350,10 @@
       "at": "2026-12-24T00:39:46Z",
       "sha": "75ee0ce"
     },
+    "gaia-dr4-unreported-supernovae/distances-of-their-galaxies": {
+      "at": "2026-12-27T07:04:58Z",
+      "sha": "015c761"
+    },
     "gaia-dr4-vcc-tess-ellipsoidal-confirmations/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
@@ -13525,6 +13549,10 @@
     "hd-22781-b-and-six-gaia-dr4-true-masses/hunt-audit": {
       "at": "2026-12-15T07:10:27Z",
       "sha": "4f6aad3"
+    },
+    "hd-22877-almost-no-hydrogen/dust-probably-changed-since-1996": {
+      "at": "2026-12-27T07:04:58Z",
+      "sha": "015c761"
     },
     "hd-241325/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
@@ -15921,6 +15949,9 @@
     ],
     "hd-107693-zeta-aurigae-giant-eclipse/tess-edges": [
       "findings/followups/hd-107693-zeta-aurigae-giant-eclipse/assets/tess-edges/controls.webp"
+    ],
+    "hd-22877-almost-no-hydrogen/dust-probably-changed-since-1996": [
+      "findings/followups/hd-22877-almost-no-hydrogen/assets/dust-probably-changed-since-1996/dust.webp"
     ],
     "hd-97841-ab-b/preprint-eclipse-timing-refit": [
       "findings/followups/hd-97841-ab-b/assets/preprint-eclipse-timing-refit/figure.webp"
@@ -20462,7 +20493,8 @@
     "4196": "/twin-red-dwarfs-future-flyby",
     "4197": "/ucac4-237-008148-flyby-corrected-for-companion",
     "4198": "/rubin-long-plateau-hendrik",
-    "4200": "/gaia-dr4-4858371279004216192#followup-light-of-the-companion"
+    "4200": "/gaia-dr4-4858371279004216192#followup-light-of-the-companion",
+    "4201": "/gaia-dr4-unreported-supernovae"
   },
   "verifications": {
     "jws059": [

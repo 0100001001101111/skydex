@@ -1796,6 +1796,10 @@
       "at": "2026-12-26T15:27:15Z",
       "sha": "2278ea9"
     },
+    "epic-211387292-planet-candidate": {
+      "at": "2026-12-27T10:39:50Z",
+      "sha": "6824aa2"
+    },
     "epic-211407700": {
       "at": "2026-12-13T17:21:43Z",
       "sha": "812db9d"
@@ -4239,6 +4243,10 @@
     "gaia-dr4-spectro-bh-null-and-refutations": {
       "at": "2026-12-21T10:40:47Z",
       "sha": "1cbb2ae"
+    },
+    "gaia-dr4-spherex-channel0-cl2-falsification-audit": {
+      "at": "2026-12-27T10:39:41Z",
+      "sha": "ca9b525"
     },
     "gaia-dr4-spin-white-dwarf-age": {
       "at": "2026-12-26T14:44:16Z",
@@ -20878,7 +20886,9 @@
     "4294": "/gaia-dr4-1856986495503036416#followup-the-eclipse-lasts-longer",
     "4295": "/how-often-bright-giants-go-dark",
     "4296": "/asas-180735-5929-probable-nova-of-2007#followup-faint-in-1975-bright-by-1995",
-    "4297": "/fashi-alfalfa-position-dependence#followup-offset-changes-with-declination"
+    "4297": "/fashi-alfalfa-position-dependence#followup-offset-changes-with-declination",
+    "4299": "/gaia-dr4-spherex-channel0-cl2-falsification-audit",
+    "4300": "/epic-211387292-planet-candidate"
   },
   "verifications": {
     "jws059": [

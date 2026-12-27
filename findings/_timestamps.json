@@ -6576,6 +6576,10 @@
       "at": "2026-12-12T08:50:10Z",
       "sha": "99c671b"
     },
+    "no-numbered-asteroid-missing-since-2000": {
+      "at": "2026-12-27T21:22:17Z",
+      "sha": "8d19763"
+    },
     "nonwd-extragalactic-hvs-6d-null-limits": {
       "at": "2026-12-20T21:31:30Z",
       "sha": "9f60f3f"
@@ -21721,7 +21725,9 @@
     "4480": "/ben-verga-saturn-latitude",
     "4481": "/likely-six-solar-mass-black-hole",
     "4482": "/asteroid-32965-1996-px4",
-    "4483": "/tic-365050914-triple#followup-ztf-sees-the-same-turning-orbit"
+    "4483": "/tic-365050914-triple#followup-ztf-sees-the-same-turning-orbit",
+    "4484": "/asteroid-pair-236777-2025-nn272",
+    "4485": "/no-numbered-asteroid-missing-since-2000"
   },
   "verifications": {
     "jws059": [

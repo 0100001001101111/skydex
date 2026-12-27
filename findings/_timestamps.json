@@ -4556,6 +4556,10 @@
       "at": "2026-12-18T08:00:13Z",
       "sha": "1801673"
     },
+    "gaia16azv": {
+      "at": "2026-12-27T14:13:59Z",
+      "sha": "e402b83"
+    },
     "gaia18aya-lotss-counterpart": {
       "at": "2026-12-16T06:03:07Z",
       "sha": "6331255"
@@ -21121,7 +21125,8 @@
     "4340": "/new-horizons-voyager-pioneer-star-passes",
     "4341": "/j0406-2517-galaxy-flare-2016",
     "4342": "/ztf-galactic-plane-dimming-candidates-hendrik#followup-eclipse-under-way-now-shallower-in-infrared",
-    "4343": "/at-2016aqe-luminous-nuclear-flare"
+    "4343": "/at-2016aqe-luminous-nuclear-flare",
+    "4344": "/gaia16azv"
   },
   "verifications": {
     "jws059": [

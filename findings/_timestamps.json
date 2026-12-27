@@ -15322,6 +15322,10 @@
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
     },
+    "sunlike-dust-burst-hendrik/star-changed-too-and-dust-is-still-there": {
+      "at": "2026-12-27T18:25:00Z",
+      "sha": "8693ab5"
+    },
     "symbiotic-eclipse-2026-hendrik/eclipses-on-harvard-plates-since-1928": {
       "at": "2026-12-27T15:10:19Z",
       "sha": "b929084"
@@ -21512,7 +21516,8 @@
     "4422": "/cdds32-b-75-minute-dips",
     "4423": "/gaia-dr4-4570685268486095744-dark-companion",
     "4424": "/at2024qor-nuclear-flare-xray-dust-echo",
-    "4425": "/asas-180735-5929-probable-nova-of-2007"
+    "4425": "/asas-180735-5929-probable-nova-of-2007",
+    "4426": "/sunlike-dust-burst-hendrik#followup-star-changed-too-and-dust-is-still-there"
   },
   "verifications": {
     "jws059": [

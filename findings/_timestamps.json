@@ -14530,6 +14530,10 @@
       "at": "2026-12-11T07:20:41Z",
       "sha": "a76cc12"
     },
+    "nsv30-21-year-eclipse-hendrik/twenty-one-years-not-forty-two": {
+      "at": "2026-12-27T15:38:03Z",
+      "sha": "fcc5d56"
+    },
     "object-1-decam-2014-2017/correction-object-1-decam-2014-2017": {
       "at": "2026-12-12T08:15:58Z",
       "sha": "7df81ec"
@@ -21389,7 +21393,9 @@
     "4391": "/gaia-dr4-spherex-wave2-super-chandrasekhar-heroes",
     "4392": "/3i-atlas-optical-forbidden-fe1-espresso-uves",
     "4393": "/cdds32-b-75-minute-dips",
-    "4394": "/ninety-seven-technology-searches#followup-fading-stars-lose-more-blue-light"
+    "4394": "/ninety-seven-technology-searches#followup-fading-stars-lose-more-blue-light",
+    "4395": "/gaia-periodic-fields",
+    "4396": "/nsv30-21-year-eclipse-hendrik#followup-twenty-one-years-not-forty-two"
   },
   "verifications": {
     "jws059": [

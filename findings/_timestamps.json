@@ -11384,6 +11384,10 @@
       "at": "2026-12-14T22:46:15Z",
       "sha": "593e1f4"
     },
+    "two-short-period-white-dwarfs-not-shown-to-be-binaries": {
+      "at": "2026-12-28T13:18:22Z",
+      "sha": "7b2c179"
+    },
     "two-solarlike-gaia-dr4-sb2-tess-eclipsers": {
       "at": "2026-12-26T21:08:39Z",
       "sha": "89edad0"
@@ -22964,7 +22968,8 @@
     "4746": "/rare-occultation-interferometric-companion-trilogy",
     "4747": "/nearby-supernovae-desi-bao-dark-energy-sensitivity",
     "4748": "/gaia-dr4-exoplanet-hosts-binary-check",
-    "4749": "/gaia-dr4-white-dwarf-q-branch-cooling-delay"
+    "4749": "/gaia-dr4-white-dwarf-q-branch-cooling-delay",
+    "4750": "/two-short-period-white-dwarfs-not-shown-to-be-binaries"
   },
   "verifications": {
     "jws059": [

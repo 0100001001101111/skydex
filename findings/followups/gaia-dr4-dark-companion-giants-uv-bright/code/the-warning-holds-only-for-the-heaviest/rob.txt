@@ -1,0 +1,19 @@
+all cuts             F 0-0.1: 104/7352 = 1% | F 0.1-0.2: 70/1018 = 7% | F 0.2-0.35: 125/316 = 40% | F 0.35-0.75: 11/98 = 11% | F 0.75-99: 4/7 = 57%
+dust<0.1, |b|>20     F 0-0.1: 60/4798 = 1% | F 0.1-0.2: 48/684 = 7% | F 0.2-0.35: 74/215 = 34% | F 0.35-0.75: 6/68 = 9% | F 0.75-99: 1/2 = 50%
+colour<1.4           F 0-0.1: 91/6648 = 1% | F 0.1-0.2: 64/908 = 7% | F 0.2-0.35: 88/251 = 35% | F 0.35-0.75: 5/86 = 6% | F 0.75-99: 1/3 = 33%
+G<10.5               F 0-0.1: 42/3958 = 1% | F 0.1-0.2: 27/531 = 5% | F 0.2-0.35: 84/194 = 43% | F 0.35-0.75: 8/57 = 14% | F 0.75-99: 3/6 = 50%
+kappa error<0.05     F 0-0.1: 49/4067 = 1% | F 0.1-0.2: 42/745 = 6% | F 0.2-0.35: 102/250 = 41% | F 0.35-0.75: 9/79 = 11% | F 0.75-99: 3/6 = 50%
+faint giants M>0.3   F 0-0.1: 52/5246 = 1% | F 0.1-0.2: 43/807 = 5% | F 0.2-0.35: 53/200 = 26% | F 0.35-0.75: 5/77 = 6% | F 0.75-99: 1/4 = 25%
+bright giants M<0.3  F 0-0.1: 52/2106 = 2% | F 0.1-0.2: 27/211 = 13% | F 0.2-0.35: 72/116 = 62% | F 0.35-0.75: 6/21 = 29% | F 0.75-99: 3/3 = 100%
+threshold 0.5 mag     F 0-0.1: 591/7352 = 8% | F 0.1-0.2: 233/1018 = 23% | F 0.2-0.35: 223/316 = 71% | F 0.35-0.75: 28/98 = 29% | F 0.75-99: 7/7 = 100%
+matched: F .35-.75 11 98 vs F .2-.35 73 294 kappa medians 0.979 0.975 M 0.59 0.59 c 1.24 1.23
+  p=0.0002 (each matched giant once: 49/156)
+  F .35-.75 bright share 95% range 5-18%
+F 0-0.1: hidden light, abs NUV 25/50/75% [5.8 6.8 7.8] share with far-UV detection 0.34
+F 0.1-0.2: hidden light, abs NUV 25/50/75% [6.8 7.6 8.1] share with far-UV detection 0.09
+F 0.2-0.35: hidden light, abs NUV 25/50/75% [6.8 7.4 8.1] share with far-UV detection 0.22
+F 0.35-0.75: hidden light, abs NUV 25/50/75% [7.1 7.6 8.4] share with far-UV detection 0.27
+F 0.75-99: hidden light, abs NUV 25/50/75% [6.3 6.4 7.2] share with far-UV detection 0.5
+heaviest class with GALEX match 31 entry cut 19 bright 13 | all matches bright 25  quality cuts 16 12
+same cut, light companions:  102/7951 = 1%
+heavy, dark, ultraviolet-normal 55 of 98

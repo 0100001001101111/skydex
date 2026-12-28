@@ -451,7 +451,7 @@ Our light share depends on the correction to the Gaia distance (0 to 0.04 mas) a
 
 - **A warning sign, and what solved it.** Our first test used all giants, and the excess looked clear. When we took only giants as metal-rich as HD 37044, 10 to 30% of them were as bright, depending on the version of the test. So we looked for what makes those giants different.
 - **The bright controls mostly lack measured pulsations.** Pulsations are measured in 56% of the normal controls, but in only 13% of the ultraviolet-bright ones. HD 37044 does have them. Among the 50 pulsating giants with similar frequency (above 55 microhertz) and metal content, 1 is as bright. We do not know why the bright ones differ. They do not spin faster, and Gaia shows no more companions among them.
-- **Wrong metal content?** A single giant would need a metal content of -0.35 to look like this. We read it from the Gaia spectrum, using 42 comparison giants. It is +0.07, with an error of 0.04. The Gaia catalogue says +0.10.
+- **Wrong metal content?** A single giant would need a metal content of -0.35 to look like this. We read it from the Gaia spectrum, using 42 comparison giants. It is +0.08, with an error of 0.04. The Gaia catalogue says +0.10.
 - **Closest spectra.** The six giants with the most similar spectra are 0.5 to 0.7 mag fainter in the ultraviolet, relative to their visible light.
 - **Planted pairs.** We added pairs with 0, 3, 5 and 8% of the light to the control giants. We got back 0.0, 3.2, 5.3 and 8.0%.
 
@@ -462,6 +462,7 @@ Our light share depends on the correction to the Gaia distance (0 to 0.04 mas) a
 - Sun-like stars of the same visible brightness differ by about 0.3 mag in the ultraviolet. This sets most of the error of the light share.
 - The white dwarf estimate uses a simple glowing sphere of 1 sun, not a real white dwarf model.
 - We could not get the single 1987-1997 speeds, so we did not repeat the full fit of the entry.
+- Correction, 28 December 2026: the first version of `spec.py` masked the calcium lines at slightly wrong wavelengths. The metal content changed from +0.07 to +0.08. Nothing else changes.
 
 ## Next steps
 

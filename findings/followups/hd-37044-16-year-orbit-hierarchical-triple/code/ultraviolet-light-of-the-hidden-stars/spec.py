@@ -12,7 +12,7 @@ def sp(i):
 I=[i for i in open('twins.txt').read().split() if sp(i) is not None];Y=np.array([sp(i) for i in I]);t=sp('2909176963869265536')
 ix={i:j for j,i in enumerate(Q['id'])};j=[ix[i] for i in I]
 ca=np.zeros(len(W),bool)
-for l in(849.8,854.2,866.2):ca|=np.abs(W-l)<.9
+for l in(850.035,854.444,866.452):ca|=np.abs(W-l)<.9
 def solve(Yt,Lt,y,use):
     A=np.c_[np.ones(len(Lt)),Lt];C=np.linalg.lstsq(A,Yt[:,use],rcond=None)[0]   # spectrum = c0 + c1 mh + c2 dT
     return np.linalg.lstsq(np.c_[C[1:].T,np.ones(use.sum())],y[use]-C[0],rcond=None)[0][:C.shape[0]-1]

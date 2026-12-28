@@ -23686,7 +23686,8 @@
     "4933": "/gaia-dr4-six-hierarchical-eclipsing-triples",
     "4934": "/alfalfa-lsdr10-hi-udgs-and-dark-halos",
     "4935": "/gaia-dr4-9d-chemodynamical-cluster-traceback",
-    "4936": "/tic-330951170-eclipsing-binary"
+    "4936": "/tic-330951170-eclipsing-binary",
+    "4937": "/gaia-dr4-4384027428613452672-dark-companion"
   },
   "verifications": {
     "jws059": [

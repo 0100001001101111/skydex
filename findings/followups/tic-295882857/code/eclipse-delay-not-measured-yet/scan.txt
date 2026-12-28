@@ -1,0 +1,15 @@
+('cut', 1.6, 1.0, 0.1) bend +0 (+0..+3) | no bend costs 0.0 | -9.1 costs 3.7 | dips gain 648 | depths 2505/1306
+('cut', 1.6, 1.0, 0.14) bend -9 (-15..-6) | no bend costs 1.9 | -9.1 costs 0.0 | dips gain 567 | depths 2093/1161
+('cut', 1.6, 1.0, 0.18) bend -27 (-33..-21) | no bend costs 9.0 | -9.1 costs 5.7 | dips gain 454 | depths 1748/1016
+('cut', 1.6, 2.0, 0.1) bend +0 (+0..+3) | no bend costs 0.0 | -9.1 costs 3.9 | dips gain 615 | depths 2547/1288
+('cut', 1.6, 2.0, 0.14) bend -9 (-15..-3) | no bend costs 1.8 | -9.1 costs 0.0 | dips gain 543 | depths 2177/1155
+('cut', 1.6, 2.0, 0.18) bend -27 (-33..-21) | no bend costs 8.8 | -9.1 costs 5.3 | dips gain 438 | depths 1869/1029
+('cut', 2.3, 1.0, 0.1) bend +0 (-6..+3) | no bend costs 0.0 | -9.1 costs 2.3 | dips gain 329 | depths 1844/972
+('cut', 2.3, 1.0, 0.14) bend -24 (-30..-21) | no bend costs 9.8 | -9.1 costs 5.1 | dips gain 279 | depths 1531/807
+('cut', 2.3, 1.0, 0.18) bend -36 (-36..-30) | no bend costs 7.9 | -9.1 costs 4.9 | dips gain 214 | depths 1240/651
+('cut', 2.3, 2.0, 0.1) bend -3 (-6..+3) | no bend costs 0.0 | -9.1 costs 2.5 | dips gain 318 | depths 1882/992
+('cut', 2.3, 2.0, 0.14) bend -24 (-30..-21) | no bend costs 10.1 | -9.1 costs 5.1 | dips gain 270 | depths 1594/835
+('cut', 2.3, 2.0, 0.18) bend -36 (-36..-30) | no bend costs 8.3 | -9.1 costs 5.1 | dips gain 209 | depths 1316/685
+('qlp', 0, 1.0, 0.1) bend -18 (-18..-18) | no bend costs 30.7 | -9.1 costs 8.7 | dips gain 1045 | depths 3245/1753
+('qlp', 0, 1.0, 0.14) bend -15 (-18..-15) | no bend costs 14.5 | -9.1 costs 3.1 | dips gain 979 | depths 2870/1609
+('qlp', 0, 1.0, 0.18) bend -18 (-24..-15) | no bend costs 4.1 | -9.1 costs 1.4 | dips gain 729 | depths 2383/1352

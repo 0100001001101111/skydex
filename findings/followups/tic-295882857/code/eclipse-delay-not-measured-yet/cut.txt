@@ -1,0 +1,26 @@
+a 14 frames 717 flux 14226 star at pixel [5.84 5.38] clock shift for the star 13.6 s
+a 15 frames 872 flux 14356 star at pixel [5.91 5.74] clock shift for the star 26.7 s
+a 41 frames 3658 flux 14276 star at pixel [5.58 5.25] clock shift for the star 22.2 s
+a 55 frames 3771 flux 13298 star at pixel [5.63 5.13] clock shift for the star -19.0 s
+a 75 frames 11678 flux 14084 star at pixel [5.52 5.85] clock shift for the star -20.8 s
+a 82 frames 10872 flux 13997 star at pixel [5.04 5.68] clock shift for the star -8.7 s
+  S14 points 563 noise 1852 ppm
+  S15 points 731 noise 1598 ppm
+  S41 points 3486 noise 2416 ppm
+  S55 points 2149 noise 1859 ppm
+  S75 points 3086 noise 1890 ppm
+  S82 points 2941 noise 1677 ppm
+b 10 frames 1150 flux 3357 star at pixel [5.93 5.47] clock shift for the star -31.7 s
+b 11 frames 1180 flux 3718 star at pixel [5.53 5.41] clock shift for the star -11.1 s
+b 37 frames 3461 flux 3549 star at pixel [5.75 5.19] clock shift for the star -22.2 s
+b 38 frames 3693 flux 3771 star at pixel [5.8 6. ] clock shift for the star -13.9 s
+b 64 frames 11276 flux 3614 star at pixel [5.37 5.8 ] clock shift for the star -5.4 s
+b 65 frames 11663 flux 3457 star at pixel [5.09 5.65] clock shift for the star -7.0 s
+b 100 frames 10928 flux 204 star at pixel [5.77 5.73] clock shift for the star 43.1 s
+  S10 points 830 noise 1458 ppm
+  S11 points 748 noise 1675 ppm
+  S37 points 2555 noise 2307 ppm
+  S38 points 2940 noise 2078 ppm
+  S64 points 3329 noise 2348 ppm
+  S65 points 2760 noise 2651 ppm
+  S100 points 3520 noise 3818 ppm

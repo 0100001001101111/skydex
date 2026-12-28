@@ -1,0 +1,10 @@
+('cut', 2.3, 1.0) bend -2.0 +- 4.9 min; chi2 no bend - best 0.1, at -9.1 min - best 2.2 | period 2.455340 width 0.103 d depths 1918/1023
+   sector shifts against steady clock ['S10 +2.6+-4.4', 'S11 -3.2+-6.2', 'S37 -13.7+-4.7', 'S38 +1.6+-5.8', 'S64 +0.6+-3.8', 'S65 -3.9+-4.4']
+('cut', 1.6, 1.0) bend -4.4 +- 3.5 min; chi2 no bend - best 0.0, at -9.1 min - best 2.4 | period 2.455340 width 0.103 d depths 2593/1356
+   sector shifts against steady clock ['S10 +3.7+-3.0', 'S11 -3.3+-3.3', 'S37 -14.7+-3.3', 'S38 -0.9+-3.8', 'S64 -0.3+-2.9', 'S65 -3.6+-4.0']
+('qlp', 0, 1.0) bend -20.7 +- 3.6 min; chi2 no bend - best 32.4, at -9.1 min - best 10.9 | period 2.455331 width 0.113 d depths 3272/1786
+   sector shifts against steady clock ['S10 -0.4+-4.7', 'S11 +0.7+-3.5', 'S37 -22.4+-4.3', 'S38 -22.0+-3.5', 'S64 -2.9+-2.5', 'S65 +4.5+-2.9']
+('cut', 2.3, 1.5) bend -1.9 +- 4.5 min; chi2 no bend - best 0.0, at -9.1 min - best 2.3 | period 2.455340 width 0.103 d depths 1945/1065
+   sector shifts against steady clock ['S10 +2.7+-4.2', 'S11 -3.8+-5.4', 'S37 -14.0+-4.5', 'S38 +2.1+-5.6', 'S64 +0.7+-3.9', 'S65 -4.2+-4.5']
+planted bend 0: found mean -1.0, scatter 2.8, stated error 4.1 [0.6, 0.6, 4.1, -1.6, -1.3, -1.6, -4.3, 0.1, -5.5]
+planted bend -9: found mean -10.2, scatter 3.0, stated error 4.2 [-8.5, -6.6, -5.8, -9.5, -12.1, -12.0, -14.0, -9.3, -13.9]

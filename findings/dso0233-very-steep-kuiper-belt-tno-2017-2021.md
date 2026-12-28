@@ -2,7 +2,7 @@
 id: dso0233-very-steep-kuiper-belt-tno-2017-2021
 name: DSO0233
 short_description: 'One of the most steeply tilted Kuiper belt orbits known: 49° from the plane of the planets, 35 to 47 au'
-claim: 'Candidate very high-inclination Kuiper belt object DSO0233: a 40.94 au, e 0.138, i 48.56°, H_V about 6.9 (roughly 120-280 km), measured in 11 single archival exposures on 8 nights, 2017-04-05 to 2021-04-19 (4.0 years, three seasons). No match to a known or posted object as of 2026-12-26. Positions submitted to the MPC (2026-12-26T11:43:13.694_0000CSDt), not yet designated.'
+claim: 'Candidate very high-inclination Kuiper belt object DSO0233: a 40.94 au, e 0.138, i 48.56°, H_V about 6.9 (roughly 120-280 km), measured in 11 single archival exposures on 8 nights, 2017-04-05 to 2021-04-19 (4.0 years, three seasons). No match to a known or posted object as of 2026-12-26. 7 CFHT and Mayall positions submitted to the MPC (2026-12-28T06:48:50.382_0000CSfG), not yet designated; the 4 Bok positions are not lodged there.'
 claim_type: new discovery
 status: candidate
 kind: trans-neptunian-object
@@ -39,7 +39,7 @@ summary_rows:
   value: r 22.3
   dim: magnitudes in the archival images
 - label: positions
-  value: 11 single exposures on 8 nights, all sent to the MPC
+  value: 11 single exposures on 8 nights, 7 of them lodged with the MPC
   dim: 2017-04-05 to 2021-04-19 (4.0 years, three seasons)
 viewer_data:
   export_pill: DSO0233 · a 40.94 au, e 0.138, i 48.56°
@@ -67,8 +67,10 @@ viewer_data:
 reproduce:
   command: null
   files:
+  - path: findings/code/dso0233-very-steep-kuiper-belt-tno-2017-2021/candidate233_v2_submit.psv
+    label: ADES PSV exactly as lodged with the MPC (7 positions)
   - path: findings/code/dso0233-very-steep-kuiper-belt-tno-2017-2021/candidate233_submit.psv
-    label: ADES PSV exactly as uploaded to the MPC
+    label: All 11 positions, with the 4 Bok positions that are not lodged with the MPC
   repo: null
   data_inputs: Legacy Surveys DR9; CADC archive; Gaia DR3
 credit:
@@ -91,7 +93,7 @@ known_check:
   - Cerati GCT catalogue
   - Skydex main and all pull requests (positions and orbits, rechecked 2026-12-26)
   result: No match.
-reported_to: MPC, submission 2026-12-26T11:43:13.694_0000CSDt by F. Liao; not yet designated
+reported_to: MPC, submission 2026-12-28T06:48:50.382_0000CSfG by F. Liao (7 of the 11 positions); not yet designated
 ---
 
 ## Plain-language summary
@@ -111,6 +113,7 @@ The object was first picked up in TESS full-frame images by adding them up along
 Eleven exposures from the Bok, Mayall and CFHT telescopes fit one orbit (largest miss 0.12 arcsec). The six CFHT positions of 2021 lie 0.2 arcsec from the place predicted from the earlier data. Orbit: a 40.94 au, e 0.138, i 48.56°. Brightness: r 22.3, which at this distance gives H_V about 6.9.
 
 ## Discussion
-The orbit is well fixed: a is known to a few thousandths of an au. No simulation of its past motion was run. The size is an estimate from brightness alone. The positions were uploaded to the MPC by F. Liao (2026-12-26T11:43:13.694_0000CSDt); no designation yet. The orbit drawn in the viewer is a simplified fit to the same positions, for display.
+The orbit is well fixed: a is known to a few thousandths of an au. No simulation of its past motion was run. The size is an estimate from brightness alone. F. Liao submitted the 7 CFHT and Mayall positions to the MPC (2026-12-28T06:48:50.382_0000CSfG); no designation yet. The 4 Bok positions of 2017 and 2018 are not lodged with the MPC, because its list of observatory codes starts the Bok code (V00) on 2019-08-12. They are given here as supporting measurements, and without them the orbit is the same within its errors (a 40.945 ± 0.010 au). The orbit drawn in the viewer is a simplified fit to all 11 positions, for display.
 
 ## Corrections
+- 2026-12-28: The MPC refused the first upload (2026-12-26T11:43:13.694_0000CSDt) because it held 4 Bok positions from before 2019-08-12, when the Bok code V00 starts. The other 7 positions were submitted again without them (2026-12-28T06:48:50.382_0000CSfG). This entry now gives the new ID and says which positions are lodged. No measurement or orbit changed.

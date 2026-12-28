@@ -2,7 +2,7 @@
 id: dso0229-tilted-scattered-tno-2009-2018
 name: DSO0229
 short_description: Red, distant world on a steep 868-year orbit (tilt 43°) that never comes closer to the Sun than 39 au
-claim: 'Candidate high-inclination scattered or detached object DSO0229: a 91.00 au, e 0.566, i 43.05°, H_V about 6.5 (roughly 150-330 km), measured in 21 single archival exposures on 14 nights, 2009-05-21 to 2018-03-15 (8.8 years, four seasons). No match to a known or posted object as of 2026-12-26. Positions submitted to the MPC (2026-12-26T11:41:01.758_0000CSDs), not yet designated.'
+claim: 'Candidate high-inclination scattered or detached object DSO0229: a 91.00 au, e 0.566, i 43.05°, H_V about 6.5 (roughly 150-330 km), measured in 21 single archival exposures on 14 nights, 2009-05-21 to 2018-03-15 (8.8 years, four seasons). No match to a known or posted object as of 2026-12-26. 19 CFHT and Mayall positions submitted to the MPC (2026-12-28T06:48:09.990_0000CSfF), not yet designated; the 2 Bok positions are not lodged there.'
 claim_type: new discovery
 status: candidate
 kind: trans-neptunian-object
@@ -39,7 +39,7 @@ summary_rows:
   value: g 23.3, r 22.2, z 21.5
   dim: magnitudes in the archival images
 - label: positions
-  value: 21 single exposures on 14 nights, all sent to the MPC
+  value: 21 single exposures on 14 nights, 19 of them lodged with the MPC
   dim: 2009-05-21 to 2018-03-15 (8.8 years, four seasons)
 viewer_data:
   export_pill: DSO0229 · a 91.00 au, e 0.566, i 43.05°
@@ -77,8 +77,10 @@ viewer_data:
 reproduce:
   command: null
   files:
+  - path: findings/code/dso0229-tilted-scattered-tno-2009-2018/candidate229_v2_submit.psv
+    label: ADES PSV exactly as lodged with the MPC (19 positions)
   - path: findings/code/dso0229-tilted-scattered-tno-2009-2018/candidate229_submit.psv
-    label: ADES PSV exactly as uploaded to the MPC
+    label: All 21 positions, with the 2 Bok positions that are not lodged with the MPC
   repo: null
   data_inputs: CADC archive; Legacy Surveys DR9; Gaia DR3
 credit:
@@ -101,7 +103,7 @@ known_check:
   - Cerati GCT catalogue
   - Skydex main and all pull requests (positions and orbits, rechecked 2026-12-26)
   result: No match.
-reported_to: MPC, submission 2026-12-26T11:41:01.758_0000CSDs by F. Liao; not yet designated
+reported_to: MPC, submission 2026-12-28T06:48:09.990_0000CSfF by F. Liao (19 of the 21 positions); not yet designated
 ---
 
 ## Plain-language summary
@@ -121,6 +123,7 @@ The object was first picked up in TESS full-frame images by adding them up along
 Twenty-one exposures from three telescopes fit one orbit (largest miss 0.14 arcsec). The 2009 images, seven years before the others, show it 0.9 arcsec from the predicted place. It is clearly red (g minus r is 1.08). Orbit: a 91.00 au, e 0.566, i 43.05°. Brightness: g 23.3, r 22.2, z 21.5, which at this distance gives H_V about 6.5.
 
 ## Discussion
-The orbit is well fixed: a is known to about 0.01 au. Whether Neptune can still change this orbit slowly needs a long simulation, which was not run here. The size is an estimate from brightness alone. The positions were uploaded to the MPC by F. Liao (2026-12-26T11:41:01.758_0000CSDs); no designation yet. The orbit drawn in the viewer is a simplified fit to the same positions, for display.
+The orbit is well fixed: a is known to about 0.01 au. Whether Neptune can still change this orbit slowly needs a long simulation, which was not run here. The size is an estimate from brightness alone. F. Liao submitted the 19 CFHT and Mayall positions to the MPC (2026-12-28T06:48:09.990_0000CSfF); no designation yet. The 2 Bok positions of 2016 are not lodged with the MPC, because its list of observatory codes starts the Bok code (V00) on 2019-08-12. They are given here as supporting measurements, and without them the orbit is the same within its errors (a 91.00 ± 0.01 au). The orbit drawn in the viewer is a simplified fit to all 21 positions, for display.
 
 ## Corrections
+- 2026-12-28: The MPC refused the first upload (2026-12-26T11:41:01.758_0000CSDs) because it held 2 Bok positions from before 2019-08-12, when the Bok code V00 starts. The other 19 positions were submitted again without them (2026-12-28T06:48:09.990_0000CSfF). This entry now gives the new ID and says which positions are lodged. No measurement or orbit changed.

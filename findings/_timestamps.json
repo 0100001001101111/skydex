@@ -14654,6 +14654,10 @@
       "at": "2026-12-27T16:41:47Z",
       "sha": "207763c"
     },
+    "galaxy-center-flare-and-switch-rates/farther-quasars-change-as-often-as-predicted": {
+      "at": "2026-12-28T09:13:36Z",
+      "sha": "285f2ee"
+    },
     "galaxy-center-flare-and-switch-rates/warm-dust-followed-in-27-quasars": {
       "at": "2026-12-27T11:43:17Z",
       "sha": "c8ae0b0"
@@ -17530,6 +17534,9 @@
     ],
     "galah-dr4-twelve-extreme-ree-ap-candidates/tic-453557701-tess-doublet": [
       "findings/followups/galah-dr4-twelve-extreme-ree-ap-candidates/assets/tic-453557701-tess-doublet/doublet.webp"
+    ],
+    "galaxy-center-flare-and-switch-rates/farther-quasars-change-as-often-as-predicted": [
+      "findings/followups/galaxy-center-flare-and-switch-rates/assets/farther-quasars-change-as-often-as-predicted/predicted-and-found.webp"
     ],
     "gct-archive-407-tnos/gct0053-resonance-and-gct0516-retrograde-audit": [
       "findings/followups/gct-archive-407-tnos/assets/gct0053-resonance-and-gct0516-retrograde-audit/gct-diagnostics.webp"
@@ -22721,7 +22728,8 @@
     "4689": "/ss-273-resolved-nebula-planetary-nebula-candidate",
     "4690": "/gaia-dr4-4773892742625895168-eclipsing-binary",
     "4691": "/galaxy-center-flare-and-switch-rates",
-    "4692": "/v2363-cyg-eclipse-timing-shift#followup-a-bright-third-star-found"
+    "4692": "/v2363-cyg-eclipse-timing-shift#followup-a-bright-third-star-found",
+    "4693": "/galaxy-center-flare-and-switch-rates#followup-farther-quasars-change-as-often-as-predicted"
   },
   "verifications": {
     "jws059": [

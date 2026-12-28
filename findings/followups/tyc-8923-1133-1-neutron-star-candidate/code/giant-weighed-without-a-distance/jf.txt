@@ -1,0 +1,18 @@
+bd48 passes 89 speeds 25 extra noise 0.000 mas 0.00 km/s zp 0.059 | chi2 89.3 P 14.68 yr e 0.389 tilt 34.3 K 5.57 parallax 1.890 M2 1.545 at giant 1.42
+   chi2 cost of a lighter companion 0.60:+8409.2 1.00:+872.1 1.20:+230.1 1.30:+96.8 1.38:+38.3 1.44:+14.1  P at 1.38: 12.2
+   best light-free ratio near 0.8 (-3.5)
+t1068 passes 47 speeds 15 extra noise 0.000 mas 0.00 km/s zp 0.045 | chi2 38.4 P 7.07 yr e 0.139 tilt 63.8 K 12.14 parallax 0.663 M2 1.719 at giant 1.09
+   chi2 cost of a lighter companion 0.60:+1503.9 1.00:+372.9 1.20:+157.2 1.30:+92.5 1.38:+55.9 1.44:+35.6  P at 1.38: 6.6
+   best light-free ratio near 0.95 (-3.1)
+t1179 passes 33 speeds 25 extra noise 0.000 mas 0.00 km/s zp 0.064 | chi2 33.4 P 6.00 yr e 0.396 tilt 69.9 K 12.62 parallax 1.095 M2 1.391 at giant 1.12
+   chi2 cost of a lighter companion 0.60:+3944.4 1.00:+442.3 1.20:+81.1 1.30:+16.2 1.38:+0.2 1.44:+4.0  P at 1.38: 6.0
+   best light-free ratio near 0.95 (-2.9)
+t3236 passes 124 speeds 72 extra noise 0.024 mas 0.15 km/s zp 0.059 | chi2 182.3 P 13.56 yr e 0.311 tilt 64.8 K 9.68 parallax 1.014 M2 1.791 at giant 1.47
+   chi2 cost of a lighter companion 0.60:+2381.0 1.00:+535.0 1.20:+213.7 1.30:+125.5 1.38:+77.6 1.44:+51.7  P at 1.38: 9.3
+   best light-free ratio near 0.95 (+1.0)
+t8923 passes 57 speeds 35 extra noise 0.022 mas 0.00 km/s zp 0.060 | chi2 68.7 P 8.70 yr e 0.261 tilt 59.5 K 10.56 parallax 0.876 M2 1.662 at giant 1.24
+   chi2 cost of a lighter companion 0.60:+1536.6 1.00:+333.5 1.20:+120.8 1.30:+63.9 1.38:+34.2 1.44:+19.1  P at 1.38: 7.3
+   best light-free ratio near 1.05 (-0.2)
+t8694 passes 71 speeds 19 extra noise 0.018 mas 0.00 km/s zp 0.060 | chi2 70.6 P 17.09 yr e 0.800 tilt 55.1 K 13.41 parallax 0.910 M2 1.803 at giant 1.3
+   chi2 cost of a lighter companion 0.60:+5777.1 1.00:+1553.7 1.20:+731.6 1.30:+467.4 1.38:+309.3 1.44:+216.9  P at 1.38: 15.9
+   best light-free ratio near 0.95 (-0.8)

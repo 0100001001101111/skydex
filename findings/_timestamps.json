@@ -13018,6 +13018,10 @@
       "at": "2026-12-27T16:41:51Z",
       "sha": "758e55e"
     },
+    "flares-in-galaxy-centers-2014-2020/j1621-2711-published-xray-flare": {
+      "at": "2026-12-28T01:01:57Z",
+      "sha": "0fc5ec0"
+    },
     "four-bright-rubin-kbo-decam-recoveries/bp17-subaru-hsc-4opp-upgrade": {
       "at": "2026-12-18T07:46:14Z",
       "sha": "d41c59d"
@@ -16740,6 +16744,9 @@
     ],
     "first-j0911-5158-vanished-dwarf-galaxy-radio/rosat-1990-soft-xray-host": [
       "findings/followups/first-j0911-5158-vanished-dwarf-galaxy-radio/assets/rosat-1990-soft-xray-host/figure.webp"
+    ],
+    "flares-in-galaxy-centers-2014-2020/j1621-2711-published-xray-flare": [
+      "findings/followups/flares-in-galaxy-centers-2014-2020/assets/j1621-2711-published-xray-flare/lights.webp"
     ],
     "four-bright-rubin-kbo-decam-recoveries/bp17-subaru-hsc-4opp-upgrade": [
       "findings/followups/four-bright-rubin-kbo-decam-recoveries/assets/bp17-subaru-hsc-4opp-upgrade/residuals_3facility.webp"
@@ -22039,7 +22046,8 @@
     "4548": "/two-gaia-dr4-sb2-tess-eclipsers#followup-tic-141819874-third-star-weighed",
     "4549": "/gaia-supernovae-missed-or-untyped-2014-2020",
     "4550": "/binary-evolution-pulsators-gaia-dr4#followup-extra-mode-alias-and-one-gaia-visit",
-    "4551": "/seven-plate-cameras-wrong-times"
+    "4551": "/seven-plate-cameras-wrong-times",
+    "4552": "/flares-in-galaxy-centers-2014-2020#followup-j1621-2711-published-xray-flare"
   },
   "verifications": {
     "jws059": [

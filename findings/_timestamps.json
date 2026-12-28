@@ -14442,6 +14442,10 @@
       "at": "2026-12-15T01:08:01Z",
       "sha": "6a4ad58"
     },
+    "gaia-four-block-periods/eleven-minute-star": {
+      "at": "2026-12-28T06:19:25Z",
+      "sha": "be0c611"
+    },
     "gaia-four-block-periods/j0630-1808-two-frequencies": {
       "at": "2026-12-27T14:35:26Z",
       "sha": "ebc7982"
@@ -17291,6 +17295,9 @@
     "gaia-dr4-ylgr-stream-kink-spur/ylgr-crossing-velocities": [
       "findings/followups/gaia-dr4-ylgr-stream-kink-spur/assets/ylgr-crossing-velocities/motions.webp",
       "findings/followups/gaia-dr4-ylgr-stream-kink-spur/assets/ylgr-crossing-velocities/spectra.webp"
+    ],
+    "gaia-four-block-periods/eleven-minute-star": [
+      "findings/followups/gaia-four-block-periods/assets/eleven-minute-star/figure.webp"
     ],
     "gaia-four-block-periods/j0630-1808-two-frequencies": [
       "findings/followups/gaia-four-block-periods/assets/j0630-1808-two-frequencies/figure.webp"
@@ -22425,7 +22432,8 @@
     "4620": "/gaia-dr4-tess-186-eclipsing-pairs",
     "4621": "/ttno01-distant-object-candidate-a291-au-tess-ztf-pan-starrs-stacks",
     "4622": "/desi-lens-chances-two-steps",
-    "4623": "/yz-cep-2015-infrared-brightening"
+    "4623": "/yz-cep-2015-infrared-brightening",
+    "4624": "/gaia-four-block-periods#followup-eleven-minute-star"
   },
   "verifications": {
     "jws059": [

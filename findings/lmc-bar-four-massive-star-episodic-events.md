@@ -28,6 +28,7 @@ coords:
   dec_deg: -69.55748
 identifiers:
 - 2MASS J05202362-6933268
+- "[M2002] LMC 119219"
 - LMC V2148
 - SP77 47-5
 - Gaia DR4 4658173713648984576
@@ -78,6 +79,7 @@ known_check:
   - All 8 prior Skydex episodic-mass-ejections-massive-stars submissions plus M31/M33 batch (30-arcsec and Gaia ID excision)
   - OGLE-III/IV OCVS (LPV, ECL, CEP, RRLYR, RCB, DPV), AAVSO VSX, ASAS-SN, and SIMBAD
   - OpenAlex literature sweep across all 2MASS, SP77, LMC V, ASAS, UCAC4, Gaia Alerts, and Gaia DR4 cross-IDs
+  - Groenewegen & Sloan (2018, A&A 609, A114, Tables A.2 & B.2) and Clayton et al. (2009, IAUS 256, Spitzer PID 50167)
   result: 'Zero overlap with all prior Skydex submissions (1 overlapping LMC Bar RSG, ASAS J052419-6938.7, excised up front). None of the 4 claimed stars appears in OGLE OCVS or has any prior astronomical paper on OpenAlex documenting an episodic dimming or mass-ejection outburst (Gaia22dyn was logged only as an unstudied 2022 Gaia alert / VSX GCAS: entry; UCAC4 102-012036 was classified Be in 2013IBVS.6088 without time-domain eruption analysis). Known supersoft Be+WD binary XMMU J052016.0-692505 (14 papers) was vetoed.'
 ---
 
@@ -129,4 +131,5 @@ python3 findings/code/lmc-bar-four-massive-star-episodic-events/reproduce.py
 
 ## Corrections
 
+- `2026-12-29` *(895-day period & Spitzer IRS baseline robustness check on `2MASS J05202362-6933268`)*: Added cross-ID `[M2002] LMC 119219` and prior-art citations to Groenewegen & Sloan (2018, A&A 609, A114, Tables A.2 & B.2), which confirms our RSG classification (`SG`), lists an ASAS-3 period `P = 895 d` (`Amp = 0.41 mag` in `V`, outside our `P <= 850 d` periodic search cap), and models the pre-event ~2008 Spitzer IRS spectrum (Clayton et al. 2009, IAUS 256, PID 50167) as an oxygen-rich silicate-dust RSG (`Teff = 3900 K`, `L = 55,661 L_sun`, `95%` Olivine + `5%` AlOx, baseline optical depth `τ_0.5 = 1.10`, `Mdot = 4.04 × 10⁻⁷ M_sun/yr`). Full competing-model refits on `lightcurves_4.json` confirm the 2017–2018 event is not explained by the `895 d` period: all `8/8` held-out core visits (`MJD 57750–58100`) lie `+0.66 / +0.67 mag` fainter in `G` (1/2-harmonic) with monotonic dust reddening (`ΔBP > ΔG > ΔRP`); bidirectional `BP ↔ RP` transfer favors `H1` over fixed `895 d` by `ΔBIC = +160.1 / +163.6` (1-harm) and `+152.5 / +160.5` (2-harm) and over free `P <= 1,500 d` 1-harm by `+49.9 / +57.5`; a joint `895 d + H1` model beats pure `895 d` by `ΔBIC = +195.8` (`G`), `+213.1` (`BP`), and `+183.1` (`RP`); and across 10-year `NEOWISE-R` (`4.08` cycles of `895 d`), cycles at `-1.04`, `+0.98`, and `+2.02` are quiet while `4/4` 2017–2018 visits sit `+0.21–0.23 mag` fainter in `W1` and `+0.18–0.19 mag` redder in `W1−W2` (`ΔBIC = +21.6` over `895 d`). **Long-period caveat:** relaxing `min_cycles < 2.2` on Gaia alone allows an unconstrained 2-harmonic `P ≈ 1,300 d` (`1.37` cycles) to absorb the dip (`BP→RP ΔBIC = −37.6`), and while `NEOWISE-R` was flat one cycle prior (`MJD 56786`), it exhibits smaller secondary reddening visits at `MJD 59139` (`2020 Oct`, `W1−W2 = +0.176`) and `MJD 60438` (`2024 May`, `+0.229`, `~1,255–1,300 d` spacing), motivating Rubin LSST monitoring for recurrent dust ejections or `~1,300 d` LSP modulation.
 - `2026-12-19`: Initial submission.

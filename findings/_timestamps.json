@@ -5696,6 +5696,10 @@
       "at": "2026-12-27T05:37:42Z",
       "sha": "091a47d"
     },
+    "j0309-unequal-eclipses": {
+      "at": "2026-12-28T10:29:27Z",
+      "sha": "856cc33"
+    },
     "j0406-2517-galaxy-flare-2016": {
       "at": "2026-12-27T14:10:52Z",
       "sha": "08f70e7"
@@ -5839,6 +5843,10 @@
     "j2019-2007-irradiation": {
       "at": "2026-12-27T05:05:17Z",
       "sha": "79d880a"
+    },
+    "j2215-64-minute-pulsation": {
+      "at": "2026-12-28T10:29:39Z",
+      "sha": "95320ad"
     },
     "j2240-2241-stretched-red-dwarf": {
       "at": "2026-12-23T18:01:50Z",
@@ -22790,7 +22798,9 @@
     "4706": "/galaxy-center-flare-and-switch-rates",
     "4707": "/helium-stars-outside-wolf-rayet-catalog",
     "4708": "/v2173-cygni-swing-tripled#followup-a-bright-star-hides-next-to-the-pair",
-    "4709": "/gaia-supernovae-missed-or-untyped-2014-2020"
+    "4709": "/gaia-supernovae-missed-or-untyped-2014-2020",
+    "4711": "/j2215-64-minute-pulsation",
+    "4712": "/j0309-unequal-eclipses"
   },
   "verifications": {
     "jws059": [

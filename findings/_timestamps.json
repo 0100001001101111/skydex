@@ -10496,6 +10496,10 @@
       "at": "2026-12-24T09:59:51Z",
       "sha": "f9c3c49"
     },
+    "tic-416525826-49d": {
+      "at": "2026-12-28T01:20:53Z",
+      "sha": "7030004"
+    },
     "tic-416879437-6d-cycle": {
       "at": "2026-12-13T03:06:59Z",
       "sha": "1085901"
@@ -22065,7 +22069,9 @@
     "4552": "/flares-in-galaxy-centers-2014-2020#followup-j1621-2711-published-xray-flare",
     "4553": "/cwise-j080805-154013",
     "4554": "/523727-2014-nw65-companion#followup-independent-checks-gaia-wobble",
-    "4555": "/three-gaia-dr4-sb2-tess-eclipsers#followup-tic-317250623-triple-solved"
+    "4555": "/three-gaia-dr4-sb2-tess-eclipsers#followup-tic-317250623-triple-solved",
+    "4556": "/marion-survey-small-planets",
+    "4557": "/tic-416525826-49d"
   },
   "verifications": {
     "jws059": [

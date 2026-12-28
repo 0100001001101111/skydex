@@ -80,6 +80,10 @@
       "at": "2026-12-25T05:35:05Z",
       "sha": "c7f1499"
     },
+    "2016-ys-gaia-precovery": {
+      "at": "2026-12-28T17:17:18Z",
+      "sha": "ba951a0"
+    },
     "2017-ht119": {
       "at": "2026-12-09T06:12:33Z",
       "sha": "361e2db"
@@ -23271,7 +23275,8 @@
     "4828": "/2m1807-spitzer-null",
     "4829": "/tess-8yr-compact-binary-etv-pdot-survey#followup-j306-eclipse-of-2007",
     "4830": "/grb-251115a-251214b-lensed#followup-all-swift-and-fermi-bursts",
-    "4831": "/igr-j16194-2810-gaia-mass#followup-x-rays-drop-in-predicted-eclipse"
+    "4831": "/igr-j16194-2810-gaia-mass#followup-x-rays-drop-in-predicted-eclipse",
+    "4832": "/2016-ys-gaia-precovery"
   },
   "verifications": {
     "jws059": [

@@ -1,0 +1,5 @@
+odd sectors 16 numax 42.1 spacing 4.40
+even sectors 16 numax 41.9 spacing 4.30
+all sectors 32 numax 42.0 spacing 4.40
+mass from distance 1.62 +- 0.13, radius 11.31
+mass from spacing, no distance 1.83 +- 0.15

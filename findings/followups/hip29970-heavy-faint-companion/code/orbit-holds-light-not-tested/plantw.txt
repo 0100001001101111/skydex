@@ -1,0 +1,4 @@
+h29 planted 1.00, 30 tests: found median 1.01, 16-84% 0.99-1.03, min 0.97, max 1.08; period 31.3-32.2; as heavy as the real 1.51: 0
+h29 planted 1.51, 30 tests: found median 1.40, 16-84% 1.29-1.73, min 1.16, max 2.30; period 34.3-41.3; as heavy as the real 1.51: 12
+h18 planted 4.00, 30 tests: found median 4.13, 16-84% 3.87-4.28, min 3.76, max 5.06; period 31.6-38.4; as heavy as the real 6.01: 0
+h18 planted 6.01, 30 tests: found median 5.70, 16-84% 5.37-6.42, min 4.98, max 8.31; period 32.0-41.7; as heavy as the real 6.01: 12

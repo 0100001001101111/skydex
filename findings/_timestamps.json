@@ -11672,6 +11672,10 @@
       "at": "2026-12-24T13:13:02Z",
       "sha": "e4409c5"
     },
+    "victoria-plate-spectra-dates-and-times": {
+      "at": "2026-12-28T05:56:22Z",
+      "sha": "6af6621"
+    },
     "vlass-askap-extragalactic-radio-variables": {
       "at": "2026-12-19T07:55:25Z",
       "sha": "eebfaf9"
@@ -22396,7 +22400,8 @@
     "4615": "/ogiebo-survey-giant-planets#followup-masses-half-a-step-too-low-few-hidden-stars",
     "4616": "/tic-149600955-01#followup-gaia-does-see-the-dip-on-this-star",
     "4617": "/saturn-irregular-moon-candidate-2019-2023",
-    "4618": "/hd-168769-pass-corrected-for-companion"
+    "4618": "/hd-168769-pass-corrected-for-companion",
+    "4619": "/victoria-plate-spectra-dates-and-times"
   },
   "verifications": {
     "jws059": [

@@ -16422,6 +16422,10 @@
       "at": "2026-12-26T07:12:02Z",
       "sha": "dfb1a16"
     },
+    "tic-230133616-planet-search-eclipsing-binary-candidate/third-star": {
+      "at": "2026-12-28T14:09:04Z",
+      "sha": "7b11400"
+    },
     "tic-231295289-eclipses-switched-on/three-star-model-next-eclipse-29-december": {
       "at": "2026-12-27T20:15:05Z",
       "sha": "9728c88"
@@ -18447,6 +18451,10 @@
     ],
     "tic-220598107-vultur-confirmation/sector30-pixel-audit": [
       "findings/followups/tic-220598107-vultur-confirmation/assets/sector30-pixel-audit/pixels.png"
+    ],
+    "tic-230133616-planet-search-eclipsing-binary-candidate/third-star": [
+      "findings/followups/tic-230133616-planet-search-eclipsing-binary-candidate/assets/third-star/system.webp",
+      "findings/followups/tic-230133616-planet-search-eclipsing-binary-candidate/assets/third-star/third-star.webp"
     ],
     "tic-24978854-transit-candidate/cycle-87-timing": [
       "findings/followups/tic-24978854-transit-candidate/assets/cycle-87-timing/cycle87.png"
@@ -23017,7 +23025,8 @@
     "4757": "/psr-j1712-1920-companion",
     "4758": "/gaia-dr4-five-star-groups",
     "4759": "/decam-archive-32-tnos-landi",
-    "4760": "/tic-93546001-eclipse-source#followup-two-near-twins-and-a-third-star"
+    "4760": "/tic-93546001-eclipse-source#followup-two-near-twins-and-a-third-star",
+    "4761": "/tic-230133616-planet-search-eclipsing-binary-candidate#followup-third-star"
   },
   "verifications": {
     "jws059": [

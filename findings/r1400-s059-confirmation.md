@@ -9,6 +9,7 @@ uat:
   - Trans-Neptunian objects
   - Detached objects
 moving: true
+withdrawn: true
 discoverer: "First by @lbillings-pixel, independent confirmation by Joshua Wolk (@WoshuaJolk)"
 discovered_date: "2026-12-25"
 viewer: solar-orbit
@@ -96,3 +97,4 @@ This is not an independent data set: 16 of the 23 detections are the same catalo
 
 ## Corrections
 - 2026-12-28: Shortened the description and credit line, and reworded the claim as an independent discovery and confirmation. @lbillings-pixel's earlier publication still has priority. No measurements changed.
+- 2026-12-28: Moved to [skydex.org/98au-object](https://skydex.org/98au-object) for a shorter address. Withdrawn here only to avoid a duplicate entry; the result stands.

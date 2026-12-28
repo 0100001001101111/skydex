@@ -22,7 +22,7 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/s14-437-subaru-cfht/preview-stamp.webp"
-    label: "First panel of the author's image grid"
+    label: "S14_437 in CFHT MegaCam, 23 November 2017"
     crosshair: false
   crosshair: false
   figure: "findings/assets/s14-437-subaru-cfht/2017.png"

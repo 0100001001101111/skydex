@@ -33,11 +33,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/rubin-x05-com1-edfs-b66-retrograde-polar-comet/preview-stamp.webp"
-    label: "First panel: All 10 Rubin X05 EDFS Science/Template/Difference cutouts across 6 nights (transparently flagging #1 +14.2s, #5 +34.2s, #10 -8.8s templates), unclipped radial coma profile vs empirical 41x41 PSFIMAGE + 30 s trail, and WCS PA misalignment"
+    label: "COM1 in Rubin r, 2026-12-06, magnitude 21.39"
     crosshair: false
   figure: "findings/assets/rubin-x05-com1-edfs-b66-retrograde-polar-comet/fig1_com1_10epochs_cutouts_and_trailed_psf_coma.webp"
   crosshair: false
-  scale_label: "All 10 real Vera C. Rubin Observatory (X05) LSSTCam 4-HDU FITS Science/Template/Difference cutouts (5.8x5.8 arcsec) across 6 nights and 9 detectors, radial coma profile vs empirical 41x41 PSFIMAGE + 30 s trail, and 30 clean compact EDFS controls"
 summary_rows:
   - label: orbit (10 obs, 6n)
     value: "i=98.0 deg · q=5.81 AU · e=0.950"

@@ -40,11 +40,11 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/seven-eso-paranal-kids-dr5-multi-opposition-tno-locks/preview-stamp.webp"
-    label: "First panel: Flagship multi-opposition ESO X11 KiDS DR5 detections for distant TNO 2019 GZ129 (2017 r + g), 3-opp ITF lock Gqxe1M5+H260156 (2016 g + 2019 r), and ETNO 2026 GB29 (2018 i) paired with blank Legacy Survey DR10 references and Sci − Ref"
+    label: "2019 GZ129 in VST r, 2017-04-30, S/N 11.5"
     crosshair: false
   crosshair: false
   fov_arcsec: 12.6
-  scale_label: "12.6″ × 12.6″ North-up East-left ESO VST/OmegaCAM (X11) KiDS DR5 cutouts"
+  scale_label: "12.6″ × 12.6″, north up, east left"
   figure: "findings/assets/seven-eso-paranal-kids-dr5-multi-opposition-tno-locks/eso_kids_flagship_cutouts.webp"
   figure_caption: "Flagship multi-opposition ESO X11 KiDS DR5 detections for distant TNO 2019 GZ129 (2017 r + g), 3-opp ITF lock Gqxe1M5+H260156 (2016 g + 2019 r), and ETNO 2026 GB29 (2018 i) paired with blank Legacy Survey DR10 references and Sci − Ref"
 summary_rows:

@@ -32,11 +32,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/rubin-2026-de92-fmg1070-20yr-cfht-decam-precovery/preview-stamp.webp"
-    label: "First panel: All 68 archival CFHT (2006, 2016) and DECam (2013-2023) matched-filter S/N stamps (18 arcsec, north up, east left) along the single orbit of 2026 DE92 = FMG1070 (credit: Rubin Observatory & F. M. Giorgi doi:10.5281/zenodo.25157200)"
+    label: "2026 DE92 in CFHT i, 2006-04-23, S/N 20.1, 18 arcsec across"
     crosshair: false
   figure: "findings/assets/rubin-2026-de92-fmg1070-20yr-cfht-decam-precovery/fig2_orbit.webp"
   crosshair: false
-  scale_label: "20.19-yr (78-position) barycentric orbit residuals across CFHT (2006, 2016), DECam (2013-2023), and Rubin (2026), pre-CFHT 2006 holdout check, and 15 held-out Subaru/HSC positions (Giorgi 2026, 0.0559 arcsec RMS)"
 summary_rows:
   - label: cross-id & arc
     value: "A · E2 · [OBJ] (20.19 yr, 78 pos)"

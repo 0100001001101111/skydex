@@ -39,11 +39,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/rubin-x05-cosmos-11-provisional-asteroids-and-2024-rn188/preview-stamp.webp"
-    label: "First panel: Real Rubin (X05) LSSTCam Science/Template/Difference cutouts for DJA26001 (5/5 blank, PSF SNR 19.2-25.7), 7n DJA26002, and all 5/5 structured-template nights flagged in amber"
+    label: "DJA26001 in Rubin r, magnitude 22.4"
     crosshair: false
   figure: "findings/assets/rubin-x05-cosmos-11-provisional-asteroids-and-2024-rn188/fig1_rubin_cutout_montage.webp"
   crosshair: false
-  scale_label: "Real Vera C. Rubin Observatory (X05) LSSTCam Science/Template/Difference cutouts (~6x6 arcsec, 0.2 arcsec/px) for flagship Hungaria DJA26001, 7-night DJA26002, and all 5/5 structured-template nights (amber)"
 summary_rows:
   - label: 11-candidate catalog
     value: "2,201 obs · A · E2 · [POP]"

@@ -37,11 +37,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/seven-live-rubin-and-archival-tno-discoveries-dec-2026/preview-stamp.webp"
-    label: "First panel: Live Rubin (X05) COSMOS Science, Template, and Difference cutouts for NVST1081 (5 nights + 7th Dec 19 tracklet detection) and NVST1083 (4 nights including forensically verified Dec 9 galaxy transit)"
+    label: "NVST1081 in Rubin i, 2026-12-19, S/N 6.6, 5.4 arcsec across"
     crosshair: false
   crosshair: false
   fov_arcsec: 13.9
-  scale_label: "5.4″ × 5.4″ Rubin X05 & 13.9″ × 13.9″ North-up East-left W84/568 cutouts"
   figure: "findings/assets/seven-live-rubin-and-archival-tno-discoveries-dec-2026/live_rubin_cosmos_stamps.webp"
   figure_caption: "Live Rubin (X05) COSMOS Science, Template, and Difference cutouts for NVST1081 (5 nights + 7th Dec 19 tracklet detection) and NVST1083 (4 nights including forensically verified Dec 9 galaxy transit)"
 summary_rows:

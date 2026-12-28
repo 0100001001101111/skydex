@@ -26,7 +26,7 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/rubin-galplane-tno-j1907-2327/preview-stamp.webp"
-    label: "First panel: 2026-07-09 05:34 UTC · Rubin r = 21.80 · SNR 35.5"
+    label: "Rubin r, 2026-07-09 05:34 UTC, S/N 35.5, 6 arcsec across"
     crosshair: false
   - src: "findings/assets/rubin-galplane-tno-j1907-2327/epoch2-2026-07-13-r.webp"
     label: "2026-07-13 06:53 UTC · Rubin r = 21.67 · SNR 15.4"
@@ -34,7 +34,6 @@ images:
     label: "2026-07-14 05:39 UTC · Rubin r = 21.66 · SNR 32.8"
   crosshair: false
   fov_arcsec: 6
-  scale_label: "1.0\" (~32,000 km at 45 AU)"
   figure: "findings/assets/rubin-galplane-tno-j1907-2327/diagnostic.webp"
   figure_caption: "Four-panel diagnostic: (A) 8-planet MU_SSB forced-bound RMS valley isolating r_bary = 43.0–47.0 AU (nominal 45.17 AU); (B) 2013–2027 Galactic latitude passage explaining zero archival precovery; (C) 2027-07-15 Rubin opposition recovery box (~36'–42' × 5'); (D) 3-epoch r-band photometry, H_V/diameter range, and empirical global FAP."
 summary_rows:

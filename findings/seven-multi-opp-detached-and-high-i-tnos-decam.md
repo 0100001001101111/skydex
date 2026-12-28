@@ -39,7 +39,7 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/seven-multi-opp-detached-and-high-i-tnos-decam/preview-stamp.webp"
-    label: "First panel: Single-epoch W84 cutouts: 2024 FZ26 (2020 i, O−C 0.022″), 2016 AW401 (2021 i, 0.105″), 2013 EG191 (2019 g, 0.150″), and 2023 FR54 (2018 r, 0.038″) vs blank DR10 sky"
+    label: "2024 FZ26 in DECam i, 2020-02-14, S/N 6.7"
     crosshair: false
   crosshair: false
   fov_arcsec: 13.9

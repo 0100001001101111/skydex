@@ -10700,6 +10700,10 @@
       "at": "2026-12-12T20:44:26Z",
       "sha": "f309a98"
     },
+    "tic-259237597-eclipse-timing": {
+      "at": "2026-12-28T20:13:53Z",
+      "sha": "9634b2e"
+    },
     "tic-261126769": {
       "at": "2026-12-12T20:35:45Z",
       "sha": "a655f69"
@@ -23464,7 +23468,8 @@
     "4880": "/gaia-dr4-vari-unsupervised-three-roap-stars",
     "4881": "/retaruke-stream-nw-extension-6d-turranburra",
     "4882": "/tic-93546001-eclipse-source#followup-two-near-twins-and-a-third-star",
-    "4883": "/hdap-heidelberg-catalogue-timing-audit"
+    "4883": "/hdap-heidelberg-catalogue-timing-audit",
+    "4884": "/tic-259237597-eclipse-timing"
   },
   "verifications": {
     "jws059": [

@@ -92,6 +92,10 @@
       "at": "2026-12-25T11:43:43Z",
       "sha": "a33f3d1"
     },
+    "2022-lq7-jupiter-quasi-satellite": {
+      "at": "2026-12-28T12:53:25Z",
+      "sha": "9891d55"
+    },
     "2022-oc-ztf": {
       "at": "2026-12-13T20:33:48Z",
       "sha": "837b69e"
@@ -22925,7 +22929,8 @@
     "4738": "/two-chemically-odd-galah-stars",
     "4739": "/gaia-dr4-three-bright-detached-dark-companions#followup-hd-18220-is-not-a-single-cool-star",
     "4740": "/at2022jk-supernova-late-xray-infrared",
-    "4741": "/galaxy-center-flare-and-switch-rates"
+    "4741": "/galaxy-center-flare-and-switch-rates",
+    "4742": "/2022-lq7-jupiter-quasi-satellite"
   },
   "verifications": {
     "jws059": [

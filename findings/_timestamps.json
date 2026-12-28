@@ -9648,6 +9648,10 @@
       "at": "2026-12-18T12:54:13Z",
       "sha": "222d195"
     },
+    "sfjc-roman-xmm-lss-tnos": {
+      "at": "2026-12-28T22:06:50Z",
+      "sha": "061bb8f"
+    },
     "sgra-j174919-271137": {
       "at": "2026-12-21T21:20:43Z",
       "sha": "4c95ea1"
@@ -16154,6 +16158,10 @@
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
     },
+    "roman-j034145-472204-sn/broad-line-hubble-pair-december": {
+      "at": "2026-12-28T22:06:42Z",
+      "sha": "c66de0c"
+    },
     "roman-j034145-472204-sn/independent-audit-correction": {
       "at": "2026-12-13T05:07:37Z",
       "sha": "21f9cdf"
@@ -18690,6 +18698,9 @@
     "roman-cosmos-distant-object-ct1/roman-cosmos-turning-track": [
       "findings/followups/roman-cosmos-distant-object-ct1/assets/roman-cosmos-turning-track/blink.webp",
       "findings/followups/roman-cosmos-distant-object-ct1/assets/roman-cosmos-turning-track/motion.webp"
+    ],
+    "roman-j034145-472204-sn/broad-line-hubble-pair-december": [
+      "findings/followups/roman-j034145-472204-sn/assets/broad-line-hubble-pair-december/figure.webp"
     ],
     "roman-j034145-472204-sn/psf-photometry-prism-and-sn-modeling": [
       "findings/followups/roman-j034145-472204-sn/assets/psf-photometry-prism-and-sn-modeling/phase0_psf_prism.webp",
@@ -23595,7 +23606,9 @@
     "4906": "/gct0010#followup-gct0010-ztf-90-exposures",
     "4907": "/gaia-dr4-4044526172423743488#followup-speeds-rule-out-the-63-day-orbit",
     "4908": "/slltnz3",
-    "4909": "/nu-leo-irregular-eclipse-clock"
+    "4909": "/nu-leo-irregular-eclipse-clock",
+    "4911": "/sfjc-roman-xmm-lss-tnos",
+    "4912": "/roman-j034145-472204-sn#followup-broad-line-hubble-pair-december"
   },
   "verifications": {
     "jws059": [

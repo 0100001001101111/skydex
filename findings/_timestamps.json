@@ -716,6 +716,10 @@
       "at": "2026-12-27T18:51:27Z",
       "sha": "892d936"
     },
+    "big-asteroid-run-2027-2029": {
+      "at": "2026-12-28T20:20:35Z",
+      "sha": "8efbf7d"
+    },
     "binary-evolution-pulsators-gaia-dr4": {
       "at": "2026-12-15T19:31:51Z",
       "sha": "1f77983"
@@ -6515,6 +6519,10 @@
     "lmcn-2024-04a-1950": {
       "at": "2026-12-26T10:42:51Z",
       "sha": "4c79e35"
+    },
+    "lmcn-2026-03b-1930": {
+      "at": "2026-12-28T20:20:54Z",
+      "sha": "205f27d"
     },
     "lmcrn-1971-08a-1941": {
       "at": "2026-12-26T10:42:51Z",
@@ -23469,7 +23477,9 @@
     "4881": "/retaruke-stream-nw-extension-6d-turranburra",
     "4882": "/tic-93546001-eclipse-source#followup-two-near-twins-and-a-third-star",
     "4883": "/hdap-heidelberg-catalogue-timing-audit",
-    "4884": "/tic-259237597-eclipse-timing"
+    "4884": "/tic-259237597-eclipse-timing",
+    "4885": "/big-asteroid-run-2027-2029",
+    "4886": "/lmcn-2026-03b-1930"
   },
   "verifications": {
     "jws059": [

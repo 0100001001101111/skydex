@@ -15938,6 +15938,10 @@
       "at": "2026-12-27T07:30:56Z",
       "sha": "bef102c"
     },
+    "tic-149600955-01/gaia-does-see-the-dip-on-this-star": {
+      "at": "2026-12-28T05:39:43Z",
+      "sha": "e193031"
+    },
     "tic-154424475-eclipses/companion-seen-in-the-spectra": {
       "at": "2026-12-28T03:07:59Z",
       "sha": "45be97a"
@@ -16054,6 +16058,10 @@
       "at": "2026-12-24T20:23:04Z",
       "sha": "6aef766"
     },
+    "tic-279215008-01/gaia-data-exist-mass-still-open": {
+      "at": "2026-12-28T05:39:43Z",
+      "sha": "e193031"
+    },
     "tic-287927016-01/prior-art-credit": {
       "at": "2026-12-27T04:18:47Z",
       "sha": "7bf2bec"
@@ -16061,6 +16069,18 @@
     "tic-299941037-m-dwarf-eclipsing-binary/third-star-timing-and-gaia": {
       "at": "2026-12-15T17:31:21Z",
       "sha": "9a1bced"
+    },
+    "tic-308544372-01/gaia-does-see-the-dip-on-this-star": {
+      "at": "2026-12-28T05:39:43Z",
+      "sha": "e193031"
+    },
+    "tic-311464712-01/transit-date-off-by-3000-days": {
+      "at": "2026-12-28T05:39:43Z",
+      "sha": "e193031"
+    },
+    "tic-325018789-01/gaia-spectra-below-20-jupiters": {
+      "at": "2026-12-28T05:39:43Z",
+      "sha": "e193031"
     },
     "tic-326639768-gaia-dr4-2017581782317411968-triple/third-star-is-the-bright-one": {
       "at": "2026-12-26T07:12:02Z",
@@ -22369,7 +22389,8 @@
     "4612": "/two-70-minute-variables",
     "4613": "/decam-archive-32-tnos-landi",
     "4614": "/ogiebo-survey-giant-planets#followup-masses-half-a-step-too-low-few-hidden-stars",
-    "4615": "/ogiebo-survey-giant-planets#followup-masses-half-a-step-too-low-few-hidden-stars"
+    "4615": "/ogiebo-survey-giant-planets#followup-masses-half-a-step-too-low-few-hidden-stars",
+    "4616": "/tic-149600955-01#followup-gaia-does-see-the-dip-on-this-star"
   },
   "verifications": {
     "jws059": [

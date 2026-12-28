@@ -27,10 +27,9 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/roman-subarcsec-dual-nucleus-agn-candidates/preview-stamp.webp"
-    label: "First panel: Roman J161816.00+552146.8 (AGN_16116 / PGC 2499392, program 1009, z = 0.1856): two compact nuclei 0.718 arcsec (2.23 kpc) apart across F087, F146, and F158; both detected in Gaia DR4 inside a FIRST/LoTSS broad-line AGN host"
+    label: "J161816.00+552146.8 in Roman F087, both nuclei marked, 2.25 arcsec across"
     crosshair: false
   fov_arcsec: 2.25
-  scale_label: "2.25 arcsec (multi-band panels) and 3.58 arcsec (full stamps) at 0.055 arcsec/px"
   figure: "findings/assets/roman-subarcsec-dual-nucleus-agn-candidates/diagnostics-tie-injections.webp"
   figure_caption: "(A) Roman-to-Gaia DR4 leave-one-out 2D astrometric tie scatter across 2,372 detector-exposures (median 6.9 mas); (B) Channel A1 dual-nucleus and A2 offset-SMBH synthetic pixel-injection recovery; (C) Channel B nuclear outburst recovery vs amplitude."
 coords:

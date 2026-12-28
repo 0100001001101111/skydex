@@ -19,12 +19,11 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/roman-wfi-kepler-exoplanet-neighbors/preview-stamp.webp"
-    label: "First panel: Gallery of 8 newly discovered sub-arcsecond Roman WFI F146 neighbors (Kepler-399, 1333, 889, 417, 1404, 710, K04705.01, K02695.01)"
+    label: "Kepler-399 in Roman F146, with the neighbor circled, 4 arcsec across"
     crosshair: false
   figure: "findings/assets/roman-wfi-kepler-exoplanet-neighbors/figure.webp"
   figure_caption: "Raw and ePSF-subtracted 4\"x4\" Roman WFI F146 stamps (N up, E left) of 8 newly discovered sub-arcsecond neighbors around Kepler planet hosts."
   crosshair: false
-  scale_label: "4\"x4\" Roman WFI F146 raw and ePSF-subtracted stamps, contrast curves, and Gaia DR3 RUWE validation"
 coords: null
 identifiers:
   - "KIC 5480640"

@@ -14,12 +14,11 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/roman-void-aperture-faint-extended-candidates/preview-stamp.webp"
-    label: "First panel: 1049 COSMOS Tier-2 stamps (21 targets, 3 per void region; red circle 0.5 arcsec). All 19 pixel passers here are known COSMOS catalogued galaxies and are NOT candidates."
+    label: "VD-1049-R01-1 in Roman, 9.96 arcsec across"
     crosshair: false
   - src: "findings/assets/roman-void-aperture-faint-extended-candidates/pixel_montage_1084.webp"
     label: "1084 PFAC Tier-2 stamps (18 targets). 7 pass every frozen candidate gate; the R12 pair is one duplicated parent source on a diffraction spike (both fail)."
   fov_arcsec: 600
-  scale_label: "Stamps are 9.96 arcsec; rates figure spans the three fields"
   figure: "findings/assets/roman-void-aperture-faint-extended-candidates/rates_void_vs_control.webp"
   figure_caption: "Tier-1 (faint extended) source rate inside the frozen void union vs the control area outside it. No excess in voids; the deficit tracks the overall galaxy underdensity that defines the voids."
 coords:

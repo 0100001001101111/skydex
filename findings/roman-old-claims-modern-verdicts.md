@@ -15,7 +15,7 @@ viewer: figure
 images:
   cutouts:
   - src: "findings/assets/roman-old-claims-modern-verdicts/preview-stamp.webp"
-    label: "First panel: LP 938-40 · Roman F062, F158, F184 (2026-11-05) and DSS 1976, 1990 · 40 arcsec · cross at the Gaia star"
+    label: "LP 938-40 in Roman F062, 2026-11-05, 40 arcsec across"
     crosshair: false
   - src: "findings/assets/roman-old-claims-modern-verdicts/lp182-39_panel.webp"
     label: "LP 182-39 · Roman F146 (2026-11-03) · 16 arcsec · cross at the Gaia 2016.0 place; the star is 2.7 arcsec south-west"

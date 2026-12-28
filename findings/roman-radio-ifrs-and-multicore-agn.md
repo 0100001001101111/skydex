@@ -29,12 +29,11 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/roman-radio-ifrs-and-multicore-agn/preview-stamp.webp"
-    label: "First panel: Channel 1 Gold IFRS (Part 1): Roman WFI L2 multi-band cutouts (F062 | F158 | F184 | F213, 4.95\"x4.95\", asinh stretch) for RAD_00135, RAD_00254, RAD_01539, RAD_01204, RAD_01324, and RAD_01640; cyan \"+\" marks radio centroid, dashed circle marks 0.44\" NIR aperture"
+    label: "RAD_00135 in Roman F213, 4.95 arcsec across"
     crosshair: false
   - src: "findings/assets/roman-radio-ifrs-and-multicore-agn/fig3_gold_ifrs_stamps_b.webp"
     label: "Channel 1 Gold IFRS (Part 2): Roman WFI L2 multi-band cutouts (F062 | F158 | F184 | F213) for RAD_01511, RAD_01558 (W1-W2 = +1.55 mag HotDOG/obscured radio galaxy), RAD_01729, and RAD_00864"
   fov_arcsec: 4.95
-  scale_label: "4.95 arcsec (0.11 arcsec/px native WFI scale; 1.0 arcsec scale bar in top-left panel)"
   figure: "findings/assets/roman-radio-ifrs-and-multicore-agn/fig1_null_calibration_and_ifrs_plane.webp"
   figure_caption: "(A) Empirical cumulative match fraction vs radius for 723 real compact radio sources vs 2,900 4x displaced-sky null controls in Roman red NIR bands (17.3x excess at r <= 0.5\": 46.6% vs 2.69% null); (B) Radio flux density vs Roman red NIR AB magnitude showing all 513 r <= 1.5\" matches, 78 strict F062-dark IFRS (S_radio/S_NIR >= 500), and the 10 L2-verified gold IFRS colored by multi-frequency radio spectral index alpha."
 coords:

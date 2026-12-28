@@ -14,7 +14,7 @@ viewer: figure
 images:
   cutouts:
   - src: "findings/assets/roman-m13-short-flare-candidates/preview-stamp.webp"
-    label: "First panel: Pixel stamps (event, baseline and excess) for stamp_sid2703_wfi07_d0_j235.png; see tables.txt for the per-exposure PSF-growth numbers"
+    label: "Source 2703 in Roman during flare event 1"
     crosshair: false
   fov_arcsec: 36
   survey: "auto"

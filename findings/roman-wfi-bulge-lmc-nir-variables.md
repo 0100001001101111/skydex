@@ -14,7 +14,7 @@ viewer: figure
 images:
   cutouts:
   - src: "findings/assets/roman-wfi-bulge-lmc-nir-variables/preview-stamp.webp"
-    label: "First panel: Roman J175157.37-283415.8 — Program 1054 wfi16 raw L2 matched-dither sequence"
+    label: "J175157.37-283415.8 in Roman, median of 10 bright exposures"
     crosshair: false
   fov_arcsec: 8
   survey: "auto"

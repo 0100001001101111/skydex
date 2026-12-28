@@ -920,6 +920,10 @@
       "at": "2026-12-26T14:53:10Z",
       "sha": "e9ca65b"
     },
+    "coralie-speeds-two-units": {
+      "at": "2026-12-28T04:37:52Z",
+      "sha": "1b6f56e"
+    },
     "corot-102631100-infrared-excess": {
       "at": "2026-12-10T21:43:52Z",
       "sha": "a57c85f"
@@ -22323,7 +22327,8 @@
     "4604": "/210p-christensen-jwst-spherex-gaseous-water",
     "4605": "/tic-339908175-01#followup-gaia-spectra-disfavour-a-small-star",
     "4606": "/gaia-dr4-4492385055445277312",
-    "4607": "/decam-archive-32-tnos-landi"
+    "4607": "/decam-archive-32-tnos-landi",
+    "4608": "/coralie-speeds-two-units"
   },
   "verifications": {
     "jws059": [

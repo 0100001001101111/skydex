@@ -356,6 +356,10 @@
       "at": "2026-12-09T15:54:27Z",
       "sha": "2d00c43"
     },
+    "98au-object": {
+      "at": "2026-12-28T19:31:39Z",
+      "sha": "f904f24"
+    },
     "a1p008-subaru-2008": {
       "at": "2026-12-21T02:34:58Z",
       "sha": "2140e45"
@@ -23422,7 +23426,8 @@
     "4870": "/an-cam-third-star",
     "4871": "/g-264-012-c-21-hour-year",
     "4872": "/h502983-detached-tno-57-au",
-    "4873": "/jupiter-seven-temporary-co-orbitals"
+    "4873": "/jupiter-seven-temporary-co-orbitals",
+    "4874": "/98au-object"
   },
   "verifications": {
     "jws059": [

@@ -4588,6 +4588,10 @@
       "at": "2026-12-27T15:35:12Z",
       "sha": "68c290c"
     },
+    "gaia-dr4-spherex-wave3-complete-sky-audit-and-2027-ephemeris": {
+      "at": "2026-12-28T09:53:39Z",
+      "sha": "1cf4981"
+    },
     "gaia-dr4-spin-white-dwarf-age": {
       "at": "2026-12-26T14:44:16Z",
       "sha": "c308572"
@@ -22747,6 +22751,7 @@
     "4692": "/v2363-cyg-eclipse-timing-shift#followup-a-bright-third-star-found",
     "4693": "/galaxy-center-flare-and-switch-rates#followup-farther-quasars-change-as-often-as-predicted",
     "4694": "/ic-3730-pgc-1503538-tidal-streams",
+    "4695": "/gaia-dr4-spherex-wave3-complete-sky-audit-and-2027-ephemeris",
     "4696": "/gct-archive-407-tnos",
     "4697": "/helium-stars-outside-wolf-rayet-catalog",
     "4698": "/tic-232615051-eclipses",

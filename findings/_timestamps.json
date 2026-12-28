@@ -12456,6 +12456,10 @@
       "at": "2026-12-25T21:05:38Z",
       "sha": "83d5a6a"
     },
+    "weighing-85-dark-companions": {
+      "at": "2026-12-28T18:48:42Z",
+      "sha": "70c3120"
+    },
     "weywot-relative-colour": {
       "at": "2026-12-26T03:08:29Z",
       "sha": "72ad97f"
@@ -23350,7 +23354,8 @@
     "4847": "/gaia-dr4-5626179528799058176-dark-companion",
     "4848": "/poss1-blue-plate-timestamp-audit",
     "4849": "/hidden-white-dwarfs-within-40-parsecs",
-    "4850": "/hidden-white-dwarfs-within-40-parsecs"
+    "4850": "/hidden-white-dwarfs-within-40-parsecs",
+    "4851": "/weighing-85-dark-companions"
   },
   "verifications": {
     "jws059": [

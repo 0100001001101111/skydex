@@ -1776,6 +1776,10 @@
       "at": "2026-12-18T14:39:32Z",
       "sha": "fb745fd"
     },
+    "eclipse-clocks-third-stars-gaia-dr4": {
+      "at": "2026-12-28T14:25:56Z",
+      "sha": "54d6e7c"
+    },
     "eclipse-depths-and-binary-period-changes": {
       "at": "2026-12-28T00:14:31Z",
       "sha": "f02534a"
@@ -23073,7 +23077,8 @@
     "4767": "/likely-six-solar-mass-black-hole#followup-dark-if-giant-is-normal",
     "4768": "/decam-archive-32-tnos-landi",
     "4769": "/gaia-dr4-1829717645071301120",
-    "4770": "/gaia-dr4-five-missed-ellipsoidal-dark-companions#followup-three-companions-shine-and-get-eclipsed"
+    "4770": "/gaia-dr4-five-missed-ellipsoidal-dark-companions#followup-three-companions-shine-and-get-eclipsed",
+    "4771": "/eclipse-clocks-third-stars-gaia-dr4"
   },
   "verifications": {
     "jws059": [

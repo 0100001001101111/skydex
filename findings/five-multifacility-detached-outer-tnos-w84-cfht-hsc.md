@@ -46,9 +46,11 @@ identifiers:
   - "H465870"
   - "RL025cm"
 images:
-  cutout: findings/assets/five-multifacility-detached-outer-tnos-w84-cfht-hsc/hero.webp
-  cutout_label: "Archival DECam (W84) and CFHT/MegaCam (568) pixel recoveries versus blank Legacy Survey DR10 static sky (16″ × 16″, N-up, E-left)"
-  figure: findings/assets/five-multifacility-detached-outer-tnos-w84-cfht-hsc/orbits.webp
+  cutouts:
+  - src: "findings/assets/five-multifacility-detached-outer-tnos-w84-cfht-hsc/preview-stamp.webp"
+    label: "First panel: Archival DECam (W84) and CFHT/MegaCam (568) pixel recoveries versus blank Legacy Survey DR10 static sky (16″ × 16″, N-up, E-left)"
+    crosshair: false
+  figure: "findings/assets/five-multifacility-detached-outer-tnos-w84-cfht-hsc/orbits.webp"
   figure_label: "Barycentric (a, q), (a, i), and cold-start first-observation LOOpO Mahalanobis residuals across all 5 locks and 20 oppositions"
   crosshair: false
   fov_arcsec: 16
@@ -189,3 +191,5 @@ Five W84 pixels (7.65–23.81σ) lock bright 2025 ND190 (H_MPC 6.28); four 2022-
 ## Discussion
 
 Four forensic notes apply: (1) live WAMO reports internal ITF alias H465870 = RL025cm for 2026 GO131 (status I, unlinked); (2) on 2025 LL3 (2021-09-13 i), a faint static source (i ~ 24.24, g ~ 24.41) sits 1.10″ south, and DR10-i subtraction cleanly isolates the TNO (6.43σ, ell 0.173, 0.122″ from 3-opp LOOpO, within 0.187″ error); (3) at b ~ −11°, 2025 NX551 is DR10 g-band blank (r/i/z unexposed) with same-night VR self-blinking across all four shifted positions; (4) 2025 ND190 (2019-06-26 i, expnum 866784) and 2025 NL563 (2018-10-01 i, expnum 779580) are verified DR10-i self-coadd ghosts with blank orthogonal DR10 bands (g = −1.21σ; g,r,z = −0.57, −1.19, −0.82σ). SkyBoT found zero objects within 15″ across all 20 epochs. All six ADES 2022 PSVs passed `submit_psv_test` dry-runs and strict linting (0 errors, 0 warnings); `verify.py` reproduces all results offline.
+
+![Archival DECam (W84) and CFHT/MegaCam (568) pixel recoveries versus blank Legacy Survey DR10 static sky (16″ × 16″, N-up, E-left)](findings/assets/five-multifacility-detached-outer-tnos-w84-cfht-hsc/hero.webp)

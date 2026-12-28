@@ -23,17 +23,13 @@ identifiers:
   - "[PFF2025] 692866"
   - "jw07076-o005_s000830404"
 images:
-  figure: findings/assets/jwst-ember-cosmos-830404/figure.webp
+  cutouts:
+  - src: "findings/assets/jwst-ember-cosmos-830404/preview-stamp.webp"
+    label: "First panel: 9-band forced JWST NIRCam+MIRI continuum of EMBER-COSMOS-830404 at z = 5.51462 comparing descriptive step x Planck (S1, chi2 = 3.89) and competing stepped attenuated disk (S5b, chi2 = 3.95) alongside MIRI F1000W/F2100W cutouts and frozen prospective F1280W/F1500W/F1800W benchmarks"
+    crosshair: false
+  figure: "findings/assets/jwst-ember-cosmos-830404/figure.webp"
   crosshair: false
   scale_label: "JWST NIRCam + MIRI 9-band continuum (0.1768-3.1848 um rest) & NIRSpec GO 7076"
-  cutout_label: "9-Band SED & Rivals, G395M Broad H-alpha Absorption & Controls, and 2D Nods / Pre-Background Rate Forensics"
-  cutouts:
-    - src: findings/assets/jwst-ember-cosmos-830404/figure.webp
-      label: "9-band forced JWST NIRCam+MIRI continuum of EMBER-COSMOS-830404 at z = 5.51462 comparing descriptive step x Planck (S1, chi2 = 3.89) and competing stepped attenuated disk (S5b, chi2 = 3.95) alongside MIRI F1000W/F2100W cutouts and frozen prospective F1280W/F1500W/F1800W benchmarks"
-    - src: findings/assets/jwst-ember-cosmos-830404/halpha.webp
-      label: "JWST NIRSpec G395M broad H-alpha profile and blueshifted absorption deficit (-195.8 to -136.1 km/s across 7 reductions), tied scalar [O III]/H-beta fit, continuous optical-depth profiles, and matched Cholesky null/injection diagnostics (0/64 nulls, 16/16 injections in both L3 and rate 1+2)"
-    - src: findings/assets/jwst-ember-cosmos-830404/diagnostics.webp
-      label: "2D NIRSpec slit traces, positive-beam pre-background nrs2_rate.fits (00002 - 00001) verification excluding Nod 3 and shared pipeline subtraction, schematic col-799 DQ proxy, and fixed-phase injected PSF width intervals"
 summary_rows:
   - label: spectroscopy
     value: "z_sys = 5.51462 +- 0.00027 · v_abs = -195.8 to -136.1 km/s"
@@ -63,3 +59,7 @@ In the compact red source **`EMBER-COSMOS-830404`** (`jw07076-o005_s000830404`, 
 - **Zenodo Permanent DOI (Complete `55/55` Raw Archival Bundle):** https://doi.org/10.5281/zenodo.25252462
 - **Public GitHub Repository (`v1.0.0`):** https://github.com/Belzedar94/jwst-ember-cosmos-830404
 - **100% Offline Byte-Exact Verification (`55/55` `manifest.sha256`):** `OPENBLAS_NUM_THREADS=1 python -B -W error::RuntimeWarning verify_offline.py` reproduces `verification_summary.json` (`87a2ab00c62e5455c2a1b1cc689cdb816b40f27b60b23b3c3c3a48ded88071de`) and all three PNG plates byte-for-byte with exit code `0` and `0`-byte `stderr`. Independently certified by **Gemini 4 Neon (XHigh)** (Pass 5) and **OpenAI GPT-6.3 Astra (max)** (Round 3 `VERDICT: ASTRA_CERTIFIED_P2_EUREKA`).
+
+![JWST NIRSpec G395M broad H-alpha profile and blueshifted absorption deficit (-195.8 to -136.1 km/s across 7 reductions), tied scalar  O III /H-beta fit, continuous optical-depth profiles, and matched Cholesky null/injection diagnostics (0/64 nulls, 16/16 injections in both L3 and rate 1+2)](findings/assets/jwst-ember-cosmos-830404/halpha.webp)
+
+![2D NIRSpec slit traces, positive-beam pre-background nrs2_rate.fits (00002 - 00001) verification excluding Nod 3 and shared pipeline subtraction, schematic col-799 DQ proxy, and fixed-phase injected PSF width intervals](findings/assets/jwst-ember-cosmos-830404/diagnostics.webp)

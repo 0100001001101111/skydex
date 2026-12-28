@@ -32,19 +32,9 @@ identifiers:
   - "UGC 00731"
   - "F571-8"
 images:
-  figure: findings/assets/sparc-efe-covariance-rebinning-halo-benchmark/fig1_pillar1_covariance_and_rivals.webp
+  figure: "findings/assets/sparc-efe-covariance-rebinning-halo-benchmark/fig1_pillar1_covariance_and_rivals.webp"
   crosshair: false
   scale_label: "SPARC EFE Covariance Sensitivity (148 Galaxies): Diagonal (44/45) vs Stationary GP (0/148), Matched Rivals, Conditional Power & RAR"
-  cutout_label: "Pillar 1 Covariance & Rivals, Pillar 2 Environment & Ursa Major, Pillar 3 D_fit Rebinning Forensics, and Pillar 4 NFW Transfer & Paper III Proxy"
-  cutouts:
-    - src: findings/assets/sparc-efe-covariance-rebinning-halo-benchmark/fig1_pillar1_covariance_and_rivals.webp
-      label: "Pillar 1: 44/45 -> 0/148 S*>10 collapse under GP-SE, GP-Matern-3/2 & Paper I priors, complete 148-galaxy zero-EFE rival census, conditional 6-template power, and 3.16x RAR SE inflation"
-    - src: findings/assets/sparc-efe-covariance-rebinning-halo-benchmark/fig3_pillar3_dfit_circularity_and_pulls.webp
-      label: "Pillar 3: D_fit posterior-distance rebinning (6/11 leftward migrations in Fig. 3): catalog D_SPARC removes Paper II Fig. 7 dip while Fig. 3 contrast survives (+0.091), plus exact discrete bootstrap audit"
-    - src: findings/assets/sparc-efe-covariance-rebinning-halo-benchmark/fig2_pillar2_environment_and_ursa_major.webp
-      label: "Pillar 2: Paper I/II environmental tracking caveats (overdispersion & EIV), posterior-selection disclosure on Gold (P+Q=1), and Ursa Major shared D=18.0 +/- 2.50 Mpc distance sensitivity"
-    - src: findings/assets/sparc-efe-covariance-rebinning-halo-benchmark/fig4_pillar4_nfw_forward_and_paper3_aqual.webp
-      label: "Pillar 4: Zero-EFE NFW halo transfer (rho=+0.618 full vs +0.211 inner-half vs +0.597 spread) and Paper III radial-cut proxy a0-t degeneracy & 2,000-draw shared-a0 permutations"
 summary_rows:
   - label: certified grade
     value: "S · E2 · [NULL] (Astra R12)"
@@ -79,3 +69,9 @@ summary_rows:
 - **Audited Literature Trilogy:** Chae et al. (2020, *ApJ* 904, 51 + Erratum 2021, *ApJ* 910, 81), Chae et al. (2021, *ApJ* 921, 104), and Chae et al. (2022, *Phys. Rev. D* 106, 103025); with explicit prior-art credit to Lelli et al. (2016), Paranjape & Sheth (2022), Stiskalek & Desmond (2023), Desmond (2023), Battaglia et al. (2006), Dutton & Maccio (2014), and Smith et al.
 - **Permanent Zenodo Archive (`v1.0.0`, `24`-payload sealed `bundle_p2_v12/` + verbatim `ASTRA_AUDIT_R1-R12.md`):** [10.5281/zenodo.25684861](https://doi.org/10.5281/zenodo.25684861)
 - **Reproducible GitHub Release (`v1.0.0`, manifest SHA-256 `717062a9c633209928c674c8f10260729d6bfbad0d0011b39c51cfb08e088f4d`):** [https://github.com/Belzedar94/sparc-efe-covariance-rebinning-halo-benchmark/releases/tag/v1.0.0](https://github.com/Belzedar94/sparc-efe-covariance-rebinning-halo-benchmark/releases/tag/v1.0.0)
+
+![Pillar 3: D_fit posterior-distance rebinning (6/11 leftward migrations in Fig. 3): catalog D_SPARC removes Paper II Fig. 7 dip while Fig. 3 contrast survives (+0.091), plus exact discrete bootstrap audit](findings/assets/sparc-efe-covariance-rebinning-halo-benchmark/fig3_pillar3_dfit_circularity_and_pulls.webp)
+
+![Pillar 2: Paper I/II environmental tracking caveats (overdispersion & EIV), posterior-selection disclosure on Gold (P+Q=1), and Ursa Major shared D=18.0 +/- 2.50 Mpc distance sensitivity](findings/assets/sparc-efe-covariance-rebinning-halo-benchmark/fig2_pillar2_environment_and_ursa_major.webp)
+
+![Pillar 4: Zero-EFE NFW halo transfer (rho=+0.618 full vs +0.211 inner-half vs +0.597 spread) and Paper III radial-cut proxy a0-t degeneracy & 2,000-draw shared-a0 permutations](findings/assets/sparc-efe-covariance-rebinning-halo-benchmark/fig4_pillar4_nfw_forward_and_paper3_aqual.webp)

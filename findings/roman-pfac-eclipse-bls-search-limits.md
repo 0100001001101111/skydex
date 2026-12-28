@@ -11,22 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-pfac-eclipse-bls-search-limits/screen_plane.png
-    label: 'Frozen BLS screen plane (depth versus SNR power, dashed cuts at depth 0.20 and SNR 10) for the 2,649 real curves (blue), 2,649 within-filter time scrambles (orange) and 2,649 inverted curves (green). Real and scrambled distributions overlap almost completely at high SNR/depth because both contain the same wild catalogue outliers; the multi-date and odd-even cuts in the table reduce this to 3 real and 4 scrambled passers, none of which survives pixel vetting.'
-  - src: findings/assets/roman-pfac-eclipse-bls-search-limits/injection_recovery.png
-    label: 'Eclipse injection recovery at 5 per cent duty cycle, 150 constant-star curves per configuration, identical injection recipe in both searches. Left, depth 0.5: the deepvar sine screen passes 33 to 37 per cent but almost never at the correct period (orange), while the frozen BLS screen passes 6 to 19 per cent (green) with the correct period in 1.3 to 13 per cent (red); BLS SNR/depth alone (not plotted, see text) passes 45 to 82 per cent. Right, depth 0.3: BLS frozen passage is 3 to 21 per cent with precise periods in 1.3 to 8 per cent.'
-  - src: findings/assets/roman-pfac-eclipse-bls-search-limits/folded_curves.png
-    label: 'Phase-folded catalogue curves at the best BLS period for the 3 frozen-screen passers (red crosses are in-eclipse points). rid 61772: isolated -90 per cent wild-cell points. rid 819559: six deep points whose pixel apertures are constant across deep and normal catalogue exposures (see text). rid 78397: a shallow 22 per cent catalogue dip whose pixel dip is only 5 per cent. None is a coherent eclipse in the images.'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-pfac-eclipse-bls-search-limits/screen_plane.png"
+  figure_caption: "Frozen BLS screen plane (depth versus SNR power, dashed cuts at depth 0.20 and SNR 10) for the 2,649 real curves (blue), 2,649 within-filter time scrambles (orange) and 2,649 inverted curves (green). Real and scrambled distributions overlap almost completely at high SNR/depth because both contain the same wild catalogue outliers; the multi-date and odd-even cuts in the table reduce this to 3 real and 4 scrambled passers, none of which survives pixel vetting."
 coords:
   ra_deg: null
   dec_deg: null
@@ -118,3 +109,7 @@ High confidence that no eclipsing system in the searched sample passes the froze
 - What produces the toggling catalogue fluxes at constant image flux (rid 819559: factors of six between consecutive exposures at the same pixel position in 2026-11-06 and 2026-10-14; rid 61772 wild cells at -90 to +103 per cent)? A source-linkage audit of the aggregated Level-4 table in those visits would settle whether these are mislinks between mosaic steps.
 - Would the 195 additional exposures in the full program index, or a pixel-level (rather than catalogue-level) BLS on the 218 single-event diagnostics, recover injected eclipses at the frozen multi-date cuts without the scrambled-control flood? The injection decomposition here suggests the information bottleneck is event sampling and aliasing, not BLS power.
 - At what catalogue depth do wild-cell artefacts stop dominating dip searches in this aggregation? Depth-0.15 injections at P=0.8 d are period-recovered in up to 51 per cent of trials, but the real ensemble at that depth is entirely systematics-dominated.
+
+![Eclipse injection recovery at 5 per cent duty cycle, 150 constant-star curves per configuration, identical injection recipe in both searches. Left, depth 0.5: the deepvar sine screen passes 33 to 37 per cent but almost never at the correct period (orange), while the frozen BLS screen passes 6 to 19 per cent (green) with the correct period in 1.3 to 13 per cent (red); BLS SNR/depth alone (not plotted, see text) passes 45 to 82 per cent. Right, depth 0.3: BLS frozen passage is 3 to 21 per cent with precise periods in 1.3 to 8 per cent.](findings/assets/roman-pfac-eclipse-bls-search-limits/injection_recovery.png)
+
+![Phase-folded catalogue curves at the best BLS period for the 3 frozen-screen passers (red crosses are in-eclipse points). rid 61772: isolated -90 per cent wild-cell points. rid 819559: six deep points whose pixel apertures are constant across deep and normal catalogue exposures (see text). rid 78397: a shallow 22 per cent catalogue dip whose pixel dip is only 5 per cent. None is a coherent eclipse in the images.](findings/assets/roman-pfac-eclipse-bls-search-limits/folded_curves.png)

@@ -28,17 +28,15 @@ identifiers:
   - "Subaru J090032+210355"
   - "ZWCL0857B"
 images:
+  cutouts:
+  - src: "findings/assets/subaru-zwcl0857-two-cold-classical-kbos-and-r27-census/preview-stamp.webp"
+    label: "First panel: Subaru J090035+204046 (ZWCL0857A): 4 native 0.2014″/px CR-clipped Method-A2 W-S-I+ epochs (i = 24.52, 24.61, 24.62, 24.60), blank opposite-night DeepRef plus 2007-02 W-S-I+ (o07121) and 2015-12 W-C-RC (o15228) Subaru static controls, 21/21 positive single-frame SNRs with per-frame PS1 ZP5 cirrus dips, and global DE441 exclusions (a<=5 7.35 sigma, Q<=30 4.21 sigma, a<=25 3.86 sigma, r<=29 2.98 sigma)"
+    crosshair: false
   crosshair: false
   fov_arcsec: 8.3
   scale_label: "8.3″ × 8.3″ native 0.2014″/px 8.2m Subaru/Suprime-Cam (T09) cutouts"
-  cutout_label: "Four-epoch native 0.2014″/px CR-clipped Method-A2 Subaru/Suprime-Cam cutouts, opposite-night DeepRef plus archival 2007 (o07121) and 2015 (o15228) Subaru blank-sky controls, 21-frame single-exposure SNRs with per-frame PS1 ZP5 cirrus tracking, exhaustive 0.15-55 AU DE441 exclusions, and the ZwCl0857.9+2107 r = 27.13 shift-and-stack census"
-  cutouts:
-    - src: findings/assets/subaru-zwcl0857-two-cold-classical-kbos-and-r27-census/zwcl0857a_native_cutouts_and_diagnostics.webp
-      label: "Subaru J090035+204046 (ZWCL0857A): 4 native 0.2014″/px CR-clipped Method-A2 W-S-I+ epochs (i = 24.52, 24.61, 24.62, 24.60), blank opposite-night DeepRef plus 2007-02 W-S-I+ (o07121) and 2015-12 W-C-RC (o15228) Subaru static controls, 21/21 positive single-frame SNRs with per-frame PS1 ZP5 cirrus dips, and global DE441 exclusions (a<=5 7.35 sigma, Q<=30 4.21 sigma, a<=25 3.86 sigma, r<=29 2.98 sigma)"
-    - src: findings/assets/subaru-zwcl0857-two-cold-classical-kbos-and-r27-census/zwcl0857b_native_cutouts_and_diagnostics.webp
-      label: "Subaru J090032+210355 (ZWCL0857B): 4 native 0.2014″/px CR-clipped Method-A2 W-S-I+ epochs (i = 25.69, 25.75, 25.06, 25.12), blank opposite-night DeepRef plus 2007-02 (o07121) and 2015-12 (o15228) Subaru static controls, 21/21 positive single-frame MF SNRs showing Delta_m = -0.62 +/- 0.16 mag night-to-night rotational brightening, and global DE441 exclusions with explicit short-arc <3 sigma caveat"
-    - src: findings/assets/subaru-zwcl0857-two-cold-classical-kbos-and-r27-census/zwcl0857_r27_census_completeness_limits.webp
-      label: "ZwCl0857.9+2107 (o09202) 10-tile mosaic (0.2120 deg^2, beta_ecl = +3.74 deg, 21 x 240 s W-S-I+), empirical completeness curves (i_50 = 26.23-26.26, r_50 = 26.58-26.61; 21-exp 5-sigma i = 26.78 / r = 27.13), global Track A REAL/REV/SHUF distribution (1.89e11 trials), and calibrated >150 AU Sigma_95 limits (19.2-22.0 deg^-2 at i = 26.0) with Bowell HG horizons"
+  figure: "findings/assets/subaru-zwcl0857-two-cold-classical-kbos-and-r27-census/zwcl0857a_native_cutouts_and_diagnostics.webp"
+  figure_caption: "Subaru J090035+204046 (ZWCL0857A): 4 native 0.2014″/px CR-clipped Method-A2 W-S-I+ epochs (i = 24.52, 24.61, 24.62, 24.60), blank opposite-night DeepRef plus 2007-02 W-S-I+ (o07121) and 2015-12 W-C-RC (o15228) Subaru static controls, 21/21 positive single-frame SNRs with per-frame PS1 ZP5 cirrus dips, and global DE441 exclusions (a<=5 7.35 sigma, Q<=30 4.21 sigma, a<=25 3.86 sigma, r<=29 2.98 sigma)"
 summary_rows:
   - label: "Subaru J090035+204046 (ZWCL0857A)"
     value: "2n (1.0221 d) · 4 ep (21 exp) · r = 45.23 AU · i = 4.51°"
@@ -141,3 +139,7 @@ Both objects are crisp point sources (`fwR = 1.072–1.074`) with `0` bad pixels
 ## Discussion and Attribution
 
 Archival imaging originates from **8.2m Subaru/Suprime-Cam (`T09`)** `CADC SUBARUCADC` discovery program **`o09202`** (`ZwCl0857.9+2107`, LoCuSS, Mar 28–29, 2009; observers **G. P. Smith, P. May, N. Okabe**; Okabe et al. 2010–2015; Smith et al. 2016) and static-sky programs **`o07121`** (`2007-02`, **Futamase, Okabe, Takada, Takahashi**) and **`o15228`** (`2015-12`, **Linden, Wright**), recalibrated to **Gaia DR3** and **Pan-STARRS1 DR2**. Held from live MPC submission due to `1.02 d` arcs, both `archcheck --strict-public` `0E/0W` ADES 2022 `T09` PSVs (`8` rows) are released openly with `verify.py` for community verification and precovery.
+
+![Subaru J090032+210355 (ZWCL0857B): 4 native 0.2014″/px CR-clipped Method-A2 W-S-I+ epochs (i = 25.69, 25.75, 25.06, 25.12), blank opposite-night DeepRef plus 2007-02 (o07121) and 2015-12 (o15228) Subaru static controls, 21/21 positive single-frame MF SNRs showing Delta_m = -0.62 +/- 0.16 mag night-to-night rotational brightening, and global DE441 exclusions with explicit short-arc <3 sigma caveat](findings/assets/subaru-zwcl0857-two-cold-classical-kbos-and-r27-census/zwcl0857b_native_cutouts_and_diagnostics.webp)
+
+![ZwCl0857.9+2107 (o09202) 10-tile mosaic (0.2120 deg^2, beta_ecl = +3.74 deg, 21 x 240 s W-S-I+), empirical completeness curves (i_50 = 26.23-26.26, r_50 = 26.58-26.61; 21-exp 5-sigma i = 26.78 / r = 27.13), global Track A REAL/REV/SHUF distribution (1.89e11 trials), and calibrated >150 AU Sigma_95 limits (19.2-22.0 deg^-2 at i = 26.0) with Bowell HG horizons](findings/assets/subaru-zwcl0857-two-cold-classical-kbos-and-r27-census/zwcl0857_r27_census_completeness_limits.webp)

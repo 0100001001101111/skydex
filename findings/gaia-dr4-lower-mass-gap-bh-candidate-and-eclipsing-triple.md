@@ -33,7 +33,8 @@ identifiers:
 - Gaia DR4 5451926830076743424
 - TYC 7200-1528-1
 images:
-  figure: findings/assets/gaia-dr4-lower-mass-gap-bh-candidate-and-eclipsing-triple/fig1_pillar1_bh_orbit_profile.webp
+  figure: "findings/assets/gaia-dr4-lower-mass-gap-bh-candidate-and-eclipsing-triple/fig1_pillar1_bh_orbit_profile.webp"
+  survey: "dss2"
 ---
 
 ## Summary

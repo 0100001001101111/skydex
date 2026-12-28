@@ -11,22 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-commissioning-intragroup-star-search-limits/aperture_excess.webp
-    label: 'Primary-aperture excess counts (all tier) per cluster with offset-scatter errors; red rings mark frozen-criteria passes'
-  - src: findings/assets/roman-commissioning-intragroup-star-search-limits/radial_profiles.webp
-    label: 'Radial excess point-source density profiles (all tier), annulus-subtracted, with offset-scatter errors'
-  - src: findings/assets/roman-commissioning-intragroup-star-search-limits/injection_recovery.webp
-    label: 'Recovery of injected catalogue clumps at offset centres vs injected number, by colour tier'
   crosshair: false
   fov_arcsec: 240
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: 240 arcsec across
-  figure: null
-  figure_caption: null
+  scale_label: "240 arcsec across"
+  figure: "findings/assets/roman-commissioning-intragroup-star-search-limits/aperture_excess.webp"
+  figure_caption: "Primary-aperture excess counts (all tier) per cluster with offset-scatter errors; red rings mark frozen-criteria passes"
 coords:
   ra_deg: 52.7347
   dec_deg: -52.4720
@@ -38,117 +29,45 @@ identifiers:
 - Roman WFI program 1084
 - Abell 3128 (ACT-CL J0330.9-5228)
 summary_rows:
-- label: Tier all — passing clusters
-  value: '0 of 19 passing'
-  dim: 'pass needs >3 sigma vs offset scatter, >=2 inner bins >2 sigma, >=3/4 quadrants positive, >2 sigma above offset mean; fractions claimed only where >=2 pass or Abell 3128 passes in that tier'
-- label: Tier all — excess fractions (passing, claimed only under frozen rule)
-  value: '- (none)'
-  dim: excess counts over primary-aperture point-source counts (usable area only)
-- label: Tier all — 95% limits (non-passing)
-  value: '- [KLI2012] 1340 (program 1049, tier all): excess -17 counts, -0.07 sigma (offset scatter), f95 0.72, aperture 30-180 arcsec, coverage 0.82
-- [KLI2012] 490 (program 1049, tier all): excess -375 counts, -1.41 sigma (offset scatter), f95 1.65, aperture 30-180 arcsec, coverage 0.85
-- [KLI2012] 9 (program 1049, tier all): excess -250 counts, -1.94 sigma (offset scatter), f95 0.984, aperture 30-180 arcsec, coverage 0.84
-- XMMXCS J100012.3+021246.7 (program 1049, tier all): excess 91 counts, 0.27 sigma (offset scatter), f95 1.09, aperture 30-180 arcsec, coverage 0.84
-- AK3 J095940.32+023112 (program 1049, tier all): excess 147 counts, 0.42 sigma (offset scatter), f95 1.14, aperture 30-180 arcsec, coverage 0.79
-- [KLI2012] 935 (program 1049, tier all): excess 6 counts, 0.05 sigma (offset scatter), f95 0.839, aperture 30-180 arcsec, coverage 0.84
-- [KLI2012] 681 (program 1049, tier all): excess -208 counts, -0.53 sigma (offset scatter), f95 3.36, aperture 30-180 arcsec, coverage 0.83
-- [KLI2012] 123 (program 1049, tier all): excess 749 counts, 2.49 sigma (offset scatter), f95 1.12, aperture 30-180 arcsec, coverage 0.87
-- HIROCS J100103.2+024546 (program 1049, tier all): excess -229 counts, -2.68 sigma (offset scatter), f95 0.388, aperture 30-180 arcsec, coverage 0.83
-- [FGH2007] 84 (program 1049, tier all): excess 197 counts, 0.57 sigma (offset scatter), f95 1.19, aperture 30-180 arcsec, coverage 0.84
-- [KLI2012] 631 (program 1049, tier all): excess 325 counts, 1.60 sigma (offset scatter), f95 0.74, aperture 30-180 arcsec, coverage 0.66 [COVERAGE-INVALID real centre: limit not valid, reported for provenance only]
-- [KLI2012] 1216 (program 1049, tier all): excess -212 counts, -0.60 sigma (offset scatter), f95 2.95, aperture 30-180 arcsec, coverage 0.86
-- [KLI2012] 112 (program 1049, tier all): excess -21 counts, -0.07 sigma (offset scatter), f95 1.78, aperture 30-180 arcsec, coverage 0.84
-- [KLI2012] 176 (program 1049, tier all): excess -43 counts, -0.16 sigma (offset scatter), f95 0.979, aperture 30-180 arcsec, coverage 0.83
-- ACT-CL J0330.9-5228 (program 1061, tier all): excess 103 counts, 0.78 sigma (offset scatter), f95 0.217, aperture 60-360 arcsec, coverage 0.51
-- NAME RRB2014 RM J035250.8-492809.2 (program 1062, tier all): excess -117 counts, -0.87 sigma (offset scatter), f95 0.349, aperture 30-180 arcsec, coverage 0.62 [COVERAGE-INVALID real centre: limit not valid, reported for provenance only]
-- [SPD2011] 11001 (program 1084, tier all): excess 14 counts, 0.41 sigma (offset scatter), f95 0.225, aperture 30-180 arcsec, coverage 0.59
-- NSC J173609+723758 (program 1084, tier all): excess 61 counts, 1.10 sigma (offset scatter), f95 0.671, aperture 30-180 arcsec, coverage 0.65
-- NSC J174442+734146 (program 1084, tier all): excess 81 counts, 1.02 sigma (offset scatter), f95 0.825, aperture 30-180 arcsec, coverage 0.61'
-  dim: E95 = max(excess,0) + 1.64 x offset-scatter sigma, over aperture counts
-- label: Tier blue — passing clusters
-  value: '0 of 19 passing'
-  dim: 'pass needs >3 sigma vs offset scatter, >=2 inner bins >2 sigma, >=3/4 quadrants positive, >2 sigma above offset mean; fractions claimed only where >=2 pass or Abell 3128 passes in that tier'
-- label: Tier blue — excess fractions (passing, claimed only under frozen rule)
-  value: '- (none)'
-  dim: excess counts over primary-aperture point-source counts (usable area only)
-- label: Tier blue — 95% limits (non-passing)
-  value: '- [KLI2012] 1340 (program 1049, tier blue): excess -24 counts, -0.11 sigma (offset scatter), f95 0.844, aperture 30-180 arcsec, coverage 0.82
-- [KLI2012] 490 (program 1049, tier blue): excess -319 counts, -1.39 sigma (offset scatter), f95 2.08, aperture 30-180 arcsec, coverage 0.85
-- [KLI2012] 9 (program 1049, tier blue): excess -214 counts, -1.79 sigma (offset scatter), f95 1.46, aperture 30-180 arcsec, coverage 0.84
-- XMMXCS J100012.3+021246.7 (program 1049, tier blue): excess 88 counts, 0.30 sigma (offset scatter), f95 1.18, aperture 30-180 arcsec, coverage 0.84
-- AK3 J095940.32+023112 (program 1049, tier blue): excess 145 counts, 0.47 sigma (offset scatter), f95 1.23, aperture 30-180 arcsec, coverage 0.79
-- [KLI2012] 935 (program 1049, tier blue): excess 2 counts, 0.01 sigma (offset scatter), f95 0.992, aperture 30-180 arcsec, coverage 0.84
-- [KLI2012] 681 (program 1049, tier blue): excess -182 counts, -0.54 sigma (offset scatter), f95 4.46, aperture 30-180 arcsec, coverage 0.83
-- [KLI2012] 123 (program 1049, tier blue): excess 673 counts, 2.57 sigma (offset scatter), f95 1.15, aperture 30-180 arcsec, coverage 0.87
-- HIROCS J100103.2+024546 (program 1049, tier blue): excess -194 counts, -2.54 sigma (offset scatter), f95 0.469, aperture 30-180 arcsec, coverage 0.83
-- [FGH2007] 84 (program 1049, tier blue): excess 198 counts, 0.67 sigma (offset scatter), f95 1.25, aperture 30-180 arcsec, coverage 0.84
-- [KLI2012] 631 (program 1049, tier blue): excess 309 counts, 1.72 sigma (offset scatter), f95 0.79, aperture 30-180 arcsec, coverage 0.66 [COVERAGE-INVALID real centre: limit not valid, reported for provenance only]
-- [KLI2012] 1216 (program 1049, tier blue): excess -192 counts, -0.61 sigma (offset scatter), f95 4.12, aperture 30-180 arcsec, coverage 0.86
-- [KLI2012] 112 (program 1049, tier blue): excess -25 counts, -0.10 sigma (offset scatter), f95 2.29, aperture 30-180 arcsec, coverage 0.84
-- [KLI2012] 176 (program 1049, tier blue): excess -52 counts, -0.21 sigma (offset scatter), f95 1.17, aperture 30-180 arcsec, coverage 0.83
-- ACT-CL J0330.9-5228 (program 1061, tier blue): excess 29 counts, 0.82 sigma (offset scatter), f95 0.171, aperture 60-360 arcsec, coverage 0.51
-- NAME RRB2014 RM J035250.8-492809.2 (program 1062, tier blue): excess -100 counts, -0.88 sigma (offset scatter), f95 0.372, aperture 30-180 arcsec, coverage 0.62 [COVERAGE-INVALID real centre: limit not valid, reported for provenance only]
-- [SPD2011] 11001 (program 1084, tier blue): excess -6 counts, -0.22 sigma (offset scatter), f95 0.318, aperture 30-180 arcsec, coverage 0.59
-- NSC J173609+723758 (program 1084, tier blue): excess 27 counts, 0.60 sigma (offset scatter), f95 0.832, aperture 30-180 arcsec, coverage 0.65
-- NSC J174442+734146 (program 1084, tier blue): excess 57 counts, 1.44 sigma (offset scatter), f95 0.841, aperture 30-180 arcsec, coverage 0.61'
-  dim: E95 = max(excess,0) + 1.64 x offset-scatter sigma, over aperture counts
-- label: Tier mid — passing clusters
-  value: '0 of 19 passing'
-  dim: 'pass needs >3 sigma vs offset scatter, >=2 inner bins >2 sigma, >=3/4 quadrants positive, >2 sigma above offset mean; fractions claimed only where >=2 pass or Abell 3128 passes in that tier'
-- label: Tier mid — excess fractions (passing, claimed only under frozen rule)
-  value: '- (none)'
-  dim: excess counts over primary-aperture point-source counts (usable area only)
-- label: Tier mid — 95% limits (non-passing)
-  value: '- [KLI2012] 1340 (program 1049, tier mid): excess 6 counts, 0.30 sigma (offset scatter), f95 0.452, aperture 30-180 arcsec, coverage 0.82
-- [KLI2012] 490 (program 1049, tier mid): excess -38 counts, -1.24 sigma (offset scatter), f95 0.753, aperture 30-180 arcsec, coverage 0.85
-- [KLI2012] 9 (program 1049, tier mid): excess -29 counts, -2.11 sigma (offset scatter), f95 0.401, aperture 30-180 arcsec, coverage 0.84
-- XMMXCS J100012.3+021246.7 (program 1049, tier mid): excess 6 counts, 0.15 sigma (offset scatter), f95 0.805, aperture 30-180 arcsec, coverage 0.84
-- AK3 J095940.32+023112 (program 1049, tier mid): excess 3 counts, 0.07 sigma (offset scatter), f95 0.822, aperture 30-180 arcsec, coverage 0.79
-- [KLI2012] 935 (program 1049, tier mid): excess -3 counts, -0.15 sigma (offset scatter), f95 0.54, aperture 30-180 arcsec, coverage 0.84
-- [KLI2012] 681 (program 1049, tier mid): excess -13 counts, -0.29 sigma (offset scatter), f95 1.39, aperture 30-180 arcsec, coverage 0.83
-- [KLI2012] 123 (program 1049, tier mid): excess 52 counts, 1.53 sigma (offset scatter), f95 0.984, aperture 30-180 arcsec, coverage 0.87
-- HIROCS J100103.2+024546 (program 1049, tier mid): excess -33 counts, -3.21 sigma (offset scatter), f95 0.248, aperture 30-180 arcsec, coverage 0.83
-- [FGH2007] 84 (program 1049, tier mid): excess -2 counts, -0.05 sigma (offset scatter), f95 0.931, aperture 30-180 arcsec, coverage 0.84
-- [KLI2012] 631 (program 1049, tier mid): excess 16 counts, 0.85 sigma (offset scatter), f95 0.472, aperture 30-180 arcsec, coverage 0.66 [COVERAGE-INVALID real centre: limit not valid, reported for provenance only]
-- [KLI2012] 1216 (program 1049, tier mid): excess -11 counts, -0.34 sigma (offset scatter), f95 1.02, aperture 30-180 arcsec, coverage 0.86
-- [KLI2012] 112 (program 1049, tier mid): excess 4 counts, 0.14 sigma (offset scatter), f95 0.803, aperture 30-180 arcsec, coverage 0.84
-- [KLI2012] 176 (program 1049, tier mid): excess 7 counts, 0.36 sigma (offset scatter), f95 0.543, aperture 30-180 arcsec, coverage 0.83
-- ACT-CL J0330.9-5228 (program 1061, tier mid): excess 80 counts, 0.87 sigma (offset scatter), f95 0.268, aperture 60-360 arcsec, coverage 0.51
-- NAME RRB2014 RM J035250.8-492809.2 (program 1062, tier mid): excess -15 counts, -0.56 sigma (offset scatter), f95 0.372, aperture 30-180 arcsec, coverage 0.62 [COVERAGE-INVALID real centre: limit not valid, reported for provenance only]
-- [SPD2011] 11001 (program 1084, tier mid): excess 28 counts, 1.45 sigma (offset scatter), f95 0.506, aperture 30-180 arcsec, coverage 0.59
-- NSC J173609+723758 (program 1084, tier mid): excess 26 counts, 1.85 sigma (offset scatter), f95 0.707, aperture 30-180 arcsec, coverage 0.65
-- NSC J174442+734146 (program 1084, tier mid): excess 17 counts, 0.52 sigma (offset scatter), f95 0.943, aperture 30-180 arcsec, coverage 0.61'
-  dim: E95 = max(excess,0) + 1.64 x offset-scatter sigma, over aperture counts
-- label: Tier red — passing clusters
-  value: '0 of 19 passing'
-  dim: 'pass needs >3 sigma vs offset scatter, >=2 inner bins >2 sigma, >=3/4 quadrants positive, >2 sigma above offset mean; fractions claimed only where >=2 pass or Abell 3128 passes in that tier'
-- label: Tier red — excess fractions (passing, claimed only under frozen rule)
-  value: '- (none)'
-  dim: excess counts over primary-aperture point-source counts (usable area only)
-- label: Tier red — 95% limits (non-passing)
-  value: '- [KLI2012] 1340 (program 1049, tier red): excess 0 counts, 0.10 sigma (offset scatter), f95 0.385, aperture 30-180 arcsec, coverage 0.82
-- [KLI2012] 490 (program 1049, tier red): excess -18 counts, -1.83 sigma (offset scatter), f95 0.914, aperture 30-180 arcsec, coverage 0.85
-- [KLI2012] 9 (program 1049, tier red): excess -6 counts, -1.32 sigma (offset scatter), f95 0.335, aperture 30-180 arcsec, coverage 0.84
-- XMMXCS J100012.3+021246.7 (program 1049, tier red): excess -3 counts, -0.25 sigma (offset scatter), f95 0.769, aperture 30-180 arcsec, coverage 0.84
-- AK3 J095940.32+023112 (program 1049, tier red): excess -0 counts, -0.06 sigma (offset scatter), f95 0.429, aperture 30-180 arcsec, coverage 0.79
-- [KLI2012] 935 (program 1049, tier red): excess 7 counts, 0.98 sigma (offset scatter), f95 0.803, aperture 30-180 arcsec, coverage 0.84
-- [KLI2012] 681 (program 1049, tier red): excess -13 counts, -0.85 sigma (offset scatter), f95 1.7, aperture 30-180 arcsec, coverage 0.83
-- [KLI2012] 123 (program 1049, tier red): excess 24 counts, 2.25 sigma (offset scatter), f95 0.848, aperture 30-180 arcsec, coverage 0.87
-- HIROCS J100103.2+024546 (program 1049, tier red): excess -2 counts, -0.94 sigma (offset scatter), f95 0.156, aperture 30-180 arcsec, coverage 0.83
-- [FGH2007] 84 (program 1049, tier red): excess 2 counts, 0.10 sigma (offset scatter), f95 0.896, aperture 30-180 arcsec, coverage 0.84
-- [KLI2012] 631 (program 1049, tier red): excess -1 counts, -0.16 sigma (offset scatter), f95 0.284, aperture 30-180 arcsec, coverage 0.66 [COVERAGE-INVALID real centre: limit not valid, reported for provenance only]
-- [KLI2012] 1216 (program 1049, tier red): excess -9 counts, -0.77 sigma (offset scatter), f95 0.938, aperture 30-180 arcsec, coverage 0.86
-- [KLI2012] 112 (program 1049, tier red): excess -1 counts, -0.11 sigma (offset scatter), f95 0.562, aperture 30-180 arcsec, coverage 0.84
-- [KLI2012] 176 (program 1049, tier red): excess 2 counts, 0.37 sigma (offset scatter), f95 0.439, aperture 30-180 arcsec, coverage 0.83
-- ACT-CL J0330.9-5228 (program 1061, tier red): excess -6 counts, -0.29 sigma (offset scatter), f95 0.306, aperture 60-360 arcsec, coverage 0.51
-- NAME RRB2014 RM J035250.8-492809.2 (program 1062, tier red): excess -2 counts, -0.95 sigma (offset scatter), f95 0.207, aperture 30-180 arcsec, coverage 0.62 [COVERAGE-INVALID real centre: limit not valid, reported for provenance only]
-- [SPD2011] 11001 (program 1084, tier red): excess -7 counts, -0.74 sigma (offset scatter), f95 0.35, aperture 30-180 arcsec, coverage 0.59
-- NSC J173609+723758 (program 1084, tier red): excess 8 counts, 0.82 sigma (offset scatter), f95 0.679, aperture 30-180 arcsec, coverage 0.65
-- NSC J174442+734146 (program 1084, tier red): excess 6 counts, 0.45 sigma (offset scatter), f95 0.881, aperture 30-180 arcsec, coverage 0.61'
-  dim: E95 = max(excess,0) + 1.64 x offset-scatter sigma, over aperture counts
-- label: Injection recovery
-  value: 'tier all, N=20: median recovery 0.70; tier all, N=50: median recovery 0.72; tier all, N=150: median recovery 0.74; tier blue, N=20: median recovery 0.50; tier blue, N=50: median recovery 0.52; tier blue, N=150: median recovery 0.53; tier mid, N=20: median recovery 0.15; tier mid, N=50: median recovery 0.14; tier mid, N=150: median recovery 0.15; tier red, N=20: median recovery 0.05; tier red, N=50: median recovery 0.06; tier red, N=150: median recovery 0.05'
-  dim: exponential catalogue clumps (scale 60 arcsec, Abell 150) injected at valid offset centres; recovery = effective (usable, in-aperture) injected counts over total injected
+- label: "Tier all — passing clusters"
+  value: "0 of 19 passing"
+  dim: "pass needs >3 sigma vs offset scatter, >=2 inner bins >2 sigma, >=3/4 quadrants positive, >2 sigma above offset mean; fractions claimed only where >=2 pass or Abell 3128 passes in that tier"
+- label: "Tier all — excess fractions (passing, claimed only under frozen rule)"
+  value: "- (none)"
+  dim: "excess counts over primary-aperture point-source counts (usable area only)"
+- label: "Tier all — 95% limits (non-passing)"
+  value: "- [KLI2012] 1340 (program 1049, tier all): excess -17 counts, -0.07 sigma (offset scatter), f95 0.72, aperture 30-180 arcsec, coverage 0.82 - [KLI2012] 490 (program 1049, tier all): excess -375 counts, -1.41 sigma (offset scatter), f95 1.65, aperture 30-180 arcsec, coverage 0.85 - [KLI2012] 9 (program 1049, tier all): excess -250 counts, -1.94 sigma (offset scatter), f95 0.984, aperture 30-180 arcsec, coverage 0.84 - XMMXCS J100012.3+021246.7 (program 1049, tier all): excess 91 counts, 0.27 sigma (offset scatter), f95 1.09, aperture 30-180 arcsec, coverage 0.84 - AK3 J095940.32+023112 (program 1049, tier all): excess 147 counts, 0.42 sigma (offset scatter), f95 1.14, aperture 30-180 arcsec, coverage 0.79 - [KLI2012] 935 (program 1049, tier all): excess 6 counts, 0.05 sigma (offset scatter), f95 0.839, aperture 30-180 arcsec, coverage 0.84 - [KLI2012] 681 (program 1049, tier all): excess -208 counts, -0.53 sigma (offset scatter), f95 3.36, aperture 30-180 arcsec, coverage 0.83 - [KLI2012] 123 (program 1049, tier all): excess 749 counts, 2.49 sigma (offset scatter), f95 1.12, aperture 30-180 arcsec, coverage 0.87 - HIROCS J100103.2+024546 (program 1049, tier all): excess -229 counts, -2.68 sigma (offset scatter), f95 0.388, aperture 30-180 arcsec, coverage 0.83 - [FGH2007] 84 (program 1049, tier all): excess 197 counts, 0.57 sigma (offset scatter), f95 1.19, aperture 30-180 arcsec, coverage 0.84 - [KLI2012] 631 (program 1049, tier all): excess 325 counts, 1.60 sigma (offset scatter), f95 0.74, aperture 30-180 arcsec, coverage 0.66 [COVERAGE-INVALID real centre: limit not valid, reported for provenance only] - [KLI2012] 1216 (program 1049, tier all): excess -212 counts, -0.60 sigma (offset scatter), f95 2.95, aperture 30-180 arcsec, coverage 0.86 - [KLI2012] 112 (program 1049, tier all): excess -21 counts, -0.07 sigma (offset scatter), f95 1.78, aperture 30-180 arcsec, coverage 0.84 - [KLI2012] 176 (program 1049, tier all): excess -43 counts, -0.16 sigma (offset scatter), f95 0.979, aperture 30-180 arcsec, coverage 0.83 - ACT-CL J0330.9-5228 (program 1061, tier all): excess 103 counts, 0.78 sigma (offset scatter), f95 0.217, aperture 60-360 arcsec, coverage 0.51 - NAME RRB2014 RM J035250.8-492809.2 (program 1062, tier all): excess -117 counts, -0.87 sigma (offset scatter), f95 0.349, aperture 30-180 arcsec, coverage 0.62 [COVERAGE-INVALID real centre: limit not valid, reported for provenance only] - [SPD2011] 11001 (program 1084, tier all): excess 14 counts, 0.41 sigma (offset scatter), f95 0.225, aperture 30-180 arcsec, coverage 0.59 - NSC J173609+723758 (program 1084, tier all): excess 61 counts, 1.10 sigma (offset scatter), f95 0.671, aperture 30-180 arcsec, coverage 0.65 - NSC J174442+734146 (program 1084, tier all): excess 81 counts, 1.02 sigma (offset scatter), f95 0.825, aperture 30-180 arcsec, coverage 0.61"
+  dim: "E95 = max(excess,0) + 1.64 x offset-scatter sigma, over aperture counts"
+- label: "Tier blue — passing clusters"
+  value: "0 of 19 passing"
+  dim: "pass needs >3 sigma vs offset scatter, >=2 inner bins >2 sigma, >=3/4 quadrants positive, >2 sigma above offset mean; fractions claimed only where >=2 pass or Abell 3128 passes in that tier"
+- label: "Tier blue — excess fractions (passing, claimed only under frozen rule)"
+  value: "- (none)"
+  dim: "excess counts over primary-aperture point-source counts (usable area only)"
+- label: "Tier blue — 95% limits (non-passing)"
+  value: "- [KLI2012] 1340 (program 1049, tier blue): excess -24 counts, -0.11 sigma (offset scatter), f95 0.844, aperture 30-180 arcsec, coverage 0.82 - [KLI2012] 490 (program 1049, tier blue): excess -319 counts, -1.39 sigma (offset scatter), f95 2.08, aperture 30-180 arcsec, coverage 0.85 - [KLI2012] 9 (program 1049, tier blue): excess -214 counts, -1.79 sigma (offset scatter), f95 1.46, aperture 30-180 arcsec, coverage 0.84 - XMMXCS J100012.3+021246.7 (program 1049, tier blue): excess 88 counts, 0.30 sigma (offset scatter), f95 1.18, aperture 30-180 arcsec, coverage 0.84 - AK3 J095940.32+023112 (program 1049, tier blue): excess 145 counts, 0.47 sigma (offset scatter), f95 1.23, aperture 30-180 arcsec, coverage 0.79 - [KLI2012] 935 (program 1049, tier blue): excess 2 counts, 0.01 sigma (offset scatter), f95 0.992, aperture 30-180 arcsec, coverage 0.84 - [KLI2012] 681 (program 1049, tier blue): excess -182 counts, -0.54 sigma (offset scatter), f95 4.46, aperture 30-180 arcsec, coverage 0.83 - [KLI2012] 123 (program 1049, tier blue): excess 673 counts, 2.57 sigma (offset scatter), f95 1.15, aperture 30-180 arcsec, coverage 0.87 - HIROCS J100103.2+024546 (program 1049, tier blue): excess -194 counts, -2.54 sigma (offset scatter), f95 0.469, aperture 30-180 arcsec, coverage 0.83 - [FGH2007] 84 (program 1049, tier blue): excess 198 counts, 0.67 sigma (offset scatter), f95 1.25, aperture 30-180 arcsec, coverage 0.84 - [KLI2012] 631 (program 1049, tier blue): excess 309 counts, 1.72 sigma (offset scatter), f95 0.79, aperture 30-180 arcsec, coverage 0.66 [COVERAGE-INVALID real centre: limit not valid, reported for provenance only] - [KLI2012] 1216 (program 1049, tier blue): excess -192 counts, -0.61 sigma (offset scatter), f95 4.12, aperture 30-180 arcsec, coverage 0.86 - [KLI2012] 112 (program 1049, tier blue): excess -25 counts, -0.10 sigma (offset scatter), f95 2.29, aperture 30-180 arcsec, coverage 0.84 - [KLI2012] 176 (program 1049, tier blue): excess -52 counts, -0.21 sigma (offset scatter), f95 1.17, aperture 30-180 arcsec, coverage 0.83 - ACT-CL J0330.9-5228 (program 1061, tier blue): excess 29 counts, 0.82 sigma (offset scatter), f95 0.171, aperture 60-360 arcsec, coverage 0.51 - NAME RRB2014 RM J035250.8-492809.2 (program 1062, tier blue): excess -100 counts, -0.88 sigma (offset scatter), f95 0.372, aperture 30-180 arcsec, coverage 0.62 [COVERAGE-INVALID real centre: limit not valid, reported for provenance only] - [SPD2011] 11001 (program 1084, tier blue): excess -6 counts, -0.22 sigma (offset scatter), f95 0.318, aperture 30-180 arcsec, coverage 0.59 - NSC J173609+723758 (program 1084, tier blue): excess 27 counts, 0.60 sigma (offset scatter), f95 0.832, aperture 30-180 arcsec, coverage 0.65 - NSC J174442+734146 (program 1084, tier blue): excess 57 counts, 1.44 sigma (offset scatter), f95 0.841, aperture 30-180 arcsec, coverage 0.61"
+  dim: "E95 = max(excess,0) + 1.64 x offset-scatter sigma, over aperture counts"
+- label: "Tier mid — passing clusters"
+  value: "0 of 19 passing"
+  dim: "pass needs >3 sigma vs offset scatter, >=2 inner bins >2 sigma, >=3/4 quadrants positive, >2 sigma above offset mean; fractions claimed only where >=2 pass or Abell 3128 passes in that tier"
+- label: "Tier mid — excess fractions (passing, claimed only under frozen rule)"
+  value: "- (none)"
+  dim: "excess counts over primary-aperture point-source counts (usable area only)"
+- label: "Tier mid — 95% limits (non-passing)"
+  value: "- [KLI2012] 1340 (program 1049, tier mid): excess 6 counts, 0.30 sigma (offset scatter), f95 0.452, aperture 30-180 arcsec, coverage 0.82 - [KLI2012] 490 (program 1049, tier mid): excess -38 counts, -1.24 sigma (offset scatter), f95 0.753, aperture 30-180 arcsec, coverage 0.85 - [KLI2012] 9 (program 1049, tier mid): excess -29 counts, -2.11 sigma (offset scatter), f95 0.401, aperture 30-180 arcsec, coverage 0.84 - XMMXCS J100012.3+021246.7 (program 1049, tier mid): excess 6 counts, 0.15 sigma (offset scatter), f95 0.805, aperture 30-180 arcsec, coverage 0.84 - AK3 J095940.32+023112 (program 1049, tier mid): excess 3 counts, 0.07 sigma (offset scatter), f95 0.822, aperture 30-180 arcsec, coverage 0.79 - [KLI2012] 935 (program 1049, tier mid): excess -3 counts, -0.15 sigma (offset scatter), f95 0.54, aperture 30-180 arcsec, coverage 0.84 - [KLI2012] 681 (program 1049, tier mid): excess -13 counts, -0.29 sigma (offset scatter), f95 1.39, aperture 30-180 arcsec, coverage 0.83 - [KLI2012] 123 (program 1049, tier mid): excess 52 counts, 1.53 sigma (offset scatter), f95 0.984, aperture 30-180 arcsec, coverage 0.87 - HIROCS J100103.2+024546 (program 1049, tier mid): excess -33 counts, -3.21 sigma (offset scatter), f95 0.248, aperture 30-180 arcsec, coverage 0.83 - [FGH2007] 84 (program 1049, tier mid): excess -2 counts, -0.05 sigma (offset scatter), f95 0.931, aperture 30-180 arcsec, coverage 0.84 - [KLI2012] 631 (program 1049, tier mid): excess 16 counts, 0.85 sigma (offset scatter), f95 0.472, aperture 30-180 arcsec, coverage 0.66 [COVERAGE-INVALID real centre: limit not valid, reported for provenance only] - [KLI2012] 1216 (program 1049, tier mid): excess -11 counts, -0.34 sigma (offset scatter), f95 1.02, aperture 30-180 arcsec, coverage 0.86 - [KLI2012] 112 (program 1049, tier mid): excess 4 counts, 0.14 sigma (offset scatter), f95 0.803, aperture 30-180 arcsec, coverage 0.84 - [KLI2012] 176 (program 1049, tier mid): excess 7 counts, 0.36 sigma (offset scatter), f95 0.543, aperture 30-180 arcsec, coverage 0.83 - ACT-CL J0330.9-5228 (program 1061, tier mid): excess 80 counts, 0.87 sigma (offset scatter), f95 0.268, aperture 60-360 arcsec, coverage 0.51 - NAME RRB2014 RM J035250.8-492809.2 (program 1062, tier mid): excess -15 counts, -0.56 sigma (offset scatter), f95 0.372, aperture 30-180 arcsec, coverage 0.62 [COVERAGE-INVALID real centre: limit not valid, reported for provenance only] - [SPD2011] 11001 (program 1084, tier mid): excess 28 counts, 1.45 sigma (offset scatter), f95 0.506, aperture 30-180 arcsec, coverage 0.59 - NSC J173609+723758 (program 1084, tier mid): excess 26 counts, 1.85 sigma (offset scatter), f95 0.707, aperture 30-180 arcsec, coverage 0.65 - NSC J174442+734146 (program 1084, tier mid): excess 17 counts, 0.52 sigma (offset scatter), f95 0.943, aperture 30-180 arcsec, coverage 0.61"
+  dim: "E95 = max(excess,0) + 1.64 x offset-scatter sigma, over aperture counts"
+- label: "Tier red — passing clusters"
+  value: "0 of 19 passing"
+  dim: "pass needs >3 sigma vs offset scatter, >=2 inner bins >2 sigma, >=3/4 quadrants positive, >2 sigma above offset mean; fractions claimed only where >=2 pass or Abell 3128 passes in that tier"
+- label: "Tier red — excess fractions (passing, claimed only under frozen rule)"
+  value: "- (none)"
+  dim: "excess counts over primary-aperture point-source counts (usable area only)"
+- label: "Tier red — 95% limits (non-passing)"
+  value: "- [KLI2012] 1340 (program 1049, tier red): excess 0 counts, 0.10 sigma (offset scatter), f95 0.385, aperture 30-180 arcsec, coverage 0.82 - [KLI2012] 490 (program 1049, tier red): excess -18 counts, -1.83 sigma (offset scatter), f95 0.914, aperture 30-180 arcsec, coverage 0.85 - [KLI2012] 9 (program 1049, tier red): excess -6 counts, -1.32 sigma (offset scatter), f95 0.335, aperture 30-180 arcsec, coverage 0.84 - XMMXCS J100012.3+021246.7 (program 1049, tier red): excess -3 counts, -0.25 sigma (offset scatter), f95 0.769, aperture 30-180 arcsec, coverage 0.84 - AK3 J095940.32+023112 (program 1049, tier red): excess -0 counts, -0.06 sigma (offset scatter), f95 0.429, aperture 30-180 arcsec, coverage 0.79 - [KLI2012] 935 (program 1049, tier red): excess 7 counts, 0.98 sigma (offset scatter), f95 0.803, aperture 30-180 arcsec, coverage 0.84 - [KLI2012] 681 (program 1049, tier red): excess -13 counts, -0.85 sigma (offset scatter), f95 1.7, aperture 30-180 arcsec, coverage 0.83 - [KLI2012] 123 (program 1049, tier red): excess 24 counts, 2.25 sigma (offset scatter), f95 0.848, aperture 30-180 arcsec, coverage 0.87 - HIROCS J100103.2+024546 (program 1049, tier red): excess -2 counts, -0.94 sigma (offset scatter), f95 0.156, aperture 30-180 arcsec, coverage 0.83 - [FGH2007] 84 (program 1049, tier red): excess 2 counts, 0.10 sigma (offset scatter), f95 0.896, aperture 30-180 arcsec, coverage 0.84 - [KLI2012] 631 (program 1049, tier red): excess -1 counts, -0.16 sigma (offset scatter), f95 0.284, aperture 30-180 arcsec, coverage 0.66 [COVERAGE-INVALID real centre: limit not valid, reported for provenance only] - [KLI2012] 1216 (program 1049, tier red): excess -9 counts, -0.77 sigma (offset scatter), f95 0.938, aperture 30-180 arcsec, coverage 0.86 - [KLI2012] 112 (program 1049, tier red): excess -1 counts, -0.11 sigma (offset scatter), f95 0.562, aperture 30-180 arcsec, coverage 0.84 - [KLI2012] 176 (program 1049, tier red): excess 2 counts, 0.37 sigma (offset scatter), f95 0.439, aperture 30-180 arcsec, coverage 0.83 - ACT-CL J0330.9-5228 (program 1061, tier red): excess -6 counts, -0.29 sigma (offset scatter), f95 0.306, aperture 60-360 arcsec, coverage 0.51 - NAME RRB2014 RM J035250.8-492809.2 (program 1062, tier red): excess -2 counts, -0.95 sigma (offset scatter), f95 0.207, aperture 30-180 arcsec, coverage 0.62 [COVERAGE-INVALID real centre: limit not valid, reported for provenance only] - [SPD2011] 11001 (program 1084, tier red): excess -7 counts, -0.74 sigma (offset scatter), f95 0.35, aperture 30-180 arcsec, coverage 0.59 - NSC J173609+723758 (program 1084, tier red): excess 8 counts, 0.82 sigma (offset scatter), f95 0.679, aperture 30-180 arcsec, coverage 0.65 - NSC J174442+734146 (program 1084, tier red): excess 6 counts, 0.45 sigma (offset scatter), f95 0.881, aperture 30-180 arcsec, coverage 0.61"
+  dim: "E95 = max(excess,0) + 1.64 x offset-scatter sigma, over aperture counts"
+- label: "Injection recovery"
+  value: "tier all, N=20: median recovery 0.70; tier all, N=50: median recovery 0.72; tier all, N=150: median recovery 0.74; tier blue, N=20: median recovery 0.50; tier blue, N=50: median recovery 0.52; tier blue, N=150: median recovery 0.53; tier mid, N=20: median recovery 0.15; tier mid, N=50: median recovery 0.14; tier mid, N=150: median recovery 0.15; tier red, N=20: median recovery 0.05; tier red, N=50: median recovery 0.06; tier red, N=150: median recovery 0.05"
+  dim: "exponential catalogue clumps (scale 60 arcsec, Abell 150) injected at valid offset centres; recovery = effective (usable, in-aperture) injected counts over total injected"
 credit:
   observed_by: 'Nancy Grace Roman Space Telescope Wide Field Instrument, commissioning programs 1049, 1061, 1062 and 1084; data processed and served by the Roman Science Operations Center at STScI (MAST). Known-cluster positions: SIMBAD via the wave-1 muse_clusters search, as frozen by the ICL search (PR 784).'
   measured_by: '@pmcao, Anna Cao and Alex Cao, with the analysis carried out by Muse Ember 1.1 (AI agent) on the public products'
@@ -378,3 +297,7 @@ counts vs annulus/offset controls per colour tier with radial profiles,
 catalogue-clump injections, figures/tables, and this entry. Inputs are the
 cached public catalogues named in RULES.md (read-only reuse); nothing is
 downloaded by these scripts.
+
+![Radial excess point-source density profiles (all tier), annulus-subtracted, with offset-scatter errors](findings/assets/roman-commissioning-intragroup-star-search-limits/radial_profiles.webp)
+
+![Recovery of injected catalogue clumps at offset centres vs injected number, by colour tier](findings/assets/roman-commissioning-intragroup-star-search-limits/injection_recovery.webp)

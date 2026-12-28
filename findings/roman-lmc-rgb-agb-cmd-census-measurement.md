@@ -11,11 +11,8 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-12"
 viewer: figure
 images:
-  figure: findings/assets/roman-lmc-rgb-agb-cmd-census-measurement/cmd_overview.png
+  figure: "findings/assets/roman-lmc-rgb-agb-cmd-census-measurement/cmd_overview.png"
   figure_caption: "Left: Tier P unsaturated CMD (F106-F158 vs F158, 250000-source sample, red = frozen box). Right: Tier S parent and in-box counts per 0.5-mag bin (log scale); bright bins are almost entirely saturated."
-  cutouts:
-  - src: findings/assets/roman-lmc-rgb-agb-cmd-census-measurement/saturation_overview.png
-    label: "Left: measured both-epoch unsaturated fraction vs mean 1018 F146 magnitude (common-valid sample). Right: Tier P box fraction vs F158 magnitude."
 coords:
   ra_deg: null
   dec_deg: null
@@ -128,3 +125,5 @@ High confidence in the audit numbers (direct counts: saturation fractions per ma
 ## Reproduce
 
 The attached code bundle contains the dated frozen rules with Amendment A1, the step-zero audit, the frozen census with shifted/blue controls and annuli, the common-matched OGLE supplement, figures, and this entry generator. run_all.sh lists the commands in order. Every number in the entry is in the attached tables bundle.
+
+![Left: measured both-epoch unsaturated fraction vs mean 1018 F146 magnitude (common-valid sample). Right: Tier P box fraction vs F158 magnitude.](findings/assets/roman-lmc-rgb-agb-cmd-census-measurement/saturation_overview.png)

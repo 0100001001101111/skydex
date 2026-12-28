@@ -11,24 +11,8 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-12"
 viewer: figure
 images:
-  cutout: null
-  figure: findings/assets/roman-deep-field-spatial-depth-maps/depth_maps.webp
+  figure: "findings/assets/roman-deep-field-spatial-depth-maps/depth_maps.webp"
   figure_caption: "Spatial depth maps. Colour scales differ by field (stated on each colour bar) so within-field structure is visible; compare medians in the table, not colours across fields."
-  cutouts:
-  - src: findings/assets/roman-deep-field-spatial-depth-maps/depth_maps.webp
-    label: "Per-cell mag5 maps (one panel per field/filter). Colour is the cell psf 5-sigma depth, clipped per field at p2-p98; red x marks scope cells with no valid depth."
-    crosshair: false
-    fov_arcsec: 600
-    scale_label: "Each point is one sky cell at its catalogue median RA/Dec"
-    figure: findings/assets/roman-deep-field-spatial-depth-maps/depth_maps.webp
-    figure_caption: "Spatial depth maps. Colour scales differ by field (stated on each colour bar) so within-field structure is visible; compare medians in the table, not colours across fields."
-  - src: findings/assets/roman-deep-field-spatial-depth-maps/uniformity.webp
-    label: "Uniformity strips per field/filter: every valid cell as a point, red median, thick bar IQR, thin line p10-p90."
-    crosshair: false
-    fov_arcsec: 600
-    scale_label: "AB mag5, psf point source"
-    figure: findings/assets/roman-deep-field-spatial-depth-maps/uniformity.webp
-    figure_caption: "Uniformity of cell depth within each field/filter. The single 1084 F158 point at 22.91 is the flagged recipe-failure outlier cell discussed in the text."
 coords:
   ra_deg: null
   dec_deg: null
@@ -153,3 +137,5 @@ Within every field the pixel-noise ordering matches the catalogue ordering (shal
 ## Reproduce
 
 Attached scripts in order (run_all.sh): inventory from the key listing, calibration diagnostic, depth build, statistics with an independent recount, faintcounts and L3 cross-checks, figures, and this entry. Heavy steps are single-worker, nice/ionice, thread-limited and load-gated (<27 to start); L3 frames are deleted after measurement. The full per-cell table (5,513 rows) is rebuilt by 02_build_depths.py and is not attached row-by-row; attached tables.txt carries the per-field/filter statistics, worst/deepest cells, inventory reconciliation, both cross-check tables and the calibration summary.
+
+![Uniformity strips per field/filter: every valid cell as a point, red median, thick bar IQR, thin line p10-p90.](findings/assets/roman-deep-field-spatial-depth-maps/uniformity.webp)

@@ -14,7 +14,7 @@ moving: false
 discoverer: Haden Wasserbaech (@spartanhaden)
 discovered_date: '2026-12-24'
 batch_count: 5
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 36
@@ -104,6 +104,17 @@ known_check:
   - arXiv, 26 December, papers of December 2026 on cataclysmic variables and on eclipsing stars in Gaia DR4
   result: 'Known before: J0718-2025 as ZTFJ0718-2025, eclipsing and accreting, period 0.1153718 day (van Roestel 2026, doi:10.5281/zenodo.15007293); periods of five of the six in Gaia DR4, which classes them as eclipsing binaries; all six as large-amplitude variables (Mowlavi et al. 2021, A&A 648, A44); J0811-3021 and J2144-5015 as hot subdwarf candidates (Culpan et al. 2022, A&A 662, A40); J2144-5015 in the list of RR Lyrae candidates of the Dark Energy Survey, with other periods and not accepted as one (Stringer et al. 2019, AJ 158, 16); Hα light of J1435-4910 and J1813-3800 (HELIX, Malhotra et al. 2026, A&A 714, A90; the second as a possible Be star), J0811-3021 (S-PLUS, Gutiérrez-Soto et al. 2025, A&A 695, A104) and J1740-5512 (Gaia DR4). We found no report of the other five as accreting stars, or of the 3.6809 h period of J2144-5015. SIMBAD lists J0811-3021 and J2144-5015 as plain stars with one reference each, and not the other four. For the share of cataclysmic variables at the two redshifts we made no full search of the literature; the only earlier count we know is that by Josh Ludan. Not checked: the Transient Name Server.'
 reported_to: not yet
+viewer_data:
+  # graph drawn from findings/code/gaia-false-quasar-redshift-stars/spike_histogram.csv
+  plot:
+    mode: "scatter"
+    x_label: "Gaia quasar redshift"
+    y_label: "Stars per 0.005 step"
+    series:
+    - label: "Stars listed as quasars in Gaia DR3"
+      color: "#1d4ed8"
+      style: "line"
+      points: [[4.24, 27.0], [4.245, 35.0], [4.25, 29.0], [4.255, 35.0], [4.26, 29.0], [4.265, 52.0], [4.27, 22.0], [4.275, 29.0], [4.28, 27.0], [4.285, 17.0], [4.29, 25.0], [4.295, 15.0], [4.3, 18.0], [4.305, 17.0], [4.31, 25.0], [4.315, 18.0], [4.32, 33.0], [4.325, 35.0], [4.33, 39.0], [4.335, 48.0], [4.34, 48.0], [4.345, 82.0], [4.35, 94.0], [4.355, 140.0], [4.36, 163.0], [4.365, 115.0], [4.37, 81.0], [4.375, 63.0], [4.38, 42.0], [4.385, 26.0], [4.39, 37.0], [4.395, 26.0], [4.4, 21.0], [4.405, 26.0], [4.41, 16.0], [4.415, 18.0], [4.42, 11.0], [4.425, 18.0], [4.43, 20.0], [4.435, 7.0], [4.44, 21.0], [4.445, 19.0], [4.45, 19.0], [4.455, 20.0]]
 ---
 
 ## Plain-language summary

@@ -14,25 +14,16 @@ discovered_date: "2026-12-25"
 viewer: sky-cutout
 
 images:
-  cutout: "findings/assets/decam-deep-aug23-hdu1-5/mba0088.webp"
-  cutout_label: "MBA0088 (S26) · DECam VR 115-frame shifted coadd · 2022-08-24 (N up, E left)"
   cutouts:
-    - src: "findings/assets/decam-deep-aug23-hdu1-5/mba0084.webp"
-      label: "MBA0084 (S29, MBA) · 25.93\"/hr · 115f S/N = 17.52 (z_cal = 8.27)"
-    - src: "findings/assets/decam-deep-aug23-hdu1-5/mba0085.webp"
-      label: "MBA0085 (S29, MBA) · 26.17\"/hr · 115f S/N = 11.84 (z_cal = 6.63)"
-    - src: "findings/assets/decam-deep-aug23-hdu1-5/mba0086.webp"
-      label: "MBA0086 (S25, MBA) · 24.09\"/hr · 115f S/N = 18.72 (z_cal = 7.23)"
-    - src: "findings/assets/decam-deep-aug23-hdu1-5/mba0087.webp"
-      label: "MBA0087 (S25, MBA) · 24.16\"/hr · 115f S/N = 16.14 (z_cal = 5.01)"
-    - src: "findings/assets/decam-deep-aug23-hdu1-5/mba0088.webp"
-      label: "MBA0088 (S26, MBA) · 25.80\"/hr · 115f S/N = 20.17 (z_cal = 14.87)"
+  - src: "findings/assets/decam-deep-aug23-hdu1-5-batch/preview-stamp.webp"
+    label: "First panel: MBA0084 (S29, MBA) · 25.93\"/hr · 115f S/N = 17.52 (z_cal = 8.27)"
+    crosshair: false
   fov_arcsec: 16
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: '4" (DECam VR, N up, E left)'
-  figure: null
-  figure_caption: null
+  scale_label: "4\" (DECam VR, N up, E left)"
+  figure: "findings/assets/decam-deep-aug23-hdu1-5/mba0084.webp"
+  figure_caption: "MBA0084 (S29, MBA) · 25.93\"/hr · 115f S/N = 17.52 (z_cal = 8.27)"
 
 coords:
   ra_deg: 357.442114
@@ -95,3 +86,11 @@ reported_to: "not yet"
 
 ## Evidence
 All five sub-kilometer Main Belt Asteroid candidates (`MBA0084–MBA0088`) are recovered in a `115`-frame (`4.71 hr`) archival DECam `VR` sequence from NOIRLab DEEP (`2019A-0337`, `2022-08-24 05:12–09:55 UTC`, $\beta = -1.47^\circ$, solar elongation `175.40°`) and pass the `100`-frame discovery-disjoint Gate A/B test (`Z_cal = 5.01–14.87`, `min Z_LOBO = 3.23–11.78`, `N = 260` blank tracks per stratum) with zero matches in JPL `sb_ident.api` (`V <= 28`). Published to Skydex per the December 2026 MPC archival queue policy.
+
+![MBA0085 (S29, MBA) · 26.17"/hr · 115f S/N = 11.84 (z_cal = 6.63)](findings/assets/decam-deep-aug23-hdu1-5/mba0085.webp)
+
+![MBA0086 (S25, MBA) · 24.09"/hr · 115f S/N = 18.72 (z_cal = 7.23)](findings/assets/decam-deep-aug23-hdu1-5/mba0086.webp)
+
+![MBA0087 (S25, MBA) · 24.16"/hr · 115f S/N = 16.14 (z_cal = 5.01)](findings/assets/decam-deep-aug23-hdu1-5/mba0087.webp)
+
+![MBA0088 (S26, MBA) · 25.80"/hr · 115f S/N = 20.17 (z_cal = 14.87)](findings/assets/decam-deep-aug23-hdu1-5/mba0088.webp)

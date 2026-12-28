@@ -10,7 +10,7 @@ uat:
 moving: false
 discoverer: Haden Wasserbaech (@spartanhaden)
 discovered_date: '2026-12-26'
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 60
@@ -111,6 +111,22 @@ known_check:
   - Skydex entries, code files and pull requests, by name, position and Gaia number
   result: 'No earlier report of a changing depth found for the 32. VSX has 29 of them, as ordinary eclipsing pairs. Three other stars of our search had been reported and are not counted here: OGLE-GD-ECL-036373 (Barbhuiya), OGLE-GD-ECL-081893 and 170853 (Stasiulis). In Skydex, OGLE-BLG-ECL-315905 is in a data file of vultur-eb-catalogue-purity, which found no credible eclipse in TESS and does not discuss a change. Gaia DR4 has long orbits for three of the 32 (one poorly constrained) and ordinary eclipsing-pair solutions for three; none speaks of a change. Not checked: SIMBAD, which was offline.'
 reported_to: not yet
+viewer_data:
+  # graph drawn from findings/code/ogle-pairs-changing-eclipses/nights.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Light lost in eclipse (fraction)"
+    y_ref: 0
+    series:
+    - label: "Main eclipse"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[1997.733, 0.0128, 0.0241], [1998.413, -0.0052, 0.0151], [2000.504, -0.0047, 0.0144], [2001.635, 0.0004, 0.0192], [2003.218, 0.0027, 0.0158], [2003.444, 0.0063, 0.0158], [2003.557, 0.0009, 0.0158], [2003.727, 0.0326, 0.0158], [2004.179, -0.0126, 0.0192], [2004.688, 0.0367, 0.0192], [2005.31, 0.0446, 0.0257], [2005.367, 0.0132, 0.0257], [2005.706, 0.0205, 0.0257], [2006.158, 0.0401, 0.0192], [2006.44, 0.0986, 0.0192], [2006.497, 0.0629, 0.0192], [2006.667, 0.0902, 0.0192], [2006.836, 0.0809, 0.0192], [2007.459, 0.1125, 0.0165], [2007.628, 0.0796, 0.0117], [2008.25, 0.1423, 0.0205], [2008.589, 0.1696, 0.0118], [2010.342, 0.2241, 0.0072], [2010.399, 0.1683, 0.0078], [2010.511, 0.2421, 0.011], [2010.568, 0.2335, 0.0049], [2010.681, 0.2091, 0.0085], [2010.738, 0.2641, 0.019], [2011.133, 0.2491, 0.0149], [2013.282, 0.2313, 0.0083], [2013.395, 0.2186, 0.0117], [2013.452, 0.2159, 0.0107], [2013.621, 0.2196, 0.0117], [2014.243, 0.2261, 0.0135], [2014.413, 0.2172, 0.0096], [2015.204, 0.1742, 0.0191], [2015.374, 0.2233, 0.0053], [2016.561, 0.139, 0.0118], [2018.257, 0.0215, 0.0117], [2018.427, 0.0269, 0.0082], [2023.289, -0.02, 0.0165]]
+    - label: "Other eclipse"
+      color: "#c83232"
+      style: "points"
+      points: [[1997.484, -0.0086, 0.0241], [1997.654, -0.0483, 0.0241], [2002.516, -0.0054, 0.0192], [2004.269, 0.0327, 0.0192], [2004.439, -0.0241, 0.0192], [2006.249, 0.023, 0.0192], [2006.418, 0.0608, 0.0192], [2006.588, 0.0852, 0.0136], [2006.757, 0.0872, 0.0192], [2007.21, 0.0856, 0.0165], [2007.549, 0.08, 0.0117], [2008.341, 0.1316, 0.0205], [2008.397, 0.1146, 0.0205], [2008.51, 0.1355, 0.0205], [2009.302, 0.1536, 0.0262], [2010.32, 0.2114, 0.0078], [2010.659, 0.2334, 0.011], [2010.828, 0.2463, 0.019], [2011.111, 0.2668, 0.0149], [2011.847, 0.2188, 0.0149], [2013.26, 0.1998, 0.0185], [2013.373, 0.2399, 0.0131], [2013.43, 0.2364, 0.0083], [2013.599, 0.253, 0.0131], [2013.769, 0.2355, 0.0185], [2015.409, 0.122, 0.0191], [2016.143, 0.078, 0.029], [2017.162, 0.0841, 0.0163], [2018.293, 0.0636, 0.0165], [2018.462, 0.0669, 0.0165]]
 ---
 
 ## Plain-language summary

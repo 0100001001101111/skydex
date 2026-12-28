@@ -11,40 +11,32 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-13"
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
   cutouts:
-  - src: findings/assets/roman-commissioning-deep-field-single-epoch-nuclear-brightening-candidates/counts_injections.png
-    label: "Screen passers real vs controls (per field) and injection recovery"
-  - src: findings/assets/roman-commissioning-deep-field-single-epoch-nuclear-brightening-candidates/renorm.png
-    label: "Per-(field,filter,date) ensemble renormalisation R and floor from stars"
-  - src: findings/assets/roman-commissioning-deep-field-single-epoch-nuclear-brightening-candidates/1062_677_f158_bright.png
+  - src: "findings/assets/roman-commissioning-deep-field-single-epoch-nuclear-brightening-candidates/1062_677_f158_bright.png"
     label: "1062 tid 677 f158 bright 2026-09-29 L3 stamp (independently scaled)"
-  - src: findings/assets/roman-commissioning-deep-field-single-epoch-nuclear-brightening-candidates/1062_677_f158_base.png
+  - src: "findings/assets/roman-commissioning-deep-field-single-epoch-nuclear-brightening-candidates/1062_677_f158_base.png"
     label: "1062 tid 677 f158 base baseline L3 stamp (independently scaled)"
-  - src: findings/assets/roman-commissioning-deep-field-single-epoch-nuclear-brightening-candidates/1084_400_f129_bright.png
+  - src: "findings/assets/roman-commissioning-deep-field-single-epoch-nuclear-brightening-candidates/1084_400_f129_bright.png"
     label: "1084 tid 400 f129 bright 2026-11-06 L3 stamp (independently scaled)"
-  - src: findings/assets/roman-commissioning-deep-field-single-epoch-nuclear-brightening-candidates/1084_400_f129_base.png
+  - src: "findings/assets/roman-commissioning-deep-field-single-epoch-nuclear-brightening-candidates/1084_400_f129_base.png"
     label: "1084 tid 400 f129 base baseline L3 stamp (independently scaled)"
-  - src: findings/assets/roman-commissioning-deep-field-single-epoch-nuclear-brightening-candidates/1084_1926_f184_bright.png
+  - src: "findings/assets/roman-commissioning-deep-field-single-epoch-nuclear-brightening-candidates/1084_1926_f184_bright.png"
     label: "1084 tid 1926 f184 bright 2026-12-01 L3 stamp (independently scaled)"
-  - src: findings/assets/roman-commissioning-deep-field-single-epoch-nuclear-brightening-candidates/1084_1926_f184_base.png
+  - src: "findings/assets/roman-commissioning-deep-field-single-epoch-nuclear-brightening-candidates/1084_1926_f184_base.png"
     label: "1084 tid 1926 f184 base baseline L3 stamp (independently scaled)"
-  - src: findings/assets/roman-commissioning-deep-field-single-epoch-nuclear-brightening-candidates/1084_14344_f158_bright.png
+  - src: "findings/assets/roman-commissioning-deep-field-single-epoch-nuclear-brightening-candidates/1084_14344_f158_bright.png"
     label: "1084 tid 14344 f158 bright 2026-10-01 L3 stamp (independently scaled)"
-  - src: findings/assets/roman-commissioning-deep-field-single-epoch-nuclear-brightening-candidates/1084_14344_f158_base.png
+  - src: "findings/assets/roman-commissioning-deep-field-single-epoch-nuclear-brightening-candidates/1084_14344_f158_base.png"
     label: "1084 tid 14344 f158 base baseline L3 stamp (independently scaled)"
-  - src: findings/assets/roman-commissioning-deep-field-single-epoch-nuclear-brightening-candidates/1049_2997_f158_bright.png
+  - src: "findings/assets/roman-commissioning-deep-field-single-epoch-nuclear-brightening-candidates/1049_2997_f158_bright.png"
     label: "1049 tid 2997 f158 bright 2026-11-12 L3 stamp (independently scaled)"
-  - src: findings/assets/roman-commissioning-deep-field-single-epoch-nuclear-brightening-candidates/1049_2997_f158_base.png
-    label: "1049 tid 2997 f158 base baseline L3 stamp (independently scaled)"
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-commissioning-deep-field-single-epoch-nuclear-brightening-candidates/counts_injections.png"
+  figure_caption: "Screen passers real vs controls (per field) and injection recovery"
 coords:
   ra_deg: null
   dec_deg: null
@@ -124,3 +116,7 @@ Moderate for the limit: normalisation and floors come from thousands of ensemble
 - A third date for 1049/1062-style fields, or a spectrum of any future single-date nuclear candidate, would separate a fading transient from an AGN step.
 ## Reproduce
 Scripts and tables in findings/code/roman-commissioning-deep-field-single-epoch-nuclear-brightening-candidates/; run_all.sh in order (inventory, build, screen, vet, latent, known checks, summary, this entry). Inputs: cached program 1049/1062/1084 Level-4 visit-coadd catalogues (work/highz/cat) and read-only parent/dedupe lists named in the rules; L3 coadds and per-exposure L4 catalogues downloaded read-only for vetting and deleted after measurement (stamps retained as PNGs where made).
+
+![Per-(field,filter,date) ensemble renormalisation R and floor from stars](findings/assets/roman-commissioning-deep-field-single-epoch-nuclear-brightening-candidates/renorm.png)
+
+![1049 tid 2997 f158 base baseline L3 stamp (independently scaled)](findings/assets/roman-commissioning-deep-field-single-epoch-nuclear-brightening-candidates/1049_2997_f158_base.png)

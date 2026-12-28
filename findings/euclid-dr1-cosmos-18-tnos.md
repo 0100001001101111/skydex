@@ -36,23 +36,15 @@ identifiers:
   - ECOS17
   - ECOS18
 images:
+  cutouts:
+  - src: "findings/assets/euclid-dr1-cosmos-18-tnos/preview-stamp.webp"
+    label: "First panel: ECOS02 · r = 62.09 ± 0.23 AU · I_E = 26.14 · i = 32.6° · RMS 29.6 mas (273σ L2 parallax)"
+    crosshair: false
   crosshair: false
   fov_arcsec: 2.5
   scale_label: "2.5″ × 2.5″ per panel (25 px × 0.10″/px, Euclid VIS native)"
-  cutout_label: "Individual Euclid VIS StackedFrame epochs (First / Mid / Last), co-moving 9-visit Shift-Stack, and clean Off-Epoch Null control"
-  cutouts:
-    - src: findings/assets/euclid-dr1-cosmos-18-tnos/ecos02_stamps.webp
-      label: "ECOS02 · r = 62.09 ± 0.23 AU · I_E = 26.14 · i = 32.6° · RMS 29.6 mas (273σ L2 parallax)"
-    - src: findings/assets/euclid-dr1-cosmos-18-tnos/ecos12_stamps.webp
-      label: "ECOS12 · Guaranteed ETNO (a >= 84.9 AU, e >= 0.492) · r = 43.14 AU · i = 30.3° · 126.5σ"
-    - src: findings/assets/euclid-dr1-cosmos-18-tnos/ecos01_stamps.webp
-      label: "ECOS01 · Distant r = 64.82 ± 1.34 AU · I_E = 26.74 · i = 18.4° · 48.1σ L2 parallax"
-    - src: findings/assets/euclid-dr1-cosmos-18-tnos/ecos03_stamps.webp
-      label: "ECOS03 · Distant r = 60.52 ± 0.75 AU · I_E = 26.46 · i = 11.8° · 80.0σ L2 parallax"
-    - src: findings/assets/euclid-dr1-cosmos-18-tnos/ecos07_stamps.webp
-      label: "ECOS07 · r = 49.95 ± 0.49 AU · I_E = 26.09 · i = 21.2° · 100.6σ L2 parallax"
-    - src: findings/assets/euclid-dr1-cosmos-18-tnos/ecos16_clean_stamps.webp
-      label: "ECOS16 (clean 15 visits, Visit 1 galaxy blend dropped) · r = 39.58 AU · RMS 103.1 mas"
+  figure: "findings/assets/euclid-dr1-cosmos-18-tnos/ecos02_stamps.webp"
+  figure_caption: "ECOS02 · r = 62.09 ± 0.23 AU · I_E = 26.14 · i = 32.6° · RMS 29.6 mas (273σ L2 parallax)"
 summary_rows:
   - label: discoveries
     value: "18 brand-new Euclid DR1 TNOs"
@@ -150,3 +142,13 @@ Euclid DR1 static `MER` coadds sigma-clip moving Solar System bodies down to noi
 | **ECOS16** | P2 | 15 | 26.30 | 39.58 ± 0.72 | 9.27° | 103.1 | 53.6σ | `[43.3, 227.7]` | `[22.6, 39.6]` | 0.085 | Clean 15 visits (Visit 1 dropped) |
 | **ECOS17** | P1 | 14 | 26.57 | 38.73 ± 0.40 | 25.28° | 94.5 | 95.4σ | `[42.3, 222.5]` | `[22.1, 38.7]` | 0.084 | High-`i` TNO |
 | **ECOS18** | P3 | 21 | 25.72 | 34.69 ± 0.21 | 26.29° | 72.5 | 163.6σ | `[37.9, 199.5]` | `[19.8, 34.7]` | 0.085 | Clean off-epoch verified in VIS & LS-DR10 |
+
+![ECOS12 · Guaranteed ETNO (a >= 84.9 AU, e >= 0.492) · r = 43.14 AU · i = 30.3° · 126.5σ](findings/assets/euclid-dr1-cosmos-18-tnos/ecos12_stamps.webp)
+
+![ECOS01 · Distant r = 64.82 ± 1.34 AU · I_E = 26.74 · i = 18.4° · 48.1σ L2 parallax](findings/assets/euclid-dr1-cosmos-18-tnos/ecos01_stamps.webp)
+
+![ECOS03 · Distant r = 60.52 ± 0.75 AU · I_E = 26.46 · i = 11.8° · 80.0σ L2 parallax](findings/assets/euclid-dr1-cosmos-18-tnos/ecos03_stamps.webp)
+
+![ECOS07 · r = 49.95 ± 0.49 AU · I_E = 26.09 · i = 21.2° · 100.6σ L2 parallax](findings/assets/euclid-dr1-cosmos-18-tnos/ecos07_stamps.webp)
+
+![ECOS16 (clean 15 visits, Visit 1 galaxy blend dropped) · r = 39.58 AU · RMS 103.1 mas](findings/assets/euclid-dr1-cosmos-18-tnos/ecos16_clean_stamps.webp)

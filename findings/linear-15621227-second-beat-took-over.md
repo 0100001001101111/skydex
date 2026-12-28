@@ -12,7 +12,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-24"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 120
@@ -109,6 +109,21 @@ known_check:
   sources: ["VizieR (Harvard mirror)", "VSX (VizieR copy)", "Gaia DR3", "Gaia DR4", "Peremennye Zvezdy", "arXiv", "Zenodo", "web search", "Skydex"]
   result: "Known RR Lyrae star, always listed with one beat. LINEAR (J/AJ/146/101) and VSX (VizieR copy) give 0.288051 d; Pan-STARRS (J/AJ/153/204), ASAS-SN (II/366), Gaia DR3 and DR4 give 0.28277 or 0.28278 d, as does the ZTF catalogue of 2020 in green light (J/ApJS/249/18; it adopts 0.39472 d, a daily echo). ATLAS (J/AJ/156/241) calls the star dubious. We found no report of a second beat or of a change. A search of 39,322 RR Lyrae stars in ZTF for second beats (J/ApJS/281/38) includes the star at 0.28277 d and does not mark it as a two-beat star. It is not among the 228 Blazhko stars from LINEAR and ZTF (J/AJ/169/310), a study that asked for 150 LINEAR points; this star has 100. Not in the lists of two-beat and beat-changing stars in Peremennye Zvezdy of 2012 to 2026. Nothing under its names on arXiv, Zenodo or the web, nor by position on Skydex. NASA ADS full text (23 December 2026), under its names and by position: no earlier report of this result. Not reached: SIMBAD. Full log: findings/code/linear-15621227-second-beat-took-over/searches.json."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/linear-15621227-second-beat-took-over/seasons.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Swing of the 0.2881-day beat (mag)"
+    series:
+    - label: "ATLAS"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[2016.45, 0.0464, 0.0062], [2017.49, 0.0394, 0.0046], [2018.49, 0.0506, 0.0048], [2019.39, 0.0571, 0.0056], [2020.46, 0.0774, 0.0048], [2021.41, 0.1243, 0.005], [2022.42, 0.1962, 0.0057], [2023.37, 0.2477, 0.0052], [2024.34, 0.3506, 0.0067], [2025.37, 0.4337, 0.0073], [2026.37, 0.4645, 0.0118]]
+    - label: "ZTF"
+      color: "#c83232"
+      style: "points"
+      points: [[2018.43, 0.0354, 0.0058], [2019.43, 0.0571, 0.0056], [2020.47, 0.0822, 0.0046], [2021.41, 0.1168, 0.0045], [2022.49, 0.1923, 0.0037], [2023.46, 0.2653, 0.0051], [2024.41, 0.3488, 0.0054], [2025.31, 0.4258, 0.0103]]
 ---
 
 ## Plain-language summary

@@ -14,9 +14,9 @@ coords:
   ra_deg: 114.2502777
   dec_deg: 27.0474368
 images:
-  cutout: findings/assets/orthogon-ch33-gaia-deep-orbital-dark-remnants/ch33_deep_orbital_dark_remnants_plate.webp
-  cutout_label: Broadband GALEX MIS NUV + SDSS + Gaia + 2MASS + AllWISE W1/W2 (UL-honest) + 45-frame SPHEREx D1-D6 SED matching K4V + ~8,500 K DA WD, empirical 200-star K4V twin control (197/200 & 36/37 deep-MIS undetected), 100k-draw FULL_CHOLESKY_12X12 M_1 sensitivity sweep, and Gaia DR4 P=580.5 d closed sky-projected orbit
   crosshair: false
+  figure: "findings/assets/orthogon-ch33-gaia-deep-orbital-dark-remnants/ch33_deep_orbital_dark_remnants_plate.webp"
+  figure_caption: "Broadband GALEX MIS NUV + SDSS + Gaia + 2MASS + AllWISE W1/W2 (UL-honest) + 45-frame SPHEREx D1-D6 SED matching K4V + ~8,500 K DA WD, empirical 200-star K4V twin control (197/200 & 36/37 deep-MIS undetected), 100k-draw FULL_CHOLESKY_12X12 M_1 sensitivity sweep, and Gaia DR4 P=580.5 d closed sky-projected orbit"
 identifiers:
 - Gaia DR4 872222306365537152
 - SDSS J073700.04+270250.8

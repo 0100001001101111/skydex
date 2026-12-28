@@ -12,7 +12,7 @@ moving: false
 discoverer: Haden Wasserbaech (@spartanhaden)
 discovered_date: '2026-12-24'
 batch_count: 2
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 36
@@ -99,6 +99,18 @@ known_check:
   - Spectra in SDSS DR20 and the ESO archive, 24 December
   result: 'No report of either fade found, and neither star is in VSX (nearest listed variables 1.1 and 0.6 arcmin away). Gaia DR4 marks both as variable, as it does about 15% of nearby stars of the same brightness. No spectrum found. Not checked: the Transient Name Server.'
 reported_to: not yet
+viewer_data:
+  # graph drawn from findings/code/two-stars-went-dark/vista_ks.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Share of normal light at 2.1 µm"
+    y_min: 0
+    series:
+    - label: "Star 1, VISTA"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[2016.5407, 1.015, 0.0308], [2017.2914, 0.985, 0.032], [2018.2442, 0.2562, 0.0364], [2018.2552, 0.2341, 0.0368], [2018.3069, 0.2185, 0.0456], [2018.3124, 0.2796, 0.132], [2018.9864, 0.228, 0.0267], [2019.2192, 0.0704, 0.0302], [2019.2219, 0.1715, 0.0294], [2019.2241, 0.0941, 0.0287], [2019.2956, 0.1619, 0.0275], [2019.2983, 0.1378, 0.0289], [2019.3065, 0.1241, 0.0311], [2019.3175, 0.0546, 0.0272], [2019.3366, 0.0792, 0.0336]]
 ---
 
 ## Plain-language summary

@@ -17,18 +17,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/gaia-dr4-epoch-astrometry-rv-wide-binary-mond-verdict/fig1_gravity_verdict.webp
+  figure: "findings/assets/gaia-dr4-epoch-astrometry-rv-wide-binary-mond-verdict/fig1_gravity_verdict.webp"
   figure_caption: "Gaia DR4 66-month epoch-astrometry + epoch-RV wide-binary gravity boost gamma_g vs projected separation s (left) and Newtonian acceleration g_N/a_0 (right) for 10,737 triple-cleaned pairs vs 18,646 DR3-like pairs, Newtonian gravity, and AQUAL MOND (e_N = 1.8)."
   crosshair: false
   scale_label: "All-sky Gaia DR4 wide binaries (d < 250 pc, s = 200-30,000 AU)"
-  cutout_label: "Separation & acceleration gravity verdict, velocity distributions & triple-rejection gate, and distance/tail forensics"
-  cutouts:
-    - src: findings/assets/gaia-dr4-epoch-astrometry-rv-wide-binary-mond-verdict/fig1_gravity_verdict.webp
-      label: "Primary frozen verdict: gamma_g(s) and gamma_g(g_N/a_0) for DR4 66-mo clean (N=10,737) vs DR3-like RUWE-only (N=18,646)"
-    - src: findings/assets/gaia-dr4-epoch-astrometry-rv-wide-binary-mond-verdict/fig2_vtilde_distributions_and_triple_gate.webp
-      label: "Normalized sky-velocity distributions showing the 6.52% high-v_tilde tail (left) and 100.0% synthetic triple rejection gate (right)"
-    - src: findings/assets/gaia-dr4-epoch-astrometry-rv-wide-binary-mond-verdict/fig3_robustness_and_distance_forensics.webp
-      label: "Systematics grid & exploratory post-unblinding bound-core (v_tilde < 1.2) and Local-Bubble (d < 150 pc) distance forensics"
 coords: null
 identifiers:
   - "ESA Gaia DR4 All-Sky GaiaSource Parquet Archive (2,813 Files)"
@@ -112,3 +104,7 @@ Unblinding the full `200–30,000 AU` sample shows that 66-month epoch astrometr
 
 ## Discussion
 We keep the pre-registered frozen verdict (`1.1024 ± 0.0228`, `-2.46σ` vs. AQUAL) strictly separate from the post-unblinding bound-core and distance splits; the frozen sample retains a `+4.49σ` residual above pure Newton driven by the $150\text{--}250\text{ pc}$ shell and $\tilde{v} > 1.2$ tail. Because $15\text{--}60\text{ AU}$ ($P \approx 30\text{--}300\text{ yr}$) hierarchical triples induce linear proper-motion biases over `5.5 yr` with negligible astrometric acceleration and remain unresolved past `150 pc`, the distance-dependent drop to Newton directly diagnoses residual wide triples and disrupting pairs rather than modified gravity, consistent with complementary catalog-level DR4 NSS analyses. Decisive confirmation will come from high-angular-resolution speckle/AO imaging (`0.05"–0.4"`) of the `150–250 pc`, $g_N < a_0$ elevated-$\tilde{v}$ pairs and Gaia DR5's 10-year astrometric baseline.
+
+![Normalized sky-velocity distributions showing the 6.52% high-v_tilde tail (left) and 100.0% synthetic triple rejection gate (right)](findings/assets/gaia-dr4-epoch-astrometry-rv-wide-binary-mond-verdict/fig2_vtilde_distributions_and_triple_gate.webp)
+
+![Systematics grid & exploratory post-unblinding bound-core (v_tilde < 1.2) and Local-Bubble (d < 150 pc) distance forensics](findings/assets/gaia-dr4-epoch-astrometry-rv-wide-binary-mond-verdict/fig3_robustness_and_distance_forensics.webp)

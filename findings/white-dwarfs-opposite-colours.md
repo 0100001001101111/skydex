@@ -13,7 +13,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-24"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 60
@@ -71,7 +71,21 @@ summary_rows:
     value: "150 to 650 light-years away, magnitude 17.2 to 19.2"
     dim: "Three are cool, 6,100 to 6,700 K; GALEX J0157+3358 is near 14,000 K"
 viewer_data:
+  # graph drawn from findings/code/white-dwarfs-opposite-colours/ztf_points.csv
   export_pill: "Four white dwarfs whose red light brightens while their blue-green light fades, from ZTF, Gaia DR4, TESS and Pan-STARRS"
+  plot:
+    mode: "phase"
+    x_label: "Phase (10.67-hour cycle)"
+    y_label: "Brightness change (%)"
+    series:
+    - label: "ZTF r (red) (binned)"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[-0.45947871, -0.57, 0.947], [-0.37290465, 5.71, 1.06], [-0.29442986, 9.71, 1.15], [-0.20510161, 12.19, 1.07], [-0.12225667, 7.39, 1.26], [-0.04781983, 1.415, 0.933], [0.042889098, -2.875, 1.4], [0.13151515, -5.475, 1.12], [0.21098786, -4.265, 1.35], [0.28833572, -6.49, 1.17], [0.37076356, -6.455, 1.25], [0.45396536, -5.215, 1.06]]
+    - label: "ZTF g (blue-green) (binned)"
+      color: "#c83232"
+      style: "points"
+      points: [[-0.45107769, 1.72, 1.04], [-0.37641311, 1.72, 0.84], [-0.29209701, -0.005, 1.15], [-0.20136536, -1.98, 0.806], [-0.12292639, -3.205, 1.04], [-0.040163051, -3.335, 0.919], [0.040194825, -1.18, 0.82], [0.12385356, 0.92, 0.964], [0.21201273, 2.15, 1.03], [0.29288773, 1.365, 1.18], [0.37441667, 1.625, 1.18], [0.45690035, 1.08, 0.701]]
 reproduce:
   command: "python3 findings/code/white-dwarfs-opposite-colours/verify.py"
   files:

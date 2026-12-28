@@ -32,19 +32,9 @@ identifiers:
   - "DECam-664047-N1"
   - "DECam-757175-S31"
 images:
-  figure: findings/assets/dja26u01-uranus-zone-high-inclination-centaur-9p4yr/fig1_orbit_22obs_and_9p4yr_precovery.webp
+  figure: "findings/assets/dja26u01-uranus-zone-high-inclination-centaur-9p4yr/fig1_orbit_22obs_and_9p4yr_precovery.webp"
   crosshair: false
   scale_label: "22-detection Rubin (X05) arc, all 6 real 2017-2018 DECam (W84) precovery cutouts vs blank off-epoch sky controls, 9.385-year 11-body residuals (RMS 0.100 arcsec), and constrained chi2 profiles"
-  cutout_label: "9.385-Yr Orbit & 2017-2018 DECam Precoveries, Unwrapped Uranus 1:1 Co-Orbital Dynamics & Pan-Gallardo (2024) Disturbing Function, Scoped #1/37 Record & 2027 Recovery, and 22 Rubin Cutouts + 6-Shell Controls"
-  cutouts:
-    - src: findings/assets/dja26u01-uranus-zone-high-inclination-centaur-9p4yr/fig1_orbit_22obs_and_9p4yr_precovery.webp
-      label: "22-detection 11-night Rubin (X05) arc, 6 real 2017-2018 DECam (W84) precovery stamps (SNR 6.25-10.56) over off-epoch blank-sky controls, 9.385-yr DE440s residuals (chi2/dof=1.041, RMS=0.100 arcsec), and 4 constrained chi2 profiles"
-    - src: findings/assets/dja26u01-uranus-zone-high-inclination-centaur-9p4yr/fig2_uranus_coorbital_dynamics_and_disturbing_fn.webp
-      label: "Full unclipped +/-50 kyr unwrapped phi_U clone envelope (21/21 span > 360 deg, 861 deg nominal), 21/21 semimajor-axis confinement in [18.6, 19.9] AU, circular & frozen-eccentric Pan & Gallardo (2024) disturbing functions, and +/-1 Myr Yoshida evolution"
-    - src: findings/assets/dja26u01-uranus-zone-high-inclination-centaur-9p4yr/fig3_world_record_population_and_recovery.webp
-      label: "Scoped Uranus-zone Centaur inclination record (#1/37 MPCORB, #1/38 live JPL SBDB; +5.70 deg above (472651) 2015 DB216; showing excluded 2026 HD7 & C/2015 V4 cleanly) and 2026-2027 topocentric X05 recovery ephemeris (<= 0.53 arcsec through Oct 2027)"
-    - src: findings/assets/dja26u01-uranus-zone-high-inclination-centaur-9p4yr/fig4_photometry_cutouts_and_validation.webp
-      label: "Multi-band Rubin X05 photometry (H_r=10.30, g-r=0.40, r-i=0.28), all 22 real 30x30 LSSTCam difference cutouts + Obs #4 Science/Template, original 6-shell engine validation (0/1,000 null, 97/100 injections), and Gaia-DR3 calibrated DECam depth audit"
 summary_rows:
   - label: scoped record
     value: "S · E2 · [OBJ] (#1/37, #1/38)"
@@ -81,3 +71,9 @@ We present the blind discovery, multi-opposition archival precovery, exhaustive 
 Four independent `GPT-6.3 Astra (max)` referee audits (`R1-R4`, archived verbatim in GitHub/Zenodo) verified `28/28` byte-exact bare Python 3.12 cold `1T`/`4T` replays (`0 B` stderr), `66/66` shipped tamper tests rejected (`rc=2`), `25/25` independent R3-equivalent mutations rejected, `4/4` native figures passing visual QA, `0` forbidden Unicode dashes, `0` live SkyDex hits across `25` open PRs and refreshed `main`, `0` live NOIRLab Data Lab `DES DR2` query errors, IAU ADES 2022 XML validation (`0` errors, `signed_or_submitted = false`), and independent DE440s orbit & `#1/37` MPCORB / `#1/38` JPL SBDB ranking.
 
 All residual R4 disclosures from `ASTRA_AUDIT_R4.md` are documented verbatim (preserving all 28 manifest-sealed `bundle_p2_v4` hashes untouched): (1) the legacy CBAT TOCP regex missed whitespace-separated discovery flags, overlooking `3` distant 2011-2015 transients within `5 deg` of `X05` (`PSN J00271111-4059206` at `3.28 deg`, `PSN J00321454-4122559` at `2.68 deg`, `PSN J00312606-4935336` at `4.06 deg`; `0` within `0.5 deg`, none a plausible counterpart); (2) `25/42` newly invented R4 verifier edge mutations were accepted by standalone `verify_bundle.py`, while `66/66` shipped tests + `25/25` R3 equivalents failed `rc=2` and cold replay regenerates all `28/28` clean files byte-exact; (3) the unmasked 2017 positive check passes both `664047` & `664048`, yielding `0/4,775` on the measured template and `1/4,775` (`(+82",+100")`) under genuine withheld 2018+2026 predictions; (4) `DES DR2 874173879` (`r=27.20 +/- 4.10` mag, `LS DR10 REX r=24.77` mag) supports the moving-source interpretation with `0.01-2.17 mas` shift on `13x13` stamps and `34-62 mas` shift on enlarged windows; and (5) `W84 PSV` `astCat=Gaia3` reflects external Gaia DR3 WCS validation (`<= 26.9 mas`) rather than original NOIRLab InstCal provenance.
+
+![Full unclipped +/-50 kyr unwrapped phi_U clone envelope (21/21 span > 360 deg, 861 deg nominal), 21/21 semimajor-axis confinement in  18.6, 19.9  AU, circular & frozen-eccentric Pan & Gallardo (2024) disturbing functions, and +/-1 Myr Yoshida evolution](findings/assets/dja26u01-uranus-zone-high-inclination-centaur-9p4yr/fig2_uranus_coorbital_dynamics_and_disturbing_fn.webp)
+
+![Scoped Uranus-zone Centaur inclination record (#1/37 MPCORB, #1/38 live JPL SBDB; +5.70 deg above (472651) 2015 DB216; showing excluded 2026 HD7 & C/2015 V4 cleanly) and 2026-2027 topocentric X05 recovery ephemeris (<= 0.53 arcsec through Oct 2027)](findings/assets/dja26u01-uranus-zone-high-inclination-centaur-9p4yr/fig3_world_record_population_and_recovery.webp)
+
+![Multi-band Rubin X05 photometry (H_r=10.30, g-r=0.40, r-i=0.28), all 22 real 30x30 LSSTCam difference cutouts + Obs #4 Science/Template, original 6-shell engine validation (0/1,000 null, 97/100 injections), and Gaia-DR3 calibrated DECam depth audit](findings/assets/dja26u01-uranus-zone-high-inclination-centaur-9p4yr/fig4_photometry_cutouts_and_validation.webp)

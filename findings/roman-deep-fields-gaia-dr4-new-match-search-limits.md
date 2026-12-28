@@ -25,14 +25,11 @@ discovered_date: '2026-12-13'
 viewer: figure
 images:
   cutouts:
-    - src: findings/assets/roman-deep-fields-gaia-dr4-new-match-search-limits/clean-star-1049.png
-      caption: 'L3 coadd stamps (F158 left pair, F062 right pair, two visits each) for COSMOS rid 89851 (F158 18.47, DR4 G 20.96, proper-motion S/N 9.6, parallax S/N 1.2). A clean centred stellar PSF in both filters: a real very red star newly astrometrically measured in DR4, with no significant parallax. Cross = catalogue position.'
-    - src: findings/assets/roman-deep-fields-gaia-dr4-new-match-search-limits/blended-pair-1084.png
-      caption: 'PFAC rid 5576 (F158 19.49), the only candidate with DR4 parallax S/N >= 3 (3.16 +- 0.32 mas, formal distance 317 pc). The cross sits on a faint companion blob attached to a brighter core 0.9 arcsec away (Roman rid 5558, F158 17.96): DR4 resolves a 1 arcsec pair whose components have discrepant parallaxes (0.86 +- 0.16 mas for the bright component). Pixel verification as an isolated point source fails; no distance is claimed.'
-    - src: findings/assets/roman-deep-fields-gaia-dr4-new-match-search-limits/clean-star-1084.png
-      caption: 'PFAC rid 4751 (F158 19.43, DR4 G 21.01, proper-motion S/N 6.2, parallax S/N 1.7, 69 detections). Clean centred stellar PSF in F158 and F106. Typical of the pixel-verified subset: real stars with new DR4 proper motions but insignificant parallaxes.'
-  figure: findings/assets/roman-deep-fields-gaia-dr4-new-match-search-limits/blended-pair-1084.png
-  figure_caption: 'The sole parallax-supported case is a blended 1 arcsec pair (PFAC rid 5576 cross on the faint component), not an isolated nearby star.'
+  - src: "findings/assets/roman-deep-fields-gaia-dr4-new-match-search-limits/preview-stamp.webp"
+    label: "First panel of the author's image grid"
+    crosshair: false
+  figure: "findings/assets/roman-deep-fields-gaia-dr4-new-match-search-limits/blended-pair-1084.png"
+  figure_caption: "The sole parallax-supported case is a blended 1 arcsec pair (PFAC rid 5576 cross on the faint component), not an isolated nearby star."
 coords:
   ra_deg: null
   dec_deg: null
@@ -168,3 +165,7 @@ measurements for all 101 are in tables.txt for follow-up.
   Muse Ember 1.1 (AI agent) on the public products". Observed_by:
   Roman WFI commissioning programs 1049, 1062, 1084, public products
   via STScI; Gaia DR4/DR3 via ESA TAP.
+
+![Figure from the original submission](findings/assets/roman-deep-fields-gaia-dr4-new-match-search-limits/clean-star-1049.png)
+
+![Figure from the original submission](findings/assets/roman-deep-fields-gaia-dr4-new-match-search-limits/clean-star-1084.png)

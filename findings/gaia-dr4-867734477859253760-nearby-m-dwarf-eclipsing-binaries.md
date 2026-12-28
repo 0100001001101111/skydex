@@ -31,9 +31,8 @@ identifiers:
   - "2MASS J15081994+0516494"
 
 images:
-  cutouts:
-    - src: findings/assets/gaia-dr4-867734477859253760-nearby-m-dwarf-eclipsing-binaries/folds.webp
-      label: "ZTF (left) and TESS (right) light curves of the three stars, folded at the periods given. Star 3 is drawn at twice its eclipse spacing."
+  figure: "findings/assets/gaia-dr4-867734477859253760-nearby-m-dwarf-eclipsing-binaries/folds.webp"
+  figure_caption: "ZTF (left) and TESS (right) light curves of the three stars, folded at the periods given. Star 3 is drawn at twice its eclipse spacing."
 
 summary_rows:
   - label: star 1 (lead)

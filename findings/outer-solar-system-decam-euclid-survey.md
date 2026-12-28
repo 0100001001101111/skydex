@@ -19,19 +19,14 @@ discovered_date: "2026-12-24"
 viewer: figure
 coords: null
 images:
-  figure: findings/assets/outer-solar-system-decam-euclid-survey/hero_outer_solar_system_tno.webp
+  cutouts:
+  - src: "findings/assets/outer-solar-system-decam-euclid-survey/preview-stamp.webp"
+    label: "First panel: Positions of 40 imaged objects, with real detections and search sensitivity"
+    crosshair: false
+  figure: "findings/assets/outer-solar-system-decam-euclid-survey/hero_outer_solar_system_tno.webp"
   figure_caption: "Oblique view of the outer Solar System with 40 imaged objects, the distant-search fields and three known sednoid orbits. Right: second-night DECam stacks of the six reported objects, and recovery of injected objects at 70–300 AU in fields D5, D7 and D8."
   crosshair: false
   scale_label: "Dashed rings at 50, 70 and 100 AU. Each stamp is about 6.6 arcsec wide"
-  cutouts:
-    - src: findings/assets/outer-solar-system-decam-euclid-survey/hero_outer_solar_system_tno.webp
-      label: "Positions of 40 imaged objects, with real detections and search sensitivity"
-    - src: findings/assets/outer-solar-system-decam-euclid-survey/v9_shiftstack_calibration_and_detections.webp
-      label: "Distant search: false-detection control, recovery of injected objects, real example triggers and limits"
-    - src: findings/assets/outer-solar-system-decam-euclid-survey/decam_tno_orbits_and_cutouts.webp
-      label: "Six objects on two nights each, with the distances and magnitudes of the full sample"
-    - src: findings/assets/outer-solar-system-decam-euclid-survey/euclid_active_asteroid_limit.webp
-      label: "Euclid asteroid and comet images, injected activity recovered and limits on the active fraction"
 identifiers:
   - "E25FL04"
   - "E25FL05"
@@ -156,3 +151,9 @@ The limits use only D5, D7 and D8, which cover 7.51 deg² of independent sky.
 **The Euclid result has three main caveats.** The DR1 cosmic-ray flag covers moving objects, so applying it as supplied hides the asteroids and even whole comae. Much of the sample had already been examined in the [Euclid Ecliptic Survey paper](https://arxiv.org/abs/2612.13845). Four of five known comets were recovered, but they were also used to develop the method.
 
 A fourth night for each reported object, ideally a year from the others, would settle its orbit. New images of the D8 candidate would settle whether it is real.
+
+![Distant search: false-detection control, recovery of injected objects, real example triggers and limits](findings/assets/outer-solar-system-decam-euclid-survey/v9_shiftstack_calibration_and_detections.webp)
+
+![Six objects on two nights each, with the distances and magnitudes of the full sample](findings/assets/outer-solar-system-decam-euclid-survey/decam_tno_orbits_and_cutouts.webp)
+
+![Euclid asteroid and comet images, injected activity recovered and limits on the active fraction](findings/assets/outer-solar-system-decam-euclid-survey/euclid_active_asteroid_limit.webp)

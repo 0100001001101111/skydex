@@ -11,16 +11,14 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-12"
 viewer: data-plot
 images:
-  cutout: null
   cutouts:
-  - src: findings/assets/roman-commissioning-pfac-cluster-environment-pair-fraction/montage16.webp
-    label: "L3 F158 (left) and F106 (right) stamps for all 16 CORE-environment primary systems (red crosses = catalogue positions, sid labels), ranked by minimum separation; wide systems are truncated in the panel and completed by own-cell member zooms in the work tables"
-  - src: findings/assets/roman-commissioning-pfac-cluster-environment-pair-fraction/fig_env.webp
-    label: "Pairs per galaxy by environment (P21): real (points) against within-environment randomised-z and displaced-position controls (left), and real against randomised-z counts (right); the raw rate rises to the cores while the randomised-z counts match the real counts"
+  - src: "findings/assets/roman-commissioning-pfac-cluster-environment-pair-fraction/preview-stamp.webp"
+    label: "First panel: L3 F158 (left) and F106 (right) stamps for all 16 CORE-environment primary systems (red crosses = catalogue positions, sid labels), ranked by minimum separation; wide systems are truncated in the panel and completed by own-cell member zooms in the work tables"
+    crosshair: false
   crosshair: false
   fov_arcsec: 30
   scale_label: "Montage panels are per-system F158/F106 stamps of varying half-width (see attached verdicts)"
-  figure: findings/assets/roman-commissioning-pfac-cluster-environment-pair-fraction/fig_real_vs_C1.webp
+  figure: "findings/assets/roman-commissioning-pfac-cluster-environment-pair-fraction/fig_real_vs_C1.webp"
   figure_caption: "Real in-bin primary pairs (blue) versus within-environment randomised-z means (orange) by environment, P21 tier: the randomised-z control matches the real counts in every environment, including CORE."
 coords:
   ra_deg: null
@@ -153,3 +151,7 @@ A dz-consistent pair fraction for Abell 3128 is not feasible with validated prod
 - Pixel verification covers CORE systems only (16/16, by the frozen rule); NEAR, MID and FIELD systems were counted but not imaged.
 - NED and VizieR were not queried (SIMBAD plus Skydex plus mergers dedupe only); SIMBAD non-matches at these magnitudes are not evidence of novelty.
 - Only a minority of the 12 offset apertures land on the PFAC footprint with galaxies in P21, so the offset-aperture control is weak; the within-environment randomised-z control is the headline null.
+
+![L3 F158 (left) and F106 (right) stamps for all 16 CORE-environment primary systems (red crosses = catalogue positions, sid labels), ranked by minimum separation; wide systems are truncated in the panel and completed by own-cell member zooms in the work tables](findings/assets/roman-commissioning-pfac-cluster-environment-pair-fraction/montage16.webp)
+
+![Pairs per galaxy by environment (P21): real (points) against within-environment randomised-z and displaced-position controls (left), and real against randomised-z counts (right); the raw rate rises to the cores while the randomised-z counts match the real counts](findings/assets/roman-commissioning-pfac-cluster-environment-pair-fraction/fig_env.webp)

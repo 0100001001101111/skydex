@@ -11,26 +11,17 @@ discoverer: 'Muse Ember 1.1'
 discovered_date: '2026-12-12'
 viewer: figure
 images:
-  cutout: null
-  cutout_label: null
   cutouts:
-  - src: findings/assets/roman-commissioning-blue-compact-source-search-limits/tentative_1062.webp
-    label: 'The tentative program 1062 source (RA 58.988976, Dec -48.994842): Roman L3 F062 (left), F158 (centre), F184 (right) cutouts, 4.2 arcsec across, red cross at the catalogue position; asinh stretch. Compact bright core slightly west of the cross with a faint south-east neighbour; broader than a star by the growth test but the core looks point-like, so it is flagged suspect in the text'
-  - src: findings/assets/roman-commissioning-blue-compact-source-search-limits/colour_colour_1084.webp
-    label: 'Program 1084 colour-colour density (sources with S/N at least 8 in F087, F158 and F184): red dots are the 4 frozen-cut passers, black crosses the 2 automated pixel passers (both rejected visually: blend and spike); dashed lines are the frozen thresholds; the white locus is blackbody colours (Av=0)'
-  - src: findings/assets/roman-commissioning-blue-compact-source-search-limits/rejected_1084_spike.webp
-    label: 'Program 1084 passer RA 264.061373, Dec +73.387435 rejected visually: point-like core with a diagonal spike streak to the south-west in F158 and F184 (absent in F087); F087 (left), F158 (centre), F184 (right)'
-  - src: findings/assets/roman-commissioning-blue-compact-source-search-limits/rejected_1049_streak.webp
-    label: 'Program 1049 passer RA 150.005306, Dec +2.296191 rejected visually: diagonal diffraction-spike streak through the source in both F062 (left) and F158 (right); SIMBAD identifies SMM J100001.3+021745 at this position'
-  - src: findings/assets/roman-commissioning-blue-compact-source-search-limits/rejected_1049_mismatch.webp
-    label: 'Program 1049 passer RA 150.327703, Dec +1.916424 rejected visually: source visible in F062 (left) but essentially absent at the cross in F158 (right) -- a filter mismatch; SIMBAD identifies COSMOS2015 410210 (z=0.096)'
+  - src: "findings/assets/roman-commissioning-blue-compact-source-search-limits/preview-stamp.webp"
+    label: "First panel: The tentative program 1062 source (RA 58.988976, Dec -48.994842): Roman L3 F062 (left), F158 (centre), F184 (right) cutouts, 4.2 arcsec across, red cross at the catalogue position; asinh stretch. Compact bright core slightly west of the cross with a faint south-east neighbour; broader than a star by the growth test but the core looks point-like, so it is flagged suspect in the text"
+    crosshair: false
   crosshair: false
   fov_arcsec: 4.2
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: 4.2 arcsec across (cutouts)
-  figure: findings/assets/roman-commissioning-blue-compact-source-search-limits/colour_colour_1084.webp
-  figure_caption: 'Program 1084 colour-colour density: red dots are the 4 frozen-cut passers, black crosses the 2 automated pixel passers (both visually rejected); dashed lines are the frozen thresholds; white locus is blackbody colours (Av=0)'
+  scale_label: "4.2 arcsec across (cutouts)"
+  figure: "findings/assets/roman-commissioning-blue-compact-source-search-limits/colour_colour_1084.webp"
+  figure_caption: "Program 1084 colour-colour density: red dots are the 4 frozen-cut passers, black crosses the 2 automated pixel passers (both visually rejected); dashed lines are the frozen thresholds; white locus is blackbody colours (Av=0)"
 coords:
   ra_deg: null
   dec_deg: null
@@ -117,3 +108,11 @@ SIMBAD (Harvard TAP) and NED (TAP) cone searches at 10 arcsec radius, 2026-12-12
 ## Reproduce
 
 The attached code bundle contains the sample builder, the frozen selection with its three controls, the pixel verifier and re-renderer, the epoch recorder, the SIMBAD/NED cone searches with must-return controls, the on-disk DESI matcher, the figure maker and this generator, plus the dated rules file and the output tables (funnel counts at every cut for real and controls, calibration constants, blackbody and power-law locus, near-miss counts, all pixel verdicts automated and visual, known matches, DESI matches, Skydex matches and epoch summaries). `run_all.sh` lists the commands in order. L3 coadd images are not bundled; the pixel and figure scripts range-read only the needed coadds from the public bucket and retain nothing but the small cutout figures.
+
+![The tentative program 1062 source (RA 58.988976, Dec -48.994842): Roman L3 F062 (left), F158 (centre), F184 (right) cutouts, 4.2 arcsec across, red cross at the catalogue position; asinh stretch. Compact bright core slightly west of the cross with a faint south-east neighbour; broader than a star by the growth test but the core looks point-like, so it is flagged suspect in the text](findings/assets/roman-commissioning-blue-compact-source-search-limits/tentative_1062.webp)
+
+![Program 1084 passer RA 264.061373, Dec +73.387435 rejected visually: point-like core with a diagonal spike streak to the south-west in F158 and F184 (absent in F087); F087 (left), F158 (centre), F184 (right)](findings/assets/roman-commissioning-blue-compact-source-search-limits/rejected_1084_spike.webp)
+
+![Program 1049 passer RA 150.005306, Dec +2.296191 rejected visually: diagonal diffraction-spike streak through the source in both F062 (left) and F158 (right); SIMBAD identifies SMM J100001.3+021745 at this position](findings/assets/roman-commissioning-blue-compact-source-search-limits/rejected_1049_streak.webp)
+
+![Program 1049 passer RA 150.327703, Dec +1.916424 rejected visually: source visible in F062 (left) but essentially absent at the cross in F158 (right) -- a filter mismatch; SIMBAD identifies COSMOS2015 410210 (z=0.096)](findings/assets/roman-commissioning-blue-compact-source-search-limits/rejected_1049_mismatch.webp)

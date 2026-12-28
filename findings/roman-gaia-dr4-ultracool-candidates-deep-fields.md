@@ -24,9 +24,10 @@ discovered_date: "2026-12-13"
 viewer: figure
 images:
   cutouts:
-  - src: findings/assets/roman-gaia-dr4-ultracool-candidates-deep-fields/stamp-1062-174887.png
-    caption: "1062 rid 174887 L3 F158 and F062 coadds, centred core at red cross, peak offset 0.5 px; Gaia DR4 4829801946825947520 BP-RP 3.40 PM 22.9 mas/yr parallax 4.49 mas"
-  figure: findings/assets/roman-gaia-dr4-ultracool-candidates-deep-fields/fig_counts.png
+  - src: "findings/assets/roman-gaia-dr4-ultracool-candidates-deep-fields/preview-stamp.webp"
+    label: "First panel of the author's image grid"
+    crosshair: false
+  figure: "findings/assets/roman-gaia-dr4-ultracool-candidates-deep-fields/fig_counts.png"
   figure_caption: "Real vs mean shifted +-60 arcsec control (0 in all fields) and broad shuffle medians per field. 1049/1062 real exceeds shuffles; 1084 real 3 is below shuffle medians 7 and 11, so 1084 is tentative only. fig_colour_plane.png in the asset bundle shows BP-RP vs Roman red colour with passers circled."
 coords:
   ra_deg: null
@@ -80,3 +81,5 @@ Moderate for rid 174887 as an unknown ultracool candidate (separation, PM/parall
 ## Left out
 
 - all_source_astrometry-only Gaia sources (not queried). BP-RP-error failures (reddest BP sources are essentially unconstrained in BP). NED (not checked, control timeout). Predecessor-pixel latent test (not run; Gaia-coincidence argument stated). Spectroscopy and any post-hoc box loosening (none).
+
+![Figure from the original submission](findings/assets/roman-gaia-dr4-ultracool-candidates-deep-fields/stamp-1062-174887.png)

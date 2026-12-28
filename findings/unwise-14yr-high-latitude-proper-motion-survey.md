@@ -15,18 +15,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/unwise-14yr-high-latitude-proper-motion-survey/survey_summary_and_calibration.webp
+  figure: "findings/assets/unwise-14yr-high-latitude-proper-motion-survey/survey_summary_and_calibration.webp"
   figure_caption: "Top left: Pilot Y-dwarf Gram-matrix self-subtraction debiasing (v1 vs v2 residuals across 7/7 blind controls). Top right: 800-tile deep high-ecliptic-latitude footprint (~1,800 deg^2 unique) and 14 unique blind mover recoveries. Bottom left: Real-date vs shuffled-date null vetting funnel across 800 tiles. Bottom right: Blind recoveries (W2 vs mu), 8 shuffled-date nulls (max 8.05 sigma), and 95% CL upper-limit region."
   crosshair: false
   scale_label: "808 unique unWISE tiles (~1,818 deg^2 unique sky, 2010-2024 W2 shift-and-stack)"
-  cutout_label: "Survey summary, faint cold recovery control, and Two-Quasar Bridge false-positive stamp"
-  cutouts:
-    - src: findings/assets/unwise-14yr-high-latitude-proper-motion-survey/survey_summary_and_calibration.webp
-      label: "Pilot Gram-matrix debiasing, 800-tile footprint, real-vs-null funnel, and 95% CL upper limit"
-    - src: findings/assets/unwise-14yr-high-latitude-proper-motion-survey/faint_cold_control_cwise2338.webp
-      label: "Blind recovery of faint cold brown dwarf CWISE J233817.04-732930.3 (W2=17.54, W1-W2=+2.42, 10.8 sigma)"
-    - src: findings/assets/unwise-14yr-high-latitude-proper-motion-survey/two_quasar_bridge_impostor.webp
-      label: "Rejected Two-Quasar Bridge impostor in tile 0585p802 (10.4 sigma, PSF corr=0.95, U-shaped epoch light curve)"
 coords: null
 identifiers: []
 summary_rows:
@@ -100,3 +92,7 @@ On the debiased `v2` pilot, `7/7` required Y-dwarf controls were blindly recover
 
 ## Discussion
 The 22.3× excess of real-date detections over shuffled-date nulls is explained entirely by three real-time-coherent non-mover populations that synthetic noise simulations and date shuffling miss: (1) moving saturation halos of naked-eye high-PM stars (`Kapteyn's Star`, `82 Eridani`, `Gliese 86`), (2) NEOWISE orbit-precession rotating diffraction spikes sweeping monotonically across `2014–2024`, and (3) multi-year red mid-IR variable AGN—most strikingly **"Two-Quasar Bridges"** (e.g., tile `0585p802`: `10.4σ`, `μ = 3.91"/yr`, `PSF_CORR = 0.95`, `W1−W2 = +1.72`, `50/50` split-half SNR) where a linear track connects one static quasar flaring in `2010–2016` (`J035245.15+795906.4`) to a second static quasar flaring in `2021–2024` (`J035234.36+795913.5`) across empty `2017–2020` sky. Slow movers near the static-subtraction floor (`mu <= 0.6"/yr`, such as stress control `WISE 0350−5658`) and faint `W2 > 17.5` objects remain incomplete. Requiring positive flux across three disjoint temporal windows (`2010–2015`, `2016–2019`, `2020–2024`) plus static-pixel excess-variance masking provides the decisive automated filter for scaling shift-and-stack searches cleanly over the full `|b| >= 20°` sky.
+
+![Blind recovery of faint cold brown dwarf CWISE J233817.04-732930.3 (W2=17.54, W1-W2=+2.42, 10.8 sigma)](findings/assets/unwise-14yr-high-latitude-proper-motion-survey/faint_cold_control_cwise2338.webp)
+
+![Rejected Two-Quasar Bridge impostor in tile 0585p802 (10.4 sigma, PSF corr=0.95, U-shaped epoch light curve)](findings/assets/unwise-14yr-high-latitude-proper-motion-survey/two_quasar_bridge_impostor.webp)

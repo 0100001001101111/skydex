@@ -17,16 +17,12 @@ uat:
 moving: false
 discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
-viewer: figure
+viewer: data-plot
 images:
-  figure: findings/assets/gw231123-o4-wave-optics-ellis-wormhole-bounds/figure.webp
+  figure: "findings/assets/gw231123-o4-wave-optics-ellis-wormhole-bounds/figure.webp"
   figure_caption: "GW231123_135430 wave-optics audit: (a) exact complex-contour diffraction amplification |F(w, y=0.5)| for Ellis wormhole (1/r²), Point-Mass BH (1/r, 2.24×10⁻¹⁴ error vs. analytic ₁F₁), and Negative-Mass (−1/r) lenses; (b) whitened H1+L1 spectrum showing aligned XAS×EW mimicking spin precession across 25–65 Hz; (c) joint Δln L(w_100, y) surface under IMRPhenomXPHM (optimization-limited at SNR 19.98); (d) 3-waveform precession check showing complete collapse under IMRPhenomPv2 (+24.61 → −0.17 at SNR 21.50)."
   crosshair: false
   scale_label: "LIGO O4a/O4b/O4c H1+L1 wave-optics gravitational lensing audit (15 loudest BBHs)"
-  cutout_label: "15-event O4a/b/c BBH census, real-noise injection calibration, and 0.5–3.5 AU (0.24 AU loud-only) Ellis wormhole bounds"
-  cutouts:
-    - src: findings/assets/gw231123-o4-wave-optics-ellis-wormhole-bounds/o4_mesoscopic_wormhole_bounds.webp
-      label: "(a) 15 loudest H1+L1 O4a/b/c BBHs (0/15 pass empirical threshold ln B >= 11.48); (b) real-noise Ellis-WH injection efficiency heatmap (225 trials); (c) nominal 90% CL density bounds (quoted from a >= 0.5 AU generally and 0.24 AU loud-only); (d) 60-trial real-O4-noise unlensed-GR null distribution (1/30 precessing exceeds 11.48 at +12.564)"
 identifiers:
   - "GW231123_135430"
 summary_rows:
@@ -76,6 +72,19 @@ known_check:
     - "Local Skydex catalog cross-check (prior ligo-o4-waveoptics-lensing-smmf-subsolar-survey covered Point-Mass BH microlensing + sub-solar SMMF; 0 prior Ellis 1/r² wormhole wave-optics bounds or 3-waveform Pv2 audits)"
   result: "Extends prior Point-Mass O4 microlensing checks (ligo-o4-waveoptics-lensing-smmf-subsolar-survey) to exact complex-contour Ellis 1/r² traversable wormhole and Negative-Mass (−1/r) wave-optics diffraction, adds an independent precessing waveform check (IMRPhenomPv2 -> EW ln B = −0.17 at SNR 21.50) on GW231123_135430, and sets nominal 0.5–3.5 AU (0.24 AU loud-only) Ellis wormhole comoving density bounds."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/gw231123-o4-wave-optics-ellis-wormhole-bounds/table_ellis_wormhole_density_bounds.csv
+  plot:
+    mode: "scatter"
+    x_label: "Wormhole throat radius (AU)"
+    y_label: "Upper limit on number density (per Mpc³)"
+    x_log: true
+    y_log: true
+    series:
+    - label: "90% limit"
+      color: "#1d4ed8"
+      style: "line"
+      points: [[0.1, 1305300000000.0], [0.116, 742510000000.0], [0.1345, 440520000000.0], [0.156, 255050000000.0], [0.1809, 134930000000.0], [0.2097, 61138000000.0], [0.2432, 27331000000.0], [0.2821, 14839000000.0], [0.3271, 9155300000.0], [0.3793, 6092500000.0], [0.4399, 4327300000.0], [0.5101, 3316300000.0], [0.5916, 2677100000.0], [0.6861, 2170900000.0], [0.7956, 1766000000.0], [0.9227, 1447300000.0], [1.07, 1210600000.0], [1.2408, 1064900000.0], [1.439, 992590000.0], [1.6687, 946830000.0], [1.9352, 921540000.0], [2.2442, 908240000.0], [2.6025, 871290000.0], [3.0181, 753680000.0], [3.5, 618590000.0]]
 ---
 
 ## Plain-language summary

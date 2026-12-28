@@ -12,7 +12,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-23"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 120
@@ -112,6 +112,21 @@ known_check:
   sources: ["VizieR (Harvard mirror)", "VSX (VizieR copy)", "Gaia DR3", "Gaia DR4", "Peremennye Zvezdy", "arXiv", "Zenodo", "web search", "Skydex"]
   result: "Known RR Lyrae star. The Catalina catalogue (J/ApJS/213/9) and VSX (VizieR copy) list a slow beat that waxes and wanes (0.458159 d), Pan-STARRS (J/AJ/153/204) the slow beat (0.45817 d). The ZTF catalogue of periodic variables (J/ApJS/249/18, suspected ones) lists 0.3343 d from 2018 data. ATLAS (J/AJ/156/241) calls the star dubious; Gaia DR4 marks it as variable but has no entry in its RR Lyrae table. We found no report of several beats or of a change: nothing under its names on arXiv and Zenodo, nor by position on Skydex or in the lists of two-beat and beat-changing stars in Peremennye Zvezdy of 2012 to 2026. It is not among the 969 two-beat stars from ZTF (arXiv:2510.07705, J/ApJS/281/38). NASA ADS full text (23 December 2026): no earlier report of this result under any of its names. Not reached: SIMBAD. Full log: findings/code/css-j0125-2507-one-fast-beat-replaced-another/searches.json."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/css-j0125-2507-one-fast-beat-replaced-another/swings.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Swing of the 0.3343-day beat (mag)"
+    series:
+    - label: "ATLAS"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[2017.84, 0.347, 0.02], [2018.86, 0.401, 0.032], [2018.87, 0.396, 0.034], [2019.54, 0.338, 0.157], [2019.74, 0.262, 0.049], [2019.97, 0.28, 0.038], [2020.57, 0.115, 0.038], [2020.86, 0.117, 0.023], [2021.84, 0.036, 0.015], [2022.7, 0.025, 0.011], [2023.83, 0.031, 0.023], [2024.86, 0.036, 0.018], [2025.78, 0.03, 0.02], [2026.67, 0.069, 0.028]]
+    - label: "ZTF"
+      color: "#c83232"
+      style: "points"
+      points: [[2018.56, 0.498, 0.045], [2018.73, 0.47, 0.021], [2018.84, 0.449, 0.022], [2019.53, 0.6, 0.09], [2019.75, 0.326, 0.029], [2019.97, 0.275, 0.023], [2020.57, 0.116, 0.019], [2020.88, 0.084, 0.016], [2021.64, 0.033, 0.014], [2022.7, 0.065, 0.017], [2023.7, 0.046, 0.022], [2024.76, 0.047, 0.018], [2025.59, 0.173, 0.065]]
 ---
 
 ## Plain-language summary

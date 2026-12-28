@@ -29,17 +29,15 @@ identifiers:
   - "2019 GT205"
   - "K19GK5T"
 images:
+  cutouts:
+  - src: "findings/assets/three-multi-opp-detached-and-high-i-tnos-cfht-decam/preview-stamp.webp"
+    label: "First panel: Cross-facility cutouts for 2023 FB55: CFHT 568 (2018-12-09 w, SNR 18.5, O−C 0.024″) and DECam W84 (2017-03-30 r, SNR 7.8, O−C 0.027″) vs blank DR10 sky"
+    crosshair: false
   crosshair: false
   fov_arcsec: 13.9
   scale_label: "13.9″ × 13.9″ North-up East-left (0.262″/px)"
-  cutout_label: "Five archival CFHT (568) and CTIO/DECam (W84) precovery detections paired with blank orthogonal Legacy Survey DR10 reference sky and difference images, plus three-object barycentric ecliptic orbits and dynamical (a, q) distribution"
-  cutouts:
-    - src: findings/assets/three-multi-opp-detached-and-high-i-tnos-cfht-decam/2023_fb55.webp
-      label: "Cross-facility cutouts for 2023 FB55: CFHT 568 (2018-12-09 w, SNR 18.5, O−C 0.024″) and DECam W84 (2017-03-30 r, SNR 7.8, O−C 0.027″) vs blank DR10 sky"
-    - src: findings/assets/three-multi-opp-detached-and-high-i-tnos-cfht-decam/2014_hq210_and_2019_gt205.webp
-      label: "DECam W84 cutouts: 2014 HQ210 (2015-05-26 r O−C 0.181″; 2016-04-09 r SNR 10.6 O−C 0.066″) and 2019 GT205 (2021-04-04 i SNR 8.4 O−C 0.067″) vs blank DR10 sky"
-    - src: findings/assets/three-multi-opp-detached-and-high-i-tnos-cfht-decam/orbits_overview.webp
-      label: "Barycentric ecliptic orbits and dynamical (a, q) space for 2023 FB55, 2014 HQ210, and 2019 GT205"
+  figure: "findings/assets/three-multi-opp-detached-and-high-i-tnos-cfht-decam/2023_fb55.webp"
+  figure_caption: "Cross-facility cutouts for 2023 FB55: CFHT 568 (2018-12-09 w, SNR 18.5, O−C 0.024″) and DECam W84 (2017-03-30 r, SNR 7.8, O−C 0.027″) vs blank DR10 sky"
 summary_rows:
   - label: "Cross-Facility Lock"
     value: "2023 FB55 · 3→5 opps (9.24 yr)"
@@ -162,3 +160,7 @@ All three TNOs lock cleanly onto three- to five-opposition barycentric orbits sp
 ## Discussion
 
 Two ADES header details on `2023 FB55` are documented explicitly for full archival traceability. First, the CFHT/MegaPrime exposure (`2018-12-09`, `EXP 2360365`, `ccd18`, proposal `18BC11`, `SNR = 18.5`, `O−C = 0.024″`) required a cubic (`deg = 3`) Gaia DR3 WCS solution to reach sub-40 mas leave-one-out accuracy (`0.0399″`), reflected directly in the PSV `! astrometry Custom cubic Gaia DR3 WCS pipeline` header; its generic queue placeholder `OBSERVER='QSO Team'` was resolved to the verbatim principal investigator keyword `DTPI='JJ Kavelaars'` (`J. Kavelaars`). Second, the DECam exposure (`2017-03-30`, `EXP 635151`, `S11`, proposal `2014B-0404`, `SNR = 7.8`, `O−C = 0.027″`) carries raw FITS `OBSERVER='Blum, Duckworth'` (PI D. Schlegel) with no first initial recorded for co-observer Duckworth; to avoid inventing an unverified initial in strict ADES format, `# observers` lists `R. Blum` verbatim while recording the raw FITS string in `diagnostics.json`. For `2014 HQ210` (`2016-04-09`, `EXP 535629`, `N22`, `2014B-0404`), raw FITS `OBSERVER='Arjun Dey, David James'` is credited as `A. Dey, D. J. James` matching the DECaLS observer record, and the faint background galaxy `5″` north of the `2015-05-26` detection subtracts cleanly with zero contamination. All five split single-block ADES 2022 PSVs pass `archcheck --strict-public` (`0E/0W`) and MPC `submit_psv_test` HTTP 200 dry-run validation and are held here as an archival SkyDex release pending MPC review queue submission.
+
+![DECam W84 cutouts: 2014 HQ210 (2015-05-26 r O−C 0.181″; 2016-04-09 r SNR 10.6 O−C 0.066″) and 2019 GT205 (2021-04-04 i SNR 8.4 O−C 0.067″) vs blank DR10 sky](findings/assets/three-multi-opp-detached-and-high-i-tnos-cfht-decam/2014_hq210_and_2019_gt205.webp)
+
+![Barycentric ecliptic orbits and dynamical (a, q) space for 2023 FB55, 2014 HQ210, and 2019 GT205](findings/assets/three-multi-opp-detached-and-high-i-tnos-cfht-decam/orbits_overview.webp)

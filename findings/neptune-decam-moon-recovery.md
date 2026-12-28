@@ -11,7 +11,7 @@ moving: true
 discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-12"
 
-viewer: figure
+viewer: data-plot
 
 images:
   cutout: null
@@ -55,7 +55,18 @@ summary_rows:
     value: "no public sequence beats the published limits"
     dim: "Jupiter 55, Saturn 121, Uranus 15, Neptune 51 sequences ranked by a depth model"
 
-viewer_data: {}
+viewer_data:
+  # graph drawn from findings/code/neptune-decam-moon-recovery/injection_efficiency_inner18.csv
+  plot:
+    mode: "scatter"
+    x_label: "VR magnitude"
+    y_label: "Share of planted moons recovered"
+    y_ref: 0.5
+    series:
+    - label: "Inner 18 CCDs"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[23.0, 0.989796], [23.25, 0.97561], [23.5, 0.982249], [23.75, 0.981013], [24.0, 0.969512], [24.25, 0.969325], [24.5, 0.946667], [24.75, 0.972376], [25.0, 0.95122], [25.25, 0.960452], [25.5, 0.965517], [25.75, 0.906832], [26.0, 0.505682], [26.25, 0.0588235], [26.5, 0.0], [26.75, 0.0], [27.0, 0.0117647]]
 
 reproduce:
   command: null

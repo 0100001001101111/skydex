@@ -11,20 +11,10 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-12"
 viewer: data-plot
 images:
-  cutout: null
-  cutouts:
-  - src: findings/assets/roman-commissioning-supercluster-census-limits/density_1049.webp
-    label: "1049 COSMOS projected density ratio in 20-arcmin apertures (left) and depth-qualified coverage (right); red contours mark super-threshold apertures (>=1.40x median); gold stars are verified (SIMBAD-matched) cluster centres and white x are unverified pixel-classified centres from the clusters search. 2D only."
-  - src: findings/assets/roman-commissioning-supercluster-census-limits/density_1062.webp
-    label: "1062 EDFS same cuts and symbols as 1049."
-  - src: findings/assets/roman-commissioning-supercluster-census-limits/density_1084.webp
-    label: "1084 PFAC same cuts and symbols as 1049."
-  - src: findings/assets/roman-commissioning-supercluster-census-limits/controls_superfrac.webp
-    label: "Super-threshold fraction of eligible centres: real (blue) vs uniform-position shuffle and depth-stratified shuffle (20 each, error bars shuffle sd), identical pipeline."
   crosshair: false
   fov_arcsec: 600
   scale_label: "Density maps span the full field bounding boxes in tangent-plane arcmin"
-  figure: findings/assets/roman-commissioning-supercluster-census-limits/controls_superfrac.webp
+  figure: "findings/assets/roman-commissioning-supercluster-census-limits/controls_superfrac.webp"
   figure_caption: "Real vs shuffled super-threshold fractions. The depth-stratified shuffle preserves mosaic depth steps, so an excess over it is the conservative headline; an excess only over the uniform shuffle is not claimed as structure."
 coords:
   ra_deg: null
@@ -168,3 +158,9 @@ R10 planted recovery: 1049 x0.2=0.00, 1049 x0.4=0.80, 1049 x0.8=0.80, 1062 x0.2=
 ## Verification, limitations and what was not checked
 
 Second-way verification is the density maps in the figures (verified gold stars and unverified white crosses overplotted on the ratio and coverage panels) plus this catalogue inventory; no individual source is claimed, so the latent-image test is not applicable (the parent sample requires at least 2 visits on multi-visit L3 coadds, and nothing here rests on a single date). Shot-noise/binning note: galaxies are binned to the nearest 1-arcmin cell before counting (shift <0.71 arcmin, negligible at R=20 arcmin; identical for controls). Limitations: eligible centres are a minority of grid centres (coverage>=0.90 at 20 arcmin is a strict interior cut, so the census covers only well-covered interiors); the depth proxy is the nearest sky-cell visit count, a coarse step model; with the 20-arcmin smoothing neighbouring apertures are strongly correlated, so cell counts overstate independent trials (region counts and the shuffle distributions are the honest comparisons); no redshift information is used anywhere. Not checked: NED cluster catalogues and any spectroscopic confirmation (reach-through names are the clusters search SIMBAD results, reused read-only, not a new query); fields other than 1049/1062/1084; the photo-z slice used in the void entry (no wave-3 table is inherited here). A 3D supercluster claim would need redshifts for the member systems and is explicitly not made.
+
+![1049 COSMOS projected density ratio in 20-arcmin apertures (left) and depth-qualified coverage (right); red contours mark super-threshold apertures (>=1.40x median); gold stars are verified (SIMBAD-matched) cluster centres and white x are unverified pixel-classified centres from the clusters search. 2D only.](findings/assets/roman-commissioning-supercluster-census-limits/density_1049.webp)
+
+![1062 EDFS same cuts and symbols as 1049.](findings/assets/roman-commissioning-supercluster-census-limits/density_1062.webp)
+
+![1084 PFAC same cuts and symbols as 1049.](findings/assets/roman-commissioning-supercluster-census-limits/density_1084.webp)

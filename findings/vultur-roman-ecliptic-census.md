@@ -10,22 +10,13 @@ kind: eclipsing binary and variable star candidates
 moving: false
 discoverer: "Gilang Adam (@bO-05)"
 discovered_date: "2026-12-13"
-viewer: sky-cutout
+viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
   fov_arcsec: 36
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  cutouts:
-    - src: findings/assets/vultur-roman-ecliptic-census/classes_and_injection.png
-      label: "Left: census class counts (103 events/candidates). Right: injection recovery range for >=1 h dips, F106/F158."
-    - src: findings/assets/vultur-roman-ecliptic-census/depth_vs_centroid.png
-      label: "Dip events by class: measured depth vs local-ensemble centroid shift, 0.5 pix gate marked. Non-extended EB-like shifts are at most 0.01744 pix."
-    - src: findings/assets/vultur-roman-ecliptic-census/pixel_localisation_eb6.png
-      label: "L2 pixel localisation of the 6 unknown EB-like dips: catalogue depth vs forced-photometry pixel dip. All 6 localised on target, offsets <=0.14 pix."
-  figure: findings/assets/vultur-roman-ecliptic-census/lead_lightcurve.png
+  figure: "findings/assets/vultur-roman-ecliptic-census/lead_lightcurve.png"
   figure_caption: "Lead EB-like dip ECL-0005 light curve across F146/F106/F158 blocks (eclipses in all three, period about 0.19 or 0.38 d alias), PSF flux over block median"
 coords:
   ra_deg: 303.051583
@@ -41,7 +32,25 @@ summary_rows:
     value: "inverted 15 and scrambled 14 dip events (shipped draw; audit 20 scrambled draws mean 10.7, sd 2.0) vs 23 real; mirrored inverted classification yields zero non-extended EB-like passers"
   - label: status
     value: "candidates only; single night, one period alias pair (ECL-0005); 6 EB-like pixel-localised on target, 52 unknown variables disclosed unclaimed and not pixel-tested"
-viewer_data: {}
+viewer_data:
+  # graph drawn from findings/code/vultur-roman-ecliptic-census/lightcurves_headline6_and_disclosed12.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Hours since the first image"
+    y_label: "Relative flux"
+    series:
+    - label: "F106"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[3.874344, 1.02395], [3.960384, 1.02421], [4.046448, 1.02665], [4.132488, 1.01911], [4.218528, 1.01117], [4.304568, 1.01547], [4.390608, 1.01969], [4.476672, 1.01109], [4.562712, 1.01007], [4.648752, 1.00169], [4.734792, 1.0025], [4.820832, 1.0027], [4.906896, 1.00348], [4.992936, 1.00896], [5.078976, 0.99851], [5.165016, 0.99578], [5.25108, 0.99589], [5.33712, 0.99862], [5.42316, 0.98379], [5.5092, 0.96693], [5.59524, 0.93987], [5.681304, 0.91686], [5.767344, 0.88833], [5.853384, 0.8532], [5.939424, 0.84401], [6.025464, 0.84694], [6.111528, 0.86222], [6.197568, 0.88822], [6.283608, 0.91486], [6.369648, 0.9442], [6.455712, 0.96702], [6.541752, 0.98615], [6.627792, 0.98847], [6.713832, 0.99363], [6.799872, 0.9899], [6.885936, 0.99551], [6.971976, 0.99534], [7.058016, 0.99506], [7.144056, 1.00138], [7.230096, 1.00992], [7.31616, 1.01121], [7.4022, 1.007], [7.48824, 1.01595], [7.57428, 1.01114], [7.660344, 1.01482], [7.746384, 1.01599], [7.832424, 1.01745], [7.918464, 1.02321]]
+    - label: "F158"
+      color: "#c83232"
+      style: "points"
+      points: [[9.723576, 0.99921], [9.809616, 1.0086], [9.895656, 0.99986], [9.98172, 0.99061], [10.06776, 0.97917], [10.1538, 0.94423], [10.23984, 0.90312], [10.32588, 0.86215], [10.411944, 0.82736], [10.497984, 0.79922], [10.584024, 0.79223], [10.670064, 0.79408], [10.756104, 0.82145], [10.842168, 0.86405], [10.928208, 0.89964], [11.014248, 0.9439], [11.100288, 0.97661], [11.186352, 0.98212], [11.272392, 1.00082], [11.358432, 0.99184], [11.444472, 0.99371], [11.530512, 0.99862], [11.616576, 0.99458], [11.702616, 1.00207], [11.788656, 0.9972], [11.874696, 0.99873], [11.960736, 1.00772], [12.0468, 1.00014], [12.13284, 1.00914], [12.21888, 1.00561], [12.30492, 1.00509], [12.39096, 1.01436], [12.477024, 1.01873], [12.563064, 1.01283], [12.649104, 1.01137], [12.735144, 1.01532], [12.821208, 1.01925], [12.907248, 1.01607], [12.993288, 1.00947], [13.079328, 1.00611], [13.165368, 1.0075], [13.251432, 1.00841], [13.337472, 1.00875], [13.423512, 1.01181], [13.509552, 1.00342], [13.595592, 1.00051], [13.681656, 1.00227], [13.767696, 0.99869]]
+    - label: "F146"
+      color: "#d97706"
+      style: "points"
+      points: [[0.0, 1.02802], [0.086064, 1.02993], [0.172104, 1.04516], [0.258144, 1.02625], [0.344184, 1.04698], [0.430224, 1.02407], [0.516288, 1.03294], [0.602328, 1.03557], [0.688368, 1.01657], [0.774408, 1.01941], [0.860448, 1.01964], [0.946512, 0.97163], [1.032552, 0.94829], [1.118592, 0.88679], [1.204632, 0.84279], [1.290696, 0.82978], [1.376736, 0.80471], [1.462776, 0.80655], [1.548816, 0.83652], [1.634856, 0.864], [1.72092, 0.91001], [1.80696, 0.9575], [1.893, 0.9883], [1.97904, 1.0117]]
 reproduce:
   command: "python3 findings/code/vultur-roman-ecliptic-census/reproduce.py"
   files:
@@ -333,3 +342,9 @@ column from the public bucket.
 ## Corrections
 
 None yet.
+
+![Left: census class counts (103 events/candidates). Right: injection recovery range for >=1 h dips, F106/F158.](findings/assets/vultur-roman-ecliptic-census/classes_and_injection.png)
+
+![Dip events by class: measured depth vs local-ensemble centroid shift, 0.5 pix gate marked. Non-extended EB-like shifts are at most 0.01744 pix.](findings/assets/vultur-roman-ecliptic-census/depth_vs_centroid.png)
+
+![L2 pixel localisation of the 6 unknown EB-like dips: catalogue depth vs forced-photometry pixel dip. All 6 localised on target, offsets <=0.14 pix.](findings/assets/vultur-roman-ecliptic-census/pixel_localisation_eb6.png)

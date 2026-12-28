@@ -14,7 +14,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-26"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 60
@@ -110,6 +110,25 @@ known_check:
   sources: ["NASA ADS full text", "arXiv", "SIMBAD", "VizieR", "VSX and GCVS (copies)", "Gaia DR4", "Skydex"]
   result: "Known: all four stars as Miras, each with single periods in catalogues that differ from one another (stars.csv). NASA ADS (25 December 2026, all names) and the papers SIMBAD lists for each star gave none that reports the changes described here. LMC V1325 stands in a table of possible period changes in arXiv:astro-ph/0404561 with 381 (1980s) and 410 days (OGLE-II), below that paper's mark of 10 % and without remark; we know of no paper that connects them with today's longer period. None of the four is among the stars with changing periods in arXiv:astro-ph/0504527 (547 Miras) or arXiv:2302.02206 (548 Miras). arXiv:2611.40404 sets OGLE-LMC-LPV-66916 aside as an outlier among OGLE pulse shapes and does not mention its period changing. Nothing on Skydex by position. Full log: findings/code/miras-whose-pulse-changed/searches.json."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/miras-whose-pulse-changed/periods.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Pulse period (days)"
+    series:
+    - label: "OGLE"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[2003.5, 258.3, 1.6], [2011.03, 229.4, 2.0], [2013.32, 225.3, 1.4], [2015.71, 214.4, 1.2]]
+    - label: "ASAS-SN"
+      color: "#c83232"
+      style: "points"
+      points: [[2017.42, 207.3, 1.8], [2019.49, 196.0, 2.2], [2022.07, 193.1, 4.8], [2025.17, 179.3, 1.7]]
+    - label: "Gaia"
+      color: "#d97706"
+      style: "points"
+      points: [[2015.82, 216.4, 2.6], [2018.34, 197.7, 1.7]]
 ---
 
 ## Plain-language summary

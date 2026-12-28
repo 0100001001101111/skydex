@@ -15,22 +15,12 @@ uat:
 moving: false
 discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
-viewer: figure
+viewer: data-plot
 images:
-  figure: findings/assets/fermi-chime-pbh-white-hole-bounce-bounds/fig2_pbh_tunnelling_lifetime_bounds.webp
+  figure: "findings/assets/fermi-chime-pbh-white-hole-bounce-bounds/fig2_pbh_tunnelling_lifetime_bounds.webp"
   figure_caption: "90% CL minimum PBH-to-white-hole quantum-tunnelling lifetimes across Fermi-GBM (10^16-10^21 g) and Fermi-LAT (>100 MeV down to 10^15 g) versus Hawking evaporation and halo/threshold systematics."
   crosshair: false
   scale_label: "Pre-registered Fermi-GBM, Fermi-LAT, and CHIME/FRB Catalog 2 PBH-to-white-hole bounce bounds"
-  cutout_label: "PBH lifetime exclusions, GBM exposure & injection calibration, LAT/CHIME halo nulls, and CHIME BRV selection-mirage & coincidence bounds"
-  cutouts:
-    - src: findings/assets/fermi-chime-pbh-white-hole-bounce-bounds/fig2_pbh_tunnelling_lifetime_bounds.webp
-      label: "Fig 2: Multi-messenger 90% CL PBH quantum-tunnelling lifetime bounds (Fermi-GBM & Fermi-LAT) vs. efficiency, halo profile, and agnostic systematics"
-    - src: findings/assets/fermi-chime-pbh-white-hole-bounce-bounds/fig1_gbm_halo_exposure_and_anisotropy.webp
-      label: "Fig 1: Fermi-GBM sin(dec) exposure validation (+Z boresight audit), short-GRB cos(theta_GC) clustering test, and 500-trial injection-recovery calibration"
-    - src: findings/assets/fermi-chime-pbh-white-hole-bounce-bounds/fig3_fermi_lat_and_chime_halo_sky.webp
-      label: "Fig 3: Fermi-LAT GeV short-burst & 2FAV sky map, CHIME/FRB Cat 2 M31 aperture null (f_M31 < 0.85%), and multi-messenger 90% CL halo limits"
-    - src: findings/assets/fermi-chime-pbh-white-hole-bounce-bounds/fig4_chime_brv_flattening_and_gbm_coincidence.webp
-      label: "Fig 4: CHIME Cat 2 BRV peak-frequency slope vs. repeaters & 50,000-burst bandpass+scattering mirage simulation, and CHIME x Fermi-GBM E_gamma/E_radio exclusion"
 coords: null
 identifiers:
   - "Fermi-GBM Burst Catalog (fermigbrst, 18.42 yr)"
@@ -101,6 +91,27 @@ known_check:
     - "Skydex existing finding catalog (checked for Fermi-GBM/LAT halo and CHIME BRV/GBM overlap)"
   result: "No prior overlapping Skydex finding; extends prior Fermi-GBM/CHIME Cat 1 coincidence limits by ~7x in sample size, sets localization-convolved PBH-to-white-hole lifetime bounds across 10^15-10^21 g, and quantitatively resolves single-octave CHIME BRV flattening as a bandpass-plus-scattering selection mirage."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/fermi-chime-pbh-white-hole-bounce-bounds/gbm_lifetime_bounds.csv
+  plot:
+    mode: "scatter"
+    x_label: "Black hole mass (g)"
+    y_label: "Minimum lifetime, 90% confidence (years)"
+    x_log: true
+    y_log: true
+    series:
+    - label: "NFW halo"
+      color: "#1d4ed8"
+      style: "line"
+      points: [[1.0e+16, 1.14158e+23], [1.5848932e+16, 1.71037e+23], [2.5118864e+16, 2.60204e+23], [3.9810717e+16, 3.96224e+23], [6.3095734e+16, 6.35704e+23], [1.0e+17, 9.92962e+23], [1.5848932e+17, 1.51645e+24], [2.5118864e+17, 2.37303e+24], [3.9810717e+17, 3.72655e+24], [6.3095734e+17, 5.76584e+24], [1.0e+18, 1.76633e+25], [1.5848932e+18, 3.21351e+25], [2.5118864e+18, 2.34478e+25], [3.9810717e+18, 1.53425e+25], [6.3095734e+18, 1.25299e+25], [1.0e+19, 8.5049e+24], [1.5848932e+19, 6.35442e+24], [2.5118864e+19, 4.28286e+24], [3.9810717e+19, 2.99449e+24], [6.3095734e+19, 2.02693e+24], [1.0e+20, 1.35917e+24], [1.5848932e+20, 9.039e+23], [2.5118864e+20, 5.95996e+23], [3.9810717e+20, 3.90075e+23], [6.3095734e+20, 2.62711e+23], [1.0e+21, 1.65759e+23]]
+    - label: "Einasto halo"
+      color: "#c83232"
+      style: "line"
+      points: [[1.0e+16, 1.20006e+23], [1.5848932e+16, 1.83186e+23], [2.5118864e+16, 2.81623e+23], [3.9810717e+16, 4.3018e+23], [6.3095734e+16, 6.91034e+23], [1.0e+17, 1.08148e+24], [1.5848932e+17, 1.65731e+24], [2.5118864e+17, 2.61278e+24], [3.9810717e+17, 4.1644e+24], [6.3095734e+17, 6.63773e+24], [1.0e+18, 1.28417e+25], [1.5848932e+18, 1.40898e+25], [2.5118864e+18, 1.23606e+25], [3.9810717e+18, 9.97705e+24], [6.3095734e+18, 7.80554e+24], [1.0e+19, 5.88063e+24], [1.5848932e+19, 4.32549e+24], [2.5118864e+19, 3.1182e+24], [3.9810717e+19, 2.21415e+24], [6.3095734e+19, 1.54515e+24], [1.0e+20, 1.06279e+24], [1.5848932e+20, 7.22449e+23], [2.5118864e+20, 4.85039e+23], [3.9810717e+20, 3.22163e+23], [6.3095734e+20, 2.2164e+23], [1.0e+21, 1.39846e+23]]
+    - label: "Cored halo"
+      color: "#d97706"
+      style: "line"
+      points: [[1.0e+16, 1.019e+23], [1.5848932e+16, 1.43207e+23], [2.5118864e+16, 2.05875e+23], [3.9810717e+16, 3.04239e+23], [6.3095734e+16, 4.8454e+23], [1.0e+17, 7.53415e+23], [1.5848932e+17, 1.1421e+24], [2.5118864e+17, 1.7586e+24], [3.9810717e+17, 2.67466e+24], [6.3095734e+17, 3.88068e+24], [1.0e+18, 5.32798e+24], [1.5848932e+18, 6.61372e+24], [2.5118864e+18, 7.10779e+24], [3.9810717e+18, 6.86548e+24], [6.3095734e+18, 6.20161e+24], [1.0e+19, 5.25704e+24], [1.5848932e+19, 4.23132e+24], [2.5118864e+19, 3.2754e+24], [3.9810717e+19, 2.45248e+24], [6.3095734e+19, 1.78099e+24], [1.0e+20, 1.26144e+24], [1.5848932e+20, 8.76012e+23], [2.5118864e+20, 5.97489e+23], [3.9810717e+20, 4.01585e+23], [6.3095734e+20, 2.82559e+23], [1.0e+21, 1.78283e+23]]
 ---
 
 ## Plain-language summary
@@ -132,3 +143,9 @@ From the conservative `E_phys` GBM likelihood (`f_DM = 1`, `ε_γ = 1`, `S_thr =
 
 ## Discussion
 Lifetime bounds scale linearly with `f_DM` and `rho_sun` (`0.75×` at `0.30 GeV cm^-3`) and govern bursts within GBM's `30 µs – 2 s` trigger window; sub-microsecond flashes or stable Planck-mass remnants escape standard triggers. Testing intrinsic BRV radio evolution requires multi-octave spectroscopy with host redshifts rather than single-octave `400–800 MHz` peaks. Together, these pre-registered Fermi and CHIME/FRB Catalog 2 archives exclude fast white-hole tunnelling across a wide asteroid-mass PBH range and tighten prompt FRB–GRB counterpart fractions roughly sevenfold over Catalog 1.
+
+![Fig 1: Fermi-GBM sin(dec) exposure validation (+Z boresight audit), short-GRB cos(theta_GC) clustering test, and 500-trial injection-recovery calibration](findings/assets/fermi-chime-pbh-white-hole-bounce-bounds/fig1_gbm_halo_exposure_and_anisotropy.webp)
+
+![Fig 3: Fermi-LAT GeV short-burst & 2FAV sky map, CHIME/FRB Cat 2 M31 aperture null (f_M31 < 0.85%), and multi-messenger 90% CL halo limits](findings/assets/fermi-chime-pbh-white-hole-bounce-bounds/fig3_fermi_lat_and_chime_halo_sky.webp)
+
+![Fig 4: CHIME Cat 2 BRV peak-frequency slope vs. repeaters & 50,000-burst bandpass+scattering mirage simulation, and CHIME x Fermi-GBM E_gamma/E_radio exclusion](findings/assets/fermi-chime-pbh-white-hole-bounce-bounds/fig4_chime_brv_flattening_and_gbm_coincidence.webp)

@@ -30,17 +30,9 @@ identifiers:
   - "4FGL J2022.5+7612"
   - "4FGL J1558.8+5625"
 images:
-  figure: findings/assets/robopol-fermi-lat-fig5a-duration-correlation-window-bias/fig1.webp
+  figure: "findings/assets/robopol-fermi-lat-fig5a-duration-correlation-window-bias/fig1.webp"
   crosshair: false
   scale_label: "Published 48 RoboPol rotation events (r_s = 0.601, nominal 4.51 sigma) vs 9,999 window-preserving Fermi-LAT calendar shifts (2,184/9,999 >= observed, p_upper = 0.2185, two-sided 0.78 sigma)"
-  cutout_label: "Calendar-Shift Null Collapse, Window-Size Selection Mechanism, and 8 Alternative Controls + Peak-Injection Power"
-  cutouts:
-    - src: findings/assets/robopol-fermi-lat-fig5a-duration-correlation-window-bias/fig1.webp
-      label: "Panel A: Reproduced 48 published points from Glykopoulou+2026 Fig. 5a; Panel B: 9,999 per-source Fermi-LAT calendar shifts yielding upper-tail p = 0.2185 (two-sided 0.78 sigma)"
-    - src: findings/assets/robopol-fermi-lat-fig5a-duration-correlation-window-bias/fig2.webp
-      label: "Panel A: Strong correlation r_s = 0.788 between rotation duration and usable weekly Fermi detections; Panel B: Independent lognormal draws reproduce the measured peak/mean growth with sample count"
-    - src: findings/assets/robopol-fermi-lat-fig5a-duration-correlation-window-bias/fig3.webp
-      label: "Panel A: Null persistence across all 8 alternative reference controls (p_upper = 0.22-0.80); Panel B: 98-100% power on injected physical peak growth"
 summary_rows:
   - label: published vs reproduced
     value: "r_s = 0.601255 (nominal 4.52s)"
@@ -75,3 +67,7 @@ For `n` weekly detections inside a rotation of duration `T`, a single detection 
 ## Controls, Power & Scope
 
 All eight alternative reference controls preserve the null (`p_upper = 0.22-0.80`, including `46` direct-match events `0.2540`, unperturbed shifts `0.3024`, and post-2018 epochs `0.2827`; even the extreme adversarial lower-bound assignment gives `0.0523`, `1.62 sigma`), while injected physical peak growth is detected in `98-100%` of trials. Three independent offline cold replays match `15/15` derived outputs byte-for-byte (`rc = 0`, `0 B` stderr). This comment refutes only the nominal temporal-association significance of Fig. 5a; identification of the 27 new rotations and physical coupling through other observables remain open.
+
+![Panel A: Strong correlation r_s = 0.788 between rotation duration and usable weekly Fermi detections; Panel B: Independent lognormal draws reproduce the measured peak/mean growth with sample count](findings/assets/robopol-fermi-lat-fig5a-duration-correlation-window-bias/fig2.webp)
+
+![Panel A: Null persistence across all 8 alternative reference controls (p_upper = 0.22-0.80); Panel B: 98-100% power on injected physical peak growth](findings/assets/robopol-fermi-lat-fig5a-duration-correlation-window-bias/fig3.webp)

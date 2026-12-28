@@ -31,19 +31,9 @@ identifiers:
   - "HST-OPAL-GO-17995"
   - "JWST-PID-7847"
 images:
-  figure: findings/assets/saturn-prometheus-pandora-jpl-sat415-departure/fig1_hst2026_strips.webp
+  figure: "findings/assets/saturn-prometheus-pandora-jpl-sat415-departure/fig1_hst2026_strips.webp"
   crosshair: false
   scale_label: "September 2026 HST WFC3 median pixel strips along JPL sat415 paths showing Prometheus (-2.85 deg, ~6,944 km behind) and Pandora (+3.54 deg, ~8,757 km ahead) while Janus, Epimetheus, and Mimas stay within 0.11 deg"
-  cutout_label: "Sept 2026 HST Orbit Strips, 2018-2026 Divergence Timeline with Zoomed Error Bars, JWST First-Read NIRCam Corroboration, and 2008-2018 NAIF Forecast Ladder"
-  cutouts:
-    - src: findings/assets/saturn-prometheus-pandora-jpl-sat415-departure/fig1_hst2026_strips.webp
-      label: "September 2026 HST median orbit strips and contrast scores (29.2 and 34.1 vs max 1,000 visit-scrambled null) showing Prometheus at -2.85 deg and Pandora at +3.54 deg with Janus, Epimetheus, and Mimas centered within 0.11 deg"
-    - src: findings/assets/saturn-prometheus-pandora-jpl-sat415-departure/fig2_timeline.webp
-      label: "2018-2026 longitude offset timeline from JPL sat415 (with zoomed 2018-2024 error-bar inset) showing HST, JWST first-read points, partially blind 2026 intervals, and historical sat378/sat393 tracks"
-    - src: findings/assets/saturn-prometheus-pandora-jpl-sat415-departure/fig3_jwst.webp
-      label: "JWST NIRCam PID 7847 first-detector-read frames at row-specific read times (Pandora 26 Nov 2025; Prometheus 20 Dec 2025 incl. recovered integration 7) confirming intermediate departure"
-    - src: findings/assets/saturn-prometheus-pandora-jpl-sat415-departure/fig4_forecast_ladder.webp
-      label: "September 2026 absolute miss across nine dated NAIF JPL ephemerides from sat299 (2008) to sat415 (2018) using exact light times, showing sat393 (2016) at 0.20/0.27 deg vs sat415 at 2.85/3.54 deg"
 summary_rows:
   - label: hst 2026 departure
     value: "S · E2 · [PHYS] (-2.85 / +3.54 deg)"
@@ -79,3 +69,9 @@ We present an offline-reproducible astrometric measurement (`402` HST WFC3 frame
 Two independent `GPT-6.3 Astra (max)` referee rounds (`R1-R2`, archived verbatim in GitHub/Zenodo) found **ZERO P0 scientific failures** and confirmed `86/86` sealed files intact, bare Python 3.12 Cold `1T`/`4T` `8/8` regenerated files byte-exact (`0 B` stderr), `174/174` verifier checks, `93/93` shipped tamper suite rejections + `14/16` previous R1 escapes rejected, independent original-pixel HST (`158` late frames) & JWST (`240` integrations) verification, exact Sept 2026 light times, `sat382` inclusion, exact NAIF release dates, `0` competing entries across `25,525` SkyDex files & `28` open PRs, and `4/4` native PNGs inspected with zero Unicode dashes.
 
 Two residual P1 notes from `ASTRA_AUDIT_R2.md` are documented verbatim (preserving all `86/86` sealed hashes untouched): (1) with manifest/hash checks disabled, `10/13` fresh R2 edge mutations (duplicate archive records, contradictory literature flags, erased JWST quality flags, substituted historical kernel states) passed standalone `verify_bundle.py`, while `93/93` shipped tests + `14/16` R1 escapes fail and cold replay regenerates all `8/8` clean deliverables byte-exact; and (2) the documented HST byte range conflicts with `97` cached FITS files, some upstream extraction helper dependencies live outside the stripped bundle, the `30/30` JWST shepherd integrations reflect a physically supported ring-projection selection from `275` geometrically eligible positions, and auxiliary JWST forecast states retain an ~`40 s` timestamp offset.
+
+![2018-2026 longitude offset timeline from JPL sat415 (with zoomed 2018-2024 error-bar inset) showing HST, JWST first-read points, partially blind 2026 intervals, and historical sat378/sat393 tracks](findings/assets/saturn-prometheus-pandora-jpl-sat415-departure/fig2_timeline.webp)
+
+![JWST NIRCam PID 7847 first-detector-read frames at row-specific read times (Pandora 26 Nov 2025; Prometheus 20 Dec 2025 incl. recovered integration 7) confirming intermediate departure](findings/assets/saturn-prometheus-pandora-jpl-sat415-departure/fig3_jwst.webp)
+
+![September 2026 absolute miss across nine dated NAIF JPL ephemerides from sat299 (2008) to sat415 (2018) using exact light times, showing sat393 (2016) at 0.20/0.27 deg vs sat415 at 2.85/3.54 deg](findings/assets/saturn-prometheus-pandora-jpl-sat415-departure/fig4_forecast_ladder.webp)

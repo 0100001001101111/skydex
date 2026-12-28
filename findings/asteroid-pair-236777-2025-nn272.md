@@ -12,7 +12,7 @@ uat:
 moving: true
 discoverer: Haden Wasserbaech (@spartanhaden)
 discovered_date: '2026-12-24'
-viewer: figure
+viewer: data-plot
 images:
   cutouts:
   - src: findings/assets/asteroid-pair-236777-2025-nn272/april19.webp
@@ -109,6 +109,17 @@ known_check:
   - IMCCE SkyBoT (on 22 April 2015 no other known asteroid within 80 arcsec of the partner)
   result: 'No earlier report of this pair found. ADS full text has no paper that contains "2007 PL10" or "2025 NN272", but it can miss names that appear only in tables. None of the pair tables lists (236777) with another partner. SIMBAD was offline; it does not list asteroids.'
 reported_to: not yet
+viewer_data:
+  # graph drawn from findings/code/asteroid-pair-236777-2025-nn272/distance.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Distance between the two asteroids (1,000 km)"
+    series:
+    - label: "Best-fitting orbits"
+      color: "#1d4ed8"
+      style: "line"
+      points: [[2012.0, 73.297], [2012.25, 99.608], [2012.5, 123.165], [2012.75, 138.952], [2013.0, 144.676], [2013.25, 141.218], [2013.5, 131.022], [2013.75, 116.63], [2014.0, 100.081], [2014.25, 82.852], [2014.5, 65.994], [2014.75, 50.323], [2015.0, 36.776], [2015.25, 27.372], [2015.5, 26.442], [2015.75, 35.986], [2016.0, 53.126], [2016.25, 76.089], [2016.5, 103.729], [2016.75, 133.328], [2017.0, 159.901], [2017.25, 178.002], [2017.5, 184.851], [2017.75, 181.296], [2018.0, 170.137], [2018.25, 154.299], [2018.5, 136.087], [2018.75, 117.164], [2019.0, 98.774], [2019.25, 82.016], [2019.5, 68.213], [2019.75, 59.349], [2020.0, 58.026], [2020.25, 65.887], [2020.5, 82.416], [2020.75, 106.193], [2021.0, 135.494], [2021.25, 167.243], [2021.5, 196.253], [2021.75, 216.648], [2022.0, 225.036], [2022.25, 221.972], [2022.5, 210.396], [2022.75, 193.55], [2023.0, 174.03], [2023.25, 153.723], [2023.5, 134.052], [2023.75, 116.275], [2024.0, 101.788], [2024.25, 92.377], [2024.5, 90.116], [2024.75, 96.578], [2025.0, 112.022], [2025.25, 135.584], [2025.5, 165.597], [2025.75, 198.988], [2026.0, 230.515]]
 ---
 
 ## Plain-language summary

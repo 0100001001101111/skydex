@@ -35,19 +35,15 @@ identifiers:
   - "NVST1081"
   - "NVST1083"
 images:
+  cutouts:
+  - src: "findings/assets/seven-live-rubin-and-archival-tno-discoveries-dec-2026/preview-stamp.webp"
+    label: "First panel: Live Rubin (X05) COSMOS Science, Template, and Difference cutouts for NVST1081 (5 nights + 7th Dec 19 tracklet detection) and NVST1083 (4 nights including forensically verified Dec 9 galaxy transit)"
+    crosshair: false
   crosshair: false
   fov_arcsec: 13.9
   scale_label: "5.4″ × 5.4″ Rubin X05 & 13.9″ × 13.9″ North-up East-left W84/568 cutouts"
-  cutout_label: "Live Rubin (X05) COSMOS Science/Template/Difference cutouts for NVST1081 and NVST1083, all twelve Gaia DR3-registered archival W84/568 cutouts paired with blank Legacy Survey DR10 references, and dynamical/validation summary across all seven TNOs"
-  cutouts:
-    - src: findings/assets/seven-live-rubin-and-archival-tno-discoveries-dec-2026/live_rubin_cosmos_stamps.webp
-      label: "Live Rubin (X05) COSMOS Science, Template, and Difference cutouts for NVST1081 (5 nights + 7th Dec 19 tracklet detection) and NVST1083 (4 nights including forensically verified Dec 9 galaxy transit)"
-    - src: findings/assets/seven-live-rubin-and-archival-tno-discoveries-dec-2026/archival_etno_detached_blinkers.webp
-      label: "North-up East-left 13.9″ × 13.9″ Science, blank DR10 Ref, and Sci − Ref cutouts for ETNO 2026 DZ64 (2019 g + 2021 i), 4-opposition 2025 NB192 (2018 z + 2019 i), and CFHT 568 tracklet 2025 ON342 (Aug 31 + Sep 02 r)"
-    - src: findings/assets/seven-live-rubin-and-archival-tno-discoveries-dec-2026/archival_classical_bright_blinkers.webp
-      label: "North-up East-left 13.9″ × 13.9″ Science, blank DR10 Ref, and Sci − Ref cutouts for 2025 LX2 (96-day 2019 i pair), 2025 MK352 (dual-CCD 2021 i+g pair), plus companion frames for 2025 NB192 (S1) and 2025 ON342 (+17 min)"
-    - src: findings/assets/seven-live-rubin-and-archival-tno-discoveries-dec-2026/orbits_and_validation_summary.webp
-      label: "Barycentric dynamical (a, q, i) distribution and cross-opposition holdout / live Rubin Layup validation summary across all seven TNOs"
+  figure: "findings/assets/seven-live-rubin-and-archival-tno-discoveries-dec-2026/live_rubin_cosmos_stamps.webp"
+  figure_caption: "Live Rubin (X05) COSMOS Science, Template, and Difference cutouts for NVST1081 (5 nights + 7th Dec 19 tracklet detection) and NVST1083 (4 nights including forensically verified Dec 9 galaxy transit)"
 summary_rows:
   - label: "Live Rubin COSMOS (2)"
     value: "NVST1081 (5n/7 obs) · NVST1083 (4n/6 obs)"
@@ -199,3 +195,9 @@ On `NVST1081`, cone auditing recovered a 7th detection (`OID 171361151175622738`
 - **`2026 DZ64` (ETNO, `67.224±0.003 AU`):** Live MPC holds `716` `2026` `X05` observations (`2026-01-11..04-15`, `RL00ThX`/`RL00jhD`) overlapping 6/7 Cerati alerts, so `0.124″` is strictly an in-opposition check. Genuine inter-opposition proof comes from `2026 MPC ONLY` blindly hitting `2021` to `CROSS=+0.032″` (`+0.021σ`) and both cold-start archival LOOOs (`0.884σ`, `0.903σ`; polished `0.727σ`, `0.505σ`). Additional 2026 alerts (`35` new, `51` in `RAA`) are credited to G. Cerati (`arXiv:2611.38833v1` Table 2) as a check only (zero `X05` rows in PSVs); `2026 DZ64` also appears in `findings/code/roman-cosmos-distant-object-ct1/CT1_linkage_longarc.csv` solely as a `3.3°` excluded 2026 MPC control.
 - **`2025 NB192` & `2025 LX2`:** G. Cerati (`anc/table1_not_confirmed.csv`) listed `2025 NB192` as unconfirmed — verbatim: *"joint Find_Orb fit fails the rule (>= 90% used, rms <= 0.2 arcsec)"* — with zero published archival coordinates; our `W84 2018+2019` lock (`RMS=0.118″`, `blind_2026=0.074″/0.902σ`) is its first confirmed pre-2025 precovery. For `2025 LX2`, the 2026 `X05` bridge is credited to G. Cerati (Table 2) and **David Jiménez Alba (`@Belzedar94`, `findings/rubin-fink-146-tno-recoveries.md`, `6` 2026 `X05` obs, `0` pre-2025 archival)**; our `2019-06/09` `W84` pair gives `blind_2026=0.150″` (`0.558σ`).
 - **`2025 ON342` & `2025 MK352`:** On `2025 ON342`, three `CFHT 568 2022 r` frames (`SNR=30.5–36.6`, `49.77 hr`) match the blind `2025+2026` velocity to `0.0061″/hr` (`0.21%`). With physical ADES `rms=0.037″`, standalone `2022+2025` predicts 2026 `X05` alerts to `0.824″` (`0.322σ`), whereas unweighted `sig_arch=0.12″` gives `7.143″` (`1.623σ`) purely along-track (`CROSS=+0.016″`). On `2025 MK352` (`H_MPC=6.29`, `blind_2026=1.766″/0.811σ`), the PSV preserves verbatim `W. Cerry` (W. Cerny); `2026 DZ64` credits `A. Zenteno` (`2020B-0241`) and `S. Gontcho A Gontcho`, and `2025 ON342` credits PI `W. Fraser` (queue observer `L. Wells` in `# comment`). All ten PSVs are archived on SkyDex pending MPC submission.
+
+![North-up East-left 13.9″ × 13.9″ Science, blank DR10 Ref, and Sci − Ref cutouts for ETNO 2026 DZ64 (2019 g + 2021 i), 4-opposition 2025 NB192 (2018 z + 2019 i), and CFHT 568 tracklet 2025 ON342 (Aug 31 + Sep 02 r)](findings/assets/seven-live-rubin-and-archival-tno-discoveries-dec-2026/archival_etno_detached_blinkers.webp)
+
+![North-up East-left 13.9″ × 13.9″ Science, blank DR10 Ref, and Sci − Ref cutouts for 2025 LX2 (96-day 2019 i pair), 2025 MK352 (dual-CCD 2021 i+g pair), plus companion frames for 2025 NB192 (S1) and 2025 ON342 (+17 min)](findings/assets/seven-live-rubin-and-archival-tno-discoveries-dec-2026/archival_classical_bright_blinkers.webp)
+
+![Barycentric dynamical (a, q, i) distribution and cross-opposition holdout / live Rubin Layup validation summary across all seven TNOs](findings/assets/seven-live-rubin-and-archival-tno-discoveries-dec-2026/orbits_and_validation_summary.webp)

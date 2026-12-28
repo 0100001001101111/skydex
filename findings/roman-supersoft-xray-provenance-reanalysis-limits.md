@@ -11,18 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-supersoft-xray-provenance-reanalysis-limits/tier_counts.png
-    label: 'Real (blue) against mean of four +-40 arcsec shifted controls (grey, dots are the individual shifts) for the provenance subsets at <=1 arcsec (left) and <=3 arcsec (right). The Chandra-labelled group in 1049 has the higher <=1 arcsec rate, expected from its smaller positional errors; catalogue presence does not measure hardness.'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-supersoft-xray-provenance-reanalysis-limits/tier_counts.png"
+  figure_caption: "Real (blue) against mean of four +-40 arcsec shifted controls (grey, dots are the individual shifts) for the provenance subsets at <=1 arcsec (left) and <=3 arcsec (right). The Chandra-labelled group in 1049 has the higher <=1 arcsec rate, expected from its smaller positional errors; catalogue presence does not measure hardness."
 coords:
   ra_deg: null
   dec_deg: null

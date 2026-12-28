@@ -13,7 +13,7 @@ uat:
 moving: false
 discoverer: Haden Wasserbaech (@spartanhaden)
 discovered_date: '2026-12-26'
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 36
@@ -83,6 +83,21 @@ known_check:
   - Skydex (2,900 entries with their code files, pull requests); tables in 4,409 Zenodo records (our own index, not all of Zenodo) by Gaia number; GitHub by topic and eight of the stars by number
   result: 'Eight of the 112 are in the LAMOST low-resolution lists, all eight in Zhang et al. 2022 (ApJS 259, 38). No earlier report of extra H-alpha light found for the other 104, and no list of field blue stragglers with it. None of the 112 has an emission-line class in Gaia DR3 or DR4. 37 are in VSX as variable stars; one of them, Gaia DR3 5751208358942892928, carries the group class BE|GCAS|SDOR|WR, which are emission-line stars (the name of a class in Gaia''s light-curve classifier, so probably not from a spectrum). Gaia DR4 lists eclipse periods for 15, two of them not in VSX (4427140348985408384 and 1090699630492561024). Two are in a table of periodic variables by Deepnil Ray (Zenodo 24867256), one, a known eclipsing star, in a table by Stuart Stahl (Zenodo 25159646), and one, a known RS CVn star, among the recovered controls of a Skydex entry by Brian Jordan (desi-dr1-gaia-dr4-compact-binary-survey). Not checked: SIMBAD (offline) and newer lists that we could not read (not in the VizieR copy, or its database was down): Edwin et al. 2024, An et al. 2026, He et al. 2026, Liu et al. 2026 and Tan et al. 2026. A paper by Lin et al., "Blue-straggler Binaries Caught Across Their Life Cycle" (ApJ), is not in ADS yet; its model files (Zenodo 24734856) are named HSC1224, so it is probably about that star cluster.'
 reported_to: not yet
+viewer_data:
+  # graph drawn from findings/code/blue-stragglers-extra-h-alpha-light/profiles.csv
+  plot:
+    mode: "scatter"
+    x_label: "Velocity from H-alpha (km/s)"
+    y_label: "Relative flux"
+    series:
+    - label: "Observed"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[-1735.0, 1.018, 0.022], [-1644.0, 0.984, 0.02], [-1553.0, 0.977, 0.022], [-1461.0, 0.977, 0.021], [-1370.0, 0.964, 0.023], [-1279.0, 0.965, 0.021], [-1187.0, 0.966, 0.021], [-1096.0, 0.961, 0.02], [-1005.0, 0.98, 0.022], [-913.0, 0.948, 0.02], [-822.0, 0.939, 0.023], [-731.0, 0.915, 0.02], [-639.0, 0.885, 0.022], [-548.0, 0.889, 0.02], [-457.0, 0.859, 0.023], [-365.0, 0.856, 0.021], [-274.0, 0.914, 0.021], [-183.0, 1.077, 0.021], [-91.0, 1.478, 0.026], [0.0, 1.808, 0.029], [91.0, 1.582, 0.028], [183.0, 1.217, 0.021], [274.0, 0.967, 0.022], [365.0, 0.878, 0.02], [457.0, 0.867, 0.021], [548.0, 0.881, 0.02], [639.0, 0.896, 0.023], [731.0, 0.89, 0.02], [822.0, 0.94, 0.021], [913.0, 0.956, 0.02], [1005.0, 0.939, 0.021], [1096.0, 0.925, 0.02], [1187.0, 0.928, 0.021], [1279.0, 0.932, 0.02], [1370.0, 0.934, 0.021], [1461.0, 0.957, 0.02], [1553.0, 0.961, 0.021], [1644.0, 0.97, 0.02], [1735.0, 0.974, 0.022]]
+    - label: "Model"
+      color: "#c83232"
+      style: "line"
+      points: [[-1735.0, 0.983], [-1644.0, 0.981], [-1553.0, 0.979], [-1461.0, 0.978], [-1370.0, 0.967], [-1279.0, 0.963], [-1187.0, 0.949], [-1096.0, 0.946], [-1005.0, 0.934], [-913.0, 0.928], [-822.0, 0.917], [-731.0, 0.916], [-639.0, 0.904], [-548.0, 0.886], [-457.0, 0.862], [-365.0, 0.839], [-274.0, 0.812], [-183.0, 0.76], [-91.0, 0.714], [0.0, 0.747], [91.0, 0.76], [183.0, 0.795], [274.0, 0.808], [365.0, 0.834], [457.0, 0.855], [548.0, 0.88], [639.0, 0.897], [731.0, 0.906], [822.0, 0.924], [913.0, 0.94], [1005.0, 0.942], [1096.0, 0.954], [1187.0, 0.955], [1279.0, 0.96], [1370.0, 0.97], [1461.0, 0.972], [1553.0, 0.98], [1644.0, 0.98], [1735.0, 0.978]]
 ---
 
 ## Plain-language summary

@@ -27,17 +27,15 @@ identifiers:
   - "Subaru J230232-053939"
   - "GRB04B"
 images:
+  cutouts:
+  - src: "findings/assets/two-new-subaru-suprime-cam-tnos-grb040916-shift-and-stack/preview-stamp.webp"
+    label: "First panel: Subaru J230220-053130 (GRB04A): 3-night, 8-epoch V_J+R_c+i' cutouts and blank off-epoch references, Gaia DR3 DE441 O-C residuals (48.9 mas free / 53.4 mas bound), and 3-filter PS1 DR2 / Tonry+2012 photometry"
+    crosshair: false
   crosshair: false
   fov_arcsec: 8.3
   scale_label: "8.3″ × 8.3″ native 0.201″/px 8.2m Subaru/Suprime-Cam (T09) cutouts"
-  cutout_label: "Multi-night, multi-filter Subaru/Suprime-Cam cutouts, single-exposure SNR diagnostics, DE441 O-C residuals, Gaia DR3 WCS calibration, ultra-deep shift-and-stack limits, and dynamical orbit-family rejections for GRB04A and GRB04B"
-  cutouts:
-    - src: findings/assets/two-new-subaru-suprime-cam-tnos-grb040916-shift-and-stack/subaru_grb04a_3night_cutouts.webp
-      label: "Subaru J230220-053130 (GRB04A): 3-night, 8-epoch V_J+R_c+i' cutouts and blank off-epoch references, Gaia DR3 DE441 O-C residuals (48.9 mas free / 53.4 mas bound), and 3-filter PS1 DR2 / Tonry+2012 photometry"
-    - src: findings/assets/two-new-subaru-suprime-cam-tnos-grb040916-shift-and-stack/subaru_grb04b_2night_cutouts.webp
-      label: "Subaru J230232-053939 (GRB04B): 2-night, 5-epoch R_c+i' cutouts and blank off-epoch references, all 17x200 s i' single-exposure SNRs (17/17 positive, 15/17 < 5 sigma ap5, stack 13.97 sigma ap5 / 18.25 sigma MF), and DE441 O-C residuals"
-    - src: findings/assets/two-new-subaru-suprime-cam-tnos-grb040916-shift-and-stack/grb040916_depth_wcs_and_exclusions.webp
-      label: "Full-CCD deg=2 Gaia DR3 WCS RMS across all 13 epochs (49-61 stars/CCD), GRB040916 empirical shift-and-stack depth and >150 AU surface-density limits, and DE441 orbit-family rejections (noting a <= 25 AU aphelion Centaur < 3 sigma open)"
+  figure: "findings/assets/two-new-subaru-suprime-cam-tnos-grb040916-shift-and-stack/subaru_grb04a_3night_cutouts.webp"
+  figure_caption: "Subaru J230220-053130 (GRB04A): 3-night, 8-epoch V_J+R_c+i' cutouts and blank off-epoch references, Gaia DR3 DE441 O-C residuals (48.9 mas free / 53.4 mas bound), and 3-filter PS1 DR2 / Tonry+2012 photometry"
 summary_rows:
   - label: "Subaru J230220-053130 (GRB04A)"
     value: "3n (4.251 d) · 8 ep · V_J+R_c+i' · r = 43.00 AU · i = 0.69°"
@@ -143,3 +141,7 @@ Both objects are clean point sources on blank static sky across all `13` epochs 
 ## Discussion and Attribution
 
 Archival imaging originates from **8.2m Subaru/Suprime-Cam (`T09`)** CADC `SUBARUCADC` program **`o04123`** (`GRB040916`, PI **G. Kosugi** / NAOJ; observers N. Kawai & G. Kosugi, Sep–Oct 2004), recalibrated to **Gaia DR3** and **Pan-STARRS1 DR2**. Because both are short single-opposition tracks, neither was submitted live to MPC; both `archcheck --strict-public` `0E/0W` ADES 2022 `T09` PSVs (`GRB04A`, 8 rows; `GRB04B`, 5 rows) are released openly with `verify.py` for future multi-opposition recovery.
+
+![Subaru J230232-053939 (GRB04B): 2-night, 5-epoch R_c+i' cutouts and blank off-epoch references, all 17x200 s i' single-exposure SNRs (17/17 positive, 15/17 < 5 sigma ap5, stack 13.97 sigma ap5 / 18.25 sigma MF), and DE441 O-C residuals](findings/assets/two-new-subaru-suprime-cam-tnos-grb040916-shift-and-stack/subaru_grb04b_2night_cutouts.webp)
+
+![Full-CCD deg=2 Gaia DR3 WCS RMS across all 13 epochs (49-61 stars/CCD), GRB040916 empirical shift-and-stack depth and >150 AU surface-density limits, and DE441 orbit-family rejections (noting a <= 25 AU aphelion Centaur < 3 sigma open)](findings/assets/two-new-subaru-suprime-cam-tnos-grb040916-shift-and-stack/grb040916_depth_wcs_and_exclusions.webp)

@@ -24,9 +24,8 @@ identifiers:
   - "ZTF19aapwdgb (ALeRCE alert object); ZTF DR object 480108100018477 and others"
 
 images:
-  cutouts:
-    - src: findings/assets/gaia-dr4-4422243433432653824-nearby-m-dwarf-eclipsing-binary/fold.webp
-      label: "ZTF g, r, i light curves folded at P = 1.3843987 d (left) and the primary eclipse in minutes (right); the brief brightenings in g are likely flares"
+  figure: "findings/assets/gaia-dr4-4422243433432653824-nearby-m-dwarf-eclipsing-binary/fold.webp"
+  figure_caption: "ZTF g, r, i light curves folded at P = 1.3843987 d (left) and the primary eclipse in minutes (right); the brief brightenings in g are likely flares"
 
 summary_rows:
   - label: orbit

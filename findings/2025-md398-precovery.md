@@ -20,11 +20,15 @@ identifiers:
   - "K25Md8D"
   - "doi:10.5281/zenodo.25099487"
 images:
-  cutout: findings/assets/2025-md398-precovery/2025_MD398_blinker.webp
-  cutout_label: "North-up East-left 24″ × 24″ single-epoch DECam (W84) precovery blinker for 2025 MD398: 6 epochs (DECam Sci | Legacy Survey DR10 Ref | Difference Sci − Ref)"
+  cutouts:
+  - src: "findings/assets/2025-md398-precovery/preview-stamp.webp"
+    label: "First panel: North-up East-left 24″ × 24″ single-epoch DECam (W84) precovery blinker for 2025 MD398: 6 epochs (DECam Sci | Legacy Survey DR10 Ref | Difference Sci − Ref)"
+    crosshair: false
   crosshair: false
   fov_arcsec: 24.0
-  scale_label: '24" × 24" WCS-reprojected DECam single-epoch stamps (North up, East left) vs. Legacy Survey DR10 & Difference'
+  scale_label: "24\" × 24\" WCS-reprojected DECam single-epoch stamps (North up, East left) vs. Legacy Survey DR10 & Difference"
+  figure: "findings/assets/2025-md398-precovery/2025_MD398_blinker.webp"
+  figure_caption: "North-up East-left 24″ × 24″ single-epoch DECam (W84) precovery blinker for 2025 MD398: 6 epochs (DECam Sci | Legacy Survey DR10 Ref | Difference Sci − Ref)"
 summary_rows:
   - label: orbit
     value: "a 43.683 AU · e 0.0961 · i 20.977°"

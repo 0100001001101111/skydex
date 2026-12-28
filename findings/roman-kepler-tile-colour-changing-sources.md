@@ -11,22 +11,16 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: '2026-12-13'
 viewer: figure
 images:
-  cutout: null
-  cutout_label: null
   cutouts:
-  - src: findings/assets/roman-kepler-tile-colour-changing-sources/fig_screen.png
-    label: 'Delta-colour range versus significance for sources with at least 2 usable epochs (sampled points) and frozen-screen passers (x). Lines are the frozen D=0.35 mag and S=6 gates.'
-  - src: findings/assets/roman-kepler-tile-colour-changing-sources/fig_epoch_colours.png
-    label: 'Epoch F062-F158 colours for the 24 pixel finalists; PASS labels use the final verdicts after the visual override recorded in the rules.'
-  - src: findings/assets/roman-kepler-tile-colour-changing-sources/montage_finalists.png
-    label: 'L2 pixel stamps (25x25 px) for the 10 pixel-PASS finalists at both extreme epochs in both primary filters. All 24 finalist montages were viewed before verdicts were finalised.'
+  - src: "findings/assets/roman-kepler-tile-colour-changing-sources/montage_finalists.png"
+    label: "L2 pixel stamps (25x25 px) for the 10 pixel-PASS finalists at both extreme epochs in both primary filters. All 24 finalist montages were viewed before verdicts were finalised."
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: findings/assets/roman-kepler-tile-colour-changing-sources/fig_screen.png
-  figure_caption: 'Delta-colour screen plane for the 1043 overlap sub-tile in the 1087 Kepler footprint.'
+  figure: "findings/assets/roman-kepler-tile-colour-changing-sources/fig_screen.png"
+  figure_caption: "Delta-colour screen plane for the 1043 overlap sub-tile in the 1087 Kepler footprint."
 coords:
   ra_deg: null
   dec_deg: null
@@ -103,3 +97,5 @@ Gaia DR4 vari_summary cones (5 arcsec, proper-motion propagated to the Roman med
 ## Limits and not checked
 
 Program 1087 contributes no colour denominator (F146 only). The overlap sample is one 1043 pointing and three epochs in two filters; sources entering only after epoch 0 in F062 are absent because the master list is epoch-0 F062 anchored (stated completeness limit). Latent predecessors outside the 24-exposure sel set and other programs were not checked. Gaia DR4 disposition uses vari_summary only (presence/period tables of sibling searches were not re-queried); SIMBAD is a cone disposition, not a spectroscopic classification. Ensemble diagnostic computed after the frozen screen (not used to retune any gate): eligible 17679 sources; C1-C0 median -0.025 mag MAD-scatter 0.148; C2-C0 median 0.080 mag MAD-scatter 0.148, so E0-E2 colour differences carry an ensemble offset that the scramble and wrong-star controls absorb only at population level. Pixel injections were not run; injection efficiency is catalogue-level only, as stated in the frozen rules.
+
+![Epoch F062-F158 colours for the 24 pixel finalists; PASS labels use the final verdicts after the visual override recorded in the rules.](findings/assets/roman-kepler-tile-colour-changing-sources/fig_epoch_colours.png)

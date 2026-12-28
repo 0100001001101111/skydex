@@ -18,7 +18,7 @@ uat:
   - "Galaxy photometry"
   - "Galaxy structure"
 
-viewer: figure
+viewer: data-plot
 
 images:
   cutouts:
@@ -90,6 +90,26 @@ known_check:
   result: "Zero LSB, UDG, or local-galaxy matches at HSC-UDG J022120.8-052708 across all archives; nearest SIMBAD entry is a z = 0.548 galaxy 21.9 arcsec away, nearest Gaia star is G = 20.58 at 8.5 arcsec south (masked), and nearest NED entries are z = 0.923 (4.3 arcsec) and z = 0.219 (8.6 arcsec) background infrared sources."
 
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/hsc-ls-extreme-udg-j022120-xmm-lss/radial_profiles.csv
+  plot:
+    mode: "scatter"
+    x_label: "Distance from the center (arcsec)"
+    y_label: "Surface brightness in g (mag per square arcsec)"
+    invert_y: true
+    series:
+    - label: "Subaru HSC"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[0.5, 26.158], [1.5, 26.124], [2.5, 26.336], [3.6, 26.286], [4.9, 26.604], [6.4, 26.617], [8.1, 26.882], [10.1, 27.385], [12.5, 28.174], [15.4, 29.118]]
+    - label: "DECam Legacy Survey"
+      color: "#c83232"
+      style: "points"
+      points: [[0.75, 26.127], [2.25, 26.201], [3.75, 26.197], [5.35, 26.518], [7.2, 26.676], [9.35, 27.127], [12.0, 27.843], [15.25, 28.925], [19.0, 29.217]]
+    - label: "Model"
+      color: "#111827"
+      style: "line"
+      points: [[0.5, 26.232], [1.5, 26.245], [2.5, 26.274], [3.6, 26.332], [4.9, 26.443], [6.4, 26.628], [8.1, 26.935], [10.1, 27.401], [12.5, 28.17], [15.4, 29.401]]
 ---
 
 ## Plain-language summary

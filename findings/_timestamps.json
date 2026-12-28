@@ -12412,6 +12412,10 @@
       "at": "2026-12-11T15:54:38Z",
       "sha": "528d085"
     },
+    "ztf18accdoui-unreported-nuclear-qso-flare": {
+      "at": "2026-12-28T08:01:26Z",
+      "sha": "a56c0f0"
+    },
     "ztf21aaoeqai-unreported-optical-radio-transient": {
       "at": "2026-12-18T13:32:12Z",
       "sha": "0f21cde"
@@ -22549,7 +22553,9 @@
     "4647": "/hd-22877-almost-no-hydrogen",
     "4648": "/wasp-80b-wasp-17b-hats-6b-period-change-claims#followup-six-hd189733-times-on-utc",
     "4649": "/helium-stars-outside-wolf-rayet-catalog",
-    "4653": "/gaia-dr4-2579907518071813120-dark-companion#followup-apogee-spectrum-shows-no-second-star"
+    "4653": "/gaia-dr4-2579907518071813120-dark-companion#followup-apogee-spectrum-shows-no-second-star",
+    "4654": "/decam-archive-32-tnos-landi",
+    "4655": "/ztf18accdoui-unreported-nuclear-qso-flare"
   },
   "verifications": {
     "jws059": [

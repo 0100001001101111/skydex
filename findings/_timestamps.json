@@ -6028,6 +6028,10 @@
       "at": "2026-12-13T16:28:35Z",
       "sha": "b46da1a"
     },
+    "kic-6629106-kic-3731292-changing-pulses": {
+      "at": "2026-12-28T07:01:38Z",
+      "sha": "220d3bd"
+    },
     "kic-7505473-t-dwarf-companion": {
       "at": "2026-12-25T01:08:05Z",
       "sha": "0881bc1"
@@ -6035,6 +6039,10 @@
     "kic-7879399-eclipse-timing": {
       "at": "2026-12-14T07:13:15Z",
       "sha": "23b13cf"
+    },
+    "kic-8246833-broken-beat": {
+      "at": "2026-12-28T07:01:56Z",
+      "sha": "48473fc"
     },
     "kic-9632829-self-lensing-binaries": {
       "at": "2026-12-27T02:47:32Z",
@@ -22480,7 +22488,9 @@
     "4624": "/gaia-four-block-periods#followup-eleven-minute-star",
     "4626": "/gaia-dr4-2091067362782109440-dark-companion#followup-orbit-holds-two-parallaxes-mixed",
     "4636": "/gaia-dr4-495715027840552192-dark-companion#followup-independent-orbit-and-ultraviolet",
-    "4637": "/nscn-v3-0182-0191-0196#followup-tess-ztf-pan-starrs-arc-2010-2026-pixel-check"
+    "4637": "/nscn-v3-0182-0191-0196#followup-tess-ztf-pan-starrs-arc-2010-2026-pixel-check",
+    "4638": "/kic-6629106-kic-3731292-changing-pulses",
+    "4639": "/kic-8246833-broken-beat"
   },
   "verifications": {
     "jws059": [

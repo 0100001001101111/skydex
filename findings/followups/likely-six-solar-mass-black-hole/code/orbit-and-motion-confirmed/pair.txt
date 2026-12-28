@@ -1,0 +1,15 @@
+best fit F 2.73 at e 0.4, size 0.432
+host 1.7: 1 equal normal star(s): largest F 0.35 at 2.20 suns each
+host 1.7: 2 equal normal star(s): largest F 0.96 at 1.75 suns each
+host 1.7: 3 equal normal star(s): largest F 1.58 at 1.60 suns each
+host 1.7: 4 equal normal star(s): largest F 2.26 at 1.35 suns each
+host 2.7: 1 equal normal star(s): largest F 0.18 at 2.15 suns each
+host 2.7: 2 equal normal star(s): largest F 0.61 at 1.75 suns each
+host 2.7: 3 equal normal star(s): largest F 1.09 at 1.60 suns each
+host 2.7: 4 equal normal star(s): largest F 1.65 at 1.35 suns each
+F from positions: 0.1/2.5% [1.31 1.92]
+dark companion 2.5% limit for host 0.4, 1.0, 2.7: [2.57, 3.28, 4.74]
+planted F 0.6: recovered 50/97.5/max [0.71 2.29 2.98] as high as real 4 /300
+F without one visit: lowest [2.63 2.7  2.71 2.72] highest [4.35 4.38 5.73]
+F without the two that lower it most: 2.60 (e 0.4)
+chain without those two visits: F [1.65 2.31 3.5 ] -> companion for host 2.7 at least 4.34

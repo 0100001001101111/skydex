@@ -1,0 +1,32 @@
+template T 4500 vb 8 logg 2.3: gain over a line-free spectrum 61.9, K +70 systemic +0, ln gain of motion 35.6
+template T 5003 vb 8 logg 2.6: gain over a line-free spectrum 66.0, K +130 systemic +20, ln gain of motion 34.0
+template T 5100 vb 9 logg 2.7: gain over a line-free spectrum 109.9, K +70 systemic +0, ln gain of motion 32.5
+template T 5450 vb 5 logg 3.5: gain over a line-free spectrum 131.7, K +100 systemic +10, ln gain of motion 29.4
+template T 5934 vb 26 logg 3.4: gain over a line-free spectrum 184.3, K +120 systemic +10, ln gain of motion 25.4
+template T 6330 vb 26 logg 3.7: gain over a line-free spectrum 217.4, K +110 systemic +10, ln gain of motion 22.1
+template T 6707 vb 72 logg 3.2: gain over a line-free spectrum 273.5, K +150 systemic +20, ln gain of motion 13.7
+template T 6809 vb 29 logg 3.4: gain over a line-free spectrum 260.4, K +110 systemic +10, ln gain of motion 23.3
+template T 7379 vb 72 logg 3.2: gain over a line-free spectrum 328.9, K +160 systemic +10, ln gain of motion 12.4
+template T 7486 vb 17 logg 3.2: gain over a line-free spectrum 337.3, K +140 systemic +10, ln gain of motion 22.9
+template T 8028 vb 94 logg 3.7: gain over a line-free spectrum 319.8, K +150 systemic +20, ln gain of motion 6.7
+template T 8268 vb 10 logg 3.3: gain over a line-free spectrum 79.5, K +70 systemic +0, ln gain of motion 33.7
+template T 8446 vb 79 logg 3.5: gain over a line-free spectrum 360.3, K +90 systemic +0, ln gain of motion 8.2
+template T 8661 vb 22 logg 3.6: gain over a line-free spectrum 363.4, K +120 systemic +0, ln gain of motion 14.8
+template T 9359 vb 93 logg 3.2: gain over a line-free spectrum 357.1, K +70 systemic -10, ln gain of motion 5.4
+template T 9372 vb 23 logg 3.0: gain over a line-free spectrum 331.4, K +150 systemic -10, ln gain of motion 2.6
+template 8661. K [ 60.21  84.28 116.04 164.97 257.92] e [0.37 0.52 0.64 0.73 0.86] mass function from speeds [ 2.51  5.27 10.86 21.98 46.75] light-centre/host orbit [0.46 0.59 0.74 0.91 1.13] effective orbits 3953
+   host 0.5 : companion from speeds alone (tilt 77 deg) [ 3.56  6.62 12.75 24.86 51.8 ]
+   host 1.7 : companion from speeds alone (tilt 77 deg) [ 4.94  8.31 14.7  26.99 54.06]
+   host 2.7 : companion from speeds alone (tilt 77 deg) [ 5.84  9.46 16.1  28.61 55.85]
+template 8446. K [ 34.13  58.66  96.32 159.03 245.98] e [0.29 0.43 0.61 0.76 0.88] mass function from speeds [ 0.36  1.92  6.76 20.82 52.04] light-centre/host orbit [0.42 0.57 0.83 1.24 2.28] effective orbits 8421
+   host 0.5 : companion from speeds alone (tilt 77 deg) [ 0.93  2.87  8.26 23.6  57.56]
+   host 1.7 : companion from speeds alone (tilt 77 deg) [ 1.63  4.14 10.04 25.72 59.83]
+   host 2.7 : companion from speeds alone (tilt 77 deg) [ 2.08  4.96 11.28 27.32 61.63]
+template 9358. K [ 25.54  49.57  91.42 153.82 246.45] e [0.29 0.46 0.64 0.8  0.89] mass function from speeds [ 0.13  1.02  5.02 17.46 47.2 ] light-centre/host orbit [0.44 0.6  0.91 1.64 3.46] effective orbits 7610
+   host 0.5 : companion from speeds alone (tilt 77 deg) [ 0.53  1.81  6.35 19.94 52.29]
+   host 1.7 : companion from speeds alone (tilt 77 deg) [ 1.01  2.83  8.01 22.02 54.55]
+   host 2.7 : companion from speeds alone (tilt 77 deg) [ 1.31  3.49  9.15 23.57 56.34]
+template 7485. K [ 60.72  80.72 106.52 145.41 223.02] e [0.36 0.5  0.61 0.69 0.79] mass function from speeds [ 2.59  4.99  9.42 19.18 42.72] light-centre/host orbit [0.47 0.6  0.74 0.91 1.09] effective orbits 2367
+   host 0.5 : companion from speeds alone (tilt 77 deg) [ 3.64  6.32 11.18 21.81 47.42]
+   host 1.7 : companion from speeds alone (tilt 77 deg) [ 5.04  7.98 13.08 23.92 49.66]
+   host 2.7 : companion from speeds alone (tilt 77 deg) [ 5.95  9.11 14.43 25.5  51.43]

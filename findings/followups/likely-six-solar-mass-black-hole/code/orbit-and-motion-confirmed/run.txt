@@ -1,0 +1,11 @@
+visits used 41
+T 6809 vb 29: chi2/n 0.77 | ln BF predicted K vs constant +41.2 (shuffled 50/95/max [-4.1  8.4 16.7], as good 0/90) | free K best +80 gain 42.8 (shuffled 95/max [12.1 18.4], as good 0/90)
+T 6707 vb 72: chi2/n 0.78 | ln BF predicted K vs constant +21.7 (shuffled 50/95/max [-4.9  5.3  9.8], as good 0/90) | free K best +90 gain 23.8 (shuffled 95/max [ 8.1 19.9], as good 0/90)
+T 7486 vb 17: chi2/n 0.77 | ln BF predicted K vs constant +41.4 (shuffled 50/95/max [-2.9  8.9 15.5], as good 0/90) | free K best +100 gain 42.9 (shuffled 95/max [13.  26.1], as good 0/90)
+T 7379 vb 72: chi2/n 0.77 | ln BF predicted K vs constant +20.1 (shuffled 50/95/max [-2.5  4.7 12.3], as good 0/90) | free K best +90 gain 21.8 (shuffled 95/max [ 7.5 21.5], as good 0/90)
+T 8268 vb 10: chi2/n 0.78 | ln BF predicted K vs constant +60.9 (shuffled 50/95/max [ 3.7 21.2 37.9], as good 0/90) | free K best +100 gain 64.1 (shuffled 95/max [24.2 41.7], as good 0/90)
+T 8028 vb 94: chi2/n 0.78 | ln BF predicted K vs constant +9.5 (shuffled 50/95/max [-2.3  2.1  8.5], as good 0/90) | free K best +80 gain 10.0 (shuffled 95/max [ 3.6 14.1], as good 1/90)
+T 8661 vb 22: chi2/n 0.78 | ln BF predicted K vs constant +24.9 (shuffled 50/95/max [-2.4  4.6 16.3], as good 0/90) | free K best +110 gain 26.5 (shuffled 95/max [ 7. 25.], as good 0/90)
+T 8446 vb 79: chi2/n 0.77 | ln BF predicted K vs constant +11.7 (shuffled 50/95/max [-2.8  2.9 12.8], as good 1/90) | free K best +70 gain 12.3 (shuffled 95/max [ 5.1 20.5], as good 1/90)
+T 9372 vb 23: chi2/n 0.78 | ln BF predicted K vs constant +1.6 (shuffled 50/95/max [ 0.5  9.1 20.1], as good 38/90) | free K best +70 gain 1.9 (shuffled 95/max [10.  31.1], as good 48/90)
+T 9359 vb 93: chi2/n 0.78 | ln BF predicted K vs constant +5.7 (shuffled 50/95/max [-2.6  3.1 17.9], as good 4/90) | free K best +80 gain 6.2 (shuffled 95/max [ 4.7 27.5], as good 4/90)

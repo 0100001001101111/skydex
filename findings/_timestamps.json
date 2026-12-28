@@ -5640,6 +5640,10 @@
       "at": "2026-12-13T17:22:30Z",
       "sha": "6703dce"
     },
+    "j1506-101-minute-dips": {
+      "at": "2026-12-28T05:05:42Z",
+      "sha": "6a1dc32"
+    },
     "j1553-0130-desi-candidate-quasar-triplet": {
       "at": "2026-12-28T03:04:52Z",
       "sha": "45b5a70"
@@ -11063,6 +11067,10 @@
     "twin-red-dwarfs-future-flyby": {
       "at": "2026-12-27T06:50:55Z",
       "sha": "2a91afb"
+    },
+    "two-70-minute-variables": {
+      "at": "2026-12-28T05:06:22Z",
+      "sha": "91e83f6"
     },
     "two-blue-pulsator-candidates-gaia-ztf-tess": {
       "at": "2026-12-27T16:13:03Z",
@@ -22344,7 +22352,9 @@
     "4607": "/decam-archive-32-tnos-landi",
     "4608": "/coralie-speeds-two-units",
     "4609": "/multi-mission-archival-space-surveys#followup-ccor-nova-v8056-sgr",
-    "4610": "/gaia-four-block-periods#followup-period-change-seen-by-tess"
+    "4610": "/gaia-four-block-periods#followup-period-change-seen-by-tess",
+    "4611": "/j1506-101-minute-dips",
+    "4612": "/two-70-minute-variables"
   },
   "verifications": {
     "jws059": [

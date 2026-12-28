@@ -7972,6 +7972,10 @@
       "at": "2026-12-23T21:46:01Z",
       "sha": "58ee6a8"
     },
+    "roman-1089-j1200407m184937": {
+      "at": "2026-12-28T17:37:30Z",
+      "sha": "dfda27f"
+    },
     "roman-1089-j1201572m191500": {
       "at": "2026-12-18T22:28:44Z",
       "sha": "3eebd03"
@@ -23303,7 +23307,8 @@
     "4836": "/spektr-rg-gaia-dr4",
     "4837": "/2m1807-spitzer-null",
     "4838": "/hst-go17424-jwst-go8258-uv-lyc-candidate-catalog",
-    "4840": "/j0406-2517-galaxy-flare-2016"
+    "4840": "/j0406-2517-galaxy-flare-2016",
+    "4841": "/roman-1089-j1200407m184937"
   },
   "verifications": {
     "jws059": [

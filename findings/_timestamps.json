@@ -4084,6 +4084,10 @@
       "at": "2026-12-19T15:31:55Z",
       "sha": "ad762d2"
     },
+    "gaia-dr4-four-uncataloged-extreme-outbursts": {
+      "at": "2026-12-28T08:10:56Z",
+      "sha": "ca6dcaa"
+    },
     "gaia-dr4-fourteen-microlensing-candidates": {
       "at": "2026-12-27T14:56:44Z",
       "sha": "eed7c6b"
@@ -22561,7 +22565,8 @@
     "4654": "/decam-archive-32-tnos-landi",
     "4655": "/ztf18accdoui-unreported-nuclear-qso-flare",
     "4656": "/tic-204875167-planet-candidate",
-    "4657": "/decam-archive-32-tnos-landi"
+    "4657": "/decam-archive-32-tnos-landi",
+    "4658": "/gaia-dr4-four-uncataloged-extreme-outbursts"
   },
   "verifications": {
     "jws059": [

@@ -10,7 +10,7 @@ uat:
 - Centaur group
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank), with Claude (Anthropic)
+discoverer: Frank Liao (@AMongolNamedFrank)
 discovered_date: '2026-12-24'
 viewer: solar-orbit
 coords:

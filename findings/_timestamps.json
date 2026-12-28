@@ -4508,6 +4508,10 @@
       "at": "2026-12-19T15:31:22Z",
       "sha": "888c329"
     },
+    "gaia-dr4-multisurvey-audit": {
+      "at": "2026-12-28T23:39:12Z",
+      "sha": "add470e"
+    },
     "gaia-dr4-mw-lmc-dark-subhalo-wake-limits": {
       "at": "2026-12-26T05:42:47Z",
       "sha": "e08c601"
@@ -23708,7 +23712,8 @@
     "4939": "/ucac4-628-101590#followup-triple-confirmed-and-gaia-sees-the-giant-dim",
     "4940": "/lmc-bar-four-massive-star-episodic-events",
     "4941": "/sixty-stars-pattern-przybylskis-star",
-    "4942": "/tyc-3549-277-1-mass-mismatch#followup-one-bad-spectrum-explains-the-mismatch"
+    "4942": "/tyc-3549-277-1-mass-mismatch#followup-one-bad-spectrum-explains-the-mismatch",
+    "4943": "/gaia-dr4-multisurvey-audit"
   },
   "verifications": {
     "jws059": [

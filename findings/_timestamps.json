@@ -16078,6 +16078,10 @@
       "at": "2026-12-16T22:49:20Z",
       "sha": "8e7d3a9"
     },
+    "two-gaia-dr4-sb2-eclipse-confirmations/tic-358108126-orbit-turns-as-einstein-predicts": {
+      "at": "2026-12-28T01:48:49Z",
+      "sha": "37091de"
+    },
     "two-gaia-dr4-sb2-tess-eclipsers/tic-141819874-third-star-weighed": {
       "at": "2026-12-28T00:33:42Z",
       "sha": "eda2ebc"
@@ -22120,7 +22124,8 @@
     "4559": "/perpignan-eclipse-forecasts",
     "4560": "/hd-22877-almost-no-hydrogen",
     "4561": "/v-sagittae-2083-merger-orbit-test",
-    "4562": "/grb-230309a-tess-optical#followup-grb-230309a-flare-templates"
+    "4562": "/grb-230309a-tess-optical#followup-grb-230309a-flare-templates",
+    "4563": "/two-gaia-dr4-sb2-eclipse-confirmations#followup-tic-358108126-orbit-turns-as-einstein-predicts"
   },
   "verifications": {
     "jws059": [

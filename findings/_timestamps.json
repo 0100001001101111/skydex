@@ -4872,6 +4872,10 @@
       "at": "2026-12-13T10:50:32Z",
       "sha": "52e3e1b"
     },
+    "gaia-dr4-ztf-edge-on-binaries-self-lensing-null": {
+      "at": "2026-12-28T13:42:23Z",
+      "sha": "b83110e"
+    },
     "gaia-dr4-ztf-pn-binary-central-stars": {
       "at": "2026-12-15T00:31:14Z",
       "sha": "055a1e3"
@@ -15178,6 +15182,10 @@
       "at": "2026-12-14T20:59:59Z",
       "sha": "9ddd049"
     },
+    "likely-six-solar-mass-black-hole/orbit-and-motion-confirmed": {
+      "at": "2026-12-28T13:41:07Z",
+      "sha": "393a574"
+    },
     "lofar-dr3-j0902-4534-orc/live-lotss-flux-morphology-audit": {
       "at": "2026-12-15T22:07:03Z",
       "sha": "d011906"
@@ -22987,7 +22995,10 @@
     "4750": "/two-short-period-white-dwarfs-not-shown-to-be-binaries",
     "4751": "/gaia-dr4-close-stellar-encounter-update",
     "4752": "/flares-in-galaxy-centers-2014-2020",
-    "4753": "/no-clear-laser-line-865698-stars"
+    "4753": "/no-clear-laser-line-865698-stars",
+    "4754": "/likely-six-solar-mass-black-hole#followup-orbit-and-motion-confirmed",
+    "4755": "/gaia-dr4-close-stellar-encounter-update",
+    "4756": "/gaia-dr4-ztf-edge-on-binaries-self-lensing-null"
   },
   "verifications": {
     "jws059": [

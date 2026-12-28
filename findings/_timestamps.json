@@ -16110,6 +16110,10 @@
       "at": "2026-12-13T06:14:05Z",
       "sha": "fbefe54"
     },
+    "two-more-gaia-dr4-sb2-tess-eclipsers/tic-33065877-orbit-turns-as-relativity-predicts": {
+      "at": "2026-12-28T02:20:50Z",
+      "sha": "7f1fdc7"
+    },
     "two-nearby-wd-ns-candidate-orbits-confirmed-from-ground/host-mass-hidden-light-age-test": {
       "at": "2026-12-24T06:06:22Z",
       "sha": "0ff3541"
@@ -22148,7 +22152,8 @@
     "4564": "/yz-cep-2015-infrared-brightening",
     "4565": "/poss2-plate-dates-and-times#followup-where-the-day-is-lost",
     "4566": "/flares-in-galaxy-centers-2014-2020",
-    "4567": "/orphan-pan-starrs-tracklet-linked-2014-2022-p10ek85"
+    "4567": "/orphan-pan-starrs-tracklet-linked-2014-2022-p10ek85",
+    "4568": "/two-more-gaia-dr4-sb2-tess-eclipsers#followup-tic-33065877-orbit-turns-as-relativity-predicts"
   },
   "verifications": {
     "jws059": [

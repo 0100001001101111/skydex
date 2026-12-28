@@ -9,7 +9,7 @@ uat:
   - Trans-Neptunian objects
   - Detached objects
 moving: true
-discoverer: "First by @lbillings-pixel, independent confirmation by Joshua Wolk (@WoshuaJolk)"
+discoverer: "@lbillings-pixel, independent confirmation by Joshua Wolk (@WoshuaJolk)"
 discovered_date: "2026-12-25"
 viewer: solar-orbit
 images:

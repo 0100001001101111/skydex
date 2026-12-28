@@ -10,7 +10,7 @@ uat:
   - Detached objects
 moving: true
 withdrawn: true
-discoverer: "First by @lbillings-pixel, independent confirmation by Joshua Wolk (@WoshuaJolk)"
+discoverer: "@lbillings-pixel, independent confirmation by Joshua Wolk (@WoshuaJolk)"
 discovered_date: "2026-12-25"
 viewer: solar-orbit
 images:

@@ -15,22 +15,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/tess-8yr-compact-binary-etv-pdot-survey/etv_pdot_survey_summary.webp
+  figure: "findings/assets/tess-8yr-compact-binary-etv-pdot-survey/etv_pdot_survey_summary.webp"
   figure_caption: "8-yr TESS compact-binary Pdot sensitivity (215 modelled), ATO J306+42 & EP Dra ETVs, and AA Dor linear control"
   crosshair: false
-  cutout_label: "8-yr TESS compact-binary timing reach, flagship ETV curves, and AA Dor null control"
   scale_label: "728 compact EBs · 215 modelled · 1,760/1,760 S1–S110 cubes"
-  cutouts:
-    - src: findings/assets/tess-8yr-compact-binary-etv-pdot-survey/etv_pdot_survey_summary.webp
-      label: "Survey Pdot reach (215 modelled), ATO J306.2869+42.7907 (16.7σ), EP Dra (11.1σ), and AA Dor control"
-    - src: findings/assets/tess-8yr-compact-binary-etv-pdot-survey/ato_j306_2869_etv.webp
-      label: "ATO J306.2869+42.7907 (TIC 193800883): 16.7σ O−C curvature, smeared eclipse template, and 1.6\" S75 WCS centroid"
-    - src: findings/assets/tess-8yr-compact-binary-etv-pdot-survey/ep_dra_etv.webp
-      label: "EP Dra (TIC 258799357): 40-sector 11.1σ O−C curvature, phase profile, and 2.1\" S56 WCS centroid"
-    - src: findings/assets/tess-8yr-compact-binary-etv-pdot-survey/asassn_v_j090756_etv.webp
-      label: "ASASSN-V J090756.65+715859.5 (TIC 356659664): 10.8σ positive-Pdot O−C curve, phase profile, and WCS centroid"
-    - src: findings/assets/tess-8yr-compact-binary-etv-pdot-survey/aa_dor_null_control.webp
-      label: "AA Dor (TIC 425064757): 41-sector linear control (0.35 s median precision, 3σ |Pdot| < 1.20×10^-12 s/s)"
 coords: null
 identifiers: []
 summary_rows:
@@ -114,3 +102,11 @@ Of 728 observed systems, 564 yielded reliable eclipse timings (3,055 star-sector
 ## Discussion
 
 Over an 8-year TESS baseline, most stars have 3–7 distinct visits, leaving a pure quadratic period derivative degenerate with a long-period (>15 yr) LTTE arc, while faint ultracompact double white dwarfs (e.g., ZTF J1539+5027 at T = 20.6, SDSS J0651+2844 at T = 19.4) remain below TESS timing reach. Four of the six Gaia DR4 TAP query slices aborted on server limits during catalog assembly, leaving additional faint Gaia DR4 eclipsing systems outside this first pass. Archival pre-TESS eclipse timings (ZTF, ATLAS, CRTS) and targeted ground-based high-cadence photometry over the next 3–5 years are the decisive test to determine whether ATO J306.2869+42.7907, EP Dra, and ASASSN-V J090756.65+715859.5 reverse sign (quasi-periodic Applegate/Lanza magnetic modulation) or trace coherent Keplerian LTTE orbits.
+
+![ATO J306.2869+42.7907 (TIC 193800883): 16.7σ O−C curvature, smeared eclipse template, and 1.6" S75 WCS centroid](findings/assets/tess-8yr-compact-binary-etv-pdot-survey/ato_j306_2869_etv.webp)
+
+![EP Dra (TIC 258799357): 40-sector 11.1σ O−C curvature, phase profile, and 2.1" S56 WCS centroid](findings/assets/tess-8yr-compact-binary-etv-pdot-survey/ep_dra_etv.webp)
+
+![ASASSN-V J090756.65+715859.5 (TIC 356659664): 10.8σ positive-Pdot O−C curve, phase profile, and WCS centroid](findings/assets/tess-8yr-compact-binary-etv-pdot-survey/asassn_v_j090756_etv.webp)
+
+![AA Dor (TIC 425064757): 41-sector linear control (0.35 s median precision, 3σ |Pdot| < 1.20×10^-12 s/s)](findings/assets/tess-8yr-compact-binary-etv-pdot-survey/aa_dor_null_control.webp)

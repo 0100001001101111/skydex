@@ -13,15 +13,13 @@ discoverer: "Sean League, Alexandre Santana"
 discovered_date: "2026-10-14"
 viewer: data-plot
 images:
-  cutout: findings/assets/tic-422106434-ground-confirmed/finder_close.webp
-  cutout_label: "Close finder chart, 8 × 8 arcmin, DSS2 red (N up, E left); TIC 422106434 marked in red"
   fov_arcsec: 480
-  survey: auto
+  survey: "auto"
   blink_surveys:
-    - dss2
-    - ps1
+  - "dss2"
+  - "ps1"
   scale_label: "1 arcmin bar"
-  figure: findings/assets/tic-422106434-ground-confirmed/ground_lightcurve.webp
+  figure: "findings/assets/tic-422106434-ground-confirmed/ground_lightcurve.webp"
   figure_caption: "Ground-based light curve of TIC 422106434 from Setúbal on 2026 October 31 to November 1; comparison stars stay level while the target fades to 0.682 of its opening light."
 coords:
   ra_deg: 335.715958
@@ -261,3 +259,5 @@ The ground minimum is BJD(TDB) 2461345.5292, 3.8 min later than the prediction a
 
 ## Discussion
 One ground minimum does not revise the period, and the secondary eclipse has not yet been checked from the ground. The individual masses, radii, and spectral types are still open, and Gaia DR3 shows strong radial-velocity variability (amplitude about 97 km/s) but publishes no orbit. A ground light curve of the secondary eclipse and a radial-velocity orbit would measure the component masses and confirm the eccentricity.
+
+![Close finder chart, 8 × 8 arcmin, DSS2 red (N up, E left); TIC 422106434 marked in red](findings/assets/tic-422106434-ground-confirmed/finder_close.webp)

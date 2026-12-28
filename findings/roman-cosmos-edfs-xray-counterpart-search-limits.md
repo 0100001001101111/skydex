@@ -11,18 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-cosmos-edfs-xray-counterpart-search-limits/sep_hist_1049.png
-    label: 'COSMOS (program 1049): counts of SIMBAD X-ray sources by separation to the nearest deduplicated Roman source, real positions (113 sources) against the mean of four +-40 arcsec shifted controls. The excess is only in the first 1 arcsec bin.'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-cosmos-edfs-xray-counterpart-search-limits/sep_hist_1049.png"
+  figure_caption: "COSMOS (program 1049): counts of SIMBAD X-ray sources by separation to the nearest deduplicated Roman source, real positions (113 sources) against the mean of four +-40 arcsec shifted controls. The excess is only in the first 1 arcsec bin."
 coords:
   ra_deg: null
   dec_deg: null

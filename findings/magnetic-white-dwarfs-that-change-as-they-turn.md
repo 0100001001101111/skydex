@@ -14,7 +14,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-26"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 60
@@ -119,6 +119,21 @@ known_check:
   sources: ["NASA ADS full text", "SIMBAD", "VSX and VizieR", "Gaia DR4", "arXiv", "Transient Name Server (stored lists, 2000 to 2026)", "Skydex"]
   result: "SDSS J1630+2724: magnetic (arXiv:2407.04827), turning in 14.86 hours (arXiv:2507.06102); fits to one spectrum each in arXiv:2301.08862 and arXiv:2609.31565; none of them, nor arXiv:2501.05649 on double-faced white dwarfs, reports changing lines. CSO 572: turn in VSX, field in arXiv:2602.07246 and arXiv:2609.31565. WD J1838-4113: period in Gaia DR4 (37.336525 per day); arXiv:2612.07689 on fast massive white dwarfs does not name it, but mentions 49 unnamed variables. Seven pairs: periods in Gaia DR4; VSX has J0915-2747 as VAR with this period, J0223+2329 as an eclipsing star with another period and J2044+1610 as a contact pair with twice the period (from 2020ApJS..249...18C, which also suspects J0000+6418 with this period); none is in PolarCat (arXiv:2505.10337), arXiv:2412.15153 or the DESI lists of cataclysmic variables (arXiv:2607.22836, 2026ApJS..282...26H). SDSS-V observed J0452-0228 as a possible compact binary, so its team may know more. On Skydex, white-dwarfs-opposite-colours lists SDSS J1630+2724 and CSO 572 as comparison stars. NASA ADS, all ten stars by name: nothing on these changes. Full log: findings/code/magnetic-white-dwarfs-that-change-as-they-turn/searches.json."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/magnetic-white-dwarfs-that-change-as-they-turn/spectra_j1630.csv
+  plot:
+    mode: "spectrum"
+    x_label: "Wavelength (Å)"
+    y_label: "Flux (10⁻¹⁷ erg/s/cm²/Å)"
+    series:
+    - label: "8 July 2011"
+      color: "#1d4ed8"
+      style: "line"
+      points: [[6255.4963, 17.637], [6265.9729, 18.689], [6275.7529, 17.208], [6285.5371, 16.64], [6295.3271, 17.117], [6305.12, 17.466], [6314.92, 17.518], [6325.42, 17.358], [6335.9243, 17.892], [6345.7343, 17.423], [6355.5471, 16.88], [6365.3671, 17.225], [6375.1871, 16.35], [6385.0129, 16.547], [6394.8429, 16.9], [6404.6757, 16.338], [6415.2162, 16.154], [6425.7586, 16.417], [6435.6071, 16.804], [6445.4529, 15.907], [6455.3057, 15.661], [6465.1629, 14.361], [6475.0229, 14.302], [6484.89, 14.397], [6494.75, 13.535], [6504.6229, 14.374], [6514.5, 14.309], [6525.0825, 11.8405], [6535.6743, 10.179], [6545.5557, 11.878], [6555.45, 12.927], [6565.3414, 15.142], [6575.2386, 14.771], [6585.1386, 15.459], [6595.0414, 14.87], [6604.9486, 15.085], [6614.86, 15.009], [6624.7729, 15.684], [6634.6914, 16.023], [6644.6114, 15.593], [6654.5357, 15.387], [6664.4643, 15.022], [6674.3943, 15.162], [6684.33, 14.955], [6694.27, 15.066], [6704.21, 14.946], [6714.15, 15.261], [6724.1, 15.753], [6734.0486, 15.21], [6744.0029, 15.46], [6753.96, 14.483], [6763.92, 13.884], [6773.8829, 15.559], [6783.8514, 14.575], [6793.8186, 14.603], [6804.505, 14.1005], [6815.1943, 13.659], [6825.1743, 14.142], [6834.4433, 13.73], [6844.4275, 12.909]]
+    - label: "7 July 2011"
+      color: "#c83232"
+      style: "line"
+      points: [[6255.3525, 15.5045], [6265.8286, 16.924], [6275.61, 16.088], [6285.3957, 16.587], [6295.1857, 16.594], [6304.98, 16.52], [6314.78, 15.789], [6325.28, 16.908], [6335.7857, 16.487], [6345.5957, 15.641], [6355.4129, 15.604], [6365.23, 16.863], [6375.05, 16.178], [6384.8786, 15.381], [6394.7086, 16.556], [6404.5429, 16.544], [6415.0813, 15.6], [6425.6286, 15.659], [6435.4743, 14.95], [6445.3214, 15.588], [6455.1757, 14.839], [6465.0329, 15.653], [6474.8929, 15.359], [6484.76, 14.957], [6494.63, 15.564], [6504.5, 14.933], [6514.3729, 14.678], [6524.96, 14.6495], [6535.5471, 15.477], [6545.4343, 15.302], [6555.3243, 14.714], [6565.2186, 14.976], [6575.1157, 15.144], [6585.0171, 16.174], [6594.9229, 14.397], [6604.8286, 15.475], [6614.74, 15.597], [6624.6571, 14.313], [6634.5743, 15.144], [6644.4957, 14.535], [6654.4214, 15.856], [6664.3486, 14.952], [6674.28, 15.042], [6684.2143, 14.985], [6694.1514, 14.636], [6704.0986, 14.925], [6714.04, 14.868], [6723.99, 14.727], [6733.94, 15.416], [6741.7625, 14.5475], [6753.8514, 15.294], [6763.8129, 14.476], [6773.7786, 14.861], [6783.7457, 14.537], [6794.4263, 14.2385], [6805.1129, 15.008], [6815.0886, 14.891], [6825.0686, 14.686], [6835.0543, 14.724], [6845.0386, 14.269]]
 ---
 
 ## Plain-language summary

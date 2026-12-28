@@ -17,16 +17,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/gaia-dr4-23m-rvs-emission-dpac-bug-dib-map/rvs_spectral_gallery.webp
+  figure: "findings/assets/gaia-dr4-23m-rvs-emission-dpac-bug-dib-map/rvs_spectral_gallery.webp"
   figure_caption: "Gaia DR4 22.92M-spectrum RVS gallery: rescued inv_rv disk emitters, 7/30 emitters with DPAC_em=0.0, and HVS/SB2 forensics"
   crosshair: false
-  cutout_label: "Gaia DR4 RVS spectral gallery (emitters & forensics) and 1.07M-star 14%-sky 2D 8620 Å DIB map"
   scale_label: "22,915,372 Gaia DR4 RVS spectra · 846-870 nm (R=11,500) · 505,381 real nulls"
-  cutouts:
-    - src: findings/assets/gaia-dr4-23m-rvs-emission-dpac-bug-dib-map/rvs_spectral_gallery.webp
-      label: "Rescued double-peaked inv_rv emitters, 7/30 unflagged emitters with documented inv_rv misalignment, A/F Pa15 blend, and HVS audit"
-    - src: findings/assets/gaia-dr4-23m-rvs-emission-dpac-bug-dib-map/dib_8620_allsky_3d_map.webp
-      label: "14.0%-sky 2D 8620 Å DIB excess map (1,069,727 warm stars, 1,722/12,288 HEALPix nside=32 pixels), latitude profile, and 107 parallax sightlines"
 coords: null
 identifiers: []
 summary_rows:
@@ -128,3 +122,5 @@ All seven show an opposite-sign displacement between DPAC's failed `radial_veloc
 ## Discussion
 
 Because this sweep spans `9.0%` (`589/6,535`) of Gaia DR4 `RvsMeanSpectrum` uniformly across the sky, full-archive processing with an expanded `±1,000 km/s` emission lag window should recover `~1,700` strong emitters and several hundred emitters carrying `fraction_emission_lines = 0.0` under `invalid_radial_velocity = True`, demonstrating that users selecting emission-line stars should not rely on `fraction_emission_lines` alone. For SB2s and faint HVS, phase smearing and `Pa15` blending limit mean-spectrum searches primarily to cool wide-split binaries, making epoch-level `RvsEpochSpectrum` analysis and optical spectroscopy of `Gaia DR4 4399927741139830144` and the four uncataloged emitters the decisive next tests.
+
+![14.0%-sky 2D 8620 Å DIB excess map (1,069,727 warm stars, 1,722/12,288 HEALPix nside=32 pixels), latitude profile, and 107 parallax sightlines](findings/assets/gaia-dr4-23m-rvs-emission-dpac-bug-dib-map/dib_8620_allsky_3d_map.webp)

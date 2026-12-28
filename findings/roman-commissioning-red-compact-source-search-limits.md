@@ -11,40 +11,17 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: figure
 images:
-  cutout: null
-  cutout_label: null
   cutouts:
-  - src: findings/assets/roman-commissioning-red-compact-source-search-limits/passer_262d7220_p73d2690.webp
-    label: 'Program 1084 candidate RA 262.722032, Dec +73.269039: Roman L3 F158 (left), F184 (centre), F129 or F106 (right) cutouts, 4.4 arcsec across, red cross at the catalogue position; asinh stretch'
-  - src: findings/assets/roman-commissioning-red-compact-source-search-limits/passer_263d4364_p73d1398.webp
-    label: 'Program 1084 candidate RA 263.436398, Dec +73.139771: Roman L3 F158 (left), F184 (centre), F129 or F106 (right) cutouts, 4.4 arcsec across, red cross at the catalogue position; asinh stretch'
-  - src: findings/assets/roman-commissioning-red-compact-source-search-limits/passer_263d6487_p72d9056.webp
-    label: 'Program 1084 candidate RA 263.648652, Dec +72.905626: Roman L3 F158 (left), F184 (centre), F129 or F106 (right) cutouts, 4.4 arcsec across, red cross at the catalogue position; asinh stretch'
-  - src: findings/assets/roman-commissioning-red-compact-source-search-limits/passer_263d7339_p72d8308.webp
-    label: 'Program 1084 candidate RA 263.733944, Dec +72.830769: Roman L3 F158 (left), F184 (centre), F129 or F106 (right) cutouts, 4.4 arcsec across, red cross at the catalogue position; asinh stretch'
-  - src: findings/assets/roman-commissioning-red-compact-source-search-limits/passer_263d7632_p73d2380.webp
-    label: 'Program 1084 candidate RA 263.763170, Dec +73.238024: Roman L3 F158 (left), F184 (centre), F129 or F106 (right) cutouts, 4.4 arcsec across, red cross at the catalogue position; asinh stretch'
-  - src: findings/assets/roman-commissioning-red-compact-source-search-limits/passer_264d4711_p72d8367.webp
-    label: 'Program 1084 candidate RA 264.471109, Dec +72.836680: Roman L3 F158 (left), F184 (centre), F129 or F106 (right) cutouts, 4.4 arcsec across, red cross at the catalogue position; asinh stretch'
-  - src: findings/assets/roman-commissioning-red-compact-source-search-limits/passer_264d5767_p73d4361.webp
-    label: 'Program 1084 candidate RA 264.576706, Dec +73.436100: Roman L3 F158 (left), F184 (centre), F129 or F106 (right) cutouts, 4.4 arcsec across, red cross at the catalogue position; asinh stretch'
-  - src: findings/assets/roman-commissioning-red-compact-source-search-limits/passer_265d4660_p73d3420.webp
-    label: 'Program 1084 candidate RA 265.465982, Dec +73.342036: Roman L3 F158 (left), F184 (centre), F129 or F106 (right) cutouts, 4.4 arcsec across, red cross at the catalogue position; asinh stretch'
-  - src: findings/assets/roman-commissioning-red-compact-source-search-limits/passer_265d6915_p72d9115.webp
-    label: 'Program 1084 candidate RA 265.691478, Dec +72.911537: Roman L3 F158 (left), F184 (centre), F129 or F106 (right) cutouts, 4.4 arcsec across, red cross at the catalogue position; asinh stretch'
-  - src: findings/assets/roman-commissioning-red-compact-source-search-limits/passer_265d8063_p73d1230.webp
-    label: 'Program 1084 candidate RA 265.806330, Dec +73.122971: Roman L3 F158 (left), F184 (centre), F129 or F106 (right) cutouts, 4.4 arcsec across, red cross at the catalogue position; asinh stretch'
-  - src: findings/assets/roman-commissioning-red-compact-source-search-limits/colour_colour_1084.webp
-    label: 'Program 1084 colour-colour density (sources with S/N at least 8 in F129, F158 and F184): red dots are the 99 frozen-cut passers, black crosses the 10 unique pixel passers; dashed lines are the frozen thresholds; the white locus is blackbody colours'
-  - src: findings/assets/roman-commissioning-red-compact-source-search-limits/failed_1062.webp
-    label: 'The single program 1062 frozen passer (RA 59.132096, Dec -49.008738) rejected at pixel level: F158-F184 = 3.79 mag is an F184 mismatch, and the F158 profile fails the compactness and bright-neighbour spike tests (see text)'
+  - src: "findings/assets/roman-commissioning-red-compact-source-search-limits/preview-stamp.webp"
+    label: "First panel: Program 1084 candidate RA 262.722032, Dec +73.269039: Roman L3 F158 (left), F184 (centre), F129 or F106 (right) cutouts, 4.4 arcsec across, red cross at the catalogue position; asinh stretch"
+    crosshair: false
   crosshair: false
   fov_arcsec: 4.4
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: 4.4 arcsec across (passer cutouts)
-  figure: findings/assets/roman-commissioning-red-compact-source-search-limits/colour_colour_1084.webp
-  figure_caption: 'Program 1084 colour-colour density (sources with S/N at least 8 in F129, F158 and F184): red dots are the 99 frozen-cut passers, black crosses the 10 unique pixel passers; dashed lines are the frozen thresholds'
+  scale_label: "4.4 arcsec across (passer cutouts)"
+  figure: "findings/assets/roman-commissioning-red-compact-source-search-limits/colour_colour_1084.webp"
+  figure_caption: "Program 1084 colour-colour density (sources with S/N at least 8 in F129, F158 and F184): red dots are the 99 frozen-cut passers, black crosses the 10 unique pixel passers; dashed lines are the frozen thresholds"
 coords:
   ra_deg: null
   dec_deg: null
@@ -137,3 +114,25 @@ SIMBAD (Harvard TAP) and NED (TAP) cone searches at 10 arcsec radius, 2026-12-12
 ## Reproduce
 
 The attached code bundle contains the sample builder, the frozen selection with its three controls, the known-object cone searches, the pixel verifier, the epoch/variability recorder, the figure maker and this generator, plus the dated rules file and the output tables (funnel counts, calibration constants, blackbody locus, all pixel verdicts, known matches and epoch summaries). `run_all.sh` lists the commands in order. L3 coadd images are not bundled; the pixel and figure scripts range-read only the needed coadds from the public bucket and retain nothing but the small cutout figures.
+
+![Program 1084 candidate RA 262.722032, Dec +73.269039: Roman L3 F158 (left), F184 (centre), F129 or F106 (right) cutouts, 4.4 arcsec across, red cross at the catalogue position; asinh stretch](findings/assets/roman-commissioning-red-compact-source-search-limits/passer_262d7220_p73d2690.webp)
+
+![Program 1084 candidate RA 263.436398, Dec +73.139771: Roman L3 F158 (left), F184 (centre), F129 or F106 (right) cutouts, 4.4 arcsec across, red cross at the catalogue position; asinh stretch](findings/assets/roman-commissioning-red-compact-source-search-limits/passer_263d4364_p73d1398.webp)
+
+![Program 1084 candidate RA 263.648652, Dec +72.905626: Roman L3 F158 (left), F184 (centre), F129 or F106 (right) cutouts, 4.4 arcsec across, red cross at the catalogue position; asinh stretch](findings/assets/roman-commissioning-red-compact-source-search-limits/passer_263d6487_p72d9056.webp)
+
+![Program 1084 candidate RA 263.733944, Dec +72.830769: Roman L3 F158 (left), F184 (centre), F129 or F106 (right) cutouts, 4.4 arcsec across, red cross at the catalogue position; asinh stretch](findings/assets/roman-commissioning-red-compact-source-search-limits/passer_263d7339_p72d8308.webp)
+
+![Program 1084 candidate RA 263.763170, Dec +73.238024: Roman L3 F158 (left), F184 (centre), F129 or F106 (right) cutouts, 4.4 arcsec across, red cross at the catalogue position; asinh stretch](findings/assets/roman-commissioning-red-compact-source-search-limits/passer_263d7632_p73d2380.webp)
+
+![Program 1084 candidate RA 264.471109, Dec +72.836680: Roman L3 F158 (left), F184 (centre), F129 or F106 (right) cutouts, 4.4 arcsec across, red cross at the catalogue position; asinh stretch](findings/assets/roman-commissioning-red-compact-source-search-limits/passer_264d4711_p72d8367.webp)
+
+![Program 1084 candidate RA 264.576706, Dec +73.436100: Roman L3 F158 (left), F184 (centre), F129 or F106 (right) cutouts, 4.4 arcsec across, red cross at the catalogue position; asinh stretch](findings/assets/roman-commissioning-red-compact-source-search-limits/passer_264d5767_p73d4361.webp)
+
+![Program 1084 candidate RA 265.465982, Dec +73.342036: Roman L3 F158 (left), F184 (centre), F129 or F106 (right) cutouts, 4.4 arcsec across, red cross at the catalogue position; asinh stretch](findings/assets/roman-commissioning-red-compact-source-search-limits/passer_265d4660_p73d3420.webp)
+
+![Program 1084 candidate RA 265.691478, Dec +72.911537: Roman L3 F158 (left), F184 (centre), F129 or F106 (right) cutouts, 4.4 arcsec across, red cross at the catalogue position; asinh stretch](findings/assets/roman-commissioning-red-compact-source-search-limits/passer_265d6915_p72d9115.webp)
+
+![Program 1084 candidate RA 265.806330, Dec +73.122971: Roman L3 F158 (left), F184 (centre), F129 or F106 (right) cutouts, 4.4 arcsec across, red cross at the catalogue position; asinh stretch](findings/assets/roman-commissioning-red-compact-source-search-limits/passer_265d8063_p73d1230.webp)
+
+![The single program 1062 frozen passer (RA 59.132096, Dec -49.008738) rejected at pixel level: F158-F184 = 3.79 mag is an F184 mismatch, and the F158 profile fails the compactness and bright-neighbour spike tests (see text)](findings/assets/roman-commissioning-red-compact-source-search-limits/failed_1062.webp)

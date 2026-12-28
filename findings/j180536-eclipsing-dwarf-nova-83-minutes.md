@@ -13,7 +13,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-24"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 45
@@ -84,6 +84,21 @@ known_check:
   sources: ["SIMBAD", "VSX (VizieR copy)", "VizieR", "NED", "Gaia DR4", "ALeRCE", "arXiv", "Zenodo", "Skydex"]
   result: "The star stands in the Legacy Surveys as a faint blue point; we found no earlier report of an outburst or of eclipses. SIMBAD has no object within 3 arcminutes. Nothing at its place in VSX, Ritter and Kolb, Downes, GCVS, the ZTF periodic variables (J/ApJS/249/18), the ASAS-SN variable stars (II/366), the ATLAS and CRTS variable lists, ALeRCE, Gaia Alerts, the ASAS-SN transient list, stored Transient Name Server lists, vsnet-alert subject lines (2023 to 2026) or Skydex. It is not in Gaia DR3 or DR4, and Gaia DR4 has no eclipsing binary within 2 arcminutes. arXiv and Zenodo: no hit for its name or position. NED has nothing within 5 arcseconds; a search of all tables in the VizieR copy finds only a Legacy Surveys list at its place. The TESS period catalogue of cataclysmic variables (arXiv:2603.03539) uses only 2-minute and 20-second targets, and this star was never one. NASA ADS full text (23 December 2026): no earlier report of this result under any of its names. Full log: findings/code/j180536-eclipsing-dwarf-nova-83-minutes/searches.json."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/j180536-eclipsing-dwarf-nova-83-minutes/folded.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Time from mid-eclipse (minutes)"
+    y_label: "Change in light (electrons/s)"
+    series:
+    - label: "4-8 Feb 2024"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[-40.0, 1.69, 0.42], [-36.7, 2.94, 0.43], [-33.3, 3.5, 0.47], [-30.0, 4.38, 0.46], [-26.7, 3.9, 0.49], [-23.3, 3.2, 0.48], [-20.0, 3.16, 0.49], [-16.7, 1.63, 0.42], [-13.3, 0.23, 0.46], [-10.0, -0.95, 0.46], [-6.7, -2.55, 0.38], [-3.3, -4.34, 0.37], [0.0, -4.89, 0.44], [3.3, -4.07, 0.47], [6.7, -2.63, 0.41], [10.0, -1.07, 0.36], [13.3, 0.34, 0.36], [16.7, -0.02, 0.3], [20.0, 0.17, 0.37], [23.3, -0.42, 0.35], [26.7, -0.81, 0.38], [30.0, -0.7, 0.35], [33.3, -0.03, 0.38], [36.7, 0.17, 0.36], [40.0, 1.58, 0.32]]
+    - label: "20-26 Feb 2024"
+      color: "#c83232"
+      style: "points"
+      points: [[-40.0, 0.06, 0.22], [-36.7, 0.35, 0.22], [-33.3, 0.19, 0.23], [-30.0, -0.07, 0.24], [-26.7, -0.34, 0.24], [-23.3, 0.22, 0.23], [-20.0, 0.47, 0.23], [-16.7, 0.04, 0.25], [-13.3, 0.3, 0.25], [-10.0, 0.14, 0.22], [-6.7, 0.34, 0.25], [-3.3, -0.49, 0.21], [0.0, -1.69, 0.23], [3.3, -1.17, 0.2], [6.7, -0.49, 0.27], [10.0, 0.13, 0.26], [13.3, 0.17, 0.24], [16.7, 0.19, 0.22], [20.0, 0.41, 0.22], [23.3, 0.46, 0.22], [26.7, -0.23, 0.24], [30.0, 0.38, 0.25], [33.3, -0.13, 0.25], [36.7, 0.04, 0.22], [40.0, 0.31, 0.23]]
 ---
 
 ## Plain-language summary

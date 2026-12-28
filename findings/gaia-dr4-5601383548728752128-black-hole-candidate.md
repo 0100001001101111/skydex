@@ -14,7 +14,7 @@ uat:
 moving: false
 discoverer: "Danielius Stasiulis (@xndanius)"
 discovered_date: "2026-12-25"
-viewer: figure
+viewer: data-plot
 coords:
   ra_deg: 116.701491
   dec_deg: -28.121365
@@ -84,6 +84,18 @@ known_check:
     - "Not read: the table of OpenOrbit (arXiv:2612.30798), 383 Zenodo files, about 1,500 files above 60 MB, table 4 of the TARS survey, the full text of NASA ADS, journals behind a paywall, and the archives of the Italian and the British telescopes on La Palma"
   result: "We found no earlier text that names this star as a candidate for a black hole."
 reported_to: "Zenodo doi:10.5281/zenodo.25654473"
+viewer_data:
+  # graph drawn from findings/code/gaia-dr4-5601383548728752128-black-hole-candidate/plates.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "North of Gaia's straight path (mas)"
+    y_ref: 0
+    series:
+    - label: "Photographic plates"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[1897.369, -137.0], [1900.304, -1142.0], [1903.141, -932.0], [1908.274, -1040.0], [1923.774, -1057.0], [1923.779, -865.0], [1923.785, -902.0], [1923.842, -751.0], [1923.856, -888.0], [1923.935, -787.0], [1924.247, -698.0], [1924.315, -832.0], [1924.364, -840.0], [1924.408, -699.0], [1924.737, -811.0], [1924.819, -786.0], [1924.825, -753.0], [1925.128, -796.0], [1926.785, -924.0], [1930.102, -686.0], [1930.135, -861.0], [1930.138, -710.0], [1930.193, -526.0], [1930.982, -631.0], [1931.32, -827.0], [1933.057, -693.0], [1937.788, -926.0], [1938.091, -969.0], [1939.11, -863.0], [1956.196, -556.3], [1956.196, -475.9], [1978.998, -393.9], [1980.025, -306.5], [1992.181, -96.9]]
 ---
 
 ## Plain-language summary

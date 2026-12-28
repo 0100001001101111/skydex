@@ -14,7 +14,7 @@ moving: false
 hunt: episodic-mass-ejections-massive-stars
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-24"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 30
@@ -47,7 +47,19 @@ summary_rows:
     value: "roughly 330,000 Suns (estimate)"
     dim: "Summed from 0.43 to 21 µm at 3.6 million parsecs, no dust in front assumed"
 viewer_data:
+  # graph drawn from findings/code/ngc-7793-luminous-cool-star-dimmed/blanco_i.csv
   export_pill: "One of the brightest cool stars of NGC 7793, 2.2 mag fainter at 1.5 µm in Webb's image of 2026 than in Hubble's of 2018"
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Magnitudes fainter than in 2014, at 0.8 µm"
+    invert_y: true
+    y_ref: 0
+    series:
+    - label: "Blanco telescope"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[2004.9462, 0.036, 0.176], [2004.9462, 0.059, 0.16], [2017.0147, 0.484, 0.181], [2017.0147, 0.481, 0.185], [2017.0172, 0.432, 0.216], [2017.0282, 0.468, 0.171], [2017.0556, 0.488, 0.152], [2017.4207, 0.215, 0.158], [2017.5408, 0.125, 0.311], [2019.608, 0.155, 0.111], [2021.6287, 0.281, 0.12], [2022.7725, 0.431, 0.185], [2022.7918, 0.443, 0.124], [2025.8688, 1.215, 0.086], [2025.8716, 1.183, 0.122], [2025.8743, 1.197, 0.133], [2025.8798, 1.201, 0.149], [2025.8852, 1.203, 0.112], [2025.8852, 1.19, 0.153], [2025.9264, 1.302, 0.203], [2025.9264, 1.263, 0.214], [2025.9975, 1.278, 0.144], [2025.9975, 1.239, 0.175]]
 reproduce:
   command: "python3 findings/code/ngc-7793-luminous-cool-star-dimmed/verify.py"
   files:

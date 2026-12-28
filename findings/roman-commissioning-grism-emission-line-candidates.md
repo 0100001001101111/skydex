@@ -12,16 +12,10 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutouts:
-  - src: findings/assets/roman-commissioning-grism-emission-line-candidates/cut_pfac_004661.webp
-    label: 'pfac_004661 median 2-D grism cut (16 exposures, 2026-10-17): vertical continuum trace and horizontal emission knot at the 1213 nm rows; cross-dispersion centre +2 px'
-  - src: findings/assets/roman-commissioning-grism-emission-line-candidates/cut_pfac_026233.webp
-    label: 'pfac_026233 median 2-D grism cut (10 exposures): emission knot at the 1381 nm rows with a second fainter knot about 30 nm blueward'
-  cutout_label: 'Rectified grism cutouts (rows = wavelength, columns = cross-dispersion offset from predicted trace; trace at column 20)'
   fov_arcsec: 4.5
-  scale_label: 'Rows span about 220 nm; columns span 41 px (4.5 arcsec)'
-  figure: findings/assets/roman-commissioning-grism-emission-line-candidates/spectra_top3.webp
-  figure_caption: 'Continuum-subtracted line-sum spectra (black, 1e-17 erg/s/cm2) and S/N (red) for the three strongest candidates, stacked over 10-20 grism exposures each; wavelength accuracy about 2-4 nm.'
+  scale_label: "Rows span about 220 nm; columns span 41 px (4.5 arcsec)"
+  figure: "findings/assets/roman-commissioning-grism-emission-line-candidates/spectra_top3.webp"
+  figure_caption: "Continuum-subtracted line-sum spectra (black, 1e-17 erg/s/cm2) and S/N (red) for the three strongest candidates, stacked over 10-20 grism exposures each; wavelength accuracy about 2-4 nm."
 coords:
   ra_deg: 264.08761891123936
   dec_deg: 73.12097888664181
@@ -235,3 +229,7 @@ Code and tables are attached; run_all.sh lists the commands in order (gated driv
 
 ## Corrections
 None.
+
+![pfac_004661 median 2-D grism cut (16 exposures, 2026-10-17): vertical continuum trace and horizontal emission knot at the 1213 nm rows; cross-dispersion centre +2 px](findings/assets/roman-commissioning-grism-emission-line-candidates/cut_pfac_004661.webp)
+
+![pfac_026233 median 2-D grism cut (10 exposures): emission knot at the 1381 nm rows with a second fainter knot about 30 nm blueward](findings/assets/roman-commissioning-grism-emission-line-candidates/cut_pfac_026233.webp)

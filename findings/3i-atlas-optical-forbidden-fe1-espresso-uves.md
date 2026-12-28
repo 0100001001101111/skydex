@@ -32,19 +32,9 @@ identifiers:
   - "VLT/ESPRESSO"
   - "VLT/UVES"
 images:
-  figure: findings/assets/3i-atlas-optical-forbidden-fe1-espresso-uves/fig2_velocity_frame.webp
+  figure: "findings/assets/3i-atlas-optical-forbidden-fe1-espresso-uves/fig2_velocity_frame.webp"
   crosshair: false
   scale_label: "Night-by-night Doppler tracking of the three optical [Fe I] lines across -21.7 to +2.8 km/s in VLT/ESPRESSO and VLT/UVES (slope 0.998 +/- 0.011 vs JPL Horizons comet velocity)"
-  cutout_label: "Velocity-Frame Tracking, Six-Line Gallery, Branching Ratios & 200,000-Trial Chance Test, and Heliocentric Evolution vs C/2016 R2"
-  cutouts:
-    - src: findings/assets/3i-atlas-optical-forbidden-fe1-espresso-uves/fig2_velocity_frame.webp
-      label: "Three primary [Fe I] lines tracking 3I/ATLAS from -21.7 to +2.8 km/s across zero while terrestrial [O I] 6300.30 A stays fixed at 0 km/s; fitted slope 0.998 +/- 0.011 (chi2 = 1.64 vs 8,478 stationary)"
-    - src: findings/assets/3i-atlas-optical-forbidden-fe1-espresso-uves/fig1_line_gallery.webp
-      label: "Illustrative residual stacks and nightly full-fit S/N for 5696.37, 5639.55, 5834.65, 5934.42, 5937.00 A, and blended 5565.69 A across ESPRESSO Nov, ESPRESSO Dec, and UVES Dec"
-    - src: findings/assets/3i-atlas-optical-forbidden-fe1-espresso-uves/fig3_ratios_and_chance.webp
-      label: "Shared-upper-level branching ratios vs NIST Class E values (retaining the frozen 3.9 sigma pre-moonlight miss on 5715/5565 and shaded disputed pairs) and 0/200,000 random velocity-shift exceedances"
-    - src: findings/assets/3i-atlas-optical-forbidden-fe1-espresso-uves/fig4_timeline_and_control.webp
-      label: "Pre- and post-perihelion evolution of 9 permitted and 3 forbidden [Fe I] lines in 3I/ATLAS vs per-night fluorescence model (1.78-1.92x excess, cause E1/open) and Solar System control comet C/2016 R2 (0.15 +/- 0.07)"
 summary_rows:
   - label: certified grade
     value: "A · E2 · [PHYS] (Astra R3)"
@@ -110,3 +100,9 @@ On `2026-12-26T08:07:54Z` (two minutes after the public ESO release of `UVES.202
 - **Secondary line ratios (inconclusive as expected at single-exposure SNR):** `5834/5696 = 0.544 +/- 0.501`, `5639/5696 = 0.645 +/- 0.213`.
 - **Supplementary sensitivity checks (4/4 consistent):** `no Moon`, `air`, `air and sky`, and `air and sky (no Moon)` all independently return **`PREDICTION HELD`**.
 - **Archived Dec 26 Hold-Out Release (`v1.1.0`):** [https://github.com/Belzedar94/3i-atlas-optical-forbidden-fe1-espresso-uves/releases/tag/v1.1.0](https://github.com/Belzedar94/3i-atlas-optical-forbidden-fe1-espresso-uves/releases/tag/v1.1.0)
+
+![Illustrative residual stacks and nightly full-fit S/N for 5696.37, 5639.55, 5834.65, 5934.42, 5937.00 A, and blended 5565.69 A across ESPRESSO Nov, ESPRESSO Dec, and UVES Dec](findings/assets/3i-atlas-optical-forbidden-fe1-espresso-uves/fig1_line_gallery.webp)
+
+![Shared-upper-level branching ratios vs NIST Class E values (retaining the frozen 3.9 sigma pre-moonlight miss on 5715/5565 and shaded disputed pairs) and 0/200,000 random velocity-shift exceedances](findings/assets/3i-atlas-optical-forbidden-fe1-espresso-uves/fig3_ratios_and_chance.webp)
+
+![Pre- and post-perihelion evolution of 9 permitted and 3 forbidden  Fe I  lines in 3I/ATLAS vs per-night fluorescence model (1.78-1.92x excess, cause E1/open) and Solar System control comet C/2016 R2 (0.15 +/- 0.07)](findings/assets/3i-atlas-optical-forbidden-fe1-espresso-uves/fig4_timeline_and_control.webp)

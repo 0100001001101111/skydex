@@ -19,7 +19,7 @@ github:
   - bingbangboom-lab
 discovered_date: "2026-12-27"
 
-viewer: figure
+viewer: data-plot
 
 images:
   cutouts:
@@ -99,6 +99,18 @@ known_check:
   result: "Zero matches in formal variable catalogs, Zenodo, OpenAlex, or Skydex. Nearest OGLE-IV delta Scuti stars are 50.99 arcsec (WFI05-27990) and 79.30 arcsec (WFI16-36294) away; OGLE-LMC-RRLYR-12292 lies 2.04 arcsec south of WFI05-27990 and is cleanly resolved (18.6 Roman px). WFI05-27990 matches static Gaia DR4 4658176569924605952 (0.053 arcsec, G = 21.39, phot_variable_flag = NOT_AVAILABLE); WFI16-36294 has no Gaia DR4 source within 2.10 arcsec. Prior unpublished GitHub ML-triage note: Michael Coughlin's scope-ml/roman repo (eyelabels/m_eye_labels.csv, committed 2026-12-11, 10,867 LLM-eyeballed single-band Nov 17 panels, 3,034 tagged delta Scuti candidate) previously listed both coordinates at medium confidence (Delta Scu 0.5, Nov 17 only) as Roman-J052100.57-692406.2 (P = 1.569 h, 'possibly multi-mode') and Roman-J052236.93-695135.8 (P = 2.032 h, 'possible flare', with XGBoost disagreement in classifier/label_disagreements.csv), without second-mode measurements, Program 1006 8-band coverage, chromatic physics, or L2 pixel vetting. Live SIMBAD TAP mirrors (CDS/Strasbourg/CfA/IDIA) were unavailable during the check window (HTTP 404/timeout); all other sources returned HTTP 200."
 
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/roman-lmc-double-mode-dsct-2/lightcurves_p1006_p1018.csv
+  plot:
+    mode: "phase"
+    x_label: "Phase of the 1.583-hour pulsation"
+    y_label: "Brightness change (mag)"
+    invert_y: true
+    series:
+    - label: "Roman F062"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[-0.49501259, -0.0833, 0.0207], [-0.43406423, -0.1669, 0.0207], [-0.41411458, -0.1364, 0.0207], [-0.39416341, -0.1155, 0.0207], [-0.39105935, -0.127, 0.0207], [-0.37421223, -0.1624, 0.0207], [-0.36992994, -0.1777, 0.0207], [-0.35371364, -0.1693, 0.0207], [-0.33266612, -0.1624, 0.0207], [-0.31234798, -0.3025, 0.0207], [-0.28683923, -0.1131, 0.0207], [-0.26575077, -0.1405, 0.0207], [-0.25139963, -0.2031, 0.0207], [-0.24470476, -0.1001, 0.0207], [-0.23144846, -0.131, 0.0207], [-0.21094987, -0.1026, 0.0207], [-0.19045128, -0.1049, 0.0207], [-0.18150911, -0.0858, 0.0207], [-0.16044946, -0.0477, 0.0207], [-0.15000152, -0.0668, 0.0207], [-0.13940194, -0.0326, 0.0207], [-0.12950293, -0.0618, 0.0207], [-0.11835593, -0.0108, 0.0207], [-0.10900434, -0.0214, 0.0207], [-0.097281109, 0.015, 0.0207], [-0.089053165, -0.0657, 0.0207], [-0.055639463, -0.0796, 0.0207], [-0.048055985, -0.0535, 0.0207], [-0.013545932, 0.0043, 0.0207], [0.012892366, 0.0146, 0.0207], [0.033390956, 0.0287, 0.0207], [0.049839262, 0.0366, 0.0207], [0.070886786, 0.0468, 0.0207], [0.07493707, 0.0468, 0.0207], [0.092481727, 0.0075, 0.0207], [0.095983077, 0.0914, 0.0207], [0.11352773, 0.0376, 0.0207], [0.11648318, 0.1014, 0.0207], [0.13698177, 0.0461, 0.0207], [0.15452643, 0.0, 0.0207], [0.15748036, 0.1065, 0.0207], [0.17561338, 0.0837, 0.0207], [0.17743153, 0.0719, 0.0207], [0.19667455, 0.0575, 0.0207], [0.19738119, 0.1068, 0.0207], [0.23827374, 0.0497, 0.0207], [0.23837989, 0.0946, 0.0207], [0.28036727, 0.0438, 0.0207], [0.30046402, 0.1082, 0.0207], [0.30196221, 0.0766, 0.0207], [0.32155248, 0.0687, 0.0207], [0.3224608, 0.0887, 0.0207], [0.34150365, 0.0465, 0.0207], [0.34350832, 0.0753, 0.0207], [0.40299942, 0.064, 0.0207], [0.42353896, 0.0507, 0.0207], [0.44349013, -0.0394, 0.0207], [0.46453765, 0.0012, 0.0207], [0.48448882, -0.0779, 0.0207]]
 ---
 
 ## Plain-language summary

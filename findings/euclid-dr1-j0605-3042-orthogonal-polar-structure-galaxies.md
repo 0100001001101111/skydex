@@ -21,19 +21,13 @@ identifiers:
   - "Euclid DR1 -913341754307073567"
   - "WISEA J060520.20-304226.5"
 images:
-  figure: findings/assets/euclid-dr1-j0605-3042-orthogonal-polar-structure-galaxies/fig1_pr01_morphology.webp
+  cutouts:
+  - src: "findings/assets/euclid-dr1-j0605-3042-orthogonal-polar-structure-galaxies/preview-stamp.webp"
+    label: "First panel: PR01 Euclid 0.1\" RGB vs 1.1\" DECam seeing, VIS+H contours with WCS-rectified sky PAs (153.6 / 57.8 deg), PSF-matched AB (VIS - H) map, and rival residuals (P vs LP)"
+    crosshair: false
+  figure: "findings/assets/euclid-dr1-j0605-3042-orthogonal-polar-structure-galaxies/fig1_pr01_morphology.webp"
   crosshair: false
   scale_label: "PR01 (Euclid DR1 J060520.202-304226.48): Euclid H/Y/VIS RGB, DECam i/r/g, PSF-matched AB color map, and coaxial-dust vs 2-orientation residuals"
-  cutout_label: "PR01 Forensics, 8-Candidate Gallery, 8-Band Resolved SED & Vetoes, and 53-Object Controls & Projection Sensitivity"
-  cutouts:
-    - src: findings/assets/euclid-dr1-j0605-3042-orthogonal-polar-structure-galaxies/fig1_pr01_morphology.webp
-      label: "PR01 Euclid 0.1\" RGB vs 1.1\" DECam seeing, VIS+H contours with WCS-rectified sky PAs (153.6 / 57.8 deg), PSF-matched AB (VIS - H) map, and rival residuals (P vs LP)"
-    - src: findings/assets/euclid-dr1-j0605-3042-orthogonal-polar-structure-galaxies/fig2_8candidates_gallery.webp
-      label: "All eight Euclid DR1 candidates (PR01-PR08) compared side by side in Euclid H/Y/VIS and DECam i/r/g across matching 14.4 arcsec fields"
-    - src: findings/assets/euclid-dr1-j0605-3042-orthogonal-polar-structure-galaxies/fig3_pr01_sed_vetoes.webp
-      label: "PR01 azimuthal harmonics, PSF-matched 8-band resolved SED (DECam griz + Euclid VIS/YJH), transverse width (3.87x VIS PSF), and straight-chord curvature check"
-    - src: findings/assets/euclid-dr1-j0605-3042-orthogonal-polar-structure-galaxies/fig4_controls_sensitivity.webp
-      label: "Complete 53-object audit (8 selected + 24 controls + 21 discarded ALT), quadrature 1.2\" seeing retention (81.5-83.0%), and corrected DR1 projection sensitivity"
 summary_rows:
   - label: priority target pr01
     value: "14.54\" blue band · Delta PA = 84.17 deg"
@@ -82,3 +76,9 @@ We present an offline-reproducible multi-band morphological and photometric stud
 - **GitHub Release (`v1.0.0`, full 362-file bundle + R1 & R2 referee audits):** [https://github.com/Belzedar94/euclid-dr1-j0605-3042-orthogonal-polar-structure-galaxies/releases/tag/v1.0.0](https://github.com/Belzedar94/euclid-dr1-j0605-3042-orthogonal-polar-structure-galaxies/releases/tag/v1.0.0)
 - **Permanent Zenodo Archive (DOI):** [10.5281/zenodo.25433260](https://doi.org/10.5281/zenodo.25433260)
 - **Offline Replay Verified:** Default and single-threaded cold replays (`python -B -W error::RuntimeWarning reproduce_all.py --rebuild --run-tests --check-manifest`) pass `22/22` automated tests and match all `362/362` manifested files byte-for-byte with zero warnings and zero stderr.
+
+![All eight Euclid DR1 candidates (PR01-PR08) compared side by side in Euclid H/Y/VIS and DECam i/r/g across matching 14.4 arcsec fields](findings/assets/euclid-dr1-j0605-3042-orthogonal-polar-structure-galaxies/fig2_8candidates_gallery.webp)
+
+![PR01 azimuthal harmonics, PSF-matched 8-band resolved SED (DECam griz + Euclid VIS/YJH), transverse width (3.87x VIS PSF), and straight-chord curvature check](findings/assets/euclid-dr1-j0605-3042-orthogonal-polar-structure-galaxies/fig3_pr01_sed_vetoes.webp)
+
+![Complete 53-object audit (8 selected + 24 controls + 21 discarded ALT), quadrature 1.2" seeing retention (81.5-83.0%), and corrected DR1 projection sensitivity](findings/assets/euclid-dr1-j0605-3042-orthogonal-polar-structure-galaxies/fig4_controls_sensitivity.webp)

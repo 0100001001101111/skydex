@@ -11,22 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: figure
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-cluster-richness-wave1-matched/radial_profiles.webp
-    label: 'Background-subtracted slice surface density vs radius for all 19 clusters (primary local-annulus estimator; bins overlapping the 180-360 arcsec annulus are biased toward zero by construction)'
-  - src: findings/assets/roman-cluster-richness-wave1-matched/abell3128_rep.webp
-    label: 'Centre-sensitivity stamp for Abell 3128 (program 1061, F158 coadd, +/-180 arcsec nominal): frozen representative centre; the sky-cell edge cuts the stamp (partial coverage shown); slice members in red'
-  - src: findings/assets/roman-cluster-richness-wave1-matched/nsc173609_both.webp
-    label: 'Centre-sensitivity stamp for NSC J173609+723758 (program 1084, F158 coadd, +/-260 arcsec): magenta crosses mark the two wave-1 duplicate-row centres'
   crosshair: false
   fov_arcsec: 240
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: see figure labels
-  figure: findings/assets/roman-cluster-richness-wave1-matched/radial_profiles.webp
-  figure_caption: 'Background-subtracted slice surface density vs radius for all 19 clusters, primary local-annulus estimator'
+  scale_label: "see figure labels"
+  figure: "findings/assets/roman-cluster-richness-wave1-matched/radial_profiles.webp"
+  figure_caption: "Background-subtracted slice surface density vs radius for all 19 clusters, primary local-annulus estimator"
 coords:
   ra_deg: 52.731261
   dec_deg: -52.463051
@@ -120,3 +111,7 @@ Centre sensitivity was tested by recomputing R=180 richness at each duplicate-ro
 ## Reproduce
 
 `run_all.sh` lists, in order: the richness counter (cluster grouping, three background estimators, offsets, centre sensitivity, radial profiles and figure), the centre-sensitivity pixel stamps for the two flagged clusters only (L3 F158 coadds downloaded from the public bucket and deleted after rendering), the Skydex match check, and this entry generator. Rules, including dated amendments A1/A2 recording what the superseded estimators showed, are in the attached code bundle (`RULES.md`).
+
+![Centre-sensitivity stamp for Abell 3128 (program 1061, F158 coadd, +/-180 arcsec nominal): frozen representative centre; the sky-cell edge cuts the stamp (partial coverage shown); slice members in red](findings/assets/roman-cluster-richness-wave1-matched/abell3128_rep.webp)
+
+![Centre-sensitivity stamp for NSC J173609+723758 (program 1084, F158 coadd, +/-260 arcsec): magenta crosses mark the two wave-1 duplicate-row centres](findings/assets/roman-cluster-richness-wave1-matched/nsc173609_both.webp)

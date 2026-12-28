@@ -18,15 +18,9 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/plato-lops2-gaia-dr4-companion-audit/plato_lops2_dr4_contamination_summary.webp
+  figure: "findings/assets/plato-lops2-gaia-dr4-companion-audit/plato_lops2_dr4_contamination_summary.webp"
   figure_caption: "(a) RUWE state (NULL, <=1.4, >1.4) of the 5,974 NSS/RVS binaries and DR4-new neighbors split by Delta G <= 5 (835) vs. > 5 (1,476) across 16,650 LOPS2 FGK stars. (b) Separation vs. contrast of the brightest DR4-new neighbor, highlighting the 284 (1.71%) stars with >=5% radius inflation."
   crosshair: false
-  cutout_label: "PLATO LOPS2 magnitude-selected FGK x Gaia DR4 spatially deduplicated companion audit"
-  cutouts:
-    - src: findings/assets/plato-lops2-gaia-dr4-companion-audit/plato_lops2_dr4_contamination_summary.webp
-      label: "RUWE state by DR4 evidence (5,974 NSS/RVS; 835 Delta G <= 5; 1,476 Delta G > 5) and separation-contrast distribution of the 284 >=5% diluted stars"
-    - src: findings/assets/plato-lops2-gaia-dr4-companion-audit/plato_lops2_dilution_hz_impact.webp
-      label: "Spatially deduplicated radius-bias CCDF, camera-tier rates (NSS uniform p=0.62 vs DR4-new non-uniform p=8.5e-10), and all 284 >=5% diluted stars"
 coords: null
 identifiers:
   - "Gaia DR4 5479021820243653376"
@@ -125,3 +119,5 @@ Four of the brightest DR4-new diluted pairs are independently confirmed in the W
 ## Discussion
 
 Dilution estimates use Gaia `G`-band flux ratios rather than the PLATO bandpass, assume full aperture inclusion, and neglect any existing deblending in the official PLATO pipeline. Pre-launch vetting of LOPS2 targets should prioritize high-resolution imaging of the `284` stars with `>=5%` DR4-new radius bias and treat `RUWE = NULL` as an explicit flag to consult the Gaia DR4 NSS and `GaiaSourceEnvironment` tables.
+
+![Spatially deduplicated radius-bias CCDF, camera-tier rates (NSS uniform p=0.62 vs DR4-new non-uniform p=8.5e-10), and all 284 >=5% diluted stars](findings/assets/plato-lops2-gaia-dr4-companion-audit/plato_lops2_dilution_hz_impact.webp)

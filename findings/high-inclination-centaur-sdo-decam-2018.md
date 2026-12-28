@@ -24,15 +24,15 @@ identifiers:
   - "DECam J2321+2055"
   - "NVSC182"
 images:
+  cutouts:
+  - src: "findings/assets/high-inclination-centaur-sdo-decam-2018/preview-stamp.webp"
+    label: "First panel: DECam J2321+2055 (NVSC182) · Six single-epoch g/r/z DECam detections (SNR 15.6–26.9, FW_r 0.86–1.02) vs blank off-epoch sky and difference stamps"
+    crosshair: false
   crosshair: false
   fov_arcsec: 13.9
   scale_label: "13.9″ × 13.9″ North-up East-left (0.262″/px)"
-  cutout_label: "Six Gaia DR3-anchored single-epoch CTIO/DECam (W84) Science, Blank Off-Epoch Reference, and Difference cutouts for DECam J2321+2055 (NVSC182), plus five-night sky track, cold-start LONO residuals, and 10-body heliocentric distance rejection curve"
-  cutouts:
-    - src: findings/assets/high-inclination-centaur-sdo-decam-2018/cutouts_6epoch.webp
-      label: "DECam J2321+2055 (NVSC182) · Six single-epoch g/r/z DECam detections (SNR 15.6–26.9, FW_r 0.86–1.02) vs blank off-epoch sky and difference stamps"
-    - src: findings/assets/high-inclination-centaur-sdo-decam-2018/orbit_and_posterior.webp
-      label: "Five-night astrometric track, 5/5 cold-start LONO holdouts (0.083″–0.174″), and 10-body distance profile rejecting MBA/Trojan/r ≤ 15 AU at 2,459σ/2,267σ/65.7σ"
+  figure: "findings/assets/high-inclination-centaur-sdo-decam-2018/cutouts_6epoch.webp"
+  figure_caption: "DECam J2321+2055 (NVSC182) · Six single-epoch g/r/z DECam detections (SNR 15.6–26.9, FW_r 0.86–1.02) vs blank off-epoch sky and difference stamps"
 summary_rows:
   - label: "Distance & Plane"
     value: "r_hel = 26.26 AU · i = 25.66° · Ω = 237.00°"
@@ -138,3 +138,5 @@ DECam J2321+2055 is detected across five nights (`2018-09-01` to `2018-09-09`, `
 ## Discussion
 
 Over a 7.96-day single-opposition arc, heliocentric distance (`26.26 AU`) and orbital plane (`i = 25.66°`, `Ω = 237.00°`) are tightly pinned, while semimajor axis and eccentricity remain degenerate across Centaur and scattered-disk orbits: `66.3%` of `N = 300` Monte Carlo clones are bound (`e < 1`) with median `a = 64.1 AU` (`1σ: [48.9, 153.3] AU`, `q = 24.4 AU`), spanning both Centaur-like and elongated SDO trajectories (`orbits.csv`). Epoch 4 (`00770067-N22`) sits `0.55″` NW of a faint red exponential background galaxy (`LS DR10 10995588263842473`, `r = 23.84`, `2.0 mag` fainter), directly explaining its `Ref SNR = +1.75` and `+0.068″` eastward residual (omitting Ep4 collapses the remaining five-epoch ESA Gaia DR3 RMS to `8.5 mas`). Candidate archival extensions on `2018-11-12` (a `z = 20.48` stationary star shifted on an edge-clipped `S31` cutout, with four faint orphans yielding hyperbolic `e = 1.58–2.35` fits) and `2017-11-13` (`0.68° × 0.27°` 3σ corridor) were explicitly rejected. Because `D = 78–174 km` is cleanly sub-500 km, this discovery leaves our combined `3,717.67 deg²` `D ≥ 500 km` dwarf-planet upper limit intact (`Σ_95 ≤ 0.00112 deg⁻²` at ≥ 3n). All four split ADES 2022 PSVs pass `archcheck --strict-public` (`0E/0W`) and MPC `submit_psv_test` HTTP 200 dry-run validation and are held here as an archival SkyDex release pending multi-opposition recovery or MPC review.
+
+![Five-night astrometric track, 5/5 cold-start LONO holdouts (0.083″–0.174″), and 10-body distance profile rejecting MBA/Trojan/r ≤ 15 AU at 2,459σ/2,267σ/65.7σ](findings/assets/high-inclination-centaur-sdo-decam-2018/orbit_and_posterior.webp)

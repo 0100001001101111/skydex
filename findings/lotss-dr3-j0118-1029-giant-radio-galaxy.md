@@ -22,15 +22,13 @@ identifiers:
   - "WISEA J011838.76+102928.6"
   - "ILTJ011759.41+102538.4"
 images:
-  figure: findings/assets/lotss-dr3-j0118-1029-giant-radio-galaxy/J0118_1029_grg_hero.webp
+  cutouts:
+  - src: "findings/assets/lotss-dr3-j0118-1029-giant-radio-galaxy/preview-stamp.webp"
+    label: "First panel: J0118+1029: LoTSS DR3 20″/6″, NVSS, DR10 host (+32.7σ VLASS core) & optically empty SW hotspot, and 0/30 matched DR3-NEW nulls"
+    crosshair: false
+  figure: "findings/assets/lotss-dr3-j0118-1029-giant-radio-galaxy/J0118_1029_grg_hero.webp"
   crosshair: false
   scale_label: "LOFAR DR3 20″ & 6″, VLA NVSS 1.4 GHz, Legacy DR10 + VLASS 3 GHz core & SW hotspot, and 0/30 matched-model null calibration"
-  cutout_label: "J0118+1029 (18.80' / ~5 Mpc Episodic GRG) + 3-Night & QSO-Mask Forensic Verification"
-  cutouts:
-    - src: findings/assets/lotss-dr3-j0118-1029-giant-radio-galaxy/J0118_1029_grg_hero.webp
-      label: "J0118+1029: LoTSS DR3 20″/6″, NVSS, DR10 host (+32.7σ VLASS core) & optically empty SW hotspot, and 0/30 matched DR3-NEW nulls"
-    - src: findings/assets/lotss-dr3-j0118-1029-giant-radio-galaxy/J0118_1029_3night_qso_audit.webp
-      label: "3 separate-night LoTSS pointings (2019-2021), AllWISE Host (+38.3σ) vs empty SW hotspot (+0.7σ), and QSO-masked 2.6' episodic gap"
 summary_rows:
   - label: size & morphology
     value: "18.80′ (4.96 ± 0.37 Mpc photo-z)"
@@ -61,3 +59,5 @@ We report **`J0118+1029`** (`ILTJ011835.27+102904.1`, centered within `0.01″�
 
 - **GitHub (`v1.0.0`, 55 SHA-256 raw files, `verify_offline.py` 8/8 PASS):** https://github.com/Belzedar94/lotss-dr3-j0118-1029-giant-radio-galaxy
 - **Zenodo DOI:** https://doi.org/10.5281/zenodo.25198139
+
+![3 separate-night LoTSS pointings (2019-2021), AllWISE Host (+38.3σ) vs empty SW hotspot (+0.7σ), and QSO-masked 2.6' episodic gap](findings/assets/lotss-dr3-j0118-1029-giant-radio-galaxy/J0118_1029_3night_qso_audit.webp)

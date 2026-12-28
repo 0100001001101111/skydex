@@ -18,7 +18,7 @@ hunt: ellipsoidal-compact-companions
 discoverer: "@wilsoncwfung"
 discovered_date: "2026-12-19"
 
-viewer: figure
+viewer: data-plot
 
 images:
   figure: "findings/assets/gaia-dr4-tess-four-ellipsoidal-compact-binaries/figure.webp"
@@ -78,6 +78,18 @@ reproduce:
       label: 50-bin spot-free TESS phase curves and post-ellipsoidal residuals
     - path: findings/code/gaia-dr4-tess-four-ellipsoidal-compact-binaries/summary.json
       label: Structured census funnel and five-system verification summary
+viewer_data:
+  # graph drawn from findings/code/gaia-dr4-tess-four-ellipsoidal-compact-binaries/binned_phase_curves.csv
+  plot:
+    mode: "phase"
+    x_label: "Orbital phase"
+    y_label: "TESS flux change (%)"
+    y_ref: 0
+    series:
+    - label: "Gaia DR4 3719202126535830912"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[0.01, -0.966, 0.0559], [0.03, -0.7049, 0.0515], [0.05, -0.4591, 0.0495], [0.07, -0.1741, 0.0439], [0.09, 0.1375, 0.0359], [0.11, 0.3457, 0.0335], [0.13, 0.602, 0.0261], [0.15, 0.8549, 0.0211], [0.17, 1.0739, 0.0155], [0.19, 1.1906, 0.0156], [0.21, 1.1785, 0.0135], [0.23, 1.0548, 0.0134], [0.25, 0.8585, 0.0127], [0.27, 0.6022, 0.0111], [0.29, 0.3686, 0.0114], [0.31, 0.1094, 0.0127], [0.33, -0.125, 0.0167], [0.35, -0.2978, 0.0191], [0.37, -0.4489, 0.0182], [0.39, -0.5317, 0.0181], [0.41, -0.6112, 0.0216], [0.43, -0.6547, 0.0217], [0.45, -0.6416, 0.0218], [0.47, -0.6508, 0.0237], [0.49, -0.6464, 0.0256], [0.51, -0.6423, 0.0271], [0.53, -0.664, 0.0306], [0.55, -0.6257, 0.027], [0.57, -0.5402, 0.0256], [0.59, -0.3812, 0.0252], [0.61, -0.154, 0.0226], [0.63, 0.068, 0.0213], [0.65, 0.3317, 0.0188], [0.67, 0.5789, 0.0169], [0.69, 0.8095, 0.0137], [0.71, 0.9932, 0.0108], [0.73, 1.0911, 0.0104], [0.75, 1.0924, 0.0109], [0.77, 0.9633, 0.0109], [0.79, 0.7482, 0.015], [0.81, 0.4553, 0.0191], [0.83, 0.1866, 0.0265], [0.85, -0.1021, 0.0312], [0.87, -0.3985, 0.0331], [0.89, -0.5556, 0.0308], [0.91, -0.7484, 0.0312], [0.93, -0.9118, 0.0343], [0.95, -1.0174, 0.0406], [0.97, -1.0968, 0.0444], [0.99, -1.0769, 0.051]]
 ---
 
 ## Summary

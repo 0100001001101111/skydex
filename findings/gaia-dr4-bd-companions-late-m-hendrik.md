@@ -14,31 +14,8 @@ discoverer: Hendrik (@Ginandstocks)
 discovered_date: '2026-12-11'
 viewer: data-plot
 images:
-  cutout: findings/assets/gaia-dr4-bd-companions-late-m-hendrik/overview_mass_period.webp
-  cutouts:
-  - src: findings/assets/gaia-dr4-bd-companions-late-m-hendrik/overview_mass_period.webp
-    label: 'Mass vs period: this entry (blue) against the other Gaia DR4 30–80 M_Jup companions within 100 pc that pass the same cuts'
-  - src: findings/assets/gaia-dr4-bd-companions-late-m-hendrik/orbit_527774003768989056.webp
-    label: Gaia DR4 527774003768989056 · P=1148 d · M2=36 M_Jup · folded epoch astrometry, photocentre orbit, periodogram
-  - src: findings/assets/gaia-dr4-bd-companions-late-m-hendrik/orbit_1578872450941304448.webp
-    label: 2MASS J12552126+5845535 · P=1065 d · M2=47 M_Jup · folded epoch astrometry, photocentre orbit, periodogram
-  - src: findings/assets/gaia-dr4-bd-companions-late-m-hendrik/orbit_6598279405541092480.webp
-    label: LEHPM 4522 · P=1025 d · M2=50 M_Jup · folded epoch astrometry, photocentre orbit, periodogram
-  - src: findings/assets/gaia-dr4-bd-companions-late-m-hendrik/orbit_4708396694680795008.webp
-    label: SIPS J0032-6430 · P=545 d · M2=56 M_Jup · folded epoch astrometry, photocentre orbit, periodogram
-  - src: findings/assets/gaia-dr4-bd-companions-late-m-hendrik/orbit_4663689211887905792.webp
-    label: Gaia DR4 4663689211887905792 · P=682 d · M2=61 M_Jup · folded epoch astrometry, photocentre orbit, periodogram
-  - src: findings/assets/gaia-dr4-bd-companions-late-m-hendrik/orbit_6364396205526323200.webp
-    label: Gaia DR4 6364396205526323200 · P=1453 d · M2=63 M_Jup · folded epoch astrometry, photocentre orbit, periodogram
-  - src: findings/assets/gaia-dr4-bd-companions-late-m-hendrik/orbit_5064272702665218688.webp
-    label: Gaia DR4 5064272702665218688 · P=1014 d · M2=64 M_Jup · folded epoch astrometry, photocentre orbit, periodogram
-  - src: findings/assets/gaia-dr4-bd-companions-late-m-hendrik/orbit_841284969737323264.webp
-    label: 2MASS J11394260+5423290 · P=1257 d · M2=68 M_Jup · folded epoch astrometry, photocentre orbit, periodogram
-  - src: findings/assets/gaia-dr4-bd-companions-late-m-hendrik/orbit_5129707010456089728.webp
-    label: Gaia DR4 5129707010456089728 · P=1190 d · M2=68 M_Jup · folded epoch astrometry, photocentre orbit, periodogram
-  - src: findings/assets/gaia-dr4-bd-companions-late-m-hendrik/orbit_6563752403967129216.webp
-    label: Gaia DR4 6563752403967129216 · P=829 d · M2=68 M_Jup · folded epoch astrometry, photocentre orbit, periodogram
-  cutout_label: Own figures from Gaia DR4 data (not sky images)
+  figure: "findings/assets/gaia-dr4-bd-companions-late-m-hendrik/overview_mass_period.webp"
+  figure_caption: "Mass vs period: this entry (blue) against the other Gaia DR4 30–80 M_Jup companions within 100 pc that pass the same cuts"
 coords:
   ra_deg: 193.838206
   dec_deg: 58.765361
@@ -955,3 +932,23 @@ These are judgement calls, not computed probabilities.
 
 ## Corrections
 - 2026-12-11: first draft (not yet submitted).
+
+![Gaia DR4 527774003768989056 · P=1148 d · M2=36 M_Jup · folded epoch astrometry, photocentre orbit, periodogram](findings/assets/gaia-dr4-bd-companions-late-m-hendrik/orbit_527774003768989056.webp)
+
+![2MASS J12552126+5845535 · P=1065 d · M2=47 M_Jup · folded epoch astrometry, photocentre orbit, periodogram](findings/assets/gaia-dr4-bd-companions-late-m-hendrik/orbit_1578872450941304448.webp)
+
+![LEHPM 4522 · P=1025 d · M2=50 M_Jup · folded epoch astrometry, photocentre orbit, periodogram](findings/assets/gaia-dr4-bd-companions-late-m-hendrik/orbit_6598279405541092480.webp)
+
+![SIPS J0032-6430 · P=545 d · M2=56 M_Jup · folded epoch astrometry, photocentre orbit, periodogram](findings/assets/gaia-dr4-bd-companions-late-m-hendrik/orbit_4708396694680795008.webp)
+
+![Gaia DR4 4663689211887905792 · P=682 d · M2=61 M_Jup · folded epoch astrometry, photocentre orbit, periodogram](findings/assets/gaia-dr4-bd-companions-late-m-hendrik/orbit_4663689211887905792.webp)
+
+![Gaia DR4 6364396205526323200 · P=1453 d · M2=63 M_Jup · folded epoch astrometry, photocentre orbit, periodogram](findings/assets/gaia-dr4-bd-companions-late-m-hendrik/orbit_6364396205526323200.webp)
+
+![Gaia DR4 5064272702665218688 · P=1014 d · M2=64 M_Jup · folded epoch astrometry, photocentre orbit, periodogram](findings/assets/gaia-dr4-bd-companions-late-m-hendrik/orbit_5064272702665218688.webp)
+
+![2MASS J11394260+5423290 · P=1257 d · M2=68 M_Jup · folded epoch astrometry, photocentre orbit, periodogram](findings/assets/gaia-dr4-bd-companions-late-m-hendrik/orbit_841284969737323264.webp)
+
+![Gaia DR4 5129707010456089728 · P=1190 d · M2=68 M_Jup · folded epoch astrometry, photocentre orbit, periodogram](findings/assets/gaia-dr4-bd-companions-late-m-hendrik/orbit_5129707010456089728.webp)
+
+![Gaia DR4 6563752403967129216 · P=829 d · M2=68 M_Jup · folded epoch astrometry, photocentre orbit, periodogram](findings/assets/gaia-dr4-bd-companions-late-m-hendrik/orbit_6563752403967129216.webp)

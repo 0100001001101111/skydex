@@ -10,9 +10,9 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-12"
 viewer: data-plot
 images:
-  cutout: findings/assets/roman-face-1018/rotation.webp
-  cutout_label: "Roman F146 guide telemetry. The dashed line divides the sample in half. The lower panel expands the vertical scale."
   crosshair: false
+  figure: "findings/assets/roman-face-1018/rotation.webp"
+  figure_caption: "Roman F146 guide telemetry. The dashed line divides the sample in half. The lower panel expands the vertical scale."
 coords: null
 identifiers:
   - r0101801003001001029_1_f146_face.asdf

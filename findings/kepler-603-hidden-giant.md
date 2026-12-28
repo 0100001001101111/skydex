@@ -10,7 +10,7 @@ kind: non-transiting-exoplanet
 moving: false
 discoverer: "Vladimir Moor (@VladimirMoor), with Claude (AI agent)"
 discovered_date: "2026-11-03"
-viewer: figure
+viewer: data-plot
 coords:
   ra_deg: 294.28098607612
   dec_deg: 42.29094281214
@@ -71,6 +71,22 @@ known_check:
   sources: [Skydex findings, NASA Exoplanet Archive, SIMBAD (67 references), arXiv search, VizieR J/ApJS/208/16 (Mazeh+2013), VizieR J/ApJS/225/9 (Holczer+2016), VizieR J/AJ/156/264 (Fulton & Petigura 2018), VizieR J/AJ/168/129 (Sullivan+2024), Ford+2012 ApJ 756 185, Steffen+2012 ApJ 756 186, Ofir+2018 ApJS 234 9, Kane+2019 AJ 157 171, Bovaird+2015 MNRAS 448 3608, Holczer+2015 ApJ 807 170, Leleu+2021 A&A 655 A66, Cañas+2023 ApJS 265 50, Wu+2023 AJ 165 171, Jontof-Hutter+2022 AJ 164 42]
   result: "The TTVs are catalogued (Mazeh+2013, Holczer+2016, Ofir+2018, Kane+2019 rate b and c 9 of 9), and Wu+2023 attribute c's TTVs statistically to a nearby companion without a system-specific analysis. Jontof-Hutter+2022 excluded the system as 'likely noninteracting'. Bovaird+2015 predict an extra planet at 530 ± 110 d from a Titius-Bode extrapolation (not dynamical). All 67 SIMBAD references screened. No published N-body solution, perturber period or mass, or transit forecast found. No ADS full-text search."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/kepler-603-hidden-giant/transit_times.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Time (BJD - 2454833, days)"
+    y_label: "Transit early or late (hours)"
+    y_ref: 0
+    series:
+    - label: "Kepler-603 b"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[150.8277, 11.6638, 0.402], [171.87558, 10.7601, 0.248], [192.96003, 10.7338, 0.463], [213.99225, 9.4541, 0.169], [235.09215, 9.7987, 0.284], [277.19125, 8.0711, 0.203], [298.28787, 8.3368, 0.279], [319.3002, 6.5798, 0.167], [340.368, 6.154, 0.289], [361.45919, 6.2895, 0.167], [382.46123, 4.2855, 0.208], [403.50516, 3.2867, 0.161], [424.56969, 2.7825, 0.213], [445.58371, 1.0659, 0.154], [466.67888, 1.297, 0.333], [487.70941, -0.0234, 0.281], [508.78197, -0.335, 0.199], [529.8132, -1.6384, 0.333], [550.88824, -1.8905, 0.165], [571.93753, -2.7604, 0.155], [592.9746, -3.9239, 0.5], [614.05369, -4.0788, 0.237], [635.09872, -5.0508, 0.117], [656.13559, -6.2191, 0.269], [677.23032, -5.9985, 0.188], [698.25492, -7.4611, 0.144], [740.40457, -7.9755, 0.184], [782.47385, -10.4189, 0.236], [824.68012, -9.5745, 0.369], [866.80612, -10.6566, 0.211], [887.88752, -10.756, 0.333], [908.94826, -11.3511, 0.167], [930.00151, -12.1263, 0.325], [951.12715, -11.1638, 0.308], [972.17646, -12.0335, 0.241], [993.29669, -11.201, 0.579], [1035.4868, -10.7438, 0.198], [1056.5965, -10.1636, 0.194], [1077.6979, -9.7843, 0.187], [1119.9314, -8.286, 0.167], [1141.0423, -7.6778, 0.15], [1183.2991, -5.6214, 0.167], [1204.3903, -5.4833, 0.333], [1225.5254, -4.2951, 0.333], [1246.6653, -2.9902, 0.167], [1267.7997, -1.8187, 0.333], [1288.9208, -0.9638, 0.333], [1310.0982, 1.241, 0.333], [1331.2018, 1.6728, 0.224], [1352.3586, 3.384, 0.333], [1394.6384, 5.9937, 0.667], [1436.9967, 10.4868, 0.167], [1458.1478, 12.0583, 0.333], [1500.4873, 16.1013, 0.167], [1521.6718, 18.4754, 0.282], [1542.8727, 21.2443, 0.5], [1564.0417, 23.2483, 0.225]]
+    - label: "Kepler-603 c"
+      color: "#c83232"
+      style: "points"
+      points: [[374.37161, 0.5079, 0.0503], [502.27185, 0.2656, 0.0509], [758.06882, -0.3033, 0.0512], [885.97067, -0.5071, 0.0626], [1013.8779, -0.5827, 0.0601], [1141.7981, -0.3463, 0.0583], [1269.7254, 0.0629, 0.0596], [1397.6708, 0.903, 0.0528]]
 ---
 
 ## Evidence

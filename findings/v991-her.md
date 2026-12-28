@@ -12,7 +12,7 @@ uat:
 moving: false
 discoverer: Haden Wasserbaech (@spartanhaden)
 discovered_date: '2026-12-23'
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 180
@@ -88,6 +88,18 @@ known_check:
   - AAVSO VSX (copy at VizieR), GCVS, ASAS-SN variable stars and all other VizieR tables within 30 arcsec; a web search
   result: 'Known before: the variability (Hipparcos; also in Adelman 2001); the 20.18-day period, published by Kiraga 2012 from ASAS data as a rotating X-ray star, possibly semi-regular (V amplitude at least 0.36 mag); near-equal periods in three automatic catalogues: ASAS variable stars (20.30 days, classed as a Cepheid), Richards et al. 2012 (20.17 days, from ASAS) and Dubath et al. 2011 (20.2 days, from Hipparcos); a range of V 8.72 to 9.95 and the type RS (VSX); X-rays (ROSAT; Freund et al. 2022); the type SRD: (semi-regular, uncertain) in the GCVS; one spectrum study of the surface composition, which takes the star as semi-regular (Pozhath & Lambert 2024). We found no description of the fade on old plates, of the size of the recovery, or of the missing companion. The star is also in Griffin 1971, Eggen 1976, 1977 and 1979, and Shectman et al. 1983; we could not open those scans. SIMBAD was offline, so its reference list was not checked.'
 reported_to: not yet
+viewer_data:
+  # graph drawn from findings/code/v991-her/plates.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Blue brightness (mag)"
+    invert_y: true
+    series:
+    - label: "Harvard plates (binned)"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[1901.2948, 9.649, 0.0174], [1903.7903, 9.653, 0.00937], [1906.4959, 9.631, 0.0152], [1909.5505, 9.643, 0.0113], [1912.7321, 9.665, 0.0136], [1915.5723, 9.676, 0.0112], [1918.8285, 9.655, 0.0196], [1921.7409, 9.6995, 0.0138], [1924.6532, 9.715, 0.02], [1927.9054, 9.731, 0.0155], [1930.604, 9.805, 0.0128], [1934.0632, 9.8, 0.0121], [1936.7761, 9.8165, 0.0116], [1940.0411, 9.86, 0.0131], [1943.1693, 9.78, 0.00961], [1945.9643, 9.8715, 0.0109], [1949.1878, 9.902, 0.0238], [1951.8401, 9.927, 0.0232], [1953.9197, 9.963, 0.0398], [1960.5151, 9.887], [1964.4346, 9.937, 0.0457], [1968.0694, 9.913, 0.0387], [1970.7544, 9.832, 0.042], [1973.9951, 9.972, 0.0501], [1976.3819, 9.914, 0.021], [1979.079, 10.04, 0.0294], [1982.4169, 9.961, 0.029], [1985.3792, 10.164, 0.0217], [1988.3184, 10.3315, 0.0214]]
 ---
 
 ## Plain-language summary

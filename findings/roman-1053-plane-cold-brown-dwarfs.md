@@ -15,21 +15,15 @@ discoverer: '@lbillings-pixel with Claude (Anthropic)'
 discovered_date: '2026-12-14'
 viewer: figure
 images:
-  cutout: null
-  cutout_label: null
   cutouts:
-  - src: findings/assets/roman-1053-plane-cold-brown-dwarfs/rejected_J183635.55-103339.3.webp
-    label: R1053 J183635.55-103339.3 (rejected; B4 3.4x/3.0x; F062 smudge (uncatalogued))
-  - src: findings/assets/roman-1053-plane-cold-brown-dwarfs/rejected_J183726.92-103641.1.webp
-    label: R1053 J183726.92-103641.1 (rejected; B4 3.7x/3.2x; F062 4.28)
-  - src: findings/assets/roman-1053-plane-cold-brown-dwarfs/rejected_J183513.85-103429.4.webp
-    label: R1053 J183513.85-103429.4 (rejected; B4 3.3x/3.0x)
+  - src: "findings/assets/roman-1053-plane-cold-brown-dwarfs/preview-stamp.webp"
+    label: "First panel: R1053 J183635.55-103339.3 (rejected; B4 3.4x/3.0x; F062 smudge (uncatalogued))"
+    crosshair: false
   crosshair: false
   fov_arcsec: 6.0
-  survey: auto
-  figure: findings/assets/roman-1053-plane-cold-brown-dwarfs/rejected_J183635.55-103339.3.webp
-  figure_caption: 'R1053 J183635.55-103339.3: F062/F129/F184 6 arcsec cutouts in both visits and 30 arcsec context. It passed the image check; rejected because its F184 catalogue entry is flagged extended
-    in both visits'
+  survey: "auto"
+  figure: "findings/assets/roman-1053-plane-cold-brown-dwarfs/rejected_J183635.55-103339.3.webp"
+  figure_caption: "R1053 J183635.55-103339.3: F062/F129/F184 6 arcsec cutouts in both visits and 30 arcsec context. It passed the image check; rejected because its F184 catalogue entry is flagged extended in both visits"
 coords:
   ra_deg: null
   dec_deg: null
@@ -133,3 +127,7 @@ Independent full prior-claim check, 2026-12-14 22:18-22:31 UTC (query log: attac
 `python verify.py attachments entry.md` recomputes the headline numbers from the attached tables (stdlib, < 5 s).
 
 Code and history: https://github.com/lbillings-pixel/skydex/tree/30fd3004ffa35e155779395bb8e9fd2c9c875fe1/analysis/roman-1053-plane-cold-brown-dwarfs
+
+![R1053 J183726.92-103641.1 (rejected; B4 3.7x/3.2x; F062 4.28)](findings/assets/roman-1053-plane-cold-brown-dwarfs/rejected_J183726.92-103641.1.webp)
+
+![R1053 J183513.85-103429.4 (rejected; B4 3.3x/3.0x)](findings/assets/roman-1053-plane-cold-brown-dwarfs/rejected_J183513.85-103429.4.webp)

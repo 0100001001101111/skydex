@@ -11,7 +11,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-23"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 120
@@ -110,6 +110,25 @@ known_check:
   sources: ["VizieR (all tables by position)", "VSX (VizieR copy)", "Gaia DR3", "Gaia DR4", "OGLE list of Milky Way Cepheids", "VELOCE Cepheids (VizieR)", "arXiv", "Zenodo", "Crossref", "Skydex"]
   result: "Known variable star. VSX (VizieR copy) lists it as a spotted star (RS, 1.63821 d), Gaia DR3 and DR4 as a first-overtone Cepheid (1.63802 and 1.63825 d), ASAS-SN (II/366) as irregular without a period; each gives one swing. The OGLE list of Milky Way Cepheids and the VELOCE tables (J/A+A/686/A177, J/A+A/690/A284) do not contain it. We found no earlier report that its swing grows or collapses: nothing under its names on arXiv (8 names) and Zenodo (13 names), nor by position on Skydex; it is not named in the Gaia DR4 Cepheid paper (arXiv:2612.03559) or in the TESS study of overtone Cepheids (arXiv:2510.05017). NASA ADS full text (23 December 2026): no earlier report of this result under any of its names. Not reached: SIMBAD, KELT and SuperWASP light curves. Full log: findings/code/tyc-7662-1647-1-swing-grows-and-collapses/searches.json."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/tyc-7662-1647-1-swing-grows-and-collapses/swings.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Swing of the 1.638-day beat (mag)"
+    series:
+    - label: "ASAS-3"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[2000.943, 0.028, 0.0165], [2001.098, 0.029, 0.0115], [2001.845, 0.0621, 0.0171], [2003.127, 0.0973, 0.0121], [2003.354, 0.0781, 0.0292], [2003.879, 0.1889, 0.0433], [2004.126, 0.1858, 0.0144], [2004.356, 0.2158, 0.0161], [2005.142, 0.349, 0.017], [2005.352, 0.3823, 0.0173], [2005.89, 0.465, 0.018], [2006.133, 0.3196, 0.0238], [2006.348, 0.1094, 0.0157], [2007.142, 0.043, 0.016], [2007.369, 0.028, 0.018], [2007.885, 0.051, 0.0175], [2008.12, 0.042, 0.0175], [2008.362, 0.05, 0.0145], [2008.886, 0.1104, 0.0172], [2009.107, 0.1083, 0.0207]]
+    - label: "Gaia G"
+      color: "#c83232"
+      style: "points"
+      points: [[2014.929, 0.0843, 0.0091], [2015.138, 0.0914, 0.0081], [2015.455, 0.1077, 0.0052], [2015.815, 0.1323, 0.0098], [2016.129, 0.1697, 0.0031], [2016.459, 0.2078, 0.0045], [2016.967, 0.2911, 0.009], [2017.267, 0.299, 0.025], [2017.788, 0.1364, 0.0506], [2018.111, 0.019, 0.005], [2018.43, 0.02, 0.01], [2018.762, 0.003, 0.0145], [2019.072, 0.019, 0.0206], [2019.335, 0.031, 0.0145], [2019.581, 0.025, 0.0105], [2019.893, 0.02, 0.005]]
+    - label: "TESS"
+      color: "#d97706"
+      style: "points"
+      points: [[2019.121, 0.0134, 0.0004], [2021.072, 0.0452, 0.0004], [2021.142, 0.0466, 0.0004], [2023.081, 0.1618, 0.0006], [2023.152, 0.1709, 0.0007], [2025.076, 0.0116, 0.0004], [2025.154, 0.0112, 0.0004], [2026.795, 0.0206, 0.0004], [2026.867, 0.022, 0.0004], [2026.919, 0.0221, 0.0004]]
 ---
 
 ## Plain-language summary

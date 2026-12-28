@@ -11,22 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-pfac-rr-lyrae-template-search-limits/screen_plane.png
-    label: 'Frozen RR-template screen plane (screen-template amplitude a versus SNR) for 2,649 real (blue), scrambled (orange) and inverted (green) curves. Dashed SNR cut 12; vertical class amplitude cuts RRab 0.12 / RRc 0.08. Real passers: 2. Scrambled: 0. Inverted: 0.'
-  - src: findings/assets/roman-pfac-rr-lyrae-template-search-limits/injection_recovery.png
-    label: 'RR template injection recovery (150 constant-star curves per configuration). Solid: template-only pass; dashed: plus colour box. Search-shape injections (RRab triangle, RRc near-sinusoid) plus variant-shape diagnostics (rise 0.12/0.25, pure sine) in the bundled tables.'
-  - src: findings/assets/roman-pfac-rr-lyrae-template-search-limits/folded_curves.png
-    label: 'Phase-folded light curves at the best RR template (per-filter points, black = template model). Screen passers.'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-pfac-rr-lyrae-template-search-limits/screen_plane.png"
+  figure_caption: "Frozen RR-template screen plane (screen-template amplitude a versus SNR) for 2,649 real (blue), scrambled (orange) and inverted (green) curves. Dashed SNR cut 12; vertical class amplitude cuts RRab 0.12 / RRc 0.08. Real passers: 2. Scrambled: 0. Inverted: 0."
 coords:
   ra_deg: null
   dec_deg: null
@@ -113,3 +104,7 @@ High confidence in the screen counts (identical frozen code path on real, scramb
 
 - Would the 195 additional exposures in the full program-1084 index, or a pixel-level (rather than catalogue-level) search, reveal RR Lyrae whose catalogue cells are among the documented wild cells?
 - What fraction of real RR Lyrae near-IR shapes are adequately matched by the stated triangle/near-sinusoid pair, compared with empirical templates (none was downloaded here by design)?
+
+![RR template injection recovery (150 constant-star curves per configuration). Solid: template-only pass; dashed: plus colour box. Search-shape injections (RRab triangle, RRc near-sinusoid) plus variant-shape diagnostics (rise 0.12/0.25, pure sine) in the bundled tables.](findings/assets/roman-pfac-rr-lyrae-template-search-limits/injection_recovery.png)
+
+![Phase-folded light curves at the best RR template (per-filter points, black = template model). Screen passers.](findings/assets/roman-pfac-rr-lyrae-template-search-limits/folded_curves.png)

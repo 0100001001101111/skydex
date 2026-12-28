@@ -13,7 +13,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-24"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 60
@@ -93,6 +93,17 @@ known_check:
   sources: ["VSX (VizieR copy)", "VizieR", "Gaia DR4", "Gaia Science Alerts", "arXiv", "Zenodo", "Skydex"]
   result: "Gaia DR4 flags the star as variable, without a class; its table vari_classifier_feature lists the frequency of our wave, 18.2491 per day (1.3151 hours), with a false-alarm chance of about 1%. We found no earlier report of an outburst, of the 2.63-hour cycle or of a dwarf nova here. Nothing within 1 arcminute in VSX, Ritter and Kolb, Downes, GCVS, the ASAS-SN variable stars (II/366) or 20 published lists of cataclysmic variables (the ZTF and ATLAS catalogues of variable stars do not reach this far south); nothing within 2 arcminutes in the Gaia alerts. arXiv, Zenodo and Skydex: no hit. Not reached: SIMBAD, NED. Not searched: ASAS-SN light curves, the Transient Name Server. NASA ADS full text (23 December 2026): no earlier report of this result under any of its names. Full log: findings/code/j065845-dwarf-nova-warm-companion-period-gap/searches.json."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/j065845-dwarf-nova-warm-companion-period-gap/tess_folded.csv
+  plot:
+    mode: "phase"
+    x_label: "Orbital phase"
+    y_label: "Brightness change (electrons/s)"
+    series:
+    - label: "TESS"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[0.0, -0.727, 0.043], [0.0417, -0.684, 0.042], [0.0833, -0.389, 0.043], [0.125, -0.123, 0.043], [0.1667, 0.315, 0.043], [0.2083, 0.412, 0.043], [0.25, 0.546, 0.042], [0.2917, 0.423, 0.043], [0.3333, 0.246, 0.042], [0.375, 0.008, 0.043], [0.4167, -0.214, 0.043], [0.4583, -0.289, 0.043], [0.5, -0.394, 0.043], [0.5417, -0.284, 0.043], [0.5833, -0.212, 0.042], [0.625, 0.066, 0.043], [0.6667, 0.297, 0.042], [0.7083, 0.503, 0.042], [0.75, 0.676, 0.043], [0.7917, 0.513, 0.042], [0.8333, 0.369, 0.043], [0.875, -0.024, 0.043], [0.9167, -0.416, 0.043], [0.9583, -0.674, 0.042]]
 ---
 
 ## Plain-language summary

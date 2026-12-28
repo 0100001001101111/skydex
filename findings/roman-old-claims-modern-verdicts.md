@@ -13,19 +13,14 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-12"
 viewer: figure
 images:
+  cutouts:
+  - src: "findings/assets/roman-old-claims-modern-verdicts/preview-stamp.webp"
+    label: "First panel: LP 938-40 · Roman F062, F158, F184 (2026-11-05) and DSS 1976, 1990 · 40 arcsec · cross at the Gaia star"
+    crosshair: false
+  - src: "findings/assets/roman-old-claims-modern-verdicts/lp182-39_panel.webp"
+    label: "LP 182-39 · Roman F146 (2026-11-03) · 16 arcsec · cross at the Gaia 2016.0 place; the star is 2.7 arcsec south-west"
   figure: "findings/assets/roman-old-claims-modern-verdicts/hero.webp"
   figure_caption: "(a) Proper motions in mas/yr. Dashed arrows: Luyten's catalogued motions. Open squares: first-epoch sky-survey plate (1953, 1976) to Gaia DR3 2016.0. Filled circles: Gaia 2016.0 to Roman 2026.84-2026.85 (LP 182-39 one F146 exposure; LP 938-40 nine exposures in F062, F158, F184). LP 182-39 agrees with the claim; LP 938-40 moves at a fifth of it. (b) Roman program 1020 colours of the stars E. Chavira's 1992 chart marks as PHL objects, against 26 comparison stars in the same images: PHL 269 is flat (a quasar), PHL 284 is very blue (a white dwarf), PHL 5166 and PHL 5209 lie among ordinary stars. (c) Hodge's LMC dark clouds, third (deciding) run: maximum F062-F158 colour excess of upper-main-sequence stars within 2 arcmin of the printed place, with its bootstrap error; bars: 95th percentile of 200 control patches of the same size; crosses: the excess Hodge's opacity class requires. Green: confirmed; orange: reddening smaller than the class implies; grey: not confirmed."
-  cutouts:
-    - src: "findings/assets/roman-old-claims-modern-verdicts/lp938-40_panel.webp"
-      label: "LP 938-40 · Roman F062, F158, F184 (2026-11-05) and DSS 1976, 1990 · 40 arcsec · cross at the Gaia star"
-    - src: "findings/assets/roman-old-claims-modern-verdicts/lp182-39_panel.webp"
-      label: "LP 182-39 · Roman F146 (2026-11-03) · 16 arcsec · cross at the Gaia 2016.0 place; the star is 2.7 arcsec south-west"
-    - src: "findings/assets/roman-old-claims-modern-verdicts/phl269_chart.webp"
-      label: "PHL 269 · Chavira 1992 chart Fig. 6 with Gaia stars overlaid after an astrometric solution (rms 5.6 arcsec)"
-    - src: "findings/assets/roman-old-claims-modern-verdicts/phl284_chart.webp"
-      label: "PHL 284 · Chavira 1992 chart Fig. 6 with Gaia stars overlaid"
-    - src: "findings/assets/roman-old-claims-modern-verdicts/hodge_colour_map.webp"
-      label: "LMC bar, program 1006 · median F062-F158 of upper-main-sequence stars, 20 arcsec cells, Hodge's printed places marked"
 summary_rows:
   - label: LP 938-40 = NLTT 3034
     value: "42.8 +/- 0.6 mas/yr at 211.9 deg (claim 205 at 259)"
@@ -162,3 +157,11 @@ Byurakan variables NSV 20739 and NSV 20746 near M13 (no variability above 0.02 m
   after seeing them; the verdicts use the third, as fixed before it ran. The Transient Name Server was not checked (no transient is claimed).
 
 ## Corrections
+
+![LP 938-40 · Roman F062, F158, F184 (2026-11-05) and DSS 1976, 1990 · 40 arcsec · cross at the Gaia star](findings/assets/roman-old-claims-modern-verdicts/lp938-40_panel.webp)
+
+![PHL 269 · Chavira 1992 chart Fig. 6 with Gaia stars overlaid after an astrometric solution (rms 5.6 arcsec)](findings/assets/roman-old-claims-modern-verdicts/phl269_chart.webp)
+
+![PHL 284 · Chavira 1992 chart Fig. 6 with Gaia stars overlaid](findings/assets/roman-old-claims-modern-verdicts/phl284_chart.webp)
+
+![LMC bar, program 1006 · median F062-F158 of upper-main-sequence stars, 20 arcsec cells, Hodge's printed places marked](findings/assets/roman-old-claims-modern-verdicts/hodge_colour_map.webp)

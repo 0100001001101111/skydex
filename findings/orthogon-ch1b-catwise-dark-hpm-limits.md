@@ -11,9 +11,9 @@ discovered_date: '2026-12-13'
 reported_to: not yet
 viewer: data-plot
 images:
-  cutout: findings/assets/orthogon-ch1b-catwise-dark-hpm-limits/ch1b_dark_hpm_plate.webp
-  cutout_label: 'Ch 1b 4-Panel Plate: Blind Y0.5 Recovery (WISEP J1405+5534) · SPHEREx+AllWISE Separator · 77-Tile Kill Map · 95% CL Limits'
   crosshair: false
+  figure: "findings/assets/orthogon-ch1b-catwise-dark-hpm-limits/ch1b_dark_hpm_plate.webp"
+  figure_caption: "Ch 1b 4-Panel Plate: Blind Y0.5 Recovery (WISEP J1405+5534) · SPHEREx+AllWISE Separator · 77-Tile Kill Map · 95% CL Limits"
 identifiers:
 - Project ORTHOGON Ch1b
 - ORTHOGON-CH1B-CATWISE-2307DEG2

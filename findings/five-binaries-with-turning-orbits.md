@@ -13,7 +13,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-24"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 120
@@ -72,7 +72,25 @@ summary_rows:
     value: "not settled"
     dim: "The two stars themselves turn such orbits; an unseen third star could help"
 viewer_data:
+  # graph drawn from findings/code/five-binaries-with-turning-orbits/eclipse_times.csv
   export_pill: "Five eclipsing binaries whose orbits turn"
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Main to second eclipse (minutes)"
+    series:
+    - label: "ZTF"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[2018.7, 1783.9, 1.2], [2019.65, 1761.2, 1.0], [2020.59, 1740.5, 1.3], [2021.51, 1721.3, 1.8], [2022.66, 1694.5, 1.6], [2023.63, 1673.1, 2.2], [2024.57, 1648.8, 2.1]]
+    - label: "TESS"
+      color: "#c83232"
+      style: "points"
+      points: [[2019.73, 1756.3, 2.8], [2019.8, 1759.7, 2.4], [2022.71, 1692.3, 1.8], [2022.79, 1693.1, 1.7], [2024.27, 1659.5, 2.2], [2024.71, 1645.6, 1.7], [2024.78, 1648.1, 1.7]]
+    - label: "Gaia"
+      color: "#d97706"
+      style: "points"
+      points: [[2017.25, 1804.1, 2.0]]
 reproduce:
   command: "python3 findings/code/five-binaries-with-turning-orbits/verify.py"
   files:

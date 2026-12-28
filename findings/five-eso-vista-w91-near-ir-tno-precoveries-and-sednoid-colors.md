@@ -34,17 +34,15 @@ identifiers:
   - "2014 VP43"
   - "K14V43P"
 images:
+  cutouts:
+  - src: "findings/assets/five-eso-vista-w91-near-ir-tno-precoveries-and-sednoid-colors/preview-stamp.webp"
+    label: "First panel: All five ESO VIKING Z/Y/J detections of Sedna-class detached ETNO 2014 ST373 (2014-12-18 & 2014-12-29) paired with off-epoch VIKING and Legacy DR10 z blank checks and its aperture-corrected Near-IR Z-Y-J SED (Y - J = +1.02 Vega ultra-red slope)"
+    crosshair: false
   crosshair: false
   fov_arcsec: 15.0
   scale_label: "15″ × 15″ North-up East-left ESO VISTA/VIRCAM (W91) VHS & VIKING cutouts"
-  cutout_label: "ESO VISTA/VIRCAM (W91) VIKING Z/Y/J cutouts and ultra-red Near-IR SED for Sedna-class ETNO 2014 ST373, independent 2-chip pawprint splits and off-epoch checks for 2025 PA2, 2013 SP102, 2014 FA70, and 2014 VP43, plus 3-panel pawprint-timing, DE441 LOOO, and (a, q) dynamical validation"
-  cutouts:
-    - src: findings/assets/five-eso-vista-w91-near-ir-tno-precoveries-and-sednoid-colors/vista_w91_2014st373_nir_sednoid.webp
-      label: "All five ESO VIKING Z/Y/J detections of Sedna-class detached ETNO 2014 ST373 (2014-12-18 & 2014-12-29) paired with off-epoch VIKING and Legacy DR10 z blank checks and its aperture-corrected Near-IR Z-Y-J SED (Y - J = +1.02 Vega ultra-red slope)"
-    - src: findings/assets/five-eso-vista-w91-near-ir-tno-precoveries-and-sednoid-colors/vista_w91_new_opp_cutouts_and_pawsplits.webp
-      label: "ESO VHS J and VIKING Z tile detections, independent 2-chip pawprint splits (CHIP15+CHIP16 / CHIP5+CHIP6), bright-star azimuthal halo subtraction on 2025 PA2, off-epoch VISTA vanish checks, and static-sky Legacy DR10 / unWISE checks for 2025 PA2, 2013 SP102, 2014 FA70, and 2014 VP43"
-    - src: findings/assets/five-eso-vista-w91-near-ir-tno-precoveries-and-sednoid-colors/vista_w91_pawprint_timing_looo_map.webp
-      label: "Three-panel validation summary: (a) 6-pawprint tile-edge timing collapse on joint DE441 W91 2D O-C residuals, (b) cold-start MPC->W91 and max all-opposition DE441 LOOO significance (all <= 3.00σ), and (c) outer Solar System (a, q) dynamical map"
+  figure: "findings/assets/five-eso-vista-w91-near-ir-tno-precoveries-and-sednoid-colors/vista_w91_2014st373_nir_sednoid.webp"
+  figure_caption: "All five ESO VIKING Z/Y/J detections of Sedna-class detached ETNO 2014 ST373 (2014-12-18 & 2014-12-29) paired with off-epoch VIKING and Legacy DR10 z blank checks and its aperture-corrected Near-IR Z-Y-J SED (Y - J = +1.02 Vega ultra-red slope)"
 summary_rows:
   - label: "2014 ST373 (Sednoid, First Y & J)"
     value: "6 → 6 opp (+0.0 d) · a = 104.929 AU · q = 50.167 AU · Y - J = +1.02"
@@ -163,3 +161,7 @@ All detections use `deg=2` proper-motion-propagated **Gaia DR3** WCS (`N=16–17
 ## Discussion and Attribution
 
 Data come from **ESO Paranal `VISTA/VIRCAM` (`W91`)** `VHS` (PI **R. G. McMahon**) and `VIKING` (PI **W. Sutherland**), calibrated with **Gaia DR3**, **2MASS**, **Legacy Surveys DR10**, and **unWISE**. Discoveries and anchor astrometry are credited to **P. H. Bernardinelli / DES (`W84`)** for `2014 ST373` and `2014 VP43`; **Pan-STARRS 2 (`F52`)**, **Rubin LSST (`X05`)**, and **W. Robledo (`W84`)** for `2025 PA2`; **P. H. Bernardinelli & D. Gerdes / DES (`W84`)** and **S. Urakawa / COIAS (`T09`)** for `2013 SP102`; and **S. S. Sheppard (`807`)**, **F. Valdes (`W84`)**, and **Rubin LSST (`X05`)** for `2014 FA70`. All five `archcheck --strict-public` `0E/0W` ADES 2022 `W91` PSVs are released openly here with `verify.py` (not submitted live to MPC).
+
+![ESO VHS J and VIKING Z tile detections, independent 2-chip pawprint splits (CHIP15+CHIP16 / CHIP5+CHIP6), bright-star azimuthal halo subtraction on 2025 PA2, off-epoch VISTA vanish checks, and static-sky Legacy DR10 / unWISE checks for 2025 PA2, 2013 SP102, 2014 FA70, and 2014 VP43](findings/assets/five-eso-vista-w91-near-ir-tno-precoveries-and-sednoid-colors/vista_w91_new_opp_cutouts_and_pawsplits.webp)
+
+![Three-panel validation summary: (a) 6-pawprint tile-edge timing collapse on joint DE441 W91 2D O-C residuals, (b) cold-start MPC->W91 and max all-opposition DE441 LOOO significance (all <= 3.00σ), and (c) outer Solar System (a, q) dynamical map](findings/assets/five-eso-vista-w91-near-ir-tno-precoveries-and-sednoid-colors/vista_w91_pawprint_timing_looo_map.webp)

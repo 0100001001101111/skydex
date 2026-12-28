@@ -20,20 +20,20 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-24"
 viewer: figure
 images:
-  figure: findings/assets/space-rubin-2026-supernova-catalog/hero_supernova_gallery.webp
+  cutouts:
+  - src: "findings/assets/space-rubin-2026-supernova-catalog/preview-stamp.webp"
+    label: "First panel: One candidate from each of the five telescopes: comparison image, event and difference"
+    crosshair: false
+  - src: "findings/assets/space-rubin-2026-supernova-catalog/rubin_roman_2026_plate.webp"
+    label: "All eight Rubin and Roman transients from 2026, with images and measured brightness"
+  - src: "findings/assets/space-rubin-2026-supernova-catalog/jwst_hst_gold_plate.webp"
+    label: "All eight JWST and five Hubble candidates. JWST differences are shown for two separate halves of the exposures"
+  - src: "findings/assets/space-rubin-2026-supernova-catalog/euclid_dr1_sne_mosaic.webp"
+    label: "Fifteen of the 52 single-visit Euclid sources, with the sky positions, brightness and host offsets of all 68"
+  figure: "findings/assets/space-rubin-2026-supernova-catalog/hero_supernova_gallery.webp"
   figure_caption: "Comparison, event and difference images for one candidate from each telescope. JWST is shown in two filters."
   crosshair: false
-  cutout_label: "One candidate from each telescope: comparison, event and difference"
   scale_label: "Scale bars are 1 or 2 arcsec, as marked"
-  cutouts:
-    - src: findings/assets/space-rubin-2026-supernova-catalog/hero_supernova_gallery.webp
-      label: "One candidate from each of the five telescopes: comparison image, event and difference"
-    - src: findings/assets/space-rubin-2026-supernova-catalog/rubin_roman_2026_plate.webp
-      label: "All eight Rubin and Roman transients from 2026, with images and measured brightness"
-    - src: findings/assets/space-rubin-2026-supernova-catalog/jwst_hst_gold_plate.webp
-      label: "All eight JWST and five Hubble candidates. JWST differences are shown for two separate halves of the exposures"
-    - src: findings/assets/space-rubin-2026-supernova-catalog/euclid_dr1_sne_mosaic.webp
-      label: "Fifteen of the 52 single-visit Euclid sources, with the sky positions, brightness and host offsets of all 68"
 coords: null
 identifiers:
   - AT 2026apty

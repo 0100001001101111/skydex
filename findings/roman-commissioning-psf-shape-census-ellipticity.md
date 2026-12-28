@@ -11,20 +11,13 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-commissioning-psf-shape-census-ellipticity/fig_per_detector.png
-    label: 'Per-detector ellipticity locus amplitude |e_med| (top) and robust scatter sigma_e (bottom) for each program-filter group, pooled over exposures. Detector-medians are of order 0.01-0.03 in amplitude; sigma_e is the per-component scatter of individual star shapes.'
-  - src: findings/assets/roman-commissioning-psf-shape-census-ellipticity/fig_filter.png
-    label: 'Filter dependence within a program. Left: 1062 sigma_e relative to F062 on the same detectors (matched tile). Right: change in |e_med| relative to F062 on the same detector (1049 F158-F062; 1062 all filters).'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-commissioning-psf-shape-census-ellipticity/fig_per_detector.png"
+  figure_caption: "Per-detector ellipticity locus amplitude |e_med| (top) and robust scatter sigma_e (bottom) for each program-filter group, pooled over exposures. Detector-medians are of order 0.01-0.03 in amplitude; sigma_e is the per-component scatter of individual star shapes."
 coords:
   ra_deg: null
   dec_deg: null
@@ -129,3 +122,4 @@ Confidence in the locus amplitudes is set by bootstrap errors (200 resamples, ta
 ## Reproduce
 The attached code bundle contains the exposure selection, catalogue fetch/extraction, the measurement (per-detector, per-exposure, quadrant and 4x4 spatial tables, magnitude and stellar-locus baselines, filter dependence, exposure scatter, uniform-PA-null/planted/split-half controls), the read-only binaries comparison, the figure scripts and this summary/entry builder, plus the dated rules file with its amendment. run_all.sh lists the commands in order (each step gated on machine load in the original environment). Raw L4 catalogues are not bundled; the fetch step downloads only the selected exposure-detectors from the public bucket, keeps slim rows, and deletes the raw files. Output tables for every number in this entry are concatenated in the attached tables.txt; the quadrant/4x4 spatial, per-exposure and magbin dumps are rebuilt by the same scripts and kept in the project work folder to stay under the per-file size limit.
 
+![Filter dependence within a program. Left: 1062 sigma_e relative to F062 on the same detectors (matched tile). Right: change in |e_med| relative to F062 on the same detector (1049 F158-F062; 1062 all filters).](findings/assets/roman-commissioning-psf-shape-census-ellipticity/fig_filter.png)

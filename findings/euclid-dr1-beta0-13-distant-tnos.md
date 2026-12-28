@@ -34,18 +34,8 @@ images:
   crosshair: false
   fov_arcsec: 4.0
   scale_label: "Euclid VIS (0.10″/px) & NISP (0.30″/px) co-moving cutouts + 5-body N-body quadrature curvature profiles"
-  cutout_label: "4-band Space-IR confirmation (VIS + NISP Y_E/J_E/H_E), VIS ON/OFF blinking, and 15-hr quadrature MBA/Centaur curvature rejection"
-  cutouts:
-    - src: findings/assets/euclid-dr1-beta0-13-distant-tnos/euclid_beta0_turnaround_curvature_test.webp
-      label: "15-hr Euclid L2 Quadrature Curvature Test: 33–86σ MBA rejection & r_min3σ up to 49.9 AU"
-    - src: findings/assets/euclid-dr1-beta0-13-distant-tnos/euclid_beta0_crown_jewels_4band_space_ir.webp
-      label: "Calibrated 4-Band Space-IR (VIS + NISP Y/J/H + Y+J+H, ZP=23.90 AB): 13/13 NISP-confirmed"
-    - src: findings/assets/euclid-dr1-beta0-13-distant-tnos/euclid_beta0_turnaround_sednoid_audit.webp
-      label: "EB0-TURN-01 (r_min3σ=49.9 AU, best D=130 AU): VIS ON/OFF blink + blank LS-DR10"
-    - src: findings/assets/euclid-dr1-beta0-13-distant-tnos/euclid_beta0_turn02_audit.webp
-      label: "EB0-TURN-02 (r_min3σ=44.7 AU, best D=100 AU): 5/5 crisp VIS PSFs + empty OFF & LS-DR10"
-    - src: findings/assets/euclid-dr1-beta0-13-distant-tnos/euclid_beta0_top_distant_gallery.webp
-      label: "EB0-D01..D11 VIS ON/Mid/Last vs OFF1/OFF2 moving-source confirmation gallery"
+  figure: "findings/assets/euclid-dr1-beta0-13-distant-tnos/euclid_beta0_turnaround_curvature_test.webp"
+  figure_caption: "15-hr Euclid L2 Quadrature Curvature Test: 33–86σ MBA rejection & r_min3σ up to 49.9 AU"
 summary_rows:
   - label: discoveries
     value: "13 verified Crown Jewels (of 296 novel worlds)"
@@ -129,3 +119,11 @@ At eastern quadrature ($\text{elong} \approx 96^\circ$), Euclid's solar centripe
 3. **Single-Visit NISP P2 Audit (`EB0-TURN-01`, `EB0-TURN-02`, `EB0-D01`):** For `EB0-TURN-01`, $Y_E$ (5/5 positive) and $J_E$ (5/5 positive) are artifact-free while 2/5 $H_E$ visits (`66295/66298`) jumped to $25.0\text{--}25.1$, placing the honest baseline at $H_E \approx 26.4$ (neutral-to-red $I \approx Y \approx J \approx H \approx 26.1\text{--}26.4$). For `EB0-TURN-02`, 4/5 $Y_E$ and 4/5 $J_E$ visits are positive while visit `66298` contains a $-5.8\sigma$ negative $H_E$ artifact. For `EB0-D01`, single-visit NISP inspection **confirms** its bright $J_E$ detection across all 4/4 independent visits ($+10.0\sigma, +4.4\sigma, +7.3\sigma, +5.1\sigma$) against faint $H_E$ in 4/4 visits, verifying a genuine deep $J_E - H_E \approx -1.1\text{ to }-1.6$ ($1.5\text{--}2.0\,\mu\text{m}$ water-ice / $\text{CH}_4$ absorption feature).
 4. **Exact Exposure Timestamps:** All MPC Station `273` ADES PSVs use exact flux-weighted 4-dither VIS exposure midpoints queried from ESA `ivoa.obscore` (`DpdVisCalibratedQuadFrame`), correcting a $+557\text{–}622\text{ s}$ offset relative to a nominal $t_0 + 1000\text{ s}$ estimate.
 5. **Permanent Priority Archive:** Zenodo DOI [10.5281/zenodo.25103611](https://doi.org/10.5281/zenodo.25103611) · GitHub `v1.0.0`: [github.com/Belzedar94/euclid-dr1-beta0-13-distant-tnos](https://github.com/Belzedar94/euclid-dr1-beta0-13-distant-tnos)
+
+![Calibrated 4-Band Space-IR (VIS + NISP Y/J/H + Y+J+H, ZP=23.90 AB): 13/13 NISP-confirmed](findings/assets/euclid-dr1-beta0-13-distant-tnos/euclid_beta0_crown_jewels_4band_space_ir.webp)
+
+![EB0-TURN-01 (r_min3σ=49.9 AU, best D=130 AU): VIS ON/OFF blink + blank LS-DR10](findings/assets/euclid-dr1-beta0-13-distant-tnos/euclid_beta0_turnaround_sednoid_audit.webp)
+
+![EB0-TURN-02 (r_min3σ=44.7 AU, best D=100 AU): 5/5 crisp VIS PSFs + empty OFF & LS-DR10](findings/assets/euclid-dr1-beta0-13-distant-tnos/euclid_beta0_turn02_audit.webp)
+
+![EB0-D01..D11 VIS ON/Mid/Last vs OFF1/OFF2 moving-source confirmation gallery](findings/assets/euclid-dr1-beta0-13-distant-tnos/euclid_beta0_top_distant_gallery.webp)

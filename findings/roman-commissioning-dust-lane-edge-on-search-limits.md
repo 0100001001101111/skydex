@@ -11,22 +11,17 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
   cutouts:
-  - src: findings/assets/roman-commissioning-dust-lane-edge-on-search-limits/dl-1049-07.webp
-    label: 'DL-1049-07 (program 1049, frozen top-20): a large smooth edge-on disk in F158 and F062 with no dark lane splitting it at either stretch'
-  - src: findings/assets/roman-commissioning-dust-lane-edge-on-search-limits/dl-1062-20.webp
-    label: 'DL-1062-20 (program 1062): a thick horizontal edge-on disk in F158 and F106, no split lane'
-  - src: findings/assets/roman-commissioning-dust-lane-edge-on-search-limits/dl-1084-01.webp
-    label: 'DL-1084-01 (program 1084): a bright-star trail through the catalogue centre, representative of all 30 inspected 1084 stamps'
+  - src: "findings/assets/roman-commissioning-dust-lane-edge-on-search-limits/preview-stamp.webp"
+    label: "First panel: DL-1049-07 (program 1049, frozen top-20): a large smooth edge-on disk in F158 and F062 with no dark lane splitting it at either stretch"
+    crosshair: false
   crosshair: false
   fov_arcsec: 9.96
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: '9.96 arcsec across (181 pixels at 0.055 arcsec); asinh panels left/centre, linear F158 right'
-  figure: null
-  figure_caption: null
+  scale_label: "9.96 arcsec across (181 pixels at 0.055 arcsec); asinh panels left/centre, linear F158 right"
+  figure: "findings/assets/roman-commissioning-dust-lane-edge-on-search-limits/dl-1049-07.webp"
+  figure_caption: "DL-1049-07 (program 1049, frozen top-20): a large smooth edge-on disk in F158 and F062 with no dark lane splitting it at either stretch"
 coords:
   ra_deg: null
   dec_deg: null
@@ -110,3 +105,7 @@ Every stamp combines L3 coadds from 1-3 visits (visit counts per stamp are tabul
 ## Reproduce
 
 The attached bundle has the builder/ranker, stamp and zoom renderers, the classification summary, the check script, the injection generator and scored trials, the rules file with amendments A1-A3, and the output tables (all 90 classifications with pixel statistics, catalogue checks and injection scores). `run_all.sh` lists the commands in order.
+
+![DL-1062-20 (program 1062): a thick horizontal edge-on disk in F158 and F106, no split lane](findings/assets/roman-commissioning-dust-lane-edge-on-search-limits/dl-1062-20.webp)
+
+![DL-1084-01 (program 1084): a bright-star trail through the catalogue centre, representative of all 30 inspected 1084 stamps](findings/assets/roman-commissioning-dust-lane-edge-on-search-limits/dl-1084-01.webp)

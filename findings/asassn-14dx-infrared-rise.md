@@ -9,7 +9,7 @@ moving: false
 discoverer: "Logan Jacobs, Tampa Florida (archival analysis and audit only)"
 github: [thelifeoflogn]
 discovered_date: "2026-12-13"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 90
@@ -55,6 +55,17 @@ known_check:
   sources: ["Necker et al. 2025 Table A.1", "NED", "VSX 398997", "SIMBAD", "Gaia DR3", "SkyDex", "Isogai et al. 2019", "MNRAS 540, 838 (2025)"]
   result: "Known object, known flare, existing SIMBAD identification. This is an independent test of the source attribution. Priority of the analysis is open."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/asassn-14dx-infrared-rise/track.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Date (MJD)"
+    y_label: "Position offset east (arcsec)"
+    series:
+    - label: "Infrared source (NEOWISE)"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[56679.519, -0.251426], [56868.998, -0.217889], [57041.583, -0.185967], [57230.71, -0.109568], [57402.372, -0.110644], [57597.695, -0.0726241], [57764.825, 0.0319311], [57961.925, 0.0263715], [58125.481, 0.0925479], [58326.106, 0.121063], [58486.189, 0.123036], [58693.316, 0.116938], [58850.5, 0.257541], [59057.396, 0.263638], [59217.532, 0.286056], [59421.582, 0.439391], [59581.776, 0.387921], [59788.82, 0.442619], [59948.709, 0.5348], [60152.806, 0.501801], [60312.955, 0.607253], [60519.719, 0.659262]]
 ---
 
 ## Evidence

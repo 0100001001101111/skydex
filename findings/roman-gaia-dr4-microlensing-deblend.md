@@ -12,22 +12,15 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-13"
 viewer: sky-cutout
 images:
-  cutout: findings/assets/roman-gaia-dr4-microlensing-deblend/fig1_resolved_companions_cutouts.webp
-  cutout_label: "Multi-filter 0.055\"/px Roman PSF deblending: resolved companions & saturation veto"
   cutouts:
-    - src: findings/assets/roman-gaia-dr4-microlensing-deblend/fig1_resolved_companions_cutouts.webp
-      label: "Fig 1: Resolved companions (ML 4056595275445752192, Gaia19dsl) & saturation veto"
-    - src: findings/assets/roman-gaia-dr4-microlensing-deblend/fig2_dark_lens_cutouts.webp
-      label: "Fig 2: Unresolved long-timescale dark-lens candidates (F106, F158, F213)"
-    - src: findings/assets/roman-gaia-dr4-microlensing-deblend/fig3_controls_and_population.webp
-      label: "Fig 3: Empirical PSF control calibration (N=366 single, N=79 positive) & tE population"
-    - src: findings/assets/roman-gaia-dr4-microlensing-deblend/fig4_injection_contrast_limits.webp
-      label: "Fig 4: 2D synthetic lens+source injection recovery (N=1,400) & F158 contrast limits"
+  - src: "findings/assets/roman-gaia-dr4-microlensing-deblend/preview-stamp.webp"
+    label: "First panel: Fig 1: Resolved companions (ML 4056595275445752192, Gaia19dsl) & saturation veto"
+    crosshair: false
   fov_arcsec: 0.935
-  survey: Roman WFI
+  survey: "Roman WFI"
   blink_surveys: []
   scale_label: "0.935\" × 0.935\" (0.055\"/px L3)"
-  figure: findings/assets/roman-gaia-dr4-microlensing-deblend/fig4_injection_contrast_limits.webp
+  figure: "findings/assets/roman-gaia-dr4-microlensing-deblend/fig4_injection_contrast_limits.webp"
   figure_caption: "2D synthetic lens+source PSF injection-recovery heatmap (N=1,400) and calibrated Roman F158 contrast limits."
 coords:
   ra_deg: 268.865300
@@ -111,3 +104,9 @@ For each target sky-cell and filter, we built a `21×21` px (`1.155"×1.155"`) e
 
 - **Predecessor-Exposure Persistence Check (`latent_check_agy.py`, 34 detection-exposure pairs)**: In the crowded Galactic Bulge, 1 of 2 exposures for `4056595275445752192` (`F158/F213`) and `Gaia19dsl` (`F158`) had a `17.1–17.7 AB` Bulge star within 8 px in the preceding exposure (`PARTIAL_LATENT(1/2_exps)`). Because Roman persistence is `~1.2 × 10^-4` of predecessor flux (`~27.0 AB` from a `17.1 AB` star), it is `~10 mag` fainter than our `17.4–19.4 AB` multi-filter resolved companions and cannot account for them.
 - **Archive & Dedup Checks (2026-12-13)**: Live Skydex index (`0` prior entries within `15"`), Fink TNS mirror (`0` matches within `10"`; control `AT 2026amvp` recovered at `0.03"`), and 58-source archive cross-validation (`0` matches in Gaia DR4 `bh_two_body_orbit` / `nss_two_body_orbit`, SCiMMA Hopskotch, or ANTARES). Note: several VizieR/IRSA/MAST HTTP mirrors timed out during batch cross-validation and are recorded as `failed(...)` in `crossval_summary.csv`.
+
+![Fig 1: Resolved companions (ML 4056595275445752192, Gaia19dsl) & saturation veto](findings/assets/roman-gaia-dr4-microlensing-deblend/fig1_resolved_companions_cutouts.webp)
+
+![Fig 2: Unresolved long-timescale dark-lens candidates (F106, F158, F213)](findings/assets/roman-gaia-dr4-microlensing-deblend/fig2_dark_lens_cutouts.webp)
+
+![Fig 3: Empirical PSF control calibration (N=366 single, N=79 positive) & tE population](findings/assets/roman-gaia-dr4-microlensing-deblend/fig3_controls_and_population.webp)

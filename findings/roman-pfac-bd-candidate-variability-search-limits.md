@@ -11,24 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-pfac-bd-candidate-variability-search-limits/locus_colours.png
-    label: 'Colour locus of the 2,649-star deepvar sample. Red points are the 12 frozen-box BD candidates; blue points are the 40 red-shoulder controls; the cross (off scale at F087-F184=4.61, F087-F106=4.53) is rid 61772, the known wild-cell artefact excluded by the smoothness clause.'
-  - src: findings/assets/roman-pfac-bd-candidate-variability-search-limits/screen_plane.png
-    label: 'Frozen Lomb-Scargle screen plane. Red dashed lines are the cuts (power 0.30, semi-amplitude 0.15). No BD candidate (red) or control (blue) passes both; the black point at power 0.05 is rid 61772.'
-  - src: findings/assets/roman-pfac-bd-candidate-variability-search-limits/diagnostics.png
-    label: 'Left: rid 72523, the only BD candidate with a secondary epoch flag, shown per (date, filter) median deviation: a single wild cell (2026-12-06 F087, -0.78, n=3) with all other cells flat. Right: rid 100020, the highest-power BD candidate (0.38), folded at its best period: amplitude 0.014 and no coherent waveform.'
-  - src: findings/assets/roman-pfac-bd-candidate-variability-search-limits/injection_recovery.png
-    label: 'Subset injections into the real candidate (red, 12 curves) and control (blue, 40 curves) sampling: sinusoids pass at 0 per cent for 10 per cent semi-amplitude (frozen cut) and ~100 per cent at 20-40 per cent; box eclipses are recovered poorly and never at the correct period.'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-pfac-bd-candidate-variability-search-limits/locus_colours.png"
+  figure_caption: "Colour locus of the 2,649-star deepvar sample. Red points are the 12 frozen-box BD candidates; blue points are the 40 red-shoulder controls; the cross (off scale at F087-F184=4.61, F087-F106=4.53) is rid 61772, the known wild-cell artefact excluded by the smoothness clause."
 coords:
   ra_deg: null
   dec_deg: null
@@ -128,3 +117,9 @@ High confidence in the zero claim-ready verdict for this colour sample at the fr
 ## Reproduce
 
 The attached code bundle contains the frozen dated rules, the locus and selection script, the deepvar-exact screen with scrambles and subset injections, the vetting/dedupe script, the figure and summary script, and this entry generator; run_all.sh lists the steps in order. Every number in the entry is in the attached tables bundle, including per-candidate colours, screen results, vetting, injections, and the Skydex match table. Light curves, offsets and jitter are reused read-only from deepvar in this repository and are not re-downloaded.
+
+![Frozen Lomb-Scargle screen plane. Red dashed lines are the cuts (power 0.30, semi-amplitude 0.15). No BD candidate (red) or control (blue) passes both; the black point at power 0.05 is rid 61772.](findings/assets/roman-pfac-bd-candidate-variability-search-limits/screen_plane.png)
+
+![Left: rid 72523, the only BD candidate with a secondary epoch flag, shown per (date, filter) median deviation: a single wild cell (2026-12-06 F087, -0.78, n=3) with all other cells flat. Right: rid 100020, the highest-power BD candidate (0.38), folded at its best period: amplitude 0.014 and no coherent waveform.](findings/assets/roman-pfac-bd-candidate-variability-search-limits/diagnostics.png)
+
+![Subset injections into the real candidate (red, 12 curves) and control (blue, 40 curves) sampling: sinusoids pass at 0 per cent for 10 per cent semi-amplitude (frozen cut) and ~100 per cent at 20-40 per cent; box eclipses are recovered poorly and never at the correct period.](findings/assets/roman-pfac-bd-candidate-variability-search-limits/injection_recovery.png)

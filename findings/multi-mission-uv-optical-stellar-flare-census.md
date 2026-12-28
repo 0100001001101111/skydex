@@ -18,20 +18,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-24"
 viewer: figure
 images:
-  figure: findings/assets/multi-mission-uv-optical-stellar-flare-census/hero_stellar_flare_anatomy.webp
+  figure: "findings/assets/multi-mission-uv-optical-stellar-flare-census/hero_stellar_flare_anatomy.webp"
   figure_caption: "Left: computed 3D schematic of a reconnection flare, not data. Right: real GALEX and TESS flares from this batch."
   crosshair: false
-  cutout_label: "Flare schematic with real GALEX and TESS light curves"
   scale_label: "GALEX NUV 1 s, FUV 5 s · TESS 20 s"
-  cutouts:
-    - src: findings/assets/multi-mission-uv-optical-stellar-flare-census/hero_stellar_flare_anatomy.webp
-      label: "Schematic of a reconnection flare (illustration) beside real GALEX and TESS light curves"
-    - src: findings/assets/multi-mission-uv-optical-stellar-flare-census/galex_1s_uv_flares_showcase.webp
-      label: "Six GALEX flares seen in both NUV (1 s) and FUV (5 s), with quiet and flare photon maps"
-    - src: findings/assets/multi-mission-uv-optical-stellar-flare-census/tess_20s_superflares_showcase.webp
-      label: "Six TESS 20 s flares from Sectors 91-109, with pixel maps locating each flare on its star"
-    - src: findings/assets/multi-mission-uv-optical-stellar-flare-census/five_mission_flare_atlas.webp
-      label: "Energies, rise times, DESI line emission, Swift X-ray response and Kepler peak clipping"
 coords: null
 summary_rows:
   - label: GALEX
@@ -109,3 +99,9 @@ GALEX flares have a median near-ultraviolet energy of 10^31.7 erg, and none reac
 ## Discussion
 
 Novelty differs by sample. TESS post-catalogue events start at Sector 73 because Zhang et al. (2024) and Lin et al. (2024) cover data through Sector 72; many occur on known flare stars. The 29 new TESS flare stars still need SIMBAD and Pietras et al. (2022) checks, and only 30 of the 266 TESS flares were inspected individually. The six reddest GALEX hosts are late-M/ultracool-locus candidates without spectral types. We left out two published GALEX flares, eight with incomplete shapes, and TESS events with uncertain hosts. Swift's background test failed its limit (0.190% against 0.10%), so its flares give no rate. Spectra of the reddest hosts and simultaneous ultraviolet and optical monitoring are the decisive next tests.
+
+![Six GALEX flares seen in both NUV (1 s) and FUV (5 s), with quiet and flare photon maps](findings/assets/multi-mission-uv-optical-stellar-flare-census/galex_1s_uv_flares_showcase.webp)
+
+![Six TESS 20 s flares from Sectors 91-109, with pixel maps locating each flare on its star](findings/assets/multi-mission-uv-optical-stellar-flare-census/tess_20s_superflares_showcase.webp)
+
+![Energies, rise times, DESI line emission, Swift X-ray response and Kepler peak clipping](findings/assets/multi-mission-uv-optical-stellar-flare-census/five_mission_flare_atlas.webp)

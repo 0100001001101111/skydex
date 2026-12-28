@@ -14,11 +14,9 @@ discoverer: Wilson Ching Wai Fung (@wilsoncwfung)
 discovered_date: '2026-12-13'
 viewer: figure
 images:
-  figure: findings/assets/roman-1061-grism/figure1.webp
-  figure_caption: Multi-panel verification figure for R1061-ELG01..08, R1061-AGN1 & MMK J0331 (PID 1061 G150) (AAS85085).
-  survey: auto
-  cutout: findings/assets/roman-1061-grism/cutout.webp
-  cutout_label: R1061-ELG01..08, R1061-AGN1 & MMK J0331 (PID 1061 G150) cutout (N up, E left)
+  figure: "findings/assets/roman-1061-grism/figure1.webp"
+  figure_caption: "Multi-panel verification figure for R1061-ELG01..08, R1061-AGN1 & MMK J0331 (PID 1061 G150) (AAS85085)."
+  survey: "auto"
 coords:
   ra_deg: 52.755313
   dec_deg: -52.592649
@@ -91,3 +89,5 @@ A blind dual-roll slitless spectroscopic search of NASA Roman Space Telescope Wi
 - **Blind Cross-Detector Benchmarks:** MMK-J0330 (z=1.770→1.7684, WFI10) & DES J0330−5228 Arc A (z=1.4541→1.4479, Nord+2016/Diehl+2017, WFI01)
 
 **Caveats:** At Roman G150 resolving power (R ≈ 461 λ_μm, i.e., R ≈ 550–840 across 1.2–1.8 μm), Hα and [N II] λλ6548,6583 are blended; all reported Hα fluxes, luminosities, and dust- and magnification-uncorrected SFRs (SFR_Hα = 5.37×10⁻⁴² L(Hα) M☉/yr, Kennicutt & Evans 2012) therefore represent apparent Hα+[N II] totals under Planck 2020 cosmology. Applying a uniform −1.80% Y plate-scale correction leaves a ~1% dispersion-nonlinearity residual across 1.08–1.82 μm and ~15–20 Å inter-chip zero-point scatter. The 5-pixel scalar sensitivity S_158 neglects ~15–30% band-edge throughput variations and extended-source aperture losses. Single-epoch virial log(M_BH/M☉) values (Greene & Ho 2005) carry ±0.3–0.5 dex dust-extinction and narrow-line-blending systematics.
+
+![R1061-ELG01..08, R1061-AGN1 & MMK J0331 (PID 1061 G150) cutout (N up, E left)](findings/assets/roman-1061-grism/cutout.webp)

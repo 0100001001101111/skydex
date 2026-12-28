@@ -20,22 +20,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/ligo-o4-waveoptics-lensing-smmf-subsolar-survey/figure.webp
+  figure: "findings/assets/ligo-o4-waveoptics-lensing-smmf-subsolar-survey/figure.webp"
   figure_caption: "(a) Full O4a+O4b+O4c (N = 353) wave-optics log Bayes factor ln B_WO vs. unlensed SNR, separating 15 single-detector glitch vetoes and highlighting GW231123_135430 (XAS +23.06 -> 10D Opt-XPHM +1.08) and GW230824_135331 (XPHM veto). (b) Exact cumulative cosmological lensing optical depth tau_tot(M_L) (peak 0.638 at 5,541 M_sun) and 90% C.L. lensed-fraction bound u_lens,90% < 1.61%. (c) Measured 3-factor SMMF GPU throughput gain (30.6x at 1.05M templates; 35.2x at 2.10M templates). (d) Full-spin (|chi| <= 0.90, q >= 0.13) 90% C.L. sub-solar PBH limits down to 0.14 M_sun vs. prior narrow-spin O4a–O4c bounds."
   crosshair: false
   scale_label: "LIGO O4a+O4b+O4c wave-optics/millilensing search (353 BBHs) and 1.05M-template full-spin sub-solar SMMF sweep"
-  cutout_label: "GW231123 precession resolution, lensing calibration, 615.3 yr time-slides, S251112cm full-spin valley, and glitch veto"
-  cutouts:
-    - src: findings/assets/ligo-o4-waveoptics-lensing-smmf-subsolar-survey/gw231123_precession_mimicry.webp
-      label: "GW231123_135430 H1, L1, and joint (M_Lz, y) aligned-spin wave-optics ridge collapsed by 10D full-angle IMRPhenomXPHM (LL = 233.1, residual ln B_WO = +1.08)"
-    - src: findings/assets/ligo-o4-waveoptics-lensing-smmf-subsolar-survey/lensing_calibration_recovery.webp
-      label: "Real-O4-strain injection calibration: 7/7 wave-optics (ln B_WO > +9) and 4/4 two-image millilensing (ln B_2img > +12) vs. 24/24 unlensed nulls"
-    - src: findings/assets/ligo-o4-waveoptics-lensing-smmf-subsolar-survey/o4_fullspin_timeslides.webp
-      label: "Full-spin 1.05M-template SMMF empirical time-slide background (615.33 yr, 1,200 slides) vs. 4,495.00 hr zero-lag coincidences (10/10 top vetoed by FP64)"
-    - src: findings/assets/ligo-o4-waveoptics-lensing-smmf-subsolar-survey/s251112cm_fullspin_and_parity.webp
-      label: "S251112cm 27,380-template [28, 1800] Hz exact FP64 spin profile (peak at chi = +0.05; high-spin <= 6.05) and 4/4 spinning TD injection FP64 parity (<= 0.041 sigma)"
-    - src: findings/assets/ligo-o4-waveoptics-lensing-smmf-subsolar-survey/gw240625_glitch_veto.webp
-      label: "Forensic whitened strain and spectrograms for GW240625_073331 confirming a 17.9-sigma H1-only vertical blip glitch against clean L1 strain"
 coords: null
 identifiers:
   - "GW231123_135430"
@@ -140,3 +128,13 @@ In parallel, a native CUDA 3-factor Screened Multiplicative Matched Filter (`arX
 ## Discussion
 
 Three caveats apply. First, O4's peak optical depth ($\tau_{\rm tot} = 0.638 < 2.30$) cannot yet exclude $f_{\rm DM} = 1$ at 90% C.L.; reaching $\tau_{\rm tot} > 2.30$ awaits O5/A# catalogs paired with full precessing higher-mode parameter estimation. Second, 19/372 mergers failed DQ gating, 108/5,484 sub-solar pairs had transient fetch errors alongside 145 zero-segment pairs, and single-detector or eccentric ($e > 0$) sub-solar signals were excluded. Third, monochromatic `f_PBH` bounds assume Raidal et al. (2019) clustering suppression ($S_{\rm supp} = 0.24$) and analytic O4 horizon scaling ($\sim 20\%\text{--}30\%$ uncertainty), making O5/A# full-spin SMMF sweeps the decisive next test below $0.20\,M_\odot$.
+
+![GW231123_135430 H1, L1, and joint (M_Lz, y) aligned-spin wave-optics ridge collapsed by 10D full-angle IMRPhenomXPHM (LL = 233.1, residual ln B_WO = +1.08)](findings/assets/ligo-o4-waveoptics-lensing-smmf-subsolar-survey/gw231123_precession_mimicry.webp)
+
+![Real-O4-strain injection calibration: 7/7 wave-optics (ln B_WO > +9) and 4/4 two-image millilensing (ln B_2img > +12) vs. 24/24 unlensed nulls](findings/assets/ligo-o4-waveoptics-lensing-smmf-subsolar-survey/lensing_calibration_recovery.webp)
+
+![Full-spin 1.05M-template SMMF empirical time-slide background (615.33 yr, 1,200 slides) vs. 4,495.00 hr zero-lag coincidences (10/10 top vetoed by FP64)](findings/assets/ligo-o4-waveoptics-lensing-smmf-subsolar-survey/o4_fullspin_timeslides.webp)
+
+![S251112cm 27,380-template  28, 1800  Hz exact FP64 spin profile (peak at chi = +0.05; high-spin <= 6.05) and 4/4 spinning TD injection FP64 parity (<= 0.041 sigma)](findings/assets/ligo-o4-waveoptics-lensing-smmf-subsolar-survey/s251112cm_fullspin_and_parity.webp)
+
+![Forensic whitened strain and spectrograms for GW240625_073331 confirming a 17.9-sigma H1-only vertical blip glitch against clean L1 strain](findings/assets/ligo-o4-waveoptics-lensing-smmf-subsolar-survey/gw240625_glitch_veto.webp)

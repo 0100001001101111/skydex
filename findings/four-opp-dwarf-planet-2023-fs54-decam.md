@@ -24,17 +24,15 @@ identifiers:
   - "2023 FS54"
   - "K23F54S"
 images:
+  cutouts:
+  - src: "findings/assets/four-opp-dwarf-planet-2023-fs54-decam/preview-stamp.webp"
+    label: "First panel: 2017-03-29 W84 S18 (92 s r, SNR 7.3) · NOIRLab CP DQ mask (CR 2.26″ NW flagged, core DQ=0) · DR10 r blank"
+    crosshair: false
   crosshair: false
   fov_arcsec: 15.7
   scale_label: "15.7″ × 15.7″ North-up East-left (0.262″/px)"
-  cutout_label: "WCS-reprojected archival DECam (W84) detections, NOIRLab DQ mask, Legacy Survey DR10 blank sky, and 2-night 45.03″ blink-motion proof"
-  cutouts:
-    - src: findings/assets/four-opp-dwarf-planet-2023-fs54-decam/2017_03_29_w84_cr_clean.webp
-      label: "2017-03-29 W84 S18 (92 s r, SNR 7.3) · NOIRLab CP DQ mask (CR 2.26″ NW flagged, core DQ=0) · DR10 r blank"
-    - src: findings/assets/four-opp-dwarf-planet-2023-fs54-decam/2018_03_19_w84_vs_dr10.webp
-      label: "2018-03-19 W84 S13 (46 s r, SNR 6.5, DQ=0) · DR10 same-band r blank (−1.13σ) · DR10 g blank (+0.11σ)"
-    - src: findings/assets/four-opp-dwarf-planet-2023-fs54-decam/2018_03_18_to_19_motion_proof.webp
-      label: "Direct 45.03″ blink-motion proof across 4 single-epoch DECam frames (2018-03-18 r/g/g ↔ 2018-03-19 r)"
+  figure: "findings/assets/four-opp-dwarf-planet-2023-fs54-decam/2017_03_29_w84_cr_clean.webp"
+  figure_caption: "2017-03-29 W84 S18 (92 s r, SNR 7.3) · NOIRLab CP DQ mask (CR 2.26″ NW flagged, core DQ=0) · DR10 r blank"
 summary_rows:
   - label: "Orbit (barycentric)"
     value: "a 53.8662 ± 0.0082 AU · q 37.825 AU"
@@ -137,3 +135,7 @@ The 11-observation, 4-opposition (2017–2024) 6.94-year fit yields barycentric 
 ## Discussion
 
 On 2017-03-29, an 81.6σ cosmic-ray streak passes 2.26″ NW, fully DQ-flagged with zero cosmic-ray pixels inside 1.84″, target core DQ = 0, and 0.0000″ centroid shift. On 2018-03-19, DR10 r (−1.13σ, lim 24.61) rules out a static source (>16σ), and three DECam exposures 23.5 h earlier (2018-03-18 r/g/g) show blank sky there while recovering 2023 FS54 shifted 45.03″ ESE on the blind orbit. A quarantined 5.98σ detection on 2018-12-15 (N8, 49 s r, O−C = 0.804″, ~1.5σ) is excluded from the PSVs. IAU HG (G = 0.15) r photometry (9 obs) gives H_r = 5.21 (W84) and 5.16 ± 0.09 (combined), yielding H_V = 5.39–5.53 (matching H_MPC = 5.37) and D = 233–560 km for p_V = 0.20–0.04 (521–560 km at p_V = 0.04; 300–396 km at p_V = 0.08–0.12), confirming a 500 km-class dwarf-planet candidate.
+
+![2018-03-19 W84 S13 (46 s r, SNR 6.5, DQ=0) · DR10 same-band r blank (−1.13σ) · DR10 g blank (+0.11σ)](findings/assets/four-opp-dwarf-planet-2023-fs54-decam/2018_03_19_w84_vs_dr10.webp)
+
+![Direct 45.03″ blink-motion proof across 4 single-epoch DECam frames (2018-03-18 r/g/g ↔ 2018-03-19 r)](findings/assets/four-opp-dwarf-planet-2023-fs54-decam/2018_03_18_to_19_motion_proof.webp)

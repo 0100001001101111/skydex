@@ -36,9 +36,11 @@ identifiers:
   - "HwRt1W8"
   - "HwRy1SF"
 images:
-  cutout: findings/assets/three-4opp-rubin-decam-etno-kbos/hero.webp
-  cutout_label: "Spotless archival DECam (W84) pixel recoveries versus blank Legacy Survey DR10 static sky (16″ × 16″, N-up, E-left)"
-  figure: findings/assets/three-4opp-rubin-decam-etno-kbos/orbits.webp
+  cutouts:
+  - src: "findings/assets/three-4opp-rubin-decam-etno-kbos/preview-stamp.webp"
+    label: "First panel: Spotless archival DECam (W84) pixel recoveries versus blank Legacy Survey DR10 static sky (16″ × 16″, N-up, E-left)"
+    crosshair: false
+  figure: "findings/assets/three-4opp-rubin-decam-etno-kbos/orbits.webp"
   figure_label: "Barycentric (a, q), (a, i), and 10-body astrometric residuals across all 89 observations (X05, W84, and T09)"
   crosshair: false
   fov_arcsec: 16
@@ -162,3 +164,5 @@ Five 2018–2023 DECam frames (8.0–12.6σ; DES DR1 blank at 2018-09-14) and T0
 ## Discussion
 
 Pixel auditing quarantined three degraded DECam frames: bifurcated 2018-08-12 frames 764602 and 764603 on 2025 OR345, and edge-striped frame 1129241 (44.8 px from border) on 2025 NK563. Asteroid (74941) lies 18.40″ (70 px) from 2025 OR345 on 2023-07-26 with zero confusion, and T09 carries a −0.4″ declination offset. All three cleaned ADES 2022 PSVs pass MPC dry-run validation; `verify.py` reproduces every orbit, holdout, and PSV offline. Formal MPC submission and multi-Myr integrations follow.
+
+![Spotless archival DECam (W84) pixel recoveries versus blank Legacy Survey DR10 static sky (16″ × 16″, N-up, E-left)](findings/assets/three-4opp-rubin-decam-etno-kbos/hero.webp)

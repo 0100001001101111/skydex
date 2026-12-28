@@ -31,19 +31,13 @@ identifiers:
   - "LSST-AP-DS-171303939554672723"
   - "LSST-AP-DS-171361127326810119"
 images:
-  figure: findings/assets/rubin-x05-com1-edfs-b66-retrograde-polar-comet/fig1_com1_10epochs_cutouts_and_trailed_psf_coma.webp
+  cutouts:
+  - src: "findings/assets/rubin-x05-com1-edfs-b66-retrograde-polar-comet/preview-stamp.webp"
+    label: "First panel: All 10 Rubin X05 EDFS Science/Template/Difference cutouts across 6 nights (transparently flagging #1 +14.2s, #5 +34.2s, #10 -8.8s templates), unclipped radial coma profile vs empirical 41x41 PSFIMAGE + 30 s trail, and WCS PA misalignment"
+    crosshair: false
+  figure: "findings/assets/rubin-x05-com1-edfs-b66-retrograde-polar-comet/fig1_com1_10epochs_cutouts_and_trailed_psf_coma.webp"
   crosshair: false
   scale_label: "All 10 real Vera C. Rubin Observatory (X05) LSSTCam 4-HDU FITS Science/Template/Difference cutouts (5.8x5.8 arcsec) across 6 nights and 9 detectors, radial coma profile vs empirical 41x41 PSFIMAGE + 30 s trail, and 30 clean compact EDFS controls"
-  cutout_label: "10-Visit Rubin X05 Coma Cutouts & Empirical PSF Profile, Full-Covariance 10-Body Orbit & Exact 5-Param chi2(e), 30 Clean Controls + End-to-End Blind Null + Gate V0, and Urgent Jan-Feb 2027 Recovery Ephemeris + Af*rho"
-  cutouts:
-    - src: findings/assets/rubin-x05-com1-edfs-b66-retrograde-polar-comet/fig1_com1_10epochs_cutouts_and_trailed_psf_coma.webp
-      label: "All 10 Rubin X05 EDFS Science/Template/Difference cutouts across 6 nights (transparently flagging #1 +14.2s, #5 +34.2s, #10 -8.8s templates), unclipped radial coma profile vs empirical 41x41 PSFIMAGE + 30 s trail, and WCS PA misalignment"
-    - src: findings/assets/rubin-x05-com1-edfs-b66-retrograde-polar-comet/fig2_com1_10obs_fullcov_orbit_and_exact_e_profile.webp
-      label: "Full-covariance 10-body residuals (RMS=0.0533 arcsec, chi2/dof=0.389), exact 5-parameter constrained chi2(e) profile (chi2(e=1.00)=309.1 formal / 29.2 at 0.20 arcsec), retrograde polar orbit (i=98.0 deg, q=5.81 AU), and 81.2 deg sky curvature"
-    - src: findings/assets/rubin-x05-com1-edfs-b66-retrograde-polar-comet/fig3_calibrated_controls_nbody_null_and_gatev0.webp
-      label: "Empirical-PSF wing score placing 10/10 comet visits (3.42-11.47) above max clean compact EDFS control (2.94), simulated 16 deg^2 end-to-end blind null (0/1,000, CP95 <= 0.002992), and live-parsed Gate V0 summary"
-    - src: findings/assets/rubin-x05-com1-edfs-b66-retrograde-polar-comet/fig4_jan2027_exact_ephemeris_and_10obs_afrho.webp
-      label: "Exact 03:35:00 UTC Jan-Feb 2027 recovery track (highlighting urgent Jan 16 window with 18.6 arcsec conservative radius and 26.3 arcsec parabolic split) and 10-visit mixed-band Af*rho (median 51.0 cm, Willmer 2018 g=-26.52)"
 summary_rows:
   - label: orbit (10 obs, 6n)
     value: "i=98.0 deg · q=5.81 AU · e=0.950"
@@ -83,3 +77,9 @@ We report **`COM1_EDFS_b66`** (local ADES 2022 `trkSub = DJA26C01`), a previousl
 Three independent `GPT-6.3 Astra (max)` referee audits (`R1-R3`, archived verbatim in GitHub/Zenodo) verified the physical reality of the moving object, its bound retrograde near-polar returning LPC orbit, its `10/10` empirical-PSF resolved cometary coma, `0` ADES/database discrepancies against full-precision broker data, `36/36` byte-exact cold 1T/4T replays (`0 B` stderr, `13/13` requested tamper rejections `rc = 2`), and `0` live SkyDex/public-catalog collisions through `2026-12-21 13:50 UTC`.
 
 All R3 disclosures from `ASTRA_AUDIT_R3.md` are recorded transparently (leaving all 36 manifest-sealed hashes untouched): (1) overall maturity is scoped at **`A · E1 · [OBJ]`** (`Box 16 = EXTERNAL_PENDING`; measured 6-night arc and repeated resolved coma independently reach internal `E2` strength) because the simulated `16 deg^2` blind null (`0/1,000`, `CP95 <= 0.002992`, `226,145` tracklets, `5` 3-night combinations tested -> `0` passing) omitted obs `#8`, used a 2-body Taylor propagator (Astra independently confirmed `0/5` pass 10-body refits), yielded `29.60%` unique-object multi-night recurrence under the `65%` stationary parameter, and tests a simulated field rather than the historical circular-coma search, while direct first-party MPC live NEOCP/covariance re-querying was excluded under strict local-only audit rules (Astra independently excluded all `6/6` rivals including `C/2026 X2-B` via Horizons); (2) Horizons lunar vectors match `DE441` (`2.2-2.5 m` from `DE440s`, negligible scientifically) and `reproduce_all.py` uses one geometric light-time step + Taylor correction; (3) Observation `#3`'s unconstrained PA fit improves from `123.16 deg` to `91.21 deg` (`dPA` increases from `5.7 deg` to `26.3 deg`, strengthening trailing exclusion!) and max trail PSF widening is `0.01514"`; and (4) minor verifier/text/Fig 2-4 polish items are documented in `ASTRA_AUDIT_R3.md`.
+
+![Full-covariance 10-body residuals (RMS=0.0533 arcsec, chi2/dof=0.389), exact 5-parameter constrained chi2(e) profile (chi2(e=1.00)=309.1 formal / 29.2 at 0.20 arcsec), retrograde polar orbit (i=98.0 deg, q=5.81 AU), and 81.2 deg sky curvature](findings/assets/rubin-x05-com1-edfs-b66-retrograde-polar-comet/fig2_com1_10obs_fullcov_orbit_and_exact_e_profile.webp)
+
+![Empirical-PSF wing score placing 10/10 comet visits (3.42-11.47) above max clean compact EDFS control (2.94), simulated 16 deg^2 end-to-end blind null (0/1,000, CP95 <= 0.002992), and live-parsed Gate V0 summary](findings/assets/rubin-x05-com1-edfs-b66-retrograde-polar-comet/fig3_calibrated_controls_nbody_null_and_gatev0.webp)
+
+![Exact 03:35:00 UTC Jan-Feb 2027 recovery track (highlighting urgent Jan 16 window with 18.6 arcsec conservative radius and 26.3 arcsec parabolic split) and 10-visit mixed-band Af*rho (median 51.0 cm, Willmer 2018 g=-26.52)](findings/assets/rubin-x05-com1-edfs-b66-retrograde-polar-comet/fig4_jan2027_exact_ephemeris_and_10obs_afrho.webp)

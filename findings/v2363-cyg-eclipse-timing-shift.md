@@ -24,11 +24,12 @@ identifiers:
   - "Gaia DR4 2133175393951494272 (G 11.85, BP−RP 0.97, parallax 1.653 ± 0.031 mas)"
 
 images:
-  figure: findings/assets/v2363-cyg-eclipse-timing-shift/oc.webp
-  figure_caption: "Eclipse-time residuals (O−C) against the Kepler ephemeris, 2002–2025, with the fitted models; lower panel shows residuals of the two best models"
   cutouts:
-    - src: findings/assets/v2363-cyg-eclipse-timing-shift/blend_pixels.webp
-      label: "TESS S14 and S82 pixel test: the eclipse signal is centred on the target within 0.6–1.8″ (blend_pixels)"
+  - src: "findings/assets/v2363-cyg-eclipse-timing-shift/preview-stamp.webp"
+    label: "First panel: TESS S14 and S82 pixel test: the eclipse signal is centred on the target within 0.6–1.8″ (blend_pixels)"
+    crosshair: false
+  figure: "findings/assets/v2363-cyg-eclipse-timing-shift/oc.webp"
+  figure_caption: "Eclipse-time residuals (O−C) against the Kepler ephemeris, 2002–2025, with the fitted models; lower panel shows residuals of the two best models"
 
 summary_rows:
   - label: timing shift
@@ -273,3 +274,5 @@ Put the attached CSV files in a `data/` folder of a working directory and run fr
 
 ## Corrections
 - 2026-12-14: first version.
+
+![TESS S14 and S82 pixel test: the eclipse signal is centred on the target within 0.6–1.8″ (blend_pixels)](findings/assets/v2363-cyg-eclipse-timing-shift/blend_pixels.webp)

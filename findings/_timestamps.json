@@ -4584,6 +4584,10 @@
       "at": "2026-12-13T19:32:24Z",
       "sha": "7ed53e3"
     },
+    "gaia-dr4-three-bright-detached-dark-companions": {
+      "at": "2026-12-28T08:23:23Z",
+      "sha": "84c03e5"
+    },
     "gaia-dr4-three-bright-ellipsoidal-compact-companions": {
       "at": "2026-12-19T15:35:05Z",
       "sha": "142b3e1"
@@ -22581,7 +22585,8 @@
     "4658": "/gaia-dr4-four-uncataloged-extreme-outbursts",
     "4659": "/gaia-dr4-xp-lb2844-hot-subdwarf-confirmation",
     "4660": "/euclid-dr1-j042201-274904-cluster-lens",
-    "4661": "/gaia-dr4-five-missed-ellipsoidal-dark-companions"
+    "4661": "/gaia-dr4-five-missed-ellipsoidal-dark-companions",
+    "4662": "/gaia-dr4-three-bright-detached-dark-companions"
   },
   "verifications": {
     "jws059": [

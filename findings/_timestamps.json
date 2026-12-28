@@ -15018,6 +15018,10 @@
       "at": "2026-12-19T03:29:35Z",
       "sha": "40a4602"
     },
+    "kic-7879399-eclipse-timing/gaia-fills-the-gap": {
+      "at": "2026-12-28T09:33:30Z",
+      "sha": "a343af8"
+    },
     "kic-9632829-self-lensing-binaries/gaia-velocity-and-kepler-pulse-audit": {
       "at": "2026-12-27T04:40:18Z",
       "sha": "b047515"
@@ -22743,7 +22747,8 @@
     "4697": "/helium-stars-outside-wolf-rayet-catalog",
     "4698": "/tic-232615051-eclipses",
     "4699": "/tic-154424475-eclipses",
-    "4700": "/decam-archive-32-tnos-landi"
+    "4700": "/decam-archive-32-tnos-landi",
+    "4701": "/kic-7879399-eclipse-timing#followup-gaia-fills-the-gap"
   },
   "verifications": {
     "jws059": [

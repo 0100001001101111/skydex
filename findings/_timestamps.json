@@ -5660,6 +5660,10 @@
       "at": "2026-12-28T09:18:06Z",
       "sha": "d515138"
     },
+    "icecube-2011-2012-event-times": {
+      "at": "2026-12-28T12:34:13Z",
+      "sha": "6aed21e"
+    },
     "igr-j16194-2810-gaia-mass": {
       "at": "2026-12-13T16:30:00Z",
       "sha": "2d00319"
@@ -11283,6 +11287,10 @@
     "two-bulge-stars-dimmed-2017-2019-hendrik": {
       "at": "2026-12-25T06:18:28Z",
       "sha": "ea3cfd3"
+    },
+    "two-chemically-odd-galah-stars": {
+      "at": "2026-12-28T12:34:06Z",
+      "sha": "320f5c2"
     },
     "two-deep-co-absorption-galaxies-hendrik": {
       "at": "2026-12-27T07:33:36Z",
@@ -22904,7 +22912,9 @@
     "4733": "/23-star-tables-on-a-wrong-clock",
     "4734": "/h310801-h360032-subaru-tno",
     "4735": "/gaia-dr4-1970157234485553024-lpv-rescue-and-xp-impostors#followup-eclipse-repeats-2020-2025",
-    "4736": "/tic-22131853-triple"
+    "4736": "/tic-22131853-triple",
+    "4737": "/icecube-2011-2012-event-times",
+    "4738": "/two-chemically-odd-galah-stars"
   },
   "verifications": {
     "jws059": [

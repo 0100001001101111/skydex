@@ -596,6 +596,10 @@
       "at": "2026-12-24T12:13:01Z",
       "sha": "5a1ac8c"
     },
+    "at-2026acwm": {
+      "at": "2026-12-28T20:48:54Z",
+      "sha": "780c77d"
+    },
     "at-2026anfj-rubin-nuclear-transient": {
       "at": "2026-12-13T09:12:58Z",
       "sha": "9796f2c"
@@ -11619,6 +11623,10 @@
     "two-stars-went-dark": {
       "at": "2026-12-26T14:13:49Z",
       "sha": "dd3ae50"
+    },
+    "two-supernova-candidates-palomar-1954-1955": {
+      "at": "2026-12-28T20:49:13Z",
+      "sha": "bddf07a"
     },
     "two-white-dwarfs-months-long-dimming-hendrik": {
       "at": "2026-12-27T07:31:04Z",
@@ -23513,7 +23521,9 @@
     "4890": "/kim-cluster",
     "4891": "/gaia-dr4-4798783250633738496#followup-companion-may-give-light",
     "4892": "/gaia-dr4-3138415654972991488#followup-normal-pair-ruled-out",
-    "4893": "/gaia-dr4-70-star-groups"
+    "4893": "/gaia-dr4-70-star-groups",
+    "4894": "/at-2026acwm",
+    "4895": "/two-supernova-candidates-palomar-1954-1955"
   },
   "verifications": {
     "jws059": [

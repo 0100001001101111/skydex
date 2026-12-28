@@ -13434,6 +13434,10 @@
       "at": "2026-12-27T16:41:51Z",
       "sha": "758e55e"
     },
+    "flares-in-galaxy-centers-2014-2020/infrared-glow-after-known-flares": {
+      "at": "2026-12-28T13:22:53Z",
+      "sha": "076a1bd"
+    },
     "flares-in-galaxy-centers-2014-2020/j1621-2711-published-xray-flare": {
       "at": "2026-12-28T01:01:57Z",
       "sha": "0fc5ec0"
@@ -17399,6 +17403,9 @@
     ],
     "first-j0911-5158-vanished-dwarf-galaxy-radio/rosat-1990-soft-xray-host": [
       "findings/followups/first-j0911-5158-vanished-dwarf-galaxy-radio/assets/rosat-1990-soft-xray-host/figure.webp"
+    ],
+    "flares-in-galaxy-centers-2014-2020/infrared-glow-after-known-flares": [
+      "findings/followups/flares-in-galaxy-centers-2014-2020/assets/infrared-glow-after-known-flares/glow.webp"
     ],
     "flares-in-galaxy-centers-2014-2020/j1621-2711-published-xray-flare": [
       "findings/followups/flares-in-galaxy-centers-2014-2020/assets/j1621-2711-published-xray-flare/lights.webp"
@@ -22974,7 +22981,8 @@
     "4748": "/gaia-dr4-exoplanet-hosts-binary-check",
     "4749": "/gaia-dr4-white-dwarf-q-branch-cooling-delay",
     "4750": "/two-short-period-white-dwarfs-not-shown-to-be-binaries",
-    "4751": "/gaia-dr4-close-stellar-encounter-update"
+    "4751": "/gaia-dr4-close-stellar-encounter-update",
+    "4752": "/flares-in-galaxy-centers-2014-2020"
   },
   "verifications": {
     "jws059": [

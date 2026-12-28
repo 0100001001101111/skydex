@@ -1,0 +1,43 @@
+main dip centre at shape phase -0.0108
+passes 103 G noise 1728 ppm | dip in G 13388 +- 642 ppm at full depth (TESS 9363)
+  BTJD 66.58 shape -3431 ppm, Gaia G -12337 ppm
+  BTJD 66.65 shape -8821 ppm, Gaia G 5273 ppm
+  BTJD 84.34 shape -9229 ppm, Gaia G -4572 ppm
+  BTJD 129.57 shape -7653 ppm, Gaia G -10081 ppm
+  BTJD 129.57 shape -7653 ppm, Gaia G -10049 ppm
+  BTJD 229.76 shape -5547 ppm, Gaia G -5715 ppm
+  BTJD 229.83 shape -7504 ppm, Gaia G -7786 ppm
+  BTJD 241.59 shape -9219 ppm, Gaia G -13936 ppm
+  BTJD 286.77 shape -6337 ppm, Gaia G -11318 ppm
+  BTJD 370.40 shape -6630 ppm, Gaia G -8467 ppm
+  BTJD 396.39 shape -4323 ppm, Gaia G -6162 ppm
+  BTJD 466.21 shape -4289 ppm, Gaia G -6728 ppm
+  BTJD 618.05 shape -9207 ppm, Gaia G -12327 ppm
+  BTJD 750.19 shape -2536 ppm, Gaia G -4242 ppm
+  BTJD 823.99 shape -3484 ppm, Gaia G -2202 ppm
+  BTJD 919.77 shape -9343 ppm, Gaia G -14891 ppm
+  BTJD 994.97 shape -4397 ppm, Gaia G -5792 ppm
+  BTJD 1092.81 shape -5265 ppm, Gaia G -8133 ppm
+  BTJD 1130.62 shape -4410 ppm, Gaia G -4557 ppm
+  BTJD 1151.30 shape -2642 ppm, Gaia G -1684 ppm
+  BTJD 1201.36 shape -4266 ppm, Gaia G 795 ppm
+  BTJD 1469.18 shape -5093 ppm, Gaia G -8691 ppm
+  BTJD 1530.17 shape -9357 ppm, Gaia G -13426 ppm
+  BTJD 1607.83 shape -9179 ppm, Gaia G -14671 ppm
+  BTJD 1636.82 shape -4400 ppm, Gaia G -2588 ppm
+  BTJD 1677.60 shape -9358 ppm, Gaia G -13578 ppm
+  BTJD 1697.20 shape -3320 ppm, Gaia G -4746 ppm
+  BTJD 1716.40 shape -3896 ppm, Gaia G -6932 ppm
+  BTJD 1716.47 shape -2792 ppm, Gaia G -4278 ppm
+  BTJD 1766.05 shape -9116 ppm, Gaia G -15847 ppm
+clock without the delay: 13226 +- 631
+wrong clocks as strong: 0 of 2000 (this one 20.8 sigma)
+-----
+Gaia alone: size 1.4 (1 sigma 1.1..1.7, 2 sigma 0.8..2.0), start -13 min against TESS; no delay costs 13.3; upside down (-0.74) costs 27.5; size 0.74 costs 3.9
+at size 0.73 the Gaia eclipses are off by -9 min (1 sigma -12..-6)
+G dip 13199 +- 555 ppm, noise 1724
+BP dip 19859 +- 1572 ppm, noise 4942
+RP dip 10388 +- 874 ppm, noise 2840
+planted start 0: found mean 0.2 scatter 2.6 min; as early as the real one: 0 of 200 | planted size 0.73: mean 0.70 scatter 0.22
+first half BTJD -9-985 offset -10 min (1 sigma -14..-4)
+second half BTJD 995-1861 offset -8 min (1 sigma -11..-5)

@@ -1,0 +1,41 @@
+('a', 'cut', 2.3) depths 9363 / 4434 ppm
+  S14 cycle -753 time 1693.33865 +- 45 s | off steady clock +20.2 min | dip size x1.03 | chi2 479/563 | main alone +0.0+-0.7, second alone +0.0+-1.2 min | planted: mean -0.56 spread 1.15
+  S15 cycle -723 time 1722.82459 +- 46 s | off steady clock +19.1 min | dip size x1.00 | chi2 667/731 | main alone +0.2+-0.8, second alone -0.6+-1.3 min | planted: mean -0.18 spread 0.74
+  S41 cycle 0 time 2433.44242 +- 46 s | off steady clock +1.3 min | dip size x1.03 | chi2 1018/1164 | main alone -0.3+-0.7, second alone +1.2+-1.2 min | planted: mean -0.50 spread 0.92
+  S55 cycle 382 time 2808.92087 +- 36 s | off steady clock +21.6 min | dip size x0.99 | chi2 653/715 | main alone +0.4+-0.6, second alone -0.8+-1.0 min | planted: mean -0.15 spread 0.99
+  S75 cycle 937 time 3354.40979 +- 30 s | off steady clock -0.9 min | dip size x1.00 | chi2 931/1028 | main alone +0.3+-0.5, second alone -0.4+-0.9 min | planted: mean +0.41 spread 0.75
+  S82 cycle 1132 time 3546.07227 +- 32 s | off steady clock -2.7 min | dip size x0.98 | chi2 898/981 | main alone -0.0+-0.5, second alone +0.0+-0.9 min | planted: mean +0.16 spread 1.02
+('b', 'cut', 2.3) depths 2355 / 1148 ppm
+  S10 cycle -301 time 1582.90288 +- 276 s | off steady clock +23.8 min | dip size x1.08 | chi2 779/830 | main alone +0.3+-5.4, second alone -1.1+-7.6 min | planted: mean +0.24 spread 0.60
+  S11 cycle -289 time 1612.35771 +- 320 s | off steady clock +10.7 min | dip size x1.07 | chi2 700/748 | main alone +6.3+-8.6, second alone -6.5+-6.5 min | planted: mean -0.05 spread 0.85
+  S37 cycle 0 time 2321.94187 +- 264 s | off steady clock +4.0 min | dip size x1.02 | chi2 806/850 | main alone +1.5+-5.8, second alone -2.0+-6.4 min | planted: mean +0.31 spread 1.07
+  S38 cycle 11 time 2348.96284 +- 270 s | off steady clock +21.9 min | dip size x0.91 | chi2 917/979 | main alone -3.1+-5.8, second alone +3.7+-6.3 min | planted: mean +0.04 spread 1.17
+  S64 cycle 298 time 3053.64629 +- 261 s | off steady clock +29.5 min | dip size x0.92 | chi2 1061/1112 | main alone -0.1+-5.9, second alone +0.2+-6.6 min | planted: mean +0.25 spread 1.28
+  S65 cycle 309 time 3080.64958 +- 228 s | off steady clock +21.9 min | dip size x1.53 | chi2 856/920 | main alone +0.7+-4.9, second alone -1.2+-6.0 min | planted: mean -0.26 spread 0.62
+('a', 'cut', 1.6) depths 9445 / 4526 ppm
+  S14 cycle -753 time 1693.32306 +- 53 s | off steady clock +21.4 min | dip size x1.00 | chi2 525/563 | main alone -0.6+-0.9, second alone +1.3+-1.4 min | planted: mean +0.00 spread 0.00
+  S15 cycle -723 time 1722.80821 +- 35 s | off steady clock +19.1 min | dip size x1.00 | chi2 673/731 | main alone -0.0+-0.6, second alone -0.3+-1.2 min | planted: mean +0.00 spread 0.00
+  S41 cycle 0 time 2433.42550 +- 26 s | off steady clock +0.5 min | dip size x1.03 | chi2 1068/1164 | main alone -0.1+-0.4, second alone +0.2+-0.8 min | planted: mean +0.00 spread 0.00
+  S55 cycle 382 time 2808.90446 +- 30 s | off steady clock +21.5 min | dip size x1.00 | chi2 650/714 | main alone +0.3+-0.5, second alone -1.7+-0.9 min | planted: mean +0.00 spread 0.00
+  S75 cycle 937 time 3354.39343 +- 31 s | off steady clock -0.9 min | dip size x1.01 | chi2 856/1018 | main alone +0.0+-0.5, second alone -0.5+-0.9 min | planted: mean +0.00 spread 0.00
+  S82 cycle 1132 time 3546.05578 +- 24 s | off steady clock -2.9 min | dip size x1.01 | chi2 850/965 | main alone -0.2+-0.4, second alone +0.4+-0.8 min | planted: mean +0.00 spread 0.00
+('b', 'cut', 1.6) depths 2963 / 1551 ppm
+  S10 cycle -301 time 1582.89252 +- 230 s | off steady clock +8.8 min | dip size x1.09 | chi2 772/817 | main alone -0.5+-4.1, second alone +1.4+-8.8 min | planted: mean +0.00 spread 0.00
+  S11 cycle -289 time 1612.35105 +- 264 s | off steady clock +1.1 min | dip size x1.03 | chi2 708/744 | main alone +1.1+-7.2, second alone -0.7+-5.1 min | planted: mean +0.00 spread 0.00
+  S37 cycle 0 time 2321.93678 +- 241 s | off steady clock -3.3 min | dip size x0.97 | chi2 800/841 | main alone -0.3+-4.7, second alone +0.8+-8.3 min | planted: mean +0.00 spread 0.00
+  S38 cycle 11 time 2348.94974 +- 217 s | off steady clock +3.0 min | dip size x0.92 | chi2 908/964 | main alone -2.8+-4.0, second alone +10.0+-6.9 min | planted: mean +0.00 spread 0.00
+  S64 cycle 298 time 3053.63820 +- 234 s | off steady clock +17.8 min | dip size x1.03 | chi2 1037/1094 | main alone -2.7+-4.6, second alone +6.4+-5.6 min | planted: mean +0.00 spread 0.00
+  S65 cycle 309 time 3080.63834 +- 178 s | off steady clock +5.7 min | dip size x1.35 | chi2 837/908 | main alone +1.5+-3.9, second alone -2.0+-4.6 min | planted: mean +0.00 spread 0.00
+('a', 'qlp', 0) depths 10186 / 4765 ppm
+  S14 cycle -752 time 1693.31717 +- 39 s | off steady clock +12.9 min | dip size x1.04 | chi2 472/518 | main alone +0.4+-0.6, second alone -2.1+-1.1 min | planted: mean +0.00 spread 0.00
+  S15 cycle -723 time 1721.81967 +- 41 s | off steady clock +10.9 min | dip size x1.03 | chi2 592/687 | main alone -0.3+-0.6, second alone +0.7+-1.2 min | planted: mean +0.00 spread 0.00
+  S41 cycle 0 time 2432.44231 +- 32 s | off steady clock +0.1 min | dip size x1.04 | chi2 947/1011 | main alone +0.2+-0.5, second alone -0.4+-0.9 min | planted: mean +0.00 spread 0.00
+  S55 cycle 383 time 2808.90528 +- 45 s | off steady clock +22.7 min | dip size x0.97 | chi2 634/745 | main alone -0.5+-0.7, second alone +1.6+-1.2 min | planted: mean +0.00 spread 0.00
+  S82 cycle 1133 time 3546.05547 +- 24 s | off steady clock -3.3 min | dip size x1.00 | chi2 996/1126 | main alone -0.3+-0.3, second alone +0.8+-0.6 min | planted: mean +0.00 spread 0.00
+('b', 'qlp', 0) depths 3932 / 2075 ppm
+  S10 cycle -301 time 1582.90556 +- 210 s | off steady clock +27.6 min | dip size x1.01 | chi2 828/869 | main alone +1.2+-3.6, second alone -3.6+-8.3 min | planted: mean +0.00 spread 0.00
+  S11 cycle -289 time 1612.36594 +- 213 s | off steady clock +22.5 min | dip size x1.01 | chi2 834/877 | main alone +0.1+-4.5, second alone +0.3+-5.5 min | planted: mean +0.00 spread 0.00
+  S37 cycle 0 time 2321.93928 +- 207 s | off steady clock +0.3 min | dip size x1.01 | chi2 832/881 | main alone +2.6+-4.2, second alone -5.8+-6.7 min | planted: mean +0.00 spread 0.00
+  S38 cycle 10 time 2346.49828 +- 178 s | off steady clock +8.6 min | dip size x1.02 | chi2 1034/1093 | main alone +0.5+-3.4, second alone -1.0+-5.6 min | planted: mean +0.00 spread 0.00
+  S64 cycle 298 time 3053.64594 +- 184 s | off steady clock +29.0 min | dip size x1.13 | chi2 1092/1150 | main alone -2.3+-3.8, second alone +5.3+-4.2 min | planted: mean +0.00 spread 0.00
+  S65 cycle 309 time 3080.65817 +- 165 s | off steady clock +34.2 min | dip size x1.23 | chi2 1284/1069 | main alone +3.5+-3.4, second alone -3.1+-3.3 min | planted: mean +0.00 spread 0.00

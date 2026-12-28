@@ -1,0 +1,11 @@
+wide aperture      pair 2.33+-0.11 giant 1.69+-0.17 ratio giant/pair 0.727+-0.040 light share of the pair 0.030+-0.014
+narrow aperture    pair 2.36+-0.09 giant 1.75+-0.14 ratio giant/pair 0.740+-0.031 light share of the pair 0.030+-0.014
+QLP without 14,15  pair 2.50+-0.12 giant 1.98+-0.20 ratio giant/pair 0.791+-0.043 light share of the pair 0.029+-0.014
+giant fixed at 1.20: chi2 +10.1, pair 1.99
+giant fixed at 1.40: chi2 +3.2, pair 2.13
+giant fixed at 1.69: chi2 +0.0, pair 2.33
+giant fixed at 2.06: chi2 +4.2, pair 2.56
+giant fixed at 2.40: chi2 +13.9, pair 2.75
+giant 2.06 and pair 2.55: chi2 +4.2
+giant 1.20 and pair 2.00: chi2 +10.2
+BTJD 4400 delay -4.5 min; BTJD 4500 delay -8.9 min; BTJD 4600 delay -12.1 min; BTJD 4700 delay -13.5 min; BTJD 4800 delay -12.5 min; BTJD 4900 delay -8.5 min; BTJD 5000 delay -1.5 min; BTJD 5100 delay +6.0 min; BTJD 5200 delay +10.1 min; BTJD 5300 delay +9.5 min; BTJD 5400 delay +6.0 min; BTJD 5500 delay +1.2 min; BTJD 5600 delay -3.9 min;

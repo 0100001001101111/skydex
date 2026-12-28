@@ -1,0 +1,11 @@
+('cut', 2.3, ()) size 0.721 +- 0.026 | second dip at 0.5000+-0.0003 width 0.155 d depths 8564/4001 period 0.9828904 chi2 4592/5182
+('cut', 1.6, ()) size 0.760 +- 0.019 | second dip at 0.4992+-0.0003 width 0.153 d depths 8605/4026 period 0.9828908 chi2 4442/5155
+('qlp', 0, (14, 15)) size 0.726 +- 0.027 | second dip at 0.5003+-0.0004 width 0.153 d depths 9178/4269 period 0.9828903 chi2 2501/2882
+('cut', 2.3, (14,)) size 0.721 +- 0.026 | second dip at 0.5000+-0.0004 width 0.155 d depths 8548/3972 period 0.9828903 chi2 4133/4619
+('cut', 2.3, (15,)) size 0.721 +- 0.026 | second dip at 0.5001+-0.0004 width 0.154 d depths 8565/4014 period 0.9828906 chi2 3923/4451
+('cut', 2.3, (41,)) size 0.724 +- 0.032 | second dip at 0.4998+-0.0004 width 0.154 d depths 8457/3924 period 0.9828905 chi2 3569/4018
+('cut', 2.3, (55,)) size 0.723 +- 0.060 | second dip at 0.4998+-0.0004 width 0.156 d depths 8672/4010 period 0.9828905 chi2 3923/4467
+('cut', 2.3, (75,)) size 0.722 +- 0.026 | second dip at 0.5004+-0.0004 width 0.154 d depths 8545/4027 period 0.9828905 chi2 3670/4154
+('cut', 2.3, (82,)) size 0.722 +- 0.027 | second dip at 0.5001+-0.0004 width 0.155 d depths 8634/4109 period 0.9828904 chi2 3696/4201
+planted 0.73: plain shape mean 0.735 scatter 0.037 (stated 0.026); learned shape mean 0.733 scatter 0.033
+planted 0.81: plain shape mean 0.814 scatter 0.036 (stated 0.025); learned shape mean 0.813 scatter 0.035

@@ -5056,6 +5056,10 @@
       "at": "2026-12-28T09:22:11Z",
       "sha": "3219ae6"
     },
+    "gct0737": {
+      "at": "2026-12-28T10:44:14Z",
+      "sha": "d4af4fd"
+    },
     "gdr4-desi-j1656p3458-milky-way-satellite-candidate": {
       "at": "2026-12-22T05:18:47Z",
       "sha": "bac4ca1"
@@ -16406,6 +16410,10 @@
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
     },
+    "tic-355971237-eclipse-timing/gaia-clock-and-masses": {
+      "at": "2026-12-28T10:45:12Z",
+      "sha": "8b4daae"
+    },
     "tic-364590247-true-period/masses-confirmed-heavy-solution-excluded": {
       "at": "2026-12-27T23:25:20Z",
       "sha": "95a1f4b"
@@ -16502,9 +16510,17 @@
       "at": "2026-12-22T05:29:47Z",
       "sha": "ccf806a"
     },
+    "tic-66955501-eclipse-timing/gaia-clock-and-masses": {
+      "at": "2026-12-28T10:45:12Z",
+      "sha": "8b4daae"
+    },
     "tic-7586789/independent-reduction-secondary-limit": {
       "at": "2026-12-24T20:23:04Z",
       "sha": "6aef766"
+    },
+    "tic-83624200-eclipse-timing/gaia-clock-and-masses": {
+      "at": "2026-12-28T10:45:12Z",
+      "sha": "8b4daae"
     },
     "tic-92016178-eclipses/gaia-neowise": {
       "at": "2026-12-22T05:30:19Z",
@@ -22822,7 +22838,9 @@
     "4714": "/decam-archive-32-tnos-landi",
     "4715": "/asas-180735-5929-probable-nova-of-2007",
     "4716": "/sfjc-archival-tno-precoveries",
-    "4717": "/tic-317701811-sealed-dr4-third-star-confirmed"
+    "4717": "/tic-317701811-sealed-dr4-third-star-confirmed",
+    "4718": "/gct-archive-407-tnos",
+    "4719": "/tic-355971237-eclipse-timing#followup-gaia-clock-and-masses"
   },
   "verifications": {
     "jws059": [

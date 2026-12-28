@@ -21,12 +21,11 @@ coords: null
 images:
   cutouts:
   - src: "findings/assets/outer-solar-system-decam-euclid-survey/preview-stamp.webp"
-    label: "First panel: Positions of 40 imaged objects, with real detections and search sensitivity"
+    label: "E25FL04 in DECam, 6.6 arcsec across"
     crosshair: false
   figure: "findings/assets/outer-solar-system-decam-euclid-survey/hero_outer_solar_system_tno.webp"
   figure_caption: "Oblique view of the outer Solar System with 40 imaged objects, the distant-search fields and three known sednoid orbits. Right: second-night DECam stacks of the six reported objects, and recovery of injected objects at 70–300 AU in fields D5, D7 and D8."
   crosshair: false
-  scale_label: "Dashed rings at 50, 70 and 100 AU. Each stamp is about 6.6 arcsec wide"
 identifiers:
   - "E25FL04"
   - "E25FL05"

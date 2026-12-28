@@ -17,7 +17,7 @@ viewer: figure
 images:
   cutouts:
   - src: "findings/assets/rl00k6w-decam-3opp-tno/preview-stamp.webp"
-    label: "First panel: 2020-01-27 07:17 UTC · DECam S3 VR (17.7σ)"
+    label: "rl00k6w in DECam VR, 2020-01-27 07:17 UTC, S/N 17.7, 5.5 arcsec across"
     crosshair: false
   - src: "findings/assets/rl00k6w-decam-3opp-tno/epoch_2020b_f2.webp"
     label: "2020-01-27 09:03 UTC · DECam S3 VR (8.9σ)"
@@ -25,7 +25,6 @@ images:
     label: "2019-02-24 05:11 UTC · DECam N11 i (5.55σ)"
   crosshair: false
   fov_arcsec: 16
-  scale_label: "5\" (Sci | Ref | Diff, N up, E left)"
   figure: "findings/assets/rl00k6w-decam-3opp-tno/rl00k6w_diagnostic_2x2.webp"
   figure_caption: "3-opposition N-body astrometric residuals (A), blind 2019 LOV needle bullseye (B), (a, i) outer Solar System context among MPC Distant objects (C), and multi-epoch band-matched photometry parity (D)."
 coords:

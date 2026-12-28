@@ -30,7 +30,7 @@ viewer_data:
 images:
   cutouts:
   - src: "findings/assets/planck-dust-map-supernova-host-leakage-h0/preview-stamp.webp"
-    label: "First panel: Left SFD, right Planck tau353. 90 arcmin wide, N up, E left. Circles: supernovae"
+    label: "SN 2012fr in NGC 1365, SFD dust map, 90 arcmin across"
     crosshair: false
   crosshair: false
   fov_arcsec: null

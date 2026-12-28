@@ -17,7 +17,7 @@ viewer: figure
 images:
   cutouts:
   - src: "findings/assets/roman-1053-plane-cold-brown-dwarfs/preview-stamp.webp"
-    label: "First panel: R1053 J183635.55-103339.3 (rejected; B4 3.4x/3.0x; F062 smudge (uncatalogued))"
+    label: "J183635.55-103339.3 in Roman F062, rejected, 6 arcsec across"
     crosshair: false
   crosshair: false
   fov_arcsec: 6.0

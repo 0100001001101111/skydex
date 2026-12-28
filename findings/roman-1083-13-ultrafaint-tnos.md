@@ -33,11 +33,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/roman-1083-13-ultrafaint-tnos/preview-stamp.webp"
-    label: "First panel: NMSR01 (wfi12) · F146 AB 28.31 · r_out 42.7 AU · L2 TNO dchi2 +61.3 (7.8σ)"
+    label: "NMSR01 in Roman F146, full stack, 2.3 arcsec across"
     crosshair: false
   crosshair: false
   fov_arcsec: 2.3
-  scale_label: "2.3″ × 2.3″ per panel (21 px × 0.11″/px, Roman WFI native)"
   figure: "findings/assets/roman-1083-13-ultrafaint-tnos/nmsr01_stamps.webp"
   figure_caption: "NMSR01 (wfi12) · F146 AB 28.31 · r_out 42.7 AU · L2 TNO dchi2 +61.3 (7.8σ)"
 summary_rows:

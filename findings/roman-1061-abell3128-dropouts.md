@@ -15,7 +15,7 @@ viewer: figure
 images:
   cutouts:
   - src: "findings/assets/roman-1061-abell3128-dropouts/preview-stamp.webp"
-    label: "First panel: cand13 · F213 21.29 AB · Optical (Legacy DR10) + F106 + F146 + F158 + F213"
+    label: "cand24 in Roman F213, 4.51 arcsec across"
     crosshair: false
   figure: "findings/assets/roman-1061-abell3128-dropouts/hero.webp"
   figure_caption: "Optical (Legacy Survey DR10 g/r/z) versus Roman F213 for the two cleanest optically empty dropout candidates (cand24, cand21). Each box is 4.51 arcsec; the 2 arcsec scale bar is on the optical panel."

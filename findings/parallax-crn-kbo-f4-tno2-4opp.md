@@ -23,11 +23,11 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/parallax-crn-kbo-f4-tno2-4opp/preview-stamp.webp"
-    label: "First panel: 2021-06-09 UTC · N16 (2020B-0300) · +12.9σ vs. −2.9σ blank 3.67 h earlier"
+    label: "DECam VR, 2021-06-09 04:11 UTC, S/N 12.9"
     crosshair: false
   crosshair: false
   fov_arcsec: 16.0
-  scale_label: "16″ × 16″ North-up East-left DECam VR single-epoch and stack stamps across all four oppositions (2014–2021)"
+  scale_label: "16″ × 16″, north up, east left"
   figure: "findings/assets/parallax-crn-kbo-f4-tno2-4opp/diagnostic_4opp_orbit.webp"
   figure_caption: "All 27 true O − C residuals including 2 disclosed quarantined frames (A), 4/4 cold-start 80-clone N-body LOOO holdouts ≤ 0.70″ (B), cold classical belt context (C), and 7.11-year phase-corrected H_VR stability (D)."
 summary_rows:

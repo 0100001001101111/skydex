@@ -1,0 +1,10 @@
+giant 1.15, correction 0.000: best 2.47 suns, P 3723 d, distance 2471 pc | median 2.54, 16-84% 2.26-2.90, 5-95% 2.11-3.19; chance above 2.5: 0.56, above 3: 0.111; chi2 at 2.9: 1.5
+giant 1.15, correction 0.061: best 1.83 suns, P 3255 d, distance 2168 pc | median 1.86, 16-84% 1.73-2.02, 5-95% 1.65-2.15; chance above 2.5: 0.00, above 3: 0.000; chi2 at 2.9: 18.9
+giant 1.30, correction 0.000: best 2.59 suns, P 3723 d, distance 2471 pc | median 2.67, 16-84% 2.38-3.04, 5-95% 2.22-3.33; chance above 2.5: 0.71, above 3: 0.183; chi2 at 2.9: 0.8
+giant 1.30, correction 0.061: best 1.93 suns, P 3255 d, distance 2168 pc | median 1.96, 16-84% 1.82-2.13, 5-95% 1.75-2.26; chance above 2.5: 0.01, above 3: 0.000; chi2 at 2.9: 16.1
+giant 1.44, correction 0.000: best 2.70 suns, P 3723 d, distance 2471 pc | median 2.78, 16-84% 2.48-3.16, 5-95% 2.33-3.46; chance above 2.5: 0.83, above 3: 0.273; chi2 at 2.9: 0.3
+giant 1.44, correction 0.061: best 2.02 suns, P 3255 d, distance 2168 pc | median 2.05, 16-84% 1.91-2.23, 5-95% 1.83-2.37; chance above 2.5: 0.01, above 3: 0.000; chi2 at 2.9: 13.7
+giant 1.68, correction 0.000: best 2.88 suns, P 3723 d, distance 2471 pc | median 2.96, 16-84% 2.65-3.35, 5-95% 2.49-3.66; chance above 2.5: 0.94, above 3: 0.454; chi2 at 2.9: 0.0
+giant 1.68, correction 0.061: best 2.17 suns, P 3255 d, distance 2168 pc | median 2.20, 16-84% 2.05-2.38, 5-95% 1.97-2.53; chance above 2.5: 0.06, above 3: 0.001; chi2 at 2.9: 10.1
+giant 2.45, correction 0.000: best 3.40 suns, P 3723 d, distance 2471 pc | median 3.49, 16-84% 3.14-3.92, 5-95% 2.96-4.26; chance above 2.5: 1.00, above 3: 0.932; chi2 at 2.9: 2.7
+giant 2.45, correction 0.061: best 2.60 suns, P 3255 d, distance 2168 pc | median 2.64, 16-84% 2.47-2.84, 5-95% 2.37-3.01; chance above 2.5: 0.78, above 3: 0.053; chi2 at 2.9: 2.1

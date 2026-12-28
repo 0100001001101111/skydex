@@ -1,0 +1,12 @@
+lmc 3249 -> 2922
+   G 10.5-12 colour>-1: 267 stars, zero point 0.058 +- 0.001; Gaia's own correction 0.061
+   G 12-13 colour>-1: 763 stars, zero point 0.062 +- 0.000; Gaia's own correction 0.065
+   G 12-13 colour>0.9: 626 stars, zero point 0.062 +- 0.000; Gaia's own correction 0.065
+   G 13-14 colour>-1: 1892 stars, zero point 0.062 +- 0.000; Gaia's own correction 0.064
+   G 13-14 colour>0.9: 1454 stars, zero point 0.062 +- 0.000; Gaia's own correction 0.064
+smc 1158 -> 919
+   G 10.5-12 colour>-1: 58 stars, zero point 0.056 +- 0.001; Gaia's own correction 0.060
+   G 12-13 colour>-1: 250 stars, zero point 0.060 +- 0.001; Gaia's own correction 0.063
+   G 12-13 colour>0.9: 208 stars, zero point 0.060 +- 0.001; Gaia's own correction 0.063
+   G 13-14 colour>-1: 611 stars, zero point 0.060 +- 0.000; Gaia's own correction 0.062
+   G 13-14 colour>0.9: 469 stars, zero point 0.060 +- 0.000; Gaia's own correction 0.062

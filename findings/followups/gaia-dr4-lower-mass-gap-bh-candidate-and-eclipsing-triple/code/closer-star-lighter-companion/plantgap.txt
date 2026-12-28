@@ -1,0 +1,2 @@
+planted 2.02: 48 runs, weighed median 2.08 (16-84% 1.93-2.18); at 2.05 or lighter 18, at 2.9 or heavier 0; chi2 cost of 2.9 as large as real (13.7): 7; weighed without the correction: median 2.95 (16-84% 2.70-3.34)
+planted 2.9: 48 runs, weighed median 2.92 (16-84% 2.70-3.25); at 2.05 or lighter 0, at 2.9 or heavier 26; chi2 cost of 2.9 as large as real (13.7): 0; weighed without the correction: median 4.82 (16-84% 4.28-5.59)

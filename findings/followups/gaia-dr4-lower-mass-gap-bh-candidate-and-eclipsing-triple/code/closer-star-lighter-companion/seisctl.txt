@@ -1,0 +1,7 @@
+real: numax 37.3, gain 23; no oscillation: gain median 4, 95% 11, max 18; as good as real 0 of 200
+bell planted at 37: found at median 38.1 (16-84% 35.9-85.9); found at 30-45: 0.70
+bell planted at 70: found at median 71.3 (16-84% 69.0-73.3); found at 30-45: 0.00
+raw distance, T 4774: radius 12.4, giant 1.68 suns
+raw distance, T 4988: radius 12.2, giant 1.66 suns
+corrected distance, T 4774: radius 10.9, giant 1.30 suns
+corrected distance, T 4988: radius 10.7, giant 1.28 suns

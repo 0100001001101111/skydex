@@ -49,7 +49,7 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/orthogon-ch30-roman-wfi-halo-discoveries/preview-stamp.webp"
-    label: "First panel: Six unpublished Three-to-Five-Epoch Milky Way halo discoveries: Top 3×6 strip shows live PS1 DR2 i (~2012), Legacy DR10 (~2018.5), and NASA Roman WFI L3 (2026.85) cutouts with linear trajectory circles and arrows; Bottom left shows 6–12 band detected optical-to-mid-IR SEDs (highlighting RWD-3's +1.81 mag H2-CIA drop from F106 to F213, and RUCD-2's AllWISE W2 > 20.74 AB 95% UL plotted strictly as a downward arrow); Bottom right shows Reduced Proper Motion separation"
+    label: "RWD-1 in Pan-STARRS1 i, about 2012"
     crosshair: false
   crosshair: false
   figure: "findings/assets/orthogon-ch30-roman-wfi-halo-discoveries/ch30_roman_halo_discoveries_plate.webp"

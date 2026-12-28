@@ -16,7 +16,7 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/orthogon-ch28-hst-jwst-wave3-halo-discoveries/preview-stamp.webp"
-    label: "First panel: Ten unpublished Three-Lock Milky Way halo discoveries (2 ancient halo white dwarfs, 2 WFC3/IR-unlocked ex-z>6.5 galaxy interlopers, 3 ACS/WFC ultracool L/M9 dwarfs, 3 extreme halo subdwarfs): Top 2x10 strip shows native single-visit STScI MAST HST (ACS/WFC or WFC3/IR) vs JWST 2.9\"x2.9\" cutouts with PM arrows (NDRIZIM 2-12); Bottom left shows 5-12 band optical-to-NIR SEDs & Planck fits (triangles = WFC3/IR unlocked); Bottom right shows Reduced Proper Motion separation across all 309 CH28A faint movers"
+    label: "WD-GDS1 in HST ACS F850LP, 2.9 arcsec across"
     crosshair: false
   crosshair: false
   figure: "findings/assets/orthogon-ch28-hst-jwst-wave3-halo-discoveries/ch28_halo_discoveries_plate.webp"

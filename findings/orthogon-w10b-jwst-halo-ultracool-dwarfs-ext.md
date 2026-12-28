@@ -14,7 +14,7 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/orthogon-w10b-jwst-halo-ultracool-dwarfs-ext/preview-stamp.webp"
-    label: "First panel: Six unpublished Cycle-3 JWST NEXUS Milky Way brown dwarfs and halo cool subdwarfs: T3-T6 NEXUS-BD-2903 and T6-T8 NEXUS-BD-20910 PRISM spectra showing deep 3.3 um CH4 and 1.4/1.9 um H2O chasms, normalized spectral sequence of four ultracool/metal-poor halo dwarfs, and raw 0.05\"/px JWST NIRCam F150W PSF cutouts of all 6"
+    label: "NEXUS-BD-20910 in JWST F150W, 3 arcsec across"
     crosshair: false
   crosshair: false
   figure: "findings/assets/orthogon-w10b-jwst-halo-ultracool-dwarfs-ext/w10b_nexus_brown_dwarfs_plate.webp"

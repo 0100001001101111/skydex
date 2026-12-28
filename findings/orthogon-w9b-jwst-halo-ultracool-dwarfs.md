@@ -14,7 +14,7 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/orthogon-w9b-jwst-halo-ultracool-dwarfs/preview-stamp.webp"
-    label: "First panel: Two unpublished Milky Way halo cool M-dwarfs / metal-poor subdwarfs (JADES-GS-35950 & CAPERS-COSMOS-82667): JWST NIRSpec CLEAR/PRISM 0.8-5.0 um H2O+CO spectra vs blackbody null, raw JWST NIRCam F150W & HST F160W cutouts, 11.8-yr HST->JWST proper-motion anchor vs 12 GOODS-S field galaxies, and diffraction-limited NIRCam PSF separation"
+    label: "JADES-GS-35950 in HST F160W, 2011, 3.5 arcsec across"
     crosshair: false
   crosshair: false
   figure: "findings/assets/orthogon-w9b-jwst-halo-ultracool-dwarfs/w9b_halo_ultracool_dwarfs_plate.webp"

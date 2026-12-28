@@ -18,7 +18,7 @@ coords:
 images:
   cutouts:
   - src: "findings/assets/orthogon-ch32-jwst-cy34-substellar-discoveries/preview-stamp.webp"
-    label: "First panel: Four-panel discovery plate of the four unpublished Cycle-4 JWST NEXUS (jw09263) ultracool & halo subdwarfs: (A-B) 0.8-5.0 um PRISM spectra and H2O+CO absorption fits of NEXUS-C4-12154 (M8-L1, Euclid Q1 match) and NEXUS-C4-11398 (M9-L2), (C) full normalized spectral sequence across all four dwarfs showing strong H2-CIA suppression in NEXUS-C4-15617, and (D) 2x2 raw 0.05\"/px JWST NIRCam SW cutouts proving diffraction-limited point-source PSFs (0.071\"-0.075\", 0/36 offset-sky null each)"
+    label: "NEXUS-C4-12154 in JWST F115W, 3 arcsec across"
     crosshair: false
   crosshair: false
   figure: "findings/assets/orthogon-ch32-jwst-cy34-substellar-discoveries/ch32_nexus_c4_substellar_plate.webp"

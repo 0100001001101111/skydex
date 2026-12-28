@@ -16,7 +16,7 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/orthogon-ch26-hst-jwst-halo-discoveries/preview-stamp.webp"
-    label: "First panel: Seven unpublished Three-Lock Milky Way halo discoveries (4 ancient halo white dwarfs, 1 ultracool halo L-dwarf, 2 halo late-M subdwarfs): Top 2x7 strip shows native single-epoch STScI MAST HST vs JWST 3\"x3\" cutouts with proper-motion arrows (NDRIZIM 4–12); Bottom left shows 5–10 band optical-to-NIR SEDs & Planck fits; Bottom right shows Reduced Proper Motion (H_F115W vs F115W-F444W) separation across all 261 CH26A faint movers"
+    label: "WD-M0717-1 in HST F814W, 3 arcsec across"
     crosshair: false
   crosshair: false
   figure: "findings/assets/orthogon-ch26-hst-jwst-halo-discoveries/ch26_halo_discoveries_plate.webp"

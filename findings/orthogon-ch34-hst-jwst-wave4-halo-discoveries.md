@@ -17,7 +17,7 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/orthogon-ch34-hst-jwst-wave4-halo-discoveries/preview-stamp.webp"
-    label: "First panel: Twelve unpublished Tri-Camera Three-Lock Milky Way halo discoveries (4 ancient halo white dwarfs, 1 WFC3/IR-unlocked cold methane T-dwarf, 1 first-ever WFC3/UVIS-unlocked ultracool dwarf, 3 ACS/WFC ultracool dwarfs incl. ex-z=5.7 galaxy interloper, and 3 extreme halo subdwarfs): Top 2x12 strip shows native single-visit STScI MAST HST vs JWST 2.8\"x2.8\" cutouts with PM arrows (NDRIZIM 3-12); Bottom left shows 9-12 band optical-to-NIR SEDs (triangle = WFC3/IR methane T-dwarf, diamond = WFC3/UVIS); Bottom right shows Reduced Proper Motion separation across all 274 CH34A faint movers"
+    label: "WD-M2214-1 in HST ACS F814W"
     crosshair: false
   crosshair: false
   figure: "findings/assets/orthogon-ch34-hst-jwst-wave4-halo-discoveries/ch34_halo_discoveries_plate.webp"

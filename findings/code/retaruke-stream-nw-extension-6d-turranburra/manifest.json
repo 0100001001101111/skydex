@@ -1,0 +1,45 @@
+{
+  "package_id": "retaruke-stream-nw-extension-6d-turranburra",
+  "n_members_total": 45,
+  "n_members_nw_extension": 15,
+  "n_rv_total": 14,
+  "n_rv_coherent": 12,
+  "n_rv_nw": 6,
+  "n_rv_nw_coherent": 5,
+  "rotated_pm_controls_full_box": {
+    "on_stream": 42,
+    "controls_7": [
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0
+    ],
+    "mean_ctrl": 0.43
+  },
+  "rotated_pm_controls_nw_box": {
+    "on_stream": 13,
+    "controls_7": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "mean_ctrl": 0.0
+  },
+  "null_calibration": {
+    "total_realizations": 200,
+    "high_b_ge28_fp": 0,
+    "cold_stream_fp": 0
+  },
+  "sha256": {
+    "retaruke_6d_members.csv": "4ac1709a7c7dd75a76a1fb04cbe2a7a7d24142c27c62cfb4c075a8454f3ee387",
+    "turranburra_des_core_6d.csv": "76a3683c34656d8a473f9714860bcdc1d76e125863dfb6addd359b3483c8af32",
+    "null_50x_calibration.csv": "3c4b43f3a6fe77b0bc2d10128e70e7227d76a7031e375b42dd18ead1b0a4aa51"
+  }
+}

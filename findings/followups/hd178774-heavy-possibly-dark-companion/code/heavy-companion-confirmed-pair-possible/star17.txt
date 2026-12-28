@@ -1,0 +1,34 @@
+star 4.3: light motion: chi2 above best, companion: 0.40: 222.2, 8.37, 0.45: 155.2, 7.21, 0.50: 107.5, 6.32, 0.55: 73.2, 5.61, 0.60: 48.6, 5.04, 0.65: 31.0, 4.57, 0.70: 18.7, 4.17, 0.75: 10.3, 3.83, 0.80: 4.9, 3.54, 0.85: 1.7, 3.29, 0.90: 0.2, 3.07, 0.95: 0.0, 2.88, 1.00: 0.8, 2.71, 1.05: 2.3, 2.55, 1.10: 4.4, 2.41
+Gaia dust: total absolute G -2.19
+   star 3.5, normal star: companion 6.79, light 0.368, light motion 0.44, chi2 +165.2 against dark
+   star 3.5, normal star 0.5 mag fainter: companion 2.95, light 0.068, light motion 0.85, chi2 +0.9 against dark
+   star 3.9, normal star: companion 7.28, light 0.368, light motion 0.43, chi2 +175.9 against dark
+   star 3.9, normal star 0.5 mag fainter: companion 4.98, light 0.232, light motion 0.58, chi2 +55.2 against dark
+   star 4.3, normal star: companion 7.75, light 0.368, light motion 0.43, chi2 +185.3 against dark
+   star 4.3, normal star 0.5 mag fainter: companion 5.29, light 0.232, light motion 0.58, chi2 +58.6 against dark
+   star 4.8, normal star: companion 8.30, light 0.368, light motion 0.42, chi2 +196.0 against dark
+   star 4.8, normal star 0.5 mag fainter: companion 5.66, light 0.232, light motion 0.57, chi2 +62.1 against dark
+   star 5.2, normal star: companion 8.74, light 0.368, light motion 0.41, chi2 +204.0 against dark
+   star 5.2, normal star 0.5 mag fainter: companion 5.96, light 0.232, light motion 0.57, chi2 +65.0 against dark
+less dust: total absolute G -1.89
+   star 3.5, normal star: no consistent solution
+   star 3.5, normal star 0.5 mag fainter: companion 5.69, light 0.306, light motion 0.51, chi2 +102.6 against dark
+   star 3.9, normal star: no consistent solution
+   star 3.9, normal star 0.5 mag fainter: companion 6.09, light 0.306, light motion 0.50, chi2 +108.6 against dark
+   star 4.3, normal star: no consistent solution
+   star 4.3, normal star 0.5 mag fainter: companion 6.48, light 0.306, light motion 0.49, chi2 +115.3 against dark
+   star 4.8, normal star: no consistent solution
+   star 4.8, normal star 0.5 mag fainter: companion 6.97, light 0.306, light motion 0.48, chi2 +123.9 against dark
+   star 5.2, normal star: no consistent solution
+   star 5.2, normal star 0.5 mag fainter: companion 7.34, light 0.306, light motion 0.48, chi2 +129.6 against dark
+more dust: total absolute G -2.49
+   star 3.5, normal star: companion 5.30, light 0.279, light motion 0.54, chi2 +82.0 against dark
+   star 3.5, normal star 0.5 mag fainter: companion 2.74, light 0.041, light motion 0.91, chi2 -0.6 against dark
+   star 3.9, normal star: companion 5.67, light 0.279, light motion 0.53, chi2 +87.5 against dark
+   star 3.9, normal star 0.5 mag fainter: companion 3.03, light 0.056, light motion 0.87, chi2 +0.3 against dark
+   star 4.3, normal star: companion 6.02, light 0.279, light motion 0.52, chi2 +92.3 against dark
+   star 4.3, normal star 0.5 mag fainter: companion 3.52, light 0.088, light motion 0.80, chi2 +3.9 against dark
+   star 4.8, normal star: companion 6.45, light 0.279, light motion 0.51, chi2 +97.8 against dark
+   star 4.8, normal star 0.5 mag fainter: companion 4.83, light 0.176, light motion 0.65, chi2 +30.6 against dark
+   star 5.2, normal star: companion 6.79, light 0.279, light motion 0.51, chi2 +101.9 against dark
+   star 5.2, normal star 0.5 mag fainter: companion 5.09, light 0.176, light motion 0.64, chi2 +32.7 against dark

@@ -21,11 +21,11 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/2025-ow342-4opp-recovery/preview-stamp.webp"
-    label: "First panel: 4-opposition recovery plate for 2025 OW342 (K25OY2W): 2021-08-29 & 2024-08-10 DECam W84 ON/OFF blinkers, 2026 Rubin X05 Fink cutouts (Science / blank Template / Difference), and 8-planet N-body residuals & cold-start LOOO"
+    label: "2025 OW342 in DECam VR, 2021-08-29, S/N 20.9"
     crosshair: false
   crosshair: false
   fov_arcsec: 16.0
-  scale_label: "16\" × 16\" N-up E-left DECam W84 blinkers (2021, 2024), 6\" × 6\" Rubin X05 Fink cutouts (2026), and 4-opp N-body residuals"
+  scale_label: "16″ × 16″, north up, east left"
   figure: "findings/assets/2025-ow342-4opp-recovery.webp"
   figure_caption: "4-opposition recovery plate for 2025 OW342 (K25OY2W): 2021-08-29 & 2024-08-10 DECam W84 ON/OFF blinkers, 2026 Rubin X05 Fink cutouts (Science / blank Template / Difference), and 8-planet N-body residuals & cold-start LOOO"
 summary_rows:

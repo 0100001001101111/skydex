@@ -22,11 +22,11 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/2025-ne552-precovery/preview-stamp.webp"
-    label: "First panel: North-up East-left 24″ × 24″ single-epoch DECam (W84) precovery blinker for 2025 NE552: 5 epochs (DECam Sci | Legacy Survey DR10 Ref | Difference Sci − Ref)"
+    label: "2025 NE552 in DECam r, 2016-08-11, S/N 7.3"
     crosshair: false
   crosshair: false
   fov_arcsec: 24.0
-  scale_label: "24\" × 24\" WCS-reprojected DECam single-epoch stamps (North up, East left) vs. Legacy Survey DR10 & Difference"
+  scale_label: "24″ × 24″, north up, east left"
   figure: "findings/assets/2025-ne552-precovery/2025_NE552_blinker.webp"
   figure_caption: "North-up East-left 24″ × 24″ single-epoch DECam (W84) precovery blinker for 2025 NE552: 5 epochs (DECam Sci | Legacy Survey DR10 Ref | Difference Sci − Ref)"
 summary_rows:

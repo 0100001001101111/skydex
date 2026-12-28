@@ -22,11 +22,11 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/2015-hb195-precovery/preview-stamp.webp"
-    label: "First panel: North-up East-left 24″ × 24″ single-epoch DECam (W84) precovery blinker for 2015 HB195: 7 epochs (DECam Sci | Legacy Survey DR10 Ref | Difference Sci − Ref)"
+    label: "2015 HB195 in DECam r, 2013-04-16, S/N 8.5"
     crosshair: false
   crosshair: false
   fov_arcsec: 24.0
-  scale_label: "24\" × 24\" WCS-reprojected DECam single-epoch stamps (North up, East left) vs. Legacy Survey DR10 & Difference"
+  scale_label: "24″ × 24″, north up, east left"
   figure: "findings/assets/2015-hb195-precovery/2015_HB195_blinker.webp"
   figure_caption: "North-up East-left 24″ × 24″ single-epoch DECam (W84) precovery blinker for 2015 HB195: 7 epochs (DECam Sci | Legacy Survey DR10 Ref | Difference Sci − Ref)"
 summary_rows:

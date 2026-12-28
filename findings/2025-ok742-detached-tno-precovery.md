@@ -20,11 +20,11 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/2025-ok742-detached-tno-precovery/preview-stamp.webp"
-    label: "First panel: DECam g (163 s) · 2017-07-25 · SNR 5.6 · resid 0.05″"
+    label: "2025 OK742 in DECam VR, 2022-08-23, S/N 9.0"
     crosshair: false
   crosshair: false
   fov_arcsec: 24.0
-  scale_label: "24″ × 24″ DECam ON-epoch (left) vs Legacy DR10 OFF-epoch (right)"
+  scale_label: "24″ × 24″, north up, east left"
   figure: "findings/assets/2025-ok742-detached-tno-precovery/epoch_2017_g.webp"
   figure_caption: "DECam g (163 s) · 2017-07-25 · SNR 5.6 · resid 0.05″"
 summary_rows:

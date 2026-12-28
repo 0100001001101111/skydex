@@ -5864,6 +5864,10 @@
       "at": "2026-12-12T14:06:52Z",
       "sha": "4447426"
     },
+    "ireland-earth-grazer-2025-02-06": {
+      "at": "2026-12-28T23:46:48Z",
+      "sha": "5a92d30"
+    },
     "isolated-lg-dwarfs-satellite-search-null": {
       "at": "2026-12-17T15:39:20Z",
       "sha": "01499bc"
@@ -23744,7 +23748,8 @@
     "4945": "/gaia-dr4-five-ellipsoidal-dark-companions#followup-tic-373611762-hidden-pair-ruled-out",
     "4946": "/gsdv-eclipsing-binary-cygnus",
     "4947": "/dso0004-distant-comet-candidate#followup-decam-january-2022",
-    "4948": "/roman-1400-xmm-lss-tnos#followup-longer-roman-arcs"
+    "4948": "/roman-1400-xmm-lss-tnos#followup-longer-roman-arcs",
+    "4949": "/ireland-earth-grazer-2025-02-06"
   },
   "verifications": {
     "jws059": [

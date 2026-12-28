@@ -5920,6 +5920,10 @@
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
     },
+    "j1929-49-minute-cycle": {
+      "at": "2026-12-28T16:00:22Z",
+      "sha": "c5ff55e"
+    },
     "j1931-1653": {
       "at": "2026-12-16T03:25:49Z",
       "sha": "cf30dd8"
@@ -23160,7 +23164,8 @@
     "4786": "/cb54-herbig-haro-candidate-j070427-162137",
     "4787": "/gaia-dr4-four-faint-non-nss-ellipsoidal-compact-companions#followup-two-companions-are-sun-like-stars",
     "4788": "/tic-377153067-two-planets",
-    "4789": "/j1642-alternating-minima"
+    "4789": "/j1642-alternating-minima",
+    "4790": "/j1929-49-minute-cycle"
   },
   "verifications": {
     "jws059": [

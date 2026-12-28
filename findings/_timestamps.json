@@ -9200,6 +9200,10 @@
       "at": "2026-12-27T07:33:17Z",
       "sha": "85a2fa9"
     },
+    "six-heavy-white-dwarf-waves": {
+      "at": "2026-12-28T02:25:03Z",
+      "sha": "8e923d2"
+    },
     "six-stars-faded-away-hendrik": {
       "at": "2026-12-27T07:25:37Z",
       "sha": "e732f8d"
@@ -22159,7 +22163,8 @@
     "4567": "/orphan-pan-starrs-tracklet-linked-2014-2022-p10ek85",
     "4568": "/two-more-gaia-dr4-sb2-tess-eclipsers#followup-tic-33065877-orbit-turns-as-relativity-predicts",
     "4569": "/white-dwarf-slow-waves-cooling-age",
-    "4570": "/three-gaia-dr4-sb2-tess-eclipsers#followup-tic-317250623-triple-solved"
+    "4570": "/three-gaia-dr4-sb2-tess-eclipsers#followup-tic-317250623-triple-solved",
+    "4571": "/six-heavy-white-dwarf-waves"
   },
   "verifications": {
     "jws059": [

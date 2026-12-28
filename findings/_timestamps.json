@@ -5740,6 +5740,10 @@
       "at": "2026-12-27T21:51:12Z",
       "sha": "beaeab3"
     },
+    "iras-17421-2659": {
+      "at": "2026-12-28T14:31:11Z",
+      "sha": "deb8b8e"
+    },
     "iras-planet-nine-source-stayed-put": {
       "at": "2026-12-12T14:06:52Z",
       "sha": "4447426"
@@ -7107,6 +7111,10 @@
     "ogle-2017-blg-0127": {
       "at": "2026-12-12T03:28:02Z",
       "sha": "2ffc580"
+    },
+    "ogle-blg-ecl-032340": {
+      "at": "2026-12-28T14:33:21Z",
+      "sha": "7b7c8d7"
     },
     "ogle-blg-ecl-165082-orbit": {
       "at": "2026-12-13T08:05:53Z",
@@ -23088,7 +23096,9 @@
     "4770": "/gaia-dr4-five-missed-ellipsoidal-dark-companions#followup-three-companions-shine-and-get-eclipsed",
     "4771": "/eclipse-clocks-third-stars-gaia-dr4",
     "4772": "/hidden-2018-flares-ztf-comparison-images",
-    "4773": "/2mass-j20421922-4213277"
+    "4773": "/2mass-j20421922-4213277",
+    "4774": "/iras-17421-2659",
+    "4775": "/ogle-blg-ecl-032340"
   },
   "verifications": {
     "jws059": [

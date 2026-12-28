@@ -9744,6 +9744,10 @@
       "at": "2026-12-26T11:42:11Z",
       "sha": "c05f94f"
     },
+    "sixty-stars-pattern-przybylskis-star": {
+      "at": "2026-12-28T23:14:32Z",
+      "sha": "ec569d2"
+    },
     "skb1601": {
       "at": "2026-12-13T09:36:42Z",
       "sha": "a3e2913"
@@ -23698,7 +23702,8 @@
     "4937": "/gaia-dr4-4384027428613452672-dark-companion",
     "4938": "/tic-295882857#followup-eclipse-delay-not-measured-yet",
     "4939": "/ucac4-628-101590#followup-triple-confirmed-and-gaia-sees-the-giant-dim",
-    "4940": "/lmc-bar-four-massive-star-episodic-events"
+    "4940": "/lmc-bar-four-massive-star-episodic-events",
+    "4941": "/sixty-stars-pattern-przybylskis-star"
   },
   "verifications": {
     "jws059": [

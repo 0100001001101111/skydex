@@ -1,0 +1,33 @@
+3082 bias 0 speeds 27 beta 0.961 (0.921-1.005) dark costs 0.8
+3082 bias 0.02 speeds 27 beta 0.950 (0.910-0.994) dark costs 1.3
+3082 bias 0.03 speeds 27 beta 0.945 (0.905-0.988) dark costs 1.6
+3082 bias 0.04 speeds 27 beta 0.940 (0.900-0.982) dark costs 1.9
+3082 bias 0.05 speeds 27 beta 0.934 (0.896-0.977) dark costs 2.2
+3082 bias 0.06 speeds 27 beta 0.929 (0.891-0.972) dark costs 2.6
+3082 bias 0.07 speeds 27 beta 0.924 (0.886-0.966) dark costs 3.0
+3082 valid 0 speeds 27 beta 0.929 (0.891-0.972) dark costs 2.6
+3082 errors 1.3 speeds 27 beta 0.929 (0.882-0.982) dark costs 1.7
+3082 one speed left out: beta 0.904 to 0.952, dark costs 1.0 to 4.7
+3082 one pass left out: beta 0.927 to 0.934, dark costs 2.2 to 2.7
+1874 bias 0 speeds 57 beta 0.984 (0.917-1.061) dark costs 0.0
+1874 bias 0.02 speeds 57 beta 0.964 (0.899-1.039) dark costs 0.2
+1874 bias 0.03 speeds 57 beta 0.955 (0.890-1.029) dark costs 0.4
+1874 bias 0.04 speeds 57 beta 0.945 (0.882-1.019) dark costs 0.6
+1874 bias 0.05 speeds 57 beta 0.936 (0.874-1.009) dark costs 0.8
+1874 bias 0.06 speeds 57 beta 0.927 (0.865-0.999) dark costs 1.0
+1874 bias 0.07 speeds 57 beta 0.919 (0.857-0.990) dark costs 1.3
+1874 valid 0 speeds 57 beta 0.926 (0.864-0.998) dark costs 1.0
+1874 errors 1.3 speeds 57 beta 0.925 (0.848-1.019) dark costs 0.6
+1874 one speed left out: beta 0.900 to 0.968, dark costs 0.2 to 1.9
+1874 one pass left out: beta 0.914 to 0.933, dark costs 0.9 to 1.4
+3454 bias 0 speeds 44 beta 1.001 (0.911-1.106) dark costs 0.0
+3454 bias 0.02 speeds 44 beta 0.983 (0.895-1.086) dark costs 0.0
+3454 bias 0.03 speeds 44 beta 0.974 (0.887-1.077) dark costs 0.1
+3454 bias 0.04 speeds 44 beta 0.966 (0.879-1.068) dark costs 0.1
+3454 bias 0.05 speeds 44 beta 0.957 (0.872-1.058) dark costs 0.2
+3454 bias 0.06 speeds 44 beta 0.949 (0.865-1.049) dark costs 0.3
+3454 bias 0.07 speeds 44 beta 0.941 (0.857-1.040) dark costs 0.4
+3454 valid 0 speeds 44 beta 0.950 (0.865-1.050) dark costs 0.3
+3454 errors 1.3 speeds 44 beta 0.946 (0.851-1.062) dark costs 0.2
+3454 one speed left out: beta 0.918 to 0.981, dark costs 0.0 to 0.7
+3454 one pass left out: beta 0.927 to 0.976, dark costs 0.1 to 0.6

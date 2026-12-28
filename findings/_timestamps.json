@@ -5400,6 +5400,10 @@
       "at": "2026-12-23T18:31:25Z",
       "sha": "1d5615d"
     },
+    "hecate-long-galaxies-too-faint": {
+      "at": "2026-12-28T09:46:27Z",
+      "sha": "17a00ff"
+    },
     "helium-stars-outside-wolf-rayet-catalog": {
       "at": "2026-12-27T19:16:52Z",
       "sha": "cf4b84d"
@@ -22749,7 +22753,10 @@
     "4699": "/tic-154424475-eclipses",
     "4700": "/decam-archive-32-tnos-landi",
     "4701": "/kic-7879399-eclipse-timing#followup-gaia-fills-the-gap",
-    "4702": "/hd-168769-pass-corrected-for-companion"
+    "4702": "/hd-168769-pass-corrected-for-companion",
+    "4703": "/tic-206327745-vanishing-eclipses",
+    "4704": "/tic-364590247-true-period",
+    "4705": "/hecate-long-galaxies-too-faint"
   },
   "verifications": {
     "jws059": [

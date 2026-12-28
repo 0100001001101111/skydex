@@ -5984,6 +5984,10 @@
       "at": "2026-12-27T21:51:46Z",
       "sha": "c8434fa"
     },
+    "jupiter-irregular-moon-candidate-2003-2011": {
+      "at": "2026-12-28T16:19:35Z",
+      "sha": "4d3d0d1"
+    },
     "jupiter-irregulars-itf-2003-2026": {
       "at": "2026-12-24T17:20:01Z",
       "sha": "7342471"
@@ -23172,7 +23176,8 @@
     "4790": "/j1929-49-minute-cycle",
     "4791": "/2026-bt17-etno-precovery",
     "4792": "/gaia-dr4-5703765158055858944-dark-companion",
-    "4793": "/decam-archive-32-tnos-landi"
+    "4793": "/decam-archive-32-tnos-landi",
+    "4794": "/jupiter-irregular-moon-candidate-2003-2011"
   },
   "verifications": {
     "jws059": [

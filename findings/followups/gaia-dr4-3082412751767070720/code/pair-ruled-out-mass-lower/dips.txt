@@ -1,0 +1,16 @@
+123192192 neighbour S7 -138 ppm (noise 466) | S61 -1443 ppm (noise 1349) | S88 306 ppm (noise 1351)
+123192220 neighbour S7 -454 ppm (noise 576) | S61 -2465 ppm (noise 1478) | S88 10 ppm (noise 1470)
+25795725 neighbour S7 -76 ppm (noise 821) | S61 -1452 ppm (noise 2184) | S88 45 ppm (noise 2205)
+25795767 neighbour S7 -562 ppm (noise 1374) | S61 -103 ppm (noise 4200) | S88 958 ppm (noise 4440)
+25796454 target S7 -8271 ppm (noise 2470) | S61 -15849 ppm (noise 5330) | S88 -6946 ppm (noise 4683)
+25800035 neighbour S7 -1214 ppm (noise 856) | S61 -2285 ppm (noise 2446) | S88 -766 ppm (noise 2496)
+25800046 neighbour S7 -1453 ppm (noise 1348) | S61 -2749 ppm (noise 3957) | S88 1628 ppm (noise 3717)
+25800080 neighbour S7 -384 ppm (noise 1754) | S61 -846 ppm (noise 5050) | S88 1537 ppm (noise 5101)
+25873213 neighbour S7 -100 ppm (noise 1013) | S61 1657 ppm (noise 2939) | S88 331 ppm (noise 2947)
+Gaia star 3082409723812456960 G 13.94 at 106 arcsec
+Gaia star 3082409762469828608 G 11.62 at 106 arcsec
+Gaia star 3082412751767070720 G 12.11 at 0 arcsec
+Gaia star 3082412957925501056 G 14.40 at 44 arcsec
+Gaia star 3082411274298324608 G 10.11 at 45 arcsec
+Gaia star 3082412717407326976 G 14.75 at 76 arcsec
+Gaia star 3082413061004372224 G 15.30 at 101 arcsec

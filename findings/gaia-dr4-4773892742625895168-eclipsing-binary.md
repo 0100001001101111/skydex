@@ -2,7 +2,8 @@
 id: gaia-dr4-4773892742625895168-eclipsing-binary
 name: "Gaia DR4 4773892742625895168"
 batch_count: null
-short_description: "Two stars that pass in front of each other every 9.3 hours, right on schedule for over seven years"
+withdrawn: true
+short_description: "Withdrawn as a discovery: this pair's 9.3-hour orbit was already published in March 2026"
 claim: "Gaia DR4 4773892742625895168 is a candidate eclipsing binary with a period of 0.387977 d (9.3114 h) and two unequal eclipses per orbit, seen in TESS sectors 1, 28, 31 and 98 on one linear ephemeris."
 claim_type: new discovery
 status: candidate
@@ -168,9 +169,11 @@ known_check:
     - "Cataclysmic variables from eRASS1 (156 objects)"
     - "OpenAlex, GitHub and web search by Gaia ID"
     - "Skydex"
-  result: "No period or eclipse report found. SIMBAD has nothing at this position. Gaia DR4 already flags the star as variable and classes it as a cataclysmic variable, without a period in the tables read."
+  result: "Withdrawn: the period was already known. Dag et al. 2026 (MNRAS 548, arXiv:2603.03539) list this star, TIC 685239653, at 2.5775 cycles per day (9.311 h), and Brink et al. 2026 (SDSS-V DR20 and eROSITA) list it as a cataclysmic variable, 3eRASS J044348.2-594908. The first check missed both. SIMBAD has nothing at this position. Gaia DR4 already flags the star as variable and classes it as a cataclysmic variable, without a period in the tables read."
 reported_to: "not yet"
 ---
+
+> **WITHDRAWN as a discovery (2026-12-28).** The 9.311 h period was already published by Dag et al. 2026 (MNRAS 548, arXiv:2603.03539), from TESS data. SDSS-V had also taken a spectrum, and Brink et al. 2026 list the star as a cataclysmic variable with a G- or K-type donor. My first check missed both papers because neither is in SIMBAD or VSX at this position. The measurements below agree with the published period. The text is kept as first posted, and its statements that no period or spectrum exists are wrong.
 
 ## Plain-language summary
 Every 9.3 hours this faint star dims twice, once deeply and once slightly, as two stars pass in front of each other. The dips have kept the same schedule since 2018.

@@ -23209,7 +23209,18 @@
     "4803": "/at-2021jve-radio-infrared-flare",
     "4804": "/2026-fv37-precovery",
     "4805": "/erass-j064449-gaia-dr4-decam-tde",
-    "4806": "/sky-hunt-itf-links-2026-12"
+    "4806": "/sky-hunt-itf-links-2026-12",
+    "4807": "/five-rubin-kbo-itf-multiopp-locks",
+    "4808": "/hd260059-four-bright-gaia-tess-heartbeat-binaries",
+    "4809": "/jwst-uranus-inner-moons-jpl-ura184-perdita-s2025u1",
+    "4810": "/orthogon-ch26-hst-jwst-halo-discoveries",
+    "4811": "/euclid-vis-58931-l2-mover",
+    "4812": "/roman-commissioning-blue-compact-source-followup-limits",
+    "4813": "/outer-solar-system-decam-euclid-survey",
+    "4814": "/roman-m13-short-flare-candidates",
+    "4815": "/roman-gaia-dr4-microlensing-deblend",
+    "4816": "/roman-commissioning-lmc-shell-search-limits",
+    "4817": "/roman-commissioning-red-extended-galaxy-search-limits"
   },
   "verifications": {
     "jws059": [

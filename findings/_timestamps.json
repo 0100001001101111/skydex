@@ -3332,6 +3332,10 @@
       "at": "2026-12-16T15:40:58Z",
       "sha": "e248f7c"
     },
+    "gaia-dr4-495715027840552192-dark-companion": {
+      "at": "2026-12-28T02:46:34Z",
+      "sha": "93e3ab7"
+    },
     "gaia-dr4-495742648772328576": {
       "at": "2026-12-12T02:54:52Z",
       "sha": "c21f66e"
@@ -22189,7 +22193,8 @@
     "4577": "/siding-spring-2004-tracklets-linked-distant-retrograde-comet-candidate",
     "4578": "/infrared-flash-2020-steady-visible-light",
     "4579": "/k-dwarf-one-off-infrared-burst-2016",
-    "4580": "/infrared-flash-2020-steady-visible-light"
+    "4580": "/infrared-flash-2020-steady-visible-light",
+    "4581": "/gaia-dr4-495715027840552192-dark-companion"
   },
   "verifications": {
     "jws059": [

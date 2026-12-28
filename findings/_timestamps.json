@@ -3828,6 +3828,10 @@
       "at": "2026-12-22T21:20:39Z",
       "sha": "17f0085"
     },
+    "gaia-dr4-70-star-groups": {
+      "at": "2026-12-28T20:33:18Z",
+      "sha": "39c4309"
+    },
     "gaia-dr4-728670102601913728": {
       "at": "2026-12-09T15:39:52Z",
       "sha": "949a24d"
@@ -23508,7 +23512,8 @@
     "4889": "/gaia-dr4-rotation-periods-kepler-tess",
     "4890": "/kim-cluster",
     "4891": "/gaia-dr4-4798783250633738496#followup-companion-may-give-light",
-    "4892": "/gaia-dr4-3138415654972991488#followup-normal-pair-ruled-out"
+    "4892": "/gaia-dr4-3138415654972991488#followup-normal-pair-ruled-out",
+    "4893": "/gaia-dr4-70-star-groups"
   },
   "verifications": {
     "jws059": [

@@ -33,7 +33,7 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/three-eso-vista-w91-near-ir-tno-locks-and-video-census/preview-stamp.webp"
-    label: "First panel: North-up East-left VIKING Z detections, same-night −27 to −28 min VIKING Y retrograde-motion confirmations (cyan circles), confidence maps, off-epoch VIKING, and Legacy DR10 z / KiDS g/r/i checks for 2022 HQ19 (2010, 2011) and 2014 WZ601 (2013, 2015)"
+    label: "2022 HQ19 in VISTA Z, 2010-04-20, S/N 9.1"
     crosshair: false
   crosshair: false
   fov_arcsec: 17.3

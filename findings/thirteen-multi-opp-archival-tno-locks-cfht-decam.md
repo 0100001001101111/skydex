@@ -51,7 +51,7 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/thirteen-multi-opp-archival-tno-locks-cfht-decam/preview-stamp.webp"
-    label: "First panel: Science, blank DR10 reference, and Sci − Ref cutouts (13.9″ × 13.9″) for extreme TNOs 2025 NN190 (a = 95.39 AU) and 2025 MW349 (a = 78.56 AU, 5 opp) plus the 21.04 yr CFHT 568 + DECam W84 super-lock 2025 LW6"
+    label: "2025 NN190 in DECam i, 2021-07-19, S/N 8.9"
     crosshair: false
   - src: "findings/assets/thirteen-multi-opp-archival-tno-locks-cfht-decam/bright_and_high_i_blinkers.webp"
     label: "Science, blank DR10 reference, and Sci − Ref cutouts (13.9″ × 13.9″) for bright dwarf candidates 2025 MN397 and 2025 MW348, dual-CCD high-i 2025 MC350 (i = 24.38°), high-i 2025 NQ192 (i = 32.23°), and cross-facility 2025 NW550"

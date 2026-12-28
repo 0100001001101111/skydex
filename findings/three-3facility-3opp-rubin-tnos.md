@@ -35,13 +35,13 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/three-3facility-3opp-rubin-tnos/preview-stamp.webp"
-    label: "First panel: Raw archival CFHT (568) and DECam (W84) pixel recoveries versus blank Legacy Survey DR10 sky (18″ × 18″, N-up, E-left)"
+    label: "2025 OT342 in CFHT MegaCam gri, 2022-08-01, S/N 19.8"
     crosshair: false
   figure: "findings/assets/three-3facility-3opp-rubin-tnos/orbits.webp"
   figure_label: "Barycentric (a, q), (a, i), and 10-body astrometric residuals across all five observatories (77 observations)"
   crosshair: false
   fov_arcsec: 18
-  scale_label: "18″ × 18″ per panel (North up, East left)"
+  scale_label: "18″ × 18″, north up, east left"
 summary_rows:
   - label: objects
     value: "3 TNOs (109–392 km)"

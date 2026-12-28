@@ -28,11 +28,11 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/three-live-rubin-cosmos-tnos-dec-2026/preview-stamp.webp"
-    label: "First panel: NVST6001 · 5 nights (65 obs, 13.01 d) · r_bary 42.05 AU · i 15.31° · a ≥ 44 AU"
+    label: "NVST6001 in Rubin, 2026-12-06, S/N 9.0"
     crosshair: false
   crosshair: false
   fov_arcsec: 4.2
-  scale_label: "4.2″ × 4.2″ North-up East-left (Science | Template | Difference)"
+  scale_label: "4.2″ × 4.2″, north up, east left"
   figure: "findings/assets/three-live-rubin-cosmos-tnos-dec-2026/nvst6001_5n.webp"
   figure_caption: "NVST6001 · 5 nights (65 obs, 13.01 d) · r_bary 42.05 AU · i 15.31° · a ≥ 44 AU"
 summary_rows:

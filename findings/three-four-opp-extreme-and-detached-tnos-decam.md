@@ -31,7 +31,7 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/three-four-opp-extreme-and-detached-tnos-decam/preview-stamp.webp"
-    label: "First panel: 2026 DO87 · 1→4 opp ultra-extreme ETNO (a 115.73 AU) · 2015 i, 2018 r, 2019 i vs DR10 blank sky (O−C 0.056″–0.100″)"
+    label: "2026 DO87 in DECam i, 2015-04-22, S/N 8.0"
     crosshair: false
   crosshair: false
   fov_arcsec: 13.9

@@ -31,7 +31,7 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/three-multi-opp-detached-and-high-i-tnos-cfht-decam/preview-stamp.webp"
-    label: "First panel: Cross-facility cutouts for 2023 FB55: CFHT 568 (2018-12-09 w, SNR 18.5, O−C 0.024″) and DECam W84 (2017-03-30 r, SNR 7.8, O−C 0.027″) vs blank DR10 sky"
+    label: "2023 FB55 in CFHT MegaCam w, 2018-12-09, S/N 18.5"
     crosshair: false
   crosshair: false
   fov_arcsec: 13.9

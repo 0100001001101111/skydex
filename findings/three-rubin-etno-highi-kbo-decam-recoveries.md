@@ -26,11 +26,11 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/three-rubin-etno-highi-kbo-decam-recoveries/preview-stamp.webp"
-    label: "First panel: North-Up, East-Left (21\" × 21\") DECam W84 / Legacy DR10 / Diff blinkers for 2025 LJ2, 2026 EH143, and 2026 EV140"
+    label: "2025 LJ2 in DECam z, 2023-08-26, S/N 9.5"
     crosshair: false
   crosshair: false
   fov_arcsec: 21.0
-  scale_label: "21\" × 21\" N-up E-left DECam W84 science, blank DR10 reference, and scaled difference stamps"
+  scale_label: "21″ × 21″, north up, east left"
   figure: "findings/assets/three-rubin-etno-highi-kbo-decam-recoveries/three-rubin-etno-highi-kbo-orbits-looo.webp"
   figure_caption: "Gaia DR3 PM-propagated WCS remediation collapse on 2026 EV140 (3.3× W84 RMS & 4.0–5.7× LOOO reduction), all 89 Gaia-anchored 8-planet N-body O−C residuals (11 W84 + 78 X05), and the rapid 1.00 mag rotational lightcurve of 2026 EV140 in public Rubin X05."
 summary_rows:

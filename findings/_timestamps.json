@@ -13982,6 +13982,10 @@
       "at": "2026-12-24T01:41:13Z",
       "sha": "6a496ef"
     },
+    "gaia-dr4-5249484573076025472-mass-gap-dark-companion/two-suns-with-corrected-distance": {
+      "at": "2026-12-28T17:43:45Z",
+      "sha": "791a627"
+    },
     "gaia-dr4-5266565932888683904/j2239-calcium": {
       "at": "2026-12-09T23:44:32Z",
       "sha": "dec414d"
@@ -14521,6 +14525,10 @@
     "gaia-dr4-long-dimming-giant/repeated-fading-since-1896-and-new-onset": {
       "at": "2026-12-24T00:43:43Z",
       "sha": "7922a92"
+    },
+    "gaia-dr4-lower-mass-gap-bh-candidate-and-eclipsing-triple/closer-star-lighter-companion": {
+      "at": "2026-12-28T17:43:25Z",
+      "sha": "962cf26"
     },
     "gaia-dr4-magnetic-wd-3446528/tess-ztf-clock": {
       "at": "2026-12-13T21:36:38Z",
@@ -23308,7 +23316,9 @@
     "4837": "/2m1807-spitzer-null",
     "4838": "/hst-go17424-jwst-go8258-uv-lyc-candidate-catalog",
     "4840": "/j0406-2517-galaxy-flare-2016",
-    "4841": "/roman-1089-j1200407m184937"
+    "4841": "/roman-1089-j1200407m184937",
+    "4842": "/gaia-dr4-lower-mass-gap-bh-candidate-and-eclipsing-triple#followup-closer-star-lighter-companion",
+    "4843": "/gaia-dr4-5249484573076025472-mass-gap-dark-companion#followup-two-suns-with-corrected-distance"
   },
   "verifications": {
     "jws059": [

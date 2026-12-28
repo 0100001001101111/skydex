@@ -22748,7 +22748,8 @@
     "4698": "/tic-232615051-eclipses",
     "4699": "/tic-154424475-eclipses",
     "4700": "/decam-archive-32-tnos-landi",
-    "4701": "/kic-7879399-eclipse-timing#followup-gaia-fills-the-gap"
+    "4701": "/kic-7879399-eclipse-timing#followup-gaia-fills-the-gap",
+    "4702": "/hd-168769-pass-corrected-for-companion"
   },
   "verifications": {
     "jws059": [

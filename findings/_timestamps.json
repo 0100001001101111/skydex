@@ -2416,6 +2416,10 @@
       "at": "2026-12-20T23:01:32Z",
       "sha": "fc88aee"
     },
+    "euclid-dr1-runaway-black-hole-wake-candidates": {
+      "at": "2026-12-28T22:15:23Z",
+      "sha": "1683ce1"
+    },
     "euclid-dr1-seven-extragalactic-tidal-features": {
       "at": "2026-12-15T08:33:32Z",
       "sha": "b4604d1"
@@ -13946,6 +13950,10 @@
       "at": "2026-12-25T23:32:10Z",
       "sha": "77945ef"
     },
+    "gaia-dr4-312367065858785024/raw-data-confirm-the-orbit-one-number-wrong": {
+      "at": "2026-12-28T22:15:11Z",
+      "sha": "521f48c"
+    },
     "gaia-dr4-3138415654972991488/normal-pair-ruled-out": {
       "at": "2026-12-28T20:31:08Z",
       "sha": "a50da2c"
@@ -14057,6 +14065,10 @@
     "gaia-dr4-425081198286054144/two-evolved-near-twins": {
       "at": "2026-12-25T10:49:49Z",
       "sha": "5251a59"
+    },
+    "gaia-dr4-4274206214370247936-ns-cand/raw-data-confirm-the-orbit": {
+      "at": "2026-12-28T22:15:17Z",
+      "sha": "6fc062f"
     },
     "gaia-dr4-428578779134815744/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
@@ -23607,8 +23619,11 @@
     "4907": "/gaia-dr4-4044526172423743488#followup-speeds-rule-out-the-63-day-orbit",
     "4908": "/slltnz3",
     "4909": "/nu-leo-irregular-eclipse-clock",
+    "4910": "/euclid-dr1-runaway-black-hole-wake-candidates",
     "4911": "/sfjc-roman-xmm-lss-tnos",
-    "4912": "/roman-j034145-472204-sn#followup-broad-line-hubble-pair-december"
+    "4912": "/roman-j034145-472204-sn#followup-broad-line-hubble-pair-december",
+    "4913": "/gaia-dr4-4274206214370247936-ns-cand#followup-raw-data-confirm-the-orbit",
+    "4915": "/gaia-dr4-312367065858785024#followup-raw-data-confirm-the-orbit-one-number-wrong"
   },
   "verifications": {
     "jws059": [

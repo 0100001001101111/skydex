@@ -23655,7 +23655,19 @@
     "4920": "/lp-698-18-temperate-planet-candidate",
     "4921": "/tic-190885165-triple",
     "4922": "/5xmm-j174117-301637-hot-iron-line",
-    "4923": "/giant-planet-candidates-tic-468905918"
+    "4923": "/giant-planet-candidates-tic-468905918",
+    "4924": "/gaia-dr4-4059525989337726976-ellipsoidal-wd",
+    "4925": "/gaia-dr4-hot-jupiter-outer-giant-companions",
+    "4926": "/gaia-dr4-four-faint-non-nss-ellipsoidal-compact-companions",
+    "4927": "/wallaby-four-isolated-hi-dark-halos",
+    "4928": "/fashi-dr2-lsdr10-hi-udgs-and-dark-halos",
+    "4929": "/gaia-dr4-three-non-vcc-ellipsoidal-compact-companions",
+    "4930": "/gaia-dr4-three-bright-ellipsoidal-compact-companions",
+    "4931": "/massive-star-episodic-ejections-cross-hr",
+    "4932": "/gaia-dr4-5249484573076025472-mass-gap-dark-companion",
+    "4933": "/gaia-dr4-six-hierarchical-eclipsing-triples",
+    "4934": "/alfalfa-lsdr10-hi-udgs-and-dark-halos",
+    "4935": "/gaia-dr4-9d-chemodynamical-cluster-traceback"
   },
   "verifications": {
     "jws059": [

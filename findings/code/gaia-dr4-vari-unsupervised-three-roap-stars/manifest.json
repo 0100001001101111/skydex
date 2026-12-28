@@ -1,0 +1,31 @@
+{
+  "package_id": "gaia-dr4-vari-unsupervised-three-roap-stars",
+  "n_confirmed_roap": 3,
+  "dpac_blindspot_audit": {
+    "n_known_roap_matched_dr4": 278,
+    "n_dpac_supervised_acv_cp_sxari": 68,
+    "n_in_vari_unsupervised": 101,
+    "n_in_vu_missed_by_dpac": 58,
+    "n_union_vu_or_dpac": 126,
+    "union_recall_boost": 1.853
+  },
+  "cascade_oof_validation": {
+    "n_positives": 72,
+    "n_negatives": 2930,
+    "oof_roc_auc": 0.8876,
+    "oof_pr_auc": 0.3236,
+    "tpr_at_5pct_fpr": 0.6389,
+    "tpr_at_5pct_fpr_dpac_missed": 0.4839
+  },
+  "blind_xp_enrichment": {
+    "top60_with_xp": 52,
+    "top60_delta_a_ge_10mmag": 11,
+    "control60_with_xp": 57,
+    "control60_delta_a_ge_10mmag": 0,
+    "fisher_exact_p": 0.00016
+  },
+  "sha256": {
+    "confirmed_roap_stars.csv": "0441f5420a11b5d1b417f786fcae364f5b2729c0dbbc0c34e978c6634847edc1",
+    "gaia_dr4_epoch_photometry_3stars.csv": "888f209e86f05ad69797ae14285fc777dde1bef7758f8fba1359d5dfaae21551"
+  }
+}

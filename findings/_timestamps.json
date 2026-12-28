@@ -13130,6 +13130,10 @@
       "at": "2026-12-28T00:38:47Z",
       "sha": "68afda1"
     },
+    "binary-evolution-pulsators-gaia-dr4/harvard-plates-century-of-periods": {
+      "at": "2026-12-28T21:04:35Z",
+      "sha": "b5dd5b3"
+    },
     "bovi-tic-69912980/ztf-blend-test": {
       "at": "2026-12-10T00:06:35Z",
       "sha": "bd4a869"
@@ -17569,6 +17573,9 @@
     ],
     "binary-evolution-pulsators-gaia-dr4/extra-mode-alias-and-one-gaia-visit": [
       "findings/followups/binary-evolution-pulsators-gaia-dr4/assets/extra-mode-alias-and-one-gaia-visit/figure.png"
+    ],
+    "binary-evolution-pulsators-gaia-dr4/harvard-plates-century-of-periods": [
+      "findings/followups/binary-evolution-pulsators-gaia-dr4/assets/harvard-plates-century-of-periods/figure.webp"
     ],
     "bovi-tic-69912980/ztf-blend-test": [
       "findings/followups/bovi-tic-69912980/assets/ztf-blend-test/blend.png"
@@ -23541,7 +23548,8 @@
     "4895": "/two-supernova-candidates-palomar-1954-1955",
     "4896": "/gaia-dr4-3082412751767070720#followup-pair-ruled-out-mass-lower",
     "4897": "/gaia-dr4-1874164131285937408#followup-lighter-if-dark-pair-unlikely",
-    "4898": "/asteroid-area-to-mass-census-2026#followup-one-night-test"
+    "4898": "/asteroid-area-to-mass-census-2026#followup-one-night-test",
+    "4899": "/binary-evolution-pulsators-gaia-dr4#followup-harvard-plates-century-of-periods"
   },
   "verifications": {
     "jws059": [

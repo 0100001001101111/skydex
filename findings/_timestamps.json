@@ -10988,6 +10988,10 @@
       "at": "2026-12-12T00:39:57Z",
       "sha": "923c164"
     },
+    "tic-8474795-red-dwarf-eclipsing-pair": {
+      "at": "2026-12-28T13:07:01Z",
+      "sha": "9ad9f2f"
+    },
     "tic-88459227-gaia-dr4-1003078204548479872-triple": {
       "at": "2026-12-20T23:40:33Z",
       "sha": "8b3137f"
@@ -14202,6 +14206,10 @@
       "at": "2026-12-27T06:33:05Z",
       "sha": "cbe1169"
     },
+    "gaia-dr4-dark-companion-giants-uv-bright/the-warning-holds-only-for-the-heaviest": {
+      "at": "2026-12-28T13:07:49Z",
+      "sha": "0cbe01b"
+    },
     "gaia-dr4-desi-serpens24-halo-stream/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
@@ -14985,6 +14993,10 @@
     "helium-stars-outside-wolf-rayet-catalog/around-the-strip-few-are-missing": {
       "at": "2026-12-28T10:08:31Z",
       "sha": "b86e709"
+    },
+    "helium-stars-outside-wolf-rayet-catalog/one-of-two-seen-from-chile-shows-wolf-rayet-lines": {
+      "at": "2026-12-28T13:08:35Z",
+      "sha": "d4389fb"
     },
     "helium-stars-outside-wolf-rayet-catalog/radio-light-leaves-at-most-12-nebulae": {
       "at": "2026-12-28T07:53:26Z",
@@ -17757,6 +17769,9 @@
     ],
     "helium-stars-outside-wolf-rayet-catalog/around-the-strip-few-are-missing": [
       "findings/followups/helium-stars-outside-wolf-rayet-catalog/assets/around-the-strip-few-are-missing/map.webp"
+    ],
+    "helium-stars-outside-wolf-rayet-catalog/one-of-two-seen-from-chile-shows-wolf-rayet-lines": [
+      "findings/followups/helium-stars-outside-wolf-rayet-catalog/assets/one-of-two-seen-from-chile-shows-wolf-rayet-lines/five-spectra.webp"
     ],
     "helium-stars-outside-wolf-rayet-catalog/radio-light-leaves-at-most-12-nebulae": [
       "findings/followups/helium-stars-outside-wolf-rayet-catalog/assets/radio-light-leaves-at-most-12-nebulae/radio.webp"
@@ -22930,7 +22945,10 @@
     "4739": "/gaia-dr4-three-bright-detached-dark-companions#followup-hd-18220-is-not-a-single-cool-star",
     "4740": "/at2022jk-supernova-late-xray-infrared",
     "4741": "/galaxy-center-flare-and-switch-rates",
-    "4742": "/2022-lq7-jupiter-quasi-satellite"
+    "4742": "/2022-lq7-jupiter-quasi-satellite",
+    "4743": "/tic-8474795-red-dwarf-eclipsing-pair",
+    "4744": "/helium-stars-outside-wolf-rayet-catalog",
+    "4745": "/gaia-dr4-dark-companion-giants-uv-bright#followup-the-warning-holds-only-for-the-heaviest"
   },
   "verifications": {
     "jws059": [

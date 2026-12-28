@@ -336,6 +336,10 @@
       "at": "2026-12-21T04:39:01Z",
       "sha": "0ec84ea"
     },
+    "5xmm-j174117-301637-hot-iron-line": {
+      "at": "2026-12-28T22:41:06Z",
+      "sha": "ce6112c"
+    },
     "5xmm-j231833-cv-candidate": {
       "at": "2026-12-21T04:23:18Z",
       "sha": "fbbc93b"
@@ -6591,6 +6595,10 @@
     "lp-655-48-gaia-dr4-cold-giant": {
       "at": "2026-12-16T20:12:18Z",
       "sha": "b0a3b87"
+    },
+    "lp-698-18-temperate-planet-candidate": {
+      "at": "2026-12-28T22:41:11Z",
+      "sha": "13a61d3"
     },
     "lp-768-113-b": {
       "at": "2026-12-11T18:37:12Z",
@@ -23640,7 +23648,9 @@
     "4917": "/ngc1637-1941-harvard",
     "4918": "/m51-1936-harvard",
     "4919": "/nu-leo-irregular-eclipse-clock",
-    "4921": "/tic-190885165-triple"
+    "4920": "/lp-698-18-temperate-planet-candidate",
+    "4921": "/tic-190885165-triple",
+    "4922": "/5xmm-j174117-301637-hot-iron-line"
   },
   "verifications": {
     "jws059": [

@@ -1,0 +1,4 @@
+kd real 1.213 | planted 1.213 in 27 stars: found median 1.214, 16-84% 1.207-1.221, min 1.192, max 1.229; at or below the real value: 11
+kd real 1.213 | planted 1.380 in 27 stars: found median 1.379, 16-84% 1.372-1.388, min 1.353, max 1.400; at or below the real value: 0
+k2 real 1.202 | planted 1.202 in 27 stars: found median 1.204, 16-84% 1.199-1.213, min 1.168, max 1.226; at or below the real value: 9
+k2 real 1.202 | planted 1.380 in 27 stars: found median 1.383, 16-84% 1.377-1.393, min 1.341, max 1.406; at or below the real value: 0

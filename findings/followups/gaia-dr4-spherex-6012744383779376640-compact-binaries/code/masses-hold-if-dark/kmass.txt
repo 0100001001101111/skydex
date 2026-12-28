@@ -1,0 +1,2 @@
+6012744383779376640 absolute K 4.59 -> 0.656 suns (dust 0.05 mag in K: 0.663)
+5923703183421288064 absolute K 4.12 -> 0.725 suns (dust 0.05 mag in K: 0.733)

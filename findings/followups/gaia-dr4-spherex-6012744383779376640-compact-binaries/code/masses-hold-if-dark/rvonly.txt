@@ -1,0 +1,3 @@
+kd 38 speeds chi2 29.2 P 346.083+-2.206 e 0.353+-0.036 K 20.56+-0.92 median error 3.88
+k2 34 speeds chi2 146.3 P 1398.418+-202.818 e 0.890+-0.303 K 10.72+-2.01 median error 7.45
+imp 32 speeds chi2 1186.1 P 12.368+-0.001 e 0.077+-0.010 K 81.14+-0.95 median error 3.34

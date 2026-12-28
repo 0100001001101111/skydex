@@ -32,19 +32,13 @@ identifiers:
   - "Gaia DR4 1338786179982425088"
   - "Gaia DR4 1338786179982417152"
 images:
-  figure: findings/assets/gdr4-desi-j1656p3458-milky-way-satellite-candidate/fig1_discovery_multipanel.webp
+  cutouts:
+  - src: "findings/assets/gdr4-desi-j1656p3458-milky-way-satellite-candidate/preview-stamp.webp"
+    label: "First panel: Verbatim 4.2' x 4.2' LS DR9 grz cutout marking M1-M5, 11-brick primary CMD overlaid on MIST v1.2 (DM=19.60), Gaia DR4 66-month PM vector-point diagram with M1-M5 zoom inset, and radial surface-density profiles"
+    crosshair: false
+  figure: "findings/assets/gdr4-desi-j1656p3458-milky-way-satellite-candidate/fig1_discovery_multipanel.webp"
   crosshair: false
   scale_label: "Three-survey discovery plate for GDR4-DESI J1656+3458: verbatim LS DR9 grz cutout with M1-M5, 11-brick primary CMD (MIST v1.2, DM=19.60), Gaia DR4 5-star PM lock with inset, and radial density profiles"
-  cutout_label: "Three-Survey Discovery Plate, Raw DESI DR1 B+R+Z Spectra & M92 Calibration, Matched Controls & Size-Luminosity Plane, and 6D Galactic Orbit + Follow-Up Chart"
-  cutouts:
-    - src: findings/assets/gdr4-desi-j1656p3458-milky-way-satellite-candidate/fig1_discovery_multipanel.webp
-      label: "Verbatim 4.2' x 4.2' LS DR9 grz cutout marking M1-M5, 11-brick primary CMD overlaid on MIST v1.2 (DM=19.60), Gaia DR4 66-month PM vector-point diagram with M1-M5 zoom inset, and radial surface-density profiles"
-    - src: findings/assets/gdr4-desi-j1656p3458-milky-way-satellite-candidate/fig2_desi_raw_spectra_and_benchmarks.webp
-      label: "Raw DESI DR1 Z-arm Ca II Triplet (ivar==0 masked) and R-arm H-alpha spectra for M1 bright, M1 backup repeat (dv=-1.00 km/s), M2, and M3, M92 Carrera+13 calibration, 43-pair repeatability, and isolated -226.6 km/s spike"
-    - src: findings/assets/gdr4-desi-j1656p3458-milky-way-satellite-candidate/fig3_matched_controls_and_posteriors.webp
-      label: "1,000-aperture Gaia DR4 controls (0/1,000), 300 multistart 11-brick LS DR9 Plummer controls (TS=15.61, 0/300; excl. M1-M5 7/300), prior-sensitive sigma_v posteriors, and LVDB size-luminosity plane"
-    - src: findings/assets/gdr4-desi-j1656p3458-milky-way-satellite-candidate/fig4_6d_galactic_orbit_and_followup.webp
-      label: "6D retrograde Galactic orbit across MWPotential2014, Heavy MW, and 3-body MW+LMC+DF, (E, L_z) separation from M13/M92/dwarfs/LMC, and Gaia-cleaned follow-up chart (M4, M5, 6 SGBs, C1-C4)"
 summary_rows:
   - label: gaia dr4 5-star lock
     value: "A · E2 · [OBJ] (unique in 1 deg)"
@@ -83,3 +77,9 @@ We present **`GDR4-DESI J1656+3458`** (`RA = 254.10891 deg`, `Dec = +34.96029 de
 Two independent `GPT-6.3 Astra (max)` referee rounds (`R1-R2`, archived verbatim in GitHub/Zenodo) verified `32/32` byte-exact bare Python 3.12 cold `1T`/`4T` replays (`0 B` stderr), `65/65` shipped tamper suite rejections (`rc=2`, including all 21 R1 mutations), closure of `P0-04` (11-brick primary DR9), `P1-03` (dispersion/H2), and `P1-04` (Gaia-cleaned follow-up catalog), and independent confirmation of the unique 5-star Gaia DR4 group and 3-star DESI lock.
 
 All residual R2 disclosures from `ASTRA_AUDIT_R2.md` are recorded verbatim (preserving all `32/32` sealed hashes untouched): (1) across `400` all-sky nulls, `0/400` match the tight or relaxed PM criteria while `119/400` match or beat the original finder ranking score alone (retrospective selection sensitivity); (2) `11/14` newly constructed R2 verifier probes bypassed standalone `verify_bundle.py`, while `65/65` shipped tests fail `rc=2` and full cold replay regenerates all `32/32` files byte-exact; (3) `86/200` radius bootstrap fits hit the lower bound, the DECam-to-BASS transform differs from official DR9 equations, a more metal-poor comparison track yields `21/300` fixed and `9/100` distance-scan controls, and an alternative luminosity normalization yields `M_V = -2.88` (`0.35 mag` fainter); (4) `17` field Gaia DR4 RVS matches fail an undisclosed `2 km/s` precision threshold; (5) `SIMBAD` remains `OPEN_PENDING_NETWORK_TIMEOUT`; and (6) minor visual clipping/overlap notes are detailed in `ASTRA_AUDIT_R2.md`.
+
+![Raw DESI DR1 Z-arm Ca II Triplet (ivar==0 masked) and R-arm H-alpha spectra for M1 bright, M1 backup repeat (dv=-1.00 km/s), M2, and M3, M92 Carrera+13 calibration, 43-pair repeatability, and isolated -226.6 km/s spike](findings/assets/gdr4-desi-j1656p3458-milky-way-satellite-candidate/fig2_desi_raw_spectra_and_benchmarks.webp)
+
+![1,000-aperture Gaia DR4 controls (0/1,000), 300 multistart 11-brick LS DR9 Plummer controls (TS=15.61, 0/300; excl. M1-M5 7/300), prior-sensitive sigma_v posteriors, and LVDB size-luminosity plane](findings/assets/gdr4-desi-j1656p3458-milky-way-satellite-candidate/fig3_matched_controls_and_posteriors.webp)
+
+![6D retrograde Galactic orbit across MWPotential2014, Heavy MW, and 3-body MW+LMC+DF, (E, L_z) separation from M13/M92/dwarfs/LMC, and Gaia-cleaned follow-up chart (M4, M5, 6 SGBs, C1-C4)](findings/assets/gdr4-desi-j1656p3458-milky-way-satellite-candidate/fig4_6d_galactic_orbit_and_followup.webp)

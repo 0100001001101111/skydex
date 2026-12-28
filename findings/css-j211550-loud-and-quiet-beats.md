@@ -12,7 +12,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-24"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 120
@@ -106,6 +106,37 @@ known_check:
   sources: ["VizieR (Harvard mirror)", "VSX (VizieR copy)", "Gaia DR3", "Gaia DR4", "Peremennye Zvezdy", "arXiv", "Zenodo", "web search", "Skydex"]
   result: "Known RR Lyrae star, listed everywhere with one beat. Catalina (J/ApJS/213/9) and VSX (VizieR copy) give 0.522654 d, Pan-STARRS (J/AJ/153/204) 0.52260 d, ASAS-SN (II/366) 0.52253 d; the ZTF catalogue of 2020 (J/ApJS/249/18) gives 0.51972 d, Gaia DR3 0.51950 d, the ZTF list of 2025 (J/ApJS/281/38, table 1, not among its two-beat stars) 0.52280 d. ATLAS (J/AJ/156/241) calls it a slow variable, but its first period search gives 0.51967 d. We found no earlier report of two periods, a Blazhko effect or a change: nothing under its names on arXiv, Zenodo and the web, nor by position on Skydex or in the lists of two-beat and beat-changing stars in Peremennye Zvezdy of 2012 to 2026. The search for Blazhko stars in LINEAR and ZTF data (arXiv:2504.05434) does not cover this part of the sky. NASA ADS full text (23 December 2026): no paper names the star. Not reached: SIMBAD. Full log: findings/code/css-j211550-loud-and-quiet-beats/searches.json."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/css-j211550-loud-and-quiet-beats/seasons.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Swing of the 0.5228-day beat (mag)"
+    series:
+    - label: "ATLAS"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[2016.71, 0.035, 0.02], [2017.68, 0.016, 0.015], [2018.68, 0.13, 0.025], [2019.65, 0.485, 0.029], [2020.63, 0.897, 0.012], [2021.61, 0.949, 0.014], [2022.64, 0.95, 0.012], [2023.64, 0.946, 0.017], [2024.65, 0.898, 0.015], [2025.53, 0.863, 0.021], [2026.63, 0.803, 0.017]]
+    - label: "ZTF"
+      color: "#c83232"
+      style: "points"
+      points: [[2018.59, 0.124, 0.028], [2019.67, 0.516, 0.042], [2020.72, 0.928, 0.016], [2021.54, 0.954, 0.035], [2023.32, 0.971, 0.033], [2024.62, 0.916, 0.03], [2025.51, 0.84, 0.034]]
+    - label: "Catalina"
+      color: "#d97706"
+      style: "points"
+      points: [[2006.75, 0.066, 0.034], [2009.37, 0.628, 0.057], [2012.01, 0.655, 0.039]]
+    - label: "PTF"
+      color: "#047857"
+      style: "points"
+      points: [[2011.05, 0.817, 0.048]]
+    - label: "Pan-STARRS"
+      color: "#7c3aed"
+      style: "points"
+      points: [[2012.3, 0.851, 0.055]]
+    - label: "Gaia"
+      color: "#111827"
+      style: "points"
+      points: [[2017.37, 0.055, 0.031]]
 ---
 
 ## Plain-language summary

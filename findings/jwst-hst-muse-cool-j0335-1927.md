@@ -22,17 +22,13 @@ identifiers:
   - "JWST PID 6675 COOL J0335-1927"
   - "HST PID 17726 COOL J0335-1927"
 images:
-  figure: findings/assets/jwst-hst-muse-cool-j0335-1927/hero_cool_j0335.webp
+  cutouts:
+  - src: "findings/assets/jwst-hst-muse-cool-j0335-1927/preview-stamp.webp"
+    label: "First panel: 30\" x 30\" JWST NIRCam (F115W/F150W/F444W) + HST ACS (F435W/F625W) + VLT/MUSE composite with Sys 1-4, newly discovered z = 5.044 Ly-alpha emitter 5.1, Pert149 (z = 1.4861), and 30 multi-band object stamps"
+    crosshair: false
+  figure: "findings/assets/jwst-hst-muse-cool-j0335-1927/hero_cool_j0335.webp"
   crosshair: false
   scale_label: "30 arcsec x 30 arcsec JWST NIRCam + HST ACS + VLT/MUSE 115.282P/116.28NR field around COOL J0335-1927 (z_l = 0.41790, z_QSO = 3.270)"
-  cutout_label: "Multi-Observatory Hero Plate, Cross-Program MUSE Spectroscopy, and Dense-Root Multi-Plane Lens Models & Time Delays"
-  cutouts:
-    - src: findings/assets/jwst-hst-muse-cool-j0335-1927/hero_cool_j0335.webp
-      label: "30\" x 30\" JWST NIRCam (F115W/F150W/F444W) + HST ACS (F435W/F625W) + VLT/MUSE composite with Sys 1-4, newly discovered z = 5.044 Ly-alpha emitter 5.1, Pert149 (z = 1.4861), and 30 multi-band object stamps"
-    - src: findings/assets/jwst-hst-muse-cool-j0335-1927/spectra_replication.webp
-      label: "Independent dual-program VLT/MUSE (115.282P & 116.28NR) vacuum spectroscopy confirming Sys 4em (z = 1.08466 [O II]), Sys 3 (z = 1.1948 [O II]), Sys 2 (z_ISM = 3.2658 UV absorption stack), and 5.1 (z = 5.044 asymmetric Ly-alpha, dBIC vs [O II] = +105.9 / +26.5)"
-    - src: findings/assets/jwst-hst-muse-cool-j0335-1927/lens_model_delays.webp
-      label: "Dense-root multi-plane lens modeling: rival BIC* comparison (inadmissible rivals hatched), retrospective holdout scan (z = 0.65-6.50), 59/60 clean MC time-delay forecasts (Delta t_AB = +556.7 d, Delta t_AC = -161.5 d), and 0/100 matched blank controls"
 summary_rows:
   - label: multi-plane spec-z
     value: "z = 1.0847 · 1.1948 · 3.2658 · 5.044"
@@ -69,3 +65,7 @@ Combining public **JWST NIRCam (`PID 6675`, PI Dahle)**, **HST ACS/WFC (`PID 177
 
 - **Zenodo Complete Raw FITS Archive (`43/43` files, `580.5 MB`):** [10.5281/zenodo.25257452](https://doi.org/10.5281/zenodo.25257452)
 - **GitHub Repository (`v1.0.0`):** [https://github.com/Belzedar94/jwst-hst-muse-cool-j0335-1927](https://github.com/Belzedar94/jwst-hst-muse-cool-j0335-1927) · [Release v1.0.0](https://github.com/Belzedar94/jwst-hst-muse-cool-j0335-1927/releases/tag/v1.0.0)
+
+![Independent dual-program VLT/MUSE (115.282P & 116.28NR) vacuum spectroscopy confirming Sys 4em (z = 1.08466  O II ), Sys 3 (z = 1.1948  O II ), Sys 2 (z_ISM = 3.2658 UV absorption stack), and 5.1 (z = 5.044 asymmetric Ly-alpha, dBIC vs  O II  = +105.9 / +26.5)](findings/assets/jwst-hst-muse-cool-j0335-1927/spectra_replication.webp)
+
+![Dense-root multi-plane lens modeling: rival BIC* comparison (inadmissible rivals hatched), retrospective holdout scan (z = 0.65-6.50), 59/60 clean MC time-delay forecasts (Delta t_AB = +556.7 d, Delta t_AC = -161.5 d), and 0/100 matched blank controls](findings/assets/jwst-hst-muse-cool-j0335-1927/lens_model_delays.webp)

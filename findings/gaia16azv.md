@@ -14,7 +14,7 @@ uat:
 moving: false
 discoverer: Haden Wasserbaech (@spartanhaden)
 discovered_date: '2026-12-26'
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 120
@@ -110,6 +110,25 @@ known_check:
   - AAVSO VSX and the automatic variable-star classes of Gaia DR3, through VizieR; ALeRCE (no ZTF alert within 15 arcsec)
   result: 'No supernova type found under either name. ADS finds only the discovery report of 2016 (2016TNSTR.555....1D). VSX lists the source as an irregular variable (type L), and an automatic class in Gaia DR3 calls it a long-period variable star (score 0.46). Neither fits a source that Gaia saw for 255 days only, with the calcium lines shown here. SIMBAD was offline and is not checked.'
 reported_to: not yet
+viewer_data:
+  # graph drawn from findings/code/gaia16azv/spectra_for_figure.csv
+  plot:
+    mode: "spectrum"
+    x_label: "Wavelength (nm)"
+    y_label: "Relative flux"
+    series:
+    - label: "days 0-7"
+      color: "#1d4ed8"
+      style: "line"
+      points: [[704.0, 0.918], [712.0, 0.819], [722.0, 1.005], [732.0, 1.005], [740.0, 0.966], [750.0, 0.973], [760.0, 0.995], [770.0, 0.972], [780.0, 0.964], [790.0, 0.983], [802.0, 1.0], [812.0, 0.861], [824.0, 0.779], [834.0, 0.77], [846.0, 0.9], [858.0, 1.419], [870.0, 1.71], [882.0, 1.665], [894.0, 1.407], [906.0, 1.288], [920.0, 1.362], [932.0, 1.417], [946.0, 1.42], [958.0, 1.343], [972.0, 1.618]]
+    - label: "days 49-81"
+      color: "#c83232"
+      style: "line"
+      points: [[704.0, 0.681], [712.0, 0.659], [722.0, 0.713], [732.0, 0.721], [740.0, 0.767], [750.0, 0.718], [760.0, 0.812], [770.0, 0.828], [780.0, 0.911], [790.0, 0.921], [802.0, 0.839], [812.0, 0.884], [824.0, 0.901], [834.0, 0.844], [846.0, 1.0], [858.0, 1.209], [870.0, 1.539], [882.0, 1.601], [894.0, 1.351], [906.0, 1.188], [920.0, 1.346], [932.0, 1.456], [946.0, 1.408], [958.0, 1.342], [972.0, 1.288]]
+    - label: "days 102-255"
+      color: "#d97706"
+      style: "line"
+      points: [[704.0, 0.484], [712.0, 0.497], [722.0, 0.57], [732.0, 0.631], [740.0, 0.72], [750.0, 0.621], [760.0, 0.526], [770.0, 0.468], [780.0, 0.62], [790.0, 0.586], [802.0, 0.653], [812.0, 0.672], [824.0, 0.815], [834.0, 0.724], [846.0, 1.047], [858.0, 1.234], [870.0, 1.387], [882.0, 1.262], [894.0, 1.173], [906.0, 1.025], [920.0, 1.0], [932.0, 1.086], [946.0, 1.207], [958.0, 1.112], [972.0, 1.119]]
 ---
 
 ## Plain-language summary

@@ -11,17 +11,17 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: data-plot
 images:
-  cutout: null
   cutouts:
-  - src: findings/assets/roman-commissioning-pfac-compact-group-search-limits/montage10.webp
-    label: 'L3 F158 (left) and F106 (right) stamps for all pixel-checked PFAC primary compact groups ranked by diameter (red crosses = catalogue positions, sid labels); panel-truncated and cross-cell members are quant-checked in their own cell and in zooms'
-  - src: findings/assets/roman-commissioning-pfac-compact-group-search-limits/zoom_edge.webp
-    label: 'Own-cell 71px zoom stamps for panel-truncated, edge and cross-cell members (red cross = catalogue position): centred galaxies confirm the truncated members except the two offset-fail members in the AMBIGUOUS groups'
+  - src: "findings/assets/roman-commissioning-pfac-compact-group-search-limits/preview-stamp.webp"
+    label: "First panel: L3 F158 (left) and F106 (right) stamps for all pixel-checked PFAC primary compact groups ranked by diameter (red crosses = catalogue positions, sid labels); panel-truncated and cross-cell members are quant-checked in their own cell and in zooms"
+    crosshair: false
+  - src: "findings/assets/roman-commissioning-pfac-compact-group-search-limits/zoom_edge.webp"
+    label: "Own-cell 71px zoom stamps for panel-truncated, edge and cross-cell members (red cross = catalogue position): centred galaxies confirm the truncated members except the two offset-fail members in the AMBIGUOUS groups"
   crosshair: false
   fov_arcsec: 30
-  scale_label: 'Montage panels are per-group F158/F106 stamps of varying half-width (see attached verdicts)'
-  figure: findings/assets/roman-commissioning-pfac-compact-group-search-limits/fig_real_vs_controls.webp
-  figure_caption: 'Real compact-group counts (first bar in each set) versus control means: PFAC randomised-z (200 permutations, same positions) matches the real count; displaced controls sit lower because they also destroy ordinary clustering. Secondary angular-only counts match magnitude-shuffled controls.'
+  scale_label: "Montage panels are per-group F158/F106 stamps of varying half-width (see attached verdicts)"
+  figure: "findings/assets/roman-commissioning-pfac-compact-group-search-limits/fig_real_vs_controls.webp"
+  figure_caption: "Real compact-group counts (first bar in each set) versus control means: PFAC randomised-z (200 permutations, same positions) matches the real count; displaced controls sit lower because they also destroy ordinary clustering. Secondary angular-only counts match magnitude-shuffled controls."
 coords:
   ra_deg: null
   dec_deg: null
@@ -154,3 +154,5 @@ SIMBAD matched 3 of 45 unique checked members within 10 arcsec; known-group-susp
 ## Reproduce
 
 The attached bundle contains the frozen rules, verification, PFAC group-counting and control, secondary angular census, pixel, summary, catalogue-check, figure and draft scripts (run_all.sh rebuilds every table), plus reduced tables (grid counts real and vs controls, per-group and per-member pixel verdicts with catalogue checks, secondary summary, summaries, verification, SIMBAD log). Full component lists are in the repository work tables but not bundled beyond the reduced tables named here; run_all.sh rebuilds them starting from the wave-3 photo-z table and the PR 700 sample2 catalogues verified read-only in step 01. L3 coadd images are not bundled; the pixel scripts range-read only the needed sky cells and delete them after rendering stamps.
+
+![L3 F158 (left) and F106 (right) stamps for all pixel-checked PFAC primary compact groups ranked by diameter (red crosses = catalogue positions, sid labels); panel-truncated and cross-cell members are quant-checked in their own cell and in zooms](findings/assets/roman-commissioning-pfac-compact-group-search-limits/montage10.webp)

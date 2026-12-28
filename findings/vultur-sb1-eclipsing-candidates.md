@@ -10,7 +10,7 @@ kind: eclipsing-binary candidates
 moving: false
 discoverer: "Gilang Adam (@bO-05)"
 discovered_date: "2026-12-17"
-viewer: figure
+viewer: data-plot
 images:
   figure: "findings/assets/vultur-sb1-eclipsing-candidates/depth_consistency_121.png"
   figure_caption: "Depth-consistency audit of all 121 eclipsing SB1 candidates: measured eclipse depth against the ordinary main-sequence-companion central-depth envelope, gates frozen before measuring. 117/121 are consistent (ratio at most 3, median 0.371). Four outliers break the envelope: TIC 143911435 (ratio 12.23), TIC 52280153 (10.31, kept as an inner-pair candidate), TIC 375780448 (5.68) and TIC 288019211 (4.07); the three besides TIC 52280153 are supported oversized-cool companion candidates. Candidates, not discoveries; flip is RV/SB2 mass or resolved spectroscopy per system."
@@ -151,7 +151,28 @@ summary_rows:
     value: "per-sector sky-frame PSF median offsets 0.013-0.497 px; blend neighbours within 3 arcsec disclosed in tables, closest TIC 205791824 0.46 arcsec required fraction 0.823, TIC 238666296 0.58 arcsec, TIC 1949147113 1.00 arcsec"
   - label: status
     value: "candidates - no eclipse spectroscopy; SB1 inclination unknown"
-viewer_data: {}
+viewer_data:
+  # graph drawn from findings/code/vultur-sb1-eclipsing-candidates/depth_consistency_121_ledger.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Orbital period (days)"
+    y_label: "Measured / expected eclipse depth"
+    x_log: true
+    y_log: true
+    y_ref: 3
+    series:
+    - label: "Consistent"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[2.0577, 0.180526], [2.2814, 0.0236008], [2.3275, 0.136633], [2.3549, 0.0694017], [2.4933, 0.873647], [2.5457, 0.430854], [2.5814, 0.113582], [2.6383, 0.35794], [2.7136, 0.37136], [2.7329, 0.140283], [2.8754, 0.109134], [2.91, 0.150307], [2.9215, 0.547706], [2.9688, 0.0788438], [2.9869, 0.733291], [3.0243, 0.562302], [3.092, 0.657695], [3.1662, 0.0449666], [3.2334, 0.033589], [3.2726, 0.357753], [3.3196, 0.0954143], [3.4307, 0.160588], [3.4568, 0.333733], [3.5642, 0.690663], [3.5901, 0.376822], [3.6441, 0.0234801], [3.7388, 0.239407], [3.8004, 0.362815], [3.8146, 0.261983], [3.8358, 0.279074], [3.8541, 0.262162], [3.8719, 0.654798], [3.8885, 2.23461], [3.9117, 0.999586], [3.9461, 0.506226], [3.951, 0.451648], [3.9825, 0.249639], [4.0321, 0.465838], [4.0934, 0.574355], [4.1102, 0.342189], [4.1275, 0.609255], [4.1345, 0.54137], [4.1864, 0.614705], [4.3038, 0.240618], [4.4054, 0.150441], [4.4511, 0.800476], [4.5215, 0.913976], [4.6509, 0.0484814], [4.8051, 0.0951698], [4.832, 0.569633], [4.8718, 0.509999], [4.9887, 0.106689], [5.0728, 0.492457], [5.2401, 1.03564], [5.3346, 0.874538], [5.3467, 0.274146], [5.3519, 0.599922], [5.4153, 0.80092], [5.4229, 0.270314], [5.4689, 0.614527], [5.5206, 0.402413], [5.6984, 1.0623], [5.7022, 0.833708], [5.7902, 1.80388], [5.9089, 0.10942], [5.9285, 0.775348], [5.9718, 0.342483], [6.0759, 0.263343], [6.1396, 0.143771], [6.2524, 0.644548], [6.3201, 0.0610715], [6.3374, 0.0997808], [6.4297, 0.763854], [6.9992, 0.632171], [7.0151, 0.0992077], [7.0393, 0.106449], [7.0951, 0.323173], [7.7889, 0.0922815], [8.052, 0.228816], [8.2346, 0.531767], [8.2819, 0.116878], [8.3345, 0.250782], [8.515, 0.34377], [8.7302, 0.421302], [9.1244, 0.846971], [9.1298, 1.43581], [9.1514, 0.894771], [9.161, 0.167955], [9.1911, 0.555017], [9.2722, 0.67474], [9.3627, 0.126355], [9.3935, 0.420105], [9.5404, 0.315744], [9.5806, 0.532419], [9.6144, 0.0410175], [9.6549, 0.680552], [9.8957, 0.649933], [10.072, 0.370366], [10.079, 0.442119], [10.118, 0.121751], [10.225, 0.491062], [10.51, 0.707043], [10.624, 0.306026], [10.695, 1.6565], [10.709, 0.155744], [11.001, 1.48354], [11.407, 0.324445], [11.96, 0.303993], [12.598, 1.4738], [13.082, 0.176594], [14.149, 0.684608], [14.345, 0.106826], [14.823, 0.897329], [16.056, 0.154857], [16.328, 0.238394], [18.86, 0.992396], [21.177, 0.175413]]
+    - label: "Deeper than expected"
+      color: "#c83232"
+      style: "points"
+      points: [[3.7871, 4.07117], [30.108, 5.67704]]
+    - label: "Over 10 times deeper"
+      color: "#d97706"
+      style: "points"
+      points: [[4.178, 10.3078], [4.9266, 12.2272]]
 reproduce:
   command: "python3 findings/code/vultur-sb1-eclipsing-candidates/reproduce.py"
   files:

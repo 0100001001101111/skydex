@@ -11,7 +11,7 @@ uat:
 moving: false
 discoverer: Haden Wasserbaech (@spartanhaden)
 discovered_date: '2026-12-24'
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 36
@@ -109,6 +109,21 @@ known_check:
   - Hubble Source Catalog version 3
   result: 'Listed as a variable candidate in F814W in the Hubble Catalog of Variables (same MatchID, 56917819, images up to 2016; automatic class 1, not checked by an expert there). We found no report of the later rise, the fade or a transient at its place. A table of tests in a Skydex follow-up by Will DePue (25 December, on NGC 3621) has two on NGC 1309 without naming a star or position; as we read them, their numbers do not fit this source. Not checked: the Transient Name Server itself (no account; the copy covers mainly 2016 to March 2026), SIMBAD (offline), all of Zenodo, and all of VizieR at once (the reply was cut off twice).'
 reported_to: not yet
+viewer_data:
+  # graph drawn from findings/code/ngc-1309-luminous-source-fade/hubble_visits.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Flux (microjansky)"
+    series:
+    - label: "F555W"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[2005.594, 0.6996], [2005.625, 0.7149], [2005.644, 0.7095], [2005.653, 0.7273], [2005.668, 0.7162], [2005.672, 0.6881], [2005.676, 0.6951], [2005.683, 0.7316], [2005.691, 0.7118], [2005.707, 0.7293], [2005.717, 0.6906], [2005.736, 0.6953], [2006.763, 0.8343], [2006.81, 0.7453], [2013.007, 1.5227], [2013.494, 1.1438], [2014.493, 1.4174], [2016.017, 1.5292], [2016.026, 1.5386], [2016.069, 1.5214], [2018.979, 1.8802], [2019.102, 1.9843], [2019.108, 2.1432], [2019.108, 2.0743], [2019.113, 2.3659], [2025.82, 0.0654], [2025.822, 0.0644], [2025.822, 0.0733], [2025.825, 0.0587], [2025.827, 0.0317]]
+    - label: "F814W"
+      color: "#c83232"
+      style: "points"
+      points: [[2005.595, 0.8375], [2005.644, 0.8761], [2005.676, 0.8335], [2005.707, 0.8491], [2005.736, 0.8311], [2013.007, 1.6467], [2013.494, 1.4557], [2014.493, 1.8223], [2016.017, 1.8414], [2016.026, 1.7245], [2016.069, 1.8298], [2018.529, 2.556], [2019.102, 2.4166], [2019.107, 2.5004], [2019.108, 2.5786], [2019.113, 2.6295], [2025.82, 0.4576], [2025.822, 0.4689], [2025.822, 0.4712], [2025.824, 0.4668], [2025.827, 0.4377]]
 ---
 
 ## Plain-language summary

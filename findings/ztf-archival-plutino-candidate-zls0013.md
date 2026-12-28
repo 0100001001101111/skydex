@@ -23,47 +23,73 @@ coords:
   epoch_mjd: 57313.613726
 images:
   cutouts:
-  - src: findings/assets/ztf-archival-plutino-candidate-zls0013/at-a-glance.webp
-    label: "zls0013 · The same three spots on the body's night (above) and on another date (below): the dot in the ring is gone, it moved on"
-    crosshair: [0.5, 0.5]
-  - src: findings/assets/ztf-archival-plutino-candidate-zls0013/2014_body.webp
+  - src: "findings/assets/ztf-archival-plutino-candidate-zls0013/preview-stamp.webp"
+    label: "First panel: zls0013 · The same three spots on the body's night (above) and on another date (below): the dot in the ring is gone, it moved on"
+    crosshair: false
+  - src: "findings/assets/ztf-archival-plutino-candidate-zls0013/2014_body.webp"
     label: "zls0013 · 2014-03-28 · Blanco 4 m, Cerro Tololo · single picture, S/N 14 · not in the report to the MPC"
-    crosshair: [0.5, 0.5]
-  - src: findings/assets/ztf-archival-plutino-candidate-zls0013/2014_same-spot.webp
+    crosshair:
+    - 0.5
+    - 0.5
+  - src: "findings/assets/ztf-archival-plutino-candidate-zls0013/2014_same-spot.webp"
     label: "zls0013 · The same spot on 2023-12-04 · Blanco 4 m, Cerro Tololo · nothing of its brightness"
-    crosshair: [0.5, 0.5]
-  - src: findings/assets/ztf-archival-plutino-candidate-zls0013/2015-02_body.webp
+    crosshair:
+    - 0.5
+    - 0.5
+  - src: "findings/assets/ztf-archival-plutino-candidate-zls0013/2015-02_body.webp"
     label: "zls0013 · 2015-02-06 · Blanco 4 m, Cerro Tololo · single picture, S/N 22 · not in the report to the MPC; the mark at the ring's edge is a star"
-    crosshair: [0.5, 0.5]
-  - src: findings/assets/ztf-archival-plutino-candidate-zls0013/2015-02_same-spot.webp
+    crosshair:
+    - 0.5
+    - 0.5
+  - src: "findings/assets/ztf-archival-plutino-candidate-zls0013/2015-02_same-spot.webp"
     label: "zls0013 · The same spot on 2016-03-03 · Blanco 4 m, Cerro Tololo · nothing of its brightness; the mark at the ring's edge is a star"
-    crosshair: [0.5, 0.5]
-  - src: findings/assets/ztf-archival-plutino-candidate-zls0013/2015-10-15_body.webp
+    crosshair:
+    - 0.5
+    - 0.5
+  - src: "findings/assets/ztf-archival-plutino-candidate-zls0013/2015-10-15_body.webp"
     label: "zls0013 · 2015-10-15 · CFHT 3.6 m, Maunakea · single picture, S/N 35"
-    crosshair: [0.5, 0.5]
-  - src: findings/assets/ztf-archival-plutino-candidate-zls0013/2015-10-15_same-spot.webp
+    crosshair:
+    - 0.5
+    - 0.5
+  - src: "findings/assets/ztf-archival-plutino-candidate-zls0013/2015-10-15_same-spot.webp"
     label: "zls0013 · The same spot on 2015-10-18 · CFHT 3.6 m, Maunakea · nothing of its brightness"
-    crosshair: [0.5, 0.5]
-  - src: findings/assets/ztf-archival-plutino-candidate-zls0013/2015-10-18_body.webp
+    crosshair:
+    - 0.5
+    - 0.5
+  - src: "findings/assets/ztf-archival-plutino-candidate-zls0013/2015-10-18_body.webp"
     label: "zls0013 · 2015-10-18 · CFHT 3.6 m, Maunakea · single picture, S/N 26"
-    crosshair: [0.5, 0.5]
-  - src: findings/assets/ztf-archival-plutino-candidate-zls0013/2015-10-18_same-spot.webp
+    crosshair:
+    - 0.5
+    - 0.5
+  - src: "findings/assets/ztf-archival-plutino-candidate-zls0013/2015-10-18_same-spot.webp"
     label: "zls0013 · The same spot on 2015-10-15 · CFHT 3.6 m, Maunakea · nothing of its brightness"
-    crosshair: [0.5, 0.5]
-  - src: findings/assets/ztf-archival-plutino-candidate-zls0013/2016_body.webp
+    crosshair:
+    - 0.5
+    - 0.5
+  - src: "findings/assets/ztf-archival-plutino-candidate-zls0013/2016_body.webp"
     label: "zls0013 · 2016-03-03 · Blanco 4 m, Cerro Tololo · single picture, S/N 20 · not in the report to the MPC"
-    crosshair: [0.5, 0.5]
-  - src: findings/assets/ztf-archival-plutino-candidate-zls0013/2016_same-spot.webp
+    crosshair:
+    - 0.5
+    - 0.5
+  - src: "findings/assets/ztf-archival-plutino-candidate-zls0013/2016_same-spot.webp"
     label: "zls0013 · The same spot on 2015-02-06 · Blanco 4 m, Cerro Tololo · nothing of its brightness"
-    crosshair: [0.5, 0.5]
-  - src: findings/assets/ztf-archival-plutino-candidate-zls0013/2018-12-17_ztf-moved.webp
+    crosshair:
+    - 0.5
+    - 0.5
+  - src: "findings/assets/ztf-archival-plutino-candidate-zls0013/2018-12-17_ztf-moved.webp"
     label: "zls0013 · The find: 93 ZTF pictures of 2018-12-17 added along its motion · strength 10.9 · 25 arcsec wide"
-    crosshair: [0.5, 0.5]
-  - src: findings/assets/ztf-archival-plutino-candidate-zls0013/2018-12-17_ztf-reversed.webp
+    crosshair:
+    - 0.5
+    - 0.5
+  - src: "findings/assets/ztf-archival-plutino-candidate-zls0013/2018-12-17_ztf-reversed.webp"
     label: "zls0013 · The same pictures added along the opposite motion, for comparison: no dark dot; white spots come from taking off light that stands still · 25 arcsec wide"
-    crosshair: [0.5, 0.5]
+    crosshair:
+    - 0.5
+    - 0.5
   fov_arcsec: 20
   scale_label: "20″ · north up, east left · ring 3.3″ across"
+  figure: "findings/assets/ztf-archival-plutino-candidate-zls0013/at-a-glance.webp"
+  figure_caption: "zls0013 · The same three spots on the body's night (above) and on another date (below): the dot in the ring is gone, it moved on"
 summary_rows:
   - label: orbit
     value: "a 39.218 ± 0.002 au · e 0.2689 · i 11.022°"

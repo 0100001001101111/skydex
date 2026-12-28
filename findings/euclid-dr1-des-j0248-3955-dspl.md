@@ -19,17 +19,17 @@ identifiers:
   - EUCL-DR1-L002027
   - EUCL-DR1 J024809.547-395548.47
 images:
+  cutouts:
+  - src: "findings/assets/euclid-dr1-des-j0248-3955-dspl/preview-stamp.webp"
+    label: "First panel: All 8 Euclid DR1 2D SIR_SCIENCE_FRAME exposures (RGS000 & RGS180 across obs 5767 & 5797): VIS-template conditional LOO [O III] 5008 = 17.6-33.5 (zero shift) / 23.6-44.4 (shared shift)"
+    crosshair: false
+  - src: "findings/assets/euclid-dr1-des-j0248-3955-dspl/des_j0248_3955_lens_consistency.webp"
+    label: "Euclid VIS north-up constrained image-plane lens consistency check (VLT S1a.1 anchor z=1.2722, Euclid S2 z~2.230, fixed-eta EPL RMS = 0.190\")"
   crosshair: false
   fov_arcsec: 25.1
   scale_label: "ESA Euclid VIS (0.10\"/px) & NISP SIR 1D/2D opposing-grism spectra (obs 5767 DET31 & obs 5797 DET34)"
-  cutout_label: "All-8-exposure 2D SIR [O III] stamps, opposing-grism 1D spectra, and Euclid VIS constrained lens consistency check"
-  cutouts:
-    - src: findings/assets/euclid-dr1-des-j0248-3955-dspl/des_j0248_3955_2d_sir_stamps_all8.webp
-      label: "All 8 Euclid DR1 2D SIR_SCIENCE_FRAME exposures (RGS000 & RGS180 across obs 5767 & 5797): VIS-template conditional LOO [O III] 5008 = 17.6-33.5 (zero shift) / 23.6-44.4 (shared shift)"
-    - src: findings/assets/euclid-dr1-des-j0248-3955-dspl/des_j0248_3955_1d_opposing_grism_oiii.webp
-      label: "Opposing-grism 1D COMBSPEC spectra at S2.1-S2.4 (ensemble [O III] 5008/4960 = 3.133 +/- 0.174; S2.1 central 0/8 masked gap & NE-E cross-talk zones shaded)"
-    - src: findings/assets/euclid-dr1-des-j0248-3955-dspl/des_j0248_3955_lens_consistency.webp
-      label: "Euclid VIS north-up constrained image-plane lens consistency check (VLT S1a.1 anchor z=1.2722, Euclid S2 z~2.230, fixed-eta EPL RMS = 0.190\")"
+  figure: "findings/assets/euclid-dr1-des-j0248-3955-dspl/des_j0248_3955_2d_sir_stamps_all8.webp"
+  figure_caption: "All 8 Euclid DR1 2D SIR_SCIENCE_FRAME exposures (RGS000 & RGS180 across obs 5767 & 5797): VIS-template conditional LOO [O III] 5008 = 17.6-33.5 (zero shift) / 23.6-44.4 (shared shift)"
 summary_rows:
   - label: outer quad redshift
     value: "z ~ 2.230 (S2.1-S2.4)"
@@ -100,3 +100,5 @@ links:
 > This work has made use of the Data Release (DR1) data from the Euclid mission of the European Space Agency (ESA) ([arXiv:2611.16510](https://arxiv.org/abs/2611.16510)).
 >
 > This research has made use of the NASA/IPAC Infrared Science Archive, which is funded by the National Aeronautics and Space Administration and operated by the California Institute of Technology (DOIs: [IRSA673](https://doi.org/10.26131/IRSA673), [IRSA681](https://doi.org/10.26131/IRSA681), [IRSA682](https://doi.org/10.26131/IRSA682), [IRSA680](https://doi.org/10.26131/IRSA680), [IRSA691](https://doi.org/10.26131/IRSA691), [IRSA695](https://doi.org/10.26131/IRSA695)).
+
+![Opposing-grism 1D COMBSPEC spectra at S2.1-S2.4 (ensemble  O III  5008/4960 = 3.133 +/- 0.174; S2.1 central 0/8 masked gap & NE-E cross-talk zones shaded)](findings/assets/euclid-dr1-des-j0248-3955-dspl/des_j0248_3955_1d_opposing_grism_oiii.webp)

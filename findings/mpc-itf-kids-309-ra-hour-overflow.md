@@ -23,16 +23,10 @@ identifiers:
   - "ITF M002728"
   - "ITF M002816"
 images:
-  figure: findings/assets/mpc-itf-kids-309-ra-hour-overflow/kids_309_ra_corruption_bands.png
+  figure: "findings/assets/mpc-itf-kids-309-ra-hour-overflow/kids_309_ra_corruption_bands.png"
   figure_caption: "Printed RA_h (00-99) for 110,196 MPC 309 KiDS lines by filter: g (+67h), r (+33h), u (+76h), i (+89h / -11h wrap)."
   crosshair: false
   scale_label: "MPC 309 (VST/KiDS) RA_h overflow audit and 100.00% ESO OmegaCAM inversion proof"
-  cutout_label: "Filter-specific RA_h overflow bands (110,196 obs) and ESO OmegaCAM tile recovery (25,826 / 25,826)"
-  cutouts:
-    - src: findings/assets/mpc-itf-kids-309-ra-hour-overflow/kids_309_ra_corruption_bands.png
-      label: "110,196 MPC 309 M###### observations shifted by filter half-exposure (93,356 overt RA_h >= 24; 16,840 silently wrapped -165° in i)"
-    - src: findings/assets/mpc-itf-kids-309-ra-hour-overflow/kids_309_inversion_proof.png
-      label: "Inversion proof vs ESO OmegaCAM headers: 25,826 / 25,826 (100.00%) recover inside 1° FoV (median 0.40°, max 0.71°)"
 summary_rows:
   - label: affected records
     value: "110,196 / 149,164 MPC 309 obs (73.88%)"
@@ -102,3 +96,5 @@ Live MPC WAMO queries (`2026-12-21T08:52:54Z`) confirmed `168 / 168` sampled sta
 ## Discussion
 
 Two caveats govern downstream repair. First, on wrapped `i`-band lines, the carry past `100` also incremented the 6th decimal place of the day by `+1e-6` (`+0.0864 s`), which is automatically corrected by subtracting `EXPTIME / (2 * 86400)` from the full fused `DD.ddddddHH` token before restoring the midpoint time. Second, each `M######` tag contains `15–50` lines (median `42`, cap `50`) bundling multiple distinct moving objects observed at identical epochs (e.g., `M000065` mixes `10` distinct sources at `2012 02 15.148055`), so full recovery into linkable tracklets requires object-level splitting after `RA_h` restoration. A clean next step is verifying the repaired astrometry directly against KiDS single-epoch catalogs or raw OmegaCAM WCS headers before submitting any correction to the MPC.
+
+![Inversion proof vs ESO OmegaCAM headers: 25,826 / 25,826 (100.00%) recover inside 1° FoV (median 0.40°, max 0.71°)](findings/assets/mpc-itf-kids-309-ra-hour-overflow/kids_309_inversion_proof.png)

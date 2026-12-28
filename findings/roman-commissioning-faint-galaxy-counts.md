@@ -11,20 +11,13 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-12"
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-commissioning-faint-galaxy-counts/counts_completeness.webp
-    label: "Top: completeness-corrected F158 galaxy counts per deg2 per mag (solid reliable; open grey unreliable). Bottom: catalogue-level galaxy recovery and star pass rate vs true magnitude per field."
-  - src: findings/assets/roman-commissioning-faint-galaxy-counts/recovery_vs_size.webp
-    label: "Catalogue-level recovery vs magnitude for small/mid/large bright-template size terciles, per field"
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-commissioning-faint-galaxy-counts/counts_completeness.webp"
+  figure_caption: "Top: completeness-corrected F158 galaxy counts per deg2 per mag (solid reliable; open grey unreliable). Bottom: catalogue-level galaxy recovery and star pass rate vs true magnitude per field."
 coords:
   ra_deg: null
   dec_deg: null
@@ -149,3 +142,5 @@ Published HST near-infrared counts in F160W (Windhorst et al. 2011 and CANDELS-e
 ## Reproduce
 
 The attached bundle contains the catalogue builder, bright calibration, area recomputation, the catalogue-level injection script, the counts script, plotting and this entry generator, plus the dated rules file (with its pre-counts amendment), the frozen thresholds, and the output tables (counts with errors and reliability flags, injection recovery by field/magnitude/kind/size, and the bright morphology diagnostic). run_all.sh lists the commands in order; the pooled source catalogues are rebuilt from the public L3 sky-cell L4 catalogues and are not bundled.
+
+![Catalogue-level recovery vs magnitude for small/mid/large bright-template size terciles, per field](findings/assets/roman-commissioning-faint-galaxy-counts/recovery_vs_size.webp)

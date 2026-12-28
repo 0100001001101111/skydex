@@ -11,20 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-ucd-candidate-variability-search-limits/b1_passers_lc.png
-    label: 'Left: the one two-filter single-visit screen passer (RUC J151649.6-033615.7, s1020_p00) — F129 and F158 L4 fluxes against minutes; the third exposure of each filter sequence (_0003) is depressed, in pixels as in the catalogue, but 12 to 15 per cent of same-field ensemble stars fail the same screen in these filters. Right: RUC J222636.4-082550.3 F158 — the catalogue dip in exposure _0002 is not in the pixels (aperture flux normal), so this passer is a catalogue artefact.'
-  - src: findings/assets/roman-ucd-candidate-variability-search-limits/kepler_epoch_ratios.png
-    label: 'Kepler program 1087 F146 epoch1/epoch0 weighted-mean flux ratios for the 37 objects (ultracool candidates and disc-dwarf controls) with at least 3 points in 2 epochs. The two visit clusters (2026-10-09/10 and 2026-11-03) do not share a flux scale at the 15 per cent level: median ratio 1.27, 65 per cent outside the grey 15 per cent band, 27 per cent above a factor 2.'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-ucd-candidate-variability-search-limits/b1_passers_lc.png"
+  figure_caption: "Left: the one two-filter single-visit screen passer (RUC J151649.6-033615.7, s1020_p00) — F129 and F158 L4 fluxes against minutes; the third exposure of each filter sequence (_0003) is depressed, in pixels as in the catalogue, but 12 to 15 per cent of same-field ensemble stars fail the same screen in these filters. Right: RUC J222636.4-082550.3 F158 — the catalogue dip in exposure _0002 is not in the pixels (aperture flux normal), so this passer is a catalogue artefact."
 coords:
   ra_deg: null
   dec_deg: null
@@ -117,3 +110,5 @@ High confidence in the negative claim-ready verdict: it does not rest on the scr
 ## Reproduce
 
 The attached code bundle contains the frozen dated rules (with dated amendments), the target and light-curve builder (read-only pm/ucd Level-4 products), the frozen statistics with epoch scrambles, split halves, flag sensitivity and injections, the UCD-field ensemble, the pixel and latent vetting (range-read L2 cutouts, predecessor Level-4 catalogues deleted after use), the figure and summary scripts, and this entry builder. run_all.sh lists the commands in order. Every number in the entry is in the attached tables bundle.
+
+![Kepler program 1087 F146 epoch1/epoch0 weighted-mean flux ratios for the 37 objects (ultracool candidates and disc-dwarf controls) with at least 3 points in 2 epochs. The two visit clusters (2026-10-09/10 and 2026-11-03) do not share a flux scale at the 15 per cent level: median ratio 1.27, 65 per cent outside the grey 15 per cent band, 27 per cent above a factor 2.](findings/assets/roman-ucd-candidate-variability-search-limits/kepler_epoch_ratios.png)

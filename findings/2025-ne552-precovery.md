@@ -20,11 +20,15 @@ identifiers:
   - "K25Nt2E"
   - "doi:10.5281/zenodo.25099487"
 images:
-  cutout: findings/assets/2025-ne552-precovery/2025_NE552_blinker.webp
-  cutout_label: "North-up East-left 24″ × 24″ single-epoch DECam (W84) precovery blinker for 2025 NE552: 5 epochs (DECam Sci | Legacy Survey DR10 Ref | Difference Sci − Ref)"
+  cutouts:
+  - src: "findings/assets/2025-ne552-precovery/preview-stamp.webp"
+    label: "First panel: North-up East-left 24″ × 24″ single-epoch DECam (W84) precovery blinker for 2025 NE552: 5 epochs (DECam Sci | Legacy Survey DR10 Ref | Difference Sci − Ref)"
+    crosshair: false
   crosshair: false
   fov_arcsec: 24.0
-  scale_label: '24" × 24" WCS-reprojected DECam single-epoch stamps (North up, East left) vs. Legacy Survey DR10 & Difference'
+  scale_label: "24\" × 24\" WCS-reprojected DECam single-epoch stamps (North up, East left) vs. Legacy Survey DR10 & Difference"
+  figure: "findings/assets/2025-ne552-precovery/2025_NE552_blinker.webp"
+  figure_caption: "North-up East-left 24″ × 24″ single-epoch DECam (W84) precovery blinker for 2025 NE552: 5 epochs (DECam Sci | Legacy Survey DR10 Ref | Difference Sci − Ref)"
 summary_rows:
   - label: orbit
     value: "a 52.893 AU · e 0.3197 · i 18.037°"

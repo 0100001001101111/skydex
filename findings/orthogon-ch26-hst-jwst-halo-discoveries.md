@@ -14,9 +14,13 @@ discovered_date: '2026-12-15'
 reported_to: not yet
 viewer: data-plot
 images:
-  cutout: findings/assets/orthogon-ch26-hst-jwst-halo-discoveries/ch26_halo_discoveries_plate.webp
-  cutout_label: 'Seven unpublished Three-Lock Milky Way halo discoveries (4 ancient halo white dwarfs, 1 ultracool halo L-dwarf, 2 halo late-M subdwarfs): Top 2x7 strip shows native single-epoch STScI MAST HST vs JWST 3"x3" cutouts with proper-motion arrows (NDRIZIM 4–12); Bottom left shows 5–10 band optical-to-NIR SEDs & Planck fits; Bottom right shows Reduced Proper Motion (H_F115W vs F115W-F444W) separation across all 261 CH26A faint movers'
+  cutouts:
+  - src: "findings/assets/orthogon-ch26-hst-jwst-halo-discoveries/preview-stamp.webp"
+    label: "First panel: Seven unpublished Three-Lock Milky Way halo discoveries (4 ancient halo white dwarfs, 1 ultracool halo L-dwarf, 2 halo late-M subdwarfs): Top 2x7 strip shows native single-epoch STScI MAST HST vs JWST 3\"x3\" cutouts with proper-motion arrows (NDRIZIM 4–12); Bottom left shows 5–10 band optical-to-NIR SEDs & Planck fits; Bottom right shows Reduced Proper Motion (H_F115W vs F115W-F444W) separation across all 261 CH26A faint movers"
+    crosshair: false
   crosshair: false
+  figure: "findings/assets/orthogon-ch26-hst-jwst-halo-discoveries/ch26_halo_discoveries_plate.webp"
+  figure_caption: "Seven unpublished Three-Lock Milky Way halo discoveries (4 ancient halo white dwarfs, 1 ultracool halo L-dwarf, 2 halo late-M subdwarfs): Top 2x7 strip shows native single-epoch STScI MAST HST vs JWST 3\"x3\" cutouts with proper-motion arrows (NDRIZIM 4–12); Bottom left shows 5–10 band optical-to-NIR SEDs & Planck fits; Bottom right shows Reduced Proper Motion (H_F115W vs F115W-F444W) separation across all 261 CH26A faint movers"
 coords:
   ra_deg: 109.4174798
   dec_deg: 37.7557744

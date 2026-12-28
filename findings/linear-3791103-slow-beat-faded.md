@@ -12,7 +12,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-23"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 120
@@ -104,6 +104,38 @@ known_check:
   sources: ["VizieR (Harvard mirror)", "VSX (VizieR copy)", "Gaia DR3", "Gaia DR4", "arXiv", "Zenodo", "web search", "Skydex"]
   result: "Known RR Lyrae star. The Catalina catalogue (arXiv:1405.4290) and VSX (VizieR copy) list two beats and 0.32977 d; LINEAR lists 0.441286 d and class 'other' (J/AJ/146/101); Pan-STARRS (arXiv:1611.08596), ASAS-SN (II/366), Gaia DR3 and the tables of Gaia DR4 list the fast beat alone, ATLAS (J/AJ/156/241) twice its period. None mentions a change. The Catalina paper also reports six stars that changed their beat within months, five of them unnamed; this star, which stands in its class of two-beat stars, is very probably not one of them. The star is not among those known to have changed their beats, nor in the lists of two-beat stars in Peremennye Zvezdy of 2012 to 2026. Nothing under eight of its names on arXiv, Zenodo or the web, nor by position on Skydex. NASA ADS full text (23 December 2026): no earlier report of this result under any of its names. Not reached: SIMBAD. Full log: findings/code/linear-3791103-slow-beat-faded/searches.json."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/linear-3791103-slow-beat-faded/swings.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Swing of the slow beat (mag)"
+    y_min: 0
+    series:
+    - label: "Catalina"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[2006.0, 0.306, 0.06], [2007.7, 0.253, 0.063], [2010.9, 0.193, 0.045], [2012.8, 0.079, 0.024], [2015.1, 0.026, 0.011]]
+    - label: "PTF"
+      color: "#c83232"
+      style: "points"
+      points: [[2010.3, 0.048, 0.012], [2011.2, 0.162, 0.025], [2011.3, 0.064, 0.01], [2012.2, 0.049, 0.012], [2013.6, 0.059, 0.012]]
+    - label: "Harvard plates"
+      color: "#d97706"
+      style: "points"
+      points: [[1931.1, 0.995, 0.132], [1938.7, 0.922, 0.058], [1947.6, 0.765, 0.061]]
+    - label: "ASAS-3"
+      color: "#047857"
+      style: "points"
+      points: [[2006.8, 0.305, 0.083]]
+    - label: "Gaia"
+      color: "#7c3aed"
+      style: "points"
+      points: [[2015.7, 0.038, 0.006]]
+    - label: "ZTF"
+      color: "#111827"
+      style: "points"
+      points: [[2021.6, 0.038, 0.011]]
 ---
 
 ## Plain-language summary

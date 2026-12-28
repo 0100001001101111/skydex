@@ -11,20 +11,13 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-12"
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-kepler-wd-candidate-forced-photometry-follow-up/forced_vs_catalogue_7.png
-    label: "Panels: forced 4-pixel aperture flux (blue, normalised per visit) and catalogue flux (orange dashed) for the seven Kepler passers in visit 0 (left) and visit 1 (right). The two still-unresolved objects show a visit-0 step that is absent in visit 1; J193346.32+411037.1 shows a smaller forced step that fails the frozen thresholds."
-  - src: findings/assets/roman-kepler-wd-candidate-forced-photometry-follow-up/disc_control_passrate.png
-    label: "Forced-pass rate among the 24 frozen disc-dwarf controls by visit: 3 of 12 testable visit-0 groups (0.250) and 0 of 15 testable visit-1 groups."
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-kepler-wd-candidate-forced-photometry-follow-up/forced_vs_catalogue_7.png"
+  figure_caption: "Panels: forced 4-pixel aperture flux (blue, normalised per visit) and catalogue flux (orange dashed) for the seven Kepler passers in visit 0 (left) and visit 1 (right). The two still-unresolved objects show a visit-0 step that is absent in visit 1; J193346.32+411037.1 shows a smaller forced step that fails the frozen thresholds."
 coords:
   ra_deg: null
   dec_deg: null
@@ -122,3 +115,5 @@ Confidence in the artefact downgrade of J193346.32+411037.1 is moderate to high:
 ## Reproduce
 
 The attached code bundle contains the frozen dated rules with dated amendments, the frozen-sample builder, the forced pixel measurement script with the planted recovery test, the per-visit group statistics, the latent-predecessor check and the verdict and figure script. run_all.sh lists the commands in order. Every number in the entry is in the attached tables bundle: the frozen disc list, all 86 forced measurements, per-visit group statistics with catalogue comparisons, latent rows, verdicts and the planted and summary records. Level-2 images were read by HTTP range requests and predecessor Level-4 catalogues were deleted after use; nothing from the bucket is retained.
+
+![Forced-pass rate among the 24 frozen disc-dwarf controls by visit: 3 of 12 testable visit-0 groups (0.250) and 0 of 15 testable visit-1 groups.](findings/assets/roman-kepler-wd-candidate-forced-photometry-follow-up/disc_control_passrate.png)

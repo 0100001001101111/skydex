@@ -13,15 +13,12 @@ discoverer: Hendrik (@Ginandstocks)
 discovered_date: '2026-12-11'
 viewer: data-plot
 images:
-  cutout: findings/assets/tess-qlp-single-duo-transit-candidates-hendrik/tic-60649942.webp
   cutouts:
-  - src: findings/assets/tess-qlp-single-duo-transit-candidates-hendrik/tic-60649942.webp
-    label: 'Lead, TIC 60649942: the three transits (QLP black, TESS-SPOC blue, own TESScut green) and difference images'
-  - src: findings/assets/tess-qlp-single-duo-transit-candidates-hendrik/tic-435235950.webp
-    label: 'TIC 435235950: the two transits 725.5 d apart and difference images'
-  - src: findings/assets/tess-qlp-single-duo-transit-candidates-hendrik/tic-91638966.webp
-    label: 'Weaker side candidate, TIC 91638966: the three shallow dips (S3, S30, S104) and difference images'
-  cutout_label: Own figures from TESS data (not sky images)
+  - src: "findings/assets/tess-qlp-single-duo-transit-candidates-hendrik/preview-stamp.webp"
+    label: "First panel: Lead, TIC 60649942: the three transits (QLP black, TESS-SPOC blue, own TESScut green) and difference images"
+    crosshair: false
+  figure: "findings/assets/tess-qlp-single-duo-transit-candidates-hendrik/tic-60649942.webp"
+  figure_caption: "Lead, TIC 60649942: the three transits (QLP black, TESS-SPOC blue, own TESScut green) and difference images"
 coords:
   ra_deg: 329.530968
   dec_deg: 14.878586
@@ -1080,3 +1077,7 @@ reported_to: not yet
 
 ## Corrections
 - 2026-12-12: merged from three single drafts (tic-60649942-warm-giant-candidate-hendrik, tic-435235950-duotransit-candidate-hendrik, tic-91638966-32d-candidate-hendrik) into one batch; not submitted.
+
+![TIC 435235950: the two transits 725.5 d apart and difference images](findings/assets/tess-qlp-single-duo-transit-candidates-hendrik/tic-435235950.webp)
+
+![Weaker side candidate, TIC 91638966: the three shallow dips (S3, S30, S104) and difference images](findings/assets/tess-qlp-single-duo-transit-candidates-hendrik/tic-91638966.webp)

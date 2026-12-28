@@ -14,7 +14,7 @@ uat:
 moving: false
 discoverer: "Piousvir Singh (@Pious1020)"
 discovered_date: "2026-12-24"
-viewer: figure
+viewer: data-plot
 images:
   figure: findings/assets/gaia-dr4-lyra-centaurus-aquarius-halo-structures/halo_overview.webp
   figure_caption: "Gaia DR4 outer-halo candidates: sky positions, Stream L distance gradient, Stream S proper motion, and Filament Q vs Aquarius IV."
@@ -92,6 +92,18 @@ known_check:
     - "SIMBAD: NOT checked — CDS outage active and CfA mirror timed out on 24 Dec 2026"
   result: "No prior report found for L, S, Q, A, or for B/C/D as outer-halo satellites. B/C/D appear first as preliminary type='o' candidates in arXiv:2612.39517; Q sits at the western edge of the Pisces Plume (arXiv:1904.07909)."
 reported_to: "not yet (repo: github.com/Pious1020/gaia-dr4-halo-structures)"
+viewer_data:
+  # graph drawn from findings/code/gaia-dr4-lyra-centaurus-aquarius-halo-structures/L_orbit36_members.csv
+  plot:
+    mode: "scatter"
+    x_label: "Place along Stream L (degrees)"
+    y_label: "Dust-corrected brightness, Gaia G (mag)"
+    invert_y: true
+    series:
+    - label: "RR Lyrae stars of Stream L"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[-3.1556871, 20.1578], [-3.0996673, 20.1415], [-1.7650152, 20.024], [-1.3303357, 20.0334], [-1.1236169, 20.0427], [-0.63351745, 20.1148], [-0.4473102, 20.0753], [0.084488384, 20.0821], [0.23481769, 20.0019], [0.32666087, 20.1259], [0.32708918, 20.0083], [0.49521776, 20.0484], [1.259928, 20.0037], [1.4621314, 19.8482], [1.5964352, 19.8276], [1.879842, 19.7592], [3.4417887, 19.6532], [3.6704086, 19.8971], [4.0899861, 19.8644], [4.8093286, 19.7587], [5.1554086, 19.7514], [5.2716863, 19.7925], [5.5106303, 19.6166], [7.4703501, 19.5345], [8.1681884, 19.5933], [8.4534882, 19.6202], [8.8977257, 19.5561], [9.531271, 19.7018], [10.401021, 19.5318], [10.812952, 19.5153], [11.786269, 19.5821], [13.187089, 19.3645], [16.002092, 19.3746], [18.49643, 19.1829], [19.902268, 18.8949], [20.416837, 18.7605]]
 ---
 
 ## Plain-language summary

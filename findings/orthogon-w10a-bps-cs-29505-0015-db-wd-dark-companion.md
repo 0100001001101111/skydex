@@ -12,9 +12,9 @@ discovered_date: '2026-12-14'
 reported_to: not yet
 viewer: data-plot
 images:
-  cutout: findings/assets/orthogon-w10a-bps-cs-29505-0015-db-wd-dark-companion/bps_cs_29505_0015_discovery_plate.webp
-  cutout_label: 'BPS CS 29505-0015 (Gaia DR4 4834400967742515456): unsaturated 0.1"/px Euclid VIS/Y/J/H imaging, Gaia DR2->DR3->DR4 curving orbital PM trajectory, 0.35-4.6 um SED + Euclid SIR 6-dither spectrum vs excluded M-dwarfs, and 3-epoch eccentric Keplerian M_2,min(e)'
   crosshair: false
+  figure: "findings/assets/orthogon-w10a-bps-cs-29505-0015-db-wd-dark-companion/bps_cs_29505_0015_discovery_plate.webp"
+  figure_caption: "BPS CS 29505-0015 (Gaia DR4 4834400967742515456): unsaturated 0.1\"/px Euclid VIS/Y/J/H imaging, Gaia DR2->DR3->DR4 curving orbital PM trajectory, 0.35-4.6 um SED + Euclid SIR 6-dither spectrum vs excluded M-dwarfs, and 3-epoch eccentric Keplerian M_2,min(e)"
 coords:
   ra_deg: 53.86928
   dec_deg: -46.350636

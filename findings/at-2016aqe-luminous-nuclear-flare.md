@@ -12,7 +12,7 @@ uat:
 moving: false
 discoverer: Haden Wasserbaech (@spartanhaden)
 discovered_date: '2026-12-26'
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 36
@@ -83,6 +83,18 @@ known_check:
   - VizieR (Harvard mirror), by position; Gaia Photometric Science Alerts (27,076 entries); ESO archive, by name and position
   result: 'The flare was reported by La Silla-QUEST as LSQ16tf, now AT 2016aqe (discovered 2016-02-15, magnitude 18.0). Both transient lists give no type and no redshift. The only paper or report we found that names it is the discovery report. Gaia issued no alert for it, and it is not among the 482 candidate nuclear transients, with peaks from July 2016 to June 2017, that Kostrzewa-Rutkowska et al. (2018) found in Gaia data. The ESO archive lists no spectrum under its names or at its place. Related work on other archival transients in Gaia DR4: Fazal (TNS AstroNote 2026-374), McDermott (2026-378), Majumdar et al. (arXiv:2612.10806). The galaxy is on automated lists of quasar candidates (Gaia DR3 and DR4, CatNorth, CatGlobe), probably because Gaia took their colours and spectra during the flare. Not checked: SIMBAD (offline), the object page at the Transient Name Server itself, WISeREP, the texts of the Astronomer''s Telegrams (our ADS search does not cover them), ATLAS.'
 reported_to: not yet
+viewer_data:
+  # graph drawn from findings/code/at-2016aqe-luminous-nuclear-flare/gaia_epochs.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Gaia G magnitude"
+    invert_y: true
+    series:
+    - label: "Gaia visits"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[2014.9813, 22.028], [2015.1157, 21.71], [2015.4874, 21.422], [2015.5836, 21.675], [2015.8898, 20.718], [2015.89, 21.269], [2015.8905, 21.319], [2015.8907, 21.546], [2015.8912, 21.271], [2015.8914, 21.112], [2015.8919, 21.194], [2015.8921, 21.192], [2015.8925, 21.052], [2015.898, 21.174], [2015.8987, 21.056], [2015.8989, 21.021], [2015.8994, 21.086], [2015.8996, 20.977], [2015.9001, 21.085], [2015.9003, 21.036], [2015.901, 21.017], [2016.0088, 19.154], [2016.1094, 18.099], [2016.1096, 18.101], [2016.1336, 18.014], [2016.1341, 18.039], [2016.1343, 18.013], [2016.1347, 18.019], [2016.3833, 18.33], [2016.3835, 18.321], [2016.384, 18.351], [2016.3842, 18.297], [2016.4096, 18.395], [2016.41, 18.422], [2016.4103, 18.378], [2016.4107, 18.37], [2016.6325, 18.911], [2016.633, 19.048], [2016.6332, 18.919], [2016.6337, 18.928], [2016.6339, 18.916], [2016.6344, 18.903], [2016.6351, 18.914], [2016.6358, 18.945], [2016.6365, 18.92], [2016.9045, 19.766], [2016.905, 19.797], [2016.9052, 19.707], [2016.9467, 19.883], [2016.9469, 19.903], [2017.0366, 20.201], [2017.4571, 21.203]]
 ---
 
 ## Plain-language summary

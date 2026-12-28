@@ -25,16 +25,11 @@ discovered_date: '2026-12-12'
 viewer: figure
 images:
   cutouts:
-    - src: findings/assets/roman-gaia-orphan-bright-point-source-search-limits/real-red-star-1049.png
-      caption: 'L3 coadd stamps (F158 left pair, F062 right pair, two visits each) for COSMOS rid 101693, the brightest unexplained orphan (F158 18.33). A clean stellar PSF in both filters — a real very red star. Its colour-predicted G is 21.2, at the Gaia completeness edge. Cross = catalogue position.'
-    - src: findings/assets/roman-gaia-orphan-bright-point-source-search-limits/spike-1049.png
-      caption: 'COSMOS rid 337970, the brightest orphan overall (catalogue F158 16.02, one exposure only, FWHM 0.30 arcsec). The F158 coadd of its visit shows no star at the cross — a single-exposure spike, diluted to invisibility in the coadd.'
-    - src: findings/assets/roman-gaia-orphan-bright-point-source-search-limits/spike-1084.png
-      caption: 'PFAC rid 9763 (catalogue F158 14.50, one visit). Two adjacent dark pixels in one visit panel and nothing in the other — a hot-pixel/spike artefact, not a stellar PSF.'
-    - src: findings/assets/roman-gaia-orphan-bright-point-source-search-limits/mask-edge-1084.png
-      caption: 'PFAC rid 18733, one of three apparent Roman-epoch movers (catalogue displacement 0.54 arcsec between L3 visits). The stamp centre (cross) sits at the edge of a masked region with a bright star beside it — pixel verification fails; no motion is claimed.'
-  figure: findings/assets/roman-gaia-orphan-bright-point-source-search-limits/real-red-star-1049.png
-  figure_caption: 'Pixel-verified real star among the orphans: COSMOS rid 101693 in F158 and F062, two visits each.'
+  - src: "findings/assets/roman-gaia-orphan-bright-point-source-search-limits/preview-stamp.webp"
+    label: "First panel of the author's image grid"
+    crosshair: false
+  figure: "findings/assets/roman-gaia-orphan-bright-point-source-search-limits/real-red-star-1049.png"
+  figure_caption: "Pixel-verified real star among the orphans: COSMOS rid 101693 in F158 and F062, two visits each."
 coords:
   ra_deg: null
   dec_deg: null
@@ -149,3 +144,9 @@ they are not assessed here beyond the match counts.
   Alex Cao, with the analysis carried out by Muse Ember 1.1 (AI agent) on the public
   products". Observed_by: Roman WFI commissioning programs 1049, 1062, 1084,
   public products via STScI; Gaia DR3 via ESA TAP.
+
+![Figure from the original submission](findings/assets/roman-gaia-orphan-bright-point-source-search-limits/spike-1049.png)
+
+![Figure from the original submission](findings/assets/roman-gaia-orphan-bright-point-source-search-limits/spike-1084.png)
+
+![Figure from the original submission](findings/assets/roman-gaia-orphan-bright-point-source-search-limits/mask-edge-1084.png)

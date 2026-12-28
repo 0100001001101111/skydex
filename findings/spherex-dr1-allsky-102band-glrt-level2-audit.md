@@ -17,20 +17,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/spherex-dr1-allsky-102band-glrt-level2-audit/fig2_allsky_mollweide_atlas.webp
+  figure: "findings/assets/spherex-dr1-allsky-102band-glrt-level2-audit/fig2_allsky_mollweide_atlas.webp"
   figure_caption: "SPHEREx DR1 100.0% all-sky blind spectral atlas (12,288/12,288 Norder5 tiles, 3.221B pixels, 512 templates): point-source emission-line density, cold CH4 T/Y-dwarf candidates, extended H2O/CO2 ice cores, and uniformly low 0.0165% empirical null rate."
   crosshair: false
   scale_label: "SPHEREx DR1 All-Sky Spectral Cube (0.753-4.988 um, 100 active channels) + Native dr1/qr3 Level-2 2-Pass Audit"
-  cutout_label: "All-sky Mollweide atlas, throughput/injection/null benchmarks, naive vs. positive-core Level-2 A/B audit, and confirmed 2-pass spectral gallery"
-  cutouts:
-    - src: findings/assets/spherex-dr1-allsky-102band-glrt-level2-audit/fig2_allsky_mollweide_atlas.webp
-      label: "All-sky Mollweide atlas across 12,288/12,288 Norder5 tiles (3.221B pixels): emission lines, T/Y dwarfs, extended H2O/CO2 ice cores, and 0.0165% empirical null map"
-    - src: findings/assets/spherex-dr1-allsky-102band-glrt-level2-audit/fig1_benchmark_parity_nulls.webp
-      label: "Head-to-head GPU throughput (13.40M pix/s; 1,655x Numba / 9,488x SciPy; FP64 parity 9.86e-5), real-tile +/-20s step injections (92.7-98.3%), and null FP calibration (0.0000-0.0165%)"
-    - src: findings/assets/spherex-dr1-allsky-102band-glrt-level2-audit/fig3_naive_vs_poscore_level2_ab.webp
-      label: "Forensic A/B audit in native Level-2 (Pass-1 vs. Pass-2): naive top-GLRT suffers 85.4% (41/48) rejection; positive-core gating doubles yield to 29.5% (13/44)"
-    - src: findings/assets/spherex-dr1-allsky-102band-glrt-level2-audit/fig4_confirmed_level2_2pass_gallery.webp
-      label: "Native Level-2 Pass-1 vs. Pass-2 spectra and 6.15 arcsec/px SW/LW cutouts for Orion B & Cham I ice cores, IRAS 00188-0856 (z=0.1284), T5.5/T8 dwarfs, and M74 H II knot"
 identifiers:
   - "SPHEREx DR1 All-Sky Spectral Cube (Norder5, 12,288 tiles)"
   - "IRAS 00188-0856"
@@ -135,3 +125,9 @@ All entries below were blindly detected across `3.221B` pixels without prior cat
 ## Takeaway
 
 Piecewise-band continuum-nulled GPU matched filtering makes full-sky 100-band SPHEREx spectroscopy rapid (`4.0` single-mode benchmark kernel minutes / `57.8` dual-mode production GPU minutes for `3.221B` pixels) with `< 10⁻⁴` FP64 parity and `0.0000%` detector-step leakage. Crucially, archival DR1 HiPS point-source searches without positive-core gating and independent Pass-1/Pass-2 native Level-2 verification suffer **`85.4%` bright-star annulus-overshoot contamination**; combining positive-core gating with native Level-2 confirmation cleanly recovers buried ULIRG ices, Galactic/LMC ice cores, high-PM T-dwarfs, and starburst emission knots.
+
+![Head-to-head GPU throughput (13.40M pix/s; 1,655x Numba / 9,488x SciPy; FP64 parity 9.86e-5), real-tile +/-20s step injections (92.7-98.3%), and null FP calibration (0.0000-0.0165%)](findings/assets/spherex-dr1-allsky-102band-glrt-level2-audit/fig1_benchmark_parity_nulls.webp)
+
+![Forensic A/B audit in native Level-2 (Pass-1 vs. Pass-2): naive top-GLRT suffers 85.4% (41/48) rejection; positive-core gating doubles yield to 29.5% (13/44)](findings/assets/spherex-dr1-allsky-102band-glrt-level2-audit/fig3_naive_vs_poscore_level2_ab.webp)
+
+![Native Level-2 Pass-1 vs. Pass-2 spectra and 6.15 arcsec/px SW/LW cutouts for Orion B & Cham I ice cores, IRAS 00188-0856 (z=0.1284), T5.5/T8 dwarfs, and M74 H II knot](findings/assets/spherex-dr1-allsky-102band-glrt-level2-audit/fig4_confirmed_level2_2pass_gallery.webp)

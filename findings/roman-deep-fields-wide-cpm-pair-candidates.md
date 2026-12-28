@@ -24,15 +24,8 @@ reproduce:
 discovered_date: '2026-12-13'
 viewer: figure
 images:
-  cutouts:
-    - src: findings/assets/roman-deep-fields-wide-cpm-pair-candidates/counts_real_vs_shifted.png
-      caption: 'Frozen-gate pair counts per field and tier: real (dark) vs mean of 20 shifted catalogues (light), log scale. Tier A excess is modest (+16, +23, +46 pairs); most Tier A pairs are chance alignments. The headline table is the ranked high-parallax-significance subset, not the Tier A population.'
-    - src: findings/assets/roman-deep-fields-wide-cpm-pair-candidates/sep_vs_dmu.png
-      caption: 'Tier A pairs (820, grey) in separation vs proper-motion-difference space, with the 30 ranked headline pairs (red crosses). All headline pairs have dmu < 2 mas/yr.'
-    - src: findings/assets/roman-deep-fields-wide-cpm-pair-candidates/pixel_montage.jpg
-      caption: 'Roman L3 coadd stamps (F158; F062/F106 second panel where rendered) for both components of headline pairs 1049_1, 1062_3 and 1084_4 (cross = Roman catalogue position). All six are saturated centred stars; the second blob in the 1062_3 stamps is the companion component 10.6 arcsec away.'
-  figure: findings/assets/roman-deep-fields-wide-cpm-pair-candidates/counts_real_vs_shifted.png
-  figure_caption: 'Real vs shifted Tier A/B/C pair counts per deep field under the frozen gates.'
+  figure: "findings/assets/roman-deep-fields-wide-cpm-pair-candidates/counts_real_vs_shifted.png"
+  figure_caption: "Real vs shifted Tier A/B/C pair counts per deep field under the frozen gates."
 coords:
   ra_deg: null
   dec_deg: null
@@ -178,3 +171,7 @@ Pairs 1084_1 and 1084_2 are demoted (pixel FAIL / no panel) and remain
 in the table for completeness; the pixel-consistent candidate count is
 28. No physical separation or bound-orbit claim is made beyond the
 frozen gates.
+
+![Figure from the original submission](findings/assets/roman-deep-fields-wide-cpm-pair-candidates/sep_vs_dmu.png)
+
+![Figure from the original submission](findings/assets/roman-deep-fields-wide-cpm-pair-candidates/pixel_montage.jpg)

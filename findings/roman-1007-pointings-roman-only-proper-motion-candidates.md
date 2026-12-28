@@ -54,14 +54,7 @@ reproduce:
 discovered_date: "2026-12-13"
 viewer: figure
 images:
-  cutouts:
-    - src: findings/assets/roman-1007-pointings-roman-only-proper-motion-candidates/fig_pm_plane.png
-      caption: "Roman-only proper-motion plane and significance-motion diagram for all fitted sources (grey) and frozen-gate headline passers (red)."
-    - src: findings/assets/roman-1007-pointings-roman-only-proper-motion-candidates/fig_sigma.png
-      caption: "Repeat-scatter per-detection sigma versus F146 magnitude, with the within-1007-night pooled scatter as a dotted diagnostic."
-    - src: findings/assets/roman-1007-pointings-roman-only-proper-motion-candidates/fig_epoch_coverage.png
-      caption: "Fit-use F146 detections by program (1007, 1043, 1087) and epoch group (EARLY, MID, LATE)."
-  figure: findings/assets/roman-1007-pointings-roman-only-proper-motion-candidates/fig_pm_plane.png
+  figure: "findings/assets/roman-1007-pointings-roman-only-proper-motion-candidates/fig_pm_plane.png"
   figure_caption: "Roman-only PM plane (left) and S versus mu (right): headline passers against the fitted bulk, with frozen gate lines."
 coords:
   ra_deg: null
@@ -115,3 +108,7 @@ Gaia-absent (DR4, with DR3 distance recorded) headline passers outside the pm li
 ## What was checked and what was not
 
 Checked: epoch shuffles (20), injections, Gaia DR4 and DR3 verdicts for every gate passer (propagated matches), positive control, pm-list and keppmroman dedupe, Skydex index cones and SIMBAD cones for the capped finalist set (per-object outcomes in tables.txt), and L2 F146 pixel stamps for capped finalists. Not checked or limited: program 1007 alone has no usable baseline (0.568 days, measured and reported); MID-date program 1043 catalogues were not fetched and no MID detections survive in the fitted footprint (no program 1087 November-03 detections fall inside it after cuts), so the recorded MID diagnostic is empty; motions large enough to split 0.5-arcsec clusters over the full baseline are blind by construction; 1+1-detection sources are fitted but never headline; frame corrections are not recomputed under shuffles; NED was not checked; SIMBAD queries that failed are recorded NOT CHECKED, never as absence. The latent (persistence) predecessor test is not applicable as a single-visit test here because every fitted source has detections on at least two dates in at least two programs by construction; stamps were inspected for broad latent footprints instead. Full per-object tables are in the attached tables file.
+
+![Figure from the original submission](findings/assets/roman-1007-pointings-roman-only-proper-motion-candidates/fig_sigma.png)
+
+![Figure from the original submission](findings/assets/roman-1007-pointings-roman-only-proper-motion-candidates/fig_epoch_coverage.png)

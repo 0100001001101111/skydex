@@ -11,22 +11,13 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: '2026-12-13'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-pfac-full-footprint-smoothed-lsb-dwarf-search-limits/counts_real_vs_control.webp
-    label: "Extension real vs rotated/inverted control counts"
-  - src: findings/assets/roman-pfac-full-footprint-smoothed-lsb-dwarf-search-limits/recovery_grid.webp
-    label: "Wave-6 cited injection recovery grid (S/N>=5)"
-  - src: findings/assets/roman-pfac-full-footprint-smoothed-lsb-dwarf-search-limits/270p76x70y26__x139_y417_stamp.webp
-    label: "Strongest extension survivor stamp (stamp_270p76x70y26__x139_y417)"
   crosshair: false
   fov_arcsec: 480
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: 480 arcsec across
-  figure: null
-  figure_caption: null
+  scale_label: "480 arcsec across"
+  figure: "findings/assets/roman-pfac-full-footprint-smoothed-lsb-dwarf-search-limits/counts_real_vs_control.webp"
+  figure_caption: "Extension real vs rotated/inverted control counts"
 coords:
   ra_deg: null
   dec_deg: null
@@ -139,3 +130,7 @@ sh code/muse_smoothpfsc/gated.sh code/muse_smoothpfsc/08_inject_subset.py
 .venv/bin/python code/muse_smoothpfsc/09_make_entry.py
 ```
 The gated launcher starts the single worker only below 1-minute load 35 (nothing at >=40), nice/ionice, single-threaded libraries. Tile slices partition footprint.csv in order; rerunning a slice skips cells with completed parts. Read-only inputs: public bucket L3 coadds (range-fetched data blocks), project-machine sample2/merged catalogues and cached-catalogue cell list, wave-6 binned maps/counts/injections (read-only copies cited), existing Skydex index (no rebuild), SIMBAD/NED TAP for finalists with controls.
+
+![Wave-6 cited injection recovery grid (S/N>=5)](findings/assets/roman-pfac-full-footprint-smoothed-lsb-dwarf-search-limits/recovery_grid.webp)
+
+![Strongest extension survivor stamp (stamp_270p76x70y26__x139_y417)](findings/assets/roman-pfac-full-footprint-smoothed-lsb-dwarf-search-limits/270p76x70y26__x139_y417_stamp.webp)

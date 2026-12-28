@@ -17,16 +17,13 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/hst-hugs-globular-uv-companion-survey/figure.webp
+  cutouts:
+  - src: "findings/assets/hst-hugs-globular-uv-companion-survey/hst_cutouts.webp"
+    label: "Real HST HUGS 2.0-arcsec F275W/F336W/F606W/F814W cutouts & centroids for all 5 survivors"
+  figure: "findings/assets/hst-hugs-globular-uv-companion-survey/figure.webp"
   figure_caption: "Left: 30-cluster HST HUGS veto funnel from 3,073,765 catalog stars (587,784 MS members) and 1,266 raw UV outliers down to 5 blend-resistant candidates (99.61% attrition). Right: Per-cluster attrition across all 30 clusters showing the 5 surviving candidates."
   crosshair: false
   scale_label: "HST HUGS 30-cluster UV-excess veto funnel and registered 4-band stack cutouts"
-  cutout_label: "30-cluster veto attrition funnel and 2.0-arcsec HST F275W/F336W/F606W/F814W finder stamps"
-  cutouts:
-    - src: findings/assets/hst-hugs-globular-uv-companion-survey/figure.webp
-      label: "30-cluster selection & veto attrition funnel (1,266 -> 601 -> 109 -> 5)"
-    - src: findings/assets/hst-hugs-globular-uv-companion-survey/hst_cutouts.webp
-      label: "Real HST HUGS 2.0-arcsec F275W/F336W/F606W/F814W cutouts & centroids for all 5 survivors"
 coords: null
 identifiers:
   - "NGC 0104 R0140243"

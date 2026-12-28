@@ -11,22 +11,10 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-12"
 viewer: data-plot
 images:
-  cutout: null
-  cutouts:
-  - src: findings/assets/roman-commissioning-void-galaxy-census-limits/density_1049.webp
-    label: "1049 COSMOS projected density ratio in 4-arcmin apertures (left), sky-cell coverage proxy (middle), m158 distribution of void-union galaxies vs field (right); red contours mark void apertures at or below 0.60x median. 2D only."
-  - src: findings/assets/roman-commissioning-void-galaxy-census-limits/density_1062.webp
-    label: "1062 EDFS projected density ratio, coverage proxy and magnitude distribution, same cuts as 1049."
-  - src: findings/assets/roman-commissioning-void-galaxy-census-limits/density_1084.webp
-    label: "1084 PFAC projected density ratio, coverage proxy and magnitude distribution, same cuts. Depth steps are strongest in this field."
-  - src: findings/assets/roman-commissioning-void-galaxy-census-limits/controls_voidfrac.webp
-    label: "Void-aperture fraction of eligible centres: real (blue) vs uniform-position shuffle and depth-stratified shuffle (orange, mean of 20, error bars are shuffle sd)."
-  - src: findings/assets/roman-commissioning-void-galaxy-census-limits/pixel_montage.webp
-    label: "L3 F158 stamps for the 15 highlighted void galaxies (5 brightest per field, red circle radius 0.5 arcsec): 13 pass the frozen pixel criteria, 2 in 1049 fail (see text)."
   crosshair: false
   fov_arcsec: 600
   scale_label: "Density maps span the full field bounding boxes; stamps are 9.96 arcsec"
-  figure: findings/assets/roman-commissioning-void-galaxy-census-limits/controls_voidfrac.webp
+  figure: "findings/assets/roman-commissioning-void-galaxy-census-limits/controls_voidfrac.webp"
   figure_caption: "Real vs shuffled void fractions. In 1084 the depth-stratified shuffle exceeds the real fraction, so no underdensity beyond depth steps is established there."
 coords:
   ra_deg: null
@@ -192,3 +180,11 @@ SIMBAD (Harvard TAP, control cone on NGC 6543 returned through the same path) fi
 ## Reproducibility
 
 The attached bundle contains the frozen rules (with the dated A1 amendment), all six pipeline scripts plus the draft generator and photlib copy, run_all.sh and the gated launcher, and reduced output tables (summary, centres summary, all regions, highlighted-galaxy checks with the SIMBAD/Skydex log). Full per-centre grids are rebuilt by 01_census.py from the cached L3-cell catalogues and the read-only muse_mergers parent sample; L3 coadd images are not bundled (04_pixel.py range-reads only the needed sky cells and the montage is the retained record).
+
+![1049 COSMOS projected density ratio in 4-arcmin apertures (left), sky-cell coverage proxy (middle), m158 distribution of void-union galaxies vs field (right); red contours mark void apertures at or below 0.60x median. 2D only.](findings/assets/roman-commissioning-void-galaxy-census-limits/density_1049.webp)
+
+![1062 EDFS projected density ratio, coverage proxy and magnitude distribution, same cuts as 1049.](findings/assets/roman-commissioning-void-galaxy-census-limits/density_1062.webp)
+
+![1084 PFAC projected density ratio, coverage proxy and magnitude distribution, same cuts. Depth steps are strongest in this field.](findings/assets/roman-commissioning-void-galaxy-census-limits/density_1084.webp)
+
+![L3 F158 stamps for the 15 highlighted void galaxies (5 brightest per field, red circle radius 0.5 arcsec): 13 pass the frozen pixel criteria, 2 in 1049 fail (see text).](findings/assets/roman-commissioning-void-galaxy-census-limits/pixel_montage.webp)

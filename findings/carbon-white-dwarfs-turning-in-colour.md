@@ -13,7 +13,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-23"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 60
@@ -85,7 +85,25 @@ summary_rows:
     value: "carbon in the spectrum (type DQ), 5,940 to 6,920 K"
     dim: "Gaia J0351+1937 and Gaia J0703+0102 are typed from Gaia's low-resolution spectra only"
 viewer_data:
+  # graph drawn from findings/code/carbon-white-dwarfs-turning-in-colour/ztf_points_seven.csv
   export_pill: "Seven carbon white dwarfs that swing most in blue-green light, from Gaia DR4 and ZTF"
+  plot:
+    mode: "phase"
+    x_label: "Phase of the 8.56-hour turn"
+    y_label: "Brightness change (percent)"
+    series:
+    - label: "ZTF g (binned)"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[-0.4677041, -2.0, 0.586], [-0.40532419, 0.2, 0.473], [-0.34633508, 2.15, 0.638], [-0.28165062, 4.5, 0.511], [-0.22231619, 5.6, 0.479], [-0.16084482, 8.3, 0.581], [-0.09295759, 9.25, 0.44], [-0.028537645, 8.3, 0.563], [0.030209667, 6.45, 0.833], [0.093037122, 2.35, 0.465], [0.15640454, -1.1, 0.47], [0.2187341, -3.2, 0.34], [0.27908616, -5.3, 0.391], [0.34504605, -5.0, 0.459], [0.4025541, -5.35, 0.41], [0.46774618, -3.3, 0.371]]
+    - label: "ZTF r (binned)"
+      color: "#c83232"
+      style: "points"
+      points: [[-0.47204232, -1.45, 0.401], [-0.40719422, -0.8, 0.317], [-0.34247561, 0.3, 0.341], [-0.2885217, 2.2, 0.468], [-0.21505296, 3.2, 0.485], [-0.15869354, 3.2, 0.408], [-0.093613176, 3.5, 0.389], [-0.027152606, 4.0, 0.281], [0.029002321, 2.5, 0.469], [0.091174691, 0.7, 0.5], [0.15552232, -2.0, 0.358], [0.21765342, -2.2, 0.385], [0.28375454, -3.5, 0.322], [0.34249718, -3.3, 0.351], [0.39930965, -2.25, 0.347], [0.46732177, -1.7, 0.341]]
+    - label: "ZTF i (binned)"
+      color: "#d97706"
+      style: "points"
+      points: [[-0.46059519, -0.2, 0.635], [-0.39349326, -1.3, 0.501], [-0.33502633, 3.1, 0.883], [-0.26273663, 1.4, 0.574], [-0.21029837, 1.8, 0.477], [-0.15286781, 2.0, 0.857], [-0.090091213, 1.45, 0.501], [-0.026281381, 1.55, 0.985], [0.035130554, 0.9, 0.516], [0.097042417, 0.85, 0.495], [0.15875694, -0.5, 0.588], [0.22356355, -1.9, 0.453], [0.28058896, -1.3, 0.626], [0.34903361, -2.1, 0.68], [0.39889987, 0.05, 0.956], [0.46633753, -1.0, 0.683]]
 reproduce:
   command: "python3 findings/code/carbon-white-dwarfs-turning-in-colour/verify.py"
   files:

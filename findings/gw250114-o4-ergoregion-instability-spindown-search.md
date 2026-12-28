@@ -19,18 +19,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/gw250114-o4-ergoregion-instability-spindown-search/figure.webp
+  figure: "findings/assets/gw250114-o4-ergoregion-instability-spindown-search/figure.webp"
   figure_caption: "(a) Per-event isotropic 90% CL strain upper limits h_0^{90%}(tau) across GW250114 and 7 O4 BBH remnants vs. the GW250114 3.62% M_f c^2 perfect-reflector prediction. (b) Excluded horizonless ECO / wormhole compactness vs. surface absorption (1 - |R|) space showing direct Planck-scale exclusion (eps ~ 10^-40) and 8-event CL_s bounds."
   crosshair: false
   scale_label: "LIGO O4a/O4b/O4c directed post-merger ergoregion-instability search (GW250114 + 7 BBH remnants)"
-  cutout_label: "GW250114 merger control & spectrogram, forensic audits, and real-noise injection energy limits"
-  cutouts:
-    - src: findings/assets/gw250114-o4-ergoregion-instability-spindown-search/fig1_gw250114_merger_spectrogram.webp
-      label: "GW250114 blind merger positive control (CC = -467.5 sigma, dt = +2.20 ms), pre-merger O4b ASD with frozen notches, and post-merger H1-L1 cross-power spectrogram"
-    - src: findings/assets/gw250114-o4-ergoregion-instability-spindown-search/fig2_gw250114_nulls_forensics.webp
-      label: "GW250114 multi-epoch Radon/Viterbi nulls, off-source background distributions, and both forensic vetoes (+3.75% L1 relock ASD drift & 16 s Viterbi noise fluctuation)"
-    - src: findings/assets/gw250114-o4-ergoregion-instability-spindown-search/fig3_gw250114_injections_energy_limits.webp
-      label: "GW250114 real-noise Kerr spin-down injection recovery curves and isotropic/face-on 90% CL E_rad / M_f c^2 limits crossing the 3.62% perfect-reflector floor at 30 s and 3,000 s"
 identifiers:
   - "GW250114_082203"
   - "GW240920_124024"

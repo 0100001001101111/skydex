@@ -24,12 +24,14 @@ identifiers:
   - "2026 EV140"
   - "K26EE0V"
 images:
-  cutout: findings/assets/three-rubin-etno-highi-kbo-decam-recoveries/three-rubin-etno-highi-kbo-decam-recoveries.webp
-  cutout_label: "North-Up, East-Left (21\" × 21\") DECam W84 / Legacy DR10 / Diff blinkers for 2025 LJ2, 2026 EH143, and 2026 EV140"
+  cutouts:
+  - src: "findings/assets/three-rubin-etno-highi-kbo-decam-recoveries/preview-stamp.webp"
+    label: "First panel: North-Up, East-Left (21\" × 21\") DECam W84 / Legacy DR10 / Diff blinkers for 2025 LJ2, 2026 EH143, and 2026 EV140"
+    crosshair: false
   crosshair: false
   fov_arcsec: 21.0
-  scale_label: '21" × 21" N-up E-left DECam W84 science, blank DR10 reference, and scaled difference stamps'
-  figure: findings/assets/three-rubin-etno-highi-kbo-decam-recoveries/three-rubin-etno-highi-kbo-orbits-looo.webp
+  scale_label: "21\" × 21\" N-up E-left DECam W84 science, blank DR10 reference, and scaled difference stamps"
+  figure: "findings/assets/three-rubin-etno-highi-kbo-decam-recoveries/three-rubin-etno-highi-kbo-orbits-looo.webp"
   figure_caption: "Gaia DR3 PM-propagated WCS remediation collapse on 2026 EV140 (3.3× W84 RMS & 4.0–5.7× LOOO reduction), all 89 Gaia-anchored 8-planet N-body O−C residuals (11 W84 + 78 X05), and the rapid 1.00 mag rotational lightcurve of 2026 EV140 in public Rubin X05."
 summary_rows:
   - label: 2025 LJ2 (ETNO)
@@ -251,3 +253,5 @@ Full machine-readable astrometry (including all `78` public MPC `X05` rows and F
 - **MPC ADES archival submission:** All 11 Gaia DR3-anchored `W84` measurements carry exact UTC mid-exposure times, Gaia DR3 astrometry (`astCat = Gaia3`), `PHOTREF = PS1` (`PS1_DR1`) photometry, and original observing program credits, and are ready for downstream MPC ADES 2022 submission (`reported_to: "not yet"`).
 - **Multi-Myr dynamical classification:** Integrating clones from the Gaia-anchored 3-opposition covariance matrices of `2025 LJ2` and `2026 EH143` over `10–100 Myr` under the giant planets will test whether `2026 EH143` experiences temporary `20:1` resonance sticking or pure scattered-disk diffusion.
 - **Rotational period & shape of `2026 EV140`:** Dense `1–2` night time-series photometry in `r/i` can pin down the rotation period (likely `~3–6 hr` double-peaked) and distinguish between a Jacobi ellipsoid, contact binary, or synchronous equal-mass binary.
+
+![North-Up, East-Left (21" × 21") DECam W84 / Legacy DR10 / Diff blinkers for 2025 LJ2, 2026 EH143, and 2026 EV140](findings/assets/three-rubin-etno-highi-kbo-decam-recoveries/three-rubin-etno-highi-kbo-decam-recoveries.webp)

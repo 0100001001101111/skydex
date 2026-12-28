@@ -12,22 +12,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-lmc-two-point-flare-candidates/counts_eff.png
-    label: 'Real vs inverted/scrambled exactly-2 pair counts by stage (left) and injection stage-B recovery vs t_half (right).'
-  - src: findings/assets/roman-lmc-two-point-flare-candidates/stamp_sid25132_wfi17_d1_j584.png
-    label: 'Pixel stamps (pair exposures and baseline) for stamp_sid25132_wfi17_d1_j584.png'
-  - src: findings/assets/roman-lmc-two-point-flare-candidates/stamp_sid83472_wfi18_d1_j561.png
-    label: 'Pixel stamps (pair exposures and baseline) for stamp_sid83472_wfi18_d1_j561.png'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-lmc-two-point-flare-candidates/counts_eff.png"
+  figure_caption: "Real vs inverted/scrambled exactly-2 pair counts by stage (left) and injection stage-B recovery vs t_half (right)."
 coords:
   ra_deg: null
   dec_deg: null
@@ -104,3 +95,7 @@ Per-candidate pixel and latent numbers are in tables.txt; single-filter candidat
 ## Open questions
 
 - Whether exactly-2 events at the measured control rate are dominated by cosmic-ray-plus-persistence pairs, correlated detrending noise, or genuine ultra-short flares; pixel verdicts in tables.txt carry the per-candidate evidence.
+
+![Pixel stamps (pair exposures and baseline) for stamp_sid25132_wfi17_d1_j584.png](findings/assets/roman-lmc-two-point-flare-candidates/stamp_sid25132_wfi17_d1_j584.png)
+
+![Pixel stamps (pair exposures and baseline) for stamp_sid83472_wfi18_d1_j561.png](findings/assets/roman-lmc-two-point-flare-candidates/stamp_sid83472_wfi18_d1_j561.png)

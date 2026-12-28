@@ -37,19 +37,15 @@ identifiers:
   - "2015 HL198"
   - "K15HJ8L"
 images:
+  cutouts:
+  - src: "findings/assets/seven-multi-opp-detached-and-high-i-tnos-decam/preview-stamp.webp"
+    label: "First panel: Single-epoch W84 cutouts: 2024 FZ26 (2020 i, O−C 0.022″), 2016 AW401 (2021 i, 0.105″), 2013 EG191 (2019 g, 0.150″), and 2023 FR54 (2018 r, 0.038″) vs blank DR10 sky"
+    crosshair: false
   crosshair: false
   fov_arcsec: 13.9
   scale_label: "13.9″ × 13.9″ North-up East-left (0.262″/px)"
-  cutout_label: "Ten archival CTIO/DECam (W84) precovery detections paired with blank orthogonal Legacy Survey DR10 reference sky and difference images, plus seven-object barycentric ecliptic orbits and dynamical (a, q) distribution"
-  cutouts:
-    - src: findings/assets/seven-multi-opp-detached-and-high-i-tnos-decam/single_epoch_high_i_and_bright.webp
-      label: "Single-epoch W84 cutouts: 2024 FZ26 (2020 i, O−C 0.022″), 2016 AW401 (2021 i, 0.105″), 2013 EG191 (2019 g, 0.150″), and 2023 FR54 (2018 r, 0.038″) vs blank DR10 sky"
-    - src: findings/assets/seven-multi-opp-detached-and-high-i-tnos-decam/two_epoch_2019_sj289_and_2014_hs210.webp
-      label: "Two-epoch W84 cutouts: 2019 SJ289 (2018 g 0.037″, 2021 i 0.044″) and 2014 HS210 (2019 i 0.033″, 2021 r 0.100″) vs blank DR10 sky"
-    - src: findings/assets/seven-multi-opp-detached-and-high-i-tnos-decam/two_epoch_2015_hl198.webp
-      label: "Two-epoch W84 cutouts: 2015 HL198 (2016 r S9 0.100″, 2017 r N12 0.029″) vs blank DR10 i-band sky"
-    - src: findings/assets/seven-multi-opp-detached-and-high-i-tnos-decam/orbits_overview.webp
-      label: "Barycentric ecliptic orbits and dynamical (a, q) space for all seven TNOs showing high-i and q > 41 AU clusters"
+  figure: "findings/assets/seven-multi-opp-detached-and-high-i-tnos-decam/single_epoch_high_i_and_bright.webp"
+  figure_caption: "Single-epoch W84 cutouts: 2024 FZ26 (2020 i, O−C 0.022″), 2016 AW401 (2021 i, 0.105″), 2013 EG191 (2019 g, 0.150″), and 2023 FR54 (2018 r, 0.038″) vs blank DR10 sky"
 summary_rows:
   - label: "Bright & High-i"
     value: "2024 FZ26 (H_V 6.23) · 2016 AW401 · 2013 EG191"
@@ -229,3 +225,9 @@ All seven TNOs lock cleanly onto three- and four-opposition barycentric orbits s
 ## Discussion
 
 Three target-specific checks merit clear documentation. First, on `2024 FZ26` (`2020-02-14 W84 265s i`, `O−C = 0.022″`), the bright nearby Gaia `G = 20.00` field star lies `5.54″` SW (`ΔRA = −4.90″`, `ΔDec = −2.59″`) and subtracts cleanly with zero contamination; its raw `9×9` σ-map confirms a smooth multi-pixel seeing PSF (peak `3.30σ`, surrounded by six `1.57–2.90σ` pixels). Second, on `2023 FR54` (`2018-03-17 W84 71s r`, `O−C = 0.038″`), deep DR10 stacks show a faint red background galaxy `2.05″–2.22″` NE (`> 2 FWHM`, unseen in the `71 s r` science frame, zero contamination); because `2023 FR54` sits at aphelion (`M = 179.96°`, `e = 0.033`), the `3.06 → 8.08 yr` extension tightens `σ_a`/`σ_q` modestly (`1.28×`/`1.29×`) while collapsing barycentric velocity uncertainty `σ_v` by `8.96×` (`11.1×` under independent raw-ADES weights) and `σ_i` by `2.22×` (`2.27×` independent). Third, `2015 HL198`'s two exposures (`536017` on `2016-04-10`, CCD `S9`; `637741` on `2017-04-06`, CCD `N12`) share wide-field DECam pointings with `2015 HF199` (CCDs `S2` and `N11`, published separately in `three-four-opp-extreme-and-detached-tnos-decam`) but lie `287.6″` and `249.6″` away with zero overlap. For `2016 AW401` (`2021 i`) and `2014 HS210` (`2019 i`, `2021 r`), elevated same-band DR10 SNRs reflect expected self-stack inclusion while all orthogonal bands remain blank. All ten split single-block ADES 2022 PSVs pass `archcheck --strict-public` (`0E/0W`) and MPC `submit_psv_test` HTTP 200 dry-run validation and are held here as an archival SkyDex release pending MPC review queue submission.
+
+![Two-epoch W84 cutouts: 2019 SJ289 (2018 g 0.037″, 2021 i 0.044″) and 2014 HS210 (2019 i 0.033″, 2021 r 0.100″) vs blank DR10 sky](findings/assets/seven-multi-opp-detached-and-high-i-tnos-decam/two_epoch_2019_sj289_and_2014_hs210.webp)
+
+![Two-epoch W84 cutouts: 2015 HL198 (2016 r S9 0.100″, 2017 r N12 0.029″) vs blank DR10 i-band sky](findings/assets/seven-multi-opp-detached-and-high-i-tnos-decam/two_epoch_2015_hl198.webp)
+
+![Barycentric ecliptic orbits and dynamical (a, q) space for all seven TNOs showing high-i and q > 41 AU clusters](findings/assets/seven-multi-opp-detached-and-high-i-tnos-decam/orbits_overview.webp)

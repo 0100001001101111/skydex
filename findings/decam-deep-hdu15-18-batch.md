@@ -14,27 +14,16 @@ discovered_date: "2026-12-15"
 viewer: sky-cutout
 
 images:
-  cutout: "findings/assets/decam-deep-hdu15-18/kbo0005.webp"
-  cutout_label: "KBO0005 (S16) · DECam VR 69-frame shifted coadd · 2022-05-27 (N up, E left)"
   cutouts:
-    - src: "findings/assets/decam-deep-hdu15-18/kbo0005.webp"
-      label: "KBO0005 (S16, KBO) · 3.00\"/hr · 69f S/N = 10.72 (z_cal = 9.82)"
-    - src: "findings/assets/decam-deep-hdu15-18/mba0030.webp"
-      label: "MBA0030 (S17, MBA) · 26.07\"/hr · 69f S/N = 11.03 (z_cal = 7.37)"
-    - src: "findings/assets/decam-deep-hdu15-18/mba0031.webp"
-      label: "MBA0031 (S17, MBA) · 24.10\"/hr · 69f S/N = 8.00 (z_cal = 5.51)"
-    - src: "findings/assets/decam-deep-hdu15-18/mba0032.webp"
-      label: "MBA0032 (S17, MBA) · 27.88\"/hr · 69f S/N = 9.53 (z_cal = 8.13)"
-    - src: "findings/assets/decam-deep-hdu15-18/mba0033.webp"
-      label: "MBA0033 (S18, MBA) · 24.10\"/hr · 69f S/N = 10.57 (z_cal = 10.94)"
-    - src: "findings/assets/decam-deep-hdu15-18/mba0034.webp"
-      label: "MBA0034 (S19, MBA) · 23.86\"/hr · 69f S/N = 12.22 (z_cal = 11.25)"
+  - src: "findings/assets/decam-deep-hdu15-18-batch/preview-stamp.webp"
+    label: "First panel: KBO0005 (S16, KBO) · 3.00\"/hr · 69f S/N = 10.72 (z_cal = 9.82)"
+    crosshair: false
   fov_arcsec: 16
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: '4" (DECam VR, N up, E left)'
-  figure: null
-  figure_caption: null
+  scale_label: "4\" (DECam VR, N up, E left)"
+  figure: "findings/assets/decam-deep-hdu15-18/kbo0005.webp"
+  figure_caption: "KBO0005 (S16, KBO) · 3.00\"/hr · 69f S/N = 10.72 (z_cal = 9.82)"
 
 coords:
   ra_deg: 214.747492
@@ -101,3 +90,13 @@ reported_to: "Minor Planet Center (/submit_psv_test dry-run valid, 2026-12-15, S
 ## Evidence
 
 Six uncataloged outer and main-belt moving objects recovered from the DECam Ecliptic Exploration Project (DEEP; NOIRLab 2019A-0337, 2022 May 26/27) across HDU 15–18 (`S16`, `S17`, `S18`, `S19`) and verified over `69` consecutive 120 s `VR`-band exposures (`2.81 hr` arc) with strictly discovery-disjoint held-out Gate A/B recovery (`z_cal = 5.51–11.25`, `min Z_LOBO = 3.58–8.60`) and `0` JPL `sb_ident.api` (`V <= 28`) matches within `75.43"`.
+
+![MBA0030 (S17, MBA) · 26.07"/hr · 69f S/N = 11.03 (z_cal = 7.37)](findings/assets/decam-deep-hdu15-18/mba0030.webp)
+
+![MBA0031 (S17, MBA) · 24.10"/hr · 69f S/N = 8.00 (z_cal = 5.51)](findings/assets/decam-deep-hdu15-18/mba0031.webp)
+
+![MBA0032 (S17, MBA) · 27.88"/hr · 69f S/N = 9.53 (z_cal = 8.13)](findings/assets/decam-deep-hdu15-18/mba0032.webp)
+
+![MBA0033 (S18, MBA) · 24.10"/hr · 69f S/N = 10.57 (z_cal = 10.94)](findings/assets/decam-deep-hdu15-18/mba0033.webp)
+
+![MBA0034 (S19, MBA) · 23.86"/hr · 69f S/N = 12.22 (z_cal = 11.25)](findings/assets/decam-deep-hdu15-18/mba0034.webp)

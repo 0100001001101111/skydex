@@ -26,15 +26,8 @@ identifiers:
   - "(121346) 1999 TB33 (p_V=0.068, 7-band C-type control)"
   - "(12697) Verhaeren (p_V=0.046, JUMP_DET trail-bias proof)"
 images:
-  figure: findings/assets/roman-8band-metallic-asteroid-search/fig2_8band_reflectance_spectra.webp
+  figure: "findings/assets/roman-8band-metallic-asteroid-search/fig2_8band_reflectance_spectra.webp"
   figure_caption: "Zero-trailing Roman WFI 7-to-8-band (0.62-2.13 um) reflectance spectra calibrated via in-field Gaia DR4 G2V solar analogs, overlaid with Bus-DeMeo M/Xk, S, and C templates for (545220) 2011 CR47 (Tier-2 Xk/M candidate), (415806) 2001 PS, moderate-albedo bodies (121827) and (155789), and silicate/carbonaceous controls (92531), (121346), and (2015 KV239)."
-  cutouts:
-    - src: findings/assets/roman-8band-metallic-asteroid-search/fig4_8band_pixel_stamps.webp
-      label: "Program 1052 L2 pixel cutouts (3.4 x 3.4 arcsec, all 8 filters F062-F213, 9.5-12.6 s exposures)"
-    - src: findings/assets/roman-8band-metallic-asteroid-search/fig1_jump_clipping_systematic.webp
-      label: "Wavelength-dependent JUMP_DET trail-clipping bias across 167 trailed asteroids & pixel-level proof"
-    - src: findings/assets/roman-8band-metallic-asteroid-search/fig3_diagnostic_plane_and_mc.webp
-      label: "Pre-registered (S', D_1um) taxonomic plane (N=16 untrailed) & 132,000 Bus-DeMeo+rotation MC injections"
 summary_rows:
   - label: "Tier-1 M-type (albedo-confirmed)"
     value: "0 of 4 with p_V"
@@ -133,3 +126,9 @@ Run `sh findings/code/roman-8band-metallic-asteroid-search/run_all.sh` to verify
 - Checked the full isolated Skydex findings mirror (`2026-12-13`) for Programs 1020 and 1052 and via 30 arcsec cone searches around all 16 zero-trailing asteroids. Program 1052 has 0 existing Skydex entries. None of the 14 main-belt/Trojan asteroids match any existing entry; only the 2 known TNOs `(2001 ON108)` and `(523730) 2014 OH394` appear as astrometric tracklets in `roman-1020-kbo-candidates` (no 7-band spectrophotometric taxonomy).
 
 ## Corrections
+
+![Program 1052 L2 pixel cutouts (3.4 x 3.4 arcsec, all 8 filters F062-F213, 9.5-12.6 s exposures)](findings/assets/roman-8band-metallic-asteroid-search/fig4_8band_pixel_stamps.webp)
+
+![Wavelength-dependent JUMP_DET trail-clipping bias across 167 trailed asteroids & pixel-level proof](findings/assets/roman-8band-metallic-asteroid-search/fig1_jump_clipping_systematic.webp)
+
+![Pre-registered (S', D_1um) taxonomic plane (N=16 untrailed) & 132,000 Bus-DeMeo+rotation MC injections](findings/assets/roman-8band-metallic-asteroid-search/fig3_diagnostic_plane_and_mc.webp)

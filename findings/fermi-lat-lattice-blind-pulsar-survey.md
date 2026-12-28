@@ -15,24 +15,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/fermi-lat-lattice-blind-pulsar-survey/j2051_blind_recovery_vetting.webp
+  figure: "findings/assets/fermi-lat-lattice-blind-pulsar-survey/j2051_blind_recovery_vetting.webp"
   figure_caption: "Blind 18.4-yr lattice recovery of 4FGL J2051.7+5051 (PSR J2051+50, 595.0 Hz): folded profile (H=435.9), split-half (r=0.88), phaseogram, and vetting."
   crosshair: false
   scale_label: "80 unassociated 4FGL-DR4 sources over 18.4 yr of Fermi-LAT Pass 8 data"
-  cutout_label: "4FGL J2051.7+5051 blind recovery, calibration, known controls, and rejected noise peaks"
-  cutouts:
-    - src: findings/assets/fermi-lat-lattice-blind-pulsar-survey/j2051_blind_recovery_vetting.webp
-      label: "Blind 18.4-yr recovery of 4FGL J2051.7+5051 (PSR J2051+50, 594.976644171 Hz, H_full=435.9, 31/40 high-energy caustic trials)"
-    - src: findings/assets/fermi-lat-lattice-blind-pulsar-survey/survey_null_calibration_and_distribution.webp
-      label: "20-trial Poisson null calibration (0/20 FPs, max H_oos=41.8) and 80-source unassociated 4FGL-DR4 survey distribution"
-    - src: findings/assets/fermi-lat-lattice-blind-pulsar-survey/ctrl_j1622_7204_blind_recovery.webp
-      label: "Blind benchmark recovery of PSR J1622-7204 (260.896208019 Hz, 0.3 arcsec offset, H_full=178.8 without proper motion)"
-    - src: findings/assets/fermi-lat-lattice-blind-pulsar-survey/ctrl_geminga_j0030_blind_recovery.webp
-      label: "5/5 blind high-energy caustic recoveries of Geminga (4.218 Hz, H_2000=3813) and PSR J0030+0451 (2f=411.1 Hz, H_2000=3625)"
-    - src: findings/assets/fermi-lat-lattice-blind-pulsar-survey/vet_4fgl_j1603_rejected.webp
-      label: "Rejected 3-yr noise peak 4FGL J1603.3-6010: collapses on full 18.4-yr span (H_full=9.5, split-half r=0.04)"
-    - src: findings/assets/fermi-lat-lattice-blind-pulsar-survey/vet_4fgl_j1830_rejected.webp
-      label: "Rejected 3-yr noise peak 4FGL J1830.8-3132: collapses on full 18.4-yr span (H_full=8.5, unphysical +12.4', +21.9' offset)"
 coords: null
 identifiers:
   - "4FGL J2051.7+5051"
@@ -110,3 +96,13 @@ All 31 blind `MSP_HIGHE` hits on `4FGL J2051.7+5051` converged to the same 12-di
 
 ## Discussion
 The `31/40` vs `0/140` contrast on `4FGL J2051.7+5051` demonstrates that selecting the top high-energy photons dramatically lowers the Galactic-plane diffuse background and sharpens magnetospheric caustics enough to bring `~600 Hz` MSPs well inside G6K's sieve radius. Our calibrated null across the other 79 sources (`< 4.56%` two-sided 95% Clopper-Pearson upper bound; `< 3.72%` one-sided) constrains only bright isolated pulsars with narrow high-energy duty cycles (`||v|| <= 1.45`) and zero binary orbital modulation; spider/binary MSPs, broad-profile pulsars like `PSR J1836+5925`, and glitching young pulsars remain open. Extending `MSP_HIGHE` lattice trials with deeper optical/X-ray counterpart positions (collapsing the sky prior) and orbital-acceleration dimensions provides the decisive next test for the remaining unassociated `4FGL-DR4` pulsar candidates.
+
+![20-trial Poisson null calibration (0/20 FPs, max H_oos=41.8) and 80-source unassociated 4FGL-DR4 survey distribution](findings/assets/fermi-lat-lattice-blind-pulsar-survey/survey_null_calibration_and_distribution.webp)
+
+![Blind benchmark recovery of PSR J1622-7204 (260.896208019 Hz, 0.3 arcsec offset, H_full=178.8 without proper motion)](findings/assets/fermi-lat-lattice-blind-pulsar-survey/ctrl_j1622_7204_blind_recovery.webp)
+
+![5/5 blind high-energy caustic recoveries of Geminga (4.218 Hz, H_2000=3813) and PSR J0030+0451 (2f=411.1 Hz, H_2000=3625)](findings/assets/fermi-lat-lattice-blind-pulsar-survey/ctrl_geminga_j0030_blind_recovery.webp)
+
+![Rejected 3-yr noise peak 4FGL J1603.3-6010: collapses on full 18.4-yr span (H_full=9.5, split-half r=0.04)](findings/assets/fermi-lat-lattice-blind-pulsar-survey/vet_4fgl_j1603_rejected.webp)
+
+![Rejected 3-yr noise peak 4FGL J1830.8-3132: collapses on full 18.4-yr span (H_full=8.5, unphysical +12.4', +21.9' offset)](findings/assets/fermi-lat-lattice-blind-pulsar-survey/vet_4fgl_j1830_rejected.webp)

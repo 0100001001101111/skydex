@@ -40,9 +40,11 @@ identifiers:
   - "K26EH5T"
   - "H462433"
 images:
-  cutout: findings/assets/five-multifacility-rubin-decam-etno-kbos/hero.webp
-  cutout_label: "Spotless archival DECam (W84) pixel recoveries versus blank Legacy Survey DR10 static sky (16″ × 16″, N-up, E-left)"
-  figure: findings/assets/five-multifacility-rubin-decam-etno-kbos/orbits.webp
+  cutouts:
+  - src: "findings/assets/five-multifacility-rubin-decam-etno-kbos/preview-stamp.webp"
+    label: "First panel: Spotless archival DECam (W84) pixel recoveries versus blank Legacy Survey DR10 static sky (16″ × 16″, N-up, E-left)"
+    crosshair: false
+  figure: "findings/assets/five-multifacility-rubin-decam-etno-kbos/orbits.webp"
   figure_label: "Barycentric (a, q), (a, i), and unclipped 10-body astrometric residuals across all 143 observations (X05, G37, W84, T09, and 568)"
   crosshair: false
   fov_arcsec: 16
@@ -166,3 +168,5 @@ DECam frames lock four-opposition 2025 NW193 (8.5–17.8σ, LOOpO 0.069–0.188�
 ## Discussion
 
 Auditing quarantined 2018-09-04 N17 on 2025 NX191 (3.93σ outlier) and 2018-07-15 N4 on 2026 DF70 (2.1σ peak), and excluded weak 2021-03-17 N22 (2026 HD20) and 2018-05-15 g (2026 ET175). Same-band DR10 i on 2026 HD20 (2019-02-26) and DR10 r on 2026 ET175 (2018-05-15) show self-coadd ghosts, while other DR10 bands (g/r/z and g/i) confirm blank sky. Five cleaned ADES 2022 PSVs pass MPC validation; `verify.py` reproduces all results offline.
+
+![Spotless archival DECam (W84) pixel recoveries versus blank Legacy Survey DR10 static sky (16″ × 16″, N-up, E-left)](findings/assets/five-multifacility-rubin-decam-etno-kbos/hero.webp)

@@ -12,7 +12,7 @@ uat:
 moving: false
 discoverer: Haden Wasserbaech (@spartanhaden)
 discovered_date: '2026-12-23'
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 36
@@ -90,6 +90,33 @@ known_check:
   - 'Added after posting: every journal table in VizieR within 2 arcsec of the star (24 tables)'
   result: 'No earlier report of these changes found. OGLE lists the star in 1999 and 2010 as a double-mode Cepheid (first and second overtone) and in 2015 as a single-mode one (first overtone), without a remark. VSX lists it as a possible Cepheid with G 17.27 to 17.80. It is not in the tables of Rathour et al. or Marquette et al., nor in those of Smolec et al., which list only stars with extra signals. Suveges & Anderson (2018) analysed its OGLE light and list a weak second signal at 1.623 days, without a remark on the swing. Related Skydex entries on other Cepheids whose swing changes: tyc-7662-1647-1-swing-grows-and-collapses and asassn-v-j183007-cepheid-swing-changes. Not checked: SIMBAD, which was offline on 2026-12-23, 24 and 26.'
 reported_to: not yet
+viewer_data:
+  # graph drawn from findings/code/ogle-smc-cep-2046/seasons.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Swing of the pulsation (mag)"
+    series:
+    - label: "OGLE-III"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[2001.79, 0.071, 0.007], [2002.78, 0.052, 0.006], [2003.76, 0.039, 0.004], [2004.74, 0.037, 0.006], [2005.77, 0.032, 0.005], [2006.75, 0.022, 0.005], [2007.77, 0.032, 0.005], [2008.81, 0.036, 0.005]]
+    - label: "TESS, on the I scale"
+      color: "#c83232"
+      style: "points"
+      points: [[2018.6, 0.424], [2020.54, 0.19], [2020.61, 0.216], [2023.53, 0.118], [2023.61, 0.118], [2025.53, 0.116], [2025.6, 0.137]]
+    - label: "OGLE-IV"
+      color: "#d97706"
+      style: "points"
+      points: [[2010.76, 0.058, 0.003], [2011.79, 0.078, 0.003], [2012.76, 0.098, 0.007], [2013.83, 0.148, 0.004], [2014.77, 0.183, 0.007], [2015.81, 0.272, 0.013]]
+    - label: "Gaia, on the I scale"
+      color: "#047857"
+      style: "points"
+      points: [[2015.08, 0.232, 0.018], [2016.1, 0.324, 0.011], [2017.24, 0.341, 0.035], [2018.09, 0.319, 0.039], [2019.31, 0.329, 0.058]]
+    - label: "OGLE-II"
+      color: "#7c3aed"
+      style: "points"
+      points: [[1997.8, 0.284, 0.007], [1998.73, 0.225, 0.012], [1999.8, 0.148, 0.008], [2000.65, 0.142, 0.008]]
 ---
 
 ## Plain-language summary

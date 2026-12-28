@@ -11,22 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-commissioning-known-cluster-azimuthal-anisotropy-measurement/harmonic_plane.webp
-    label: 'Real-centre harmonic amplitude A vs analytic significance S for valid annuli (m=1 and m=2 panels); dashed lines are the frozen STRONG thresholds A=0.15 and S=5'
-  - src: findings/assets/roman-commissioning-known-cluster-azimuthal-anisotropy-measurement/harmonic_by_annulus.webp
-    label: 'Same plane split by annulus (30-90, 90-180, 180-360 arcsec); each point is one cluster-annulus-harmonic'
-  - src: findings/assets/roman-commissioning-known-cluster-azimuthal-anisotropy-measurement/top_sector.webp
-    label: '8-sector counts for the strongest STRONG row (see tables); 45-degree sectors from the +x (east) axis'
   crosshair: false
   fov_arcsec: 240
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: catalogue harmonic amplitudes, not sky images; see tables for annulus parameters
-  figure: null
-  figure_caption: null
+  scale_label: "catalogue harmonic amplitudes, not sky images; see tables for annulus parameters"
+  figure: "findings/assets/roman-commissioning-known-cluster-azimuthal-anisotropy-measurement/harmonic_plane.webp"
+  figure_caption: "Real-centre harmonic amplitude A vs analytic significance S for valid annuli (m=1 and m=2 panels); dashed lines are the frozen STRONG thresholds A=0.15 and S=5"
 coords:
   ra_deg: null
   dec_deg: null
@@ -148,3 +139,7 @@ is the PR784 method, not this catalogue-density one). A future claim
 would need spectroscopic or well-validated photometric membership around
 the specific cluster and annulus, plus a clustered-background model —
 the shifted controls here are the first-order version of that model.
+
+![Same plane split by annulus (30-90, 90-180, 180-360 arcsec); each point is one cluster-annulus-harmonic](findings/assets/roman-commissioning-known-cluster-azimuthal-anisotropy-measurement/harmonic_by_annulus.webp)
+
+![8-sector counts for the strongest STRONG row (see tables); 45-degree sectors from the +x (east) axis](findings/assets/roman-commissioning-known-cluster-azimuthal-anisotropy-measurement/top_sector.webp)

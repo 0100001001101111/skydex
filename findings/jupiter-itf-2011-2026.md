@@ -19,10 +19,10 @@ discovered_date: '2026-12-20'
 viewer: data-plot
 images:
   cutouts:
-  - src: findings/assets/jupiter-itf-2011-2026/blanco.png
-    label: j17W29a · Blanco, 23 Aug 2009 UT · Three of ten exposures
-  - src: findings/assets/jupiter-itf-2011-2026/wfi.png
-    label: as09c2b · WFI, 22 May 2009 UT · Top row, candidate. Bottom row, asteroid control.
+  - src: "findings/assets/jupiter-itf-2011-2026/wfi.png"
+    label: "as09c2b · WFI, 22 May 2009 UT · Top row, candidate. Bottom row, asteroid control."
+  figure: "findings/assets/jupiter-itf-2011-2026/blanco.png"
+  figure_caption: "j17W29a · Blanco, 23 Aug 2009 UT · Three of ten exposures"
 coords:
   ra_deg: 200.59727916666668
   dec_deg: -6.622466666666667

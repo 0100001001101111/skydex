@@ -11,11 +11,11 @@ discoverer: "Hendrik (@Ginandstocks)"
 discovered_date: "2026-12-11"
 viewer: data-plot
 images:
-  cutout: "findings/assets/wise-j195159-ir-excess-fade-hendrik/lightcurve.webp"
-  cutout_label: "Own figure from public NEOWISE-R, AllWISE and ZTF photometry (not a sky image)"
   crosshair: false
   fov_arcsec: 60
-  survey: auto
+  survey: "auto"
+  figure: "findings/assets/wise-j195159-ir-excess-fade-hendrik/lightcurve.webp"
+  figure_caption: "Own figure from public NEOWISE-R, AllWISE and ZTF photometry (not a sky image)"
 coords:
   ra_deg: 297.99642
   dec_deg: 26.90524

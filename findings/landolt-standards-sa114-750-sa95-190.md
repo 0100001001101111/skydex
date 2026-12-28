@@ -12,7 +12,7 @@ uat:
 moving: false
 discoverer: Haden Wasserbaech (@spartanhaden)
 discovered_date: '2026-12-26'
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 60
@@ -91,6 +91,18 @@ known_check:
   - VizieR journal tables at both positions (26 groups; AJ, ApJS, ApJ, A&A, MNRAS and others, mostly since 2018)
   result: "Both stars are flagged as variable in G, BP and RP by Maíz Apellániz et al. (2023, J/A+A/677/A137), one of them under the name SA 114-750. Gaia DR4 flags both as variable and lists 0.30907 and 0.31141 cycles per day, without a class. The ATLAS candidate list (Heinze et al. 2018, J/AJ/156/241) has both as 'dubious'; its first, raw period is 3.2332 days for SA 114-750 (its other two are 5.78 and 1.18 days); for SA 95-190 it gives 1.35, 395 and 1.99 days, none of them ours. Green et al. (2023, J/MNRAS/522/29), who searched TESS for close binaries, list 3.2257 days for SA 95-190 in their table of all targets, with score 0 (not a candidate). Neither star is in VSX. Gaia DR4 also gives SA 95-190 a poorly constrained orbit of 1,941 ± 386 days (significance 1.1). SIMBAD was offline."
 reported_to: not yet
+viewer_data:
+  # graph drawn from findings/code/landolt-standards-sa114-750-sa95-190/gaia.csv
+  plot:
+    mode: "phase"
+    x_label: "Phase of the 3.2352-day cycle"
+    y_label: "Gaia G magnitude"
+    invert_y: true
+    series:
+    - label: "SA 114-750"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[-0.49627256, 11.8753, 0.00032], [-0.49565375, 11.8767, 0.0005], [-0.49294572, 11.8748, 0.00086], [-0.47277943, 11.8769, 0.0003], [-0.46063335, 11.8773, 0.00044], [-0.43849901, 11.8771, 0.00062], [-0.43775903, 11.878, 0.0011], [-0.41562315, 11.8803, 0.00088], [-0.39298498, 11.8801, 0.00054], [-0.37010757, 11.8804, 0.00045], [-0.33119683, 11.8837, 0.0036], [-0.31792934, 11.8842, 0.00038], [-0.3110021, 11.8862, 0.00052], [-0.28812191, 11.8876, 0.00059], [-0.26793676, 11.8886, 0.00036], [-0.2450748, 11.8924, 0.00042], [-0.24385231, 11.8904, 0.00061], [-0.20132449, 11.8931, 0.00116], [-0.19498145, 11.8948, 0.00039], [-0.18940591, 11.8951, 0.00049], [-0.14700668, 11.8953, 0.00053], [-0.1468818, 11.8961, 0.00024], [-0.13594492, 11.8959, 0.0006], [-0.11603672, 11.8966, 0.00038], [-0.11306813, 11.8944, 0.00098], [-0.094242705, 11.8968, 0.00077], [-0.093161165, 11.8942, 0.0007], [-0.092563365, 11.8984, 0.00071], [-0.069687191, 11.8983, 0.00036], [-0.058615542, 11.8968, 0.00014], [-0.03871909, 11.8977, 0.00063], [-0.015842297, 11.8965, 0.0007], [-0.011019102, 11.8999, 0.00095], [0.01185089, 11.8976, 0.00041], [0.039129575, 11.8995, 0.00062], [0.05301156, 11.899, 0.00053], [0.061997713, 11.8986, 0.00049], [0.075894226, 11.8989, 0.00041], [0.14449895, 11.8957, 0.00166], [0.16822546, 11.8955, 0.00051], [0.19109854, 11.8946, 0.00056], [0.1989503, 11.8947, 0.00112], [0.20553691, 11.8927, 0.00055], [0.22379327, 11.8918, 0.00048], [0.22840783, 11.8904, 0.00044], [0.23604105, 11.8933, 0.00065], [0.24667223, 11.8913, 0.00097], [0.25891475, 11.8901, 0.0005], [0.30892959, 11.8878, 0.0005], [0.43180885, 11.8764, 0.00053], [0.43361987, 11.8775, 0.00058], [0.44928196, 11.8766, 0.00041], [0.45647812, 11.8765, 0.00062], [0.48363718, 11.8739, 0.00068], [0.48418398, 11.8759, 0.00052]]
 ---
 
 ## Plain-language summary

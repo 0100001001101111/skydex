@@ -17,15 +17,9 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/gaia-dr4-exoplanet-host-companions-ruwe-audit/roman_calibration_ruwe_audit.webp
+  figure: "findings/assets/gaia-dr4-exoplanet-host-companions-ruwe-audit/roman_calibration_ruwe_audit.webp"
   figure_caption: "Gaia DR4 companion recovery vs. Roman WFI F146 ground truth (81.4% vs. 62.9% DR3) and sub-1\" RUWE drop (LR = 1.19x vs. 7.10x)."
   crosshair: false
-  cutout_label: "Gaia DR4 companion calibration and all-sky exoplanet dilution"
-  cutouts:
-    - src: findings/assets/gaia-dr4-exoplanet-host-companions-ruwe-audit/roman_calibration_ruwe_audit.webp
-      label: "Roman WFI F146 calibration of Gaia DR4 recovery (81.4% vs. 62.9% DR3) and sub-arcsecond RUWE drop (LR = 1.19x)"
-    - src: findings/assets/gaia-dr4-exoplanet-host-companions-ruwe-audit/allsky_exoplanet_dilution.webp
-      label: "All-sky Gaia DR4 indicators across 13,671 planet hosts, <4\" contrast vs. separation, and diluted planet radii"
 coords: null
 identifiers:
   - "Kepler-478"
@@ -125,3 +119,5 @@ All-sky, `2,698 / 4,765` (`56.6%`) confirmed hosts, `1,537 / 3,595` (`42.8%`) KO
 ## Discussion
 
 Two `ΔG < 0` systems (`Kepler-1493 b`, `Kepler-938 b`, where the cataloged neighbor is brighter than the matched target) are excluded from the `52`-planet clean subset to avoid primary/secondary swaps, and `4` of the `54` novel `>=5%` planets fall inside the bright close-pair regime (`G < 13`, `<250 mas`) explored by `arXiv:2612.32202`. For every system—especially those matching Furlan et al. (2017) or WDS—individual discovery papers must be verified to confirm whether published radii already incorporated blend corrections, and our optical `ΔG` dilution scales should be converted to bandpass-specific corrections (`Kp`/`TESS`) once companion colors are measured. Decisive follow-up combines multi-band AO/Roman imaging of the `11` uncatalogued `BOUND_CPM` systems (especially hierarchical triples `Kepler-1923` and `Kepler-1737`) with joint Gaia DR4 `GaiaSourceEnvironment`, `NSS`, and `IPD` vetting in place of `RUWE`-only cuts.
+
+![All-sky Gaia DR4 indicators across 13,671 planet hosts, <4" contrast vs. separation, and diluted planet radii](findings/assets/gaia-dr4-exoplanet-host-companions-ruwe-audit/allsky_exoplanet_dilution.webp)

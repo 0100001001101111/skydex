@@ -14,7 +14,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-26"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 60
@@ -131,6 +131,25 @@ known_check:
   sources: ["NASA ADS full text", "SIMBAD", "yearly lists of transients 2000 to 2026", "arXiv", "VizieR", "Gaia DR4", "web search", "Skydex"]
   result: "Known: all five events (TNS reports) and the classes they were given. SN 2022gzi and SN 2022saz are in the ZTF sample of superluminous supernovae (arXiv:2408.15086), which weighed whether SN 2022gzi is a contaminant and kept it; arXiv:2611.10140 keeps SN 2022saz, and arXiv:2608.30309 notes a second bump of SN 2022gzi; Gaia DR4 lists the nucleus of SN 2022wqo as an active nucleus. UGC 3660 is a published active nucleus (arXiv:2208.10963; arXiv:2107.05879) and infrared flare (arXiv:2601.22309), and SN 2018lkg was doubted as a supernova before (arXiv:2403.10398). The Gaia alert Gaia21fnc names ASASSN-16on. Not found in earlier reports: the infrared glows and iron lines of the 2022 events, the TESS rise of January 2020, AT 2025zqk as a flare of the same nucleus, AT 2016isf as a dwarf nova. NASA ADS full text, asked under the SN, AT, ZTF and ATLAS names, has no text on these points. Full log: findings/code/supernovae-that-were-something-else/searches.json."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/supernovae-that-were-something-else/neowise_visits.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Flux at 4.6 µm (mJy)"
+    series:
+    - label: "SN 2022saz"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[2010.0386, 0.8117, 0.0171], [2010.5508, 0.8259, 0.0174], [2011.0383, 0.7718, 0.0245], [2014.0439, 0.8237, 0.0411], [2014.5616, 0.7673, 0.033], [2015.0377, 0.8009, 0.0181], [2015.5522, 0.7086, 0.0278], [2016.0244, 0.7441, 0.0182], [2016.5492, 0.7738, 0.0223], [2017.0079, 0.7624, 0.0272], [2017.5542, 0.7595, 0.0288], [2018.0031, 0.7964, 0.0171], [2018.551, 0.7952, 0.0172], [2018.9904, 0.7492, 0.0241], [2019.5484, 0.7721, 0.0589], [2019.9876, 0.7539, 0.0191], [2020.5534, 0.6981, 0.0143], [2020.9926, 0.7729, 0.03], [2021.5502, 0.7519, 0.0304], [2021.9898, 0.761, 0.0217], [2022.5512, 0.7054, 0.0238], [2022.9872, 2.3309, 0.0362], [2023.5529, 2.6067, 0.0338], [2023.9916, 2.8106, 0.0569], [2024.5498, 3.1392, 0.0424]]
+    - label: "SN 2022gzi"
+      color: "#c83232"
+      style: "points"
+      points: [[2010.2007, 0.4774, 0.0111], [2010.6923, 0.4852, 0.0082], [2014.2039, 0.4816, 0.0131], [2014.7024, 0.5047, 0.0128], [2015.201, 0.5005, 0.0101], [2015.685, 0.5163, 0.015], [2016.1992, 0.5027, 0.0118], [2016.668, 0.4765, 0.0125], [2017.197, 0.5147, 0.0112], [2017.6552, 0.5458, 0.0143], [2018.2014, 0.5231, 0.0148], [2018.6499, 0.5124, 0.0155], [2019.1989, 0.4572, 0.0123], [2019.6472, 0.5311, 0.0125], [2020.196, 0.5337, 0.0124], [2020.6439, 0.5167, 0.0168], [2021.2006, 0.4935, 0.0163], [2021.649, 0.4451, 0.0173], [2022.1982, 0.5778, 0.0112], [2022.6459, 2.5659, 0.0221], [2023.199, 2.4446, 0.0168], [2023.6451, 2.1057, 0.0126], [2024.1998, 1.7367, 0.013]]
+    - label: "SN 2022wqo"
+      color: "#d97706"
+      style: "points"
+      points: [[2010.2848, 0.9087, 0.0215], [2010.8087, 0.8525, 0.0251], [2014.8188, 0.8652, 0.0312], [2015.2776, 0.9513, 0.0094], [2015.8096, 0.9162, 0.0346], [2016.2602, 0.8986, 0.0156], [2016.8078, 0.9304, 0.03], [2017.2474, 0.887, 0.0196], [2017.8117, 0.8477, 0.0363], [2018.2426, 0.894, 0.0129], [2018.8091, 0.8234, 0.0335], [2019.2395, 0.8806, 0.0129], [2019.8141, 0.9159, 0.0277], [2020.2369, 0.8864, 0.0247], [2020.8109, 0.8833, 0.0205], [2021.2416, 0.9366, 0.022], [2021.8081, 0.8952, 0.0267], [2022.2388, 0.9488, 0.0413], [2022.8131, 2.7313, 0.0452], [2023.2361, 3.8001, 0.0333], [2023.81, 3.2021, 0.033], [2024.2411, 2.8496, 0.0327]]
 ---
 
 ## Plain-language summary

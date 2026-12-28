@@ -13,12 +13,11 @@ discovered_date: "2026-12-13"
 viewer: figure
 images:
   cutouts:
-    - src: "findings/assets/roman-wfi-bulge-lmc-nir-variables/cutout_gc02.webp"
-      label: "Roman J175157.37-283415.8 — Program 1054 wfi16 raw L2 matched-dither sequence"
-    - src: "findings/assets/roman-wfi-bulge-lmc-nir-variables/cutout_lmc05.webp"
-      label: "Roman J052150.83-691550.1 — Program 1018 wfi08 raw L2 matched-dither sequence"
+  - src: "findings/assets/roman-wfi-bulge-lmc-nir-variables/preview-stamp.webp"
+    label: "First panel: Roman J175157.37-283415.8 — Program 1054 wfi16 raw L2 matched-dither sequence"
+    crosshair: false
   fov_arcsec: 8
-  survey: auto
+  survey: "auto"
   figure: "findings/assets/roman-wfi-bulge-lmc-nir-variables/figure.webp"
   figure_caption: "Raw Roman WFI Level-2 stratified cutout grids and matched-dither difference images showing 0.00 px bullseyes and zero saturation for Roman J175157.37-283415.8 (top, Bulge Program 1054) and Roman J052150.83-691550.1 (bottom, LMC Bar Program 1018)."
 coords:
@@ -108,3 +107,7 @@ Both candidates were directly localized in **raw Level-2 WFI pixel arrays** usin
 
 ## Corrections
 - None yet.
+
+![Roman J175157.37-283415.8 — Program 1054 wfi16 raw L2 matched-dither sequence](findings/assets/roman-wfi-bulge-lmc-nir-variables/cutout_gc02.webp)
+
+![Roman J052150.83-691550.1 — Program 1018 wfi08 raw L2 matched-dither sequence](findings/assets/roman-wfi-bulge-lmc-nir-variables/cutout_lmc05.webp)

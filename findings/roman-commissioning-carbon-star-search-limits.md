@@ -11,27 +11,14 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-12"
 viewer: figure
 images:
-  cutout: null
-  cutout_label: null
   cutouts:
-  - src: findings/assets/roman-commissioning-carbon-star-search-limits/example_1062_057m50x48y62_250.webp
-    label: "Program 1062 example cutout 1062_057m50x48y62_250 in the colour filters, cross at catalogue position; verdict in tables"
-  - src: findings/assets/roman-commissioning-carbon-star-search-limits/example_1084_261p72x32y67_273.webp
-    label: "Program 1084 example cutout 1084_261p72x32y67_273 in the colour filters, cross at catalogue position; verdict in tables"
-  - src: findings/assets/roman-commissioning-carbon-star-search-limits/example_1049_149p03x27y40_93.webp
-    label: "Program 1049 example cutout 1049_149p03x27y40_93 in the colour filters, cross at catalogue position; verdict in tables"
-  - src: findings/assets/roman-commissioning-carbon-star-search-limits/funnel_controls.webp
-    label: "Attached figure funnel_controls.webp"
-  - src: findings/assets/roman-commissioning-carbon-star-search-limits/colour_colour.webp
-    label: "Attached figure colour_colour.webp"
-  - src: findings/assets/roman-commissioning-carbon-star-search-limits/injection_recovery.webp
-    label: "Attached figure injection_recovery.webp"
-  - src: findings/assets/roman-commissioning-carbon-star-search-limits/colours_hist.webp
-    label: "Attached figure colours_hist.webp"
+  - src: "findings/assets/roman-commissioning-carbon-star-search-limits/preview-stamp.webp"
+    label: "First panel: Program 1062 example cutout 1062_057m50x48y62_250 in the colour filters, cross at catalogue position; verdict in tables"
+    crosshair: false
   crosshair: false
   fov_arcsec: 6.1
-  survey: auto
-  figure: findings/assets/roman-commissioning-carbon-star-search-limits/funnel_controls.webp
+  survey: "auto"
+  figure: "findings/assets/roman-commissioning-carbon-star-search-limits/funnel_controls.webp"
   figure_caption: "Frozen-cut counts per field: real against magnitude-matched colour-shuffled (x20) and blue-mirror controls (log scale)"
 coords:
   ra_deg: null
@@ -96,3 +83,15 @@ Pixel verdicts: 1062 18/23 pass, 1084 6/134 pass, 1049 subset 95/250 pass (major
 ## Reproduce
 
 The attached code bundle contains the SIMBAD probe, the frozen selection with controls, the injection test, the pixel verifier, epoch, latent, Gaia and known-object scripts, figures, this generator, the dated rules file with its dated amendment, and the output tables. run_all.sh lists the commands in order. L3 coadd images are not bundled; pixel scripts range-read only the needed coadds.
+
+![Program 1062 example cutout 1062_057m50x48y62_250 in the colour filters, cross at catalogue position; verdict in tables](findings/assets/roman-commissioning-carbon-star-search-limits/example_1062_057m50x48y62_250.webp)
+
+![Program 1084 example cutout 1084_261p72x32y67_273 in the colour filters, cross at catalogue position; verdict in tables](findings/assets/roman-commissioning-carbon-star-search-limits/example_1084_261p72x32y67_273.webp)
+
+![Program 1049 example cutout 1049_149p03x27y40_93 in the colour filters, cross at catalogue position; verdict in tables](findings/assets/roman-commissioning-carbon-star-search-limits/example_1049_149p03x27y40_93.webp)
+
+![Attached figure colour_colour.webp](findings/assets/roman-commissioning-carbon-star-search-limits/colour_colour.webp)
+
+![Attached figure injection_recovery.webp](findings/assets/roman-commissioning-carbon-star-search-limits/injection_recovery.webp)
+
+![Attached figure colours_hist.webp](findings/assets/roman-commissioning-carbon-star-search-limits/colours_hist.webp)

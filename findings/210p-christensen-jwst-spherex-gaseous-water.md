@@ -32,19 +32,13 @@ identifiers:
   - "JWST PID 12499"
   - "SPHEREx DR1 (0693_1..4D4)"
 images:
-  figure: findings/assets/210p-christensen-jwst-spherex-gaseous-water/fig1_jwst_210p_h2o_spectrum_and_hitran_model.webp
+  cutouts:
+  - src: "findings/assets/210p-christensen-jwst-spherex-gaseous-water/preview-stamp.webp"
+    label: "First panel: Fig 1: JWST NIRSpec IFU 2.485-2.880 um spectrum of 210P/Christensen (5/5 dithers, 29.50 +/- 2.66 uJy) vs 22P/Kopff (r=0.965) and HITRAN H2-16O non-LTE cascade (r=0.987, 30 K, R=100)"
+    crosshair: false
+  figure: "findings/assets/210p-christensen-jwst-spherex-gaseous-water/fig1_jwst_210p_h2o_spectrum_and_hitran_model.webp"
   crosshair: false
   scale_label: "JWST NIRSpec IFU (PID 12499) Gaseous H2O Rovibrational Band (2.64-2.71 um) in Comet 210P/Christensen vs HITRAN Non-LTE Cascade"
-  cutout_label: "JWST H2O Spectrum & HITRAN Fit, Detector Ramp & Null Forensics, Independent SPHEREx DR1 Epoch, and CO2 / MIRI LRS Limits"
-  cutouts:
-    - src: findings/assets/210p-christensen-jwst-spherex-gaseous-water/fig1_jwst_210p_h2o_spectrum_and_hitran_model.webp
-      label: "Fig 1: JWST NIRSpec IFU 2.485-2.880 um spectrum of 210P/Christensen (5/5 dithers, 29.50 +/- 2.66 uJy) vs 22P/Kopff (r=0.965) and HITRAN H2-16O non-LTE cascade (r=0.987, 30 K, R=100)"
-    - src: findings/assets/210p-christensen-jwst-spherex-gaseous-water/fig2_jwst_forensics_dithers_ramps_and_nulls.webp
-      label: "Fig 2: 10/10 raw UNCAL split-ramp slopes (0.191-0.213 DN/s), 20/20 opposite-dither contrasts, 0/729 coverage-propagated shifted nulls, and 140/140 40-uJy correlated sky-blank recoveries"
-    - src: findings/assets/210p-christensen-jwst-spherex-gaseous-water/fig3_spherex_dr1_independent_confirmation.webp
-      label: "Fig 3: Independent SPHEREx DR1 L2 epoch (2026-02-12, 5.80 d earlier): 1,230.6 uJy mean excess (19.12x all-field MAD, 1,108.8 uJy weaker band, 0/255 blank-sky two-band exceedances, D1 null)"
-    - src: findings/assets/210p-christensen-jwst-spherex-gaseous-water/fig4_co2_depletion_mbc_context_and_miri_limit.webp
-      label: "Fig 4: Empirical 4.26 um CO2 non-detection (-0.80 uJy S3D vs 22P/Kopff +5.14), MBC/JFC context (238P, 358P, 133P), and unconfirmed sign-reversing MIRI LRS 6.3 um continuum audit"
 summary_rows:
   - label: certified grade
     value: "A · E2 · [PHYS] (Astra R6)"
@@ -81,3 +75,9 @@ summary_rows:
 - **Observational Credits & Prior Art:** JWST DD `PID 12499` (Qicheng Zhang, Matthew M. Knight, Quanzhi Ye); Mathur (2026, `10.5281/zenodo.25165860`, raw `lane_samples` explicitly credited); `22P/Kopff`, `238P/Read`, `358P/PANSTARRS` (`10.3847/PSJ/ad9199`), `133P/Elst-Pizarro` (`10.3847/PSJ/ae64e9`), Combi et al. (2019, 2021), and `IAUC 8136, 8145, 9005, 9010`.
 - **Permanent Zenodo Archive (`v1.0.0`, `28`-payload sealed `bundle_p2_210p_v6/` + verbatim `ASTRA_AUDIT_R1-R6.md`):** [10.5281/zenodo.25704684](https://doi.org/10.5281/zenodo.25704684)
 - **Reproducible GitHub Release (`v1.0.0`, manifest SHA-256 `45ba3aaeb97f25e5ba00a205a6269933f894938d2bff6fe982dc9fb140451fd0`):** [https://github.com/Belzedar94/210p-christensen-jwst-spherex-gaseous-water/releases/tag/v1.0.0](https://github.com/Belzedar94/210p-christensen-jwst-spherex-gaseous-water/releases/tag/v1.0.0)
+
+![Fig 2: 10/10 raw UNCAL split-ramp slopes (0.191-0.213 DN/s), 20/20 opposite-dither contrasts, 0/729 coverage-propagated shifted nulls, and 140/140 40-uJy correlated sky-blank recoveries](findings/assets/210p-christensen-jwst-spherex-gaseous-water/fig2_jwst_forensics_dithers_ramps_and_nulls.webp)
+
+![Fig 3: Independent SPHEREx DR1 L2 epoch (2026-02-12, 5.80 d earlier): 1,230.6 uJy mean excess (19.12x all-field MAD, 1,108.8 uJy weaker band, 0/255 blank-sky two-band exceedances, D1 null)](findings/assets/210p-christensen-jwst-spherex-gaseous-water/fig3_spherex_dr1_independent_confirmation.webp)
+
+![Fig 4: Empirical 4.26 um CO2 non-detection (-0.80 uJy S3D vs 22P/Kopff +5.14), MBC/JFC context (238P, 358P, 133P), and unconfirmed sign-reversing MIRI LRS 6.3 um continuum audit](findings/assets/210p-christensen-jwst-spherex-gaseous-water/fig4_co2_depletion_mbc_context_and_miri_limit.webp)

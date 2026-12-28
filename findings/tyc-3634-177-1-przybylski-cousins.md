@@ -11,12 +11,30 @@ hunt: "atypical-chemical-abundances"
 moving: false
 discoverer: "Naelis (@NaelisSegal)"
 discovered_date: "2026-12-26"
-viewer: "figure"
+viewer: data-plot
 images: {"figure": "findings/assets/tyc-3634-177-1-przybylski-cousins/figure.png", "figure_caption": "Top: lines in each star, with a normal star drawn over. Bottom: TYC 3634-177-1's light and pulse strength as it turns."}
 coords: {"ra_deg": 345.28971, "dec_deg": 50.67984}
 identifiers: ["TYC 3634-177-1", "TIC 252560309", "Gaia DR3 1986050056579136512", "TIC 29167901", "HD 245968", "TIC 328227618"]
 summary_rows: [{"label": "pulse", "value": "5.11 min (9.58 min not excluded)"}, {"label": "rotation", "value": "5.687 days"}, {"label": "iron lines", "value": "weaker than in 24 of 25 matched normal stars"}, {"label": "stars compared", "value": "1,419"}]
-viewer_data: {}
+viewer_data:
+  # graph drawn from findings/code/tyc-3634-177-1-przybylski-cousins/pulse_by_rotation.csv
+  plot:
+    mode: "phase"
+    x_label: "Rotation phase"
+    y_label: "Pulse strength (ppm)"
+    series:
+    - label: "Sector 57"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[0.0625, 32.0, 39.0], [0.1875, -10.0, 38.0], [0.3125, -35.0, 38.0], [0.4375, 135.0, 40.0], [0.5625, 301.0, 42.0], [0.6875, 413.0, 37.0], [0.8125, 435.0, 38.0], [0.9375, 278.0, 35.0]]
+    - label: "Sector 77"
+      color: "#c83232"
+      style: "points"
+      points: [[0.0625, 91.0, 72.0], [0.1875, 62.0, 74.0], [0.3125, 37.0, 72.0], [0.4375, 139.0, 70.0], [0.5625, 226.0, 67.0], [0.6875, 378.0, 72.0], [0.8125, 403.0, 80.0], [0.9375, 308.0, 74.0]]
+    - label: "Sector 84"
+      color: "#d97706"
+      style: "points"
+      points: [[0.0625, 15.0, 45.0], [0.1875, 46.0, 38.0], [0.3125, 12.0, 40.0], [0.4375, 69.0, 43.0], [0.5625, 91.0, 43.0], [0.6875, 230.0, 41.0], [0.8125, 201.0, 44.0], [0.9375, 152.0, 41.0]]
 reproduce: {"command": null, "files": [{"path": "findings/code/tyc-3634-177-1-przybylski-cousins/stars.csv", "label": "The four stars and the comparison stars"}, {"path": "findings/code/tyc-3634-177-1-przybylski-cousins/lines.csv", "label": "Every line tested, including those not seen"}, {"path": "findings/code/tyc-3634-177-1-przybylski-cousins/pulse_by_rotation.csv", "label": "Pulse strength through the rotation"}], "repo": null, "data_inputs": "LAMOST DR12 low and medium resolution; ESO HARPS archive; Gaia DR4 RVS spectra; TESS sectors 16, 17, 57, 77, 84 and others (MAST)"}
 credit: {"observed_by": "LAMOST; ESA Gaia; NASA TESS; ESO HARPS", "measured_by": "Analysis and draft largely by Claude (Anthropic AI), directed by Naelis; not checked by a professional astronomer", "found_by": "Listed as Ap candidates by Yang et al. 2024 (ApJS 272, 43). Likeness ranking, pulse and rotation: Naelis"}
 data: {"survey": "LAMOST, Gaia, TESS", "release": "LAMOST DR12; Gaia DR4; public TESS data", "usage_rules": "public"}

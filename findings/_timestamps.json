@@ -3188,6 +3188,10 @@
       "at": "2026-12-11T03:55:06Z",
       "sha": "206248b"
     },
+    "gaia-dr4-2191868389796910336-dark-companion": {
+      "at": "2026-12-28T21:35:55Z",
+      "sha": "53676d4"
+    },
     "gaia-dr4-2283891946759932032-dark-companion": {
       "at": "2026-12-22T22:19:48Z",
       "sha": "a6f1e81"
@@ -23570,7 +23574,8 @@
     "4901": "/decam-archive-32-tnos-landi",
     "4902": "/gaia-dr4-345412574298262656#followup-normal-pair-fits-as-well",
     "4903": "/poss2-plate-dates-and-times#followup-xj434-two-epochs",
-    "4904": "/poss2-plate-dates-and-times#followup-sf02803-fifteen-trails"
+    "4904": "/poss2-plate-dates-and-times#followup-sf02803-fifteen-trails",
+    "4905": "/gaia-dr4-2191868389796910336-dark-companion"
   },
   "verifications": {
     "jws059": [

@@ -10488,6 +10488,10 @@
       "at": "2026-12-11T02:07:53Z",
       "sha": "efd1532"
     },
+    "tic-24185359-triple": {
+      "at": "2026-12-28T14:10:27Z",
+      "sha": "3d35602"
+    },
     "tic-242036513-01": {
       "at": "2026-12-11T20:34:37Z",
       "sha": "a90c302"
@@ -23026,7 +23030,8 @@
     "4758": "/gaia-dr4-five-star-groups",
     "4759": "/decam-archive-32-tnos-landi",
     "4760": "/tic-93546001-eclipse-source#followup-two-near-twins-and-a-third-star",
-    "4761": "/tic-230133616-planet-search-eclipsing-binary-candidate#followup-third-star"
+    "4761": "/tic-230133616-planet-search-eclipsing-binary-candidate#followup-third-star",
+    "4762": "/tic-24185359-triple"
   },
   "verifications": {
     "jws059": [

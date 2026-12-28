@@ -22814,7 +22814,9 @@
     "4710": "/gaia-dr4-spherex-wave2-super-chandrasekhar-heroes",
     "4711": "/j2215-64-minute-pulsation",
     "4712": "/j0309-unequal-eclipses",
-    "4713": "/tic-109775063-eclipsing-binary"
+    "4713": "/tic-109775063-eclipsing-binary",
+    "4714": "/decam-archive-32-tnos-landi",
+    "4715": "/asas-180735-5929-probable-nova-of-2007"
   },
   "verifications": {
     "jws059": [

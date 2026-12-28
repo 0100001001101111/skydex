@@ -13,7 +13,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-23"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 60
@@ -89,6 +89,17 @@ known_check:
   sources: ["Gaia DR4", "SIMBAD", "NASA ADS", "arXiv", "Zenodo and DataCite", "GitHub", "Skydex", "TESS guest investigator target lists", "VSX", "MAST, ESO, Gemini and Keck archives"]
   result: "The star and the frequency were known; apart from Gaia's tables we found no published period, spin or TESS light curve of it. Gaia DR4 flags the star VARIABLE, and lists 1.1411448 per day (21.03 h) in vari_classifier_feature, with 0.0943 ± 0.0054 mag, and in spurious_signal. The star is from El-Badry et al. 2023 (arXiv:2306.03914); its spectrum was analysed in Werner et al. 2024 (arXiv:2311.13388). ADS lists 6 papers that name it, none with a period; SIMBAD lists 9, none about a period by title. It is in none of the 379 TESS guest investigator target lists of cycles 1 to 9. Skydex names it only as a known fast star. Not reached: OpenAlex and Semantic Scholar (rate limits). Not checked: Transient Name Server, target lists of TESS programmes not yet published, conference programmes and theses beyond ADS and DataCite. Full log: findings/code/j1332-3541-hypervelocity-white-dwarf-rhythm/searches.json."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/j1332-3541-hypervelocity-white-dwarf-rhythm/gaia_points.csv
+  plot:
+    mode: "phase"
+    x_label: "Phase (21.03-hour cycle)"
+    y_label: "Gaia G flux (electrons/s)"
+    series:
+    - label: "Gaia G"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[0.0137, 309.668, 14.5], [0.0194, 317.921, 2.01], [0.0295, 318.908, 5.88], [0.043, 319.156, 3.58], [0.0505, 308.91, 4.65], [0.0506, 314.935, 10.7], [0.0626, 315.379, 7.24], [0.0997, 317.384, 7.46], [0.1038, 307.445, 5.47], [0.1139, 309.372, 2.74], [0.1274, 310.493, 3.03], [0.135, 306.437, 6.63], [0.1557, 309.452, 2.63], [0.158, 299.006, 9.45], [0.1646, 301.124, 4.24], [0.2516, 288.475, 6.25], [0.2797, 279.525, 11.9], [0.2992, 271.069, 11.2], [0.3048, 289.636, 4.58], [0.3369, 282.25, 4.58], [0.3373, 280.494, 10.1], [0.3836, 281.361, 8.41], [0.3851, 277.114, 5.1], [0.3893, 274.653, 9.06], [0.4274, 269.72, 3.11], [0.4382, 269.995, 3.66], [0.4412, 264.906, 9.21], [0.4427, 270.174, 7.8], [0.462, 272.273, 2.65], [0.4694, 267.141, 13.4], [0.4696, 267.884, 3.82], [0.4787, 265.481, 3.36], [0.4879, 262.142, 4.13], [0.5219, 232.249, 12.5], [0.528, 267.214, 6.62], [0.5342, 279.315, 2.85], [0.5613, 265.959, 8.25], [0.5847, 276.992, 5.75], [0.592, 265.27, 2.72], [0.6064, 275.562, 7.96], [0.6137, 284.731, 6.48], [0.626, 278.932, 4.77], [0.6393, 277.144, 8.32], [0.6691, 281.942, 4.63], [0.6889, 287.493, 4.61], [0.6981, 275.777, 11.2], [0.7116, 285.839, 5.31], [0.7282, 287.426, 7.6], [0.729, 284.65, 4.47], [0.7323, 290.243, 2.13], [0.7414, 296.012, 5.43], [0.7692, 296.705, 3.48], [0.7785, 288.322, 3.33], [0.7913, 301.276, 6.03], [0.7916, 310.927, 6.28], [0.7962, 288.284, 6.2], [0.8168, 301.442, 3.48], [0.8183, 301.838, 7.86], [0.8197, 305.062, 5.32], [0.8537, 311.13, 4.55], [0.8629, 315.518, 4.55], [0.8702, 309.439, 2.91], [0.8758, 312.718, 3.33], [0.8783, 309.636, 6.07], [0.8981, 319.793, 8.14], [0.8992, 315.319, 3.78], [0.9546, 331.71, 9.78], [0.9628, 315.706, 6.06], [0.9662, 324.349, 5.34], [0.9825, 329.712, 5.78], [0.9836, 317.486, 4.55]]
 ---
 
 ## Plain-language summary

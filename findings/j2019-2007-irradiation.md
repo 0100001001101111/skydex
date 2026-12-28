@@ -78,13 +78,29 @@ known_check:
   - Skydex index and selected attached files
   result: Gaia DR4 already lists the period. We compare ZTF colours and repeat the red search after removing one densely sampled night.
 reported_to: not yet
-viewer: figure
+viewer: data-plot
 images:
   fov_arcsec: 45
   survey: auto
   figure: findings/assets/j2019-2007-irradiation/figure.webp
   figure_caption: Gaia visits, ZTF colour curves, red measurements excluding the busiest night, and the Gaia spectrum.
     One cycle lasts 115.11 minutes.
+viewer_data:
+  # graph drawn from findings/code/j2019-2007-irradiation/ztf.csv
+  plot:
+    mode: "phase"
+    x_label: "Phase of the 115.11-minute cycle"
+    y_label: "ZTF brightness (mag)"
+    invert_y: true
+    series:
+    - label: "ZTF r (binned)"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[-0.4741227, 19.8293, 0.0233], [-0.4252248, 19.9166, 0.0264], [-0.37747318, 20.022, 0.0293], [-0.32691501, 20.0713, 0.0276], [-0.27833552, 20.1212, 0.0228], [-0.22336994, 20.2399, 0.0337], [-0.17576158, 20.2493, 0.0284], [-0.13848014, 20.2774, 0.0578], [-0.057333026, 20.2188, 0.0383], [-0.026557854, 20.158, 0.0357], [0.023228128, 20.2192, 0.0281], [0.072664043, 20.1787, 0.0295], [0.12392328, 20.1562, 0.0373], [0.17545184, 20.0429, 0.039], [0.22497196, 19.9881, 0.0268], [0.27434394, 19.8556, 0.0225], [0.32401788, 19.823, 0.0259], [0.37596961, 19.7859, 0.0178], [0.42783132, 19.7595, 0.0194], [0.47349, 19.787, 0.0176]]
+    - label: "ZTF g (binned)"
+      color: "#c83232"
+      style: "points"
+      points: [[-0.47671963, 19.6991, 0.031], [-0.4252781, 19.7068, 0.0241], [-0.3769609, 19.7662, 0.0184], [-0.32260601, 19.7651, 0.0229], [-0.27309953, 19.778, 0.0203], [-0.22326136, 19.8233, 0.0386], [-0.17463505, 19.8701, 0.0288], [-0.13638601, 20.034, 0.31], [-0.063006167, 19.9531, 0.208], [-0.025879375, 19.8231, 0.0435], [0.027160996, 19.8413, 0.0189], [0.076713248, 19.843, 0.0307], [0.1252803, 19.7973, 0.0229], [0.17605894, 19.7879, 0.0184], [0.22367935, 19.703, 0.0188], [0.27936615, 19.6937, 0.0244], [0.32395287, 19.657, 0.0267], [0.37471117, 19.6709, 0.0229], [0.42066201, 19.6663, 0.0237], [0.46900407, 19.6574, 0.0228]]
 ---
 ## Plain-language summary
 This star reaches maximum brightness in red and green light at almost the same time every 115 minutes. The change in red light is more than twice as large in magnitudes. One explanation is that we see the heated side of a cool companion as it orbits a white dwarf.

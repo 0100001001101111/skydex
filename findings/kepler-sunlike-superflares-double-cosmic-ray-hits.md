@@ -15,10 +15,8 @@ discoverer: "Wentao Li (@VictorLiwentao)"
 discovered_date: "2026-12-25"
 viewer: figure
 images:
-  cutout: findings/assets/kepler-sunlike-superflares-double-cosmic-ray-hits/flare_or_hit.webp
-  cutout_label: "Animation: a listed superflare (top) and a real flare (bottom), pixel by pixel"
   crosshair: false
-  figure: findings/assets/kepler-sunlike-superflares-double-cosmic-ray-hits/solar_storms.webp
+  figure: "findings/assets/kepler-sunlike-superflares-double-cosmic-ray-hits/solar_storms.webp"
   figure_caption: "Days with many particle hits (blue) are the days with many candidate flares (orange), and they follow eruptions on our own Sun. Bottom left: the flares per day in the published list and on the 11 days the study dropped, against particle hits. The line is not a fit; it assumes 16% real flares and double hits for the rest."
 coords:
   ra_deg: null
@@ -256,3 +254,5 @@ The third round narrows this but does not give a rate for single stars like the 
 ## Corrections
 - 2026-12-27: Added a third round. The position test of round two let some flares of neighbouring stars pass and lost some real ones. With the new one the rate for quiet stars with no companion mark and no fast rotation is 2.4 (0.7 to 6.9) instead of 1.5 (0.4 to 3.6), mostly because of a new correction from 1-minute data. We now quote stars with and without a visible period separately, as upper limits for single stars.
 - 2026-12-26: Added a second round with new code: a search of all Kepler light curves of these stars, a check with TESS, and one set of companion and rotation labels for all stars. The share of double hits is unchanged. The rate for stars without a companion was 1.9 (1.2 to 3.3); it still included fast rotators, and the new value without them is 1.5 (0.4 to 3.6).
+
+![Animation: a listed superflare (top) and a real flare (bottom), pixel by pixel](findings/assets/kepler-sunlike-superflares-double-cosmic-ray-hits/flare_or_hit.webp)

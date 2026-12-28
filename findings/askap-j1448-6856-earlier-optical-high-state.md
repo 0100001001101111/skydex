@@ -30,9 +30,8 @@ identifiers:
   - "NSC DR2 190136_13981"
 
 images:
-  cutouts:
-    - src: findings/assets/askap-j1448-6856-earlier-optical-high-state/lightcurve.webp
-      label: "Archival light curve. Arrows are SkyMapper g limits. The dotted line is the published earliest start of the bright state."
+  figure: "findings/assets/askap-j1448-6856-earlier-optical-high-state/lightcurve.webp"
+  figure_caption: "Archival light curve. Arrows are SkyMapper g limits. The dotted line is the published earliest start of the bright state."
 
 summary_rows:
   - label: before the published start

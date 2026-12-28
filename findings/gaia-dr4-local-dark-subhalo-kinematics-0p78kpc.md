@@ -28,21 +28,9 @@ identifiers:
   - "arXiv:2507.16932"
   - "Gaia DR4 GaiaSourceWithRv"
 images:
-  figure: findings/assets/gaia-dr4-local-dark-subhalo-kinematics-0p78kpc/fig5_mass_limits.webp
+  figure: "findings/assets/gaia-dr4-local-dark-subhalo-kinematics-0p78kpc/fig5_mass_limits.webp"
   crosshair: false
   scale_label: "Operational stellar-wake rejection shares across velocity, amplitude-equivalent mass, and scale radius from 2.36M Gaia DR4 6D stars (weaker of published vs bias-corrected parallax reductions)"
-  cutout_label: "Gaia DR4 Velocity Residual Maps, Claimed Place vs 43 Controls, 266 Planted-Clump Injections, Full Orbits vs Impulse Formula, and Conditional Limits"
-  cutouts:
-    - src: findings/assets/gaia-dr4-local-dark-subhalo-kinematics-0p78kpc/fig5_mass_limits.webp
-      label: "Conditional amplitude limits vs speed (left), rejected fast halo velocity weight 80-740 km/s vs amplitude-equivalent mass for 50 pc Plummer and 100 pc tidal NFW (middle), and coarser 8-speed 25-780 km/s size scan (right)"
-    - src: findings/assets/gaia-dr4-local-dark-subhalo-kinematics-0p78kpc/fig1_velocity_maps.webp
-      label: "Background-subtracted 3D Gaia DR4 velocity residuals around the claimed location (top, 0.3-0.5 km/s rms) vs an illustrative 300 km/s, 50 pc Plummer benchmark wake (bottom)"
-    - src: findings/assets/gaia-dr4-local-dark-subhalo-kinematics-0p78kpc/fig2_claim_vs_controls.webp
-      label: "Best matched wake strength at the claimed place vs 43 matched Galactic control places and planted clumps, split cleanly by published and bias-corrected parallax reductions"
-    - src: findings/assets/gaia-dr4-local-dark-subhalo-kinematics-0p78kpc/fig3_injections.webp
-      label: "Real-star planted-clump recovery above all 43 controls: 85/85 Plummer benchmark clumps and 66/85 tidal NFW halos recovered (all 19 misses move above 340 km/s), plus radius-by-speed recovery grid"
-    - src: findings/assets/gaia-dr4-local-dark-subhalo-kinematics-0p78kpc/fig4_orbits_vs_simple_formula.webp
-      label: "Full Galactic disc orbits vs straight-line impulse approximation: pattern correlation and amplitude ratio drop sharply toward and below ~100 km/s"
 summary_rows:
   - label: certified grade
     value: "B · E2 · [NULL] (Astra R3)"
@@ -89,3 +77,11 @@ summary_rows:
 - **Model boundaries:** The `50 pc` Plummer sphere is a compact benchmark using the point-mass pulsar mass (`2.45e7 Msun` at `X = 7.43 kpc`), not a direct pulsar Plummer fit; truncating the NFW halo at `307 pc` changes the pulsar and solar accelerations (`1.983e7` / `3.242e7` -> `1.630e7 Msun`) and is labeled as a tidal example; mass curves scale the reference response (`m`-scaling) rather than re-integrating nonlinear orbits at every mass; wake self-gravity and spiral arms are not modeled dynamically; near-rest (`0-15 km/s`) estimates (`0.97x` / `0.90x`, `N_eff = 2.17-2.74`) are history-dependent sensitivity estimates only.
 - **Permanent Zenodo Archive (`v1.0.0`, `132` manifest-sealed files + verbatim `ASTRA_AUDIT_R1/R2/R3.md`):** [10.5281/zenodo.25578926](https://doi.org/10.5281/zenodo.25578926)
 - **Reproducible GitHub Release (`v1.0.0`):** [https://github.com/Belzedar94/gaia-dr4-local-dark-subhalo-kinematics-0p78kpc/releases/tag/v1.0.0](https://github.com/Belzedar94/gaia-dr4-local-dark-subhalo-kinematics-0p78kpc/releases/tag/v1.0.0)
+
+![Background-subtracted 3D Gaia DR4 velocity residuals around the claimed location (top, 0.3-0.5 km/s rms) vs an illustrative 300 km/s, 50 pc Plummer benchmark wake (bottom)](findings/assets/gaia-dr4-local-dark-subhalo-kinematics-0p78kpc/fig1_velocity_maps.webp)
+
+![Best matched wake strength at the claimed place vs 43 matched Galactic control places and planted clumps, split cleanly by published and bias-corrected parallax reductions](findings/assets/gaia-dr4-local-dark-subhalo-kinematics-0p78kpc/fig2_claim_vs_controls.webp)
+
+![Real-star planted-clump recovery above all 43 controls: 85/85 Plummer benchmark clumps and 66/85 tidal NFW halos recovered (all 19 misses move above 340 km/s), plus radius-by-speed recovery grid](findings/assets/gaia-dr4-local-dark-subhalo-kinematics-0p78kpc/fig3_injections.webp)
+
+![Full Galactic disc orbits vs straight-line impulse approximation: pattern correlation and amplitude ratio drop sharply toward and below ~100 km/s](findings/assets/gaia-dr4-local-dark-subhalo-kinematics-0p78kpc/fig4_orbits_vs_simple_formula.webp)

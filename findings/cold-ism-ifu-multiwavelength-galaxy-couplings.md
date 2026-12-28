@@ -20,11 +20,9 @@ discovered_date: "2026-12-17"
 viewer: data-plot
 
 images:
-  cutout: "findings/assets/cold-ism-ifu-multiwavelength-galaxy-couplings/summary_plate.webp"
-  cutout_label: "Audited 4-panel synthesis · MaNGA IFU, H-ATLAS, GAMA, eRASS:3"
   crosshair: false
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/cold-ism-ifu-multiwavelength-galaxy-couplings/summary_plate.webp"
+  figure_caption: "Audited 4-panel synthesis · MaNGA IFU, H-ATLAS, GAMA, eRASS:3"
 
 coords:
   ra_deg: null

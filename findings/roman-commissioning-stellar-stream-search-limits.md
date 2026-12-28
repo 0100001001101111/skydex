@@ -11,24 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-commissioning-stellar-stream-search-limits/cluster_linear.webp
-    label: 'Strongest colour-sample peak in COSMOS (RA 149.996, Dec +2.579, S=46.9): the strip follows the elongated known cluster [KLI2012] 180, with a bright star and its spikes at the south-west end and a coverage edge in the east panel; L3 F158 coadd cells, strip members circled'
-  - src: findings/assets/roman-commissioning-stellar-stream-search-limits/coverage_edge.webp
-    label: 'Second COSMOS colour group (RA 150.274, Dec +2.857): members hug the diagonal visit-footprint edge (white = no coverage in this coadd); a coverage-edge artefact, not a chain of stars'
-  - src: findings/assets/roman-commissioning-stellar-stream-search-limits/dense_spikes.webp
-    label: 'Strongest 1084 all-source peak (RA 264.436, Dec +73.708, S=119.2): a dense faint-galaxy concentration with bright-star spikes; most members are single-visit detections'
-  - src: findings/assets/roman-commissioning-stellar-stream-search-limits/webp_maxima.webp
-    label: 'Maximum strip score per field and sample: real (black) against block-rotated (red), locally jittered (blue) and colour-shuffled (green) controls; dashed line is the frozen nominal threshold S=6.5, which the clustered background exceeds in controls as well'
   crosshair: false
   fov_arcsec: 240
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: panels are sky-cell-sized L3 coadd crops; see attached tables for strip parameters
-  figure: null
-  figure_caption: null
+  scale_label: "panels are sky-cell-sized L3 coadd crops; see attached tables for strip parameters"
+  figure: "findings/assets/roman-commissioning-stellar-stream-search-limits/cluster_linear.webp"
+  figure_caption: "Strongest colour-sample peak in COSMOS (RA 149.996, Dec +2.579, S=46.9): the strip follows the elongated known cluster [KLI2012] 180, with a bright star and its spikes at the south-west end and a coverage edge in the east panel; L3 F158 coadd cells, strip members circled"
 coords:
   ra_deg: null
   dec_deg: null
@@ -123,3 +112,9 @@ Synthetic streams (uniform along-track, Gaussian across-track with sigma 0.15/0.
 ## Reproduce
 
 The attached code bundle contains the linked-catalogue builder (from the cached public L3 catalogues), the frozen sample definitions, the strip search with its three control types, the injection script, the pixel-panel renderer and diagnostics, the SIMBAD/Skydex checks, the summary tables (all control maxima, all group diagnostics, the 18 pixel verdicts, injection recovery), the frozen rules file with dated amendments, and `run_all.sh` listing the commands in order. L3 coadd images were fetched by range request for the needed cells only and are not bundled; the pixel script re-fetches them the same way.
+
+![Second COSMOS colour group (RA 150.274, Dec +2.857): members hug the diagonal visit-footprint edge (white = no coverage in this coadd); a coverage-edge artefact, not a chain of stars](findings/assets/roman-commissioning-stellar-stream-search-limits/coverage_edge.webp)
+
+![Strongest 1084 all-source peak (RA 264.436, Dec +73.708, S=119.2): a dense faint-galaxy concentration with bright-star spikes; most members are single-visit detections](findings/assets/roman-commissioning-stellar-stream-search-limits/dense_spikes.webp)
+
+![Maximum strip score per field and sample: real (black) against block-rotated (red), locally jittered (blue) and colour-shuffled (green) controls; dashed line is the frozen nominal threshold S=6.5, which the clustered background exceeds in controls as well](findings/assets/roman-commissioning-stellar-stream-search-limits/webp_maxima.webp)

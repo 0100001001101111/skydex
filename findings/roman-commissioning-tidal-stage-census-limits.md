@@ -12,17 +12,13 @@ discovered_date: "2026-12-12"
 viewer: data-plot
 images:
   cutouts:
-  - src: findings/assets/roman-commissioning-tidal-stage-census-limits/ts-ts-1049-07.webp
-    label: TS-1049-07 (MM-1049-07, program 1049, final stage S2); highlighted late-stage system, already in the PR741 inspected-sample table
-  - src: findings/assets/roman-commissioning-tidal-stage-census-limits/ts-ts-1049-16.webp
-    label: TS-1049-16 (MM-1049-09, program 1049, final stage S2); highlighted late-stage system, already in the PR741 inspected-sample table
-  - src: findings/assets/roman-commissioning-tidal-stage-census-limits/ts-ts-1062-39.webp
-    label: TS-1062-39 (MM-1062-08, program 1062, final stage S2); PR741 clear merger shown as a stage illustration, not a new claim
-  cutout_label: "L3 sky-cell coadd cutouts, 9.96 arcsec across, F158 left and F106 right where present; red circle is the catalogue centroid (radius 0.4 arcsec)"
+  - src: "findings/assets/roman-commissioning-tidal-stage-census-limits/preview-stamp.webp"
+    label: "First panel: TS-1049-07 (MM-1049-07, program 1049, final stage S2); highlighted late-stage system, already in the PR741 inspected-sample table"
+    crosshair: false
   fov_arcsec: 9.96
   scale_label: "9.96 arcsec across (181 pixels at 0.055 arcsec)"
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-commissioning-tidal-stage-census-limits/ts-ts-1049-07.webp"
+  figure_caption: "TS-1049-07 (MM-1049-07, program 1049, final stage S2); highlighted late-stage system, already in the PR741 inspected-sample table"
 coords:
   ra_deg: null
   dec_deg: null
@@ -137,3 +133,7 @@ Synthetic stamps (seed 20261213, 20 each, noise matched to the median legacy out
 ## Reproduce
 
 The attached bundle contains the sample builder, the new-control stamp renderer (copied photlib logic, sequential range requests), both classifiers and adjudication, the planted tests, the SIMBAD/Skydex checks (including the nearest-object supplement), this generator, the frozen rules with amendment A1, and the bundled tables (all 120 stage rows with classifier outputs, agreement and fractions, planted results, and check logs). run_all.sh lists the commands in order. PR741 files were read only and are not modified.
+
+![TS-1049-16 (MM-1049-09, program 1049, final stage S2); highlighted late-stage system, already in the PR741 inspected-sample table](findings/assets/roman-commissioning-tidal-stage-census-limits/ts-ts-1049-16.webp)
+
+![TS-1062-39 (MM-1062-08, program 1062, final stage S2); PR741 clear merger shown as a stage illustration, not a new claim](findings/assets/roman-commissioning-tidal-stage-census-limits/ts-ts-1062-39.webp)

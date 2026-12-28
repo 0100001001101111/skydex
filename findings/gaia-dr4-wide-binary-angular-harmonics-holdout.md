@@ -28,21 +28,9 @@ identifiers:
   - "Gaia-DR4-Holdout-200-333pc-7p2kAU"
   - "QUMOND-BanikZhao2022-Eq38-Replication"
 images:
-  figure: findings/assets/gaia-dr4-wide-binary-angular-harmonics-holdout/fig1_angular_harmonics.webp
+  figure: "findings/assets/gaia-dr4-wide-binary-angular-harmonics-holdout/fig1_angular_harmonics.webp"
   crosshair: false
   scale_label: "Gaia DR4 wide-binary angular harmonics <cos 2 psi>, fourth harmonic <cos 4 psi> rejecting a single power law (p=1.35e-10), and continuously recalibrated eccentricity slopes alpha across discovery and frozen hold-out shells"
-  cutout_label: "Angular Harmonics & Recalibrated Alpha, Frozen Hold-Out & Multiplicity/Hidden-Triple Controls, QUMOND Template Replication, Speed Distributions, and 17 Gravity Selection Variants"
-  cutouts:
-    - src: findings/assets/gaia-dr4-wide-binary-angular-harmonics-holdout/fig1_angular_harmonics.webp
-      label: "Mean <cos 2 psi> decline across 1.6-50 kAU, fourth harmonic <cos 4 psi> = +0.0552 +/- 0.0079 rejecting p(e) ~ e^alpha at 1.6-4 kAU, and continuously calibrated eccentricity slopes alpha (1.69, 1.60, 0.90)"
-    - src: findings/assets/gaia-dr4-wide-binary-angular-harmonics-holdout/fig2_splits_and_controls.webp
-      label: "Frozen 7.2 kAU hold-out split (p=0.00145), gaiadr4.nss_multiplicity pruning (p=0.00836), twin/contrast splits (dG>1 p=0.2058), and joint velocity-constrained hidden-triple rival controls (min +0.0483 vs -0.0040 obs)"
-    - src: findings/assets/gaia-dr4-wide-binary-angular-harmonics-holdout/fig3_gravity_template.webp
-      label: "Banik & Zhao (2022, Eq. 38) exponent-3.7 QUMOND template replication with line-of-sight depth (G_eff/G = 0.992, A = -0.04, 0/200 QUMOND mocks, CP95 <= 0.01487)"
-    - src: findings/assets/gaia-dr4-wide-binary-angular-harmonics-holdout/fig4_speed_distributions.webp
-      label: "Complete-tail normalized sky-plane speed distributions vtilde comparing Gaia DR4 data against Newtonian and QUMOND templates and hidden-triple mixtures"
-    - src: findings/assets/gaia-dr4-wide-binary-angular-harmonics-holdout/fig5_gravity_variants.webp
-      label: "All 17 gravity selection variants across both power-law and free-form eccentricity families with explicit prespecification markers"
 summary_rows:
   - label: frozen hold-out
     value: "A · E1 · [POP] (p = 0.00145)"
@@ -80,3 +68,11 @@ We analyze `23,288` Gaia DR4 main-sequence wide binaries (`14,880` discovery pai
 Two independent `GPT-6.3 Astra (max)` referee rounds (`R1-R2`, archived verbatim in GitHub/Zenodo) verified `40/40` byte-exact bare Python 3.12 (zero pandas) cold `1T`/`4T` replays (`0 B` stderr), `46/46` shipped tamper suite rejections, continuous thermal calibration (`+0.000119`), `0 / 776,818,500` unconverged Kepler solves in the adopted solver, Banik & Zhao exponent `3.7` + fixed free-form variants + exact `CP95 = 0.014867`, priority credits, and `5/5` native figures.
 
 All residual R2 notes from `ASTRA_AUDIT_R2.md` are recorded transparently (preserving all `40/40` sealed hashes untouched): (1) while `46/46` shipped tamper cases fail, Astra R2's expanded resealed probe accepted `8` contradictory cases on standalone `verify_bundle.py`; (2) parent El-Badry+21 EDR3 selection, correlated astrometry, and matched field controls are not fully forward-simulated (`E1`); (3) propagating `-W error::DeprecationWarning` into child processes exposes one NumPy scalar deprecation in `scripts/04_figures.py` (fixing it preserves all 5 PNG hashes); and (4) the non-adopted historical Round-1 Kepler branch retains `24,475` unconverged wide-orbit solves excluded from adopted outputs.
+
+![Frozen 7.2 kAU hold-out split (p=0.00145), gaiadr4.nss_multiplicity pruning (p=0.00836), twin/contrast splits (dG>1 p=0.2058), and joint velocity-constrained hidden-triple rival controls (min +0.0483 vs -0.0040 obs)](findings/assets/gaia-dr4-wide-binary-angular-harmonics-holdout/fig2_splits_and_controls.webp)
+
+![Banik & Zhao (2022, Eq. 38) exponent-3.7 QUMOND template replication with line-of-sight depth (G_eff/G = 0.992, A = -0.04, 0/200 QUMOND mocks, CP95 <= 0.01487)](findings/assets/gaia-dr4-wide-binary-angular-harmonics-holdout/fig3_gravity_template.webp)
+
+![Complete-tail normalized sky-plane speed distributions vtilde comparing Gaia DR4 data against Newtonian and QUMOND templates and hidden-triple mixtures](findings/assets/gaia-dr4-wide-binary-angular-harmonics-holdout/fig4_speed_distributions.webp)
+
+![All 17 gravity selection variants across both power-law and free-form eccentricity families with explicit prespecification markers](findings/assets/gaia-dr4-wide-binary-angular-harmonics-holdout/fig5_gravity_variants.webp)

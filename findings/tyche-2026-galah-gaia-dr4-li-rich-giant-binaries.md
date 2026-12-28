@@ -24,6 +24,7 @@ viewer: figure
 images:
   figure: "findings/assets/tyche-2026-galah-gaia-dr4-li-rich-giant-binaries/figure.webp"
   figure_caption: "GALAH DR4 3D-NLTE Lithium-rich evolved giants with Gaia DR4 binary orbits (N = 17 screened; 6 Headline Gold, 4 Additional Gold, 5 Low-Priority/Known Variables, 2 Rejected PMS Impostors): (a) 3D-NLTE A(Li) vs. Gaia M_G separating evolved giants (M_G < 1.0) from the two rejected young X-ray/PMS impostors (M_G > 2.5); (b) Gaia DR4 orbital period vs. eccentricity separating tidally circularized post-mass-transfer systems (5357972187109224960 at P = 134.1 d, e = 0.079; 5289431071760565760 at P = 565.3 d, e = 0.108) from high-eccentricity periastron tidal-pumping rapid rotator 5839211624666752256 (P = 745.5 d, e = 0.746, Roche fill 0.485); (c) Gaia DR4 dynamical companion mass M2 vs. flux ratio F2/F1 (N = 7) isolating 4 dark degenerate companions (F2/F1 <= 0.015, including M2 = 1.39 Msun dark companion candidate 5299380513824780672) from 2 rapid rotators in the WD-vs-MS veiling-check zone (F2/F1 ~ 0.058-0.062); (d) GALAH DR4 [Ba/Fe] vs. A(Li) proving 17/17 are strictly disjoint from the prior Skydex Barium-WD lane ([Ba/Fe] >= +0.80)."
+  survey: "dss2"
 
 coords:
   ra_deg: 197.938846

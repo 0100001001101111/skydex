@@ -12,18 +12,11 @@ discoverer: Hendrik (@Ginandstocks)
 discovered_date: '2026-12-11'
 viewer: data-plot
 images:
-  cutout: findings/assets/ztf-galactic-plane-dimming-candidates-hendrik/ztf686213300121228_lightcurve.webp
-  cutouts:
-  - src: findings/assets/ztf-galactic-plane-dimming-candidates-hendrik/ztf686213300121228_lightcurve.webp
-    label: 'Lead ZTF J200442.48+354906.8: ZTF g/r, Gaia DR4 G and ZTF alerts (own figure, not a sky image)'
-  - src: findings/assets/ztf-galactic-plane-dimming-candidates-hendrik/ztf640208100066819_lightcurve.webp
-    label: 'ZTF J195301.46+260113.1: ZTF r and Gaia DR4 G with predicted mid-eclipses (P = 492.3 d)'
-  - src: findings/assets/ztf-galactic-plane-dimming-candidates-hendrik/ztf640208100066819_folded.webp
-    label: 'ZTF J195301.46+260113.1: ZTF r and Gaia DR4 G folded on P = 492.3 d'
-  cutout_label: Own figure from public ZTF DR24, Gaia DR4 and ZTF alert data (not a sky image)
   crosshair: false
   fov_arcsec: 60
-  survey: auto
+  survey: "auto"
+  figure: "findings/assets/ztf-galactic-plane-dimming-candidates-hendrik/ztf686213300121228_lightcurve.webp"
+  figure_caption: "Lead ZTF J200442.48+354906.8: ZTF g/r, Gaia DR4 G and ZTF alerts (own figure, not a sky image)"
 coords:
   ra_deg: 301.177
   dec_deg: 35.81855
@@ -6402,3 +6395,7 @@ These are judgment calls, not computed probabilities.
 
 ## Corrections
 - 2026-12-12: draft created by merging two single-object drafts. The lead's baseline is stated as measured (IQR 0.11 mag); an earlier internal note had wrongly called it flat.
+
+![ZTF J195301.46+260113.1: ZTF r and Gaia DR4 G with predicted mid-eclipses (P = 492.3 d)](findings/assets/ztf-galactic-plane-dimming-candidates-hendrik/ztf640208100066819_lightcurve.webp)
+
+![ZTF J195301.46+260113.1: ZTF r and Gaia DR4 G folded on P = 492.3 d](findings/assets/ztf-galactic-plane-dimming-candidates-hendrik/ztf640208100066819_folded.webp)

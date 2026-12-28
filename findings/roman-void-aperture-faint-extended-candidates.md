@@ -13,18 +13,14 @@ discovered_date: "2026-12-13"
 viewer: data-plot
 images:
   cutouts:
-  - src: findings/assets/roman-void-aperture-faint-extended-candidates/pixel_montage_1049.webp
-    label: "1049 COSMOS Tier-2 stamps (21 targets, 3 per void region; red circle 0.5 arcsec). All 19 pixel passers here are known COSMOS catalogued galaxies and are NOT candidates."
-  - src: findings/assets/roman-void-aperture-faint-extended-candidates/pixel_montage_1062.webp
-    label: "1062 EDFS Tier-2 stamps (21 targets). 11 pass every frozen candidate gate (see table); blends, halo wings and streak cases are rejected visually."
-  - src: findings/assets/roman-void-aperture-faint-extended-candidates/pixel_montage_1084.webp
+  - src: "findings/assets/roman-void-aperture-faint-extended-candidates/preview-stamp.webp"
+    label: "First panel: 1049 COSMOS Tier-2 stamps (21 targets, 3 per void region; red circle 0.5 arcsec). All 19 pixel passers here are known COSMOS catalogued galaxies and are NOT candidates."
+    crosshair: false
+  - src: "findings/assets/roman-void-aperture-faint-extended-candidates/pixel_montage_1084.webp"
     label: "1084 PFAC Tier-2 stamps (18 targets). 7 pass every frozen candidate gate; the R12 pair is one duplicated parent source on a diffraction spike (both fail)."
-  - src: findings/assets/roman-void-aperture-faint-extended-candidates/rates_void_vs_control.webp
-    label: "Tier-1 rate per deg2 in-void (blue) vs control area outside voids (orange), same cuts, Poisson errors. The in-void rate is lower in all three fields."
-  cutout_label: "L3 F158 Tier-2 stamps, 9.96 arcsec, red circle radius 0.5 arcsec"
   fov_arcsec: 600
   scale_label: "Stamps are 9.96 arcsec; rates figure spans the three fields"
-  figure: findings/assets/roman-void-aperture-faint-extended-candidates/rates_void_vs_control.webp
+  figure: "findings/assets/roman-void-aperture-faint-extended-candidates/rates_void_vs_control.webp"
   figure_caption: "Tier-1 (faint extended) source rate inside the frozen void union vs the control area outside it. No excess in voids; the deficit tracks the overall galaxy underdensity that defines the voids."
 coords:
   ra_deg: 262.467865
@@ -154,3 +150,7 @@ Reading: these are apparent faint extended sources with no external catalogue co
 ## Limitations
 
 2D projection only (no 3D voids, no distances beyond the descriptive 1084 photo-z median comparison); eligible-centre union is a footprint proxy with inherited <=10% aperture coverage holes; Tier-1 requires a sample2 colour match (completeness cost stated in counts); Tier-2 is a frozen ranked subset (60 of 10804 in-void Tier-1), so candidate completeness is by construction limited to the most diffuse isolated sources per region; visual classification is single-reviewer; no injection test was run (sensitivity is the parent catalogue limit); NED and DESI finalist checks not done; per-area rates carry depth/cosmic-variance systematics beyond Poisson errors (1084 especially).
+
+![1049 COSMOS Tier-2 stamps (21 targets, 3 per void region; red circle 0.5 arcsec). All 19 pixel passers here are known COSMOS catalogued galaxies and are NOT candidates.](findings/assets/roman-void-aperture-faint-extended-candidates/pixel_montage_1049.webp)
+
+![1062 EDFS Tier-2 stamps (21 targets). 11 pass every frozen candidate gate (see table); blends, halo wings and streak cases are rejected visually.](findings/assets/roman-void-aperture-faint-extended-candidates/pixel_montage_1062.webp)

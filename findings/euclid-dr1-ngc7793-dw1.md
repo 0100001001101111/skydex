@@ -23,17 +23,13 @@ identifiers:
   - "LS DR10 10000-154134-2715"
   - "KiDSDR5 J235119.066-323208.13"
 images:
-  figure: findings/assets/euclid-dr1-ngc7793-dw1/figure.webp
+  cutouts:
+  - src: "findings/assets/euclid-dr1-ngc7793-dw1/preview-stamp.webp"
+    label: "First panel: Three-facility overview: (A) DECam DR10 gri with northern zero-g-weight gap hatched (25.9%), (B) ESO VST KiDS DR5 gri, (C) Euclid DR1 VIS+Y+H color composite resolving RGB stars, and (D) Euclid VIS zoom with Gaia star (27.34\" W), 6.0\" SW knot mask, and AllWISE markers"
+    crosshair: false
+  figure: "findings/assets/euclid-dr1-ngc7793-dw1/figure.webp"
   crosshair: false
   scale_label: "72\" x 72\" multi-facility field (11.1\" = 200 pc at 3.72 Mpc): Euclid DR1 VIS+Y+H resolved RGB stars, DECam DR10 invvar, and KiDS DR5"
-  cutout_label: "Three-Facility Hero Overview, 6-Panel CMD/TRGB/PSF/Photometry Diagnostics, and 40-Control VIS Contact Sheet"
-  cutouts:
-    - src: findings/assets/euclid-dr1-ngc7793-dw1/figure.webp
-      label: "Three-facility overview: (A) DECam DR10 gri with northern zero-g-weight gap hatched (25.9%), (B) ESO VST KiDS DR5 gri, (C) Euclid DR1 VIS+Y+H color composite resolving RGB stars, and (D) Euclid VIS zoom with Gaia star (27.34\" W), 6.0\" SW knot mask, and AllWISE markers"
-    - src: findings/assets/euclid-dr1-ngc7793-dw1/diagnostics.webp
-      label: "6-panel forensic diagnostics: Euclid CMD (core vs 4-azimuth NGC 7793 halo vs field), forward-integrated TRGB LF, non-circular raw 9x9 VIS FWHM (0.198\" core vs 0.197\" stars vs 0.305\" field), 14-control invvar DECam + KiDS photometry, and 0/40 VIS + 0/48 MER controls"
-    - src: findings/assets/euclid-dr1-ngc7793-dw1/controls.webp
-      label: "Matched-tile Euclid DR1 VIS controls contact sheet (common asinh stretch): target (Z = 11.26 parity / 16.75 science) and NGC 7793 halo calibrator vs bright-star flanks (0/10, max Z = 2.13) and comparison fields (0/30, max Z = 1.81)"
 summary_rows:
   - label: resolved stars
     value: "173 VIS (Z = 16.75) · FWHM 0.198\" vs 0.197\""

@@ -15,16 +15,12 @@ uat:
 moving: false
 discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-24"
-viewer: figure
+viewer: data-plot
 images:
-  figure: findings/assets/rubin-nine-supernova-candidates-2026/light_curves.webp
+  figure: "findings/assets/rubin-nine-supernova-candidates-2026/light_curves.webp"
   figure_caption: "Rubin brightness of all nine candidates, averaged by night and filter. Only detections of at least 5 sigma are shown."
   crosshair: false
-  cutout_label: "Rubin alert images of all nine candidates"
   scale_label: "Each image is about 6 arcsec wide; orientations differ"
-  cutouts:
-    - src: findings/assets/rubin-nine-supernova-candidates-2026/images.webp
-      label: "All nine: new image, reference and difference. Days count from the first detection"
 coords: null
 identifiers:
   - AT 2026aptz
@@ -91,6 +87,30 @@ reproduce:
       label: Checks the catalogue against the photometry and the numbers quoted here (standard library only)
   repo: null
   data_inputs: "Public Rubin alerts from the Fink and ALeRCE brokers, archival DECam exposures and Legacy Surveys DR10 images. The script checks the tables; it does not repeat the image search."
+viewer_data:
+  # graph drawn from findings/code/rubin-nine-supernova-candidates-2026/photometry.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Date (MJD)"
+    y_label: "Magnitude (AB)"
+    invert_y: true
+    series:
+    - label: "AT 2026aptz, z"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[61044.14, 21.913, 0.107], [61046.149, 21.527, 0.064], [61046.149, 21.5, 0.073], [61046.15, 21.441, 0.063], [61046.15, 21.462, 0.061], [61046.15, 21.462, 0.063], [61046.151, 21.505, 0.067], [61048.096, 21.165, 0.061], [61048.097, 21.047, 0.056], [61048.097, 21.082, 0.06], [61048.098, 21.031, 0.057], [61048.098, 21.103, 0.06], [61048.099, 21.067, 0.054], [61050.096, 20.924, 0.05], [61050.097, 20.893, 0.049], [61050.097, 20.956, 0.051], [61050.097, 20.962, 0.05], [61050.098, 20.886, 0.03], [61050.098, 20.914, 0.031], [61058.093, 20.888, 0.04], [61058.093, 20.872, 0.041], [61058.094, 20.826, 0.041], [61058.095, 20.932, 0.037], [61058.096, 20.955, 0.038], [61058.096, 20.932, 0.039], [61060.078, 20.915, 0.038], [61060.079, 20.949, 0.041], [61060.08, 20.913, 0.037], [61060.08, 20.928, 0.038], [61060.081, 20.782, 0.038]]
+    - label: "AT 2026aptz, i"
+      color: "#c83232"
+      style: "points"
+      points: [[61042.1, 22.457, 0.101], [61042.101, 22.541, 0.113], [61043.073, 22.063, 0.076], [61043.075, 21.994, 0.073], [61045.066, 21.579, 0.039], [61045.066, 21.566, 0.039], [61047.147, 21.044, 0.038], [61047.147, 21.063, 0.039], [61047.147, 21.135, 0.043], [61047.148, 21.132, 0.042], [61047.148, 21.12, 0.039], [61047.149, 21.179, 0.042], [61049.094, 20.817, 0.033], [61049.095, 20.85, 0.043], [61049.095, 20.764, 0.035], [61049.096, 20.839, 0.031], [61049.096, 20.858, 0.03], [61049.096, 20.868, 0.029], [61051.061, 20.737, 0.02], [61051.061, 20.743, 0.019], [61069.08, 20.788, 0.032]]
+    - label: "AT 2026aptz, g"
+      color: "#d97706"
+      style: "points"
+      points: [[61043.062, 22.336, 0.104], [61043.063, 22.112, 0.093], [61045.073, 21.638, 0.038], [61047.141, 21.183, 0.042], [61047.141, 21.189, 0.044], [61047.142, 21.172, 0.043], [61047.142, 21.191, 0.042], [61047.143, 21.22, 0.041], [61047.143, 21.278, 0.043], [61049.089, 20.985, 0.017], [61049.089, 20.984, 0.017], [61049.09, 20.994, 0.018], [61049.09, 21.046, 0.022], [61051.065, 20.851, 0.012], [61051.065, 20.825, 0.01], [61051.066, 20.821, 0.011], [61051.066, 20.786, 0.012], [61051.066, 20.83, 0.012], [61051.067, 20.803, 0.012], [61069.071, 21.175, 0.04], [61069.072, 21.131, 0.039]]
+    - label: "AT 2026aptz, r"
+      color: "#047857"
+      style: "points"
+      points: [[61044.128, 21.775, 0.081], [61044.128, 21.893, 0.09], [61046.138, 21.322, 0.035], [61046.138, 21.319, 0.034], [61046.139, 21.295, 0.038], [61046.139, 21.298, 0.039], [61046.139, 21.269, 0.036], [61046.14, 21.323, 0.036], [61050.087, 20.746, 0.014], [61056.113, 20.391, 0.011], [61056.113, 20.419, 0.011], [61056.114, 20.415, 0.011], [61056.115, 20.421, 0.011], [61056.116, 20.409, 0.011], [61056.116, 20.408, 0.012], [61058.065, 20.403, 0.01], [61058.065, 20.405, 0.01], [61060.062, 20.379, 0.011], [61060.062, 20.357, 0.011]]
 ---
 
 ## Plain-language summary
@@ -131,3 +151,5 @@ We selected Rubin sources that were seen on several nights, stayed at a fixed po
 - **AT 2025anfl** also appears in an archival DECam image taken about a day before the first Rubin detection.
 
 This page lists only the nine objects reported to TNS, not the full output of the search. The events are now about a year old, so host-galaxy spectra are the most useful next step: they would give distances and true brightnesses.
+
+![All nine: new image, reference and difference. Days count from the first detection](findings/assets/rubin-nine-supernova-candidates-2026/images.webp)

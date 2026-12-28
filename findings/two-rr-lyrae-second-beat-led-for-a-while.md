@@ -13,7 +13,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-24"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 120
@@ -73,7 +73,21 @@ summary_rows:
     value: "RR Lyrae stars with one listed period each"
     dim: "The ZTF catalogue of 2020 lists the second beat of both, most others the usual one"
 viewer_data:
+  # graph drawn from findings/code/two-rr-lyrae-second-beat-led-for-a-while/j194314/seasons.csv
   export_pill: "Two RR Lyrae stars led by a second beat for a while"
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Swing of the second beat, 0.3212 days (mag)"
+    series:
+    - label: "ATLAS"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[2016.59, 0.3137, 0.0478], [2017.68, 0.2948, 0.0094], [2018.64, 0.3408, 0.0109], [2019.6, 0.2527, 0.0096], [2020.57, 0.2214, 0.0071], [2021.59, 0.1485, 0.0059], [2022.6, 0.1188, 0.0062], [2023.53, 0.0979, 0.0077], [2024.55, 0.1163, 0.0079], [2025.46, 0.0788, 0.0089], [2026.56, 0.0577, 0.0109]]
+    - label: "ZTF"
+      color: "#c83232"
+      style: "points"
+      points: [[2018.61, 0.3246, 0.0102], [2019.68, 0.2654, 0.0053], [2020.67, 0.2155, 0.0085], [2021.49, 0.1477, 0.0075], [2022.55, 0.1241, 0.0071], [2023.57, 0.1206, 0.0097], [2024.54, 0.0958, 0.008], [2025.51, 0.0725, 0.0088]]
 reproduce:
   command: "python3 findings/code/two-rr-lyrae-second-beat-led-for-a-while/verify.py"
   files:

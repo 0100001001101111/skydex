@@ -23,19 +23,13 @@ identifiers:
   - "DES J054202.63-412635.0"
   - "DES J054202.82-412639.3"
 images:
-  figure: findings/assets/euclid-dr1-columba-euclid-1-outer-halo-candidate/fig1_columba_imaging_residual.webp
+  cutouts:
+  - src: "findings/assets/euclid-dr1-columba-euclid-1-outer-halo-candidate/preview-stamp.webp"
+    label: "First panel: Euclid VIS 28 arcsec field (MER IDs + uncatalogued P01), VIS+H color, simultaneous PSF-subtracted residual, CTIO DECam griz with true DES centroids, reference systems, and 12 arcsec core zoom"
+    crosshair: false
+  figure: "findings/assets/euclid-dr1-columba-euclid-1-outer-halo-candidate/fig1_columba_imaging_residual.webp"
   crosshair: false
   scale_label: "Euclid DR1 VIS/H + simultaneous PSF residual + CTIO DECam griz with true DES centroids + 12 arcsec core blend zoom (P01) vs Fornax 7, Eridanus V, and Eridanus VI"
-  cutout_label: "Multi-Facility Imaging & PSF Residual, Empirical-Noise 4-Band CMD & Distance Sensitivity, Gaia8 PSF & Multi-Start Controls, and Audited Euclid DR1 Tile Census"
-  cutouts:
-    - src: findings/assets/euclid-dr1-columba-euclid-1-outer-halo-candidate/fig1_columba_imaging_residual.webp
-      label: "Euclid VIS 28 arcsec field (MER IDs + uncatalogued P01), VIS+H color, simultaneous PSF-subtracted residual, CTIO DECam griz with true DES centroids, reference systems, and 12 arcsec core zoom"
-    - src: findings/assets/euclid-dr1-columba-euclid-1-outer-halo-candidate/fig2_fourband_cmd_distance.webp
-      label: "Empirical blank-aperture Euclid CMD (12 H detections + 6 individual 2-sigma limits), optical DES DR2 + forced Legacy griz CMD (18/18 inside frame), unnormalized 4-band vs 2-band Delta ln L, and distance-conditional r_h vs M_V with Eridanus VI at 37 pc"
-    - src: findings/assets/euclid-dr1-columba-euclid-1-outer-halo-candidate/fig3_psf_controls_injections.webp
-      label: "VIS elliptical FWHM CDF (full range to 1.00), Gaia8-PSF outer ring excess A (67/67 extended galaxies vs 408 attenuated PSF injections), radial counts with extended background errors, and 200 multi-start controls + 100 local catalog injections"
-    - src: findings/assets/euclid-dr1-columba-euclid-1-outer-halo-candidate/fig4_dr1_census_vpos.webp
-      label: "Audited Euclid DR1 tile centers (10,375 cached + 615 extra DEEP; 136 matched peaks -> 69 canonical systems) and distance-conditional galactocentric radius vs Pawlowski+2021 VPOS plane angle"
 summary_rows:
   - label: structure & controls
     value: "TS = 67.28 (r_h = 7.97 arcsec, 0/200 ctrl)"
@@ -81,3 +75,9 @@ Calibrating aperture noise on `1,000` blank-sky apertures reveals **`3.77-3.94x`
 ## Reproducibility & Archive Links
 - **GitHub Release (`v1.0.0`, full 75-file offline bundle + 43 FITS + Astra R1-R3 audits):** [https://github.com/Belzedar94/columba-euclid-1-outer-halo-candidate/releases/tag/v1.0.0](https://github.com/Belzedar94/columba-euclid-1-outer-halo-candidate/releases/tag/v1.0.0)
 - **Permanent Zenodo Archive (DOI):** [10.5281/zenodo.25443515](https://doi.org/10.5281/zenodo.25443515)
+
+![Empirical blank-aperture Euclid CMD (12 H detections + 6 individual 2-sigma limits), optical DES DR2 + forced Legacy griz CMD (18/18 inside frame), unnormalized 4-band vs 2-band Delta ln L, and distance-conditional r_h vs M_V with Eridanus VI at 37 pc](findings/assets/euclid-dr1-columba-euclid-1-outer-halo-candidate/fig2_fourband_cmd_distance.webp)
+
+![VIS elliptical FWHM CDF (full range to 1.00), Gaia8-PSF outer ring excess A (67/67 extended galaxies vs 408 attenuated PSF injections), radial counts with extended background errors, and 200 multi-start controls + 100 local catalog injections](findings/assets/euclid-dr1-columba-euclid-1-outer-halo-candidate/fig3_psf_controls_injections.webp)
+
+![Audited Euclid DR1 tile centers (10,375 cached + 615 extra DEEP; 136 matched peaks -> 69 canonical systems) and distance-conditional galactocentric radius vs Pawlowski+2021 VPOS plane angle](findings/assets/euclid-dr1-columba-euclid-1-outer-halo-candidate/fig4_dr1_census_vpos.webp)

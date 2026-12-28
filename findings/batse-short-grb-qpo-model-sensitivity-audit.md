@@ -31,19 +31,9 @@ identifiers:
   - "GRB 960616 (BATSE Trigger 5502 / 4B 960616)"
   - "CGRO/BATSE TTE"
 images:
-  figure: findings/assets/batse-short-grb-qpo-model-sensitivity-audit/fig2_objective_comparison_and_cox_gp.webp
+  figure: "findings/assets/batse-short-grb-qpo-model-sensitivity-audit/fig2_objective_comparison_and_cox_gp.webp"
   crosshair: false
   scale_label: "GRB 910711, GRB 931101B, and GRB 960616: FFT autocorrelation, achieved profile vs core unbinned Poisson gain, and time-domain Cox-GP model reversal (M32 vs 2-QPO)"
-  cutout_label: "Smooth-Null Failure & Broadband Excess, Cox-GP Reversal, Blind Null vs Positive-Control Recovery (<=50 & <=100 Hz), and 68-Burst BATSE Catalog Robustness"
-  cutouts:
-    - src: findings/assets/batse-short-grb-qpo-model-sensitivity-audit/fig2_objective_comparison_and_cox_gp.webp
-      label: "Time-domain Cox-GP reversal: Matern-3/2 beats smooth (+20.78) and reverses GRB 910711 2-QPO preference to -10.66 (-16.62 additive; Laplace -10.10 / -15.93), alongside FFT autocorrelation & unbinned Poisson comparison"
-    - src: findings/assets/batse-short-grb-qpo-model-sensitivity-audit/fig1_raw_lightcurves_and_oob_excess.webp
-      label: "Smooth-null failure on GRB 910711 (Eq. 5 Pearson chi2=137.3/67, p=9.4e-7) and strong out-of-QPO-band broadband excess in both GRB 910711 (1.88x, p=4.2e-5) and GRB 960616 (2.03x, p=1.3e-12), plus exact 524-count GRB 931101B"
-    - src: findings/assets/batse-short-grb-qpo-model-sensitivity-audit/fig3_blind_null_vs_positive_controls.webp
-      label: "Blind positive controls & null calibration showing both <=50 Hz and <=100 Hz recovery (pure 2-QPO 59/60, damped HWHM 25/26 Hz 43/60 wins / 21<=50 / 34<=100 Hz; mixed M32+damped 10/60; GRB 931101B 15/60)"
-    - src: findings/assets/batse-short-grb-qpo-model-sensitivity-audit/fig4_batse_532_catalog_and_robustness.webp
-      label: "BATSE duration-table census (102 other <200 ms, 7 ED Table 2, 44 total <100 ms, 23 missing T90), 68-burst broadband scan, 65-burst stack, and LAD 4+5+6 / 2-FRED / GRB 960616 robustness matrix"
 summary_rows:
   - label: certified grade
     value: "S · E2 · [NULL] (Astra R5)"
@@ -77,3 +67,9 @@ summary_rows:
 - **Audited References:** Chirenti et al. (2023, *Nature* 613, 253), Chen et al. (2026, *ApJ* 998, 289), Tangmatitham & Nemiroff (2019, `arXiv:1903.05688`), Guedes et al. (2025, *ApJ* 983, 88), Huang, Lu & Liang (2025, `arXiv:2501.10034v2`), and Chen et al. (2026, *Sci. Adv.* 12, eaee6388).
 - **Permanent Zenodo Archive (`v1.0.0`, `37`-payload sealed `bundle_p2_v5/` + verbatim `ASTRA_AUDIT_R1-R5.md`):** [10.5281/zenodo.25628399](https://doi.org/10.5281/zenodo.25628399)
 - **Reproducible GitHub Release (`v1.0.0`, manifest SHA-256 `859dbb815291cf84f5aac5d508a1b6d66b0c532d4fb5fbfb9260ae6a914df8ba`):** [https://github.com/Belzedar94/batse-short-grb-qpo-model-sensitivity-audit/releases/tag/v1.0.0](https://github.com/Belzedar94/batse-short-grb-qpo-model-sensitivity-audit/releases/tag/v1.0.0)
+
+![Smooth-null failure on GRB 910711 (Eq. 5 Pearson chi2=137.3/67, p=9.4e-7) and strong out-of-QPO-band broadband excess in both GRB 910711 (1.88x, p=4.2e-5) and GRB 960616 (2.03x, p=1.3e-12), plus exact 524-count GRB 931101B](findings/assets/batse-short-grb-qpo-model-sensitivity-audit/fig1_raw_lightcurves_and_oob_excess.webp)
+
+![Blind positive controls & null calibration showing both <=50 Hz and <=100 Hz recovery (pure 2-QPO 59/60, damped HWHM 25/26 Hz 43/60 wins / 21<=50 / 34<=100 Hz; mixed M32+damped 10/60; GRB 931101B 15/60)](findings/assets/batse-short-grb-qpo-model-sensitivity-audit/fig3_blind_null_vs_positive_controls.webp)
+
+![BATSE duration-table census (102 other <200 ms, 7 ED Table 2, 44 total <100 ms, 23 missing T90), 68-burst broadband scan, 65-burst stack, and LAD 4+5+6 / 2-FRED / GRB 960616 robustness matrix](findings/assets/batse-short-grb-qpo-model-sensitivity-audit/fig4_batse_532_catalog_and_robustness.webp)

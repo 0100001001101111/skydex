@@ -50,17 +50,17 @@ identifiers:
   - "RL00k7V"
   - "RNT27"
 images:
+  cutouts:
+  - src: "findings/assets/eleven-multi-opp-archival-tno-locks-cfht-decam/preview-stamp.webp"
+    label: "First panel: Science, blank DR10 reference, and Sci − Ref cutouts (13.9″ × 13.9″) for extreme TNO 2025 LD3 (a = 95.20 AU) and bright dwarf-planet candidates 2025 MA352, 2025 OF345, 2025 NR190, and 2025 ND560"
+    crosshair: false
+  - src: "findings/assets/eleven-multi-opp-archival-tno-locks-cfht-decam/detached_and_high_i_blinkers.webp"
+    label: "Science, blank DR10 reference, and Sci − Ref cutouts (13.9″ × 13.9″) for detached, high-inclination, and multi-facility TNO locks 2025 NL192, 2025 NN191, 2025 MG352, 2025 NJ552, and 2025 OL344"
   crosshair: false
   fov_arcsec: 13.9
   scale_label: "13.9″ × 13.9″ North-up East-left (0.262″/px)"
-  cutout_label: "Representative Gaia DR3-registered archival CFHT (568) and CTIO/DECam (W84) cutouts paired with blank orthogonal Legacy Survey DR10 reference sky and difference frames, plus the 11-object DE441 dynamical (a, q) distribution and standalone blind 2026 X05 holdout residuals"
-  cutouts:
-    - src: findings/assets/eleven-multi-opp-archival-tno-locks-cfht-decam/etno_and_bright_dwarfs_blinkers.webp
-      label: "Science, blank DR10 reference, and Sci − Ref cutouts (13.9″ × 13.9″) for extreme TNO 2025 LD3 (a = 95.20 AU) and bright dwarf-planet candidates 2025 MA352, 2025 OF345, 2025 NR190, and 2025 ND560"
-    - src: findings/assets/eleven-multi-opp-archival-tno-locks-cfht-decam/detached_and_high_i_blinkers.webp
-      label: "Science, blank DR10 reference, and Sci − Ref cutouts (13.9″ × 13.9″) for detached, high-inclination, and multi-facility TNO locks 2025 NL192, 2025 NN191, 2025 MG352, 2025 NJ552, and 2025 OL344"
-    - src: findings/assets/eleven-multi-opp-archival-tno-locks-cfht-decam/orbits_and_blind2026_residuals.webp
-      label: "DE441 10-body barycentric (a, q, i) distribution and standalone blind 2026 X05 holdout residuals (0.29σ–0.98σ) with σ_a tightening factors (31×–23,567×) for all eleven TNOs"
+  figure: "findings/assets/eleven-multi-opp-archival-tno-locks-cfht-decam/etno_and_bright_dwarfs_blinkers.webp"
+  figure_caption: "Science, blank DR10 reference, and Sci − Ref cutouts (13.9″ × 13.9″) for extreme TNO 2025 LD3 (a = 95.20 AU) and bright dwarf-planet candidates 2025 MA352, 2025 OF345, 2025 NR190, and 2025 ND560"
 summary_rows:
   - label: "Extreme TNO Flagship"
     value: "2025 LD3 · a = 95.198 ± 0.011 AU (3 opps, 7.09 yr)"
@@ -271,3 +271,5 @@ All 11 TNOs lock onto 3–5-opposition DE441 barycentric orbits spanning `6.93�
 Prior 2026 `X05` second-opposition bridges are credited explicitly: G. Cerati (`arXiv:2611.38833v1` Table 2) for all 11; `@Belzedar94` (`findings/rubin-fink-146-tno-recoveries.md`) for `2025 LD3`, `2025 MA352`, `2025 OF345`, `2025 NR190`, `2025 NL192`, `2025 MG352`, and `2025 NC189`; and E. Alfaro and V. Sibilev (`community.lsst.org/t/13100`) for `2025 NR190`, `2025 ND560`, `2025 NN191`, and `2025 NC189` (none included pre-2025 observations).
 
 Four provenance disclosures accompany this release: (1) On `2025 NJ552`, Cerati (`anc/table1_not_confirmed.csv`) noted *"only one archival night kept by the joint fit"* with zero published astrometry; live WAMO confirms `RL00k7V` (`W84 2019`, `n = 9`, sharing the 2025 `X05` `trksub` prefix) remains `status = 'I'`, while our double `2017-07-27` CFHT `568` `w`-band detection is entirely novel. (2) On `2025 OL344`, the 69-min `2019-08-12` `W84` pair (`Δv = 0.151″/hr`) rules out MBA `2023 SV81` (`14.8″` and `25.8″` away); surname-only FITS `OBSERVER='Martinez-Vazquez'` (`2019B-0403`) is resolved to PI `C. E. Martinez-Vazquez`. (3) On `2025 NC189`, `RNT27` (`P_false = 4.3 × 10^-5`) shows a `±0.116″` RA slope consistent with `0.01 s` 80-column quantization at `V = 23.6` and blindly hits 2026 at `1.083″` (`0.33σ`). (4) CFHT QSO PSVs credit `PI_NAME` `R. Wainscoat` (`2025 ND560`/`2025 NJ552`; queue observers `P. Forshay`, `C. Wipper`) and `QOBSERVE` `C. Crowder` (`2025 NN191`), while `2021-08-18` `W84` frames preserve verbatim `W. Cerry`. All 17 PSVs are archived here on SkyDex pending MPC submission.
+
+![DE441 10-body barycentric (a, q, i) distribution and standalone blind 2026 X05 holdout residuals (0.29σ–0.98σ) with σ_a tightening factors (31×–23,567×) for all eleven TNOs](findings/assets/eleven-multi-opp-archival-tno-locks-cfht-decam/orbits_and_blind2026_residuals.webp)

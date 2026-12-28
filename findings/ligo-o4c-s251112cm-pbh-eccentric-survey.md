@@ -19,20 +19,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/ligo-o4c-s251112cm-pbh-eccentric-survey/figure.webp
+  figure: "findings/assets/ligo-o4c-s251112cm-pbh-eccentric-survey/figure.webp"
   figure_caption: "(a) S251112cm FP64 chirp-mass profile (M_c = 0.275892 M_sun, net SNR = 9.66, ~2σ marginal). (b) Disjoint frequency-octave SNR (coherent above 50 Hz; noise in 20–50 Hz). (c) Combined O4a–O4c (4,505.4 hr) 90% C.L. f_PBH exclusion (< 11.54% to < 0.78%). (d) Combined O4a–O4c (4,544.5 hr) 90% C.L. missed eccentric/precessing BBH rate limits R_90."
   crosshair: false
   scale_label: "LIGO O4c S251112cm audit and combined O4a+O4b+O4c sub-solar PBH & eccentric/precessing BBH bounds"
-  cutout_label: "S251112cm FP64 traces, H1/L1/V1 Q-transforms, O4c time-slide backgrounds, and 60 Hz veto"
-  cutouts:
-    - src: findings/assets/ligo-o4c-s251112cm-pbh-eccentric-survey/s251112cm_mf_chi2.webp
-      label: "S251112cm FP64 [28, 1800] Hz matched-filter |SNR(t)| trace, 16-band Allen χ²_r, M_c profile, and disjoint octaves"
-    - src: findings/assets/ligo-o4c-s251112cm-pbh-eccentric-survey/s251112cm_qtransform.webp
-      label: "S251112cm H1, L1, and V1 whitened strain and Q=8 / Q=48 spectrograms confirming glitch-free stationary background"
-    - src: findings/assets/ligo-o4c-s251112cm-pbh-eccentric-survey/o4c_timeslides.webp
-      label: "O4c empirical time-slide cumulative rate distributions (318.6 yr PBH & 682.7 yr eccentric/precessing BBH)"
-    - src: findings/assets/ligo-o4c-s251112cm-pbh-eccentric-survey/o4c_unmatched01_veto.webp
-      label: "Loudest unmatched O4c trigger (GPS 1440386153.352, rw = 10.75) vetoed as persistent L1 60 Hz AC mains line"
 coords: null
 identifiers:
   - "S251112cm"
@@ -137,3 +127,11 @@ Across `2,964` coincident O4c 4,096 s pairs (`2,738` clean; `172` alignment mism
 ## Discussion
 
 Three caveats apply. First, `S251112cm` cannot be confirmed or ruled out from O4c strain alone (`~2σ` trials-corrected); resolving the sub-solar population requires additional O5 detections or full-band Bayesian noise-model evidence. Second, `f_PBH` assumes a monochromatic mass function with Raidal et al. (2019) / LVK O3b cluster suppression ($S_{\rm supp} = 0.24$) and analytic O4 horizon scaling (`~20%–30%` systematic uncertainty), excluding single-detector segments, `226` non-coincident/alignment/I/O-truncated pairs, and $e_{20\text{Hz}} > 0.45$ binaries. Third, testing intrinsic eccentricity on cataloged mergers like `GW250830_102418-v1` (`+1.15σ`) requires dedicated trials-corrected Bayesian PE with `SEOBNRv5EHM`.
+
+![S251112cm FP64  28, 1800  Hz matched-filter |SNR(t)| trace, 16-band Allen χ²_r, M_c profile, and disjoint octaves](findings/assets/ligo-o4c-s251112cm-pbh-eccentric-survey/s251112cm_mf_chi2.webp)
+
+![S251112cm H1, L1, and V1 whitened strain and Q=8 / Q=48 spectrograms confirming glitch-free stationary background](findings/assets/ligo-o4c-s251112cm-pbh-eccentric-survey/s251112cm_qtransform.webp)
+
+![O4c empirical time-slide cumulative rate distributions (318.6 yr PBH & 682.7 yr eccentric/precessing BBH)](findings/assets/ligo-o4c-s251112cm-pbh-eccentric-survey/o4c_timeslides.webp)
+
+![Loudest unmatched O4c trigger (GPS 1440386153.352, rw = 10.75) vetoed as persistent L1 60 Hz AC mains line](findings/assets/ligo-o4c-s251112cm-pbh-eccentric-survey/o4c_unmatched01_veto.webp)

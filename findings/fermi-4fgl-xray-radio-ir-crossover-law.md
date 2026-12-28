@@ -33,19 +33,9 @@ identifiers:
   - "4FGL J1111.5+3455"
   - "Fermi-LAT 4FGL-DR4 (3,584 sources)"
 images:
-  figure: findings/assets/fermi-4fgl-xray-radio-ir-crossover-law/fig1_sign_reversal_phase_transition.webp
+  figure: "findings/assets/fermi-4fgl-xray-radio-ir-crossover-law/fig1_sign_reversal_phase_transition.webp"
   crosshair: false
   scale_label: "Disjoint Hemisphere Conditional X-Ray vs GeV Spectral-Index Slope Reversal (eRASS1 West N=1,377 & 2SXPS East N=805)"
-  cutout_label: "Sign Reversal Across Surveys, Paired Energy Crossover Ladder, Zero-Shot Transfers & Rival Models, and Adversarial Mocks & Outliers"
-  cutouts:
-    - src: findings/assets/fermi-4fgl-xray-radio-ir-crossover-law/fig1_sign_reversal_phase_transition.webp
-      label: "Fig 1: Conditional X-ray vs Gamma_GeV partial slope reversal across low-energy state s_pc1 in source-disjoint West eRASS1 (N=1,377, dBIC=+217.69) and East 2SXPS (N=805, dBIC=+172.20)"
-    - src: findings/assets/fermi-4fgl-xray-radio-ir-crossover-law/fig2_energy_crossover_ladder.webp
-      label: "Fig 2: Paired soft-to-hard X-ray sigmoid center shifts in 2SXPS HB-SB (+0.250 +/- 0.074, 0/200 <= 0) and eRASS1 p4-p1 (+0.366 +/- 0.150, 0/200 <= 0), plus AllWISE ABC parent resampling"
-    - src: findings/assets/fermi-4fgl-xray-radio-ir-crossover-law/fig3_zeroshot_transfers_and_models.webp
-      label: "Fig 3: Unadjusted cross-hemisphere zero-shot transfers (West->East +0.174, East->West +0.161, 5XMM +0.241, NVSS->SUMSS +0.302) and common-baseline OOF comparison including M_AddGamma"
-    - src: findings/assets/fermi-4fgl-xray-radio-ir-crossover-law/fig4_adversarial_mocks_and_outliers.webp
-      label: "Fig 4: 500 declared adversarial null mocks (0/500 > 10, max -3.324), catalog availability flips (eRASS1 & ROSAT 2RXS), and top dual-observatory decoupled outliers"
 summary_rows:
   - label: certified grade
     value: "A · E2 · [PHYS] (Astra R10)"
@@ -82,3 +72,9 @@ summary_rows:
 - **Prior Art & Credits:** Builds on foundational blazar sequence and multi-survey studies including Ghisellini et al. (2017, *MNRAS* 469, 255), Marchesini et al. (2020, *A&A* 638, A128), and the BlazEr1 eROSITA study (arXiv:2510.25589), with data from the Fermi-LAT, SRG/eROSITA, Swift-XRT/BAT, XMM-Newton, Chandra CSC 2.2, ROSAT, NVSS, SUMSS, LoTSS DR3, Milliquas v8, AllWISE, and Gaia DR3 archives.
 - **Permanent Zenodo Archive (`v1.0.0`, `25`-payload sealed `bundle_p2_v10/` + verbatim `ASTRA_AUDIT_R1-R10.md`):** [10.5281/zenodo.25698738](https://doi.org/10.5281/zenodo.25698738)
 - **Reproducible GitHub Release (`v1.0.0`, manifest SHA-256 `141e0492b9243c7e8f844b1954ddeb4a281f11e59e56dd38ad62d9e8b2f234e6`):** [https://github.com/Belzedar94/fermi-4fgl-xray-radio-ir-crossover-law/releases/tag/v1.0.0](https://github.com/Belzedar94/fermi-4fgl-xray-radio-ir-crossover-law/releases/tag/v1.0.0)
+
+![Fig 2: Paired soft-to-hard X-ray sigmoid center shifts in 2SXPS HB-SB (+0.250 +/- 0.074, 0/200 <= 0) and eRASS1 p4-p1 (+0.366 +/- 0.150, 0/200 <= 0), plus AllWISE ABC parent resampling](findings/assets/fermi-4fgl-xray-radio-ir-crossover-law/fig2_energy_crossover_ladder.webp)
+
+![Fig 3: Unadjusted cross-hemisphere zero-shot transfers (West->East +0.174, East->West +0.161, 5XMM +0.241, NVSS->SUMSS +0.302) and common-baseline OOF comparison including M_AddGamma](findings/assets/fermi-4fgl-xray-radio-ir-crossover-law/fig3_zeroshot_transfers_and_models.webp)
+
+![Fig 4: 500 declared adversarial null mocks (0/500 > 10, max -3.324), catalog availability flips (eRASS1 & ROSAT 2RXS), and top dual-observatory decoupled outliers](findings/assets/fermi-4fgl-xray-radio-ir-crossover-law/fig4_adversarial_mocks_and_outliers.webp)

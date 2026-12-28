@@ -21,22 +21,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/gaia-dr4-eclipse-photocenter-jupiter-audits/jupiter_systematics_and_gr.webp
+  figure: "findings/assets/gaia-dr4-eclipse-photocenter-jupiter-audits/jupiter_systematics_and_gr.webp"
   figure_caption: "Gaia DR4 Jupiter gravitational light-bending audit across 158 ecliptic files (80,642 transits): near-planet glare completeness, noise inflation, 3-6 R_J trailing (-3.60 sigma) vs leading (-0.08 sigma; difference -2.23 sigma) residuals, and b >= 10 R_J gamma_Jup = 0.9968 +/- 0.0059 vs 8 shifted-Jupiter nulls and VLBI benchmarks (Li et al. 2022; Fomalont & Kopeikin 2003)."
   crosshair: false
-  cutout_label: "Gaia DR4 precision astrometric-photometric audits"
   scale_label: "172 conflict eclipsers · 10,063 Orb+SB1 pairs · 158 ecliptic files (80,642 Jupiter transits)"
-  cutouts:
-    - src: findings/assets/gaia-dr4-eclipse-photocenter-jupiter-audits/eclipse_fold_and_inclination_audit.webp
-      label: "Part 1: 172 period-conflict eclipsing binaries (89/125 = 71.2% exact astrometric conjunctions; 96/125 = 76.8% on P_ast) and N=129 clean detached inclination calibration (0.88x Gaussian scale, 2/129 grazing-corrected >3-sigma outliers)"
-    - src: findings/assets/gaia-dr4-eclipse-photocenter-jupiter-audits/gallery_top12_orbit_locked.webp
-      label: "Part 1 gallery: top 12 newly confirmed orbit-locked eclipses folded on zero-free-parameter Gaia DR4 astrometric ephemerides across Gaia G, ZTF DR24, and TESS"
-    - src: findings/assets/gaia-dr4-eclipse-photocenter-jupiter-audits/refuted_dark_impostor_eclipses.webp
-      label: "Part 1 refutations: six astrometric dark-companion candidates (M2 = 1.79-7.84 Msun) exhibiting 20%-45% orbit-locked eclipses in Gaia G and TESS"
-    - src: findings/assets/gaia-dr4-eclipse-photocenter-jupiter-audits/photocenter_rv_zp_audit.webp
-      label: "Part 2: Photocenter-to-RV audit (10,063 unbiased Orbital+SB1 pairs, 718 Orbital+SB2 controls, 393 high-mass pairs) confirming the documented +0.05772 mas parallax correction in gaiadr4.nss_masses (ESA DR4 §11.9.2), 27.7% triple-orbit mismatches, and 31.0% negative ESA fluxratio values"
-    - src: findings/assets/gaia-dr4-eclipse-photocenter-jupiter-audits/jupiter_systematics_and_gr.webp
-      label: "Part 3: Gaia DR4 Jupiter gravitational light-bending audit (158 ecliptic files, 80,642 transits) examining near-planet glare residuals and measuring b >= 10 R_J gamma_Jup = 0.9968 +/- 0.0059"
 coords: null
 summary_rows:
   - label: Orbit-locked eclipses
@@ -236,3 +224,11 @@ python3 findings/code/gaia-dr4-eclipse-photocenter-jupiter-audits/reproduce.py
 ```
 
 This script verifies all Part 1 conflict fold counts and `N = 129` inclination pulls, directly recomputes the Part 2 `+0.05772 mas` parallax zero-point closure improvement on the `393`-pair table, directly recomputes the Part 3 `0-3 R_J` glare pull and `3-6 R_J` trailing-vs-leading CCD recovery bias from the `921` inner Jupiter transits, and confirms the combined calibrated `gamma_Jup = 0.9968 +/- 0.0059` bound.
+
+![Part 1: 172 period-conflict eclipsing binaries (89/125 = 71.2% exact astrometric conjunctions; 96/125 = 76.8% on P_ast) and N=129 clean detached inclination calibration (0.88x Gaussian scale, 2/129 grazing-corrected >3-sigma outliers)](findings/assets/gaia-dr4-eclipse-photocenter-jupiter-audits/eclipse_fold_and_inclination_audit.webp)
+
+![Part 1 gallery: top 12 newly confirmed orbit-locked eclipses folded on zero-free-parameter Gaia DR4 astrometric ephemerides across Gaia G, ZTF DR24, and TESS](findings/assets/gaia-dr4-eclipse-photocenter-jupiter-audits/gallery_top12_orbit_locked.webp)
+
+![Part 1 refutations: six astrometric dark-companion candidates (M2 = 1.79-7.84 Msun) exhibiting 20%-45% orbit-locked eclipses in Gaia G and TESS](findings/assets/gaia-dr4-eclipse-photocenter-jupiter-audits/refuted_dark_impostor_eclipses.webp)
+
+![Part 2: Photocenter-to-RV audit (10,063 unbiased Orbital+SB1 pairs, 718 Orbital+SB2 controls, 393 high-mass pairs) confirming the documented +0.05772 mas parallax correction in gaiadr4.nss_masses (ESA DR4 §11.9.2), 27.7% triple-orbit mismatches, and 31.0% negative ESA fluxratio values](findings/assets/gaia-dr4-eclipse-photocenter-jupiter-audits/photocenter_rv_zp_audit.webp)

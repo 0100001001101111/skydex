@@ -38,17 +38,15 @@ identifiers:
   - "2017 DD162"
   - "K17DG2D"
 images:
+  cutouts:
+  - src: "findings/assets/seven-eso-paranal-kids-dr5-multi-opposition-tno-locks/preview-stamp.webp"
+    label: "First panel: Flagship multi-opposition ESO X11 KiDS DR5 detections for distant TNO 2019 GZ129 (2017 r + g), 3-opp ITF lock Gqxe1M5+H260156 (2016 g + 2019 r), and ETNO 2026 GB29 (2018 i) paired with blank Legacy Survey DR10 references and Sci − Ref"
+    crosshair: false
   crosshair: false
   fov_arcsec: 12.6
   scale_label: "12.6″ × 12.6″ North-up East-left ESO VST/OmegaCAM (X11) KiDS DR5 cutouts"
-  cutout_label: "Single-OB 5-dither ESO X11 KiDS DR5 cutouts paired with blank Legacy Survey DR10 checks and Sci − Ref for flagship targets (2019 GZ129, Gqxe1M5+H260156, 2026 GB29) and four detached KBOs (2021 LA59, 2014 WC556, 2017 BC232, 2017 DD162), plus 3-panel DE441 LOOO, trailing-PA, and (a, q) dynamical summary"
-  cutouts:
-    - src: findings/assets/seven-eso-paranal-kids-dr5-multi-opposition-tno-locks/eso_kids_flagship_cutouts.webp
-      label: "Flagship multi-opposition ESO X11 KiDS DR5 detections for distant TNO 2019 GZ129 (2017 r + g), 3-opp ITF lock Gqxe1M5+H260156 (2016 g + 2019 r), and ETNO 2026 GB29 (2018 i) paired with blank Legacy Survey DR10 references and Sci − Ref"
-    - src: findings/assets/seven-eso-paranal-kids-dr5-multi-opposition-tno-locks/eso_kids_detached_cutouts.webp
-      label: "Four detached multi-opposition KBO locks (q = 42.1–43.8 AU): 2021 LA59 (2014 g + 2018 i), 2014 WC556 (2015 g + r), 2017 BC232 (2018 r), and 2017 DD162 (2016 r + 2018 r) paired with blank Legacy Survey DR10 references and Sci − Ref"
-    - src: findings/assets/seven-eso-paranal-kids-dr5-multi-opposition-tno-locks/eso_kids_de441_looo_provenance.webp
-      label: "Three-panel provenance summary: (a) 10-body DE441 cold-start LOOO significance and joint RMS_1D across all 7 locks, (b) single-OB 5-dither PSF trailing PA alignment against DE441 sky velocity across all 7 trailed detections (6/7 within ΔPA = 0.9°–10.4°; 2017 BC232 20.7°), and (c) outer Solar System (a, q) dynamical map"
+  figure: "findings/assets/seven-eso-paranal-kids-dr5-multi-opposition-tno-locks/eso_kids_flagship_cutouts.webp"
+  figure_caption: "Flagship multi-opposition ESO X11 KiDS DR5 detections for distant TNO 2019 GZ129 (2017 r + g), 3-opp ITF lock Gqxe1M5+H260156 (2016 g + 2019 r), and ETNO 2026 GB29 (2018 i) paired with blank Legacy Survey DR10 references and Sci − Ref"
 summary_rows:
   - label: "2019 GZ129 (Distant r ≥ 60 AU)"
     value: "3 → 4 opp (3.88 yr) · a = 63.004 ± 0.035 AU · q = 38.961 AU"
@@ -176,3 +174,7 @@ All twelve detections sit cleanly on blank **Legacy Survey DR10** static sky (`p
 ## Discussion and Attribution
 
 Archival imaging originates from **ESO Paranal `VST/OmegaCAM` (`X11`) KiDS DR5** (PI **K. Kuijken** & KiDS Consortium; Kuijken et al. 2019; Wright et al. 2024), calibrated with **Gaia DR3** and **Legacy Survey DR10**. Original discoveries and anchor astrometry are credited to **S. S. Sheppard (`807 .`, `MPS 1528479`, with `G37`/`304`)** for `2019 GZ129`; **F. Valdes (`W84 !`)** and **S. Urakawa / COIAS (`T09 4`)** for `Gqxe1M5+H260156` (upgrading PR `#3135`); **Vera C. Rubin Observatory LSST (`X05 2`)** and **F. Valdes (`W84 !`)** for `2026 GB29`; **M. Alexandersen / CLASSY (`T14 (`)** for `2021 LA59`; **P. H. Bernardinelli / DES (`W84 (`, `MPS 1124247/1445894`)** for `2014 WC556`; **S. Urakawa / COIAS (`T09 4`)** and **L. H. Wasserman (`G37 1`, `MPS 2156940/2179076/2203109/2214292`)** for `2017 BC232`; and **S. Urakawa / COIAS (`T09 4`, `MPS 2156956/2179088`)** for `2017 DD162`. All seven `archcheck --strict-public` `0E/0W` ADES 2022 `X11` PSVs are released openly here with `verify.py` (not submitted live to MPC).
+
+![Four detached multi-opposition KBO locks (q = 42.1–43.8 AU): 2021 LA59 (2014 g + 2018 i), 2014 WC556 (2015 g + r), 2017 BC232 (2018 r), and 2017 DD162 (2016 r + 2018 r) paired with blank Legacy Survey DR10 references and Sci − Ref](findings/assets/seven-eso-paranal-kids-dr5-multi-opposition-tno-locks/eso_kids_detached_cutouts.webp)
+
+![Three-panel provenance summary: (a) 10-body DE441 cold-start LOOO significance and joint RMS_1D across all 7 locks, (b) single-OB 5-dither PSF trailing PA alignment against DE441 sky velocity across all 7 trailed detections (6/7 within ΔPA = 0.9°–10.4°; 2017 BC232 20.7°), and (c) outer Solar System (a, q) dynamical map](findings/assets/seven-eso-paranal-kids-dr5-multi-opposition-tno-locks/eso_kids_de441_looo_provenance.webp)

@@ -29,11 +29,12 @@ identifiers:
   - "Gaia DR4 4782630836409949824"
 viewer: data-plot
 images:
-  figure: findings/assets/gaia-dr4-gating-bias-conf2-bh-and-gams-audit/figure_note1_bhoi_gating.webp
-  figure_caption: "Gaia DR4 conf=2 black-hole and involuntary gating audit: (A) raw AGIS chi2(e) for leaked BHOI-027; (B) phase-folded Gaia G ellipsoidal light curves for unflagged stripped-giant impostors BHOI-065 and BHOI-108; (C) 49.50% periastron blind gap on BHOI-126; (D) conf=1 rho_K calibration (11/11 in [0.92, 1.25]) vs six conf=2 outliers and the BHOI-099 SEP brown-dwarf degeneracy; (E) non-monotonic negative AL shift across faint 1D-window gates 7-12 vs flat ungated controls; (F) gate-clean rX2_tr remediation separating AGIS poisoning from unmasked all-CCD blowups and genuine failure 280724014566945536."
   cutouts:
-    - src: findings/assets/gaia-dr4-gating-bias-conf2-bh-and-gams-audit/figure_note2_gams_fits.webp
-      label: "Live GAMS v0.0 RV calibration (0/303 flat-RV kills), 13 EB/SB2 impostors, all-sky 3:1 twin 5952859375595362944, and optical FITS plates of WD+NS blends, Gaia NS1, and Priority-A follow-up targets"
+  - src: "findings/assets/gaia-dr4-gating-bias-conf2-bh-and-gams-audit/preview-stamp.webp"
+    label: "First panel: Live GAMS v0.0 RV calibration (0/303 flat-RV kills), 13 EB/SB2 impostors, all-sky 3:1 twin 5952859375595362944, and optical FITS plates of WD+NS blends, Gaia NS1, and Priority-A follow-up targets"
+    crosshair: false
+  figure: "findings/assets/gaia-dr4-gating-bias-conf2-bh-and-gams-audit/figure_note1_bhoi_gating.webp"
+  figure_caption: "Gaia DR4 conf=2 black-hole and involuntary gating audit: (A) raw AGIS chi2(e) for leaked BHOI-027; (B) phase-folded Gaia G ellipsoidal light curves for unflagged stripped-giant impostors BHOI-065 and BHOI-108; (C) 49.50% periastron blind gap on BHOI-126; (D) conf=1 rho_K calibration (11/11 in [0.92, 1.25]) vs six conf=2 outliers and the BHOI-099 SEP brown-dwarf degeneracy; (E) non-monotonic negative AL shift across faint 1D-window gates 7-12 vs flat ungated controls; (F) gate-clean rX2_tr remediation separating AGIS poisoning from unmasked all-CCD blowups and genuine failure 280724014566945536."
 summary_rows:
   - label: "Gaia DR4 gating bias"
     value: "-4.3 to -13.2 mas (38.3% AGIS-used)"
@@ -143,3 +144,5 @@ Zero of `44` audited `conf=3` rows are rescued (nearest miss `BHOI-055` is disqu
 ## 3. Live GAMS v0.0, All-Sky `AstroSpectroSB1`, and 12 Follow-Up Targets
 
 Exact `sin(i)` eccentric-MC RV simulation yields `0/303` flat-RV kills across live GAMS `Orbital` targets (`0/452` `AstroSpectroSB1` controls; `202` standalone `rvs_two_body_orbit` matches at median `K1_spec/K1_astro = 0.96`). However, live GAMS `q_nss41 = True` retains `13` non-compact impostors (`10` non-pulsating diluted-eclipse `1.7` to `9.3%` triple EBs + `3` high-`dl` `45` to `100%` SB2s, keeping `4` cautions separate), `2` RV-glitch kills (`BHOI-027` and `397900824164775040`, where raw CCDs and standalone RVS collapse `1.64` to `0.45-0.55 Msun`, 100% LOO), and drops `Gaia NS1` (`6328149636482597888`) via `m1_flag_m`. All-sky `AstroSpectroSB1` screening finds `18` non-BHOI kills (`0/10` control FP), led by exact `BHOI-123` 3:1 harmonic twin `5952859375595362944` (`384.3 d` RVS + acceleration beats `122.8 d` by `dchi2 = +432.0`, `M2: 1.52` to `0.68 Msun`, 100% LOO). Auditing GAMS `no_m1`/`m1_flag_m` gaps surfaces `15` isolated dark-remnant orbits (`rX2_tr = 0.74` to `1.39`, zero hits across 12 Dec 2026 arXiv tarballs, Zenodo, arXiv API, CrossRef, and VizieR; `3` Priority-B rows now appear on Skydex and are excluded), leaving `12` zero-Skydex-overlap follow-up targets including all `6/6` Priority-A systems led by high-latitude `4782630836409949824` (`b = -45.4 deg`, `P = 617.5 d`, `M2 = 1.82 Msun`, `14.3x` twin-MS; ground RVs and `< 0.3"` AO/speckle required to confirm dark nature).
+
+![Live GAMS v0.0 RV calibration (0/303 flat-RV kills), 13 EB/SB2 impostors, all-sky 3:1 twin 5952859375595362944, and optical FITS plates of WD+NS blends, Gaia NS1, and Priority-A follow-up targets](findings/assets/gaia-dr4-gating-bias-conf2-bh-and-gams-audit/figure_note2_gams_fits.webp)

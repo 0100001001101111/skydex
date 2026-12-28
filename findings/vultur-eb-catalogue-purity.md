@@ -11,32 +11,11 @@ discoverer: "Gilang Adam (@bO-05)"
 discovered_date: "2026-12-14"
 viewer: figure
 images:
-  cutout: null
-  cutout_label: null
   fov_arcsec: 126
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  cutouts:
-    - src: findings/assets/vultur-eb-catalogue-purity/purity_by_stratum.png
-      label: "Signal purity vs localised purity by stratum, both catalogues"
-    - src: findings/assets/vultur-eb-catalogue-purity/psf_offsets.png
-      label: "PSF offset distributions, catalogue credible vs known-EB controls"
-    - src: findings/assets/vultur-eb-catalogue-purity/asassn_purity_by_stratum.png
-      label: "ASAS-SN signal vs localised purity by type and probability stratum"
-    - src: findings/assets/vultur-eb-catalogue-purity/vsx_purity_by_stratum.png
-      label: "VSX signal vs localised purity by type and MagMax stratum"
-    - src: findings/assets/vultur-eb-catalogue-purity/gaia_purity_by_stratum.png
-      label: "Gaia DR4 ECL signal vs localised purity by prob_ecl, plus gate-leakage control"
-    - src: findings/assets/vultur-eb-catalogue-purity/prsa_purity_by_morph.png
-      label: "Prsa control catalogue credible vs localised fraction by Morph"
-    - src: findings/assets/vultur-eb-catalogue-purity/ogle_purity_by_stratum.png
-      label: "OGLE bulge signal vs localised purity by type and Imag, auditable subset"
-    - src: findings/assets/vultur-eb-catalogue-purity/chen_purity_by_stratum.png
-      label: "Chen ZTF signal vs blend-risk-clean purity by type and rmag (Gaia neighbour, not PSF)"
-    - src: findings/assets/vultur-eb-catalogue-purity/kepler_purity_by_morph.png
-      label: "Kepler signal vs localised purity by morph and period, TPF localisation"
-  figure: findings/assets/vultur-eb-catalogue-purity/purity_by_stratum.png
+  figure: "findings/assets/vultur-eb-catalogue-purity/purity_by_stratum.png"
   figure_caption: "Signal purity near 0.6 in both lists; localised purity collapses for Kostov"
 coords:
   ra_deg: 159.766646
@@ -582,3 +561,19 @@ target pixel at 4 arcsec pixels, not the TESS PSF fit; its
 phase-shift clean rate includes genuine secondary/ellipsoidal
 signal. Novelty recheck at
 submission hour; Skydex main moves hourly.
+
+![PSF offset distributions, catalogue credible vs known-EB controls](findings/assets/vultur-eb-catalogue-purity/psf_offsets.png)
+
+![ASAS-SN signal vs localised purity by type and probability stratum](findings/assets/vultur-eb-catalogue-purity/asassn_purity_by_stratum.png)
+
+![VSX signal vs localised purity by type and MagMax stratum](findings/assets/vultur-eb-catalogue-purity/vsx_purity_by_stratum.png)
+
+![Gaia DR4 ECL signal vs localised purity by prob_ecl, plus gate-leakage control](findings/assets/vultur-eb-catalogue-purity/gaia_purity_by_stratum.png)
+
+![Prsa control catalogue credible vs localised fraction by Morph](findings/assets/vultur-eb-catalogue-purity/prsa_purity_by_morph.png)
+
+![OGLE bulge signal vs localised purity by type and Imag, auditable subset](findings/assets/vultur-eb-catalogue-purity/ogle_purity_by_stratum.png)
+
+![Chen ZTF signal vs blend-risk-clean purity by type and rmag (Gaia neighbour, not PSF)](findings/assets/vultur-eb-catalogue-purity/chen_purity_by_stratum.png)
+
+![Kepler signal vs localised purity by morph and period, TPF localisation](findings/assets/vultur-eb-catalogue-purity/kepler_purity_by_morph.png)

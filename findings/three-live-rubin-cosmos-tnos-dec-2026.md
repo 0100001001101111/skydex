@@ -26,17 +26,15 @@ identifiers:
   - "NVST6003"
   - "NVST6004"
 images:
+  cutouts:
+  - src: "findings/assets/three-live-rubin-cosmos-tnos-dec-2026/preview-stamp.webp"
+    label: "First panel: NVST6001 · 5 nights (65 obs, 13.01 d) · r_bary 42.05 AU · i 15.31° · a ≥ 44 AU"
+    crosshair: false
   crosshair: false
   fov_arcsec: 4.2
   scale_label: "4.2″ × 4.2″ North-up East-left (Science | Template | Difference)"
-  cutout_label: "Five-night Vera C. Rubin Observatory (X05) Science, Template, and Difference cutouts for NVST6001, NVST6003, and NVST6004"
-  cutouts:
-    - src: findings/assets/three-live-rubin-cosmos-tnos-dec-2026/nvst6001_5n.webp
-      label: "NVST6001 · 5 nights (65 obs, 13.01 d) · r_bary 42.05 AU · i 15.31° · a ≥ 44 AU"
-    - src: findings/assets/three-live-rubin-cosmos-tnos-dec-2026/nvst6003_5n.webp
-      label: "NVST6003 · 5 nights (36 obs, 11.04 d) · r_bary 44.93 AU · i 26.70° · a ≥ 70 AU"
-    - src: findings/assets/three-live-rubin-cosmos-tnos-dec-2026/nvst6004_5n.webp
-      label: "NVST6004 · 5 nights (38 obs, 11.05 d) · r_bary 46.38 AU · i 12.81° · classical KBO"
+  figure: "findings/assets/three-live-rubin-cosmos-tnos-dec-2026/nvst6001_5n.webp"
+  figure_caption: "NVST6001 · 5 nights (65 obs, 13.01 d) · r_bary 42.05 AU · i 15.31° · a ≥ 44 AU"
 summary_rows:
   - label: "Sample"
     value: "3 COSMOS TNOs (139 obs)"
@@ -142,3 +140,7 @@ All three worlds lie firmly beyond Neptune at 42.05–46.38 AU, rejecting main-b
 ## Discussion
 
 Over 11–13 day arcs, distance and orbital plane are tightly constrained while upper semimajor-axis tails remain degenerate: NVST6001 matches a mildly eccentric classical KBO (a = 44.0 AU, e = 0.11, Δχ² = 0.00), NVST6004 fits a near-circular classical orbit (a = 46.8 AU, e = 0.02, Δχ² = +0.08), and only high-inclination NVST6003 rules out a ≤ 65 AU (>40σ, Δχ² = +1,679), indicating a scattered or detached orbit with a ≥ 70 AU. All three ADES 2022 PSVs pass all 21 Rubin SARC format/parity rules and live MPC submit_psv_test validation (zero warnings) at five nights (χ²/dof = 0.65–0.84 ≤ 2.0); one additional COSMOS night within 30 days will reach the 6-night SARC tno-window threshold for signing and MPC submission, and early 2027 arcs will unlock HSC-SSP UltraDeep and DECam precovery (especially for NVST6004, 0.69° from COSMOS center).
+
+![NVST6003 · 5 nights (36 obs, 11.04 d) · r_bary 44.93 AU · i 26.70° · a ≥ 70 AU](findings/assets/three-live-rubin-cosmos-tnos-dec-2026/nvst6003_5n.webp)
+
+![NVST6004 · 5 nights (38 obs, 11.05 d) · r_bary 46.38 AU · i 12.81° · classical KBO](findings/assets/three-live-rubin-cosmos-tnos-dec-2026/nvst6004_5n.webp)

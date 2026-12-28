@@ -11,20 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-commissioning-icl-search-limits/profiles_excess.webp
-    label: 'Masked F158 excess surface brightness vs radius for all 19 frozen clusters (red dotted line = validated radius Rvalid; errors from offset-control scatter)'
-  - src: findings/assets/roman-commissioning-icl-search-limits/injection_recovery.webp
-    label: 'Recovery of injected exponential diffuse components at offset-control centres, vs injected flux as a fraction of cluster catalogue flux'
   crosshair: false
   fov_arcsec: 240
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: 240 arcsec across
-  figure: null
-  figure_caption: null
+  scale_label: "240 arcsec across"
+  figure: "findings/assets/roman-commissioning-icl-search-limits/profiles_excess.webp"
+  figure_caption: "Masked F158 excess surface brightness vs radius for all 19 frozen clusters (red dotted line = validated radius Rvalid; errors from offset-control scatter)"
 coords:
   ra_deg: 52.7347
   dec_deg: -52.4720
@@ -36,38 +29,21 @@ identifiers:
 - Roman WFI program 1084
 - Abell 3128 (ACT-CL J0330.9-5228)
 summary_rows:
-- label: Clusters measured
-  value: '19: Abell 3128 (1061) + 18 wave-1 matched known clusters (14x1049, 1x1062, 3x1084)'
-  dim: centres/radii frozen in RULES.md before any profile was measured; matched set deduplicated by SIMBAD name
-- label: Clean ICL excess (frozen criteria)
-  value: '1 of 19 passing'
-  dim: 'Abell 3128: no pass; pass needs >3 sigma integrated, >=2 inner bins >2 sigma, >=3/4 quadrants positive, second filter positive where measured'
-- label: ICL fractions (passing clusters)
-  value: '- 1049_[KLI2012]_490 (program 1049): Rvalid 290 arcsec, integrated excess 6.06 sigma, frac 0.532'
-  dim: diffuse flux within Rvalid over catalogue light plus diffuse flux; catalogue light includes stars (conservative). A fraction is claimed only under the frozen >=2-passing-or-primary rule (see claim)
-- label: 95% limits (non-passing clusters)
-  value: '- Abell3128 (program 1061): Rvalid 450 arcsec, integrated excess 1.84 sigma, f95 0.0448
-- 1049_AK3_J095940.32+023112 (program 1049): Rvalid 290 arcsec, integrated excess 4.31 sigma, f95 0.741
-- 1049_HIROCS_J100103.2+024546 (program 1049): Rvalid 290 arcsec, integrated excess 1.34 sigma, f95 0.856
-- 1049_XMMXCS_J100012.3+021246.7 (program 1049): Rvalid 290 arcsec, integrated excess 1.07 sigma, f95 0.145
-- 1049_[FGH2007]_84 (program 1049): Rvalid 290 arcsec, integrated excess 1.56 sigma, f95 0.127
-- 1049_[KLI2012]_112 (program 1049): Rvalid 290 arcsec, integrated excess -0.12 sigma, f95 0.325
-- 1049_[KLI2012]_1216 (program 1049): Rvalid 290 arcsec, integrated excess -1.90 sigma, f95 0.194
-- 1049_[KLI2012]_123 (program 1049): Rvalid 290 arcsec, integrated excess -0.61 sigma, f95 0.163
-- 1049_[KLI2012]_1340 (program 1049): Rvalid 290 arcsec, integrated excess 0.47 sigma, f95 0.577
-- 1049_[KLI2012]_176 (program 1049): Rvalid 290 arcsec, integrated excess 1.62 sigma, f95 0.261
-- 1049_[KLI2012]_631 (program 1049): Rvalid 140 arcsec, integrated excess 1.08 sigma, f95 0.865
-- 1049_[KLI2012]_681 (program 1049): Rvalid 290 arcsec, integrated excess -2.94 sigma, f95 0.0744
-- 1049_[KLI2012]_9 (program 1049): Rvalid 290 arcsec, integrated excess 1.05 sigma, f95 0.673
-- 1049_[KLI2012]_935 (program 1049): Rvalid 290 arcsec, integrated excess 0.03 sigma, f95 0.472
-- 1062_NAME_RRB2014_RM_J035250.8-492809.2 (program 1062): Rvalid 290 arcsec, integrated excess 0.54 sigma, f95 0.0928
-- 1084_NSC_J173609+723758 (program 1084): Rvalid 15 arcsec, integrated excess 0.16 sigma, f95 0.901
-- 1084_NSC_J174442+734146 (program 1084): Rvalid 290 arcsec, integrated excess 0.37 sigma, f95 0.127
-- 1084_[SPD2011]_11001 (program 1084): Rvalid 15 arcsec, integrated excess -0.19 sigma, f95 0.893'
-  dim: F95 = integrated excess + 1.64 sigma (at least 1.64 sigma), fraction vs catalogue light within Rvalid
-- label: Injection recovery
-  value: 'input fraction 0.05: median recovery 1.50 (mean 1.54, n=268); input fraction 0.15: median recovery 1.50 (mean 1.54, n=268); input fraction 0.4: median recovery 1.50 (mean 1.54, n=268)'
-  dim: exponential diffuse components (scale 60 arcsec, Abell 150) injected at offset controls in the same mosaics/masks
+- label: "Clusters measured"
+  value: "19: Abell 3128 (1061) + 18 wave-1 matched known clusters (14x1049, 1x1062, 3x1084)"
+  dim: "centres/radii frozen in RULES.md before any profile was measured; matched set deduplicated by SIMBAD name"
+- label: "Clean ICL excess (frozen criteria)"
+  value: "1 of 19 passing"
+  dim: "Abell 3128: no pass; pass needs >3 sigma integrated, >=2 inner bins >2 sigma, >=3/4 quadrants positive, second filter positive where measured"
+- label: "ICL fractions (passing clusters)"
+  value: "- 1049_[KLI2012]_490 (program 1049): Rvalid 290 arcsec, integrated excess 6.06 sigma, frac 0.532"
+  dim: "diffuse flux within Rvalid over catalogue light plus diffuse flux; catalogue light includes stars (conservative). A fraction is claimed only under the frozen >=2-passing-or-primary rule (see claim)"
+- label: "95% limits (non-passing clusters)"
+  value: "- Abell3128 (program 1061): Rvalid 450 arcsec, integrated excess 1.84 sigma, f95 0.0448 - 1049_AK3_J095940.32+023112 (program 1049): Rvalid 290 arcsec, integrated excess 4.31 sigma, f95 0.741 - 1049_HIROCS_J100103.2+024546 (program 1049): Rvalid 290 arcsec, integrated excess 1.34 sigma, f95 0.856 - 1049_XMMXCS_J100012.3+021246.7 (program 1049): Rvalid 290 arcsec, integrated excess 1.07 sigma, f95 0.145 - 1049_[FGH2007]_84 (program 1049): Rvalid 290 arcsec, integrated excess 1.56 sigma, f95 0.127 - 1049_[KLI2012]_112 (program 1049): Rvalid 290 arcsec, integrated excess -0.12 sigma, f95 0.325 - 1049_[KLI2012]_1216 (program 1049): Rvalid 290 arcsec, integrated excess -1.90 sigma, f95 0.194 - 1049_[KLI2012]_123 (program 1049): Rvalid 290 arcsec, integrated excess -0.61 sigma, f95 0.163 - 1049_[KLI2012]_1340 (program 1049): Rvalid 290 arcsec, integrated excess 0.47 sigma, f95 0.577 - 1049_[KLI2012]_176 (program 1049): Rvalid 290 arcsec, integrated excess 1.62 sigma, f95 0.261 - 1049_[KLI2012]_631 (program 1049): Rvalid 140 arcsec, integrated excess 1.08 sigma, f95 0.865 - 1049_[KLI2012]_681 (program 1049): Rvalid 290 arcsec, integrated excess -2.94 sigma, f95 0.0744 - 1049_[KLI2012]_9 (program 1049): Rvalid 290 arcsec, integrated excess 1.05 sigma, f95 0.673 - 1049_[KLI2012]_935 (program 1049): Rvalid 290 arcsec, integrated excess 0.03 sigma, f95 0.472 - 1062_NAME_RRB2014_RM_J035250.8-492809.2 (program 1062): Rvalid 290 arcsec, integrated excess 0.54 sigma, f95 0.0928 - 1084_NSC_J173609+723758 (program 1084): Rvalid 15 arcsec, integrated excess 0.16 sigma, f95 0.901 - 1084_NSC_J174442+734146 (program 1084): Rvalid 290 arcsec, integrated excess 0.37 sigma, f95 0.127 - 1084_[SPD2011]_11001 (program 1084): Rvalid 15 arcsec, integrated excess -0.19 sigma, f95 0.893"
+  dim: "F95 = integrated excess + 1.64 sigma (at least 1.64 sigma), fraction vs catalogue light within Rvalid"
+- label: "Injection recovery"
+  value: "input fraction 0.05: median recovery 1.50 (mean 1.54, n=268); input fraction 0.15: median recovery 1.50 (mean 1.54, n=268); input fraction 0.4: median recovery 1.50 (mean 1.54, n=268)"
+  dim: "exponential diffuse components (scale 60 arcsec, Abell 150) injected at offset controls in the same mosaics/masks"
 credit:
   observed_by: 'Nancy Grace Roman Space Telescope Wide Field Instrument, commissioning programs 1049, 1061, 1062 and 1084; data processed and served by the Roman Science Operations Center at STScI (MAST). Known-cluster positions: SIMBAD (Harvard mirror TAP, via the wave-1 muse_clusters search).'
   measured_by: '@pmcao, Anna Cao and Alex Cao, with the analysis carried out by Claude (AI agents) on the public products'
@@ -213,3 +189,5 @@ selection from the public bucket headers, mosaic accumulation (range-fetched
 L3 data blocks, released per tile; superpixel caches deleted after
 injections), profile/limit computation, injections, second-filter profiles
 for Abell and F158-positive clusters, and this entry's tables/figures.
+
+![Recovery of injected exponential diffuse components at offset-control centres, vs injected flux as a fraction of cluster catalogue flux](findings/assets/roman-commissioning-icl-search-limits/injection_recovery.webp)

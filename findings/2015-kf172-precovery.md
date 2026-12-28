@@ -19,11 +19,15 @@ identifiers:
   - "2015 KF172"
   - "K15KH2F"
 images:
-  cutout: findings/assets/2015-kf172-precovery/discovery_figure.webp
-  cutout_label: "North-up East-left 24″ × 24″ single-epoch DECam (W84) precovery blinker for 2015 KF172 across 10 epochs (2016–2023): DECam Sci | Legacy Surveys DR10 Static | Difference (Sci − Ref)"
+  cutouts:
+  - src: "findings/assets/2015-kf172-precovery/preview-stamp.webp"
+    label: "First panel: North-up East-left 24″ × 24″ single-epoch DECam (W84) precovery blinker for 2015 KF172 across 10 epochs (2016–2023): DECam Sci | Legacy Surveys DR10 Static | Difference (Sci − Ref)"
+    crosshair: false
   crosshair: false
   fov_arcsec: 24.0
-  scale_label: '24" × 24" WCS-reprojected DECam single-epoch stamps (North up, East left) vs. Legacy Surveys DR10 & Difference'
+  scale_label: "24\" × 24\" WCS-reprojected DECam single-epoch stamps (North up, East left) vs. Legacy Surveys DR10 & Difference"
+  figure: "findings/assets/2015-kf172-precovery/discovery_figure.webp"
+  figure_caption: "North-up East-left 24″ × 24″ single-epoch DECam (W84) precovery blinker for 2015 KF172 across 10 epochs (2016–2023): DECam Sci | Legacy Surveys DR10 Static | Difference (Sci − Ref)"
 summary_rows:
   - label: orbit
     value: "a 68.9090 ± 0.0189 AU · q 38.0738 AU"

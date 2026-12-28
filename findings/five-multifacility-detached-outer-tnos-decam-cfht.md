@@ -46,9 +46,11 @@ identifiers:
   - "Hw1M1KE"
   - "RL00jqm"
 images:
-  cutout: findings/assets/five-multifacility-detached-outer-tnos-decam-cfht/hero.webp
-  cutout_label: "Archival DECam (W84) and CFHT/MegaCam (568) pixel recoveries versus blank Legacy Survey DR10 static sky (16″ × 16″, N-up, E-left)"
-  figure: findings/assets/five-multifacility-detached-outer-tnos-decam-cfht/orbits.webp
+  cutouts:
+  - src: "findings/assets/five-multifacility-detached-outer-tnos-decam-cfht/preview-stamp.webp"
+    label: "First panel: Archival DECam (W84) and CFHT/MegaCam (568) pixel recoveries versus blank Legacy Survey DR10 static sky (16″ × 16″, N-up, E-left)"
+    crosshair: false
+  figure: "findings/assets/five-multifacility-detached-outer-tnos-decam-cfht/orbits.webp"
   figure_label: "Barycentric (a, q), (a, i), and cold-start LOOpO Mahalanobis residuals across all 5 locks and 20 oppositions"
   crosshair: false
   fov_arcsec: 16
@@ -174,3 +176,5 @@ DECam r frames (7.25σ; 2015 LOOpO 0.058″) lock bright detached 2026 EJ177 (H_
 ## Discussion
 
 SkyBoT found zero TNO interlopers within 60″ and two nearby non-contaminating main-belt asteroids: (256651) 2007 WZ57 at 6.22″–7.63″ W of 2025 LV5 on 2021-09-05 (receding off-frame West) and 2012 VA13 at 13.26″ from 2026 EZ177 on 2015-02-24 (outside cutout). All six ADES 2022 PSVs passed `submit_psv_test` dry-run validation and strict linting (0 errors, 0 warnings) and are ready for live MPC submission; `verify.py` reproduces all results offline.
+
+![Archival DECam (W84) and CFHT/MegaCam (568) pixel recoveries versus blank Legacy Survey DR10 static sky (16″ × 16″, N-up, E-left)](findings/assets/five-multifacility-detached-outer-tnos-decam-cfht/hero.webp)

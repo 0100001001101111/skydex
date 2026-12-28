@@ -13,17 +13,17 @@ discovered_date: '2026-12-12'
 viewer: data-plot
 images:
   cutouts:
-  - src: findings/assets/roman-commissioning-merging-galaxy-candidates/mm-1062-08.webp
-    label: 'Roman J035411.8-493233.5 (MM-1062-08, program 1062): two comparable components in a distorted common envelope; F158/F106, bright (top) and faint (bottom) stretches, 9.96 arcsec stamps'
-  - src: findings/assets/roman-commissioning-merging-galaxy-candidates/mm-1062-13.webp
-    label: 'Roman J035227.2-492129.1 (MM-1062-13, program 1062): peanut double nucleus joined by a neck at the bright stretch, in both filters'
-  - src: findings/assets/roman-commissioning-merging-galaxy-candidates/mm-1084-19.webp
-    label: 'Roman J173429.8+730755.5 (MM-1084-19, program 1084 control sample): round nucleus plus elongated NE component joined by a neck, in both filters'
-  cutout_label: 'L3 sky-cell coadd cutouts, 9.96 arcsec across, north up and east left; red circle marks the catalogue centroid (radius 0.4 arcsec)'
+  - src: "findings/assets/roman-commissioning-merging-galaxy-candidates/preview-stamp.webp"
+    label: "First panel: Roman J035411.8-493233.5 (MM-1062-08, program 1062): two comparable components in a distorted common envelope; F158/F106, bright (top) and faint (bottom) stretches, 9.96 arcsec stamps"
+    crosshair: false
+  - src: "findings/assets/roman-commissioning-merging-galaxy-candidates/mm-1062-13.webp"
+    label: "Roman J035227.2-492129.1 (MM-1062-13, program 1062): peanut double nucleus joined by a neck at the bright stretch, in both filters"
+  - src: "findings/assets/roman-commissioning-merging-galaxy-candidates/mm-1084-19.webp"
+    label: "Roman J173429.8+730755.5 (MM-1084-19, program 1084 control sample): round nucleus plus elongated NE component joined by a neck, in both filters"
   fov_arcsec: 9.96
-  scale_label: '9.96 arcsec across (181 pixels at 0.055 arcsec)'
-  figure: null
-  figure_caption: null
+  scale_label: "9.96 arcsec across (181 pixels at 0.055 arcsec)"
+  figure: "findings/assets/roman-commissioning-merging-galaxy-candidates/mm-1062-08.webp"
+  figure_caption: "Roman J035411.8-493233.5 (MM-1062-08, program 1062): two comparable components in a distorted common envelope; F158/F106, bright (top) and faint (bottom) stretches, 9.96 arcsec stamps"
 coords:
   ra_deg: 58.549290
   dec_deg: -49.542638

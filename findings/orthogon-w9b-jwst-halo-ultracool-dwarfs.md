@@ -12,9 +12,13 @@ discovered_date: '2026-12-14'
 reported_to: not yet
 viewer: data-plot
 images:
-  cutout: findings/assets/orthogon-w9b-jwst-halo-ultracool-dwarfs/w9b_halo_ultracool_dwarfs_plate.webp
-  cutout_label: 'Two unpublished Milky Way halo cool M-dwarfs / metal-poor subdwarfs (JADES-GS-35950 & CAPERS-COSMOS-82667): JWST NIRSpec CLEAR/PRISM 0.8-5.0 um H2O+CO spectra vs blackbody null, raw JWST NIRCam F150W & HST F160W cutouts, 11.8-yr HST->JWST proper-motion anchor vs 12 GOODS-S field galaxies, and diffraction-limited NIRCam PSF separation'
+  cutouts:
+  - src: "findings/assets/orthogon-w9b-jwst-halo-ultracool-dwarfs/preview-stamp.webp"
+    label: "First panel: Two unpublished Milky Way halo cool M-dwarfs / metal-poor subdwarfs (JADES-GS-35950 & CAPERS-COSMOS-82667): JWST NIRSpec CLEAR/PRISM 0.8-5.0 um H2O+CO spectra vs blackbody null, raw JWST NIRCam F150W & HST F160W cutouts, 11.8-yr HST->JWST proper-motion anchor vs 12 GOODS-S field galaxies, and diffraction-limited NIRCam PSF separation"
+    crosshair: false
   crosshair: false
+  figure: "findings/assets/orthogon-w9b-jwst-halo-ultracool-dwarfs/w9b_halo_ultracool_dwarfs_plate.webp"
+  figure_caption: "Two unpublished Milky Way halo cool M-dwarfs / metal-poor subdwarfs (JADES-GS-35950 & CAPERS-COSMOS-82667): JWST NIRSpec CLEAR/PRISM 0.8-5.0 um H2O+CO spectra vs blackbody null, raw JWST NIRCam F150W & HST F160W cutouts, 11.8-yr HST->JWST proper-motion anchor vs 12 GOODS-S field galaxies, and diffraction-limited NIRCam PSF separation"
 coords:
   ra_deg: 53.1094183
   dec_deg: -27.8084953

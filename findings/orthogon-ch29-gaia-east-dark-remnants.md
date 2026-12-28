@@ -14,9 +14,9 @@ coords:
   ra_deg: 298.7506591
   dec_deg: 3.7962111
 images:
-  cutout: findings/assets/orthogon-ch29-gaia-east-dark-remnants/ch29_east_dark_remnants_plate.webp
-  cutout_label: Broadband FUV-to-MIR SED matching F5V + 29,400 K DA WD, 150-star empirical twin-F5V FUV-G control distribution (+8.13 sigma), 3-release Gaia DR2->DR3->DR4 proper-motion acceleration track, and 6-scalar Keplerian M_2,min(e) bounds
   crosshair: false
+  figure: "findings/assets/orthogon-ch29-gaia-east-dark-remnants/ch29_east_dark_remnants_plate.webp"
+  figure_caption: "Broadband FUV-to-MIR SED matching F5V + 29,400 K DA WD, 150-star empirical twin-F5V FUV-G control distribution (+8.13 sigma), 3-release Gaia DR2->DR3->DR4 proper-motion acceleration track, and 6-scalar Keplerian M_2,min(e) bounds"
 identifiers:
 - Gaia DR4 4242080683628713472
 - UCAC4 469-115765

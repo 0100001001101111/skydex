@@ -11,20 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-pfac-wd-box-pulsation-search-limits/screen_plane.png
-    label: 'Within-date pooled screen plane for the WD-box sample (red) and the non-box ensemble (grey): semi-range versus constant-flux chi-square significance. Lines are the frozen primary cuts (semi-range 0.15, chi2 p=1e-4 before the two-point rule). The six sample passers sit on the same outlier sequence as the 68 ensemble passers, with no box excess.'
-  - src: findings/assets/roman-pfac-wd-box-pulsation-search-limits/passer_lightcurves.png
-    label: 'Per-date normalised light curves of the six primary-screen passer groups. Each excursion is one to three isolated low points (rid 7128 and 126891: only the first exposures of 2026-10-14; rid 119148: one dither position in three filters; rid 140596: one pixel position) or a single wild point (rids 18462, 52621), not a coherent pulsation waveform.'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-pfac-wd-box-pulsation-search-limits/screen_plane.png"
+  figure_caption: "Within-date pooled screen plane for the WD-box sample (red) and the non-box ensemble (grey): semi-range versus constant-flux chi-square significance. Lines are the frozen primary cuts (semi-range 0.15, chi2 p=1e-4 before the two-point rule). The six sample passers sit on the same outlier sequence as the 68 ensemble passers, with no box excess."
 coords:
   ra_deg: null
   dec_deg: null
@@ -125,3 +118,5 @@ High that no >=0.20 semi-amplitude minute-to-hour sinusoid hides in the testable
 ## Reproduce
 
 The attached code bundle contains the frozen dated rules with amendments A1-A2, the sample build, the within-date screen for sample and ensemble, the rerun scramble survey and within-visit injections, catalogue vetting, the corrected pixel/latent checks, and the summary/entry scripts; run_all.sh lists the commands in order. Every number in the entry is in the attached tables bundle or in the summary file it references, and the scripts rebuild the intermediate tables (group statistics and prepared light curves) that are too large to attach.
+
+![Per-date normalised light curves of the six primary-screen passer groups. Each excursion is one to three isolated low points (rid 7128 and 126891: only the first exposures of 2026-10-14; rid 119148: one dither position in three filters; rid 140596: one pixel position) or a single wild point (rids 18462, 52621), not a coherent pulsation waveform.](findings/assets/roman-pfac-wd-box-pulsation-search-limits/passer_lightcurves.png)

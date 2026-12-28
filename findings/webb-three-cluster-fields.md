@@ -11,15 +11,16 @@ discoverer: Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-24'
 viewer: data-plot
 images:
-  figure: findings/assets/webb-three-cluster-fields/figure.webp
-  survey: auto
-  cutout: findings/assets/webb-three-cluster-fields/j0416.webp
-  cutout_label: NIRCam F277W · north up, east left
+  cutouts:
+  - src: "findings/assets/webb-three-cluster-fields/preview-stamp.webp"
+    label: "First panel: NIRCam F277W · north up, east left"
+    crosshair: false
+  figure: "findings/assets/webb-three-cluster-fields/figure.webp"
+  survey: "auto"
   crosshair: false
   fov_arcsec: 1.58
-  scale_label: 0.30″ bar
-  figure_caption: Each row uses one filter. The MACS J1423 difference uses a separate aperture measurement.
-    The bottom row shows two independent November visits and one January visit.
+  scale_label: "0.30″ bar"
+  figure_caption: "Each row uses one filter. The MACS J1423 difference uses a separate aperture measurement. The bottom row shows two independent November visits and one January visit."
 coords:
   ra_deg: 64.066185
   dec_deg: -24.1178793
@@ -122,3 +123,5 @@ Webb data via [MAST](https://mast.stsci.edu/), NASA, ESA, CSA and STScI. CANUCS 
 ## AI disclosure
 
 OpenAI Codex found and measured the candidates. Google Gemini checked them independently and measured the total fluxes. Claude coordinated the work. Craig Vander Galien is responsible.
+
+![NIRCam F277W · north up, east left](findings/assets/webb-three-cluster-fields/j0416.webp)

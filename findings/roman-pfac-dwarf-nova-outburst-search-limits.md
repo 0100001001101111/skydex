@@ -11,22 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-pfac-dwarf-nova-outburst-search-limits/lc_elevated_stars.png
-    label: 'Light curves (fractional excess y per filter) of the only 5 stars with any elevated point (y>=0.30 at >=6 sigma). rid 61772 (top) has the 2026-10-14 F087 wild cell near y=+2.1 and the 2026-12-06 single point near y=+1.9 known from the flare search; the other stars have 1-3 isolated points each and no sustained run.'
-  - src: findings/assets/roman-pfac-dwarf-nova-outburst-search-limits/counts_real_controls.png
-    label: 'Real versus control counts at the frozen screen (log scale): elevated points, runs of >=2 consecutive elevated points, and Tier-A+B screen passes. Real and scrambled both give 0 screen passes; inverted (dips) gives one Tier-A pass in a dedupe rid.'
-  - src: findings/assets/roman-pfac-dwarf-nova-outburst-search-limits/stamp_rid61772_2026-10-14_diagnostic_wild.png
-    label: 'Diagnostic L2 cal stamps (9x9 px, background-subtracted) for the rid 61772 wild-cell run peak exposure on 2026-10-14 in F087 (left), quiet same-filter baseline exposure that night (centre), and their difference (right). The catalogue claims y=+2.14; the pixel aperture fraction is -0.03.'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-pfac-dwarf-nova-outburst-search-limits/lc_elevated_stars.png"
+  figure_caption: "Light curves (fractional excess y per filter) of the only 5 stars with any elevated point (y>=0.30 at >=6 sigma). rid 61772 (top) has the 2026-10-14 F087 wild cell near y=+2.1 and the 2026-12-06 single point near y=+1.9 known from the flare search; the other stars have 1-3 isolated points each and no sustained run."
 coords:
   ra_deg: null
   dec_deg: null
@@ -112,3 +103,7 @@ High confidence that there is no claim-ready dwarf-nova-like outburst in this sa
 
 - What linkage error manufactures the rid 61772 2026-10-14 F087 cell (catalogue y about +2.1 in most of 12 points, aperture y about +9.5, pixel fraction about 0)? A per-cell source-linkage audit of the aggregated Level-4 table in that visit — the same audit the deepvar and flare searches requested for their wild cells — would settle whether these are mosaic-step mislinks between neighbouring detections, and whether the negative wild cells that dominate the inverted control share the mechanism.
 - Would the 195 additional exposures in the full program-1084 index reveal a sustained outburst that the 250-exposure curve set misses? The measured outlier census (14 elevated points in 328,018 on the cached set, 0 sustained outside one wild cell) suggests any such object would still need pixel-level confirmation, since catalogue psf_flux at these amplitudes is demonstrably disconnected from the images on the one cell tested.
+
+![Real versus control counts at the frozen screen (log scale): elevated points, runs of >=2 consecutive elevated points, and Tier-A+B screen passes. Real and scrambled both give 0 screen passes; inverted (dips) gives one Tier-A pass in a dedupe rid.](findings/assets/roman-pfac-dwarf-nova-outburst-search-limits/counts_real_controls.png)
+
+![Diagnostic L2 cal stamps (9x9 px, background-subtracted) for the rid 61772 wild-cell run peak exposure on 2026-10-14 in F087 (left), quiet same-filter baseline exposure that night (centre), and their difference (right). The catalogue claims y=+2.14; the pixel aperture fraction is -0.03.](findings/assets/roman-pfac-dwarf-nova-outburst-search-limits/stamp_rid61772_2026-10-14_diagnostic_wild.png)

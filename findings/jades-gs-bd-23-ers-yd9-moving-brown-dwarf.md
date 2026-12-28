@@ -11,22 +11,26 @@ discoverer: "HST source: Lorenzoni et al. 2011 (2011MNRAS.414.1455L); brown dwar
 discovered_date: "2026-12-15"
 viewer: data-plot
 images:
-  cutout: findings/assets/jades-gs-bd-23-ers-yd9-moving-brown-dwarf/cutout.webp
-  cutout_label: "JWST NIRCam F150W · 2023-11-15 · 4\" field (N up, E left)"
   cutouts:
-    - src: findings/assets/jades-gs-bd-23-ers-yd9-moving-brown-dwarf/blink_2009.webp
-      label: "HST WFC3/IR stack · 2009-09-20"
-      crosshair: { ra_deg: 53.112612, dec_deg: -27.742107 }
-    - src: findings/assets/jades-gs-bd-23-ers-yd9-moving-brown-dwarf/blink_2011.webp
-      label: "HST WFC3/IR stack · 2010-10 to 2012-02"
-      crosshair: { ra_deg: 53.112642, dec_deg: -27.742100 }
-    - src: findings/assets/jades-gs-bd-23-ers-yd9-moving-brown-dwarf/blink_2023.webp
-      label: "JWST NIRCam F150W · 2023-11-15"
-      crosshair: { ra_deg: 53.112891, dec_deg: -27.742144 }
+  - src: "findings/assets/jades-gs-bd-23-ers-yd9-moving-brown-dwarf/preview-stamp.webp"
+    label: "First panel: HST WFC3/IR stack · 2009-09-20"
+    crosshair: false
+  - src: "findings/assets/jades-gs-bd-23-ers-yd9-moving-brown-dwarf/cutout.webp"
+    label: "JWST NIRCam F150W · 2023-11-15 · 4\" field (N up, E left)"
+  - src: "findings/assets/jades-gs-bd-23-ers-yd9-moving-brown-dwarf/blink_2011.webp"
+    label: "HST WFC3/IR stack · 2010-10 to 2012-02"
+    crosshair:
+      ra_deg: 53.112642
+      dec_deg: -27.7421
+  - src: "findings/assets/jades-gs-bd-23-ers-yd9-moving-brown-dwarf/blink_2023.webp"
+    label: "JWST NIRCam F150W · 2023-11-15"
+    crosshair:
+      ra_deg: 53.112891
+      dec_deg: -27.742144
   crosshair: false
   fov_arcsec: 4
-  scale_label: '1" = 1330 AU at 1330 pc'
-  figure: findings/assets/jades-gs-bd-23-ers-yd9-moving-brown-dwarf/three_epoch.webp
+  scale_label: "1\" = 1330 AU at 1330 pc"
+  figure: "findings/assets/jades-gs-bd-23-ers-yd9-moving-brown-dwarf/three_epoch.webp"
   figure_caption: "The same 4\" field in HST 2009, HST 2010-10 to 2012-02 and JWST 2023, centred on the 2023 position. Red ticks mark the position measured in each image; green + is the ERS.YD9 catalogue position (not corrected for the catalogue frame offset), purple x the JADES catalogue position."
 coords:
   ra_deg: 53.112891
@@ -156,3 +160,5 @@ This run: started 2026-12-20T18:55:22+00:00, finished 2026-12-20T20:48:17+00:00,
 ## Corrections
 
 - none
+
+![HST WFC3/IR stack · 2009-09-20](findings/assets/jades-gs-bd-23-ers-yd9-moving-brown-dwarf/blink_2009.webp)

@@ -17,16 +17,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/ogle-five-survey-binary-period-errors-desi-cgm/fig1_ogle_five_survey_period_census.webp
+  figure: "findings/assets/ogle-five-survey-binary-period-errors-desi-cgm/fig1_ogle_five_survey_period_census.webp"
   figure_caption: "Five-survey eclipsing-binary period error taxonomy against 1.35M OGLE-IV ground-truth systems, Gaia DR4 orbital-period cliff (48.8% wrong at 10-30 d), 82.8% Gaia DR4 apparent-eccentricity trap, and frozen LMC-to-SMC diagnostic precision-recall curve."
   crosshair: false
   scale_label: "1.35M OGLE-IV vs 174k EBs (5 Surveys) & 94,986 DESI DR1 Quasars"
-  cutout_label: "Five-survey binary-period census and DESI DR1 transverse Mg II / C IV CGM coherence audit"
-  cutouts:
-    - src: findings/assets/ogle-five-survey-binary-period-errors-desi-cgm/fig1_ogle_five_survey_period_census.webp
-      label: "Five-survey EB period error taxonomy (174,273 matches), Gaia DR4 period cliff, 82.8% apparent-eccentricity trap & frozen LMC->SMC PR curves"
-    - src: findings/assets/ogle-five-survey-binary-period-errors-desi-cgm/fig2_desi_metal_absorber_coherence.webp
-      label: "DESI DR1 pure projected C IV & Mg II coherence (10 kpc to 5 pMpc), 2.9x lens/fiber-spill inflation catch, and conditional C IV | Mg II power/null test"
 coords: null
 identifiers:
   - "OGLE-IV OCVS Eclipsing Binaries (1,348,679 Systems)"
@@ -115,3 +109,5 @@ In `DESI DR1`, we paired `94,986` parent quasars (`32,321` `C IV 1548/1550` and 
 
 ## Discussion
 Catalog-only `Gaia DR4` summaries cannot reach `P >= 95%` and `R >= 70%` simultaneously; vetting `|Δφ - 0.5| > 0.08` eccentric candidates requires epoch-photometry phase-reflection (`χ²(P)` vs `χ²(2P)`). In `DESI`, `Δθ >= 3"` and `|Δz_QSO| > 0.05` cuts are essential before interpreting sub-`150 kpc` coherence, and `DESI DR2/DR3` pair counts are needed for `80%` power on conditional `C IV | Mg II` below `1 pMpc`.
+
+![DESI DR1 pure projected C IV & Mg II coherence (10 kpc to 5 pMpc), 2.9x lens/fiber-spill inflation catch, and conditional C IV | Mg II power/null test](findings/assets/ogle-five-survey-binary-period-errors-desi-cgm/fig2_desi_metal_absorber_coherence.webp)

@@ -11,22 +11,17 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: figure
 images:
-  cutout: null
-  cutout_label: null
   cutouts:
-  - src: findings/assets/roman-commissioning-blue-compact-source-followup-limits/tentative_forced_1062.webp
-    label: 'Tentative program 1062 source RA 58.988976 Dec -48.994842, best-visit L3 cutouts in all six filters (F062 to F184): red cross is the stacked catalogue position and the white circle is the per-filter catalogue centroid. The centroid shifts with filter, which the forced photometry shows drives the catalogue colours.'
-  - src: findings/assets/roman-commissioning-blue-compact-source-followup-limits/tentative_forced_fluxes.webp
-    label: 'Forced fixed-position EE-corrected r=0.2 arcsec fluxes by visit and filter for the tentative 1062 source. Fluxes are broadly flat with wavelength at fixed position, unlike the catalogue stacked fluxes (F062 8894, F158 2943, F184 1847 nJy) that give the blue colours.'
-  - src: findings/assets/roman-commissioning-blue-compact-source-followup-limits/point_tier_pixels.webp
-    label: 'Point-like tier pixel verdicts for all 111 unique positions: counts by program and class (left) and median growth ratio to the stellar control (right, dashed line at the frozen 1.15 extended threshold).'
+  - src: "findings/assets/roman-commissioning-blue-compact-source-followup-limits/preview-stamp.webp"
+    label: "First panel: Tentative program 1062 source RA 58.988976 Dec -48.994842, best-visit L3 cutouts in all six filters (F062 to F184): red cross is the stacked catalogue position and the white circle is the per-filter catalogue centroid. The centroid shifts with filter, which the forced photometry shows drives the catalogue colours."
+    crosshair: false
   crosshair: false
   fov_arcsec: 4.2
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: 4.2 arcsec across (cutouts)
-  figure: findings/assets/roman-commissioning-blue-compact-source-followup-limits/point_tier_pixels.webp
-  figure_caption: 'Point-like tier pixel classes for 111 unique positions and median growth ratios to the stellar control'
+  scale_label: "4.2 arcsec across (cutouts)"
+  figure: "findings/assets/roman-commissioning-blue-compact-source-followup-limits/point_tier_pixels.webp"
+  figure_caption: "Point-like tier pixel classes for 111 unique positions and median growth ratios to the stellar control"
 coords:
   ra_deg: null
   dec_deg: null
@@ -107,3 +102,7 @@ A dedicated BCD catalogue as a separate service was not accessible from this mac
 ## Reproduce
 
 The attached code bundle contains the grouped point-tier pixel checker, the forced-photometry measurer with random and offset controls, the six-coadd calibration diagnostic, the SIMBAD canary/census/cone scripts (both the flawed-coordinate first run and the corrected run), the figure maker and this generator, plus the dated rules file with two amendments and the output tables (per-source point-tier verdicts for all 111 unique positions, per-combination forced measurements for all 88 combinations, control summary inputs, the tentative verdict file, BCD logs and attempts, and Skydex match output). run_all.sh lists the commands in order. L3 coadd images are not bundled; the pixel, forced, and figure scripts range-read only the needed coadds from the public bucket and retain nothing but small cutout figures. The full random-control table (2112 control measurements) is rebuilt by the forced script and summarised in the text; the per-object tables are bundled in full.
+
+![Tentative program 1062 source RA 58.988976 Dec -48.994842, best-visit L3 cutouts in all six filters (F062 to F184): red cross is the stacked catalogue position and the white circle is the per-filter catalogue centroid. The centroid shifts with filter, which the forced photometry shows drives the catalogue colours.](findings/assets/roman-commissioning-blue-compact-source-followup-limits/tentative_forced_1062.webp)
+
+![Forced fixed-position EE-corrected r=0.2 arcsec fluxes by visit and filter for the tentative 1062 source. Fluxes are broadly flat with wavelength at fixed position, unlike the catalogue stacked fluxes (F062 8894, F158 2943, F184 1847 nJy) that give the blue colours.](findings/assets/roman-commissioning-blue-compact-source-followup-limits/tentative_forced_fluxes.webp)

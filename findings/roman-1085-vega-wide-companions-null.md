@@ -126,6 +126,8 @@ known_check:
     - "Re-checked 2026-12-14: SIMBAD and VizieR again return nothing for V03 beyond those PS1 rows; CatWISE and NED were not queried"
   result: "No earlier search found that reaches 3-10′ from Vega; no catalogued counterpart for any vetted object"
 reported_to: "not yet"
+images:
+  survey: "dss2"
 ---
 
 ## Evidence

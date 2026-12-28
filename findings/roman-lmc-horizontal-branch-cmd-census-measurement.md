@@ -11,11 +11,8 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-12"
 viewer: figure
 images:
-  figure: findings/assets/roman-lmc-horizontal-branch-cmd-census-measurement/cmd_overview.png
+  figure: "findings/assets/roman-lmc-horizontal-branch-cmd-census-measurement/cmd_overview.png"
   figure_caption: "Left: Tier P unsaturated CMD (F106-F158 vs F158, 250000-source sample, red = frozen HB box H, cyan dashed = H_core RR-strip subset). Right: Tier P parent, in-H and in-H_core counts per 0.5-mag bin (log scale)."
-  cutouts:
-  - src: findings/assets/roman-lmc-horizontal-branch-cmd-census-measurement/radial_saturation_overview.png
-    label: "Left: measured both-epoch unsaturated fraction vs F158 magnitude (valid sample; red band = HB window). Right: H fraction in the HB window vs annulus (finer bins, Poisson errors, red dashed = field-wide constant fraction)."
 coords:
   ra_deg: null
   dec_deg: null
@@ -114,3 +111,5 @@ High confidence in the audit numbers (direct counts: saturation fractions per ma
 ## Reproduce
 
 The attached code bundle contains the dated frozen rules, the step-zero audit, the frozen HB census with shifted/mirror controls and annuli, the OGLE overlap supplement, figures, and this entry generator. run_all.sh lists the commands in order. Every number in the entry is in the attached tables bundle.
+
+![Left: measured both-epoch unsaturated fraction vs F158 magnitude (valid sample; red band = HB window). Right: H fraction in the HB window vs annulus (finer bins, Poisson errors, red dashed = field-wide constant fraction).](findings/assets/roman-lmc-horizontal-branch-cmd-census-measurement/radial_saturation_overview.png)

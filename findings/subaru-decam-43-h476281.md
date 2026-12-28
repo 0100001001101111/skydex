@@ -18,11 +18,8 @@ coords:
 identifiers: ["H476281", "H496504", "H473897", "H494812"]
 images:
   crosshair: false
-  cutouts:
-    - src: findings/assets/subaru-decam-43-h476281/motion.webp
-      label: "Blanco DECam, November 3, 2013. Filtered r images after subtracting the static sky. The marks follow the Subaru prediction shifted by the same amount in each exposure."
-    - src: findings/assets/subaru-decam-43-h476281/resonance.webp
-      label: "Simulated 4:3 resonant angle. Shading covers 64 perturbations of the four-night orbit."
+  figure: "findings/assets/subaru-decam-43-h476281/motion.webp"
+  figure_caption: "Blanco DECam, November 3, 2013. Filtered r images after subtracting the static sky. The marks follow the Subaru prediction shifted by the same amount in each exposure."
 summary_rows:
   - label: "Subaru"
     value: "18 positions on four nights"
@@ -95,3 +92,5 @@ I judge the four-night link to be more than 99% likely to represent one real bod
 I found no credible identification in the catalogs checked. The nearest nominal distant objects in numerical MPCORB and JPL screens were over 980 arcseconds away. The closest orbital plane in Gioele Cerati’s Skydex catalog differs by 0.41° and has a semimajor axis of 40.59 AU. The local Skydex proximity check flagged [HSC-SXDS-26917](https://skydex.org/subaru-hsc-sxds-p26917-tno). Propagating our Subaru-only orbit to that object’s stated epoch, MJD 57305.454158, puts them 2,815 arcseconds apart as viewed from Subaru. Their fitted semimajor axes also differ by more than 10 AU. The live JPL field requests timed out. I could read only the abstract of [a 2021 thesis on 43 HSC candidates](https://ir.lib.ncu.edu.tw/handle/987654321/84897). An earlier association, an uncertain catalog orbit or an unpublished submission could still surface. I claim no discovery priority.
 
 A new observation in another season would test the association and resonance. The two ephemerides give different search centers. Their listed uncertainties describe the assumed error model and may underestimate systematic shifts.
+
+![Simulated 4:3 resonant angle. Shading covers 64 perturbations of the four-night orbit.](findings/assets/subaru-decam-43-h476281/resonance.webp)

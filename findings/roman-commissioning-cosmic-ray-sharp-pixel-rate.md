@@ -11,16 +11,10 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-12"
 viewer: data-plot
 images:
-  cutout: null
-  cutouts:
-  - src: findings/assets/roman-commissioning-cosmic-ray-sharp-pixel-rate/per_detector.webp
-    label: "Net (real minus inverted) kept sharp single-pixel events per 10^6 pixel-seconds by WFI detector, programs 1049 (60 s exposures, blue) and 1084 (294 s, orange). Errors are Poisson sqrt(N_real+N_inv). Detector 10 is negative in both programs pooled here per program; detector 1 in 1084 is the deep-field outlier."
-  - src: findings/assets/roman-commissioning-cosmic-ray-sharp-pixel-rate/sig_bins.webp
-    label: "Kept clusters by peak significance bin (36 detector-exposures per program): real vs inverted control, log counts. The 1049 excess is confined to sig 12-40; the 1084 excess extends to sig 40-100."
   crosshair: false
   fov_arcsec: null
   scale_label: "Detector-pixel census; no sky field of view"
-  figure: findings/assets/roman-commissioning-cosmic-ray-sharp-pixel-rate/per_detector.webp
+  figure: "findings/assets/roman-commissioning-cosmic-ray-sharp-pixel-rate/per_detector.webp"
   figure_caption: "Per-detector net sharp-event rates. Rates differ by program configuration (exposure time and resultant count) and scatter far beyond Poisson errors between detectors; there is no single detector-independent number in these data."
 coords:
   ra_deg: null
@@ -141,3 +135,5 @@ For the 36 first-cycle detector-exposures with L4 catalogues, kept events were m
 ## Attachments
 
 run_all.sh lists every step in order. detect_fast.py holds the frozen detector (the sign-flipped inverted control was validated to reproduce the full inverted run exactly on both pilots). 11_census.py fetches L2 arrays by ASDF range reads and gates each file on load; 12_analyze.py builds the exclusion unions and rates; 13_catrows.py does the catalogue test; 14_analysis2.py and 17_jumpsplit.py split rates by detector, date and DQ flag; 15_figs.py makes the two figures; 07_planted.py is the injection test. tables.txt bundles the headline, per-detector, per-detector-exposure, catalogue-row and planted tables with ### section headers; the per-detector-exposure npz tables (cluster positions and DQ per event) are rebuilt by the census scripts and are not attached.
+
+![Kept clusters by peak significance bin (36 detector-exposures per program): real vs inverted control, log counts. The 1049 excess is confined to sig 12-40; the 1084 excess extends to sig 40-100.](findings/assets/roman-commissioning-cosmic-ray-sharp-pixel-rate/sig_bins.webp)

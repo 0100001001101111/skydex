@@ -34,19 +34,9 @@ identifiers:
   - "(7342) Uchinoura"
   - "(8016) 1990 QW10"
 images:
-  figure: findings/assets/neowise-v2-epoch-association-forensics-and-gaia-dr4-asteroid-thermal-contrast/fig3_neowise_v2_epoch_swap_bug.webp
+  figure: "findings/assets/neowise-v2-epoch-association-forensics-and-gaia-dr4-asteroid-thermal-contrast/fig3_neowise_v2_epoch_swap_bug.webp"
   crosshair: false
   scale_label: "NASA/IPAC IRSA NEOWISE V2.0 epoch-association forensics: Masiero+2011 bimodal residual mirror (r=+0.963/-0.963), conditional count discordance rising 2.7% -> 55.7% with Wilson 95% CIs, and separated archive tests"
-  cutout_label: "NEOWISE V2.0 Archive Forensics, 4-Band Reflected-Light Control vs Thermal Contrast, Period & Pole-Latitude Geometry, and Subgroup/Control Matrix Across 1,613 Paired + 14,448 Single-Side Asteroids"
-  cutouts:
-    - src: findings/assets/neowise-v2-epoch-association-forensics-and-gaia-dr4-asteroid-thermal-contrast/fig3_neowise_v2_epoch_swap_bug.webp
-      label: "Primary S·E2 [INFRA]: Masiero+2011 forward residual candidates (N=287, r=+0.963/-0.963), conditional count discordance 124/330 = 37.6% (2.7% to 55.7% with Wilson 95% CIs), OOS IRSA V2.0 292/652 (44.8%), fixed-outcome eta shift (-1.43 -> -7.93), and quarantine warning"
-    - src: findings/assets/neowise-v2-epoch-association-forensics-and-gaia-dr4-asteroid-thermal-contrast/fig1_within_object_multiband_and_nulls.webp
-      label: "Secondary A·E2 [PHYS]: 4-band WISE afternoon-minus-morning contrast showing matched W1 reflected-light control (z=+0.07; common 4-band N=154 W1 z=-0.36) vs W3 (-27.1) & W4 (-23.3), plus 10,000 spin shuffles (0/10,000)"
-    - src: findings/assets/neowise-v2-epoch-association-forensics-and-gaia-dr4-asteroid-thermal-contrast/fig2_period_obliquity_tpm_scaling.webp
-      label: "Spin-period trend (N=2,183) with illustrative periodic Fourier smooth-sphere TPM (withdrawn from E2) and pole-latitude trend showing low-projection control (0-20 deg, z=-0.03) and formal rejection of exact sin|beta|"
-    - src: findings/assets/neowise-v2-epoch-association-forensics-and-gaia-dr4-asteroid-thermal-contrast/fig4_population_cross_section_and_confounders.webp
-      label: "Stability across 19 paired subgroups (incl. Chawla+26 p>=0.8 z=-35.3, disjoint swap-excluded N=814 z=-13.6) and 12 disjoint single-side 100 dE scan/spin cross-sections (N=14,448, z=+8.0)"
 summary_rows:
   - label: primary [infra]
     value: "S · E2 · [INFRA] (IRSA V2.0)"
@@ -81,3 +71,9 @@ summary_rows:
 - **Explicit E2 withdrawals:** Exact `sin|beta|` flux scaling (`W3 chi2 = 21.15/4, p = 2.96e-4`; `W4 p = 6.84e-4`), 100% thermal purity, strict bin-by-bin monotonicity, quantitative smooth-sphere thermal inertias (`36.2 / 56.4 SI` retained strictly as illustrative periodic Fourier diagnostics), surface-roughness attribution, and Yarkovsky orbital drift measurements.
 - **Permanent Zenodo Archive (`v1.0.0`, `27`-payload sealed `bundle_p2_v5/` + verbatim `ASTRA_AUDIT_R1-R5.md`):** [10.5281/zenodo.25623660](https://doi.org/10.5281/zenodo.25623660)
 - **Reproducible GitHub Release (`v1.0.0`, manifest SHA-256 `8e47a0277851f79cbad8ef4880ba213b1d615bb7d99ed49f6593d70f731600cb`):** [https://github.com/Belzedar94/neowise-v2-epoch-association-forensics-and-gaia-dr4-asteroid-thermal-contrast/releases/tag/v1.0.0](https://github.com/Belzedar94/neowise-v2-epoch-association-forensics-and-gaia-dr4-asteroid-thermal-contrast/releases/tag/v1.0.0)
+
+![Secondary A·E2  PHYS : 4-band WISE afternoon-minus-morning contrast showing matched W1 reflected-light control (z=+0.07; common 4-band N=154 W1 z=-0.36) vs W3 (-27.1) & W4 (-23.3), plus 10,000 spin shuffles (0/10,000)](findings/assets/neowise-v2-epoch-association-forensics-and-gaia-dr4-asteroid-thermal-contrast/fig1_within_object_multiband_and_nulls.webp)
+
+![Spin-period trend (N=2,183) with illustrative periodic Fourier smooth-sphere TPM (withdrawn from E2) and pole-latitude trend showing low-projection control (0-20 deg, z=-0.03) and formal rejection of exact sin|beta|](findings/assets/neowise-v2-epoch-association-forensics-and-gaia-dr4-asteroid-thermal-contrast/fig2_period_obliquity_tpm_scaling.webp)
+
+![Stability across 19 paired subgroups (incl. Chawla+26 p>=0.8 z=-35.3, disjoint swap-excluded N=814 z=-13.6) and 12 disjoint single-side 100 dE scan/spin cross-sections (N=14,448, z=+8.0)](findings/assets/neowise-v2-epoch-association-forensics-and-gaia-dr4-asteroid-thermal-contrast/fig4_population_cross_section_and_confounders.webp)

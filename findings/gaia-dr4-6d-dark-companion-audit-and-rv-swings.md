@@ -18,24 +18,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/gaia-dr4-6d-dark-companion-audit-and-rv-swings/controls_and_far.webp
+  figure: "findings/assets/gaia-dr4-6d-dark-companion-audit-and-rv-swings/controls_and_far.webp"
   figure_caption: "Blind 6D recovery of 15 known Gaia DR4 BH/NS controls (8/10 short-P down to 1.88 d; 13/15 overall) and 20,000-trial empirical tail FAR calibration showing 0.010% shuffled-RV FAR and 118x outlier-FAR suppression under 2-pass jackknife (JK2)."
   crosshair: false
-  cutout_label: "Gaia DR4 6D dark-companion audit validation and surviving candidates"
   scale_label: "6,362 targets · 204,547 RVS epochs · 37,643 all-sky SB2s · 20,000 FAR trials"
-  cutouts:
-    - src: findings/assets/gaia-dr4-6d-dark-companion-audit-and-rv-swings/controls_and_far.webp
-      label: "Blind 6D recovery of 15 Gaia DR4 BH/NS controls (8/10 short-P, 13/15 overall) and 20,000-trial shuffled vs 3%-outlier FAR calibration"
-    - src: findings/assets/gaia-dr4-6d-dark-companion-audit-and-rv-swings/candidate_5446330728209366528.webp
-      label: "Gaia DR4 5446330728209366528: sharp 6D lock with 50 Gaia DR4 RVs (P = 3,157.9 d, e = 0.275, K_obs/K_pred = 0.829, M2 = 2.16 Msun, floor 1.926 Msun)"
-    - src: findings/assets/gaia-dr4-6d-dark-companion-audit-and-rv-swings/candidate_3438146029397802368.webp
-      label: "Gaia DR4 3438146029397802368: 2.2-orbit circular 6D lock (P = 952.5 d, e = 0.024, K_obs/K_pred = 1.044, M2 = 6.71 Msun [5.5 at M1=1.2], floor 5.10 Msun)"
-    - src: findings/assets/gaia-dr4-6d-dark-companion-audit-and-rv-swings/candidate_4574055683941436288.webp
-      label: "Gaia DR4 4574055683941436288: halo G-dwarf veto survival (DESI [Fe/H] = -1.70, M2 = 4.52 Msun, floor 1.732 Msun, frozen 2027.0 RV -124.58 / -138.28 km/s)"
-    - src: findings/assets/gaia-dr4-6d-dark-companion-audit-and-rv-swings/candidate_1988736232207535360.webp
-      label: "Gaia DR4 1988736232207535360: metal-poor supergiant 6D lock (18 RVs, K_obs/K_pred = 0.979, M2 = 5.98 Msun, floor 4.63 Msun; luminous-companion caveat)"
-    - src: findings/assets/gaia-dr4-6d-dark-companion-audit-and-rv-swings/candidate_5910684308584493056.webp
-      label: "Gaia DR4 5910684308584493056: closed 1.4-orbit subgiant surviving all vetoes (P = 1,455.3 d, M2 = 4.64 Msun, floor 2.92 Msun; awaiting RVs)"
 coords: null
 summary_rows:
   - label: Audit scope & vetoes
@@ -132,3 +118,13 @@ Every surviving object remains a **candidate** requiring targeted high-resolutio
 ```bash
 python3 findings/code/gaia-dr4-6d-dark-companion-audit-and-rv-swings/reproduce.py
 ```
+
+![Gaia DR4 5446330728209366528: sharp 6D lock with 50 Gaia DR4 RVs (P = 3,157.9 d, e = 0.275, K_obs/K_pred = 0.829, M2 = 2.16 Msun, floor 1.926 Msun)](findings/assets/gaia-dr4-6d-dark-companion-audit-and-rv-swings/candidate_5446330728209366528.webp)
+
+![Gaia DR4 3438146029397802368: 2.2-orbit circular 6D lock (P = 952.5 d, e = 0.024, K_obs/K_pred = 1.044, M2 = 6.71 Msun  5.5 at M1=1.2 , floor 5.10 Msun)](findings/assets/gaia-dr4-6d-dark-companion-audit-and-rv-swings/candidate_3438146029397802368.webp)
+
+![Gaia DR4 4574055683941436288: halo G-dwarf veto survival (DESI  Fe/H  = -1.70, M2 = 4.52 Msun, floor 1.732 Msun, frozen 2027.0 RV -124.58 / -138.28 km/s)](findings/assets/gaia-dr4-6d-dark-companion-audit-and-rv-swings/candidate_4574055683941436288.webp)
+
+![Gaia DR4 1988736232207535360: metal-poor supergiant 6D lock (18 RVs, K_obs/K_pred = 0.979, M2 = 5.98 Msun, floor 4.63 Msun; luminous-companion caveat)](findings/assets/gaia-dr4-6d-dark-companion-audit-and-rv-swings/candidate_1988736232207535360.webp)
+
+![Gaia DR4 5910684308584493056: closed 1.4-orbit subgiant surviving all vetoes (P = 1,455.3 d, M2 = 4.64 Msun, floor 2.92 Msun; awaiting RVs)](findings/assets/gaia-dr4-6d-dark-companion-audit-and-rv-swings/candidate_5910684308584493056.webp)

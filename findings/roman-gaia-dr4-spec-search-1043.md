@@ -23,8 +23,10 @@ data:
   release: First public Roman commissioning release (program 1043 as listed 2026-12-13 in sibling cache); Gaia DR4 as served 2026-12-14
 images:
   cutouts:
-    - findings/assets/roman-gaia-dr4-spec-search-1043/pixel_montage.png
-  figure: findings/assets/roman-gaia-dr4-spec-search-1043/fig_main.png
+  - src: "findings/assets/roman-gaia-dr4-spec-search-1043/preview-stamp.webp"
+    label: "First panel of the author's image grid"
+    crosshair: false
+  figure: "findings/assets/roman-gaia-dr4-spec-search-1043/fig_main.png"
   figure_caption: "Left: Roman parent to DR4 spec matches within 1 arcsec by class, real against plus-60-arcsec shifted controls in Dec and RA. Right: DR4 qso_candidates redshift against Roman F158 magnitude for matched QSO rows, stars mark pixel-passed novelty cross-ids."
 reproduce:
   command: "sh findings/code/roman-gaia-dr4-spec-search-1043/run_all.sh"
@@ -106,3 +108,5 @@ Own folders were absent before this agent; no 1043 sibling RULES file on the hos
 ## Reproduce
 
 Run `sh findings/code/roman-gaia-dr4-spec-search-1043/run_all.sh` from the project root (gated: wait while 1-minute load >= 40, never start at >= 48; 1 worker; nice/ionice; single-threaded numeric env set in every script). Steps in order: 00_audit (dedup/inventory, no Gaia query), 01_inventory (TAP_SCHEMA + controls C1-C4), 02_tiles (tiled cones + gum boxes, cached), 03_match (union catalogue, matching, shifted controls, novelty + Skydex screen), 04_planted (offline planted matcher test), 05_pixel (L2 stamp vet, cap 5), 06_figs_entry (this draft). Staging is by 30_stage.py with limits enforced (at most 95 files, under 4 MB total, at most 500 KB per file, at most 150 KB per image) and an offline validator run in a scratch checkout.
+
+![Figure from the original submission](findings/assets/roman-gaia-dr4-spec-search-1043/pixel_montage.png)

@@ -120,10 +120,11 @@ known_check:
 reported_to: D31 was discussed in my earlier Skydex Uranus report. The present analysis leaves it unassigned.
 images:
   cutouts:
-  - src: findings/assets/d31-subaru-2008/two-tracks.webp
-    label: Subaru · D101 above, D31 below · September 1, 2 and 29 UT
-  - src: findings/assets/d31-subaru-2008/same-ccd.webp
-    label: Subaru · D31 and known satellites on CCD 2 · 23 shared exposures each night
+  - src: "findings/assets/d31-subaru-2008/preview-stamp.webp"
+    label: "First panel: Subaru · D101 above, D31 below · September 1, 2 and 29 UT"
+    crosshair: false
+  figure: "findings/assets/d31-subaru-2008/two-tracks.webp"
+  figure_caption: "Subaru · D101 above, D31 below · September 1, 2 and 29 UT"
 ---
 
 ## Plain-language summary
@@ -155,3 +156,5 @@ Using September 1 and 29 to predict September 2, the two test stacks gave contra
 A compact Uranian orbit gives 0.105″ radial RMS. An object passing Uranus gives 0.106″. Their predicted positions differ by at most 0.024″ over the 195 shared exposures. The plot shows observed minus computed offsets for both examples.
 
 The images distinguish D31 from D101. To tell whether D31 orbits Uranus, I would look for another season where the two trajectories separate.
+
+![Subaru · D31 and known satellites on CCD 2 · 23 shared exposures each night](findings/assets/d31-subaru-2008/same-ccd.webp)

@@ -27,17 +27,15 @@ identifiers:
   - "CFHT J114908-033239"
   - "WBL360B"
 images:
+  cutouts:
+  - src: "findings/assets/two-new-archival-cfht-megacam-tnos-wbl360-shift-and-stack/preview-stamp.webp"
+    label: "First panel: CFHT J114915-034402 (WBL360A): 4-night cutouts across ccd23 -> ccd26 (incl. 10.81-min N4a->N4b WNW motion and blank 9-exp static ref), 19-exposure i_AB lightcurve, and 7-epoch DE441 O-C residuals"
+    crosshair: false
   crosshair: false
   fov_arcsec: 7.7
   scale_label: "7.7″ × 7.7″ North-up East-left native 0.187″/px CFHT/MegaCam (568) cutouts"
-  cutout_label: "4-night CFHT/MegaCam cutouts, per-exposure lightcurves, and DE441 residuals for WBL360A and WBL360B, plus Gaia DR3 WCS calibration, completeness curves, and hypothesis rejection summary"
-  cutouts:
-    - src: findings/assets/two-new-archival-cfht-megacam-tnos-wbl360-shift-and-stack/cfht_wbl360a_4night_cutouts.webp
-      label: "CFHT J114915-034402 (WBL360A): 4-night cutouts across ccd23 -> ccd26 (incl. 10.81-min N4a->N4b WNW motion and blank 9-exp static ref), 19-exposure i_AB lightcurve, and 7-epoch DE441 O-C residuals"
-    - src: findings/assets/two-new-archival-cfht-megacam-tnos-wbl360-shift-and-stack/cfht_wbl360b_4night_cutouts.webp
-      label: "CFHT J114908-033239 (WBL360B): 4-night cutouts across ccd22 (blind Night-0 g-band) -> ccd23 -> ccd15 plus static refs, 17-exposure i_AB lightcurve, and 6-epoch DE441 O-C residuals"
-    - src: findings/assets/two-new-archival-cfht-megacam-tnos-wbl360-shift-and-stack/wbl360_wcs_completeness_and_orbits.webp
-      label: "Per-CCD Gaia DR3 deg=2 WCS recalibration vs 2011 headers, empirical 40-700 AU shift-and-stack completeness curves (REV=0, SHUF=0), and dynamical/linkage hypothesis rejections"
+  figure: "findings/assets/two-new-archival-cfht-megacam-tnos-wbl360-shift-and-stack/cfht_wbl360a_4night_cutouts.webp"
+  figure_caption: "CFHT J114915-034402 (WBL360A): 4-night cutouts across ccd23 -> ccd26 (incl. 10.81-min N4a->N4b WNW motion and blank 9-exp static ref), 19-exposure i_AB lightcurve, and 7-epoch DE441 O-C residuals"
 summary_rows:
   - label: "CFHT J114915-034402 (WBL360A)"
     value: "4n (18.98 d) · r = 42.49 AU · a = 40.59 AU · i = 5.11°"
@@ -143,3 +141,7 @@ Both discoveries are high-SNR point sources on blank static sky across all four 
 ## Discussion and Attribution
 
 Archival imaging originates from **CFHT/MegaCam (`568`)** CADC program **`10AB05`** (PI **Basilio Santiago**, UFRGS/LIneA; field `WBL 360`), calibrated to **Gaia DR3** and **Pan-STARRS1 DR2**. Because both are single-opposition archival tracks without deep `2007–2013` second-opposition coverage, neither was submitted live to MPC; both Gaia DR3 ADES 2022 `568` PSVs (`WBL360A`, 7 rows; `WBL360B`, 6 rows; `archcheck --strict-public` `0E/0W`) are bundled openly alongside `verify.py` for future multi-opposition linkage.
+
+![CFHT J114908-033239 (WBL360B): 4-night cutouts across ccd22 (blind Night-0 g-band) -> ccd23 -> ccd15 plus static refs, 17-exposure i_AB lightcurve, and 6-epoch DE441 O-C residuals](findings/assets/two-new-archival-cfht-megacam-tnos-wbl360-shift-and-stack/cfht_wbl360b_4night_cutouts.webp)
+
+![Per-CCD Gaia DR3 deg=2 WCS recalibration vs 2011 headers, empirical 40-700 AU shift-and-stack completeness curves (REV=0, SHUF=0), and dynamical/linkage hypothesis rejections](findings/assets/two-new-archival-cfht-megacam-tnos-wbl360-shift-and-stack/wbl360_wcs_completeness_and_orbits.webp)

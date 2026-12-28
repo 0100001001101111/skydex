@@ -14,7 +14,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-23"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 1200
@@ -88,7 +88,18 @@ summary_rows:
     value: "open"
     dim: "Old planetary nebula, ordinary gas lit by the star, or gas that only lies in the same direction"
 viewer_data:
+  # graph drawn from findings/code/five-hot-stars-oxygen-glows/mean_spectra.csv
   export_pill: "Five very hot stars in faint oxygen glows, from NSNS, DESI and SDSS"
+  plot:
+    mode: "spectrum"
+    x_label: "Vacuum wavelength (Å)"
+    y_label: "Glow minus sky (1e-17 erg/s/cm²/arcsec²/Å)"
+    y_ref: 0
+    series:
+    - label: "PG 0046+078"
+      color: "#1d4ed8"
+      style: "line"
+      points: [[4900.24, -0.0133], [4903.24, 0.0083], [4906.24, -0.007], [4909.24, -0.0012], [4912.24, 0.0092], [4915.24, -0.0067], [4918.24, -0.003], [4921.24, 0.0032], [4924.24, 0.011], [4927.24, 0.0106], [4930.24, -0.0032], [4933.24, -0.0192], [4936.24, 0.0022], [4939.24, -0.0114], [4942.24, -0.0088], [4945.24, 0.0037], [4948.24, -0.01], [4951.24, 0.0089], [4954.24, -0.0026], [4957.24, 0.0014], [4960.24, 0.0434], [4963.24, -0.0177], [4966.24, 0.0035], [4969.24, 0.0006], [4972.24, 0.0197], [4975.24, -0.0059], [4978.24, 0.0119], [4981.24, -0.0131], [4984.24, -0.0047], [4987.24, 0.0048], [4990.24, -0.004], [4993.24, 0.028], [4996.24, 0.0042], [4999.24, -0.013], [5002.24, 0.0074], [5005.24, 0.0121], [5008.24, 0.1134], [5011.24, 0.0043], [5014.24, -0.0041], [5017.24, 0.006], [5020.24, 0.008], [5023.24, -0.0099], [5026.24, 0.0067], [5029.24, -0.0141], [5032.24, -0.0121], [5035.24, -0.002], [5038.24, -0.0017], [5041.24, 0.0], [5044.24, 0.0078], [5047.24, 0.0155], [5050.24, -0.0055], [5053.24, 0.0089], [5056.24, -0.0032], [5059.24, -0.0106], [5062.24, 0.0253], [5065.24, -0.0021], [5068.24, -0.01], [5071.24, -0.011], [5074.24, 0.0065], [5077.24, 0.0019]]
 reproduce:
   command: "python3 findings/code/five-hot-stars-oxygen-glows/verify.py"
   files:

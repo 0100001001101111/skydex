@@ -5660,6 +5660,10 @@
       "at": "2026-12-20T22:32:33Z",
       "sha": "a3f2781"
     },
+    "jet-galaxies-type-ia-supernovae": {
+      "at": "2026-12-28T02:59:30Z",
+      "sha": "c128323"
+    },
     "jmrd-jovian-moons-2001-2026": {
       "at": "2026-12-24T18:16:40Z",
       "sha": "04020f9"
@@ -22199,7 +22203,8 @@
     "4579": "/k-dwarf-one-off-infrared-burst-2016",
     "4580": "/infrared-flash-2020-steady-visible-light",
     "4581": "/gaia-dr4-495715027840552192-dark-companion",
-    "4582": "/ax0061-six-nights-beyond-neptune"
+    "4582": "/ax0061-six-nights-beyond-neptune",
+    "4583": "/jet-galaxies-type-ia-supernovae"
   },
   "verifications": {
     "jws059": [

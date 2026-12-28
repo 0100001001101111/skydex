@@ -4460,6 +4460,10 @@
       "at": "2026-12-19T21:28:05Z",
       "sha": "afab8ef"
     },
+    "gaia-dr4-nineteen-star-groups": {
+      "at": "2026-12-28T16:21:41Z",
+      "sha": "d319633"
+    },
     "gaia-dr4-north-six-young-cluster-escapers": {
       "at": "2026-12-19T15:32:48Z",
       "sha": "4670e19"
@@ -23177,7 +23181,8 @@
     "4791": "/2026-bt17-etno-precovery",
     "4792": "/gaia-dr4-5703765158055858944-dark-companion",
     "4793": "/decam-archive-32-tnos-landi",
-    "4794": "/jupiter-irregular-moon-candidate-2003-2011"
+    "4794": "/jupiter-irregular-moon-candidate-2003-2011",
+    "4795": "/gaia-dr4-nineteen-star-groups"
   },
   "verifications": {
     "jws059": [

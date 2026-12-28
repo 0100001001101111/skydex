@@ -1680,6 +1680,10 @@
       "at": "2026-12-26T15:07:16Z",
       "sha": "a818327"
     },
+    "early-moon-photographs-wrong-dates": {
+      "at": "2026-12-28T07:15:44Z",
+      "sha": "1254fa6"
+    },
     "earth-occults-mercury-2039": {
       "at": "2026-12-26T20:36:45Z",
       "sha": "0d1e544"
@@ -22496,7 +22500,8 @@
     "4638": "/kic-6629106-kic-3731292-changing-pulses",
     "4639": "/kic-8246833-broken-beat",
     "4640": "/dso0229-tilted-scattered-tno-2009-2018",
-    "4641": "/gaia-dr4-2579907518071813120-dark-companion#followup-apogee-spectrum-shows-no-second-star"
+    "4641": "/gaia-dr4-2579907518071813120-dark-companion#followup-apogee-spectrum-shows-no-second-star",
+    "4642": "/early-moon-photographs-wrong-dates"
   },
   "verifications": {
     "jws059": [

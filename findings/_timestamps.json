@@ -16338,6 +16338,10 @@
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
     },
+    "tic-265143271-probable-eclipsing-binary-m-dwarf-search-null/eclipse-timing": {
+      "at": "2026-12-28T11:03:47Z",
+      "sha": "4169910"
+    },
     "tic-268944177-gaia-dr4-2014955323917666944-triple/third-star-is-the-bright-one": {
       "at": "2026-12-26T07:12:02Z",
       "sha": "dfb1a16"
@@ -18321,6 +18325,10 @@
     ],
     "tic-24978854-transit-candidate/cycle-87-timing": [
       "findings/followups/tic-24978854-transit-candidate/assets/cycle-87-timing/cycle87.png"
+    ],
+    "tic-265143271-probable-eclipsing-binary-m-dwarf-search-null/eclipse-timing": [
+      "findings/followups/tic-265143271-probable-eclipsing-binary-m-dwarf-search-null/assets/eclipse-timing/orbits.webp",
+      "findings/followups/tic-265143271-probable-eclipsing-binary-m-dwarf-search-null/assets/eclipse-timing/system.webp"
     ],
     "tic-299941037-m-dwarf-eclipsing-binary/third-star-timing-and-gaia": [
       "findings/followups/tic-299941037-m-dwarf-eclipsing-binary/assets/third-star-timing-and-gaia/figure.webp"
@@ -22841,7 +22849,8 @@
     "4717": "/tic-317701811-sealed-dr4-third-star-confirmed",
     "4718": "/gct-archive-407-tnos",
     "4719": "/tic-355971237-eclipse-timing#followup-gaia-clock-and-masses",
-    "4720": "/galaxy-center-flare-and-switch-rates"
+    "4720": "/galaxy-center-flare-and-switch-rates",
+    "4721": "/tic-265143271-probable-eclipsing-binary-m-dwarf-search-null#followup-eclipse-timing"
   },
   "verifications": {
     "jws059": [

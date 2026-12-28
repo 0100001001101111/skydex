@@ -4072,6 +4072,10 @@
       "at": "2026-12-25T16:39:07Z",
       "sha": "fa7c5af"
     },
+    "gaia-dr4-five-missed-ellipsoidal-dark-companions": {
+      "at": "2026-12-28T08:21:29Z",
+      "sha": "2fda94f"
+    },
     "gaia-dr4-five-uncataloged-dual-quasars": {
       "at": "2026-12-13T10:51:51Z",
       "sha": "88cbd8e"
@@ -22576,7 +22580,8 @@
     "4657": "/decam-archive-32-tnos-landi",
     "4658": "/gaia-dr4-four-uncataloged-extreme-outbursts",
     "4659": "/gaia-dr4-xp-lb2844-hot-subdwarf-confirmation",
-    "4660": "/euclid-dr1-j042201-274904-cluster-lens"
+    "4660": "/euclid-dr1-j042201-274904-cluster-lens",
+    "4661": "/gaia-dr4-five-missed-ellipsoidal-dark-companions"
   },
   "verifications": {
     "jws059": [

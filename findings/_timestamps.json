@@ -6892,6 +6892,10 @@
       "at": "2026-12-27T22:47:31Z",
       "sha": "7161a8c"
     },
+    "orphan-pan-starrs-tracklet-linked-2014-2022-p10ek85": {
+      "at": "2026-12-28T02:18:44Z",
+      "sha": "7a1d4f5"
+    },
     "orphan-ward-outer-solar-system-links": {
       "at": "2026-12-21T05:08:58Z",
       "sha": "087dfbc"
@@ -11391,6 +11395,10 @@
     "ultracool-white-dwarf-pair-j0538-2152": {
       "at": "2026-12-24T10:18:02Z",
       "sha": "c23c608"
+    },
+    "uncatalogued-main-belt-asteroid-three-oppositions-ih18a02": {
+      "at": "2026-12-28T02:18:44Z",
+      "sha": "7a1d4f5"
     },
     "unnamed-infrared-line-5-658-microns": {
       "at": "2026-12-27T03:35:03Z",
@@ -22139,7 +22147,8 @@
     "4563": "/two-gaia-dr4-sb2-eclipse-confirmations#followup-tic-358108126-orbit-turns-as-einstein-predicts",
     "4564": "/yz-cep-2015-infrared-brightening",
     "4565": "/poss2-plate-dates-and-times#followup-where-the-day-is-lost",
-    "4566": "/flares-in-galaxy-centers-2014-2020"
+    "4566": "/flares-in-galaxy-centers-2014-2020",
+    "4567": "/orphan-pan-starrs-tracklet-linked-2014-2022-p10ek85"
   },
   "verifications": {
     "jws059": [

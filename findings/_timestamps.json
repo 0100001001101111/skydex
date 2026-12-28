@@ -5456,6 +5456,10 @@
       "at": "2026-12-22T05:11:22Z",
       "sha": "1ecf26b"
     },
+    "infrared-flash-2020-steady-visible-light": {
+      "at": "2026-12-28T02:40:09Z",
+      "sha": "2f52bd8"
+    },
     "ingolstadt-1620-eclipse-timing": {
       "at": "2026-12-23T05:47:01Z",
       "sha": "c896e95"
@@ -22182,7 +22186,8 @@
     "4574": "/siding-spring-2004-tracklets-linked-distant-retrograde-comet-candidate",
     "4575": "/yz-cep-2015-infrared-brightening",
     "4576": "/perpignan-eclipse-forecasts",
-    "4577": "/siding-spring-2004-tracklets-linked-distant-retrograde-comet-candidate"
+    "4577": "/siding-spring-2004-tracklets-linked-distant-retrograde-comet-candidate",
+    "4578": "/infrared-flash-2020-steady-visible-light"
   },
   "verifications": {
     "jws059": [

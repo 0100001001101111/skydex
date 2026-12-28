@@ -7196,6 +7196,10 @@
       "at": "2026-12-24T10:35:50Z",
       "sha": "281b366"
     },
+    "nu-leo-irregular-eclipse-clock": {
+      "at": "2026-12-28T21:57:48Z",
+      "sha": "aa2cc93"
+    },
     "nuclei-infrared-flares-hendrik": {
       "at": "2026-12-27T07:26:03Z",
       "sha": "2811c1f"
@@ -23590,7 +23594,8 @@
     "4905": "/gaia-dr4-2191868389796910336-dark-companion",
     "4906": "/gct0010#followup-gct0010-ztf-90-exposures",
     "4907": "/gaia-dr4-4044526172423743488#followup-speeds-rule-out-the-63-day-orbit",
-    "4908": "/slltnz3"
+    "4908": "/slltnz3",
+    "4909": "/nu-leo-irregular-eclipse-clock"
   },
   "verifications": {
     "jws059": [

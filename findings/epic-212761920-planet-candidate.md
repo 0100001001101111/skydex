@@ -2,7 +2,7 @@
 id: epic-212761920-planet-candidate
 name: "EPIC 212761920"
 short_description: "Possible planet 2.2 times as wide as Earth, circling a Sun-like star every 11.9 days."
-claim: "K2 Campaign 17 shows a transit-like dip of about 290 ppm in EPIC 212761920 every 11.94 days (six events), which makes it a planet candidate of 2.19 (+0.18, -0.16) Earth radii. It is unconfirmed, no earlier published report was found, and no false-positive probability has been computed."
+claim: "K2 Campaign 17 shows a transit-like dip of about 290 ppm in EPIC 212761920 every 11.94 days (six events), which makes it a planet candidate of 2.20 (+0.36, -0.21) Earth radii. It is unconfirmed, with a false-positive probability of 5.7%, and no earlier published report was found."
 claim_type: candidate detection
 status: candidate
 kind: exoplanet-candidate
@@ -27,26 +27,29 @@ identifiers:
   - "Gaia DR3 3631497794840012928"
 summary_rows:
   - label: Period
-    value: "11.9393 ± 0.0021 d"
+    value: "11.9387 (+0.0022, -0.0023) d"
     dim: "K2 Campaign 17, MCMC fit"
   - label: Mid-transit
-    value: "BJD 2458180.972 (+0.008, -0.006)"
+    value: "BJD 2458180.9742 (+0.0098, -0.0075)"
     dim: "First observed event"
   - label: Depth
     value: "290 ± 25 ppm"
     dim: "EVEREST, 6 transits; 308 ± 29 ppm in K2SFF, 5 transits"
   - label: Duration
-    value: "3.57 (+0.24, -0.28) h"
+    value: "3.70 ± 0.39 h"
     dim: "MCMC fit"
   - label: Radius
-    value: "2.19 (+0.18, -0.16) Earth radii"
-    dim: "Rp/Rs = 0.0169 (+0.0011, -0.0010); 5% stellar radius error assumed"
+    value: "2.20 (+0.36, -0.21) Earth radii"
+    dim: "Rp/Rs = 0.0170 (+0.0027, -0.0014); stellar radius 1.186 ± 0.057 (TICv8)"
   - label: Signal strength
     value: "S/N 12.7 (EVEREST), 11.0 (K2SFF)"
     dim: "Blind Box Least Squares; inverted curves reach 8.6 and 9.8"
   - label: Equilibrium temperature
-    value: "780 (+100, -60) K"
-    dim: "Albedo 0.3"
+    value: "863 (+20, -18) K"
+    dim: "Albedo 0.3, from the catalogue luminosity and mass"
+  - label: False-positive probability
+    value: "5.7 ± 0.2%"
+    dim: "TRICERATOPS with the 2019 speckle limits; validation needs less than 1.5%; assumes the signal is not instrumental"
   - label: Host star
     value: "G = 13.16, 5764 K, 1.19 solar radii"
     dim: "Gaia DR3 and TICv8; RUWE 0.97, parallax 1.743 ± 0.015 mas"
@@ -82,7 +85,7 @@ known_check:
   date: "2026-12-28"
   sources: ["NASA Exoplanet Archive", "ExoFOP", "Crossfield et al. 2018 (Campaign 17 planet-candidate and eclipsing-binary tables)", "Planet Hunters Talk, Campaign 17 thread", "Marion Survey II", "web search", "Skydex"]
   result: "No earlier report of a transit signal for this star was found in these sources. ExoFOP lists no candidate or planet parameters, but it does hold WIYN/NESSI speckle images taken on 2019-06-21 (observer: Everett) with no secondary source detected. Such imaging is often taken for planet candidates, so the star may have been flagged before without publication. Table 5 (other variables) of Crossfield et al. was read only in part. SIMBAD and ADS full text were not searched."
-reported_to: "not yet"
+reported_to: "Listed as a candidate at exoplanet.eu on 2026-12-28 (TIC 179011901 b); paper submitted to Revista Mexicana de Astronomía y Astrofísica on 2026-12-28 (submission 9327), not yet reviewed"
 ---
 
 ## Plain-language summary
@@ -95,7 +98,7 @@ K2 observed this star only in Campaign 17 (2018). We searched the public light c
 
 ## Methods
 
-We ran a Box Least Squares search on the K2SFF light curves and checked the signal in the separately reduced EVEREST light curves and in the pixel data. As controls, we searched inverted copies of both curves, folded 259 other stars of the campaign at the same times, and ran the same free search on 281 random stars. Transit parameters come from an MCMC fit to the EVEREST curve. The attached script repeats the search, the inverted control and the depths; the pixel, comparison-star and MCMC steps are not included in it.
+We ran a Box Least Squares search on the K2SFF light curves and checked the signal in the separately reduced EVEREST light curves and in the pixel data. As controls, we searched inverted copies of both curves, folded 259 other stars of the campaign at the same times, and ran the same free search on 281 random stars. Transit parameters come from an MCMC fit to the EVEREST curve. We computed the false-positive probability with TRICERATOPS, using the 832 nm limits of the 2019 speckle images and real Gaia DR3 stars as the background population. The attached script repeats the search, the inverted control and the depths; the pixel, comparison-star, MCMC and false-positive steps are not included in it.
 
 ## Results
 
@@ -110,8 +113,14 @@ The 11.94-day period is the strongest in both light curves. Comparison stars fol
 
 In the pixels, the light loss falls 0.1 pixel (0.4") from the star, and the depth stays the same in apertures of 5, 7 and 9 pixels (333, 333 and 342 ppm). The nearest Gaia neighbour is 9.7" away and 6.8 magnitudes fainter.
 
+The false-positive probability is 5.7 ± 0.2%: 4.2% for a planet that transits a different, unseen star and 1.5% for eclipsing binaries. It goes from 4.4% to 6.4% with other assumptions about background stars, and it is 8.9% without the imaging. In 1000 searches of this star's own data, shuffled in one-day blocks with the transits removed, the strongest signal reached S/N 8.2 in EVEREST and 8.9 in K2SFF.
+
 ## Discussion
 
-The margin over chance is modest: in K2SFF the inverted curve is almost as strong as the real one, and about 5% of the random stars gave an equally strong signal in a free search, though none passed all our checks. In EVEREST the dips deepen through the campaign (35 ± 15 ppm per transit), for an unknown reason, and K2SFF does not show this. The 2019 WIYN/NESSI speckle images on ExoFOP show no secondary source, which makes a blended companion less likely; one too close or too faint for them is not ruled out. A false-positive calculation that uses those images and a new transit observation would be the next tests.
+The false-positive probability is above the 1.5% usually asked for validation, and it does not cover an instrumental origin, so this remains a candidate. The margin over chance is modest: in K2SFF the inverted curve is almost as strong as the real one, and about 5% of the random stars gave an equally strong signal in a free search, though none passed all our checks. In EVEREST the dips deepen through the campaign (35 ± 15 ppm per transit), for an unknown reason, and K2SFF does not show this. The 2019 WIYN/NESSI speckle images on ExoFOP show no secondary source, which makes a blended companion less likely; one too close or too faint for them is not ruled out. A new transit observation would be the next test.
 
 **Use of AI:** N. Gregorcic Möller started the project, set its goal and directed it. Claude (Anthropic) designed and ran the search, wrote the code, carried out the analysis and checks, and drafted this text. The author takes responsibility for the content.
+
+## Corrections
+
+- 2026-12-28: values replaced by those of the submitted paper, from a new MCMC fit (64 walkers, 20,000 steps, free limb darkening). The radius goes from 2.19 (+0.18, -0.16) to 2.20 (+0.36, -0.21) Earth radii: the earlier errors were too small. The equilibrium temperature goes from 780 (+100, -60) to 863 (+20, -18) K, now from the catalogue luminosity and mass. Period, mid-transit and duration change within their errors. Added the false-positive probability, the shuffled-data test, the exoplanet.eu listing and the submission.

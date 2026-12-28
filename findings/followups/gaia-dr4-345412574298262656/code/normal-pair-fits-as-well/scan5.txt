@@ -1,0 +1,4 @@
+== gaia-dr4-345412574298262656 184659335 3 [846, 850, 985]
+    dip S/N   7.6  P   6.429 d  depth  1383 ppm  8 h | inverted S/N   6.0
+    dip S/N   5.0  P   1.912 d  depth   342 ppm  8 h | inverted S/N   4.8
+    dip S/N   4.9  P   1.907 d  depth   298 ppm  8 h | inverted S/N   4.6

@@ -5844,6 +5844,10 @@
       "at": "2026-12-19T15:31:24Z",
       "sha": "219add9"
     },
+    "k-dwarf-one-off-infrared-burst-2016": {
+      "at": "2026-12-28T01:35:22Z",
+      "sha": "0c43628"
+    },
     "k2-18b-unpublished-g395h-transits-ch4-co2": {
       "at": "2026-12-18T23:39:24Z",
       "sha": "a8536e6"
@@ -22071,7 +22075,8 @@
     "4554": "/523727-2014-nw65-companion#followup-independent-checks-gaia-wobble",
     "4555": "/three-gaia-dr4-sb2-tess-eclipsers#followup-tic-317250623-triple-solved",
     "4556": "/marion-survey-small-planets",
-    "4557": "/tic-416525826-49d"
+    "4557": "/tic-416525826-49d",
+    "4558": "/k-dwarf-one-off-infrared-burst-2016"
   },
   "verifications": {
     "jws059": [

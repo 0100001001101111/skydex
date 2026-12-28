@@ -3652,6 +3652,10 @@
       "at": "2026-12-16T16:07:38Z",
       "sha": "bf4e005"
     },
+    "gaia-dr4-5626179528799058176-dark-companion": {
+      "at": "2026-12-28T18:28:15Z",
+      "sha": "3c45552"
+    },
     "gaia-dr4-5652543721681115776-mdwarf-wd-binary": {
       "at": "2026-12-25T19:05:29Z",
       "sha": "a97c88e"
@@ -5555,6 +5559,10 @@
     "hidden-heartbeats-32-of-116-kepler-pairs": {
       "at": "2026-12-27T21:12:09Z",
       "sha": "d9bf7aa"
+    },
+    "hidden-white-dwarfs-within-40-parsecs": {
+      "at": "2026-12-28T18:28:49Z",
+      "sha": "1421933"
     },
     "high-inclination-centaur-sdo-decam-2018": {
       "at": "2026-12-20T06:44:15Z",
@@ -7495,6 +7503,10 @@
     "pm-1-23-orbital-period-decrease": {
       "at": "2026-12-15T01:50:51Z",
       "sha": "c2c4a03"
+    },
+    "poss1-blue-plate-timestamp-audit": {
+      "at": "2026-12-28T18:28:09Z",
+      "sha": "01f7e0f"
     },
     "poss2-plate-dates-and-times": {
       "at": "2026-12-27T23:16:43Z",
@@ -23334,7 +23346,10 @@
     "4843": "/gaia-dr4-5249484573076025472-mass-gap-dark-companion#followup-two-suns-with-corrected-distance",
     "4844": "/decam-archive-32-tnos-landi",
     "4845": "/gaia-dr4-spherex-6012744383779376640-compact-binaries#followup-masses-hold-if-dark",
-    "4846": "/gaia-dr4-159946613624145408-probable-neutron-star-impostor#followup-small-wobble-confirmed-no-eclipse"
+    "4846": "/gaia-dr4-159946613624145408-probable-neutron-star-impostor#followup-small-wobble-confirmed-no-eclipse",
+    "4847": "/gaia-dr4-5626179528799058176-dark-companion",
+    "4848": "/poss1-blue-plate-timestamp-audit",
+    "4849": "/hidden-white-dwarfs-within-40-parsecs"
   },
   "verifications": {
     "jws059": [

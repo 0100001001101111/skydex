@@ -14962,6 +14962,10 @@
       "at": "2026-12-28T01:47:46Z",
       "sha": "e7d2430"
     },
+    "grb-251115a-251214b-lensed/all-swift-and-fermi-bursts": {
+      "at": "2026-12-28T17:14:15Z",
+      "sha": "b931bf5"
+    },
     "grb-251115a-251214b-lensed/bloom-dimmed-gbm-false-match-rate": {
       "at": "2026-12-12T08:28:34Z",
       "sha": "fe64814"
@@ -15225,6 +15229,10 @@
     "igr-j16194-2810-gaia-mass/v2-mass-range-chandrasekhar-statement-withdrawn": {
       "at": "2026-12-17T07:54:48Z",
       "sha": "c6a6e27"
+    },
+    "igr-j16194-2810-gaia-mass/x-rays-drop-in-predicted-eclipse": {
+      "at": "2026-12-28T17:14:32Z",
+      "sha": "d0bc182"
     },
     "izanamisia-probable-isolated-black-hole-gaia-dr4/neighbour-test-galactic-mass-imaging": {
       "at": "2026-12-24T03:58:41Z",
@@ -16353,6 +16361,10 @@
     "tess-20s-sub10min-compact-binary-survey/lp-787-49-clock-follows-the-orbit": {
       "at": "2026-12-27T15:20:30Z",
       "sha": "e83e3d4"
+    },
+    "tess-8yr-compact-binary-etv-pdot-survey/j306-eclipse-of-2007": {
+      "at": "2026-12-28T17:14:37Z",
+      "sha": "9f6a171"
     },
     "tess-decam-dtn0001/dtn0001-g-r-colour-gaia-spectra": {
       "at": "2026-12-26T19:37:40Z",
@@ -17920,6 +17932,9 @@
       "findings/followups/grb-230309a-tess-optical/assets/grb-230309a-flare-templates/aperture.webp",
       "findings/followups/grb-230309a-tess-optical/assets/grb-230309a-flare-templates/fits.webp"
     ],
+    "grb-251115a-251214b-lensed/all-swift-and-fermi-bursts": [
+      "findings/followups/grb-251115a-251214b-lensed/assets/all-swift-and-fermi-bursts/figure.webp"
+    ],
     "grb-251115a-251214b-lensed/gbm-delay-recovery": [
       "findings/followups/grb-251115a-251214b-lensed/assets/gbm-delay-recovery/gbm_delay.webp"
     ],
@@ -17984,6 +17999,9 @@
     ],
     "hvs-survey-lmc-origin-dr4/hvs6-flight-time": [
       "findings/followups/hvs-survey-lmc-origin-dr4/assets/hvs6-flight-time/flight.png"
+    ],
+    "igr-j16194-2810-gaia-mass/x-rays-drop-in-predicted-eclipse": [
+      "findings/followups/igr-j16194-2810-gaia-mass/assets/x-rays-drop-in-predicted-eclipse/figure.webp"
     ],
     "izanamisia-probable-isolated-black-hole-gaia-dr4/neighbour-test-galactic-mass-imaging": [
       "findings/followups/izanamisia-probable-isolated-black-hole-gaia-dr4/assets/neighbour-test-galactic-mass-imaging/figure.webp"
@@ -18547,6 +18565,9 @@
     ],
     "tess-20s-sub10min-compact-binary-survey/lp-787-49-clock-follows-the-orbit": [
       "findings/followups/tess-20s-sub10min-compact-binary-survey/assets/lp-787-49-clock-follows-the-orbit/figure.webp"
+    ],
+    "tess-8yr-compact-binary-etv-pdot-survey/j306-eclipse-of-2007": [
+      "findings/followups/tess-8yr-compact-binary-etv-pdot-survey/assets/j306-eclipse-of-2007/figure.webp"
     ],
     "tess-decam-dtn0001/dtn0001-g-r-colour-gaia-spectra": [
       "findings/followups/tess-decam-dtn0001/assets/dtn0001-g-r-colour-gaia-spectra/dtn0001-colour.webp"
@@ -23247,7 +23268,10 @@
     "4825": "/gaia-dr4-3955697590087749504-dark-companion",
     "4826": "/tyc-3236-180-1-neutron-star-candidate#followup-orbit-confirmed-one-speed-can-settle-it",
     "4827": "/tyc-8923-1133-1-neutron-star-candidate#followup-giant-weighed-without-a-distance",
-    "4828": "/2m1807-spitzer-null"
+    "4828": "/2m1807-spitzer-null",
+    "4829": "/tess-8yr-compact-binary-etv-pdot-survey#followup-j306-eclipse-of-2007",
+    "4830": "/grb-251115a-251214b-lensed#followup-all-swift-and-fermi-bursts",
+    "4831": "/igr-j16194-2810-gaia-mass#followup-x-rays-drop-in-predicted-eclipse"
   },
   "verifications": {
     "jws059": [

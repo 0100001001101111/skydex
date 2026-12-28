@@ -13678,6 +13678,10 @@
       "at": "2026-12-23T06:19:40Z",
       "sha": "766fb39"
     },
+    "gaia-dr4-159946613624145408-probable-neutron-star-impostor/small-wobble-confirmed-no-eclipse": {
+      "at": "2026-12-28T18:24:56Z",
+      "sha": "738c9dc"
+    },
     "gaia-dr4-1627721240008525184-dark-companion/scan-angle-test": {
       "at": "2026-12-24T22:19:43Z",
       "sha": "fc0d828"
@@ -14713,6 +14717,10 @@
     "gaia-dr4-solar-acceleration-systematics/degree-ten-acceleration-and-redshift": {
       "at": "2026-12-16T18:27:36Z",
       "sha": "f66e4ec"
+    },
+    "gaia-dr4-spherex-6012744383779376640-compact-binaries/masses-hold-if-dark": {
+      "at": "2026-12-28T18:24:36Z",
+      "sha": "525b9a4"
     },
     "gaia-dr4-substellar-orbits-velocity-test/orbits-that-are-not-there": {
       "at": "2026-12-27T21:54:54Z",
@@ -23324,7 +23332,9 @@
     "4841": "/roman-1089-j1200407m184937",
     "4842": "/gaia-dr4-lower-mass-gap-bh-candidate-and-eclipsing-triple#followup-closer-star-lighter-companion",
     "4843": "/gaia-dr4-5249484573076025472-mass-gap-dark-companion#followup-two-suns-with-corrected-distance",
-    "4844": "/decam-archive-32-tnos-landi"
+    "4844": "/decam-archive-32-tnos-landi",
+    "4845": "/gaia-dr4-spherex-6012744383779376640-compact-binaries#followup-masses-hold-if-dark",
+    "4846": "/gaia-dr4-159946613624145408-probable-neutron-star-impostor#followup-small-wobble-confirmed-no-eclipse"
   },
   "verifications": {
     "jws059": [

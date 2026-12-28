@@ -10216,6 +10216,10 @@
       "at": "2026-12-27T05:52:46Z",
       "sha": "1f35cba"
     },
+    "tic-152825734-triple": {
+      "at": "2026-12-28T12:11:34Z",
+      "sha": "3ebfef2"
+    },
     "tic-154424475-eclipses": {
       "at": "2026-12-27T20:29:12Z",
       "sha": "3c8ee43"
@@ -22880,7 +22884,8 @@
     "4728": "/cb54-herbig-haro-candidate-j070427-162137",
     "4729": "/hd-37044-16-year-orbit-hierarchical-triple#followup-ultraviolet-light-of-the-hidden-stars",
     "4730": "/k-dwarf-one-off-infrared-burst-2016",
-    "4731": "/infrared-flash-2020-steady-visible-light"
+    "4731": "/infrared-flash-2020-steady-visible-light",
+    "4732": "/tic-152825734-triple"
   },
   "verifications": {
     "jws059": [

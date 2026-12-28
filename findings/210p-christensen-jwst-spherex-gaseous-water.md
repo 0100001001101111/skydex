@@ -34,11 +34,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/210p-christensen-jwst-spherex-gaseous-water/preview-stamp.webp"
-    label: "First panel: Fig 1: JWST NIRSpec IFU 2.485-2.880 um spectrum of 210P/Christensen (5/5 dithers, 29.50 +/- 2.66 uJy) vs 22P/Kopff (r=0.965) and HITRAN H2-16O non-LTE cascade (r=0.987, 30 K, R=100)"
+    label: "210P/Christensen in JWST NIRSpec continuum, 1.50 to 2.45 microns"
     crosshair: false
   figure: "findings/assets/210p-christensen-jwst-spherex-gaseous-water/fig1_jwst_210p_h2o_spectrum_and_hitran_model.webp"
   crosshair: false
-  scale_label: "JWST NIRSpec IFU (PID 12499) Gaseous H2O Rovibrational Band (2.64-2.71 um) in Comet 210P/Christensen vs HITRAN Non-LTE Cascade"
 summary_rows:
   - label: certified grade
     value: "A · E2 · [PHYS] (Astra R6)"

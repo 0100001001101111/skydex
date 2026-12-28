@@ -26,11 +26,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/allsky-3-erosita-dark-tdes-gaia-dr4/preview-stamp.webp"
-    label: "First panel: All-Sky Triad: SRGE J161001 (3.03 yr, CFHT u +263σ), 1eRASS J064449 (>=558 d, DECam +118σ), eRASSU J145622 (404 d, DECam +59σ); 0/975 flagship nulls"
+    label: "Flare of J161001 in a CFHT u-band difference image, 10 arcsec across"
     crosshair: false
   figure: "findings/assets/allsky-3-erosita-dark-tdes-gaia-dr4/ALLSKY_TRIAD_3_TDES_FIGURE.webp"
   crosshair: false
-  scale_label: "Gaia DR4 epoch light curves and PSF-homogenized 3.6m CFHT MegaPrime u-band & 4m DECam g-band nuclear difference images for all 3 eROSITA flagships"
 summary_rows:
   - label: flagship 1 (ru)
     value: "SRGE J161001.2+330121 · Δt = 1,106 d (3.03 yr)"

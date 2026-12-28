@@ -22,11 +22,11 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/2026-fz35-precovery/preview-stamp.webp"
-    label: "First panel: North-up East-left 24″ × 24″ single-epoch DECam (W84) precovery blinker for 2026 FZ35: 5 epochs across 2015, 2018, and 2019 (DECam Sci | Legacy Survey DR10 Static | Difference Sci − Ref)"
+    label: "2026 FZ35 in DECam VR, 2015-04-14, S/N 27.1"
     crosshair: false
   crosshair: false
   fov_arcsec: 24.0
-  scale_label: "24\" × 24\" WCS-reprojected DECam single-epoch stamps (North up, East left) vs. Legacy Survey DR10 & Difference"
+  scale_label: "24″ × 24″, north up, east left"
   figure: "findings/assets/2026-fz35-precovery/2026_FZ35_blinker.webp"
   figure_caption: "North-up East-left 24″ × 24″ single-epoch DECam (W84) precovery blinker for 2026 FZ35: 5 epochs across 2015, 2018, and 2019 (DECam Sci | Legacy Survey DR10 Static | Difference Sci − Ref)"
 summary_rows:

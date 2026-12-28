@@ -23221,7 +23221,12 @@
     "4815": "/roman-gaia-dr4-microlensing-deblend",
     "4816": "/roman-commissioning-lmc-shell-search-limits",
     "4817": "/roman-commissioning-red-extended-galaxy-search-limits",
-    "4818": "/ztf-archival-plutino-candidate-zls0013"
+    "4818": "/ztf-archival-plutino-candidate-zls0013",
+    "4819": "/thirteen-multi-opp-archival-tno-locks-cfht-decam",
+    "4820": "/rubin-2026-de92-fmg1070-20yr-cfht-decam-precovery",
+    "4821": "/three-rubin-kbo-decam-itf-multiopp",
+    "4822": "/sheu26-dual-galaxy-lensed-quasar-time-delays",
+    "4823": "/two-rubin-outer-classical-kbo-decam-recoveries"
   },
   "verifications": {
     "jws059": [

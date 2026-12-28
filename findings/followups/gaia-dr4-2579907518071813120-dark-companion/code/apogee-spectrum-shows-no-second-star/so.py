@@ -19,9 +19,13 @@ for s,g in D[D.set.str.startswith('T')].groupby('set'):
 R=np.array([hp(np.clip(np.where(OK,o-m,0),-.15,.15)) for o,m in zip(O,M)]);ER=np.where(OK,np.clip(E,.004,None),1e9)
 def temps(m):   # companion minus star, slow trend removed, for all types and speeds
     return np.array([[hp(np.roll(t,s)-m) for s in SH] for t in T.values()])
+ABS=int(os.environ.get('ABS',0))   # also remove this many patterns by which the star's own model can change (temperature, gravity, metals, line width)
+HM=np.array([hp(np.where(OK,m,1)) for m in M]) if ABS else None
 class Star:
     def __init__(z,i,NPC=8):
         c=np.flatnonzero((S.set=='control')&(np.arange(len(S))!=i));z.w=1/ER[i];z.U=np.linalg.svd(R[c]*z.w,full_matrices=False)[2][:NPC]
+        if ABS:
+            q=HM[c]-HM[c].mean(0);u=np.linalg.svd(q*z.w,full_matrices=False)[2][:ABS];z.U=np.linalg.qr(np.r_[z.U,u,((HM[i])*z.w)[None]].T)[0].T
         A=(temps(M[i])*z.w).reshape(-1,N);A-=(A@z.U.T)@z.U;z.A=A;z.n=(A*A).sum(1)
     def search(z,r):
         y=r*z.w;y=y-z.U.T@(z.U@y);sc=1.4826*np.median(abs(y[OK]));f=(z.A@y)/z.n;return f.reshape(-1,len(SH)),(f/(sc/np.sqrt(z.n))).reshape(-1,len(SH))

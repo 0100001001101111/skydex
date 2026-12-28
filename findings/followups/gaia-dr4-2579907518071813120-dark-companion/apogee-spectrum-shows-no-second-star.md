@@ -33,6 +33,8 @@ reproduce:
       label: "Share of fakes found"
     - path: findings/followups/gaia-dr4-2579907518071813120-dark-companion/code/apogee-spectrum-shows-no-second-star/lim.txt
       label: "Its output"
+    - path: findings/followups/gaia-dr4-2579907518071813120-dark-companion/code/apogee-spectrum-shows-no-second-star/limA.txt
+      label: "Share of fakes found in the harsher test (ABS=8 python3 inj.py)"
     - path: findings/followups/gaia-dr4-2579907518071813120-dark-companion/code/apogee-spectrum-shows-no-second-star/mass.py
       label: "Light share to stellar mass"
     - path: findings/followups/gaia-dr4-2579907518071813120-dark-companion/code/apogee-spectrum-shows-no-second-star/mass.txt
@@ -126,9 +128,9 @@ evidence:
   - label: "Strongest signal of a second star"
     value: "2.6 sigma (typical for a single star)"
   - label: "Fake companions with 5% of the light"
-    value: "99% found"
+    value: "95 to 99% found"
   - label: "Fake companions with 3% of the light"
-    value: "92% found"
+    value: "84 to 92% found"
   - label: "Ordinary star ruled out above"
     value: "0.45 suns (0.36 for the 3% level)"
   - label: "Two equal K dwarfs would give"
@@ -145,12 +147,14 @@ This star swings around an unseen object of about 1.45 suns. The entry says: "I 
 
 **The search would have seen it.** We added fake companions to the spectrum and searched again:
 
-| Share of the infrared light | Fakes found | An ordinary star with this share |
-|---|---|---|
-| 1% | 9% | about 0.2 suns |
-| 2% | 69% | 0.30 suns |
-| 3% | 92% | 0.36 suns |
-| 5% | 99% | 0.45 suns |
+| Share of the infrared light | Fakes found | Harsher test | An ordinary star with this share |
+|---|---|---|---|
+| 1% | 9% | 6% | about 0.2 suns |
+| 2% | 69% | 51% | 0.30 suns |
+| 3% | 92% | 84% | 0.36 suns |
+| 5% | 99% | 95% | 0.45 suns |
+
+*Added later on 28 December 2026: the harsher test.* SDSS fits its model without knowing about a companion, so the model can hide part of one. In the harsher test the star's own model may also change in eight ways. The strongest signal in the real spectrum stays low, at 2.7 sigma, and the conclusions do not change.
 
 **What this rules out:**
 
@@ -185,7 +189,7 @@ So the case for a compact object is stronger, but the choice between white dwarf
 - **We changed one rule.** Before looking we set the detection level at the strongest signal of the similar stars. That made no sense once we saw that many of them are real binaries. We then chose 6 sigma. The star lies far below either level.
 - We planned six companion types, but the archive gave no star for the coolest one (3400 K). Red dwarfs below about 0.4 suns are that cool, so the 0.36-sun limit is less sure than the 0.45 one.
 - A companion with the same speed as the visible star is harder to see. At 5% of the light we still find 13 of 15 such fakes. The two missed ones are the warmest types with fast rotation.
-- We could not redo SDSS's own model fit with the fakes added. It may hide a small part of a companion at the same speed.
+- We could not redo SDSS's own model fit with the fakes added. The harsher test stands in for it. For companions within 20 km/s of the star's own speed it finds 80% at 5% of the light and 58% at 3%.
 - The spectrum is one visit from December 2020.
 
 ## Next steps

@@ -12824,6 +12824,10 @@
       "at": "2026-12-25T17:59:32Z",
       "sha": "738438a"
     },
+    "ztf-archival-plutino-candidate-zls0047": {
+      "at": "2026-12-28T23:47:47Z",
+      "sha": "2eae589"
+    },
     "ztf-auriga-eccentric-eclipsing-binary": {
       "at": "2026-12-12T21:37:21Z",
       "sha": "1bd92d1"
@@ -23749,7 +23753,8 @@
     "4946": "/gsdv-eclipsing-binary-cygnus",
     "4947": "/dso0004-distant-comet-candidate#followup-decam-january-2022",
     "4948": "/roman-1400-xmm-lss-tnos#followup-longer-roman-arcs",
-    "4949": "/ireland-earth-grazer-2025-02-06"
+    "4949": "/ireland-earth-grazer-2025-02-06",
+    "4950": "/ztf-archival-plutino-candidate-zls0047"
   },
   "verifications": {
     "jws059": [

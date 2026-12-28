@@ -908,6 +908,10 @@
       "at": "2026-12-17T11:20:48Z",
       "sha": "0d4fb2b"
     },
+    "comet-zanotti-1739-missing-pieces": {
+      "at": "2026-12-28T08:45:45Z",
+      "sha": "dbe8164"
+    },
     "compact-hierarchical-triples-tess-gaia-dr4": {
       "at": "2026-12-13T09:06:54Z",
       "sha": "b55c4c3"
@@ -22671,7 +22675,8 @@
     "4676": "/dso0186-tilted-kuiper-belt-tno-2017-2019",
     "4677": "/dso0238-steep-centaur-2008-2026",
     "4678": "/dso0239-distant-centaur-2025-2026",
-    "4680": "/banyal-dr3-tess-predictions-gaia-dr4-blind-test"
+    "4680": "/banyal-dr3-tess-predictions-gaia-dr4-blind-test",
+    "4681": "/comet-zanotti-1739-missing-pieces"
   },
   "verifications": {
     "jws059": [

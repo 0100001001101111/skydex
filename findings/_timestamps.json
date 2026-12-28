@@ -10140,6 +10140,10 @@
       "at": "2026-12-21T18:53:40Z",
       "sha": "19994d3"
     },
+    "tic-109775063-eclipsing-binary": {
+      "at": "2026-12-28T10:35:41Z",
+      "sha": "781fe73"
+    },
     "tic-114949540": {
       "at": "2026-12-11T07:10:30Z",
       "sha": "69f23ce"
@@ -10291,6 +10295,10 @@
     "tic-1970549139-eclipses": {
       "at": "2026-12-13T17:22:21Z",
       "sha": "c2dceff"
+    },
+    "tic-197869214-eclipsing-triple-candidate": {
+      "at": "2026-12-28T10:35:41Z",
+      "sha": "781fe73"
     },
     "tic-201816114-transit-candidate": {
       "at": "2026-12-11T00:25:57Z",
@@ -10751,6 +10759,10 @@
     "tic-397138827-01": {
       "at": "2026-12-18T04:47:01Z",
       "sha": "9605abd"
+    },
+    "tic-399391543-eclipsing-triple-candidate": {
+      "at": "2026-12-28T10:35:41Z",
+      "sha": "781fe73"
     },
     "tic-405406938-01": {
       "at": "2026-12-27T22:28:22Z",
@@ -22799,8 +22811,10 @@
     "4707": "/helium-stars-outside-wolf-rayet-catalog",
     "4708": "/v2173-cygni-swing-tripled#followup-a-bright-star-hides-next-to-the-pair",
     "4709": "/gaia-supernovae-missed-or-untyped-2014-2020",
+    "4710": "/gaia-dr4-spherex-wave2-super-chandrasekhar-heroes",
     "4711": "/j2215-64-minute-pulsation",
-    "4712": "/j0309-unequal-eclipses"
+    "4712": "/j0309-unequal-eclipses",
+    "4713": "/tic-109775063-eclipsing-binary"
   },
   "verifications": {
     "jws059": [

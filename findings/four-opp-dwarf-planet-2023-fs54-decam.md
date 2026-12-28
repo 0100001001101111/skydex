@@ -26,7 +26,7 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/four-opp-dwarf-planet-2023-fs54-decam/preview-stamp.webp"
-    label: "First panel: 2017-03-29 W84 S18 (92 s r, SNR 7.3) · NOIRLab CP DQ mask (CR 2.26″ NW flagged, core DQ=0) · DR10 r blank"
+    label: "2023 FS54 in DECam r, 2017-03-29, S/N 7.3, with a cosmic ray marked"
     crosshair: false
   crosshair: false
   fov_arcsec: 15.7

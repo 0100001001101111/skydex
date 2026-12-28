@@ -31,13 +31,12 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/four-live-rubin-tnos-and-second-opp-locks-2026/preview-stamp.webp"
-    label: "First panel: Five-night Rubin (X05) cutouts for new COSMOS TNOs NVST7802 (14 obs, r_bary = 35.98 AU) and NVST7803 (8 obs, r_bary = 35.18 AU, i = 27.8°)"
+    label: "NVST7802 in Rubin i, 2026-12-19, S/N 7.3"
     crosshair: false
   - src: "findings/assets/four-live-rubin-tnos-and-second-opp-locks-2026/second_opp_locks_cutouts.webp"
     label: "2026 Rubin (X05) 2nd-opposition cutouts for 2025 MX397 (5 nights, clean Gaia star subtraction on 2026-06-05) and 2025 MC351 (4 nights, 5 obs incl. 2026-07-06 37.4 min pair)"
   crosshair: false
   fov_arcsec: 6.0
-  scale_label: "6.0″ × 6.0″ (0.2″/px, Science | Template | Difference)"
   figure: "findings/assets/four-live-rubin-tnos-and-second-opp-locks-2026/new_cosmos_tnos_cutouts.webp"
   figure_caption: "Five-night Rubin (X05) cutouts for new COSMOS TNOs NVST7802 (14 obs, r_bary = 35.98 AU) and NVST7803 (8 obs, r_bary = 35.18 AU, i = 27.8°)"
 summary_rows:

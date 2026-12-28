@@ -31,7 +31,7 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/four-bright-rubin-kbo-decam-recoveries/preview-stamp.webp"
-    label: "First panel: 2026 BP17 · High-i Outer Classical · 2018 i (5.2σ) & 2019 VR (25.2σ)"
+    label: "2026 BP17 in DECam i, 2018-02-05, S/N 5.2"
     crosshair: false
   - src: "findings/assets/four-bright-rubin-kbo-decam-recoveries/cutout_2026_hs19.webp"
     label: "2026 HS19 · 2:1 Twotino cand · 2015 r (13.2σ) & 2017 r (18.0σ)"
@@ -41,7 +41,7 @@ images:
     label: "2025 MB350 · Cold Classical · 2020 i (5.9σ) & 2021 VR (24.9σ)"
   crosshair: false
   fov_arcsec: 24.0
-  scale_label: "24″ × 24″ North-up East-left DECam single-epoch stamps vs. off-epoch Legacy Survey DR10"
+  scale_label: "24″ × 24″, north up, east left"
   figure: "findings/assets/four-bright-rubin-kbo-decam-recoveries/diagnostic_orbit_looo.webp"
   figure_caption: "Eight-planet N-body residuals (A), 15/15 cold-start LOOO holdouts ≤ 1.25σ (B), locked outer-belt to scattered-disk orbits (C), and confirmed 2025 MB350 intra-night Rubin X05 rotational brightening of −0.57 mag over 49 min (D)."
 summary_rows:

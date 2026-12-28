@@ -31,7 +31,7 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/gaia-dr4-gating-bias-conf2-bh-and-gams-audit/preview-stamp.webp"
-    label: "First panel: Live GAMS v0.0 RV calibration (0/303 flat-RV kills), 13 EB/SB2 impostors, all-sky 3:1 twin 5952859375595362944, and optical FITS plates of WD+NS blends, Gaia NS1, and Priority-A follow-up targets"
+    label: "Blended pair 1.41 arcsec apart in Legacy Survey DR10 r"
     crosshair: false
   figure: "findings/assets/gaia-dr4-gating-bias-conf2-bh-and-gams-audit/figure_note1_bhoi_gating.webp"
   figure_caption: "Gaia DR4 conf=2 black-hole and involuntary gating audit: (A) raw AGIS chi2(e) for leaked BHOI-027; (B) phase-folded Gaia G ellipsoidal light curves for unflagged stripped-giant impostors BHOI-065 and BHOI-108; (C) 49.50% periastron blind gap on BHOI-126; (D) conf=1 rho_K calibration (11/11 in [0.92, 1.25]) vs six conf=2 outliers and the BHOI-099 SEP brown-dwarf degeneracy; (E) non-monotonic negative AL shift across faint 1D-window gates 7-12 vs flat ungated controls; (F) gate-clean rX2_tr remediation separating AGIS poisoning from unmasked all-CCD blowups and genuine failure 280724014566945536."

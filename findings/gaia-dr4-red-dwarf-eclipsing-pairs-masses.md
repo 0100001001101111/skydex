@@ -42,7 +42,7 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/gaia-dr4-red-dwarf-eclipsing-pairs-masses/preview-stamp.webp"
-    label: "First panel: Top: spectra of four pairs by orbital phase, with the fitted velocities. Bottom: masses against infrared brightness, and sizes (filled: secure, open: probable)."
+    label: "TIC 188043856, spectra by orbital phase with the fitted velocities"
     crosshair: false
   figure: "findings/assets/gaia-dr4-red-dwarf-eclipsing-pairs-masses/masses.webp"
   figure_caption: "Top: spectra of four pairs by orbital phase, with the fitted velocities. Bottom: masses against infrared brightness, and sizes (filled: secure, open: probable)."

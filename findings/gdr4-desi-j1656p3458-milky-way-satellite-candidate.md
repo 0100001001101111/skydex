@@ -34,11 +34,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/gdr4-desi-j1656p3458-milky-way-satellite-candidate/preview-stamp.webp"
-    label: "First panel: Verbatim 4.2' x 4.2' LS DR9 grz cutout marking M1-M5, 11-brick primary CMD overlaid on MIST v1.2 (DM=19.60), Gaia DR4 66-month PM vector-point diagram with M1-M5 zoom inset, and radial surface-density profiles"
+    label: "J1656+3458 in Legacy Survey DR9, 4.2 arcmin across"
     crosshair: false
   figure: "findings/assets/gdr4-desi-j1656p3458-milky-way-satellite-candidate/fig1_discovery_multipanel.webp"
   crosshair: false
-  scale_label: "Three-survey discovery plate for GDR4-DESI J1656+3458: verbatim LS DR9 grz cutout with M1-M5, 11-brick primary CMD (MIST v1.2, DM=19.60), Gaia DR4 5-star PM lock with inset, and radial density profiles"
 summary_rows:
   - label: gaia dr4 5-star lock
     value: "A · E2 · [OBJ] (unique in 1 deg)"

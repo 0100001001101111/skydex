@@ -42,13 +42,13 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/five-rubin-kbo-itf-multiopp-locks/preview-stamp.webp"
-    label: "First panel: 2025 OT345 raw 2004 CFHTLS (568) moving detections vs blank DR10 sky, plus 5-target RMS and (a, q) summary"
+    label: "2025 OT345 in CFHT MegaCam g, 2004-08-19, S/N 8.9"
     crosshair: false
   figure: "findings/assets/five-rubin-kbo-itf-multiopp-locks/residuals.webp"
   figure_caption: "10-body N-body O − C residuals for all 5 Rubin + ITF linkages (126 obs) and (a, i) inclination context"
   crosshair: false
   fov_arcsec: 22
-  scale_label: "22″ × 22″ CFHT 2004 cutouts (North up, East left)"
+  scale_label: "22″ × 22″, north up, east left"
 summary_rows:
   - label: objects
     value: "5 TNOs (105–322 km)"

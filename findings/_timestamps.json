@@ -22424,7 +22424,8 @@
     "4619": "/victoria-plate-spectra-dates-and-times",
     "4620": "/gaia-dr4-tess-186-eclipsing-pairs",
     "4621": "/ttno01-distant-object-candidate-a291-au-tess-ztf-pan-starrs-stacks",
-    "4622": "/desi-lens-chances-two-steps"
+    "4622": "/desi-lens-chances-two-steps",
+    "4623": "/yz-cep-2015-infrared-brightening"
   },
   "verifications": {
     "jws059": [

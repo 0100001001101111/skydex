@@ -10580,6 +10580,10 @@
       "at": "2026-12-21T08:35:29Z",
       "sha": "5cdb3c9"
     },
+    "tic-190885165-triple": {
+      "at": "2026-12-28T22:32:45Z",
+      "sha": "899fafd"
+    },
     "tic-1970549139-eclipses": {
       "at": "2026-12-13T17:22:21Z",
       "sha": "c2dceff"
@@ -23635,7 +23639,8 @@
     "4915": "/gaia-dr4-312367065858785024#followup-raw-data-confirm-the-orbit-one-number-wrong",
     "4917": "/ngc1637-1941-harvard",
     "4918": "/m51-1936-harvard",
-    "4919": "/nu-leo-irregular-eclipse-clock"
+    "4919": "/nu-leo-irregular-eclipse-clock",
+    "4921": "/tic-190885165-triple"
   },
   "verifications": {
     "jws059": [

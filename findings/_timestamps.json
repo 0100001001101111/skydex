@@ -9192,6 +9192,10 @@
       "at": "2026-12-20T13:36:05Z",
       "sha": "3297a10"
     },
+    "siding-spring-2004-tracklets-linked-distant-retrograde-comet-candidate": {
+      "at": "2026-12-28T02:33:41Z",
+      "sha": "e0b87e3"
+    },
     "sip-crn-gaia-dr4-25-orbits": {
       "at": "2026-12-14T02:43:01Z",
       "sha": "ed6c1a7"
@@ -22174,7 +22178,8 @@
     "4570": "/three-gaia-dr4-sb2-tess-eclipsers#followup-tic-317250623-triple-solved",
     "4571": "/six-heavy-white-dwarf-waves",
     "4572": "/gaia-dr4-5442952410011890176",
-    "4573": "/nine-stars-months-of-flicker"
+    "4573": "/nine-stars-months-of-flicker",
+    "4574": "/siding-spring-2004-tracklets-linked-distant-retrograde-comet-candidate"
   },
   "verifications": {
     "jws059": [

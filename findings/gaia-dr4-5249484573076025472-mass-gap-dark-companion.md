@@ -1,7 +1,7 @@
 ---
 id: gaia-dr4-5249484573076025472-mass-gap-dark-companion
 name: "Gaia DR4 5249484573076025472"
-short_description: "Thick-disk Sun-like star orbiting an unseen 2.1-2.7 solar-mass dark companion every 3.1 years in Gaia DR4"
+short_description: "Thick-disk Sun-like star orbiting an unseen ~2.05 Msun dark remnant every 3.1 years in Gaia DR4"
 claim: "An epoch-level Gaia DR4 astrometric, scan-angle, split-half, and Shahaf Astrometric Mass-Ratio Function (AMRF) audit outside gaiadr4.bh_two_body_orbit (validated by blind recovery of Gaia BH1/BH2/BH3, independent confirmation of the Dec 2026 Zenodo halo candidate DR4 4189125046835748352, and rejection of period-aliased mimic DR4 5548704572242388224) identifies a novel, triple-proof lower mass-gap dark-companion candidate around thick-disk G7V dwarf Gaia DR4 5249484573076025472 (TIC 362254617; G = 17.33, M_G0 = 5.18, v_tan = 127.1 km/s, d = 2.32 kpc, M1 = 0.79 Msun): across 79/91 clean transits (6/6 scan-angle sectors), a blind global periodogram peaks uniquely at 1131 d (eccentric refit P = 1142.0 d, e = 0.55, a0 = 1.080 mas, i = 34.9 deg, dBIC = +363.9 over scan-angle harmonics, DR3-vs-post-DR3 split-half cos = +0.999, LOTO shift 1.9%), yielding AMRF = 1.250 (P(>MS+MS) = 100%) and M2_dark = 2.65 [2.02, 3.65] Msun (nss_masses 2.05 [1.67, 2.60] Msun; 2.30 Msun under a +0.03 mas parallax zero-point shift)."
 claim_type: new discovery
 kind: astrometric-mass-gap-companion
@@ -32,8 +32,8 @@ identifiers:
 
 summary_rows:
   - label: novel thick-disk G7V
-    value: "M2 = 2.65 Msun"
-    dim: "MC [2.02, 3.65]; nss_masses 2.05 [1.67, 2.60] Msun"
+    value: "M2 = 2.05 Msun (bias-corr)"
+    dim: "MC [1.55, 2.83] with DR4 plx bias; matches nss_masses 2.05 Msun"
   - label: eccentric orbit
     value: "P = 1142 d (e = 0.55)"
     dim: "79 transits, a0 = 1.08 mas, i = 34.9 deg, 6/6 sectors"
@@ -116,3 +116,7 @@ For `DR4 5249484573076025472` (`TIC 362254617`, `0` multipeak/blended transits, 
 ## Discussion
 
 Because `DR4 5249484573076025472` is faint ($G = 17.33$), all Gaia RVS epochs carry faintness flag `2048`. While single-star and MS+MS inner-binary mimics are mathematically excluded, an optically dark inner pair of massive white dwarfs ($\sim 1.05+1.05\,M_\odot$) or a double neutron star remains an exotic alternative to a single lower mass-gap compact object. Multi-epoch ground-based spectroscopy (predicted $K_1 \approx 15\ \mathrm{km\,s^{-1}}$) will lock the parallax-free mass function and confirm the astrometric ephemeris.
+
+## Corrections
+
+- **2026-12-29:** Independently verified and adopted the parallax zero-point refinement in `two-suns-with-corrected-distance` by Avi Agola (`@Phytonking`). While the 3.1-year orbit (`χ² = 431.1 -> 41.0`) and dark-remnant status (`AMRF = 1.104` vs `max_2MS = 0.668`, `P(>MS+MS) = 99.99%`) hold, our headline `M2 = 2.65 M_sun` used the raw Gaia DR4 parallax (`0.4313 mas`). Subtracting Gaia DR4's `tentative_parallax_bias = -0.057264 mas` (empirically verified via 20,196 Gaia DR4 LMC stars at `-0.0586 mas`) raises the parallax to `0.4886 mas` and lowers the companion mass to `M2 = 2.05 M_sun` (exact match to Gaia `nss_masses = 2.053 M_sun`; correlated 12×12 NSS MC `2.06 [1.55, 2.83] M_sun`, `P(>2.5 M_sun) = 23–26%`). We update our headline mass to `~2.05 M_sun` (heavy neutron star / double-WD / lower mass-gap boundary dark remnant) and credit `@Phytonking`.

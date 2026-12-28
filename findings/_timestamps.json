@@ -15866,9 +15866,17 @@
       "at": "2026-12-24T07:45:22Z",
       "sha": "8ac7479"
     },
+    "poss2-plate-dates-and-times/sf02803-fifteen-trails": {
+      "at": "2026-12-28T21:23:12Z",
+      "sha": "31be71e"
+    },
     "poss2-plate-dates-and-times/where-the-day-is-lost": {
       "at": "2026-12-28T02:10:41Z",
       "sha": "0cc59d8"
+    },
+    "poss2-plate-dates-and-times/xj434-two-epochs": {
+      "at": "2026-12-28T21:23:17Z",
+      "sha": "e87393f"
     },
     "psr-j1213-4415-spider-counterpart/tess-swift-heated-companion": {
       "at": "2026-12-24T05:31:14Z",
@@ -23560,7 +23568,9 @@
     "4899": "/binary-evolution-pulsators-gaia-dr4#followup-harvard-plates-century-of-periods",
     "4900": "/roman-1400-xmm-lss-tnos",
     "4901": "/decam-archive-32-tnos-landi",
-    "4902": "/gaia-dr4-345412574298262656#followup-normal-pair-fits-as-well"
+    "4902": "/gaia-dr4-345412574298262656#followup-normal-pair-fits-as-well",
+    "4903": "/poss2-plate-dates-and-times#followup-xj434-two-epochs",
+    "4904": "/poss2-plate-dates-and-times#followup-sf02803-fifteen-trails"
   },
   "verifications": {
     "jws059": [

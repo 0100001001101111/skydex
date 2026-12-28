@@ -10184,6 +10184,10 @@
       "at": "2026-12-13T21:45:38Z",
       "sha": "86b8da3"
     },
+    "tic-204875167-planet-candidate": {
+      "at": "2026-12-28T08:03:47Z",
+      "sha": "1c300b4"
+    },
     "tic-206327745-vanishing-eclipses": {
       "at": "2026-12-27T20:30:23Z",
       "sha": "21133d0"
@@ -22555,7 +22559,8 @@
     "4649": "/helium-stars-outside-wolf-rayet-catalog",
     "4653": "/gaia-dr4-2579907518071813120-dark-companion#followup-apogee-spectrum-shows-no-second-star",
     "4654": "/decam-archive-32-tnos-landi",
-    "4655": "/ztf18accdoui-unreported-nuclear-qso-flare"
+    "4655": "/ztf18accdoui-unreported-nuclear-qso-flare",
+    "4656": "/tic-204875167-planet-candidate"
   },
   "verifications": {
     "jws059": [

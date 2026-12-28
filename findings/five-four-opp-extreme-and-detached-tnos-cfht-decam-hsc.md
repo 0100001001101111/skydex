@@ -36,7 +36,7 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/five-four-opp-extreme-and-detached-tnos-cfht-decam-hsc/preview-stamp.webp"
-    label: "First panel: 2015 OB203 (a 164.20 AU, 2013 W84 r, O−C 0.016″) and 2014 SE404 (q 44.56 AU, 2017 W84 r, O−C 0.024″) vs DR10 i-band blank sky"
+    label: "2015 OB203 in DECam r, 2013-09-29, S/N 8.3"
     crosshair: false
   - src: "findings/assets/five-four-opp-extreme-and-detached-tnos-cfht-decam-hsc/2015_jr13.webp"
     label: "2015 JR13 (a 108.87 AU) · 2016 DECam g (O−C 0.043″) and 2020 CFHT w (O−C 0.005″) vs DR10 r-band blank sky"

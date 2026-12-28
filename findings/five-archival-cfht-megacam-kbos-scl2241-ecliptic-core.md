@@ -34,7 +34,7 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/five-archival-cfht-megacam-kbos-scl2241-ecliptic-core/preview-stamp.webp"
-    label: "First panel: CFHT J224304-091017 (SCL08A) and CFHT J224207-091732 (SCL08B): multi-night g+r+z+i cutouts and blank Legacy DR10 checks, SCL08A per-exposure SNR with CR 1022359 quarantine, SCL08B per-exposure PS1 AB rotational lightcurve (>= 0.65 mag at steady ±0.02 mag ZP), and global DE441 exclusions"
+    label: "CFHT J224304-091017 in MegaCam g, S/N 12.7"
     crosshair: false
   crosshair: false
   fov_arcsec: 7.7

@@ -43,13 +43,13 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/five-extreme-detached-tnos-decam-multifacility/preview-stamp.webp"
-    label: "First panel: Spotless archival DECam (W84) pixel recoveries versus blank Legacy Survey DR10 static sky (16″ × 16″, N-up, E-left)"
+    label: "2026 EO139 in DECam r, 2017-03-01, S/N 7.3"
     crosshair: false
   figure: "findings/assets/five-extreme-detached-tnos-decam-multifacility/orbits.webp"
   figure_label: "Barycentric (a, q), (a, i), and unclipped 10-body astrometric residuals across all 117 observations (695, T09, W84, and X05)"
   crosshair: false
   fov_arcsec: 16
-  scale_label: "16″ × 16″ per panel (North up, East left)"
+  scale_label: "16″ × 16″, north up, east left"
 summary_rows:
   - label: objects
     value: "5 TNOs (53–304 km)"

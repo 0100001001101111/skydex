@@ -22,7 +22,7 @@ reproduce:
 images:
   cutouts:
   - src: "findings/assets/euclid-vis-58931-l2-mover/preview-stamp.webp"
-    label: "First panel: Six independent 560.5s Euclid VIS cutouts showing the 1.85″ moving trail dead-center (S/N 8.6-11.8)"
+    label: "Moving trail in Euclid VIS, 2024-11-24 00:23 UTC, S/N 9.5"
     crosshair: false
   figure: "findings/assets/euclid-vis-58931-l2-mover/euclid_58931_vis_long_cutouts.webp"
   crosshair: false

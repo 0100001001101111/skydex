@@ -36,11 +36,11 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/five-eso-vista-w91-near-ir-tno-precoveries-and-sednoid-colors/preview-stamp.webp"
-    label: "First panel: All five ESO VIKING Z/Y/J detections of Sedna-class detached ETNO 2014 ST373 (2014-12-18 & 2014-12-29) paired with off-epoch VIKING and Legacy DR10 z blank checks and its aperture-corrected Near-IR Z-Y-J SED (Y - J = +1.02 Vega ultra-red slope)"
+    label: "2014 ST373 in VISTA Y, 2014-12-18, S/N 5.1"
     crosshair: false
   crosshair: false
   fov_arcsec: 15.0
-  scale_label: "15″ × 15″ North-up East-left ESO VISTA/VIRCAM (W91) VHS & VIKING cutouts"
+  scale_label: "15″ × 15″, north up, east left"
   figure: "findings/assets/five-eso-vista-w91-near-ir-tno-precoveries-and-sednoid-colors/vista_w91_2014st373_nir_sednoid.webp"
   figure_caption: "All five ESO VIKING Z/Y/J detections of Sedna-class detached ETNO 2014 ST373 (2014-12-18 & 2014-12-29) paired with off-epoch VIKING and Legacy DR10 z blank checks and its aperture-corrected Near-IR Z-Y-J SED (Y - J = +1.02 Vega ultra-red slope)"
 summary_rows:

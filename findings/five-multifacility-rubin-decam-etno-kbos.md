@@ -42,13 +42,13 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/five-multifacility-rubin-decam-etno-kbos/preview-stamp.webp"
-    label: "First panel: Spotless archival DECam (W84) pixel recoveries versus blank Legacy Survey DR10 static sky (16″ × 16″, N-up, E-left)"
+    label: "2025 NW193 in DECam r, 2017-07-18, S/N 12.1"
     crosshair: false
   figure: "findings/assets/five-multifacility-rubin-decam-etno-kbos/orbits.webp"
   figure_label: "Barycentric (a, q), (a, i), and unclipped 10-body astrometric residuals across all 143 observations (X05, G37, W84, T09, and 568)"
   crosshair: false
   fov_arcsec: 16
-  scale_label: "16″ × 16″ per panel (8″ × 8″ zoom for 2025 NX191; North up, East left)"
+  scale_label: "16″ × 16″, north up, east left"
 summary_rows:
   - label: objects
     value: "5 TNOs (66–243 km)"

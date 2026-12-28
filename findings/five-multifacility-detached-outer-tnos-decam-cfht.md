@@ -48,13 +48,13 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/five-multifacility-detached-outer-tnos-decam-cfht/preview-stamp.webp"
-    label: "First panel: Archival DECam (W84) and CFHT/MegaCam (568) pixel recoveries versus blank Legacy Survey DR10 static sky (16″ × 16″, N-up, E-left)"
+    label: "2026 EJ177 in DECam r, 2014-08-12, S/N 7.3"
     crosshair: false
   figure: "findings/assets/five-multifacility-detached-outer-tnos-decam-cfht/orbits.webp"
   figure_label: "Barycentric (a, q), (a, i), and cold-start LOOpO Mahalanobis residuals across all 5 locks and 20 oppositions"
   crosshair: false
   fov_arcsec: 16
-  scale_label: "16″ × 16″ per panel (North up, East left)"
+  scale_label: "16″ × 16″, north up, east left"
 summary_rows:
   - label: objects
     value: "5 TNOs (62–319 km)"

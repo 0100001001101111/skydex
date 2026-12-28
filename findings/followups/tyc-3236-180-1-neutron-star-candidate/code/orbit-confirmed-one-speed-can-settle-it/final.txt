@@ -1,0 +1,66 @@
+bd48 giant: numax 42.1+-1.5, T 4722, AG 0.21, parallax 1.949, R 10.8+-0.3, mass 1.44+-0.09 (entry 1.42+-0.12)
+   ours     giant 1.44+-0.09: companion 1.55, lightest at fixed giant mass (chi2 +9) 1.47; chance below 1.38: 7.9e-04 = 3.2 sigma; 3-sigma safe if the giant is above 1.27
+   entry    giant 1.42+-0.12: companion 1.54, lightest at fixed giant mass (chi2 +9) 1.46; chance below 1.38: 1.1e-02 = 2.3 sigma; 3-sigma safe if the giant is above 1.27
+   doubled  giant 1.44+-0.18: companion 1.55, lightest at fixed giant mass (chi2 +9) 1.47; chance below 1.38: 4.4e-02 = 1.7 sigma; 3-sigma safe if the giant is above 1.27
+   last 10% of passes off: P 14.1, companion 1.55, lightest (chi2 +9) 1.42
+   last 10% of time off for both: P 13.8, companion 1.54, lightest (chi2 +9) 1.39
+   first 10% of passes off: P 13.9, companion 1.53, lightest (chi2 +9) 1.43
+   last 20% of passes off: P 15.1, companion 1.63, lightest (chi2 +9) 1.31
+   last 20% of time off for both: P 19.2, companion 1.75, lightest (chi2 +9) 1.30
+   first 20% of passes off: P 14.0, companion 1.53, lightest (chi2 +9) 1.43
+   light centre moves 0.80 (0.60-1.10, 3 sigma) times as far as the giant: companion gives at most 21% of the light
+t1068 giant mass from the entry 1.09+-0.11
+   ours     giant 1.09+-0.11: companion 1.72, lightest at fixed giant mass (chi2 +9) 1.57; chance below 1.38: 8.3e-05 = 3.8 sigma; 3-sigma safe if the giant is above 0.81
+   entry    giant 1.09+-0.11: companion 1.72, lightest at fixed giant mass (chi2 +9) 1.57; chance below 1.38: 8.3e-05 = 3.8 sigma; 3-sigma safe if the giant is above 0.81
+   doubled  giant 1.09+-0.22: companion 1.72, lightest at fixed giant mass (chi2 +9) 1.57; chance below 1.38: 1.2e-02 = 2.2 sigma; 3-sigma safe if the giant is above 0.81
+   last 10% of passes off: P 6.8, companion 1.58, lightest (chi2 +9) 1.37
+   last 10% of time off for both: P 6.7, companion 1.56, lightest (chi2 +9) 1.32
+   first 10% of passes off: P 6.9, companion 1.73, lightest (chi2 +9) 1.56
+   last 20% of passes off: P 6.9, companion 1.62, lightest (chi2 +9) 1.38
+   last 20% of time off for both: P 6.9, companion 1.60, lightest (chi2 +9) 1.30
+   first 20% of passes off: P 7.0, companion 1.74, lightest (chi2 +9) 1.51
+   light centre moves 0.94 (0.84-1.04, 3 sigma) times as far as the giant: companion gives at most 10% of the light
+t1179 giant mass from the entry 1.12+-0.12
+   ours     giant 1.12+-0.12: companion 1.39, lightest at fixed giant mass (chi2 +9) 1.32; chance below 1.38: 4.4e-01 = 0.1 sigma; 3-sigma safe if the giant is above 1.22
+   entry    giant 1.12+-0.12: companion 1.39, lightest at fixed giant mass (chi2 +9) 1.32; chance below 1.38: 4.4e-01 = 0.1 sigma; 3-sigma safe if the giant is above 1.22
+   doubled  giant 1.12+-0.24: companion 1.39, lightest at fixed giant mass (chi2 +9) 1.32; chance below 1.38: 4.6e-01 = 0.1 sigma; 3-sigma safe if the giant is above 1.22
+   last 10% of passes off: P 6.0, companion 1.41, lightest (chi2 +9) 1.28
+   last 10% of time off for both: P 5.9, companion 1.40, lightest (chi2 +9) 1.24
+   first 10% of passes off: P 6.0, companion 1.38, lightest (chi2 +9) 1.30
+   last 20% of passes off: P 5.9, companion 1.40, lightest (chi2 +9) 1.26
+   last 20% of time off for both: P 5.9, companion 1.40, lightest (chi2 +9) 1.18
+   first 20% of passes off: P 6.0, companion 1.38, lightest (chi2 +9) 1.29
+   light centre moves 0.92 (0.82-1.04, 3 sigma) times as far as the giant: companion gives at most 10% of the light
+t3236 giant: numax 40.8+-1.8, T 4780, AG 0.38, parallax 1.073, R 10.9+-0.3, mass 1.42+-0.10 (entry 1.47+-0.11)
+   ours     giant 1.42+-0.10: companion 1.76, lightest at fixed giant mass (chi2 +9) 1.60; chance below 1.38: 3.5e-07 = 5.0 sigma; 3-sigma safe if the giant is above nan
+   entry    giant 1.47+-0.11: companion 1.79, lightest at fixed giant mass (chi2 +9) 1.62; chance below 1.38: 5.3e-08 = 5.3 sigma; 3-sigma safe if the giant is above nan
+   doubled  giant 1.42+-0.21: companion 1.76, lightest at fixed giant mass (chi2 +9) 1.60; chance below 1.38: 3.5e-03 = 2.7 sigma; 3-sigma safe if the giant is above 1.04
+   last 10% of passes off: P 14.8, companion 1.86, lightest (chi2 +9) 1.61
+   last 10% of time off for both: P 10.7, companion 1.67, lightest (chi2 +9) 1.24
+   first 10% of passes off: P 12.9, companion 1.73, lightest (chi2 +9) 1.51
+   last 20% of passes off: P 14.0, companion 1.86, lightest (chi2 +9) 1.60
+   last 20% of time off for both: P 25.3, companion 2.55, lightest (chi2 +9) 1.29
+   first 20% of passes off: P 12.0, companion 1.68, lightest (chi2 +9) 1.40
+   light centre moves 1.00 (0.88-1.12, 3 sigma) times as far as the giant: companion gives at most 7% of the light
+t8923 giant: numax 38.2+-1.0, T 4604, AG 0.31, parallax 0.936, R 10.5+-0.3, mass 1.21+-0.08 (entry 1.24+-0.08)
+   ours     giant 1.21+-0.08: companion 1.64, lightest at fixed giant mass (chi2 +9) 1.48; chance below 1.38: 1.8e-04 = 3.6 sigma; 3-sigma safe if the giant is above 1.04
+   entry    giant 1.24+-0.08: companion 1.66, lightest at fixed giant mass (chi2 +9) 1.50; chance below 1.38: 3.7e-05 = 4.0 sigma; 3-sigma safe if the giant is above 1.04
+   doubled  giant 1.21+-0.16: companion 1.64, lightest at fixed giant mass (chi2 +9) 1.48; chance below 1.38: 1.5e-02 = 2.2 sigma; 3-sigma safe if the giant is above 1.04
+   last 10% of passes off: P 8.3, companion 1.61, lightest (chi2 +9) 1.44
+   last 10% of time off for both: P 8.2, companion 1.61, lightest (chi2 +9) 1.43
+   first 10% of passes off: P 8.9, companion 1.65, lightest (chi2 +9) 1.44
+   last 20% of passes off: P 7.8, companion 1.55, lightest (chi2 +9) 1.38
+   last 20% of time off for both: P 7.8, companion 1.53, lightest (chi2 +9) 1.31
+   first 20% of passes off: P 9.0, companion 1.71, lightest (chi2 +9) 1.42
+   light centre moves 1.06 (0.78-1.30, 3 sigma) times as far as the giant: companion gives at most 13% of the light
+t8694 giant: numax 44.6+-3.0, T 4329, AG 0.72, parallax 0.969, R 17.2+-0.6, mass 3.71+-0.34 (entry 1.3+-0.26)
+   ours     giant 3.71+-0.34: companion 3.02, lightest at fixed giant mass (chi2 +9) 2.90; chance below 1.38: 0.0e+00 = inf sigma; 3-sigma safe if the giant is above nan
+   entry    giant 1.30+-0.26: companion 1.80, lightest at fixed giant mass (chi2 +9) 1.72; chance below 1.38: 7.5e-03 = 2.4 sigma; 3-sigma safe if the giant is above 0.79
+   doubled  giant 3.71+-0.68: companion 3.02, lightest at fixed giant mass (chi2 +9) 2.90; chance below 1.38: 7.5e-80 = 18.9 sigma; 3-sigma safe if the giant is above nan
+   last 10% of passes off: P 16.9, companion 3.01, lightest (chi2 +9) 2.88
+   last 10% of time off for both: P 16.9, companion 3.01, lightest (chi2 +9) 2.88
+   first 10% of passes off: P 16.5, companion 3.01, lightest (chi2 +9) 2.88
+   last 20% of passes off: P 18.3, companion 3.08, lightest (chi2 +9) 2.89
+   last 20% of time off for both: P 19.8, companion 3.05, lightest (chi2 +9) 2.86
+   first 20% of passes off: P 14.8, companion 2.98, lightest (chi2 +9) 2.83
+   light centre moves 0.98 (0.90-1.04, 3 sigma) times as far as the giant: companion gives at most 4% of the light

@@ -1,0 +1,12 @@
+t3236 9 quiet stars: drift (km/s per year) [ 0.703  0.019 -0.009 -0.001 -0.072  0.044  0.103 -0.062 -0.05 ] errors [1.603 0.054 0.061 0.053 0.04  0.064 0.072 0.102 0.064] weighted mean -0.012
+   drift -0.10 added: chi2 183.3 companion 1.86 P 13.8 gain over 1.38 suns 102.2
+   drift -0.05 added: chi2 182.8 companion 1.82 P 13.7 gain over 1.38 suns 89.4
+   drift +0.00 added: chi2 182.3 companion 1.79 P 13.6 gain over 1.38 suns 77.6
+   drift +0.05 added: chi2 181.8 companion 1.76 P 13.5 gain over 1.38 suns 66.7
+   drift +0.10 added: chi2 181.3 companion 1.73 P 13.4 gain over 1.38 suns 56.7
+t8923 9 quiet stars: drift (km/s per year) [ 0.099  0.023 -0.038 -0.119  0.057  0.092  0.026 -0.133  0.055] errors [0.156 0.054 0.123 0.064 0.069 0.063 0.065 0.086 0.066] weighted mean 0.009
+   drift -0.10 added: chi2 68.8 companion 1.60 P 8.7 gain over 1.38 suns 22.2
+   drift -0.05 added: chi2 68.7 companion 1.63 P 8.7 gain over 1.38 suns 27.9
+   drift +0.00 added: chi2 68.7 companion 1.66 P 8.7 gain over 1.38 suns 34.2
+   drift +0.05 added: chi2 68.6 companion 1.69 P 8.7 gain over 1.38 suns 41.2
+   drift +0.10 added: chi2 68.6 companion 1.72 P 8.7 gain over 1.38 suns 48.8

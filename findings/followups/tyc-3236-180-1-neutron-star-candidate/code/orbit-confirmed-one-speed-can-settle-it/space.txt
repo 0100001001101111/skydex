@@ -1,0 +1,4 @@
+spacing 4.29 +- 0.03 (halves 4.36, 4.26); strength 0.59; featureless spectra: 99% 0.54, max 0.58 of 1000
+T 4604: mass 1.32 +- 0.12 without correction; 1.19 with the usual red-giant-branch correction (0.975)
+T 4679: mass 1.35 +- 0.13 without correction; 1.22 with the usual red-giant-branch correction (0.975)
+T 4800: mass 1.41 +- 0.13 without correction; 1.27 with the usual red-giant-branch correction (0.975)

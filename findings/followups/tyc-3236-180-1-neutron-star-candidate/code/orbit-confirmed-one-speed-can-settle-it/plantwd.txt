@@ -1,0 +1,6 @@
+bd48 real: M2 1.54, chi2 gain over 1.38 suns 38.3 | planted white dwarfs in 16 stars (48 runs; scatter/error 1.12, max 1.20): gain median 0.0, 90% 0.9, max 5.2; mass 16-84% 1.36-1.40, max 1.44; as heavy as real 0
+t1068 real: M2 1.72, chi2 gain over 1.38 suns 55.9 | planted white dwarfs in 16 stars (48 runs; scatter/error 1.05, max 1.44): gain median 0.1, 90% 2.9, max 5.3; mass 16-84% 1.35-1.43, max 1.47; as heavy as real 0
+t1179 real: M2 1.39, chi2 gain over 1.38 suns 0.2 | planted white dwarfs in 16 stars (48 runs; scatter/error 0.97, max 1.45): gain median -0.0, 90% 1.7, max 3.0; mass 16-84% 1.36-1.41, max 1.43; as heavy as real 16
+t3236 real: M2 1.79, chi2 gain over 1.38 suns 77.6 | planted white dwarfs in 16 stars (48 runs; scatter/error 1.18, max 1.85): gain median 0.0, 90% 1.7, max 7.4; mass 16-84% 1.34-1.43, max 1.51; as heavy as real 0
+t8923 real: M2 1.66, chi2 gain over 1.38 suns 34.2 | planted white dwarfs in 16 stars (48 runs; scatter/error 0.98, max 1.25): gain median -0.1, 90% 0.7, max 1.8; mass 16-84% 1.34-1.40, max 1.43; as heavy as real 0
+t8694 real: M2 1.80, chi2 gain over 1.38 suns 309.3 | planted white dwarfs in 16 stars (48 runs; scatter/error 1.10, max 2.07): gain median 0.0, 90% 1.1, max 4.9; mass 16-84% 1.36-1.40, max 1.43; as heavy as real 0

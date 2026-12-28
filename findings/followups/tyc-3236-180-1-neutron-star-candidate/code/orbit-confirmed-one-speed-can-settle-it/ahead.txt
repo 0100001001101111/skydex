@@ -1,0 +1,16 @@
+t3236 giant 1.42 companion 1.76 P 13.6 | 1.38 suns: P 9.5, chi2 +66.2
+   2027.0: best 21.6 (21.3 to 21.5), white dwarf 8.9, difference -12.7 km/s
+   2027.5: best 21.5 (20.9 to 21.7), white dwarf 5.6, difference -16.0 km/s
+   2028: best 21.2 (20.1 to 21.7), white dwarf 3.2, difference -18.0 km/s
+   2029: best 19.7 (16.9 to 21.3), white dwarf 4.3, difference -15.4 km/s
+   2030: best 16.1 (11.1 to 19.6), white dwarf 10.1, difference -6.0 km/s
+   2031: best 9.8 (4.2 to 16.1), white dwarf 15.5, difference +5.7 km/s
+   2032: best 3.3 (2.6 to 9.7), white dwarf 19.0, difference +15.7 km/s
+t8923 giant 1.21 companion 1.64 P 8.7 | 1.38 suns: P 7.3, chi2 +29.5
+   2027.0: best -4.0 (-7.1 to -2.6), white dwarf -1.3, difference +2.6 km/s
+   2027.5: best -2.5 (-4.9 to -1.5), white dwarf -1.6, difference +0.9 km/s
+   2028: best -1.4 (-3.2 to -0.9), white dwarf -3.6, difference -2.2 km/s
+   2029: best -0.8 (-1.8 to -1.1), white dwarf -17.2, difference -16.4 km/s
+   2030: best -3.2 (-8.5 to -0.9), white dwarf -20.2, difference -17.0 km/s
+   2031: best -11.0 (-20.4 to -3.1), white dwarf -13.5, difference -2.5 km/s
+   2032: best -21.0 (-19.5 to -8.8), white dwarf -8.1, difference +12.9 km/s

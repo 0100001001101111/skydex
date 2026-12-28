@@ -7008,6 +7008,10 @@
       "at": "2026-12-11T20:42:12Z",
       "sha": "c56b6ee"
     },
+    "perpignan-eclipse-forecasts": {
+      "at": "2026-12-28T01:43:35Z",
+      "sha": "1b54300"
+    },
     "pewdd-1604-white-dwarfs-null": {
       "at": "2026-12-09T18:31:46Z",
       "sha": "b2cb2bb"
@@ -11427,6 +11431,10 @@
     "ux-scl-dusty-star-blanco-1": {
       "at": "2026-12-25T04:14:18Z",
       "sha": "9206145"
+    },
+    "v-sagittae-2083-merger-orbit-test": {
+      "at": "2026-12-28T01:45:00Z",
+      "sha": "7f6bc52"
     },
     "v0654-cas-eclipses-switched-on": {
       "at": "2026-12-24T05:09:54Z",
@@ -22076,7 +22084,10 @@
     "4555": "/three-gaia-dr4-sb2-tess-eclipsers#followup-tic-317250623-triple-solved",
     "4556": "/marion-survey-small-planets",
     "4557": "/tic-416525826-49d",
-    "4558": "/k-dwarf-one-off-infrared-burst-2016"
+    "4558": "/k-dwarf-one-off-infrared-burst-2016",
+    "4559": "/perpignan-eclipse-forecasts",
+    "4560": "/hd-22877-almost-no-hydrogen",
+    "4561": "/v-sagittae-2083-merger-orbit-test"
   },
   "verifications": {
     "jws059": [

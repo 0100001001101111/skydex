@@ -3020,6 +3020,10 @@
       "at": "2026-12-13T03:34:40Z",
       "sha": "f87ac2d"
     },
+    "gaia-dr4-1829717645071301120": {
+      "at": "2026-12-28T14:23:50Z",
+      "sha": "6f55d02"
+    },
     "gaia-dr4-1838966599419646976-eclipsing-1438d": {
       "at": "2026-12-26T11:29:15Z",
       "sha": "0a01d63"
@@ -14306,6 +14310,10 @@
       "at": "2026-12-16T20:18:59Z",
       "sha": "d3624ac"
     },
+    "gaia-dr4-five-missed-ellipsoidal-dark-companions/three-companions-shine-and-get-eclipsed": {
+      "at": "2026-12-28T14:23:03Z",
+      "sha": "3a13396"
+    },
     "gaia-dr4-galah-dr4-4clock-escaped-cluster-siblings/erass1-xray-and-3pot-confirmation-ngc2451b": {
       "at": "2026-12-19T15:41:11Z",
       "sha": "ca04a58"
@@ -23062,7 +23070,10 @@
     "4764": "/gaia-dr4-5309054365035430784",
     "4765": "/psr-j1221-0633-j2047-1053-companions",
     "4766": "/gaia-dr4-activity-cycles-after-2020",
-    "4767": "/likely-six-solar-mass-black-hole#followup-dark-if-giant-is-normal"
+    "4767": "/likely-six-solar-mass-black-hole#followup-dark-if-giant-is-normal",
+    "4768": "/decam-archive-32-tnos-landi",
+    "4769": "/gaia-dr4-1829717645071301120",
+    "4770": "/gaia-dr4-five-missed-ellipsoidal-dark-companions#followup-three-companions-shine-and-get-eclipsed"
   },
   "verifications": {
     "jws059": [

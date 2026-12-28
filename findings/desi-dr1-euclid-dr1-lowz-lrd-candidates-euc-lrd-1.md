@@ -34,19 +34,13 @@ identifiers:
   - "DESI 39633445353161113"
   - "DESI 39633507303032729"
 images:
-  figure: findings/assets/desi-dr1-euclid-dr1-lowz-lrd-candidates-euc-lrd-1/fig2_joint_desi_nisp_spectra.webp
+  cutouts:
+  - src: "findings/assets/desi-dr1-euclid-dr1-lowz-lrd-candidates-euc-lrd-1/preview-stamp.webp"
+    label: "First panel: Euclid DR1 VIS 0.10 arcsec/px PSF-vs-Sersic decomposition (n=1 and fixed-box n=3) and idealized VIS resolution degeneracy test (816 pc at 0.10 arcsec)"
+    crosshair: false
+  figure: "findings/assets/desi-dr1-euclid-dr1-lowz-lrd-candidates-euc-lrd-1/fig2_joint_desi_nisp_spectra.webp"
   crosshair: false
   scale_label: "Joint DESI DR1 + Euclid DR1 NISP BGS/RGS spectroscopy showing dual-grism broad Halpha in EUC-LRD-1 (FWHM = 6343.6 +/- 576.1 km/s, Delta BIC = +159.59/+78.39) and companion NIR lines"
-  cutout_label: "Euclid VIS PSF Morphology, Joint DESI+NISP Dual-Grism Spectra, Optical-IR SEDs & Broad-Line Benchmarks, and LoTSS/RASS/Null/Mass Diagnostics"
-  cutouts:
-    - src: findings/assets/desi-dr1-euclid-dr1-lowz-lrd-candidates-euc-lrd-1/fig1_euclid_vis_psf_morphology.webp
-      label: "Euclid DR1 VIS 0.10 arcsec/px PSF-vs-Sersic decomposition (n=1 and fixed-box n=3) and idealized VIS resolution degeneracy test (816 pc at 0.10 arcsec)"
-    - src: findings/assets/desi-dr1-euclid-dr1-lowz-lrd-candidates-euc-lrd-1/fig2_joint_desi_nisp_spectra.webp
-      label: "EUC-LRD-1 dual-grism BGS000 + RGS000/180 broad Halpha fit (6343.6 +/- 576.1 km/s), per-dither persistence (7/7 BGS, 24/25 RGS), weak DESI Hbeta envelope, and companion spectra"
-    - src: findings/assets/desi-dr1-euclid-dr1-lowz-lrd-candidates-euc-lrd-1/fig3_vshaped_sed_and_lrds2_benchmark.webp
-      label: "Rest-frame UV-optical-MIR SEDs (with censored AllWISE W3 flags) and broad-line width comparison against Lin+2026 low-z LRD benchmarks"
-    - src: findings/assets/desi-dr1-euclid-dr1-lowz-lrd-candidates-euc-lrd-1/fig4_xray_weakness_mbh_and_null_controls.webp
-      label: "Primary RASS rate95 limits, LoTSS DR3 144 MHz forced/integrated fluxes (3/7 detected), local signed 0/99 block nulls, and black-hole mass comparison"
 summary_rows:
   - label: euc-lrd-1 halpha (dual-grism)
     value: "6343.6 +/- 576.1 km/s · A · E2 · [PHYS]"
@@ -86,3 +80,9 @@ We present a seven-object pilot catalog of compact red `DESI DR1 x Euclid DR1` q
 In **`EUC-LRD-1`**, independent Cholesky-whitened joint fitting across `204` NISP pixels (`109 BGS + 95 RGS`) confirms a broad `Halpha` excess (`FWHM = 6343.6 +/- 576.1 km/s`, `Delta BIC = +159.59` vs narrow lines and `+78.39` vs a `<= 1100 km/s` outflow rival; `+29.64` at `<= 1800 km/s`; `0/99` local signed block nulls conditional on candidate and covariance). Per-dither persistence passes in **`7/7` `BGS000` and `24/25` `RGS` exposures (`11/11` `RGS180`)**, both in raw fits and in signed broad+narrow `Halpha+[N II]` controls (`PTGID 11883` is a single detector artifact at `-5857.76`, `rchi2=435.31`; leave-11883-out `RGS = 126.41`, `RGS000 = 121.70`). DESI `Hbeta` is weak across four continuum models (`1.06-2.02 sigma`, `R = 2.58-4.86` unscaled / `2.06-5.83` at `0.8-1.2x`).
 
 Three rounds of independent `GPT-6.3 Astra (max)` audits (archived verbatim in GitHub/Zenodo) verified `73/73` cold-replay outputs (`rc = 0`, `0` warnings, `273/273` JSON-CSV parity, `258,048` single-step classifier promotions with `0` regressions) and confirmed all four grades. Key R3 errata are disclosed transparently: (1) pilot pool is `65 + 129 = 194` (Branch B `TOP 5000` pilot vs `18,793` untruncated; measured `_survey` `PLP` counts are `33/187 < 0.45` and `31/187 < 0.35` with `7` missing DEEP values imputed as `0` in `step29`, leaving the `194` set unchanged); (2) live ESA `_survey` `3"` cones find `8` MER neighbors across `6` fields (`EUC-LRD-1`: `2716774584670140030` at `1.703"`, `J=2.52 uJy`; plus `#3, #5, #6, X2, X3` at `1.32-2.67"`); (3) exact table values above correct minor `REPORT.md` typos (`#3` `7436.5 +/- 2192.6 km/s`, `X1/X2/X3` `2143.0/2156.4/2143.0 A` gaps, VIS `0.06"` simulation `0.8195`, and `euclid-dr1-six-compact-reddened-agn` adjacent without the `hunt` tag); and (4) minor 1:1 plot polish notes (`fig2` bridges 8 DESI pixel gaps and clips 1 DESI outlier in `#4`; small legend touches in `fig1-fig4`) remain logged in `ASTRA_AUDIT_EUCLID_DESI_LOWZ_LRDS_R3.md`.
+
+![Euclid DR1 VIS 0.10 arcsec/px PSF-vs-Sersic decomposition (n=1 and fixed-box n=3) and idealized VIS resolution degeneracy test (816 pc at 0.10 arcsec)](findings/assets/desi-dr1-euclid-dr1-lowz-lrd-candidates-euc-lrd-1/fig1_euclid_vis_psf_morphology.webp)
+
+![Rest-frame UV-optical-MIR SEDs (with censored AllWISE W3 flags) and broad-line width comparison against Lin+2026 low-z LRD benchmarks](findings/assets/desi-dr1-euclid-dr1-lowz-lrd-candidates-euc-lrd-1/fig3_vshaped_sed_and_lrds2_benchmark.webp)
+
+![Primary RASS rate95 limits, LoTSS DR3 144 MHz forced/integrated fluxes (3/7 detected), local signed 0/99 block nulls, and black-hole mass comparison](findings/assets/desi-dr1-euclid-dr1-lowz-lrd-candidates-euc-lrd-1/fig4_xray_weakness_mbh_and_null_controls.webp)

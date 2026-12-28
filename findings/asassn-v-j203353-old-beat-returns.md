@@ -12,7 +12,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-24"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 120
@@ -114,6 +114,38 @@ known_check:
   sources: ["VizieR (Harvard mirror)", "VSX (VizieR copy)", "Gaia DR3", "Gaia DR4", "Peremennye Zvezdy", "arXiv", "Zenodo", "web search", "Skydex"]
   result: "Known RR Lyrae star, always listed with one beat, but the catalogues disagree on which: Pan-STARRS (J/AJ/153/204) 0.33301 d, ASAS-SN (II/366) and VSX (VizieR copy, class RRC) 0.33298 d, ATLAS (J/AJ/156/241) 0.33291 d with the automatic class 'modulated sine wave', which can include RR Lyrae stars with several beats (arXiv:1804.02132), Gaia DR3 0.33296 d; two ZTF catalogues (J/ApJS/249/18, J/ApJS/281/38) 0.31940 and 0.31939 d; Gaia DR4 0.33420 d, probably an echo of the observing dates. The ZTF study behind J/ApJS/281/38 (arXiv:2510.07705) does not mark it as one of its 969 two-beat stars. Beyond that class we found no earlier report of several beats or of a change: nothing under its names on arXiv, Zenodo or the web, nor by position on Skydex; not in the lists of two-beat and beat-changing stars in Peremennye Zvezdy. NASA ADS full text (23 December 2026): no paper names the star. Not reached: SIMBAD. Full log: findings/code/asassn-v-j203353-old-beat-returns/searches.json."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/asassn-v-j203353-old-beat-returns/swings.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Swing of the 0.3330-day beat (mag)"
+    y_min: 0
+    series:
+    - label: "ATLAS"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[2015.83, 0.2867, 0.0367], [2016.59, 0.2566, 0.015], [2017.66, 0.1723, 0.015], [2018.65, 0.1374, 0.015], [2019.62, 0.0943, 0.015], [2020.58, 0.0698, 0.015], [2021.61, 0.0511, 0.015], [2022.61, 0.053, 0.015], [2023.55, 0.0815, 0.015], [2024.59, 0.1703, 0.015], [2025.5, 0.3411, 0.015], [2026.59, 0.4506, 0.015]]
+    - label: "ZTF"
+      color: "#c83232"
+      style: "points"
+      points: [[2018.69, 0.1363, 0.015], [2019.55, 0.1043, 0.015], [2020.74, 0.0749, 0.015], [2021.57, 0.0493, 0.015], [2022.67, 0.0444, 0.015], [2023.62, 0.0612, 0.015], [2024.59, 0.191, 0.015], [2025.57, 0.3222, 0.015]]
+    - label: "harvard"
+      color: "#d97706"
+      style: "points"
+      points: [[1906.83, 0.3903, 0.0888], [1930.27, 0.4273, 0.0952], [1939.39, 0.5042, 0.0555], [1947.78, 0.4609, 0.0669], [1979.91, 0.3057, 0.0962]]
+    - label: "ASAS-SN"
+      color: "#047857"
+      style: "points"
+      points: [[2014.55, 0.2815, 0.016], [2015.57, 0.2458, 0.015], [2016.54, 0.2372, 0.015], [2017.54, 0.1834, 0.015], [2018.59, 0.1218, 0.0171]]
+    - label: "Gaia"
+      color: "#7c3aed"
+      style: "points"
+      points: [[2015.69, 0.2587, 0.015], [2017.05, 0.2081, 0.015]]
+    - label: "Pan-STARRS"
+      color: "#111827"
+      style: "points"
+      points: [[2012.16, 0.3342, 0.0189]]
 ---
 
 ## Plain-language summary

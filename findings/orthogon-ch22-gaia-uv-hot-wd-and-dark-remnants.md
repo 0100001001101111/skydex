@@ -12,9 +12,9 @@ discovered_date: '2026-12-14'
 reported_to: not yet
 viewer: data-plot
 images:
-  cutout: findings/assets/orthogon-ch22-gaia-uv-hot-wd-and-dark-remnants/ch22_discoveries_plate.webp
-  cutout_label: 'Gaia DR4 3701310804609371392: GALEX-to-AllWISE photospheric SED, Gaia DR4 12x12 Cholesky AMRF dynamical lock (+27.5s / +20.2s ap_xp), companion mass vs orbital period comparing AMRF and ESA NssMasses against the Chandrasekhar boundary, and eROSITA DR2 X-ray silence upper limit'
   crosshair: false
+  figure: "findings/assets/orthogon-ch22-gaia-uv-hot-wd-and-dark-remnants/ch22_discoveries_plate.webp"
+  figure_caption: "Gaia DR4 3701310804609371392: GALEX-to-AllWISE photospheric SED, Gaia DR4 12x12 Cholesky AMRF dynamical lock (+27.5s / +20.2s ap_xp), companion mass vs orbital period comparing AMRF and ESA NssMasses against the Chandrasekhar boundary, and eROSITA DR2 X-ray silence upper limit"
 coords:
   ra_deg: 184.518396
   dec_deg: 2.960378

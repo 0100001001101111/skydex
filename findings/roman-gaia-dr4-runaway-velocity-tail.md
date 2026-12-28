@@ -25,14 +25,13 @@ discovered_date: '2026-12-13'
 viewer: figure
 images:
   cutouts:
-    - src: findings/assets/roman-gaia-dr4-runaway-velocity-tail/stamp-1084-5379.png
-      caption: '1084 rid 5379 (vtan 509 km/s, hypervelocity-leaning): centred stellar PSF at the catalogue cross in F158 and F106 L3 coadds.'
-    - src: findings/assets/roman-gaia-dr4-runaway-velocity-tail/stamp-1084-2587.png
-      caption: '1084 rid 2587 (vtan 428 km/s): centred stellar PSF at the cross in F158/F106.'
-    - src: findings/assets/roman-gaia-dr4-runaway-velocity-tail/stamp-1049-104752.png
-      caption: '1049 rid 104752 (vtan 346 km/s, robust): centred PSF at the cross in F158.'
-  figure: findings/assets/roman-gaia-dr4-runaway-velocity-tail/fig_vtan_tiers.png
-  figure_caption: 'Heliocentric vtan distributions of Tier A (parallax S/N>=5, blue) and Tier B weak (S/N 3-5, orange) primary matches per field, log counts. Dashed/dotted lines at 250 and 400 km/s. Tier C (S/N<3) objects carry no velocity and are not plotted.'
+  - src: "findings/assets/roman-gaia-dr4-runaway-velocity-tail/preview-stamp.webp"
+    label: "First panel of the author's image grid"
+    crosshair: false
+  - src: "findings/assets/roman-gaia-dr4-runaway-velocity-tail/stamp-1049-104752.png"
+    caption: "1049 rid 104752 (vtan 346 km/s, robust): centred PSF at the cross in F158."
+  figure: "findings/assets/roman-gaia-dr4-runaway-velocity-tail/fig_vtan_tiers.png"
+  figure_caption: "Heliocentric vtan distributions of Tier A (parallax S/N>=5, blue) and Tier B weak (S/N 3-5, orange) primary matches per field, log counts. Dashed/dotted lines at 250 and 400 km/s. Tier C (S/N<3) objects carry no velocity and are not plotted."
 coords:
   ra_deg: null
   dec_deg: null
@@ -203,3 +202,7 @@ dedupe vs PR698/gaia4pm/pm lists + tracebacks + Skydex match (02), pixel
 stamps for the 62 pre-pixel headline objects only (03), final table and
 figure (04), and this entry bundle (05). Frozen rules with dated amendments
 are in tables.txt.
+
+![Figure from the original submission](findings/assets/roman-gaia-dr4-runaway-velocity-tail/stamp-1084-5379.png)
+
+![Figure from the original submission](findings/assets/roman-gaia-dr4-runaway-velocity-tail/stamp-1084-2587.png)

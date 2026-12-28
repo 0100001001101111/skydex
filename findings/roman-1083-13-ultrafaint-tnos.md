@@ -31,23 +31,15 @@ identifiers:
   - NMSR12
   - NMSR13
 images:
+  cutouts:
+  - src: "findings/assets/roman-1083-13-ultrafaint-tnos/preview-stamp.webp"
+    label: "First panel: NMSR01 (wfi12) · F146 AB 28.31 · r_out 42.7 AU · L2 TNO dchi2 +61.3 (7.8σ)"
+    crosshair: false
   crosshair: false
   fov_arcsec: 2.3
   scale_label: "2.3″ × 2.3″ per panel (21 px × 0.11″/px, Roman WFI native)"
-  cutout_label: "Co-moving 3-band stacks (F146 Full/Even/Odd, F106 4-8h, F158 10-14h) on static-sky-subtracted Roman WFI L2 images"
-  cutouts:
-    - src: findings/assets/roman-1083-13-ultrafaint-tnos/nmsr01_stamps.webp
-      label: "NMSR01 (wfi12) · F146 AB 28.31 · r_out 42.7 AU · L2 TNO dchi2 +61.3 (7.8σ)"
-    - src: findings/assets/roman-1083-13-ultrafaint-tnos/nmsr02_stamps.webp
-      label: "NMSR02 (wfi18) · F146 AB 27.81 · r_out 43.6 AU · L2 TNO dchi2 +57.4 (7.6σ)"
-    - src: findings/assets/roman-1083-13-ultrafaint-tnos/nmsr03_stamps.webp
-      label: "NMSR03 (wfi05) · F146 AB 27.91 · r_out 39.3 AU · L2 TNO dchi2 +53.1 (7.3σ)"
-    - src: findings/assets/roman-1083-13-ultrafaint-tnos/nmsr04_stamps.webp
-      label: "NMSR04 (wfi03) · F146 AB 27.92 · r_out 30.1 AU · L2 TNO dchi2 +49.7 (7.0σ)"
-    - src: findings/assets/roman-1083-13-ultrafaint-tnos/nmsr05_stamps.webp
-      label: "NMSR05 (wfi08) · F146 AB 28.11 · r_out 46.1 AU · L2 TNO dchi2 +42.2 (6.5σ)"
-    - src: findings/assets/roman-1083-13-ultrafaint-tnos/nmsr06_stamps.webp
-      label: "NMSR06 (wfi01) · F146 AB 27.92 · r_out 44.1 AU · L2 TNO dchi2 +41.6 (6.5σ)"
+  figure: "findings/assets/roman-1083-13-ultrafaint-tnos/nmsr01_stamps.webp"
+  figure_caption: "NMSR01 (wfi12) · F146 AB 28.31 · r_out 42.7 AU · L2 TNO dchi2 +61.3 (7.8σ)"
 summary_rows:
   - label: discoveries
     value: "13 brand-new movers (AB 27.8-28.6)"
@@ -149,3 +141,13 @@ We executed a complete **18/18 WFI detector** (`0.26815 deg²`) blind shift-and-
 ## Caveats & Empirical Sednoid Upper Limit
 - **One-night arcs (6.6-12.4 h):** No Keplerian orbit (`a, e, q`) is determined from a single commissioning pass; distances rely on Roman's ~1.5 million km L2 orbital parallax over the stare assuming bound orbits. Program 1083 Pass 2 or deep follow-up is required for multi-night orbital linking.
 - **Sednoid null result:** Zero confirmed `r > 60 AU` Sednoids were found across the entire 18-detector focal plane (`0.26815 deg²`), setting an empirical 95% CL upper limit of **`< 11.2 deg⁻²`** down to `F146 AB ~ 28.0`.
+
+![NMSR02 (wfi18) · F146 AB 27.81 · r_out 43.6 AU · L2 TNO dchi2 +57.4 (7.6σ)](findings/assets/roman-1083-13-ultrafaint-tnos/nmsr02_stamps.webp)
+
+![NMSR03 (wfi05) · F146 AB 27.91 · r_out 39.3 AU · L2 TNO dchi2 +53.1 (7.3σ)](findings/assets/roman-1083-13-ultrafaint-tnos/nmsr03_stamps.webp)
+
+![NMSR04 (wfi03) · F146 AB 27.92 · r_out 30.1 AU · L2 TNO dchi2 +49.7 (7.0σ)](findings/assets/roman-1083-13-ultrafaint-tnos/nmsr04_stamps.webp)
+
+![NMSR05 (wfi08) · F146 AB 28.11 · r_out 46.1 AU · L2 TNO dchi2 +42.2 (6.5σ)](findings/assets/roman-1083-13-ultrafaint-tnos/nmsr05_stamps.webp)
+
+![NMSR06 (wfi01) · F146 AB 27.92 · r_out 44.1 AU · L2 TNO dchi2 +41.6 (6.5σ)](findings/assets/roman-1083-13-ultrafaint-tnos/nmsr06_stamps.webp)

@@ -18,20 +18,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/ztf-dr24-hats-30m-compact-stars-survey/survey_validation_and_calibration.webp
+  figure: "findings/assets/ztf-dr24-hats-30m-compact-stars-survey/survey_validation_and_calibration.webp"
   figure_caption: "ZTF DR24 HATS 30.24M-star survey scope, blind real controls, calibrated time-shuffled null (<0.047% FP), and synthetic injections"
   crosshair: false
-  cutout_label: "ZTF DR24 HATS 30.24M-star survey scope, blind controls, null calibration, and synthetic injections"
   scale_label: "30,241,152 clean multi-band stars · 2018-2026 ZTF DR24 g/r/i"
-  cutouts:
-    - src: findings/assets/ztf-dr24-hats-30m-compact-stars-survey/survey_validation_and_calibration.webp
-      label: "Survey scope (30.24M stars), blind LISA/debris controls, <0.047% time-shuffled null, and injection completeness"
-    - src: findings/assets/ztf-dr24-hats-30m-compact-stars-survey/ultra_compact_wd_discoveries.webp
-      label: "Five short-period variable white dwarf candidates plus known spotted WD SDSS J1529+2928 (Kilic et al. 2015; P = 4.80-54.53 min) phase-folded across 8 years of ZTF DR24"
-    - src: findings/assets/ztf-dr24-hats-30m-compact-stars-survey/eclipsing_wds_and_zz_ceti.webp
-      label: "Deeply eclipsing isolated white dwarfs ZTF J1834+2234 and ZTF J0803+0744 plus two short-period ZZ Ceti pulsators"
-    - src: findings/assets/ztf-dr24-hats-30m-compact-stars-survey/microlensing_and_fading_discoveries.webp
-      label: "2024 Galactic-plane microlensing event ZTF J1901+2236 (-1.75 mag) and permanent +3.05 mag fading star ZTF J0136+6047"
 coords: null
 summary_rows:
   - label: Stars swept
@@ -122,3 +112,9 @@ Vetting (alias removal, 4 arcsec deduplication, five-catalog VizieR/SIMBAD/arXiv
 ## Discussion
 
 Visual inspection and Gaia DR3 proper-motion checks rejected high-proper-motion ZTF aperture walk-offs (up to 1,490.9 mas/yr), single-bin harmonic spikes, saturated i-only stars, single-night glitches, overlapping field zero-point offsets, dwarf-nova outbursts, and random three-point cBLS alignments, while two broad-field halo SX Phe/HADS pulsators (ZTF J1509+3253 and ZTF J1604+1327) are archived separately. All 11 remaining objects are photometric candidates (after moving SDSS J1529+2928 to blind controls): ZTF J1834+2234 and ZTF J0803+0744 may have true periods that are integer sub-multiples of 3.069 d and 4.931 d, and phase-resolved spectroscopy of the short-period variable white dwarfs, high-speed eclipse photometry of the two eclipsers, and faint-state spectroscopy of ZTF J0136+6047 are the decisive next tests.
+
+![Five short-period variable white dwarf candidates plus known spotted WD SDSS J1529+2928 (Kilic et al. 2015; P = 4.80-54.53 min) phase-folded across 8 years of ZTF DR24](findings/assets/ztf-dr24-hats-30m-compact-stars-survey/ultra_compact_wd_discoveries.webp)
+
+![Deeply eclipsing isolated white dwarfs ZTF J1834+2234 and ZTF J0803+0744 plus two short-period ZZ Ceti pulsators](findings/assets/ztf-dr24-hats-30m-compact-stars-survey/eclipsing_wds_and_zz_ceti.webp)
+
+![2024 Galactic-plane microlensing event ZTF J1901+2236 (-1.75 mag) and permanent +3.05 mag fading star ZTF J0136+6047](findings/assets/ztf-dr24-hats-30m-compact-stars-survey/microlensing_and_fading_discoveries.webp)

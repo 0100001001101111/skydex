@@ -32,21 +32,9 @@ identifiers:
   - "SO2 267537.458 MHz"
   - "HDO 266161.070 MHz"
 images:
-  figure: findings/assets/venus-jcmt-2022-2025-phosphine-null-fourier-audit/fig1_lines_by_campaign.webp
+  figure: "findings/assets/venus-jcmt-2022-2025-phosphine-null-fourier-audit/fig1_lines_by_campaign.webp"
   crosshair: false
   scale_label: "Four-campaign JCMT Venus matched-template velocity scans (FWHM 3.6 km/s) showing HDO and SO2 detections vs PH3 consistent with noise (0.32 +/- 0.51 in 1e-4 of continuum)"
-  cutout_label: "Campaign-by-Campaign HDO/SO2/PH3 Scans, Fourier Overfitting Audit, Calibrated Width Limits, 2022-2025 SO2/HDO Timeline, and 174 Blank Positions"
-  cutouts:
-    - src: findings/assets/venus-jcmt-2022-2025-phosphine-null-fourier-audit/fig1_lines_by_campaign.webp
-      label: "Four-campaign JCMT template scans (3.6 km/s): HDO and SO2 appear cleanly at 0 km/s in the Venus frame while PH3 shows 0.32 +/- 0.51 (orange shows an injected depth-2.5 test line)"
-    - src: findings/assets/venus-jcmt-2022-2025-phosphine-null-fourier-audit/fig2_fourier_audit.webp
-      label: "Fourier cleaning audit: removing 90-99% of Fourier modes yields 31-50% >5x blank dips (36-48% on pure white noise) using residual MAD vs 0% using empirical blank scatter"
-    - src: findings/assets/venus-jcmt-2022-2025-phosphine-null-fourier-audit/fig3_limit_by_width.webp
-      label: "Full-chain calibrated working limits from 1.5 to 12.0 km/s (3.6 km/s: 1.35 / ~10 ppb [6-16 ppb]; 12 km/s: 4.17 / 27.59 ppb) alongside illustrative 2017 and slide references"
-    - src: findings/assets/venus-jcmt-2022-2025-phosphine-null-fourier-audit/fig4_so2_hdo_timeline.webp
-      label: "2022-2025 daily and campaign-mean SO2 and HDO depths (43 shared dates with Tang et al. + 3 singleton dates + 9 new Apr-May 2025 dates resembling Feb 2022)"
-    - src: findings/assets/venus-jcmt-2022-2025-phosphine-null-fourier-audit/fig5_blank_positions.webp
-      label: "Distribution of 174 matched blank positions around PH3 (43/174 >= 0.32; unequal lower/upper scatter) and conditional injected-line recoveries for illustrative slide inputs"
 summary_rows:
   - label: ph3 null & limit
     value: "0.32 +/- 0.51 · Limit 1.35"
@@ -82,3 +70,11 @@ summary_rows:
 - **What is NOT claimed:** Absence of phosphine on Venus; any constraint on broad wings (`> 12 km/s`), shifted, intermittent, or localized absorption, abundances below `~6-16 ppb`, or the 2017 detection; falsification of any observing-team dip; or any biological claim. Extra-tuning set `X4` (`SO2 ~ -11 +/- 3.5`) and `PH3`-IF sideband gain / measured spectrometer response remain explicitly open.
 - **Permanent Zenodo Archive (`v1.0.0`, `95`-file sealed `bundle_p2_v4/` + verbatim `ASTRA_AUDIT_R1-R4.md`):** [10.5281/zenodo.25601901](https://doi.org/10.5281/zenodo.25601901)
 - **Reproducible GitHub Release (`v1.0.0`):** [https://github.com/Belzedar94/venus-jcmt-2022-2025-phosphine-null-fourier-audit/releases/tag/v1.0.0](https://github.com/Belzedar94/venus-jcmt-2022-2025-phosphine-null-fourier-audit/releases/tag/v1.0.0)
+
+![Fourier cleaning audit: removing 90-99% of Fourier modes yields 31-50% >5x blank dips (36-48% on pure white noise) using residual MAD vs 0% using empirical blank scatter](findings/assets/venus-jcmt-2022-2025-phosphine-null-fourier-audit/fig2_fourier_audit.webp)
+
+![Full-chain calibrated working limits from 1.5 to 12.0 km/s (3.6 km/s: 1.35 / ~10 ppb  6-16 ppb ; 12 km/s: 4.17 / 27.59 ppb) alongside illustrative 2017 and slide references](findings/assets/venus-jcmt-2022-2025-phosphine-null-fourier-audit/fig3_limit_by_width.webp)
+
+![2022-2025 daily and campaign-mean SO2 and HDO depths (43 shared dates with Tang et al. + 3 singleton dates + 9 new Apr-May 2025 dates resembling Feb 2022)](findings/assets/venus-jcmt-2022-2025-phosphine-null-fourier-audit/fig4_so2_hdo_timeline.webp)
+
+![Distribution of 174 matched blank positions around PH3 (43/174 >= 0.32; unequal lower/upper scatter) and conditional injected-line recoveries for illustrative slide inputs](findings/assets/venus-jcmt-2022-2025-phosphine-null-fourier-audit/fig5_blank_positions.webp)

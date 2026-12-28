@@ -34,19 +34,19 @@ identifiers:
   - "K15VG8J"
   - "w795255"
 images:
+  cutouts:
+  - src: "findings/assets/five-four-opp-extreme-and-detached-tnos-cfht-decam-hsc/preview-stamp.webp"
+    label: "First panel: 2015 OB203 (a 164.20 AU, 2013 W84 r, O−C 0.016″) and 2014 SE404 (q 44.56 AU, 2017 W84 r, O−C 0.024″) vs DR10 i-band blank sky"
+    crosshair: false
+  - src: "findings/assets/five-four-opp-extreme-and-detached-tnos-cfht-decam-hsc/2015_jr13.webp"
+    label: "2015 JR13 (a 108.87 AU) · 2016 DECam g (O−C 0.043″) and 2020 CFHT w (O−C 0.005″) vs DR10 r-band blank sky"
+  - src: "findings/assets/five-four-opp-extreme-and-detached-tnos-cfht-decam-hsc/2025_nh668.webp"
+    label: "2025 NH668 (_PN00JT, a 91.24 AU) · 2017 DECam g (α 0.043°, O−C 0.164″) and 2018 DECam z (O−C 0.123″) vs DR10 blank sky"
   crosshair: false
   fov_arcsec: 13.9
   scale_label: "13.9″ × 13.9″ North-up East-left (0.262″/px)"
-  cutout_label: "Archival CTIO/DECam (W84) and CFHT/MegaPrime (568) precovery detections paired with blank orthogonal Legacy Survey DR10 reference sky and difference images, plus five-object barycentric ecliptic orbits and 2015 VJ168 + w795255 blind 8-year error ellipse and velocity vector match"
-  cutouts:
-    - src: findings/assets/five-four-opp-extreme-and-detached-tnos-cfht-decam-hsc/2015_ob203_and_2014_se404.webp
-      label: "2015 OB203 (a 164.20 AU, 2013 W84 r, O−C 0.016″) and 2014 SE404 (q 44.56 AU, 2017 W84 r, O−C 0.024″) vs DR10 i-band blank sky"
-    - src: findings/assets/five-four-opp-extreme-and-detached-tnos-cfht-decam-hsc/2015_jr13.webp
-      label: "2015 JR13 (a 108.87 AU) · 2016 DECam g (O−C 0.043″) and 2020 CFHT w (O−C 0.005″) vs DR10 r-band blank sky"
-    - src: findings/assets/five-four-opp-extreme-and-detached-tnos-cfht-decam-hsc/2025_nh668.webp
-      label: "2025 NH668 (_PN00JT, a 91.24 AU) · 2017 DECam g (α 0.043°, O−C 0.164″) and 2018 DECam z (O−C 0.123″) vs DR10 blank sky"
-    - src: findings/assets/five-four-opp-extreme-and-detached-tnos-cfht-decam-hsc/orbits_and_vj168.webp
-      label: "Barycentric ecliptic orbits of all five TNOs and 2015 VJ168 + w795255 [T09] blind 8-year error ellipse & topocentric velocity match"
+  figure: "findings/assets/five-four-opp-extreme-and-detached-tnos-cfht-decam-hsc/2015_ob203_and_2014_se404.webp"
+  figure_caption: "2015 OB203 (a 164.20 AU, 2013 W84 r, O−C 0.016″) and 2014 SE404 (q 44.56 AU, 2017 W84 r, O−C 0.024″) vs DR10 i-band blank sky"
 summary_rows:
   - label: "Ultra-Extreme ETNOs"
     value: "2015 OB203 (164.2 AU) · 2015 JR13 (108.9 AU)"
@@ -187,3 +187,5 @@ All five TNOs lock cleanly to four-opposition barycentric orbits (`RMS_1D = 0.07
 ## Discussion
 
 For `2015 OB203`, the 2013-09-29 DECam `r` detection (`O−C = 0.016″`, `fw = 1.03`, `ell = 0.05`) anchors an 11.81-year ultra-extreme orbit (`Q = 294.46 AU`); its FITS header carries bare shift initials (`NFM, SK, DT`) under DES `2012B-0001`, so the PSV credits principal investigator `J. Frieman` while logging the raw header string. For `2015 JR13`, cross-facility locks from 2016 DECam `g` (`O−C = 0.043″`; DR10 `g` `+9.6` reflects expected self-coadd inclusion while `r, i, z` are blank) and 2020 CFHT `w` (`O−C = 0.005″`) cut `σ_q` by `23.8×`. For `2014 SE404`, direct inspection of the raw `9×9` σ-map confirms a smooth multi-pixel seeing PSF (peak `3.3σ`, surrounded by ten `1.7–3.2σ` pixels) with zero cosmic-ray contamination. For `2025 NH668`, whose true MPC extended packed designation is `_PN00JT`, the bright 2017-08-22 `g` measurement (`H_V = 7.50`) occurs near exact opposition (`α = 0.043°`, surge `Δm = 0.021 mag`), while both 2017–2018 pixels show tighter residuals (`0.102″`) than Rubin archival scatter (`0.131″`). Finally, `2015 VJ168 + w795255 [T09]` is an ironclad blind 8-year recovery at `r_hel = 74.20 AU` (`Δ = 73.31 AU`): both epochs land inside the 3-opp prediction (`1.82″` / `0.93σ` and `1.97″` / `1.14σ`), the topocentric velocity vector matches (`1.624″/hr @ 261.44°` vs predicted `1.665″/hr @ 258.10°`, `Δv = 0.104″/hr = 1.20σ`), empirical local `T09` ITF density yields `P_false = 8.7 × 10⁻⁸` (`3.3 × 10⁻⁵` post-384-trial look-elsewhere), and `w795255`'s `r = 25.05` lies within `2015 VJ168`'s known archival CFHT dispersion (`r = 24.10–24.80`, `w = 23.90–25.00` at `72.4 AU`, scaled `+0.15 mag` to `74.20 AU`). All six single-block ADES 2022 PSVs pass `archcheck --strict-public` (`0E/0W`) and `submit_psv_test` HTTP 200 dry-run; live MPC submission is reserved for `a > 100 AU` ultra-extreme ETNOs `2015 OB203` and `2015 JR13` upon publication.
+
+![Barycentric ecliptic orbits of all five TNOs and 2015 VJ168 + w795255  T09  blind 8-year error ellipse & topocentric velocity match](findings/assets/five-four-opp-extreme-and-detached-tnos-cfht-decam-hsc/orbits_and_vj168.webp)

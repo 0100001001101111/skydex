@@ -17,18 +17,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/gaia-dr4-3d-icrs-binary-asteroids-phase-gr-yukawa/fig1_binary_asteroids_keplerian.webp
+  figure: "findings/assets/gaia-dr4-3d-icrs-binary-asteroids-phase-gr-yukawa/fig1_binary_asteroids_keplerian.webp"
   figure_caption: "Gaia DR4 3D ICRS wobble F-statistics vs. 500 shuffled nulls and amplitude-period distribution across 157 unconfirmed candidates (see 2026-12-23 erratum)"
   crosshair: false
-  cutout_label: "Gaia DR4 3D ICRS wobble candidates vs. 500 nulls and amplitude-period distribution"
   scale_label: "436,550 SSOs · 60.54M CCD obs · 157 unconfirmed wobble candidates (138 beyond DPAC-718)"
-  cutouts:
-    - src: findings/assets/gaia-dr4-3d-icrs-binary-asteroids-phase-gr-yukawa/fig1_binary_asteroids_keplerian.webp
-      label: "3D ICRS wobble F-statistics vs. 500 shuffled nulls and amplitude-period distribution (157 unconfirmed candidates; see erratum)"
-    - src: findings/assets/gaia-dr4-3d-icrs-binary-asteroids-phase-gr-yukawa/fig3_binary_wobble_gallery.webp
-      label: "Observed vs. 3D ICRS model along-scan wobble across 2014–2020 for Eris–Dysnomia, Kodai, and six unconfirmed beyond-DPAC candidates"
-    - src: findings/assets/gaia-dr4-3d-icrs-binary-asteroids-phase-gr-yukawa/fig2_phase_calibration_gr_yukawa.webp
-      label: "Zero-bias c_phase calibration across 7,302 orbits, 96-NEA GR beta_PPN precession test, and 38-NEA Yukawa bounds"
 coords: null
 identifiers:
   - "Gaia DR4 SsoObservation / SsoSource"
@@ -135,3 +127,7 @@ For non-gravitational accelerations (`A1, A2, A3`), general relativity (`beta_PP
 ## Discussion
 
 All `138` beyond-DPAC objects remain unconfirmed photocentre-wobble candidates pending a strictly leak-free half-arc search (clipping, nuisance detrending, and 24,000-frequency scanning restricted strictly to early apparitions before scoring late apparitions, paired with correlated-noise surrogates, coplanar line-of-sight amplitude constraints, and a `< 50%` known-binary period-recovery kill gate). Parts 2 and 3 remain unaffected: standalone DR4 arcs cannot recover faint short-arc dark comets (`(139359)` and `(152667)` have only `14` and `8` DR4 transits) without ground astrometry, while follow-up of `(1104) Syringa` and independent occultation or light-curve tests remain the decisive checks.
+
+![Observed vs. 3D ICRS model along-scan wobble across 2014–2020 for Eris–Dysnomia, Kodai, and six unconfirmed beyond-DPAC candidates](findings/assets/gaia-dr4-3d-icrs-binary-asteroids-phase-gr-yukawa/fig3_binary_wobble_gallery.webp)
+
+![Zero-bias c_phase calibration across 7,302 orbits, 96-NEA GR beta_PPN precession test, and 38-NEA Yukawa bounds](findings/assets/gaia-dr4-3d-icrs-binary-asteroids-phase-gr-yukawa/fig2_phase_calibration_gr_yukawa.webp)

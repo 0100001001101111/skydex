@@ -26,32 +26,13 @@ discovered_date: '2026-12-12'
 viewer: data-plot
 images:
   cutouts:
-  - src: findings/assets/roman-subarcsec-dual-nucleus-agn-candidates/cand1-j161816p552147.webp
-    label: 'Roman J161816.00+552146.8 (AGN_16116 / PGC 2499392, program 1009, z = 0.1856): two compact nuclei 0.718
-      arcsec (2.23 kpc) apart across F087, F146, and F158; both detected in Gaia DR4 inside a FIRST/LoTSS broad-line
-      AGN host'
-  - src: findings/assets/roman-subarcsec-dual-nucleus-agn-candidates/cand2-j100047p020407.webp
-    label: 'Roman J100047.67+020406.7 (AGN_09795 / 2MASX J10004765+0204067, program 1049, z = 0.1853): two compact
-      nuclei 1.076 arcsec (3.34 kpc) apart in F062 and F158 across a 2,286 px detector dither; SDSS broad-line +
-      VLA 3 GHz radio AGN'
-  - src: findings/assets/roman-subarcsec-dual-nucleus-agn-candidates/cand3-j034342m470309.webp
-    label: 'Roman J034342.04-470308.5 (AGN_02607 / RACS-MID1 J034342.0-470309, program 1089, z_phot = 0.69): 0.908
-      arcsec double nucleus across F087, F158, and F213 in a 23.6 mJy radio-loud AGN host (secondary rises to f2/f1
-      = 0.72 at 2.13 um)'
-  - src: findings/assets/roman-subarcsec-dual-nucleus-agn-candidates/pc-cid42-dual-agn.webp
-    label: 'Channel A blind positive control CID-42 (program 1049, z = 0.359): resolved into two 0.494 arcsec cores
-      in F062 (f2/f1 = 0.575, dchi2 = 101.2) with 0.315 arcsec F158 AGN-to-host offset'
-  - src: findings/assets/roman-subarcsec-dual-nucleus-agn-candidates/pc-1043-42467-outburst.webp
-    label: 'Channel B blind positive control 1043_42467 (program 1043, F158 quiescent | outburst | difference):
-      0.489 mag (34.2 sigma) flare recovered blind at difference S/N = 413.0'
-  cutout_label: Roman WFI L2 calibrated 0.055 arcsec/px cutouts (asinh stretch); blue '+' marks Core 1, green 'x'
-    marks Core 2, yellow circle marks core-masked outer host centroid
+  - src: "findings/assets/roman-subarcsec-dual-nucleus-agn-candidates/preview-stamp.webp"
+    label: "First panel: Roman J161816.00+552146.8 (AGN_16116 / PGC 2499392, program 1009, z = 0.1856): two compact nuclei 0.718 arcsec (2.23 kpc) apart across F087, F146, and F158; both detected in Gaia DR4 inside a FIRST/LoTSS broad-line AGN host"
+    crosshair: false
   fov_arcsec: 2.25
-  scale_label: 2.25 arcsec (multi-band panels) and 3.58 arcsec (full stamps) at 0.055 arcsec/px
-  figure: findings/assets/roman-subarcsec-dual-nucleus-agn-candidates/diagnostics-tie-injections.webp
-  figure_caption: (A) Roman-to-Gaia DR4 leave-one-out 2D astrometric tie scatter across 2,372 detector-exposures
-    (median 6.9 mas); (B) Channel A1 dual-nucleus and A2 offset-SMBH synthetic pixel-injection recovery; (C) Channel
-    B nuclear outburst recovery vs amplitude.
+  scale_label: "2.25 arcsec (multi-band panels) and 3.58 arcsec (full stamps) at 0.055 arcsec/px"
+  figure: "findings/assets/roman-subarcsec-dual-nucleus-agn-candidates/diagnostics-tie-injections.webp"
+  figure_caption: "(A) Roman-to-Gaia DR4 leave-one-out 2D astrometric tie scatter across 2,372 detector-exposures (median 6.9 mas); (B) Channel A1 dual-nucleus and A2 offset-SMBH synthetic pixel-injection recovery; (C) Channel B nuclear outburst recovery vs amplitude."
 coords:
   ra_deg: 244.566648
   dec_deg: 55.362999
@@ -336,3 +317,13 @@ Every one of the 25 raw A1 survivors and 4 raw A2 survivors was audited across a
 - **Dual-nucleus AGN vs confirmed dual accreting SMBHs**: In all three Grade-A systems, Roman WFI `0.055"/px` multi-band imaging resolves two compact sub-arcsecond ($0.72''\text{--}1.08''$, $2.2\text{--}6.5\text{ kpc}$) nuclei inside a common host envelope powered by an active SMBH (confirmed by broad-line optical spectroscopy and radio/Gaia-CRF4 emission). However, existing single-fiber spectroscopy (`3"` SDSS fiber) and arcsecond-beam radio surveys blend both nuclei; spatially resolved slit/IFU spectroscopy (e.g., JWST NIRSpec IFU, Keck OSIRIS, VLT MUSE-NFM), sub-arcsecond Chandra X-ray imaging, or VLBA/e-MERLIN radio interferometry is required to establish whether *both* nuclei simultaneously accrete (dual AGN) or whether one active SMBH is paired with an inspiralling companion galaxy bulge during a kiloparsec-scale merger.
 - **Unpublished COSMOS-Web tables**: While `Roman J100047.67+020406.7` (`AGN_09795`) has zero match in SIMBAD, NED, Skydex, or published VizieR dual-AGN catalogs, it lies within the COSMOS field imaged by HST/ACS and JWST COSMOS-Web, where unpublished visual merger/dual-AGN lists (e.g., Li et al. 2024) could overlap.
 - **Single-filter P1023 double-core hosts**: Eleven additional `P1023` `F146` double-core radio/X-ray/WISE AGN hosts (`GRADE_B_SINGLE_FILTER` in `channel_a_all29_vetted.csv`, led by $98.3\text{ mJy}$ radio/MIR AGN `AGN_02134` at $0.856''$ and $755.5\text{ mJy}$ radio AGN `AGN_04181` at $0.443''$) pass all single-band morphological and persistence cuts (`PASS_CLEAN`) but lack a second Roman filter for colour-gradient confirmation.
+
+![Roman J161816.00+552146.8 (AGN_16116 / PGC 2499392, program 1009, z = 0.1856): two compact nuclei 0.718 arcsec (2.23 kpc) apart across F087, F146, and F158; both detected in Gaia DR4 inside a FIRST/LoTSS broad-line AGN host](findings/assets/roman-subarcsec-dual-nucleus-agn-candidates/cand1-j161816p552147.webp)
+
+![Roman J100047.67+020406.7 (AGN_09795 / 2MASX J10004765+0204067, program 1049, z = 0.1853): two compact nuclei 1.076 arcsec (3.34 kpc) apart in F062 and F158 across a 2,286 px detector dither; SDSS broad-line + VLA 3 GHz radio AGN](findings/assets/roman-subarcsec-dual-nucleus-agn-candidates/cand2-j100047p020407.webp)
+
+![Roman J034342.04-470308.5 (AGN_02607 / RACS-MID1 J034342.0-470309, program 1089, z_phot = 0.69): 0.908 arcsec double nucleus across F087, F158, and F213 in a 23.6 mJy radio-loud AGN host (secondary rises to f2/f1 = 0.72 at 2.13 um)](findings/assets/roman-subarcsec-dual-nucleus-agn-candidates/cand3-j034342m470309.webp)
+
+![Channel A blind positive control CID-42 (program 1049, z = 0.359): resolved into two 0.494 arcsec cores in F062 (f2/f1 = 0.575, dchi2 = 101.2) with 0.315 arcsec F158 AGN-to-host offset](findings/assets/roman-subarcsec-dual-nucleus-agn-candidates/pc-cid42-dual-agn.webp)
+
+![Channel B blind positive control 1043_42467 (program 1043, F158 quiescent | outburst | difference): 0.489 mag (34.2 sigma) flare recovered blind at difference S/N = 413.0](findings/assets/roman-subarcsec-dual-nucleus-agn-candidates/pc-1043-42467-outburst.webp)

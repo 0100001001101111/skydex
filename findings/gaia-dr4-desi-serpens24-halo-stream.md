@@ -23,15 +23,9 @@ identifiers:
   - "Gaia DR4 4424684963426734848"
   - "CRTS J143734.7+025618"
 images:
-  figure: findings/assets/gaia-dr4-desi-serpens24-halo-stream/serpens24_hero_plate.webp
+  figure: "findings/assets/gaia-dr4-desi-serpens24-halo-stream/serpens24_hero_plate.webp"
   crosshair: false
   scale_label: "37° Virgo–Serpens Caput footprint, 6D RV/PM gradient, MIST DM=16.95 CMD across 3 systems, 0/130 controls, and (Lz, Lperp) uniqueness"
-  cutout_label: "Serpens-24 Discovery Plate + Independent 5-Facility Hostile Audit Diagnostic Plate"
-  cutouts:
-    - src: findings/assets/gaia-dr4-desi-serpens24-halo-stream/serpens24_hero_plate.webp
-      label: "Serpens-24 (Gaia DR4–DESI J1500+03): 37° sky track (M5/Pal 5 masked), Gaia DR4/DESI/LAMOST kinematics, 3-system CMD, and 0/130 controls"
-    - src: findings/assets/gaia-dr4-desi-serpens24-halo-stream/serpens24_hostile_audit.webp
-      label: "Independent hostile audit: un-sliced Z_RV=+9.95σ spike (no CMD cut), cut-sensitivity, DESI tile gap + SDSS DR18 BHB confirmation, and 0/110 2D PM nulls"
 summary_rows:
   - label: 6D orbit & extent
     value: "37° (~15 kpc) · d = 24.6 ± 1.2 kpc"
@@ -72,3 +66,5 @@ On its retrograde, near-circular, polar Galactocentric orbit (`L = (-2258.2, +24
 
 - **GitHub (`v1.0.0`, 16 SHA-256 raw files, `verify_offline.py` 12/12 PASS + independent audit):** https://github.com/Belzedar94/gaia-dr4-desi-serpens24-halo-stream
 - **Zenodo DOI:** https://doi.org/10.5281/zenodo.25211494
+
+![Independent hostile audit: un-sliced Z_RV=+9.95σ spike (no CMD cut), cut-sensitivity, DESI tile gap + SDSS DR18 BHB confirmation, and 0/110 2D PM nulls](findings/assets/gaia-dr4-desi-serpens24-halo-stream/serpens24_hostile_audit.webp)

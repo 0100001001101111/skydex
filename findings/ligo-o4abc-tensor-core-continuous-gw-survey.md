@@ -17,22 +17,12 @@ uat:
 moving: false
 discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
-viewer: figure
+viewer: data-plot
 images:
-  figure: findings/assets/ligo-o4abc-tensor-core-continuous-gw-survey/figure.webp
+  figure: "findings/assets/ligo-o4abc-tensor-core-continuous-gw-survey/figure.webp"
   figure_caption: "Full O4a+O4b+O4c Tensor-Core CW survey: (a) Sco X-1 3D binary h_0^95% vs. torque balance; (b) 52/55 SNRs beating spindown; (c) 3/3 blind O4 HW pulsars; (d) 152.6x–230.7x GPU speedup."
   crosshair: false
   scale_label: "LIGO O4a+O4b+O4c 1.131-trillion-template Tensor-Core directed continuous-wave survey"
-  cutout_label: "Sco X-1 torque balance, 55-SNR upper limits, 50-BH boson-cloud & ASD diagnostics, and parity/control/null-sky audit"
-  cutouts:
-    - src: findings/assets/ligo-o4abc-tensor-core-continuous-gw-survey/scox1_torque_balance.webp
-      label: "Sco X-1 3D binary search (4,354 h H1 + 4,574 h L1 = 8,928 det-hr, 300 s SFTs): h_0^95% vs. torque balance and per-2 Hz on/orth Z"
-    - src: findings/assets/ligo-o4abc-tensor-core-continuous-gw-survey/snr55_upper_limits.webp
-      label: "55 young Galactic SNRs/CCOs/PWNe: flagship h_0^95%(f) curves and top 25 spindown ratios (52/55 beat h_0^sd)"
-    - src: findings/assets/ligo-o4abc-tensor-core-continuous-gw-survey/o4abc_106targets_diagnostics.webp
-      label: "50 BH boson-cloud limits vs. mu_b, empirical O4a+O4b+O4c ASD, 9-pulsar HW recovery, and 970B-template SNR Z distribution"
-    - src: findings/assets/ligo-o4abc-tensor-core-continuous-gw-survey/tensor_core_benchmarks_controls.webp
-      label: "FP64 CPU parity (0.00124 sigma), 3/3 synthetic Sco X-1 3D binary recoveries, and matched-trial null-sky audit (p = 1.0)"
 coords: null
 identifiers:
   - "GWOSC LIGO O4a+O4b+O4c H1+L1 Continuous-Wave Directed Survey (106 Targets)"
@@ -90,6 +80,20 @@ known_check:
     - "Killestein et al. (2023, MNRAS 520, 5317) PEGS-IV Scorpius X-1 optical ephemeris"
   result: "No astrophysical continuous gravitational-wave detection claimed; calibrated 95% upper limits across full O4a+O4b+O4c extend prior O4a+O4b directed StackSlide bounds by ~22% in strain across 71 unaffected targets (binary-demodulated Scorpius X-1, 55 isolated young SNRs/CCOs/PWNe/Galactic Center, 9 isolated magnetars, and 6 isolated GWTC merger remnants), while 35 binary/accreting-binary targets in the 50-target black-hole/remnant group carry an explicit isolated-source orbital-Doppler smearing caveat."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/ligo-o4abc-tensor-core-continuous-gw-survey/upper_limits_106_catalog.csv
+  plot:
+    mode: "scatter"
+    x_label: "Distance (kiloparsecs)"
+    y_label: "Strain limit divided by spin-down limit"
+    x_log: true
+    y_log: true
+    y_ref: 1
+    series:
+    - label: "Young supernova remnants"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[0.29, 0.0498], [0.75, 0.0869], [1.0, 0.067], [1.4, 0.2753], [1.5, 0.3497], [1.5, 0.1488], [1.5, 0.194], [1.7, 0.1931], [1.9, 0.6174], [2.0, 0.2471], [2.0, 0.0961], [2.0, 0.1123], [2.0, 0.7068], [2.1, 0.2822], [2.2, 0.2176], [2.2, 0.1176], [2.5, 0.177], [2.8, 0.0994], [3.0, 0.8163], [3.1, 0.2293], [3.2, 0.2465], [3.2, 0.6156], [3.4, 0.1023], [3.5, 0.2062], [4.3, 0.9073], [4.4, 0.331], [4.4, 0.245], [4.5, 0.1859], [4.5, 0.5349], [4.7, 0.2994], [5.0, 0.2544], [5.0, 0.1836], [5.0, 0.9312], [5.2, 0.3612], [5.4, 1.7653], [5.8, 0.245], [6.2, 0.6367], [6.2, 0.4867], [6.2, 0.5368], [7.0, 0.7137], [7.0, 0.6822], [7.1, 0.8482], [7.9, 1.3377], [8.0, 0.4842], [8.2, 0.4404], [8.5, 0.1649], [8.5, 0.5008], [8.5, 0.5772], [8.5, 0.6787], [8.5, 0.6021], [9.0, 2.0242], [10.0, 0.9113], [10.0, 0.847], [11.5, 0.8069], [51.4, 0.5458]]
 ---
 
 ## Plain-language summary
@@ -132,3 +136,11 @@ Only `Scorpius X-1` used 3D binary-orbit demodulation (`300 s` SFTs); all 50 bla
 | `M33 X-7` / `M51 ULX-7` | `3.45`/`2.00` | `489`/`305` | `588`/`367` (`1704`/`1283`) | `5.81x–8.58x` (intra-SFT `32–42` bins) |
 
 Quoted `h_0^95%` bounds for these 35 binaries hold only under the isolated-source hypothesis and are not valid binary-demodulated upper limits.
+
+![Sco X-1 3D binary search (4,354 h H1 + 4,574 h L1 = 8,928 det-hr, 300 s SFTs): h_0^95% vs. torque balance and per-2 Hz on/orth Z](findings/assets/ligo-o4abc-tensor-core-continuous-gw-survey/scox1_torque_balance.webp)
+
+![55 young Galactic SNRs/CCOs/PWNe: flagship h_0^95%(f) curves and top 25 spindown ratios (52/55 beat h_0^sd)](findings/assets/ligo-o4abc-tensor-core-continuous-gw-survey/snr55_upper_limits.webp)
+
+![50 BH boson-cloud limits vs. mu_b, empirical O4a+O4b+O4c ASD, 9-pulsar HW recovery, and 970B-template SNR Z distribution](findings/assets/ligo-o4abc-tensor-core-continuous-gw-survey/o4abc_106targets_diagnostics.webp)
+
+![FP64 CPU parity (0.00124 sigma), 3/3 synthetic Sco X-1 3D binary recoveries, and matched-trial null-sky audit (p = 1.0)](findings/assets/ligo-o4abc-tensor-core-continuous-gw-survey/tensor_core_benchmarks_controls.webp)

@@ -11,24 +11,16 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: figure
 images:
-  cutout: null
-  cutout_label: null
   cutouts:
-  - src: findings/assets/roman-1084-uncatalogued-qso-locus-host-decomposition/fig_fh_by_group.webp
-    label: 'F158 host fraction by frozen group with the 0.15 HOST-DETECTED threshold'
-  - src: findings/assets/roman-1084-uncatalogued-qso-locus-host-decomposition/fig_growth.webp
-    label: 'F158 aperture growth curves (medians) for targets and controls vs empirical PSF stars'
-  - src: findings/assets/roman-1084-uncatalogued-qso-locus-host-decomposition/fig_planted.webp
-    label: 'Planted point+host recovery: measured fh vs planted fh_true by host scale length'
-  - src: findings/assets/roman-1084-uncatalogued-qso-locus-host-decomposition/fig_montage.webp
-    label: 'F158 L3 stamps for the 15 targets and the 4 known pixel-passer controls (3.4 arcsec crops)'
+  - src: "findings/assets/roman-1084-uncatalogued-qso-locus-host-decomposition/fig_montage.webp"
+    label: "F158 L3 stamps for the 15 targets and the 4 known pixel-passer controls (3.4 arcsec crops)"
   crosshair: false
   fov_arcsec: 6.0
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: 'cutouts in attached panels'
-  figure: findings/assets/roman-1084-uncatalogued-qso-locus-host-decomposition/fig_fh_by_group.webp
-  figure_caption: 'F158 host fraction by group'
+  scale_label: "cutouts in attached panels"
+  figure: "findings/assets/roman-1084-uncatalogued-qso-locus-host-decomposition/fig_fh_by_group.webp"
+  figure_caption: "F158 host fraction by group"
 coords:
   ra_deg: null
   dec_deg: null
@@ -106,3 +98,7 @@ Synthetic point+host sources were injected into real F158 stamps (fh_true 0, 0.1
 ## Reproduce
 
 run_all.sh in the attached code bundle runs, gated on 1-minute load below 27 and single-threaded: sample builder, L3 measurement, planted recovery, figures, and this entry generator. The dated rules file (with one dated amendment: control target-exclusion and stamp cache radius, recorded before the sample was built) is bundled with the code.
+
+![F158 aperture growth curves (medians) for targets and controls vs empirical PSF stars](findings/assets/roman-1084-uncatalogued-qso-locus-host-decomposition/fig_growth.webp)
+
+![Planted point+host recovery: measured fh vs planted fh_true by host scale length](findings/assets/roman-1084-uncatalogued-qso-locus-host-decomposition/fig_planted.webp)

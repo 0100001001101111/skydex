@@ -12,7 +12,7 @@ uat:
 moving: false
 discoverer: Haden Wasserbaech (@spartanhaden)
 discovered_date: '2026-12-26'
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 120
@@ -72,6 +72,17 @@ known_check:
   - Papers searched for HH 300 and its motion - Reipurth, Bally & Devine 1997, Gómez, Whitney & Kenyon 1997, Kenyon et al. 1998, Arce & Goodman 2001, McGroarty et al. 2007, Kenyon, Gómez & Whitney 2008, Bally et al. 2012, López et al. 2021
   result: 'We found nothing that connects the two objects and no published motion across the sky for HH 300. SIMBAD lists LP 358-251 as a high-proper-motion star, 36 arcsec from the protostar, with two references: the NLTT and the LSPM. It has no entry for knot D. Arce & Goodman 2001 wrote that no such study had been done. The two papers that found the knot, Reipurth, Bally & Devine 1997 and Gómez, Whitney & Kenyon 1997, do not mention Luyten and give no such motion for it. Lépine & Shara 2005 announced a paper on moving nebulae; we did not find it, and it may name this object.'
 reported_to: not yet
+viewer_data:
+  # graph drawn from findings/code/lspm-j0426-2443-jet-knot/positions.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Distance east of the protostar (arcsec)"
+    series:
+    - label: "Centre of the knot"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[1950.94, 11.97], [1989.99, 26.75], [1994.78, 28.29], [2002.93, 31.53], [2019.98, 37.72], [2020.9, 38.75], [2020.9, 37.93]]
 ---
 
 ## Plain-language summary

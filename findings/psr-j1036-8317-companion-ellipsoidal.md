@@ -13,7 +13,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-23"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 60
@@ -82,6 +82,17 @@ known_check:
   sources: ["Gaia DR4", "SIMBAD", "NASA ADS", "arXiv", "Zenodo and DataCite", "GitHub", "Skydex", "ESO, NOIRLab, Gemini and MAST archives", "SpiderCat", "ATNF pulsar catalogue"]
   result: "The star and its variability were known. Gaia DR4 flags it as variable, lists this frequency (spurious_signal, 5.968 per day) and one of its two classifiers calls it ellipsoidal (0.938; the other 0.033). Companion: Gaia match in Liu et al. 2023 (arXiv:2212.07178) and the Fermi LAT pulsar catalogue (arXiv:2307.11132); Venkatraman Krishnan et al. 2025 (arXiv:2512.16161) infer a white dwarf from its brightness and colour and announce optical follow-up; parallax: Moran et al. 2026 (arXiv:2612.31509). Speed, temperature and mass from SOAR spectra: Magalei, 22 October 2026 (github.com/edscott321/research-programs), without a light curve. ESO programme 114.27Q8.001 took 14 NTT spectra, public and not used here. Skydex gaia-dr4-psr-j1957-2516-ellipsoidal used the same method on another pulsar and had this star in its input list. We found no light curve of it on the pulsar's orbit, nor in the 22 papers SIMBAD lists for the pulsar (23 December 2026). Not reached: NOIRLab Source Catalog, GitHub code search. Full log: findings/code/psr-j1036-8317-companion-ellipsoidal/searches.json."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/psr-j1036-8317-companion-ellipsoidal/gaia_points.csv
+  plot:
+    mode: "phase"
+    x_label: "Orbital phase"
+    y_label: "Gaia G flux (electrons per second)"
+    series:
+    - label: "Gaia G"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[-0.49712402, 669.629, 8.26], [-0.48410498, 674.424, 10.0], [-0.47930026, 662.757, 5.71], [-0.47475668, 675.393, 14.8], [-0.46626739, 663.678, 10.0], [-0.45195825, 671.041, 11.3], [-0.4360777, 666.821, 7.54], [-0.42595969, 662.575, 5.1], [-0.40369998, 667.71, 3.19], [-0.38888597, 656.862, 3.54], [-0.38871083, 664.26, 8.1], [-0.38368679, 676.035, 9.36], [-0.37357803, 657.813, 2.18], [-0.36889313, 654.788, 9.36], [-0.34438179, 647.808, 6.0], [-0.34130449, 656.592, 4.9], [-0.33818982, 656.091, 5.8], [-0.33774213, 650.61, 6.02], [-0.31505435, 647.184, 3.42], [-0.28747202, 661.935, 9.66], [-0.28095674, 637.627, 6.29], [-0.26325854, 642.857, 10.6], [-0.26294855, 698.789, 55.0], [-0.26236353, 634.976, 5.04], [-0.25936068, 644.275, 4.5], [-0.25845382, 648.387, 6.84], [-0.24545078, 646.352, 4.7], [-0.24053838, 656.627, 5.16], [-0.21630892, 651.253, 7.16], [-0.20919035, 646.795, 6.21], [-0.16806937, 651.109, 7.25], [-0.16284034, 655.985, 9.21], [-0.12356519, 670.787, 9.02], [-0.11725386, 660.59, 8.72], [-0.085720326, 667.72, 5.47], [-0.078081168, 661.781, 7.31], [-0.068989991, 662.661, 6.97], [-0.066297338, 673.897, 5.87], [-0.046938994, 676.618, 8.65], [-0.034691239, 672.22, 7.9], [-0.022786901, 667.348, 7.73], [-0.0021040393, 667.365, 5.38], [0.0042435309, 673.51, 9.29], [0.011566577, 658.184, 11.0], [0.040904992, 657.1, 5.21], [0.05517344, 664.082, 5.18], [0.0579734, 653.343, 8.14], [0.087894741, 655.772, 7.34], [0.12670918, 655.218, 6.91], [0.13481611, 650.989, 9.36], [0.1494906, 643.978, 10.2], [0.15208484, 659.235, 10.6], [0.15679959, 629.378, 13.4], [0.16653215, 633.22, 9.74], [0.17396713, 648.309, 11.4], [0.1861552, 673.157, 20.3], [0.19341022, 634.271, 6.21], [0.20719262, 642.212, 7.9], [0.21138858, 644.496, 3.62], [0.21565488, 643.534, 4.21], [0.22508997, 616.462, 12.9], [0.25805804, 634.039, 6.68], [0.26184096, 638.694, 5.56], [0.27760456, 635.198, 8.05], [0.27881984, 637.964, 5.32], [0.27980348, 639.547, 9.19], [0.28509466, 622.338, 22.5], [0.30874118, 644.681, 4.41], [0.3293427, 594.868, 24.4], [0.35313419, 648.373, 5.52], [0.3755431, 635.943, 8.32], [0.38400808, 651.419, 3.27], [0.43659085, 653.687, 3.75], [0.43994255, 667.891, 7.1], [0.44144126, 662.097, 7.77], [0.44996424, 656.749, 4.39], [0.45664305, 649.29, 7.3], [0.46409921, 666.488, 5.81], [0.48160623, 643.871, 14.6]]
 ---
 
 ## Plain-language summary

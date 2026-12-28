@@ -18,18 +18,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/desi-dr1-gaia-dr4-compact-binary-survey/survey_overview.webp
+  figure: "findings/assets/desi-dr1-gaia-dr4-compact-binary-survey/survey_overview.webp"
   figure_caption: "Gaia DR4 dereddened HR diagram, 389,788-star RV-constant error calibration, and orbital period vs. companion mass landscape for the DESI DR1 compact-binary survey."
   crosshair: false
   scale_label: "DESI DR1 x Gaia DR4 x ZTF DR23 x TESS 200s FFI survey overview and flagship forensics"
-  cutout_label: "DESI DR1 and Gaia DR4 spectroscopic+photometric binary survey diagnostics"
-  cutouts:
-    - src: findings/assets/desi-dr1-gaia-dr4-compact-binary-survey/survey_overview.webp
-      label: "Survey overview: dereddened Gaia DR4 HRD, 389,788-star RV control calibration, and P_orb vs. M_2 landscape"
-    - src: findings/assets/desi-dr1-gaia-dr4-compact-binary-survey/dark_sb1_j1501_forensics.webp
-      label: "J150113.3+015954: DESI DR1 H-gamma spectra, 4-night SB1 orbit at Gaia DR4 P=44.017 d (M_2=1.17 M_sun), and flat ZTF light curve"
-    - src: findings/assets/desi-dr1-gaia-dr4-compact-binary-survey/lisa_wd_j1611_forensics.webp
-      label: "J161117.5+401703: DESI DR1 H-beta Doppler shift (+101.5 km/s in 19.8 min), ZTF 123.53-min light curve, and periodogram"
 coords: null
 identifiers:
   - "Gaia DR4 1379988076130545536"
@@ -121,3 +113,7 @@ Two Tier-2 K-dwarf SB1s (`J115555.7-110639`, `P_phot = 0.6720 d` in ZTF/TESS `3.
 
 ## Discussion
 Two-epoch white dwarf orbits (`J161117.5+401703`, `J013900.3+240258`) retain `+-1 c/d` ZTF sidereal aliases (e.g., `135.16 min` for `J1611+4017`) and phase-span sensitivity, while `J175912.9+611258` admits a `-2 c/d` (`423.8 min`) alias; additional RV epochs resolve these uniquely. For `J150113.3+015954` (which has a resolved `1.49"` `G = 14.7` outer tertiary), high-resolution optical/NIR spectroscopy (`R >= 20,000`) and UV photometry will distinguish a near-Chandrasekhar `~1.17 M_sun` dark white dwarf from an unresolved `2 x 0.59 M_sun` inner main-sequence pair (`FR2 = 0.11`).
+
+![J150113.3+015954: DESI DR1 H-gamma spectra, 4-night SB1 orbit at Gaia DR4 P=44.017 d (M_2=1.17 M_sun), and flat ZTF light curve](findings/assets/desi-dr1-gaia-dr4-compact-binary-survey/dark_sb1_j1501_forensics.webp)
+
+![J161117.5+401703: DESI DR1 H-beta Doppler shift (+101.5 km/s in 19.8 min), ZTF 123.53-min light curve, and periodogram](findings/assets/desi-dr1-gaia-dr4-compact-binary-survey/lisa_wd_j1611_forensics.webp)

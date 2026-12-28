@@ -15,16 +15,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/kepler-nonperiodic-exocomet-dust-tail-survey/population_summary.webp
+  figure: "findings/assets/kepler-nonperiodic-exocomet-dust-tail-survey/population_summary.webp"
   figure_caption: "Left: 3,825-star blind polarity comparison (25 forward vs 21 time-reversed survivors; z=+0.59, p=0.33). Right: Adversarial TPF, synchronous-epoch, and detrending disposition refuting all 25/25 forward survivors."
   crosshair: false
   scale_label: "4,000 bright Kepler A/F/G stars (3,825 eligible across Q1-Q17)"
-  cutout_label: "Blind polarity comparison, forensic disposition, and injection/null calibration"
-  cutouts:
-    - src: findings/assets/kepler-nonperiodic-exocomet-dust-tail-survey/population_summary.webp
-      label: "3,825-star blind polarity comparison (25 fwd vs 21 rev, z=+0.59) and 25/25 adversarial forensic disposition"
-    - src: findings/assets/kepler-nonperiodic-exocomet-dust-tail-survey/injection_null_calibration.webp
-      label: "1,000 paired pre-detrending injections (81.8%-84.0% quiet recovery) and 999 full-family nulls (FWER=0.004)"
 coords: null
 identifiers: []
 summary_rows:
@@ -96,3 +90,5 @@ Mandatory controls passed blindly: `KIC 3542116` yielded 13 asymmetric dips `>= 
 
 ## Discussion
 This brightness-selected bound applies strictly to the searched Kepler A/F/G sample (`Kp <= 11.73`) and does not extrapolate to an unselected stellar population; 175 stars lacked sufficient Q1–Q9/Q10–Q17 baseline and single-event or very shallow (`< 400 ppm`) transits below our two-season recurrence threshold remain unconstrained. Extending identical multi-season pixel-dipole vetting to fainter Kepler A/F stars (`Kp = 11.7–14.5`) and multi-year TESS/PLATO light curves with simultaneous spectroscopic Ca II H&K monitoring is the decisive next step for discovering fainter transiting exocomet swarms.
+
+![1,000 paired pre-detrending injections (81.8%-84.0% quiet recovery) and 999 full-family nulls (FWER=0.004)](findings/assets/kepler-nonperiodic-exocomet-dust-tail-survey/injection_null_calibration.webp)

@@ -76,33 +76,13 @@ reproduce:
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-cross-survey-8band-sn-search-limits/cutflow_and_limits.webp
-    label: Multi-stage selection cutflow (Real vs Control C) and 95% CL volumetric SN rate upper limits across A_V =
-      0-10
-  - src: findings/assets/roman-cross-survey-8band-sn-search-limits/SNCAND_0394_cutout_panel.webp
-    label: 'Boundary Trigger 1 (SNCAND_0394, RA 219.07681 Dec +54.22814): Legacy DR9 r vs Roman F062/F158 resolving a
-      pre-existing 0.77" M5+M6 dwarf pair'
-  - src: findings/assets/roman-cross-survey-8band-sn-search-limits/SNCAND_0017_cutout_panel.webp
-    label: 'Boundary Trigger 2 (SNCAND_0017, RA 50.54561 Dec -37.31393): Legacy DR10 z vs Roman F062/F158 of a pre-2026
-      Euclid DR1 resolved ERO galaxy (r50 = 0.30")'
-  - src: findings/assets/roman-cross-survey-8band-sn-search-limits/boundary_triggers_sed_8band.webp
-    label: 8-band (0.62-2.13 um) Roman WFI SEDs of SNCAND_0394 (2792 K M-dwarf pair) and SNCAND_0017 (overplotted with
-      pre-2026 Euclid DR1 VIS, Y_E, J_E, H_E)
-  - src: findings/assets/roman-cross-survey-8band-sn-search-limits/REV_9011_580667_1900_cutout_panel.webp
-    label: 'Reverse Control A diagnostic (LS 9011_580667_1900, RA 206.43718 Dec +48.98571): archival nobs_z=1 MzLS streak
-      cleanly absent at -43.1 sigma in Roman 2026'
   crosshair: false
   fov_arcsec: 17.0
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: 17" across (Legacy 0.262"/px, Roman 0.055"/px)
-  figure: findings/assets/roman-cross-survey-8band-sn-search-limits/injection_completeness.webp
-  figure_caption: A. 8-band synthetic supernova recovery efficiency across 4,800 trials in all 8 high-latitude fields
-    (SN Ia A_V=0,1; CC SN II A_V=0; dust-obscured SNe A_V=3,6,10). B. Direct 2D PSF-convolved pixel-subtraction recovery
-    (C7, S/N >= 5) on real Roman+Legacy host galaxies at offsets r = 0.5", 1.5", and 3.5".
+  scale_label: "17\" across (Legacy 0.262\"/px, Roman 0.055\"/px)"
+  figure: "findings/assets/roman-cross-survey-8band-sn-search-limits/injection_completeness.webp"
+  figure_caption: "A. 8-band synthetic supernova recovery efficiency across 4,800 trials in all 8 high-latitude fields (SN Ia A_V=0,1; CC SN II A_V=0; dust-obscured SNe A_V=3,6,10). B. Direct 2D PSF-convolved pixel-subtraction recovery (C7, S/N >= 5) on real Roman+Legacy host galaxies at offsets r = 0.5\", 1.5\", and 3.5\"."
 coords:
   ra_deg: null
   dec_deg: null
@@ -399,3 +379,13 @@ Multi-band pixel forensics (`06b`), 8-band spectrophotometric SED template fitti
 
 - **High confidence (`>99%`)** that zero unobscured or moderately reddened ($A_V \le 3$) off-nuclear supernovae brighter than `AB 22.3` were active on the illuminated $\ge 3$-band detector pixels of the `36,523` covered hosts during the Oct-Nov 2026 visits: verified independently by 2D pixel injections (`100%` recovery at `20.5-21.5 AB`, `86%-100%` at `22.3 AB`), `0.00%` field-star false-dropout rate in Control B, and recovery of `AT 2026fjj` / `AT 2026dsd` / `AT 2026van` in our direct TNS pixel audit.
 - **Documented scope boundaries**: (1) Nuclear transients at $r < 0.25''$ (and faint events at $0.25'' \le r < 0.85''$ contributing $<35\%$ of archival host-core PSF flux) are excluded a priori to prevent AGN/bulge-deblend contamination and are covered separately by dedicated nuclear TDE/AGN variability searches; (2) supernovae in uncatalogued dwarf hosts fainter than $m_r = 21.5$ ($m_z = 21.0$) — such as `AT 2026fjj` and `AT 2026van` (`m_r = 23.5` hosts) — lie outside `C0_HOSTS`; (3) in the six northern subfields lacking pre-2026 Euclid/deep-$K_s$ reference imaging, Track-IR-only ($A_V \ge 6$, optically invisible) sensitivity is bounded at `AB <= 20.8` ($z \lesssim 0.05$) by shallow pre-2026 NIR archives, so fainter $20.8 < m_{\text{F158}} \le 22.5$ northern IR-only sources cannot be distinguished from static high-$z$ red galaxies without a second Roman NIR epoch.
+
+![Multi-stage selection cutflow (Real vs Control C) and 95% CL volumetric SN rate upper limits across A_V = 0-10](findings/assets/roman-cross-survey-8band-sn-search-limits/cutflow_and_limits.webp)
+
+![Boundary Trigger 1 (SNCAND_0394, RA 219.07681 Dec +54.22814): Legacy DR9 r vs Roman F062/F158 resolving a pre-existing 0.77" M5+M6 dwarf pair](findings/assets/roman-cross-survey-8band-sn-search-limits/SNCAND_0394_cutout_panel.webp)
+
+![Boundary Trigger 2 (SNCAND_0017, RA 50.54561 Dec -37.31393): Legacy DR10 z vs Roman F062/F158 of a pre-2026 Euclid DR1 resolved ERO galaxy (r50 = 0.30")](findings/assets/roman-cross-survey-8band-sn-search-limits/SNCAND_0017_cutout_panel.webp)
+
+![8-band (0.62-2.13 um) Roman WFI SEDs of SNCAND_0394 (2792 K M-dwarf pair) and SNCAND_0017 (overplotted with pre-2026 Euclid DR1 VIS, Y_E, J_E, H_E)](findings/assets/roman-cross-survey-8band-sn-search-limits/boundary_triggers_sed_8band.webp)
+
+![Reverse Control A diagnostic (LS 9011_580667_1900, RA 206.43718 Dec +48.98571): archival nobs_z=1 MzLS streak cleanly absent at -43.1 sigma in Roman 2026](findings/assets/roman-cross-survey-8band-sn-search-limits/REV_9011_580667_1900_cutout_panel.webp)

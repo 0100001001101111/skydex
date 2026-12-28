@@ -20,8 +20,12 @@ coords:
 identifiers:
 - S14_437
 images:
-  cutout: findings/assets/s14-437-subaru-cfht/2017.png
+  cutouts:
+  - src: "findings/assets/s14-437-subaru-cfht/preview-stamp.webp"
+    label: "First panel of the author's image grid"
+    crosshair: false
   crosshair: false
+  figure: "findings/assets/s14-437-subaru-cfht/2017.png"
 viewer_data:
   el:
     a: 44.16335362972067

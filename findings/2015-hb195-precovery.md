@@ -20,11 +20,15 @@ identifiers:
   - "K15HJ5B"
   - "doi:10.5281/zenodo.25099487"
 images:
-  cutout: findings/assets/2015-hb195-precovery/2015_HB195_blinker.webp
-  cutout_label: "North-up East-left 24″ × 24″ single-epoch DECam (W84) precovery blinker for 2015 HB195: 7 epochs (DECam Sci | Legacy Survey DR10 Ref | Difference Sci − Ref)"
+  cutouts:
+  - src: "findings/assets/2015-hb195-precovery/preview-stamp.webp"
+    label: "First panel: North-up East-left 24″ × 24″ single-epoch DECam (W84) precovery blinker for 2015 HB195: 7 epochs (DECam Sci | Legacy Survey DR10 Ref | Difference Sci − Ref)"
+    crosshair: false
   crosshair: false
   fov_arcsec: 24.0
-  scale_label: '24" × 24" WCS-reprojected DECam single-epoch stamps (North up, East left) vs. Legacy Survey DR10 & Difference'
+  scale_label: "24\" × 24\" WCS-reprojected DECam single-epoch stamps (North up, East left) vs. Legacy Survey DR10 & Difference"
+  figure: "findings/assets/2015-hb195-precovery/2015_HB195_blinker.webp"
+  figure_caption: "North-up East-left 24″ × 24″ single-epoch DECam (W84) precovery blinker for 2015 HB195: 7 epochs (DECam Sci | Legacy Survey DR10 Ref | Difference Sci − Ref)"
 summary_rows:
   - label: orbit
     value: "a 67.070 AU · Q 99.05 AU · e 0.4769"

@@ -12,7 +12,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-24"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 120
@@ -101,6 +101,17 @@ known_check:
   sources: ["PASP", "Astronomy Theory, Observations and Methods", "arXiv", "Crossref", "Zenodo", "VSX (VizieR copy)", "GCVS (VizieR copy)", "ASAS-SN variable stars (VizieR copy)", "all VizieR tables by position (Harvard mirror)", "Hipparcos catalogue", "Gaia DR3", "Gaia DR4", "Skydex"]
   result: "Known variable (GCVS and VSX: RRC:, V = 9.04 to 9.13; 0.479 d in the GCVS, 0.305684 d in VSX, 0.31 d in the Hipparcos catalogue). The loss of the pulse is known: a 2021 paper (doi:10.32374/atom.2020.2.2) concludes from its own data of 2020, ASAS-3 and SuperWASP that the star does not vary and has not for at least twenty years. Two automatic searches of TESS for binary stars list a wave near 0.29 days for the star, as an orbital period with score zero and without comment (0.2922 d in VizieR J/MNRAS/522/29, arXiv:2211.06194; 0.2902 d in J/A+A/691/A242). We found no earlier report that it still pulsates, of its separate weak pulses, or of when the old pulse faded. Gaia DR4 flags the star VARIABLE and lists 3.4922 per day (6.87 hours) in vari_classifier_feature, without a pulsating class; it is not in its RR Lyrae table. The ASAS-SN catalogue of variable stars has it as unclassified (VAR, 0.31 mag, 529 days). Not among the RR Lyrae stars studied with TESS in arXiv:2109.07329. Nothing on arXiv, Zenodo or Skydex by name, nor on Skydex by position. NASA ADS full text (23 December 2026): no earlier report of this result under any of its names. Not reached: SIMBAD. Full log: findings/code/aw-microscopii-pulse-almost-gone/searches.json."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/aw-microscopii-pulse-almost-gone/swings.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Swing of the 7.3-hour pulse (mag)"
+    series:
+    - label: "Old 7.3-hour pulse"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[1973.7, 0.0513, 0.0139], [1990.7, 0.0942, 0.0108], [1992.5, 0.078, 0.014], [2001.5, 0.0447, 0.0031], [2002.7, 0.0199, 0.0063], [2003.7, 0.0156, 0.003], [2004.6, 0.0096, 0.005], [2005.7, 0.0141, 0.0044], [2006.6, 0.0032, 0.0012], [2007.6, 0.0038, 0.0014], [2008.4, 0.0029, 0.0053], [2016.6, 0.0036, 0.0007], [2018.6, 0.0014, 0.0002], [2020.6, 0.0047, 0.0001], [2023.6, 0.0041, 0.0002], [2025.6, 0.0031, 0.0002]]
 ---
 
 ## Plain-language summary

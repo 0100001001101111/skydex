@@ -11,20 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-commissioning-cool-wd-sequence-cmd-limits/cmd_1062.png
-    label: 'Program 1062 CMD (clean subsample): density in F062-F158 versus F158. Red outline is the frozen cool box in tier A (F158 18 to 23, F062-F158 +0.30 to +2.00); dashed outlines are the -0.7 and +0.7 mag colour-shifted controls. Red stars are the strict Gaia HRD cool-white-dwarf control (M_G>13, BP-RP 0.8 to 2.2); both lie blueward of this red box, inside the PR856 blue-box domain, which is the stated boundary between the two searches.'
-  - src: findings/assets/roman-commissioning-cool-wd-sequence-cmd-limits/cmd_1084.png
-    label: 'Program 1084 CMD (clean subsample with F087 coverage): density in F087-F158 versus F158. Red outline is the frozen cool box in tier A (F087-F158 +0.30 to +1.30); dashed are the shifted controls. The box contains the stellar-locus peak (82 per cent of clean tier-A sources), which is why the shift-only control misleadingly passes and why the scramble control was added by dated Amendment A1. Red stars are the strict Gaia control; diamonds mark the four Gaia-supported passers.'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-commissioning-cool-wd-sequence-cmd-limits/cmd_1062.png"
+  figure_caption: "Program 1062 CMD (clean subsample): density in F062-F158 versus F158. Red outline is the frozen cool box in tier A (F158 18 to 23, F062-F158 +0.30 to +2.00); dashed outlines are the -0.7 and +0.7 mag colour-shifted controls. Red stars are the strict Gaia HRD cool-white-dwarf control (M_G>13, BP-RP 0.8 to 2.2); both lie blueward of this red box, inside the PR856 blue-box domain, which is the stated boundary between the two searches."
 coords:
   ra_deg: null
   dec_deg: null
@@ -123,3 +116,5 @@ High confidence in the Roman-only null: it rests on four agreeing indicators (sc
 ## Reproduce
 
 The attached code bundle contains the frozen dated rules (with dated Amendment A1), the inventory/calibration script, the clean-sample and cool-box selection with shifted/scramble/extended controls, the Gaia/Skydex matching, the Level-4 spot verification and Level-2 pixel/latent vetting (range reads; predecessor catalogues read and deleted), the controlled SIMBAD cones, and the summary/table/figure scripts. run_all.sh lists the commands in order. Every number in the entry is in the attached tables bundle.
+
+![Program 1084 CMD (clean subsample with F087 coverage): density in F087-F158 versus F158. Red outline is the frozen cool box in tier A (F087-F158 +0.30 to +1.30); dashed are the shifted controls. The box contains the stellar-locus peak (82 per cent of clean tier-A sources), which is why the shift-only control misleadingly passes and why the scramble control was added by dated Amendment A1. Red stars are the strict Gaia control; diamonds mark the four Gaia-supported passers.](findings/assets/roman-commissioning-cool-wd-sequence-cmd-limits/cmd_1084.png)

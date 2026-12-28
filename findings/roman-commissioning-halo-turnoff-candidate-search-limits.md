@@ -11,24 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-commissioning-halo-turnoff-candidate-search-limits/cmd_1049.png
-    label: 'Program 1049: F062-F158 versus F158 for frozen halo-box passers (parent rows, duplicates possible), red rectangle the frozen box, dashed its red mirror, teal lines blackbody colours at 6000/7000/8000/10000 K, red stars Gaia-supported passers. The box is the blue tail of the field population.'
-  - src: findings/assets/roman-commissioning-halo-turnoff-candidate-search-limits/cmd_1062.png
-    label: 'Program 1062: F062-F158 versus F158, same conventions. No Gaia-supported passer in this field; the bright-locus aper02 colours adopted here are anomalously broad (see Evidence).'
-  - src: findings/assets/roman-commissioning-halo-turnoff-candidate-search-limits/cmd_1084.png
-    label: 'Program 1084: F087-F158 versus F158, same conventions. Only one tier-A passer; the faint tier-B/C passers are the population from which the 11 visually verified point-like candidates come.'
-  - src: findings/assets/roman-commissioning-halo-turnoff-candidate-search-limits/real_vs_controls.png
-    label: 'Frozen halo box counts by tier: real (blue) versus red mirror (orange) versus within-cell colour-shuffled mean (green), log scale. 1049 is single-colour and its shuffle exceeds the real tier-B count, a stated limit of that field.'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-commissioning-halo-turnoff-candidate-search-limits/cmd_1049.png"
+  figure_caption: "Program 1049: F062-F158 versus F158 for frozen halo-box passers (parent rows, duplicates possible), red rectangle the frozen box, dashed its red mirror, teal lines blackbody colours at 6000/7000/8000/10000 K, red stars Gaia-supported passers. The box is the blue tail of the field population."
 coords:
   ra_deg: null
   dec_deg: null
@@ -125,3 +114,9 @@ Moderate for the 1049 Gaia-supported census (Gaia identities are catalogued; pix
 ## Reproduce
 
 The attached code bundle contains the frozen dated rules with amendments A1-A4, the locus script, the selection with red-mirror and colour-shuffle controls, the sequential Gaia TAP subset script with its canary, the pixel script (including the Amendment-A3 per-key orientation fix), adjudication, visual-verdict, tables and figure scripts, and run_all.sh listing the order. Every number in this entry is in the attached tables bundle; the stamps themselves are not retained (Level-3 range reads, deleted after measurement) except as the small figures attached here.
+
+![Program 1062: F062-F158 versus F158, same conventions. No Gaia-supported passer in this field; the bright-locus aper02 colours adopted here are anomalously broad (see Evidence).](findings/assets/roman-commissioning-halo-turnoff-candidate-search-limits/cmd_1062.png)
+
+![Program 1084: F087-F158 versus F158, same conventions. Only one tier-A passer; the faint tier-B/C passers are the population from which the 11 visually verified point-like candidates come.](findings/assets/roman-commissioning-halo-turnoff-candidate-search-limits/cmd_1084.png)
+
+![Frozen halo box counts by tier: real (blue) versus red mirror (orange) versus within-cell colour-shuffled mean (green), log scale. 1049 is single-colour and its shuffle exceeds the real tier-B count, a stated limit of that field.](findings/assets/roman-commissioning-halo-turnoff-candidate-search-limits/real_vs_controls.png)

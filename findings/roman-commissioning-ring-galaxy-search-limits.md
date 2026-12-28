@@ -11,22 +11,17 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
   cutouts:
-  - src: findings/assets/roman-commissioning-ring-galaxy-search-limits/rg-1084-04.webp
-    label: 'RG-1084-04 (program 1084, frozen top-15): the sole ring-clear case - centred round core inside a faint diffuse outer ring with a gap, in F158 and F106'
-  - src: findings/assets/roman-commissioning-ring-galaxy-search-limits/rg-1062-21.webp
-    label: 'RG-1062-21 (program 1062): a resonance-ring case, elongated centre inside a faint outer pseudoring; not counted clear'
-  - src: findings/assets/roman-commissioning-ring-galaxy-search-limits/rg-1084-10.webp
-    label: 'RG-1084-10 (program 1084): a bright-star trail through the catalogue centre, representative of the artefact class (9 of 90 inspected stamps)'
+  - src: "findings/assets/roman-commissioning-ring-galaxy-search-limits/preview-stamp.webp"
+    label: "First panel: RG-1084-04 (program 1084, frozen top-15): the sole ring-clear case - centred round core inside a faint diffuse outer ring with a gap, in F158 and F106"
+    crosshair: false
   crosshair: false
   fov_arcsec: 9.96
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: '9.96 arcsec across (181 pixels at 0.055 arcsec); asinh panels left/centre, linear F158 right'
-  figure: null
-  figure_caption: null
+  scale_label: "9.96 arcsec across (181 pixels at 0.055 arcsec); asinh panels left/centre, linear F158 right"
+  figure: "findings/assets/roman-commissioning-ring-galaxy-search-limits/rg-1084-04.webp"
+  figure_caption: "RG-1084-04 (program 1084, frozen top-15): the sole ring-clear case - centred round core inside a faint diffuse outer ring with a gap, in F158 and F106"
 coords:
   ra_deg: 264.920845
   dec_deg: 73.023035
@@ -121,3 +116,7 @@ Every stamp combines L3 coadds from 1-3 visits per filter (visit counts tabulate
 ## Reproduce
 
 The attached bundle has the step-zero counter, builder/ranker, stamp and zoom renderers, the classification summary, the check script, both injection versions with scored trials, the rules file with amendments A1-A2, and the output tables (all 90 classifications with pixel statistics, catalogue checks and injection scores). `run_all.sh` lists the commands in order.
+
+![RG-1062-21 (program 1062): a resonance-ring case, elongated centre inside a faint outer pseudoring; not counted clear](findings/assets/roman-commissioning-ring-galaxy-search-limits/rg-1062-21.webp)
+
+![RG-1084-10 (program 1084): a bright-star trail through the catalogue centre, representative of the artefact class (9 of 90 inspected stamps)](findings/assets/roman-commissioning-ring-galaxy-search-limits/rg-1084-10.webp)

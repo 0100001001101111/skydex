@@ -29,19 +29,15 @@ identifiers:
   - "2015 HF199"
   - "K15HJ9F"
 images:
+  cutouts:
+  - src: "findings/assets/three-four-opp-extreme-and-detached-tnos-decam/preview-stamp.webp"
+    label: "First panel: 2026 DO87 · 1→4 opp ultra-extreme ETNO (a 115.73 AU) · 2015 i, 2018 r, 2019 i vs DR10 blank sky (O−C 0.056″–0.100″)"
+    crosshair: false
   crosshair: false
   fov_arcsec: 13.9
   scale_label: "13.9″ × 13.9″ North-up East-left (0.262″/px)"
-  cutout_label: "Archival CTIO/DECam (W84) precovery detections paired with blank orthogonal Legacy Survey DR10 reference sky and difference images, plus ecliptic orbital geometry and 2026 DO87 global alias scan"
-  cutouts:
-    - src: findings/assets/three-four-opp-extreme-and-detached-tnos-decam/2026_do87.webp
-      label: "2026 DO87 · 1→4 opp ultra-extreme ETNO (a 115.73 AU) · 2015 i, 2018 r, 2019 i vs DR10 blank sky (O−C 0.056″–0.100″)"
-    - src: findings/assets/three-four-opp-extreme-and-detached-tnos-decam/2016_ff59.webp
-      label: "2016 FF59 · 2→4 opp ETNO (a 94.80 AU) · 2015 g & 2019 g locked astrometric detections vs DR10 (O−C 0.090″ & 0.043″)"
-    - src: findings/assets/three-four-opp-extreme-and-detached-tnos-decam/2015_hf199.webp
-      label: "2015 HF199 · 2→4 opp detached TNO (q 42.79 AU) · 2016 r & 2017 r vs DR10 i-band blank sky (O−C 0.119″ & 0.143″)"
-    - src: findings/assets/three-four-opp-extreme-and-detached-tnos-decam/orbits_and_alias.webp
-      label: "Barycentric ecliptic orbital geometry of all three TNOs and 2026 DO87 global fixed-a alias scan (39.5–250 AU; Δχ² ≥ +266,420)"
+  figure: "findings/assets/three-four-opp-extreme-and-detached-tnos-decam/2026_do87.webp"
+  figure_caption: "2026 DO87 · 1→4 opp ultra-extreme ETNO (a 115.73 AU) · 2015 i, 2018 r, 2019 i vs DR10 blank sky (O−C 0.056″–0.100″)"
 summary_rows:
   - label: "Lead ETNO (2026 DO87)"
     value: "1 → 4 opps · a 115.731 ± 0.011 AU"
@@ -190,3 +186,9 @@ All three objects lock to 4-opposition, 11.21–11.22 yr arcs with archival pixe
 ## Discussion
 
 For 2026 DO87, a completely blind archival-only orbit using just the three 2015–2019 W84 pixels (zero 2026 data) locks a = 115.63 ± 0.07 AU and predicts all 39 Rubin 2026 detections seven years later to 1.51σ; a global fixed-a scan across 39.5–250 AU rejects every classical and mean-motion resonance alias by Δχ² ≥ +266,420. For 2016 FF59, simultaneous two-source Gaussian deblending on 2015-04-15 g (65 s) shifts the centroid by only 0.015″ (0.14σ) from a red static neighbor 1.84″ ESE, while the same-night 60 s r frame (pulled south by the red neighbor) is retained visually as corroboration and pruned from the PSVs; its sole 2.75σ holdout outlier in `MPC_2016` arises from a legacy 2MASS 3-point shift-and-stack linear-rate artifact, whereas the Gaia2-calibrated 2016-04-10 observation sits at 0.083″ (0.31σ). For 2015 HF199, all four cold-start holdouts fall ≤ 2.15σ and core pixel analysis confirms a smooth PSF. Live MPC submission is reserved for major 1→4-opposition extreme ETNO discovery 2026 DO87 upon publication, while 2016 FF59 and 2015 HF199 remain archival releases pending MPC review.
+
+![2016 FF59 · 2→4 opp ETNO (a 94.80 AU) · 2015 g & 2019 g locked astrometric detections vs DR10 (O−C 0.090″ & 0.043″)](findings/assets/three-four-opp-extreme-and-detached-tnos-decam/2016_ff59.webp)
+
+![2015 HF199 · 2→4 opp detached TNO (q 42.79 AU) · 2016 r & 2017 r vs DR10 i-band blank sky (O−C 0.119″ & 0.143″)](findings/assets/three-four-opp-extreme-and-detached-tnos-decam/2015_hf199.webp)
+
+![Barycentric ecliptic orbital geometry of all three TNOs and 2026 DO87 global fixed-a alias scan (39.5–250 AU; Δχ² ≥ +266,420)](findings/assets/three-four-opp-extreme-and-detached-tnos-decam/orbits_and_alias.webp)

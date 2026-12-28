@@ -31,19 +31,9 @@ identifiers:
   - "Saturn-699-Gaia-DR4"
   - "ESA-Gaia-DR4-GREM"
 images:
-  figure: findings/assets/gaia-dr4-uranus-neptune-gr-light-bending-and-stray-light/fig1_four_planets.webp
+  figure: "findings/assets/gaia-dr4-uranus-neptune-gr-light-bending-and-stray-light/fig1_four_planets.webp"
   crosshair: false
   scale_label: "Recovered gravitational light bending (1 + fitted residual in units of GR subtracted by Gaia DR4) for Jupiter (>8 R), Saturn (>8 R), Uranus, Neptune, pooled ice giants (0.830 +/- 0.138), and fainter hold-out stars"
-  cutout_label: "Four-Planet GR Light-Bending Summary, Separation-Dependent Profiles, Near-Planet Inward Astrometric Bias for Jupiter & Saturn, and 500-Trial Far-Pass Random Nulls"
-  cutouts:
-    - src: findings/assets/gaia-dr4-uranus-neptune-gr-light-bending-and-stray-light/fig1_four_planets.webp
-      label: "Measured light bending relative to GR (conditional on ESA DR4 GREM subtraction): Jupiter 1.029 +/- 0.017 and Saturn 0.985 +/- 0.005 (>8 radii), Uranus 0.796 +/- 0.196, Neptune 0.864 +/- 0.195, pooled ice giants 0.830 +/- 0.138, plus weaker fainter hold-out"
-    - src: findings/assets/gaia-dr4-uranus-neptune-gr-light-bending-and-stray-light/fig2_distance.webp
-      label: "Bending amplitude vs angular separation across all four giant planets showing pass counts per bin, formal and visit-jackknife bars, and the innermost Saturn/Jupiter dips"
-    - src: findings/assets/gaia-dr4-uranus-neptune-gr-light-bending-and-stray-light/fig3_stray_light.webp
-      label: "Systematic inward astrometric shift toward Jupiter and Saturn inside ~8 planet radii (0.5195 +/- 0.1090 mas near Saturn, ~1.8 mas near Jupiter, plus single innermost Saturn pass) with both formal and visit-jackknife error bars"
-    - src: findings/assets/gaia-dr4-uranus-neptune-gr-light-bending-and-stray-light/fig4_nulls.webp
-      label: "500 far-pass random null trials for Uranus (max 0.43 vs data 0.80) and Neptune (max 0.32 vs data 0.86), illustrating 0/500 exceedances and nominal 1/501 rank resolution under exchangeability"
 summary_rows:
   - label: uranus + neptune gr
     value: "A · E1 · [PHYS] (0.830 +/- 0.138)"
@@ -75,3 +65,9 @@ Using `1,154` bright-subset stars (`1,483,439` AGIS-accepted CCD positions acros
 | **Positive Controls (`> 8` Radii) & Hold-Out** | **Jupiter `1.029 +/- 0.017`**, **Saturn `0.985 +/- 0.005`**; `46`-star fainter hold-out too noisy to strengthen (`0.80 +/- 0.58` Uranus, `3.15 +/- 0.96` Neptune); Jupiter quadrupole `0.24 +/- 0.35` (null) | Controls / Diagnostic |
 
 **Why E1 (Honest Conditions):** ESA's official DR4 GREM documentation (independently verified by Astra R1 alongside Hernandez et al. 2026) confirms Uranus and Neptune are included in the subtracted relativistic light-deflection model; recovering `0.830 +/- 0.138` requires that subtraction and an assumed unit AGIS response. Flag-independent AGIS selection census (`346/4,459 = 7.76%` unused CCD positions near Uranus/Neptune, mostly documented early-mission gaps), unmatched far-pass nulls, and single-instrument provenance preclude `E2`. An executable Gaia DR5 prospective evaluator (`prospective/evaluate.py`, tested on `51/51` boundary cases) is frozen for post-DR4 (`JD > 2458869`) passes.
+
+![Bending amplitude vs angular separation across all four giant planets showing pass counts per bin, formal and visit-jackknife bars, and the innermost Saturn/Jupiter dips](findings/assets/gaia-dr4-uranus-neptune-gr-light-bending-and-stray-light/fig2_distance.webp)
+
+![Systematic inward astrometric shift toward Jupiter and Saturn inside ~8 planet radii (0.5195 +/- 0.1090 mas near Saturn, ~1.8 mas near Jupiter, plus single innermost Saturn pass) with both formal and visit-jackknife error bars](findings/assets/gaia-dr4-uranus-neptune-gr-light-bending-and-stray-light/fig3_stray_light.webp)
+
+![500 far-pass random null trials for Uranus (max 0.43 vs data 0.80) and Neptune (max 0.32 vs data 0.86), illustrating 0/500 exceedances and nominal 1/501 rank resolution under exchangeability](findings/assets/gaia-dr4-uranus-neptune-gr-light-bending-and-stray-light/fig4_nulls.webp)

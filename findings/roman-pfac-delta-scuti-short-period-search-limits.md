@@ -11,22 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-pfac-delta-scuti-short-period-search-limits/screen_plane.png
-    label: 'Frozen short-period screen plane (Lomb-Scargle power versus sampled semi-amplitude, 0.02 to 0.30 d grid) for all 2,649 searched curves. Dashed lines are the frozen cuts (power 0.30, amplitude 0.04). No star passes all cuts (power, Baluev FAP with jitter, amplitude, amplitude significance); the handful of stars at amplitude at least 0.04 have low power and are the documented wild-cell/toggling artefacts listed in the text.'
-  - src: findings/assets/roman-pfac-delta-scuti-short-period-search-limits/injection_recovery.png
-    label: 'Sinusoid injection recovery (150 constant-star curves per configuration, periods 0.03 to 0.30 d, semi-amplitudes 0.03 to 0.20). Left, frozen screen pass fraction. Right, screen plus segment-replication (at least 2 nights or 2 filters at the recovered period) fraction. Amplitude 0.03 injections cannot pass the frozen 0.04 amplitude cut by construction; recovery is tabulated per configuration in the bundle.'
-  - src: findings/assets/roman-pfac-delta-scuti-short-period-search-limits/folded_curves.png
-    label: 'Phase-folded catalogue curves at the best short period for the highest-power diagnostics with amplitude at least 0.04 (no star passes the frozen screen, so none of these is a candidate). Replication counts (nights/filters agreeing at the fixed period) are in each panel title and in the vetting table; the wild-cell and toggling artefacts (rid 819559, 18560, 134116 and others) show the cell-block offsets documented by deepvar and pfaceclipse, not coherent pulsation.'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-pfac-delta-scuti-short-period-search-limits/screen_plane.png"
+  figure_caption: "Frozen short-period screen plane (Lomb-Scargle power versus sampled semi-amplitude, 0.02 to 0.30 d grid) for all 2,649 searched curves. Dashed lines are the frozen cuts (power 0.30, amplitude 0.04). No star passes all cuts (power, Baluev FAP with jitter, amplitude, amplitude significance); the handful of stars at amplitude at least 0.04 have low power and are the documented wild-cell/toggling artefacts listed in the text."
 coords:
   ra_deg: null
   dec_deg: null
@@ -119,3 +110,7 @@ High confidence that no searched star satisfies the frozen short-period claim ru
 - Can a segment-cleaned or pixel-level light-curve aggregation for program 1084 remove the wild-cell population (whole date-filter cells shifted by up to about 100 per cent for individual stars) so that the amplitude floor can drop from 0.04 toward the 1.3 to 1.7 per cent jitter floor, where low-amplitude delta Scuti stars would appear?
 - What produces catalogue fluxes that toggle by factors of six between consecutive exposures at constant image flux (rid 819559)? The short-period search adds rid 819559 at 0.051 d to the list of periods such artefacts can masquerade as.
 - Would the 195 additional exposures, or forced pixel photometry on the eight amplitude>=0.04 diagnostics, recover any genuine short-period pulsator in this field?
+
+![Sinusoid injection recovery (150 constant-star curves per configuration, periods 0.03 to 0.30 d, semi-amplitudes 0.03 to 0.20). Left, frozen screen pass fraction. Right, screen plus segment-replication (at least 2 nights or 2 filters at the recovered period) fraction. Amplitude 0.03 injections cannot pass the frozen 0.04 amplitude cut by construction; recovery is tabulated per configuration in the bundle.](findings/assets/roman-pfac-delta-scuti-short-period-search-limits/injection_recovery.png)
+
+![Phase-folded catalogue curves at the best short period for the highest-power diagnostics with amplitude at least 0.04 (no star passes the frozen screen, so none of these is a candidate). Replication counts (nights/filters agreeing at the fixed period) are in each panel title and in the vetting table; the wild-cell and toggling artefacts (rid 819559, 18560, 134116 and others) show the cell-block offsets documented by deepvar and pfaceclipse, not coherent pulsation.](findings/assets/roman-pfac-delta-scuti-short-period-search-limits/folded_curves.png)

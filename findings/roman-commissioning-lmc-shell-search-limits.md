@@ -11,22 +11,17 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
   cutouts:
-  - src: findings/assets/roman-commissioning-lmc-shell-search-limits/bright_filled_complex.webp
-    label: 'Strongest frozen peak (cell 135m68x34y31, 12 arcsec ring, z=60): a filled bright glow whose ring is below its interior (ring-minus-interior significance -2.3), so it fails the shell tests; binned L3 coadd cutout, ring and centre marked'
-  - src: findings/assets/roman-commissioning-lmc-shell-search-limits/cluster_cell_peak.webp
-    label: '18 arcsec peak in cell 082m68x64y34: cluster glow with a SIMBAD cluster clump 33-49 arcsec away; ring-minus-interior significance -1.4'
-  - src: findings/assets/roman-commissioning-lmc-shell-search-limits/hii_cluster_peak.webp
-    label: '12 arcsec peak in cell 082m68x27y40 matching DEM L147 (HII region) and NGC 1938/1939 clusters within 4-35 arcsec in SIMBAD; white crosses are masked bright stars'
+  - src: "findings/assets/roman-commissioning-lmc-shell-search-limits/preview-stamp.webp"
+    label: "First panel: Strongest frozen peak (cell 135m68x34y31, 12 arcsec ring, z=60): a filled bright glow whose ring is below its interior (ring-minus-interior significance -2.3), so it fails the shell tests; binned L3 coadd cutout, ring and centre marked"
+    crosshair: false
   crosshair: false
   fov_arcsec: 240
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: cutouts are 1.10 arcsec bins from the L3 coadds; ring radii as labelled
-  figure: null
-  figure_caption: null
+  scale_label: "cutouts are 1.10 arcsec bins from the L3 coadds; ring radii as labelled"
+  figure: "findings/assets/roman-commissioning-lmc-shell-search-limits/bright_filled_complex.webp"
+  figure_caption: "Strongest frozen peak (cell 135m68x34y31, 12 arcsec ring, z=60): a filled bright glow whose ring is below its interior (ring-minus-interior significance -2.3), so it fails the shell tests; binned L3 coadd cutout, ring and centre marked"
 coords:
   ra_deg: null
   dec_deg: null
@@ -124,3 +119,7 @@ Synthetic Gaussian-annulus rings (radial sigma 0.15R, peak amplitudes 0.02, 0.05
 ## Reproduce
 
 The attached code bundle contains the inventory, tile builder (one coadd at a time, deleted after binning), the frozen ring search with all five control variants, the injection script, the SIMBAD/Skydex checks, the pixel verification, the sensitivity/positive-control script and this entry generator, plus the dated rules file and the output tables (candidate lists per variant, verification of all 142 deduplicated peaks, injections, per-tile filter sigma, positive-control table). `run_all.sh` lists the commands in order. L3 coadd images are not bundled; the scripts download only the chosen coadd per cell from the public bucket.
+
+![18 arcsec peak in cell 082m68x64y34: cluster glow with a SIMBAD cluster clump 33-49 arcsec away; ring-minus-interior significance -1.4](findings/assets/roman-commissioning-lmc-shell-search-limits/cluster_cell_peak.webp)
+
+![12 arcsec peak in cell 082m68x27y40 matching DEM L147 (HII region) and NGC 1938/1939 clusters within 4-35 arcsec in SIMBAD; white crosses are masked bright stars](findings/assets/roman-commissioning-lmc-shell-search-limits/hii_cluster_peak.webp)

@@ -32,13 +32,12 @@ identifiers:
 
 images:
   cutouts:
-    - src: "findings/assets/msh-15-52-carbon-monoxide-ejecta-knots/knots-2004.webp"
-      label: "2004: Spitzer 4.5 microns, stars removed (top); Chandra X-rays (bottom)"
-    - src: "findings/assets/msh-15-52-carbon-monoxide-ejecta-knots/knots-2012-2018.webp"
-      label: "2012 Spitzer (top) and 2018 Chandra (bottom): the knots have moved north"
+  - src: "findings/assets/msh-15-52-carbon-monoxide-ejecta-knots/preview-stamp.webp"
+    label: "First panel: 2004: Spitzer 4.5 microns, stars removed (top); Chandra X-rays (bottom)"
+    crosshair: false
   crosshair: false
   fov_arcsec: 78
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: "each square 18 arcsec wide; north up, east left"
   figure: "findings/assets/msh-15-52-carbon-monoxide-ejecta-knots/followup-figure.webp"
@@ -328,3 +327,7 @@ SPHEREx: every single exposure of the nine knots, with the stars around them fit
 
 ## Discussion
 The knots are debris of the explosion, heated now as they run into denser gas, and 1,700 years after the explosion some still hold carbon monoxide. Temperatures and speeds are rough, because SPHEREx is coarse. The entry stays a candidate until the separate lines of the molecule are seen. A Webb spectrum would show them, and would settle the 4.49 micron line with [Mg V] at 5.61 and [Ar II] at 6.99 microns. If it showed a smooth hump, the carbon monoxide claim would be wrong.
+
+![2004: Spitzer 4.5 microns, stars removed (top); Chandra X-rays (bottom)](findings/assets/msh-15-52-carbon-monoxide-ejecta-knots/knots-2004.webp)
+
+![2012 Spitzer (top) and 2018 Chandra (bottom): the knots have moved north](findings/assets/msh-15-52-carbon-monoxide-ejecta-knots/knots-2012-2018.webp)

@@ -30,17 +30,15 @@ identifiers:
   - "2019 GE185"
   - "K19GI5E"
 images:
+  cutouts:
+  - src: "findings/assets/eso-vst-kids-dr5-tno-precoveries-2026-dd90-2015-kg465-2019-ge185/preview-stamp.webp"
+    label: "First panel: All 5 single-night 5-dither ESO X11 KiDS DR5 detections of 2026 DD90 (2014-03-27 through 2018-06-26 UTC) paired with blank Legacy Survey DR10 references and normalized Sci − Ref"
+    crosshair: false
   crosshair: false
   fov_arcsec: 30.0
   scale_label: "30″ × 30″ North-up East-left ESO VST/OmegaCAM (X11) KiDS DR5 cutouts"
-  cutout_label: "All 5 single-night ESO X11 KiDS DR5 cutouts for 2026 DD90, all 5 X11 cutouts for ETNOs 2015 KG465 (3) and 2019 GE185 (2) vs blank Legacy DR10 sky, and 3-panel DE441 dynamical, cold-start LOOO, and PSF trailing summary"
-  cutouts:
-    - src: findings/assets/eso-vst-kids-dr5-tno-precoveries-2026-dd90-2015-kg465-2019-ge185/2026_dd90_eso_x11_blinkers.webp
-      label: "All 5 single-night 5-dither ESO X11 KiDS DR5 detections of 2026 DD90 (2014-03-27 through 2018-06-26 UTC) paired with blank Legacy Survey DR10 references and normalized Sci − Ref"
-    - src: findings/assets/eso-vst-kids-dr5-tno-precoveries-2026-dd90-2015-kg465-2019-ge185/2015_kg465_and_2019_ge185_eso_x11_blinkers.webp
-      label: "All 3 ESO X11 detections of 2015 KG465 (2012–2014) and both ESO X11 detections of 2019 GE185 (2016-02-14 and 2016-03-14) paired with blank Legacy Survey DR10 references and normalized Sci − Ref"
-    - src: findings/assets/eso-vst-kids-dr5-tno-precoveries-2026-dd90-2015-kg465-2019-ge185/orbits_trailing_and_looo_summary.webp
-      label: "DE441 10-body barycentric (a, q) dynamical placement, strict pure-covariance cold-start LOOO validation (10/10 oppositions pass), and native 0.20″/px PSF trailing alignment across all 3 objects"
+  figure: "findings/assets/eso-vst-kids-dr5-tno-precoveries-2026-dd90-2015-kg465-2019-ge185/2026_dd90_eso_x11_blinkers.webp"
+  figure_caption: "All 5 single-night 5-dither ESO X11 KiDS DR5 detections of 2026 DD90 (2014-03-27 through 2018-06-26 UTC) paired with blank Legacy Survey DR10 references and normalized Sci − Ref"
 summary_rows:
   - label: "Cold Classical 2026 DD90"
     value: "a = 46.0964 ± 0.0011 AU · 1 → 4 opp (12.28 yr)"
@@ -166,3 +164,7 @@ Photometry yields red Cold Classical colors for `2026 DD90` (`g−r = +0.59`, `r
 ## Discussion and Attribution
 
 Prior discovery credit belongs to **Vera C. Rubin Observatory / LSST (`X05`, Program `2`; MPEC 2026-Y46, `2026-12-18`)** for **`2026 DD90`**, **Subaru Telescope / HSC (`T09`, Program `4`, S. Urakawa / COIAS, `MPS 2423581`; MPEC 2025-R84)** with `W84` (`MPS 2437185`) for **`2015 KG465`**, and **Subaru Telescope / HSC (`T09`, Program `4`, S. Urakawa / COIAS, `MPS 2179164`, `MPS 2193577`; MPEC 2024-U35)** for **`2019 GE185`**. Archival imaging originates from **ESO Paranal VST (`X11`) / OmegaCAM KiDS DR5**, Programme `177.A-3016` runs `(C,D,G,S,T)` (PI K. Kuijken & KiDS Consortium; Wright et al. 2024, *A&A* 686, A170; Kuijken et al. 2019, *A&A* 625, A2). Validated via `archcheck --strict-public` (`0E/0W`) and MPC ADES dry-run (`HTTP 200`); bundled here as open archival ADES 2022 PSVs.
+
+![All 3 ESO X11 detections of 2015 KG465 (2012–2014) and both ESO X11 detections of 2019 GE185 (2016-02-14 and 2016-03-14) paired with blank Legacy Survey DR10 references and normalized Sci − Ref](findings/assets/eso-vst-kids-dr5-tno-precoveries-2026-dd90-2015-kg465-2019-ge185/2015_kg465_and_2019_ge185_eso_x11_blinkers.webp)
+
+![DE441 10-body barycentric (a, q) dynamical placement, strict pure-covariance cold-start LOOO validation (10/10 oppositions pass), and native 0.20″/px PSF trailing alignment across all 3 objects](findings/assets/eso-vst-kids-dr5-tno-precoveries-2026-dd90-2015-kg465-2019-ge185/orbits_trailing_and_looo_summary.webp)

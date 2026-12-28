@@ -31,19 +31,13 @@ identifiers:
   - "Gaia DR3 4411126305723583360 (A)"
   - "DESI 39627824964831187 (FG galaxy z=0.280)"
 images:
-  figure: findings/assets/j1553-0130-desi-candidate-quasar-triplet/fig1_j1553_imaging_and_geometry.webp
+  cutouts:
+  - src: "findings/assets/j1553-0130-desi-candidate-quasar-triplet/preview-stamp.webp"
+    label: "First panel: Fig 1: Legacy DR10 grz and Pan-STARRS1 gri imaging resolving A, B, and northern companion C (212.42 kpc triangle) plus nearby z=0.280 foreground galaxy"
+    crosshair: false
+  figure: "findings/assets/j1553-0130-desi-candidate-quasar-triplet/fig1_j1553_imaging_and_geometry.webp"
   crosshair: false
   scale_label: "J1553+0130 Candidate Quasar Triplet (z = 1.780, 212.42 kpc): Dual-Survey Optical Imaging (Legacy DR10 grz & Pan-STARRS1 gri)"
-  cutout_label: "Dual-Survey Imaging, DESI DR1 Multi-Line Spectra, Individual-Exposure & Lens Forensics, and Same-Method Benchmarks"
-  cutouts:
-    - src: findings/assets/j1553-0130-desi-candidate-quasar-triplet/fig1_j1553_imaging_and_geometry.webp
-      label: "Fig 1: Legacy DR10 grz and Pan-STARRS1 gri imaging resolving A, B, and northern companion C (212.42 kpc triangle) plus nearby z=0.280 foreground galaxy"
-    - src: findings/assets/j1553-0130-desi-candidate-quasar-triplet/fig2_j1553_desi_spectra_mgii_ciii_civ.webp
-      label: "Fig 2: DESI DR1 BRZ spectra of A, B, and C across C IV, C III], and direct Mg II 2798.75 A Gaussian fits (span 212.2 km/s; QuasarNET rival z_QN=1.829 marked)"
-    - src: findings/assets/j1553-0130-desi-candidate-quasar-triplet/fig3_forensics_exposures_and_lens_tests.webp
-      label: "Fig 3: Individual Z-camera exposure Mg II scores vs 197 local SKY controls & 16 adjacent traces (0 exceeding B or C), common-width Delta chi^2, and DR9 chromatic ratios"
-    - src: findings/assets/j1553-0130-desi-candidate-quasar-triplet/fig4_benchmark_triplets_and_mc_spans.webp
-      label: "Fig 4: Same-method DESI Mg II velocity-span comparison & 100,000-draw MC posteriors across J1553+0130, QQQ J1519+0627, J1120-0333, and J1013-0148"
 summary_rows:
   - label: certified grade
     value: "A · E2 · [OBJ] (Astra R5)"
@@ -81,3 +75,9 @@ summary_rows:
 - **Audit Notes (R5-01 & R5-02):** Astra R5 documented that stock `T4` LF-to-CRLF restoration masks 3 of 18 built-in CLI cases on Windows (all `18/18` verified independently on clean copies plus a `76`-call suite), and that a quadratic continuum lowers `C`'s `C III]` score from `+2.87s` to `+0.93s` while preserving `Mg II +6.47s`.
 - **Permanent Zenodo Archive (`v1.0.0`, `25`-payload sealed `bundle_p2_j1553_quasar_triplet_v5/` + verbatim `ASTRA_AUDIT_R1-R5.md`):** [10.5281/zenodo.25703701](https://doi.org/10.5281/zenodo.25703701)
 - **Reproducible GitHub Release (`v1.0.0`, manifest SHA-256 `1236e5abeba1b58ff1dc2a964f1790bc471b13f42002f5e78b649daee79d1b46`):** [https://github.com/Belzedar94/j1553-0130-desi-candidate-quasar-triplet/releases/tag/v1.0.0](https://github.com/Belzedar94/j1553-0130-desi-candidate-quasar-triplet/releases/tag/v1.0.0)
+
+![Fig 2: DESI DR1 BRZ spectra of A, B, and C across C IV, C III , and direct Mg II 2798.75 A Gaussian fits (span 212.2 km/s; QuasarNET rival z_QN=1.829 marked)](findings/assets/j1553-0130-desi-candidate-quasar-triplet/fig2_j1553_desi_spectra_mgii_ciii_civ.webp)
+
+![Fig 3: Individual Z-camera exposure Mg II scores vs 197 local SKY controls & 16 adjacent traces (0 exceeding B or C), common-width Delta chi^2, and DR9 chromatic ratios](findings/assets/j1553-0130-desi-candidate-quasar-triplet/fig3_forensics_exposures_and_lens_tests.webp)
+
+![Fig 4: Same-method DESI Mg II velocity-span comparison & 100,000-draw MC posteriors across J1553+0130, QQQ J1519+0627, J1120-0333, and J1013-0148](findings/assets/j1553-0130-desi-candidate-quasar-triplet/fig4_benchmark_triplets_and_mc_spans.webp)

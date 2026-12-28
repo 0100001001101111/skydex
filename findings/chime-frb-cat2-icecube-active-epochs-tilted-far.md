@@ -15,18 +15,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/chime-frb-cat2-icecube-active-epochs-tilted-far/figure.webp
+  figure: "findings/assets/chime-frb-cat2-icecube-active-epochs-tilted-far/figure.webp"
   figure_caption: "CHIME×ICECAT-1 active-epoch null & power, 10M-draw tilted-FAR parity, ~256,000× outlier inflation, and real Gaia controls."
   crosshair: false
   scale_label: "CHIME/FRB Cat 2 × IceCube ICECAT-1 active-epoch audit & exponentially tilted tail-FAR engine"
-  cutout_label: "Summary plate, CHIME×ICECAT-1 sky & null ensembles, and tilted-FAR calibration & saved-score audits"
-  cutouts:
-    - src: findings/assets/chime-frb-cat2-icecube-active-epochs-tilted-far/figure.webp
-      label: "Summary: CHIME×ICECAT-1 conditional power & null, 10M-draw tilted-FAR parity, sample-reduction scaling, and Gaia control warning"
-    - src: findings/assets/chime-frb-cat2-icecube-active-epochs-tilted-far/chime_icecube_active_epoch_audit.webp
-      label: "Part 1: 58 CHIME repeaters vs. 73 ICECAT-1 alerts (4 near-polar spatial-only pairs) and 100,000-draw idealized null ensembles"
-    - src: findings/assets/chime-frb-cat2-icecube-active-epochs-tilted-far/tilted_far_parity_and_diagnostics.webp
-      label: "Part 2: Standardized z-residuals across 12 independent benchmarks (max |z|=1.34 brute, 1.43 analytic), sign masks, and saved controls"
 coords: null
 identifiers:
   - "CHIME/FRB Catalog 2 (2025-12-31 Public Release)"
@@ -116,3 +108,7 @@ At `S = 69`, just `3%` mild (`σ = 3`) Gaussian contamination inflates the tail 
 
 ## Discussion
 In Part 1, missing detector uptime, run masks, effective areas, and neutrino spectral models preclude converting the `0`-hit active-epoch null into a calibrated detector `p`-value or physical neutrino flux upper limit; adding `FRB20201231A/B` from the full-calendar endpoint `[58324, 59215)` leaves the repeater and alert samples unchanged. In Part 2, tilted importance weights are exact only for the specified generative law, finite empirical resampling cannot extrapolate beyond observed support (e.g., `0/256` Fermi-LAT scrambled controls), and real survey tails (`53/123,681` pre-veto Gaia DR4 exceedances) diverge dramatically from idealized Gaussian or mild-mixture models because of differing scoring pipelines and unvetoed systematics. Decisive next steps are incorporating official CHIME/IceCube live-time exposure tables for a physical repeater neutrino flux bound and pairing `tilted_far.py` with empirical post-veto survey residual distributions before claiming deep-tail significance.
+
+![Part 1: 58 CHIME repeaters vs. 73 ICECAT-1 alerts (4 near-polar spatial-only pairs) and 100,000-draw idealized null ensembles](findings/assets/chime-frb-cat2-icecube-active-epochs-tilted-far/chime_icecube_active_epoch_audit.webp)
+
+![Part 2: Standardized z-residuals across 12 independent benchmarks (max |z|=1.34 brute, 1.43 analytic), sign masks, and saved controls](findings/assets/chime-frb-cat2-icecube-active-epochs-tilted-far/tilted_far_parity_and_diagnostics.webp)

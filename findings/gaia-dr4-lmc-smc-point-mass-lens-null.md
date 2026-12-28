@@ -13,7 +13,7 @@ uat:
 moving: false
 discoverer: "Piousvir Singh (@Pious1020)"
 discovered_date: "2026-12-23"
-viewer: figure
+viewer: data-plot
 images:
   figure: findings/assets/gaia-dr4-lmc-smc-point-mass-lens-null/lmc_smc_limits.webp
   figure_caption: "LMC+SMC 95% CL point-mass limits (frozen L vs DR4/DR3 clip3) and whole-field null maxima vs real data."
@@ -73,6 +73,20 @@ known_check:
     - "arXiv / Zenodo / OpenAlex checks (23 Dec 2026)"
   result: "Overlaps with Skydex entry xray-reverberation-em-echoes-ignition-gaia-dr4-signed-deflection (B. Jordan, 23 Dec 2026, f_DM <= 0.209 at 1e5 Msun incl. bulge), which is not reproduced here. No prior DR4 1e6–1e8 Msun point-mass moving-lens limit found."
 reported_to: "not yet (repo: github.com/Pious1020/gaia-dr4-lmc-smc-moving-lens-null)"
+viewer_data:
+  # graph drawn from findings/code/gaia-dr4-lmc-smc-point-mass-lens-null/summary_limits.csv
+  plot:
+    mode: "scatter"
+    x_label: "Lens mass (solar masses)"
+    y_label: "Upper limit on dark matter fraction"
+    x_log: true
+    y_log: true
+    y_ref: 1
+    series:
+    - label: "95% limit"
+      color: "#1d4ed8"
+      style: "line"
+      points: [[10000.0, 8.031], [30000.0, 2.794], [100000.0, 1.714], [300000.0, 1.009], [1000000.0, 0.675], [3000000.0, 0.585], [10000000.0, 0.585], [100000000.0, 0.976]]
 ---
 
 ## Plain-language summary

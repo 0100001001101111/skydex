@@ -21,9 +21,13 @@ identifiers:
   - "LSPM J1620+2044"
   - "PSO J245.1155+20.7476"
 images:
-  cutout: "findings/assets/orthogon-w12a-gaia-dr4-highgof-wd-dark-companions/lspm_j1620_discovery_plate.webp"
-  cutout_label: "LSPM J1620+2044 (Gaia DR4 1202123726533582848): multi-epoch SDSS, Legacy DR10, and unWISE proper-motion and aligned IPD axis proof, Gaia DR2->DR3->DR4 curving pmDec trajectory, 0.35-4.8 um SED with SPHEREx DR1+QR3 spectrum vs excluded M-dwarfs, and exact Gaia-window Keplerian M_2,min(e)"
+  cutouts:
+  - src: "findings/assets/orthogon-w12a-gaia-dr4-highgof-wd-dark-companions/preview-stamp.webp"
+    label: "First panel: LSPM J1620+2044 (Gaia DR4 1202123726533582848): multi-epoch SDSS, Legacy DR10, and unWISE proper-motion and aligned IPD axis proof, Gaia DR2->DR3->DR4 curving pmDec trajectory, 0.35-4.8 um SED with SPHEREx DR1+QR3 spectrum vs excluded M-dwarfs, and exact Gaia-window Keplerian M_2,min(e)"
+    crosshair: false
   crosshair: false
+  figure: "findings/assets/orthogon-w12a-gaia-dr4-highgof-wd-dark-companions/lspm_j1620_discovery_plate.webp"
+  figure_caption: "LSPM J1620+2044 (Gaia DR4 1202123726533582848): multi-epoch SDSS, Legacy DR10, and unWISE proper-motion and aligned IPD axis proof, Gaia DR2->DR3->DR4 curving pmDec trajectory, 0.35-4.8 um SED with SPHEREx DR1+QR3 spectrum vs excluded M-dwarfs, and exact Gaia-window Keplerian M_2,min(e)"
 summary_rows:
   - label: "Target & Distance"
     value: "LSPM J1620+2044 (DA WD)"

@@ -29,19 +29,13 @@ identifiers:
   - "HST PID 15648 (idy62f)"
   - "CFHT 23AP34"
 images:
-  figure: findings/assets/tno-2015-gd59-wide-companion-hst-cfht/fig1_stacks_and_controls.webp
+  cutouts:
+  - src: "findings/assets/tno-2015-gd59-wide-companion-hst-cfht/preview-stamp.webp"
+    label: "First panel: Top: target-tracking stacks across CFHT 2016 (S/N 7.1), HST 2020 (S/N 11.5, 2.442 arcsec / 84,427 km), and CFHT 2023 (S/N 6.2). Bottom: other-night sky, sky-tracking, and detector-tracking controls"
+    crosshair: false
+  figure: "findings/assets/tno-2015-gd59-wide-companion-hst-cfht/fig1_stacks_and_controls.webp"
   crosshair: false
   scale_label: "Target-tracking stacks of cold classical TNO 2015 GD59 across CFHT 2016 (S/N 7.1), HST 2020 (S/N 11.5), and CFHT 2023 (S/N 6.2) vs sky-tracking and detector-tracking controls"
-  cutout_label: "Three-Season Target/Sky/Detector Stacks, Curved Relative Arc & Orbit Fits, Uniform 300-Field Controls, and 2027-2028 Decision Map"
-  cutouts:
-    - src: findings/assets/tno-2015-gd59-wide-companion-hst-cfht/fig1_stacks_and_controls.webp
-      label: "Top: target-tracking stacks across CFHT 2016 (S/N 7.1), HST 2020 (S/N 11.5, 2.442 arcsec / 84,427 km), and CFHT 2023 (S/N 6.2). Bottom: other-night sky, sky-tracking, and detector-tracking controls"
-    - src: findings/assets/tno-2015-gd59-wide-companion-hst-cfht/fig2_relative_path.webp
-      label: "Curved 7.2-year relative path (2016 -> 2020 -> 2023): closed bound orbits (chi2 = 0.63, median a ~ 106,000 km, P ~ 27 yr) and slow open paths (chi2 = 2.9 at 1 m/s) fit cleanly while straight-line passage fails (chi2 = 41.45)"
-    - src: findings/assets/tno-2015-gd59-wide-companion-hst-cfht/fig3_matched_controls.webp
-      label: "Uniform search rule applied to 300 matched-primary empty fields (2016: 0/300; 2023: 3/300, weak pass at equality) and 300 pre-reduction planted pairs per season"
-    - src: findings/assets/tno-2015-gd59-wide-companion-hst-cfht/fig4_places_2027_2028.webp
-      label: "Predicted 2027 and 2028 separation clouds (1,200 closed vs 1,200 open solutions): two-season 8-m class imaging separates closed bound orbits from slow open trajectories"
 summary_rows:
   - label: orbital range (if bound)
     value: "a ~ 106,000 km · P ~ 27 yr · a/R_H ~ 0.32"
@@ -98,3 +92,9 @@ summary_rows:
 - **Falsifiable 2027-2028 test:** `8-m` class imaging (ESO VLT/FORS2, HST, or JWST, `R ~ 26.2`, seeing `<= 0.7"`, `0.5-7"` search radius): two nights in April-May 2027 plus two nights in May 2028 separate closed bound orbits (`0.9-4.0"` mass-from-brightness, `0.7-4.3"` mass-free in May 2028) from slow open trajectories (`3.3-5.3"` / `3.3-5.5"`), requiring `Delta chi2 >= 9` under both mass rules to promote Claim 2 to `E2`.
 - **Permanent Zenodo Archive (`v1.0.0`, `119`-file sealed `bundle_p2_v3/` + verbatim `ASTRA_AUDIT_R1-R3.md`):** [10.5281/zenodo.25617987](https://doi.org/10.5281/zenodo.25617987)
 - **Reproducible GitHub Release (`v1.0.0`):** [https://github.com/Belzedar94/tno-2015-gd59-wide-companion-hst-cfht/releases/tag/v1.0.0](https://github.com/Belzedar94/tno-2015-gd59-wide-companion-hst-cfht/releases/tag/v1.0.0)
+
+![Curved 7.2-year relative path (2016 -> 2020 -> 2023): closed bound orbits (chi2 = 0.63, median a ~ 106,000 km, P ~ 27 yr) and slow open paths (chi2 = 2.9 at 1 m/s) fit cleanly while straight-line passage fails (chi2 = 41.45)](findings/assets/tno-2015-gd59-wide-companion-hst-cfht/fig2_relative_path.webp)
+
+![Uniform search rule applied to 300 matched-primary empty fields (2016: 0/300; 2023: 3/300, weak pass at equality) and 300 pre-reduction planted pairs per season](findings/assets/tno-2015-gd59-wide-companion-hst-cfht/fig3_matched_controls.webp)
+
+![Predicted 2027 and 2028 separation clouds (1,200 closed vs 1,200 open solutions): two-season 8-m class imaging separates closed bound orbits from slow open trajectories](findings/assets/tno-2015-gd59-wide-companion-hst-cfht/fig4_places_2027_2028.webp)

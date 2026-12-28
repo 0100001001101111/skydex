@@ -11,22 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-pfac-stellar-flare-search-limits/lc_candidates.png
-    label: 'Light curves (fractional excess y per filter) of the 2 frozen-screen candidates. rid 61772 (top): the candidate point is circled at 2026-12-06; the same star has a +103% wild F087 cell on 2026-10-14. rid 134116 (bottom): candidate circled at 2026-12-01. Both fail pixel verification (titles).'
-  - src: findings/assets/roman-pfac-stellar-flare-search-limits/stamp_rid61772_2026-12-06.png
-    label: 'L2 cal stamps (9x9 px, background-subtracted) for rid 61772 peak exposure 2026-12-06 F087 (left), quiet baseline 2026-10-14 F087 (centre), and their difference (right). No brightening at the catalogue position.'
-  - src: findings/assets/roman-pfac-stellar-flare-search-limits/stamp_rid134116_2026-12-01.png
-    label: 'L2 cal stamps for rid 134116 peak exposure 2026-12-01 F129 (left), same-night baseline (centre), and difference (right). No brightening at the catalogue position.'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-pfac-stellar-flare-search-limits/lc_candidates.png"
+  figure_caption: "Light curves (fractional excess y per filter) of the 2 frozen-screen candidates. rid 61772 (top): the candidate point is circled at 2026-12-06; the same star has a +103% wild F087 cell on 2026-10-14. rid 134116 (bottom): candidate circled at 2026-12-01. Both fail pixel verification (titles)."
 coords:
   ra_deg: null
   dec_deg: null
@@ -109,3 +100,7 @@ High confidence that neither screen candidate is a stellar flare: both fail the 
 
 - What produces the wrong psf_flux spikes at rid 61772 (2026-12-06) and rid 134116 (2026-12-01), where psf_flux and aper02 both claim a brightening but the image does not change? A per-cell source-linkage audit of the aggregated Level-4 table in those visits (the audit deepvar also requested for its wild cells) would settle whether these are mosaic-step mislinks between neighbouring detections.
 - Would the 195 additional exposures in the full program-1084 index, searched at pixel level rather than catalogue level, find a genuine isolated flare in this field? The catalogue-level outlier population measured here (8 peak events, 0 pixel-confirmed) suggests pixel-level screening would be required.
+
+![L2 cal stamps (9x9 px, background-subtracted) for rid 61772 peak exposure 2026-12-06 F087 (left), quiet baseline 2026-10-14 F087 (centre), and their difference (right). No brightening at the catalogue position.](findings/assets/roman-pfac-stellar-flare-search-limits/stamp_rid61772_2026-12-06.png)
+
+![L2 cal stamps for rid 134116 peak exposure 2026-12-01 F129 (left), same-night baseline (centre), and difference (right). No brightening at the catalogue position.](findings/assets/roman-pfac-stellar-flare-search-limits/stamp_rid134116_2026-12-01.png)

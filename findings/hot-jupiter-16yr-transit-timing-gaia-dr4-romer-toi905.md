@@ -18,16 +18,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/hot-jupiter-16yr-transit-timing-gaia-dr4-romer-toi905/flagship_oc_gallery.webp
+  figure: "findings/assets/hot-jupiter-16yr-transit-timing-gaia-dr4-romer-toi905/flagship_oc_gallery.webp"
   figure_caption: "15.8-year Kepler+K2+TESS hot Jupiter O-C timing gallery: (A) WASP-12 b positive control (-31.60 +/- 0.74 ms/yr, -43.0 sigma); (B) HAT-P-7 b 15.34-yr Kepler+TESS acceleration (+24.52 +/- 0.62 ms/yr) compared with Gaia DR4 nss_acceleration_astro (27.6 ms/yr); (C) unexplained TOI-905 b TESS Cycles 1–8 trend (companion claim withdrawn; see erratum); (D) matched stable controls and <1 s Kepler-TESS clock closure."
   crosshair: false
-  cutout_label: "Flagship O-C timing gallery & Gaia DR4 Rømer / Q*' census"
   scale_label: "429 timed hot Jupiters · 41,373 transits · Kepler + K2 + TESS Cycles 1–8 + Gaia DR4"
-  cutouts:
-    - src: findings/assets/hot-jupiter-16yr-transit-timing-gaia-dr4-romer-toi905/flagship_oc_gallery.webp
-      label: "Flagship O-C timing gallery: WASP-12 b control, HAT-P-7 b Gaia DR4 comparison, unexplained TOI-905 b trend (see erratum), and stable controls"
-    - src: findings/assets/hot-jupiter-16yr-transit-timing-gaia-dr4-romer-toi905/gaia_dr4_romer_and_qstar.webp
-      label: "Order-of-magnitude Gaia DR4 nss_acceleration_astro Rømer comparison (|dP/dt|_obs vs |dP/dt|_perp) and population Q*' 95% lower limits vs host T_eff"
 coords: null
 identifiers:
   - "TOI-905 b"
@@ -129,3 +123,5 @@ Each system was fit with linear, quadratic (`dP/dt`), and sinusoidal-TTV models 
 ## Discussion
 
 Zero new rapid tidal spirals appear across 429 hot Jupiters (`< 1%`, subject to the TESS-only sensitivity floor shown by the missed `-30 ms/yr` injections), while 99 core systems now enforce $Q_*' > 10^3$ (led by `WASP-18 b > 6.95e6`, `KOI-13 b > 1.66e6`, `WASP-19 b > 4.56e5`, `WASP-43 b > 4.06e5`, `Kepler-17 b > 3.03e5`, and `WASP-121 b > 2.21e5`, consistent with `wasp-121b-tres-1b-period-change-clock-errors`; `Kepler-1658 b` gives `−187 ± 94 ms/yr`, consistent with Vissapragada et al. 2022). Independent pixel-level re-reduction of TESS Sectors `65–66`, precision radial velocities, and future TESS seasons are required to test whether `TOI-905 b`'s timing curvature is astrophysical or instrumental.
+
+![Order-of-magnitude Gaia DR4 nss_acceleration_astro Rømer comparison (|dP/dt|_obs vs |dP/dt|_perp) and population Q*' 95% lower limits vs host T_eff](findings/assets/hot-jupiter-16yr-transit-timing-gaia-dr4-romer-toi905/gaia_dr4_romer_and_qstar.webp)

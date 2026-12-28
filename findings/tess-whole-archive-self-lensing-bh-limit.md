@@ -19,16 +19,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-21"
 viewer: figure
 images:
-  figure: findings/assets/tess-whole-archive-self-lensing-bh-limit/figure.webp
+  figure: "findings/assets/tess-whole-archive-self-lensing-bh-limit/figure.webp"
   figure_caption: "(a) 97-sector blind 2-min SPOC vetting funnel from 1.22M bright star-sectors to 4 Tier-1 candidates and 0 surviving self-lensing BHs after forensic audit. (b) Complete 4/4 Tier-1 forensic refutation diagnostics (MOM−POS slope, TPF pre-to-post shift, and FSLD flat-top shape rejection). (c) Eight periodic eccentric heartbeat binaries blindly recovered across the archive. (d) Gaia-independent 95% C.L. edge-on self-lensing occurrence bounds for 10, 5, and 1.4 M_sun lenses."
   crosshair: false
   scale_label: "97-sector blind TESS 2-min self-lensing BH funnel, 4/4 Tier-1 forensic audit, and 95% upper limits"
-  cutout_label: "97-sector survey overview and 4/4 Tier-1 centroid S-curve forensics"
-  cutouts:
-    - src: findings/assets/tess-whole-archive-self-lensing-bh-limit/figure.webp
-      label: "97-sector funnel (1.22M star-sectors), 4/4 Tier-1 refutations, 8 heartbeat binaries, and 95% C.L. bounds"
-    - src: findings/assets/tess-whole-archive-self-lensing-bh-limit/tier1_centroid_forensics.webp
-      label: "MOM_CENTR − POS_CORR centroid S-curves for all 4 Tier-1 stars (TIC 19068998, 257246725, 137839572, 455737585)"
 coords: null
 identifiers:
   - "TIC 19068998"
@@ -124,3 +118,5 @@ With `N_BH = 0` ($\mu_{95} = 3.00$) and $N_{\text{eff}} = 1{,}224{,}304 \times (
 ## Discussion
 
 Slow-moving foreground sources (`2.5–7.3"/hr`, uncataloged in `MPCORB.DAT.gz`) slipped past our `0.25 px` core-window TPF veto on all three low-latitude Tier-1 stars (`TIC 19068998`, `257246725`, `137839572`), but were immediately exposed at `4.4σ–8.2σ` by the `MOM_CENTR − POS_CORR` S-curve slope test; adding this S-curve check plus `r_psf` / `SAP_BKG` gating directly to automated pipelines removes both slow movers and saturated bleeds. Caveats: our `SLB5` control honesty check shows single-pulse dip/shoulder vetoes lose sensitivity on ellipsoidal variables, and our limits constrain edge-on ($|\cos i| \lesssim R_*/a$) bright ($T \le 12.5$) SPOC stars. Extending blind S-curve-vetted searches to full-frame QLP/TGLC light curves ($\sim 10\times$ more stars) is the direct next step.
+
+![MOM_CENTR − POS_CORR centroid S-curves for all 4 Tier-1 stars (TIC 19068998, 257246725, 137839572, 455737585)](findings/assets/tess-whole-archive-self-lensing-bh-limit/tier1_centroid_forensics.webp)

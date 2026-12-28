@@ -23,17 +23,15 @@ identifiers:
   - "COOLJ0254-2847"
   - "ESO VLT/MUSE Lens17"
 images:
-  figure: findings/assets/vlt-muse-desi043-highz-dspl/hero_desi043_dspl.webp
+  cutouts:
+  - src: "findings/assets/vlt-muse-desi043-highz-dspl/preview-stamp.webp"
+    label: "First panel: Hero plate: DES DR2 RGB + vacuum-calibrated VLT/MUSE dual-plane contours (z_s1 = 3.65519 quad B1-B4, z_s2 = 4.90587 pair A1-A2), Moffat 2.5 EPL critical curves, profiled velocities, and 3-night SNR_emp contact sheet"
+    crosshair: false
+  - src: "findings/assets/vlt-muse-desi043-highz-dspl/forward_2d_psf_desi043.webp"
+    label: "2D Moffat (beta = 2.5, 1.235\") joint forward model: A1/A2 fluxes (5,832/1,000 vs 5,855/980), annotated SW residual reduced by 2-knot 2SEP (chi^2 = 23,379.5; 97.8%/93.8% common-knot dominance), and full Plane B residuals"
+  figure: "findings/assets/vlt-muse-desi043-highz-dspl/hero_desi043_dspl.webp"
   crosshair: false
   scale_label: "24\" x 24\" VLT/MUSE + DES DR2 field: B1-B4 quad (z = 3.655), A1-A2 pair (z = 4.906), Moffat 2.5 critical curves & 3-night SNR_emp"
-  cutout_label: "Hero Dual-Plane Plate, 2D Moffat Forward Model, and 6-Panel Forensic Kill-Test Plate (v5.1)"
-  cutouts:
-    - src: findings/assets/vlt-muse-desi043-highz-dspl/hero_desi043_dspl.webp
-      label: "Hero plate: DES DR2 RGB + vacuum-calibrated VLT/MUSE dual-plane contours (z_s1 = 3.65519 quad B1-B4, z_s2 = 4.90587 pair A1-A2), Moffat 2.5 EPL critical curves, profiled velocities, and 3-night SNR_emp contact sheet"
-    - src: findings/assets/vlt-muse-desi043-highz-dspl/forward_2d_psf_desi043.webp
-      label: "2D Moffat (beta = 2.5, 1.235\") joint forward model: A1/A2 fluxes (5,832/1,000 vs 5,855/980), annotated SW residual reduced by 2-knot 2SEP (chi^2 = 23,379.5; 97.8%/93.8% common-knot dominance), and full Plane B residuals"
-    - src: findings/assets/vlt-muse-desi043-highz-dspl/forensic_killtests_desi043.webp
-      label: "6-panel forensic kill-tests: bounded Cholesky Lya vs [O II]/C III] (+69.2 / +14.8), raw & Fourier lag-2 rival gaps, A1 continuum break, strict r < 5\" holdout (2SEP 0.168\"), and 1/400 sky / 3/200 azimuth / 0/200 PSD controls"
 summary_rows:
   - label: dual source planes
     value: "z_s1 = 3.6552 (Quad) · z_s2 = 4.9059 (Pair)"
@@ -76,3 +74,5 @@ While Huang et al. (2021, `arXiv:2005.04730`) cataloged the photometric lens can
 
 - **Zenodo Archive (Permanent DOI):** [https://doi.org/10.5281/zenodo.25226307](https://doi.org/10.5281/zenodo.25226307)
 - **GitHub Repository (`v1.0.0`, byte-exact `verify_offline.py` + `8` SHA-256 archival files):** [https://github.com/Belzedar94/vlt-muse-desi043-highz-dspl](https://github.com/Belzedar94/vlt-muse-desi043-highz-dspl)
+
+![6-panel forensic kill-tests: bounded Cholesky Lya vs  O II /C III  (+69.2 / +14.8), raw & Fourier lag-2 rival gaps, A1 continuum break, strict r < 5" holdout (2SEP 0.168"), and 1/400 sky / 3/200 azimuth / 0/200 PSD controls](findings/assets/vlt-muse-desi043-highz-dspl/forensic_killtests_desi043.webp)

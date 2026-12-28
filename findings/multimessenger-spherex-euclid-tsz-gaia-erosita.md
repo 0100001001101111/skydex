@@ -19,18 +19,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/multimessenger-spherex-euclid-tsz-gaia-erosita/fig2_euclid_lenses_act_spt_tsz_scaling.webp
+  figure: "findings/assets/multimessenger-spherex-euclid-tsz-gaia-erosita/fig2_euclid_lenses_act_spt_tsz_scaling.webp"
   figure_caption: "ACT DR6.02 multi-frequency spectral crossover (98 GHz tSZ decrement to 220 GHz dust emission), independent ACT DR6 NILC and SPT-3G D1 CIB-deprojected Compton-y scaling vs Euclid Einstein radius theta_E (agreeing to 9% above 2.5 arcsec), half-mission split & radio-quiet null verifications, and positive controls (4/4 SPT-S lensed DSFGs vs PKS 1830-211 synchrotron)."
   crosshair: false
-  cutout_label: "Three-part multi-messenger synthesis diagnostics"
   scale_label: "SPHEREx DR1 (0.75-5.0 um) · ACT/SPT tSZ (17,655 lenses) · Gaia DR4 x eRASS1 orbits"
-  cutouts:
-    - src: findings/assets/multimessenger-spherex-euclid-tsz-gaia-erosita/fig1_spherex_veto_and_stokesv_spi.webp
-      label: "Part 1: SPHEREx DR1 neighbor-PSF triple-star veto, representative 0.75-5.0 um SEDs, 6-survey +/-90 arcsec FDR audit, and LoTSS/RACS Stokes V binary vs single M-dwarf SPI diagram"
-    - src: findings/assets/multimessenger-spherex-euclid-tsz-gaia-erosita/fig2_euclid_lenses_act_spt_tsz_scaling.webp
-      label: "Part 2: 17,655 Euclid strong lenses stacked in ACT DR6.02 f090/f150/f220 + NILC y and SPT-3G D1 y, monotonic theta_E scaling, half-mission split null, and DSFG/blazar positive controls"
-    - src: findings/assets/multimessenger-spherex-euclid-tsz-gaia-erosita/fig3_gaia_dr4_erosita_orbital_phase_audit.webp
-      label: "Part 3: Gaia DR4 x eROSITA eRASS1 orbital-phase distributions, near-periastron wind-density odds ratios, X-ray luminosities, and synthetic 2x-5x injection power calibration"
 coords: null
 identifiers:
   - "Gaia DR4 5446330728209366528"
@@ -119,3 +111,7 @@ Overlapping public archival releases from Gaia DR4, SPHEREx DR1, Euclid DR1/Q1, 
 
 ## Discussion
 Three follow-up tests are decisive. First, native `6.2"` SPHEREx Level-2 single-exposure PSF photometry is required to resolve the `38%` Galactic-plane HiPS confusion floor (`|b| < 3.5°`) and inspect isolated `Gaia-BH22` (`31.2σ` excess at `|b| = 12.3°`). Second, multi-epoch radial-velocity vetting of the `13` nearby (`5-30 pc`) clean single M-dwarf Stokes V candidates is needed to rule out tight `P ~ 3 d` spectroscopic binaries that evade Gaia `RUWE`. Third, multi-epoch `eRASS:4` / XMM-Newton observations will test the `Z2^2 = 13.67` (`p = 0.0067`) orbital modulation in `15-100 d` eccentric binaries and bring the dark-companion periastron X-ray test above `80%` discovery power.
+
+![Part 1: SPHEREx DR1 neighbor-PSF triple-star veto, representative 0.75-5.0 um SEDs, 6-survey +/-90 arcsec FDR audit, and LoTSS/RACS Stokes V binary vs single M-dwarf SPI diagram](findings/assets/multimessenger-spherex-euclid-tsz-gaia-erosita/fig1_spherex_veto_and_stokesv_spi.webp)
+
+![Part 3: Gaia DR4 x eROSITA eRASS1 orbital-phase distributions, near-periastron wind-density odds ratios, X-ray luminosities, and synthetic 2x-5x injection power calibration](findings/assets/multimessenger-spherex-euclid-tsz-gaia-erosita/fig3_gaia_dr4_erosita_orbital_phase_audit.webp)

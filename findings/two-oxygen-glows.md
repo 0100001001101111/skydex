@@ -10,7 +10,7 @@ batch_count: 2
 moving: false
 discoverer: Craig Vander Galien (@CraigVG)
 discovered_date: '2026-12-24'
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 1200
@@ -64,6 +64,21 @@ known_check:
     The live HASH list requires login. Its contents, private lists, the unnamed stars in the earlier image screen
     and the rate-limited arXiv API recheck remain UNKNOWN. The relevant individual papers were checked directly.
 reported_to: No submission.
+viewer_data:
+  # graph drawn from findings/code/two-oxygen-glows/spectra.csv
+  plot:
+    mode: "spectrum"
+    x_label: "Wavelength offset from the line (angstroms)"
+    y_label: "Brightness (rayleighs per angstrom)"
+    series:
+    - label: "Oxygen 5007, near WDJ2044-0256"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[-9.04, -0.0610272, 0.0584], [-8.24, -0.220462, 0.0584], [-7.44, -0.213998, 0.0574], [-6.64, -0.182145, 0.0574], [-5.84, -0.193462, 0.0567], [-5.04, -0.127464, 0.0564], [-4.24, -0.285912, 0.0571], [-3.44, -0.187805, 0.0574], [-2.64, -0.190199, 0.0572], [-1.84, -0.072635, 0.0568], [-1.04, 0.25715, 0.0581], [-0.24, 0.489106, 0.0583], [0.56, -0.0850535, 0.059], [1.36, -0.13467, 0.0579], [2.16, -0.0831269, 0.0578], [2.96, -0.226633, 0.058], [3.76, -0.271185, 0.0573], [4.56, -0.128366, 0.0562], [5.36, -0.159117, 0.0561], [6.16, -0.339848, 0.0559], [6.96, -0.242277, 0.0561], [7.76, -0.23185, 0.0562], [8.56, -0.260035, 0.0559]]
+    - label: "Oxygen 4959, near WDJ2044-0256"
+      color: "#c83232"
+      style: "points"
+      points: [[-9.095, -0.210611, 0.0576], [-8.295, -0.169708, 0.0577], [-7.495, -0.219375, 0.0578], [-6.695, -0.145656, 0.0585], [-5.895, -0.165752, 0.0589], [-5.095, -0.213919, 0.0594], [-4.295, -0.27805, 0.0577], [-3.495, -0.252712, 0.0573], [-2.695, -0.226685, 0.0571], [-1.895, -0.181571, 0.0572], [-1.095, -0.0551188, 0.0575], [-0.295, -0.00892984, 0.0579], [0.505, -0.118185, 0.0587], [1.305, -0.139077, 0.058], [2.105, -0.152612, 0.0566], [2.905, -0.187191, 0.0573], [3.705, -0.262983, 0.0581], [4.505, -0.24934, 0.0592], [5.305, -0.185249, 0.059], [6.105, -0.260549, 0.0596], [6.905, -0.178613, 0.0581], [7.705, -0.143417, 0.0582], [8.505, -0.143258, 0.0582]]
 ---
 
 ## Evidence

@@ -24,15 +24,15 @@ identifiers:
   - "CFHT J115040-032554"
   - "WBL360C"
 images:
+  cutouts:
+  - src: "findings/assets/cfht-wbl360c-faint-shift-and-stack-tno-and-24ccd-census/preview-stamp.webp"
+    label: "First panel: CFHT J115040-032554 (WBL360C): 4-night cutouts across ccd10 (N0 g-band) -> ccd11 (N1-N3 i-band) plus blank 9-exp static refs, 20-exposure forced r=5 px aperture vs Gaussian matched-filter SNR, and 10-body DE441 O-C residuals with blind LONO summary"
+    crosshair: false
   crosshair: false
   fov_arcsec: 7.7
   scale_label: "7.7″ × 7.7″ North-up East-left native 0.187″/px CFHT/MegaCam (568) cutouts"
-  cutout_label: "4-night CFHT/MegaCam cutouts, 20-exposure forced SNR audit, and DE441 O-C residuals for CFHT J115040-032554 (WBL360C), plus full-CCD Gaia DR3 WCS calibration, 24-CCD WBL 360 completeness curves, and dynamical/linkage rejections"
-  cutouts:
-    - src: findings/assets/cfht-wbl360c-faint-shift-and-stack-tno-and-24ccd-census/cfht_wbl360c_4night_cutouts_and_lightcurve.webp
-      label: "CFHT J115040-032554 (WBL360C): 4-night cutouts across ccd10 (N0 g-band) -> ccd11 (N1-N3 i-band) plus blank 9-exp static refs, 20-exposure forced r=5 px aperture vs Gaussian matched-filter SNR, and 10-body DE441 O-C residuals with blind LONO summary"
-    - src: findings/assets/cfht-wbl360c-faint-shift-and-stack-tno-and-24ccd-census/wbl360_24ccd_wcs_completeness_and_limits.webp
-      label: "Full-CCD deg=2 Gaia DR3 WCS calibration vs 2011 headers across ccd10->ccd11, combined 24-CCD WBL 360 shift-and-stack completeness curves (43,200 MC trajectories, i_50=25.70, Sigma_95(700 AU, i=25.0)=6.10 deg^-2), and dynamical + 95/95 1-opp MPC TNO joint DE441 rejections"
+  figure: "findings/assets/cfht-wbl360c-faint-shift-and-stack-tno-and-24ccd-census/cfht_wbl360c_4night_cutouts_and_lightcurve.webp"
+  figure_caption: "CFHT J115040-032554 (WBL360C): 4-night cutouts across ccd10 (N0 g-band) -> ccd11 (N1-N3 i-band) plus blank 9-exp static refs, 20-exposure forced r=5 px aperture vs Gaussian matched-filter SNR, and 10-body DE441 O-C residuals with blind LONO summary"
 summary_rows:
   - label: "CFHT J115040-032554 (WBL360C)"
     value: "4n (6.844 d) · r = 35.97 AU (MC 35.3–38.4) · i = 8.25°"
@@ -136,3 +136,5 @@ Re-solving full-CCD `deg = 2` Gaia DR3 WCS (`37–62` `ruwe <= 1.4` stars/CCD, e
 ## Discussion and Attribution
 
 Archival exposures originate from **CFHT/MegaCam (`568`)** CADC program **`10AB05`** (PI **Basilio Santiago**, UFRGS/LIneA; field `WBL 360`), calibrated to **Gaia DR3** and **Pan-STARRS1 DR2**. Because this is a single-opposition `6.844 d` track without second-opposition coverage, it was **not submitted live to MPC**; its `archcheck --strict-public` `0E/0W` ADES 2022 `568` PSV (`WBL360C`, `6` rows) is archived openly here alongside `verify.py` for future multi-opposition linkage.
+
+![Full-CCD deg=2 Gaia DR3 WCS calibration vs 2011 headers across ccd10->ccd11, combined 24-CCD WBL 360 shift-and-stack completeness curves (43,200 MC trajectories, i_50=25.70, Sigma_95(700 AU, i=25.0)=6.10 deg^-2), and dynamical + 95/95 1-opp MPC TNO joint DE441 rejections](findings/assets/cfht-wbl360c-faint-shift-and-stack-tno-and-24ccd-census/wbl360_24ccd_wcs_completeness_and_limits.webp)

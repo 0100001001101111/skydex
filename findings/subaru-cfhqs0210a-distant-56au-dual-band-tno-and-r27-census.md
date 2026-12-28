@@ -24,15 +24,15 @@ identifiers:
   - "Subaru J021049-044534"
   - "CFHQS0210A"
 images:
+  cutouts:
+  - src: "findings/assets/subaru-cfhqs0210a-distant-56au-dual-band-tno-and-r27-census/preview-stamp.webp"
+    label: "First panel: Subaru J021049-044534 (CFHQS0210A): 5 native 0.2014″/px epochs (blind 44x W-S-Z+ plus 4x W-S-I+ Method A2), full 31-frame stack, opposite-night static templates and blank Legacy DR10 checks, 31/31 positive single-exposure SNRs with seeing FWHM, and global DE441 exclusion curves (a<=5 490.5 sigma, r<=29 308.3 sigma, Q<=30 374.3 sigma, a<=25 339.5 sigma)"
+    crosshair: false
   crosshair: false
   fov_arcsec: 8.3
   scale_label: "8.3″ × 8.3″ native 0.2014″/px 8.2m Subaru/Suprime-Cam (T09) cutouts"
-  cutout_label: "Five-epoch native dual-band Subaru/Suprime-Cam cutouts, opposite-night static templates and Legacy DR10 checks, 31-frame single-exposure SNRs, exhaustive global DE441 exclusions, and the CFHQSJ0210 r_50 = 27.13 ultra-deep shift-and-stack census"
-  cutouts:
-    - src: findings/assets/subaru-cfhqs0210a-distant-56au-dual-band-tno-and-r27-census/cfhqs0210a_native_dualband_cutouts.webp
-      label: "Subaru J021049-044534 (CFHQS0210A): 5 native 0.2014″/px epochs (blind 44x W-S-Z+ plus 4x W-S-I+ Method A2), full 31-frame stack, opposite-night static templates and blank Legacy DR10 checks, 31/31 positive single-exposure SNRs with seeing FWHM, and global DE441 exclusion curves (a<=5 490.5 sigma, r<=29 308.3 sigma, Q<=30 374.3 sigma, a<=25 339.5 sigma)"
-    - src: findings/assets/subaru-cfhqs0210a-distant-56au-dual-band-tno-and-r27-census/cfhqs0210_r27_census_completeness_limits.webp
-      label: "CFHQSJ0210 (o10322) 10-tile mosaic (0.2183 deg^2, 31 exp = 4.48 hr W-S-I+), empirical completeness curves (r_50 = 27.11-27.13) and raw-pixel injections (4/4 at r = 27.05), global REAL/REV/SHUF SNR distribution across 7.84e10 trials, and calibrated >150 AU Sigma_95 upper limits with Bowell HG horizons"
+  figure: "findings/assets/subaru-cfhqs0210a-distant-56au-dual-band-tno-and-r27-census/cfhqs0210a_native_dualband_cutouts.webp"
+  figure_caption: "Subaru J021049-044534 (CFHQS0210A): 5 native 0.2014″/px epochs (blind 44x W-S-Z+ plus 4x W-S-I+ Method A2), full 31-frame stack, opposite-night static templates and blank Legacy DR10 checks, 31/31 positive single-exposure SNRs with seeing FWHM, and global DE441 exclusion curves (a<=5 490.5 sigma, r<=29 308.3 sigma, Q<=30 374.3 sigma, a<=25 339.5 sigma)"
 summary_rows:
   - label: "Subaru J021049-044534 (CFHQS0210A)"
     value: "2n (1.0483 d) · 5 ep (75 exp) · r_hel = 53–56 AU · i ≈ 23–28°"
@@ -133,3 +133,5 @@ Seeing-corrected photometry shows a moderately red surface (`i − z = +0.22 ± 
 ## Discussion and Attribution
 
 Archival imaging originates from **8.2m Subaru/Suprime-Cam (`T09`)** `CADC SUBARUCADC` program **`o10322`** (`CFHQSJ0210`, Nov 1–2, 2010; observers **Tomotsugu Goto, Yousuke Utsumi, and collaborators**; Goto et al. 2017, arXiv:1706.04620), recalibrated to **Gaia DR3** and **Pan-STARRS1 DR2** via **CADC**. Held from live MPC submission due to its `1.0483 d` arc, its `archcheck --strict-public` `0E/0W` ADES 2022 `T09` PSV (`5` rows) is released openly with `verify.py` for community verification and archival precovery.
+
+![CFHQSJ0210 (o10322) 10-tile mosaic (0.2183 deg^2, 31 exp = 4.48 hr W-S-I+), empirical completeness curves (r_50 = 27.11-27.13) and raw-pixel injections (4/4 at r = 27.05), global REAL/REV/SHUF SNR distribution across 7.84e10 trials, and calibrated >150 AU Sigma_95 upper limits with Bowell HG horizons](findings/assets/subaru-cfhqs0210a-distant-56au-dual-band-tno-and-r27-census/cfhqs0210_r27_census_completeness_limits.webp)

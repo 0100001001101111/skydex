@@ -23,17 +23,13 @@ identifiers:
   - "MFS VI Cloud #36"
   - "Fornax Cluster"
 images:
-  figure: findings/assets/euclid-dr1-meerkat-fornax-41hi-clouds/fig1_fornax_blind_stack_fresh_sky.webp
+  cutouts:
+  - src: "findings/assets/euclid-dr1-meerkat-fornax-41hi-clouds/preview-stamp.webp"
+    label: "First panel: Fornax MFS VI HI mass vs optical depth, target-blind weighted stacks across 31 eligible clouds (VIS 10 arcsec +0.494, g +0.385, r +0.479), and 30 fresh disjoint sky controls"
+    crosshair: false
+  figure: "findings/assets/euclid-dr1-meerkat-fornax-41hi-clouds/fig1_fornax_blind_stack_fresh_sky.webp"
   crosshair: false
   scale_label: "Target-blind Euclid DR1 VIS + DECam LS-DR10 population stacks across 31 eligible MeerKAT Fornax HI clouds vs 30 fresh disjoint comparison skies"
-  cutout_label: "Population Null Stacks, Conditional Delivered-BGSUB Injection Recovery & MER Audit, and Cloud #41 Multi-Exposure Optical Ghost Veto"
-  cutouts:
-    - src: findings/assets/euclid-dr1-meerkat-fornax-41hi-clouds/fig1_fornax_blind_stack_fresh_sky.webp
-      label: "Fornax MFS VI HI mass vs optical depth, target-blind weighted stacks across 31 eligible clouds (VIS 10 arcsec +0.494, g +0.385, r +0.479), and 30 fresh disjoint sky controls"
-    - src: findings/assets/euclid-dr1-meerkat-fornax-41hi-clouds/fig2_fresh_sky_recovery_mer_audit.webp
-      label: "Conditional delivered-BGSUB Sersic injection recovery on 41 fresh skies (+6.05 to +6.33 sigma at M_VIS = -7.0 to -8.5) and exact 64-bit MER catalog on/off spatial excess audit (p = 0.5808 all, p = 0.6458 point-like)"
-    - src: findings/assets/euclid-dr1-meerkat-fornax-41hi-clouds/fig3_cloud41_ghost_veto_multiband.webp
-      label: "Cloud #41 pipeline-flagged optical ghost veto: ESA VIS-FLAG bit 5 in 4/4 long frames across 3 quadrants of Obs 006091, matched 10-band VIS/DES/LS/NISP photometry (+30.08 sigma VIS-only), and matched fresh-sky peak-search calibration"
 summary_rows:
   - label: sample & coverage
     value: "41/44 Euclid DR1 (31 eligible)"
@@ -104,3 +100,7 @@ Imaging alone cannot distinguish stripped H I gas, genuinely starless halos, and
 All 295 raw FITS/catalog/receipt files and zero-network verification code (`verify_offline.py`, dual minimal input-only cold replay `7/7` byte-exact, `0 B` stderr) are permanently archived at:
 - **Zenodo DOI:** https://doi.org/10.5281/zenodo.25318319 (Concept DOI: https://doi.org/10.5281/zenodo.25318318)
 - **GitHub Release (`v1.0.0`):** https://github.com/Belzedar94/euclid-dr1-meerkat-fornax-41hi-clouds/releases/tag/v1.0.0
+
+![Conditional delivered-BGSUB Sersic injection recovery on 41 fresh skies (+6.05 to +6.33 sigma at M_VIS = -7.0 to -8.5) and exact 64-bit MER catalog on/off spatial excess audit (p = 0.5808 all, p = 0.6458 point-like)](findings/assets/euclid-dr1-meerkat-fornax-41hi-clouds/fig2_fresh_sky_recovery_mer_audit.webp)
+
+![Cloud #41 pipeline-flagged optical ghost veto: ESA VIS-FLAG bit 5 in 4/4 long frames across 3 quadrants of Obs 006091, matched 10-band VIS/DES/LS/NISP photometry (+30.08 sigma VIS-only), and matched fresh-sky peak-search calibration](findings/assets/euclid-dr1-meerkat-fornax-41hi-clouds/fig3_cloud41_ghost_veto_multiband.webp)

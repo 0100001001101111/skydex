@@ -11,16 +11,11 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-12"
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-commissioning-sky-background-levels/skybg_figure.png
-    label: "A: median sky level vs MJD. B: level by program/filter. C: per-detector level relative to its exposure median. D: within-detector plane gradient magnitude vs level."
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: findings/assets/roman-commissioning-sky-background-levels/skybg_figure.png
+  figure: "findings/assets/roman-commissioning-sky-background-levels/skybg_figure.png"
   figure_caption: "(A) Level vs mid-exposure MJD, coloured by program. (B) Level grouped by program and filter. (C) Each detector's level relative to the median over detectors of the same exposure. (D) Plane-gradient magnitude from 128-pixel block medians against level."
 coords:
   ra_deg: null

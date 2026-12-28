@@ -11,20 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-lmc-grism-emission-line-search-limits/strip_wfi01.webp
-    label: 'WFI01 grism strip of the one clean pilot star (program 1028, _0001): the trace is one of dozens of near-vertical neighbour traces in the 130 px window'
-  - src: findings/assets/roman-lmc-grism-emission-line-search-limits/loo_mads.webp
-    label: 'Leave-one-out MADs per detector for the 1028 grism hierarchical model against the frozen 8 px limit'
   crosshair: false
   fov_arcsec: 14
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-lmc-grism-emission-line-search-limits/strip_wfi01.webp"
+  figure_caption: "WFI01 grism strip of the one clean pilot star (program 1028, _0001): the trace is one of dozens of near-vertical neighbour traces in the 130 px window"
 coords:
   ra_deg: null
   dec_deg: null
@@ -91,3 +84,5 @@ SIMBAD (Harvard TAP, control query NGC 6543 returned) gives 586 PN/HII/WR/Em*/Be
 ## Reproduce
 
 The attached code bundle contains the inventory, source builder, SIMBAD cone and matching scripts, the copied wave-1 pipeline (speclib, geometry, hierarchical model, extraction, stacking) with its 1028 adaptations marked, the geometry summary and the rules file with dated amendments. `run_all.sh` lists the commands in order. Downloaded grism frames and F146 catalogues are not bundled; the scripts refetch only the needed files from the public bucket.
+
+![Leave-one-out MADs per detector for the 1028 grism hierarchical model against the frozen 8 px limit](findings/assets/roman-lmc-grism-emission-line-search-limits/loo_mads.webp)

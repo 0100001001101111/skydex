@@ -14,7 +14,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-24"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 120
@@ -109,7 +109,22 @@ summary_rows:
     value: "hydrogen"
     dim: "R CrB stars have almost none, ordinary carbon giants plenty. We have not tested the two LAMOST spectra for it"
 viewer_data:
+  # graph drawn from findings/code/nine-carbon-stars-hiding-in-soot/lightcurves.csv
   export_pill: "Nine carbon giants with deep fades, from Gaia, SkyMapper, ZTF and NEOWISE"
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Magnitude"
+    invert_y: true
+    series:
+    - label: "Gaia G"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[2014.6582, 15.866], [2014.8612, 15.627], [2014.9296, 15.638], [2015.0323, 15.633], [2015.0808, 15.588], [2015.2457, 15.589], [2015.3455, 15.597], [2015.5172, 15.545], [2015.6307, 15.526], [2015.7102, 15.56], [2015.8046, 15.576], [2015.8969, 15.539], [2015.9598, 15.55], [2016.0645, 15.553], [2016.1118, 15.524], [2016.219, 15.466], [2016.2814, 15.592], [2016.3785, 15.528], [2016.4729, 15.661], [2016.5543, 15.702], [2016.9319, 15.844], [2017.1443, 15.702], [2017.25, 15.692], [2017.4122, 15.615], [2017.5129, 15.64], [2017.5923, 15.537], [2017.7038, 15.686], [2017.7876, 15.57], [2017.868, 15.657], [2017.9659, 16.015], [2018.0198, 16.271], [2018.1771, 17.673], [2018.2816, 19.096], [2018.3556, 19.347], [2018.4465, 18.841], [2018.5534, 18.278], [2018.6314, 18.099], [2018.7381, 17.776], [2018.8249, 17.695], [2018.8989, 17.485], [2018.9995, 17.141], [2019.05, 16.904], [2019.1577, 16.642], [2019.3132, 16.407], [2019.3941, 16.32], [2019.4816, 16.283], [2019.5552, 16.289], [2019.6689, 16.162], [2019.7239, 16.208], [2019.8254, 16.17], [2019.9034, 16.116], [2019.9857, 16.024]]
+    - label: "SkyMapper i"
+      color: "#c83232"
+      style: "points"
+      points: [[2014.8171, 14.769], [2014.828, 14.805], [2014.9184, 14.738], [2014.9184, 14.738], [2018.6559, 17.159], [2019.6226, 15.271], [2019.6934, 15.275], [2020.761, 14.989], [2021.5745, 15.082], [2021.5777, 14.985]]
 reproduce:
   command: "python3 findings/code/nine-carbon-stars-hiding-in-soot/verify.py"
   files:

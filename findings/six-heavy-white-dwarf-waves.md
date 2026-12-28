@@ -13,7 +13,7 @@ moving: false
 discoverer: Haden Wasserbaech (@spartanhaden)
 discovered_date: '2026-12-27'
 batch_count: 5
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 36
@@ -93,6 +93,26 @@ known_check:
   - Automatic ZTF catalogue SCoPe (Healy et al. 2024, data at doi:10.5281/zenodo.20057104), by position; periods above 30 minutes only
   result: 'Brian Jordan (doi:10.5281/zenodo.25669278, 26 December 2026) published J1142+2936 with the same period, 39.49089 minutes, from ZTF; the report names none of the other stars here. For those we found no earlier claim of a period, apart from the table of Bustabad Alonso below. Gaia DR4 flags J1651-0307, J1142+2936 and J2219-1654 as variable (the last with the class white dwarf, probability 0.999), J1728+4256 as possibly variable, J1417+1805 and J0632-1734 as not variable; for the first three it lists automatic frequencies between 1.1 and 13.4 a day, not these waves. Our own entry magnetic-white-dwarf-lines-between-exposures (2026-12-27) lists J1417+1805 among the stars whose lines change between SDSS exposures. Bustabad Alonso (2026) tabulates the periods of J1651-0307, J1142+2936 and J2219-1654, twice the period of J1417+1805, and one-day copies for J1728+4256 and J0632-1734, sorted as quiet or false detections. SCoPe gives J1142+2936, J1417+1805 and J0632-1734 other periods. Not checked: ZVAR (Graham et al. 2026, arXiv:2611.16166), a large ZTF catalogue of periods from 5 minutes up that needs a login and may list some of these stars; SIMBAD, which was offline. A text search can miss stars that stand only in tables.'
 reported_to: not yet
+viewer_data:
+  # graph drawn from findings/code/six-heavy-white-dwarf-waves/epochs.csv
+  plot:
+    mode: "phase"
+    x_label: "Phase of the 528.146 s cycle"
+    y_label: "Magnitude relative to the median"
+    invert_y: true
+    series:
+    - label: "ZTF r (binned)"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[-0.44690714, 0.01275, 0.00447], [-0.3475836, 0.00505, 0.00469], [-0.24744845, -0.0049, 0.00454], [-0.14377519, -0.0087, 0.00454], [-0.050904994, -0.0072, 0.0046], [0.054731205, -0.00385, 0.00429], [0.15132624, -0.0032, 0.00382], [0.25129925, -0.0041, 0.00439], [0.35332075, 0.00645, 0.00415], [0.45170355, 0.01495, 0.00537]]
+    - label: "ZTF g (binned)"
+      color: "#c83232"
+      style: "points"
+      points: [[-0.45259857, 0.0217, 0.00485], [-0.35821125, 0.0066, 0.00545], [-0.2576953, -0.00275, 0.00461], [-0.15533077, -0.00635, 0.00416], [-0.046995233, -0.00745, 0.00668], [0.043114887, -0.01175, 0.00512], [0.15154667, -0.0149, 0.00476], [0.23778403, -0.0019, 0.00468], [0.34761403, 0.00795, 0.00481], [0.44603889, 0.01485, 0.00418]]
+    - label: "Gaia G (binned)"
+      color: "#d97706"
+      style: "points"
+      points: [[-0.46225832, 0.0116], [-0.34609575, 0.0057, 0.00345], [-0.26751667, 0.0005], [-0.15169346, 0.0004, 0.00359], [-0.053489669, -0.0095, 0.00273], [0.046328666, -0.0063, 0.00388], [0.13308543, -0.0102, 0.0047], [0.23451584, 0.0, 0.00585], [0.32591804, 0.0021, 0.00339], [0.43996108, 0.0107, 0.00469]]
 ---
 
 ## Plain-language summary

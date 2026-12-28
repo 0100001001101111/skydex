@@ -14546,6 +14546,10 @@
       "at": "2026-12-17T07:57:51Z",
       "sha": "d8d3d05"
     },
+    "gaia-dr4-three-bright-detached-dark-companions/hd-18220-is-not-a-single-cool-star": {
+      "at": "2026-12-28T12:36:04Z",
+      "sha": "733541d"
+    },
     "gaia-dr4-three-bright-ellipsoidal-compact-companions/tidal-signal-needs-lighter-giants": {
       "at": "2026-12-19T20:50:37Z",
       "sha": "e2b7559"
@@ -22914,7 +22918,8 @@
     "4735": "/gaia-dr4-1970157234485553024-lpv-rescue-and-xp-impostors#followup-eclipse-repeats-2020-2025",
     "4736": "/tic-22131853-triple",
     "4737": "/icecube-2011-2012-event-times",
-    "4738": "/two-chemically-odd-galah-stars"
+    "4738": "/two-chemically-odd-galah-stars",
+    "4739": "/gaia-dr4-three-bright-detached-dark-companions#followup-hd-18220-is-not-a-single-cool-star"
   },
   "verifications": {
     "jws059": [

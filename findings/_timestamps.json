@@ -4564,6 +4564,10 @@
       "at": "2026-12-17T11:16:31Z",
       "sha": "ca4a3b0"
     },
+    "gaia-dr4-rv-vet-24-short-period-orbits": {
+      "at": "2026-12-28T15:04:02Z",
+      "sha": "a8e8331"
+    },
     "gaia-dr4-rvs-black-hole-orbits-refuted-by-astrometry": {
       "at": "2026-12-11T20:36:54Z",
       "sha": "c66612b"
@@ -12479,6 +12483,10 @@
     "wisea-j065646-outer-gp-eruptive-ysos": {
       "at": "2026-12-11T09:02:01Z",
       "sha": "4646c48"
+    },
+    "wisea-j0814-3400-candidate-triple-redshift-alignment": {
+      "at": "2026-12-28T15:04:32Z",
+      "sha": "0756d2e"
     },
     "wisea-j091750-vela-fuor-ice-protostar": {
       "at": "2026-12-11T22:55:21Z",
@@ -23118,7 +23126,9 @@
     "4777": "/hd-157785-22d",
     "4778": "/epic-212761920-planet-candidate",
     "4779": "/rubin-galplane-tno-j1907-2327#followup-fink-visits-and-chance-rate",
-    "4781": "/gaia-dr4-known-planet-hosts-census#followup-toi-1416-deeg23-205rv-audit"
+    "4780": "/gaia-dr4-rv-vet-24-short-period-orbits",
+    "4781": "/gaia-dr4-known-planet-hosts-census#followup-toi-1416-deeg23-205rv-audit",
+    "4782": "/wisea-j0814-3400-candidate-triple-redshift-alignment"
   },
   "verifications": {
     "jws059": [

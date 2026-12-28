@@ -1,0 +1,14 @@
+164926263130116736 parallax 0.270+-0.010 Teff 4449 A_G 0.99 logg 1.84 [M/H] -0.2528 l,b 168 -14: giant L 209 Lsun, R 24.3 Rsun; class LPV
+5920216043594219904 parallax 0.567+-0.009 Teff 4693 A_G 0.79 logg 2.71 [M/H] -0.02 l,b 337 -15: giant L 23 Lsun, R 7.3 Rsun; class ECL
+5199054342693839872 parallax 0.318+-0.005 Teff 4348 A_G 0.32 logg 1.51 [M/H] -0.27636802 l,b 298 -18: giant L 112 Lsun, R 18.6 Rsun; class ECL
+5833310404020514432 parallax 0.473+-0.008 Teff 4520 A_G 1.47 logg 2.00 [M/H] -0.146 l,b 322 -5: giant L 85 Lsun, R 15.0 Rsun; class
+6721476350561446784 parallax 0.217+-0.012 Teff 3589 A_G 0.33 logg 0.44 [M/H] -0.698972 l,b 351 -12: giant L 249 Lsun, R 40.8 Rsun; class LPV
+  orbit -8 phase 0.40-0.62: n 1, G offset 0.66 to 0.66 [0.51]
+  orbit -7 phase 0.40-0.62: n 2, G offset 0.59 to 0.59 [0.46 0.46]
+  orbit -5 phase 0.93-1.07: n 1, G offset 0.06 to 0.06 [1.03]
+  orbit -3 phase 0.40-0.62: n 1, G offset 0.61 to 0.61 [0.52]
+  orbit -2 phase 0.40-0.62: n 1, G offset -0.07 to -0.07 [0.6]
+  orbit -2 phase 0.93-1.07: n 4, G offset -0.01 to -0.00 [0.94 0.94 0.95 0.95]
+  orbit -1 phase 0.40-0.62: n 16, G offset 0.21 to 0.35 [0.55 0.56 0.56 0.56 0.56 0.56 0.56 0.56]
+  orbit 2 phase 0.40-0.62: n 2, G offset 0.55 to 0.56 [0.44 0.44]
+  orbit 3 phase 0.40-0.62: n 1, G offset 0.44 to 0.44 [0.54]

@@ -1,0 +1,15 @@
+== dk_0.txt
+164926263130116736 dark best chi2 543.0 (others [543, 543, 543, 543] ) points Gaia 223 TESS 690
+  q 2.56 inc 50.6 fill 0.999 r2/a 0.049 sb [0.61 2.15 2.49] light share [0. 0. 0.] rv/a 0.301 dphase 0.0291 dP/P 0.00094
+== dk_1.txt
+5920216043594219904 dark best chi2 3611.2 (others [3611, 3611, 3611, 3611] ) points Gaia 210 TESS 1598
+  q 4.08 inc 83.0 fill 0.819 r2/a 0.153 sb [1.67 3.11 1.16] light share [0. 0. 0.] rv/a 0.251 dphase 0.0003 dP/P -0.00017
+== dk_2.txt
+5199054342693839872 dark best chi2 1493.1 (others [1493, 1493, 1494, 1494] ) points Gaia 244 TESS 715
+  q 8.00 inc 73.1 fill 0.714 r2/a 0.196 sb [ 0.81  0.68 12.75] light share [0. 0. 0.] rv/a 0.192 dphase 0.0008 dP/P 0.00039
+== dk_3.txt
+5833310404020514432 dark best chi2 2632.2 (others [2632, 2632, 2632, 2632] ) points Gaia 291 TESS 974
+  q 8.00 inc 89.4 fill 0.888 r2/a 0.051 sb [3.38 2.51 0.26] light share [0. 0. 0.] rv/a 0.215 dphase 0.0038 dP/P -0.00004
+== dk_4.txt
+6721476350561446784 dark best chi2 1055.6 (others [1058, 1160, 1168, 1170] ) points Gaia 207 TESS 81
+  q 0.28 inc 54.5 fill 0.400 r2/a 0.600 sb [12.58  0.    9.3 ] light share [0. 0. 0.] rv/a 0.249 dphase -0.0259 dP/P -0.00136

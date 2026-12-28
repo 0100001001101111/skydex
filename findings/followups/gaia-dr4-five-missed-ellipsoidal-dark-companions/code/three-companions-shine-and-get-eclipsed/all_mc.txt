@@ -1,0 +1,18 @@
+== mc_1.txt
+5920216043594219904 free best chi2 2181.4 (others [2181, 2181, 2182, 2182] ) points Gaia 210 TESS 1598
+  q 6.33 inc 88.8 fill 0.999 r2/a 0.180 sb [0.96 0.9  0.91] light share [0.362 0.345 0.346] rv/a 0.234 dphase -0.0001 dP/P -0.00017
+  scale chi2/3.58; q 6.33 +- 0.44; inc 88.9 +- 0.68; fill 0.983 +- 0.013
+  M1 0.382 +- 0.049, M2 2.42 +- 0.22, a 33 +- 1, R1 7.75 +- 0.25, R2 5.95 +- 0.28 Rsun; K2 17.4 +- 1.3
+  companion light share BP 0.368 +- 0.013 G 0.345 +- 0.013 RP 0.349 +- 0.0076; surface brightness ratio BP 0.962 +- 0.044 G 0.901 +- 0.042 RP 0.91 +- 0.019
+== mc_2.txt
+5199054342693839872 free best chi2 761.1 (others [761, 762, 764, 766] ) points Gaia 244 TESS 715
+  q 5.75 inc 84.6 fill 0.678 r2/a 0.071 sb [1.16 1.05 1.02] light share [0.129 0.116 0.113] rv/a 0.204 dphase -0.0000 dP/P 0.00029
+  scale chi2/1.80; q 5.87 +- 0.84; inc 84.7 +- 1; fill 0.675 +- 0.012
+  M1 0.265 +- 0.057, M2 1.57 +- 0.11, a 77.3 +- 2.2, R1 15.6 +- 0.45, R2 5.4 +- 0.51 Rsun; K2 9.74 +- 1.5
+  companion light share BP 0.13 +- 0.0094 G 0.116 +- 0.01 RP 0.111 +- 0.0063; surface brightness ratio BP 1.15 +- 0.091 G 1.05 +- 0.099 RP 1.01 +- 0.075
+== mc_3.txt
+5833310404020514432 free best chi2 808.9 (others [809, 809, 811, 812] ) points Gaia 291 TESS 974
+  q 5.94 inc 89.3 fill 0.999 r2/a 0.070 sb [3.61 2.44 2.04] light share [0.24  0.174 0.15 ] rv/a 0.239 dphase 0.0016 dP/P -0.00008
+  scale chi2/1.51; q 6.02 +- 0.24; inc 89.3 +- 0.45; fill 0.994 +- 0.0056
+  M1 0.271 +- 0.023, M2 1.63 +- 0.11, a 58.8 +- 1.3, R1 14 +- 0.32, R2 4.12 +- 0.19 Rsun; K2 11.2 +- 0.52
+  companion light share BP 0.238 +- 0.0037 G 0.175 +- 0.0047 RP 0.15 +- 0.0028; surface brightness ratio BP 3.56 +- 0.25 G 2.46 +- 0.17 RP 2.05 +- 0.13

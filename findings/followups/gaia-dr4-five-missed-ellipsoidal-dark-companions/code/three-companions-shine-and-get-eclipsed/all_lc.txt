@@ -1,0 +1,15 @@
+== lc_0.txt
+164926263130116736 free best chi2 542.5 (others [543, 543, 572, 575] ) points Gaia 223 TESS 690
+  q 2.16 inc 51.8 fill 0.999 r2/a 0.010 sb [20.08  0.08  0.97] light share [0.022 0.    0.001] rv/a 0.314 dphase 0.0292 dP/P 0.00096
+== lc_1.txt
+5920216043594219904 free best chi2 2181.4 (others [2181, 2181, 2182, 2182] ) points Gaia 210 TESS 1598
+  q 6.33 inc 88.8 fill 0.999 r2/a 0.180 sb [0.96 0.9  0.91] light share [0.362 0.345 0.346] rv/a 0.234 dphase -0.0001 dP/P -0.00017
+== lc_2.txt
+5199054342693839872 free best chi2 761.1 (others [761, 762, 764, 766] ) points Gaia 244 TESS 715
+  q 5.75 inc 84.6 fill 0.678 r2/a 0.071 sb [1.16 1.05 1.02] light share [0.129 0.116 0.113] rv/a 0.204 dphase -0.0000 dP/P 0.00029
+== lc_3.txt
+5833310404020514432 free best chi2 808.9 (others [809, 809, 811, 812] ) points Gaia 291 TESS 974
+  q 5.94 inc 89.3 fill 0.999 r2/a 0.070 sb [3.61 2.44 2.04] light share [0.24  0.174 0.15 ] rv/a 0.239 dphase 0.0016 dP/P -0.00008
+== lc_4.txt
+6721476350561446784 free best chi2 1025.2 (others [1515, 1682, 1900, 1972] ) points Gaia 207 TESS 81
+  q 0.75 inc 61.1 fill 0.400 r2/a 0.600 sb [0.07 0.07 0.08] light share [0.387 0.394 0.395] rv/a 0.209 dphase -0.0262 dP/P -0.00143

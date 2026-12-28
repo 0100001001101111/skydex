@@ -1,0 +1,20 @@
+164926263130116736 P 53.77
+  g: scatter tidal only 0.016, with dips 0.016 (half-width 0.14); dip phase 0 -0.018+-0.034, phase 0.5 +0.080+-0.040; tidal cos2 +0.069; light lost when companion hidden -2%
+  bp: scatter tidal only 0.021, with dips 0.021 (half-width 0.14); dip phase 0 -0.036+-0.050, phase 0.5 +0.112+-0.067; tidal cos2 +0.076; light lost when companion hidden -3%
+  rp: scatter tidal only 0.014, with dips 0.015 (half-width 0.11); dip phase 0 -0.021+-0.024, phase 0.5 +0.022+-0.041; tidal cos2 +0.083; light lost when companion hidden -2%
+5920216043594219904 P 13.13
+  g: scatter tidal only 0.113, with dips 0.056 (half-width 0.05); dip phase 0 +0.414+-0.084, phase 0.5 +0.434+-0.067; tidal cos2 +0.103; light lost when companion hidden 32%
+  bp: scatter tidal only 0.120, with dips 0.062 (half-width 0.05); dip phase 0 +0.460+-0.083, phase 0.5 +0.415+-0.063; tidal cos2 +0.116; light lost when companion hidden 35%
+  rp: scatter tidal only 0.113, with dips 0.066 (half-width 0.05); dip phase 0 +0.361+-0.095, phase 0.5 +0.436+-0.093; tidal cos2 +0.094; light lost when companion hidden 28%
+5199054342693839872 P 58.02
+  g: scatter tidal only 0.035, with dips 0.021 (half-width 0.07); dip phase 0 +0.178+-0.012, phase 0.5 +0.102+-0.022; tidal cos2 +0.080; light lost when companion hidden 15%
+  bp: scatter tidal only 0.041, with dips 0.024 (half-width 0.08); dip phase 0 +0.231+-0.018, phase 0.5 +0.102+-0.027; tidal cos2 +0.078; light lost when companion hidden 19%
+  rp: scatter tidal only 0.032, with dips 0.018 (half-width 0.08); dip phase 0 +0.172+-0.014, phase 0.5 +0.111+-0.019; tidal cos2 +0.065; light lost when companion hidden 15%
+5833310404020514432 P 37.84
+  g: scatter tidal only 0.057, with dips 0.024 (half-width 0.05); dip phase 0 +0.273+-0.011, phase 0.5 +0.064+-0.070; tidal cos2 +0.162; light lost when companion hidden 22%
+  bp: scatter tidal only 0.080, with dips 0.033 (half-width 0.05); dip phase 0 +0.389+-0.017, phase 0.5 +0.066+-0.051; tidal cos2 +0.186; light lost when companion hidden 30%
+  rp: scatter tidal only 0.048, with dips 0.021 (half-width 0.05); dip phase 0 +0.224+-0.009, phase 0.5 +0.070+-0.060; tidal cos2 +0.145; light lost when companion hidden 19%
+6721476350561446784 P 146.09
+  g: scatter tidal only 0.082, with dips 0.061 (half-width 0.09); dip phase 0 +0.182+-0.049, phase 0.5 +0.551+-0.085; tidal cos2 -0.003; light lost when companion hidden 15%
+  bp: scatter tidal only 0.100, with dips 0.076 (half-width 0.14); dip phase 0 +0.206+-0.293, phase 0.5 +1.531+-0.236; tidal cos2 -0.228; light lost when companion hidden 17%
+  rp: scatter tidal only 0.074, with dips 0.054 (half-width 0.09); dip phase 0 +0.154+-0.059, phase 0.5 +0.497+-0.081; tidal cos2 +0.021; light lost when companion hidden 13%

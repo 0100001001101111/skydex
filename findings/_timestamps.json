@@ -5292,6 +5292,10 @@
       "at": "2026-12-24T20:55:31Z",
       "sha": "8dcd692"
     },
+    "hip-8726-26d": {
+      "at": "2026-12-28T00:34:06Z",
+      "sha": "cab6390"
+    },
     "hip-90717-ca-ii-335d": {
       "at": "2026-12-20T14:55:12Z",
       "sha": "1ad5e20"
@@ -16014,6 +16018,10 @@
       "at": "2026-12-16T22:49:20Z",
       "sha": "8e7d3a9"
     },
+    "two-gaia-dr4-sb2-tess-eclipsers/tic-141819874-third-star-weighed": {
+      "at": "2026-12-28T00:33:42Z",
+      "sha": "eda2ebc"
+    },
     "two-giants-blue-outbursts-hendrik/first-outburst-complete-no-repeat-since-2014": {
       "at": "2026-12-27T16:03:23Z",
       "sha": "e606638"
@@ -22008,7 +22016,9 @@
     "4543": "/flares-in-galaxy-centers-2014-2020",
     "4544": "/gas-without-stars-fast-list-60-dwarf-galaxies",
     "4545": "/eclipse-depths-and-binary-period-changes",
-    "4546": "/gaia-dr4-unreported-supernovae"
+    "4546": "/gaia-dr4-unreported-supernovae",
+    "4547": "/hip-8726-26d",
+    "4548": "/two-gaia-dr4-sb2-tess-eclipsers#followup-tic-141819874-third-star-weighed"
   },
   "verifications": {
     "jws059": [

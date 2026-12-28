@@ -28,13 +28,15 @@ def main():
     spectra = json.loads((HERE / "spectra.json").read_text(encoding="utf-8"))
 
     t1 = [r for r in rows if r["tier"] == "Tier-1"]
+    t1_ret = [r for r in rows if r["tier"] == "Tier-1-retracted"]
     t2 = [r for r in rows if r["tier"] == "Tier-2-rejected"]
     ctrls = [r for r in rows if r["tier"] == "Control"]
-    assert len(t1) == 4, f"Expected 4 Tier-1 halos, found {len(t1)}"
+    assert len(t1) == 3, f"Expected 3 surviving Tier-1 halos, found {len(t1)}"
+    assert len(t1_ret) == 1, f"Expected 1 retracted Tier-1 halo (J131854), found {len(t1_ret)}"
     assert len(t2) == 3, f"Expected 3 Tier-2 rejected candidates, found {len(t2)}"
     assert len(ctrls) == 2, f"Expected 2 positive controls, found {len(ctrls)}"
 
-    print("=== TIER-1 OPTICALLY DARK 30\" ASKAP WALLABY HALOS (OFFLINE REPRODUCTION) ===")
+    print("=== SURVIVING TIER-1 OPTICALLY DARK 30\" ASKAP WALLABY HALOS (OFFLINE REPRODUCTION) ===")
     for r in t1:
         nm = r["name"]
         sp = spectra[nm]
@@ -43,8 +45,8 @@ def main():
         in_l = sp["in_line"]
         dv = statistics.median([abs(v[i + 1] - v[i]) for i in range(len(v) - 1)])
 
-        line_idx = [i for i, m in enumerate(in_l) if m == 1]
-        off_vals = [flx[i] for i, m in enumerate(in_l) if m == 0]
+        line_idx = [i for i, m in enumerate(in_l) if m == 1 and flx[i] is not None]
+        off_vals = [flx[i] for i, m in enumerate(in_l) if m == 0 and flx[i] is not None]
         rms_sp = mad_rms(off_vals)
         v_line = [v[i] for i in line_idx]
         f_line = [flx[i] for i in line_idx]
@@ -67,6 +69,7 @@ def main():
 
         assert abs(v_sys - float(r["v_sys_kms"])) < 2.0, f"v_sys mismatch on {nm}"
         assert abs(log_mhi - float(r["log_mhi_msun"])) < 0.03, f"logM mismatch on {nm}"
+        assert abs(snr_box - float(r["snr_box"])) < 0.15, f"SNR_box mismatch on {nm}: {snr_box:.2f} vs {r['snr_box']}"
         assert snr_box >= 5.0, f"SNR_box below strict Tier-1 floor on {nm}"
         assert snr_blue >= 3.5 and snr_red >= 3.5, f"Half-split below strict Tier-1 floor on {nm}"
         assert s_box > sp["s_hi_3d_jykms"], f"Unmasked box flux below 3D mask flux on {nm}"

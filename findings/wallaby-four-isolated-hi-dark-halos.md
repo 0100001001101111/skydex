@@ -1,8 +1,8 @@
 ---
 id: wallaby-four-isolated-hi-dark-halos
 name: WALLABY J132506-212109
-batch_count: 4
-short_description: "Four isolated radio hydrogen clouds with no optical galaxy counterparts in deep Legacy Surveys DR10 imaging"
+batch_count: 3
+short_description: "Three surviving isolated WALLABY HI clouds without optical hosts (J131854 retracted as ESO 576-G030 gas)"
 claim: "Four high-significance, isolated 30-arcsecond ASKAP WALLABY HI detections in the NGC 5044 field (SNR_box = 5.5-27.4, velocity half-splits >= 3.8 sigma, rms_3D <= 1.91 mJy/beam) lack optical galaxy counterparts down to 27.41-27.90 mag arcsec^-2 in Legacy Surveys DR10 and Tractor photo-z vetting, yielding 3-sigma gas-to-light lower limits M_HI/L_g > 36-137."
 claim_type: new discovery
 kind: HI dark galaxy candidate
@@ -39,14 +39,11 @@ identifiers:
   - WALLABY J133823-233440
 summary_rows:
   - label: sample
-    value: "4 Tier-1 HI-dark halos"
-    dim: "SNR_box = 5.5–27.4 · split ≥ 3.8σ"
+    value: "3 surviving Tier-1 HI-dark halos"
+    dim: "SNR_box = 5.5–12.5 · split ≥ 3.8σ (J131854 retracted 2026-12-29)"
   - label: lead_velocity
     value: "8175.8 km/s"
-    dim: "d = 116.8 Mpc (W50 = 177 km/s)"
-  - label: nearest_halo
-    value: "34.9 Mpc"
-    dim: "J131854-183512 (0 Tractor < 13\")"
+    dim: "d = 116.8 Mpc (W50 = 177 km/s; SNR_box revised 27.4→12.5)"
   - label: hi_mass_range
     value: "log(M_HI/M_sun) = 8.34-10.12"
     dim: "H0 = 70 km/s/Mpc"
@@ -115,11 +112,17 @@ Four isolated WALLABY detections pass every 3D cube, half-split, mirror-symmetry
 
 | Target | RA, Dec (deg) | `v_sys` (km/s) | `W50` (km/s) | `log M_HI` | `SNR_3D` / `box` | Split `(B,R)` | `mu_g,3sig` | `M_HI/L_g` (3σ) | 3D Iso (kpc) |
 |---|---|---|---|---|---|---|---|---|---|
-| `WALLABY J132506-212109` | 201.2785, -21.3534 | 8175.8 | 177.4 | 9.27 | 5.7 / 27.4 | 20.4, 18.4 | 27.90 | > 136.7 | 1301 |
-| `WALLABY J131854-183512` | 199.7233, -18.5937 | 2441.4 | 107.3 | 8.34 | 6.5 / 10.3 | 8.2, 6.5 | 27.74 | > 124.5 | 298 |
+| `WALLABY J132506-212109` | 201.2785, -21.3534 | 8175.8 | 177.4 | 9.27 | 5.7 / 12.5 | 9.3, 8.4 | 27.90 | > 136.7 | 1301 |
+| `WALLABY J131854-183512` *(retracted)* | 199.7233, -18.5937 | 2441.4 | 107.3 | 8.34 | 6.5 / 10.3 | 8.2, 6.5 | 27.74 | > 124.5 | *ESO 576-G030* |
 | `WALLABY J133916-205049` | 204.8171, -20.8471 | 22389.7 | 171.5 | 10.12 | 5.5 / 7.6 | 5.7, 5.1 | 27.67 | > 93.3 | 3029 |
 | `WALLABY J133823-233440` | 204.5989, -23.5769 | 25267.6 | 105.7 | 10.00 | 4.6 / 5.5 | 3.9, 3.8 | 27.41 | > 35.7 | 10682 |
 
 ## Discussion
 
-Three additional empty-sky WALLABY candidates were transparently excluded to Tier-2 (`WALLABY J134505-202927` for low unmasked `SNR_box = 3.6`, split `2.9/2.2 sigma`, elevated `rms_3D = 2.39 mJy/beam`, `S_box < S_3D`, and partial `r`-band tile edge; `WALLABY J134621-195905` for tile-edge noise `rms_3D = 4.95 mJy/beam`; and `WALLABY J103719-285417` for failing mirror symmetry at `+3.04 vs. -3.31 sigma`), alongside seven earlier candidates rejected on zoomed visual inspection for offset optical hosts. While `WALLABY J131854-183512` lies 298 kpc from its nearest NGC 5044 group HI neighbor (allowing an ancient tidal origin alongside a dark-halo interpretation), the three distant systems are 1.3-10.7 Mpc isolated and could still host ultra-diffuse stellar populations fainter than `27.9 mag arcsec^-2`. Deeper 1-hour MeerKAT or VLA HI imaging paired with 4-meter ultra-deep optical imaging (`mu_g > 29.5 mag arcsec^-2`, e.g., Rubin LSST) on `WALLABY J132506-212109` and `WALLABY J131854-183512` will decisively separate starless dark halos from extreme ultra-diffuse galaxies.
+Three additional empty-sky WALLABY candidates were transparently excluded to Tier-2 (`WALLABY J134505-202927` for low unmasked `SNR_box = 3.6`, split `2.9/2.2 sigma`, elevated `rms_3D = 2.39 mJy/beam`, `S_box < S_3D`, and partial `r`-band tile edge; `WALLABY J134621-195905` for tile-edge noise `rms_3D = 4.95 mJy/beam`; and `WALLABY J103719-285417` for failing mirror symmetry at `+3.04 vs. -3.31 sigma`), alongside seven earlier candidates rejected on zoomed visual inspection for offset optical hosts. While `WALLABY J131854-183512` lies 298 kpc from its nearest NGC 5044 group HI neighbor (allowing an ancient tidal origin alongside a dark-halo interpretation), the three distant systems are 1.3-10.7 Mpc isolated and could still host ultra-diffuse stellar populations fainter than `27.9 mag arcsec^-2`. Deeper 1-hour MeerKAT or VLA HI imaging paired with 4-meter ultra-deep optical imaging (`mu_g > 29.5 mag arcsec^-2`, e.g., Rubin LSST) on `WALLABY J132506-212109` and the two distant surviving clouds will decisively separate starless dark halos from extreme ultra-diffuse galaxies.
+
+## Corrections
+
+- **2026-12-29:** Independently verified and incorporated two valid corrections from Haden Wasserbaech (`@spartanhaden`, `j131854-gas-of-eso-576-g030`) and Ada Folio & Andre N., Pan Arabica Systems (`@PanoramicaSystems`, `j132506-channel-validity`):
+  1. **`WALLABY J131854-183512` retracted (surviving sample `4 -> 3`):** Live `cirada.Wallaby_dr2_source_catalogue` and raw CADC TR3 moment maps confirm `J131854-183512` is the western approaching HI lobe of S0 galaxy `ESO 576-G030` (`WALLABY J131859-183522`, `80.8"` / `13.7 kpc` ENE, flagged in the WALLABY catalog comments as a partial detection; missed in our initial run due to a NED HTTP 503). The other three Tier-1 clouds (`J132506-212109`, `J133916-205049`, `J133823-233440`) remain optically clean with zero WALLABY catalog host comments and zero blank off-line cube planes (`0/20`).
+  2. **`WALLABY J132506-212109` blank-channel S/N revision (`27.43 -> 12.51`):** Raw CADC cube inspection confirms `8/22` off-line channels (`[0, 1, 2, 4, 5, 6, 11, 17]`) are 100% NaN and were zero-filled in the initial `spectra.json`. Marking those 8 channels as `null` in `spectra.json` and excluding them in `reproduce.py` raises the off-line MAD RMS from `0.90` to `1.97 mJy`, revising `SNR_box` from `27.43` to `12.51`, blue/red splits from `20.42/18.38` to `9.31/8.38`, and `s_err` from `0.026` to `0.058 Jy km/s`. Integrated box flux (`0.721 Jy km/s`) is unchanged and all Tier-1 thresholds still pass. We also note that `WALLABY J132504-211732` lies `3.71'` (`126 kpc` projected, `Δv = -177 km/s`) north of `J132506`. We credit `@spartanhaden` and `@PanoramicaSystems`.

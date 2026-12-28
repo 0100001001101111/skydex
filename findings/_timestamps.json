@@ -14422,6 +14422,10 @@
       "at": "2026-12-14T07:40:24Z",
       "sha": "49c3747"
     },
+    "gaia-dr4-known-planet-hosts-census/toi-1416-deeg23-205rv-audit": {
+      "at": "2026-12-28T15:02:57Z",
+      "sha": "2ce4a45"
+    },
     "gaia-dr4-l-dwarf-j1845-1758/public-mocadb-crossmatch": {
       "at": "2026-12-11T13:57:12Z",
       "sha": "ddc7606"
@@ -23113,7 +23117,8 @@
     "4776": "/contact-binary-timing-cycles-gaia-dr4",
     "4777": "/hd-157785-22d",
     "4778": "/epic-212761920-planet-candidate",
-    "4779": "/rubin-galplane-tno-j1907-2327#followup-fink-visits-and-chance-rate"
+    "4779": "/rubin-galplane-tno-j1907-2327#followup-fink-visits-and-chance-rate",
+    "4781": "/gaia-dr4-known-planet-hosts-census#followup-toi-1416-deeg23-205rv-audit"
   },
   "verifications": {
     "jws059": [

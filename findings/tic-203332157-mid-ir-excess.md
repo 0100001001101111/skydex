@@ -16,18 +16,21 @@ discovered_date: "2026-12-13"
 viewer: data-plot
 
 images:
-  cutout: "findings/assets/tic-203332157-mid-ir-excess/ls_dr10.jpg"
-  cutout_label: "DESI Legacy Survey DR10 · optical (33.5\" FOV, N up, E left)"
   cutouts:
-    - src: "findings/assets/tic-203332157-mid-ir-excess/ls_dr10.jpg"
-      label: "DESI Legacy Survey DR10 · optical (33.5\" FOV, N up, E left)"
-    - src: "findings/assets/tic-203332157-mid-ir-excess/allwise_W3.jpg"
-      label: "AllWISE W3 · 12 um, 50.7 sigma (90\" FOV, centroid shift 0.32\")"
-    - src: "findings/assets/tic-203332157-mid-ir-excess/allwise_W4.jpg"
-      label: "AllWISE W4 · 22 um, 21.7 sigma (90\" FOV, centroid shift 0.22\")"
+  - src: "findings/assets/tic-203332157-mid-ir-excess/preview-stamp.webp"
+    label: "DSS2 color, 90 arcsec across (N up, E left, about 1991)"
+    crosshair: false
+  - src: "findings/assets/tic-203332157-mid-ir-excess/ls_dr10.jpg"
+    label: "DESI Legacy Survey DR10 · optical (33.5\" FOV, N up, E left)"
+  - src: "findings/assets/tic-203332157-mid-ir-excess/allwise_W3.jpg"
+    label: "AllWISE W3 · 12 um, 50.7 sigma (90\" FOV, centroid shift 0.32\")"
+  - src: "findings/assets/tic-203332157-mid-ir-excess/allwise_W4.jpg"
+    label: "AllWISE W4 · 22 um, 21.7 sigma (90\" FOV, centroid shift 0.22\")"
   fov_arcsec: 90
-  survey: legacy
-  blink_surveys: ["legacy", "unwise"]
+  survey: "legacy"
+  blink_surveys:
+  - "legacy"
+  - "unwise"
   scale_label: "90\" AllWISE / 33.5\" Legacy DR10"
 
 coords:

@@ -13,7 +13,7 @@ uat:
 moving: false
 discoverer: "Wentao Li (@VictorLiwentao), Samir Mohammad (@eidolon3), Mithil Salunkhe (@mithils3)"
 discovered_date: '2026-12-25'
-viewer: figure
+viewer: data-plot
 images:
   cutouts:
   - src: findings/assets/hd-7977-missed-the-solar-system/companion-2015.webp
@@ -59,7 +59,21 @@ summary_rows:
 - label: orbit
   value: "41 ± 1 years"
   dim: "13.5 au, eccentricity 0.44 ± 0.05"
-viewer_data: {}
+viewer_data:
+  # graph drawn from findings/code/hd-7977-missed-the-solar-system/companion_track.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Companion offset east (mas)"
+    series:
+    - label: "Gaia images"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[2015.005, -176.974, 1.61], [2015.86, -184.573, 1.4], [2016.453, -189.93, 2.4], [2017.194, -196.506, 0.818], [2017.873, -200.861, 1.04], [2018.54, -204.892, 1.15], [2019.073, -207.834, 0.956], [2019.719, -210.021, 1.21]]
+    - label: "Model"
+      color: "#c83232"
+      style: "line"
+      points: [[2015.005, -176.59], [2015.86, -185.19], [2016.453, -190.51], [2017.194, -196.4], [2017.873, -201.02], [2018.54, -204.83], [2019.073, -207.34], [2019.719, -209.73]]
 reproduce:
   command: python3 findings/code/hd-7977-missed-the-solar-system/reproduce.py
   files:

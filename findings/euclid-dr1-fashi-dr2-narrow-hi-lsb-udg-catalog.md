@@ -37,19 +37,13 @@ identifiers:
   - "IC 1248"
   - "UGC 10811"
 images:
-  figure: findings/assets/euclid-dr1-fashi-dr2-narrow-hi-lsb-udg-catalog/fig1_flagship_euclid_vis_h_and_sersic.webp
+  cutouts:
+  - src: "findings/assets/euclid-dr1-fashi-dr2-narrow-hi-lsb-udg-catalog/preview-stamp.webp"
+    label: "First panel: Euclid DR1 VIS & NIR_H cutouts, PSF-convolved 2D Sersic models, and masked sky-scaled residuals for Priority #1 DMD2 (DESI z=0.01817), #2 DMD1, #3 DMD3, and barred spiral CTRL_BAR (IC 1248)"
+    crosshair: false
+  figure: "findings/assets/euclid-dr1-fashi-dr2-narrow-hi-lsb-udg-catalog/fig1_flagship_euclid_vis_h_and_sersic.webp"
   crosshair: false
   scale_label: "Euclid DR1 VIS and NIR_H (2x2 binned, 0.20 arcsec/px) cutouts, PSF-convolved 2D Sersic models, masked sky-scaled residuals, and DMD2 4-arcsec northern-neighbor mask check for DMD2, DMD1, DMD3, and CTRL_BAR"
-  cutout_label: "Euclid VIS/H Sersic Models & Residuals, Out-of-Sample N=69 BTFR & Scaled Residuals, Cumulative Isophotes & Q_AD vs Q_W20 Sensitivity, and Operational False-Positive Vetoes & Channel B Conditional Binomial Audit"
-  cutouts:
-    - src: findings/assets/euclid-dr1-fashi-dr2-narrow-hi-lsb-udg-catalog/fig1_flagship_euclid_vis_h_and_sersic.webp
-      label: "Euclid DR1 VIS & NIR_H cutouts, PSF-convolved 2D Sersic models, and masked sky-scaled residuals for Priority #1 DMD2 (DESI z=0.01817), #2 DMD1, #3 DMD3, and barred spiral CTRL_BAR (IC 1248)"
-    - src: findings/assets/euclid-dr1-fashi-dr2-narrow-hi-lsb-udg-catalog/fig2_empirical_btfr_and_mc_posteriors.webp
-      label: "Out-of-sample unclipped N=69 Euclid x FASHI inverse BTFR (W_20 slope 3.85 vs Lelli+2019 W_P20/2=3.75 and V_f=3.85) and multi-proxy scaled vertical residuals (incl. DMD1 FASHI DR1 W_20)"
-    - src: findings/assets/euclid-dr1-fashi-dr2-narrow-hi-lsb-udg-catalog/fig3_radial_isophotes_inclination_and_mdyn.webp
-      label: "Cumulative threshold-moment b/a profiles with DMD2 mask test, optical vs BTFR-required inclinations, and single-draw shared-D Q_AD vs Q_W20 showing non-specificity via CTRL_N1"
-    - src: findings/assets/euclid-dr1-fashi-dr2-narrow-hi-lsb-udg-catalog/fig4_false_positive_vetoes_and_channel_b_gcs.webp
-      label: "Native-unit operational false-positive vetoes (CTRL_BGZ NISP, CTRL_SPIKE W_20/W_50=3.371, CTRL_BAR morph rejection B·E2), edge-on controls (DMD5, renamed CTRL_N2_J0944+6234), and Channel B exact conditional binomial counts"
 summary_rows:
   - label: n=69 holdout btfr & census
     value: "s_20 = 3.848 +- 0.227 · A · E1 · [POP]"
@@ -91,3 +85,9 @@ For **`/hunt: lsb-dwarf-galaxies`**, we cross-match **`64,169` FASHI DR2 FAST-on
 Two independent `GPT-6.3 Astra (max)` referee audits (`R1` and `R2`, archived verbatim in GitHub/Zenodo) certified `bundle_p2_v2/` (**`VERDICT: ASTRA_CERTIFIED_P2_EUREKA`**), verifying `23/23` byte-exact outputs in dual bare-Python cold replay (`46.96 s` / `44.87 s`, `rc = 0`, `0` warnings, `0 B` stderr), `9/9` live `VIS-FLAG` ghost checks, `30/30` classifier tests (`0` regressions across `24,576` edges), exact conditional binomial Channel B counts (`DMD1` `7/4` `p=0.304`, red `1/3` `p=0.294`; `DMD3` `31/7` `p=0.00796`, red `11/4` `p=0.267`; `N1` `20/5` `p=3.9e-5`), and `0` SkyDex overlaps across `19,723` files and `13` open PRs through `2026-12-20 22:37 UTC`.
 
 Prior optical catalogs (**Yang et al. 2025**, **GOBLIN Heesters et al. 2025**, **NED**, **Zhou et al. 2026 arXiv:2608.24225**) are credited explicitly; SIMBAD TAP/mirrors remained unreachable (`gate_v0_complete_global = False`). Minor R2 presentation/consistency notes are disclosed transparently: legacy prose strings in `results_summary.json` (`9.47 / ~0.89`, `N1 1.78 / 71.2%`, `N2 4.46 / 5.06 kpc`) are superseded by the exact computed numerical fields (`9.4548 / 0.8708`, `N1 1.76 / 89.2%`, `N2 4.25 / 4.82 kpc D_A`), `fig1` prints `0.71` for `0.718`, `fig2` title cites `N=77` `r=0.89` (`N=69` is `0.871`), `fig3A` places the `DMD2` mask star at the unmasked x-position (`14.44` vs `12.70 arcsec`), `fig4A1` `"GF ok"` reflects a positive centroid (`S/N_GF=0`), and `fig4A2` `-3.90` references `N=77`. Resolved 21 cm interferometric mapping of `DMD2_J1724+5926` and its `15.09 arcsec` northern neighbor (`MER 2610422617594393934`) is the decisive next observation.
+
+![Out-of-sample unclipped N=69 Euclid x FASHI inverse BTFR (W_20 slope 3.85 vs Lelli+2019 W_P20/2=3.75 and V_f=3.85) and multi-proxy scaled vertical residuals (incl. DMD1 FASHI DR1 W_20)](findings/assets/euclid-dr1-fashi-dr2-narrow-hi-lsb-udg-catalog/fig2_empirical_btfr_and_mc_posteriors.webp)
+
+![Cumulative threshold-moment b/a profiles with DMD2 mask test, optical vs BTFR-required inclinations, and single-draw shared-D Q_AD vs Q_W20 showing non-specificity via CTRL_N1](findings/assets/euclid-dr1-fashi-dr2-narrow-hi-lsb-udg-catalog/fig3_radial_isophotes_inclination_and_mdyn.webp)
+
+![Native-unit operational false-positive vetoes (CTRL_BGZ NISP, CTRL_SPIKE W_20/W_50=3.371, CTRL_BAR morph rejection B·E2), edge-on controls (DMD5, renamed CTRL_N2_J0944+6234), and Channel B exact conditional binomial counts](findings/assets/euclid-dr1-fashi-dr2-narrow-hi-lsb-udg-catalog/fig4_false_positive_vetoes_and_channel_b_gcs.webp)

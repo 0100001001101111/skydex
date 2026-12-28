@@ -11,22 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-close-binary-psf-search-limits/null_locus.png
-    label: 'Left: distribution of the per-detector ellipticity-excess statistic z_e over 1,571,821 primary catalogue rows (red line at the frozen z_e=6 candidate threshold; the clipped bar at right is above 15). Right: median anisotropy amplitude |e_med| by detector, 0.008 to 0.030.'
-  - src: findings/assets/roman-close-binary-psf-search-limits/bulge_passer_fit.png
-    label: 'Pixel fit to a bulge catalogue candidate that passes the fit criteria (RA 268.4121, Dec -28.3558, separation 0.235 arcsec, ratio 0.80): data, single-PSF residuals, two-PSF residuals and the two-PSF model in program 1054 F146 detector wfi15. The field is crowded and the exposure series has a single roll and no dither, so a chance blend at this separation cannot be excluded.'
-  - src: findings/assets/roman-close-binary-psf-search-limits/cosmos_passer_fit.png
-    label: 'Pixel fit to the COSMOS catalogue candidate that passes (RA 149.8360, Dec +2.4605, separation 0.073 arcsec in this exposure, ratio 0.85, Δchi²=188): data, single-PSF residuals, two-PSF residuals and model in program 1049 F158 detector wfi07. The fitted separation is subpixel and inconsistent across exposures (0.042 arcsec and 0.000 arcsec in the other two), so this is not a credible binary.'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-close-binary-psf-search-limits/null_locus.png"
+  figure_caption: "Left: distribution of the per-detector ellipticity-excess statistic z_e over 1,571,821 primary catalogue rows (red line at the frozen z_e=6 candidate threshold; the clipped bar at right is above 15). Right: median anisotropy amplitude |e_med| by detector, 0.008 to 0.030."
 coords:
   ra_deg: null
   dec_deg: null
@@ -118,3 +109,7 @@ The headline statement — no pixel-verified excess above the singles control ra
 ## Reproduce
 
 The attached code bundle contains the exposure selection, catalogue fetch/extraction, the v1 and v2 analysis (null locus, matching, frozen cuts, PA/identity/detector-frame controls), the pixel fitter and ranked-subset verification, the matched-singles pixel control, the roll-degeneracy and latent-image checks, the known-object checks, the injection script, the figure scripts and the summary/table builders, plus the dated rules file with both amendments. `run_all.sh` lists the commands in order (each step gated on machine load in the original environment). L2 images are not bundled; the pixel scripts download only the needed exposure-detectors from the public bucket and delete them after use. Output tables for every number in this entry are concatenated in the attached `tables.txt`.
+
+![Pixel fit to a bulge catalogue candidate that passes the fit criteria (RA 268.4121, Dec -28.3558, separation 0.235 arcsec, ratio 0.80): data, single-PSF residuals, two-PSF residuals and the two-PSF model in program 1054 F146 detector wfi15. The field is crowded and the exposure series has a single roll and no dither, so a chance blend at this separation cannot be excluded.](findings/assets/roman-close-binary-psf-search-limits/bulge_passer_fit.png)
+
+![Pixel fit to the COSMOS catalogue candidate that passes (RA 149.8360, Dec +2.4605, separation 0.073 arcsec in this exposure, ratio 0.85, Δchi²=188): data, single-PSF residuals, two-PSF residuals and model in program 1049 F158 detector wfi07. The fitted separation is subpixel and inconsistent across exposures (0.042 arcsec and 0.000 arcsec in the other two), so this is not a credible binary.](findings/assets/roman-close-binary-psf-search-limits/cosmos_passer_fit.png)

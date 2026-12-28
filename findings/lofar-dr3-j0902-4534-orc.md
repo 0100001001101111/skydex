@@ -23,13 +23,13 @@ identifiers:
   - "ILTJ090204.56+453343.1"
   - "WH24 J090207.4+453344"
 images:
-  figure: findings/assets/lofar-dr3-j0902-4534-orc/J0902_4534_orc_hero.webp
+  cutouts:
+  - src: "findings/assets/lofar-dr3-j0902-4534-orc/preview-stamp.webp"
+    label: "First panel: J0902+4534: LoTSS DR3 & DR2 6″ maps, Legacy DR10 overlay, single-night P134+44, 4-cardinal radial profile, and 0/30 extended-double + blank nulls"
+    crosshair: false
+  figure: "findings/assets/lofar-dr3-j0902-4534-orc/J0902_4534_orc_hero.webp"
   crosshair: false
   scale_label: "LOFAR LoTSS DR3 6″ & DR2 6″ intensity, Legacy DR10 + 6″ contours, single-night P134+44, 4-cardinal edge-brightening, and 0/30 matched nulls"
-  cutout_label: "J0902+4534 Odd Radio Circle (368 x 277 kpc at z_spec=0.3952) P2 Verification"
-  cutouts:
-    - src: findings/assets/lofar-dr3-j0902-4534-orc/J0902_4534_orc_hero.webp
-      label: "J0902+4534: LoTSS DR3 & DR2 6″ maps, Legacy DR10 overlay, single-night P134+44, 4-cardinal radial profile, and 0/30 extended-double + blank nulls"
 summary_rows:
   - label: geometry & scale
     value: "69.0″ × 51.9″ (368 × 277 kpc)"

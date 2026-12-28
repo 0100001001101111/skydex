@@ -11,28 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: figure
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-1061-eclipsing-box-search/fig_folded.webp
-    label: 'Folded light curves at P_best: PASS objects first by delta-chi2, then near-miss fill (mag minus filter median, points by filter)'
-  - src: findings/assets/roman-1061-eclipsing-box-search/fig_blsspectra.webp
-    label: 'BLS signal-residue spectra of top-3 objects versus period'
-  - src: findings/assets/roman-1061-eclipsing-box-search/fig_injections.webp
-    label: 'Planted-box injection recovery by depth, period and duration fraction (alias-family criterion)'
-  - src: findings/assets/roman-1061-eclipsing-box-search/fig_planted.webp
-    label: 'Planted-box example: quiet host light curve before and after planting a 0.60 mag box'
-  - src: findings/assets/roman-1061-eclipsing-box-search/fig_counts.webp
-    label: 'Counts at each frozen stage (log scale)'
-  - src: findings/assets/roman-1061-eclipsing-box-search/fig_stamps.webp
-    label: 'Pixel stamp montages for vetted objects: in-eclipse, out-of-eclipse, out-minus-in (per object row)'
   crosshair: false
   fov_arcsec: 3.4
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: 'figures are plots and stamps, not survey cutouts'
-  figure: findings/assets/roman-1061-eclipsing-box-search/fig_folded.webp
-  figure_caption: '1061 eclipsing-box search - top folded light curves'
+  scale_label: "figures are plots and stamps, not survey cutouts"
+  figure: "findings/assets/roman-1061-eclipsing-box-search/fig_folded.webp"
+  figure_caption: "1061 eclipsing-box search - top folded light curves"
 coords:
   ra_deg: null
   dec_deg: null
@@ -115,3 +100,13 @@ Single visit per filter: the latent predecessor-pixel test is catalogue-level on
 ## Figures
 
 Folded light curves at P_best, BLS spectra, planted-box recovery, one planted example, stage counts, and in/out pixel stamp montages are attached and were viewed after generation.
+
+![BLS signal-residue spectra of top-3 objects versus period](findings/assets/roman-1061-eclipsing-box-search/fig_blsspectra.webp)
+
+![Planted-box injection recovery by depth, period and duration fraction (alias-family criterion)](findings/assets/roman-1061-eclipsing-box-search/fig_injections.webp)
+
+![Planted-box example: quiet host light curve before and after planting a 0.60 mag box](findings/assets/roman-1061-eclipsing-box-search/fig_planted.webp)
+
+![Counts at each frozen stage (log scale)](findings/assets/roman-1061-eclipsing-box-search/fig_counts.webp)
+
+![Pixel stamp montages for vetted objects: in-eclipse, out-of-eclipse, out-minus-in (per object row)](findings/assets/roman-1061-eclipsing-box-search/fig_stamps.webp)

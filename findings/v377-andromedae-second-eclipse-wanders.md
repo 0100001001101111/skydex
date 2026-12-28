@@ -16,7 +16,7 @@ viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 120
-  survey: ps1
+  survey: "dss2"
   figure: "findings/assets/v377-andromedae-second-eclipse-wanders/figure.webp"
   figure_caption: "Top: depth of both eclipses since 1888. The curves come from TESS alone (shaded: 1 standard error); Harvard and Hipparcos were not used for them. Below: brightness over one orbit at four dates on one scale, counted from today's main eclipse; shaded strips show where the turning orbit puts the eclipses. Harvard: means of about 40 plates. Hipparcos has no measurement during the main eclipse."
 coords:

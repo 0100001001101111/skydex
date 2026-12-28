@@ -11,18 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: figure
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-m13-gaia-dr4-dsc-classifications/sky_dsc.png
-    label: 'Gaia DR4 DSC tiers in the M13 cone: AP_Q90 and AP_G90 rows, the frozen headline-family pool, and the final UNKNOWN-OBJECTS rows, with radial annuli from the cluster centre.'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: findings/assets/roman-m13-gaia-dr4-dsc-classifications/strata.png
-  figure_caption: 'DSC tier counts and headline-family pool versus radius from M13 centre. The inner 2arcmin is crowding-dominated in both catalogues; see tables for per-annulus denominators.'
+  figure: "findings/assets/roman-m13-gaia-dr4-dsc-classifications/strata.png"
+  figure_caption: "DSC tier counts and headline-family pool versus radius from M13 centre. The inner 2arcmin is crowding-dominated in both catalogues; see tables for per-annulus denominators."
 coords:
   ra_deg: null
   dec_deg: null
@@ -136,3 +131,5 @@ Confidence in the cone inventory and tier counts is high (own TAP_SCHEMA invento
 ## Reproduce
 
 The attached code bundle contains the dated frozen rules, the step-zero audit, the controlled TAP inventory and cached cone queries (texts and logs in the query-cache manifest; full CSV caches are rebuilt by 01_tap.py), the tier/matching/shifted-control/planted-test pipeline, the fresh-SIMBAD and Skydex disposition script, the L2 pixel vetting, and the figure/table/entry generators. run_all.sh lists the commands in order. Parent catalogues (startable table, gaiadr4m13 cached cone and classifications, known-object lists) are read-only project products; every number in the entry is in the attached tables bundle.
+
+![Gaia DR4 DSC tiers in the M13 cone: AP_Q90 and AP_G90 rows, the frozen headline-family pool, and the final UNKNOWN-OBJECTS rows, with radial annuli from the cluster centre.](findings/assets/roman-m13-gaia-dr4-dsc-classifications/sky_dsc.png)

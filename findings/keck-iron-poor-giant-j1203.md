@@ -15,7 +15,7 @@ moving: false
 hunt: atypical-chemical-abundances
 discoverer: "Wentao Li (@VictorLiwentao)"
 discovered_date: '2026-12-25'
-viewer: figure
+viewer: data-plot
 images:
   figure: findings/assets/keck-iron-poor-giant-j1203/four-stars.webp
   figure_caption: "Top: the Keck spectra drawn as light, in windows around five elements. Each dark bar is light taken out by that element. In J1203+1734 the magnesium and carbon bars are strong and iron is almost gone. The displaced sodium bars of J0743+6934 and J1502+5844 are gas between the stars. The Sun is a model. Bottom: the element pattern of J1203+1734 against the debris of the exploding first stars that fit it best."
@@ -49,7 +49,21 @@ summary_rows:
 - label: also measured
   value: "3 stars"
   dim: "J1716+5700, J0743+6934, J1502+5844"
-viewer_data: {}
+viewer_data:
+  # graph drawn from findings/code/keck-iron-poor-giant-j1203/lines_j1203.csv
+  plot:
+    mode: "scatter"
+    x_label: "Velocity from line centre (km/s)"
+    y_label: "Relative flux"
+    series:
+    - label: "Iron 5269.54 Å"
+      color: "#1d4ed8"
+      style: "line"
+      points: [[-57.8, 0.887], [-55.3, 1.033], [-52.8, 0.966], [-50.3, 1.074], [-47.8, 1.037], [-45.4, 1.01], [-42.9, 1.017], [-40.4, 0.938], [-35.5, 1.054], [-33.0, 0.954], [-30.5, 1.139], [-25.6, 0.958], [-23.1, 0.949], [-20.6, 1.073], [-18.2, 1.039], [-15.7, 1.008], [-13.2, 0.952], [-10.7, 0.918], [-8.3, 0.955], [-5.8, 0.918], [-3.3, 0.965], [-0.9, 0.646], [1.6, 0.743], [4.1, 0.849], [6.6, 1.008], [9.0, 0.935], [11.5, 1.036], [14.0, 1.027], [16.4, 0.99], [18.9, 1.013], [21.4, 1.023], [23.8, 1.017], [26.3, 1.029], [28.8, 1.012], [31.2, 0.998], [33.7, 0.942], [36.2, 1.072], [38.6, 0.999], [41.1, 1.013], [43.6, 1.023], [46.0, 0.942], [48.5, 0.91], [51.0, 0.94], [55.9, 0.97], [58.3, 1.044]]
+    - label: "Magnesium 5183.60 Å"
+      color: "#c83232"
+      style: "line"
+      points: [[-59.1, 1.021], [-56.6, 1.011], [-54.1, 0.988], [-51.5, 1.014], [-49.0, 1.01], [-46.4, 1.052], [-43.9, 1.014], [-41.4, 0.948], [-38.8, 1.057], [-36.3, 0.999], [-33.8, 1.032], [-28.7, 1.013], [-26.1, 1.045], [-23.6, 0.958], [-18.5, 0.981], [-16.0, 1.009], [-13.5, 0.902], [-10.9, 0.868], [-8.4, 0.908], [-3.3, 0.48], [-0.8, 0.355], [1.7, 0.295], [4.3, 0.489], [6.8, 0.699], [11.9, 0.927], [14.4, 1.006], [16.9, 1.006], [19.5, 0.978], [22.0, 1.072], [29.6, 0.99], [32.1, 1.015], [34.6, 1.003], [37.2, 1.018], [39.7, 0.97], [42.2, 0.983], [44.8, 1.0], [47.3, 1.123], [49.8, 0.985], [52.3, 0.994], [54.9, 1.015]]
 reproduce:
   command: python3 findings/code/keck-iron-poor-giant-j1203/measure.py
   files:

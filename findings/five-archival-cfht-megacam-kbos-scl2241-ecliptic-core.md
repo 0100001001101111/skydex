@@ -32,17 +32,15 @@ identifiers:
   - "SCL08D"
   - "2019 SL235"
 images:
+  cutouts:
+  - src: "findings/assets/five-archival-cfht-megacam-kbos-scl2241-ecliptic-core/preview-stamp.webp"
+    label: "First panel: CFHT J224304-091017 (SCL08A) and CFHT J224207-091732 (SCL08B): multi-night g+r+z+i cutouts and blank Legacy DR10 checks, SCL08A per-exposure SNR with CR 1022359 quarantine, SCL08B per-exposure PS1 AB rotational lightcurve (>= 0.65 mag at steady ±0.02 mag ZP), and global DE441 exclusions"
+    crosshair: false
   crosshair: false
   fov_arcsec: 7.7
   scale_label: "7.7″ × 7.7″ native 0.187″/px CFHT/MegaCam (568) cutouts"
-  cutout_label: "Multi-night, multi-filter CFHT/MegaCam (568) cutouts, Legacy DR10 blank-sky checks, single-exposure SNR and lightcurve diagnostics, 12.12-yr DE441 residuals for 2019 SL235, Gaia DR3 WCS calibration, 16-CCD shift-and-stack completeness, and global DE441 exclusions"
-  cutouts:
-    - src: findings/assets/five-archival-cfht-megacam-kbos-scl2241-ecliptic-core/scl2241_scl08a_scl08b_cutouts.webp
-      label: "CFHT J224304-091017 (SCL08A) and CFHT J224207-091732 (SCL08B): multi-night g+r+z+i cutouts and blank Legacy DR10 checks, SCL08A per-exposure SNR with CR 1022359 quarantine, SCL08B per-exposure PS1 AB rotational lightcurve (>= 0.65 mag at steady ±0.02 mag ZP), and global DE441 exclusions"
-    - src: findings/assets/five-archival-cfht-megacam-kbos-scl2241-ecliptic-core/scl2241_scl08c_scl08d_2019sl235_cutouts.webp
-      label: "Western-edge KBOs CFHT J224056-093307 (SCL08C) and CFHT J224058-092017 (SCL08D, with 4.04-sigma N3z hit) plus 2019 SL235 (with unseen 0.059″ N3z hit): multi-night cutouts, blank off-epoch references and Legacy DR10 panels, and 12.12-yr DE441 O-C residuals (94.7 / 92.1 mas RMS)"
-    - src: findings/assets/five-archival-cfht-megacam-kbos-scl2241-ecliptic-core/scl2241_16ccd_wcs_completeness_limits.webp
-      label: "Full-CCD deg=2 Gaia DR3 WCS RMS across all 23 (epoch, CCD) pairs, 16-CCD (0.4078 deg²) empirical shift-and-stack completeness curves (30,000 MC trajectories, r_50 = 26.04, SHUF = 0 across 2.06e12 trials), and global DE441 exclusions with > 150 AU surface-density limits"
+  figure: "findings/assets/five-archival-cfht-megacam-kbos-scl2241-ecliptic-core/scl2241_scl08a_scl08b_cutouts.webp"
+  figure_caption: "CFHT J224304-091017 (SCL08A) and CFHT J224207-091732 (SCL08B): multi-night g+r+z+i cutouts and blank Legacy DR10 checks, SCL08A per-exposure SNR with CR 1022359 quarantine, SCL08B per-exposure PS1 AB rotational lightcurve (>= 0.65 mag at steady ±0.02 mag ZP), and global DE441 exclusions"
 summary_rows:
   - label: "CFHT J224304-091017 (SCL08A)"
     value: "5n (18.96 d) · 6 ep g+r+z+i · DE441 RMS = 24.3 mas"
@@ -159,3 +157,7 @@ Exhaustive multi-start 10-body DE441 exclusions with closed-form velocity bounds
 ## Discussion and Attribution
 
 Archival imaging originates from **CFHT/MegaCam (`568`)** CADC program **`08BO01`** (`SCL2243-0935`, PI **Mischa Schirmer**; Schirmer et al. 2011, 2013), calibrated to **Gaia DR3** and **Pan-STARRS1 DR2**. Original discovery of **`2019 SL235`** is credited to the **DEEP survey / CTIO DECam (`W84 0H`, `MPS 2056519`, `2019-09-29`)**. None of these five tracks were submitted live to MPC; all five `archcheck --strict-public` `0E/0W` ADES 2022 `568` PSVs are released openly with `verify.py` for community verification and follow-up (`05BL03` precovery of `SCL08A`).
+
+![Western-edge KBOs CFHT J224056-093307 (SCL08C) and CFHT J224058-092017 (SCL08D, with 4.04-sigma N3z hit) plus 2019 SL235 (with unseen 0.059″ N3z hit): multi-night cutouts, blank off-epoch references and Legacy DR10 panels, and 12.12-yr DE441 O-C residuals (94.7 / 92.1 mas RMS)](findings/assets/five-archival-cfht-megacam-kbos-scl2241-ecliptic-core/scl2241_scl08c_scl08d_2019sl235_cutouts.webp)
+
+![Full-CCD deg=2 Gaia DR3 WCS RMS across all 23 (epoch, CCD) pairs, 16-CCD (0.4078 deg²) empirical shift-and-stack completeness curves (30,000 MC trajectories, r_50 = 26.04, SHUF = 0 across 2.06e12 trials), and global DE441 exclusions with > 150 AU surface-density limits](findings/assets/five-archival-cfht-megacam-kbos-scl2241-ecliptic-core/scl2241_16ccd_wcs_completeness_limits.webp)

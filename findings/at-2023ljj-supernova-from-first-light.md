@@ -12,7 +12,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-24"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 120
@@ -100,6 +100,21 @@ known_check:
   sources: ["MIT list of TESS transients", "ASAS-SN", "Latest Supernovae (Rochester)", "BLAST", "WISeREP", "ESO archive", "Las Cumbres Observatory archive", "arXiv", "Zenodo", "Skydex"]
   result: "Known: the supernova (ASAS-SN, 22 June 2023), its host and redshift, and that it lay in TESS's view: the MIT list of TESS transients names it for sector 66, unclassified, but offers no light curve of it. We found no earlier type, spectrum, TESS light curve or date of first light. The Rochester list and BLAST give no type; WISeREP has no entry; the ESO and Las Cumbres archives hold no spectrum of it. arXiv titles and abstracts, Zenodo and Crossref do not name it, nor does the text of two papers that could: 307 Type Ia supernovae in TESS (arXiv:2307.11815, ends with sector 50) and the ASAS-SN Type Ia sample of 2014 to 2024 (arXiv:2602.00223, lists only those with a spectrum). Not on Skydex. NASA ADS full text (23 December 2026): no earlier report of this result under any of its names. Not reached: SIMBAD. Not checked: TNS itself (its entry is quoted by the lists above), the SALT archive, ATel, AstroNotes. Full log: findings/code/at-2023ljj-supernova-from-first-light/searches.json."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/at-2023ljj-supernova-from-first-light/atlas_nights.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Date (MJD)"
+    y_label: "Flux (µJy)"
+    series:
+    - label: "o"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[60067.106, 14.2], [60070.078, 27.2], [60071.358, 12.6], [60073.132, -18.9], [60077.348, -21.8], [60083.377, 13.2], [60106.042, -2.3], [60118.084, 805.2, 0.02], [60125.331, 921.9, 0.03], [60127.059, 946.2, 0.02], [60130.022, 873.5, 0.06], [60131.255, 702.9, 0.09], [60136.025, 520.5, 0.02], [60155.238, 379.7, 0.07], [60157.095, 302.7, 0.08], [60161.199, 255.0, 0.04], [60163.092, 194.5, 0.12], [60166.034, 197.0, 0.1], [60171.916, 82.0], [60175.116, 104.5, 0.27], [60179.129, 113.5, 0.09], [60180.906, 79.4], [60183.876, 83.0, 0.31], [60191.144, 99.4, 0.15], [60203.123, 54.0, 0.25], [60209.033, 147.9], [60215.126, 25.4], [60219.82, 22.8], [60227.1, 6.4]]
+    - label: "c"
+      color: "#c83232"
+      style: "points"
+      points: [[60065.411, -14.1], [60085.128, -20.7], [60091.06, -16.4], [60113.363, 262.3, 0.09], [60139.022, 473.2, 0.01], [60141.987, 387.9, 0.02], [60147.997, 279.2, 0.05], [60167.154, 111.6, 0.07], [60179.208, 69.5, 0.19], [60201.877, 32.1, 0.24], [60204.871, 31.3, 0.24], [60221.088, 7.0]]
 ---
 
 ## Plain-language summary

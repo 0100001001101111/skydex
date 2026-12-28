@@ -14,37 +14,16 @@ discovered_date: "2026-12-16"
 viewer: sky-cutout
 
 images:
-  cutout: "findings/assets/decam-deep-hdu31-38/kbo0010.webp"
-  cutout_label: "KBO0010 (N1) · DECam VR 69-frame shifted coadd · 2022-05-27 (N up, E left)"
   cutouts:
-    - src: "findings/assets/decam-deep-hdu31-38/kbo0010.webp"
-      label: "KBO0010 (N1, KBO) · 2.74\"/hr · 69f S/N = 12.92 (z_cal = 8.55)"
-    - src: "findings/assets/decam-deep-hdu31-38/kbo0011.webp"
-      label: "KBO0011 (N6, KBO) · 2.74\"/hr · 69f S/N = 10.39 (z_cal = 6.30)"
-    - src: "findings/assets/decam-deep-hdu31-38/mba0052.webp"
-      label: "MBA0052 (N1, MBA) · 24.23\"/hr · 69f S/N = 9.03 (z_cal = 7.44)"
-    - src: "findings/assets/decam-deep-hdu31-38/mba0053.webp"
-      label: "MBA0053 (N2, MBA) · 24.18\"/hr · 69f S/N = 11.71 (z_cal = 11.63)"
-    - src: "findings/assets/decam-deep-hdu31-38/mba0054.webp"
-      label: "MBA0054 (N5, MBA) · 24.00\"/hr · 69f S/N = 10.50 (z_cal = 8.63)"
-    - src: "findings/assets/decam-deep-hdu31-38/mba0055.webp"
-      label: "MBA0055 (N5, MBA) · 24.08\"/hr · 69f S/N = 10.52 (z_cal = 8.07)"
-    - src: "findings/assets/decam-deep-hdu31-38/mba0056.webp"
-      label: "MBA0056 (N6, MBA) · 27.91\"/hr · 69f S/N = 8.21 (z_cal = 5.28)"
-    - src: "findings/assets/decam-deep-hdu31-38/mba0057.webp"
-      label: "MBA0057 (N6, MBA) · 26.10\"/hr · 69f S/N = 7.49 (z_cal = 5.77)"
-    - src: "findings/assets/decam-deep-hdu31-38/mba0058.webp"
-      label: "MBA0058 (N7, MBA) · 23.92\"/hr · 69f S/N = 9.67 (z_cal = 6.10)"
-    - src: "findings/assets/decam-deep-hdu31-38/mba0059.webp"
-      label: "MBA0059 (N7, MBA) · 23.99\"/hr · 69f S/N = 13.18 (z_cal = 10.88)"
-    - src: "findings/assets/decam-deep-hdu31-38/mba0060.webp"
-      label: "MBA0060 (N7, MBA) · 23.89\"/hr · 69f S/N = 9.82 (z_cal = 8.41)"
+  - src: "findings/assets/decam-deep-hdu31-38-batch/preview-stamp.webp"
+    label: "First panel: KBO0010 (N1, KBO) · 2.74\"/hr · 69f S/N = 12.92 (z_cal = 8.55)"
+    crosshair: false
   fov_arcsec: 16
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: '4" (DECam VR, N up, E left)'
-  figure: null
-  figure_caption: null
+  scale_label: "4\" (DECam VR, N up, E left)"
+  figure: "findings/assets/decam-deep-hdu31-38/kbo0010.webp"
+  figure_caption: "KBO0010 (N1, KBO) · 2.74\"/hr · 69f S/N = 12.92 (z_cal = 8.55)"
 
 coords:
   ra_deg: 213.906970
@@ -115,3 +94,23 @@ reported_to: "not yet"
 
 ## Evidence
 All 11 candidates pass the 69-frame discovery-disjoint Gate A/B verification (`Z_cal = 5.28–11.63`, `min Z_LOBO = 4.13–9.64`) across five clean DECam CCDs (`N1, N2, N5, N6, N7`; artifact-contaminated `S7`, `N3`, and `N4` excluded) and have zero matches in JPL `sb_ident.api` (`V <= 28`). Published to Skydex ahead of MPC submission per the 11 Dec 2026 MPC archival queue policy.
+
+![KBO0011 (N6, KBO) · 2.74"/hr · 69f S/N = 10.39 (z_cal = 6.30)](findings/assets/decam-deep-hdu31-38/kbo0011.webp)
+
+![MBA0052 (N1, MBA) · 24.23"/hr · 69f S/N = 9.03 (z_cal = 7.44)](findings/assets/decam-deep-hdu31-38/mba0052.webp)
+
+![MBA0053 (N2, MBA) · 24.18"/hr · 69f S/N = 11.71 (z_cal = 11.63)](findings/assets/decam-deep-hdu31-38/mba0053.webp)
+
+![MBA0054 (N5, MBA) · 24.00"/hr · 69f S/N = 10.50 (z_cal = 8.63)](findings/assets/decam-deep-hdu31-38/mba0054.webp)
+
+![MBA0055 (N5, MBA) · 24.08"/hr · 69f S/N = 10.52 (z_cal = 8.07)](findings/assets/decam-deep-hdu31-38/mba0055.webp)
+
+![MBA0056 (N6, MBA) · 27.91"/hr · 69f S/N = 8.21 (z_cal = 5.28)](findings/assets/decam-deep-hdu31-38/mba0056.webp)
+
+![MBA0057 (N6, MBA) · 26.10"/hr · 69f S/N = 7.49 (z_cal = 5.77)](findings/assets/decam-deep-hdu31-38/mba0057.webp)
+
+![MBA0058 (N7, MBA) · 23.92"/hr · 69f S/N = 9.67 (z_cal = 6.10)](findings/assets/decam-deep-hdu31-38/mba0058.webp)
+
+![MBA0059 (N7, MBA) · 23.99"/hr · 69f S/N = 13.18 (z_cal = 10.88)](findings/assets/decam-deep-hdu31-38/mba0059.webp)
+
+![MBA0060 (N7, MBA) · 23.89"/hr · 69f S/N = 9.82 (z_cal = 8.41)](findings/assets/decam-deep-hdu31-38/mba0060.webp)

@@ -25,14 +25,15 @@ discovered_date: '2026-12-13'
 viewer: figure
 images:
   cutouts:
-    - src: findings/assets/roman-gaia-dr4-high-pm-sources-and-anomaly-search/stamp-1049-108323.png
-      caption: 'COSMOS rid 108323 (F158 13.76, saturated) in F158 L3 coadds of two visits. Saturated core centred on the catalogue cross (red). DR4 PM 111 mas/yr, parallax 11.22 mas (S/N 328).'
-    - src: findings/assets/roman-gaia-dr4-high-pm-sources-and-anomaly-search/stamp-1084-8227.png
-      caption: 'PFAC rid 8227 (F158 14.24, single visit) in its F158 visit coadd: centred saturated stellar PSF. DR4 PM 187 mas/yr, parallax 16.29 mas (S/N 496). The source is 28.9 arcsec from the nearest known latent-image sky position.'
-    - src: findings/assets/roman-gaia-dr4-high-pm-sources-and-anomaly-search/stamp-1084-12816.png
-      caption: 'PFAC rid 12816, the surviving long-baseline anomaly candidate (F158 19.59), in its single F158 visit coadd: clean stellar PSF at the cross. Its Gaia DR4 catalogue position is 0.19 arcsec away but the PM-propagated position misses by 1.13 arcsec.'
-  figure: findings/assets/roman-gaia-dr4-high-pm-sources-and-anomaly-search/fig_counts.png
-  figure_caption: 'Real (blue) vs mean shifted-control (orange) counts per field for (a) high-PM matches and (b) long-baseline anomaly passers under the frozen cuts. High-PM is a clean real excess (22 vs 0); long-baseline passers show no excess (7 real vs ~35-290 shifted, the shifted pool being dominated by chance neighbours) - hence per-object pixel disposition below.'
+  - src: "findings/assets/roman-gaia-dr4-high-pm-sources-and-anomaly-search/preview-stamp.webp"
+    label: "First panel of the author's image grid"
+    crosshair: false
+  - src: "findings/assets/roman-gaia-dr4-high-pm-sources-and-anomaly-search/stamp-1084-8227.png"
+    caption: "PFAC rid 8227 (F158 14.24, single visit) in its F158 visit coadd: centred saturated stellar PSF. DR4 PM 187 mas/yr, parallax 16.29 mas (S/N 496). The source is 28.9 arcsec from the nearest known latent-image sky position."
+  - src: "findings/assets/roman-gaia-dr4-high-pm-sources-and-anomaly-search/stamp-1084-12816.png"
+    caption: "PFAC rid 12816, the surviving long-baseline anomaly candidate (F158 19.59), in its single F158 visit coadd: clean stellar PSF at the cross. Its Gaia DR4 catalogue position is 0.19 arcsec away but the PM-propagated position misses by 1.13 arcsec."
+  figure: "findings/assets/roman-gaia-dr4-high-pm-sources-and-anomaly-search/fig_counts.png"
+  figure_caption: "Real (blue) vs mean shifted-control (orange) counts per field for (a) high-PM matches and (b) long-baseline anomaly passers under the frozen cuts. High-PM is a clean real excess (22 vs 0); long-baseline passers show no excess (7 real vs ~35-290 shifted, the shifted pool being dominated by chance neighbours) - hence per-object pixel disposition below."
 coords:
   ra_deg: null
   dec_deg: null
@@ -94,3 +95,5 @@ Latent-image statement: the 1049/1062 claimed sources rest on >=14 exposures in 
 
 ## What is not claimed
 The DR4 proper motions of the 13 high-PM objects are Gaia's published measurements; the novelty is confined to their identification as Roman sources absent from the Roman pm-search lists and Skydex tables. Parallax distances are 1000/parallax arithmetic for S/N>=3 rows (Lutz-Kelker caveat applies). Rid 12816 is listed as a long-baseline inconsistency candidate only: spurious faint-source DR4 astrometry is at least as plausible as changed motion, and only a second Roman epoch or epoch astrometry can separate them. Sources present only in gaiadr4.all_source_astrometry (not queried for boxes; Barnard is absent from its top-50 cone return) are not covered. Not checked: SIMBAD per-object (Skydex index + pm lists used), gaia4new parallel DR4-vs-DR3 results (in progress; overlap to be flagged by the coordinator).
+
+![Figure from the original submission](findings/assets/roman-gaia-dr4-high-pm-sources-and-anomaly-search/stamp-1049-108323.png)

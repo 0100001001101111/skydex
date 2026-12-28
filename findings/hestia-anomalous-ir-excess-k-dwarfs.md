@@ -14,18 +14,20 @@ discovered_date: "2026-12-10"
 viewer: figure
 images:
   cutouts:
-  - src: findings/assets/hestia-anomalous-ir-excess-k-dwarfs/hestia1_legacy.webp
+  - src: "findings/assets/hestia-anomalous-ir-excess-k-dwarfs/preview-stamp.webp"
+    label: "DSS2 color, 67 arcsec across (N up, E left, about 1991)"
+    crosshair: false
+  - src: "findings/assets/hestia-anomalous-ir-excess-k-dwarfs/hestia1_legacy.webp"
     label: "Hestia-1 · Legacy Surveys DR10 grz · 67″ (co-moving companion 5.5″ to the east)"
-  - src: findings/assets/hestia-anomalous-ir-excess-k-dwarfs/hestia1_unwise.webp
+  - src: "findings/assets/hestia-anomalous-ir-excess-k-dwarfs/hestia1_unwise.webp"
     label: "Hestia-1 · unWISE W1/W2 (neo7) · 132″"
-  - src: findings/assets/hestia-anomalous-ir-excess-k-dwarfs/hestia2_legacy.webp
+  - src: "findings/assets/hestia-anomalous-ir-excess-k-dwarfs/hestia2_legacy.webp"
     label: "Hestia-2 · Legacy Surveys DR10 grz · 67″"
-  - src: findings/assets/hestia-anomalous-ir-excess-k-dwarfs/hestia2_unwise.webp
+  - src: "findings/assets/hestia-anomalous-ir-excess-k-dwarfs/hestia2_unwise.webp"
     label: "Hestia-2 · unWISE W1/W2 (neo7) · 132″"
-  cutout_label: "Legacy Surveys DR10 (67″) and unWISE neo7 (132″) cutouts, north up, east left"
   fov_arcsec: 67
   scale_label: "Legacy 67″ (≈10,000 au at 151 pc); unWISE 132″"
-  figure: findings/assets/hestia-anomalous-ir-excess-k-dwarfs/figure.webp
+  figure: "findings/assets/hestia-anomalous-ir-excess-k-dwarfs/figure.webp"
   figure_caption: "Left: ZTF g/r light curve of Hestia-1 (catflags = 0), irregular dips up to ~1 mag. Right: SPHEREx DR1+QR3 spectrum of Hestia-2 divided by a colour-matched photospheric template, a smooth excess rising from ~2 µm (shaded: 4.65 µm Pfβ/CO window). Both panels are measured data."
 coords:
   ra_deg: 68.153667

@@ -19,20 +19,15 @@ discovered_date: "2026-12-24"
 viewer: figure
 coords: null
 images:
-  figure: findings/assets/multi-mission-archival-space-surveys/hero_multi_mission_synthesis.webp
+  cutouts:
+  - src: "findings/assets/multi-mission-archival-space-surveys/spherex_h2_snrs_radio_rims.webp"
+    label: "Six clear projected H₂ S(9) and S(11) alignments with radio contours and marked peaks"
+  - src: "findings/assets/multi-mission-archival-space-surveys/spherex_lotss_pah_and_geiger.webp"
+    label: "Galaxy scale lengths and exploratory GOES fluence during the November 2025 particle event"
+  figure: "findings/assets/multi-mission-archival-space-surveys/hero_multi_mission_synthesis.webp"
   figure_caption: "LASCO nova positions and difference image, a 48-hour proton flux record, NGC 3556 and the rim of G82.2+5.3."
   crosshair: false
-  cutout_label: "Four archival measurements"
   scale_label: "Angular scales and time intervals are local to each panel"
-  cutouts:
-    - src: findings/assets/multi-mission-archival-space-surveys/hero_multi_mission_synthesis.webp
-      label: "Three known novae in orange, GOES proton flux, NGC 3556 and projected H₂ in G82.2+5.3"
-    - src: findings/assets/multi-mission-archival-space-surveys/soho_lasco_30yr_novae.webp
-      label: "SOHO LASCO C3 difference images, forced light curves and injection recovery by December season"
-    - src: findings/assets/multi-mission-archival-space-surveys/spherex_h2_snrs_radio_rims.webp
-      label: "Six clear projected H₂ S(9) and S(11) alignments with radio contours and marked peaks"
-    - src: findings/assets/multi-mission-archival-space-surveys/spherex_lotss_pah_and_geiger.webp
-      label: "Galaxy scale lengths and exploratory GOES fluence during the November 2025 particle event"
 summary_rows:
   - label: SOHO LASCO C3
     value: "3 known novae, 0 uncatalogued"
@@ -120,3 +115,5 @@ All five LASCO validation gates passed, including blind recovery of V5558 Sgr an
 ## Discussion
 
 The detector comparisons cannot determine shielding, and projected radio profiles alone cannot establish a vertical halo scale. The six alignments merit follow-up (descriptive paired sign test, p = 0.03125), but automated literature screening could not retrieve eight historical articles behind possible paywalls, leaving priority unresolved. Radial velocities and excitation-sensitive line ratios across the rims and adjacent clouds are needed to distinguish shock heating from unrelated gas along the line of sight.
+
+![SOHO LASCO C3 difference images, forced light curves and injection recovery by December season](findings/assets/multi-mission-archival-space-surveys/soho_lasco_30yr_novae.webp)

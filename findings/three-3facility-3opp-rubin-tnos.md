@@ -33,9 +33,11 @@ identifiers:
   - "K26G27U"
   - "RL021WM"
 images:
-  cutout: findings/assets/three-3facility-3opp-rubin-tnos/hero.webp
-  cutout_label: "Raw archival CFHT (568) and DECam (W84) pixel recoveries versus blank Legacy Survey DR10 sky (18″ × 18″, N-up, E-left)"
-  figure: findings/assets/three-3facility-3opp-rubin-tnos/orbits.webp
+  cutouts:
+  - src: "findings/assets/three-3facility-3opp-rubin-tnos/preview-stamp.webp"
+    label: "First panel: Raw archival CFHT (568) and DECam (W84) pixel recoveries versus blank Legacy Survey DR10 sky (18″ × 18″, N-up, E-left)"
+    crosshair: false
+  figure: "findings/assets/three-3facility-3opp-rubin-tnos/orbits.webp"
   figure_label: "Barycentric (a, q), (a, i), and 10-body astrometric residuals across all five observatories (77 observations)"
   crosshair: false
   fov_arcsec: 18
@@ -176,3 +178,5 @@ On 2025 OT342, three 2022 CFHT frames (18.9–21.4σ, 0/814 mag-gated nulls) and
 ## Discussion
 
 Two 2024-08-22 DECam frames of 2025 OT342 had shallower transparency (3.8σ, 6.7σ), though bracketing 13.1σ and 15.5σ nights anchor 2024 firmly. Rough historical survey magnitudes on 2016 T09 (+1.06 mag) and 2001 695 (+0.93 mag) plus up to 0.26″ pre-Gaia astrometric scatter on 2001 695 are resolved by the Gaia-calibrated DECam middle oppositions. Formal MPC submission and multi-Myr resonant integrations (near the 2:1 Neptune resonance for 2025 OT342 and 2026 DJ69) are the next steps.
+
+![Raw archival CFHT (568) and DECam (W84) pixel recoveries versus blank Legacy Survey DR10 sky (18″ × 18″, N-up, E-left)](findings/assets/three-3facility-3opp-rubin-tnos/hero.webp)

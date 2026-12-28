@@ -29,7 +29,7 @@ summary_rows:
 - label: ZTF r
   value: 75.01432 min
   dim: 332 measurements
-viewer: figure
+viewer: data-plot
 images:
   figure: findings/assets/cdds32-b-75-minute-dips/folds.webp
   figure_caption: The same observations folded at 75.014 and 150.029 minutes. Lines join bin medians. Each band has its own phase origin.
@@ -62,6 +62,18 @@ known_check:
   - Reindl et al. 2026, introduction
   result: SDSS J135713.14-065913.7 is a known eclipsing pair of hot subdwarfs. The earlier K2 work already identified the half-period signal.
 reported_to: not yet
+viewer_data:
+  # graph drawn from findings/code/cdds32-b-75-minute-dips/ztf.csv
+  plot:
+    mode: "phase"
+    x_label: "Phase (75.014-minute cycle)"
+    y_label: "Magnitude"
+    invert_y: true
+    series:
+    - label: "ZTF r (binned)"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[-0.47892465, 19.8107, 0.0495], [-0.42060975, 19.8131, 0.0215], [-0.37189895, 19.8156, 0.0351], [-0.31902406, 19.8377, 0.0565], [-0.27625362, 19.8754, 0.0365], [-0.22273227, 19.9232, 0.0189], [-0.1768653, 20.086, 0.0627], [-0.12655948, 20.172, 0.0546], [-0.076378976, 20.0822, 0.0358], [-0.027797213, 19.9226, 0.0399], [0.015433854, 19.8713, 0.0426], [0.069408394, 19.7591, 0.0771], [0.12868501, 19.8182, 0.0409], [0.17365927, 19.8298, 0.0247], [0.21945981, 19.8549, 0.0317], [0.27389874, 19.8657, 0.0634], [0.32457129, 19.8087, 0.0421], [0.36811367, 19.8156, 0.0409], [0.41830999, 19.7897, 0.0309], [0.46820016, 19.7866, 0.0409]]
 ---
 ## Plain-language summary
 

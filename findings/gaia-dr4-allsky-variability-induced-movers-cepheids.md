@@ -18,18 +18,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/gaia-dr4-allsky-variability-induced-movers-cepheids/fig2_allsky_vim_populations.webp
+  figure: "findings/assets/gaia-dr4-allsky-variability-induced-movers-cepheids/fig2_allsky_vim_populations.webp"
   figure_caption: "All-sky Gaia DR4 Gold VIM atlas (21,387 vs. 3,775 published nss_vim_fl), CMD, sensitivity plane, and 5-gate veto funnel."
   crosshair: false
   scale_label: "All-sky Gaia DR4 (1,788/1,788 regions · 77.33M stars)"
-  cutout_label: "All-sky VIM atlas, blind control & null calibration, and per-transit wobble proof gallery"
-  cutouts:
-    - src: findings/assets/gaia-dr4-allsky-variability-induced-movers-cepheids/fig2_allsky_vim_populations.webp
-      label: "All-sky Gold VIM atlas (N=21,387), CMD, sensitivity plane, and 5.67x veto funnel vs. nss_vim_fl"
-    - src: findings/assets/gaia-dr4-allsky-variability-induced-movers-cepheids/fig1_vim_control_calibration.webp
-      label: "Blind VIMF control calibration (r=0.9977/0.9989), |D|>=3|c_AL| gate, 2psi/3psi & BP-RP vetoes, 2.77e-6 null FP"
-    - src: findings/assets/gaia-dr4-allsky-variability-induced-movers-cepheids/fig3_top_vim_wobble_gallery.webp
-      label: "Per-transit sky-fixed wobble proof vs. flat chromatic controls for 6 visually verified unresolved Gold VIMs"
 coords: null
 identifiers:
   - "Gaia DR4 EpochAstrometryGoldenSample & EpochPhotometry (77,326,234 stars)"
@@ -112,3 +104,7 @@ Cross-matching `19,339` Gaia DR4 Cepheids identifies **`50` non-`nss_vim_fl` Gol
 
 ## Discussion
 Three caveats bound interpretation. First, VIM measures the product `|D| = (F_2 / F_ref) rho` rather than separation `rho` and flux ratio independently, and chance alignments below Gaia's `~0.6"–1.0"` resolution remain possible in crowded Galactic-plane or Magellanic fields (notably `8/50` Cepheids have a Gaia neighbor within `1.5"` and `26/50` within `3.0"`, and one strictly new candidate, `5616332130862313600`, is cross-listed in VSX as `OGLE-GD-RRLYR-00329`). Second, in the deeper MAST Pan-STARRS DR2 audit (`0.45"–3.0"`, `Dec > -30°`), MAST rate-limiting truncated queries after `36/154` targets (`20/36 = 55.6%` zero PS1 neighbor, `18/36 = 50.0%` zero Gaia+PS1 neighbor; `TOP-VIM-2` was individually verified isolated), leaving faint `G > 21` blends untested for the remaining `118` northern targets and southern fields. Third, compact bundled tables in `findings/code/` retain the `267` neighbor-vetted Gold VIMs, `50` Cepheid VIMs, and `6` visually verified showcase targets rather than the full `21,387`-row catalog. High-contrast adaptive optics or speckle imaging along the measured VIM position angle (`PA_D`) and Gaia DR5 `10.5`-yr epoch astrometry will directly resolve these companions and separate physical binaries from sub-arcsecond background blends.
+
+![Blind VIMF control calibration (r=0.9977/0.9989), |D|>=3|c_AL| gate, 2psi/3psi & BP-RP vetoes, 2.77e-6 null FP](findings/assets/gaia-dr4-allsky-variability-induced-movers-cepheids/fig1_vim_control_calibration.webp)
+
+![Per-transit sky-fixed wobble proof vs. flat chromatic controls for 6 visually verified unresolved Gold VIMs](findings/assets/gaia-dr4-allsky-variability-induced-movers-cepheids/fig3_top_vim_wobble_gallery.webp)

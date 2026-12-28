@@ -16,68 +16,55 @@ discovered_date: '2026-12-12'
 viewer: data-plot
 images:
   cutouts:
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/panel_01.webp
-    label: No. 1 · RUC J163550.6+750951.5 · F129 20.36 · best type T7.5 · Roman WFI, median of all exposures per filter · N up, E left, 4.4 arcsec per panel
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/panel_02.webp
-    label: No. 2 · RUC J222809.8-081417.9 · F129 20.55 · best type T4.5 · Roman WFI, median of all exposures per filter · N up, E left, 4.4 arcsec per panel
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/panel_03.webp
-    label: No. 3 · RUC J102709.1+093902.5 · F129 22.17 · best type T5.5 · Roman WFI, median of all exposures per filter · N up, E left, 4.4 arcsec per panel
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/panel_04.webp
-    label: No. 4 · RUC J210946.2-114823.0 · F129 22.27 · best type T4.5 · Roman WFI, median of all exposures per filter · N up, E left, 4.4 arcsec per panel
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/panel_05.webp
-    label: No. 5 · RUC J210412.9-071925.5 · F129 22.28 · best type T4.5 · Roman WFI, median of all exposures per filter · N up, E left, 4.4 arcsec per panel
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/panel_06.webp
-    label: No. 6 · RUC J151649.6-033615.7 · F129 22.48 · best type T3.5 · Roman WFI, median of all exposures per filter · N up, E left, 4.4 arcsec per panel
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/panel_07.webp
-    label: No. 7 · RUC J092200.3+265346.3 · F129 22.50 · best type T6 · Roman WFI, median of all exposures per filter · N up, E left, 4.4 arcsec per panel
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/panel_08.webp
-    label: No. 8 · RUC J211026.4-112906.6 · F129 22.55 · best type T5.5 · Roman WFI, median of all exposures per filter · N up, E left, 4.4 arcsec per panel
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/panel_09.webp
-    label: No. 9 · RUC J092225.1+264816.6 · F129 22.66 · best type T6.5 · Roman WFI, median of all exposures per filter · N up, E left, 4.4 arcsec per panel
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/panel_10.webp
-    label: No. 10 · RUC J155820.4+061712.1 · F129 22.70 · best type T6.5 · Roman WFI, median of all exposures per filter · N up, E left, 4.4 arcsec per panel
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/sheet_01.webp
-    label: Candidates no. 1 to 8 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/sheet_02.webp
-    label: Candidates no. 9 to 16 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/sheet_03.webp
-    label: Candidates no. 17 to 24 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/sheet_04.webp
-    label: Candidates no. 25 to 32 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/sheet_05.webp
-    label: Candidates no. 33 to 40 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/sheet_06.webp
-    label: Candidates no. 41 to 48 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/sheet_07.webp
-    label: Candidates no. 49 to 56 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/sheet_08.webp
-    label: Candidates no. 57 to 64 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/sheet_09.webp
-    label: Candidates no. 65 to 72 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/sheet_10.webp
-    label: Candidates no. 73 to 80 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/sheet_11.webp
-    label: Candidates no. 81 to 88 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/sheet_12.webp
-    label: Candidates no. 89 to 96 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/sheet_13.webp
-    label: Candidates no. 97 to 104 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/sheet_14.webp
-    label: Candidates no. 105 to 112 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/sheet_15.webp
-    label: Candidates no. 113 to 120 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/sheet_16.webp
-    label: Candidates no. 121 to 128 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/sheet_17.webp
-    label: Candidates no. 129 to 136 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/sheet_18.webp
-    label: Candidates no. 137 to 144 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell
-  - src: findings/assets/roman-wfi-t-dwarf-candidates/sheet_19.webp
-    label: Candidates no. 145 to 146 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell
-  cutout_label: Roman WFI commissioning images · grey scale inverted · ticks mark the catalogue position
+  - src: "findings/assets/roman-wfi-t-dwarf-candidates/panel_02.webp"
+    label: "No. 2 · RUC J222809.8-081417.9 · F129 20.55 · best type T4.5 · Roman WFI, median of all exposures per filter · N up, E left, 4.4 arcsec per panel"
+  - src: "findings/assets/roman-wfi-t-dwarf-candidates/panel_04.webp"
+    label: "No. 4 · RUC J210946.2-114823.0 · F129 22.27 · best type T4.5 · Roman WFI, median of all exposures per filter · N up, E left, 4.4 arcsec per panel"
+  - src: "findings/assets/roman-wfi-t-dwarf-candidates/panel_05.webp"
+    label: "No. 5 · RUC J210412.9-071925.5 · F129 22.28 · best type T4.5 · Roman WFI, median of all exposures per filter · N up, E left, 4.4 arcsec per panel"
+  - src: "findings/assets/roman-wfi-t-dwarf-candidates/panel_08.webp"
+    label: "No. 8 · RUC J211026.4-112906.6 · F129 22.55 · best type T5.5 · Roman WFI, median of all exposures per filter · N up, E left, 4.4 arcsec per panel"
+  - src: "findings/assets/roman-wfi-t-dwarf-candidates/sheet_01.webp"
+    label: "Candidates no. 1 to 8 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell"
+  - src: "findings/assets/roman-wfi-t-dwarf-candidates/sheet_02.webp"
+    label: "Candidates no. 9 to 16 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell"
+  - src: "findings/assets/roman-wfi-t-dwarf-candidates/sheet_03.webp"
+    label: "Candidates no. 17 to 24 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell"
+  - src: "findings/assets/roman-wfi-t-dwarf-candidates/sheet_04.webp"
+    label: "Candidates no. 25 to 32 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell"
+  - src: "findings/assets/roman-wfi-t-dwarf-candidates/sheet_05.webp"
+    label: "Candidates no. 33 to 40 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell"
+  - src: "findings/assets/roman-wfi-t-dwarf-candidates/sheet_06.webp"
+    label: "Candidates no. 41 to 48 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell"
+  - src: "findings/assets/roman-wfi-t-dwarf-candidates/sheet_07.webp"
+    label: "Candidates no. 49 to 56 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell"
+  - src: "findings/assets/roman-wfi-t-dwarf-candidates/sheet_08.webp"
+    label: "Candidates no. 57 to 64 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell"
+  - src: "findings/assets/roman-wfi-t-dwarf-candidates/sheet_09.webp"
+    label: "Candidates no. 65 to 72 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell"
+  - src: "findings/assets/roman-wfi-t-dwarf-candidates/sheet_10.webp"
+    label: "Candidates no. 73 to 80 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell"
+  - src: "findings/assets/roman-wfi-t-dwarf-candidates/sheet_11.webp"
+    label: "Candidates no. 81 to 88 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell"
+  - src: "findings/assets/roman-wfi-t-dwarf-candidates/sheet_12.webp"
+    label: "Candidates no. 89 to 96 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell"
+  - src: "findings/assets/roman-wfi-t-dwarf-candidates/sheet_13.webp"
+    label: "Candidates no. 97 to 104 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell"
+  - src: "findings/assets/roman-wfi-t-dwarf-candidates/sheet_14.webp"
+    label: "Candidates no. 105 to 112 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell"
+  - src: "findings/assets/roman-wfi-t-dwarf-candidates/sheet_15.webp"
+    label: "Candidates no. 113 to 120 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell"
+  - src: "findings/assets/roman-wfi-t-dwarf-candidates/sheet_16.webp"
+    label: "Candidates no. 121 to 128 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell"
+  - src: "findings/assets/roman-wfi-t-dwarf-candidates/sheet_17.webp"
+    label: "Candidates no. 129 to 136 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell"
+  - src: "findings/assets/roman-wfi-t-dwarf-candidates/sheet_18.webp"
+    label: "Candidates no. 137 to 144 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell"
   crosshair: false
   fov_arcsec: 4.4
-  scale_label: 4.4 arcsec per panel
+  scale_label: "4.4 arcsec per panel"
+  figure: "findings/assets/roman-wfi-t-dwarf-candidates/panel_01.webp"
+  figure_caption: "No. 1 · RUC J163550.6+750951.5 · F129 20.36 · best type T7.5 · Roman WFI, median of all exposures per filter · N up, E left, 4.4 arcsec per panel"
 coords:
   ra_deg: 248.961021
   dec_deg: 75.164297
@@ -2145,3 +2132,15 @@ Fields with a stage-A list only (no pixel stage, nothing claimed): program 1020 
 
 ## Corrections
 None yet.
+
+![No. 3 · RUC J102709.1+093902.5 · F129 22.17 · best type T5.5 · Roman WFI, median of all exposures per filter · N up, E left, 4.4 arcsec per panel](findings/assets/roman-wfi-t-dwarf-candidates/panel_03.webp)
+
+![No. 6 · RUC J151649.6-033615.7 · F129 22.48 · best type T3.5 · Roman WFI, median of all exposures per filter · N up, E left, 4.4 arcsec per panel](findings/assets/roman-wfi-t-dwarf-candidates/panel_06.webp)
+
+![No. 7 · RUC J092200.3+265346.3 · F129 22.50 · best type T6 · Roman WFI, median of all exposures per filter · N up, E left, 4.4 arcsec per panel](findings/assets/roman-wfi-t-dwarf-candidates/panel_07.webp)
+
+![No. 9 · RUC J092225.1+264816.6 · F129 22.66 · best type T6.5 · Roman WFI, median of all exposures per filter · N up, E left, 4.4 arcsec per panel](findings/assets/roman-wfi-t-dwarf-candidates/panel_09.webp)
+
+![No. 10 · RUC J155820.4+061712.1 · F129 22.70 · best type T6.5 · Roman WFI, median of all exposures per filter · N up, E left, 4.4 arcsec per panel](findings/assets/roman-wfi-t-dwarf-candidates/panel_10.webp)
+
+![Candidates no. 145 to 146 (one per row) · columns F062, F087, F106, F129, F158, F184; grey cell = filter not observed · N up, E left, 3.4 arcsec per cell](findings/assets/roman-wfi-t-dwarf-candidates/sheet_19.webp)

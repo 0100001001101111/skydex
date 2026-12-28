@@ -11,42 +11,41 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: figure
 images:
-  cutout: null
-  cutout_label: null
   cutouts:
-  - src: findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1049_artefact_150.0976_2.4310.webp
-    label: 'Program 1049 RA 150.0976 Dec +2.4310: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class artefact; verdict rejected_pixel_artefact'
-  - src: findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1049_compact-galaxy_can_150.2623_2.7452.webp
-    label: 'Program 1049 RA 150.2623 Dec +2.7452: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class compact-galaxy candidate; verdict known_object_match'
-  - src: findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1049_normal_galaxy_150.1821_2.1130.webp
-    label: 'Program 1049 RA 150.1821 Dec +2.1130: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class normal galaxy; verdict rejected_pixel_normal galaxy'
-  - src: findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1061_artefact_52.6699_-52.4973.webp
-    label: 'Program 1061 RA 52.6699 Dec -52.4973: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class artefact; verdict rejected_pixel_artefact'
-  - src: findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1061_compact-galaxy_can_52.5814_-52.3105.webp
-    label: 'Program 1061 RA 52.5814 Dec -52.3105: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class compact-galaxy candidate; verdict compact_pixel_unknown_pending_latent_test'
-  - src: findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1084_artefact_265.8458_72.9439.webp
-    label: 'Program 1084 RA 265.8458 Dec +72.9439: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class artefact; verdict rejected_pixel_artefact'
-  - src: findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1084_compact-galaxy_can_265.7492_72.9431.webp
-    label: 'Program 1084 RA 265.7492 Dec +72.9431: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class compact-galaxy candidate; verdict known_object_match'
-  - src: findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1084_compact-galaxy_can_265.8242_72.9465.webp
-    label: 'Program 1084 RA 265.8242 Dec +72.9465: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class compact-galaxy candidate; verdict SURVIVOR_compact_pixel_unknown_multi_date'
-  - src: findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1084_compact-galaxy_can_265.7154_72.9585.webp
-    label: 'Program 1084 RA 265.7154 Dec +72.9585: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class compact-galaxy candidate; verdict SURVIVOR_compact_pixel_unknown_multi_date'
-  - src: findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1084_compact-galaxy_can_265.7742_72.9678.webp
-    label: 'Program 1084 RA 265.7742 Dec +72.9678: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class compact-galaxy candidate; verdict SURVIVOR_compact_pixel_unknown_multi_date'
-  - src: findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1084_compact-galaxy_can_265.8521_72.9552.webp
-    label: 'Program 1084 RA 265.8521 Dec +72.9552: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class compact-galaxy candidate; verdict SURVIVOR_compact_pixel_unknown_multi_date'
-  - src: findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1084_compact-galaxy_can_265.7884_72.9610.webp
-    label: 'Program 1084 RA 265.7884 Dec +72.9610: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class compact-galaxy candidate; verdict SURVIVOR_compact_pixel_unknown_multi_date'
-  - src: findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1084_compact-galaxy_can_265.8415_72.9535.webp
-    label: 'Program 1084 RA 265.8415 Dec +72.9535: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class compact-galaxy candidate; verdict SURVIVOR_compact_pixel_unknown_multi_date'
+  - src: "findings/assets/roman-commissioning-compact-galaxy-search-limits/preview-stamp.webp"
+    label: "First panel: Program 1049 RA 150.0976 Dec +2.4310: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class artefact; verdict rejected_pixel_artefact"
+    crosshair: false
+  - src: "findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1049_compact-galaxy_can_150.2623_2.7452.webp"
+    label: "Program 1049 RA 150.2623 Dec +2.7452: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class compact-galaxy candidate; verdict known_object_match"
+  - src: "findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1049_normal_galaxy_150.1821_2.1130.webp"
+    label: "Program 1049 RA 150.1821 Dec +2.1130: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class normal galaxy; verdict rejected_pixel_normal galaxy"
+  - src: "findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1061_artefact_52.6699_-52.4973.webp"
+    label: "Program 1061 RA 52.6699 Dec -52.4973: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class artefact; verdict rejected_pixel_artefact"
+  - src: "findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1061_compact-galaxy_can_52.5814_-52.3105.webp"
+    label: "Program 1061 RA 52.5814 Dec -52.3105: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class compact-galaxy candidate; verdict compact_pixel_unknown_pending_latent_test"
+  - src: "findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1084_artefact_265.8458_72.9439.webp"
+    label: "Program 1084 RA 265.8458 Dec +72.9439: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class artefact; verdict rejected_pixel_artefact"
+  - src: "findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1084_compact-galaxy_can_265.7492_72.9431.webp"
+    label: "Program 1084 RA 265.7492 Dec +72.9431: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class compact-galaxy candidate; verdict known_object_match"
+  - src: "findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1084_compact-galaxy_can_265.8242_72.9465.webp"
+    label: "Program 1084 RA 265.8242 Dec +72.9465: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class compact-galaxy candidate; verdict SURVIVOR_compact_pixel_unknown_multi_date"
+  - src: "findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1084_compact-galaxy_can_265.7154_72.9585.webp"
+    label: "Program 1084 RA 265.7154 Dec +72.9585: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class compact-galaxy candidate; verdict SURVIVOR_compact_pixel_unknown_multi_date"
+  - src: "findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1084_compact-galaxy_can_265.7742_72.9678.webp"
+    label: "Program 1084 RA 265.7742 Dec +72.9678: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class compact-galaxy candidate; verdict SURVIVOR_compact_pixel_unknown_multi_date"
+  - src: "findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1084_compact-galaxy_can_265.8521_72.9552.webp"
+    label: "Program 1084 RA 265.8521 Dec +72.9552: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class compact-galaxy candidate; verdict SURVIVOR_compact_pixel_unknown_multi_date"
+  - src: "findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1084_compact-galaxy_can_265.7884_72.9610.webp"
+    label: "Program 1084 RA 265.7884 Dec +72.9610: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class compact-galaxy candidate; verdict SURVIVOR_compact_pixel_unknown_multi_date"
+  - src: "findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1084_compact-galaxy_can_265.8415_72.9535.webp"
+    label: "Program 1084 RA 265.8415 Dec +72.9535: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class compact-galaxy candidate; verdict SURVIVOR_compact_pixel_unknown_multi_date"
   crosshair: false
   fov_arcsec: 6.1
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: about 6 arcsec across
-  figure: findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1084_compact-galaxy_can_265.8242_72.9465.webp
-  figure_caption: 'Program 1084 tentative candidate at RA 265.824234, Dec +72.946498 in the Roman L3 F158 coadd: resolved fuzzy profile (growth 2.17 against star median 1.33), red cross at the catalogue position, circles at 0.2, 0.4 and 1.0 arcsec'
+  scale_label: "about 6 arcsec across"
+  figure: "findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1084_compact-galaxy_can_265.8242_72.9465.webp"
+  figure_caption: "Program 1084 tentative candidate at RA 265.824234, Dec +72.946498 in the Roman L3 F158 coadd: resolved fuzzy profile (growth 2.17 against star median 1.33), red cross at the catalogue position, circles at 0.2, 0.4 and 1.0 arcsec"
 coords:
   ra_deg: null
   dec_deg: null
@@ -142,3 +141,4 @@ Catalogue-level only, as frozen: no pixel-level injection through the L4 extract
 
 The attached code bundle contains the master builders, the v2 selection with its three controls, the environment and cluster-redshift (A3) steps, the batched SIMBAD/NED/Skydex known-object checker, the pixel verification script, the verdict merger, the figure converter and this entry generator, plus the rules file with Amendments A1-A4 and the output tables (selection/control counts per field, A3 counts, known-match counts, pixel classes, verdicts, the 10 tentative 1084 candidates and the pending-latent 1061 count). `run_all.sh` lists the commands in order. L3 coadd images are not bundled; the pixel script range-reads only the needed sky cells from the public bucket. One stamp file collided in naming (712 stamp files for 713 passers); the pixel table has all 713 rows.
 
+![Program 1049 RA 150.0976 Dec +2.4310: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class artefact; verdict rejected_pixel_artefact](findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1049_artefact_150.0976_2.4310.webp)

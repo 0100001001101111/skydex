@@ -11,20 +11,13 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-cosmos-edfs-resolved-clump-search-limits/1062_k0.webp
-    label: 'Strongest 1062 candidate (RA 58.45511, Dec -49.34469, R=120 arcsec, S=13.4): the aperture lies mostly in a coverage void between sky cells; red circles are colour-slice point sources, cyan other point sources, yellow the aperture. Classed coverage artefact'
-  - src: findings/assets/roman-cosmos-edfs-resolved-clump-search-limits/1049_k0.webp
-    label: 'Sole 1049 candidate (RA 150.08728, Dec +2.22120, R=60 arcsec, S=8.3): 63 arcsec from the known cluster XMMXCS J100012.3+021246.7 (wave-1 cluster list); extended galaxies are visible in the aperture. Classed galaxy cluster/projection, known-cluster excluded'
   crosshair: false
   fov_arcsec: 480
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: 480 arcsec across
-  figure: null
-  figure_caption: null
+  scale_label: "480 arcsec across"
+  figure: "findings/assets/roman-cosmos-edfs-resolved-clump-search-limits/1062_k0.webp"
+  figure_caption: "Strongest 1062 candidate (RA 58.45511, Dec -49.34469, R=120 arcsec, S=13.4): the aperture lies mostly in a coverage void between sky cells; red circles are colour-slice point sources, cyan other point sources, yellow the aperture. Classed coverage artefact"
 coords:
   ra_deg: null
   dec_deg: null
@@ -128,3 +121,5 @@ Cached inputs are read-only (`work/muse_streams/linked/`, `work/highz/cat/`); th
 
 ## Not checked / failed
 NED cluster catalogues and redMaPPer/SPT/ACT cross-checks beyond SIMBAD ClG: NOT CHECKED. Pixel completeness of injected clumps: NOT MEASURED (catalogue-level only). The morphology point-source cuts at S/N 5-8 are noisy for individual faint sources; the sample is a statistical one. Two early pixel renders used a wrong pixel scale (0.055 vs 0.11 arcsec/pixel) and were discarded and rerendered before any classification (RULES amendments A2-A3).
+
+![Sole 1049 candidate (RA 150.08728, Dec +2.22120, R=60 arcsec, S=8.3): 63 arcsec from the known cluster XMMXCS J100012.3+021246.7 (wave-1 cluster list); extended galaxies are visible in the aperture. Classed galaxy cluster/projection, known-cluster excluded](findings/assets/roman-cosmos-edfs-resolved-clump-search-limits/1049_k0.webp)

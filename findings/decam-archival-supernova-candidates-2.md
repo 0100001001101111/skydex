@@ -17,7 +17,7 @@ uat:
 moving: false
 discoverer: "Derek Gathright (@derek), with Claude (Anthropic)"
 discovered_date: "2026-12-23"
-viewer: figure
+viewer: data-plot
 
 images:
   figure: findings/assets/decam-archival-supernova-candidates-2/wall_of_264.webp
@@ -95,7 +95,30 @@ summary_rows:
     value: "54 of 264, z = 0.02 to 0.47"
     dim: "neighbour galaxies: 48 from SPHEREx images, 6 published (LCRS and others, through NED); 24 more measured without a clear answer"
 
-viewer_data: {}
+viewer_data:
+  # graph drawn from findings/code/decam-archival-supernova-candidates-2/photometry_counted.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Date (MJD)"
+    y_label: "Flux (nanomaggies)"
+    y_ref: 0
+    series:
+    - label: "DGB02-009, g"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[56568.335, 8.8554, 0.0951], [56569.314, 8.7892, 0.0888], [56576.265, 6.5799, 0.074], [56593.09, 5.7433, 0.089], [57629.332, 0.0065, 0.0601], [57719.205, 0.0264, 0.0687], [58099.117, -0.0953, 0.0814], [58452.152, 0.02, 0.054]]
+    - label: "r"
+      color: "#c83232"
+      style: "points"
+      points: [[56576.266, 8.4002, 0.0834], [56577.261, 7.6886, 0.0979], [56628.181, 6.9882, 0.0914], [56655.114, 2.6722, 0.0803], [57629.33, -0.0204, 0.0651], [57743.09, -0.0407, 0.0658], [58452.148, 0.0338, 0.0606], [58452.151, 0.0514, 0.0626]]
+    - label: "z"
+      color: "#d97706"
+      style: "points"
+      points: [[56608.196, 10.8538, 0.249], [56617.228, 11.4, 0.219], [56671.069, 3.1614, 0.273], [57374.141, 0.3842, 0.197], [57729.13, -0.0587, 0.169], [58081.084, -0.1824, 0.217], [58084.035, -0.2187, 0.191]]
+    - label: "i"
+      color: "#047857"
+      style: "points"
+      points: [[57374.159, 0.0922, 0.134], [57758.101, -0.1438, 0.147], [57762.09, 0.0131, 0.172], [58438.19, -0.0011, 0.129]]
 
 reproduce:
   command: "python3 findings/code/decam-archival-supernova-candidates-2/analyze.py"

@@ -29,7 +29,7 @@ summary_rows:
   - label: Earlier observations
     value: 6 nights
     dim: 12 Pan-STARRS r measurements from 2010 to 2013
-viewer: figure
+viewer: data-plot
 images:
   fov_arcsec: 45
   survey: auto
@@ -65,6 +65,22 @@ known_check:
     - Skydex public index and GitHub pull request search
   result: Gaia DR4 already flags this source as variable. Its LS feature gives 1.2385972 cycles per day. No match appeared within 6 arcsec in the listed external catalogs. SIMBAD was unavailable. Other names and batch tables may contain earlier reports. No priority claim.
 reported_to: not yet
+viewer_data:
+  # graph drawn from findings/code/j1738-109-minute-modulation/ztf.csv
+  plot:
+    mode: "phase"
+    x_label: "Phase of the 109.20-minute cycle"
+    y_label: "ZTF brightness (mag)"
+    invert_y: true
+    series:
+    - label: "ZTF r (binned)"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[-0.47694684, 20.5098, 0.0256], [-0.42423351, 20.4739, 0.0289], [-0.37237014, 20.3848, 0.0226], [-0.32489865, 20.2982, 0.0243], [-0.27278023, 20.3148, 0.0227], [-0.22474203, 20.2648, 0.0228], [-0.1759246, 20.265, 0.0231], [-0.12439492, 20.3394, 0.0295], [-0.073556409, 20.3851, 0.0272], [-0.027483965, 20.4408, 0.0276], [0.025222224, 20.4803, 0.0273], [0.075427039, 20.6198, 0.0328], [0.12500201, 20.6248, 0.0396], [0.17958416, 20.666, 0.0319], [0.22331276, 20.684, 0.0431], [0.27657229, 20.6994, 0.0343], [0.32410277, 20.7047, 0.0371], [0.37979672, 20.6812, 0.0321], [0.42716776, 20.6285, 0.0313], [0.47422505, 20.5474, 0.0324]]
+    - label: "ZTF g (binned)"
+      color: "#c83232"
+      style: "points"
+      points: [[-0.47400309, 20.2368, 0.0258], [-0.41805509, 20.2189, 0.031], [-0.36798084, 20.1499, 0.0298], [-0.32185627, 20.1422, 0.0282], [-0.26980214, 20.044, 0.0411], [-0.22230242, 20.1376, 0.03], [-0.17423086, 20.1042, 0.0323], [-0.12783406, 20.0919, 0.0398], [-0.075180277, 20.2009, 0.0312], [-0.029518386, 20.1574, 0.0391], [0.027155067, 20.2054, 0.064], [0.079907038, 20.2996, 0.047], [0.13019524, 20.3049, 0.0407], [0.17668979, 20.3351, 0.0399], [0.2284273, 20.2733, 0.0322], [0.27359298, 20.3124, 0.0381], [0.32631029, 20.272, 0.0411], [0.37647843, 20.2973, 0.0338], [0.42935525, 20.2612, 0.0417], [0.47809487, 20.2436, 0.0297]]
 ---
 ## Plain-language summary
 

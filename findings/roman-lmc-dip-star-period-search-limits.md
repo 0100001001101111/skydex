@@ -11,20 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-lmc-dip-star-period-search-limits/injection_recovery.png
-    label: 'Eclipse injection recovery against injected period (depth 0.08 and 0.25, 40 trials each) through the identical BLS grid and frozen passer on scrambled dip-star curves. At most periods the precise-period recovery is low because the two-date cadence usually samples one eclipse or a gap-aliased train.'
-  - src: findings/assets/roman-lmc-dip-star-period-search-limits/exclusion_and_passers.png
-    label: 'Left: per-period-bin fractions of star-periods excluded by a covered predicted primary eclipse that is absent in the data (blue) versus unconstrained because every predicted primary falls in the 12.3 d gap or outside the windows (grey). Right: frozen passer counts, real versus scrambled and inverted controls.'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-lmc-dip-star-period-search-limits/injection_recovery.png"
+  figure_caption: "Eclipse injection recovery against injected period (depth 0.08 and 0.25, 40 trials each) through the identical BLS grid and frozen passer on scrambled dip-star curves. At most periods the precise-period recovery is low because the two-date cadence usually samples one eclipse or a gap-aliased train."
 coords:
   ra_deg: null
   dec_deg: null
@@ -127,3 +120,5 @@ High confidence in the passer counts and exclusion fractions as statements about
 
 - Which of the unconstrained periods for the single-event stars are populated in truth? A third Roman epoch separated by days, or the OGLE light curves for the catalogued subset, would break the alias ladders quantified here.
 - For the multi-event date-B stars (210 with two events, 4 with three in the PR540 table), does the event spacing ladder P=(t2-t1)/k or /(k+0.5) intersect the exclusion map in a single surviving period once date A is included at the same tolerance used here?
+
+![Left: per-period-bin fractions of star-periods excluded by a covered predicted primary eclipse that is absent in the data (blue) versus unconstrained because every predicted primary falls in the 12.3 d gap or outside the windows (grey). Right: frozen passer counts, real versus scrambled and inverted controls.](findings/assets/roman-lmc-dip-star-period-search-limits/exclusion_and_passers.png)

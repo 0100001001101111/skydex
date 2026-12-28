@@ -12,29 +12,16 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: figure
 images:
-  cutout: null
-  cutout_label: null
+  cutouts:
+  - src: "findings/assets/roman-m13-short-flare-candidates/preview-stamp.webp"
+    label: "First panel: Pixel stamps (event, baseline and excess) for stamp_sid2703_wfi07_d0_j235.png; see tables.txt for the per-exposure PSF-growth numbers"
+    crosshair: false
   fov_arcsec: 36
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: findings/assets/roman-m13-short-flare-candidates/counts.png
-  figure_caption: 'Real vs inverted vs scrambled screen counts by stage (log scale); staged files: counts.png, efficiency.png, stamp_sid1226_wfi09_d0_j147.png, stamp_sid1345_wfi13_d0_j222.png, stamp_sid1787_wfi09_d0_j27.png, stamp_sid2545_wfi08_d0_j428.png, stamp_sid2703_wfi07_d0_j235.png, stamp_sid4921_wfi15_d0_j124.png, stamp_sid5667_wfi12_d1_j566.png'
-  cutouts:
-  - src: findings/assets/roman-m13-short-flare-candidates/stamp_sid2703_wfi07_d0_j235.png
-    label: 'Pixel stamps (event, baseline and excess) for stamp_sid2703_wfi07_d0_j235.png; see tables.txt for the per-exposure PSF-growth numbers'
-  - src: findings/assets/roman-m13-short-flare-candidates/stamp_sid2545_wfi08_d0_j428.png
-    label: 'Pixel stamps (event, baseline and excess) for stamp_sid2545_wfi08_d0_j428.png; see tables.txt for the per-exposure PSF-growth numbers'
-  - src: findings/assets/roman-m13-short-flare-candidates/stamp_sid1226_wfi09_d0_j147.png
-    label: 'Pixel stamps (event, baseline and excess) for stamp_sid1226_wfi09_d0_j147.png; see tables.txt for the per-exposure PSF-growth numbers'
-  - src: findings/assets/roman-m13-short-flare-candidates/stamp_sid1787_wfi09_d0_j27.png
-    label: 'Pixel stamps (event, baseline and excess) for stamp_sid1787_wfi09_d0_j27.png; see tables.txt for the per-exposure PSF-growth numbers'
-  - src: findings/assets/roman-m13-short-flare-candidates/stamp_sid5667_wfi12_d1_j566.png
-    label: 'Pixel stamps (event, baseline and excess) for stamp_sid5667_wfi12_d1_j566.png; see tables.txt for the per-exposure PSF-growth numbers'
-  - src: findings/assets/roman-m13-short-flare-candidates/stamp_sid1345_wfi13_d0_j222.png
-    label: 'Pixel stamps (event, baseline and excess) for stamp_sid1345_wfi13_d0_j222.png; see tables.txt for the per-exposure PSF-growth numbers'
-  - src: findings/assets/roman-m13-short-flare-candidates/stamp_sid4921_wfi15_d0_j124.png
-    label: 'Pixel stamps (event, baseline and excess) for stamp_sid4921_wfi15_d0_j124.png; see tables.txt for the per-exposure PSF-growth numbers'
+  figure: "findings/assets/roman-m13-short-flare-candidates/counts.png"
+  figure_caption: "Real vs inverted vs scrambled screen counts by stage (log scale); staged files: counts.png, efficiency.png, stamp_sid1226_wfi09_d0_j147.png, stamp_sid1345_wfi13_d0_j222.png, stamp_sid1787_wfi09_d0_j27.png, stamp_sid2545_wfi08_d0_j428.png, stamp_sid2703_wfi07_d0_j235.png, stamp_sid4921_wfi15_d0_j124.png, stamp_sid5667_wfi12_d1_j566.png"
   crosshair: false
 coords:
   ra_deg: null
@@ -103,3 +90,17 @@ Per-candidate pixel and latent numbers are in the bundled tables file; single-fi
 ## Open questions
 
 - Whether the surviving ultra-short events are dominated by cosmic-ray plus persistence artefacts, correlated detrending noise, or genuine sub-two-minute flares; the pixel growth numbers in the tables file carry the per-candidate evidence.
+
+![Pixel stamps (event, baseline and excess) for stamp_sid2703_wfi07_d0_j235.png; see tables.txt for the per-exposure PSF-growth numbers](findings/assets/roman-m13-short-flare-candidates/stamp_sid2703_wfi07_d0_j235.png)
+
+![Pixel stamps (event, baseline and excess) for stamp_sid2545_wfi08_d0_j428.png; see tables.txt for the per-exposure PSF-growth numbers](findings/assets/roman-m13-short-flare-candidates/stamp_sid2545_wfi08_d0_j428.png)
+
+![Pixel stamps (event, baseline and excess) for stamp_sid1226_wfi09_d0_j147.png; see tables.txt for the per-exposure PSF-growth numbers](findings/assets/roman-m13-short-flare-candidates/stamp_sid1226_wfi09_d0_j147.png)
+
+![Pixel stamps (event, baseline and excess) for stamp_sid1787_wfi09_d0_j27.png; see tables.txt for the per-exposure PSF-growth numbers](findings/assets/roman-m13-short-flare-candidates/stamp_sid1787_wfi09_d0_j27.png)
+
+![Pixel stamps (event, baseline and excess) for stamp_sid5667_wfi12_d1_j566.png; see tables.txt for the per-exposure PSF-growth numbers](findings/assets/roman-m13-short-flare-candidates/stamp_sid5667_wfi12_d1_j566.png)
+
+![Pixel stamps (event, baseline and excess) for stamp_sid1345_wfi13_d0_j222.png; see tables.txt for the per-exposure PSF-growth numbers](findings/assets/roman-m13-short-flare-candidates/stamp_sid1345_wfi13_d0_j222.png)
+
+![Pixel stamps (event, baseline and excess) for stamp_sid4921_wfi15_d0_j124.png; see tables.txt for the per-exposure PSF-growth numbers](findings/assets/roman-m13-short-flare-candidates/stamp_sid4921_wfi15_d0_j124.png)

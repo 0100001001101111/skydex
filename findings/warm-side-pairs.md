@@ -13,7 +13,7 @@ moving: false
 discoverer: Haden Wasserbaech (@spartanhaden)
 discovered_date: '2026-12-22'
 batch_count: 3
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 36
@@ -65,6 +65,22 @@ known_check:
   - ADS full text by name; Skydex; GitHub code search by Gaia number
   result: 'No published report found. Gaia DR4 contains the three frequencies in a table made for automatic classification (`vari_classifier_feature`), from the same Gaia data; none of the stars is in a DR4 table of periodic stars. WDJ1618+1028 is in the DESI DR1 catalogue of hot white dwarfs (Kilic et al. 2026, arXiv:2602.07246), fitted as a single hydrogen-atmosphere star of 0.32 ± 0.07 solar masses (colours) or 0.39 (spectrum). Not checked: SIMBAD, which did not answer.'
 reported_to: not yet
+viewer_data:
+  # graph drawn from findings/code/warm-side-pairs/epochs.csv
+  plot:
+    mode: "phase"
+    x_label: "Phase (69.636-minute cycle)"
+    y_label: "Magnitude change"
+    invert_y: true
+    series:
+    - label: "WDJ1502-2113, ZTF g (binned)"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[-0.4132686, 0.0416, 0.045], [-0.30203559, -0.04575, 0.0361], [-0.20309803, -0.10245, 0.0353], [-0.056841699, -0.2176, 0.0781], [0.067113036, 0.01985, 0.0468], [0.18995594, 0.0245, 0.0521], [0.32420345, 0.0669, 0.0429], [0.43507935, 0.0882, 0.0482]]
+    - label: "WDJ1502-2113, ZTF r (binned)"
+      color: "#c83232"
+      style: "points"
+      points: [[-0.41838234, 0.0062, 0.0404], [-0.29790083, -0.1598, 0.057], [-0.165032, -0.367, 0.0652], [-0.057657636, -0.1375, 0.0433], [0.055007051, -0.1476, 0.0662], [0.17434617, 0.1549, 0.0703], [0.2943066, 0.20415, 0.0374], [0.42881442, 0.2707, 0.0466]]
 ---
 
 ## Plain-language summary

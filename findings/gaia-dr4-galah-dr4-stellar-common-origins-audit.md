@@ -28,19 +28,9 @@ identifiers:
   - "TIC 372102102"
   - "Eridanus-DR4-Twin1"
 images:
-  figure: findings/assets/gaia-dr4-galah-dr4-stellar-common-origins-audit/fig1_separation_waterfall_dr4_contraction.webp
+  figure: "findings/assets/gaia-dr4-galah-dr4-stellar-common-origins-audit/fig1_separation_waterfall_dr4_contraction.webp"
   crosshair: false
   scale_label: "Exact-abscissa separation ladder (|dTeff|>=250 K), 6-step confounder waterfall & ablations, and Gaia DR3->DR4 3.03x separation contraction"
-  cutout_label: "Small-Separation Excess & DR4 Contraction, Strict-Clean Theia20 Audit (59/74), Eridanus-DR4-Twin1 Multi-Clock Candidate, and NGC 2516 Escaper & Sensitivity Grid"
-  cutouts:
-    - src: findings/assets/gaia-dr4-galah-dr4-stellar-common-origins-audit/fig1_separation_waterfall_dr4_contraction.webp
-      label: "(a) Separation ladder at exact real bin medians (0.029 and 0.071 pc) with 1.5-2.0 pc gap and unclipped N=8 CI [0.0620, 0.2591]; (b) 6-step waterfall W0->W3; (c) Gaia DR3->DR4 3.028x contraction (N=55, 19.96% probable-link NSS11)"
-    - src: findings/assets/gaia-dr4-galah-dr4-stellar-common-origins-audit/fig2_theia20_74_strict_clean_audit.webp
-      label: "(a) 59 strict-clean Theia20 groups (20 coherent, 15 intermediate, 24 dispersed; circles=Str filaments, triangles=compact) plus 15 legacy quarantined crosses; (b) median [Ba/Fe] vs r_50; (c) non-circular velocity-only [Fe/H] MAD and [Ba/Fe] validation"
-    - src: findings/assets/gaia-dr4-galah-dr4-stellar-common-origins-audit/fig3_eridanus_dr4_twin1_multiclock.webp
-      label: "Eridanus-DR4-Twin1: (a) 10-element GALAH DR4 DNA (RMS=0.0448 dex); (b) TESS-SPOC S5 & S32 phase-folded curves; (c) 8 seed-subtracted 6D neighbors vs 2.5 ctrl (Binomial p=0.0163, 1 NSS binary); (d) 3-potential MC separation (past <2pc 0/500 all; future 1/1/0 of 500)"
-    - src: findings/assets/gaia-dr4-galah-dr4-stellar-common-origins-audit/fig4_ngc2516_escaper_and_sensitivity.webp
-      label: "(a) NGC 2516 3-potential MC curves (nom 6.98 pc, MC 6.59 pc both-ZP vs 5.88 pc neither-ZP, HR24 r_50/r_t/r_J); (b) 12-element chemical residuals (chi2_red=0.745) + 1,827-star bidirectional control (1 past vs 0 fut); (c) 15-40 pc null sensitivity grid (2,000 trials)"
 summary_rows:
   - label: small-sep & hr24
     value: "s<1.5 pc: p=2.20e-5 (5-NN 9.77e-4) · A · E1"
@@ -81,3 +71,9 @@ Without modifying any of the `19` frozen manifest hashes in `bundle_p2_v3/`, we 
 ## Reproducibility & Archive Links
 - **GitHub Release (`v1.0.0`, full 19-file offline bundle + Astra R1-R3 referee audits):** [https://github.com/Belzedar94/gaia-dr4-galah-dr4-stellar-common-origins/releases/tag/v1.0.0](https://github.com/Belzedar94/gaia-dr4-galah-dr4-stellar-common-origins/releases/tag/v1.0.0)
 - **Permanent Zenodo Archive (DOI):** [10.5281/zenodo.25449276](https://doi.org/10.5281/zenodo.25449276)
+
+![(a) 59 strict-clean Theia20 groups (20 coherent, 15 intermediate, 24 dispersed; circles=Str filaments, triangles=compact) plus 15 legacy quarantined crosses; (b) median  Ba/Fe  vs r_50; (c) non-circular velocity-only  Fe/H  MAD and  Ba/Fe  validation](findings/assets/gaia-dr4-galah-dr4-stellar-common-origins-audit/fig2_theia20_74_strict_clean_audit.webp)
+
+![Eridanus-DR4-Twin1: (a) 10-element GALAH DR4 DNA (RMS=0.0448 dex); (b) TESS-SPOC S5 & S32 phase-folded curves; (c) 8 seed-subtracted 6D neighbors vs 2.5 ctrl (Binomial p=0.0163, 1 NSS binary); (d) 3-potential MC separation (past <2pc 0/500 all; future 1/1/0 of 500)](findings/assets/gaia-dr4-galah-dr4-stellar-common-origins-audit/fig3_eridanus_dr4_twin1_multiclock.webp)
+
+![(a) NGC 2516 3-potential MC curves (nom 6.98 pc, MC 6.59 pc both-ZP vs 5.88 pc neither-ZP, HR24 r_50/r_t/r_J); (b) 12-element chemical residuals (chi2_red=0.745) + 1,827-star bidirectional control (1 past vs 0 fut); (c) 15-40 pc null sensitivity grid (2,000 trials)](findings/assets/gaia-dr4-galah-dr4-stellar-common-origins-audit/fig4_ngc2516_escaper_and_sensitivity.webp)

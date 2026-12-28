@@ -17,20 +17,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/act-dr6-planck-pr4-hawking-points-qr-polarization/hero_hawking_points_qr_obsidian.webp
+  figure: "findings/assets/act-dr6-planck-pr4-hawking-points-qr-polarization/hero_hawking_points_qr_obsidian.webp"
   figure_caption: "First recombination radial E-mode polarization (Q_r, tangential-positive convention: Q_r > 0 tangential, Q_r < 0 radial) detection at Penrose's frozen Hawking-Point coordinates in Planck PR4 (N=17, +4.79σ) and ACT-only DR6.02 (N=10, +2.59σ, r=+0.59 with Planck), matching the ΛCDM slope-selected T-E template."
   crosshair: false
   scale_label: "ACT DR6.02 (90/150/220 GHz) × Planck PR4 (NPIPE) multi-frequency & Q_r polarization audit"
-  cutout_label: "Recombination Q_r polarization detection, real-sky peak positive controls, multi-frequency profiles & 1,000-sim extreme-value null, and blind 15'–4° nominal bounds"
-  cutouts:
-    - src: findings/assets/act-dr6-planck-pr4-hawking-points-qr-polarization/fig3_hawking_points_qr_ur_polarization.webp
-      label: "First Q_r radial E-mode polarization detection on Penrose's frozen coordinates: ACT-only (+2.59σ, r=+0.59 with Planck) and full-sky Planck PR4 (+4.79σ, p=0.797 vs ΛCDM)"
-    - src: findings/assets/act-dr6-planck-pr4-hawking-points-qr-polarization/fig1_qr_cmb_peak_positive_control.webp
-      label: "Positive calibration control: real-sky CMB peak acoustic Q_r ring (-17.7σ Planck, -16.4σ ACT at matched T>+200 µK; -20.7σ ACT at T>+150 µK), exact cold sign-flip (+19.4σ/+15.9σ), and null U_r"
-    - src: findings/assets/act-dr6-planck-pr4-hawking-points-qr-polarization/fig2_hawking_points_act_90_150_220_profiles.webp
-      label: "ACT atmospheric transfer functions, stacked 90/150 GHz vs Planck profiles, multi-frequency slope verification (r=0.825), and 1,000-sim ΛCDM extreme-value/parity null"
-    - src: findings/assets/act-dr6-planck-pr4-hawking-points-qr-polarization/fig4_blind_multiscale_injection_and_bounds.webp
-      label: "Blind multi-scale search across 9,266 deg²: zero hot-over-cold excess at every scale, real-map injection recovery (70.5%–100.0% at +500 µK), and nominal 15'–4° bounds (5' limit withheld due to max_peaks=60 cap)"
 coords: null
 identifiers:
   - "ACT DR6.02 Coadd Maps (f090, f150, f220; daynight & night)"
@@ -132,3 +122,11 @@ Across `9,266.4 deg²` (`f_sky = 0.2246`) of clean ACT DR6.02 (`f090/f150/f220`)
 ## Data availability & reproducibility
 
 All tables, 12-bin Hartlap covariance matrices, and stdlib-only `reproduce.py` reside in `findings/code/act-dr6-planck-pr4-hawking-points-qr-polarization/`. Running `python3 findings/code/act-dr6-planck-pr4-hawking-points-qr-polarization/reproduce.py` verifies all positive controls, multi-frequency residuals, $Q_r$/$U_r$ covariance statistics, extreme-value nulls, and nominal 95% CL bounds.
+
+![First Q_r radial E-mode polarization detection on Penrose's frozen coordinates: ACT-only (+2.59σ, r=+0.59 with Planck) and full-sky Planck PR4 (+4.79σ, p=0.797 vs ΛCDM)](findings/assets/act-dr6-planck-pr4-hawking-points-qr-polarization/fig3_hawking_points_qr_ur_polarization.webp)
+
+![Positive calibration control: real-sky CMB peak acoustic Q_r ring (-17.7σ Planck, -16.4σ ACT at matched T>+200 µK; -20.7σ ACT at T>+150 µK), exact cold sign-flip (+19.4σ/+15.9σ), and null U_r](findings/assets/act-dr6-planck-pr4-hawking-points-qr-polarization/fig1_qr_cmb_peak_positive_control.webp)
+
+![ACT atmospheric transfer functions, stacked 90/150 GHz vs Planck profiles, multi-frequency slope verification (r=0.825), and 1,000-sim ΛCDM extreme-value/parity null](findings/assets/act-dr6-planck-pr4-hawking-points-qr-polarization/fig2_hawking_points_act_90_150_220_profiles.webp)
+
+![Blind multi-scale search across 9,266 deg²: zero hot-over-cold excess at every scale, real-map injection recovery (70.5%–100.0% at +500 µK), and nominal 15'–4° bounds (5' limit withheld due to max_peaks=60 cap)](findings/assets/act-dr6-planck-pr4-hawking-points-qr-polarization/fig4_blind_multiscale_injection_and_bounds.webp)

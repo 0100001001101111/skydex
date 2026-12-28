@@ -16,20 +16,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/xrism-resolve-3p53kev-alp-swift-rings-nustar-cpds-audit/fig1_xrism_controls_and_3531_3frame.webp
+  figure: "findings/assets/xrism-resolve-3p53kev-alp-swift-rings-nustar-cpds-audit/fig1_xrism_controls_and_3531_3frame.webp"
   figure_caption: "XRISM/Resolve positive controls (55Fe Mn Kα and Perseus Fe XXV), 3-frame 3.46–3.60 keV spectra, signed Poisson significance Z(E), and synthetic 3.5311 keV injection recovery."
   crosshair: false
   scale_label: "34.86 Ms XRISM/Resolve (343 ObsIDs), 180 Swift-XRT sightlines, 805 NuSTAR ObsIDs"
-  cutout_label: "XRISM 3.5311 keV & ALP bounds, Swift-XRT dust-ring tomography, NuSTAR CPDS audit"
-  cutouts:
-    - src: findings/assets/xrism-resolve-3p53kev-alp-swift-rings-nustar-cpds-audit/fig1_xrism_controls_and_3531_3frame.webp
-      label: "XRISM/Resolve (343 ObsIDs, 34.86 Ms): 55Fe/Perseus controls, 3-frame 3.5311 keV null, and injection recovery"
-    - src: findings/assets/xrism-resolve-3p53kev-alp-swift-rings-nustar-cpds-audit/fig2_xrism_alp_ripples.webp
-      label: "XRISM/Resolve 5 eV ALP ripple search across 8 galaxy clusters (Perseus 1/E PSD & 95% CL g_aγγ limits)"
-    - src: findings/assets/xrism-resolve-3p53kev-alp-swift-rings-nustar-cpds-audit/fig3_swift_dust_rings.webp
-      label: "Swift-XRT (180 sightlines): GRB 221009A & V404 Cyg tomography, Z(D) spectra, and population gate (0/138)"
-    - src: findings/assets/xrism-resolve-3p53kev-alp-swift-rings-nustar-cpds-audit/fig4_nustar_cpds_pulsars.webp
-      label: "NuSTAR CPDS (805 ObsIDs, 1,000 sources): pulse profiles, shuffled-null distribution, and 7-epoch k=13 orbit decay"
 coords: null
 identifiers: []
 summary_rows:
@@ -126,3 +116,9 @@ Both peaks track NuSTAR's `-5.6 s/yr` atmospheric orbital decay (`5,821 -> 5,741
 ## Discussion
 
 Caveats: XRISM/Resolve's closed gate valve attenuates `< 2 keV` and `sin²(2θ)` bounds assume `A_eff = 170 cm²` (`155/498` public ObsIDs lacked open science Resolve events); Swift-XRT completeness (`42.9%`) is cadence-limited (`2/182` targets failed minimum post-flare visits); and NuSTAR CPDS loses sensitivity above `P ~ 4,800 s` (`49` ObsIDs exceeded size limits, `18` lacked bright sources). Because post-2023 orbital decay shifts NuSTAR's `k >= 13` harmonics past static `k <= 12` masks into the `440 s` pulsar band, future NuSTAR archival timing searches should enforce epoch-dependent `P_orb(t)/k` harmonic masks (`k <= 16`).
+
+![XRISM/Resolve 5 eV ALP ripple search across 8 galaxy clusters (Perseus 1/E PSD & 95% CL g_aγγ limits)](findings/assets/xrism-resolve-3p53kev-alp-swift-rings-nustar-cpds-audit/fig2_xrism_alp_ripples.webp)
+
+![Swift-XRT (180 sightlines): GRB 221009A & V404 Cyg tomography, Z(D) spectra, and population gate (0/138)](findings/assets/xrism-resolve-3p53kev-alp-swift-rings-nustar-cpds-audit/fig3_swift_dust_rings.webp)
+
+![NuSTAR CPDS (805 ObsIDs, 1,000 sources): pulse profiles, shuffled-null distribution, and 7-epoch k=13 orbit decay](findings/assets/xrism-resolve-3p53kev-alp-swift-rings-nustar-cpds-audit/fig4_nustar_cpds_pulsars.webp)

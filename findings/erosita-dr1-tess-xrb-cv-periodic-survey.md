@@ -17,14 +17,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/erosita-dr1-tess-xrb-cv-periodic-survey/figure.webp
+  figure: "findings/assets/erosita-dr1-tess-xrb-cv-periodic-survey/figure.webp"
   figure_caption: "(a) Blind TESS 200-s recovery of 20/22 testable benchmark controls. (b) Selection and forensic vetting funnel from 427,241 eRASS1 sources to 14 clean unpublished candidates. (c) Period vs. log10(F_X/F_opt) highlighting IGR J14298-6715, Gaia DR3 5044321750645546112, J0831-2203, and the 14 zero-hit accretors. (d) 34-target audit breakdown."
   crosshair: false
   scale_label: "eROSITA eRASS1 x TESS 200-s FFI compact-binary survey summary"
-  cutout_label: "Control recovery, vetting funnel, P vs. F_X/F_opt plane, and 34-target novelty audit"
-  cutouts:
-    - src: findings/assets/erosita-dr1-tess-xrb-cv-periodic-survey/figure.webp
-      label: "Control recovery, funnel, P vs. log10(F_X/F_opt), and 34-target audit"
 coords: null
 identifiers:
   - "1eRASS J165204.4-600002"

@@ -16,15 +16,16 @@ discovered_date: "2026-12-17"
 viewer: figure
 images:
   cutouts:
-    - src: "findings/assets/rl00k6w-decam-3opp-tno/epoch_2020a_f1.webp"
-      label: "2020-01-27 07:17 UTC · DECam S3 VR (17.7σ)"
-    - src: "findings/assets/rl00k6w-decam-3opp-tno/epoch_2020b_f2.webp"
-      label: "2020-01-27 09:03 UTC · DECam S3 VR (8.9σ)"
-    - src: "findings/assets/rl00k6w-decam-3opp-tno/epoch_2019_n11.webp"
-      label: "2019-02-24 05:11 UTC · DECam N11 i (5.55σ)"
+  - src: "findings/assets/rl00k6w-decam-3opp-tno/preview-stamp.webp"
+    label: "First panel: 2020-01-27 07:17 UTC · DECam S3 VR (17.7σ)"
+    crosshair: false
+  - src: "findings/assets/rl00k6w-decam-3opp-tno/epoch_2020b_f2.webp"
+    label: "2020-01-27 09:03 UTC · DECam S3 VR (8.9σ)"
+  - src: "findings/assets/rl00k6w-decam-3opp-tno/epoch_2019_n11.webp"
+    label: "2019-02-24 05:11 UTC · DECam N11 i (5.55σ)"
   crosshair: false
   fov_arcsec: 16
-  scale_label: '5" (Sci | Ref | Diff, N up, E left)'
+  scale_label: "5\" (Sci | Ref | Diff, N up, E left)"
   figure: "findings/assets/rl00k6w-decam-3opp-tno/rl00k6w_diagnostic_2x2.webp"
   figure_caption: "3-opposition N-body astrometric residuals (A), blind 2019 LOV needle bullseye (B), (a, i) outer Solar System context among MPC Distant objects (C), and multi-epoch band-matched photometry parity (D)."
 coords:
@@ -110,3 +111,5 @@ Cold-start LOOO recovers held-out 2019 to 1.702″ (along-LOV −1.702″ [0.37�
 
 ## Discussion
 Both 2020 VR frames show stellar PSFs and 5.15″ intra-night motion over 1.77 hr (5σ depths 24.98, 24.24), whereas the fainter 2019 N11 detection has a noisy, compact core (FWHM 0.56× star, 7×7 reduced χ²=1.70) and is a strong probabilistic lock rather than a standalone high-SNR discovery. An earlier 2018-11-11 N27 frame was omitted because the prediction sits 0.24″ from static DR10 galaxy objid 3282. Recovering RL00k6W during its 2027 opposition in Rubin or archival deep imaging will decisively test the 2019 lock and dynamical class.
+
+![2020-01-27 07:17 UTC · DECam S3 VR (17.7σ)](findings/assets/rl00k6w-decam-3opp-tno/epoch_2020a_f1.webp)

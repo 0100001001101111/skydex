@@ -18,18 +18,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/tess-20s-sub10min-compact-binary-survey/hrd_period_amplitude.webp
+  figure: "findings/assets/tess-20s-sub10min-compact-binary-survey/hrd_period_amplitude.webp"
   figure_caption: "Gaia DR4 color-magnitude diagram and sub-Nyquist period-amplitude distribution of verified TESS 20-second compact variables across Sectors 27-109."
   crosshair: false
   scale_label: "TESS 20-sec compact-star HRD, period-amplitude landscape, completeness, and 11x11 TPF forensics"
-  cutout_label: "TESS 20-second sub-10-minute compact-binary survey diagnostics"
-  cutouts:
-    - src: findings/assets/tess-20s-sub10min-compact-binary-survey/hrd_period_amplitude.webp
-      label: "Gaia DR4 HRD and sub-Nyquist period-amplitude distribution of verified 20-sec survivors"
-    - src: findings/assets/tess-20s-sub10min-compact-binary-survey/completeness_heatmap.webp
-      label: "Calibrated 160-cell injection-recovery completeness (1,280 real-noise trials across Tmag and P=1.5-14 min)"
-    - src: findings/assets/tess-20s-sub10min-compact-binary-survey/verified_discoveries_forensics.webp
-      label: "Four-panel TESS 20-sec fold, wide periodogram, 11x11 TPF centroid, and pixel SNR maps for 8 flagship targets"
 coords: null
 identifiers:
   - "HS 1936+6902"
@@ -131,3 +123,7 @@ Across 160 injection-recovery cells (1,280 real-noise trials), completeness reac
 
 ## Discussion
 Photometry alone cannot distinguish ellipsoidal double white dwarf orbital modulation from single-star rotation or pulsation: phase-resolved radial-velocity spectroscopy is the decisive next test for `HS 1936+6902` (where a `0.257 M_sun` He-core WD requires binary evolution, making an ultra-compact LISA DWD at `P_orb = 15.44 min` or `7.72 min` a high-value hypothesis) and for `LP 787-49` (3,000 K too cool for ZZ Ceti pulsations, isolating a `154.6 s` magnetic WD rotator versus a `5.154 min` DWD at `34.6 pc`). Single-sector targets (`GALEX J234949.5+225014`, `JL 244`) and southern subdwarfs outside ZTF (`JL 244`, `GALEX J130551.3-365700`) benefit from multi-epoch ground-based high-speed photometry, while lower-priority single-sector pulsator candidates remain deferred pending additional TESS sectors.
+
+![Calibrated 160-cell injection-recovery completeness (1,280 real-noise trials across Tmag and P=1.5-14 min)](findings/assets/tess-20s-sub10min-compact-binary-survey/completeness_heatmap.webp)
+
+![Four-panel TESS 20-sec fold, wide periodogram, 11x11 TPF centroid, and pixel SNR maps for 8 flagship targets](findings/assets/tess-20s-sub10min-compact-binary-survey/verified_discoveries_forensics.webp)

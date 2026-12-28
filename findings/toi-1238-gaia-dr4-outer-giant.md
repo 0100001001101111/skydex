@@ -15,7 +15,7 @@ hunt: gaia-dr4-known-exoplanet-astrometry
 discoverer: "Rishabh Rai (@ronniecurious)"
 discovered_date: "2026-12-26"
 status: candidate
-viewer: figure
+viewer: data-plot
 images:
   figure: findings/assets/toi-1238-gaia-dr4-outer-giant/independent_profile.webp
   figure_caption: "Independent joint-fit continuation using measurements reconstructed from the original Gaia DR4 archive and CARMENES Table B.2. Top: chi-square change relative to the 8.3 yr reference (blue line), original claimed interval (shaded), and original 38.3 yr exclusion (red cross). Bottom: mass along the demonstrated branch, crossing the conventional 13 MJ comparison. Not a globally exhaustive confidence region."
@@ -77,6 +77,17 @@ known_check:
     - "CDS SIMBAD / VizieR (checked 2026-12-25/26: CDS_UNAVAILABLE_HTTP_404 / timeout)"
   result: "Not catalogued in NEA, Gaia DR4 nss_two_body_orbit/ASOI, or claimed on Skydex. Gonzalez-Alvarez et al. (2022) noted an unconfirmed CARMENES RV trend (P >= 600 d, M >= 2*sqrt(1-e^2) MJ) without an astrometric orbit. One prior Skydex submission (gaia-dr4-small-planet-cold-giant-architecture) excluded TOI-1238 via an automated <5 arcsec neighbor cut due to a faint unrelated background star at 2.75 arcsec (G=19.73, dG=+7.49, plx=-0.15 mas). CDS SIMBAD/VizieR was unavailable (HTTP 404 / timeout) on 2026-12-25 and 2026-12-26 UTC."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/toi-1238-gaia-dr4-outer-giant/toi1238_carmenes_rvs.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Date (MJD)"
+    y_label: "Radial velocity (m/s)"
+    series:
+    - label: "Measured velocity"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[58978.1294, 12.2991], [58980.142, 25.4687], [58980.9478, 23.2731], [58982.0962, 17.8775], [58987.9656, 16.6482], [58988.8672, 22.5039], [58989.9357, 28.5857], [58991.929, 11.3362], [58993.9603, 7.5435], [58997.9602, 3.2495], [58999.916, 20.3829], [59000.9489, 11.0096], [59001.8981, 12.2632], [59002.9168, 22.2166], [59003.9378, 14.259], [59006.9509, 22.1722], [59007.9381, 12.6887], [59008.9517, 26.954], [59009.9533, 28.7471], [59012.9086, 18.2862], [59013.8802, 13.3515], [59014.9371, 17.2434], [59015.8802, 20.455], [59015.9589, 24.0969], [59016.9318, 22.1507], [59017.0165, 19.8048], [59017.9115, 4.9324], [59017.9833, 12.7496], [59019.9181, 14.3703], [59023.936, 13.9798], [59031.8939, 15.9407], [59032.8998, 18.2336], [59033.8708, -3.3912], [59036.9817, -1.5446], [59037.9092, 3.4029], [59039.9244, -3.8344], [59049.9621, -12.559], [59050.8869, 0.0532], [59053.888, -4.5984], [59054.9113, 13.5214], [59056.8751, -3.0699], [59057.9125, -2.0478], [59058.8607, 5.6235], [59060.8752, 4.2537], [59061.928, 6.5352], [59062.9034, -0.0362], [59237.2532, -96.0764], [59244.2229, -101.205], [59265.1524, -104.191], [59295.1677, -122.212], [59299.0813, -102.146], [59306.0673, -119.722], [59309.8896, -123.71]]
 ---
 
 ## Plain-language summary

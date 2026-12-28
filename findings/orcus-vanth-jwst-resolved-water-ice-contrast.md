@@ -31,19 +31,9 @@ identifiers:
   - "JWST PID 6064"
   - "2002 AW197 (PID 1191)"
 images:
-  figure: findings/assets/orcus-vanth-jwst-resolved-water-ice-contrast/fig1_orcus_vanth_reflectance_and_bands.webp
+  figure: "findings/assets/orcus-vanth-jwst-resolved-water-ice-contrast/fig1_orcus_vanth_reflectance_and_bands.webp"
   crosshair: false
   scale_label: "Spatially Resolved JWST NIRSpec (PRISM + G235H + G395H) Spectra and Water-Ice Band Depths of (90482) Orcus and Vanth"
-  cutout_label: "Resolved Spectra, 2D PSF Deblending, Matched Nulls & 2002 AW197 Control, and 2024 NIRCam Cross-Instrument Audit"
-  cutouts:
-    - src: findings/assets/orcus-vanth-jwst-resolved-water-ice-contrast/fig1_orcus_vanth_reflectance_and_bands.webp
-      label: "Fig 1: Resolved JWST NIRSpec PRISM, G235H, and G395H spectra and V/O flux ratios of (90482) Orcus and Vanth (12/12 paired PRISM & 4/4 G235H shallower H2O bands on Vanth)"
-    - src: findings/assets/orcus-vanth-jwst-resolved-water-ice-contrast/fig2_spatial_psf_deblending_prism_nircam.webp
-      label: "Fig 2: 2D Moffat PSF deblending maps across 2022 NIRSpec PRISM (221.7 mas, PA 142 deg) and 2024 NIRCam (257.3 mas, PA 233 deg, ~90 deg orbital rotation)"
-    - src: findings/assets/orcus-vanth-jwst-resolved-water-ice-contrast/fig3_null_controls_planted_bias_and_aw197.webp
-      label: "Fig 3: Matched +90/-90/180 deg null controls (27.0x mean / 9.0x worst individual margin at 3.01 um), single-body 2002 AW197 control, planted 10% companion recovery, and PSF/astrometry sensitivity"
-    - src: findings/assets/orcus-vanth-jwst-resolved-water-ice-contrast/fig4_nircam_cross_instrument_and_co2_audit.webp
-      label: "Fig 4: 2024 NIRCam 6-filter V/O ratios vs covered 0.02 um synthetic 2022 PRISM (F300M 5.94x F115W surge + disclosed blue-filter offsets) and provisional E1 4.27 um CO2 / null molecular audit"
 summary_rows:
   - label: certified grade
     value: "A · E2 · [PHYS] (Astra R3)"
@@ -83,3 +73,9 @@ summary_rows:
 - **Observational Credits & Prior Art:** JWST Cycle 1 GTO PID 1231 (PI Aurelie Guilbert-Lepoutre, Co-I Pierre Ferruit; combined Orcus spectrum analyzed in Wong et al. 2025, `PSJ 6, 281`, `10.3847/PSJ/ae1d63`), JWST Cycle 3 GO PID 6064 (PI Ana Carolina de Souza Feliciano & 12 Co-Is; `EPSC-DPS 2025-848`, `10.5194/epsc-dps2025-848`), and JWST Cycle 1 GTO PID 1191 (PI John A. Stansberry; `2002 AW197`). Builds on Brown et al. (2010), Carry et al. (2011), Brown & Butler (2018, 2023), Sickafoose et al. (2019), de Souza Feliciano et al. (2024), and complements Maia Karpovich's SkyDex HST outer-moon null (`orcus-vanth-hst-circumbinary-null`, 2026-12-16).
 - **Permanent Zenodo Archive (`v1.0.0`, `24`-payload sealed `bundle_p2_orcus_vanth_v3/` + verbatim `ASTRA_AUDIT_R1-R3.md`):** [10.5281/zenodo.25699983](https://doi.org/10.5281/zenodo.25699983)
 - **Reproducible GitHub Release (`v1.0.0`, manifest SHA-256 `248150adb2671f6857f8fe1f45b5841c4e59db8f42a50d6a8dad11266e4fc539`):** [https://github.com/Belzedar94/orcus-vanth-jwst-resolved-water-ice-contrast/releases/tag/v1.0.0](https://github.com/Belzedar94/orcus-vanth-jwst-resolved-water-ice-contrast/releases/tag/v1.0.0)
+
+![Fig 2: 2D Moffat PSF deblending maps across 2022 NIRSpec PRISM (221.7 mas, PA 142 deg) and 2024 NIRCam (257.3 mas, PA 233 deg, ~90 deg orbital rotation)](findings/assets/orcus-vanth-jwst-resolved-water-ice-contrast/fig2_spatial_psf_deblending_prism_nircam.webp)
+
+![Fig 3: Matched +90/-90/180 deg null controls (27.0x mean / 9.0x worst individual margin at 3.01 um), single-body 2002 AW197 control, planted 10% companion recovery, and PSF/astrometry sensitivity](findings/assets/orcus-vanth-jwst-resolved-water-ice-contrast/fig3_null_controls_planted_bias_and_aw197.webp)
+
+![Fig 4: 2024 NIRCam 6-filter V/O ratios vs covered 0.02 um synthetic 2022 PRISM (F300M 5.94x F115W surge + disclosed blue-filter offsets) and provisional E1 4.27 um CO2 / null molecular audit](findings/assets/orcus-vanth-jwst-resolved-water-ice-contrast/fig4_nircam_cross_instrument_and_co2_audit.webp)

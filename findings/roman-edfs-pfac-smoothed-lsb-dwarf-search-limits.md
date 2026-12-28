@@ -11,22 +11,13 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-edfs-pfac-smoothed-lsb-dwarf-search-limits/counts_real_vs_control.webp
-    label: "Real vs rotated/inverted control detection counts"
-  - src: findings/assets/roman-edfs-pfac-smoothed-lsb-dwarf-search-limits/recovery_grid.webp
-    label: "Injection recovery grid (S/N>=5)"
-  - src: findings/assets/roman-edfs-pfac-smoothed-lsb-dwarf-search-limits/S043_stamp.webp
-    label: "Strongest survivor stamp (stamp_S043)"
   crosshair: false
   fov_arcsec: 480
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: 480 arcsec across
-  figure: null
-  figure_caption: null
+  scale_label: "480 arcsec across"
+  figure: "findings/assets/roman-edfs-pfac-smoothed-lsb-dwarf-search-limits/counts_real_vs_control.webp"
+  figure_caption: "Real vs rotated/inverted control detection counts"
 coords:
   ra_deg: null
   dec_deg: null
@@ -139,3 +130,7 @@ sh code/muse_smoothdwarfs/gated.sh code/muse_smoothdwarfs/05b_adjudicate.py
 .venv/bin/python code/muse_smoothdwarfs/09_make_entry.py
 ```
 The gated launcher starts each worker only below 1-minute load 27 (nothing at >=32), single-threaded, nice/ionice. Read-only inputs: public bucket L3 coadds (range-fetched data blocks), project-machine sample2/merged catalogues, existing Skydex index (no rebuild), SIMBAD/NED TAP.
+
+![Injection recovery grid (S/N>=5)](findings/assets/roman-edfs-pfac-smoothed-lsb-dwarf-search-limits/recovery_grid.webp)
+
+![Strongest survivor stamp (stamp_S043)](findings/assets/roman-edfs-pfac-smoothed-lsb-dwarf-search-limits/S043_stamp.webp)

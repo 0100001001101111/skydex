@@ -24,17 +24,18 @@ identifiers:
   - "DiaSource 170661895669285725"
   - "DiaSource 170666258647745126"
 images:
-  crosshair: false
   cutouts:
-    - src: findings/assets/rubin-galplane-tno-j1907-2327/epoch1-2026-07-09-r.webp
-      label: "2026-07-09 05:34 UTC · Rubin r = 21.80 · SNR 35.5"
-    - src: findings/assets/rubin-galplane-tno-j1907-2327/epoch2-2026-07-13-r.webp
-      label: "2026-07-13 06:53 UTC · Rubin r = 21.67 · SNR 15.4"
-    - src: findings/assets/rubin-galplane-tno-j1907-2327/epoch3-2026-07-14-r.webp
-      label: "2026-07-14 05:39 UTC · Rubin r = 21.66 · SNR 32.8"
+  - src: "findings/assets/rubin-galplane-tno-j1907-2327/preview-stamp.webp"
+    label: "First panel: 2026-07-09 05:34 UTC · Rubin r = 21.80 · SNR 35.5"
+    crosshair: false
+  - src: "findings/assets/rubin-galplane-tno-j1907-2327/epoch2-2026-07-13-r.webp"
+    label: "2026-07-13 06:53 UTC · Rubin r = 21.67 · SNR 15.4"
+  - src: "findings/assets/rubin-galplane-tno-j1907-2327/epoch3-2026-07-14-r.webp"
+    label: "2026-07-14 05:39 UTC · Rubin r = 21.66 · SNR 32.8"
+  crosshair: false
   fov_arcsec: 6
-  scale_label: '1.0" (~32,000 km at 45 AU)'
-  figure: findings/assets/rubin-galplane-tno-j1907-2327/diagnostic.webp
+  scale_label: "1.0\" (~32,000 km at 45 AU)"
+  figure: "findings/assets/rubin-galplane-tno-j1907-2327/diagnostic.webp"
   figure_caption: "Four-panel diagnostic: (A) 8-planet MU_SSB forced-bound RMS valley isolating r_bary = 43.0–47.0 AU (nominal 45.17 AU); (B) 2013–2027 Galactic latitude passage explaining zero archival precovery; (C) 2027-07-15 Rubin opposition recovery box (~36'–42' × 5'); (D) 3-epoch r-band photometry, H_V/diameter range, and empirical global FAP."
 summary_rows:
   - label: distance
@@ -109,3 +110,5 @@ Rubin detected the candidate on all three r-band nights covering this field duri
 ## Discussion
 
 Because this candidate rests on a single-opposition 5.0-day arc—without detections in two +38 min i-band visits where local blank-sky alert yield vanished—semi-major axis and eccentricity remain degenerate, so Minor Planet Center submission awaits a second opposition. Backward integration explains the lack of precoveries: the object crossed the Galactic Equator in 2013–2014 (b ≈ +0.6° / −0.5° across clones, nominal +0.3° / −0.8°) behind heavy Bulge dust, while 2024 DECam imaging left a 0.12° gap at r = 45.35–45.55 AU. On 2027 July 15, the recovery box spans ~36′–42′ × 5′ (RA 287.81°–288.57°, Dec −23.45° to −23.36°, nominal 288.12°, −23.42°), well inside one LSSTCam field; astrometry, orbital tables, and `verify.py` live in `findings/code/rubin-galplane-tno-j1907-2327/`.
+
+![2026-07-09 05:34 UTC · Rubin r = 21.80 · SNR 35.5](findings/assets/rubin-galplane-tno-j1907-2327/epoch1-2026-07-09-r.webp)

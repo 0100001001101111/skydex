@@ -11,22 +11,13 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-13"
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-commissioning-pfac1084-agn-epoch-variability-limits/renorm_factors.png
-    label: "Per-filter epoch flux scale and scatter from ensemble stars only (the frozen renormalisation)"
-  - src: findings/assets/roman-commissioning-pfac1084-agn-epoch-variability-limits/frac_hist.png
-    label: "Renormalised fractional changes: ensemble stars, catalogue AGN, deepvar stars"
-  - src: findings/assets/roman-commissioning-pfac1084-agn-epoch-variability-limits/screen_rates.png
-    label: "Per-filter screen pass rates by sample"
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-commissioning-pfac1084-agn-epoch-variability-limits/renorm_factors.png"
+  figure_caption: "Per-filter epoch flux scale and scatter from ensemble stars only (the frozen renormalisation)"
 coords:
   ra_deg: null
   dec_deg: null
@@ -133,3 +124,7 @@ Moderate for the population limit: renormalisation from hundreds of stars per fi
 
 ## Reproduce
 Scripts and tables in findings/code/roman-commissioning-pfac1084-agn-epoch-variability-limits/; run_all.sh in order (load gate, one worker). Inputs: Roman program 1084 Level-4 public products as cached in the project highz catalogues and the read-only project catalogues named above. The per-cell grid build is rebuilt by 01_build.py; bulky grid/points dumps are not staged.
+
+![Renormalised fractional changes: ensemble stars, catalogue AGN, deepvar stars](findings/assets/roman-commissioning-pfac1084-agn-epoch-variability-limits/frac_hist.png)
+
+![Per-filter screen pass rates by sample](findings/assets/roman-commissioning-pfac1084-agn-epoch-variability-limits/screen_rates.png)

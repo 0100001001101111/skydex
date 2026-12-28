@@ -11,22 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-pfac-rcb-fade-search-limits/screen_plane.png
-    label: 'Frozen fade screen plane (deepest drop versus number of deep dates after wild-cell removal) for 2,649 real (blue), scrambled (orange) and inverted (green) curves. Stars with any deep point are shown; the passer region (drop >= 0.50, >= 2 dates, plus >= 3 points in >= 2 filters) contains 3 real, 6 scrambled and 0 inverted stars. Scrambles preserve each star deep points but scatter them across dates, which manufactures multi-date passers — the ensemble false-alarm rate of the screen on this sample.'
-  - src: findings/assets/roman-pfac-rcb-fade-search-limits/injection_recovery.png
-    label: 'Fade injection recovery (150 constant-star curves per configuration). Two-date fades at depths 0.50/0.75/0.90 pass the frozen screen in 45/50/42 per cent (232 of the 244 misses fail the top-date <= 70 per cent rule because the two chosen nights have very unequal point counts); one-date fades pass 0 per cent by the frozen multi-date rule and are diagnostics only, however deep.'
-  - src: findings/assets/roman-pfac-rcb-fade-search-limits/fade_lightcurves.png
-    label: 'Normalised light curves (per-filter points, dashed line at the -50 per cent deep-fade threshold) for the 3 real screen passers. rid 72424 and rid 140568: exactly one deep point per night in one filter (2026-10-03 F129, 2026-10-10 F106, 2026-10-14 F087, the same three exposures for both stars) with all other points that night at median light. rid 819559: the documented artefact-suspect with deep points at one repeated detector position on three dates.'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-pfac-rcb-fade-search-limits/screen_plane.png"
+  figure_caption: "Frozen fade screen plane (deepest drop versus number of deep dates after wild-cell removal) for 2,649 real (blue), scrambled (orange) and inverted (green) curves. Stars with any deep point are shown; the passer region (drop >= 0.50, >= 2 dates, plus >= 3 points in >= 2 filters) contains 3 real, 6 scrambled and 0 inverted stars. Scrambles preserve each star deep points but scatter them across dates, which manufactures multi-date passers — the ensemble false-alarm rate of the screen on this sample."
 coords:
   ra_deg: null
   dec_deg: null
@@ -114,3 +105,7 @@ High confidence that no candidate passes the frozen claim-ready rules: the dedup
 - What suppresses the flux of two unrelated stars by ~50 per cent in exactly the same three single exposures (2026-10-03 F129, 2026-10-10 F106, 2026-10-14 F087, all *_0001) while leaving the other filters that night and the ensemble offsets of those cells normal? A first-exposure-of-visit effect localised by detector position (both stars are near detector edges in some dip exposures) is testable across the full sample: do other stars show lone deep points in *_0001 exposures at a rate above the other exposures? The diagnostics table bundled here (101 stars) allows that test without rerunning the screen.
 - Would a pixel-level light-curve build over the full 445-exposure index recover injected two-date fades above the present 42-50 per cent catalogue-level recovery, and would it separate the 98 single-date diagnostics into image artefacts versus real short dips?
 - Are any of the 98 single-date diagnostics (in particular the 6 with drops above 0.90) real short-duration dimmings (occultation-class) rather than single-exposure artefacts? They were deliberately not claimed here; the per-object evidence bundled here is the input for that separate question.
+
+![Fade injection recovery (150 constant-star curves per configuration). Two-date fades at depths 0.50/0.75/0.90 pass the frozen screen in 45/50/42 per cent (232 of the 244 misses fail the top-date <= 70 per cent rule because the two chosen nights have very unequal point counts); one-date fades pass 0 per cent by the frozen multi-date rule and are diagnostics only, however deep.](findings/assets/roman-pfac-rcb-fade-search-limits/injection_recovery.png)
+
+![Normalised light curves (per-filter points, dashed line at the -50 per cent deep-fade threshold) for the 3 real screen passers. rid 72424 and rid 140568: exactly one deep point per night in one filter (2026-10-03 F129, 2026-10-10 F106, 2026-10-14 F087, the same three exposures for both stars) with all other points that night at median light. rid 819559: the documented artefact-suspect with deep points at one repeated detector position on three dates.](findings/assets/roman-pfac-rcb-fade-search-limits/fade_lightcurves.png)

@@ -18,16 +18,13 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/gaia-dr4-tess-compact-object-survey/figure.webp
+  cutouts:
+  - src: "findings/assets/gaia-dr4-tess-compact-object-survey/tier1_forensics.webp"
+    label: "11x11 WCS difference images, TESS/ZTF phase folds, wide spectra, and SEDs for the 4 FFI Tier-1 survivors"
+  figure: "findings/assets/gaia-dr4-tess-compact-object-survey/figure.webp"
   figure_caption: "(a) Gaia DR4 compact-locus HRD for the 6 short-period Tier-1 systems and 3 Tier-2 caveated targets. (b) Pixel-level difference-image centroid offsets separating the 7 Tier-1 targets (0.28-3.55 arcsec) from killed off-target blends (55-131 arcsec). (c) Combined SPOC 2-min and 200-sec FFI survey funnel across 82,086 compact stars and 219,588 light curves. (d) Multi-cycle TESS baseline and O-C phase stability across detected periods."
   crosshair: false
   scale_label: "Gaia DR4 + TESS compact-object survey HRD, pixel localization, funnel, and coherence"
-  cutout_label: "Survey overview and 4-target FFI Tier-1 forensic verification dashboard"
-  cutouts:
-    - src: findings/assets/gaia-dr4-tess-compact-object-survey/figure.webp
-      label: "Gaia DR4 HRD, pixel localization vs. killed blends, survey funnel, and multi-year coherence"
-    - src: findings/assets/gaia-dr4-tess-compact-object-survey/tier1_forensics.webp
-      label: "11x11 WCS difference images, TESS/ZTF phase folds, wide spectra, and SEDs for the 4 FFI Tier-1 survivors"
 coords: null
 identifiers:
   - "Gaia-BHOI-111"

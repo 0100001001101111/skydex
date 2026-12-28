@@ -29,17 +29,17 @@ identifiers:
   - "2025 MC351"
   - "K25MZ1C"
 images:
+  cutouts:
+  - src: "findings/assets/four-live-rubin-tnos-and-second-opp-locks-2026/preview-stamp.webp"
+    label: "First panel: Five-night Rubin (X05) cutouts for new COSMOS TNOs NVST7802 (14 obs, r_bary = 35.98 AU) and NVST7803 (8 obs, r_bary = 35.18 AU, i = 27.8°)"
+    crosshair: false
+  - src: "findings/assets/four-live-rubin-tnos-and-second-opp-locks-2026/second_opp_locks_cutouts.webp"
+    label: "2026 Rubin (X05) 2nd-opposition cutouts for 2025 MX397 (5 nights, clean Gaia star subtraction on 2026-06-05) and 2025 MC351 (4 nights, 5 obs incl. 2026-07-06 37.4 min pair)"
   crosshair: false
   fov_arcsec: 6.0
   scale_label: "6.0″ × 6.0″ (0.2″/px, Science | Template | Difference)"
-  cutout_label: "Official Vera C. Rubin Observatory (X05) ALeRCE Science, Template, and Difference cutouts for NVST7802, NVST7803, 2025 MX397, and 2025 MC351, plus dynamical context and 10-body astrometric residuals"
-  cutouts:
-    - src: findings/assets/four-live-rubin-tnos-and-second-opp-locks-2026/new_cosmos_tnos_cutouts.webp
-      label: "Five-night Rubin (X05) cutouts for new COSMOS TNOs NVST7802 (14 obs, r_bary = 35.98 AU) and NVST7803 (8 obs, r_bary = 35.18 AU, i = 27.8°)"
-    - src: findings/assets/four-live-rubin-tnos-and-second-opp-locks-2026/second_opp_locks_cutouts.webp
-      label: "2026 Rubin (X05) 2nd-opposition cutouts for 2025 MX397 (5 nights, clean Gaia star subtraction on 2026-06-05) and 2025 MC351 (4 nights, 5 obs incl. 2026-07-06 37.4 min pair)"
-    - src: findings/assets/four-live-rubin-tnos-and-second-opp-locks-2026/orbits_and_residuals.webp
-      label: "Dynamical (a, i) space (exact 2nd-opp locks and 1σ short-arc lower bounds) and 10-body barycentric O−C residuals across all 66 observations"
+  figure: "findings/assets/four-live-rubin-tnos-and-second-opp-locks-2026/new_cosmos_tnos_cutouts.webp"
+  figure_caption: "Five-night Rubin (X05) cutouts for new COSMOS TNOs NVST7802 (14 obs, r_bary = 35.98 AU) and NVST7803 (8 obs, r_bary = 35.18 AU, i = 27.8°)"
 summary_rows:
   - label: "NVST7802 (New)"
     value: "5n / 14 obs · r_bary 35.98 ± 0.08 AU"
@@ -164,3 +164,5 @@ For `2025 MC351`, Gioele Cerati (`arXiv:2611.38833v1` `anc/table1_archival.csv`;
 ## Corrections
 
 - **2026-12-20 (Prior-credit correction for `2025 MX397`; `batch_count: 4 → 3`):** A post-merge audit of full arXiv ancillary CSV tarballs and Rubin Community attachments found that `2025 MX397`'s five 2026 `X05` alert detections were previously published by Gioele Cerati (`arXiv:2611.38833v1`, `2026-11-28`) in `anc/table2_alerts.csv` (`a = 43.699 AU`, `rms = 0.078″`) and `anc/rubin_alert_associations.csv` (`5/5` verbatim `diaSourceId`s: `170441938402017349`, `170450753983350427`, `170494719973917037`, `170525481329232058`, `170560701213967131`, not mirrored on SkyDex `rubin-discoveries-decam-precoveries`), and `3/5` (`170441938402017349`, `170450753983350427`, `170525481329232058`) by Ezequiel Alfaro (`community.lsst.org/t/13100`, `2026-12-10`, `rubin_2026_recoveries_of_2025_TNOs.csv`). Full 2026 recovery credit for `2025 MX397` belongs to Cerati and Alfaro. We reduced `batch_count` from `4` to `3`, reclassified `2025 MX397` across `catalog.csv`, `diagnostics.json`, `psvs/2025_MX397_X05.psv`, and the text as an independent 10-body and visual-cutout confirmation, and verified that `NVST7802`, `NVST7803`, and `2025 MC351`'s 2026 `X05` recovery remain 100% novel.
+
+![Dynamical (a, i) space (exact 2nd-opp locks and 1σ short-arc lower bounds) and 10-body barycentric O−C residuals across all 66 observations](findings/assets/four-live-rubin-tnos-and-second-opp-locks-2026/orbits_and_residuals.webp)

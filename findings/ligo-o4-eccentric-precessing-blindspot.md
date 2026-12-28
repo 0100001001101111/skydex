@@ -19,16 +19,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-21"
 viewer: figure
 images:
-  figure: findings/assets/ligo-o4-eccentric-precessing-blindspot/figure.webp
+  figure: "findings/assets/ligo-o4-eccentric-precessing-blindspot/figure.webp"
   figure_caption: "(a) Eight-iteration SM89 Flash-SVD kernel progression from 450.5 to 8,484 tpl·hr/s/GPU (18.83x). (b) Positive raw and chi^2-reweighted SNR gains over quasi-circular templates on all 7/7 eccentric/precessing LALSimulation injections and S240910ci. (c) Full O4a+O4b blind triggers: 26 recovered LVK mergers vs. 20 vetoed/noise unmatched triggers and UNMATCHED_03 tomte veto. (d) Calibrated 90% C.L. missed eccentric/precessing BBH rate upper limits."
   crosshair: false
   scale_label: "LIGO O4a+O4b 38,912-template eccentric/precessing search and UNMATCHED_03 Q-transform veto"
-  cutout_label: "O4a+O4b summary panels and UNMATCHED_03 multi-detector tomte-glitch veto"
-  cutouts:
-    - src: findings/assets/ligo-o4-eccentric-precessing-blindspot/figure.webp
-      label: "Kernel speedup (18.83x), 12/12 benchmark controls, 26 LVK recoveries, and 90% C.L. rate limits"
-    - src: findings/assets/ligo-o4-eccentric-precessing-blindspot/unmatched03_tomte_veto.webp
-      label: "UNMATCHED_03 (O4b GPS 1412073250.598): L1 downward-sweeping tomte glitch (df/dt < 0) with H1 and V1 noise"
 coords: null
 identifiers:
   - "GW240621_195059-v1"
@@ -124,3 +118,5 @@ Zero unmatched triggers reached `FAR < 1 yr^-1` in unstratified background, and 
 ## Discussion
 
 Three caveats apply. First, sensitive volumes $\langle VT \rangle$ use analytic orientation-averaged O4 H1+L1 horizon scaling anchored to our 7 LALSimulation injections (~20%–30% systematic uncertainty) rather than a $10^4$-injection campaign across all 2,464 files. Second, single-detector lock segments, 6 corrupt/unavailable pairs, and systems with $M_{\text{tot}} < 12\,M_\odot$ or $e_{20\text{Hz}} > 0.45$ were outside the search domain. Third, positive eccentric/precessing matched-filter SNR gains on cataloged mergers (e.g., `GW240520_213616` `+0.85σ`, `GW240910_103535` `+0.79σ`) do not establish intrinsic eccentricity without trials-corrected Bayesian parameter estimation. Adding a full-archive Monte Carlo injection campaign and extending the bank to O4c strain (`GWTC-6.0`) and `SEOBNRv5EHM` waveforms is the direct next step.
+
+![UNMATCHED_03 (O4b GPS 1412073250.598): L1 downward-sweeping tomte glitch (df/dt < 0) with H1 and V1 noise](findings/assets/ligo-o4-eccentric-precessing-blindspot/unmatched03_tomte_veto.webp)

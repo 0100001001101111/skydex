@@ -11,17 +11,15 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
   cutouts:
-  - src: findings/assets/roman-commissioning-pfac-photoz-validation-limits/montage_top20.webp
-    label: 'L3 F158 stamps (61x61 px, 3.4 arcsec) of the 20 largest colour-distance outliers, red cross = catalogue position: every stamp is centred on a saturated bright star with diffraction spikes (one on a bright streak); none is a credible galaxy SED outlier'
-  - src: findings/assets/roman-commissioning-pfac-photoz-validation-limits/fig_d1mag.webp
-    label: 'Nearest-training-neighbour colour distance d1 versus F158 magnitude for the 54,088-source sample, with the frozen outlier threshold D_out and the bright training magnitude limit'
+  - src: "findings/assets/roman-commissioning-pfac-photoz-validation-limits/preview-stamp.webp"
+    label: "First panel: L3 F158 stamps (61x61 px, 3.4 arcsec) of the 20 largest colour-distance outliers, red cross = catalogue position: every stamp is centred on a saturated bright star with diffraction spikes (one on a bright streak); none is a credible galaxy SED outlier"
+    crosshair: false
   crosshair: false
   fov_arcsec: 3.4
-  scale_label: 'Montage stamps 61 px (3.4 arcsec) across'
-  figure: findings/assets/roman-commissioning-pfac-photoz-validation-limits/fig_validation.webp
-  figure_caption: 'kNN colour photo-z versus DESI spectroscopic z: grey train-apparent points hug the line, red held-out test points regress strongly to the mean (slope 0.24).'
+  scale_label: "Montage stamps 61 px (3.4 arcsec) across"
+  figure: "findings/assets/roman-commissioning-pfac-photoz-validation-limits/fig_validation.webp"
+  figure_caption: "kNN colour photo-z versus DESI spectroscopic z: grey train-apparent points hug the line, red held-out test points regress strongly to the mean (slope 0.24)."
 coords:
   ra_deg: null
   dec_deg: null
@@ -125,3 +123,7 @@ The frozen outlier rule flags sample objects whose nearest training neighbour in
 ## Reproduce
 
 The attached bundle contains the frozen rules, the sample builder, the estimator/validation script, the pixel checker, the catalogue-check script, the figure script and this draft generator, plus reduced output tables (metrics, held-out and train photo-z rows, pixel verdicts for the top 20, cutflows, SIMBAD log) and a concatenated minor-tables file. The full 54,088-row photo-z table and the 16,758-row outlier list are **not** bundled; `run_all.sh` in the bundle rebuilds them from the cached master catalogues (`work/highz/master/1084_*.parquet`, read-only) and the DESI field list (`work/highz/spec/field_redshifts_desi.csv`) with the project interpreter. L3 coadd images are not bundled; the pixel script range-reads only the needed sky cells from the public bucket and deletes them after rendering stamps.
+
+![L3 F158 stamps (61x61 px, 3.4 arcsec) of the 20 largest colour-distance outliers, red cross = catalogue position: every stamp is centred on a saturated bright star with diffraction spikes (one on a bright streak); none is a credible galaxy SED outlier](findings/assets/roman-commissioning-pfac-photoz-validation-limits/montage_top20.webp)
+
+![Nearest-training-neighbour colour distance d1 versus F158 magnitude for the 54,088-source sample, with the frozen outlier threshold D_out and the bright training magnitude limit](findings/assets/roman-commissioning-pfac-photoz-validation-limits/fig_d1mag.webp)

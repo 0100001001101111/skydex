@@ -13,12 +13,15 @@ discovered_date: "2026-12-13"
 viewer: figure
 images:
   cutouts:
-    - src: "findings/assets/southern-cvz-high-eccentricity-detached-ebs/cutout_5193.webp"
-      label: "Gaia DR4 5193427626297133312 (TIC 369711521; r6 = 0/0, r20 FR_sum = 0.036)"
-    - src: "findings/assets/southern-cvz-high-eccentricity-detached-ebs/cutout_5285.webp"
-      label: "Gaia DR4 5285815808809163392 (TIC 349268681; r6 = 0/0, r20 FR_sum = 0.099)"
+  - src: "findings/assets/southern-cvz-high-eccentricity-detached-ebs/preview-stamp.webp"
+    label: "DSS2 color, 36 arcsec across (N up, E left, about 1991)"
+    crosshair: false
+  - src: "findings/assets/southern-cvz-high-eccentricity-detached-ebs/cutout_5193.webp"
+    label: "Gaia DR4 5193427626297133312 (TIC 369711521; r6 = 0/0, r20 FR_sum = 0.036)"
+  - src: "findings/assets/southern-cvz-high-eccentricity-detached-ebs/cutout_5285.webp"
+    label: "Gaia DR4 5285815808809163392 (TIC 349268681; r6 = 0/0, r20 FR_sum = 0.099)"
   fov_arcsec: 36
-  survey: dss2
+  survey: "dss2"
   figure: "findings/assets/southern-cvz-high-eccentricity-detached-ebs/figure.webp"
   figure_caption: "TESS QLP phase-folded deep primary and strongly offset secondary eclipses for 5193427626297133312 (P = 30.35 d) and 5285815808809163392 (P = 18.29 d) from the Southern CVZ `vari_unsupervised` eccentric-EB sweep."
 coords:

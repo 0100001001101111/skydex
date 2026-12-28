@@ -11,20 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-commissioning-gravitational-arc-search-limits/fa3128_bcglow.webp
-    label: 'Rejected feature FA3128-1 (Abell 3128 field, F158 left / F062 right, native resolution, 40 arcsec panel): two thin concentric curved strands wrap the SW side of the bright galaxy at lower left (catalogued BCG of the background cluster SPT-CL J0330-5228, z~0.44, projected near the Abell 3128 centre). Galaxy-centred, not a cluster arc of Abell 3128; red arrow points from the strand midpoint toward the frozen Abell centre, cyan line is the tangential direction there'
-  - src: findings/assets/roman-commissioning-gravitational-arc-search-limits/f1062_group.webp
-    label: 'Rejected feature F1062-1 (1062 cluster field, F158 left / F062 right): a group of bright red galaxies with diffuse connecting light ~72 arcsec south of the cluster centre; the faint curved wisp south of the group is intra-group/tidal light. The F062 panel has no coverage at the group in the chosen cell visit (white), so its colour is unmeasured. Cyan line is the tangential direction'
   crosshair: false
   fov_arcsec: 40
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: 40 arcsec across (first panel 50 arcsec)
-  figure: null
-  figure_caption: null
+  scale_label: "40 arcsec across (first panel 50 arcsec)"
+  figure: "findings/assets/roman-commissioning-gravitational-arc-search-limits/fa3128_bcglow.webp"
+  figure_caption: "Rejected feature FA3128-1 (Abell 3128 field, F158 left / F062 right, native resolution, 40 arcsec panel): two thin concentric curved strands wrap the SW side of the bright galaxy at lower left (catalogued BCG of the background cluster SPT-CL J0330-5228, z~0.44, projected near the Abell 3128 centre). Galaxy-centred, not a cluster arc of Abell 3128; red arrow points from the strand midpoint toward the frozen Abell centre, cyan line is the tangential direction there"
 coords:
   ra_deg: null
   dec_deg: null
@@ -124,3 +117,5 @@ This is a visual search at the stated stretch and scales (0.22 and 0.11 arcsec/p
 ## Reproduce
 
 The attached bundle contains the SIMBAD cluster script, the mosaic renderer (with the control-fix picker), the catalogue-medians, zoom, checks and feature/statistics scripts, the shared range-fetch reader, this generator's table bundler, the rules file with dated amendments and the handover note. `run_all.sh` lists the commands in order. L3 coadds are not bundled; the renderer fetches only the header and data block of each needed sky cell by range requests and discards them after rendering.
+
+![Rejected feature F1062-1 (1062 cluster field, F158 left / F062 right): a group of bright red galaxies with diffuse connecting light ~72 arcsec south of the cluster centre; the faint curved wisp south of the group is intra-group/tidal light. The F062 panel has no coverage at the group in the chosen cell visit (white), so its colour is unmeasured. Cyan line is the tangential direction](findings/assets/roman-commissioning-gravitational-arc-search-limits/f1062_group.webp)

@@ -24,15 +24,13 @@ identifiers:
   - "Gaia DR4 5479889884672158336"
   - "Gaia DR4 6224340410081866496"
 images:
-  figure: findings/assets/allsky-3-erosita-dark-tdes-gaia-dr4/ALLSKY_TRIAD_3_TDES_FIGURE.webp
+  cutouts:
+  - src: "findings/assets/allsky-3-erosita-dark-tdes-gaia-dr4/preview-stamp.webp"
+    label: "First panel: All-Sky Triad: SRGE J161001 (3.03 yr, CFHT u +263σ), 1eRASS J064449 (>=558 d, DECam +118σ), eRASSU J145622 (404 d, DECam +59σ); 0/975 flagship nulls"
+    crosshair: false
+  figure: "findings/assets/allsky-3-erosita-dark-tdes-gaia-dr4/ALLSKY_TRIAD_3_TDES_FIGURE.webp"
   crosshair: false
   scale_label: "Gaia DR4 epoch light curves and PSF-homogenized 3.6m CFHT MegaPrime u-band & 4m DECam g-band nuclear difference images for all 3 eROSITA flagships"
-  cutout_label: "All-Sky 3-Flagship eROSITA TDE Triad: Gaia DR4 light curves + CFHT/DECam nuclear difference images"
-  cutouts:
-    - src: findings/assets/allsky-3-erosita-dark-tdes-gaia-dr4/ALLSKY_TRIAD_3_TDES_FIGURE.webp
-      label: "All-Sky Triad: SRGE J161001 (3.03 yr, CFHT u +263σ), 1eRASS J064449 (>=558 d, DECam +118σ), eRASSU J145622 (404 d, DECam +59σ); 0/975 flagship nulls"
-    - src: findings/assets/erass-j064449-gaia-dr4-decam-tde/J064449_discovery_figure.webp
-      label: "Flagship 2 (1eRASS J064449.4-603704) standalone discovery plate: Gaia DR4 +1.75 mag flare, 325 same-shard nulls, and 4m DECam g-band diff-img"
 summary_rows:
   - label: flagship 1 (ru)
     value: "SRGE J161001.2+330121 · Δt = 1,106 d (3.03 yr)"
@@ -82,3 +80,5 @@ Consolidated from the original standalone entry ([`erass-j064449-gaia-dr4-decam-
 - **Zenodo Permanent Archive (DOI):** https://doi.org/10.5281/zenodo.25189542
 - **Standalone Flagship #2 Verification Repo (`v1.0.0`, 7/7 offline gates via `verify_offline.py`, includes `2018-01-04` DECam `g` frame):** https://github.com/Belzedar94/erass-j064449-gaia-dr4-decam-tde
 - **Standalone Flagship #2 Anchor (superseded):** https://skydex.org/erass-j064449-gaia-dr4-decam-tde (DOI `10.5281/zenodo.25187371`)
+
+![Flagship 2 (1eRASS J064449.4-603704) standalone discovery plate: Gaia DR4 +1.75 mag flare, 325 same-shard nulls, and 4m DECam g-band diff-img](findings/assets/erass-j064449-gaia-dr4-decam-tde/J064449_discovery_figure.webp)

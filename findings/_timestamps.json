@@ -15146,6 +15146,10 @@
       "at": "2026-12-28T08:54:51Z",
       "sha": "e300f74"
     },
+    "gct0010/gct0010-ztf-90-exposures": {
+      "at": "2026-12-28T21:47:30Z",
+      "sha": "e1bf91a"
+    },
     "gct0098/decam-precovery-2014-2019": {
       "at": "2026-12-11T06:52:31Z",
       "sha": "fca7e1a"
@@ -18157,6 +18161,10 @@
       "findings/followups/gct0010/assets/gct0010-ztf-2025-2026/blink.webp",
       "findings/followups/gct0010/assets/gct0010-ztf-2025-2026/history.webp",
       "findings/followups/gct0010/assets/gct0010-ztf-2025-2026/test.webp"
+    ],
+    "gct0010/gct0010-ztf-90-exposures": [
+      "findings/followups/gct0010/assets/gct0010-ztf-90-exposures/blink.webp",
+      "findings/followups/gct0010/assets/gct0010-ztf-90-exposures/comparison.webp"
     ],
     "gct0098/decam-precovery-2014-2019": [
       "findings/followups/gct0098/assets/decam-precovery-2014-2019/gct0098_precovery.png"
@@ -23575,7 +23583,8 @@
     "4902": "/gaia-dr4-345412574298262656#followup-normal-pair-fits-as-well",
     "4903": "/poss2-plate-dates-and-times#followup-xj434-two-epochs",
     "4904": "/poss2-plate-dates-and-times#followup-sf02803-fifteen-trails",
-    "4905": "/gaia-dr4-2191868389796910336-dark-companion"
+    "4905": "/gaia-dr4-2191868389796910336-dark-companion",
+    "4906": "/gct0010#followup-gct0010-ztf-90-exposures"
   },
   "verifications": {
     "jws059": [

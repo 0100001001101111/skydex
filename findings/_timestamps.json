@@ -5648,6 +5648,10 @@
       "at": "2026-12-27T22:30:30Z",
       "sha": "21c3d98"
     },
+    "j1738-109-minute-modulation": {
+      "at": "2026-12-28T03:50:34Z",
+      "sha": "533a39f"
+    },
     "j1739-0749-gaia-26-day-signal": {
       "at": "2026-12-22T18:45:53Z",
       "sha": "ba8e9fa"
@@ -22298,7 +22302,8 @@
     "4599": "/glow-before-ordinary-supernovae",
     "4600": "/francis-1",
     "4601": "/magnetic-white-dwarf-lines-between-exposures#followup-j1637-1905-light-cycle",
-    "4602": "/tic-232615051-eclipses#followup-red-dwarf-weighed-without-star-models"
+    "4602": "/tic-232615051-eclipses#followup-red-dwarf-weighed-without-star-models",
+    "4603": "/j1738-109-minute-modulation"
   },
   "verifications": {
     "jws059": [

@@ -1,0 +1,22 @@
+rows 154 separate passes (0.01 d) 143
+deep (TESS dip over 0.6%) 7 rows, 7 separate passes, 7 separate days
+  BTJD 296.9236 phase 0.005 G -2.45% BP -3.15% RP -1.43%
+  BTJD 429.0573 phase 0.993 G -2.22% BP -2.82% RP -1.07%
+  BTJD 677.6390 phase 0.979 G -1.55% BP -2.33% RP -4.16%
+  BTJD 832.0881 phase 0.021 G -1.42% BP -2.19% RP -1.30%
+  BTJD 1573.9302 phase 0.988 G -2.00% BP -3.13% RP -1.37%
+  BTJD 1584.4367 phase 0.018 G -1.75% BP -2.60% RP -1.77%
+  BTJD 1762.3730 phase 0.008 G -2.10% BP -3.03% RP -1.92%
+shallow (over 0.25%) 11 rows, 11 separate passes, 10 separate days
+  BTJD 518.7291 phase 0.527 G -0.26% BP -0.42% RP +0.85%
+  BTJD 892.9077 phase 0.503 G -0.89% BP -1.00% RP -0.58%
+  BTJD 985.7962 phase 0.496 G -0.49% BP -0.82% RP -3.27%
+  BTJD 1189.8798 phase 0.471 G -0.27% BP +0.03% RP +0.10%
+  BTJD 1189.9538 phase 0.527 G -0.38% BP -0.79% RP -0.16%
+  BTJD 1208.2114 phase 0.481 G -0.51% BP -0.80% RP -0.56%
+  BTJD 1476.4631 phase 0.497 G -0.28% BP -0.38% RP -1.03%
+  BTJD 1583.7602 phase 0.501 G -0.80% BP -0.65% RP -0.16%
+  BTJD 1761.6965 phase 0.491 G -0.63% BP -0.77% RP -0.35%
+  BTJD 1770.8790 phase 0.509 G -0.60% BP -1.97% RP -1.41%
+  BTJD 1831.0387 phase 0.486 G -0.57% BP -0.54% RP -0.27%
+outside: scatter G 0.12 BP 0.29 RP 0.48 %; rows fainter than -1.2% in G: 1 of 129

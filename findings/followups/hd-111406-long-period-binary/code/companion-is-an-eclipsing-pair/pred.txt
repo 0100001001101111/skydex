@@ -1,0 +1,6 @@
+pair: middle of the deep eclipse = 2300.1780 + 1.308447 x N (BTJD) + clock shift
+measured minus model (min) [-0.23, 0.55, 0.09, 0.23, -0.14, 0.04, 0.53, 0.25, -0.5, -1.4] errors [0.65, 1.29, 0.98, 1.19, 0.98, 0.65, 0.41, 0.33, 0.5, 0.65]
+deep eclipse after 2027-01-15 : BTJD 4421.136 = 2027-01-15 15:15 UTC (solar-system centre time)
+deep eclipse after 2027-03-01 : BTJD 4465.622 = 2027-03-01 02:55 UTC (solar-system centre time)
+deep eclipse after 2027-05-01 : BTJD 4527.118 = 2027-05-01 14:49 UTC (solar-system centre time)
+deep eclipse after 2027-07-01 : BTJD 4588.614 = 2027-07-02 02:43 UTC (solar-system centre time)

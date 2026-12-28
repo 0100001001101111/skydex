@@ -1,0 +1,12 @@
+sectors 37+38 alone: [1.30866, 1.30844, 1.3086, 1.30838, 1.30822]
+sectors 99+100 alone: [1.30832, 1.30846, 1.30844, 1.30818, 1.3083]
+sector 11 cycle -531 time 1605.34852 +- 36 s, shift from a steady clock -15.3 min
+sector 11 cycle -520 time 1619.74200 +- 76 s, shift from a steady clock -14.5 min
+sector 37 cycle 10 time 2313.22567 +- 57 s, shift from a steady clock -7.0 min
+sector 37 cycle 20 time 2326.31050 +- 70 s, shift from a steady clock -6.6 min
+sector 38 cycle 30 time 2339.39498 +- 57 s, shift from a steady clock -6.6 min
+sector 38 cycle 41 time 2353.78832 +- 36 s, shift from a steady clock -6.0 min
+sector 99 cycle 1338 time 4050.85456 +- 20 s, shift from a steady clock 3.5 min
+sector 99 cycle 1350 time 4066.55528 +- 13 s, shift from a steady clock 2.5 min
+sector 100 cycle 1360 time 4079.63886 +- 26 s, shift from a steady clock 1.1 min
+sector 100 cycle 1370 time 4092.72234 +- 36 s, shift from a steady clock -0.3 min

@@ -1,0 +1,5 @@
+best starts [np.float64(151.5), np.float64(151.5), np.float64(151.5), np.float64(151.5), np.float64(151.5), np.float64(151.5), np.float64(151.5), np.float64(151.5)]
+noise 0.057 mas 0.17 km/s
+chi2 170.0 (positions 93.3/106, speeds 75.2/80, eclipses 1.5/10) P 10.91 yr e 0.810 T 2012.99 tilt 88.8 K 20.47 parallax 2.711+0.058 | giant 9.81, pair 5.52, light motion 0.95 | pair period 1.308438 d
+eclipse leftovers (s) [-10.0, 43.0, 16.0, 18.0, -11.0, -9.0, -10.0, 12.0, -0.0, -22.0]
+without eclipses, giant fixed: chi2 167.3 (positions 93.3/106, speeds 74.0/80, eclipses 755.2/10) P 9.91 yr e 0.836 T 2013.24 tilt 88.8 K 20.26 parallax 2.711+0.058 | giant 9.81, pair 4.80, light motion 0.99 | pair period 1.308452 d

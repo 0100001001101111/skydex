@@ -1,0 +1,17 @@
+best: chi2 176.6 (positions 93.5/106, speeds 74.9/80, eclipses 8.1/10) P 10.64 yr e 0.792 T 2023.77 tilt 88.9 K 18.83 parallax 2.711+0.058 | giant 2.90, pair 2.67, light motion 0.91 | pair period 1.308447 d
+steady clock (no outer orbit): eclipse chi2 68 for 10 times
+deepest phase of fold 0.002
+Gaia G: passes in the deep dip 7, median there -19998 ppm, elsewhere 91 (scatter 1508); size of the TESS curve in Gaia 1.65 +- 0.32
+Gaia BP: passes in the deep dip 7, median there -28228 ppm, elsewhere 272 (scatter 3043); size of the TESS curve in Gaia 2.19 +- 0.40
+Gaia RP: passes in the deep dip 7, median there -14303 ppm, elsewhere 249 (scatter 5214); size of the TESS curve in Gaia 1.03 +- 0.31
+clock turned upside down (control): chi2 217.8 (positions 96.9/106, speeds 91.4/80, eclipses 29.4/10) P 21.63 yr e 0.749 T 2032.41 tilt 88.4 K 31.35 parallax 2.709+0.058 | giant 2.90, pair 11.50, light motion 0.72 | pair period 1.308454 d
+giant 2.5, pair: chi2, light motion, P | 2.0: 6.9, 0.83, 10.2 | 2.2: 2.6, 0.85, 10.4 | 2.4: 1.3, 0.90, 10.6 | 2.6: 1.5, 0.96, 10.7 | 2.8: 2.4, 1.04, 10.9 | 3.0: 3.5, 1.14, 11.1 | 3.2: 4.7, 1.27, 11.3 | 3.4: 6.6, 1.30, 11.5 | 3.6: 9.9, 1.30, 11.6
+giant 2.9, pair: chi2, light motion, P | 2.0: 13.9, 0.82, 10.1 | 2.2: 4.8, 0.83, 10.3 | 2.4: 1.2, 0.86, 10.4 | 2.6: 0.1, 0.90, 10.6 | 2.8: 0.2, 0.95, 10.8 | 3.0: 0.9, 1.03, 11.0 | 3.2: 1.8, 1.12, 11.1 | 3.4: 2.9, 1.24, 11.3 | 3.6: 4.4, 1.30, 11.5
+giant 3.3, pair: chi2, light motion, P | 2.0: 26.4, 0.83, 10.1 | 2.2: 10.2, 0.82, 10.2 | 2.4: 3.0, 0.83, 10.3 | 2.6: -0.1, 0.86, 10.5 | 2.8: -1.0, 0.90, 10.6 | 3.0: -0.9, 0.95, 10.8 | 3.2: -0.3, 1.03, 11.0 | 3.4: 0.5, 1.11, 11.1 | 3.6: 1.5, 1.22, 11.3
+pair 1.35 + 1.32: light share 0.044, light motion expected 0.91
+pair 1.50 + 1.17: light share 0.048, light motion expected 0.90
+pair 1.60 + 1.07: light share 0.055, light motion expected 0.88
+pair 1.70 + 0.97: light share 0.064, light motion expected 0.87
+pair 1.90 + 0.77: light share 0.092, light motion expected 0.81
+eclipse clock range 71.7 min; early/late in 2027.0,.25,.5,2028:  [-49.2 -51.7 -54.  -57.8]
+next closest approach [2023.76823641 2034.41277624 2045.05731607]

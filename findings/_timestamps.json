@@ -16722,6 +16722,10 @@
       "at": "2026-12-27T22:15:46Z",
       "sha": "ff0c73f"
     },
+    "v2173-cygni-swing-tripled/a-bright-star-hides-next-to-the-pair": {
+      "at": "2026-12-28T10:13:19Z",
+      "sha": "c878b12"
+    },
     "v2363-cyg-eclipse-timing-shift/a-bright-third-star-found": {
       "at": "2026-12-28T09:02:25Z",
       "sha": "2600e50"
@@ -22777,7 +22781,8 @@
     "4704": "/tic-364590247-true-period",
     "4705": "/hecate-long-galaxies-too-faint",
     "4706": "/galaxy-center-flare-and-switch-rates",
-    "4707": "/helium-stars-outside-wolf-rayet-catalog"
+    "4707": "/helium-stars-outside-wolf-rayet-catalog",
+    "4708": "/v2173-cygni-swing-tripled#followup-a-bright-star-hides-next-to-the-pair"
   },
   "verifications": {
     "jws059": [

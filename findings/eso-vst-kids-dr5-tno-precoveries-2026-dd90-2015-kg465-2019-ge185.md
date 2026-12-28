@@ -32,11 +32,11 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/eso-vst-kids-dr5-tno-precoveries-2026-dd90-2015-kg465-2019-ge185/preview-stamp.webp"
-    label: "First panel: All 5 single-night 5-dither ESO X11 KiDS DR5 detections of 2026 DD90 (2014-03-27 through 2018-06-26 UTC) paired with blank Legacy Survey DR10 references and normalized Sci − Ref"
+    label: "2026 DD90 in VST r, 2014-03-27, S/N 24.5"
     crosshair: false
   crosshair: false
   fov_arcsec: 30.0
-  scale_label: "30″ × 30″ North-up East-left ESO VST/OmegaCAM (X11) KiDS DR5 cutouts"
+  scale_label: "30″ × 30″, north up, east left"
   figure: "findings/assets/eso-vst-kids-dr5-tno-precoveries-2026-dd90-2015-kg465-2019-ge185/2026_dd90_eso_x11_blinkers.webp"
   figure_caption: "All 5 single-night 5-dither ESO X11 KiDS DR5 detections of 2026 DD90 (2014-03-27 through 2018-06-26 UTC) paired with blank Legacy Survey DR10 references and normalized Sci − Ref"
 summary_rows:

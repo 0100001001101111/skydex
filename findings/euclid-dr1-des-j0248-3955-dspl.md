@@ -21,13 +21,12 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/euclid-dr1-des-j0248-3955-dspl/preview-stamp.webp"
-    label: "First panel: All 8 Euclid DR1 2D SIR_SCIENCE_FRAME exposures (RGS000 & RGS180 across obs 5767 & 5797): VIS-template conditional LOO [O III] 5008 = 17.6-33.5 (zero shift) / 23.6-44.4 (shared shift)"
+    label: "DES J0248-3955 in Euclid VIS, with the lensed images marked"
     crosshair: false
   - src: "findings/assets/euclid-dr1-des-j0248-3955-dspl/des_j0248_3955_lens_consistency.webp"
     label: "Euclid VIS north-up constrained image-plane lens consistency check (VLT S1a.1 anchor z=1.2722, Euclid S2 z~2.230, fixed-eta EPL RMS = 0.190\")"
   crosshair: false
   fov_arcsec: 25.1
-  scale_label: "ESA Euclid VIS (0.10\"/px) & NISP SIR 1D/2D opposing-grism spectra (obs 5767 DET31 & obs 5797 DET34)"
   figure: "findings/assets/euclid-dr1-des-j0248-3955-dspl/des_j0248_3955_2d_sir_stamps_all8.webp"
   figure_caption: "All 8 Euclid DR1 2D SIR_SCIENCE_FRAME exposures (RGS000 & RGS180 across obs 5767 & 5797): VIS-template conditional LOO [O III] 5008 = 17.6-33.5 (zero shift) / 23.6-44.4 (shared shift)"
 summary_rows:

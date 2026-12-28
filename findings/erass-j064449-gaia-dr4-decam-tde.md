@@ -23,11 +23,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/erass-j064449-gaia-dr4-decam-tde/preview-stamp.webp"
-    label: "First panel: Gaia DR4 +1.75 mag optical TDE flare (Z=47.1, 0/325 nulls) >=558 d pre-eROSITA, confirmed at +115.8σ (0.022″) in 4m DECam diff-img"
+    label: "J064449 in DECam g before the flare, 2016-02-16, 15 arcsec across"
     crosshair: false
   figure: "findings/assets/erass-j064449-gaia-dr4-decam-tde/J064449_discovery_figure.webp"
   crosshair: false
-  scale_label: "Gaia DR4 epoch light curve, 325 same-shard extragalactic nulls, and Gaussian PSF-homogenized 4m DECam g-band difference image"
 summary_rows:
   - label: optical flare
     value: "+1.75 mag (G 21.05 -> 19.29, M_G <= -19.21)"

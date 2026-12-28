@@ -30,13 +30,13 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/eso-vst-kids-dr5-precoveries-etno-2026-ds89-and-dwarf-2014-sv349/preview-stamp.webp"
-    label: "First panel: All 7 single-night 5-dither ESO X11 KiDS DR5 detections of 2026 DS89 (2015-03-02 through 2019-07-20 midpoint UTC) paired with pitch-blank Legacy Survey DR10 references and normalized Sci − Ref"
+    label: "2026 DS89 in VST i, 2015-03-02, S/N 10.0"
     crosshair: false
   - src: "findings/assets/eso-vst-kids-dr5-precoveries-etno-2026-ds89-and-dwarf-2014-sv349/2014_sv349_eso_x11_blinkers.webp"
     label: "Unseen ESO X11 KiDS DR5 oppositions of dwarf planet 2014 SV349 (2016-08-09 SNR=25.5, 2018-06-27 SNR=9.9) vs blank DR10 sky, plus 2026 DS89 2017-04-27 physical trailing alignment (PSF axis +28.8° vs orbit +23.6° N of W)"
   crosshair: false
   fov_arcsec: 30.0
-  scale_label: "30″ × 30″ North-up East-left ESO VST/OmegaCAM (X11) KiDS DR5 cutouts"
+  scale_label: "30″ × 30″, north up, east left"
   figure: "findings/assets/eso-vst-kids-dr5-precoveries-etno-2026-ds89-and-dwarf-2014-sv349/2026_ds89_eso_x11_blinkers.webp"
   figure_caption: "All 7 single-night 5-dither ESO X11 KiDS DR5 detections of 2026 DS89 (2015-03-02 through 2019-07-20 midpoint UTC) paired with pitch-blank Legacy Survey DR10 references and normalized Sci − Ref"
 summary_rows:

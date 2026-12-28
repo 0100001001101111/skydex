@@ -38,11 +38,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/euclid-dr1-cosmos-18-tnos/preview-stamp.webp"
-    label: "First panel: ECOS02 · r = 62.09 ± 0.23 AU · I_E = 26.14 · i = 32.6° · RMS 29.6 mas (273σ L2 parallax)"
+    label: "ECOS02 in Euclid VIS, first exposure, 2.5 arcsec across"
     crosshair: false
   crosshair: false
   fov_arcsec: 2.5
-  scale_label: "2.5″ × 2.5″ per panel (25 px × 0.10″/px, Euclid VIS native)"
   figure: "findings/assets/euclid-dr1-cosmos-18-tnos/ecos02_stamps.webp"
   figure_caption: "ECOS02 · r = 62.09 ± 0.23 AU · I_E = 26.14 · i = 32.6° · RMS 29.6 mas (273σ L2 parallax)"
 summary_rows:

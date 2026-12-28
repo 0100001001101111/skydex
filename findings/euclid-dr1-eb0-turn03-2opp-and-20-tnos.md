@@ -41,11 +41,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/euclid-dr1-eb0-turn03-2opp-and-20-tnos/preview-stamp.webp"
-    label: "First panel: EB0-TURN-03 2nd-Opp Discovery (2024-10-01 CTIO DECam N23, 10,000s r+i): +7.09σ, H1=5.2σ, H2=4.8σ, blank sky"
+    label: "EB0-TURN-03 in DECam, 2024-10-01, S/N 7.1"
     crosshair: false
   crosshair: false
   fov_arcsec: 6.0
-  scale_label: "CTIO 4m DECam (0.263″/px) + ESA Euclid VIS/NISP (0.10″/0.30″/px) multi-epoch cutouts"
   figure: "findings/assets/euclid-dr1-eb0-turn03-2opp-and-20-tnos/turn03_24oct01_N23_candidates.webp"
   figure_caption: "EB0-TURN-03 2nd-Opp Discovery (2024-10-01 CTIO DECam N23, 10,000s r+i): +7.09σ, H1=5.2σ, H2=4.8σ, blank sky"
 summary_rows:

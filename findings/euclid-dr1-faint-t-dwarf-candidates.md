@@ -20,13 +20,12 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/euclid-dr1-faint-t-dwarf-candidates/preview-stamp.webp"
-    label: "First panel: No. 4 · Euclid DR1 J050617.000-303753.41 · J_E 21.51 · I_E − J_E 4.97, J_E − H_E −0.46 · panels VIS, Y, J (top), H, DES z, DES i (bottom) · N up, E left, 6 arcsec per panel"
+    label: "No. 4, J050617.000-303753.41, in Euclid VIS, 6 arcsec across"
     crosshair: false
   - src: "findings/assets/euclid-dr1-faint-t-dwarf-candidates/sheet_06.webp"
     label: "Candidates no. 41 to 48 (one per row) · columns VIS, Y, J, H, DES z, DES i; blank cell = no DES coverage · N up, E left, 6 arcsec per cell"
   crosshair: false
   fov_arcsec: 6
-  scale_label: "6 arcsec per cell"
   figure: "findings/assets/euclid-dr1-faint-t-dwarf-candidates/lead.webp"
   figure_caption: "No. 4 · Euclid DR1 J050617.000-303753.41 · J_E 21.51 · I_E − J_E 4.97, J_E − H_E −0.46 · panels VIS, Y, J (top), H, DES z, DES i (bottom) · N up, E left, 6 arcsec per panel"
 coords:

@@ -25,11 +25,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/euclid-dr1-columba-euclid-1-outer-halo-candidate/preview-stamp.webp"
-    label: "First panel: Euclid VIS 28 arcsec field (MER IDs + uncatalogued P01), VIS+H color, simultaneous PSF-subtracted residual, CTIO DECam griz with true DES centroids, reference systems, and 12 arcsec core zoom"
+    label: "Columba-Euclid-1 in Euclid VIS, 28 arcsec across"
     crosshair: false
   figure: "findings/assets/euclid-dr1-columba-euclid-1-outer-halo-candidate/fig1_columba_imaging_residual.webp"
   crosshair: false
-  scale_label: "Euclid DR1 VIS/H + simultaneous PSF residual + CTIO DECam griz with true DES centroids + 12 arcsec core blend zoom (P01) vs Fornax 7, Eridanus V, and Eridanus VI"
 summary_rows:
   - label: structure & controls
     value: "TS = 67.28 (r_h = 7.97 arcsec, 0/200 ctrl)"

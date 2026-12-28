@@ -16930,6 +16930,10 @@
       "at": "2026-12-24T01:42:03Z",
       "sha": "f624c88"
     },
+    "tyche-2026-gaia-dr4-tess-four-chromatic-ellipsoidal-giants/a-normal-star-fits-as-well": {
+      "at": "2026-12-28T15:08:13Z",
+      "sha": "3d85763"
+    },
     "tyche-2026-wallaby-lsdr10-isolated-hi-dark-galaxies/gas-lies-on-galaxies": {
       "at": "2026-12-27T10:33:28Z",
       "sha": "1f18cc3"
@@ -23128,7 +23132,8 @@
     "4779": "/rubin-galplane-tno-j1907-2327#followup-fink-visits-and-chance-rate",
     "4780": "/gaia-dr4-rv-vet-24-short-period-orbits",
     "4781": "/gaia-dr4-known-planet-hosts-census#followup-toi-1416-deeg23-205rv-audit",
-    "4782": "/wisea-j0814-3400-candidate-triple-redshift-alignment"
+    "4782": "/wisea-j0814-3400-candidate-triple-redshift-alignment",
+    "4783": "/tyche-2026-gaia-dr4-tess-four-chromatic-ellipsoidal-giants#followup-a-normal-star-fits-as-well"
   },
   "verifications": {
     "jws059": [

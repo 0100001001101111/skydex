@@ -284,6 +284,10 @@
       "at": "2026-12-12T06:03:07Z",
       "sha": "e0f7442"
     },
+    "2mass-j20421922-4213277": {
+      "at": "2026-12-28T14:29:13Z",
+      "sha": "54074cc"
+    },
     "2mass-j21480080-0848308-quintuple": {
       "at": "2026-12-26T02:24:13Z",
       "sha": "bfede8b"
@@ -23083,7 +23087,8 @@
     "4769": "/gaia-dr4-1829717645071301120",
     "4770": "/gaia-dr4-five-missed-ellipsoidal-dark-companions#followup-three-companions-shine-and-get-eclipsed",
     "4771": "/eclipse-clocks-third-stars-gaia-dr4",
-    "4772": "/hidden-2018-flares-ztf-comparison-images"
+    "4772": "/hidden-2018-flares-ztf-comparison-images",
+    "4773": "/2mass-j20421922-4213277"
   },
   "verifications": {
     "jws059": [

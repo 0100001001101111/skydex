@@ -14890,6 +14890,10 @@
       "at": "2026-12-23T06:19:40Z",
       "sha": "766fb39"
     },
+    "multi-mission-archival-space-surveys/ccor-nova-v8056-sgr": {
+      "at": "2026-12-28T04:58:35Z",
+      "sha": "3e81398"
+    },
     "ngc-3621-hsc-44261340-fade/archive-sweep-2004-2013": {
       "at": "2026-12-19T03:23:03Z",
       "sha": "06c1ca2"
@@ -17414,6 +17418,9 @@
       "findings/followups/mpc-itf-stripe82-ra-reflection/assets/four-earlier-outer-orbits/earlier.webp",
       "findings/followups/mpc-itf-stripe82-ra-reflection/assets/four-earlier-outer-orbits/four-orbits.webp",
       "findings/followups/mpc-itf-stripe82-ra-reflection/assets/four-earlier-outer-orbits/tk115-track.webp"
+    ],
+    "multi-mission-archival-space-surveys/ccor-nova-v8056-sgr": [
+      "findings/followups/multi-mission-archival-space-surveys/assets/ccor-nova-v8056-sgr/figure.webp"
     ],
     "ngc-3621-hsc-44261340-fade/archive-sweep-2004-2013": [
       "findings/followups/ngc-3621-hsc-44261340-fade/assets/archive-sweep-2004-2013/eso.webp",
@@ -22328,7 +22335,8 @@
     "4605": "/tic-339908175-01#followup-gaia-spectra-disfavour-a-small-star",
     "4606": "/gaia-dr4-4492385055445277312",
     "4607": "/decam-archive-32-tnos-landi",
-    "4608": "/coralie-speeds-two-units"
+    "4608": "/coralie-speeds-two-units",
+    "4609": "/multi-mission-archival-space-surveys#followup-ccor-nova-v8056-sgr"
   },
   "verifications": {
     "jws059": [

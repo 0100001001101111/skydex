@@ -23,11 +23,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/euclid-dr1-j0605-3042-orthogonal-polar-structure-galaxies/preview-stamp.webp"
-    label: "First panel: PR01 Euclid 0.1\" RGB vs 1.1\" DECam seeing, VIS+H contours with WCS-rectified sky PAs (153.6 / 57.8 deg), PSF-matched AB (VIS - H) map, and rival residuals (P vs LP)"
+    label: "J0605-3042 in ground-based DECam i, r and g, 14.4 arcsec across"
     crosshair: false
   figure: "findings/assets/euclid-dr1-j0605-3042-orthogonal-polar-structure-galaxies/fig1_pr01_morphology.webp"
   crosshair: false
-  scale_label: "PR01 (Euclid DR1 J060520.202-304226.48): Euclid H/Y/VIS RGB, DECam i/r/g, PSF-matched AB color map, and coaxial-dust vs 2-orientation residuals"
 summary_rows:
   - label: priority target pr01
     value: "14.54\" blue band · Delta PA = 84.17 deg"

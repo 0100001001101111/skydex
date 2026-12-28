@@ -15,13 +15,12 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/euclid-dr1-two-broadline-dual-quasars/preview-stamp.webp"
-    label: "First panel: EL36 (Ursa Minor, z=1.524): Euclid H/Y/VIS color, VIS & NIR-H · 12\"x12\" (sep=5.02\", 43.7 kpc)"
+    label: "EL36 in Euclid H, Y and VIS, 12 arcsec across"
     crosshair: false
   figure: "findings/assets/euclid-dr1-two-broadline-dual-quasars/el36_ex14_spectra_flip.webp"
   figure_caption: "Top: Full Euclid DR1 SIR 1D spectra of Components A (blue) and B (red) for EL36 (left) and EX14 (right). Bottom: Opposite-grism RGS000 vs RGS180 broad H-alpha overlay proving zero slitless bleed (diff_swing = +3.9 +/- 12.0 A for EL36, +13.9 +/- 9.6 A for EX14 vs ~445 A bleed prediction) and EX14's 8.3 sigma (-614 km/s) velocity separation."
   fov_arcsec: 12
   survey: "auto"
-  scale_label: "12\"x12\" (N up, E left)"
   crosshair: false
 coords:
   ra_deg: 212.249086

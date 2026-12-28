@@ -15,13 +15,12 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/euclid-dr1-two-spectroscopic-qso-companion-pairs/preview-stamp.webp"
-    label: "First panel: EL02 (Draco, z=1.583/1.578): Euclid H/Y/VIS color, VIS & NIR-H · 10\"×10\" (sep=2.97\", 25.83 kpc)"
+    label: "EL02 in Euclid H, Y and VIS, 10 arcsec across"
     crosshair: false
   figure: "findings/assets/euclid-dr1-two-spectroscopic-qso-companion-pairs/el02_el11_spectra_flip.webp"
   figure_caption: "Top: Full Euclid DR1 SIR 1D spectra of primary QSO (blue) and obscured companion (red) for EL02 (left) and EL11 (right). Bottom: Clean opposite-grism RGS000 vs RGS180 dispersion-flip overlay on companion H-alpha proving zero slitless contamination."
   fov_arcsec: 10
   survey: "auto"
-  scale_label: "10\"×10\" (N up, E left)"
 coords:
   ra_deg: 172.745816
   dec_deg: 77.400896

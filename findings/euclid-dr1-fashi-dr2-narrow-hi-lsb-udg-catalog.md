@@ -39,11 +39,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/euclid-dr1-fashi-dr2-narrow-hi-lsb-udg-catalog/preview-stamp.webp"
-    label: "First panel: Euclid DR1 VIS & NIR_H cutouts, PSF-convolved 2D Sersic models, and masked sky-scaled residuals for Priority #1 DMD2 (DESI z=0.01817), #2 DMD1, #3 DMD3, and barred spiral CTRL_BAR (IC 1248)"
+    label: "DMD2 in Euclid VIS"
     crosshair: false
   figure: "findings/assets/euclid-dr1-fashi-dr2-narrow-hi-lsb-udg-catalog/fig1_flagship_euclid_vis_h_and_sersic.webp"
   crosshair: false
-  scale_label: "Euclid DR1 VIS and NIR_H (2x2 binned, 0.20 arcsec/px) cutouts, PSF-convolved 2D Sersic models, masked sky-scaled residuals, and DMD2 4-arcsec northern-neighbor mask check for DMD2, DMD1, DMD3, and CTRL_BAR"
 summary_rows:
   - label: n=69 holdout btfr & census
     value: "s_20 = 3.848 +- 0.227 · A · E1 · [POP]"

@@ -25,11 +25,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/euclid-dr1-ngc7793-dw1/preview-stamp.webp"
-    label: "First panel: Three-facility overview: (A) DECam DR10 gri with northern zero-g-weight gap hatched (25.9%), (B) ESO VST KiDS DR5 gri, (C) Euclid DR1 VIS+Y+H color composite resolving RGB stars, and (D) Euclid VIS zoom with Gaia star (27.34\" W), 6.0\" SW knot mask, and AllWISE markers"
+    label: "NGC 7793-Euclid-dw1 in DECam g, r and i, 72 arcsec across"
     crosshair: false
   figure: "findings/assets/euclid-dr1-ngc7793-dw1/figure.webp"
   crosshair: false
-  scale_label: "72\" x 72\" multi-facility field (11.1\" = 200 pc at 3.72 Mpc): Euclid DR1 VIS+Y+H resolved RGB stars, DECam DR10 invvar, and KiDS DR5"
 summary_rows:
   - label: resolved stars
     value: "173 VIS (Z = 16.75) · FWHM 0.198\" vs 0.197\""

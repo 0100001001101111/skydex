@@ -25,11 +25,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/euclid-dr1-meerkat-fornax-41hi-clouds/preview-stamp.webp"
-    label: "First panel: Fornax MFS VI HI mass vs optical depth, target-blind weighted stacks across 31 eligible clouds (VIS 10 arcsec +0.494, g +0.385, r +0.479), and 30 fresh disjoint sky controls"
+    label: "Smoothed Euclid VIS stack of 31 HI cloud positions"
     crosshair: false
   figure: "findings/assets/euclid-dr1-meerkat-fornax-41hi-clouds/fig1_fornax_blind_stack_fresh_sky.webp"
   crosshair: false
-  scale_label: "Target-blind Euclid DR1 VIS + DECam LS-DR10 population stacks across 31 eligible MeerKAT Fornax HI clouds vs 30 fresh disjoint comparison skies"
 summary_rows:
   - label: sample & coverage
     value: "41/44 Euclid DR1 (31 eligible)"

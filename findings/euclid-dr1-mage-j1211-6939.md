@@ -25,11 +25,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/euclid-dr1-mage-j1211-6939/preview-stamp.webp"
-    label: "First panel: Four-panel 60-arcsec overview showing ESA Euclid DR1 VIS/NISP space resolution of 159 stellar point sources (~147 excess, r_h,circ = 8.65 arcsec) coinciding with the ground-based diffuse source MAGE J1211+6939"
+    label: "MAGE J1211+6939 in Legacy Survey DR9, 60 arcsec across"
     crosshair: false
   figure: "findings/assets/euclid-dr1-mage-j1211-6939/figure.webp"
   crosshair: false
-  scale_label: "ESA Euclid DR1 Tile 102161071 (VIS 0.10\"/px + NISP Y/J/H) & ground diffuse imaging"
 summary_rows:
   - label: space resolution
     value: "159 VIS stars (~147 excess) · FWHM 0.207\" vs 0.317\""

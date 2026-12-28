@@ -21,11 +21,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/euclid-l2-ctio-stereoscopic-parallax-tno/preview-stamp.webp"
-    label: "First panel: EBL2_548_2366: 4-Band Euclid VIS (+220σ) + NISP Y/J/H (+116.5σ vs OFF +0.4σ) & Complete 8-Band 0.4-2.0 μm Spectrum"
+    label: "EBL2_548_2366 in Euclid NISP Y, S/N 47.6"
     crosshair: false
   crosshair: false
   fov_arcsec: 6.0
-  scale_label: "ESA Euclid VIS/NISP (0.10″/0.30″ px) + CTIO 4m DECam (0.263″/px) simultaneous 8-band cutouts"
   figure: "findings/assets/euclid-l2-ctio-stereoscopic-parallax-tno/euclid_ebl2_548_2366_8band_space_ground.webp"
   figure_caption: "EBL2_548_2366: 4-Band Euclid VIS (+220σ) + NISP Y/J/H (+116.5σ vs OFF +0.4σ) & Complete 8-Band 0.4-2.0 μm Spectrum"
 summary_rows:

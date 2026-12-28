@@ -11972,6 +11972,10 @@
       "at": "2026-12-18T14:21:37Z",
       "sha": "59fbce6"
     },
+    "white-dwarf-slow-waves-cooling-age": {
+      "at": "2026-12-28T02:23:36Z",
+      "sha": "0afabca"
+    },
     "white-dwarf-weighed-by-bent-light": {
       "at": "2026-12-25T09:07:19Z",
       "sha": "1385db0"
@@ -22153,7 +22157,9 @@
     "4565": "/poss2-plate-dates-and-times#followup-where-the-day-is-lost",
     "4566": "/flares-in-galaxy-centers-2014-2020",
     "4567": "/orphan-pan-starrs-tracklet-linked-2014-2022-p10ek85",
-    "4568": "/two-more-gaia-dr4-sb2-tess-eclipsers#followup-tic-33065877-orbit-turns-as-relativity-predicts"
+    "4568": "/two-more-gaia-dr4-sb2-tess-eclipsers#followup-tic-33065877-orbit-turns-as-relativity-predicts",
+    "4569": "/white-dwarf-slow-waves-cooling-age",
+    "4570": "/three-gaia-dr4-sb2-tess-eclipsers#followup-tic-317250623-triple-solved"
   },
   "verifications": {
     "jws059": [

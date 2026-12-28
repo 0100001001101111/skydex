@@ -2,7 +2,7 @@
 id: fashi-dr2-lsdr10-hi-udgs-and-dark-halos
 name: FASHI J022428.80+235541.1 + 3 Isolated FASHI DR2 HI-Bearing UDGs & 5 Starless Dark-Halo Candidates
 batch_count: 9
-short_description: Four dual-facility isolated FASHI DR2 HI UDGs/LSB dwarfs and five radio-quiet starless HI dark-halo candidates
+short_description: "Four isolated FASHI DR2 HI UDGs/LSB dwarfs (all clean) plus 2 undecided starless beams (3 demoted via DESI DR1)"
 claim: Continuous four-hypothesis 2D optical modelling of 156,411 FASHI DR2 21-cm sources (strictly disjoint from FASHI DR1, ALFALFA, and HIPASS) in DECam LS-DR10 and Pan-STARRS1 DR2 uncovers 4 isolated HI-bearing UDGs/LSB dwarfs (led by giant face-on UDG FASHI J022428.80+235541.1, r_eff=5.70 kpc, mu_0,g0=24.51, bidirectional g<->r OOS 11.2-41.4 sigma, PS1 5.5-18.6 sigma, 6/6 perturbation-invariant, 0.0 leakage) and 5 radio-quiet starless dark-halo candidates (0 mJy NVSS/FIRST <3', forward-modelled mu_0,50%=26.36-28.19, M_HI/L_g > 25-174).
 claim_type: new discovery
 status: candidate
@@ -41,7 +41,7 @@ summary_rows:
 - label: lead udg
   value: FASHI J022428.80+235541.1 (r_eff=5.70 kpc, W50=29.3 km/s, OOS 41.4/22.1/33.4s, PS1 10.8/11.5s)
 - label: starless halos
-  value: 5 radio-quiet starless dark halos (0 mJy NVSS/FIRST <3', mu_0,50%=26.36-28.19, M_HI/L_g>25-174)
+  value: 2 undecided (J020836, J103555); 3 demoted 2026-12-29 via DESI DR1 beam galaxies (4/4 Class A UDGs clean)
 - label: blind benchmarks
   value: 12/20 blind synth (10/11 mu_0<=26.2, 0/20 hard-impostor FP, AUC=0.928); 7/8 real pos, 1/7 neg (0.964)
 - label: leakage audit
@@ -65,7 +65,7 @@ credit:
   measured_by: '@SinatrasC, with Paradigma Discovery Well (AI-assisted analysis; not human peer-reviewed)'
   found_by: '@SinatrasC, with Paradigma Discovery Well (AI-assisted analysis and independent validation; not human peer-reviewed)'
 data:
-  survey: FASHI DR2 (156
+  survey: FASHI DR2 (Zhang et al. 2026), DECam LS-DR10, Pan-STARRS1 DR2
   release: FASHI DR2 (156,411 HI sources, Zhang+26), DECam LS-DR10, Pan-STARRS1 DR2, SGA-2020, HECATE v1.1, 2MRS, HyperLEDA, SIMBAD, NED, NVSS, FIRST, VLASS, RACS, TGSS
   usage_rules: Public archival data only; no proprietary observations used
 known_check:
@@ -129,4 +129,5 @@ python3 findings/code/fashi-dr2-lsdr10-hi-udgs-and-dark-halos/reproduce.py
 
 ## Corrections
 
+- `2026-12-29`: Independently verified and incorporated `galaxies-near-three-dark-halos` by Haden Wasserbaech (`@spartanhaden`). Live NOIRLab SPARCL `DESI-DR1` spectroscopy confirms velocity-matched galaxies inside or near the `87"` FAST HWHM beam for three of our five Class B starless dark-halo candidates (missed by our initial NED/SDSS-only spectroscopic check): `FASHI J021718.17+093239.2` (`DESI 39628013968559173` at `26.1"` / `6.9 kpc`, `Δv = -30.9 km/s`), `FASHI J095135.74-051842.3` (`39627660476809344` & `39627660472619111` at `71.4"` / `54.5 kpc` & `79.0"` / `60.4 kpc`, `Δv = +47.1, -42.1 km/s`), and `FASHI J163400.61+085138.2` (`39627999611460222` at `71.8"` / `46.3 kpc`, weak `Δχ² = 36`, plus secure `39628005588336916` at `115.3"` / `74.3 kpc`, `Δv = +18.4 km/s`). Those three targets are demoted from the isolated starless Class B shortlist (revising their `906–1,569 kpc` isolation claims). The other two Class B beams (`J020836.23-103006.0` and `J103555.24-091617.6`) remain undecided pending spectroscopy on faint ~70" southern galaxies. All four Class A UDGs/LSB dwarfs survive 100% clean, with a bonus live DESI DR1 redshift lock on nucleated UDG `FASHI J022054.51+085028.5` (`39627996075656592`, `cz = 8,766.5 km/s`, `Δv = +40.7 km/s` inside `W50 = 105.5 km/s`, `6.42"` from optical centroid) and independent visual confirmation of `J122412.11-081516.3` by Owen Colegrove (`@emrgnt-cmplxty`). We credit `@spartanhaden`.
 - `2026-12-19`: Initial submission.

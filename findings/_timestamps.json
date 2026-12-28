@@ -10428,6 +10428,10 @@
       "at": "2026-12-28T12:11:34Z",
       "sha": "3ebfef2"
     },
+    "tic-154266038-probable-triple": {
+      "at": "2026-12-28T19:41:51Z",
+      "sha": "cb17a9d"
+    },
     "tic-154424475-eclipses": {
       "at": "2026-12-27T20:29:12Z",
       "sha": "3c8ee43"
@@ -23432,7 +23436,8 @@
     "4872": "/h502983-detached-tno-57-au",
     "4873": "/jupiter-seven-temporary-co-orbitals",
     "4874": "/98au-object",
-    "4875": "/asteroid-2019-cd2-naked-eye-1957"
+    "4875": "/asteroid-2019-cd2-naked-eye-1957",
+    "4876": "/tic-154266038-probable-triple"
   },
   "verifications": {
     "jws059": [

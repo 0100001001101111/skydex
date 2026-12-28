@@ -1,0 +1,31 @@
+comparison stars 23104
+3138 G-K 0.885 usual 0.900 excess -0.016 scatter 0.022 n 777; stars with less excess 24%
+    two stars of 0.60: planted excess 0.077 +- 0.021, as low as seen in 0.0% of stars
+    two stars of 0.66: planted excess 0.077 +- 0.020, as low as seen in 0.0% of stars
+    two stars of 0.67: planted excess 0.076 +- 0.020, as low as seen in 0.0% of stars
+    two stars of 0.80: planted excess 0.075 +- 0.017, as low as seen in 0.0% of stars
+    one normal star next to a dark one: ruled out (98%) from 0.52 suns
+3082 G-K 1.072 usual 1.097 excess -0.026 scatter 0.026 n 6903; stars with less excess 15%
+    two stars of 0.60: planted excess 0.075 +- 0.029, as low as seen in 0.1% of stars
+    two stars of 0.68: planted excess 0.065 +- 0.025, as low as seen in 0.1% of stars
+    two stars of 0.75: planted excess 0.067 +- 0.023, as low as seen in 0.0% of stars
+    two stars of 0.80: planted excess 0.052 +- 0.020, as low as seen in 0.1% of stars
+    one normal star next to a dark one: ruled out (98%) from 0.52 suns
+3454 G-K 1.345 usual 1.295 excess +0.050 scatter 0.030 n 131; stars with less excess 96%
+    two stars of 0.60: planted excess 0.037 +- 0.029, as low as seen in 67.2% of stars
+    two stars of 0.64: planted excess 0.035 +- 0.028, as low as seen in 67.9% of stars
+    two stars of 0.75: planted excess 0.034 +- 0.026, as low as seen in 71.8% of stars
+    two stars of 0.80: planted excess 0.026 +- 0.024, as low as seen in 83.2% of stars
+    one normal star next to a dark one: no limit
+4798 G-K 1.593 usual 1.534 excess +0.059 scatter 0.029 n 108; stars with less excess 95%
+    two stars of 0.60: planted excess 0.027 +- 0.029, as low as seen in 86.1% of stars
+    two stars of 0.64: planted excess 0.021 +- 0.027, as low as seen in 88.9% of stars
+    two stars of 0.77: planted excess 0.012 +- 0.025, as low as seen in 96.3% of stars
+    two stars of 0.80: planted excess 0.007 +- 0.026, as low as seen in 97.2% of stars
+    one normal star next to a dark one: no limit
+1874 G-K 1.098 usual 1.090 excess +0.008 scatter 0.025 n 5332; stars with less excess 62%
+    two stars of 0.60: planted excess 0.052 +- 0.026, as low as seen in 4.0% of stars
+    two stars of 0.68: planted excess 0.047 +- 0.025, as low as seen in 5.2% of stars
+    two stars of 0.76: planted excess 0.049 +- 0.023, as low as seen in 3.6% of stars
+    two stars of 0.80: planted excess 0.039 +- 0.021, as low as seen in 6.5% of stars
+    one normal star next to a dark one: no limit

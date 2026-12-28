@@ -1,0 +1,13 @@
+sector,kind_from_ztf,dip_electrons_per_s,error,minutes_from_predicted
+54,shallow,228,3,1.7
+54,deep,246,5,0.4
+54,shallow,254,3,0.9
+54,deep,244,4,2.2
+80,shallow,232,2,-2.2
+80,deep,244,2,-2.4
+80,deep,264,10,-4.9
+80,shallow,230,2,-2.2
+80,deep,243,2,-2.0
+80,shallow,241,3,-1.5
+80,deep,243,18,1.8
+80,deep,268,11,-2.7

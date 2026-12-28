@@ -15706,6 +15706,10 @@
       "at": "2026-12-26T23:02:03Z",
       "sha": "a3c7c51"
     },
+    "three-gaia-dr4-sb2-tess-eclipsers/tic-317250623-triple-solved": {
+      "at": "2026-12-28T01:11:22Z",
+      "sha": "ce530f9"
+    },
     "three-more-triples-gaia-dr4-outer-orbit-timing/forecast-passed-and-slow-drift": {
       "at": "2026-12-26T08:11:24Z",
       "sha": "324709e"
@@ -22060,7 +22064,8 @@
     "4551": "/seven-plate-cameras-wrong-times",
     "4552": "/flares-in-galaxy-centers-2014-2020#followup-j1621-2711-published-xray-flare",
     "4553": "/cwise-j080805-154013",
-    "4554": "/523727-2014-nw65-companion#followup-independent-checks-gaia-wobble"
+    "4554": "/523727-2014-nw65-companion#followup-independent-checks-gaia-wobble",
+    "4555": "/three-gaia-dr4-sb2-tess-eclipsers#followup-tic-317250623-triple-solved"
   },
   "verifications": {
     "jws059": [

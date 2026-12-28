@@ -26,7 +26,7 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/cfht-wbl360c-faint-shift-and-stack-tno-and-24ccd-census/preview-stamp.webp"
-    label: "First panel: CFHT J115040-032554 (WBL360C): 4-night cutouts across ccd10 (N0 g-band) -> ccd11 (N1-N3 i-band) plus blank 9-exp static refs, 20-exposure forced r=5 px aperture vs Gaussian matched-filter SNR, and 10-body DE441 O-C residuals with blind LONO summary"
+    label: "CFHT J115040-032554 in MegaCam g, first night, S/N 8.3"
     crosshair: false
   crosshair: false
   fov_arcsec: 7.7

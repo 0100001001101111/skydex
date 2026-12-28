@@ -16,12 +16,11 @@ viewer: sky-cutout
 images:
   cutouts:
   - src: "findings/assets/decam-deep-hdu23-30-batch/preview-stamp.webp"
-    label: "First panel: KBO0007 (S12, KBO) · 2.32\"/hr · 69f S/N = 12.90 (z_cal = 7.47)"
+    label: "KBO0007, 69 DECam frames stacked along its motion, S/N 12.9"
     crosshair: false
   fov_arcsec: 16
   survey: "auto"
   blink_surveys: []
-  scale_label: "4\" (DECam VR, N up, E left)"
   figure: "findings/assets/decam-deep-hdu23-30/kbo0007.webp"
   figure_caption: "KBO0007 (S12, KBO) · 2.32\"/hr · 69f S/N = 12.90 (z_cal = 7.47)"
 

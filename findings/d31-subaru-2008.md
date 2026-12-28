@@ -121,7 +121,7 @@ reported_to: D31 was discussed in my earlier Skydex Uranus report. The present a
 images:
   cutouts:
   - src: "findings/assets/d31-subaru-2008/preview-stamp.webp"
-    label: "First panel: Subaru · D101 above, D31 below · September 1, 2 and 29 UT"
+    label: "D31 in the Subaru images of 1 September 2008"
     crosshair: false
   figure: "findings/assets/d31-subaru-2008/two-tracks.webp"
   figure_caption: "Subaru · D101 above, D31 below · September 1, 2 and 29 UT"

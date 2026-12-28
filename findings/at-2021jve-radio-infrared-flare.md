@@ -22,7 +22,7 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/at-2021jve-radio-infrared-flare/preview-stamp.webp"
-    label: "First panel: VLASS 3 GHz, four epochs, 41 arcsec wide (N up, E left)"
+    label: "AT 2021jve in VLASS at 3 GHz, 2023-06-12, 41 arcsec across"
     crosshair: false
   fov_arcsec: 41
   figure: "findings/assets/at-2021jve-radio-infrared-flare/figure.webp"

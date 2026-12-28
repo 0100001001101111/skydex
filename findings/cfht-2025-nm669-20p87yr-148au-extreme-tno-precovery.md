@@ -27,13 +27,13 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/cfht-2025-nm669-20p87yr-148au-extreme-tno-precovery/preview-stamp.webp"
-    label: "First panel: Representative high-SNR CFHT/MegaCam (568) detections from all four archival programs (2004 04BL06, 2013-07 13BC01, 2013-08 13BF05, 2016-10 16BH42) plus marginal 2008 corroboration, paired with blank Legacy Survey DR10 static sky (24″ × 24″, N-up E-left)"
+    label: "2025 NM669 in CFHT MegaCam, 2004-10-13, S/N 11.8"
     crosshair: false
   - src: "findings/assets/cfht-2025-nm669-20p87yr-148au-extreme-tno-precovery/2025_nm669_2013_13bf05_8exp_discovery_grid.webp"
     label: "Full 8-exposure 2013 CFHT 13BF05 (PI J. Richard) discovery grid showing all four primaries, all four −2.8 min twins, and four off-epoch Legacy Survey DR10 static references (22″ × 22″, N-up E-left)"
   crosshair: false
   fov_arcsec: 24.0
-  scale_label: "24″ × 24″ and 22″ × 22″ North-up East-left CFHT/MegaCam (568) cutouts"
+  scale_label: "24″ × 24″, north up, east left"
   figure: "findings/assets/cfht-2025-nm669-20p87yr-148au-extreme-tno-precovery/2025_nm669_2004_2013_2016_cfht_blinkers.webp"
   figure_caption: "Representative high-SNR CFHT/MegaCam (568) detections from all four archival programs (2004 04BL06, 2013-07 13BC01, 2013-08 13BF05, 2016-10 16BH42) plus marginal 2008 corroboration, paired with blank Legacy Survey DR10 static sky (24″ × 24″, N-up E-left)"
 summary_rows:

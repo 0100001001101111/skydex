@@ -16,12 +16,11 @@ viewer: sky-cutout
 images:
   cutouts:
   - src: "findings/assets/decam-deep-aug23-hdu1-5-batch/preview-stamp.webp"
-    label: "First panel: MBA0084 (S29, MBA) · 25.93\"/hr · 115f S/N = 17.52 (z_cal = 8.27)"
+    label: "MBA0084, DECam frames stacked along its motion"
     crosshair: false
   fov_arcsec: 16
   survey: "auto"
   blink_surveys: []
-  scale_label: "4\" (DECam VR, N up, E left)"
   figure: "findings/assets/decam-deep-aug23-hdu1-5/mba0084.webp"
   figure_caption: "MBA0084 (S29, MBA) · 25.93\"/hr · 115f S/N = 17.52 (z_cal = 8.27)"
 

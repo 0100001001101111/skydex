@@ -10828,6 +10828,10 @@
       "at": "2026-12-23T08:51:42Z",
       "sha": "dad14c2"
     },
+    "tic-377153067-two-planets": {
+      "at": "2026-12-28T15:47:47Z",
+      "sha": "d77f0e1"
+    },
     "tic-377783607-01": {
       "at": "2026-12-18T16:27:56Z",
       "sha": "34186c8"
@@ -14345,6 +14349,10 @@
     "gaia-dr4-five-missed-ellipsoidal-dark-companions/three-companions-shine-and-get-eclipsed": {
       "at": "2026-12-28T14:23:03Z",
       "sha": "3a13396"
+    },
+    "gaia-dr4-four-faint-non-nss-ellipsoidal-compact-companions/two-companions-are-sun-like-stars": {
+      "at": "2026-12-28T15:46:34Z",
+      "sha": "191eb42"
     },
     "gaia-dr4-galah-dr4-4clock-escaped-cluster-siblings/erass1-xray-and-3pot-confirmation-ngc2451b": {
       "at": "2026-12-19T15:41:11Z",
@@ -22990,6 +22998,15 @@
     "4623": "/yz-cep-2015-infrared-brightening",
     "4624": "/gaia-four-block-periods#followup-eleven-minute-star",
     "4626": "/gaia-dr4-2091067362782109440-dark-companion#followup-orbit-holds-two-parallaxes-mixed",
+    "4627": "/2015-dr370-precovery",
+    "4628": "/2015-hb195-precovery",
+    "4629": "/2015-kf172-precovery",
+    "4630": "/2025-md398-precovery",
+    "4631": "/2025-ne552-precovery",
+    "4632": "/2025-ok742-detached-tno-precovery",
+    "4633": "/2025-ow342-4opp-recovery",
+    "4634": "/2qz-j1302-0149",
+    "4635": "/2026-ee138",
     "4636": "/gaia-dr4-495715027840552192-dark-companion#followup-independent-orbit-and-ultraviolet",
     "4637": "/nscn-v3-0182-0191-0196#followup-tess-ztf-pan-starrs-arc-2010-2026-pixel-check",
     "4638": "/kic-6629106-kic-3731292-changing-pulses",
@@ -23136,7 +23153,9 @@
     "4783": "/tyche-2026-gaia-dr4-tess-four-chromatic-ellipsoidal-giants#followup-a-normal-star-fits-as-well",
     "4784": "/decam-archive-32-tnos-landi",
     "4785": "/decam-archive-32-tnos-landi",
-    "4786": "/cb54-herbig-haro-candidate-j070427-162137"
+    "4786": "/cb54-herbig-haro-candidate-j070427-162137",
+    "4787": "/gaia-dr4-four-faint-non-nss-ellipsoidal-compact-companions#followup-two-companions-are-sun-like-stars",
+    "4788": "/tic-377153067-two-planets"
   },
   "verifications": {
     "jws059": [

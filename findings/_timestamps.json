@@ -15834,6 +15834,10 @@
       "at": "2026-12-27T07:30:56Z",
       "sha": "bef102c"
     },
+    "tic-154424475-eclipses/companion-seen-in-the-spectra": {
+      "at": "2026-12-28T03:07:59Z",
+      "sha": "45be97a"
+    },
     "tic-154844593-transit-candidate/independent-recovery": {
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
@@ -22209,7 +22213,8 @@
     "4581": "/gaia-dr4-495715027840552192-dark-companion",
     "4582": "/ax0061-six-nights-beyond-neptune",
     "4583": "/jet-galaxies-type-ia-supernovae",
-    "4584": "/j1553-0130-desi-candidate-quasar-triplet"
+    "4584": "/j1553-0130-desi-candidate-quasar-triplet",
+    "4585": "/tic-154424475-eclipses#followup-companion-seen-in-the-spectra"
   },
   "verifications": {
     "jws059": [

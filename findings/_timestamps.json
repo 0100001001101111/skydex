@@ -13582,6 +13582,10 @@
       "at": "2026-12-27T07:01:02Z",
       "sha": "de8f884"
     },
+    "gaia-dr4-495715027840552192-dark-companion/independent-orbit-and-ultraviolet": {
+      "at": "2026-12-28T06:49:15Z",
+      "sha": "57c7199"
+    },
     "gaia-dr4-495742648772328576/tess-season-test": {
       "at": "2026-12-13T21:36:12Z",
       "sha": "65b6674"
@@ -17106,6 +17110,11 @@
     ],
     "gaia-dr4-4404112795931977984/century-plates": [
       "findings/followups/gaia-dr4-4404112795931977984/assets/century-plates/century_lightcurve.png"
+    ],
+    "gaia-dr4-495715027840552192-dark-companion/independent-orbit-and-ultraviolet": [
+      "findings/followups/gaia-dr4-495715027840552192-dark-companion/assets/independent-orbit-and-ultraviolet/companion-mass.webp",
+      "findings/followups/gaia-dr4-495715027840552192-dark-companion/assets/independent-orbit-and-ultraviolet/sky-orbit.webp",
+      "findings/followups/gaia-dr4-495715027840552192-dark-companion/assets/independent-orbit-and-ultraviolet/ultraviolet.webp"
     ],
     "gaia-dr4-495742648772328576/tess-season-test": [
       "findings/followups/gaia-dr4-495742648772328576/assets/tess-season-test/wd-maps.png"
@@ -22454,7 +22463,8 @@
     "4622": "/desi-lens-chances-two-steps",
     "4623": "/yz-cep-2015-infrared-brightening",
     "4624": "/gaia-four-block-periods#followup-eleven-minute-star",
-    "4626": "/gaia-dr4-2091067362782109440-dark-companion#followup-orbit-holds-two-parallaxes-mixed"
+    "4626": "/gaia-dr4-2091067362782109440-dark-companion#followup-orbit-holds-two-parallaxes-mixed",
+    "4636": "/gaia-dr4-495715027840552192-dark-companion#followup-independent-orbit-and-ultraviolet"
   },
   "verifications": {
     "jws059": [

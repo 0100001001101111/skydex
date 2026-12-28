@@ -3460,6 +3460,10 @@
       "at": "2026-12-24T09:11:45Z",
       "sha": "be59485"
     },
+    "gaia-dr4-4773892742625895168-eclipsing-binary": {
+      "at": "2026-12-28T09:00:06Z",
+      "sha": "effb737"
+    },
     "gaia-dr4-4798783250633738496": {
       "at": "2026-12-13T03:34:40Z",
       "sha": "f87ac2d"
@@ -9683,6 +9687,10 @@
     "spt0411-euclid-pair": {
       "at": "2026-12-18T00:30:36Z",
       "sha": "a7124ee"
+    },
+    "ss-273-resolved-nebula-planetary-nebula-candidate": {
+      "at": "2026-12-28T09:00:12Z",
+      "sha": "d863466"
     },
     "sss-j2142-4021-fast-beat-took-over": {
       "at": "2026-12-24T10:00:39Z",
@@ -22705,7 +22713,10 @@
     "4685": "/d17s13-kbo-decam-2017",
     "4686": "/hd-168769-pass-corrected-for-companion",
     "4687": "/webb-nircam-false-motion",
-    "4688": "/dso0004-distant-comet-candidate"
+    "4688": "/dso0004-distant-comet-candidate",
+    "4689": "/ss-273-resolved-nebula-planetary-nebula-candidate",
+    "4690": "/gaia-dr4-4773892742625895168-eclipsing-binary",
+    "4691": "/galaxy-center-flare-and-switch-rates"
   },
   "verifications": {
     "jws059": [

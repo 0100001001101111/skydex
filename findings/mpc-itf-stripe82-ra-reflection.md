@@ -19,15 +19,9 @@ identifiers:
 reproduce:
   repo: "https://github.com/Belzedar94/mpc-itf-stripe82-ra-reflection"
 images:
-  figure: findings/assets/mpc-itf-stripe82-ra-reflection/stripe82_ra_reflection_summary.webp
+  figure: "findings/assets/mpc-itf-stripe82-ra-reflection/stripe82_ra_reflection_summary.webp"
   crosshair: false
   scale_label: "MPC 705 Stripe 82 ITF audit and direct SDSS fpC pixel verification"
-  cutout_label: "Mirror-reflection census across 226,195 MPC 705 tracklets and direct SDSS fpC pixel parity check"
-  cutouts:
-    - src: findings/assets/mpc-itf-stripe82-ra-reflection/stripe82_ra_reflection_summary.webp
-      label: "161,268 / 226,195 (71.3%) MPC 705 tracklets reflected across RA = 0h; eliminates 55/56 false >5-sigma hyperbolas"
-    - src: findings/assets/mpc-itf-stripe82-ra-reflection/stripe82_pixel_mirror_verification.webp
-      label: "Direct SDSS fpC pixel verification (14/14 recovered; 0d0c11 chi2 = 0.41 reflected vs 387.02 published sign)"
 summary_rows:
   - label: affected records
     value: "161,268 / 226,195 tracklets (71.3%)"
@@ -69,3 +63,5 @@ A full astrometric parity audit of **`226,195`** archival SDSS Stripe 82 (`MPC 7
 
 - **GitHub Verification Repo (`v1.0.0`, includes `--live` MPC ITF checker):** https://github.com/Belzedar94/mpc-itf-stripe82-ra-reflection
 - **Zenodo Permanent Archive (DOI):** https://doi.org/10.5281/zenodo.25183747
+
+![Direct SDSS fpC pixel verification (14/14 recovered; 0d0c11 chi2 = 0.41 reflected vs 387.02 published sign)](findings/assets/mpc-itf-stripe82-ra-reflection/stripe82_pixel_mirror_verification.webp)

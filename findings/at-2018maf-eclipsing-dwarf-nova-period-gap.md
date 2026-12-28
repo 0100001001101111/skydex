@@ -13,7 +13,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-24"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 45
@@ -91,6 +91,17 @@ known_check:
   sources: ["VSX (VizieR copy)", "VizieR", "Gaia DR4", "ALeRCE", "Latest Supernovae list", "arXiv", "Zenodo", "Skydex"]
   result: "The outburst of 2018 is known as AT 2018maf (ZTF18ablookq), type unknown; ALeRCE's newer light-curve classifier gives CV/Nova with probability 0.98; another one also ranks it first, but with 0.16. We found no earlier report of eclipses or of an orbital period. Nothing at its place in VSX, Ritter and Kolb, Downes, GCVS, the ZTF periodic variables (J/ApJS/249/18), the ASAS-SN variable stars (II/366), the ATLAS variable stars, the ZTF, CRTS and SDSS lists of cataclysmic variables, the TESS and Gaia lists of eclipsing binaries, three Zenodo tables of eclipsing binaries or Skydex. Gaia DR4 calls the star variable, class 'other', without a period. arXiv and Zenodo: no hit for its names. NASA ADS full text (23 December 2026): no earlier report of this result under any of its names. Not reached: SIMBAD. Full log: findings/code/at-2018maf-eclipsing-dwarf-nova-period-gap/searches.json."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/at-2018maf-eclipsing-dwarf-nova-period-gap/tess_quiet_folded.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Time from mid-eclipse (minutes)"
+    y_label: "Change in light (electrons/s)"
+    series:
+    - label: "TESS, quiet days"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[-85.02, -0.136, 0.038], [-80.16, -0.144, 0.038], [-75.3, -0.011, 0.039], [-70.44, -0.036, 0.039], [-65.59, 0.093, 0.039], [-60.73, 0.141, 0.038], [-55.87, 0.128, 0.039], [-51.01, 0.161, 0.038], [-46.15, 0.203, 0.039], [-41.29, 0.168, 0.039], [-36.44, 0.172, 0.039], [-31.58, 0.116, 0.039], [-26.72, 0.079, 0.039], [-21.86, 0.005, 0.039], [-17.0, 0.001, 0.039], [-12.15, -0.068, 0.039], [-7.29, -0.136, 0.038], [-2.43, -0.34, 0.038], [2.43, -0.379, 0.038], [7.29, -0.2, 0.038], [12.15, -0.127, 0.039], [17.0, -0.075, 0.039], [21.86, 0.009, 0.038], [26.72, 0.082, 0.038], [31.58, 0.06, 0.039], [36.44, 0.103, 0.039], [41.29, 0.179, 0.038], [46.15, 0.217, 0.038], [51.01, 0.163, 0.039], [55.87, 0.075, 0.038], [60.73, 0.049, 0.039], [65.59, -0.053, 0.038], [70.44, 0.055, 0.039], [75.3, -0.067, 0.039], [80.16, -0.19, 0.039], [85.02, -0.233, 0.039]]
 ---
 
 ## Plain-language summary

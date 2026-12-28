@@ -11,7 +11,7 @@ uat:
 moving: false
 discoverer: Haden Wasserbaech (@spartanhaden)
 discovered_date: '2026-12-23'
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 60
@@ -94,6 +94,29 @@ known_check:
   - General Catalogue of Variable Stars (GCVS), editions of 1988 and 1998 and the current one; AAVSO VSX (copy of November 2026)
   result: 'No report of a period change found for either star, and neither is among the 510 stars of Karlsson. The catalogues do hold differing periods, without comment: for EL Ara the GCVS gave 320 d in 1998 (it cites H. H. Swope 1936, Harvard Annals 90, 207, which we have not read) and gives 293 d now, VSX has 290.2 d, and Uttenthaler et al. 2025 (A&A 700, A187) list 286.9 d, close to our recent values; for V0345 Sgr the GCVS gives 141 d (it cites R. Innes 1917, also not read) and VSX 253 d. Not checked: SIMBAD, which was offline.'
 reported_to: not yet
+viewer_data:
+  # graph drawn from findings/code/el-ara-v0345-sgr/periods.csv
+  plot:
+    mode: "timeseries"
+    x_label: "First observation in each time window (year)"
+    y_label: "Pulsation period (days)"
+    series:
+    - label: "EL Ara"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[1896.58, 334.37, 2.03], [1914.46, 325.16, 2.09], [1930.31, 322.84, 2.3], [1940.64, 318.61, 2.12], [1970.6, 304.41, 1.58], [2001.06, 290.09, 1.98], [2014.68, 286.16, 2.75]]
+    - label: "V0345 Sgr"
+      color: "#c83232"
+      style: "points"
+      points: [[1889.77, 229.44, 0.89], [1913.65, 234.13, 1.04], [1930.34, 237.37, 1.41], [1940.24, 239.52, 1.24], [1970.57, 247.61, 1.05], [2001.33, 253.17, 1.59], [2014.7, 254.8, 2.3]]
+    - label: "DL Pav (steady)"
+      color: "#d97706"
+      style: "points"
+      points: [[1889.6, 231.17, 0.91], [1913.74, 229.28, 1.12], [1931.48, 232.18, 1.42], [1940.27, 230.77, 1.2], [1971.61, 231.42, 0.98], [2000.9, 231.23, 1.36], [2014.68, 230.51, 1.89]]
+    - label: "QX Ara (steady)"
+      color: "#047857"
+      style: "points"
+      points: [[1889.52, 232.13, 0.88], [1913.53, 229.23, 1.05], [1930.5, 231.9, 1.36], [1940.19, 230.83, 1.12], [1970.42, 230.18, 0.94], [2001.08, 228.87, 1.37], [2014.67, 228.77, 2.1]]
 ---
 
 ## Plain-language summary

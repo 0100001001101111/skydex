@@ -35,21 +35,13 @@ identifiers:
 - Gaia DR4 192035070208792832
 images:
   cutouts:
-  - src: findings/assets/hd-67065-hd-39660-dark-companions/hd67065_sky.webp
-    label: HD 67065 · Pan-STARRS1 g+r+i, DSS2 colour, AllWISE W1 · 1' panels
-  - src: findings/assets/hd-67065-hd-39660-dark-companions/hd39660_sky.webp
-    label: HD 39660 · Pan-STARRS1 g+r+i, DSS2 colour, AllWISE W1 · 1' panels
-  - src: findings/assets/hd-67065-hd-39660-dark-companions/spherex_stamps.webp
-    label: Raw SPHEREx DR1 7x7 pixels · 3.293 µm (centre blanked) vs 3.833 µm (centre bright)
-  - src: findings/assets/hd-67065-hd-39660-dark-companions/orbit_fit.webp
-    label: Gaia DR4 photocentre ellipses, SB1 RV solution, Hipparcos–Gaia PM residuals
-  cutout_label: DSS2 OPTICAL COLOR · 1.0' FOV (N up, E left)
-  fov_arcsec: 60.0
-  scale_label: 1' (~0.06 pc at 189 pc)
-  figure: findings/assets/hd-67065-hd-39660-dark-companions/hero.webp
-  figure_caption: HD 67065 (left) and HD 39660 (right), DSS2 colour, 1 arcmin across. Gaia DR4
-    gives 1,433 d and 351.6 d photocentre orbits with 1.82 and 1.77 M☉ companions, while the
-    companion light stays under 2% of the G band.
+  - src: "findings/assets/hd-67065-hd-39660-dark-companions/preview-stamp.webp"
+    label: "DSS2 color, 180 arcsec across (N up, E left, about 1991)"
+    crosshair: false
+  fov_arcsec: 180
+  scale_label: "1' (~0.06 pc at 189 pc)"
+  figure: "findings/assets/hd-67065-hd-39660-dark-companions/hero.webp"
+  figure_caption: "HD 67065 (left) and HD 39660 (right), DSS2 colour, 1 arcmin across. Gaia DR4 gives 1,433 d and 351.6 d photocentre orbits with 1.82 and 1.77 M☉ companions, while the companion light stays under 2% of the G band."
 summary_rows:
 - label: pair
   value: 2 / 2 F0 IV subgiants · G 7.05 & 6.60
@@ -272,3 +264,11 @@ cube product, with the survey credit rendered on the image.
 
 - **2026-12-11:** First posting. Visuals rebuilt from live survey data the same
   day; the earlier infographic hero was discarded.
+
+![HD 67065 · Pan-STARRS1 g+r+i, DSS2 colour, AllWISE W1 · 1' panels](findings/assets/hd-67065-hd-39660-dark-companions/hd67065_sky.webp)
+
+![HD 39660 · Pan-STARRS1 g+r+i, DSS2 colour, AllWISE W1 · 1' panels](findings/assets/hd-67065-hd-39660-dark-companions/hd39660_sky.webp)
+
+![Raw SPHEREx DR1 7x7 pixels · 3.293 µm (centre blanked) vs 3.833 µm (centre bright)](findings/assets/hd-67065-hd-39660-dark-companions/spherex_stamps.webp)
+
+![Gaia DR4 photocentre ellipses, SB1 RV solution, Hipparcos–Gaia PM residuals](findings/assets/hd-67065-hd-39660-dark-companions/orbit_fit.webp)

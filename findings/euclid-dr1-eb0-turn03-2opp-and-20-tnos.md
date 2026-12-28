@@ -39,21 +39,15 @@ identifiers:
   - EB0X-18
   - EB0X-19
 images:
+  cutouts:
+  - src: "findings/assets/euclid-dr1-eb0-turn03-2opp-and-20-tnos/preview-stamp.webp"
+    label: "First panel: EB0-TURN-03 2nd-Opp Discovery (2024-10-01 CTIO DECam N23, 10,000s r+i): +7.09σ, H1=5.2σ, H2=4.8σ, blank sky"
+    crosshair: false
   crosshair: false
   fov_arcsec: 6.0
   scale_label: "CTIO 4m DECam (0.263″/px) + ESA Euclid VIS/NISP (0.10″/0.30″/px) multi-epoch cutouts"
-  cutout_label: "EB0-TURN-03 2-opp DECam N23/N29 recoveries + 4-band Space-IR (VIS+NISP Y/J/H) & 18 EB0X VIS ON/OFF gallery"
-  cutouts:
-    - src: findings/assets/euclid-dr1-eb0-turn03-2opp-and-20-tnos/turn03_24oct01_N23_candidates.webp
-      label: "EB0-TURN-03 2nd-Opp Discovery (2024-10-01 CTIO DECam N23, 10,000s r+i): +7.09σ, H1=5.2σ, H2=4.8σ, blank sky"
-    - src: findings/assets/euclid-dr1-eb0-turn03-2opp-and-20-tnos/turn03_24sep25_crclipped_zoom_audit.webp
-      label: "EB0-TURN-03 Blind Confirmation (2024-09-25 N29, 9,400s r): +6.53σ at 1.04″, Q1–Q4 positive (Q4=+3.89σ isolated)"
-    - src: findings/assets/euclid-dr1-eb0-turn03-2opp-and-20-tnos/euclid_beta0_turn03_bright_4band_space_ir.webp
-      label: "4-Band Space-IR (VIS+NISP Y/J/H): EB0-TURN-03 (+18.6σ, J-H=-0.65), EB0-B01 (+63.0σ), EB0-B02 (+17.2σ)"
-    - src: findings/assets/euclid-dr1-eb0-turn03-2opp-and-20-tnos/euclid_beta0_eb0x_top10_4band_space_ir.webp
-      label: "EB0X Top-10 Calibrated 4-Band Space-IR (EB0X-06 r_min3σ=54.1 AU +13.7σ J-H=-0.84, EB0X-12 +44.6σ)"
-    - src: findings/assets/euclid-dr1-eb0-turn03-2opp-and-20-tnos/euclid_beta0_144_new_crown_jewels_gallery.webp
-      label: "Full 18 EB0X Extension VIS ON1/ONmid/ONlast vs OFF1/OFF2 & Blank LS-DR10 Confirmation Gallery"
+  figure: "findings/assets/euclid-dr1-eb0-turn03-2opp-and-20-tnos/turn03_24oct01_N23_candidates.webp"
+  figure_caption: "EB0-TURN-03 2nd-Opp Discovery (2024-10-01 CTIO DECam N23, 10,000s r+i): +7.09σ, H1=5.2σ, H2=4.8σ, blank sky"
 summary_rows:
   - label: 2-opp lock
     value: "EB0-TURN-03: r = 67.10 AU (283-day arc)"
@@ -136,3 +130,11 @@ Discovered outside the prograde box in our full `144/144`-visit Euclid DR1 eclip
 - `EB0X-12`: CFHT `15BS09/15BS26` (`84.1%` blind recovery at `r = 24.75`) cleanly excludes `D = 52–72 AU`, constraining `EB0X-12` to `D < 52 AU` (consistent with `r_circ = 43.4 AU`).
 - All 21 worlds have `0` matches across TRUE-ICRF L2 `Distant.txt`, live `MPChecker`, live IMCCE `SkyBoT`, `OrbitSift`, `SIMBAD`, and `Skydex`, and `0` duplicates with our published PR `#449` (`13` `EB0` worlds) or `EBL2_548_2366`.
 - **Permanent Priority Archive:** Zenodo DOI [10.5281/zenodo.25108527](https://doi.org/10.5281/zenodo.25108527) · GitHub `v1.0.0`: [github.com/Belzedar94/euclid-dr1-eb0-turn03-2opp-and-20-tnos](https://github.com/Belzedar94/euclid-dr1-eb0-turn03-2opp-and-20-tnos)
+
+![EB0-TURN-03 Blind Confirmation (2024-09-25 N29, 9,400s r): +6.53σ at 1.04″, Q1–Q4 positive (Q4=+3.89σ isolated)](findings/assets/euclid-dr1-eb0-turn03-2opp-and-20-tnos/turn03_24sep25_crclipped_zoom_audit.webp)
+
+![4-Band Space-IR (VIS+NISP Y/J/H): EB0-TURN-03 (+18.6σ, J-H=-0.65), EB0-B01 (+63.0σ), EB0-B02 (+17.2σ)](findings/assets/euclid-dr1-eb0-turn03-2opp-and-20-tnos/euclid_beta0_turn03_bright_4band_space_ir.webp)
+
+![EB0X Top-10 Calibrated 4-Band Space-IR (EB0X-06 r_min3σ=54.1 AU +13.7σ J-H=-0.84, EB0X-12 +44.6σ)](findings/assets/euclid-dr1-eb0-turn03-2opp-and-20-tnos/euclid_beta0_eb0x_top10_4band_space_ir.webp)
+
+![Full 18 EB0X Extension VIS ON1/ONmid/ONlast vs OFF1/OFF2 & Blank LS-DR10 Confirmation Gallery](findings/assets/euclid-dr1-eb0-turn03-2opp-and-20-tnos/euclid_beta0_144_new_crown_jewels_gallery.webp)

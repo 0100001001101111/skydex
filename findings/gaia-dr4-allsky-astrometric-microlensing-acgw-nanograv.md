@@ -17,22 +17,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/gaia-dr4-allsky-astrometric-microlensing-acgw-nanograv/fig2_acgw_spectrum_and_limits.webp
+  figure: "findings/assets/gaia-dr4-allsky-astrometric-microlensing-acgw-nanograv/fig2_acgw_spectrum_and_limits.webp"
   figure_caption: "All-sky Gaia DR4 6–200 nHz AC vector spherical harmonic quadrupole spectrum across 5.33B quiet transits (3,072/3,072 pixels), achromatic magnitude/color difference split-null diagnostics proving instrumental systematics, and 95% monochromatic GW/ULDM strain upper limits down to h_0 < 1.52e-12 vs Akhmetov et al. (2026) and NANOGrav 15-yr."
   crosshair: false
   scale_label: "All-sky Gaia DR4 EpochAstrometryGoldenSample (99.90%, 77.2M stars / 5.93B transits)"
-  cutout_label: "AC GW spectrum & limits, Gaia x NANOGrav cross-correlation, blind microlensing & candidate cards, and validation controls"
-  cutouts:
-    - src: findings/assets/gaia-dr4-allsky-astrometric-microlensing-acgw-nanograv/fig2_acgw_spectrum_and_limits.webp
-      label: "All-sky 6–200 nHz E2/B2 spectrum, magnitude/color split-nulls (E2/diff_G = 0.359), and h_0 < 1.52e-12 limits"
-    - src: findings/assets/gaia-dr4-allsky-astrometric-microlensing-acgw-nanograv/fig3_gaia_nanograv_xcorr.webp
-      label: "Direct 2014–2020 Gaia DR4 x NANOGrav 15-yr (68 pulsars) cross-correlation & 1,000 SO(3) sky-rotation null"
-    - src: findings/assets/gaia-dr4-allsky-astrometric-microlensing-acgw-nanograv/fig5_isolated_and_ulens_cards.webp
-      label: "Blind VariMicrolensing rediscovery (6059400613544951552), 3 priority DR5/RV targets, and 2 visually demoted artifacts"
-    - src: findings/assets/gaia-dr4-allsky-astrometric-microlensing-acgw-nanograv/fig4_astrolens_candidate_cards.webp
-      label: "Multi-channel AL residual, scan-angle, and EpochPhotometry diagnostic cards for Rank 1–6 IPD-clean candidates"
-    - src: findings/assets/gaia-dr4-allsky-astrometric-microlensing-acgw-nanograv/fig1_validation_and_controls.webp
-      label: "CUDA Tensor-Core vs FP64 C++ benchmark (296.5k stars/s), injection recovery (91.8%), null FPs (0%), and AC-VSH controls"
 coords: null
 identifiers:
   - "Gaia DR4 EpochAstrometryGoldenSample (12,422/12,435 files, 77,245,049 stars)"
@@ -123,3 +111,11 @@ In the microlensing search, `2,521` isolated survivors (`100%` TAP-matched) yiel
 
 ## Discussion
 Thirteen of `12,435` (`0.10%`) Golden Sample files were omitted without affecting `100%` `NSIDE=16` sky coverage, background stars behind `LAWD 37` and `Proxima Cen` (`G = 16.56–19.40`) lie below the `G < 16` sample floor, and long-period eccentric binaries near baseline edges (`2014.9–2015.3`, `2019.6–2019.9`) dominate the 5.5-yr background. Decisive next tests are RV monitoring and Gaia DR5 10.5-yr astrometry of the 3 priority targets, plus per-gate/window-class calibration in DR5 to remove the magnitude-dependent `l = 2` quadrupole floor.
+
+![Direct 2014–2020 Gaia DR4 x NANOGrav 15-yr (68 pulsars) cross-correlation & 1,000 SO(3) sky-rotation null](findings/assets/gaia-dr4-allsky-astrometric-microlensing-acgw-nanograv/fig3_gaia_nanograv_xcorr.webp)
+
+![Blind VariMicrolensing rediscovery (6059400613544951552), 3 priority DR5/RV targets, and 2 visually demoted artifacts](findings/assets/gaia-dr4-allsky-astrometric-microlensing-acgw-nanograv/fig5_isolated_and_ulens_cards.webp)
+
+![Multi-channel AL residual, scan-angle, and EpochPhotometry diagnostic cards for Rank 1–6 IPD-clean candidates](findings/assets/gaia-dr4-allsky-astrometric-microlensing-acgw-nanograv/fig4_astrolens_candidate_cards.webp)
+
+![CUDA Tensor-Core vs FP64 C++ benchmark (296.5k stars/s), injection recovery (91.8%), null FPs (0%), and AC-VSH controls](findings/assets/gaia-dr4-allsky-astrometric-microlensing-acgw-nanograv/fig1_validation_and_controls.webp)

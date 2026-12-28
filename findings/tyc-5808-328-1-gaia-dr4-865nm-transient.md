@@ -41,15 +41,9 @@ identifiers:
   - RAVE J215812.8-135411
 
 images:
-  cutouts:
-    - src: findings/assets/tyc-5808-328-1-gaia-dr4-865nm-transient/fig2.webp
-      label: "Fig 2 · Hit 1 & Hit 2 LSF profiles, 72-CR morphology & 100k MC"
-    - src: findings/assets/tyc-5808-328-1-gaia-dr4-865nm-transient/fig3.webp
-      label: "Fig 3 · 92-star random-dart baseline & 13.74x wavelength chasm"
-    - src: findings/assets/tyc-5808-328-1-gaia-dr4-865nm-transient/fig6.webp
-      label: "Fig 6 · Worldwide active-asset CTA calendar & sensitivity matrix"
-  cutout_label: "GAIA DR4 RVS FORENSIC DIAGNOSTICS & GLOBAL FOLLOW-UP CAMPAIGN (FULL-RES LINKS IN SUMMARY)"
   crosshair: false
+  figure: "findings/assets/tyc-5808-328-1-gaia-dr4-865nm-transient/fig2.webp"
+  figure_caption: "Fig 2 · Hit 1 & Hit 2 LSF profiles, 72-CR morphology & 100k MC"
 
 summary_rows:
   - label: wavelength lock

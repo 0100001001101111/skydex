@@ -12,30 +12,11 @@ discoverer: "Gilang Adam (@bO-05)"
 discovered_date: "2026-12-17"
 viewer: figure
 images:
-  cutout: null
-  cutout_label: null
   fov_arcsec: 126
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  cutouts:
-    - src: findings/assets/vultur-tidal-dark-companion-candidates/headline6_folded.webp
-      label: "Top 6 by M2_min: TESS SAP folds at Gaia period, ellipsoidal double-wave"
-    - src: findings/assets/vultur-tidal-dark-companion-candidates/sed_figure.webp
-      label: "SED locus test: first 12 candidates vs prior-7 and field-giant locus"
-    - src: findings/assets/vultur-tidal-dark-companion-candidates/headline6_next40_folded.webp
-      label: "Next-40 top 6 folds; 5867731646316305536 panel includes faulty magnified QLP sectors 99-102, see correction"
-    - src: findings/assets/vultur-tidal-dark-companion-candidates/sed_figure_new16.webp
-      label: "SED locus test: new 16 candidates vs prior-7 and field-giant locus"
-    - src: findings/assets/vultur-tidal-dark-companion-candidates/bh3_folded.webp
-      label: "Ranks 81-160 systems as originally selected: TESS SAP folds; 5643252161241163392 now known EB, see 2026-12-20 correction"
-    - src: findings/assets/vultur-tidal-dark-companion-candidates/sed_figure_bh_new3.webp
-      label: "SED locus test: ranks 81-160 systems vs prior-7 and field-giant locus; see 2026-12-20 correction"
-    - src: findings/assets/vultur-tidal-dark-companion-candidates/galah_5833_sb2_fit.webp
-      label: "5833927367482437120 GALAH DR4 single-epoch spectrum two-component fit: second-star light at RV -62 km/s, flux fraction f=0.26 +-0.03 sys (cool template, template-dependent); companion vs third body open"
-    - src: findings/assets/vultur-tidal-dark-companion-candidates/galah_5909_rank24_sb2_fit.webp
-      label: "5909427944741017984 GALAH DR4 single-epoch spectrum two-component fit: second-star light at RV2 -36 km/s inside frozen window [-100,-34], flux fraction f=0.186 cool template (systematic range 0.15-0.28); companion vs third body open"
-  figure: findings/assets/vultur-tidal-dark-companion-candidates/headline6_folded.webp
+  figure: "findings/assets/vultur-tidal-dark-companion-candidates/headline6_folded.webp"
   figure_caption: "Ellipsoidal double-waves phase-locked to Gaia conjunction; candidates, impostor channel open; 5643252161241163392 known EB, sole BH-grade clean 2009208966914852096 (2026-12-20 correction)"
 coords:
   ra_deg: 211.4566551560594
@@ -149,3 +130,17 @@ Attached reproduce.py checks the ledger (31 rows, M2_min range, SED verdict coun
 ## XP hot-light screen update 2026-12-19
 
 Gaia XP composite hot-light screen (control-median primary plus blackbody 8000-20000 K, 336-700 nm, gates frozen pre-measurement, canaries reproduced exactly: disc 5867731646316305536 a=0.090 FLAG, canary 5262470153293287040 a=0.070 FLAG, BH-grade pair a=0.020/0.020 no-flag) now covers 29 of 31 systems; 3099477756350259840 and 3155317755733917952 have no XP spectrum, not-done, absence is not dark evidence. Four new FLAGs among 26 newly measured: 2010823496662909056 a=0.050, 505042597305538944 a=0.040, 4199385616330509440 a=0.035, 5851262684494603008 a=0.030, none at canary strength. Kill-test then held all four unresolved, none quotable as hot light and none cleanly explained away: neighbour and matching-offset kills pass for 2010823496662909056 and 505042597305538944 but excess shape is slope-like (flat low-temperature profiles, like the BH pair, unlike the disc system); 4199385616330509440 and 5851262684494603008 clear only under a colour-blind neighbour ceiling their neighbour colours contradict, so in substance also unresolved. Discordant 4097122341930020224 (prior 2-band FLAG, composite no-flag) stays discordant. No system is demoted or struck on this screen; FLAGs are unresolved impostor-consistent excesses pending one blue spectrum each. Earlier 2-band XP screen (29/31, 3 FLAG, 0 dark-consistent, canary gate failed so absences not-done) is consistent in direction only. Injection audit downgrade: the composite bound for the BH-grade pair is NOT-DONE, not a clean upper limit; target-noise-matched differential injection gives null false-flag 5.4% against a 5% cap and 71.5% detection at a=0.05/8000 K against an 80% gate, honest 95% upper limit about 0.065 to over 0.07, not 0.030. Support only against canary-strength hot light (a about 0.07). Cool, faint or disc-hidden companions escape; XP starts at 336 nm. BH-grade pair wording superseded by the 2026-12-20 correction above (5643252161241163392 known EB, sole clean 2009208966914852096); XP measurements unchanged, candidates only, flip one blue/UV spectrum for the sole clean system. Ledgers attached: xp_composite_31_ledger.csv, xp_flagvet_ledger.csv.
+
+![SED locus test: first 12 candidates vs prior-7 and field-giant locus](findings/assets/vultur-tidal-dark-companion-candidates/sed_figure.webp)
+
+![Next-40 top 6 folds; 5867731646316305536 panel includes faulty magnified QLP sectors 99-102, see correction](findings/assets/vultur-tidal-dark-companion-candidates/headline6_next40_folded.webp)
+
+![SED locus test: new 16 candidates vs prior-7 and field-giant locus](findings/assets/vultur-tidal-dark-companion-candidates/sed_figure_new16.webp)
+
+![Ranks 81-160 systems as originally selected: TESS SAP folds; 5643252161241163392 now known EB, see 2026-12-20 correction](findings/assets/vultur-tidal-dark-companion-candidates/bh3_folded.webp)
+
+![SED locus test: ranks 81-160 systems vs prior-7 and field-giant locus; see 2026-12-20 correction](findings/assets/vultur-tidal-dark-companion-candidates/sed_figure_bh_new3.webp)
+
+![5833927367482437120 GALAH DR4 single-epoch spectrum two-component fit: second-star light at RV -62 km/s, flux fraction f=0.26 +-0.03 sys (cool template, template-dependent); companion vs third body open](findings/assets/vultur-tidal-dark-companion-candidates/galah_5833_sb2_fit.webp)
+
+![5909427944741017984 GALAH DR4 single-epoch spectrum two-component fit: second-star light at RV2 -36 km/s inside frozen window  -100,-34 , flux fraction f=0.186 cool template (systematic range 0.15-0.28); companion vs third body open](findings/assets/vultur-tidal-dark-companion-candidates/galah_5909_rank24_sb2_fit.webp)

@@ -12,7 +12,7 @@ uat:
 moving: false
 discoverer: Haden Wasserbaech (@spartanhaden)
 discovered_date: '2026-12-23'
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 60
@@ -91,6 +91,21 @@ known_check:
   - 'Stopped eclipses and their rate: ADS, arXiv, Zenodo index, Skydex'
   result: 'No earlier report found that V344 Cen has faded. VSX (its copy at VizieR) and the General Catalogue list it at 12.2-13.0, although the General Catalogue compilers have since given it a new period and an eclipse time of March 2003; the ASAS-SN catalogue lists it with 0.14 mag. Related counts, for other samples and other limits: 58 of 32,259 Magellanic pairs changing tilt (Juryšek et al. 2018, A&A 609, A46), 43 of 2,878 Kepler pairs with changing depth over four years (Kirk et al. 2016, AJ 151, 68), and 8 of 5,405 pairs changed by about 0.3 mag or more since the Harvard plates, known cases not counted (Josh Ludan, Skydex, five-binaries-eclipses-changed-century). Not checked: SIMBAD (offline on 2026-12-26).'
 reported_to: not yet
+viewer_data:
+  # graph drawn from findings/code/old-eclipsing-stars-that-stopped/stars.csv
+  plot:
+    mode: "scatter"
+    x_label: "Listed eclipse depth (mag)"
+    y_label: "Deepest dip seen by Gaia (mag)"
+    series:
+    - label: "Still eclipsing (binned)"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[0.40868852, 0.479, 0.0591], [0.4958, 0.555, 0.0587], [0.53384615, 0.46, 0.205], [0.59723214, 0.6085, 0.0559], [0.63525, 0.6155, 0.0955], [0.69816, 0.669, 0.0438], [0.73409091, 0.667, 0.146], [0.79793103, 0.7105, 0.046], [0.84941176, 0.665, 0.0873], [0.9, 0.804, 0.0584], [0.955, 0.8235, 0.0772], [0.99991228, 0.8285, 0.0491], [1.0525, 1.0275, 0.0562], [1.1013131, 0.941, 0.049], [1.16, 1.052, 0.0943], [1.2014103, 0.964, 0.0649], [1.268, 1.31, 0.228], [1.3017143, 1.136, 0.0768], [1.37, 1.111], [1.400678, 1.13, 0.101], [1.4978125, 1.2995, 0.0802], [1.54, 1.4055, 0.168], [1.5983333, 1.394, 0.0732], [1.6288889, 1.447, 0.137], [1.6990698, 1.4, 0.0817], [1.7471429, 1.549, 0.613], [1.7983333, 1.407, 0.106], [1.834, 1.451, 0.323], [1.8975676, 1.417, 0.0888], [1.9525, 1.5625], [2.0010811, 1.655, 0.116], [2.06, 1.684], [2.1, 1.851, 0.127], [2.15, 2.044], [2.2010714, 1.837, 0.0982], [2.25, 2.138], [2.3011111, 1.777, 0.131], [2.355, 2.2955], [2.4, 1.76, 0.131], [2.4675, 2.0515], [2.5030769, 1.8525, 0.104], [2.599375, 1.873, 0.135], [2.6333333, 2.2], [2.7, 1.9605, 0.136], [2.72, 1.752], [2.8, 1.92, 0.172], [2.825, 2.6665], [2.9, 1.9525, 0.163], [2.95, 2.014], [3.0005, 1.8105, 0.119], [3.1028571, 2.135, 0.196], [3.15, 1.941], [3.2, 1.916, 0.138], [3.24, 1.093], [3.3033333, 1.841, 0.34], [3.4, 2.277], [3.5, 2.072, 0.295], [3.6, 2.111, 0.307], [3.61, 2.744], [3.6975, 2.483], [3.8, 2.1335], [3.9, 2.908], [4.0, 2.7095], [4.3, 2.1865], [4.6, 1.822]]
+    - label: "Stopped"
+      color: "#c83232"
+      style: "points"
+      points: [[0.4, 0.132], [0.5, 0.003], [0.52, 0.024], [0.8, 0.146], [1.0, 0.066], [1.2, 0.061], [1.45, 0.047]]
 ---
 
 ## Plain-language summary

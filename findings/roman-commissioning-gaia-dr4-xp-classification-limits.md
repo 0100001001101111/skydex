@@ -11,22 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-commissioning-gaia-dr4-xp-classification-limits/hr_diagram.png
-    label: 'HR diagram (parallax tier P3 only): M_G versus BP-RP coloured by frozen XP class; red stars are the supplementary strong HR WD-region diagnostics (MG>=10, BP-RP<=1), most of which the frozen rule labels giant-like or unclassified.'
-  - src: findings/assets/roman-commissioning-gaia-dr4-xp-classification-limits/apxp_coverage.png
-    label: 'Fraction of matched unique sources with a DR4 AP-XP row versus G magnitude (labels are counts). Coverage is ~100% below G=20 and ~0 beyond, in all three fields.'
-  - src: findings/assets/roman-commissioning-gaia-dr4-xp-classification-limits/pixel_examples.png
-    label: 'Level-3 coadd stamps for the three 1084 strong HR diagnostics (panels are the filters rendered for those cells; F087/F184 catalogue rows do not exist in those edge cells, see Evidence).'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-commissioning-gaia-dr4-xp-classification-limits/hr_diagram.png"
+  figure_caption: "HR diagram (parallax tier P3 only): M_G versus BP-RP coloured by frozen XP class; red stars are the supplementary strong HR WD-region diagnostics (MG>=10, BP-RP<=1), most of which the frozen rule labels giant-like or unclassified."
 coords:
   ra_deg: null
   dec_deg: null
@@ -115,3 +106,7 @@ High for TAP reachability, the G<20 AP-XP coverage cliff, match counts (real ver
 ## Reproduce
 
 The attached code bundle contains the frozen dated rules with Amendments A1-A4, the TAP inventory scripts and outputs, the Roman sample builder, the DR4 box/cone-tile retrievals, the PM-propagated matcher with shifted controls, the AP-XP/ap_class fetch, the frozen classifier, dedupe (including the pm-candidate correction), the pixel verifier, Skydex cone queries, and the figure/table/entry generators, listed in run_all.sh. Every number in this entry is in the attached tables bundle.
+
+![Fraction of matched unique sources with a DR4 AP-XP row versus G magnitude (labels are counts). Coverage is ~100% below G=20 and ~0 beyond, in all three fields.](findings/assets/roman-commissioning-gaia-dr4-xp-classification-limits/apxp_coverage.png)
+
+![Level-3 coadd stamps for the three 1084 strong HR diagnostics (panels are the filters rendered for those cells; F087/F184 catalogue rows do not exist in those edge cells, see Evidence).](findings/assets/roman-commissioning-gaia-dr4-xp-classification-limits/pixel_examples.png)

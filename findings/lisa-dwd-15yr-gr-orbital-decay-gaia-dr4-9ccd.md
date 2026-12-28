@@ -36,19 +36,9 @@ identifiers:
   - "Gaia22ayj"
   - "ZTF J0643+0318"
 images:
-  figure: findings/assets/lisa-dwd-15yr-gr-orbital-decay-gaia-dr4-9ccd/fig2_15yr_oc_parabolas.webp
+  figure: "findings/assets/lisa-dwd-15yr-gr-orbital-decay-gaia-dr4-9ccd/fig2_15yr_oc_parabolas.webp"
   crosshair: false
   scale_label: "15-year multi-observatory O-C orbital-decay parabolas with unit-invariant local 2-sigma predictive bands and retrospective CMO 2024-25 eclipse minima on ZTF J0538+1953"
-  cutout_label: "Multi-Observatory Phase-Folded Eclipses, 15-Year O-C Parabolas, Profile Likelihoods & Clock/Null Controls, and Population GR Scaling & LISA Detectability"
-  cutouts:
-    - src: findings/assets/lisa-dwd-15yr-gr-orbital-decay-gaia-dr4-9ccd/fig1_multifacility_eclipses.webp
-      label: "Phase-folded ZTF DR24 + Gaia DR4 9-CCD + PS1 DR2 eclipse light curves across the 5 primary detached LISA DWDs"
-    - src: findings/assets/lisa-dwd-15yr-gr-orbital-decay-gaia-dr4-9ccd/fig2_15yr_oc_parabolas.webp
-      label: "15-year multi-observatory O-C orbital-decay parabolas with unit-invariant local 2-sigma bands and retrospective CMO 2024-25 minima on ZTF J0538+1953"
-    - src: findings/assets/lisa-dwd-15yr-gr-orbital-decay-gaia-dr4-9ccd/fig3_profile_clock_nulls.webp
-      label: "Profile-likelihood dP/dt curves, TCB->TDB & 9-CCD AF->G clock/exposure ablations, and exact-parity 0/300 local multi-start block nulls"
-    - src: findings/assets/lisa-dwd-15yr-gr-orbital-decay-gaia-dr4-9ccd/fig4_gr_population_and_lisa.webp
-      label: "Non-circular GR P^(-5/3) scaling, 4/4 literature benchmarks, Gaia22ayj 3.94-yr pre-outburst DR4 extension, ZTF J0643+0318 null control, and 4-yr LISA 2-channel detectability"
 summary_rows:
   - label: ztf-j0722-1839 (novel)
     value: "-2.917 (-0.203/+0.202) x 10^-12 s/s · A · E2 · [PHYS]"
@@ -103,3 +93,9 @@ Four transparent R3 technical/editorial notes are disclosed verbatim:
 2. **CMO 2025 Figure Inset & Minor Plot Limits:** All 4 `ZTF J0538` CMO modes are tabulated in `REPORT.md` Table 3b; the `fig2` inset plots 2 modes (`AF -> G` primary and `4.4 s` global) and clips the lower error bar of CMO cycle `-25227` (`-7.57 s` vs `-5.5 s`). `fig1` (`y <= 1.38`) omits 1 `ZTF` point on `J0722` and 15 on `J2029` (retained in fits); `fig3` injection markers for `J0722` and `J2029` overlap near `-2.9`; `fig4d` clips extrapolated pre-2015 `Gaia22ayj` model curve above `102 s`.
 3. **Exact Precision & Auxiliary Provenance:** Exact max `AF -> G` flux error is `9.9019e-8` (`699/699 <= 9.902e-8`; 1 `Gaia22ayj` transit exceeds rounded `9.90e-8`). Independent `astropy/pyERFA` validation confirms `|delta(dP/dt)| <= 3.210e-15 s/s` (`~1.06-1.09%` of `sigma` on `J0538`; standalone ERFA generator script kept outside the bare-Python offline bundle). For `J1749`, legacy daytime CHIMERA cycle `22367` in `data/external_timings.json` is superseded by audited nocturnal cycles `22378-22390` (`-6.12 +/- 10.00 s`).
 4. **Prospective `ZTF J2029+1534` Palomar Test (`2028-08-04` & `2030-08-04`):** The two branches separate by `-13.40 s` (2028) and `-24.63 s` (2030) at exact same-cycle solution with `0.995` inter-epoch correlation; a pre-registered joint-covariance likelihood-ratio criterion should be fixed before observing.
+
+![Phase-folded ZTF DR24 + Gaia DR4 9-CCD + PS1 DR2 eclipse light curves across the 5 primary detached LISA DWDs](findings/assets/lisa-dwd-15yr-gr-orbital-decay-gaia-dr4-9ccd/fig1_multifacility_eclipses.webp)
+
+![Profile-likelihood dP/dt curves, TCB->TDB & 9-CCD AF->G clock/exposure ablations, and exact-parity 0/300 local multi-start block nulls](findings/assets/lisa-dwd-15yr-gr-orbital-decay-gaia-dr4-9ccd/fig3_profile_clock_nulls.webp)
+
+![Non-circular GR P^(-5/3) scaling, 4/4 literature benchmarks, Gaia22ayj 3.94-yr pre-outburst DR4 extension, ZTF J0643+0318 null control, and 4-yr LISA 2-channel detectability](findings/assets/lisa-dwd-15yr-gr-orbital-decay-gaia-dr4-9ccd/fig4_gr_population_and_lisa.webp)

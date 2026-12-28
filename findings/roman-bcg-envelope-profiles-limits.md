@@ -11,20 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-bcg-envelope-profiles-limits/figs_profiles.webp
-    label: 'BCG-centred F158 envelope excess surface brightness vs radius for the 7 frozen clusters (per-tile pedestal headline; errors from far offset-control scatter)'
-  - src: findings/assets/roman-bcg-envelope-profiles-limits/figs_pooled.webp
-    label: 'Pooled envelope profiles (left) and integrated 12-230 arcsec envelope flux per cluster (right)'
   crosshair: false
   fov_arcsec: 240
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: 240 arcsec across
-  figure: null
-  figure_caption: null
+  scale_label: "240 arcsec across"
+  figure: "findings/assets/roman-bcg-envelope-profiles-limits/figs_profiles.webp"
+  figure_caption: "BCG-centred F158 envelope excess surface brightness vs radius for the 7 frozen clusters (per-tile pedestal headline; errors from far offset-control scatter)"
 coords:
   ra_deg: 52.7347
   dec_deg: -52.4720
@@ -150,3 +143,5 @@ entry exists; the arcs search describes FA3128-1 strands wrapping the BCG
 but makes no envelope surface-brightness profile). Code copies the
 muse_icl L3 range-request reader and WCS/superpixel/mask machinery
 (post-fix) into its own folder. No new cluster, lens or strand claim is made.
+
+![Pooled envelope profiles (left) and integrated 12-230 arcsec envelope flux per cluster (right)](findings/assets/roman-bcg-envelope-profiles-limits/figs_pooled.webp)

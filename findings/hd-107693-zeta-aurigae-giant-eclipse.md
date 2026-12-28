@@ -11,15 +11,15 @@ discovered_date: '2026-12-12'
 viewer: data-plot
 images:
   cutout: null
-  cutout_label: Live archival sky plate centered on HD 107693 (G = 8.62)
+  cutout_label: "Live archival sky plate centered on HD 107693 (G = 8.62)"
   fov_arcsec: 60
-  survey: auto
+  survey: "dss2"
   blink_surveys:
-  - dss2
-  - unwise
+  - "dss2"
+  - "unwise"
   scale_label: null
-  figure: findings/assets/hd-107693-zeta-aurigae-giant-eclipse/figure.webp
-  figure_caption: 'Left: 2021 Sector 37 FFI ingress (blue) and 2026 Sector 101 SPOC egress (orange) phased across 26 Gaia DR4 orbits around the predicted conjunction (teal dashed line, O − C = +0.10 d). Right: Sector 101 2D SPOC TPF difference image across egress confirming the flux change centers 0.55 px from HD 107693.'
+  figure: "findings/assets/hd-107693-zeta-aurigae-giant-eclipse/figure.webp"
+  figure_caption: "Left: 2021 Sector 37 FFI ingress (blue) and 2026 Sector 101 SPOC egress (orange) phased across 26 Gaia DR4 orbits around the predicted conjunction (teal dashed line, O − C = +0.10 d). Right: Sector 101 2D SPOC TPF difference image across egress confirming the flux change centers 0.55 px from HD 107693."
 coords:
   ra_deg: 185.687933
   dec_deg: -44.380779

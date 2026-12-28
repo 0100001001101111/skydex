@@ -11,20 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-commissioning-wd-sequence-cmd-search-limits/cmd_1062.png
-    label: 'Program 1062 CMD (clean point-source subsample): density in F062-F158 versus F158. Red outline is the frozen box in tier A (F158 18 to 23); dashed outlines are the +0.7 and -0.7 mag colour-shifted controls. Red stars are the strict Gaia white-dwarf control subset matched to the parent. The box sits on the blue tail of a much larger blue/galaxy population that rises redward, which is why the red-shifted control exceeds the real count.'
-  - src: findings/assets/roman-commissioning-wd-sequence-cmd-search-limits/cmd_1084.png
-    label: 'Program 1084 CMD (clean point-source subsample): density in F106-F158 versus F158, frozen tier-A box (red) and shifted controls (dashed), strict Gaia white dwarfs as red stars. With no F062 in this program the colour baseline is shorter and the contrast is weaker still: the +0.7 control contains about four times the real tier-A count.'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-commissioning-wd-sequence-cmd-search-limits/cmd_1062.png"
+  figure_caption: "Program 1062 CMD (clean point-source subsample): density in F062-F158 versus F158. Red outline is the frozen box in tier A (F158 18 to 23); dashed outlines are the +0.7 and -0.7 mag colour-shifted controls. Red stars are the strict Gaia white-dwarf control subset matched to the parent. The box sits on the blue tail of a much larger blue/galaxy population that rises redward, which is why the red-shifted control exceeds the real count."
 coords:
   ra_deg: null
   dec_deg: null
@@ -121,3 +114,5 @@ High confidence in the null: it rests on the frozen shifted controls in both fie
 ## Reproduce
 
 The attached code bundle contains the frozen dated rules (with dated amendments A1-A2), the inventory and calibration scripts, the clean-sample and CMD-box selection with shifted/scramble/extended controls, the Gaia subset matching and Skydex cones, the Level-4 spot verification and Level-2 pixel/latent vetting (range reads; predecessor catalogues read and deleted), the controlled SIMBAD cones, and the summary/table/figure scripts. run_all.sh lists the commands in order. Every number in the entry is in the attached tables bundle.
+
+![Program 1084 CMD (clean point-source subsample): density in F106-F158 versus F158, frozen tier-A box (red) and shifted controls (dashed), strict Gaia white dwarfs as red stars. With no F062 in this program the colour baseline is shorter and the contrast is weaker still: the +0.7 control contains about four times the real tier-A count.](findings/assets/roman-commissioning-wd-sequence-cmd-search-limits/cmd_1084.png)

@@ -11,20 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-detector-colour-zeropoint-consistency-measurement/cell_offsets.png
-    label: 'Per-detector colour-cell offsets (epoch-demeaned median colour minus field median, mag) for every filter pair against F158, with analytic median errors. Red dashed lines are the frozen 0.02 mag flag. Top: F062-F158 pairs. Bottom: all other pairs. All 180 cells are measurable at the frozen minimum counts.'
-  - src: findings/assets/roman-detector-colour-zeropoint-consistency-measurement/secondary_offsets.png
-    label: 'Secondary same-star test: median magnitude of a star on a given detector minus its median across detectors, same filter and epoch (mag). Measurable cells only (160 of 234); none exceeds the frozen 0.02 mag threshold (red dashed).'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-detector-colour-zeropoint-consistency-measurement/cell_offsets.png"
+  figure_caption: "Per-detector colour-cell offsets (epoch-demeaned median colour minus field median, mag) for every filter pair against F158, with analytic median errors. Red dashed lines are the frozen 0.02 mag flag. Top: F062-F158 pairs. Bottom: all other pairs. All 180 cells are measurable at the frozen minimum counts."
 coords:
   ra_deg: null
   dec_deg: null
@@ -124,3 +117,5 @@ High confidence in the same-star bound where it is measurable (160 cells, three 
 ## Reproduce
 
 The attached code bundle contains the frozen dated rules (with the two dated amendments), the count audit, the measurement script (primary colour cells, split-half and magnitude-split controls, per-epoch cells, secondary same-star estimator), the figure and summary script, and this entry generator. run_all.sh lists the commands in order. Every number in the entry is in the attached tables bundle (cells, secondary cells, per-epoch cells and the plain flagged list).
+
+![Secondary same-star test: median magnitude of a star on a given detector minus its median across detectors, same filter and epoch (mag). Measurable cells only (160 of 234); none exceeds the frozen 0.02 mag threshold (red dashed).](findings/assets/roman-detector-colour-zeropoint-consistency-measurement/secondary_offsets.png)

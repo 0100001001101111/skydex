@@ -8,7 +8,7 @@ kind: eclipsing binary timing
 moving: false
 discoverer: "Rob Sneiderman (@Robby955)"
 discovered_date: "2026-12-11"
-viewer: figure
+viewer: data-plot
 coords: {ra_deg: 138.35473545, dec_deg: -52.21771871}
 identifiers: ["TIC 355971237", "Gaia DR4 5311887291108314496", "Gaia DR3 5311887291100753408", "GSC 08178-00384", "ASASSN-V J091325.15-521303.9", "2MASS J09132514-5213038"]
 images:
@@ -50,6 +50,18 @@ known_check:
   sources: ["Gaia DR4 NSS", "SIMBAD", "AAVSO VSX", "ASAS-SN", "Czavalinga et al. (2023)", "Russell AS-032", "Mahy et al. (2026)", "Skydex"]
   result: "The binary and both periods were known. No prior timing measurement connecting them surfaced in the sources checked. Full catalog membership remains uncertain."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/tic-355971237-eclipse-timing/asas-sn.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Timing shift (minutes)"
+    y_ref: 0
+    series:
+    - label: "Measured timing"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[2016.6382, -0.198448, 4.21], [2017.4096, 2.39566, 3.06], [2018.4839, -18.7527, 3.26], [2019.4214, 2.28695, 2.6], [2020.4478, -5.60961, 2.37], [2021.4069, -1.01688, 1.99], [2022.3634, 0.195245, 2.62], [2023.4391, -3.43877, 2.98], [2024.387, 6.77962, 4.2], [2025.44, -10.6553, 3.19], [2026.2854, 5.84956, 3.16]]
 ---
 
 ## Evidence

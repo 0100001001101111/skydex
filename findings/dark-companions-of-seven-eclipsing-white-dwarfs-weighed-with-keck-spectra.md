@@ -16,7 +16,7 @@ uat:
 moving: false
 discoverer: "Danielius Stasiulis (@xndanius)"
 discovered_date: "2026-12-26"
-viewer: figure
+viewer: data-plot
 coords:
   ra_deg: 207.738862
   dec_deg: 25.931639
@@ -123,6 +123,21 @@ known_check:
     - "Not read: the closed file of weights, the paper lists of SIMBAD (server down on 26 December 2026), NASA ADS, journals behind a paywall, files on Zenodo of more than 60 megabytes (about 1,500), with names in other alphabets (383), or that we judged unlikely to matter"
   result: "No earlier report was found of a measured speed of these ten white dwarfs, or of a weight that follows from it. Five of the seven companions had been named as candidates before."
 reported_to: "Zenodo doi:10.5281/zenodo.25649660"
+viewer_data:
+  # graph drawn from findings/code/dark-companions-of-seven-eclipsing-white-dwarfs-weighed-with-keck-spectra/data/speeds.csv
+  plot:
+    mode: "phase"
+    x_label: "Orbital phase"
+    y_label: "Speed of the white dwarf (km/s)"
+    series:
+    - label: "Keck LRIS"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[0.07871, -22.21, 4.01], [0.16347, -49.1, 3.72], [0.24831, -49.9, 3.72], [0.33315, -55.07, 4.34], [0.41791, -30.4, 4.26], [0.50276, 0.05, 4.2], [0.5876, 23.01, 4.2], [0.67236, 45.9, 3.98], [0.7572, 55.05, 4.0], [0.84204, 49.0, 3.96], [0.92729, 33.67, 3.58]]
+    - label: "Keck ESI"
+      color: "#c83232"
+      style: "points"
+      points: [[0.09147, -13.56, 3.8], [0.19468, -37.5, 4.0], [0.29806, -42.07, 3.87], [0.40143, -21.82, 3.76], [0.50481, 12.34, 4.4], [0.60818, 37.73, 3.99], [0.7114, 64.88, 4.06]]
 ---
 
 ## Plain-language summary

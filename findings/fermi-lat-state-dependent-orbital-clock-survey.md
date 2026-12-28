@@ -15,16 +15,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/fermi-lat-state-dependent-orbital-clock-survey/targets_and_holdout_validation.webp
+  figure: "findings/assets/fermi-lat-state-dependent-orbital-clock-survey/targets_and_holdout_validation.webp"
   figure_caption: "Top: Alias-vetoed two-state vs stationary TS across 128 Galactic-plane 4FGL-DR4 sources and weeks 634-841 holdout check for top 15 peaks. Bottom: Training and frozen holdout folded >1 GeV profiles for Ranks 1-4 showing complete holdout collapse."
   crosshair: false
   scale_label: "128 unassociated |b| < 5 deg 4FGL-DR4 sources over 831 Fermi-LAT weeks"
-  cutout_label: "128-target scan, holdout validation, and 3/3 positive binary controls"
-  cutouts:
-    - src: findings/assets/fermi-lat-state-dependent-orbital-clock-survey/targets_and_holdout_validation.webp
-      label: "128 Galactic-plane 4FGL-DR4 sources, zero-free-parameter weeks 634-841 holdout check, and Ranks 1-4 profiles"
-    - src: findings/assets/fermi-lat-state-dependent-orbital-clock-survey/controls_recovery.webp
-      label: "Blind recovery of LS 5039, LS I +61 303 (-0.431-cycle phase flip validated in holdout), and 1FGL J1018.6-5856"
 coords: null
 identifiers: []
 summary_rows:
@@ -97,3 +91,5 @@ All three positive gamma-ray binary controls passed blindly within `<= 0.11` ind
 
 ## Discussion
 Injection calibration shows that our two-state engine achieves `85.7%` FWER completeness at `LS 5039` photon weights (`W_2 = 3,452`) and `57.1%` vs `3.6%` stationary (`16x` gain) for `pf = 60%, Δφ = 0.5` phase flips at the brightest unassociated target (`4FGL J1823.3-1340`, `W_2 = 835`), whereas photon statistics limit blind discovery below `W_2 ~ 300` (survey median `76.2`), so we do not extrapolate a population-wide binary fraction across faint sources. Six sources lacked both bright and faint states in the shorter holdout window, and periods outside `2–40 d` or shorter than 180-day state transitions remain open. Multi-wavelength X-ray/optical orbital periods from eROSITA, Gaia, and Rubin used as narrow-band priors on the highest-`W_2` unassociated `4FGL-DR4` sources will eliminate trials penalties and provide the decisive follow-up test.
+
+![Blind recovery of LS 5039, LS I +61 303 (-0.431-cycle phase flip validated in holdout), and 1FGL J1018.6-5856](findings/assets/fermi-lat-state-dependent-orbital-clock-survey/controls_recovery.webp)

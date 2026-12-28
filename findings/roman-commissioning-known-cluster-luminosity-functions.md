@@ -11,20 +11,13 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-12"
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-commissioning-known-cluster-luminosity-functions/lf_all.webp
-    label: "Red-sequence LF excess per 0.5 mag bin in R=180 arcsec for all 19 frozen clusters (filled points are primary bins; open points are flagged bins; errors include offset-control scatter)"
-  - src: findings/assets/roman-commissioning-known-cluster-luminosity-functions/abell_detail.webp
-    label: "Abell 3128 detail: red-sequence LF for the frozen R180 aperture and far-control secondaries at R180 and R600 (left), and radial red-sequence excess in annuli (right)"
   crosshair: false
   fov_arcsec: 360
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: 360 arcsec across
-  figure: null
-  figure_caption: null
+  scale_label: "360 arcsec across"
+  figure: "findings/assets/roman-commissioning-known-cluster-luminosity-functions/lf_all.webp"
+  figure_caption: "Red-sequence LF excess per 0.5 mag bin in R=180 arcsec for all 19 frozen clusters (filled points are primary bins; open points are flagged bins; errors include offset-control scatter)"
 coords:
   ra_deg: 52.46083
   dec_deg: -52.58000
@@ -122,3 +115,4 @@ For the other measured clusters, primary red-sequence significances are: 1049_[K
 
 Novelty: the Skydex index (639 findings, commit 1c822697) contains no galaxy-cluster luminosity-function entry; the nearest entries are the cluster search limits (PR700), jellyfish limits (PR746), arc limits (PR765) and intracluster-light limits (PR784), all on the same frozen cluster list. Position matches against the index were run for the frozen centres and are recorded in the work tables bundle. Pixel-level completeness injections were not done (catalogue-level parent completeness only, as stated). NED and redMaPPer/SPT/ACT re-queries beyond the parent SIMBAD matching were not done. The latent/persistence predecessor-exposure test does not apply: these LFs rest on pooled multi-visit L3 catalogues and no individual faint source is claimed. No individual-object claim is made anywhere in this entry.
 
+![Abell 3128 detail: red-sequence LF for the frozen R180 aperture and far-control secondaries at R180 and R600 (left), and radial red-sequence excess in annuli (right)](findings/assets/roman-commissioning-known-cluster-luminosity-functions/abell_detail.webp)

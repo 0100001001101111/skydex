@@ -14,9 +14,13 @@ discovered_date: '2026-12-16'
 reported_to: not yet
 viewer: data-plot
 images:
-  cutout: findings/assets/orthogon-ch28-hst-jwst-wave3-halo-discoveries/ch28_halo_discoveries_plate.webp
-  cutout_label: 'Ten unpublished Three-Lock Milky Way halo discoveries (2 ancient halo white dwarfs, 2 WFC3/IR-unlocked ex-z>6.5 galaxy interlopers, 3 ACS/WFC ultracool L/M9 dwarfs, 3 extreme halo subdwarfs): Top 2x10 strip shows native single-visit STScI MAST HST (ACS/WFC or WFC3/IR) vs JWST 2.9"x2.9" cutouts with PM arrows (NDRIZIM 2-12); Bottom left shows 5-12 band optical-to-NIR SEDs & Planck fits (triangles = WFC3/IR unlocked); Bottom right shows Reduced Proper Motion separation across all 309 CH28A faint movers'
+  cutouts:
+  - src: "findings/assets/orthogon-ch28-hst-jwst-wave3-halo-discoveries/preview-stamp.webp"
+    label: "First panel: Ten unpublished Three-Lock Milky Way halo discoveries (2 ancient halo white dwarfs, 2 WFC3/IR-unlocked ex-z>6.5 galaxy interlopers, 3 ACS/WFC ultracool L/M9 dwarfs, 3 extreme halo subdwarfs): Top 2x10 strip shows native single-visit STScI MAST HST (ACS/WFC or WFC3/IR) vs JWST 2.9\"x2.9\" cutouts with PM arrows (NDRIZIM 2-12); Bottom left shows 5-12 band optical-to-NIR SEDs & Planck fits (triangles = WFC3/IR unlocked); Bottom right shows Reduced Proper Motion separation across all 309 CH28A faint movers"
+    crosshair: false
   crosshair: false
+  figure: "findings/assets/orthogon-ch28-hst-jwst-wave3-halo-discoveries/ch28_halo_discoveries_plate.webp"
+  figure_caption: "Ten unpublished Three-Lock Milky Way halo discoveries (2 ancient halo white dwarfs, 2 WFC3/IR-unlocked ex-z>6.5 galaxy interlopers, 3 ACS/WFC ultracool L/M9 dwarfs, 3 extreme halo subdwarfs): Top 2x10 strip shows native single-visit STScI MAST HST (ACS/WFC or WFC3/IR) vs JWST 2.9\"x2.9\" cutouts with PM arrows (NDRIZIM 2-12); Bottom left shows 5-12 band optical-to-NIR SEDs & Planck fits (triangles = WFC3/IR unlocked); Bottom right shows Reduced Proper Motion separation across all 309 CH28A faint movers"
 coords:
   ra_deg: 53.0997654
   dec_deg: -27.9347975

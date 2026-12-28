@@ -31,19 +31,13 @@ identifiers:
   - "Gaia DR4 4851442637762401152"
   - "Gaia DR4 986525370524718976"
 images:
-  figure: findings/assets/sheu26-dual-galaxy-lensed-quasar-time-delays/fig1_j0316_euclid_hst_imaging.webp
+  cutouts:
+  - src: "findings/assets/sheu26-dual-galaxy-lensed-quasar-time-delays/preview-stamp.webp"
+    label: "First panel: J0316-4106 Euclid DR1 VIS (0.10 arcsec/px) & HST F160W (0.128 arcsec/px) imaging/residuals, 6-band flux ratios with PSF/loss sensitivity bars, and companion HST cutouts of J0457-7820 and J0719+5255"
+    crosshair: false
+  figure: "findings/assets/sheu26-dual-galaxy-lensed-quasar-time-delays/fig1_j0316_euclid_hst_imaging.webp"
   crosshair: false
   scale_label: "Euclid DR1 VIS & HST F160W imaging + residuals (p98=14.0/11.7) + 6-band flux ratios for J0316-4106, plus HST cutouts of J0457-7820 and J0719+5255"
-  cutout_label: "Multi-Telescope Imaging, 2D-Grid Aligned Gaia DR4 Light Curves & Matched Scans, Forensic Stability & Dual-EPL Root Audit, and Conditional H_0 & z_d Inference"
-  cutouts:
-    - src: findings/assets/sheu26-dual-galaxy-lensed-quasar-time-delays/fig1_j0316_euclid_hst_imaging.webp
-      label: "J0316-4106 Euclid DR1 VIS (0.10 arcsec/px) & HST F160W (0.128 arcsec/px) imaging/residuals, 6-band flux ratios with PSF/loss sensitivity bars, and companion HST cutouts of J0457-7820 and J0719+5255"
-    - src: findings/assets/sheu26-dual-galaxy-lensed-quasar-time-delays/fig2_dual_lens_gaia_dr4_delays.webp
-      label: "Gaia DR4 G-band light curves (gaps >120 d broken, clipped 1-CCD J0719 point shown), 2D-grid aligned 3-image composites, and matched 2-d Harm+ML1 scans across all three dual-galaxy lenses"
-    - src: findings/assets/sheu26-dual-galaxy-lensed-quasar-time-delays/fig3_forensic_nulls_and_epl_roots.webp
-      label: "(a) Estimator/sensitivity/FoV stability across +-520 d; (b) matched 300-mock nulls; (c) J0316 dual-EPL root audit with Zoom A showing the 34.3 mas double-SIE doublet; (d) J0316 scan-angle harmonic audit"
-    - src: findings/assets/sheu26-dual-galaxy-lensed-quasar-time-delays/fig4_conditional_h0_and_zd.webp
-      label: "(a) J0316 conditional H_0 across Sheu potential (72.0/74.3), bundle EPL (63.9), and double-SIE (90.4) vs Planck/SH0ES/TDCOSMO; (b) J0457 direct 3-curve z_d vs Raiteri+2026 & Sheu 0.645; (c) J0719 delay excess vs exact Sheu (0.645, 2.410) = 20.4 d"
 summary_rows:
   - label: j0316-4106 (novel #1)
     value: "dt_CA = -130.6 +/- 6.3 d · A · E1 · [OBJ]"
@@ -92,3 +86,9 @@ Without altering any of the `51` frozen manifest hashes in `bundle_p2_v2/`, we t
 ## Reproducibility & Archive Links
 - **GitHub Release (`v1.0.0`, full 51-file offline bundle + Euclid/HST/Gaia/DECam/ZTF inputs + Astra R1-R2 audits):** [https://github.com/Belzedar94/sheu26-dual-galaxy-lensed-quasar-time-delays/releases/tag/v1.0.0](https://github.com/Belzedar94/sheu26-dual-galaxy-lensed-quasar-time-delays/releases/tag/v1.0.0)
 - **Permanent Zenodo Archive (DOI):** [10.5281/zenodo.25449671](https://doi.org/10.5281/zenodo.25449671)
+
+![Gaia DR4 G-band light curves (gaps >120 d broken, clipped 1-CCD J0719 point shown), 2D-grid aligned 3-image composites, and matched 2-d Harm+ML1 scans across all three dual-galaxy lenses](findings/assets/sheu26-dual-galaxy-lensed-quasar-time-delays/fig2_dual_lens_gaia_dr4_delays.webp)
+
+![(a) Estimator/sensitivity/FoV stability across +-520 d; (b) matched 300-mock nulls; (c) J0316 dual-EPL root audit with Zoom A showing the 34.3 mas double-SIE doublet; (d) J0316 scan-angle harmonic audit](findings/assets/sheu26-dual-galaxy-lensed-quasar-time-delays/fig3_forensic_nulls_and_epl_roots.webp)
+
+![(a) J0316 conditional H_0 across Sheu potential (72.0/74.3), bundle EPL (63.9), and double-SIE (90.4) vs Planck/SH0ES/TDCOSMO; (b) J0457 direct 3-curve z_d vs Raiteri+2026 & Sheu 0.645; (c) J0719 delay excess vs exact Sheu (0.645, 2.410) = 20.4 d](findings/assets/sheu26-dual-galaxy-lensed-quasar-time-delays/fig4_conditional_h0_and_zd.webp)

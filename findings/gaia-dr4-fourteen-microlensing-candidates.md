@@ -11,7 +11,7 @@ uat:
 moving: false
 discoverer: Haden Wasserbaech (@spartanhaden)
 discovered_date: '2026-12-26'
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 36
@@ -91,6 +91,17 @@ known_check:
   - 'By Gaia number - Skydex (2,922 entries and their files, and pull requests), GitHub code search, ADS full text (also by J2000 name), and Zenodo records of December 2026, up to 27 December 11:53 UTC, that mention Gaia DR4 (all descriptions; most of the small tables up to 25 December)'
   result: 'None of the fourteen found as a lens. VSX has one of them, 4323342293823804288, as an irregular variable (type L, from Gaia DR3). One more star that passes all our cuts, 4263419734723474560, was published by J. J. Kim (Zenodo 25308495) and is left out. The newest such list, ten events by Flanagan of 26 December (Zenodo 25669772), shares none with ours. Not checked: SIMBAD (offline), the Transient Name Server, KMTNet 2015, full VVV and UKIRT lists, 14 Zenodo records on lensing without readable files.'
 reported_to: not yet
+viewer_data:
+  # graph drawn from findings/code/gaia-dr4-fourteen-microlensing-candidates/lightcurves.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Gaia G flux (electrons per second)"
+    series:
+    - label: "Gaia DR4 4157915095749762944"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[2014.7042, 164.294, 5.21], [2014.7044, 171.214, 5.26], [2014.7984, 208.57, 56.9], [2014.7986, 172.707, 5.5], [2015.147, 175.013, 5.59], [2015.6836, 161.776, 4.51], [2015.6838, 162.001, 2.4], [2015.7597, 168.744, 3.74], [2015.8259, 168.082, 2.87], [2015.8261, 178.31, 3.85], [2016.1745, 165.721, 5.61], [2016.2557, 169.721, 3.71], [2016.3155, 158.904, 10.2], [2016.8009, 169.15, 3.38], [2016.8507, 168.095, 8.35], [2016.8509, 174.003, 7.43], [2017.2029, 173.173, 3.54], [2017.2964, 165.561, 1.5], [2017.2966, 173.195, 4.74], [2017.3402, 174.726, 3.81], [2017.3404, 159.485, 8.2], [2017.6088, 172.42, 4.98], [2017.6094, 164.91, 3.72], [2017.6097, 171.238, 3.58], [2017.6348, 161.275, 4.17], [2017.635, 166.764, 1.36], [2017.8484, 175.642, 4.06], [2017.8489, 175.078, 3.87], [2017.8491, 173.46, 5.62], [2017.8495, 168.687, 7.29], [2017.8498, 163.953, 4.47], [2017.8667, 174.355, 4.61], [2017.8669, 176.871, 4.3], [2017.8674, 175.173, 3.02], [2017.8676, 177.621, 7.42], [2017.868, 168.46, 3.4], [2017.8682, 170.973, 5.43], [2018.1011, 168.335, 4.49], [2018.1015, 179.672, 5.93], [2018.1017, 182.669, 4.9], [2018.2318, 181.374, 9.06], [2018.341, 189.315, 3.79], [2018.3417, 188.003, 3.67], [2018.3419, 189.755, 4.41], [2018.3424, 190.351, 5.89], [2018.3426, 185.168, 2.32], [2018.3583, 192.607, 3.38], [2018.3588, 189.101, 3.67], [2018.359, 188.705, 4.45], [2018.3595, 193.345, 3.87], [2018.6301, 210.636, 7.89], [2018.6787, 208.894, 7.45], [2018.6789, 220.771, 7.68], [2018.7704, 219.858, 4.61], [2019.1215, 258.164, 3.59], [2019.1217, 282.839, 31.3], [2019.1749, 233.624, 3.98], [2019.1751, 242.402, 4.45], [2019.2604, 203.107, 6.19], [2019.6307, 181.418, 5.54], [2019.6309, 180.95, 3.79], [2019.6876, 178.806, 5.85], [2019.6878, 162.268, 15.1], [2019.7728, 171.768, 5.72]]
 ---
 
 ## Plain-language summary

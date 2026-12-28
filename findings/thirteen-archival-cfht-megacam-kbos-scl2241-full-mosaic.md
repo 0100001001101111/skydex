@@ -46,17 +46,15 @@ identifiers:
   - "CFHT J224133-095024"
   - "SCL08M"
 images:
+  cutouts:
+  - src: "findings/assets/thirteen-archival-cfht-megacam-kbos-scl2241-full-mosaic/preview-stamp.webp"
+    label: "First panel: All 8 core high-confidence KBOs: flagship 6n/7ep CFHT J224139-094838 (SCL08E), 4n/4ep SCL08H, 3n/4ep SCL08F, 2n/3ep SCL08G, and the four 13-17 yr precoveries (2021 RR269, 2021 RT269, 2019 QU110, 2021 RH237) with off-epoch refs and blank Legacy DR10 sky checks"
+    crosshair: false
   crosshair: false
   fov_arcsec: 7.7
   scale_label: "7.7″ × 7.7″ native 0.187″/px CFHT/MegaCam (568) cutouts"
-  cutout_label: "Multi-night, multi-filter native 0.187″/px CFHT/MegaCam (568) cutouts and blank Legacy DR10 checks for all 13 KBOs, 2005 CFHTLS 05BL03 4.49-sigma velocity-rejection diagnostic, global DE441 exclusions, and combined 32-CCD 0.8155 deg² mosaic census and > 150 AU surface-density limits"
-  cutouts:
-    - src: findings/assets/thirteen-archival-cfht-megacam-kbos-scl2241-full-mosaic/scl2241_mosaic_gold_cutouts.webp
-      label: "All 8 core high-confidence KBOs: flagship 6n/7ep CFHT J224139-094838 (SCL08E), 4n/4ep SCL08H, 3n/4ep SCL08F, 2n/3ep SCL08G, and the four 13-17 yr precoveries (2021 RR269, 2021 RT269, 2019 QU110, 2021 RH237) with off-epoch refs and blank Legacy DR10 sky checks"
-    - src: findings/assets/thirteen-archival-cfht-megacam-kbos-scl2241-full-mosaic/scl2241_mosaic_faint_cutouts.webp
-      label: "Five short-arc/faint KBOs (SCL08I-SCL08M) with off-epoch refs and blank Legacy DR10 checks, plus the 2005-10-26 CFHTLS 05BL03 ccd03 background TNO rejected against SCL08A at 4.49 sigma via intra-night RA velocity mismatch (-25.91 vs -29.63″/d) and exhaustive 0.15-55 AU global DE441 exclusions"
-    - src: findings/assets/thirteen-archival-cfht-megacam-kbos-scl2241-full-mosaic/scl2241_32ccd_combined_census_limits.webp
-      label: "Combined 32 / 36 CCD (0.8155 deg², 0.0000 deg² overlap, 18 real KBOs) CFHT/MegaCam footprint map, 60,000-trajectory empirical completeness curves (r_50 = 26.03, SHUF = 0 over 3.68e12 trials), and combined > 150 AU Sigma_95 limits (5.08-5.49 deg^-2 at r = 25.0) with Bowell HG discovery horizons"
+  figure: "findings/assets/thirteen-archival-cfht-megacam-kbos-scl2241-full-mosaic/scl2241_mosaic_gold_cutouts.webp"
+  figure_caption: "All 8 core high-confidence KBOs: flagship 6n/7ep CFHT J224139-094838 (SCL08E), 4n/4ep SCL08H, 3n/4ep SCL08F, 2n/3ep SCL08G, and the four 13-17 yr precoveries (2021 RR269, 2021 RT269, 2019 QU110, 2021 RH237) with off-epoch refs and blank Legacy DR10 sky checks"
 summary_rows:
   - label: "CFHT J224139-094838 (SCL08E)"
     value: "6n (21.96 d) · 7 ep g+r+z+i · DE441 RMS = 77.8 mas"
@@ -205,3 +203,7 @@ Closed-form `0.15–55 AU` DE441 exclusions, blank off-epoch/DR10 checks, and `<
 ## Discussion and Attribution
 
 Imaging originates from **CFHT/MegaCam (`568`)** CADC programs **`08BO01`** (PI **Mischa Schirmer**) and **`05BL03`**, calibrated to **Gaia DR3**, **Pan-STARRS1 DR2**, and **Legacy Surveys DR10**. Original discoveries are credited to **DEEP / KBMOD** (`CTIO/DECam W84 0w`, **`2021 RT269`** and **`2021 RR269`** [+ **SBSAR**]) and **DEEP** (`W84 0H`, **`2019 QU110`**, `MPEC 2024-U45`; **`2021 RH237`**, `MPS 2056747`). All `13` `archcheck --strict-public` `0E/0W` ADES 2022 `568` PSVs are held from live MPC submission and released openly here with `verify.py`.
+
+![Five short-arc/faint KBOs (SCL08I-SCL08M) with off-epoch refs and blank Legacy DR10 checks, plus the 2005-10-26 CFHTLS 05BL03 ccd03 background TNO rejected against SCL08A at 4.49 sigma via intra-night RA velocity mismatch (-25.91 vs -29.63″/d) and exhaustive 0.15-55 AU global DE441 exclusions](findings/assets/thirteen-archival-cfht-megacam-kbos-scl2241-full-mosaic/scl2241_mosaic_faint_cutouts.webp)
+
+![Combined 32 / 36 CCD (0.8155 deg², 0.0000 deg² overlap, 18 real KBOs) CFHT/MegaCam footprint map, 60,000-trajectory empirical completeness curves (r_50 = 26.03, SHUF = 0 over 3.68e12 trials), and combined > 150 AU Sigma_95 limits (5.08-5.49 deg^-2 at r = 25.0) with Bowell HG discovery horizons](findings/assets/thirteen-archival-cfht-megacam-kbos-scl2241-full-mosaic/scl2241_32ccd_combined_census_limits.webp)

@@ -31,21 +31,13 @@ identifiers:
   - "NAIF-SPK-ura184"
   - "NAIF-SPK-ura115"
 images:
-  figure: findings/assets/jwst-uranus-inner-moons-jpl-ura184-perdita-s2025u1/fig1_oct2026_stamps.webp
+  cutouts:
+  - src: "findings/assets/jwst-uranus-inner-moons-jpl-ura184-perdita-s2025u1/preview-stamp.webp"
+    label: "First panel: 8 October 2026 JWST NIRCam F140M stamps for Perdita, Cupid, Mab, Rosalind, Puck, and Belinda comparing ura115 (teal circles) against current JPL ura184 (red squares)"
+    crosshair: false
+  figure: "findings/assets/jwst-uranus-inner-moons-jpl-ura184-perdita-s2025u1/fig1_oct2026_stamps.webp"
   crosshair: false
   scale_label: "8 October 2026 JWST NIRCam F140M cutouts showing inner Uranian moons centered on 2019 kernel ura115 (teal circles) while current JPL kernel ura184 (red squares) misses by up to 1.9 arcsec on Perdita"
-  cutout_label: "Oct 2026 NIRCam Stamps, 2023-2026 Kernel Residuals, S/2025 U1 Recovery & Controls, Perdita 2023-2026 Longitude Evolution, and Raw Oct 2026 Detector Frames"
-  cutouts:
-    - src: findings/assets/jwst-uranus-inner-moons-jpl-ura184-perdita-s2025u1/fig1_oct2026_stamps.webp
-      label: "8 October 2026 JWST NIRCam F140M stamps for Perdita, Cupid, Mab, Rosalind, Puck, and Belinda comparing ura115 (teal circles) against current JPL ura184 (red squares)"
-    - src: findings/assets/jwst-uranus-inner-moons-jpl-ura184-perdita-s2025u1/fig2_kernel_errors.webp
-      label: "Per-visit 2023-2026 median position errors (excluding Perdita) and October 2025 moon-by-moon residuals comparing ura184 (109-476 mas) vs ura115 (14-54 mas)"
-    - src: findings/assets/jwst-uranus-inner-moons-jpl-ura184-perdita-s2025u1/fig3_s2025u1.webp
-      label: "2 Feb 2025 (score 18.42) and 7 Oct 2025 (score 21.34) overlap-aware recovery of S/2025 U1 (Uranus XXVIII) vs 35 matched controls (max 11.41) and forced JPL track (-3.565 at 8.139 arcsec)"
-    - src: findings/assets/jwst-uranus-inner-moons-jpl-ura184-perdita-s2025u1/fig4_perdita_longitude.webp
-      label: "Perdita 2023-2026 JWST longitude evolution relative to 564.24535 deg/d directly overlaid on ura115 (1805 d term) and ura184 (linear drift to +16.3 deg)"
-    - src: findings/assets/jwst-uranus-inner-moons-jpl-ura184-perdita-s2025u1/fig5_oct2026_frames.webp
-      label: "Two raw unadjusted 8 October 2026 JWST NIRCam exposures showing ura115 (circles) vs ura184 (squares) across Puck, Belinda, Desdemona, Cressida, Rosalind, Mab, Juliet, Portia, Bianca, and Cupid"
 summary_rows:
   - label: post-2024 ura184 drift
     value: "A · E2 · [INFRA] (109-476 mas)"
@@ -82,3 +74,11 @@ We present an offline-reproducible JWST NIRCam astrometric analysis (`2023-2026`
 Two independent `GPT-6.3 Astra (max)` referee rounds (`R1-R2`, archived verbatim in GitHub/Zenodo) found **ZERO P0 fatal defects** and confirmed `37/37` byte-exact bare Python 3.12 cold `1T`/`4T` replays (`0 B` stderr), `36/36` shipped tamper rejections, `2,854/2,854` centroids accounted for, `< 0.08 mas` Horizons parity, independent CSPICE NAIF verification (`13,524` states to `< 0.09 m`), independent raw MAST recovery of `S/2025 U1` (`53/60` integrations positive) and Ophelia, and zero authored Unicode dashes.
 
 All residual R2 notes from `ASTRA_AUDIT_R2.md` are documented verbatim (preserving all `37/37` sealed hashes untouched): (1) the control optimizer allowed insufficiently covered trials to default to score `0` and beat eligible negative trials (`10/35` Feb, `3/35` Oct), leaving max control scores unchanged (`1.42`, `11.41`) while changing robust scatter contrast from `34.82/25.32` to `17.65/19.44` on eligible-only controls; (2) October Ophelia shows FFT zero-border sensitivity (`30/60 -> 23/60`, score `39.58 -> 21.48` at `195.38 deg`) while preserving the `~170 deg` `ura184` offset; (3) quoted `S/2025 U1` JPL radial range (`55,308-58,147 km`) is ring-plane deprojected vs direct 3D `75052-799` separation differing by up to `1,849 km`; and (4) Figure 3's background map uses `30%` coverage vs `50%` in the orbital search (`57/361` Oct cells), plots zero-coverage control defaults, and its Feb peak sits `42.43 mas` (`1.38 px`) from the cross.
+
+![Per-visit 2023-2026 median position errors (excluding Perdita) and October 2025 moon-by-moon residuals comparing ura184 (109-476 mas) vs ura115 (14-54 mas)](findings/assets/jwst-uranus-inner-moons-jpl-ura184-perdita-s2025u1/fig2_kernel_errors.webp)
+
+![2 Feb 2025 (score 18.42) and 7 Oct 2025 (score 21.34) overlap-aware recovery of S/2025 U1 (Uranus XXVIII) vs 35 matched controls (max 11.41) and forced JPL track (-3.565 at 8.139 arcsec)](findings/assets/jwst-uranus-inner-moons-jpl-ura184-perdita-s2025u1/fig3_s2025u1.webp)
+
+![Perdita 2023-2026 JWST longitude evolution relative to 564.24535 deg/d directly overlaid on ura115 (1805 d term) and ura184 (linear drift to +16.3 deg)](findings/assets/jwst-uranus-inner-moons-jpl-ura184-perdita-s2025u1/fig4_perdita_longitude.webp)
+
+![Two raw unadjusted 8 October 2026 JWST NIRCam exposures showing ura115 (circles) vs ura184 (squares) across Puck, Belinda, Desdemona, Cressida, Rosalind, Mab, Juliet, Portia, Bianca, and Cupid](findings/assets/jwst-uranus-inner-moons-jpl-ura184-perdita-s2025u1/fig5_oct2026_frames.webp)

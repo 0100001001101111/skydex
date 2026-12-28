@@ -21,20 +21,14 @@ coords:
 identifiers:
   - "F4-TNO-2"
 images:
+  cutouts:
+  - src: "findings/assets/parallax-crn-kbo-f4-tno2-4opp/preview-stamp.webp"
+    label: "First panel: 2021-06-09 UTC · N16 (2020B-0300) · +12.9σ vs. −2.9σ blank 3.67 h earlier"
+    crosshair: false
   crosshair: false
   fov_arcsec: 16.0
   scale_label: "16″ × 16″ North-up East-left DECam VR single-epoch and stack stamps across all four oppositions (2014–2021)"
-  cutout_label: "Cycling North-up East-left DECam proofs across 2014 (N13), 2015 (S12→S21), 2018 (N8), and 2021 (N16)"
-  cutouts:
-    - src: findings/assets/parallax-crn-kbo-f4-tno2-4opp/cutout_2021_n16.webp
-      label: "2021-06-09 UTC · N16 (2020B-0300) · +12.9σ vs. −2.9σ blank 3.67 h earlier"
-    - src: findings/assets/parallax-crn-kbo-f4-tno2-4opp/cutout_2018_n8.webp
-      label: "2018-05-12 UTC · N8 (2018A-0393) · 38-min intra-night dipole (−3.19″/hr RA)"
-    - src: findings/assets/parallax-crn-kbo-f4-tno2-4opp/cutout_2015_s12_s21.webp
-      label: "2015 Apr–Jun UTC · S12→S21 (2015A-0610) · Blind Parallax-CRN discovery (17.4σ)"
-    - src: findings/assets/parallax-crn-kbo-f4-tno2-4opp/cutout_2014_n13.webp
-      label: "2014-04-30 UTC · N13 (2014A-0283) · 14.8σ vs. blank sky 4 days later"
-  figure: findings/assets/parallax-crn-kbo-f4-tno2-4opp/diagnostic_4opp_orbit.webp
+  figure: "findings/assets/parallax-crn-kbo-f4-tno2-4opp/diagnostic_4opp_orbit.webp"
   figure_caption: "All 27 true O − C residuals including 2 disclosed quarantined frames (A), 4/4 cold-start 80-clone N-body LOOO holdouts ≤ 0.70″ (B), cold classical belt context (C), and 7.11-year phase-corrected H_VR stability (D)."
 summary_rows:
   - label: object
@@ -182,3 +176,11 @@ The verifier reads `f4_tno2_all27_epochs.csv`, `f4_tno2_4opp_orbits.csv`, `f4_tn
 ## Corrections
 
 None.
+
+![2021-06-09 UTC · N16 (2020B-0300) · +12.9σ vs. −2.9σ blank 3.67 h earlier](findings/assets/parallax-crn-kbo-f4-tno2-4opp/cutout_2021_n16.webp)
+
+![2018-05-12 UTC · N8 (2018A-0393) · 38-min intra-night dipole (−3.19″/hr RA)](findings/assets/parallax-crn-kbo-f4-tno2-4opp/cutout_2018_n8.webp)
+
+![2015 Apr–Jun UTC · S12→S21 (2015A-0610) · Blind Parallax-CRN discovery (17.4σ)](findings/assets/parallax-crn-kbo-f4-tno2-4opp/cutout_2015_s12_s21.webp)
+
+![2014-04-30 UTC · N13 (2014A-0283) · 14.8σ vs. blank sky 4 days later](findings/assets/parallax-crn-kbo-f4-tno2-4opp/cutout_2014_n13.webp)

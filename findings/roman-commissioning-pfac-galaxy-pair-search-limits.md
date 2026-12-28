@@ -11,17 +11,15 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
   cutouts:
-  - src: findings/assets/roman-commissioning-pfac-galaxy-pair-search-limits/montage40.webp
-    label: 'L3 F158 (left) and F106 (right) stamps for the 40 smallest-separation pixel-checked systems (red crosses = catalogue positions, sid labels): 38 show two distinct galaxies, sys0 is centred on a saturated bright star, sys11 is offset/ambiguous; group systems use zoom panels for their closest pair in the full stamp set'
-  - src: findings/assets/roman-commissioning-pfac-galaxy-pair-search-limits/sys01.webp
-    label: 'Example pixel-verified distinct projected pair (sys1, sids 1665834/1665838, 2.23 arcsec, 10.3 kpc at z_phot~0.32): two galaxies with faint connecting light; listed as a projected pair only, at the chance photo-z-agreement rate'
+  - src: "findings/assets/roman-commissioning-pfac-galaxy-pair-search-limits/preview-stamp.webp"
+    label: "First panel: L3 F158 (left) and F106 (right) stamps for the 40 smallest-separation pixel-checked systems (red crosses = catalogue positions, sid labels): 38 show two distinct galaxies, sys0 is centred on a saturated bright star, sys11 is offset/ambiguous; group systems use zoom panels for their closest pair in the full stamp set"
+    crosshair: false
   crosshair: false
   fov_arcsec: 30
-  scale_label: 'Montage panels are per-system F158/F106 stamps of varying half-width (see attached verdicts)'
-  figure: findings/assets/roman-commissioning-pfac-galaxy-pair-search-limits/fig_real_vs_C1.webp
-  figure_caption: 'Real pair counts (blue) versus randomised-z control means (orange) by separation bin, P21 tier, dz<=2U: the randomised-z control (same positions, permuted photo-z) matches the real counts in every bin.'
+  scale_label: "Montage panels are per-system F158/F106 stamps of varying half-width (see attached verdicts)"
+  figure: "findings/assets/roman-commissioning-pfac-galaxy-pair-search-limits/fig_real_vs_C1.webp"
+  figure_caption: "Real pair counts (blue) versus randomised-z control means (orange) by separation bin, P21 tier, dz<=2U: the randomised-z control (same positions, permuted photo-z) matches the real counts in every bin."
 coords:
   ra_deg: null
   dec_deg: null
@@ -138,3 +136,7 @@ SIMBAD cones (Harvard TAP, 10 arcsec, control NGC 6543 returned) for all 115 che
 ## Reproduce
 
 The attached bundle contains the frozen rules (with dated amendments A1-A2), the verification, pair-counting/control, pixel, summary, catalogue-check, figure and draft scripts, plus reduced tables (grid counts real and vs controls, per-system and per-member pixel verdicts with catalogue checks, summary, verification, SIMBAD log). The full pair lists (pairs_P21/P22/S.parquet in the working folder) are not bundled; run_all.sh rebuilds them, starting from the wave-3 photo-z table verified read-only in step 01. L3 coadd images are not bundled; the pixel scripts range-read only the needed sky cells and delete them after rendering stamps.
+
+![L3 F158 (left) and F106 (right) stamps for the 40 smallest-separation pixel-checked systems (red crosses = catalogue positions, sid labels): 38 show two distinct galaxies, sys0 is centred on a saturated bright star, sys11 is offset/ambiguous; group systems use zoom panels for their closest pair in the full stamp set](findings/assets/roman-commissioning-pfac-galaxy-pair-search-limits/montage40.webp)
+
+![Example pixel-verified distinct projected pair (sys1, sids 1665834/1665838, 2.23 arcsec, 10.3 kpc at z_phot~0.32): two galaxies with faint connecting light; listed as a projected pair only, at the chance photo-z-agreement rate](findings/assets/roman-commissioning-pfac-galaxy-pair-search-limits/sys01.webp)

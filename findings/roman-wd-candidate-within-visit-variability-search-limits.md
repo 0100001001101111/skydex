@@ -11,20 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-wd-candidate-within-visit-variability-search-limits/k1_secondary_passers.png
-    label: 'Panels: the seven Kepler F146 secondary-screen passers, flux divided by the visit median against minutes within the visit. Blue is visit 0 (2026-10-09/10), orange visit 1 (2026-11-03). Every passer is a visit-0 pair or triple only; four of the seven fail the pixel aperture ratio test (catalogue excursion not in the pixels at the stated size).'
-  - src: findings/assets/roman-wd-candidate-within-visit-variability-search-limits/injection_recovery.png
-    label: 'Injection recovery of the frozen screens into ensemble-star light curves at the real within-visit sampling. Left: COSMOS primary screen (rescaled to paired groups in the tables). Right: Kepler secondary pair screen, fraction of control stars recovered in at least one visit. Amplitudes 0.05 and 0.10 are never recovered in either field.'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-wd-candidate-within-visit-variability-search-limits/k1_secondary_passers.png"
+  figure_caption: "Panels: the seven Kepler F146 secondary-screen passers, flux divided by the visit median against minutes within the visit. Blue is visit 0 (2026-10-09/10), orange visit 1 (2026-11-03). Every passer is a visit-0 pair or triple only; four of the seven fail the pixel aperture ratio test (catalogue excursion not in the pixels at the stated size)."
 coords:
   ra_deg: null
   dec_deg: null
@@ -112,3 +105,5 @@ High confidence in the zero claim-ready verdict: it does not rest on the screen 
 ## Reproduce
 
 The attached code bundle contains the frozen dated rules (with the dated secondary-screen amendment), the target and light-curve builder (read-only pm Level-4 products, with the bucket Level-4 verification), the frozen statistics with ensemble offsets and jitter, the catalogue vetting with scrambles and injections, the pixel and latent-predecessor vetting (range-read Level-2 cutouts, predecessor Level-4 catalogues deleted after use), and the summary/figure script. run_all.sh lists the commands in order (entry text is written from results/summary.txt). Every number in the entry is in the attached tables bundle.
+
+![Injection recovery of the frozen screens into ensemble-star light curves at the real within-visit sampling. Left: COSMOS primary screen (rescaled to paired groups in the tables). Right: Kepler secondary pair screen, fraction of control stars recovered in at least one visit. Amplitudes 0.05 and 0.10 are never recovered in either field.](findings/assets/roman-wd-candidate-within-visit-variability-search-limits/injection_recovery.png)

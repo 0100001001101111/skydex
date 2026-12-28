@@ -11,22 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-pfac-microlens-search-limits/screen_plane.png
-    label: 'Frozen microlens screen plane (screen-best amplitude a versus SNR, dashed cuts a=0.15, SNR=8) for 2,649 real (blue), scrambled (orange) and inverted (green) curves, a<3 shown. Real passers: 2. Scrambled: 0. Inverted: 7. Most high-SNR points at a>=0.15 have zero points with template h>=0.5 (degenerate off-data peaks) and fail near-peak support, as frozen.'
-  - src: findings/assets/roman-pfac-microlens-search-limits/injection_recovery.png
-    label: 'Microlens injection recovery (150 constant-star curves per configuration, 16 configs). Solid: frozen screen pass. Dashed: screen plus symmetry/achromaticity/leave-max-out (headline). Recovery rises from 0-11 per cent at tE=1 d to 33-53 per cent (screen) and 14-25 per cent (headline) at tE=9 d, because 12 clustered nights usually miss one or both sides of a short event.'
-  - src: findings/assets/roman-pfac-microlens-search-limits/event_lightcurves.png
-    label: 'Time-series light curves (per-filter points, black = frozen best point-lens model) for the 2 real screen passers, zoomed around t0. rid 61772: single-date wild cell on 2026-10-14, all near-peak points after t0. rid 202038: last-night rise at the very end of the span (t0 MJD 61379.95, span ends 61381.06), no left-side near-peak points; pixels do not brighten (see text). Neither is a symmetric achromatic event.'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-pfac-microlens-search-limits/screen_plane.png"
+  figure_caption: "Frozen microlens screen plane (screen-best amplitude a versus SNR, dashed cuts a=0.15, SNR=8) for 2,649 real (blue), scrambled (orange) and inverted (green) curves, a<3 shown. Real passers: 2. Scrambled: 0. Inverted: 7. Most high-SNR points at a>=0.15 have zero points with template h>=0.5 (degenerate off-data peaks) and fail near-peak support, as frozen."
 coords:
   ra_deg: null
   dec_deg: null
@@ -115,3 +106,7 @@ High confidence that no event in the searched sample passes the frozen claim-rea
 - What links the wrong psf_flux values at rid 202038 on 2026-12-06/07 (catalogue 210,000-407,000 nJy at a position whose image aperture is 16,000-41,000 nJy and whose own aper02 is 6,800-14,100 nJy)? The same linkage audit suggested by deepvar/pfaceclipse for the wild cells would settle whether these are mosaic-step mislinks.
 - Would a support-restricted screen-best (requiring h>=0.5 points in the template score) recover injected short-tE events at materially higher efficiency than the frozen degenerate-best definition measured here (5-11% screen at tE=1 d)? The injection table bundled here allows that comparison without rerunning the search.
 - Would the 195 additional exposures in the full 445-exposure index, searched at pixel level, reach the sensitivity the catalogue-level frozen screen lacks at tE<=2 d?
+
+![Microlens injection recovery (150 constant-star curves per configuration, 16 configs). Solid: frozen screen pass. Dashed: screen plus symmetry/achromaticity/leave-max-out (headline). Recovery rises from 0-11 per cent at tE=1 d to 33-53 per cent (screen) and 14-25 per cent (headline) at tE=9 d, because 12 clustered nights usually miss one or both sides of a short event.](findings/assets/roman-pfac-microlens-search-limits/injection_recovery.png)
+
+![Time-series light curves (per-filter points, black = frozen best point-lens model) for the 2 real screen passers, zoomed around t0. rid 61772: single-date wild cell on 2026-10-14, all near-peak points after t0. rid 202038: last-night rise at the very end of the span (t0 MJD 61379.95, span ends 61381.06), no left-side near-peak points; pixels do not brighten (see text). Neither is a symmetric achromatic event.](findings/assets/roman-pfac-microlens-search-limits/event_lightcurves.png)

@@ -14,33 +14,16 @@ discovered_date: "2026-12-15"
 viewer: sky-cutout
 
 images:
-  cutout: "findings/assets/decam-deep-hdu19-22/kbo0006.webp"
-  cutout_label: "KBO0006 (S10) · DECam VR 69-frame shifted coadd · 2022-05-27 (N up, E left)"
   cutouts:
-    - src: "findings/assets/decam-deep-hdu19-22/kbo0006.webp"
-      label: "KBO0006 (S10, KBO) · 2.73\"/hr · 69f S/N = 9.72 (z_cal = 6.86)"
-    - src: "findings/assets/decam-deep-hdu19-22/mba0035.webp"
-      label: "MBA0035 (S8, MBA) · 23.89\"/hr · 69f S/N = 12.61 (z_cal = 12.84)"
-    - src: "findings/assets/decam-deep-hdu19-22/mba0036.webp"
-      label: "MBA0036 (S9, MBA) · 25.98\"/hr · 69f S/N = 11.69 (z_cal = 8.64)"
-    - src: "findings/assets/decam-deep-hdu19-22/mba0037.webp"
-      label: "MBA0037 (S9, MBA) · 23.88\"/hr · 69f S/N = 10.06 (z_cal = 8.98)"
-    - src: "findings/assets/decam-deep-hdu19-22/mba0038.webp"
-      label: "MBA0038 (S10, MBA) · 23.80\"/hr · 69f S/N = 10.42 (z_cal = 8.73)"
-    - src: "findings/assets/decam-deep-hdu19-22/mba0039.webp"
-      label: "MBA0039 (S10, MBA) · 23.78\"/hr · 69f S/N = 7.11 (z_cal = 5.54)"
-    - src: "findings/assets/decam-deep-hdu19-22/mba0040.webp"
-      label: "MBA0040 (S11, MBA) · 23.81\"/hr · 69f S/N = 9.37 (z_cal = 7.80)"
-    - src: "findings/assets/decam-deep-hdu19-22/mba0041.webp"
-      label: "MBA0041 (S11, MBA) · 28.11\"/hr · 69f S/N = 11.05 (z_cal = 10.22)"
-    - src: "findings/assets/decam-deep-hdu19-22/mba0042.webp"
-      label: "MBA0042 (S11, MBA) · 25.78\"/hr · 69f S/N = 8.23 (z_cal = 5.42)"
+  - src: "findings/assets/decam-deep-hdu19-22-batch/preview-stamp.webp"
+    label: "First panel: KBO0006 (S10, KBO) · 2.73\"/hr · 69f S/N = 9.72 (z_cal = 6.86)"
+    crosshair: false
   fov_arcsec: 16
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: '4" (DECam VR, N up, E left)'
-  figure: null
-  figure_caption: null
+  scale_label: "4\" (DECam VR, N up, E left)"
+  figure: "findings/assets/decam-deep-hdu19-22/kbo0006.webp"
+  figure_caption: "KBO0006 (S10, KBO) · 2.73\"/hr · 69f S/N = 9.72 (z_cal = 6.86)"
 
 coords:
   ra_deg: 214.873485
@@ -110,3 +93,19 @@ reported_to: "Minor Planet Center (/submit_psv_test dry-run valid, 2026-12-15, S
 ## Evidence
 
 Nine uncataloged outer and main-belt moving objects recovered from the DECam Ecliptic Exploration Project (DEEP; NOIRLab 2019A-0337, 2022 May 26/27) across HDU 19–22 (`S8`, `S9`, `S10`, `S11`) and verified over `69` consecutive 120 s `VR`-band exposures (`2.81 hr` arc) with strictly discovery-disjoint held-out Gate A/B recovery (`z_cal = 5.42–12.84`, `min Z_LOBO = 3.78–10.33`) and `0` JPL `sb_ident.api` (`V <= 28`) matches within `32.57"`.
+
+![MBA0035 (S8, MBA) · 23.89"/hr · 69f S/N = 12.61 (z_cal = 12.84)](findings/assets/decam-deep-hdu19-22/mba0035.webp)
+
+![MBA0036 (S9, MBA) · 25.98"/hr · 69f S/N = 11.69 (z_cal = 8.64)](findings/assets/decam-deep-hdu19-22/mba0036.webp)
+
+![MBA0037 (S9, MBA) · 23.88"/hr · 69f S/N = 10.06 (z_cal = 8.98)](findings/assets/decam-deep-hdu19-22/mba0037.webp)
+
+![MBA0038 (S10, MBA) · 23.80"/hr · 69f S/N = 10.42 (z_cal = 8.73)](findings/assets/decam-deep-hdu19-22/mba0038.webp)
+
+![MBA0039 (S10, MBA) · 23.78"/hr · 69f S/N = 7.11 (z_cal = 5.54)](findings/assets/decam-deep-hdu19-22/mba0039.webp)
+
+![MBA0040 (S11, MBA) · 23.81"/hr · 69f S/N = 9.37 (z_cal = 7.80)](findings/assets/decam-deep-hdu19-22/mba0040.webp)
+
+![MBA0041 (S11, MBA) · 28.11"/hr · 69f S/N = 11.05 (z_cal = 10.22)](findings/assets/decam-deep-hdu19-22/mba0041.webp)
+
+![MBA0042 (S11, MBA) · 25.78"/hr · 69f S/N = 8.23 (z_cal = 5.42)](findings/assets/decam-deep-hdu19-22/mba0042.webp)

@@ -11,11 +11,8 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-13"
 viewer: figure
 images:
-  figure: findings/assets/roman-lmc-wd-sequence-cmd-search-limits/cmd_depth.png
+  figure: "findings/assets/roman-lmc-wd-sequence-cmd-search-limits/cmd_depth.png"
   figure_caption: "Left: clean-sample CMD (F106-F158 vs F158, program-1006 colours on the 1018 footprint; red = diagnostic Box O at F158 23-24). Right: clean-source counts per 0.5-mag bin (log) against the theoretical LMC white-dwarf locus (orange, F158 27.8-34.7 at DM 18.49) and the measured S/N>=10 catalogue limit near F158 24.0."
-  cutouts:
-  - src: findings/assets/roman-lmc-wd-sequence-cmd-search-limits/controls.png
-    label: "Frozen WD colours at the same clean cuts: primary Box T counts are zero under every shift; the reachable Box O diagnostic counts (3072) are matched by colour-shifted (3692 at +0.3), scramble (2696) and extended (565) controls, while the same colours at F158 21-23 contain 279641 sources."
 coords:
   ra_deg: null
   dec_deg: null
@@ -90,3 +87,5 @@ High confidence in the depth and theory numbers (direct catalogue counts per mag
 ## Reproduce
 
 The attached code bundle contains the dated frozen rules, the step-zero inventory and theory grid, the frozen selection with shifted/mirror/magnitude/scramble controls, the canary-gated Gaia subset and dedupe, figures, and this entry generator. Every number in the entry is in the attached tables bundle; the scripts rebuild the full passer tables (boxT_passers.csv is empty by measurement, boxO_passers.csv has 3072 diagnostic rows).
+
+![Frozen WD colours at the same clean cuts: primary Box T counts are zero under every shift; the reachable Box O diagnostic counts (3072) are matched by colour-shifted (3692 at +0.3), scramble (2696) and extended (565) controls, while the same colours at F158 21-23 contain 279641 sources.](findings/assets/roman-lmc-wd-sequence-cmd-search-limits/controls.png)

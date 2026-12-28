@@ -19,17 +19,15 @@ identifiers:
   - EBL2_548_2366
   - EBL2548
 images:
+  cutouts:
+  - src: "findings/assets/euclid-l2-ctio-stereoscopic-parallax-tno/preview-stamp.webp"
+    label: "First panel: EBL2_548_2366: 4-Band Euclid VIS (+220σ) + NISP Y/J/H (+116.5σ vs OFF +0.4σ) & Complete 8-Band 0.4-2.0 μm Spectrum"
+    crosshair: false
   crosshair: false
   fov_arcsec: 6.0
   scale_label: "ESA Euclid VIS/NISP (0.10″/0.30″ px) + CTIO 4m DECam (0.263″/px) simultaneous 8-band cutouts"
-  cutout_label: "8-band 0.4-2.0 um space+ground spectrum & stamps, 6-panel CTIO DECam griz + LS10 blank sky, and blind 2015 RN280 (0.03%) validation"
-  cutouts:
-    - src: findings/assets/euclid-l2-ctio-stereoscopic-parallax-tno/euclid_ebl2_548_2366_8band_space_ground.webp
-      label: "EBL2_548_2366: 4-Band Euclid VIS (+220σ) + NISP Y/J/H (+116.5σ vs OFF +0.4σ) & Complete 8-Band 0.4-2.0 μm Spectrum"
-    - src: findings/assets/euclid-l2-ctio-stereoscopic-parallax-tno/EBL2_548_2366_l2_parallax_6band.webp
-      label: "Simultaneous CTIO 4m DECam g/r/i/z Lock (r=23.76 +18σ, i=23.33 +15σ, LS10 OFF=+0.9σ): 62.23″ Shift, 68 mas 3D Ray Miss"
-    - src: findings/assets/euclid-l2-ctio-stereoscopic-parallax-tno/EBL2_038_2475_55AU_l2_parallax_6band.webp
-      label: "Blind Real-Sky Control 2015 RN280: 49.22″ vs 49.24″ JPL Truth, D=46.45±0.17 vs 46.464 AU (0.03% Error)"
+  figure: "findings/assets/euclid-l2-ctio-stereoscopic-parallax-tno/euclid_ebl2_548_2366_8band_space_ground.webp"
+  figure_caption: "EBL2_548_2366: 4-Band Euclid VIS (+220σ) + NISP Y/J/H (+116.5σ vs OFF +0.4σ) & Complete 8-Band 0.4-2.0 μm Spectrum"
 summary_rows:
   - label: stereoscopic range
     value: "r_hel = 36.903 ± 0.11 AU (68 mas miss)"
@@ -112,3 +110,7 @@ Combined `NISP Y+J+H` reaches **`+116.5σ`** vs swapped-epoch **`OFF = +0.41σ`*
 - **Zero matches across all 6 databases:** TRUE-ICRF L2 `MPC Distant.txt` (nearest `2015 RL279` at `681.4″`), live `MPChecker` (`W84/500`, `15′`, nearest slow `654.1″`), live IMCCE `SkyBoT` (`W84`, `15′`, nearest slow `647.4″`), `OrbitSift` (`407` TNOs), `SIMBAD CfA` (`10″` at both CTIO and Euclid positions), and `Skydex` (`377` merged + `5` open PRs).
 - **Single-opposition honesty:** Searches across `MPC ITF` (`988` tracklets), `CADC CFHT` (`0` overlap), and `15` overlapping `NOIRLab DECam` nights (`2016–2025`, depth-limited on 2023 same-opp nights and `3.4°` unconstrained in 2016 DES) yielded no multi-opposition lock. While the instantaneous heliocentric distance is locked model-independently to $r_{\text{hel}} = 36.903 \pm 0.11\text{ AU}$, orbital elements $(a, q, e)$ require future multi-opposition follow-up.
 - **Permanent Priority Archive:** Zenodo DOI [10.5281/zenodo.25108471](https://doi.org/10.5281/zenodo.25108471) · GitHub `v1.0.0`: [github.com/Belzedar94/euclid-l2-ctio-stereoscopic-parallax-tno](https://github.com/Belzedar94/euclid-l2-ctio-stereoscopic-parallax-tno)
+
+![Simultaneous CTIO 4m DECam g/r/i/z Lock (r=23.76 +18σ, i=23.33 +15σ, LS10 OFF=+0.9σ): 62.23″ Shift, 68 mas 3D Ray Miss](findings/assets/euclid-l2-ctio-stereoscopic-parallax-tno/EBL2_548_2366_l2_parallax_6band.webp)
+
+![Blind Real-Sky Control 2015 RN280: 49.22″ vs 49.24″ JPL Truth, D=46.45±0.17 vs 46.464 AU (0.03% Error)](findings/assets/euclid-l2-ctio-stereoscopic-parallax-tno/EBL2_038_2475_55AU_l2_parallax_6band.webp)

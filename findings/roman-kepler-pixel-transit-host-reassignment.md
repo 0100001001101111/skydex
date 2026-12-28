@@ -17,16 +17,14 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/roman-kepler-pixel-transit-host-reassignment/figure.webp
+  cutouts:
+  - src: "findings/assets/roman-kepler-pixel-transit-host-reassignment/preview-stamp.webp"
+    label: "First panel: 5 COMPANION_SECURE reassignments (K04705.01, K01546.01, K01884.02, K02695.01, K02141.01) plus Kepler-926 b and Kepler-1040 b"
+    crosshair: false
+  figure: "findings/assets/roman-kepler-pixel-transit-host-reassignment/figure.webp"
   figure_caption: "Roman F146 6\" cutouts, Kepler Q1-Q17 OOT/diff stamps, and 4-roll centroids for 5 secure host reassignments, Kepler-926 b, and Kepler-1040 b."
   crosshair: false
   scale_label: "6\"x6\" Roman F146 stamps (N up, E left), Kepler 4\"/px TPFs, and 4-roll sky centroid diagrams"
-  cutout_label: "Visually verified Roman F146 × Kepler pixel-level transit host reassignments"
-  cutouts:
-    - src: findings/assets/roman-kepler-pixel-transit-host-reassignment/figure.webp
-      label: "5 COMPANION_SECURE reassignments (K04705.01, K01546.01, K01884.02, K02695.01, K02141.01) plus Kepler-926 b and Kepler-1040 b"
-    - src: findings/assets/roman-kepler-pixel-transit-host-reassignment/calibration_controls.webp
-      label: "Kepler Q1-Q17 calibration: 35 on-target vs 35 off-target EB controls, DR25 WCS sign check, and 624 pre-detrend pixel injections"
 coords: null
 identifiers:
   - "KIC 5642688"
@@ -111,3 +109,5 @@ Calibration on `35` isolated on-target controls (`0.077"` median offset; `7/35 >
 ## Discussion
 
 Over half the sample (`59/108`) remains unresolved due to `4"/px` Kepler centroid noise at low transit S/N and `< 0.5"` separations. Companion radii assume main-sequence `Kp - F146` contrast scaling (`ΔKp = 1.35 ΔF146`) because Program 1087 observed only in `F146`, and `Kepler-889 b` stays a candidate given its smaller DR25 shift. Multi-band Roman imaging (`F087`/`F158`) and resolved transit photometry on `Kepler-926 b`, `Kepler-889 b`, `Kepler-1040 b`, and `K04705.01` will definitively settle their companion colors and transit hosts.
+
+![Kepler Q1-Q17 calibration: 35 on-target vs 35 off-target EB controls, DR25 WCS sign check, and 624 pre-detrend pixel injections](findings/assets/roman-kepler-pixel-transit-host-reassignment/calibration_controls.webp)

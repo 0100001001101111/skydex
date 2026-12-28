@@ -11,22 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-lensed-quasar-image-search-limits/controls.png
-    label: 'Systems passing the frozen pair cuts, per field: real (2 in program 1062, 0 elsewhere) against shifted-position controls (7 and 5 in 1062), blue-galaxy controls (0) and colour-shuffle controls (1 per shuffle in 1062).'
-  - src: findings/assets/roman-lensed-quasar-image-search-limits/system0.png
-    label: 'First catalogue passer (rejected) in program 1062, cell 057m50x36y56, first-visit F062 (left) and F158 (centre): red plus = lens galaxy (58.820642, -49.108541), cyan plus 1 = persistent blue point source, magenta plus 2 = single-visit speck absent in this visit. Colour panel at right.'
-  - src: findings/assets/roman-lensed-quasar-image-search-limits/system1.png
-    label: 'Second passer (rejected), cell 057m50x37y51: neither marked image is present in this first-visit pair of filters; each appears on only one of the three dates, and the two on different dates.'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-lensed-quasar-image-search-limits/controls.png"
+  figure_caption: "Systems passing the frozen pair cuts, per field: real (2 in program 1062, 0 elsewhere) against shifted-position controls (7 and 5 in 1062), blue-galaxy controls (0) and colour-shuffle controls (1 per shuffle in 1062)."
 coords:
   ra_deg: null
   dec_deg: null
@@ -120,3 +111,7 @@ Moderate for the stated scope. The real-versus-control comparison uses three ind
 ## Reproduce
 
 The attached code bundle contains the dated rules, the program-1049 catalogue builder (the 1062/1084 catalogues are the cached products of the same linking code, read read-only), sample construction, the frozen finder with all controls, the catalogue-level injection, the L3 pixel scripts (downloads are fetched per needed cell/filter/visit from the public bucket and deleted after use), the known-object check driver, and this entry's table/figure builder. `run_all.sh` lists the commands in order. Output tables for every number in this entry are concatenated in the attached `tables.txt`.
+
+![First catalogue passer (rejected) in program 1062, cell 057m50x36y56, first-visit F062 (left) and F158 (centre): red plus = lens galaxy (58.820642, -49.108541), cyan plus 1 = persistent blue point source, magenta plus 2 = single-visit speck absent in this visit. Colour panel at right.](findings/assets/roman-lensed-quasar-image-search-limits/system0.png)
+
+![Second passer (rejected), cell 057m50x37y51: neither marked image is present in this first-visit pair of filters; each appears on only one of the three dates, and the two on different dates.](findings/assets/roman-lensed-quasar-image-search-limits/system1.png)

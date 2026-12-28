@@ -40,9 +40,11 @@ identifiers:
   - "K25L06E"
   - "HvvC1ie"
 images:
-  cutout: findings/assets/five-rubin-kbo-itf-multiopp-locks/hero.webp
-  cutout_label: "2025 OT345 raw 2004 CFHTLS (568) moving detections vs blank DR10 sky, plus 5-target RMS and (a, q) summary"
-  figure: findings/assets/five-rubin-kbo-itf-multiopp-locks/residuals.webp
+  cutouts:
+  - src: "findings/assets/five-rubin-kbo-itf-multiopp-locks/preview-stamp.webp"
+    label: "First panel: 2025 OT345 raw 2004 CFHTLS (568) moving detections vs blank DR10 sky, plus 5-target RMS and (a, q) summary"
+    crosshair: false
+  figure: "findings/assets/five-rubin-kbo-itf-multiopp-locks/residuals.webp"
   figure_caption: "10-body N-body O − C residuals for all 5 Rubin + ITF linkages (126 obs) and (a, i) inclination context"
   crosshair: false
   fov_arcsec: 22
@@ -157,3 +159,5 @@ All five linkages lock across 5.97–21.24 yr with 10-body `RMS_1D = 0.0496–0.
 ## Discussion
 
 G. Cerati (2026, arXiv:2611.38833v1 Table 2) independently associated four unsubmitted June 2026 Rubin/Fink alerts with 2025 OT345 (no pre-2025 data); projecting that 2025+2026 orbit back 21.24 yr validates our 2004 CFHT AK5434 link to `+0.19″` (`0.11σ`) cross-track (`3-opp RMS_1D = 0.1078″`, `a = 45.332 AU`, `q = 39.54 AU`). On 2026 GK26, RL021S7 appears under both `W84` (primary, `0.0691″`) and `807` (`0.0728″`, `a = 60.014 AU`) from the same 2013-03-17 DECam exposures and should be linked together. Formal MPC linkage submission and third-opposition pixel recovery are next.
+
+![2025 OT345 raw 2004 CFHTLS (568) moving detections vs blank DR10 sky, plus 5-target RMS and (a, q) summary](findings/assets/five-rubin-kbo-itf-multiopp-locks/hero.webp)

@@ -17,20 +17,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/spherex-dr1-lotss-dr3-racs-cosmic-dipole-verdict/fig4_master_verdict_multiprobe.webp
+  figure: "findings/assets/spherex-dr1-lotss-dr3-racs-cosmic-dipole-verdict/fig4_master_verdict_multiprobe.webp"
   figure_caption: "Master multi-probe cosmic dipole synthesis across 15 airglow-free probes and controls (left) and collapse of >5σ tension down to 0.73σ–2.27σ (0.87σ 12-RA jackknife) under declination-ring and airglow systematics control (right)."
   crosshair: false
   scale_label: "All-sky multi-probe FLRW isotropy test (SPHEREx DR1 + Gaia DR4 + LoTSS DR3 + RACS-low2)"
-  cutout_label: "Master verdict synthesis, SPHEREx 94-channel Compton–Getting, radio declination/flux dissection, and all-sky Mollweide maps"
-  cutouts:
-    - src: findings/assets/spherex-dr1-lotss-dr3-racs-cosmic-dipole-verdict/fig4_master_verdict_multiprobe.webp
-      label: "Master 15-probe synthesis forest plot & collapse of >5σ tension under systematics control (0.73σ–0.87σ jackknife)"
-    - src: findings/assets/spherex-dr1-lotss-dr3-racs-cosmic-dipole-verdict/fig1_compton_getting_94_spectrum.webp
-      label: "SPHEREx DR1 clean 94-ch QSO SEDs (He I 1.083 µm masked), regression (-0.99±2.72 β_CMB), 0.9999 injection linearity & diffuse floor"
-    - src: findings/assets/spherex-dr1-lotss-dr3-racs-cosmic-dipole-verdict/fig2_radio_declination_and_flux_dissection.webp
-      label: "LoTSS DR3 inverted-U vs flat RACS declination profiles, 5° dec-ring collapse, joint velocity vs flux cut & 12-RA jackknife"
-    - src: findings/assets/spherex-dr1-lotss-dr3-racs-cosmic-dipole-verdict/fig3_allsky_mollweide_maps.webp
-      label: "All-sky Galactic Mollweide coverage: SPHEREx DR1 3.1 µm (12,288 tiles), LoTSS DR3 (13.67M), and ASKAP RACS-low2 (5.32M)"
 coords: null
 identifiers:
   - "SPHEREx DR1 All-Sky 102-Channel Spectral Cube (12,288 Norder5 Tiles)"
@@ -119,3 +109,9 @@ LoTSS DR3 exhibits an inverted-U declination density bias (`+12.6%` peak-to-trou
 
 ## Discussion
 Both the 6-channel `He I 1.083 µm` airglow mask and `5°` declination-ring marginalization were motivated by diagnostic inspection and are separated from raw pre-audit runs in the bundled tables. SPHEREx DR1 continuum sensitivity is limited by the smooth near-IR QSO slope (`|Δ_CG| ≤ 1.2`) and `4–16%` Level-2 `KEL98` zodi residuals, while radio precision is limited by `10–30°` mosaic/LSS covariance (`1.96×` above NB Fisher). Decisive next tests are SPHEREx DR2/DR3 with `zodi_scaling_v2` applied at Level 2 plus sharp redshifted `Hα`/`Paα` emission-line QSO breaks (`|Δ_CG| ~ 5–10`), and forward primary-beam/mosaic simulations of LoTSS DR3.
+
+![SPHEREx DR1 clean 94-ch QSO SEDs (He I 1.083 µm masked), regression (-0.99±2.72 β_CMB), 0.9999 injection linearity & diffuse floor](findings/assets/spherex-dr1-lotss-dr3-racs-cosmic-dipole-verdict/fig1_compton_getting_94_spectrum.webp)
+
+![LoTSS DR3 inverted-U vs flat RACS declination profiles, 5° dec-ring collapse, joint velocity vs flux cut & 12-RA jackknife](findings/assets/spherex-dr1-lotss-dr3-racs-cosmic-dipole-verdict/fig2_radio_declination_and_flux_dissection.webp)
+
+![All-sky Galactic Mollweide coverage: SPHEREx DR1 3.1 µm (12,288 tiles), LoTSS DR3 (13.67M), and ASKAP RACS-low2 (5.32M)](findings/assets/spherex-dr1-lotss-dr3-racs-cosmic-dipole-verdict/fig3_allsky_mollweide_maps.webp)

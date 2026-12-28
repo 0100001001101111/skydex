@@ -12,19 +12,22 @@ discovered_date: "2026-12-11"
 viewer: data-plot
 images:
   cutouts:
-    - src: "findings/assets/ztf-sgr-j193259-dwarf-nova-candidate/ps1_irg.webp"
-      label: "Pan-STARRS1 i/r/g color (60\"×60\", N up, E left)"
-    - src: "findings/assets/ztf-sgr-j193259-dwarf-nova-candidate/dss2_color.webp"
-      label: "DSS2 optical color (90\"×90\", N up, E left)"
-    - src: "findings/assets/ztf-sgr-j193259-dwarf-nova-candidate/unwise_neo7.webp"
-      label: "unWISE neo7 W1/W2 (90\"×90\", N up, E left)"
+  - src: "findings/assets/ztf-sgr-j193259-dwarf-nova-candidate/preview-stamp.webp"
+    label: "DSS2 color, 60 arcsec across (N up, E left, about 1991)"
+    crosshair: false
+  - src: "findings/assets/ztf-sgr-j193259-dwarf-nova-candidate/ps1_irg.webp"
+    label: "Pan-STARRS1 i/r/g color (60\"×60\", N up, E left)"
+  - src: "findings/assets/ztf-sgr-j193259-dwarf-nova-candidate/dss2_color.webp"
+    label: "DSS2 optical color (90\"×90\", N up, E left)"
+  - src: "findings/assets/ztf-sgr-j193259-dwarf-nova-candidate/unwise_neo7.webp"
+    label: "unWISE neo7 W1/W2 (90\"×90\", N up, E left)"
   fov_arcsec: 60
-  survey: ps1
+  survey: "ps1"
   blink_surveys:
-    - ps1
-    - dss2
-    - unwise
-  scale_label: '60"×60" PS1 / 90"×90" DSS2 & unWISE (N up, E left)'
+  - "ps1"
+  - "dss2"
+  - "unwise"
+  scale_label: "60\"×60\" PS1 / 90\"×90\" DSS2 & unWISE (N up, E left)"
 coords:
   ra_deg: 293.245637
   dec_deg: -24.589440

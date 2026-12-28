@@ -15,7 +15,7 @@ uat:
 moving: false
 discoverer: "Vedant Badoni (@divenire05)"
 discovered_date: '2026-12-27'
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 300
@@ -44,7 +44,18 @@ summary_rows:
 - label: data
   value: "106 published eclipse times and 5 TESS runs"
   dim: "1962 to 2024"
-viewer_data: {}
+viewer_data:
+  # graph drawn from findings/code/v-sagittae-2083-merger-orbit-test/yearly.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Eclipse time shift (minutes)"
+    y_ref: 0
+    series:
+    - label: "Yearly averages"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[1962.7102, 0.432, 5.56], [1963.6454, 2.088, 7.17], [1966.6604, 7.4304, 6.57], [1973.8092, 12.1968, 10.8], [1989.6397, -10.3104, 7.17], [1994.7372, -18.216, 5.56], [1995.5957, -22.4928, 5.26], [1998.4244, -29.3472, 10.8], [2000.6472, -36.1152, 10.8], [2002.6787, -35.7984, 10.8], [2003.4839, -37.872, 10.8], [2004.7042, -57.3552, 5.33], [2005.5289, -64.296, 5.33], [2006.6674, -63.5616, 5.11], [2007.7847, -64.5264, 10.8], [2009.6318, -81.1296, 8.22], [2011.7237, -82.1952, 7.17], [2013.6186, -114.206, 7.17], [2014.6379, -111.226, 10.8], [2015.6008, -129.413, 5.92], [2016.5616, -134.352, 6.57], [2017.6219, -148.162, 5.44], [2019.5792, -169.459, 8.47], [2020.597, -168.566, 8.22], [2022.5567, -188.496, 12.6], [2022.6313, -190.886, 7.08], [2024.5768, -209.261, 5.4], [2024.6444, -204.84, 6.93]]
 reproduce:
   command: python3 findings/code/v-sagittae-2083-merger-orbit-test/v_sge_2083.py
   files:

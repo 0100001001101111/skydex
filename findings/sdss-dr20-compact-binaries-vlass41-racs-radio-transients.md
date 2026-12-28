@@ -19,28 +19,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/sdss-dr20-compact-binaries-vlass41-racs-radio-transients/figure.webp
+  figure: "findings/assets/sdss-dr20-compact-binaries-vlass41-racs-radio-transients/figure.webp"
   figure_caption: "Top: SDSS DR20 null-control calibration (0/109 FP), Gaia HRD of compact binaries, and APO/LCO sky distribution. Bottom: VLASS 4.1 injection recovery (99/99), Ep3 vs. Ep4.1 flux diagram, and 2017-2025 light curves."
   crosshair: false
   scale_label: "SDSS DR20 (7,491 specFull · 2,668 targets) & VLASS Epoch 4.1 (2,320 tiles) / ASKAP RACS-low1/low2"
-  cutout_label: "Survey overviews, SDSS DR20 sub-exposure RV/Zeeman spectra, and 6-epoch VLASS/RACS/Legacy cutouts"
-  cutouts:
-    - src: findings/assets/sdss-dr20-compact-binaries-vlass41-racs-radio-transients/radio_survey_overview.webp
-      label: "VLASS Epoch 4.1 (2,320 tiles, 99/99 injections) & ASKAP RACS-low1/low2 flux comparison and 2017-2025 3 GHz light curves"
-    - src: findings/assets/sdss-dr20-compact-binaries-vlass41-racs-radio-transients/sdss20_j0607_lisa_elm_wd.webp
-      label: "SDSS DR20 (LCO) 0.31 M_sun ELM DA WD J060725.3-502400: 179.3 km/s in 38.6 min (LISA-band P ~ 24.65 min candidate)"
-    - src: findings/assets/sdss-dr20-compact-binaries-vlass41-racs-radio-transients/sdss20_j0914_sdb_orbit.webp
-      label: "SDSS DR20 (APO) hot subdwarf binary J091432.0+045241: 390.7 km/s (30.3 sigma), 12 sub-exposures, P = 6.38 hr"
-    - src: findings/assets/sdss-dr20-compact-binaries-vlass41-racs-radio-transients/sdss20_j0556_zeeman_magnetic_wd.webp
-      label: "Reclassified from binary via visual audit: 76 pc magnetic DA WD WDJ055635.5-561006 (B ~ 1-2 MG Zeeman triplets, P_rot = 86 min)"
-    - src: findings/assets/sdss-dr20-compact-binaries-vlass41-racs-radio-transients/vlass41_v07_orphan_dwarf_transient.webp
-      label: "V07 (J134224.7+204545): optically unseen off-nuclear blue-dwarf radio transient (1.99 mJy, 14.2 sigma, z_phot ~ 0.13)"
-    - src: findings/assets/sdss-dr20-compact-binaries-vlass41-racs-radio-transients/vlass41_v04_at2023cmt_tde.webp
-      label: "V04 (AT 2023cmt / ZTF18aaowtgn): independent blind VLASS 4.1 recovery of +2.5 yr brightening (2.86 mJy, 19.4 sigma)"
-    - src: findings/assets/sdss-dr20-compact-binaries-vlass41-racs-radio-transients/racs_vlass41_rf02_gj3522_superflare.webp
-      label: "RF02 (GJ 3522, 6.8 pc M-dwarf): 30x RACS fader & 40.73 mJy (287 sigma) VLASS 4.1 superflare with visible proper motion"
-    - src: findings/assets/sdss-dr20-compact-binaries-vlass41-racs-radio-transients/vlass41_v03_neptune_control.webp
-      label: "Blind Solar System control: V03 = Neptune (4.02 mJy, 21.6 sigma on 2025-09-09; JPL Horizons sep = 1.78\")"
 coords: null
 identifiers:
   - "Gaia DR3 5553079765232558208"
@@ -122,3 +104,19 @@ Complete tables for all 9 Tier-1 binaries, 78 unaudited SDSS catalog rows, 13 ve
 
 ## Discussion
 Sparse RV-only periods (`J060725.3-502400`, `J081319.8-665203`, `J082910.8-650620`, `J162935.9+003149`) retain sampling aliases, and the 78 unplotted SDSS rows remain unaudited against rare wavecal jumps or Zeeman splitting. Decisive follow-up is high-cadence spectroscopy/photometry of `J060725.3-502400` to lock its LISA-band orbit, plus multi-band `1-15 GHz` VLA/uGMRT radio SEDs and optical host spectroscopy of `V07` (`J134224.7+204545`) and `V04` (`AT 2023cmt`) to measure synchrotron turnover, expansion speed, and exact redshifts.
+
+![VLASS Epoch 4.1 (2,320 tiles, 99/99 injections) & ASKAP RACS-low1/low2 flux comparison and 2017-2025 3 GHz light curves](findings/assets/sdss-dr20-compact-binaries-vlass41-racs-radio-transients/radio_survey_overview.webp)
+
+![SDSS DR20 (LCO) 0.31 M_sun ELM DA WD J060725.3-502400: 179.3 km/s in 38.6 min (LISA-band P ~ 24.65 min candidate)](findings/assets/sdss-dr20-compact-binaries-vlass41-racs-radio-transients/sdss20_j0607_lisa_elm_wd.webp)
+
+![SDSS DR20 (APO) hot subdwarf binary J091432.0+045241: 390.7 km/s (30.3 sigma), 12 sub-exposures, P = 6.38 hr](findings/assets/sdss-dr20-compact-binaries-vlass41-racs-radio-transients/sdss20_j0914_sdb_orbit.webp)
+
+![Reclassified from binary via visual audit: 76 pc magnetic DA WD WDJ055635.5-561006 (B ~ 1-2 MG Zeeman triplets, P_rot = 86 min)](findings/assets/sdss-dr20-compact-binaries-vlass41-racs-radio-transients/sdss20_j0556_zeeman_magnetic_wd.webp)
+
+![V07 (J134224.7+204545): optically unseen off-nuclear blue-dwarf radio transient (1.99 mJy, 14.2 sigma, z_phot ~ 0.13)](findings/assets/sdss-dr20-compact-binaries-vlass41-racs-radio-transients/vlass41_v07_orphan_dwarf_transient.webp)
+
+![V04 (AT 2023cmt / ZTF18aaowtgn): independent blind VLASS 4.1 recovery of +2.5 yr brightening (2.86 mJy, 19.4 sigma)](findings/assets/sdss-dr20-compact-binaries-vlass41-racs-radio-transients/vlass41_v04_at2023cmt_tde.webp)
+
+![RF02 (GJ 3522, 6.8 pc M-dwarf): 30x RACS fader & 40.73 mJy (287 sigma) VLASS 4.1 superflare with visible proper motion](findings/assets/sdss-dr20-compact-binaries-vlass41-racs-radio-transients/racs_vlass41_rf02_gj3522_superflare.webp)
+
+![Blind Solar System control: V03 = Neptune (4.02 mJy, 21.6 sigma on 2025-09-09; JPL Horizons sep = 1.78")](findings/assets/sdss-dr20-compact-binaries-vlass41-racs-radio-transients/vlass41_v03_neptune_control.webp)

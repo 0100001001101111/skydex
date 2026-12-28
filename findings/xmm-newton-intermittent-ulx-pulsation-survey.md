@@ -15,16 +15,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/xmm-newton-intermittent-ulx-pulsation-survey/survey_overview.webp
+  figure: "findings/assets/xmm-newton-intermittent-ulx-pulsation-survey/survey_overview.webp"
   figure_caption: "Viterbi ON/OFF scores across 106 ULX visits vs background and frozen gate (18.0), Reserve replication p-values (NGC 7314 ULX falsified by PSF core), and PF95 upper limits."
   crosshair: false
   scale_label: "106 XMM-Newton EPIC-pn visits (6.71 Ms) across 59 off-nuclear ULXs"
-  cutout_label: "Survey overview distributions and Phase 1 null/injection calibration"
-  cutouts:
-    - src: findings/assets/xmm-newton-intermittent-ulx-pulsation-survey/survey_overview.webp
-      label: "106 EPIC-pn visits (59 ULXs): Viterbi scores, Reserve replication p-values, and calibrated PF95 limits"
-    - src: findings/assets/xmm-newton-intermittent-ulx-pulsation-survey/calibration_nulls_and_injections.webp
-      label: "1,300 white/red-noise null realizations (0 alias FPs) and 480 intermittent pulse injection completeness grid"
 coords: null
 identifiers: []
 summary_rows:
@@ -93,3 +87,5 @@ All three positive PULX controls passed blindly within `0.06%–0.35%` period er
 
 ## Discussion
 Because targets were rank-selected by expected EPIC-pn counts after removing 10 known PULXs, these bounds characterize this bright multi-visit archival sample rather than an unbiased volume-limited ULX population; one target (`4XMM J031747.4-663009`) and 13 individual visits failed minimum GTI/count thresholds and were recorded as skipped in `ulx_survey_master_table.csv`. Pulsations shorter than `6 ks`, faster than `4 Hz`, drifting faster than `|fdot| ~ 3e-7 Hz/s`, or fainter than `PF ~ 6–15%` remain unconstrained. Deeper stacked multi-observatory XMM-Newton + NuSTAR + NICER timing campaigns targeting rare active epochs in the brightest constrained ULXs (`NGC 1313 X-1`, `Holmberg II X-1`, `NGC 4559 X-7`, `NGC 5408 X-1`) provide the decisive next test.
+
+![1,300 white/red-noise null realizations (0 alias FPs) and 480 intermittent pulse injection completeness grid](findings/assets/xmm-newton-intermittent-ulx-pulsation-survey/calibration_nulls_and_injections.webp)

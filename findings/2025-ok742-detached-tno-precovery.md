@@ -18,19 +18,15 @@ coords:
 identifiers:
   - "2025 OK742"
 images:
+  cutouts:
+  - src: "findings/assets/2025-ok742-detached-tno-precovery/preview-stamp.webp"
+    label: "First panel: DECam g (163 s) · 2017-07-25 · SNR 5.6 · resid 0.05″"
+    crosshair: false
   crosshair: false
   fov_arcsec: 24.0
   scale_label: "24″ × 24″ DECam ON-epoch (left) vs Legacy DR10 OFF-epoch (right)"
-  cutout_label: "Archival DECam (W84) ON-epoch detections vs empty Legacy DR10 OFF-epoch stacks across all 3 precovery oppositions"
-  cutouts:
-    - src: findings/assets/2025-ok742-detached-tno-precovery/epoch_2017_g.webp
-      label: "DECam g (163 s) · 2017-07-25 · SNR 5.6 · resid 0.05″"
-    - src: findings/assets/2025-ok742-detached-tno-precovery/epoch_2021_vr.webp
-      label: "DECam VR (120 s) · 2021-09-06 · 8 obs · SNR 8.6 · resid 0.01″"
-    - src: findings/assets/2025-ok742-detached-tno-precovery/epoch_2022_vr1.webp
-      label: "DECam VR (120 s) · 2022-08-23 · 8 obs across 3 nights · SNR 9.0 · resid 0.05″"
-    - src: findings/assets/2025-ok742-detached-tno-precovery/epoch_2022_vr2.webp
-      label: "DECam VR (120 s) · 2022-08-24 · SNR 8.8 · resid 0.13″"
+  figure: "findings/assets/2025-ok742-detached-tno-precovery/epoch_2017_g.webp"
+  figure_caption: "DECam g (163 s) · 2017-07-25 · SNR 5.6 · resid 0.05″"
 summary_rows:
   - label: orbit
     value: "a 72.50 AU · q 51.48 AU · i 9.84°"
@@ -135,3 +131,9 @@ Fitting all 27 observations (8.292 yr arc, exact exposure midpoint timestamps `M
 - **3-opposition robustness:** Dropping the single 2017 detection entirely still gives `a = 72.495 AU`, `q = 51.480 AU`, `RMS = 0.145″`.
 - **4-fold Leave-One-Opposition-Out (LOOO) blind predictions:** Drop 2017 -> `0.30″` (`z = 0.97`); drop 2021 -> `0.10″` (`z = 0.35`); drop 2022 -> `0.11″` (`z = 0.36`); drop 2025 (`X05`) -> `0.36″` (`z = 0.27`).
 - **Raw FITS ON/OFF pixel audit:** All 7 audited ON-epoch stamps show clean round moving point sources (`FWHM = 0.90–1.12″`, `ell = 0.03–0.18`) completely absent across all 21 freshly downloaded Legacy DR10 (`g, r`) and Pan-STARRS1 reference stacks.
+
+![DECam VR (120 s) · 2021-09-06 · 8 obs · SNR 8.6 · resid 0.01″](findings/assets/2025-ok742-detached-tno-precovery/epoch_2021_vr.webp)
+
+![DECam VR (120 s) · 2022-08-23 · 8 obs across 3 nights · SNR 9.0 · resid 0.05″](findings/assets/2025-ok742-detached-tno-precovery/epoch_2022_vr1.webp)
+
+![DECam VR (120 s) · 2022-08-24 · SNR 8.8 · resid 0.13″](findings/assets/2025-ok742-detached-tno-precovery/epoch_2022_vr2.webp)

@@ -20,18 +20,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-23"
 viewer: figure
 images:
-  figure: findings/assets/ligo-o1-o4c-coherent-gw-echoes-and-antichirp-limits/reflectivity_bounds.webp
+  figure: "findings/assets/ligo-o1-o4c-coherent-gw-echoes-and-antichirp-limits/reflectivity_bounds.webp"
   figure_caption: "Hierarchical O1–O4c post-merger gravitational-wave echo log-Bayes factor curves from exact Kerr Sasaki–Nakamura photon-sphere transfer functions. Left: near-horizon constant reflectivity |R_0| for the clean mirror-vetoed O1–O4c stack (N = 228, |R_0|_90 < 0.1791), top-30 loud-ringdown cohort (< 0.155), leave-GW250114-out stack (N = 227, < 0.2263), raw unfiltered stack (N = 231, < 0.2262), held-out O4c GWTC-6.0 (N = 51, < 0.3282), GW250114_082203 alone (< 0.2102), and pre-merger mirror control. Right: Oshita–Wang–Afshordi Boltzmann reflectivity scale gamma_B = T_QH / T_H, directly excluding canonical gamma_B = 1.0 (vertical dashed line) at > 95% CL across both clean N = 228 (gamma_B,90 < 0.558) and leave-GW250114-out N = 227 (gamma_B,90 < 0.632) cohorts."
   crosshair: false
   scale_label: "O1–O4c coherent Kerr-barrier echo stack (231 BBHs) and 4,760 hr O4a–O4c blind anti-chirp search"
-  cutout_label: "Echo null controls and injections, 107.4 yr anti-chirp time-slide background, and calibrated volumetric rate upper limits"
-  cutouts:
-    - src: findings/assets/ligo-o1-o4c-coherent-gw-echoes-and-antichirp-limits/echo_controls_and_injections.webp
-      label: "Echo validation: conditional off-source P-P uniformity (clean N = 228), on-source vs. acausal pre-merger mirror scatter separating 3 glitch-contaminated events, and real-noise synthetic echo injection recovery (100% at |R_0| = 0.40, 0.70 with unbiased MAP)"
-    - src: findings/assets/ligo-o1-o4c-coherent-gw-echoes-and-antichirp-limits/antichirp_ifar_background.webp
-      label: "Blind 4,760.03 hr O4a+O4b+O4c zero-lag cumulative coincident triggers vs. 200 unphysical H1–L1 time slides (107.39 yr background, 2-sigma Poisson band) for Family B1 time-reversed anti-chirps (left) and Family B2 Dent et al. throat bursts (right)"
-    - src: findings/assets/ligo-o1-o4c-coherent-gw-echoes-and-antichirp-limits/antichirp_rate_limits.webp
-      label: "Calibrated 90% CL volumetric rate upper limits R_90(M1, M2) across 7 time-reversed anti-chirp bins and 3 Dent et al. wormhole throat-burst bins, reaching 0.132 Gpc^-3 yr^-1 at 50+50 M_sun (conservative MC + 15% calibration vs. nominal)"
 coords: null
 identifiers:
   - "GW250114_082203"
@@ -144,3 +136,9 @@ Near-horizon quantum modifications to Kerr black holes can trap perturbations be
 ## Discussion
 
 Three caveats bound these limits. First, echo constraints assume coherent $(2,2)$ Kerr photon-sphere reflection without stochastic inter-echo phase scrambling or strong nonlinear horizon dissipation, which could dilute coherent stacking. Second, the blind anti-chirp search covers aligned-spin `IMRPhenomXAS` time reversals ($M_c \in [3.85, 65]\,M_\odot$) and three Dent throat cutoffs during coincident `H1`$\cap$`L1` full lock; sub-solar, strongly eccentric, or single-detector descending bursts remain unconstrained. Third, at $20\text{–}50\,M_\odot$, anti-chirp rates are constrained to $\lesssim 0.13\text{–}0.59\;\mathrm{Gpc}^{-3}\,\mathrm{yr}^{-1}$ — roughly $40\times\text{–}180\times$ below the observed forward BBH merger rate ($\sim 24\;\mathrm{Gpc}^{-3}\,\mathrm{yr}^{-1}$), leaving `O5` ringdowns to probe $|\mathcal{R}_0| < 0.05$ and $\gamma_B < 0.25$.
+
+![Echo validation: conditional off-source P-P uniformity (clean N = 228), on-source vs. acausal pre-merger mirror scatter separating 3 glitch-contaminated events, and real-noise synthetic echo injection recovery (100% at |R_0| = 0.40, 0.70 with unbiased MAP)](findings/assets/ligo-o1-o4c-coherent-gw-echoes-and-antichirp-limits/echo_controls_and_injections.webp)
+
+![Blind 4,760.03 hr O4a+O4b+O4c zero-lag cumulative coincident triggers vs. 200 unphysical H1–L1 time slides (107.39 yr background, 2-sigma Poisson band) for Family B1 time-reversed anti-chirps (left) and Family B2 Dent et al. throat bursts (right)](findings/assets/ligo-o1-o4c-coherent-gw-echoes-and-antichirp-limits/antichirp_ifar_background.webp)
+
+![Calibrated 90% CL volumetric rate upper limits R_90(M1, M2) across 7 time-reversed anti-chirp bins and 3 Dent et al. wormhole throat-burst bins, reaching 0.132 Gpc^-3 yr^-1 at 50+50 M_sun (conservative MC + 15% calibration vs. nominal)](findings/assets/ligo-o1-o4c-coherent-gw-echoes-and-antichirp-limits/antichirp_rate_limits.webp)

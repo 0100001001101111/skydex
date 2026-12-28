@@ -8,7 +8,7 @@ kind: eclipsing binary timing
 moving: false
 discoverer: "Rob Sneiderman (@Robby955)"
 discovered_date: "2026-12-12"
-viewer: figure
+viewer: data-plot
 coords: {ra_deg: 3.43663013, dec_deg: 61.02424906}
 identifiers: ["TIC 83624200", "Gaia DR4 429610017964782976", "Gaia DR3 429610017964782976", "ASASSN-V J001344.78+610127.2", "ASASSN-V J001344.76+610127.2", "ZTF J001344.78+610127.3", "2MASS J00134478+6101270", "UCAC4 756-002722"]
 images:
@@ -52,6 +52,22 @@ known_check:
   sources: ["Gaia DR4 NSS", "SIMBAD", "VSX 706659", "ASAS-SN", "Chen et al. 2020", "Chan et al. 2022", "Vaessen et al. 2024", "Russell AS-032", "Mahy et al. 2026", "Skydex"]
   result: "The variability and both periods were known. The searches found no earlier object-specific report of this timing link. Some candidate lists remain incomplete."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/tic-83624200-eclipse-timing/annual.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Timing shift (minutes)"
+    y_ref: 0
+    series:
+    - label: "ASAS-SN"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[2015.6024, -3.07574, 3.04], [2016.6269, 1.21957, 3.09], [2017.6659, 16.8806, 2.29], [2018.7236, 5.46179, 1.66], [2019.5748, 1.12195, 2.41], [2020.6103, 9.011, 3.08], [2021.5895, 20.9189, 1.76], [2022.6145, 3.87973, 1.74], [2023.6524, 6.50726, 3.43], [2024.6165, 11.7949, 2.39], [2025.6858, 4.17258, 2.85], [2026.569, -8.72652, 2.61]]
+    - label: "ZTF"
+      color: "#c83232"
+      style: "points"
+      points: [[2018.6414, 2.94602, 1.24], [2019.6311, 0.684169, 1.33], [2020.6099, 10.6542, 1.04], [2021.5443, 20.6235, 1.51], [2022.691, 0.169898, 1.88], [2023.6129, 2.57834, 1.4], [2024.6653, 14.7979, 1.77], [2025.3993, 14.4709, 2.06]]
 ---
 
 ## Evidence

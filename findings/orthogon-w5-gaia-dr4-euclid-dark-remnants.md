@@ -12,9 +12,9 @@ discovered_date: '2026-12-13'
 reported_to: not yet
 viewer: data-plot
 images:
-  cutout: findings/assets/orthogon-w5-gaia-dr4-euclid-dark-remnants/w5_dark_remnants_plate.webp
-  cutout_label: 'Two new Gaia DR4 dark compact-remnant candidates: Euclid 0.1"/px isolated PSF of 4895923419320946944, Shahaf AMRF Class-III plane, 0.35-5.0 um SkyMapper/Euclid/2MASS/SPHEREx/WISE SEDs, and dynamical M_2(M_1) curves'
   crosshair: false
+  figure: "findings/assets/orthogon-w5-gaia-dr4-euclid-dark-remnants/w5_dark_remnants_plate.webp"
+  figure_caption: "Two new Gaia DR4 dark compact-remnant candidates: Euclid 0.1\"/px isolated PSF of 4895923419320946944, Shahaf AMRF Class-III plane, 0.35-5.0 um SkyMapper/Euclid/2MASS/SPHEREx/WISE SEDs, and dynamical M_2(M_1) curves"
 coords:
   ra_deg: 64.167293
   dec_deg: -25.389275

@@ -12,24 +12,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: figure
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-1007-within-visit-flare-candidates/stamp_ti0_sid10487605.png
-    label: 'Candidate 1 (series 10487605) matched-stretch Level-2 stamps: peak repeat 3 (left), baseline repeat 1 (right of peak panel), and peak-minus-baseline (right). Red cross = catalogue position. F087 detector 6.'
-  - src: findings/assets/roman-1007-within-visit-flare-candidates/stamp_ti8_sid7390917.png
-    label: 'Candidate 2 (series 7390917) matched-stretch stamps: peak repeat 4, baseline repeat 2, and difference. F184 detector 14.'
-  - src: findings/assets/roman-1007-within-visit-flare-candidates/vetted_series.png
-    label: 'Ensemble-corrected catalogue magnitudes of the four repeats for all 16 pixel-vetted targets (12 real headline + 4 inverted controls); circled point = peak (or dip) repeat, dashed = baseline level.'
-  - src: findings/assets/roman-1007-within-visit-flare-candidates/injections.png
-    label: 'Injection recovery of the frozen catalogue screen (30,000 quiet hosts per amplitude; pixel stage not injected, stated).'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: findings/assets/roman-1007-within-visit-flare-candidates/counts.png
-  figure_caption: 'Frozen-screen headline-tier passer counts: real 1,097 vs inverted (dip) 173 vs residual-shuffle control 2,247 (9,659,328 searched series). The catalogue spike population is artefact-dominated; pixel vetting is decisive.'
+  figure: "findings/assets/roman-1007-within-visit-flare-candidates/counts.png"
+  figure_caption: "Frozen-screen headline-tier passer counts: real 1,097 vs inverted (dip) 173 vs residual-shuffle control 2,247 (9,659,328 searched series). The catalogue spike population is artefact-dominated; pixel vetting is decisive."
 coords:
   ra_deg: null
   dec_deg: null
@@ -97,3 +86,11 @@ Moderate that the two tabled events are real image brightenings at the catalogue
 
 - Are the two candidates single-repeat stellar superflares on faint (22.5 and 21.6 mag) hosts, or PSF-shaped artefacts (e.g. charge-transfer or persistence structures below the frozen latent thresholds) that mimic the PSF at these wavelengths? A pixel-level re-screen of all 1,097 headline passers with the concentration test would measure the PSF-shaped fraction directly.
 - What produces the genuine PSF-shaped one-repeat dropouts seen in the inverted controls at the same sky position in two visits (series 10784015/3751604)? That position merits a dedicated look (eclipsing, moving-object linkage, or detector effect).
+
+![Candidate 1 (series 10487605) matched-stretch Level-2 stamps: peak repeat 3 (left), baseline repeat 1 (right of peak panel), and peak-minus-baseline (right). Red cross = catalogue position. F087 detector 6.](findings/assets/roman-1007-within-visit-flare-candidates/stamp_ti0_sid10487605.png)
+
+![Candidate 2 (series 7390917) matched-stretch stamps: peak repeat 4, baseline repeat 2, and difference. F184 detector 14.](findings/assets/roman-1007-within-visit-flare-candidates/stamp_ti8_sid7390917.png)
+
+![Ensemble-corrected catalogue magnitudes of the four repeats for all 16 pixel-vetted targets (12 real headline + 4 inverted controls); circled point = peak (or dip) repeat, dashed = baseline level.](findings/assets/roman-1007-within-visit-flare-candidates/vetted_series.png)
+
+![Injection recovery of the frozen catalogue screen (30,000 quiet hosts per amplitude; pixel stage not injected, stated).](findings/assets/roman-1007-within-visit-flare-candidates/injections.png)

@@ -11,22 +11,17 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
   cutouts:
-  - src: findings/assets/roman-commissioning-collisional-ring-galaxy-search-limits/cr-1049-21.webp
-    label: 'CR-1049-21 (program 1049, top-20 rank 8): faint outer annulus in F158 and F062 about a centred nucleus - resonance ring, not collisional; the same object as RG-1049-17 in the published ring-galaxy census'
-  - src: findings/assets/roman-commissioning-collisional-ring-galaxy-search-limits/cr-1062-18.webp
-    label: 'CR-1062-18 (program 1062, top-20 rank 16): bar-like core inside a faint outer annulus in F158 and F106, core centred - resonance ring, not collisional; no SIMBAD match within 10 arcsec'
-  - src: findings/assets/roman-commissioning-collisional-ring-galaxy-search-limits/failure-modes.webp
-    label: 'Failure modes among the 90 inspected stamps (F158): a three-galaxy pseudo-ring around an empty centre, a trail ending at the catalogue centre, saturated-star spikes, an F158-only circular feature, winding spiral arms, and a spiral crossed by an unrelated trail'
+  - src: "findings/assets/roman-commissioning-collisional-ring-galaxy-search-limits/preview-stamp.webp"
+    label: "First panel: CR-1049-21 (program 1049, top-20 rank 8): faint outer annulus in F158 and F062 about a centred nucleus - resonance ring, not collisional; the same object as RG-1049-17 in the published ring-galaxy census"
+    crosshair: false
   crosshair: false
   fov_arcsec: 9.96
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: 'Zoom cutouts are 7.2 arcsec crops (asinh left, faint-linear centre, second filter right); montage panels are 9.96 arcsec stamps'
-  figure: null
-  figure_caption: null
+  scale_label: "Zoom cutouts are 7.2 arcsec crops (asinh left, faint-linear centre, second filter right); montage panels are 9.96 arcsec stamps"
+  figure: "findings/assets/roman-commissioning-collisional-ring-galaxy-search-limits/cr-1049-21.webp"
+  figure_caption: "CR-1049-21 (program 1049, top-20 rank 8): faint outer annulus in F158 and F062 about a centred nucleus - resonance ring, not collisional; the same object as RG-1049-17 in the published ring-galaxy census"
 coords:
   ra_deg: 59.358347
   dec_deg: -49.353455
@@ -126,3 +121,7 @@ Every stamp rests on 2-3 visit coadds per filter (visit counts tabulated in the 
 ## Reproduce
 
 The attached code bundle contains the parent/ranking builder, the stamp renderer (range-request L3 coadds, nothing retained beyond the small stamp arrays), the classification table builder, the ring measurer with its synthetic check, the catalogue-check script, the summary builder, this entry's generator, and the dated rules file. `run_all.sh` lists the commands in order.
+
+![CR-1062-18 (program 1062, top-20 rank 16): bar-like core inside a faint outer annulus in F158 and F106, core centred - resonance ring, not collisional; no SIMBAD match within 10 arcsec](findings/assets/roman-commissioning-collisional-ring-galaxy-search-limits/cr-1062-18.webp)
+
+![Failure modes among the 90 inspected stamps (F158): a three-galaxy pseudo-ring around an empty centre, a trail ending at the catalogue centre, saturated-star spikes, an F158-only circular feature, winding spiral arms, and a spiral crossed by an unrelated trail](findings/assets/roman-commissioning-collisional-ring-galaxy-search-limits/failure-modes.webp)

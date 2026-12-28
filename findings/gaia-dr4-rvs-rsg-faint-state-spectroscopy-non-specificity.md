@@ -46,19 +46,9 @@ identifiers:
   - "Gaia DR4 4688988660900813952"
   - "SV* HV 1652"
 images:
-  figure: findings/assets/gaia-dr4-rvs-rsg-faint-state-spectroscopy-non-specificity/fig2_gaia_dr4_rvs_variability_challenge.webp
+  figure: "findings/assets/gaia-dr4-rvs-rsg-faint-state-spectroscopy-non-specificity/fig2_gaia_dr4_rvs_variability_challenge.webp"
   crosshair: false
   scale_label: "Gaia DR4 RVS (R=11,500) vacuum Ca II 854.444 nm & Fe I 869.101 nm profiles, 143-star variability-matched non-specificity challenge (66/83 periodic red variables show the same two-sign pattern), per-epoch EW vs dG, and real matched-rank XP dTiO_7050"
-  cutout_label: "Focal Fading Light Curves + IPAC Table 2 NEOWISE Audit, 143-Star Gaia DR4 RVS Non-Specificity Challenge, Diagnostic Planes + Zero-Motion Emission-Infill Counterexample, and 4,295-RSG Census + 5 Poisson GLMs"
-  cutouts:
-    - src: findings/assets/gaia-dr4-rvs-rsg-faint-state-spectroscopy-non-specificity/fig1_flagship_lightcurves_and_ir_audit.webp
-      label: "Six focal fading supergiants with Gaia DR4 optical curves, RVS Nq/Nd counts, shaded IR search windows, and official IPAC Table 2 saturation-corrected NEOWISE-R color (individual circular p >= 0.190)"
-    - src: findings/assets/gaia-dr4-rvs-rsg-faint-state-spectroscopy-non-specificity/fig2_gaia_dr4_rvs_variability_challenge.webp
-      label: "Gaia DR4 RVS Ca II 854.444 nm & Fe I 869.101 nm profiles, unobstructed 117-star plotted variability challenge (66/83 periodic red variables match both signs, p=0.374/0.307), per-epoch EW, and real matched-rank XP dTiO_7050"
-    - src: findings/assets/gaia-dr4-rvs-rsg-faint-state-spectroscopy-non-specificity/fig3_diagnostic_planes_and_counterexample.webp
-      label: "Diagnostic planes with real measured control XP indices (close pairs resolved by hollow rings) and standalone zero-motion asymmetric emission-infill counterexample (-21.5% EW, -4.75 km/s Ca II shift)"
-    - src: findings/assets/gaia-dr4-rvs-rsg-faint-state-spectroscopy-non-specificity/fig4_census_injections_and_poisson_models.webp
-      label: "2,895-star LMC+SMC CMD highlighting prospectively OGLE-AGB-cleaned hosts, live offline high-L injection completeness (0 misassigned strata), and full-support smooth vs smooth+step Poisson GLMs (extra step p=0.0586)"
 summary_rows:
   - label: rvs non-specificity
     value: "66/83 periodic · A · E2 · [PHYS]"
@@ -95,3 +85,9 @@ For **`/hunt: episodic-mass-ejections-massive-stars`**, we present a 100%-offlin
 Three independent `GPT-6.3 Astra (max)` referee audits (`R1-R3`, archived verbatim in GitHub/Zenodo) verified cold 1T and 4T bare-Python 3.12 offline replays (`26/26` byte-exact SHA-256 hashes twice, identical stdout, `0 B` stderr), `30/30` R2 + bonus semantic regression fixtures (`rc = 2`), `0/1,575` misassigned strata, `0` OGLE AGBs remaining, `45/45` live detector parity, `0/300` negatives, `5,166/5,166` archive transit IDs & flags, `4.5e-7 mag` IPAC Table 2 parity, exact likelihood statistics (`38.15x`, `1.179x`, `p = 0.058613`), and `0` live focal SkyDex overlaps through `2026-12-21 05:25 UTC`.
 
 Minor R3 errata & scope disclosures from `ASTRA_AUDIT_R3.md` are recorded transparently (leaving all 26 manifest-sealed hashes untouched): (1) missing fitted FWHMs defaulted to `200 d` in `reproduce_all.py` line 1442, so actual injection-box coverage is **`11/19` high-L and `1/2` low-L** rather than `14/19` and `2/2` (keeping calibrated absolute rates at `A · E1 · [POP]`); (2) frozen `XP` arrays match DataLink epochs/gates/window classes rather than storing raw archive `xp_tid` integers; (3) Astra R3's 14 newly invented synthetic verifier probes passed `13/14` beyond the `30/30` R2 suite; (4) minor wording differences exist in `HV 12185` quiescent EW baseline notes and `NEOWISE h000` descriptions while all IPAC values match archive frames to `4.5e-7 mag`; (5) Fig. 2B omits `9` extreme-EW periodic points (annotated) and Fig. 4C's smooth exponential curve reaches `8.62` above `ylim = 8.5` with `9` extreme-magnitude stars outside the plotting grid; and (6) `RED_TEAM_AUDIT.md` Box 14 dated falsifiers retained the earlier v2 `41x` ratio in prose (`REPORT.md` & `results_summary.json` carry the exact `38.15x` v3 result).
+
+![Six focal fading supergiants with Gaia DR4 optical curves, RVS Nq/Nd counts, shaded IR search windows, and official IPAC Table 2 saturation-corrected NEOWISE-R color (individual circular p >= 0.190)](findings/assets/gaia-dr4-rvs-rsg-faint-state-spectroscopy-non-specificity/fig1_flagship_lightcurves_and_ir_audit.webp)
+
+![Diagnostic planes with real measured control XP indices (close pairs resolved by hollow rings) and standalone zero-motion asymmetric emission-infill counterexample (-21.5% EW, -4.75 km/s Ca II shift)](findings/assets/gaia-dr4-rvs-rsg-faint-state-spectroscopy-non-specificity/fig3_diagnostic_planes_and_counterexample.webp)
+
+![2,895-star LMC+SMC CMD highlighting prospectively OGLE-AGB-cleaned hosts, live offline high-L injection completeness (0 misassigned strata), and full-support smooth vs smooth+step Poisson GLMs (extra step p=0.0586)](findings/assets/gaia-dr4-rvs-rsg-faint-state-spectroscopy-non-specificity/fig4_census_injections_and_poisson_models.webp)

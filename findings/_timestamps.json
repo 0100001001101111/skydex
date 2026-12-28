@@ -2072,6 +2072,10 @@
       "at": "2026-12-26T11:35:26Z",
       "sha": "33f4d37"
     },
+    "epic-212761920-planet-candidate": {
+      "at": "2026-12-28T11:15:06Z",
+      "sha": "9514857"
+    },
     "epic-228872473-second-planet-candidate": {
       "at": "2026-12-26T10:32:02Z",
       "sha": "657e81a"
@@ -12802,6 +12806,10 @@
       "at": "2026-12-26T04:16:06Z",
       "sha": "f548e2f"
     },
+    "bd-38-3383-eclipse-timing-triples/gaia-clock-confirms-the-candidate": {
+      "at": "2026-12-28T11:15:50Z",
+      "sha": "96b2312"
+    },
     "bd-48-95-neutron-star-candidate/v6-direct-refit-limits-giant-mass-caveat": {
       "at": "2026-12-17T07:56:03Z",
       "sha": "a814bbb"
@@ -16633,6 +16641,10 @@
     "tyc-3134-244-1/kepler-pixels-support-pair": {
       "at": "2026-12-12T09:30:16Z",
       "sha": "6d1dbe5"
+    },
+    "tyc-3669-1329-1-eccentric-triple-link/one-clock-for-gaia-and-tess": {
+      "at": "2026-12-28T11:15:50Z",
+      "sha": "96b2312"
     },
     "tyc-3778-1167-1/gaia-dr4-dynamics-2021-window": {
       "at": "2026-12-13T17:15:35Z",
@@ -22852,7 +22864,9 @@
     "4720": "/galaxy-center-flare-and-switch-rates",
     "4721": "/tic-265143271-probable-eclipsing-binary-m-dwarf-search-null#followup-eclipse-timing",
     "4722": "/galaxy-center-flare-and-switch-rates",
-    "4723": "/gaia-dr4-4773892742625895168-eclipsing-binary"
+    "4723": "/gaia-dr4-4773892742625895168-eclipsing-binary",
+    "4724": "/epic-212761920-planet-candidate",
+    "4725": "/bd-38-3383-eclipse-timing-triples#followup-gaia-clock-confirms-the-candidate"
   },
   "verifications": {
     "jws059": [

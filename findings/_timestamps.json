@@ -936,6 +936,10 @@
       "at": "2026-12-15T02:54:44Z",
       "sha": "d424382"
     },
+    "contact-binary-timing-cycles-gaia-dr4": {
+      "at": "2026-12-28T14:37:29Z",
+      "sha": "4b257e1"
+    },
     "cool-fast-cycles": {
       "at": "2026-12-23T01:55:41Z",
       "sha": "9875272"
@@ -23098,7 +23102,8 @@
     "4772": "/hidden-2018-flares-ztf-comparison-images",
     "4773": "/2mass-j20421922-4213277",
     "4774": "/iras-17421-2659",
-    "4775": "/ogle-blg-ecl-032340"
+    "4775": "/ogle-blg-ecl-032340",
+    "4776": "/contact-binary-timing-cycles-gaia-dr4"
   },
   "verifications": {
     "jws059": [

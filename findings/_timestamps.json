@@ -10576,6 +10576,10 @@
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
     },
+    "tic-317701811-sealed-dr4-third-star-confirmed": {
+      "at": "2026-12-28T10:41:40Z",
+      "sha": "636c7ac"
+    },
     "tic-321043595-eclipses": {
       "at": "2026-12-10T21:36:30Z",
       "sha": "58ca511"
@@ -22816,7 +22820,9 @@
     "4712": "/j0309-unequal-eclipses",
     "4713": "/tic-109775063-eclipsing-binary",
     "4714": "/decam-archive-32-tnos-landi",
-    "4715": "/asas-180735-5929-probable-nova-of-2007"
+    "4715": "/asas-180735-5929-probable-nova-of-2007",
+    "4716": "/sfjc-archival-tno-precoveries",
+    "4717": "/tic-317701811-sealed-dr4-third-star-confirmed"
   },
   "verifications": {
     "jws059": [

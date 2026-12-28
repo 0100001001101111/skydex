@@ -13414,6 +13414,10 @@
       "at": "2026-12-26T23:02:09Z",
       "sha": "044dccb"
     },
+    "gaia-dr4-2579907518071813120-dark-companion/apogee-spectrum-shows-no-second-star": {
+      "at": "2026-12-28T07:11:12Z",
+      "sha": "864c051"
+    },
     "gaia-dr4-2769988000201399168-dark-companion/scan-angle-test": {
       "at": "2026-12-24T22:19:43Z",
       "sha": "fc0d828"
@@ -22491,7 +22495,8 @@
     "4637": "/nscn-v3-0182-0191-0196#followup-tess-ztf-pan-starrs-arc-2010-2026-pixel-check",
     "4638": "/kic-6629106-kic-3731292-changing-pulses",
     "4639": "/kic-8246833-broken-beat",
-    "4640": "/dso0229-tilted-scattered-tno-2009-2018"
+    "4640": "/dso0229-tilted-scattered-tno-2009-2018",
+    "4641": "/gaia-dr4-2579907518071813120-dark-companion#followup-apogee-spectrum-shows-no-second-star"
   },
   "verifications": {
     "jws059": [

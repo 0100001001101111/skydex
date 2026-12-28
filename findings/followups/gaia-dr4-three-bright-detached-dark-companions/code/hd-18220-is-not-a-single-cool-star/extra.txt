@@ -1,0 +1,9 @@
+slopes: colour 6.5 dust -3.3 brightness -0.01 metal 0.67
+three-b colour 1.35 M -0.2 dust 0.02 metal nan: excess nan (no metal term 1.34)
+bd-48-95 colour 1.23 M 0.2 dust 0.12 metal -0.18: excess 0.02 (no metal term -0.05)
+tyc-3134-244-1 colour 1.20 M 1.7 dust 0.11 metal 0.16: excess -0.01 (no metal term -0.03)
+tyc-3236-180-1 colour 1.36 M 0.8 dust 0.13 metal -0.11: excess 0.09 (no metal term 0.14)
+hd-96683 colour 1.19 M 2.0 dust 0.14 metal 0.16: excess 0.45 (no metal term 0.45)
+three-d colour 1.39 M 2.3 dust 0.13 metal nan: excess nan (no metal term 1.19)
+excess > 0.5 : companion signs 8 / 38  normal 72 / 1128 p=0.0031
+excess > 0.8 : companion signs 7 / 22  normal 72 / 1128 p=0.00041

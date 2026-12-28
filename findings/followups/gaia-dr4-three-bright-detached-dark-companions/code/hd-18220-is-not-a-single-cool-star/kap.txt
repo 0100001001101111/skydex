@@ -1,0 +1,14 @@
+scans 119 speeds 86 span [-2.28  2.49] [-2.8   2.49]
+extra noise mas, km/s (np.float64(0.076), np.float64(0.114))
+parallax +0.0: chi2 188.8 (scan 109/119, speed 80/86) P 209.650+-0.010 e 0.2433 K 33.07+-0.03 i 91.1+-0.7 parallax 2.972+-0.022 centre/giant 0.9943+-0.0120
+   giant 1.23: companion 1.93, light share 0.3+-0.7 %
+   giant 1.8: companion 2.29, light share 0.3+-0.7 %
+   forced 3% light: chi2 202.5 (scan 122/119, speed 80/86) P 209.650+-0.010 e 0.2432 K 33.08+-0.03 i 91.5+-0.7 parallax 3.026+-0.022 centre/giant 0.9508+-0.0115
+parallax +0.03: chi2 188.8 (scan 109/119, speed 80/86) P 209.650+-0.010 e 0.2433 K 33.07+-0.03 i 91.1+-0.7 parallax 2.972+-0.022 centre/giant 0.9844+-0.0118
+   giant 1.23: companion 1.93, light share 1.0+-0.7 %
+   giant 1.8: companion 2.29, light share 0.9+-0.7 %
+   forced 3% light: chi2 197.1 (scan 117/119, speed 80/86) P 209.650+-0.010 e 0.2433 K 33.08+-0.03 i 91.4+-0.7 parallax 3.014+-0.022 centre/giant 0.9508+-0.0115
+parallax +0.063: chi2 188.8 (scan 109/119, speed 80/86) P 209.650+-0.010 e 0.2433 K 33.07+-0.03 i 91.1+-0.7 parallax 2.972+-0.022 centre/giant 0.9737+-0.0116
+   giant 1.23: companion 1.93, light share 1.6+-0.7 %
+   giant 1.8: companion 2.29, light share 1.5+-0.6 %
+   forced 3% light: chi2 192.8 (scan 112/119, speed 80/86) P 209.650+-0.010 e 0.2433 K 33.07+-0.03 i 91.3+-0.7 parallax 3.001+-0.022 centre/giant 0.9508+-0.0114

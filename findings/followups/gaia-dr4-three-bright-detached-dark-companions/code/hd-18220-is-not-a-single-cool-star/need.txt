@@ -1,0 +1,4 @@
+excess at metallicity -0.10: 1.46 mag; controls as bright 3 of 1253
+1 dwarf(s): M_G each 3.68, share 2.9 % (68%: 2.3-3.9, 95%: 1.9-5.4), hidden light NUV abs 8.39
+2 dwarf(s): M_G each 4.24, share 3.4 % (68%: 2.9-4.1, 95%: 2.5-5.1), hidden light NUV abs 8.39
+dwarfs FUV-NUV by M_G: [(3.65, 6.3, 28), (4, 6.3, 51), (4.5, 6.4, 22), (5, 5.2, 8)] hidden light of target: 5.9

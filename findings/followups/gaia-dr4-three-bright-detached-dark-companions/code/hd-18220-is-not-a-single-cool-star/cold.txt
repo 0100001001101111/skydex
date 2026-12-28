@@ -1,0 +1,9 @@
+n 1447 target {'id': array(['5065286383666887680'], dtype='<U19'), 'G': array([7.4338946]), 'c': array([1.3501558]), 'M': array([-0.17299478]), 'mh': array([nan]), 'T': array([nan]), 'lg': array([nan]), 'ebv': array([0.01546216]), 'N': array([15.7034178]), 'F': array([21.9383621]), 'ra': array([43.65437326]), 'de': array([-29.84278319])}
+no metallicity: n 1254 normal 9.61 target 8.27 excess 1.34 scatter 0.142 as bright 4
+with metallicity, target -0.3: n 1253 normal 9.59 target 8.27 excess 1.32 scatter 0.089 as bright 5
+   pulsating only: n 651 normal 9.56 target 8.27 excess 1.29 scatter 0.076 as bright 2
+with metallicity, target +0.0: n 1253 normal 9.79 target 8.27 excess 1.52 scatter 0.089 as bright 3
+   pulsating only: n 651 normal 9.78 target 8.27 excess 1.51 scatter 0.076 as bright 1
+with metallicity, target +0.2: n 1253 normal 9.93 target 8.27 excess 1.66 scatter 0.089 as bright 3
+   pulsating only: n 651 normal 9.92 target 8.27 excess 1.65 scatter 0.076 as bright 1
+controls with far ultraviolet 203 of 1254 F-G percentiles [13.12 14.19 14.73 15.1  15.66] target [14.5] faintest-reach F 22.6559684

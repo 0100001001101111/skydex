@@ -6316,6 +6316,10 @@
       "at": "2026-12-25T07:31:32Z",
       "sha": "5ada622"
     },
+    "kim-cluster": {
+      "at": "2026-12-28T19:13:58Z",
+      "sha": "3949425"
+    },
     "kmtnet-short-lenses-crossing-giants": {
       "at": "2026-12-24T08:59:26Z",
       "sha": "5f7d235"
@@ -7635,6 +7639,10 @@
     "r1400-s059-confirmation": {
       "at": "2026-12-28T18:52:12Z",
       "sha": "66490c3"
+    },
+    "rachel-cluster": {
+      "at": "2026-12-28T19:13:35Z",
+      "sha": "85945ef"
     },
     "racs-vlass-j135259-2141-rising-radio-source": {
       "at": "2026-12-18T13:32:37Z",
@@ -9723,6 +9731,10 @@
     "smcn-1934-09a": {
       "at": "2026-12-26T10:45:27Z",
       "sha": "7b49fb9"
+    },
+    "smita-pi": {
+      "at": "2026-12-28T19:13:41Z",
+      "sha": "7b2b620"
     },
     "smokey-gaia-dr4-1582967856877986048": {
       "at": "2026-12-18T18:09:07Z",
@@ -23386,7 +23398,10 @@
     "4855": "/hd-28426-heavy-unseen-companion#followup-giant-weighed-again",
     "4856": "/hd178774-heavy-possibly-dark-companion#followup-heavy-companion-confirmed-pair-possible",
     "4857": "/bright-stars-vanish-autumn-2027",
-    "4861": "/r1400-s059-confirmation"
+    "4861": "/r1400-s059-confirmation",
+    "4862": "/smita-pi",
+    "4863": "/kim-cluster",
+    "4864": "/rachel-cluster"
   },
   "verifications": {
     "jws059": [

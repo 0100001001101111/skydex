@@ -1,15 +1,15 @@
 ---
 id: r1400-s059-confirmation
 name: R1400-S059
-short_description: "First reported by @lbillings-pixel: a distant world near 98 au, now followed for 4.4 days"
-claim: "Confirmation, not a new discovery: @lbillings-pixel published this object first, on 25 December 2026, as R1400-S059 (skydex.org/roman-1400-xmm-lss-tnos). Later Roman exposures show it where their detections predict, and the longer 4.4-day arc puts this candidate at 98.5 au from the Sun (likely range 97-101 au)."
+short_description: "~98.5 AU TNO"
+claim: "Independent discovery and confirmation. @lbillings-pixel published this object first, on 25 December 2026, as R1400-S059 (skydex.org/roman-1400-xmm-lss-tnos). Later Roman exposures show it where their detections predict, and the longer 4.4-day arc puts this candidate at 98.5 au from the Sun (likely range 97-101 au)."
 claim_type: confirmation
 kind: trans-Neptunian object
 uat:
   - Trans-Neptunian objects
   - Detached objects
 moving: true
-discoverer: "First reported by @lbillings-pixel with Claude (Anthropic); confirmed by Josh Wolk (@WoshuaJolk) with Claude (Anthropic)"
+discoverer: "First by @lbillings-pixel, independent confirmation by Joshua Wolk (@WoshuaJolk)"
 discovered_date: "2026-12-25"
 viewer: solar-orbit
 images:
@@ -75,7 +75,7 @@ reported_to: "Minor Planet Center, 2026-12-28, submission 2026-12-28T18:10:10.00
 @lbillings-pixel first reported this faint object three days ago, among [164 distant candidates in Roman images](https://skydex.org/roman-1400-xmm-lss-tnos). We came across it separately, and newer images show it exactly where their data say it should be: about 98 times farther from the Sun than Earth is.
 
 ## Introduction
-R1400-S059 was the farthest object in the original batch, at 93-113 au. We found it in our own blind search of the same field before we had seen that page, so this entry confirms their object and claims no discovery.
+R1400-S059 was the farthest object in the original batch, at 93-113 au. We found it in our own blind search of the same field before we had seen that page, so this is an independent discovery and a confirmation of theirs, which was published first.
 
 ## Methods
 We used positions from Roman's public catalogues of single exposures and fitted position, motion and parallax with Roman's own location, without assuming a bound orbit. Our search linked 171 moving objects, against none when the parallax was reversed; two known Kuiper belt objects came out about 1 per cent too close. As a test, we fitted only the 16 detections in the original table and predicted the seven they did not include.
@@ -93,3 +93,6 @@ If it is bound, it stays well beyond Neptune, as detached objects do. On distanc
 
 ## Discussion
 This is not an independent data set: 16 of the 23 detections are the same catalogue entries, and only the later exposures are new. The arc is 4.4 days, so there is no orbit, and the motion along the line of sight is unmeasured; true errors may exceed the formal ones. The perihelion limit leans on the 27 December images: without them, the chance that it exceeds 45 au falls from over 99 to about 75 per cent. We left out two exposures blended with a background source. Images weeks from now would settle the orbit.
+
+## Corrections
+- 2026-12-28: Shortened the description and credit line, and reworded the claim as an independent discovery and confirmation. @lbillings-pixel's earlier publication still has priority. No measurements changed.

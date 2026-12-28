@@ -1,11 +1,12 @@
 """Single eclipse times, TESS full-frame images, all five sectors: star 1 and 2 eclipses kept apart"""
+from bary import shift
 import glob,numpy as np,pandas as pd
 from astropy.io import fits
 from astropy.wcs import WCS
 from scipy.optimize import least_squares
 P,T0=4.4267628,1953.23695;RA,DE=206.160777,54.180885;R=[]
 def load(s,rad):
-    f=fits.open(glob.glob(f'tc/s{s}/*.fits')[0]);h=f[1].data;x,y=WCS(f[2].header).all_world2pix(RA,DE,0);t=np.array(h['TIME'],float);F=np.array(h['FLUX'],float);g=(h['QUALITY']==0)&np.isfinite(t)&np.isfinite(F).all((1,2));t,F=t[g],F[g];yy,xx=np.indices(F.shape[1:]);r=np.hypot(xx-x,yy-y);m=np.median(F,0);k=(r>3.5)&(m<np.percentile(m[r>3.5],35));return t,((F-np.median(F[:,k],1)[:,None,None])*np.clip(rad+.5-r,0,1)).sum((1,2))
+    f=fits.open(glob.glob(f'tc/s{s}/*.fits')[0]);h=f[1].data;x,y=WCS(f[2].header).all_world2pix(RA,DE,0);t=np.array(h['TIME'],float)+shift(f,RA,DE)[0];F=np.array(h['FLUX'],float);g=(h['QUALITY']==0)&np.isfinite(t)&np.isfinite(F).all((1,2));t,F=t[g],F[g];yy,xx=np.indices(F.shape[1:]);r=np.hypot(xx-x,yy-y);m=np.median(F,0);k=(r>3.5)&(m<np.percentile(m[r>3.5],35));return t,((F-np.median(F[:,k],1)[:,None,None])*np.clip(rad+.5-r,0,1)).sum((1,2))
 def cut(t,l,exp):
     o=[]
     for n2 in range(-300,700):

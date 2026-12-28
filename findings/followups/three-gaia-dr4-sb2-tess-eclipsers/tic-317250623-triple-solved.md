@@ -5,7 +5,7 @@ title: "TIC 317250623 is a triple: one model fits its spectra, its Gaia orbit an
 kind: follow-up
 author: Avi Agola (@Phytonking), with Claude (Anthropic)
 date: 2026-12-28
-summary: "TIC 317250623 is a triple star. The masses are 0.93, 0.93 and 0.70 Suns, with an outer orbit of 5.2 years. Data up to 2021 predict all 13 later eclipses to about 4 minutes. The third star shows in the raw spectra at the speed the model predicts."
+summary: "TIC 317250623 is a triple star. The masses are 0.93, 0.93 and 0.70 Suns, with an outer orbit of 5.2 years. Data up to 2021 predict all 13 later eclipses to about 5 minutes. The third star shows in the raw spectra at the speed the model predicts."
 reproduce:
   command: cd findings/followups/three-gaia-dr4-sb2-tess-eclipsers/code/tic-317250623-triple-solved && sh get.sh && python3 atrip.py && python3 times.py && python3 part.py && python3 scan.py 1 && for a in flat blind mass fake; do python3 ctl.py $a; done; python3 spec.py; python3 fc.py
   files:
@@ -55,6 +55,8 @@ reproduce:
       label: "Forecast"
     - path: findings/followups/three-gaia-dr4-sb2-tess-eclipsers/code/tic-317250623-triple-solved/forecast.txt
       label: "Eclipse forecast to 2030"
+    - path: findings/followups/three-gaia-dr4-sb2-tess-eclipsers/code/tic-317250623-triple-solved/bary.py
+      label: "Light-travel correction for the star itself"
   data_inputs: "Gaia DR4 epoch RVS spectra and velocities, Gaia DR4 two-body orbits, TESS full-frame images of sectors 11, 12, 13, 27, 38, 65, 66, 67, 93 and 94"
 plot:
   mode: scatter
@@ -65,191 +67,191 @@ plot:
       color: "#3aa0ff"
       style: points
       points:
-        - [2019.341, -6.24]
-        - [2019.395, -4.97]
-        - [2019.448, -1.77]
-        - [2020.522, 4.32]
-        - [2020.576, 3.82]
-        - [2021.327, -3.85]
-        - [2021.381, -4.12]
-        - [2023.367, 5.41]
-        - [2023.42, 4.14]
-        - [2023.474, 1.88]
-        - [2023.528, 1.3]
-        - [2025.46, 8.27]
-        - [2025.514, 7.89]
+        - [2019.341, -6.56]
+        - [2019.395, -4.71]
+        - [2019.448, -1.71]
+        - [2020.522, 4.1]
+        - [2020.576, 3.39]
+        - [2021.327, -4.08]
+        - [2021.381, -4.24]
+        - [2023.367, 5.59]
+        - [2023.42, 4.38]
+        - [2023.474, 2.31]
+        - [2023.528, 1.32]
+        - [2025.46, 8.66]
+        - [2025.514, 7.95]
     - label: "Second eclipses (TESS)"
       color: "#ff9f43"
       style: points
       points:
-        - [2019.319, 9.74]
-        - [2019.373, 7.96]
-        - [2019.427, 4.74]
-        - [2019.48, 4.11]
-        - [2019.534, 1.58]
-        - [2020.554, -7.82]
-        - [2023.345, -30.09]
-        - [2023.399, -29.62]
-        - [2023.452, -30.54]
-        - [2023.506, -28.9]
-        - [2023.56, -29.23]
-        - [2025.438, -43.3]
-        - [2025.546, -42.4]
+        - [2019.319, 9.35]
+        - [2019.373, 7.76]
+        - [2019.427, 4.89]
+        - [2019.48, 4.12]
+        - [2019.534, 1.56]
+        - [2020.554, -8.18]
+        - [2023.345, -29.93]
+        - [2023.399, -29.45]
+        - [2023.452, -30.17]
+        - [2023.506, -28.82]
+        - [2023.56, -29.35]
+        - [2025.438, -43.0]
+        - [2025.546, -42.45]
     - label: "Model, main"
       color: "#7cc4ff"
       style: line
       points:
-        - [2019.341, -6.88]
-        - [2019.502, 0.57]
-        - [2019.663, 6.52]
-        - [2019.824, 9.94]
-        - [2019.985, 10.89]
-        - [2020.146, 9.96]
-        - [2020.307, 7.9]
-        - [2020.468, 5.35]
-        - [2020.629, 2.77]
-        - [2020.79, 0.46]
-        - [2020.951, -1.41]
-        - [2021.112, -2.75]
-        - [2021.273, -3.54]
-        - [2021.434, -3.77]
-        - [2021.595, -3.48]
-        - [2021.756, -2.72]
-        - [2021.917, -1.52]
-        - [2022.079, 0.02]
-        - [2022.24, 1.83]
-        - [2022.401, 3.78]
-        - [2022.562, 5.71]
-        - [2022.723, 7.41]
+        - [2019.341, -6.96]
+        - [2019.502, 0.47]
+        - [2019.663, 6.37]
+        - [2019.824, 9.75]
+        - [2019.985, 10.66]
+        - [2020.146, 9.73]
+        - [2020.307, 7.68]
+        - [2020.468, 5.14]
+        - [2020.629, 2.57]
+        - [2020.79, 0.27]
+        - [2020.951, -1.6]
+        - [2021.112, -2.94]
+        - [2021.273, -3.73]
+        - [2021.434, -3.96]
+        - [2021.595, -3.68]
+        - [2021.756, -2.9]
+        - [2021.917, -1.71]
+        - [2022.079, -0.15]
+        - [2022.24, 1.67]
+        - [2022.401, 3.65]
+        - [2022.562, 5.61]
+        - [2022.723, 7.35]
         - [2022.884, 8.59]
-        - [2023.045, 8.9]
-        - [2023.206, 7.92]
-        - [2023.367, 5.28]
-        - [2023.528, 0.82]
-        - [2023.689, -5.14]
-        - [2023.85, -11.42]
-        - [2024.011, -16.1]
+        - [2023.045, 8.96]
+        - [2023.206, 8.04]
+        - [2023.367, 5.46]
+        - [2023.528, 1.04]
+        - [2023.689, -4.9]
+        - [2023.85, -11.22]
+        - [2024.011, -15.98]
         - [2024.172, -17.17]
-        - [2024.333, -13.83]
-        - [2024.494, -7.22]
-        - [2024.655, 0.27]
-        - [2024.816, 6.41]
-        - [2024.977, 10.07]
-        - [2025.138, 11.22]
-        - [2025.299, 10.45]
-        - [2025.46, 8.49]
-        - [2025.621, 5.98]
-        - [2025.782, 3.4]
-        - [2025.943, 1.07]
-        - [2026.104, -0.84]
-        - [2026.265, -2.24]
-        - [2026.426, -3.08]
-        - [2026.587, -3.38]
-        - [2026.748, -3.15]
-        - [2026.909, -2.43]
-        - [2027.07, -1.28]
-        - [2027.231, 0.22]
-        - [2027.392, 2.01]
-        - [2027.553, 3.95]
-        - [2027.715, 5.89]
-        - [2027.876, 7.63]
-        - [2028.037, 8.88]
-        - [2028.198, 9.3]
-        - [2028.359, 8.47]
-        - [2028.52, 5.99]
-        - [2028.681, 1.68]
-        - [2028.842, -4.18]
-        - [2029.003, -10.5]
-        - [2029.164, -15.39]
-        - [2029.325, -16.81]
-        - [2029.486, -13.81]
-        - [2029.647, -7.38]
-        - [2029.808, 0.13]
-        - [2029.969, 6.45]
-        - [2030.13, 10.35]
-        - [2030.291, 11.72]
-        - [2030.452, 11.11]
-        - [2030.613, 9.25]
-        - [2030.774, 6.79]
-        - [2030.935, 4.22]
+        - [2024.333, -13.95]
+        - [2024.494, -7.4]
+        - [2024.655, 0.09]
+        - [2024.816, 6.3]
+        - [2024.977, 10.06]
+        - [2025.138, 11.31]
+        - [2025.299, 10.61]
+        - [2025.46, 8.7]
+        - [2025.621, 6.22]
+        - [2025.782, 3.65]
+        - [2025.943, 1.3]
+        - [2026.104, -0.63]
+        - [2026.265, -2.06]
+        - [2026.426, -2.93]
+        - [2026.587, -3.26]
+        - [2026.748, -3.05]
+        - [2026.909, -2.36]
+        - [2027.07, -1.23]
+        - [2027.231, 0.27]
+        - [2027.392, 2.06]
+        - [2027.553, 4.02]
+        - [2027.715, 6.0]
+        - [2027.876, 7.8]
+        - [2028.037, 9.13]
+        - [2028.198, 9.66]
+        - [2028.359, 8.97]
+        - [2028.52, 6.65]
+        - [2028.681, 2.49]
+        - [2028.842, -3.29]
+        - [2029.003, -9.66]
+        - [2029.164, -14.76]
+        - [2029.325, -16.52]
+        - [2029.486, -13.87]
+        - [2029.647, -7.65]
+        - [2029.808, -0.13]
+        - [2029.969, 6.36]
+        - [2030.13, 10.49]
+        - [2030.291, 12.09]
+        - [2030.452, 11.64]
+        - [2030.613, 9.88]
+        - [2030.774, 7.47]
+        - [2030.935, 4.9]
     - label: "Model, second"
       color: "#ffc890"
       style: line
       points:
-        - [2019.319, 10.15]
-        - [2019.48, 3.54]
-        - [2019.641, -3.05]
-        - [2019.802, -8.09]
-        - [2019.963, -10.96]
-        - [2020.124, -11.77]
-        - [2020.285, -11.02]
-        - [2020.446, -9.25]
-        - [2020.607, -6.96]
-        - [2020.768, -4.53]
-        - [2020.93, -2.25]
-        - [2021.091, -0.31]
-        - [2021.252, 1.14]
-        - [2021.413, 2.02]
-        - [2021.574, 2.26]
-        - [2021.735, 1.8]
-        - [2021.896, 0.64]
-        - [2022.057, -1.24]
-        - [2022.218, -3.83]
-        - [2022.379, -7.09]
-        - [2022.54, -10.91]
-        - [2022.701, -15.16]
-        - [2022.862, -19.58]
-        - [2023.023, -23.8]
-        - [2023.184, -27.3]
-        - [2023.345, -29.47]
-        - [2023.506, -29.68]
-        - [2023.667, -27.63]
-        - [2023.828, -23.68]
-        - [2023.989, -19.23]
-        - [2024.15, -16.41]
-        - [2024.311, -17.01]
-        - [2024.472, -21.28]
-        - [2024.633, -27.8]
-        - [2024.794, -34.47]
-        - [2024.955, -39.67]
-        - [2025.116, -42.71]
-        - [2025.277, -43.69]
-        - [2025.438, -43.05]
-        - [2025.599, -41.36]
-        - [2025.76, -39.1]
-        - [2025.921, -36.69]
-        - [2026.082, -34.4]
-        - [2026.243, -32.43]
-        - [2026.404, -30.94]
-        - [2026.566, -30.02]
-        - [2026.727, -29.74]
-        - [2026.888, -30.13]
-        - [2027.049, -31.24]
-        - [2027.21, -33.08]
-        - [2027.371, -35.62]
-        - [2027.532, -38.84]
-        - [2027.693, -42.64]
-        - [2027.854, -46.88]
-        - [2028.015, -51.32]
-        - [2028.176, -55.59]
-        - [2028.337, -59.19]
-        - [2028.498, -61.51]
-        - [2028.659, -61.92]
-        - [2028.82, -60.05]
-        - [2028.981, -56.23]
-        - [2029.142, -51.76]
-        - [2029.303, -48.76]
-        - [2029.464, -49.07]
-        - [2029.625, -53.11]
-        - [2029.786, -59.54]
-        - [2029.947, -66.27]
-        - [2030.108, -71.62]
-        - [2030.269, -74.84]
-        - [2030.43, -75.98]
-        - [2030.591, -75.46]
-        - [2030.752, -73.85]
-        - [2030.913, -71.64]
-        - [2031.074, -69.23]
+        - [2019.319, 9.99]
+        - [2019.48, 3.36]
+        - [2019.641, -3.23]
+        - [2019.802, -8.24]
+        - [2019.963, -11.08]
+        - [2020.124, -11.88]
+        - [2020.285, -11.12]
+        - [2020.446, -9.36]
+        - [2020.607, -7.07]
+        - [2020.768, -4.63]
+        - [2020.93, -2.34]
+        - [2021.091, -0.38]
+        - [2021.252, 1.1]
+        - [2021.413, 2.01]
+        - [2021.574, 2.28]
+        - [2021.735, 1.86]
+        - [2021.896, 0.74]
+        - [2022.057, -1.11]
+        - [2022.218, -3.67]
+        - [2022.379, -6.89]
+        - [2022.54, -10.7]
+        - [2022.701, -14.94]
+        - [2022.862, -19.37]
+        - [2023.023, -23.6]
+        - [2023.184, -27.14]
+        - [2023.345, -29.35]
+        - [2023.506, -29.61]
+        - [2023.667, -27.58]
+        - [2023.828, -23.64]
+        - [2023.989, -19.14]
+        - [2024.15, -16.23]
+        - [2024.311, -16.71]
+        - [2024.472, -20.9]
+        - [2024.633, -27.39]
+        - [2024.794, -34.09]
+        - [2024.955, -39.36]
+        - [2025.116, -42.5]
+        - [2025.277, -43.56]
+        - [2025.438, -43.0]
+        - [2025.599, -41.35]
+        - [2025.76, -39.12]
+        - [2025.921, -36.7]
+        - [2026.082, -34.38]
+        - [2026.243, -32.38]
+        - [2026.404, -30.83]
+        - [2026.566, -29.85]
+        - [2026.727, -29.49]
+        - [2026.888, -29.82]
+        - [2027.049, -30.85]
+        - [2027.21, -32.61]
+        - [2027.371, -35.08]
+        - [2027.532, -38.23]
+        - [2027.693, -41.99]
+        - [2027.854, -46.2]
+        - [2028.015, -50.64]
+        - [2028.176, -54.95]
+        - [2028.337, -58.63]
+        - [2028.498, -61.08]
+        - [2028.659, -61.65]
+        - [2028.82, -59.94]
+        - [2028.981, -56.2]
+        - [2029.142, -51.68]
+        - [2029.303, -48.45]
+        - [2029.464, -48.45]
+        - [2029.625, -52.22]
+        - [2029.786, -58.53]
+        - [2029.947, -65.32]
+        - [2030.108, -70.84]
+        - [2030.269, -74.28]
+        - [2030.43, -75.61]
+        - [2030.591, -75.24]
+        - [2030.752, -73.72]
+        - [2030.913, -71.55]
+        - [2031.074, -69.15]
 evidence:
   - label: "Masses of the eclipsing pair"
     value: "0.93 +- 0.015 and 0.93 +- 0.015 Suns (entry: 0.98 and 0.90)"
@@ -258,9 +260,9 @@ evidence:
   - label: "Outer orbit"
     value: "1886 +- 8 days, eccentricity 0.19 (Gaia alone: 1815 +- 29)"
   - label: "26 eclipse times: steady clock, then three stars"
-    value: "chi2 8982, then 17"
+    value: "chi2 8997, then 12"
   - label: "Later eclipses predicted from data up to 2021"
-    value: "13 of 13 within 4.4 minutes"
+    value: "13 of 13 within 5.1 minutes"
   - label: "Third star in the raw spectra"
     value: "fit better by 255 (12 fakes without one: 5 to 27)"
   - label: "Angle between the two orbits"
@@ -271,7 +273,7 @@ The entry found that the eclipses of TIC 317250623 move by minutes from sector t
 
 ## Findings
 
-**The eclipses keep moving.** The entry's data end in 2021. By 2025 the second eclipse came 42 minutes early, while the main one stayed within about 8 minutes of a steady clock (see the plot).
+**The eclipses keep moving.** The entry's data end in 2021. By 2025 the second eclipse came 42 minutes early, while the main one stayed within about 9 minutes of a steady clock (see the plot).
 
 **Gaia's velocities show the outer orbit.** Gaia measured an 1815-day orbit from positions alone. We took its clock and shape and fitted only its size to the 17 split velocities.
 
@@ -299,9 +301,9 @@ The pair swings by 6.8 km/s. A dark third star would give 5.3 km/s, so the third
 | Angle between the orbits | about 2 degrees | not known |
 | Pair's eccentricity in 2022 | 0.193 | 0.181 |
 
-The eclipse times have a chi2 of 17 with this model and 8982 with a steady clock. The masses here are true masses, because the model includes the tilt.
+The eclipse times have a chi2 of 12 with this model and 8997 with a steady clock. The masses here are true masses, because the model includes the tilt.
 
-**The orbits are nearly flat to each other.** The best angle is 2.3 degrees. A second solution at 5.7 degrees is worse by 16 in chi2, so it is unlikely but not ruled out. A third star going round backwards gives 876 against 61. Tilts near 90 degrees give 830 or more.
+**The orbits are nearly flat to each other.** The best angle is 2.2 degrees. A second solution at 5.7 degrees is worse by 13 in chi2, so it is unlikely but not ruled out. A third star going round backwards gives 920 against 58. Tilts near 90 degrees give 824 or more.
 
 ## Blind forecast
 
@@ -309,13 +311,14 @@ We refitted the model with TESS data up to 2021 only. Then we compared it with t
 
 | | Seen, minutes | Predicted, minutes |
 |---|---|---|
-| Sector 65, main | +5.4 | +2.0 ± 1.5 |
-| Sector 65, second | -30.1 | -32.3 ± 1.8 |
-| Sector 67, main | +1.3 | -2.8 ± 1.9 |
-| Sector 93, main | +8.3 | +4.4 ± 2.1 |
-| Sector 94, second | -42.4 | -44.5 ± 2.7 |
+| Sector 65, main | +5.6 | +1.4 ± 1.9 |
+| Sector 65, second | -29.9 | -32.9 ± 1.9 |
+| Sector 67, main | +1.3 | -3.4 ± 2.3 |
+| Sector 93, main | +8.7 | +3.8 ± 2.4 |
+| Sector 94, main | +8.0 | +2.9 ± 2.5 |
+| Sector 94, second | -42.4 | -45.0 ± 2.8 |
 
-All 13 agree within 4.4 minutes. They are all a little late, by 1 to 2.5 times the error, because the errors of one fit move together. The forecast was made after we had seen the data, but the fit did not use them.
+All 13 agree within 5.1 minutes. They are all late, by 0.9 to 2.2 times the error, because the errors of one fit move together. The forecast was made after we had seen the data, but the fit did not use them.
 
 ## Other controls
 
@@ -349,11 +352,25 @@ For all three stars, visits with `is_reordered` set to false list the two stars 
 
 | Clock time | Eclipse | Predicted shift, minutes |
 |---|---|---|
-| 2027-02-07 14:37 | second (2% deep) | -31.8 ± 0.6 |
-| 2027-02-15 13:39 | main (10% deep) | -0.8 ± 0.9 |
-| 2027-07-14 10:49 | second | -38.8 ± 0.7 |
-| 2027-07-22 09:51 | main | +3.9 ± 1.2 |
-| 2027-12-06 15:32 | main | +8.1 ± 1.2 |
-| 2027-12-18 07:01 | second | -49.8 ± 1.0 |
+| 2027-02-07 14:37 | second (2% deep) | -31.4 ± 0.8 |
+| 2027-02-15 13:39 | main (10% deep) | -0.8 ± 0.7 |
+| 2027-07-14 10:49 | second | -38.2 ± 1.0 |
+| 2027-07-22 09:51 | main | +4.0 ± 1.0 |
+| 2027-12-06 15:32 | main | +8.3 ± 1.0 |
+| 2027-12-18 07:01 | second | -49.2 ± 1.3 |
 
-The biggest test comes later. Between April 2028 and March 2029, when the third star passes closest, the main eclipse should move from 9 minutes late to 16 minutes early. The star is at declination -84, so it needs a southern telescope or TESS.
+The biggest test comes later. Between April 2028 and March 2029, when the third star passes closest, the main eclipse should move from 10 minutes late to 16 minutes early. The star is at declination -84, so it needs a southern telescope or TESS.
+
+## Correction, 28 December 2026
+
+Times in TESScut images are corrected for light travel to the centre of the camera chip, not to the star. We found this after publishing. The error is up to 0.35 minutes here and differs by sector. We corrected the times, refitted the model, and updated the numbers above.
+
+| | First version | Corrected |
+|---|---|---|
+| Chi2 of the 26 eclipse times | 17.0 | 12.1 |
+| Chi2 of the whole model | 61.4 | 58.5 |
+| Largest miss of the blind forecast, minutes | 4.4 | 5.1 |
+
+The masses do not change. The blind forecast is slightly worse: all 13 eclipses still agree with it, but all come late by 0.9 to 2.2 times the error. We did not repeat the fake-data and forced-mass controls. They used the first times.
+
+The correction is in `bary.py`, and the attached times are the corrected ones. The test that proved the error is in our follow-up on TIC 33065877 (`two-more-gaia-dr4-sb2-tess-eclipsers`).

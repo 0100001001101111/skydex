@@ -51,6 +51,8 @@ reproduce:
       label: "Forecast"
     - path: findings/followups/two-gaia-dr4-sb2-tess-eclipsers/code/tic-141819874-third-star-weighed/forecast.txt
       label: "Eclipse forecast to 2030"
+    - path: findings/followups/two-gaia-dr4-sb2-tess-eclipsers/code/tic-141819874-third-star-weighed/bary.py
+      label: "Light-travel correction for the star itself"
   data_inputs: "Gaia DR4 epoch RVS spectra and velocities, Gaia DR4 two-body orbits, TESS full-frame images of sectors 16, 22, 23 and 49, Gaia DR3 for the neighbour"
 plot:
   mode: scatter
@@ -141,11 +143,11 @@ evidence:
   - label: "Mass of the third star, from spectra"
     value: "0.75 +- 0.03 Suns"
   - label: "Mass of the third star, from eclipse times"
-    value: "0.76 +- 0.03 Suns"
+    value: "0.70 +- 0.03 Suns"
   - label: "Swing of the pair in Gaia velocities"
     value: "248.3 +- 0.8 days (Gaia positions: 249.4 +- 0.2)"
   - label: "44 eclipse times: steady clock, then three stars"
-    value: "chi2 1330, then 37"
+    value: "chi2 1162, then 32"
   - label: "Third star in the spectra"
     value: "fit better by 228 (18 fakes without one: 20 to 73)"
   - label: "Neighbour at 1.87 arcsec"
@@ -164,7 +166,7 @@ The entry found that TIC 141819874 eclipses, and suspected a third star. It gave
 |---|---|---|---|
 | Entry, from Gaia's pair orbit | 0.93 ± 0.04 | 0.74 ± 0.05 | not given |
 | Raw spectra, both orbits together | 0.98 ± 0.02 | 0.98 ± 0.02 | 0.75 ± 0.03 |
-| Eclipse times only, pair masses fixed | | | 0.76 ± 0.03 |
+| Eclipse times only, pair masses fixed | | | 0.70 ± 0.03 |
 
 The two eclipsing stars are near twins. That fits their equal eclipse depths, which masses of 0.93 and 0.74 would not. The pair masses are minimum values. With a tilt near 84 degrees, estimated from the eclipse depths, the true ones are about 1.6% higher.
 
@@ -172,9 +174,9 @@ The two eclipsing stars are near twins. That fits their equal eclipse depths, wh
 
 | Model for the 44 eclipse times | chi2 |
 |---|---|
-| Steady clock | 1330 |
-| Add the light delay only (± 2.5 min) | 557 |
-| Add the pull of the third star as well | 37 |
+| Steady clock | 1162 |
+| Add the light delay only (± 2.5 min) | 453 |
+| Add the pull of the third star as well | 32 |
 
 So the 7-minute wander has two parts: light has a changing distance to travel, and the third star's pull changes the pair's period during each outer orbit. The wander also changes the gap between the two eclipses.
 
@@ -196,8 +198,8 @@ In 7 of the 19 split visits the two stars are listed in the opposite order. All 
 - **Wrong outer orbit.** Outer periods off by 10 to 25%, or a shifted outer clock, are worse by 92 to 270 for the spectra.
 - **Halves.** Each half of the spectra wants the third star on its own (184 and 204), but the masses of star 3 from halves are loose (0.6 and 0.9).
 - **Fake spectra.** Twenty sets with known masses return them within 0.02 Suns. The scatter gives our error bars. Eighteen sets with no third star improve by only 20 to 73 when one is added.
-- **Eclipse times with a wrong outer orbit.** Shifting the outer clock by one twelfth or more gives chi2 382 to 9032. Changing its period by 5% or 10% gives 916 or more. Turning its direction around gives 799.
-- **Eclipse times with a wrong mass.** 0.5 Suns gives 140 and 1.0 Suns gives 99.
+- **Eclipse times with a wrong outer orbit.** Shifting the outer clock by one twelfth or more gives chi2 393 to 8577. Changing its period by 5% or 10% gives 919 or more. Turning its direction around gives 670.
+- **Eclipse times with a wrong mass.** 0.5 Suns gives 92 and 1.0 Suns gives 136.
 - **Step size.** Halving the step moves eclipse times by less than 0.2 seconds.
 
 ## Limits
@@ -205,7 +207,7 @@ In 7 of the 19 split visits the two stars are listed in the opposite order. All 
 - Gaia's split velocities give a pair swing of 17.1 ± 0.7 km/s. The raw spectra give 13.6 ± 0.4. The spectra value agrees with the other masses; the split velocities are probably bent by the third star's lines, which Gaia did not model.
 - The same velocities, with the outer orbit left free, prefer an eccentricity of 0.12 ± 0.05. Gaia's positions give 0.29 ± 0.02.
 - The spectra fit gives all three stars the same line pattern. The third star is cooler, so its light share is approximate. The fakes return this share too high by 0.03.
-- The mass from the eclipse times uses the pair masses from the spectra and holds the outer orbit fixed. If the outer orbit may move within Gaia's errors, the good solutions give 0.79 to 0.85 Suns.
+- The mass from the eclipse times uses the pair masses from the spectra and holds the outer orbit fixed. If the outer orbit may move within Gaia's errors, the good solutions give 0.72 to 0.80 Suns.
 - The depth test assumes that TESS depths compare between sectors to 1.5%. With 3% the limits are about 1 degree looser.
 - TESS sector 76 did not help. The star falls just off the light-sensitive part of the camera, so there are no usable data.
 
@@ -215,12 +217,28 @@ In 7 of the 19 split visits the two stars are listed in the opposite order. All 
 
 | Eclipse on the steady clock (barycentric) | Predicted shift |
 |---|---|
-| 2027-01-26 17:22 | 2.0 to 2.5 min early |
-| 2027-03-29 16:46 | 9.4 to 9.7 min early |
-| 2027-05-30 16:09 | 15.8 to 16.8 min early |
-| 2027-07-31 15:33 | 10.1 to 12.4 min early |
-| 2027-10-01 14:56 | 2.3 to 2.9 min early |
+| 2027-01-26 17:22 | 2.0 to 2.4 min early |
+| 2027-03-29 16:46 | 8.8 to 9.2 min early |
+| 2027-05-30 16:09 | 15.0 to 15.9 min early |
+| 2027-07-31 15:33 | 9.9 to 11.8 min early |
+| 2027-10-01 14:56 | 2.3 to 2.8 min early |
 
-A 14-minute change in four months is within reach of small telescopes. The file `forecast.txt` goes on to 2030.
+A 13-minute change in four months is within reach of small telescopes. The file `forecast.txt` goes on to 2030.
 
 We did not test the entry's other star, TIC 310162648.
+
+## Correction, 28 December 2026
+
+Times in TESScut images are corrected for light travel to the centre of the camera chip, not to the star. We found this after publishing. The error is up to 0.65 minutes here and differs by sector. We corrected the times, repeated the fits, and updated the numbers above.
+
+| | First version | Corrected |
+|---|---|---|
+| Chi2, steady clock | 1330 | 1162 |
+| Chi2, light delay only | 557 | 453 |
+| Chi2, full three-star model | 37 | 32 |
+| Third mass from eclipse times, Suns | 0.76 ± 0.03 | 0.70 ± 0.03 |
+| Third mass if the outer orbit may move, Suns | 0.79 to 0.85 | 0.72 to 0.80 |
+
+The mass from the eclipse times is now 0.05 Suns below the one from the spectra (0.75 ± 0.03). They still agree within about 1.2 times the combined error. The forecasts for 2027 shift by up to 0.9 minutes.
+
+The correction is in `bary.py`, and the attached times are the corrected ones. The test that proved the error is in our follow-up on TIC 33065877 (`two-more-gaia-dr4-sb2-tess-eclipsers`).

@@ -1,4 +1,5 @@
 """Single eclipse times and depths of TIC 317250623, all 11 TESS sectors"""
+from bary import shift
 import glob,sys,numpy as np,pandas as pd
 from astropy.io import fits
 from astropy.wcs import WCS
@@ -6,7 +7,7 @@ from scipy.optimize import least_squares
 from multiprocessing import Pool
 P,T0,PH=19.6052115,2040.62808,.59401;RA,DE=122.992758,-84.232323
 def load(s,rad):
-    f=fits.open(glob.glob(f'tc/s{s}/*.fits')[0]);h=f[1].data;x,y=WCS(f[2].header).all_world2pix(RA,DE,0);t=np.array(h['TIME'],float);F=np.array(h['FLUX'],float);g=(h['QUALITY']==0)&np.isfinite(t)&np.isfinite(F).all((1,2));t,F=t[g],F[g];yy,xx=np.indices(F.shape[1:]);r=np.hypot(xx-x,yy-y);m=np.median(F,0);k=(r>3.5)&(m<np.percentile(m[r>3.5],35));return t,((F-np.median(F[:,k],1)[:,None,None])*np.clip(rad+.5-r,0,1)).sum((1,2)),(x,y,m.max())
+    f=fits.open(glob.glob(f'tc/s{s}/*.fits')[0]);h=f[1].data;x,y=WCS(f[2].header).all_world2pix(RA,DE,0);t=np.array(h['TIME'],float)+shift(f,RA,DE)[0];F=np.array(h['FLUX'],float);g=(h['QUALITY']==0)&np.isfinite(t)&np.isfinite(F).all((1,2));t,F=t[g],F[g];yy,xx=np.indices(F.shape[1:]);r=np.hypot(xx-x,yy-y);m=np.median(F,0);k=(r>3.5)&(m<np.percentile(m[r>3.5],35));return t,((F-np.median(F[:,k],1)[:,None,None])*np.clip(rad+.5-r,0,1)).sum((1,2)),(x,y,m.max())
 def sh(d,p,exp):
     z=0
     for u in(np.arange(5)-2)/5*exp:z=z+np.clip((p[1]-abs(d+u))/(p[1]*p[2]),0,1)/5

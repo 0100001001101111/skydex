@@ -1,11 +1,12 @@
 """Single eclipse times from TESS pixels with a shape built from all eclipses of the same kind. usage: times.py d|e"""
+from bary import shift
 import glob,sys,numpy as np,pandas as pd
 from astropy.io import fits
 from astropy.wcs import WCS
 from scipy.optimize import least_squares
 CF=dict(d=(12.3304462,3196.10163,.73114,50.91336,-76.156995,2.18,2.085),e=(8.1443231,3382.25149,.60181,219.400218,55.206727,1.2,1.225));KEY=sys.argv[1] if len(sys.argv)>1 and sys.argv[1] in CF else 'd';P,T0,PH,RA,DE,H1,H2=CF[KEY]
 def load(s,rad):
-    f=fits.open(glob.glob(f'tc{KEY}/s{s}/*.fits')[0]);h=f[1].data;x,y=WCS(f[2].header).all_world2pix(RA,DE,0);t=np.array(h['TIME'],float);F=np.array(h['FLUX'],float);g=(h['QUALITY']==0)&np.isfinite(t)&np.isfinite(F).all((1,2))
+    f=fits.open(glob.glob(f'tc{KEY}/s{s}/*.fits')[0]);h=f[1].data;x,y=WCS(f[2].header).all_world2pix(RA,DE,0);t=np.array(h['TIME'],float)+shift(f,RA,DE)[0];F=np.array(h['FLUX'],float);g=(h['QUALITY']==0)&np.isfinite(t)&np.isfinite(F).all((1,2))
     if g.sum()<100:return None
     t,F=t[g],F[g];yy,xx=np.indices(F.shape[1:]);r=np.hypot(xx-x,yy-y);m=np.median(F,0);k=(r>3)&(m<np.percentile(m[r>3],40));return t,((F-np.median(F[:,k],1)[:,None,None])*np.clip(rad+.5-r,0,1)).sum((1,2))
 def cuts(rad):

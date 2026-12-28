@@ -6,7 +6,8 @@ from sb2 import load
 L=ctypes.CDLL('./nk.so');Dp=NP(np.float64,flags='C');L.run.argtypes=[Dp,Dp]+[ctypes.c_double]*3+[Dp,ctypes.c_int,Dp,ctypes.c_int,Dp,ctypes.c_double,Dp];L.setk.argtypes=[ctypes.c_double];L.setk(9.3e-9)   # general relativity for the pair
 GG=2.959122082855911e-4;P,T0,PH=19.6052115,2040.62808,.59401;TR=2700.
 D=pd.read_csv('times.csv');D=D[(D.aperture==1.6)&(D.sector!=39)].reset_index(drop=True)
-for s_,m_,e_ in((93,-43.3,2.5),(94,-42.4,1.2)):k_=(D.sector==s_)&(D.which==2);D.loc[k_,['late_min','err_min']]=m_,e_;D.loc[k_,'inside']=.5   # partly covered: timed with a fixed shape (part.py), depth unused
+SH={93:0.302,94:-0.048}   # light-travel correction for the star itself
+for s_,m_,e_ in((93,-43.3+SH[93],2.5),(94,-42.4+SH[94],1.2)):k_=(D.sector==s_)&(D.which==2);D.loc[k_,['late_min','err_min']]=m_,e_;D.loc[k_,'inside']=.5   # partly covered: timed with a fixed shape (part.py), depth unused
 D['t']=T0+P*(D.n+np.where(D.which==2,PH,0))+D.late_min/1440
 tt=D.t.values;w1=(D.which==1).values;te=np.hypot(D.err_min.values,.35);dep=D.depth.values;de=np.hypot(D.ed.values,.008*dep);dok=(D.inside>.6).values
 t,v1,e1,v2,e2,ro,ts,vs,es=load('a');sw=ro==0;VA,EA,VB,EB=[np.where(sw,x,y) for x,y in((v2,v1),(e2,e1),(v1,v2),(e1,e2))]

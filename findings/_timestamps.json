@@ -5520,6 +5520,10 @@
       "at": "2026-12-26T17:24:18Z",
       "sha": "672aae5"
     },
+    "hdap-heidelberg-catalogue-timing-audit": {
+      "at": "2026-12-28T19:56:34Z",
+      "sha": "831b6e5"
+    },
     "heavy-fast-spinners": {
       "at": "2026-12-22T21:39:25Z",
       "sha": "e4968ee"
@@ -23459,7 +23463,8 @@
     "4879": "/hd-162635#followup-orbit-real-period-open",
     "4880": "/gaia-dr4-vari-unsupervised-three-roap-stars",
     "4881": "/retaruke-stream-nw-extension-6d-turranburra",
-    "4882": "/tic-93546001-eclipse-source#followup-two-near-twins-and-a-third-star"
+    "4882": "/tic-93546001-eclipse-source#followup-two-near-twins-and-a-third-star",
+    "4883": "/hdap-heidelberg-catalogue-timing-audit"
   },
   "verifications": {
     "jws059": [

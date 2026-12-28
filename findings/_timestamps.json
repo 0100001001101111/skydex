@@ -14362,6 +14362,10 @@
       "at": "2026-12-11T06:52:31Z",
       "sha": "fca7e1a"
     },
+    "grb-230309a-tess-optical/grb-230309a-flare-templates": {
+      "at": "2026-12-28T01:47:46Z",
+      "sha": "e7d2430"
+    },
     "grb-251115a-251214b-lensed/bloom-dimmed-gbm-false-match-rate": {
       "at": "2026-12-12T08:28:34Z",
       "sha": "fe64814"
@@ -14641,6 +14645,10 @@
     "jmrd-jovian-moons-2001-2026/jmrd241-jcc8sep": {
       "at": "2026-12-25T21:22:03Z",
       "sha": "49f0524"
+    },
+    "jpb25-webb-three-visit-distance/jpb25-published-astrometry": {
+      "at": "2026-12-28T01:47:46Z",
+      "sha": "e7d2430"
     },
     "jupiter-itf-2011-2026/as09c2b-cfht-decam": {
       "at": "2026-12-22T17:26:37Z",
@@ -15170,6 +15178,10 @@
       "at": "2026-12-27T21:50:23Z",
       "sha": "bf9c5ad"
     },
+    "roman-1400-xmm-lss-tnos/vg39-decam-predictions": {
+      "at": "2026-12-28T01:47:46Z",
+      "sha": "e7d2430"
+    },
     "roman-carina-orion-trapezium-quadruple-search-null/all-public-roman-fields": {
       "at": "2026-12-12T21:09:43Z",
       "sha": "2282d01"
@@ -15469,6 +15481,10 @@
     "rubin-x05-com1-edfs-b66-retrograde-polar-comet/decam-precovery-2025": {
       "at": "2026-12-27T21:43:16Z",
       "sha": "d4ebf26"
+    },
+    "s44-01-decam-webb-tno/s44-01-four-decam-nights": {
+      "at": "2026-12-28T01:47:46Z",
+      "sha": "e7d2430"
     },
     "sadie-bd01-254/gaia-velocities-confirm-binary": {
       "at": "2026-12-25T06:58:02Z",
@@ -17088,6 +17104,10 @@
     "gct0098/decam-precovery-2014-2019": [
       "findings/followups/gct0098/assets/decam-precovery-2014-2019/gct0098_precovery.png"
     ],
+    "grb-230309a-tess-optical/grb-230309a-flare-templates": [
+      "findings/followups/grb-230309a-tess-optical/assets/grb-230309a-flare-templates/aperture.webp",
+      "findings/followups/grb-230309a-tess-optical/assets/grb-230309a-flare-templates/fits.webp"
+    ],
     "grb-251115a-251214b-lensed/gbm-delay-recovery": [
       "findings/followups/grb-251115a-251214b-lensed/assets/gbm-delay-recovery/gbm_delay.webp"
     ],
@@ -17161,6 +17181,10 @@
     ],
     "j1812-1926-decade-opaque-occultation/mid-infrared-fade-and-2011-dip": [
       "findings/followups/j1812-1926-decade-opaque-occultation/assets/mid-infrared-fade-and-2011-dip/figure.webp"
+    ],
+    "jpb25-webb-three-visit-distance/jpb25-published-astrometry": [
+      "findings/followups/jpb25-webb-three-visit-distance/assets/jpb25-published-astrometry/motion.webp",
+      "findings/followups/jpb25-webb-three-visit-distance/assets/jpb25-published-astrometry/rates.webp"
     ],
     "jupiter-itf-2011-2026/as09c2b-cfht-decam": [
       "findings/followups/jupiter-itf-2011-2026/assets/as09c2b-cfht-decam/case-k.png",
@@ -17522,6 +17546,10 @@
       "findings/followups/roman-1400-xmm-lss-tnos/assets/vg39-4391-day-arc/paired.webp",
       "findings/followups/roman-1400-xmm-lss-tnos/assets/vg39-4391-day-arc/roman.webp"
     ],
+    "roman-1400-xmm-lss-tnos/vg39-decam-predictions": [
+      "findings/followups/roman-1400-xmm-lss-tnos/assets/vg39-decam-predictions/coadd.jpg",
+      "findings/followups/roman-1400-xmm-lss-tnos/assets/vg39-decam-predictions/stationary.jpg"
+    ],
     "roman-carina-orion-trapezium-quadruple-search-null/all-public-roman-fields": [
       "findings/followups/roman-carina-orion-trapezium-quadruple-search-null/assets/all-public-roman-fields/real_vs_controls.webp"
     ],
@@ -17623,6 +17651,10 @@
     ],
     "rubin-x05-com1-edfs-b66-retrograde-polar-comet/decam-precovery-2025": [
       "findings/followups/rubin-x05-com1-edfs-b66-retrograde-polar-comet/assets/decam-precovery-2025/decam.webp"
+    ],
+    "s44-01-decam-webb-tno/s44-01-four-decam-nights": [
+      "findings/followups/s44-01-decam-webb-tno/assets/s44-01-four-decam-nights/june20.webp",
+      "findings/followups/s44-01-decam-webb-tno/assets/s44-01-four-decam-nights/test.webp"
     ],
     "sdss-dr20-compact-binaries-vlass41-racs-radio-transients/j1532-5426-star-type": [
       "findings/followups/sdss-dr20-compact-binaries-vlass41-racs-radio-transients/assets/j1532-5426-star-type/figure.webp"
@@ -22087,7 +22119,8 @@
     "4558": "/k-dwarf-one-off-infrared-burst-2016",
     "4559": "/perpignan-eclipse-forecasts",
     "4560": "/hd-22877-almost-no-hydrogen",
-    "4561": "/v-sagittae-2083-merger-orbit-test"
+    "4561": "/v-sagittae-2083-merger-orbit-test",
+    "4562": "/grb-230309a-tess-optical#followup-grb-230309a-flare-templates"
   },
   "verifications": {
     "jws059": [

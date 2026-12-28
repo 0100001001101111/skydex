@@ -14814,6 +14814,10 @@
       "at": "2026-12-23T22:28:20Z",
       "sha": "297378b"
     },
+    "magnetic-white-dwarf-lines-between-exposures/j1637-1905-light-cycle": {
+      "at": "2026-12-28T03:36:17Z",
+      "sha": "adfc4ca"
+    },
     "majipoor-tic165413845-tyc1979-dr4-eccentric-eb/ztf-clock-and-metal-poor-star": {
       "at": "2026-12-25T07:55:58Z",
       "sha": "ca74487"
@@ -17352,6 +17356,9 @@
     ],
     "macs0416-system6/two-phase-class-fit": [
       "findings/followups/macs0416-system6/assets/two-phase-class-fit/figure.webp"
+    ],
+    "magnetic-white-dwarf-lines-between-exposures/j1637-1905-light-cycle": [
+      "findings/followups/magnetic-white-dwarf-lines-between-exposures/assets/j1637-1905-light-cycle/j1637.webp"
     ],
     "makemake-methane-recurrence/makemake-branch-test": [
       "findings/followups/makemake-methane-recurrence/assets/makemake-branch-test/models.webp",
@@ -22285,7 +22292,8 @@
     "4597": "/dso0242-outer-belt-low-tilt-tno-2004-2025",
     "4598": "/dso0286-very-distant-tno-2014-2015",
     "4599": "/glow-before-ordinary-supernovae",
-    "4600": "/francis-1"
+    "4600": "/francis-1",
+    "4601": "/magnetic-white-dwarf-lines-between-exposures#followup-j1637-1905-light-cycle"
   },
   "verifications": {
     "jws059": [

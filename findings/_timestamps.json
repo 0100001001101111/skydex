@@ -5864,6 +5864,10 @@
       "at": "2026-12-27T05:06:38Z",
       "sha": "fbc36c7"
     },
+    "j1642-alternating-minima": {
+      "at": "2026-12-28T15:55:58Z",
+      "sha": "cdacadc"
+    },
     "j165552-tidal-disruption-candidate-hendrik": {
       "at": "2026-12-25T08:51:25Z",
       "sha": "94c20cf"
@@ -23155,7 +23159,8 @@
     "4785": "/decam-archive-32-tnos-landi",
     "4786": "/cb54-herbig-haro-candidate-j070427-162137",
     "4787": "/gaia-dr4-four-faint-non-nss-ellipsoidal-compact-companions#followup-two-companions-are-sun-like-stars",
-    "4788": "/tic-377153067-two-planets"
+    "4788": "/tic-377153067-two-planets",
+    "4789": "/j1642-alternating-minima"
   },
   "verifications": {
     "jws059": [

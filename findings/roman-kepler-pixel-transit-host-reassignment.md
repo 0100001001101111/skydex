@@ -19,12 +19,11 @@ viewer: figure
 images:
   cutouts:
   - src: "findings/assets/roman-kepler-pixel-transit-host-reassignment/preview-stamp.webp"
-    label: "First panel: 5 COMPANION_SECURE reassignments (K04705.01, K01546.01, K01884.02, K02695.01, K02141.01) plus Kepler-926 b and Kepler-1040 b"
+    label: "K04705.01 in Roman F146, 6 arcsec across"
     crosshair: false
   figure: "findings/assets/roman-kepler-pixel-transit-host-reassignment/figure.webp"
   figure_caption: "Roman F146 6\" cutouts, Kepler Q1-Q17 OOT/diff stamps, and 4-roll centroids for 5 secure host reassignments, Kepler-926 b, and Kepler-1040 b."
   crosshair: false
-  scale_label: "6\"x6\" Roman F146 stamps (N up, E left), Kepler 4\"/px TPFs, and 4-roll sky centroid diagrams"
 coords: null
 identifiers:
   - "KIC 5642688"

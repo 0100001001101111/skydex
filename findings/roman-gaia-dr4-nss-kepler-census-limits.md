@@ -26,7 +26,7 @@ viewer: figure
 images:
   cutouts:
   - src: "findings/assets/roman-gaia-dr4-nss-kepler-census-limits/preview-stamp.webp"
-    label: "First panel of the author's image grid"
+    label: "Gaia 2079745764574414720 in Roman F146, saturated"
     crosshair: false
   - src: "findings/assets/roman-gaia-dr4-nss-kepler-census-limits/sid2101999467601526016_NSS2.png"
   figure: "findings/assets/roman-gaia-dr4-nss-kepler-census-limits/sid2079745764574414720_NSS2.png"

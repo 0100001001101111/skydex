@@ -24,7 +24,7 @@ data:
 images:
   cutouts:
   - src: "findings/assets/roman-gaia-dr4-spec-search-1043/preview-stamp.webp"
-    label: "First panel of the author's image grid"
+    label: "Matched source at z = 0.87 in Roman F158"
     crosshair: false
   figure: "findings/assets/roman-gaia-dr4-spec-search-1043/fig_main.png"
   figure_caption: "Left: Roman parent to DR4 spec matches within 1 arcsec by class, real against plus-60-arcsec shifted controls in Dec and RA. Right: DR4 qso_candidates redshift against Roman F158 magnitude for matched QSO rows, stars mark pixel-passed novelty cross-ids."

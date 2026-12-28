@@ -14,7 +14,7 @@ viewer: sky-cutout
 images:
   cutouts:
   - src: "findings/assets/roman-gaia-dr4-microlensing-deblend/preview-stamp.webp"
-    label: "First panel: Fig 1: Resolved companions (ML 4056595275445752192, Gaia19dsl) & saturation veto"
+    label: "ML 4056595275445752192 in Roman F158, a pair 285 mas apart"
     crosshair: false
   fov_arcsec: 0.935
   survey: "Roman WFI"

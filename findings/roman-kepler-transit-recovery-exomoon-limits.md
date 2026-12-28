@@ -28,12 +28,11 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/roman-kepler-transit-recovery-exomoon-limits/preview-stamp.webp"
-    label: "First panel: KOI-217 b Roman F213 (2.13 um) transit recovery, OOT controls, and L2 wfi07 pixel cutouts"
+    label: "KOI-217 in Roman F213 during transit, 2.3 arcsec across"
     crosshair: false
   fov_arcsec: 4.5
   survey: "Roman WFI F213"
   blink_surveys: []
-  scale_label: "2.3 arcsec per stamp"
   figure: "findings/assets/roman-kepler-transit-recovery-exomoon-limits/cool_giants_exomoon_limits.webp"
   figure_caption: "Channel B 30 Kepler cool giants inside Roman footprints: real vs empirical control Hill-sphere dip S/N and per-planet physical exomoon radius/mass limits"
 coords:

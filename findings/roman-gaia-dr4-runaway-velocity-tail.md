@@ -26,7 +26,7 @@ viewer: figure
 images:
   cutouts:
   - src: "findings/assets/roman-gaia-dr4-runaway-velocity-tail/preview-stamp.webp"
-    label: "First panel of the author's image grid"
+    label: "Program 1084 source 5379 in Roman F158"
     crosshair: false
   - src: "findings/assets/roman-gaia-dr4-runaway-velocity-tail/stamp-1049-104752.png"
     caption: "1049 rid 104752 (vtan 346 km/s, robust): centred PSF at the cross in F158."

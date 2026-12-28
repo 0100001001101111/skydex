@@ -25,7 +25,7 @@ viewer: figure
 images:
   cutouts:
   - src: "findings/assets/roman-gaia-dr4-ultracool-candidates-deep-fields/preview-stamp.webp"
-    label: "First panel of the author's image grid"
+    label: "Program 1062 source 174887 in Roman F158"
     crosshair: false
   figure: "findings/assets/roman-gaia-dr4-ultracool-candidates-deep-fields/fig_counts.png"
   figure_caption: "Real vs mean shifted +-60 arcsec control (0 in all fields) and broad shuffle medians per field. 1049/1062 real exceeds shuffles; 1084 real 3 is below shuffle medians 7 and 11, so 1084 is tentative only. fig_colour_plane.png in the asset bundle shows BP-RP vs Roman red colour with passers circled."

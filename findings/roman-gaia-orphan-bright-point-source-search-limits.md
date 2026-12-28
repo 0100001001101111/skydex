@@ -26,7 +26,7 @@ viewer: figure
 images:
   cutouts:
   - src: "findings/assets/roman-gaia-orphan-bright-point-source-search-limits/preview-stamp.webp"
-    label: "First panel of the author's image grid"
+    label: "COSMOS source 101693 in Roman F158"
     crosshair: false
   figure: "findings/assets/roman-gaia-orphan-bright-point-source-search-limits/real-red-star-1049.png"
   figure_caption: "Pixel-verified real star among the orphans: COSMOS rid 101693 in F158 and F062, two visits each."

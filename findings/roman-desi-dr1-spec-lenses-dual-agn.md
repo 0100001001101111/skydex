@@ -14,7 +14,7 @@ viewer: figure
 images:
   cutouts:
   - src: "findings/assets/roman-desi-dr1-spec-lenses-dual-agn/preview-stamp.webp"
-    label: "First panel: Channel 1 Gallery: Blind positive control SDSS J100201.50+020329.4 (Row 1, z = 2.011, sep = 0.81\", lens galaxy AB = 19.76, Delta chi^2 = 5,791) alongside three novel Program 1012 DESI QSO multi-core systems with their Roman L2 empirical-PSF residuals and real DESI DR1 1D spectra: J174924.1+650357 (z = 0.8982, sep = 1.18\", |Delta(F106-F158)| = 0.04 mag), J180118.6+654305 (z = 2.1386, sep = 0.95\", Delta chi^2_lens = 698), and J180144.6+654034 (z = 1.7665, sep = 0.88\", 2-PSF preferred over 1-PSF+Sersic by Delta chi^2 = +127)."
+    label: "J162107.2+554114 in Roman F158, images A and B marked"
     crosshair: false
   figure: "findings/assets/roman-desi-dr1-spec-lenses-dual-agn/fig1_flagship_lensed_qso_8band.webp"
   figure_caption: "Flagship discovery DESI-Roman J162107.2+554114 (DESI TARGETID 39633332836764409, Roman Program 1009, z_spec = 1.6656 +/- 0.0004): Top row shows 6\" x 6\" Roman L2 cutouts in F062, F106, and F158 plus same-exposure empirical stellar PSF residuals (2-PSF residual cleanly reveals the red foreground lens galaxy G at Delta chi^2 = 604, AB = 20.82, Re = 0.52\"; 2-PSF+Sersic residual is clean to noise). Bottom left shows the 8-band Roman SED (0.62-2.13 um): QSO images A and B are flat and achromatic across all 8 bands while lens galaxy G drops out below 1.06 um and rises steeply across F146-F213 (Delta chi^2 = 359-934). Bottom right shows the real DESI DR1 optical spectrum with C IV, C III], and Mg II broad emission lines at z = 1.6656 (Delta chi^2_DESI = 2,700)."

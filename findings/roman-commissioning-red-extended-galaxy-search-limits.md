@@ -13,13 +13,12 @@ viewer: figure
 images:
   cutouts:
   - src: "findings/assets/roman-commissioning-red-extended-galaxy-search-limits/preview-stamp.webp"
-    label: "First panel: Program 1062 tentative passer RA 59.031507, Dec -49.199719: Roman L3 F158 coadd cutout, 12 arcsec across, red cross at catalogue position, circles at 0.2, 0.4 and 1.0 arcsec aperture radii"
+    label: "Program 1062 candidate in Roman F158, 12 arcsec across"
     crosshair: false
   crosshair: false
   fov_arcsec: 12.1
   survey: "auto"
   blink_surveys: []
-  scale_label: "12 arcsec across (passer cutouts)"
   figure: "findings/assets/roman-commissioning-red-extended-galaxy-search-limits/colour_colour.webp"
   figure_caption: "Programs 1062 and 1084 colour-colour density with frozen thresholds (dashed) and redextended passers (red crosses)"
 coords:

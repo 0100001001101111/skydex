@@ -26,7 +26,7 @@ viewer: figure
 images:
   cutouts:
   - src: "findings/assets/roman-gaia-dr4-high-pm-sources-and-anomaly-search/preview-stamp.webp"
-    label: "First panel of the author's image grid"
+    label: "COSMOS source 108323 in Roman F158, saturated core"
     crosshair: false
   - src: "findings/assets/roman-gaia-dr4-high-pm-sources-and-anomaly-search/stamp-1084-8227.png"
     caption: "PFAC rid 8227 (F158 14.24, single visit) in its F158 visit coadd: centred saturated stellar PSF. DR4 PM 187 mas/yr, parallax 16.29 mas (S/N 496). The source is 28.9 arcsec from the nearest known latent-image sky position."

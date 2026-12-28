@@ -14,7 +14,7 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/roman-gaia-dr4-exoplanet-companion-imaging/preview-stamp.webp"
-    label: "First panel: North-up, East-left Roman WFI direct-imaging and empirical single-star PSF-subtraction gallery (Raw asinh, PSF residual, Azimuthal-MAD S/N map) for: (top) newly resolved faint companion candidate around nearby M-dwarf Gaia-ASOI-03106 (d = 63.1 pc, F146 2/2 exposures, PASS_CLEAN, rho = 2.234 arcsec, Delta F146 = 5.16 mag, S/N = 10.5); (middle) 5-filter neighbor at rho = 2.415 arcsec plus crowded Bulge neighbors around Gaia-ASOI-00486 (F184, d = 166 pc); and (bottom) Gaia-ASOI-02869 demonstrating empirical PSF-subtraction suppression (< 5 sigma) of an L4 diffraction-spike knot at rho = 1.23 arcsec."
+    label: "Gaia-ASOI-03106 in Roman F146, with the companion circled"
     crosshair: false
   figure: "findings/assets/roman-gaia-dr4-exoplanet-companion-imaging/fig1_contrast_curves.webp"
   figure_caption: "Left: Empirical 5-sigma (50%-completeness) synthetic-injection contrast curves (Delta mag vs separation 0.15-3.0 arcsec) measured on unsaturated Gaia DR4 single stars (RUWE < 1.1) across Roman WFI F146, F213, F184, and F158, with Gaia's 0.7-2.0 arcsec blend window shaded and our pixel-confirmed newly resolved Gaia-ASOI companion candidates and blind WDS Kepler recoveries overlaid. Right: Blind positive-control validation on 15 known Gaia DR4 close visual binaries on the same Roman detectors showing 15/15 (100%) blind recovery with median separation error |Delta rho| = 0.047 arcsec (0.43 px)."

@@ -13,13 +13,12 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/roman-commissioning-ring-galaxy-search-limits/preview-stamp.webp"
-    label: "First panel: RG-1084-04 (program 1084, frozen top-15): the sole ring-clear case - centred round core inside a faint diffuse outer ring with a gap, in F158 and F106"
+    label: "RG-1084-04 in Roman F158, 9.96 arcsec across"
     crosshair: false
   crosshair: false
   fov_arcsec: 9.96
   survey: "auto"
   blink_surveys: []
-  scale_label: "9.96 arcsec across (181 pixels at 0.055 arcsec); asinh panels left/centre, linear F158 right"
   figure: "findings/assets/roman-commissioning-ring-galaxy-search-limits/rg-1084-04.webp"
   figure_caption: "RG-1084-04 (program 1084, frozen top-15): the sole ring-clear case - centred round core inside a faint diffuse outer ring with a gap, in F158 and F106"
 coords:

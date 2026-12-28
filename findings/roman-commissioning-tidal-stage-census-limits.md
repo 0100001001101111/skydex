@@ -13,7 +13,7 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/roman-commissioning-tidal-stage-census-limits/preview-stamp.webp"
-    label: "First panel: TS-1049-07 (MM-1049-07, program 1049, final stage S2); highlighted late-stage system, already in the PR741 inspected-sample table"
+    label: "TS-1049-07 in Roman F158"
     crosshair: false
   fov_arcsec: 9.96
   scale_label: "9.96 arcsec across (181 pixels at 0.055 arcsec)"

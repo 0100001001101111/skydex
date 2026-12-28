@@ -26,7 +26,7 @@ viewer: figure
 images:
   cutouts:
   - src: "findings/assets/roman-deep-fields-gaia-dr4-new-match-search-limits/preview-stamp.webp"
-    label: "First panel of the author's image grid"
+    label: "COSMOS source 89851 in Roman F158"
     crosshair: false
   figure: "findings/assets/roman-deep-fields-gaia-dr4-new-match-search-limits/blended-pair-1084.png"
   figure_caption: "The sole parallax-supported case is a blended 1 arcsec pair (PFAC rid 5576 cross on the faint component), not an isolated nearby star."

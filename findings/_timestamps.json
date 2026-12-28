@@ -4960,6 +4960,10 @@
       "at": "2026-12-13T08:23:16Z",
       "sha": "de8fac0"
     },
+    "glow-before-ordinary-supernovae": {
+      "at": "2026-12-28T03:21:51Z",
+      "sha": "b519579"
+    },
     "gqrq1jp-decam-link": {
       "at": "2026-12-23T17:51:19Z",
       "sha": "e143410"
@@ -22279,7 +22283,8 @@
     "4595": "/dso0233-very-steep-kuiper-belt-tno-2017-2021",
     "4596": "/dso0235-polar-orbit-tno-2013-2022",
     "4597": "/dso0242-outer-belt-low-tilt-tno-2004-2025",
-    "4598": "/dso0286-very-distant-tno-2014-2015"
+    "4598": "/dso0286-very-distant-tno-2014-2015",
+    "4599": "/glow-before-ordinary-supernovae"
   },
   "verifications": {
     "jws059": [

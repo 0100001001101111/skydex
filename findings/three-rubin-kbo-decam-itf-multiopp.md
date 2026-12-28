@@ -36,11 +36,11 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/three-rubin-kbo-decam-itf-multiopp/preview-stamp.webp"
-    label: "First panel: Two-opposition raw DECam (W84) recoveries and blank DR10 references for all three worlds (N-up, E-left)"
+    label: "2026 HY20 in DECam g, 2019-03-01, S/N 6.3"
     crosshair: false
   crosshair: false
   fov_arcsec: 16
-  scale_label: "16″ × 16″ per panel (North up, East left)"
+  scale_label: "16″ × 16″, north up, east left"
   figure: "findings/assets/three-rubin-kbo-decam-itf-multiopp/discovery_plate_3tnos.webp"
   figure_caption: "Two-opposition raw DECam (W84) recoveries and blank DR10 references for all three worlds (N-up, E-left)"
 summary_rows:

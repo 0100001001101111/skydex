@@ -31,7 +31,6 @@ images:
   blink_surveys:
   - "legacy"
   - "unwise"
-  scale_label: "90\" AllWISE / 33.5\" Legacy DR10"
 
 coords:
   ra_deg: 198.412502

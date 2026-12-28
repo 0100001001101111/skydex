@@ -24,7 +24,7 @@ images:
   - src: "findings/assets/tic-178938417-eclipse-spacing/tic.webp"
     label: "TIC 178938417 · Legacy Surveys DR10 grz · 7.08′"
   fov_arcsec: 425
-  scale_label: "1′"
+  scale_label: "2′"
   figure: "findings/assets/tic-178938417-eclipse-spacing/eclipse-timing.webp"
   figure_caption: "Align the broad eclipses and the narrow dip arrives 23.66 minutes later in 2026 than in 2020. The dots show all 17 measured pairs."
 coords:

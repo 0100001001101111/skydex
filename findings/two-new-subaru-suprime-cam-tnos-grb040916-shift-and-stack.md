@@ -29,7 +29,7 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/two-new-subaru-suprime-cam-tnos-grb040916-shift-and-stack/preview-stamp.webp"
-    label: "First panel: Subaru J230220-053130 (GRB04A): 3-night, 8-epoch V_J+R_c+i' cutouts and blank off-epoch references, Gaia DR3 DE441 O-C residuals (48.9 mas free / 53.4 mas bound), and 3-filter PS1 DR2 / Tonry+2012 photometry"
+    label: "J230220-053130 in Subaru R, first night, S/N 9.0"
     crosshair: false
   crosshair: false
   fov_arcsec: 8.3

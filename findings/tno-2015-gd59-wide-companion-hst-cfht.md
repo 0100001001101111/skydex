@@ -31,11 +31,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/tno-2015-gd59-wide-companion-hst-cfht/preview-stamp.webp"
-    label: "First panel: Top: target-tracking stacks across CFHT 2016 (S/N 7.1), HST 2020 (S/N 11.5, 2.442 arcsec / 84,427 km), and CFHT 2023 (S/N 6.2). Bottom: other-night sky, sky-tracking, and detector-tracking controls"
+    label: "2015 GD59 and its companion in CFHT, 10 nights in 2016"
     crosshair: false
   figure: "findings/assets/tno-2015-gd59-wide-companion-hst-cfht/fig1_stacks_and_controls.webp"
   crosshair: false
-  scale_label: "Target-tracking stacks of cold classical TNO 2015 GD59 across CFHT 2016 (S/N 7.1), HST 2020 (S/N 11.5), and CFHT 2023 (S/N 6.2) vs sky-tracking and detector-tracking controls"
 summary_rows:
   - label: orbital range (if bound)
     value: "a ~ 106,000 km · P ~ 27 yr · a/R_H ~ 0.32"

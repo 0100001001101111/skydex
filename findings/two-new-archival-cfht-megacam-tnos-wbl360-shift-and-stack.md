@@ -29,7 +29,7 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/two-new-archival-cfht-megacam-tnos-wbl360-shift-and-stack/preview-stamp.webp"
-    label: "First panel: CFHT J114915-034402 (WBL360A): 4-night cutouts across ccd23 -> ccd26 (incl. 10.81-min N4a->N4b WNW motion and blank 9-exp static ref), 19-exposure i_AB lightcurve, and 7-epoch DE441 O-C residuals"
+    label: "J114915-034402 in CFHT MegaCam, 2010-03-18, S/N 22.7"
     crosshair: false
   crosshair: false
   fov_arcsec: 7.7

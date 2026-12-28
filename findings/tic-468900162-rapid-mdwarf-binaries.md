@@ -26,7 +26,6 @@ images:
     label: "4XMM J184249.7-321246 · SkyMapper color (54″, N up, E left)"
   fov_arcsec: 54
   survey: "ps1"
-  scale_label: "10\" (~1,700 AU at 170 pc / ~730 AU at 73 pc)"
 
 coords:
   ra_deg: 57.135319

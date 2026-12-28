@@ -23203,7 +23203,13 @@
     "4797": "/gaia-dr4-high-mass-function-ellipsoidal-giants#followup-ultraviolet-light-rules-out-one-normal-star",
     "4798": "/2015-dr370-precovery",
     "4799": "/lotss-j1606-5320-radio-ring",
-    "4800": "/three-more-triples-gaia-dr4-outer-orbit-timing#followup-tic-101816646-forecast-passes-tess-s110-s111"
+    "4800": "/three-more-triples-gaia-dr4-outer-orbit-timing#followup-tic-101816646-forecast-passes-tess-s110-s111",
+    "4801": "/decam-deep-hdu31-38-batch",
+    "4802": "/euclid-dr1-fashi-dr2-narrow-hi-lsb-udg-catalog",
+    "4803": "/at-2021jve-radio-infrared-flare",
+    "4804": "/2026-fv37-precovery",
+    "4805": "/erass-j064449-gaia-dr4-decam-tde",
+    "4806": "/sky-hunt-itf-links-2026-12"
   },
   "verifications": {
     "jws059": [

@@ -9768,6 +9768,10 @@
       "at": "2026-12-27T09:19:20Z",
       "sha": "de56efe"
     },
+    "slltnz3": {
+      "at": "2026-12-28T21:15:03Z",
+      "sha": "402b865"
+    },
     "smash-dr2-gaia-dr4-outer-magellanic-satellite-limits": {
       "at": "2026-12-20T21:31:24Z",
       "sha": "a5ef597"
@@ -23550,7 +23554,8 @@
     "4897": "/gaia-dr4-1874164131285937408#followup-lighter-if-dark-pair-unlikely",
     "4898": "/asteroid-area-to-mass-census-2026#followup-one-night-test",
     "4899": "/binary-evolution-pulsators-gaia-dr4#followup-harvard-plates-century-of-periods",
-    "4900": "/roman-1400-xmm-lss-tnos"
+    "4900": "/roman-1400-xmm-lss-tnos",
+    "4901": "/decam-archive-32-tnos-landi"
   },
   "verifications": {
     "jws059": [

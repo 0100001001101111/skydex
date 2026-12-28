@@ -15102,6 +15102,10 @@
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
     },
+    "nscn-v3-0182-0191-0196/tess-ztf-pan-starrs-arc-2010-2026-pixel-check": {
+      "at": "2026-12-28T06:51:52Z",
+      "sha": "5c683a1"
+    },
     "nscn-v3x-0065/gcs0048-cross-identification": {
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
@@ -15953,6 +15957,10 @@
     "tess-validated-exoplanets-2026-12-19/toi-6722-gaia-period": {
       "at": "2026-12-26T23:02:03Z",
       "sha": "a3c7c51"
+    },
+    "tess-ztf-p9c0002/bok-mayall-exposures-2016-2018-pan-starrs-2011-2014": {
+      "at": "2026-12-28T06:51:52Z",
+      "sha": "5c683a1"
     },
     "three-gaia-dr4-sb2-tess-eclipsers/tic-317250623-triple-solved": {
       "at": "2026-12-28T01:11:22Z",
@@ -17627,6 +17635,9 @@
     "nine-white-dwarfs-minute-periods-hendrik/five-white-dwarf-waveforms": [
       "findings/followups/nine-white-dwarfs-minute-periods-hendrik/assets/five-white-dwarf-waveforms/folds.webp"
     ],
+    "nscn-v3-0182-0191-0196/tess-ztf-pan-starrs-arc-2010-2026-pixel-check": [
+      "findings/followups/nscn-v3-0182-0191-0196/assets/tess-ztf-pan-starrs-arc-2010-2026-pixel-check/decam_z_2018-09-02.webp"
+    ],
     "ogle-2016-blg-0357/refit-controls-galactic-odds": [
       "findings/followups/ogle-2016-blg-0357/assets/refit-controls-galactic-odds/figure.webp"
     ],
@@ -18006,6 +18017,10 @@
     ],
     "tess-red-dwarf-eclipsers-batch/three-red-dwarfs": [
       "findings/followups/tess-red-dwarf-eclipsers-batch/assets/three-red-dwarfs/lp.webp"
+    ],
+    "tess-ztf-p9c0002/bok-mayall-exposures-2016-2018-pan-starrs-2011-2014": [
+      "findings/followups/tess-ztf-p9c0002/assets/bok-mayall-exposures-2016-2018-pan-starrs-2011-2014/bok_r_2018-01-18.webp",
+      "findings/followups/tess-ztf-p9c0002/assets/bok-mayall-exposures-2016-2018-pan-starrs-2011-2014/mayall_z_2016-02-16.webp"
     ],
     "tic-102613566-red-dwarf-dipper/ptf-tess-atlas-2009-2026": [
       "findings/followups/tic-102613566-red-dwarf-dipper/assets/ptf-tess-atlas-2009-2026/figure.webp"
@@ -22464,7 +22479,8 @@
     "4623": "/yz-cep-2015-infrared-brightening",
     "4624": "/gaia-four-block-periods#followup-eleven-minute-star",
     "4626": "/gaia-dr4-2091067362782109440-dark-companion#followup-orbit-holds-two-parallaxes-mixed",
-    "4636": "/gaia-dr4-495715027840552192-dark-companion#followup-independent-orbit-and-ultraviolet"
+    "4636": "/gaia-dr4-495715027840552192-dark-companion#followup-independent-orbit-and-ultraviolet",
+    "4637": "/nscn-v3-0182-0191-0196#followup-tess-ztf-pan-starrs-arc-2010-2026-pixel-check"
   },
   "verifications": {
     "jws059": [

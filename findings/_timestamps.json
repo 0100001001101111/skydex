@@ -12470,6 +12470,10 @@
       "at": "2026-12-19T00:57:27Z",
       "sha": "dd23c38"
     },
+    "binary-evolution-pulsators-gaia-dr4/extra-mode-alias-and-one-gaia-visit": {
+      "at": "2026-12-28T00:38:47Z",
+      "sha": "68afda1"
+    },
     "bovi-tic-69912980/ztf-blend-test": {
       "at": "2026-12-10T00:06:35Z",
       "sha": "bd4a869"
@@ -16516,6 +16520,9 @@
     ],
     "binary-evolution-pulsators-gaia-dr4/combination-peaks-and-early-tess-delays": [
       "findings/followups/binary-evolution-pulsators-gaia-dr4/assets/combination-peaks-and-early-tess-delays/calcium.png"
+    ],
+    "binary-evolution-pulsators-gaia-dr4/extra-mode-alias-and-one-gaia-visit": [
+      "findings/followups/binary-evolution-pulsators-gaia-dr4/assets/extra-mode-alias-and-one-gaia-visit/figure.png"
     ],
     "bovi-tic-69912980/ztf-blend-test": [
       "findings/followups/bovi-tic-69912980/assets/ztf-blend-test/blend.png"
@@ -22023,7 +22030,8 @@
     "4546": "/gaia-dr4-unreported-supernovae",
     "4547": "/hip-8726-26d",
     "4548": "/two-gaia-dr4-sb2-tess-eclipsers#followup-tic-141819874-third-star-weighed",
-    "4549": "/gaia-supernovae-missed-or-untyped-2014-2020"
+    "4549": "/gaia-supernovae-missed-or-untyped-2014-2020",
+    "4550": "/binary-evolution-pulsators-gaia-dr4#followup-extra-mode-alias-and-one-gaia-visit"
   },
   "verifications": {
     "jws059": [

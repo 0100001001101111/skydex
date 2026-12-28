@@ -16890,6 +16890,10 @@
       "at": "2026-12-27T04:18:47Z",
       "sha": "7bf2bec"
     },
+    "tic-295882857/eclipse-delay-not-measured-yet": {
+      "at": "2026-12-28T23:01:17Z",
+      "sha": "5a3c16a"
+    },
     "tic-299941037-m-dwarf-eclipsing-binary/third-star-timing-and-gaia": {
       "at": "2026-12-15T17:31:21Z",
       "sha": "9a1bced"
@@ -23687,7 +23691,8 @@
     "4934": "/alfalfa-lsdr10-hi-udgs-and-dark-halos",
     "4935": "/gaia-dr4-9d-chemodynamical-cluster-traceback",
     "4936": "/tic-330951170-eclipsing-binary",
-    "4937": "/gaia-dr4-4384027428613452672-dark-companion"
+    "4937": "/gaia-dr4-4384027428613452672-dark-companion",
+    "4938": "/tic-295882857#followup-eclipse-delay-not-measured-yet"
   },
   "verifications": {
     "jws059": [

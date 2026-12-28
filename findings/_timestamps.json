@@ -6704,6 +6704,10 @@
       "at": "2026-12-22T01:49:16Z",
       "sha": "e084474"
     },
+    "m51-1936-harvard": {
+      "at": "2026-12-28T22:25:37Z",
+      "sha": "3b60563"
+    },
     "m62-vla1-partner-star-first-velocities": {
       "at": "2026-12-11T20:52:04Z",
       "sha": "db7cd44"
@@ -7079,6 +7083,10 @@
     "ngc1567-se-brightness-break": {
       "at": "2026-12-15T23:23:32Z",
       "sha": "3a11407"
+    },
+    "ngc1637-1941-harvard": {
+      "at": "2026-12-28T22:24:51Z",
+      "sha": "a72ad02"
     },
     "ngc300-c5-fading-source": {
       "at": "2026-12-12T20:57:25Z",
@@ -23624,7 +23632,10 @@
     "4912": "/roman-j034145-472204-sn#followup-broad-line-hubble-pair-december",
     "4913": "/gaia-dr4-4274206214370247936-ns-cand#followup-raw-data-confirm-the-orbit",
     "4914": "/nu-leo-irregular-eclipse-clock",
-    "4915": "/gaia-dr4-312367065858785024#followup-raw-data-confirm-the-orbit-one-number-wrong"
+    "4915": "/gaia-dr4-312367065858785024#followup-raw-data-confirm-the-orbit-one-number-wrong",
+    "4917": "/ngc1637-1941-harvard",
+    "4918": "/m51-1936-harvard",
+    "4919": "/nu-leo-irregular-eclipse-clock"
   },
   "verifications": {
     "jws059": [

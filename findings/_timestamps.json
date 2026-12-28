@@ -980,6 +980,10 @@
       "at": "2026-12-11T09:34:53Z",
       "sha": "01bf850"
     },
+    "cwise-j080805-154013": {
+      "at": "2026-12-28T01:04:02Z",
+      "sha": "b84166f"
+    },
     "cwise-j155603-770647-euclid-dr1-walker": {
       "at": "2026-12-24T20:51:21Z",
       "sha": "66aed3e"
@@ -22047,7 +22051,8 @@
     "4549": "/gaia-supernovae-missed-or-untyped-2014-2020",
     "4550": "/binary-evolution-pulsators-gaia-dr4#followup-extra-mode-alias-and-one-gaia-visit",
     "4551": "/seven-plate-cameras-wrong-times",
-    "4552": "/flares-in-galaxy-centers-2014-2020#followup-j1621-2711-published-xray-flare"
+    "4552": "/flares-in-galaxy-centers-2014-2020#followup-j1621-2711-published-xray-flare",
+    "4553": "/cwise-j080805-154013"
   },
   "verifications": {
     "jws059": [

@@ -16650,6 +16650,10 @@
       "at": "2026-12-27T04:18:47Z",
       "sha": "7bf2bec"
     },
+    "tic-93546001-eclipse-source/two-near-twins-and-a-third-star": {
+      "at": "2026-12-28T14:01:44Z",
+      "sha": "2f611a5"
+    },
     "tic-99363286-beer-compact-binary/gaia-g-amplitude-halves": {
       "at": "2026-12-16T04:47:35Z",
       "sha": "ae7966d"
@@ -18483,6 +18487,9 @@
     ],
     "tic-92016178-eclipses/two-giants": [
       "findings/followups/tic-92016178-eclipses/assets/two-giants/figure.webp"
+    ],
+    "tic-93546001-eclipse-source/two-near-twins-and-a-third-star": [
+      "findings/followups/tic-93546001-eclipse-source/assets/two-near-twins-and-a-third-star/figure.webp"
     ],
     "tobit-pysr-hi-outer-disk-law/gradient-term-and-selection": [
       "findings/followups/tobit-pysr-hi-outer-disk-law/assets/gradient-term-and-selection/figure.webp"
@@ -23008,7 +23015,9 @@
     "4755": "/gaia-dr4-close-stellar-encounter-update",
     "4756": "/gaia-dr4-ztf-edge-on-binaries-self-lensing-null",
     "4757": "/psr-j1712-1920-companion",
-    "4758": "/gaia-dr4-five-star-groups"
+    "4758": "/gaia-dr4-five-star-groups",
+    "4759": "/decam-archive-32-tnos-landi",
+    "4760": "/tic-93546001-eclipse-source#followup-two-near-twins-and-a-third-star"
   },
   "verifications": {
     "jws059": [

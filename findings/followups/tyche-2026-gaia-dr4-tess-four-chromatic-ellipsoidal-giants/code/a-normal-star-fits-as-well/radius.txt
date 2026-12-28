@@ -1,0 +1,4 @@
+6648454003772324608 TIC 76803791 corrected parallax 0.540 (distance 1.85 kpc; entry 2.072) R: Gaia T 4021 14.1; entry T 3800 14.1; entry R 18.76
+6432964155820596864 TIC 304731823 corrected parallax 0.444 (distance 2.25 kpc; entry 2.602) R: Gaia T 4626 12.9; entry T 4100 13.3; entry R 17.52
+6847434375394217216 TIC 164252616 corrected parallax 0.184 (distance 5.42 kpc; entry 7.746) R: Gaia T 5189 13.4; entry T 4750 13.7; entry R 21.4
+5552683945342402048 TIC 157009348 corrected parallax 0.351 (distance 2.85 kpc; entry 3.511) R: Gaia T 4571 9.3; entry T 4080 9.6; entry R 13.47

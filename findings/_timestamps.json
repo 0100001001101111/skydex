@@ -3960,6 +3960,10 @@
       "at": "2026-12-11T03:56:28Z",
       "sha": "dfbab63"
     },
+    "gaia-dr4-close-stellar-encounter-update": {
+      "at": "2026-12-28T13:19:17Z",
+      "sha": "68f5ab4"
+    },
     "gaia-dr4-colour-factor-time-mismatch": {
       "at": "2026-12-25T02:58:49Z",
       "sha": "f6a2f35"
@@ -22969,7 +22973,8 @@
     "4747": "/nearby-supernovae-desi-bao-dark-energy-sensitivity",
     "4748": "/gaia-dr4-exoplanet-hosts-binary-check",
     "4749": "/gaia-dr4-white-dwarf-q-branch-cooling-delay",
-    "4750": "/two-short-period-white-dwarfs-not-shown-to-be-binaries"
+    "4750": "/two-short-period-white-dwarfs-not-shown-to-be-binaries",
+    "4751": "/gaia-dr4-close-stellar-encounter-update"
   },
   "verifications": {
     "jws059": [

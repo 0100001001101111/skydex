@@ -13,13 +13,12 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/roman-commissioning-pfac-galaxy-triplet-search-limits/preview-stamp.webp"
-    label: "First panel: L3 F158 (left) and F106 (right) stamps for the pixel-checked primary triples ranked by maximum pairwise separation (red crosses = catalogue positions, sid labels); cross-cell members are quant-checked in their own cell"
+    label: "Triple 2 in Roman F158, three galaxies marked"
     crosshair: false
   - src: "findings/assets/roman-commissioning-pfac-galaxy-triplet-search-limits/zoom_edge.webp"
     label: "Own-cell 71px zoom stamps for members outside the capped panel or in another cell (red cross = catalogue position, quoted offset in px): centred galaxies confirm the panel-truncated members, except the offset-fail members in the AMBIGUOUS triples"
   crosshair: false
   fov_arcsec: 30
-  scale_label: "Montage panels are per-triple F158/F106 stamps of varying half-width (see attached verdicts)"
   figure: "findings/assets/roman-commissioning-pfac-galaxy-triplet-search-limits/fig_real_vs_C1.webp"
   figure_caption: "Real triplet counts (blue) versus randomised-z control means (orange) by maximum-separation bin, P21 tier, dz range<=2Ut: the randomised-z control (same positions, permuted photo-z) matches the real counts."
 coords:

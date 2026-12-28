@@ -13,11 +13,10 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/roman-commissioning-pfac-cluster-environment-pair-fraction/preview-stamp.webp"
-    label: "First panel: L3 F158 (left) and F106 (right) stamps for all 16 CORE-environment primary systems (red crosses = catalogue positions, sid labels), ranked by minimum separation; wide systems are truncated in the panel and completed by own-cell member zooms in the work tables"
+    label: "System 0 in Roman F158, two galaxies marked"
     crosshair: false
   crosshair: false
   fov_arcsec: 30
-  scale_label: "Montage panels are per-system F158/F106 stamps of varying half-width (see attached verdicts)"
   figure: "findings/assets/roman-commissioning-pfac-cluster-environment-pair-fraction/fig_real_vs_C1.webp"
   figure_caption: "Real in-bin primary pairs (blue) versus within-environment randomised-z means (orange) by environment, P21 tier: the randomised-z control matches the real counts in every environment, including CORE."
 coords:

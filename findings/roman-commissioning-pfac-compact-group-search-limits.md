@@ -13,13 +13,12 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/roman-commissioning-pfac-compact-group-search-limits/preview-stamp.webp"
-    label: "First panel: L3 F158 (left) and F106 (right) stamps for all pixel-checked PFAC primary compact groups ranked by diameter (red crosses = catalogue positions, sid labels); panel-truncated and cross-cell members are quant-checked in their own cell and in zooms"
+    label: "Compact group 0 in Roman F158"
     crosshair: false
   - src: "findings/assets/roman-commissioning-pfac-compact-group-search-limits/zoom_edge.webp"
     label: "Own-cell 71px zoom stamps for panel-truncated, edge and cross-cell members (red cross = catalogue position): centred galaxies confirm the truncated members except the two offset-fail members in the AMBIGUOUS groups"
   crosshair: false
   fov_arcsec: 30
-  scale_label: "Montage panels are per-group F158/F106 stamps of varying half-width (see attached verdicts)"
   figure: "findings/assets/roman-commissioning-pfac-compact-group-search-limits/fig_real_vs_controls.webp"
   figure_caption: "Real compact-group counts (first bar in each set) versus control means: PFAC randomised-z (200 permutations, same positions) matches the real count; displaced controls sit lower because they also destroy ordinary clustering. Secondary angular-only counts match magnitude-shuffled controls."
 coords:

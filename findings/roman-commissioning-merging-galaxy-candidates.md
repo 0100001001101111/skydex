@@ -14,7 +14,7 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/roman-commissioning-merging-galaxy-candidates/preview-stamp.webp"
-    label: "First panel: Roman J035411.8-493233.5 (MM-1062-08, program 1062): two comparable components in a distorted common envelope; F158/F106, bright (top) and faint (bottom) stretches, 9.96 arcsec stamps"
+    label: "J035411.8-493233.5 in Roman F158"
     crosshair: false
   - src: "findings/assets/roman-commissioning-merging-galaxy-candidates/mm-1062-13.webp"
     label: "Roman J035227.2-492129.1 (MM-1062-13, program 1062): peanut double nucleus joined by a neck at the bright stretch, in both filters"

@@ -13,13 +13,12 @@ viewer: figure
 images:
   cutouts:
   - src: "findings/assets/roman-commissioning-red-compact-source-search-limits/preview-stamp.webp"
-    label: "First panel: Program 1084 candidate RA 262.722032, Dec +73.269039: Roman L3 F158 (left), F184 (centre), F129 or F106 (right) cutouts, 4.4 arcsec across, red cross at the catalogue position; asinh stretch"
+    label: "Program 1084 candidate in Roman F158, 4.4 arcsec across"
     crosshair: false
   crosshair: false
   fov_arcsec: 4.4
   survey: "auto"
   blink_surveys: []
-  scale_label: "4.4 arcsec across (passer cutouts)"
   figure: "findings/assets/roman-commissioning-red-compact-source-search-limits/colour_colour_1084.webp"
   figure_caption: "Program 1084 colour-colour density (sources with S/N at least 8 in F129, F158 and F184): red dots are the 99 frozen-cut passers, black crosses the 10 unique pixel passers; dashed lines are the frozen thresholds"
 coords:

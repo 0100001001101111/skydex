@@ -13,7 +13,7 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/roman-commissioning-lmc-shell-search-limits/preview-stamp.webp"
-    label: "First panel: Strongest frozen peak (cell 135m68x34y31, 12 arcsec ring, z=60): a filled bright glow whose ring is below its interior (ring-minus-interior significance -2.3), so it fails the shell tests; binned L3 coadd cutout, ring and centre marked"
+    label: "Strongest peak in the Roman L3 data, a filled glow and not a shell"
     crosshair: false
   crosshair: false
   fov_arcsec: 240

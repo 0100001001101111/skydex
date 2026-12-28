@@ -13,11 +13,10 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/roman-commissioning-pfac-galaxy-pair-search-limits/preview-stamp.webp"
-    label: "First panel: L3 F158 (left) and F106 (right) stamps for the 40 smallest-separation pixel-checked systems (red crosses = catalogue positions, sid labels): 38 show two distinct galaxies, sys0 is centred on a saturated bright star, sys11 is offset/ambiguous; group systems use zoom panels for their closest pair in the full stamp set"
+    label: "System 1 in Roman F158, two galaxies marked"
     crosshair: false
   crosshair: false
   fov_arcsec: 30
-  scale_label: "Montage panels are per-system F158/F106 stamps of varying half-width (see attached verdicts)"
   figure: "findings/assets/roman-commissioning-pfac-galaxy-pair-search-limits/fig_real_vs_C1.webp"
   figure_caption: "Real pair counts (blue) versus randomised-z control means (orange) by separation bin, P21 tier, dz<=2U: the randomised-z control (same positions, permuted photo-z) matches the real counts in every bin."
 coords:

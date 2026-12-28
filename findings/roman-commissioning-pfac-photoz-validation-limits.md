@@ -13,11 +13,10 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/roman-commissioning-pfac-photoz-validation-limits/preview-stamp.webp"
-    label: "First panel: L3 F158 stamps (61x61 px, 3.4 arcsec) of the 20 largest colour-distance outliers, red cross = catalogue position: every stamp is centred on a saturated bright star with diffraction spikes (one on a bright streak); none is a credible galaxy SED outlier"
+    label: "Source 1893856 in Roman F158, a saturated star, 3.4 arcsec across"
     crosshair: false
   crosshair: false
   fov_arcsec: 3.4
-  scale_label: "Montage stamps 61 px (3.4 arcsec) across"
   figure: "findings/assets/roman-commissioning-pfac-photoz-validation-limits/fig_validation.webp"
   figure_caption: "kNN colour photo-z versus DESI spectroscopic z: grey train-apparent points hug the line, red held-out test points regress strongly to the mean (slope 0.24)."
 coords:

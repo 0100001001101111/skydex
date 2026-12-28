@@ -1468,6 +1468,10 @@
       "at": "2026-12-25T01:07:15Z",
       "sha": "519b924"
     },
+    "desi-lens-chances-two-steps": {
+      "at": "2026-12-28T06:10:09Z",
+      "sha": "08d2686"
+    },
     "desi-lens-galaxy-redshifts": {
       "at": "2026-12-24T09:08:06Z",
       "sha": "ee3e0b9"
@@ -11071,6 +11075,18 @@
     "trojan-24485-2000-yl102": {
       "at": "2026-12-17T12:19:44Z",
       "sha": "b111365"
+    },
+    "ttno01-distant-object-candidate-a291-au-tess-ztf-pan-starrs-stacks": {
+      "at": "2026-12-28T06:09:26Z",
+      "sha": "b225555"
+    },
+    "ttno03-trans-neptunian-object-candidate-a54-au-archive-exposures": {
+      "at": "2026-12-28T06:09:26Z",
+      "sha": "b225555"
+    },
+    "ttno04-neptune-crossing-object-candidate-a63-au-archive-exposures": {
+      "at": "2026-12-28T06:09:26Z",
+      "sha": "b225555"
     },
     "twin-red-dwarfs-future-flyby": {
       "at": "2026-12-27T06:50:55Z",
@@ -22406,7 +22422,9 @@
     "4617": "/saturn-irregular-moon-candidate-2019-2023",
     "4618": "/hd-168769-pass-corrected-for-companion",
     "4619": "/victoria-plate-spectra-dates-and-times",
-    "4620": "/gaia-dr4-tess-186-eclipsing-pairs"
+    "4620": "/gaia-dr4-tess-186-eclipsing-pairs",
+    "4621": "/ttno01-distant-object-candidate-a291-au-tess-ztf-pan-starrs-stacks",
+    "4622": "/desi-lens-chances-two-steps"
   },
   "verifications": {
     "jws059": [

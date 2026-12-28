@@ -16690,6 +16690,10 @@
       "at": "2026-12-27T22:15:46Z",
       "sha": "ff0c73f"
     },
+    "v2363-cyg-eclipse-timing-shift/a-bright-third-star-found": {
+      "at": "2026-12-28T09:02:25Z",
+      "sha": "2600e50"
+    },
     "v345-lac-tess-eclipsing-binary-candidates/interactive-3d-galactic-map": {
       "at": "2026-12-25T09:31:35Z",
       "sha": "8c023db"
@@ -22716,7 +22720,8 @@
     "4688": "/dso0004-distant-comet-candidate",
     "4689": "/ss-273-resolved-nebula-planetary-nebula-candidate",
     "4690": "/gaia-dr4-4773892742625895168-eclipsing-binary",
-    "4691": "/galaxy-center-flare-and-switch-rates"
+    "4691": "/galaxy-center-flare-and-switch-rates",
+    "4692": "/v2363-cyg-eclipse-timing-shift#followup-a-bright-third-star-found"
   },
   "verifications": {
     "jws059": [

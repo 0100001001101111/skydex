@@ -14646,6 +14646,10 @@
       "at": "2026-12-27T13:59:54Z",
       "sha": "8dff860"
     },
+    "gaia-supernovae-missed-or-untyped-2014-2020/three-ways-to-lose-a-supernova": {
+      "at": "2026-12-28T10:24:27Z",
+      "sha": "6280465"
+    },
     "gaia-troi-00948-eclipse-source/ztf-dr24-eclipses": {
       "at": "2026-12-09T23:27:21Z",
       "sha": "273fcf8"
@@ -17557,6 +17561,9 @@
     ],
     "gaia-periodic-fields/wdj0008-2541-not-a-blap": [
       "findings/followups/gaia-periodic-fields/assets/wdj0008-2541-not-a-blap/figure.webp"
+    ],
+    "gaia-supernovae-missed-or-untyped-2014-2020/three-ways-to-lose-a-supernova": [
+      "findings/followups/gaia-supernovae-missed-or-untyped-2014-2020/assets/three-ways-to-lose-a-supernova/gaps.webp"
     ],
     "gaia-troi-00948-eclipse-source/ztf-dr24-eclipses": [
       "findings/followups/gaia-troi-00948-eclipse-source/assets/ztf-dr24-eclipses/eclipses.png"
@@ -22782,7 +22789,8 @@
     "4705": "/hecate-long-galaxies-too-faint",
     "4706": "/galaxy-center-flare-and-switch-rates",
     "4707": "/helium-stars-outside-wolf-rayet-catalog",
-    "4708": "/v2173-cygni-swing-tripled#followup-a-bright-star-hides-next-to-the-pair"
+    "4708": "/v2173-cygni-swing-tripled#followup-a-bright-star-hides-next-to-the-pair",
+    "4709": "/gaia-supernovae-missed-or-untyped-2014-2020"
   },
   "verifications": {
     "jws059": [

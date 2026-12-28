@@ -588,6 +588,10 @@
       "at": "2026-12-18T13:32:14Z",
       "sha": "c26ea36"
     },
+    "at2022jk-supernova-late-xray-infrared": {
+      "at": "2026-12-28T12:37:42Z",
+      "sha": "0b9b1f1"
+    },
     "at2022sfe-late-ghz-radio-detection": {
       "at": "2026-12-19T07:55:20Z",
       "sha": "97a5d9e"
@@ -22919,7 +22923,8 @@
     "4736": "/tic-22131853-triple",
     "4737": "/icecube-2011-2012-event-times",
     "4738": "/two-chemically-odd-galah-stars",
-    "4739": "/gaia-dr4-three-bright-detached-dark-companions#followup-hd-18220-is-not-a-single-cool-star"
+    "4739": "/gaia-dr4-three-bright-detached-dark-companions#followup-hd-18220-is-not-a-single-cool-star",
+    "4740": "/at2022jk-supernova-late-xray-infrared"
   },
   "verifications": {
     "jws059": [

@@ -2204,6 +2204,10 @@
       "at": "2026-12-11T19:25:11Z",
       "sha": "6328297"
     },
+    "euclid-dr1-j042201-274904-cluster-lens": {
+      "at": "2026-12-28T08:18:28Z",
+      "sha": "7613a7c"
+    },
     "euclid-dr1-j0501-5102-optical-ring": {
       "at": "2026-12-11T19:25:11Z",
       "sha": "6328297"
@@ -22571,7 +22575,8 @@
     "4656": "/tic-204875167-planet-candidate",
     "4657": "/decam-archive-32-tnos-landi",
     "4658": "/gaia-dr4-four-uncataloged-extreme-outbursts",
-    "4659": "/gaia-dr4-xp-lb2844-hot-subdwarf-confirmation"
+    "4659": "/gaia-dr4-xp-lb2844-hot-subdwarf-confirmation",
+    "4660": "/euclid-dr1-j042201-274904-cluster-lens"
   },
   "verifications": {
     "jws059": [

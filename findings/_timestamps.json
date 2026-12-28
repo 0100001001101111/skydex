@@ -4736,6 +4736,10 @@
       "at": "2026-12-11T17:03:33Z",
       "sha": "cae3ab9"
     },
+    "gaia-dr4-xp-lb2844-hot-subdwarf-confirmation": {
+      "at": "2026-12-28T08:15:09Z",
+      "sha": "4864762"
+    },
     "gaia-dr4-xray-binary-distances-speeds": {
       "at": "2026-12-13T21:35:57Z",
       "sha": "03fb9c7"
@@ -22566,7 +22570,8 @@
     "4655": "/ztf18accdoui-unreported-nuclear-qso-flare",
     "4656": "/tic-204875167-planet-candidate",
     "4657": "/decam-archive-32-tnos-landi",
-    "4658": "/gaia-dr4-four-uncataloged-extreme-outbursts"
+    "4658": "/gaia-dr4-four-uncataloged-extreme-outbursts",
+    "4659": "/gaia-dr4-xp-lb2844-hot-subdwarf-confirmation"
   },
   "verifications": {
     "jws059": [

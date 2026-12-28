@@ -28,7 +28,6 @@ images:
   blink_surveys:
   - "dss2"
   - "unwise"
-  scale_label: "60\" centered on HD 260059"
   figure: "findings/assets/hd260059-four-bright-gaia-tess-heartbeat-binaries/figure.webp"
   figure_caption: "Four-panel PHYS-SIM-02 proof figure showing the MetalRT 3D tidal geometry of HD 260059 at periastron, phase-folded NASA TESS SAP curves vs Kumar+1995 models across all four bright HD stars, Gaia DR4 vs TESS omega agreement, and HD 260059's 4-sector n=17 eclipse-clock phase lock."
 coords:

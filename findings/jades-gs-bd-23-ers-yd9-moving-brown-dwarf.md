@@ -13,7 +13,7 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/jades-gs-bd-23-ers-yd9-moving-brown-dwarf/preview-stamp.webp"
-    label: "First panel: HST WFC3/IR stack · 2009-09-20"
+    label: "HST WFC3/IR stack, 2009-09-20, 4 arcsec across"
     crosshair: false
   - src: "findings/assets/jades-gs-bd-23-ers-yd9-moving-brown-dwarf/cutout.webp"
     label: "JWST NIRCam F150W · 2023-11-15 · 4\" field (N up, E left)"
@@ -29,7 +29,6 @@ images:
       dec_deg: -27.742144
   crosshair: false
   fov_arcsec: 4
-  scale_label: "1\" = 1330 AU at 1330 pc"
   figure: "findings/assets/jades-gs-bd-23-ers-yd9-moving-brown-dwarf/three_epoch.webp"
   figure_caption: "The same 4\" field in HST 2009, HST 2010-10 to 2012-02 and JWST 2023, centred on the 2023 position. Red ticks mark the position measured in each image; green + is the ERS.YD9 catalogue position (not corrected for the catalogue frame offset), purple x the JADES catalogue position."
 coords:

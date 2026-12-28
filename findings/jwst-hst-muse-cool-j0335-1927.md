@@ -24,11 +24,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/jwst-hst-muse-cool-j0335-1927/preview-stamp.webp"
-    label: "First panel: 30\" x 30\" JWST NIRCam (F115W/F150W/F444W) + HST ACS (F435W/F625W) + VLT/MUSE composite with Sys 1-4, newly discovered z = 5.044 Ly-alpha emitter 5.1, Pert149 (z = 1.4861), and 30 multi-band object stamps"
+    label: "COOL J0335-1927 in JWST F444W, F150W and F115W"
     crosshair: false
   figure: "findings/assets/jwst-hst-muse-cool-j0335-1927/hero_cool_j0335.webp"
   crosshair: false
-  scale_label: "30 arcsec x 30 arcsec JWST NIRCam + HST ACS + VLT/MUSE 115.282P/116.28NR field around COOL J0335-1927 (z_l = 0.41790, z_QSO = 3.270)"
 summary_rows:
   - label: multi-plane spec-z
     value: "z = 1.0847 · 1.1948 · 3.2658 · 5.044"
@@ -41,7 +40,8 @@ summary_rows:
     dim: "Dense 241x241 roots (1,208 verified); recursive 2-plane Pert149; 5-scenario controlled ensemble"
   - label: certification & doi
     value: "Primary S · E2 · [OBJ] | Conditional S · E1 · [OBJ]"
-    dim: "Cross-model certified (Neon XHigh + GPT-6.3 Astra max R3); 36/36 manifest; Zenodo 10.5281/zenodo.25257452"---
+    dim: "Cross-model certified (Neon XHigh + GPT-6.3 Astra max R3); 36/36 manifest; Zenodo 10.5281/zenodo.25257452"
+---
 
 ## Summary
 

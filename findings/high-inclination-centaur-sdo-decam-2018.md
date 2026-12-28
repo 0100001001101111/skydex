@@ -26,7 +26,7 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/high-inclination-centaur-sdo-decam-2018/preview-stamp.webp"
-    label: "First panel: DECam J2321+2055 (NVSC182) · Six single-epoch g/r/z DECam detections (SNR 15.6–26.9, FW_r 0.86–1.02) vs blank off-epoch sky and difference stamps"
+    label: "J2321+2055 in DECam z, 2018-09-01, S/N 21.5"
     crosshair: false
   crosshair: false
   fov_arcsec: 13.9

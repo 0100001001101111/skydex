@@ -26,7 +26,6 @@ images:
   - src: "findings/assets/hestia-anomalous-ir-excess-k-dwarfs/hestia2_unwise.webp"
     label: "Hestia-2 · unWISE W1/W2 (neo7) · 132″"
   fov_arcsec: 67
-  scale_label: "Legacy 67″ (≈10,000 au at 151 pc); unWISE 132″"
   figure: "findings/assets/hestia-anomalous-ir-excess-k-dwarfs/figure.webp"
   figure_caption: "Left: ZTF g/r light curve of Hestia-1 (catflags = 0), irregular dips up to ~1 mag. Right: SPHEREx DR1+QR3 spectrum of Hestia-2 divided by a colour-matched photospheric template, a smooth excess rising from ~2 µm (shaded: 4.65 µm Pfβ/CO window). Both panels are measured data."
 coords:

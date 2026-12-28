@@ -19,10 +19,9 @@ viewer: solar-orbit
 images:
   cutouts:
   - src: "findings/assets/horizon5-2026dt64-4opp-and-dec22-euclid273-itf/preview-stamp.webp"
-    label: "First panel: 2026 DT64 | CTIO DECam W84 2018-05-11/12 VR (DQ=7 diff-detect, 0/108 Gaia stars) & 2021-03-17 i (DQ=0) vs blank LS DR10 r"
+    label: "2026 DT64 in DECam VR, 2018-05-11, 13.4 arcsec across"
     crosshair: false
   fov_arcsec: 13
-  scale_label: "13.4\" DECam W84 North-up"
   figure: "findings/assets/horizon5-2026dt64-4opp-and-dec22-euclid273-itf/fig1_dt64_4opp_on_vs_off.webp"
   figure_caption: "2026 DT64 | CTIO DECam W84 2018-05-11/12 VR (DQ=7 diff-detect, 0/108 Gaia stars) & 2021-03-17 i (DQ=0) vs blank LS DR10 r"
 coords:

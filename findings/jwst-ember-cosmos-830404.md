@@ -25,11 +25,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/jwst-ember-cosmos-830404/preview-stamp.webp"
-    label: "First panel: 9-band forced JWST NIRCam+MIRI continuum of EMBER-COSMOS-830404 at z = 5.51462 comparing descriptive step x Planck (S1, chi2 = 3.89) and competing stepped attenuated disk (S5b, chi2 = 3.95) alongside MIRI F1000W/F2100W cutouts and frozen prospective F1280W/F1500W/F1800W benchmarks"
+    label: "EMBER-COSMOS-830404 in JWST F444W, 4 arcsec across"
     crosshair: false
   figure: "findings/assets/jwst-ember-cosmos-830404/figure.webp"
   crosshair: false
-  scale_label: "JWST NIRCam + MIRI 9-band continuum (0.1768-3.1848 um rest) & NIRSpec GO 7076"
 summary_rows:
   - label: spectroscopy
     value: "z_sys = 5.51462 +- 0.00027 · v_abs = -195.8 to -136.1 km/s"

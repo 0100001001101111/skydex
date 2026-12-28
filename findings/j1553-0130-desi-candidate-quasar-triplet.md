@@ -33,11 +33,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/j1553-0130-desi-candidate-quasar-triplet/preview-stamp.webp"
-    label: "First panel: Fig 1: Legacy DR10 grz and Pan-STARRS1 gri imaging resolving A, B, and northern companion C (212.42 kpc triangle) plus nearby z=0.280 foreground galaxy"
+    label: "J1553-0130 in Legacy Survey DR10, with quasars A, B and C marked"
     crosshair: false
   figure: "findings/assets/j1553-0130-desi-candidate-quasar-triplet/fig1_j1553_imaging_and_geometry.webp"
   crosshair: false
-  scale_label: "J1553+0130 Candidate Quasar Triplet (z = 1.780, 212.42 kpc): Dual-Survey Optical Imaging (Legacy DR10 grz & Pan-STARRS1 gri)"
 summary_rows:
   - label: certified grade
     value: "A · E2 · [OBJ] (Astra R5)"

@@ -17190,6 +17190,10 @@
       "at": "2026-12-28T17:06:26Z",
       "sha": "e434792"
     },
+    "tyc-3549-277-1-mass-mismatch/one-bad-spectrum-explains-the-mismatch": {
+      "at": "2026-12-28T23:32:54Z",
+      "sha": "99a678d"
+    },
     "tyc-3669-1329-1-eccentric-triple-link/one-clock-for-gaia-and-tess": {
       "at": "2026-12-28T11:15:50Z",
       "sha": "96b2312"
@@ -23703,7 +23707,8 @@
     "4938": "/tic-295882857#followup-eclipse-delay-not-measured-yet",
     "4939": "/ucac4-628-101590#followup-triple-confirmed-and-gaia-sees-the-giant-dim",
     "4940": "/lmc-bar-four-massive-star-episodic-events",
-    "4941": "/sixty-stars-pattern-przybylskis-star"
+    "4941": "/sixty-stars-pattern-przybylskis-star",
+    "4942": "/tyc-3549-277-1-mass-mismatch#followup-one-bad-spectrum-explains-the-mismatch"
   },
   "verifications": {
     "jws059": [

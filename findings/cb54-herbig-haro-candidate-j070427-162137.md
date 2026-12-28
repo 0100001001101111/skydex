@@ -2,7 +2,8 @@
 id: cb54-herbig-haro-candidate-j070427-162137
 name: "J070427.7-162137 near CB 54"
 batch_count: null
-short_description: "Small knots of glowing hydrogen beside a cloud where stars are being born, perhaps a baby star's jet"
+withdrawn: true
+short_description: "Withdrawn as a discovery: these knots were already in the HASH nebula database as BMP J0704-1621"
 claim: "Two compact, extended H-alpha knots at 106.1154, -16.3603 have an r/H-alpha count ratio about six times lower than field stars and lie 134 arcsec from the protostars of the Bok globule CB 54; they are a candidate Herbig-Haro object, without a spectrum."
 claim_type: new discovery
 status: candidate
@@ -59,9 +60,11 @@ known_check:
     - "HASH planetary nebula list"
     - "Papers on CB 54 and recent Herbig-Haro surveys on arXiv"
     - "Skydex"
-  result: "No optical knots reported at this position in the sources read. CB 54 itself is well studied, with a known CO outflow, water masers and shocked H2 near its core. NED lists only infrared sources here, including the Spitzer source SSTSL2 J070427.47-162137.1 within 3 arcsec, with no nebula or jet classification. SIMBAD (28 December 2026, within 60 arcsec, allowing for star motion) lists nothing at the knots. The nearest entries are ordinary field stars 33 arcsec and more away, most of them from a study of CB 54."
+  result: "Withdrawn: the object was already listed. The full HASH planetary nebula database has BMP J0704-1621 (PN G228.9-04.5) 1.1 arcsec from this position. The first check used an incomplete export of HASH (4,003 of 11,792 entries), which did not contain it. SIMBAD (28 December 2026, within 60 arcsec) lists nothing at the knots, and NED lists only infrared sources."
 reported_to: "not yet"
 ---
+
+> **WITHDRAWN as a discovery (2026-12-28).** This object was already in the HASH planetary nebula database as BMP J0704-1621 (PN G228.9-04.5), 1.1 arcsec from the position given here. My first check missed it because I used an incomplete export of that database. I have not seen how HASH classifies it, so what it is remains open here. The measurements below are unchanged. The text is kept as first posted, and its statements that the knots were not listed anywhere are wrong.
 
 ## Plain-language summary
 A few small knots of glowing hydrogen sit beside CB 54, a dark cloud where stars are forming. Jets from newborn stars make knots like these when they hit nearby gas, but that has not been proved here.

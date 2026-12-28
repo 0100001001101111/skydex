@@ -4792,6 +4792,10 @@
       "at": "2026-12-26T05:42:23Z",
       "sha": "e4c9893"
     },
+    "gas-without-stars-fast-list-60-dwarf-galaxies": {
+      "at": "2026-12-28T00:08:20Z",
+      "sha": "964a649"
+    },
     "gc-eruptive-16yr-baseline-candidate": {
       "at": "2026-12-13T03:07:56Z",
       "sha": "6fdb965"
@@ -21997,7 +22001,8 @@
     "4540": "/ninety-seven-technology-searches#followup-no-industrial-gas-in-webb-spectra",
     "4541": "/ninety-seven-technology-searches",
     "4542": "/tic-181958251-eclipsing-binary#followup-blended-visits-spoil-gaia-orbit",
-    "4543": "/flares-in-galaxy-centers-2014-2020"
+    "4543": "/flares-in-galaxy-centers-2014-2020",
+    "4544": "/gas-without-stars-fast-list-60-dwarf-galaxies"
   },
   "verifications": {
     "jws059": [

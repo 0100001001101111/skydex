@@ -13814,6 +13814,10 @@
       "at": "2026-12-27T10:19:09Z",
       "sha": "592a64d"
     },
+    "gaia-dr4-1874164131285937408/lighter-if-dark-pair-unlikely": {
+      "at": "2026-12-28T20:55:25Z",
+      "sha": "95b20e1"
+    },
     "gaia-dr4-1904898294485587456/ztf-release-check": {
       "at": "2026-12-22T05:28:23Z",
       "sha": "520bc52"
@@ -13905,6 +13909,10 @@
     "gaia-dr4-2870538750879109504-dusty-episode/very-small-grains-since-2012": {
       "at": "2026-12-27T11:16:36Z",
       "sha": "0b5c491"
+    },
+    "gaia-dr4-3082412751767070720/pair-ruled-out-mass-lower": {
+      "at": "2026-12-28T20:55:31Z",
+      "sha": "86fd63c"
     },
     "gaia-dr4-309743008344194816/tess-eclipsing-inner-binary-triple": {
       "at": "2026-12-16T23:31:46Z",
@@ -23523,7 +23531,9 @@
     "4892": "/gaia-dr4-3138415654972991488#followup-normal-pair-ruled-out",
     "4893": "/gaia-dr4-70-star-groups",
     "4894": "/at-2026acwm",
-    "4895": "/two-supernova-candidates-palomar-1954-1955"
+    "4895": "/two-supernova-candidates-palomar-1954-1955",
+    "4896": "/gaia-dr4-3082412751767070720#followup-pair-ruled-out-mass-lower",
+    "4897": "/gaia-dr4-1874164131285937408#followup-lighter-if-dark-pair-unlikely"
   },
   "verifications": {
     "jws059": [

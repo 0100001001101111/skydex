@@ -3408,6 +3408,10 @@
       "at": "2026-12-13T16:30:38Z",
       "sha": "bd5f377"
     },
+    "gaia-dr4-5442952410011890176": {
+      "at": "2026-12-28T02:26:45Z",
+      "sha": "9e5f098"
+    },
     "gaia-dr4-5459692474547170560-eclipsing-pair": {
       "at": "2026-12-27T19:47:37Z",
       "sha": "63d3dc2"
@@ -22164,7 +22168,8 @@
     "4568": "/two-more-gaia-dr4-sb2-tess-eclipsers#followup-tic-33065877-orbit-turns-as-relativity-predicts",
     "4569": "/white-dwarf-slow-waves-cooling-age",
     "4570": "/three-gaia-dr4-sb2-tess-eclipsers#followup-tic-317250623-triple-solved",
-    "4571": "/six-heavy-white-dwarf-waves"
+    "4571": "/six-heavy-white-dwarf-waves",
+    "4572": "/gaia-dr4-5442952410011890176"
   },
   "verifications": {
     "jws059": [

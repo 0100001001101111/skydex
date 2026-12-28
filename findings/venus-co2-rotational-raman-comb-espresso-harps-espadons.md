@@ -31,21 +31,9 @@ identifiers:
   - "ESO/HARPS"
   - "CFHT/ESPaDOnS"
 images:
-  figure: findings/assets/venus-co2-rotational-raman-comb-espresso-harps-espadons/fig1_lines_without_template.webp
+  figure: "findings/assets/venus-co2-rotational-raman-comb-espresso-harps-espadons/fig1_lines_without_template.webp"
   crosshair: false
   scale_label: "Template-free shift-kernel inversion of sunlight reflected by Venus in VLT/ESPRESSO (28/28 lines) and ESO/HARPS (27-28/28 lines) vs flat noise in Vesta and Moon controls"
-  cutout_label: "Template-Free CO2 Rotational Comb, Three-Spectrograph Spacing & Even/Odd Parity, Phase-Angle Radiative Transfer, Sub-Cloud Filling Comparison, and Temperature & Fermi Dyad Limits"
-  cutouts:
-    - src: findings/assets/venus-co2-rotational-raman-comb-espresso-harps-espadons/fig1_lines_without_template.webp
-      label: "Template-free recovery of 28/28 (ESPRESSO) and 27-28/28 (HARPS) Stokes and anti-Stokes even-J CO2 rotational Raman lines spaced by 3.12 cm-1 vs flat noise in Vesta and Moon controls"
-    - src: findings/assets/venus-co2-rotational-raman-comb-espresso-harps-espadons/fig2_spacing_and_parity.webp
-      label: "Spacing scan peaking at 1.00 x CO2 (B = 0.3903 +/- 0.0002 cm-1 vs lab 0.3902 cm-1) across 140 Venus spectra in ESPRESSO, HARPS, and ESPaDOnS vs 0/37 mirrors, plus clean even-J vs forbidden odd-J separation"
-    - src: findings/assets/venus-co2-rotational-raman-comb-espresso-harps-espadons/fig3_strength_and_phase.webp
-      label: "Measured CO2 rotational Raman line strengths across 49-131 deg phase angle vs an untuned Monte Carlo model using Haus et al. (2016) clouds (70.4 km cloud top; 66 km rejected layout dashed)"
-    - src: findings/assets/venus-co2-rotational-raman-comb-espresso-harps-espadons/fig4_light_from_below.webp
-      label: "Total solar line filling (5.8-8.3%) vs full and black-cloud-base models across 7 ESPRESSO and HARPS stacks; Venus lies between no-return and full-return tests when a coloured glow is allowed"
-    - src: findings/assets/venus-co2-rotational-raman-comb-espresso-harps-espadons/fig5_temperature_and_vibration.webp
-      label: "Rotational temperature estimates across 5 data groups and 45 analysis variants (baseline median 241 K; 40/45 optima in 194-371 K) and nominal 95% upper limit (0.043%) on the 1285/1388 cm-1 CO2 vibrational Fermi dyad"
 summary_rows:
   - label: raman comb (c1)
     value: "A · E2 · [PHYS] (140/140 vs 0/37)"
@@ -94,3 +82,11 @@ To prevent sky-subtraction cancellation on an extended planetary disk, ESPRESSO 
 - **Transparent audit disclosures (`ASTRA_AUDIT_R1.md`):** (1) Because exposures share nights and solar references (`16` distinct instrument-day groups across `0/37` controls), no unconditional `< 10%` survey false-pass bound is claimed; (2) HARPS Venus spectra were acquired in `HARPSpol LINPOL` (`airmass 1.65-2.49`) whereas HARPS Moon controls used `CIRPOL` (`airmass 1.03`); (3) removing one HARPS 2009 exposure whose live ESO re-download differed in compressed byte count leaves `51/51` remaining HARPS spectra passing cleanly; (4) earlier exploratory tests (`CFHT R6`, `HARPS P1/P2`, `R6b` odd-only `14/18`) that failed as originally written are preserved in full in `VERDICT.json` and `report.md`; and (5) **no fluorescence exclusion and no biological claim are made** (`2.1-6.3%` smooth coloured glow remains allowed).
 - **Permanent Zenodo Archive (`v1.0.0`, 110 sealed files + verbatim `ASTRA_AUDIT_R1.md`):** [10.5281/zenodo.25566052](https://doi.org/10.5281/zenodo.25566052)
 - **Reproducible GitHub Release (`v1.0.0`):** [https://github.com/Belzedar94/venus-co2-rotational-raman-comb-espresso-harps-espadons/releases/tag/v1.0.0](https://github.com/Belzedar94/venus-co2-rotational-raman-comb-espresso-harps-espadons/releases/tag/v1.0.0)
+
+![Spacing scan peaking at 1.00 x CO2 (B = 0.3903 +/- 0.0002 cm-1 vs lab 0.3902 cm-1) across 140 Venus spectra in ESPRESSO, HARPS, and ESPaDOnS vs 0/37 mirrors, plus clean even-J vs forbidden odd-J separation](findings/assets/venus-co2-rotational-raman-comb-espresso-harps-espadons/fig2_spacing_and_parity.webp)
+
+![Measured CO2 rotational Raman line strengths across 49-131 deg phase angle vs an untuned Monte Carlo model using Haus et al. (2016) clouds (70.4 km cloud top; 66 km rejected layout dashed)](findings/assets/venus-co2-rotational-raman-comb-espresso-harps-espadons/fig3_strength_and_phase.webp)
+
+![Total solar line filling (5.8-8.3%) vs full and black-cloud-base models across 7 ESPRESSO and HARPS stacks; Venus lies between no-return and full-return tests when a coloured glow is allowed](findings/assets/venus-co2-rotational-raman-comb-espresso-harps-espadons/fig4_light_from_below.webp)
+
+![Rotational temperature estimates across 5 data groups and 45 analysis variants (baseline median 241 K; 40/45 optima in 194-371 K) and nominal 95% upper limit (0.043%) on the 1285/1388 cm-1 CO2 vibrational Fermi dyad](findings/assets/venus-co2-rotational-raman-comb-espresso-harps-espadons/fig5_temperature_and_vibration.webp)

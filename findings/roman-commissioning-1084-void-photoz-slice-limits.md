@@ -11,16 +11,10 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-12"
 viewer: data-plot
 images:
-  cutout: null
-  cutouts:
-  - src: findings/assets/roman-commissioning-1084-void-photoz-slice-limits/fig_slices.webp
-    label: "1084 photo-z slice fractions, pooled void union vs field (left), and per-region D (right). D=1 is no slice-specific deficit. The 0.4-0.6 slice is truncated at photo-z<0.5."
-  - src: findings/assets/roman-commissioning-1084-void-photoz-slice-limits/fig_apertures.webp
-    label: "Mean count per void aperture over mean per control aperture, by slice, for the photo-z primary sample (blue) and DESI spec primary (orange). Apertures overlap; descriptive."
   crosshair: false
   fov_arcsec: 600
   scale_label: "Slice diagrams; apertures R=4 arcmin"
-  figure: findings/assets/roman-commissioning-1084-void-photoz-slice-limits/fig_slices.webp
+  figure: "findings/assets/roman-commissioning-1084-void-photoz-slice-limits/fig_slices.webp"
   figure_caption: "Slice fractions and per-region D for PR851 1084 voids with wave-3 photo-z. Randomised-z permutation is the null; no broad slice is strongly underdense."
 coords:
   ra_deg: null
@@ -139,3 +133,5 @@ No highlighted galaxy has a DESI match within 2 arcsec (nearest 107 arcsec). The
 - Not checked: 1049/1062 redshifts (no equivalent product, audit above); NED; pixel stamps for highlighted galaxies (catalogue census by design); any z>0.5 structure (outside the PR756 training range).
 ## Reproducibility
 Attached: frozen RULES.md, scripts 01_audit.py (data-availability audit), 02_voidpz.py (region reconstruction validated against PR851, slice/aperture counts, 2000-permutation randomised-z controls, planted recovery, highlighted subset, scale calibration), 03_figs.py, 04_checks.py (Skydex existing-index and DESI checks), 05_summary.py, this generator, run_all.sh and the load-gated launcher. Reduced tables (audit, both slice tables, aperture tables, planted test, highlighted galaxies with checks, scale calibration) are concatenated in tables.txt; the full 37330-row primary photo-z sample is rebuilt by the PR756 pipeline from the read-only master catalogues and is not bundled.
+
+![Mean count per void aperture over mean per control aperture, by slice, for the photo-z primary sample (blue) and DESI spec primary (orange). Apertures overlap; descriptive.](findings/assets/roman-commissioning-1084-void-photoz-slice-limits/fig_apertures.webp)

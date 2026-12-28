@@ -20,11 +20,15 @@ identifiers:
   - "K26F37V"
   - "RL021SE W84"
 images:
-  cutout: findings/assets/2026-fv37-precovery/2026_FV37_blinker.webp
-  cutout_label: "North-up East-left 24″ × 24″ single-epoch DECam (W84) precovery blinker for 2026 FV37: 4 epochs across 2019 and 2021 (DECam Sci | Legacy Survey DR10 Static | Difference Sci − Ref)"
+  cutouts:
+  - src: "findings/assets/2026-fv37-precovery/preview-stamp.webp"
+    label: "First panel: North-up East-left 24″ × 24″ single-epoch DECam (W84) precovery blinker for 2026 FV37: 4 epochs across 2019 and 2021 (DECam Sci | Legacy Survey DR10 Static | Difference Sci − Ref)"
+    crosshair: false
   crosshair: false
   fov_arcsec: 24.0
-  scale_label: '24" × 24" WCS-reprojected DECam single-epoch stamps (North up, East left) vs. Legacy Survey DR10 & Difference'
+  scale_label: "24\" × 24\" WCS-reprojected DECam single-epoch stamps (North up, East left) vs. Legacy Survey DR10 & Difference"
+  figure: "findings/assets/2026-fv37-precovery/2026_FV37_blinker.webp"
+  figure_caption: "North-up East-left 24″ × 24″ single-epoch DECam (W84) precovery blinker for 2026 FV37: 4 epochs across 2019 and 2021 (DECam Sci | Legacy Survey DR10 Static | Difference Sci − Ref)"
 summary_rows:
   - label: orbit
     value: "a 149.165 ± 0.017 AU · q 35.089 AU"

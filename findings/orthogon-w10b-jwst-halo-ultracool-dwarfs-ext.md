@@ -12,9 +12,13 @@ discovered_date: '2026-12-14'
 reported_to: not yet
 viewer: data-plot
 images:
-  cutout: findings/assets/orthogon-w10b-jwst-halo-ultracool-dwarfs-ext/w10b_nexus_brown_dwarfs_plate.webp
-  cutout_label: 'Six unpublished Cycle-3 JWST NEXUS Milky Way brown dwarfs and halo cool subdwarfs: T3-T6 NEXUS-BD-2903 and T6-T8 NEXUS-BD-20910 PRISM spectra showing deep 3.3 um CH4 and 1.4/1.9 um H2O chasms, normalized spectral sequence of four ultracool/metal-poor halo dwarfs, and raw 0.05"/px JWST NIRCam F150W PSF cutouts of all 6'
+  cutouts:
+  - src: "findings/assets/orthogon-w10b-jwst-halo-ultracool-dwarfs-ext/preview-stamp.webp"
+    label: "First panel: Six unpublished Cycle-3 JWST NEXUS Milky Way brown dwarfs and halo cool subdwarfs: T3-T6 NEXUS-BD-2903 and T6-T8 NEXUS-BD-20910 PRISM spectra showing deep 3.3 um CH4 and 1.4/1.9 um H2O chasms, normalized spectral sequence of four ultracool/metal-poor halo dwarfs, and raw 0.05\"/px JWST NIRCam F150W PSF cutouts of all 6"
+    crosshair: false
   crosshair: false
+  figure: "findings/assets/orthogon-w10b-jwst-halo-ultracool-dwarfs-ext/w10b_nexus_brown_dwarfs_plate.webp"
+  figure_caption: "Six unpublished Cycle-3 JWST NEXUS Milky Way brown dwarfs and halo cool subdwarfs: T3-T6 NEXUS-BD-2903 and T6-T8 NEXUS-BD-20910 PRISM spectra showing deep 3.3 um CH4 and 1.4/1.9 um H2O chasms, normalized spectral sequence of four ultracool/metal-poor halo dwarfs, and raw 0.05\"/px JWST NIRCam F150W PSF cutouts of all 6"
 coords:
   ra_deg: 268.3197514
   dec_deg: 65.2228905

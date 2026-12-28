@@ -17,26 +17,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/desi-dr1-fine-structure-alpha-spherex-failed-supernova-census/fig1_desi_alpha_z_ew_dipole.webp
+  figure: "findings/assets/desi-dr1-fine-structure-alpha-spherex-failed-supernova-census/fig1_desi_alpha_z_ew_dipole.webp"
   figure_caption: "DESI DR1 Δα/α vs redshift, 3.6σ Fe I EW continuum bias across B/R/Z cameras, Webb+2011 dipole null (+0.01σ), and sky footprint."
   crosshair: false
   scale_label: "DESI DR1 [O III] (z = 0.05–0.90) & 16-Yr Local-Volume Optical–MIR–SPHEREx Census"
-  cutout_label: "DESI Δα/α audit, repeat/injection gates, systematics map, and 16-yr failed-SN census + control dossiers"
-  cutouts:
-    - src: findings/assets/desi-dr1-fine-structure-alpha-spherex-failed-supernova-census/fig1_desi_alpha_z_ew_dipole.webp
-      label: "DESI DR1 Δα/α(z), 3.6σ stellar Fe I EW bias collapse (+4.92σ -> +1.61σ), Webb dipole null (+0.01σ) & sky footprint"
-    - src: findings/assets/desi-dr1-fine-structure-alpha-spherex-failed-supernova-census/fig2_desi_injection_repeat_null.webp
-      label: "Synthetic injection gate (slope 0.9992 ± 0.0005), 1,456 disjoint-EXPID repeat null (σ_sys = 286.0 ppm/obs) & morphology test"
-    - src: findings/assets/desi-dr1-fine-structure-alpha-spherex-failed-supernova-census/fig3_desi_systematics_map.webp
-      label: "DESI DR1 systematics map: connected-graph petal offsets (p_perm = 0.185), B/R/Z wavelength bins, focal radius, slit fiber, airmass & night drift"
-    - src: findings/assets/desi-dr1-fine-structure-alpha-spherex-failed-supernova-census/fig4_darkcore_census_classification.webp
-      label: "16-yr census synthesis: SPHEREx 3.1 µm C₂H₂ veto (16/23 = 70%), clean unWISE W2 echo/fade separation (M31-2014-DS1 isolated) & 102-band templates"
-    - src: findings/assets/desi-dr1-fine-structure-alpha-spherex-failed-supernova-census/fig5_m31_2014_ds1_control.webp
-      label: "Blind failed-SN control recovery: M31-2014-DS1 (+17.0σ 2017 unWISE W2 echo -> -30.7σ fade by 2024 as Gaia vanishes; D_3.1 = +0.05)"
-    - src: findings/assets/desi-dr1-fine-structure-alpha-spherex-failed-supernova-census/fig6_eros2_lmc_rcb1_recovery.webp
-      label: "Blind H-deficient R CrB recovery: EROS2-LMC-RCB-1 (+5.8 mag Gaia plunge, +609.7σ W2 dust puff returning to baseline, D_3.1 = +0.020)"
-    - src: findings/assets/desi-dr1-fine-structure-alpha-spherex-failed-supernova-census/fig7_smc_carbon_agb_veto.webp
-      label: "SPHEREx DR1 3.1 µm C₂H₂/HCN veto example: SMC Gaia DR4 4688877511470376192 (68% trough depth, 62.6σ carbon-AGB rejection)"
 coords: null
 identifiers:
   - "DESI DR1 [O III] 4959/5007 Repeat-Spectrum Audit (4,056 Spectra / 3,045 Galaxies)"
@@ -117,3 +101,15 @@ DESI synthetic injections pass (`slope = 0.99919 ± 0.00045`, intercept `+0.000 
 
 ## Discussion
 Absolute DESI `Δα/α` comparisons remain limited by a `~20–30 ppm` NIST/common-mode floor; full stellar-continuum subtraction across `~10⁶` DESI main-survey galaxies will push `d(Δα/α)/dz` and dipole tests below `5 ppm`. Excluded data comprise `145` near-seam DESI spectra, `ncov == 0` `unWISE` epochs, saturated Galactic `SPHEREx` controls, and `3` `ZTF` neighbor blends (`ZTF J0136+6047`, `J0708+0423`, `J0711+0334`; `J0136+6047`'s `2024–25` fade postdates `unWISE`). Multi-epoch `SPHEREx` + Rubin LSST will directly test `2024+` optical vanishers.
+
+![Synthetic injection gate (slope 0.9992 ± 0.0005), 1,456 disjoint-EXPID repeat null (σ_sys = 286.0 ppm/obs) & morphology test](findings/assets/desi-dr1-fine-structure-alpha-spherex-failed-supernova-census/fig2_desi_injection_repeat_null.webp)
+
+![DESI DR1 systematics map: connected-graph petal offsets (p_perm = 0.185), B/R/Z wavelength bins, focal radius, slit fiber, airmass & night drift](findings/assets/desi-dr1-fine-structure-alpha-spherex-failed-supernova-census/fig3_desi_systematics_map.webp)
+
+![16-yr census synthesis: SPHEREx 3.1 µm C₂H₂ veto (16/23 = 70%), clean unWISE W2 echo/fade separation (M31-2014-DS1 isolated) & 102-band templates](findings/assets/desi-dr1-fine-structure-alpha-spherex-failed-supernova-census/fig4_darkcore_census_classification.webp)
+
+![Blind failed-SN control recovery: M31-2014-DS1 (+17.0σ 2017 unWISE W2 echo -> -30.7σ fade by 2024 as Gaia vanishes; D_3.1 = +0.05)](findings/assets/desi-dr1-fine-structure-alpha-spherex-failed-supernova-census/fig5_m31_2014_ds1_control.webp)
+
+![Blind H-deficient R CrB recovery: EROS2-LMC-RCB-1 (+5.8 mag Gaia plunge, +609.7σ W2 dust puff returning to baseline, D_3.1 = +0.020)](findings/assets/desi-dr1-fine-structure-alpha-spherex-failed-supernova-census/fig6_eros2_lmc_rcb1_recovery.webp)
+
+![SPHEREx DR1 3.1 µm C₂H₂/HCN veto example: SMC Gaia DR4 4688877511470376192 (68% trough depth, 62.6σ carbon-AGB rejection)](findings/assets/desi-dr1-fine-structure-alpha-spherex-failed-supernova-census/fig7_smc_carbon_agb_veto.webp)

@@ -32,19 +32,9 @@ identifiers:
   - "GW231004_232346"
   - "CAND_1379960767"
 images:
-  figure: findings/assets/ligo-o4a-30day-blind-bbh-census-40slide-forensics/fig1_o4a_waveforms_and_qtransforms.webp
+  figure: "findings/assets/ligo-o4a-30day-blind-bbh-census-40slide-forensics/fig1_o4a_waveforms_and_qtransforms.webp"
   crosshair: false
   scale_label: "Native 4096 Hz per-panel median-normalized Morlet Q-transforms and whitened IMRPhenomD (2,2) overlays for GW230927_153832, GW230928_215827, GW230930_110730, and unpromoted maximum CAND_1379960767"
-  cutout_label: "Native 4096 Hz Q-Transforms & Waveforms, Exact Integer-Grid Step-FAR & Discrete Poisson Envelopes, Shifted-Clock 40-Slide SG Discrimination & Month-4 Injections, and Selected-Frame ASD & Reference Single-Pipeline Sensitivity"
-  cutouts:
-    - src: findings/assets/ligo-o4a-30day-blind-bbh-census-40slide-forensics/fig1_o4a_waveforms_and_qtransforms.webp
-      label: "Native 4096 Hz Q-transforms and whitened IMRPhenomD (2,2) overlays for loud control GW230927, statistical (3,3) boost GW230928, faint control GW230930, and unpromoted max CAND_1379960767"
-    - src: findings/assets/ligo-o4a-30day-blind-bbh-census-40slide-forensics/fig2_o4a_far_ladder_and_poisson.webp
-      label: "Exact 0.001-grid integer step-function FAR ladder (T_bg=23.49-23.92 yr, 875 M<200 templates) and zero-lag vs 500-slide exact discrete Poisson envelopes (46 vs 48.64 at 7.500; 0 vs 0.15 at 8.500)"
-    - src: findings/assets/ligo-o4a-30day-blind-bbh-census-40slide-forensics/fig3_sine_gaussian_rival_and_injections.webp
-      label: "Full 40-slide shifted-clock SG forensics (overall AUC=0.8383; 15/16 light M<200 vs 1/24 heavy M>=200, heavy AUC=0.9972; CAND excluded) and 100 Month-4 randomized injections + 20 pure-(2,2) controls"
-    - src: findings/assets/ligo-o4a-30day-blind-bbh-census-40slide-forensics/fig4_o4a_month4_vt_and_rate_limits.webp
-      label: "54 selected-frame ASD envelope (ripplegw-matched BNS 137.6 / 147.1 Mpc) and conditional zero-spin single-pipeline reference Planck-2018 sensitivity scale ln(10)/<VT>_ref"
 summary_rows:
   - label: 20-event + 40-slide catalog
     value: "14/15 blind · A · E2 · [POP]"
@@ -83,3 +73,9 @@ For **`/hunt: public-igwn-missed-bbh-mergers`**, we present an independent coher
 Three independent `GPT-6.3 Astra (max)` audits (`R1-R3`, archived verbatim in GitHub/Zenodo) verified all 6 Scale v1.0 classifications, `12/12` integer milli-unit threshold counts and `48/48` discrete Poisson quantile endpoints, `15/15` LVK E3 identities, `14/15` local E2 associations, `13/15` recoveries `>= 8.800`, `78/78` byte-exact bare-Python cold replay (`rc = 0`, `0` warnings, `0 B` stderr), `4/4` 1:1 visually inspected PNGs, and `0` new SkyDex overlaps across `3,038` Markdown files and `14` open PRs through `2026-12-20 23:59 UTC`.
 
 Two minor R3 editorial/provenance notes are disclosed transparently (leaving all 78 frozen manifest hashes untouched): (1) in the `REPORT.md` / `results_summary.json` `FAR 4.0 / 4.1` column, `GW231001_140220` compares GWOSC 4.0 (`1.6e-5`) against rounded SST 4.1 (`2e-5`, whereas GWOSC 4.1 is `1.5e-5`), and `GW231007_134720` has no `GWTC-4.0` entry (`8.3` is GWOSC 4.1 and `8.279` is SST 4.1; confident-group membership is unchanged); (2) one internal `bg_cal_verified` check recomputes the 23-exceedance count on the same archived array and some prose notes retain literal strings (all numerically verified exact by Astra R3).
+
+![Exact 0.001-grid integer step-function FAR ladder (T_bg=23.49-23.92 yr, 875 M<200 templates) and zero-lag vs 500-slide exact discrete Poisson envelopes (46 vs 48.64 at 7.500; 0 vs 0.15 at 8.500)](findings/assets/ligo-o4a-30day-blind-bbh-census-40slide-forensics/fig2_o4a_far_ladder_and_poisson.webp)
+
+![Full 40-slide shifted-clock SG forensics (overall AUC=0.8383; 15/16 light M<200 vs 1/24 heavy M>=200, heavy AUC=0.9972; CAND excluded) and 100 Month-4 randomized injections + 20 pure-(2,2) controls](findings/assets/ligo-o4a-30day-blind-bbh-census-40slide-forensics/fig3_sine_gaussian_rival_and_injections.webp)
+
+![54 selected-frame ASD envelope (ripplegw-matched BNS 137.6 / 147.1 Mpc) and conditional zero-spin single-pipeline reference Planck-2018 sensitivity scale ln(10)/<VT>_ref](findings/assets/ligo-o4a-30day-blind-bbh-census-40slide-forensics/fig4_o4a_month4_vt_and_rate_limits.webp)

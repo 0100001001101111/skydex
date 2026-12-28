@@ -23,17 +23,13 @@ identifiers:
   - "GOBLIN J1211143+693908"
   - "WISEA J121113.87+693908.8"
 images:
-  figure: findings/assets/euclid-dr1-mage-j1211-6939/figure.webp
+  cutouts:
+  - src: "findings/assets/euclid-dr1-mage-j1211-6939/preview-stamp.webp"
+    label: "First panel: Four-panel 60-arcsec overview showing ESA Euclid DR1 VIS/NISP space resolution of 159 stellar point sources (~147 excess, r_h,circ = 8.65 arcsec) coinciding with the ground-based diffuse source MAGE J1211+6939"
+    crosshair: false
+  figure: "findings/assets/euclid-dr1-mage-j1211-6939/figure.webp"
   crosshair: false
   scale_label: "ESA Euclid DR1 Tile 102161071 (VIS 0.10\"/px + NISP Y/J/H) & ground diffuse imaging"
-  cutout_label: "Euclid Resolved-Star & Diffuse Overview, CMD/LF/Smooth-Rival Forensics, and Matched Controls Contact Sheet"
-  cutouts:
-    - src: findings/assets/euclid-dr1-mage-j1211-6939/figure.webp
-      label: "Four-panel 60-arcsec overview showing ESA Euclid DR1 VIS/NISP space resolution of 159 stellar point sources (~147 excess, r_h,circ = 8.65 arcsec) coinciding with the ground-based diffuse source MAGE J1211+6939"
-    - src: findings/assets/euclid-dr1-mage-j1211-6939/trgb_structure.webp
-      label: "Radial stellar profile, VIS-H CMD, upper luminosity function comparing the provisional I_E,0 = 25.13 step against competitive smooth continuous LFs (log-quad dBIC = -5.07) and brighter 24.70 bootstrap mode, raw-pixel FWHM distribution (0.207 vs 0.317 arcsec), ground contrasts, and control ranks"
-    - src: findings/assets/euclid-dr1-mage-j1211-6939/controls.webp
-      label: "Contact sheet comparing MAGE J1211+6939 against illustrative same-tile Euclid VIS bright-star flanks, blank comparison fields (0/30 beat target, local rank 1/31), and NGC 4236 outer-halo reference field W"
 summary_rows:
   - label: space resolution
     value: "159 VIS stars (~147 excess) · FWHM 0.207\" vs 0.317\""
@@ -66,3 +62,7 @@ At the position of the previously proposed unresolved `NGC 4236` satellite candi
 - **Zenodo Permanent DOI (Complete `65/65` Raw Archival Bundle):** https://doi.org/10.5281/zenodo.25252464
 - **Public GitHub Repository (`v1.0.0`):** https://github.com/Belzedar94/euclid-dr1-mage-j1211-6939
 - **100% Offline Byte-Exact Verification (`65/65` `manifest.sha256`):** `OPENBLAS_NUM_THREADS=1 python -B -W error::RuntimeWarning verify_offline.py` reproduces `verification_summary.json` (`0d695280fc6580b869431d18811e9bf2bd3c1f094fe124fbfcbd7f7c18302970`) and all three PNG plates byte-for-byte with exit code `0` and `0`-byte `stderr`. Independently certified by **Gemini 4 Neon (XHigh)** (Pass 3) and **OpenAI GPT-6.3 Astra (max)** (Round 2 `VERDICT: ASTRA_CERTIFIED_P2_EUREKA`).
+
+![Radial stellar profile, VIS-H CMD, upper luminosity function comparing the provisional I_E,0 = 25.13 step against competitive smooth continuous LFs (log-quad dBIC = -5.07) and brighter 24.70 bootstrap mode, raw-pixel FWHM distribution (0.207 vs 0.317 arcsec), ground contrasts, and control ranks](findings/assets/euclid-dr1-mage-j1211-6939/trgb_structure.webp)
+
+![Contact sheet comparing MAGE J1211+6939 against illustrative same-tile Euclid VIS bright-star flanks, blank comparison fields (0/30 beat target, local rank 1/31), and NGC 4236 outer-halo reference field W](findings/assets/euclid-dr1-mage-j1211-6939/controls.webp)

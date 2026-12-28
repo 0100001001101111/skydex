@@ -17,20 +17,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/multimessenger-eht-pta-icecube-xrism-exotic-spacetime-bounds/fig1_eht_m87_sgra_closure_ring.webp
+  figure: "findings/assets/multimessenger-eht-pta-icecube-xrism-exotic-spacetime-bounds/fig1_eht_m87_sgra_closure_ring.webp"
   figure_caption: "Multi-epoch EHT VLBI closure-space search across M87* (2017+2018) and Sgr A* (2017): visibility amplitude beat profile, blind +47.9 deg PA-shift control, 95% CL interior-ring profile limits, and real-(u,v) injection recovery with joint Simpson-Visser bound a_0/M < 4.57."
   crosshair: false
   scale_label: "EHT VLBI (157k vis), Multi-PTA (699 psr-yr), IceCube+Auger (1.16M events), XRISM (880 ks)"
-  cutout_label: "Four orthogonal multi-messenger exotic-spacetime archival bounds"
-  cutouts:
-    - src: findings/assets/multimessenger-eht-pta-icecube-xrism-exotic-spacetime-bounds/fig1_eht_m87_sgra_closure_ring.webp
-      label: "EHT VLBI (M87* 2017+2018 & Sgr A* 2017): visibility profile, +47.9 deg PA shift, closure-space f_in limits, and a_0/M < 4.57"
-    - src: findings/assets/multimessenger-eht-pta-icecube-xrism-exotic-spacetime-bounds/fig2_pta_signed_shapiro_ellis.webp
-      label: "Multi-PTA (NANOGrav 15-yr + EPTA DR2, 69 MSPs): binary Shapiro controls, signed tail symmetry (KS p=0.979), and 90% CL flyby rates"
-    - src: findings/assets/multimessenger-eht-pta-icecube-xrism-exotic-spacetime-bounds/fig3_icecube_auger_pbh_bounce.webp
-      label: "IceCube 10-yr (1.13M tracks) + Pierre Auger SD: split-track audit, NFW halo anisotropy, multiplet efficiency, and PBH->WH tau_WH bounds"
-    - src: findings/assets/multimessenger-eht-pta-icecube-xrism-exotic-spacetime-bounds/fig4_xrism_redshifted_eco_lines.webp
-      label: "XRISM/Resolve (6 BHs vs 6 NS controls): blind 4.5 eV redshifted line scan, local EW limits vs blind recovery thresholds, and Fe Kalpha wings"
 coords: null
 identifiers: []
 summary_rows:
@@ -121,3 +111,9 @@ Horizon-scale alternatives to classical Kerr black holes—Simpson–Visser blac
 ## Discussion
 
 Across radio VLBI, pulsar timing, TeV–EeV astroparticles, and `4.5 eV` X-ray microcalorimetry, public archival datasets yield zero detections of persistent interior wormhole rings, asymmetric negative-mass advances, Galactic PBH→WH bounce signals, or narrow redshifted ECO surface lines, with all controls, parametric vs. injection-calibrated thresholds, and systematic caveats verified in the reproducible companion bundle.
+
+![Multi-PTA (NANOGrav 15-yr + EPTA DR2, 69 MSPs): binary Shapiro controls, signed tail symmetry (KS p=0.979), and 90% CL flyby rates](findings/assets/multimessenger-eht-pta-icecube-xrism-exotic-spacetime-bounds/fig2_pta_signed_shapiro_ellis.webp)
+
+![IceCube 10-yr (1.13M tracks) + Pierre Auger SD: split-track audit, NFW halo anisotropy, multiplet efficiency, and PBH->WH tau_WH bounds](findings/assets/multimessenger-eht-pta-icecube-xrism-exotic-spacetime-bounds/fig3_icecube_auger_pbh_bounce.webp)
+
+![XRISM/Resolve (6 BHs vs 6 NS controls): blind 4.5 eV redshifted line scan, local EW limits vs blind recovery thresholds, and Fe Kalpha wings](findings/assets/multimessenger-eht-pta-icecube-xrism-exotic-spacetime-bounds/fig4_xrism_redshifted_eco_lines.webp)

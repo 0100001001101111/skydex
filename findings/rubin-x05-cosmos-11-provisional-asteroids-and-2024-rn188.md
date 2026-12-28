@@ -37,19 +37,13 @@ identifiers:
   - "DJA26012"
   - "2024 RN188"
 images:
-  figure: findings/assets/rubin-x05-cosmos-11-provisional-asteroids-and-2024-rn188/fig1_rubin_cutout_montage.webp
+  cutouts:
+  - src: "findings/assets/rubin-x05-cosmos-11-provisional-asteroids-and-2024-rn188/preview-stamp.webp"
+    label: "First panel: Real Rubin (X05) LSSTCam Science/Template/Difference cutouts for DJA26001 (5/5 blank, PSF SNR 19.2-25.7), 7n DJA26002, and all 5/5 structured-template nights flagged in amber"
+    crosshair: false
+  figure: "findings/assets/rubin-x05-cosmos-11-provisional-asteroids-and-2024-rn188/fig1_rubin_cutout_montage.webp"
   crosshair: false
   scale_label: "Real Vera C. Rubin Observatory (X05) LSSTCam Science/Template/Difference cutouts (~6x6 arcsec, 0.2 arcsec/px) for flagship Hungaria DJA26001, 7-night DJA26002, and all 5/5 structured-template nights (amber)"
-  cutout_label: "Real LSSTCam Cutouts (incl. All 5 Structured Templates), 9-Body Orbits & Unseeded LONO Residuals, Heliocentric J2000 Phase Space & 4-Band Colors, and Dynamic Validation Matrix + 437-Tracklet Blind Null Test"
-  cutouts:
-    - src: findings/assets/rubin-x05-cosmos-11-provisional-asteroids-and-2024-rn188/fig1_rubin_cutout_montage.webp
-      label: "Real Rubin (X05) LSSTCam Science/Template/Difference cutouts for DJA26001 (5/5 blank, PSF SNR 19.2-25.7), 7n DJA26002, and all 5/5 structured-template nights flagged in amber"
-    - src: findings/assets/rubin-x05-cosmos-11-provisional-asteroids-and-2024-rn188/fig2_barycentric_orbits_and_residuals.webp
-      label: "COSMOS sky-plane tracks (UTC MJD 61380.27-61393.33), 2,201-detection 9-body (O-C) residual scatter, per-candidate chi2/dof (0.71-0.89), and unseeded LONO blind offsets (med 0.071-0.159 arcsec)"
-    - src: findings/assets/rubin-x05-cosmos-11-provisional-asteroids-and-2024-rn188/fig3_orbital_phase_space_and_taxonomy.webp
-      label: "Common heliocentric J2000 (a_h, i_h) and (a_h, e_h) phase space placing DJA26001 inside the osculating Hungaria box (+0.0100 AU outside q_h=1.666 AU), non-simultaneous LSSTCam colors with SE error bars, and H_V distribution"
-    - src: findings/assets/rubin-x05-cosmos-11-provisional-asteroids-and-2024-rn188/fig4_sarc_validation_controls_and_null_mc.webp
-      label: "Dynamic per-rule validation scorecard (11/11 HOLD on SARC alert-stream policy, DJA26011=2024 RN188 quarantined), 6 MPC cross-IDs, 100% blind 437-tracklet 3-stage null test (0/100 vs 21 components), and 1.2 arcsec tracklet separation"
 summary_rows:
   - label: 11-candidate catalog
     value: "2,201 obs · A · E2 · [POP]"
@@ -88,3 +82,9 @@ We present an offline-reproducible catalog of **11 provisional, unlinked (`ssobj
 Three independent `GPT-6.3 Astra (max)` Solar System referee audits (`R1-R3`, archived verbatim in GitHub/Zenodo) verified that all astrophysical results withstand scrutiny and confirmed all `6/6` Scale v1.0 grades, `44/44` rotating `X05` recovery predictions within `0.000002"/h`, `43,700` blind null seed-trials, `16/16` byte-exact cold 1T & 4T replays (`rc = 0`, `0` warnings, `0 B` stderr), `17/17` intended semantic tamper tests, `5/5` structured templates in Figure 1, and `0` live overlaps across `macrogrants/skydex` (`main = 910cff496e83` + `21` open PRs).
 
 Three minor R3 implementation/reporting notes from `ASTRA_R3_REFEREE_AUDIT.md` are disclosed transparently (leaving all 16 manifest-sealed hashes untouched): (1) the upstream Gate V0 builder compared nominal rates over slightly different intervals and projected rival covariances at closest approach, while Astra R3's corrected independent calculation confirmed `0/11` matches, `6/6` recoveries, and all `5/5` rival exclusions; (2) beyond the `17/17` R2 semantic tests (all `rc = 2`), Astra R3 constructed 15 new synthetic verifier probes (e.g. modifying cached Stage-3 count from `24` to `97` with refreshed hashes) while independently reproducing exact `24` sets / `21` components / `0/100` null counts from raw inputs; and (3) `95/96` cells of Figure 4A are computed dynamically while the single quarantined `DJA26011*` `ADES Format = N/A` cell is marked explicitly as not applicable.
+
+![COSMOS sky-plane tracks (UTC MJD 61380.27-61393.33), 2,201-detection 9-body (O-C) residual scatter, per-candidate chi2/dof (0.71-0.89), and unseeded LONO blind offsets (med 0.071-0.159 arcsec)](findings/assets/rubin-x05-cosmos-11-provisional-asteroids-and-2024-rn188/fig2_barycentric_orbits_and_residuals.webp)
+
+![Common heliocentric J2000 (a_h, i_h) and (a_h, e_h) phase space placing DJA26001 inside the osculating Hungaria box (+0.0100 AU outside q_h=1.666 AU), non-simultaneous LSSTCam colors with SE error bars, and H_V distribution](findings/assets/rubin-x05-cosmos-11-provisional-asteroids-and-2024-rn188/fig3_orbital_phase_space_and_taxonomy.webp)
+
+![Dynamic per-rule validation scorecard (11/11 HOLD on SARC alert-stream policy, DJA26011=2024 RN188 quarantined), 6 MPC cross-IDs, 100% blind 437-tracklet 3-stage null test (0/100 vs 21 components), and 1.2 arcsec tracklet separation](findings/assets/rubin-x05-cosmos-11-provisional-asteroids-and-2024-rn188/fig4_sarc_validation_controls_and_null_mc.webp)

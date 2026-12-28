@@ -11,24 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-commissioning-halo-giant-candidate-search-limits/cmd_1049.png
-    label: 'Program 1049: F062-F158 versus F158 for frozen red-box passers (parent rows), red rectangle the frozen apparent box, dashed its primary mirror, teal lines blackbody colours at 3500/4000/4500/5000 K. No Tier-G passer (red star) in this field; crosses mark the 9 Gaia-refuted passers.'
-  - src: findings/assets/roman-commissioning-halo-giant-candidate-search-limits/cmd_1062.png
-    label: 'Program 1062: F062-F158 versus F158, same conventions. The bright-locus aper02 colours in this field are anomalously broad (see Evidence); no Tier-G passer.'
-  - src: findings/assets/roman-commissioning-halo-giant-candidate-search-limits/cmd_1084.png
-    label: 'Program 1084: F087-F158 versus F158, same conventions. Passers are almost all fainter than F158 20.5, beyond the Gaia limit for red stars; no Tier-G passer.'
-  - src: findings/assets/roman-commissioning-halo-giant-candidate-search-limits/real_vs_controls.png
-    label: 'Frozen red box counts by tier: real versus primary shifted by +0.7 and -0.7 mag versus within-cell colour-shuffled mean, log scale. Shifted/mirror controls are box-only primary controls; the shuffle applies the full box+locus.'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-commissioning-halo-giant-candidate-search-limits/cmd_1049.png"
+  figure_caption: "Program 1049: F062-F158 versus F158 for frozen red-box passers (parent rows), red rectangle the frozen apparent box, dashed its primary mirror, teal lines blackbody colours at 3500/4000/4500/5000 K. No Tier-G passer (red star) in this field; crosses mark the 9 Gaia-refuted passers."
 coords:
   ra_deg: null
   dec_deg: null
@@ -124,3 +113,9 @@ High for the Tier-G null (the Gaia pipeline demonstrably matches 894 passers in 
 ## Reproduce
 
 The attached code bundle contains the frozen dated rules with amendments, the locus and Gaia-calibration scripts, the selection with shifted/mirror/shuffle controls, the sequential Gaia TAP tier script with its canary, dedupe/pixel-set preparation, the pixel verification script, adjudication, visual-verdict encoding, figure and table scripts, and run_all.sh listing the order. Every number in this entry is in the attached tables bundle; the stamps themselves are not retained (Level-3 range reads, deleted after measurement) except as the summary figures attached here.
+
+![Program 1062: F062-F158 versus F158, same conventions. The bright-locus aper02 colours in this field are anomalously broad (see Evidence); no Tier-G passer.](findings/assets/roman-commissioning-halo-giant-candidate-search-limits/cmd_1062.png)
+
+![Program 1084: F087-F158 versus F158, same conventions. Passers are almost all fainter than F158 20.5, beyond the Gaia limit for red stars; no Tier-G passer.](findings/assets/roman-commissioning-halo-giant-candidate-search-limits/cmd_1084.png)
+
+![Frozen red box counts by tier: real versus primary shifted by +0.7 and -0.7 mag versus within-cell colour-shuffled mean, log scale. Shifted/mirror controls are box-only primary controls; the shuffle applies the full box+locus.](findings/assets/roman-commissioning-halo-giant-candidate-search-limits/real_vs_controls.png)

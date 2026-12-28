@@ -18,14 +18,13 @@ reported_to: "MPC live archival ADES 2022 submission for 2026 DT64 (2026-12-22T1
 viewer: solar-orbit
 images:
   cutouts:
-    - src: findings/assets/horizon5-2026dt64-4opp-and-dec22-euclid273-itf/fig1_dt64_4opp_on_vs_off.webp
-      label: "2026 DT64 | CTIO DECam W84 2018-05-11/12 VR (DQ=7 diff-detect, 0/108 Gaia stars) & 2021-03-17 i (DQ=0) vs blank LS DR10 r"
-      crosshair: [0.50, 0.50]
-    - src: findings/assets/horizon5-2026dt64-4opp-and-dec22-euclid273-itf/fig2_dt64_shifts_and_looo.webp
-      label: "2026 DT64 | Symmetric +/-10 arcsec shift controls on EXP 974288 & blind LOOO (0.16-0.96 arcsec)"
-      crosshair: [0.50, 0.50]
+  - src: "findings/assets/horizon5-2026dt64-4opp-and-dec22-euclid273-itf/preview-stamp.webp"
+    label: "First panel: 2026 DT64 | CTIO DECam W84 2018-05-11/12 VR (DQ=7 diff-detect, 0/108 Gaia stars) & 2021-03-17 i (DQ=0) vs blank LS DR10 r"
+    crosshair: false
   fov_arcsec: 13
-  scale_label: '13.4" DECam W84 North-up'
+  scale_label: "13.4\" DECam W84 North-up"
+  figure: "findings/assets/horizon5-2026dt64-4opp-and-dec22-euclid273-itf/fig1_dt64_4opp_on_vs_off.webp"
+  figure_caption: "2026 DT64 | CTIO DECam W84 2018-05-11/12 VR (DQ=7 diff-detect, 0/108 Gaia stars) & 2021-03-17 i (DQ=0) vs blank LS DR10 r"
 coords:
   ra_deg: 186.97651
   dec_deg: -3.48885

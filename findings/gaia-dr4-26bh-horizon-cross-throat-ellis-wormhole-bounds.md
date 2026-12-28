@@ -20,20 +20,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/gaia-dr4-26bh-horizon-cross-throat-ellis-wormhole-bounds/fig1_horizon_xray_surface_stack.webp
+  figure: "findings/assets/gaia-dr4-26bh-horizon-cross-throat-ellis-wormhole-bounds/fig1_horizon_xray_surface_stack.webp"
   figure_caption: "Horizon-absence X-ray surface-emission stack across all 26 Gaia DR4 dormant black holes (stacked 95% CL eta_surf <= 1.65e-6 across 6.9 dex in BHL power) and coronal-activity calibration against 260 matched ordinary binaries (8/10 tight P < 10 d controls detected at log10(Lx/Lbol) = -3.10; 0/250 wide), highlighting the serendipitous 0.35-arcsec hard-spectrum Swift 2SXPS source at Gaia-BH10."
   crosshair: false
-  cutout_label: "Multi-probe horizon-absence, Dai-Stojkovic orbit, and Galactic/cosmological Ellis wormhole census"
   scale_label: "26 Gaia DR4 BHs · 22,218 OGLE-IV alerts · 15,071 Euclid DR1 lenses"
-  cutouts:
-    - src: findings/assets/gaia-dr4-26bh-horizon-cross-throat-ellis-wormhole-bounds/fig1_horizon_xray_surface_stack.webp
-      label: "26 Gaia DR4 BHs X-ray horizon-absence stack and 260-control coronal saturation calibration"
-    - src: findings/assets/gaia-dr4-26bh-horizon-cross-throat-ellis-wormhole-bounds/fig2_dai_stojkovic_26bh_orbits.webp
-      label: "First valid stellar-mass Dai-Stojkovic cross-throat bounds across 26 Gaia DR4 BHs vs controls and real-cadence injections"
-    - src: findings/assets/gaia-dr4-26bh-horizon-cross-throat-ellis-wormhole-bounds/fig3_ogle_ellis_repulsive_microlensing.webp
-      label: "Blinded withheld-wing OGLE-IV Ellis (1/r^2) and repulsive microlensing test and forensic veto of all 16/16 triggers"
-    - src: findings/assets/gaia-dr4-26bh-horizon-cross-throat-ellis-wormhole-bounds/fig4_cosmo_ellis_density_euclid_gaia.webp
-      label: "Corrected Takahashi & Asada (2013) nominal cosmological Ellis wormhole density bounds from 15,071 Euclid DR1 lenses and 4.58M Gaia DR4 grav_lens sources"
 coords: null
 summary_rows:
   - label: Cross-throat orbits
@@ -139,3 +129,9 @@ Using the exact Takahashi & Asada (2013) weak-field Ellis Einstein angle $\theta
 - [Takahashi & Asada (2013, ApJL 768, L16, arXiv:1303.1301) — Observational Upper Bound on Cosmological Ellis Wormholes](https://arxiv.org/abs/1303.1301)
 - [Euclid DR1 ECLIPSE Strong Lens Catalog (arXiv:2611.15883)](https://arxiv.org/abs/2611.15883)
 - [Gaia DR4 VariMicrolensing (arXiv:2612.04044)](https://arxiv.org/abs/2612.04044) & [Gaia DR4 GravLens (arXiv:2612.05683)](https://arxiv.org/abs/2612.05683)
+
+![First valid stellar-mass Dai-Stojkovic cross-throat bounds across 26 Gaia DR4 BHs vs controls and real-cadence injections](findings/assets/gaia-dr4-26bh-horizon-cross-throat-ellis-wormhole-bounds/fig2_dai_stojkovic_26bh_orbits.webp)
+
+![Blinded withheld-wing OGLE-IV Ellis (1/r^2) and repulsive microlensing test and forensic veto of all 16/16 triggers](findings/assets/gaia-dr4-26bh-horizon-cross-throat-ellis-wormhole-bounds/fig3_ogle_ellis_repulsive_microlensing.webp)
+
+![Corrected Takahashi & Asada (2013) nominal cosmological Ellis wormhole density bounds from 15,071 Euclid DR1 lenses and 4.58M Gaia DR4 grav_lens sources](findings/assets/gaia-dr4-26bh-horizon-cross-throat-ellis-wormhole-bounds/fig4_cosmo_ellis_density_euclid_gaia.webp)

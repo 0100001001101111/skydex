@@ -12,22 +12,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-pfac-small-depth-transit-dip-candidates/folded_candidates.png
-    label: 'Phase-folded catalogue light curves for the 4 claim-ready dip candidates (red crosses in-transit, red shading the fitted box, red line the fitted depth; right panels zoomed). The fitted boxes are broad (durations 0.24, 0.24, 0.24 and 0.08 d; duties 15, 10, 15 and 13 per cent), so these are eclipse/spot-like dips as much as planet-like transits; per-event depths and pixel apertures are in the text and bundled tables.'
-  - src: findings/assets/roman-pfac-small-depth-transit-dip-candidates/screen_plane.png
-    label: 'Frozen small-depth BLS screen plane (depth versus SNR power) for the 963 bright-subset real curves (blue), within-filter time scrambles (orange) and inverted curves (green); cuts at SNR 7 and depths 0.005/0.15. The inverted ensemble passes the frozen screen (153) more often than the real data (82), showing the screen at ~2% depths is systematics-dominated; only the full claim-ready vetting separates candidates.'
-  - src: findings/assets/roman-pfac-small-depth-transit-dip-candidates/injection_recovery.png
-    label: 'Box-transit injection recovery (duty cycle 0.05, 150 real constant bright-star curves per configuration): frozen-screen pass fraction (solid) and correct-period (within 3%) fraction (dashed) at depths 0.01 (red), 0.03 (orange) and 0.10 (blue). Pass fractions at depth 0.01 are false passes from the curves own systematics; precise recovery is the headline sensitivity and is near zero at 1%, <=15% at 3% and <=25% at 10% (period 0.7 d only).'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-pfac-small-depth-transit-dip-candidates/folded_candidates.png"
+  figure_caption: "Phase-folded catalogue light curves for the 4 claim-ready dip candidates (red crosses in-transit, red shading the fitted box, red line the fitted depth; right panels zoomed). The fitted boxes are broad (durations 0.24, 0.24, 0.24 and 0.08 d; duties 15, 10, 15 and 13 per cent), so these are eclipse/spot-like dips as much as planet-like transits; per-event depths and pixel apertures are in the text and bundled tables."
 coords:
   ra_deg: 265.251884
   dec_deg: 73.000029
@@ -120,3 +111,7 @@ Moderate confidence that the 4 named objects show real periodic dips in both cat
 - Do the 4 candidates survive a narrow-duty (trapezoid) refit and a same-position-cluster pixel toggle test (the rid819559 test that rejected a pfaceclipse passer)? Their duties (10-15%) and cross-detector pixel comparisons leave this open.
 - Would per-(date,filter)-cell jitter modelling or pixel-level forced photometry on the full 445-exposure index push precise recovery at 3% depths above ~15% at P>=2 d?
 - What produces the inverted-control excess (153 screen passes)? If the wild-cell/visit-offset systematics are per-cell rather than per-star, a cell-level correction could lower the artefact floor for every catalogue-level dip search on this aggregation.
+
+![Frozen small-depth BLS screen plane (depth versus SNR power) for the 963 bright-subset real curves (blue), within-filter time scrambles (orange) and inverted curves (green); cuts at SNR 7 and depths 0.005/0.15. The inverted ensemble passes the frozen screen (153) more often than the real data (82), showing the screen at ~2% depths is systematics-dominated; only the full claim-ready vetting separates candidates.](findings/assets/roman-pfac-small-depth-transit-dip-candidates/screen_plane.png)
+
+![Box-transit injection recovery (duty cycle 0.05, 150 real constant bright-star curves per configuration): frozen-screen pass fraction (solid) and correct-period (within 3%) fraction (dashed) at depths 0.01 (red), 0.03 (orange) and 0.10 (blue). Pass fractions at depth 0.01 are false passes from the curves own systematics; precise recovery is the headline sensitivity and is near zero at 1%, <=15% at 3% and <=25% at 10% (period 0.7 d only).](findings/assets/roman-pfac-small-depth-transit-dip-candidates/injection_recovery.png)

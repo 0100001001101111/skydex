@@ -41,9 +41,11 @@ identifiers:
   - "H284296"
   - "RL025bC"
 images:
-  cutout: findings/assets/five-extreme-detached-tnos-decam-multifacility/hero.webp
-  cutout_label: "Spotless archival DECam (W84) pixel recoveries versus blank Legacy Survey DR10 static sky (16″ × 16″, N-up, E-left)"
-  figure: findings/assets/five-extreme-detached-tnos-decam-multifacility/orbits.webp
+  cutouts:
+  - src: "findings/assets/five-extreme-detached-tnos-decam-multifacility/preview-stamp.webp"
+    label: "First panel: Spotless archival DECam (W84) pixel recoveries versus blank Legacy Survey DR10 static sky (16″ × 16″, N-up, E-left)"
+    crosshair: false
+  figure: "findings/assets/five-extreme-detached-tnos-decam-multifacility/orbits.webp"
   figure_label: "Barycentric (a, q), (a, i), and unclipped 10-body astrometric residuals across all 117 observations (695, T09, W84, and X05)"
   crosshair: false
   fov_arcsec: 16
@@ -166,3 +168,5 @@ DECam frames lock 6-opp detached ETNO 2026 EO139 (LOOpO 0.105–0.428″, 2015�
 ## Discussion
 
 Auditing quarantined four marginal frames (2026 EO139: 2018-02-07 z, 2021-02-19 i; 2015 FN494: 2016-03-09T03:04 i; 2026 DT67: 2017-01-26T06:35 i). Same-band DR10 coadds and same-night g pairs (2026 EO139 2016-01-12; 2026 DT67 2016-01-17) show self-coadd ghosts, while independent DR10 bands confirm blank sky. All five ADES 2022 PSVs passed `submit_psv_test` dry-runs and await MPC archival submitter verification; `verify.py` reproduces all results offline.
+
+![Spotless archival DECam (W84) pixel recoveries versus blank Legacy Survey DR10 static sky (16″ × 16″, N-up, E-left)](findings/assets/five-extreme-detached-tnos-decam-multifacility/hero.webp)

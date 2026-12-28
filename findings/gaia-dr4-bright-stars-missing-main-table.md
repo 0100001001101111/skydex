@@ -12,11 +12,11 @@ uat:
 moving: false
 discoverer: Haden Wasserbaech (@spartanhaden)
 discovered_date: '2026-12-26'
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
-  fov_arcsec: 36
-  survey: auto
+  fov_arcsec: 600
+  survey: dss2
   figure: findings/assets/gaia-dr4-bright-stars-missing-main-table/figure.webp
   figure_caption: 'Top: number of entries per square degree over the whole sky (white: none), with the five naked-eye stars. Bottom left: brightness of the stars, with a jump at G 16. Bottom right: how much fainter the preferred DR4 record of each star is than the one with the calibrated magnitude.'
 coords:
@@ -91,6 +91,18 @@ known_check:
   - 'Not searched: ADS full text (daily limit reached)'
   result: 'Bedell (gaia-kepler.fun, 2 and 4 December 2026) notes that DR4 left out both members of some duplicate pairs; by its description, her Kepler table marks sources that are only in the all_source tables (we read her code and descriptions, not the table itself). Hooton (17 December 2026) states that about 1 in 1,000 DR3 stars is not in the main table, and gives the cause from five cases. Russell (9 December 2026) lists three planet hosts without a DR4 counterpart within 4 arcsec: Kepler-1046 and Kepler-1791, which are in our count, and the fast-moving Teegarden''s Star, which is not. ESA documents both selection rules, says that nearly 9 million sources with good astrometry but no usable photometry are absent, and says that 1.2% of all DR3 sources have no probable match in the DR4 main table. Two of its texts describe similar losses in other places: about two million where the pipelines AGIS and SEAPipe met (Fabricius et al., section 3.3.2), and two groups of about 3 million sources each tied to the losing record of an AGIS duplicate (documentation, section 18.4.2). In our entries both records come from AGIS. Fabricius et al., section 8.3, count 355,485 sources with a valid radial velocity that are not in gaia_source, nearly all flagged as duplicates, and say that about 300,000 of these velocities are not represented there; they do not say whether the stars themselves are missing. Jo Bovy (github.com/jobovy/vertical-waves-dr4, paper draft of 3 December 2026) finds that 5% of nearby stars with good parallaxes are not in gaia_source, about half of them duplicates of other sources; he does not say that some are lost together with their duplicate. We found no statement by ESA that bright stars are lost through duplicates, and no whole-sky count or list by anyone.'
 reported_to: not yet
+viewer_data:
+  # graph drawn from findings/code/gaia-dr4-bright-stars-missing-main-table/counts_brightness.csv
+  plot:
+    mode: "scatter"
+    x_label: "Gaia G at start of bin (mag)"
+    y_label: "Missing stars per half magnitude"
+    y_log: true
+    series:
+    - label: "Lost stars"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[4.0, 1.0], [4.5, 3.0], [5.5, 1.0], [6.0, 3.0], [6.5, 1.0], [7.0, 5.0], [7.5, 16.0], [8.0, 24.0], [8.5, 31.0], [9.0, 83.0], [9.5, 107.0], [10.0, 163.0], [10.5, 286.0], [11.0, 278.0], [11.5, 462.0], [12.0, 915.0], [12.5, 1345.0], [13.0, 2983.0], [13.5, 4354.0], [14.0, 5504.0], [14.5, 6598.0], [15.0, 8206.0], [15.5, 10216.0], [16.0, 41428.0], [16.5, 59233.0]]
 ---
 
 ## Plain-language summary

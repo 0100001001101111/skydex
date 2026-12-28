@@ -12,7 +12,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-24"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 120
@@ -98,6 +98,18 @@ known_check:
   sources: ["VizieR (all tables by position)", "VSX (VizieR copy)", "Gaia DR2", "Gaia DR3", "Gaia DR4", "SIMBAD (name service)", "Peremennye Zvezdy", "arXiv", "Zenodo", "Skydex"]
   result: "Known RR Lyrae star. Torrealba et al. (J/MNRAS/446/2251) and VSX (VizieR copy) list the slow beat alone (RRab, 0.47427 d); Gaia DR2, DR3 and DR4 list the fast one alone (RRc, 0.3523 d); ASAS-SN (II/366) lists a variable star without a period. We found no earlier report of two beats or of a change. The star is not in the lists of two-beat and beat-changing RR Lyrae stars in Peremennye Zvezdy of 2012 to 2026. Nothing under 14 spellings of its names on arXiv and Zenodo, nor by name or position on Skydex. NASA ADS full text (23 December 2026): no earlier report of this result under any of its names. SIMBAD answered by name only, without its list of papers. Full log: findings/code/sss-j2142-4021-fast-beat-took-over/searches.json."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/sss-j2142-4021-fast-beat-took-over/atlas.csv
+  plot:
+    mode: "phase"
+    x_label: "Phase of the 0.3523-day beat"
+    y_label: "Magnitude relative to median"
+    invert_y: true
+    series:
+    - label: "ATLAS orange, 2017-2026 (binned)"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[-0.48722564, -0.1265, 0.00743], [-0.46215897, -0.1385, 0.00999], [-0.43653252, -0.122, 0.011], [-0.41280845, -0.1255, 0.00934], [-0.38645024, -0.104, 0.0115], [-0.36200289, -0.089, 0.00967], [-0.33614926, -0.066, 0.0109], [-0.31203102, -0.057, 0.00995], [-0.28657636, -0.038, 0.00658], [-0.26155231, -0.013, 0.00868], [-0.23525877, 0.01, 0.00806], [-0.21226889, 0.026, 0.00834], [-0.18693964, 0.0345, 0.00876], [-0.16304664, 0.057, 0.0108], [-0.13687213, 0.062, 0.00969], [-0.1119651, 0.0825, 0.0098], [-0.087809602, 0.092, 0.0124], [-0.063735645, 0.1125, 0.00927], [-0.038836756, 0.124, 0.00886], [-0.013672537, 0.123, 0.00922], [0.011439645, 0.14, 0.00948], [0.039013458, 0.136, 0.0103], [0.063549046, 0.141, 0.0112], [0.088752622, 0.131, 0.00978], [0.11319103, 0.123, 0.00934], [0.13719586, 0.107, 0.00879], [0.16136777, 0.081, 0.00904], [0.18649003, 0.0465, 0.0087], [0.21051449, 0.0245, 0.0115], [0.23653129, -0.01, 0.0131], [0.2620491, -0.0775, 0.0168], [0.28817294, -0.095, 0.0116], [0.31114597, -0.076, 0.0143], [0.33846656, -0.107, 0.0104], [0.36175413, -0.103, 0.0125], [0.38642087, -0.149, 0.0125], [0.412284, -0.118, 0.0111], [0.43666058, -0.118, 0.00993], [0.46151929, -0.1255, 0.0114], [0.48700426, -0.139, 0.0103]]
 ---
 
 ## Plain-language summary

@@ -13,15 +13,13 @@ discoverer: "Sean League, Alexandre Santana"
 discovered_date: "2026-10-15"
 viewer: data-plot
 images:
-  cutout: findings/assets/tic-430806628-ground-confirmed/finder_close.webp
-  cutout_label: "Close finder chart, 8 × 8 arcmin, DSS2 red (N up, E left); TIC 430806628 marked in red"
   fov_arcsec: 480
-  survey: auto
+  survey: "auto"
   blink_surveys:
-    - dss2
-    - ps1
+  - "dss2"
+  - "ps1"
   scale_label: "1 arcmin bar"
-  figure: findings/assets/tic-430806628-ground-confirmed/ground_lightcurve.webp
+  figure: "findings/assets/tic-430806628-ground-confirmed/ground_lightcurve.webp"
   figure_caption: "Ground-based light curve of TIC 430806628 from Setúbal on 2026 December 5–6, divided by the fitted linear baseline, with residuals; the eclipse is 8.19% deep."
 coords:
   ra_deg: 333.885918
@@ -314,3 +312,5 @@ The TESS ephemeris is Min = BTJD 2862.3671 + 1.869478 E, predicting cycle 812 at
 
 ## Discussion
 Model and window tests show the true ground timing uncertainty is several minutes. Gaia DR3 gives RUWE 6.30 and multiple image peaks in 66% of windows, so an unresolved companion remains possible. A doubled period near 3.74 d is possible but less likely, because the two halves of the 3.74-day fold are indistinguishable. Confirming the shallow secondary eclipse and obtaining radial velocities would settle the orbital period and the nature of the companion.
+
+![Close finder chart, 8 × 8 arcmin, DSS2 red (N up, E left); TIC 430806628 marked in red](findings/assets/tic-430806628-ground-confirmed/finder_close.webp)

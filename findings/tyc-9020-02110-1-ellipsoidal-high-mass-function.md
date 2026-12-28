@@ -14,7 +14,7 @@ hunt: ellipsoidal-compact-companions
 moving: false
 discoverer: "Siam Siraji (@SSJ2024)"
 discovered_date: "2026-12-21"
-viewer: figure
+viewer: data-plot
 images:
   cutout: "findings/assets/tyc-9020-02110-1-ellipsoidal-high-mass-function/cutout.webp"
   cutout_label: 'DECaPS DR2 g/r/z · 60"×60" (N up, E left)'
@@ -81,6 +81,17 @@ known_check:
     - "OpenAlex, arXiv, Zenodo, Google Search"
   result: "SIMBAD CfA (data to 2026-10-14) lists only TYC 9020-2110-1 (*, 0 bibliographic references). ESA Gaia DR4 already published the SB1, AstroSpectroSB1 (nss_two_body_orbit_supp), nss_masses_supp (m1=2.86, m2=7.27 Msun, fluxratio=0.223, flag=M), and JerkColour entries, and Skydex gaia-dr4-bright-nss-tess-self-lensing-bh-null lists an unconstraining self-lensing limit (M2,95=850 Msun). Not in gaiadr4.bh_two_body_orbit, vari_compact_companion, ALeRCE/ZTF, VSX (CfA 2026-10-18 snapshot), WDS, X-ray catalogs, or literature; ellipsoidal variability (prob_ell=0.003 in Gaia DR4) was missed by prior automated pipelines."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/tyc-9020-02110-1-ellipsoidal-high-mass-function/gaia_rvs_5874632597976076928.csv
+  plot:
+    mode: "phase"
+    x_label: "Phase of the 51.7-day orbit"
+    y_label: "Radial velocity (km/s)"
+    series:
+    - label: "Gaia velocities"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[-0.4831647, -82.295, 1.32], [-0.43430236, -74.7606, 1.25], [-0.41263681, -68.5815, 1.13], [-0.27614858, -10.7292, 1.46], [-0.27471759, -8.86351, 1.4], [-0.25959461, -3.5173, 1.21], [-0.25816351, -2.02144, 1.51], [-0.24765188, 2.90954, 1.18], [-0.23839515, 8.28156, 1.33], [-0.23696417, 9.42208, 1.1], [-0.23355802, 9.93171, 1.22], [-0.23212704, 10.7999, 1.14], [-0.21663544, 16.8759, 1.67], [-0.21322856, 18.5733, 1.72], [-0.14270483, 49.8982, 1.82], [-0.06172307, 75.5244, 2.39], [0.017945067, 75.2425, 1.66], [0.088035338, 62.2648, 1.61], [0.21108432, 11.9756, 1.47], [0.26869353, -14.7929, 1.13], [0.27806199, -18.2584, 1.39], [0.33650506, -46.5229, 1.85], [0.34134248, -52.1356, 1.51], [0.44365287, -79.4497, 1.89]]
 ---
 
 ## Plain-language summary

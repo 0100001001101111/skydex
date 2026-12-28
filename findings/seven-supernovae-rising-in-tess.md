@@ -12,7 +12,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-25"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 120
@@ -158,6 +158,17 @@ known_check:
   sources: ["NASA ADS full text", "Transient Name Server (stored lists)", "Latest Supernovae (Rochester)", "TESS transients pages at MIT", "NED", "arXiv", "web search", "Skydex"]
   result: "Known: all seven sources, three with a class. A search of NASA ADS on 25 December 2026 under their names and those of their hosts found only TNS reports, two papers on the precursor of SN 2019fmb (arXiv:2010.11196, arXiv:2403.10398) and the telegram that reported AT 2018jgq (ATel 12256; we saw only its title and first lines); neither paper uses TESS data of SN 2019fmb. arXiv:2411.07287 has SN 2019fmb in its sample without TESS data. The TESS transients pages at MIT hold automatic light curves of AT 2018jgq, AT 2020tgp and SN 2024ox. In the tables of arXiv:2010.06596, arXiv:1904.02171 and arXiv:2307.11815 we looked for AT 2026vfv, AT 2026ymf, SN 2019fmb, AT 2018jgq and AT 2020tgp, and in the last one for SN 2024ox: none is listed; SN 2026icy is younger than all three. POISE classified SN 2026icy and follows it. None of the seven is on Skydex by position. Not checked: WISeREP and other archives of spectra. Full log: findings/code/seven-supernovae-rising-in-tess/searches.json."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/seven-supernovae-rising-in-tess/at2026vfv_tess.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Days after first light"
+    y_label: "TESS flux (electrons per second)"
+    series:
+    - label: "AT 2026vfv, TESS"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[-5.049, -0.414, 0.4], [-4.549, -0.043, 0.293], [-4.049, 0.618, 0.362], [-3.549, 0.096, 0.324], [-3.049, 0.069, 0.324], [-2.549, -0.312, 0.25], [-2.049, -0.15, 0.369], [-1.549, -0.37, 0.378], [-1.049, -0.023, 0.252], [-0.474, -0.638, 0.431], [-0.049, 0.064, 0.267], [0.449, 2.033, 0.351], [0.949, 3.427, 0.359], [1.449, 4.336, 0.27], [1.949, 4.148, 0.318], [2.449, 4.183, 0.391], [2.949, 3.657, 0.388], [3.449, 3.311, 0.35], [3.949, 2.781, 0.296], [4.449, 2.537, 0.313], [4.949, 2.298, 0.299], [5.449, 2.454, 0.329], [5.949, 2.481, 0.376], [6.449, 2.646, 0.388], [9.554, 3.006, 0.747], [9.95, 3.327, 0.33], [10.45, 4.174, 0.351], [10.95, 4.095, 0.381], [11.356, 4.512, 0.397], [14.45, 5.444, 0.405], [14.95, 5.31, 0.251], [15.45, 5.326, 0.293], [15.95, 5.68, 0.381], [16.45, 5.649, 0.383], [16.95, 5.947, 0.3], [17.45, 6.161, 0.216], [17.95, 5.791, 0.343], [18.45, 6.079, 0.387], [18.95, 6.063, 0.358], [19.45, 6.544, 0.319], [19.95, 6.675, 0.351], [20.45, 6.343, 0.244], [20.899, 6.627, 0.538], [24.993, 5.346, 0.352], [25.451, 4.325, 0.345], [25.951, 4.117, 0.284], [26.451, 4.71, 0.212], [26.951, 5.707, 0.353], [27.451, 5.285, 0.357], [27.93, 5.307, 0.325], [28.533, 4.891, 0.376], [28.949, 4.666, 0.333], [29.449, 4.787, 0.338], [29.949, 4.64, 0.286], [30.449, 4.704, 0.224], [30.949, 4.633, 0.313], [31.449, 4.053, 0.3], [31.949, 4.367, 0.297], [32.449, 3.995, 0.331], [32.949, 3.692, 0.315], [33.449, 3.94, 0.37], [33.949, 3.492, 0.312], [34.449, 3.755, 0.223], [34.949, 3.527, 0.342], [35.36, 3.752, 0.446], [39.96, 2.635, 0.42], [40.449, 2.503, 0.343], [40.949, 2.147, 0.289], [41.449, 2.176, 0.487], [41.949, 3.059, 0.303], [42.449, 3.162, 0.285], [43.006, 2.355, 0.404], [43.449, 2.556, 0.196], [43.949, 3.079, 0.325], [44.449, 3.421, 0.366], [44.949, 2.354, 0.272], [45.45, 2.814, 0.32], [45.95, 2.723, 0.31], [46.45, 2.716, 0.364], [46.95, 2.862, 0.223], [47.45, 2.837, 0.321], [47.95, 2.701, 0.256], [48.449, 2.203, 0.292], [48.939, 2.604, 0.332], [49.45, 2.425, 0.325], [49.845, 2.566, 0.603]]
 ---
 
 ## Plain-language summary

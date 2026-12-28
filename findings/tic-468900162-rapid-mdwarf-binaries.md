@@ -17,13 +17,16 @@ viewer: data-plot
 
 images:
   cutouts:
-    - src: findings/assets/tic-468900162-rapid-mdwarf-binaries/tic468900162_ps1.webp
-      label: "TIC 468900162 · Pan-STARRS1 g/z (54″, N up, E left)"
-    - src: findings/assets/tic-468900162-rapid-mdwarf-binaries/xmm184249_skymapper.webp
-      label: "4XMM J184249.7-321246 · SkyMapper color (54″, N up, E left)"
+  - src: "findings/assets/tic-468900162-rapid-mdwarf-binaries/preview-stamp.webp"
+    label: "DSS2 color, 54 arcsec across (N up, E left, about 1991)"
+    crosshair: false
+  - src: "findings/assets/tic-468900162-rapid-mdwarf-binaries/tic468900162_ps1.webp"
+    label: "TIC 468900162 · Pan-STARRS1 g/z (54″, N up, E left)"
+  - src: "findings/assets/tic-468900162-rapid-mdwarf-binaries/xmm184249_skymapper.webp"
+    label: "4XMM J184249.7-321246 · SkyMapper color (54″, N up, E left)"
   fov_arcsec: 54
-  survey: ps1
-  scale_label: '10" (~1,700 AU at 170 pc / ~730 AU at 73 pc)'
+  survey: "ps1"
+  scale_label: "10\" (~1,700 AU at 170 pc / ~730 AU at 73 pc)"
 
 coords:
   ra_deg: 57.135319

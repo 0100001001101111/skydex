@@ -18,13 +18,15 @@ coords:
   dec_deg: 26.33223
   epoch_mjd: 17074.2
 images:
-  cutout: findings/assets/v627-peg-1905-superoutburst/cutouts.webp
-  cutout_label: "Harvard plates, 1905 Aug 6 (empty), Aug 9, 20, 24, Sep 1 (empty); DASCH DR7 scans, 2′ wide, N up, E left"
+  cutouts:
+  - src: "findings/assets/v627-peg-1905-superoutburst/preview-stamp.webp"
+    label: "First panel: Harvard plates, 1905 Aug 6 (empty), Aug 9, 20, 24, Sep 1 (empty); DASCH DR7 scans, 2′ wide, N up, E left"
+    crosshair: false
   crosshair: false
-  figure: findings/assets/v627-peg-1905-superoutburst/lightcurve.webp
+  figure: "findings/assets/v627-peg-1905-superoutburst/lightcurve.webp"
   figure_caption: "Harvard plates, 1905 August–September: detections (filled: APASS calibration, open: ATLAS calibration) and upper limits (arrows). Right: the known 1942 outburst measured the same way."
   fov_arcsec: 120
-  survey: auto
+  survey: "auto"
 identifiers:
 - V627 Peg
 - OT J213806.6+261957
@@ -135,3 +137,5 @@ The star rose within three days, stayed bright for at least 15 days, faded at 0.
 ## Discussion
 
 V627 Peg moves 0.1″ per year, so in 1905 the two stars were 10.4″ apart. On the four good plates the source sits 1.5–3.9″ from V627 Peg's 1905 position and 6.9–11.8″ from the neighbour (APASS solution; the ATLAS solution gives 0.5–5.4″ and 6.7–13.7″; aco41, at the plate edge, is the least clear). The neighbour is a distant star (parallax 0.6 mas) and would need its own 5-magnitude eruption. The position stays fixed over 15 days, so it is not an asteroid. The two calibrations differ by up to 0.5 mag; the absolute scale is uncertain at that level. Harvard coverage is thin, so more outbursts may be missing, and the 1905–1942 gap may contain others. A check of Sonneberg or other European plates from 1905 would test this event independently.
+
+![Harvard plates, 1905 Aug 6 (empty), Aug 9, 20, 24, Sep 1 (empty); DASCH DR7 scans, 2′ wide, N up, E left](findings/assets/v627-peg-1905-superoutburst/cutouts.webp)

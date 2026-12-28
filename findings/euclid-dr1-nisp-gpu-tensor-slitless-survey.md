@@ -16,36 +16,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/euclid-dr1-nisp-gpu-tensor-slitless-survey/figure.webp
+  figure: "findings/assets/euclid-dr1-nisp-gpu-tensor-slitless-survey/figure.webp"
   figure_caption: "GPU throughput & FP64 parity (4,563x, max err 6.0x10^-6), blind controls & slitless vetoes, 11.52M-spectrum veto funnel, and 255 strong-lens redshifts + 5 compact red broad-line LRDs."
   crosshair: false
   scale_label: "Euclid DR1 NISP RGS (1.20-1.87 um, R~480) — 11,519,661 valid spectra across 434 tiles"
-  cutout_label: "Survey summary plate, T8.0 blind recovery, 5 compact red broad-line LRDs, rejected impostors & multi-roll slitless veto diagnostics"
-  cutouts:
-    - src: findings/assets/euclid-dr1-nisp-gpu-tensor-slitless-survey/figure.webp
-      label: "Summary plate: 4,563x GPU throughput & parity, blind controls/null vetoes, 11.52M-spectrum funnel, and 255 lens redshifts + 5 gold red LRDs"
-    - src: findings/assets/euclid-dr1-nisp-gpu-tensor-slitless-survey/tdwarf_01_t8y0_recovery.webp
-      label: "TDWARF_01 (blind recovery of EDF-S T8.0 dwarf WISEA J035909.75-474056.8): zero flux in 1.40 um H2O & 1.65 um CH4 troughs across 4 rolls"
-    - src: findings/assets/euclid-dr1-nisp-gpu-tensor-slitless-survey/lrd_red_01.webp
-      label: "LRD_RED_01 (OBJ_ID -505101666438389821): compact (PtProb=0.96) red (VIS-H=+2.40) broad Ha (z=1.468, FWHM=3,500 km/s, 3/3 rolls)"
-    - src: findings/assets/euclid-dr1-nisp-gpu-tensor-slitless-survey/lrd_red_02.webp
-      label: "LRD_RED_02 (OBJ_ID -559421890437802400): compact (PtProb=0.97) red (VIS-H=+1.96) broad Ha (z=1.759, FWHM=3,500 km/s, 4/4 rolls) + broad Hb at 1.34 um"
-    - src: findings/assets/euclid-dr1-nisp-gpu-tensor-slitless-survey/lrd_red_03.webp
-      label: "LRD_RED_03 (OBJ_ID -443725102352231008): compact (PtProb=0.98) red (VIS-H=+1.29) broad Ha (z=0.918, FWHM=5,500 km/s, 4/4 rolls; SPE=galaxy misclassified)"
-    - src: findings/assets/euclid-dr1-nisp-gpu-tensor-slitless-survey/lrd_red_04.webp
-      label: "LRD_RED_04 (OBJ_ID -405559114410220744): compact (PtProb=0.91) red (VIS-H=+1.24) broad Ha (z=0.918, FWHM=2,700 km/s, 3/3 rolls; SPE=galaxy misclassified)"
-    - src: findings/assets/euclid-dr1-nisp-gpu-tensor-slitless-survey/lrd_red_05.webp
-      label: "LRD_RED_05 (OBJ_ID 2306023361429446936): compact (PtProb=0.94) red (VIS-H=+1.15) broad Ha (z=1.481, FWHM=3,500 km/s, 4/4 rolls; SPE=galaxy misclassified)"
-    - src: findings/assets/euclid-dr1-nisp-gpu-tensor-slitless-survey/tdwarf_02_rejected_qso.webp
-      label: "TDWARF_02 (REJECTED impostor): bright VIS=17.97 z=2.20 QSO whose [O III]+Hb emission at 1.60 um mimicked the 1.58 um H-band T-dwarf peak"
-    - src: findings/assets/euclid-dr1-nisp-gpu-tensor-slitless-survey/dspl_01_rejected_qso.webp
-      label: "DSPL_01 (REJECTED single-z QSO): luminous z=0.7801 Seyfert-1 with O I 8446 Bowen fluorescence (15070 A) + [S III] 9531/Pa8 (16992 A)"
-    - src: findings/assets/euclid-dr1-nisp-gpu-tensor-slitless-survey/dspl_02_rejected_contam.webp
-      label: "DSPL_02 (REJECTED slitless contamination): severe 2D overlap (contam=8) with deep negative extraction troughs at 1.34 & 1.72 um"
-    - src: findings/assets/euclid-dr1-nisp-gpu-tensor-slitless-survey/lens_dual_02_z2731.webp
-      label: "EUCL-DR1-L013375 (verified multi-line strong lens): z_s=2.731 via [O II] 3727 (13907 A) + [O III] 4959/5007 (18493/18672 A) across 4/4 rolls"
-    - src: findings/assets/euclid-dr1-nisp-gpu-tensor-slitless-survey/lens_dual_03_roll_veto.webp
-      label: "EUCL-DR1-L011915 (textbook slitless roll veto): RGS000_0 zero-order contamination step at 1.40 um cleanly absent in RGS000_-4 & RGS180_4"
 coords: null
 identifiers:
   - "Euclid DR1 SIR_COMBINED_SPECTRA (NISP RGS)"
@@ -138,3 +112,25 @@ With zero confirmed DSPLs among `255` ELG strong-lens `OBJ_ID` spectra (`187` un
 
 ## Discussion
 Visual vetting proved essential: `DSPL_01` revealed `O I λ8446` Bowen fluorescence absent from standard 26-line harmonic tables, `TDWARF_02/03` showed `z ≈ 2.20` QSO `[O III]+Hβ` emission mimicking the `1.58 µm` T-dwarf peak without VIS-dropout cuts, and literature cross-checking confirmed `TDWARF_01` as an exact blind recovery of the published EDF-S T8.0 dwarf `WISEA J035909.75-474056.8` (Zhang et al. 2024; Mohandasan et al. 2026) with `1.85"` (`~132 mas/yr`) motion over `~14 yr` (its empty MER SED panel reflects its faint VIS dropout). Only the top `250` of `5,535` broad-line emitters underwent full `MER`+visual enrichment here; completing `MER` cross-matching for all `5,535` emitters and obtaining higher-resolution slit spectroscopy of `LRD_RED_01–05` to deblend narrow `[N II]`/`Hα` and measure black-hole masses are the decisive next steps.
+
+![TDWARF_01 (blind recovery of EDF-S T8.0 dwarf WISEA J035909.75-474056.8): zero flux in 1.40 um H2O & 1.65 um CH4 troughs across 4 rolls](findings/assets/euclid-dr1-nisp-gpu-tensor-slitless-survey/tdwarf_01_t8y0_recovery.webp)
+
+![LRD_RED_01 (OBJ_ID -505101666438389821): compact (PtProb=0.96) red (VIS-H=+2.40) broad Ha (z=1.468, FWHM=3,500 km/s, 3/3 rolls)](findings/assets/euclid-dr1-nisp-gpu-tensor-slitless-survey/lrd_red_01.webp)
+
+![LRD_RED_02 (OBJ_ID -559421890437802400): compact (PtProb=0.97) red (VIS-H=+1.96) broad Ha (z=1.759, FWHM=3,500 km/s, 4/4 rolls) + broad Hb at 1.34 um](findings/assets/euclid-dr1-nisp-gpu-tensor-slitless-survey/lrd_red_02.webp)
+
+![LRD_RED_03 (OBJ_ID -443725102352231008): compact (PtProb=0.98) red (VIS-H=+1.29) broad Ha (z=0.918, FWHM=5,500 km/s, 4/4 rolls; SPE=galaxy misclassified)](findings/assets/euclid-dr1-nisp-gpu-tensor-slitless-survey/lrd_red_03.webp)
+
+![LRD_RED_04 (OBJ_ID -405559114410220744): compact (PtProb=0.91) red (VIS-H=+1.24) broad Ha (z=0.918, FWHM=2,700 km/s, 3/3 rolls; SPE=galaxy misclassified)](findings/assets/euclid-dr1-nisp-gpu-tensor-slitless-survey/lrd_red_04.webp)
+
+![LRD_RED_05 (OBJ_ID 2306023361429446936): compact (PtProb=0.94) red (VIS-H=+1.15) broad Ha (z=1.481, FWHM=3,500 km/s, 4/4 rolls; SPE=galaxy misclassified)](findings/assets/euclid-dr1-nisp-gpu-tensor-slitless-survey/lrd_red_05.webp)
+
+![TDWARF_02 (REJECTED impostor): bright VIS=17.97 z=2.20 QSO whose  O III +Hb emission at 1.60 um mimicked the 1.58 um H-band T-dwarf peak](findings/assets/euclid-dr1-nisp-gpu-tensor-slitless-survey/tdwarf_02_rejected_qso.webp)
+
+![DSPL_01 (REJECTED single-z QSO): luminous z=0.7801 Seyfert-1 with O I 8446 Bowen fluorescence (15070 A) +  S III  9531/Pa8 (16992 A)](findings/assets/euclid-dr1-nisp-gpu-tensor-slitless-survey/dspl_01_rejected_qso.webp)
+
+![DSPL_02 (REJECTED slitless contamination): severe 2D overlap (contam=8) with deep negative extraction troughs at 1.34 & 1.72 um](findings/assets/euclid-dr1-nisp-gpu-tensor-slitless-survey/dspl_02_rejected_contam.webp)
+
+![EUCL-DR1-L013375 (verified multi-line strong lens): z_s=2.731 via  O II  3727 (13907 A) +  O III  4959/5007 (18493/18672 A) across 4/4 rolls](findings/assets/euclid-dr1-nisp-gpu-tensor-slitless-survey/lens_dual_02_z2731.webp)
+
+![EUCL-DR1-L011915 (textbook slitless roll veto): RGS000_0 zero-order contamination step at 1.40 um cleanly absent in RGS000_-4 & RGS180_4](findings/assets/euclid-dr1-nisp-gpu-tensor-slitless-survey/lens_dual_03_roll_veto.webp)

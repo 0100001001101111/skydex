@@ -28,17 +28,17 @@ identifiers:
   - "2014 SV349"
   - "K14SY9V"
 images:
+  cutouts:
+  - src: "findings/assets/eso-vst-kids-dr5-precoveries-etno-2026-ds89-and-dwarf-2014-sv349/preview-stamp.webp"
+    label: "First panel: All 7 single-night 5-dither ESO X11 KiDS DR5 detections of 2026 DS89 (2015-03-02 through 2019-07-20 midpoint UTC) paired with pitch-blank Legacy Survey DR10 references and normalized Sci − Ref"
+    crosshair: false
+  - src: "findings/assets/eso-vst-kids-dr5-precoveries-etno-2026-ds89-and-dwarf-2014-sv349/2014_sv349_eso_x11_blinkers.webp"
+    label: "Unseen ESO X11 KiDS DR5 oppositions of dwarf planet 2014 SV349 (2016-08-09 SNR=25.5, 2018-06-27 SNR=9.9) vs blank DR10 sky, plus 2026 DS89 2017-04-27 physical trailing alignment (PSF axis +28.8° vs orbit +23.6° N of W)"
   crosshair: false
   fov_arcsec: 30.0
   scale_label: "30″ × 30″ North-up East-left ESO VST/OmegaCAM (X11) KiDS DR5 cutouts"
-  cutout_label: "All 7 single-night ESO X11 KiDS DR5 precovery cutouts for ETNO 2026 DS89, both unseen X11 oppositions for dwarf planet 2014 SV349 paired with 2026 DS89 2017-04-27 physical trailing confirmation, and DE441 dynamical / cold-start LOOO summary"
-  cutouts:
-    - src: findings/assets/eso-vst-kids-dr5-precoveries-etno-2026-ds89-and-dwarf-2014-sv349/2026_ds89_eso_x11_blinkers.webp
-      label: "All 7 single-night 5-dither ESO X11 KiDS DR5 detections of 2026 DS89 (2015-03-02 through 2019-07-20 midpoint UTC) paired with pitch-blank Legacy Survey DR10 references and normalized Sci − Ref"
-    - src: findings/assets/eso-vst-kids-dr5-precoveries-etno-2026-ds89-and-dwarf-2014-sv349/2014_sv349_eso_x11_blinkers.webp
-      label: "Unseen ESO X11 KiDS DR5 oppositions of dwarf planet 2014 SV349 (2016-08-09 SNR=25.5, 2018-06-27 SNR=9.9) vs blank DR10 sky, plus 2026 DS89 2017-04-27 physical trailing alignment (PSF axis +28.8° vs orbit +23.6° N of W)"
-    - src: findings/assets/eso-vst-kids-dr5-precoveries-etno-2026-ds89-and-dwarf-2014-sv349/orbits_and_validation_summary.webp
-      label: "DE441 10-body barycentric (a, q) dynamical placement and cold-start LOOO validation across all 9 oppositions including the 7-year blind forward prediction (2015–2019 X11 → 2026 Rubin MPC)"
+  figure: "findings/assets/eso-vst-kids-dr5-precoveries-etno-2026-ds89-and-dwarf-2014-sv349/2026_ds89_eso_x11_blinkers.webp"
+  figure_caption: "All 7 single-night 5-dither ESO X11 KiDS DR5 detections of 2026 DS89 (2015-03-02 through 2019-07-20 midpoint UTC) paired with pitch-blank Legacy Survey DR10 references and normalized Sci − Ref"
 summary_rows:
   - label: "Extreme TNO 2026 DS89"
     value: "a = 179.608 ± 0.049 AU · 1 → 4 opp (11.34 yr)"
@@ -160,3 +160,5 @@ For `2026 DS89`, multi-band `X11` photometry yields red TNO colors (`g - r = +0.
 ## Discussion and Attribution
 
 Prior discovery credit belongs to **Vera C. Rubin Observatory / LSST (`X05`, Program `2`; MPEC 2026-Y46, `2026-12-18`)** for **`2026 DS89`**, and to **Scott S. Sheppard & Chadwick A. Trujillo (`807` CTIO 4 m Blanco/DECam, `MPS 725667`)** with `304`, `W84` (`MPS 810315`), and `568` (`MPS 1186018`) for **`2014 SV349`**. Archival imaging originates from **ESO Paranal VST (`X11`) / OmegaCAM KiDS DR5**, Programme `177.A-3016` (PI K. Kuijken & KiDS Consortium; Wright et al. 2024, *A&A* 686, A170; Kuijken et al. 2019, *A&A* 625, A2). Live MPC submission IDs (`obj_type=TNO`, `HTTP 200`): **`2026-12-21T22:48:34.631_0000CRQv`** (`2026 DS89`) and **`2026-12-21T22:49:02.183_0000CRQw`** (`2014 SV349`).
+
+![DE441 10-body barycentric (a, q) dynamical placement and cold-start LOOO validation across all 9 oppositions including the 7-year blind forward prediction (2015–2019 X11 → 2026 Rubin MPC)](findings/assets/eso-vst-kids-dr5-precoveries-etno-2026-ds89-and-dwarf-2014-sv349/orbits_and_validation_summary.webp)

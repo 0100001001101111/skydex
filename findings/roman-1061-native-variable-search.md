@@ -11,24 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: figure
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-1061-native-variable-search/fig_lightcurves.webp
-    label: 'Light curves: PASS objects first by delta-chi2, then near-miss fill (filter-median-subtracted mag_corr, model at f_best)'
-  - src: findings/assets/roman-1061-native-variable-search/fig_powerspectra.webp
-    label: 'Lomb-Scargle power spectra of top-3 objects versus period'
-  - src: findings/assets/roman-1061-native-variable-search/fig_injections.webp
-    label: 'Sine injection recovery by amplitude and period (alias-family criterion)'
-  - src: findings/assets/roman-1061-native-variable-search/fig_counts.webp
-    label: 'Counts at each frozen stage (log scale)'
   crosshair: false
   fov_arcsec: 3.4
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: 'figures are plots, not sky cutouts'
-  figure: findings/assets/roman-1061-native-variable-search/fig_lightcurves.webp
-  figure_caption: '1061 native variable search - top light curves'
+  scale_label: "figures are plots, not sky cutouts"
+  figure: "findings/assets/roman-1061-native-variable-search/fig_lightcurves.webp"
+  figure_caption: "1061 native variable search - top light curves"
 coords:
   ra_deg: null
   dec_deg: null
@@ -109,3 +98,9 @@ Single visit per filter: the latent predecessor-pixel test is catalogue-level on
 ## Figures
 
 Top light curves with best-fit models, power spectra, injection recovery, and stage counts are attached and were viewed after generation.
+
+![Lomb-Scargle power spectra of top-3 objects versus period](findings/assets/roman-1061-native-variable-search/fig_powerspectra.webp)
+
+![Sine injection recovery by amplitude and period (alias-family criterion)](findings/assets/roman-1061-native-variable-search/fig_injections.webp)
+
+![Counts at each frozen stage (log scale)](findings/assets/roman-1061-native-variable-search/fig_counts.webp)

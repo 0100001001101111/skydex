@@ -18,22 +18,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/chandra-swift-nicer-xray-fxt-ulx-qpe-survey/fig5_nicer_at2024kmq_and_qpe_census.webp
+  figure: "findings/assets/chandra-swift-nicer-xray-fxt-ulx-qpe-survey/fig5_nicer_at2024kmq_and_qpe_census.webp"
   figure_caption: "NICER orbit-night multi-band light curve and housekeeping telemetry of the novel 33.2σ (10.9×, 1.56 hr) 2025-03-06 flare in AT2024kmq (ObsID 7716010103; SUNSHINE=0, ELV=67.9°, flat 5-10 keV background, balanced even/odd DET_ID 184/164 & 34/35), alongside the 262-campaign night-only multi-bin census blindly recovering 9/9 published QPEs with zero false positives and calibrated multi-mission control benchmarks."
   crosshair: false
-  cutout_label: "Chandra ACIS FXT & eclipsing ULX forensic plates + NICER AT2024kmq flare & 9/9 QPE census"
   scale_label: "Chandra 40\"×40\" LS-DR10/DSS2 optical & 60\"×60\" X-ray sky · NICER orbit-night light curve & QPE census"
-  cutouts:
-    - src: findings/assets/chandra-swift-nicer-xray-fxt-ulx-qpe-survey/fig5_nicer_at2024kmq_and_qpe_census.webp
-      label: "NICER AT2024kmq novel 33.2σ night-only flare (ObsID 7716010103), 9/9 published QPE census, and calibrated multi-mission controls"
-    - src: findings/assets/chandra-swift-nicer-xray-fxt-ulx-qpe-survey/fig1_chandra_ch_fxt_01_obs30892.webp
-      label: "CH-FXT-01 (ObsID 30892, 2025-04-08): 1 ks broadband FXT (39 cts, 12.9σ, R=60.3×), hard-to-soft cooling, LS-DR10 z_phot=0.71/0.85 host pair"
-    - src: findings/assets/chandra-swift-nicer-xray-fxt-ulx-qpe-survey/fig2_chandra_ch_fxt_03_obs25452.webp
-      label: "CH-FXT-03 (ObsID 25452, 2022-12-20): one-off 3 ks FRED FXT (44 cts, 8.2σ, exact zero 5.9 hr later), hard-to-soft cooling, DSS2 cutout"
-    - src: findings/assets/chandra-swift-nicer-xray-fxt-ulx-qpe-survey/fig3_chandra_ch_fxt_07_ic1954.webp
-      label: "CH-FXT-07 (ObsID 31991, IC 1954 spiral arm, 12.8 Mpc): 0.60\" localization, >60× transient/eclipsing ULX (20 ks eclipse + 32× egress)"
-    - src: findings/assets/chandra-swift-nicer-xray-fxt-ulx-qpe-survey/fig4_chandra_ch_fxt_09_ngc4298.webp
-      label: "CH-FXT-09 (ObsID 30167, NGC 4298 spiral arm, 16.5 Mpc): 0.67\" localization, 26 ks exact zero-count eclipse + 136× egress (2SXPS J122136.0+143544)"
 coords: null
 identifiers:
   - "CH-FXT-01 (Chandra ObsID 30892; 192.74223, -6.56917)"
@@ -114,3 +102,11 @@ On Chandra (`129` raw triggers), removing Galactic clusters (`29`), on-axis star
 
 ## Discussion
 Three caveats bound interpretation and motivate decisive follow-up. First, `CH-FXT-01`'s marginal `~2.3σ` quiescent counts in adjacent epochs (`ObsID 29664/30893`) and `CH-FXT-03`'s `4.46"` ultra-red Pan-STARRS counterpart (`i = 21.91, z = 20.73`) leave open a faint optically unseen or ultra-cool `M7/M8` Galactic dwarf alternative alongside an extragalactic host (`z_phot = 0.71/0.85` for `CH-FXT-01`; `z ~ 0.8–1.2` for `CH-FXT-03`), resolvable via deep `r/i/z/J/K` imaging and spectroscopy. Second, NICER's non-imaging `~3'` field of view cannot localize `AT2024kmq`'s `2025-03-06` flare to arcsecond precision, so imaging X-ray monitoring (`Chandra`, `XMM-Newton`, or `Swift-XRT`) is required to confirm whether `AT2024kmq` hosts repeating QPE-like nuclear eruptions rather than an uncataloged background flare. Third, periodic X-ray monitoring of `CH-FXT-07` (`IC 1954`) and `CH-FXT-09` (`NGC 4298`) can measure orbital eclipse ephemerides and constrain compact-object masses in both spiral-arm ULXs.
+
+![CH-FXT-01 (ObsID 30892, 2025-04-08): 1 ks broadband FXT (39 cts, 12.9σ, R=60.3×), hard-to-soft cooling, LS-DR10 z_phot=0.71/0.85 host pair](findings/assets/chandra-swift-nicer-xray-fxt-ulx-qpe-survey/fig1_chandra_ch_fxt_01_obs30892.webp)
+
+![CH-FXT-03 (ObsID 25452, 2022-12-20): one-off 3 ks FRED FXT (44 cts, 8.2σ, exact zero 5.9 hr later), hard-to-soft cooling, DSS2 cutout](findings/assets/chandra-swift-nicer-xray-fxt-ulx-qpe-survey/fig2_chandra_ch_fxt_03_obs25452.webp)
+
+![CH-FXT-07 (ObsID 31991, IC 1954 spiral arm, 12.8 Mpc): 0.60" localization, >60× transient/eclipsing ULX (20 ks eclipse + 32× egress)](findings/assets/chandra-swift-nicer-xray-fxt-ulx-qpe-survey/fig3_chandra_ch_fxt_07_ic1954.webp)
+
+![CH-FXT-09 (ObsID 30167, NGC 4298 spiral arm, 16.5 Mpc): 0.67" localization, 26 ks exact zero-count eclipse + 136× egress (2SXPS J122136.0+143544)](findings/assets/chandra-swift-nicer-xray-fxt-ulx-qpe-survey/fig4_chandra_ch_fxt_09_ngc4298.webp)

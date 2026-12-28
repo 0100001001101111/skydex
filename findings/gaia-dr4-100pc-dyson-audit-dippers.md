@@ -26,10 +26,14 @@ identifiers:
   - "2MASS J04242429-6904152"
   - "UCAC2 36944937"
 images:
-  cutout: "findings/assets/gaia-dr4-100pc-dyson-audit-dippers/cutout.webp"
-  cutout_label: "DESI Legacy Survey DR10 g/r/z cutout of lead star Gaia DR4 4936999799344230400 (N up, E left, 31.4\" field)"
+  cutouts:
+  - src: "findings/assets/gaia-dr4-100pc-dyson-audit-dippers/preview-stamp.webp"
+    label: "DSS2 color, 31.4 arcsec across (N up, E left, about 1991)"
+    crosshair: false
+  - src: "findings/assets/gaia-dr4-100pc-dyson-audit-dippers/cutout.webp"
+    label: "DESI Legacy Survey DR10 g/r/z cutout of lead star Gaia DR4 4936999799344230400 (N up, E left, 31.4\" field)"
   fov_arcsec: 31.4
-  scale_label: '10" (~902 AU at 90.2 pc)'
+  scale_label: "10\" (~902 AU at 90.2 pc)"
 summary_rows:
   - label: "100 pc FGK limit"
     value: "0 / 35,751 W3 (0 / 43,451 W1-W2)"

@@ -25,10 +25,12 @@ discovered_date: '2026-12-13'
 viewer: figure
 images:
   cutouts:
-    - src: findings/assets/roman-gaia-dr4-nss-kepler-census-limits/sid2079745764574414720_NSS2.png
-    - src: findings/assets/roman-gaia-dr4-nss-kepler-census-limits/sid2101999467601526016_NSS2.png
-  figure: findings/assets/roman-gaia-dr4-nss-kepler-census-limits/sid2079745764574414720_NSS2.png
-  figure_caption: 'Pixel-checked brightest flagged NSS counterpart (sid2079745764574414720) in program-1087 L2 F146 cal image: saturated point source at the cross.'
+  - src: "findings/assets/roman-gaia-dr4-nss-kepler-census-limits/preview-stamp.webp"
+    label: "First panel of the author's image grid"
+    crosshair: false
+  - src: "findings/assets/roman-gaia-dr4-nss-kepler-census-limits/sid2101999467601526016_NSS2.png"
+  figure: "findings/assets/roman-gaia-dr4-nss-kepler-census-limits/sid2079745764574414720_NSS2.png"
+  figure_caption: "Pixel-checked brightest flagged NSS counterpart (sid2079745764574414720) in program-1087 L2 F146 cal image: saturated point source at the cross."
 coords:
   ra_deg: null
   dec_deg: null

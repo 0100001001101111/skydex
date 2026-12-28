@@ -11,20 +11,17 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
   cutouts:
-  - src: findings/assets/roman-commissioning-jellyfish-search-limits/tidal_pair.webp
-    label: 'Strongest away-direction member passer rechecked at large scale (passer 15, Abell 3128 field, RA 52.90159 Dec -52.58617, F158): the centre galaxy has a second galaxy SW along the away (cyan) direction; classified tidal, not a jellyfish candidate. Red arrow points toward the cluster centre'
-  - src: findings/assets/roman-commissioning-jellyfish-search-limits/companion_east.webp
-    label: 'Passer 380 (Abell 3128 field, RA 52.78254 Dec -52.45846, F158): a companion galaxy lies ~6 arcsec east along the away (cyan) direction; classified tidal. Red arrow points toward the cluster centre'
+  - src: "findings/assets/roman-commissioning-jellyfish-search-limits/preview-stamp.webp"
+    label: "First panel: Strongest away-direction member passer rechecked at large scale (passer 15, Abell 3128 field, RA 52.90159 Dec -52.58617, F158): the centre galaxy has a second galaxy SW along the away (cyan) direction; classified tidal, not a jellyfish candidate. Red arrow points toward the cluster centre"
+    crosshair: false
   crosshair: false
   fov_arcsec: 24
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: 24 arcsec across
-  figure: null
-  figure_caption: null
+  scale_label: "24 arcsec across"
+  figure: "findings/assets/roman-commissioning-jellyfish-search-limits/tidal_pair.webp"
+  figure_caption: "Strongest away-direction member passer rechecked at large scale (passer 15, Abell 3128 field, RA 52.90159 Dec -52.58617, F158): the centre galaxy has a second galaxy SW along the away (cyan) direction; classified tidal, not a jellyfish candidate. Red arrow points toward the cluster centre"
 coords:
   ra_deg: null
   dec_deg: null
@@ -118,3 +115,5 @@ Injected 15%-flux tails are recovered at only 2.5% (3 of 121): the median inject
 ## Reproduce
 
 The attached bundle contains the sample builder, cell assignment, the stamp measurement with controls and injections, the inspection renderer and triage sheets, the recheck and SIMBAD/Skydex check scripts, this generator, the rules file with dated amendments, and the bundled tables (per-program and per-cluster counts, injection summary, shortlist checks and classification counts). `run_all.sh` lists the commands in order. L3 coadds are not bundled; the measurement script fetches only the header and data block of each needed sky cell by range requests and discards them after measurement.
+
+![Passer 380 (Abell 3128 field, RA 52.78254 Dec -52.45846, F158): a companion galaxy lies ~6 arcsec east along the away (cyan) direction; classified tidal. Red arrow points toward the cluster centre](findings/assets/roman-commissioning-jellyfish-search-limits/companion_east.webp)

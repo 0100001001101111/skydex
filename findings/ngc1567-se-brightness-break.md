@@ -9,7 +9,7 @@ moving: false
 discoverer: "@kernl"
 github: kernl
 discovered_date: "2026-12-15"
-viewer: figure
+viewer: data-plot
 images:
   figure: findings/assets/ngc1567-se-brightness-break/profiles.webp
   cutout: findings/assets/ngc1567-se-brightness-break/legacy-context.webp
@@ -75,6 +75,22 @@ known_check:
     - "Skydex text and pull request searches"
   result: "Known interacting system with prior tidal-morphology votes. The STRRINGS row does not localize those votes; this entry does not assert morphological novelty or priority for the measured edge."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/ngc1567-se-brightness-break/visit-cells.csv
+  plot:
+    mode: "scatter"
+    x_label: "Distance from the galaxy centre (arcsec)"
+    y_label: "Surface brightness (nMgy/arcsec²)"
+    x_ref: 85
+    series:
+    - label: "Euclid, Aug-Sep 2024"
+      color: "#1d4ed8"
+      style: "line"
+      points: [[57.0, 0.123399], [59.0, 0.11018], [61.0, 0.107338], [63.0, 0.0891718], [65.0, 0.0788904], [67.0, 0.0736854], [71.0, 0.0690435], [73.0, 0.0669452], [75.0, 0.0637134], [77.0, 0.0666367], [79.0, 0.0687131], [81.0, 0.0587211], [83.0, 0.0474732], [85.0, 0.0323902], [87.0, 0.0249327], [89.0, 0.0185466], [91.0, 0.0101296], [93.0, 0.00931705], [95.0, 0.00750314], [97.0, 0.00670436]]
+    - label: "Euclid, Jan 2025"
+      color: "#c83232"
+      style: "line"
+      points: [[57.0, 0.123419], [59.0, 0.111552], [61.0, 0.107005], [63.0, 0.0931198], [65.0, 0.0774403], [67.0, 0.0755727], [71.0, 0.0703076], [73.0, 0.0676587], [75.0, 0.0655617], [77.0, 0.0680422], [79.0, 0.0674837], [81.0, 0.0587697], [83.0, 0.0471394], [85.0, 0.0305351], [87.0, 0.0229998], [89.0, 0.0179987], [91.0, 0.0109285], [93.0, 0.00645798], [95.0, 0.00389461], [97.0, 0.00440756]]
 ---
 
 ## Scope

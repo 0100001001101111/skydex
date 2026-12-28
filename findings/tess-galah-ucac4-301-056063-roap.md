@@ -24,17 +24,9 @@ identifiers:
   - "GALAH 150429001101153"
   - "2MASS J09132207-2954535"
 images:
-  figure: findings/assets/tess-galah-ucac4-301-056063-roap/fig1_tess_pulsation_alias_gp.webp
+  figure: "findings/assets/tess-galah-ucac4-301-056063-roap/fig1_tess_pulsation_alias_gp.webp"
   crosshair: false
   scale_label: "Two-epoch TESS pulsation (S35 600 s + S99 200 s), S99 Nyquist alias resolution (64.97 vs 79.03 d^-1), GP rivals, and direct injection completeness"
-  cutout_label: "TESS Pulsation & Alias Resolution, 4-Arm GALAH HERMES Rare-Earth Comparison vs HD 101065, and FFI Localization + Gaia DR4 Host Forensics"
-  cutouts:
-    - src: findings/assets/tess-galah-ucac4-301-056063-roap/fig1_tess_pulsation_alias_gp.webp
-      label: "TESS S35 (2021, 600 s) and S99 (2026, 200 s): recurrent 64.97 d^-1 (22.16 min) peak, 8.8x Nyquist alias resolution in S99, OU GP / multi-dip model comparison, and direct pre-detrending injection completeness"
-    - src: findings/assets/tess-galah-ucac4-301-056063-roap/fig2_galah_4ccd_ree_spectra.webp
-      label: "Unnormalized 4-arm GALAH HERMES count spectra of UCAC4 301-056063 vs 12 matched twin stars and broadened ESO UVES HD 101065 (Przybylski's Star) across Nd III, Ce II, Eu II, Pr III, Fe, and O I windows"
-    - src: findings/assets/tess-galah-ucac4-301-056063-roap/fig3_tess_localization_gaia_host.webp
-      label: "Time-median TESS FFI maps and signed-quadrature localization (1.45\" S99, 1.87\" S35; 0/60 neighbor contamination), Gaia DR4 epoch astrometry/RVS (68 epochs), and Casagrande+2010 reddening sensitivity"
 summary_rows:
   - label: pulsation
     value: "22.16 min (64.97 d^-1, 752 uHz)"
@@ -82,3 +74,7 @@ All raw archival inputs, offline verification scripts (`verify_offline.py` repro
 
 - **Zenodo Permanent Archive (DOI):** [https://doi.org/10.5281/zenodo.25305508](https://doi.org/10.5281/zenodo.25305508)
 - **GitHub Repository (`v1.0.0`):** [https://github.com/Belzedar94/tess-galah-ucac4-301-056063-roap](https://github.com/Belzedar94/tess-galah-ucac4-301-056063-roap)
+
+![Unnormalized 4-arm GALAH HERMES count spectra of UCAC4 301-056063 vs 12 matched twin stars and broadened ESO UVES HD 101065 (Przybylski's Star) across Nd III, Ce II, Eu II, Pr III, Fe, and O I windows](findings/assets/tess-galah-ucac4-301-056063-roap/fig2_galah_4ccd_ree_spectra.webp)
+
+![Time-median TESS FFI maps and signed-quadrature localization (1.45" S99, 1.87" S35; 0/60 neighbor contamination), Gaia DR4 epoch astrometry/RVS (68 epochs), and Casagrande+2010 reddening sensitivity](findings/assets/tess-galah-ucac4-301-056063-roap/fig3_tess_localization_gaia_host.webp)

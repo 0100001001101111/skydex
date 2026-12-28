@@ -11,7 +11,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-24"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 120
@@ -114,6 +114,29 @@ known_check:
   sources: ["VizieR (all tables by position)", "VSX (VizieR copy)", "Gaia DR3", "Gaia DR4", "SIMBAD (mirror)", "OGLE list of Milky Way Cepheids", "Transient lists 2000 to 2026", "arXiv", "Zenodo", "NASA ADS", "Skydex"]
   result: "Known Cepheid. VSX (VizieR copy) lists it as an overtone Cepheid (DCEPS, 5.2313 d, V 12.03 to 12.22), Gaia DR4 as a fundamental one (5.23331 d, one swing of 0.158 mag in G); Gaia DR3 and SIMBAD have it among long-period variables. The OGLE list of Milky Way Cepheids does not contain it. We found no earlier report that its swing changes: nothing under its names on arXiv (7 names) and Zenodo (7 names), nor by position on Skydex or in the yearly transient lists; it is not named in the Gaia DR4 Cepheid paper (arXiv:2612.03559), the TESS study of overtone Cepheids (arXiv:2510.05017) or the OGLE study of modulated Milky Way Cepheids (arXiv:2106.02872). SIMBAD knows one paper, the Gaia DR3 list of long-period variables. NASA ADS full text (23 December 2026): no paper names the star. Full log: findings/code/asassn-v-j183007-cepheid-swing-changes/searches.json."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/asassn-v-j183007-cepheid-swing-changes/swings.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Swing of the 5.23-day beat (mag)"
+    series:
+    - label: "ASAS-SN g"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[2018.39, 0.0441, 0.0136], [2018.65, 0.0606, 0.0151], [2019.32, 0.0684, 0.0046], [2019.66, 0.0947, 0.0041], [2020.33, 0.1632, 0.0103], [2020.6, 0.2406, 0.015], [2021.32, 0.2353, 0.0104], [2021.67, 0.1335, 0.0078], [2022.31, 0.0441, 0.0085], [2022.68, 0.0476, 0.0069], [2023.35, 0.0782, 0.0064], [2023.67, 0.1171, 0.0085], [2024.36, 0.2179, 0.0086], [2024.65, 0.2507, 0.0101], [2025.35, 0.1802, 0.0095], [2025.67, 0.1012, 0.009], [2026.31, 0.0619, 0.0051], [2026.64, 0.0618, 0.0069]]
+    - label: "ASAS-3 V"
+      color: "#c83232"
+      style: "points"
+      points: [[2001.35, 0.281, 0.06], [2001.63, 0.1385, 0.0229], [2002.55, 0.041, 0.0419], [2003.31, 0.0617, 0.0257], [2003.65, 0.0657, 0.0298], [2004.32, 0.2139, 0.0347], [2005.33, 0.2617, 0.0279], [2005.69, 0.1459, 0.0241], [2006.35, 0.0471, 0.0188], [2007.34, 0.0958, 0.0214], [2007.68, 0.0906, 0.0186], [2008.35, 0.1647, 0.0323], [2008.68, 0.3231, 0.0351], [2009.36, 0.2935, 0.0316]]
+    - label: "ASAS-SN V"
+      color: "#d97706"
+      style: "points"
+      points: [[2015.28, 0.065, 0.0048], [2015.6, 0.082, 0.0104], [2016.27, 0.1607, 0.0104], [2016.66, 0.2378, 0.0174], [2017.3, 0.2592, 0.0132], [2017.65, 0.1735, 0.0087], [2018.28, 0.0481, 0.0095], [2018.61, 0.0538, 0.0122]]
+    - label: "Gaia G"
+      color: "#047857"
+      style: "points"
+      points: [[2015.28, 0.08, 0.0046], [2017.68, 0.1807, 0.0107], [2018.33, 0.0604, 0.0033], [2019.46, 0.1003, 0.0097]]
 ---
 
 ## Plain-language summary

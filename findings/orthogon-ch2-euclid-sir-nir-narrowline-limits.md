@@ -11,9 +11,9 @@ discovered_date: '2026-12-13'
 reported_to: not yet
 viewer: data-plot
 images:
-  cutout: findings/assets/orthogon-ch2-euclid-sir-nir-narrowline-limits/ch2_lsf_controls_and_limits.webp
-  cutout_label: V* VX Ret opposite-grism control (left) & completeness-weighted 95% CL EIRP limits (right)
   crosshair: false
+  figure: "findings/assets/orthogon-ch2-euclid-sir-nir-narrowline-limits/ch2_lsf_controls_and_limits.webp"
+  figure_caption: "V* VX Ret opposite-grism control (left) & completeness-weighted 95% CL EIRP limits (right)"
 identifiers:
 - Project ORTHOGON Ch2
 - Euclid DR1 SIR Census

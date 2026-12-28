@@ -18,18 +18,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/ztf-dr24-galactic-plane-344m-bh-microlensing-binaries/fig1_microlensing_bh_gallery.webp
+  figure: "findings/assets/ztf-dr24-galactic-plane-344m-bh-microlensing-binaries/fig1_microlensing_bh_gallery.webp"
   figure_caption: "Six visually verified long-timescale (t_E = 105.8-185.1 d) Galactic-plane ZTF DR24 microlensing events (5 newly classified dark-lens candidates plus blind validation OGLE-2023-DG-0001), all with pristine pre-event Gaia DR4 astrometry (RUWE <= 1.10)."
   crosshair: false
-  cutout_label: "Galactic-plane ZTF DR24 long-timescale microlensing, ultrashort compact binaries, and 2.42B star-year calibration"
   scale_label: "343,665,867 clean stars · 2.422B star-years · |b| <= 7.27 deg"
-  cutouts:
-    - src: findings/assets/ztf-dr24-galactic-plane-344m-bh-microlensing-binaries/fig1_microlensing_bh_gallery.webp
-      label: "Six visually verified long-timescale (t_E = 106-185 d) Galactic-plane microlensing light curves and PSPL/parallax models"
-    - src: findings/assets/ztf-dr24-galactic-plane-344m-bh-microlensing-binaries/fig2_ultrashort_compact_binaries.webp
-      label: "Ultrashort (7.86-50.50 min) compact binaries and pulsators: 2-cycle g+r phase folds and 2018-2022 vs 2022-2026 stability"
-    - src: findings/assets/ztf-dr24-galactic-plane-344m-bh-microlensing-binaries/fig3_vanishing_star_and_calibration.webp
-      label: "ZTF J0136+6047 permanent fade, zero-FP calibration gates, 3,600-partition Galactic footprint, and Gaia DR4/DR5 lensing coverage"
 coords: null
 summary_rows:
   - label: Survey scale
@@ -130,3 +122,7 @@ The PM gate removed `4/100` high-PM production candidates and blindly re-recover
 ## Discussion
 
 Moderate `g`-vs-`r` amplitude differences (`cdiff = 0.42–0.56`) in `ZTF21aapwdxb`, `ZTF21acnfrae`, and `OGLE-2023-DG-0001` reflect Galactic-plane blending (`f_s,g ≠ f_s,r`, confirmed by OGLE-verified `OGLE-2023-DG-0001`), while the 2022 summer gap leaves `ZTF21acnfrae`'s approximate parallax degenerate pending exact ephemeris modeling. For `AT2024aifw`, flare fitting gives lower `rχ²` (`1.68` vs `2.65` PSPL) due to parallax skewness and falling-wing truncation at `HMJD 60970`; 2026 decline photometry will separate a dark parallax lens from a slow outburst. Finally, while Gaia DR4 (`2014.57–2020.05`) establishes single-star pre-event baselines (`RUWE ≤ 1.10`), **Gaia DR5 (`2014.57–2025.04`)** spans the complete `2021–2022` astrometric deflection arcs (`~0.3–2.0 mas` for `M_L ~ 3–10 M_☉`) of five microlenses—headlined by isolated `G = 15.75` `ZTF21acnfrae` (`12.5″` to any `≤ 20.5 mag` neighbor)—plus `AT2024aifw`'s rising wing, and high-speed photometry/spectroscopy of `Gaia DR4 189913111550827264` and `1869629264311492352` will distinguish ultrashort binaries from pulsators.
+
+![Ultrashort (7.86-50.50 min) compact binaries and pulsators: 2-cycle g+r phase folds and 2018-2022 vs 2022-2026 stability](findings/assets/ztf-dr24-galactic-plane-344m-bh-microlensing-binaries/fig2_ultrashort_compact_binaries.webp)
+
+![ZTF J0136+6047 permanent fade, zero-FP calibration gates, 3,600-partition Galactic footprint, and Gaia DR4/DR5 lensing coverage](findings/assets/ztf-dr24-galactic-plane-344m-bh-microlensing-binaries/fig3_vanishing_star_and_calibration.webp)

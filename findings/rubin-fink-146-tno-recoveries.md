@@ -22,15 +22,9 @@ identifiers:
 reproduce:
   repo: "https://github.com/Belzedar94/rubin-fink-146-tno-recoveries"
 images:
-  figure: findings/assets/rubin-fink-146-tno-recoveries/rubin_146_tno_architecture.webp
+  figure: "findings/assets/rubin-fink-146-tno-recoveries/rubin_146_tno_architecture.webp"
   crosshair: false
   scale_label: "Barycentric (a, q) dynamical distribution and multi-opposition fit RMS across 146 TNOs"
-  cutout_label: "Dynamical architecture of 146 live post-MPC Rubin/Fink TNO recoveries and top 12 extreme/high-e objects"
-  cutouts:
-    - src: findings/assets/rubin-fink-146-tno-recoveries/rubin_146_tno_architecture.webp
-      label: "(a, q) distribution of 146 post-MPC Rubin TNOs + 2 HSC 2016 upgrades and astrometric RMS histogram (median 0.149″)"
-    - src: findings/assets/rubin-fink-146-tno-recoveries/rubin_146_top12_etnos.webp
-      label: "Top 12 highest-a recovered TNOs with 3-sigma (99.73%) posterior bars led by ETNO 2025 LS2 (a = 552.3 AU, q = 43.16 AU)"
 summary_rows:
   - label: rubin batch
     value: "146 TNOs · 656 new detections · 0.063″–0.251″"
@@ -71,3 +65,4 @@ We release a live-verified catalog of **`146` designated Trans-Neptunian Objects
 - **GitHub Verification Repo (`v1.0.0`, full 146-object catalog + live MPC audit JSON):** https://github.com/Belzedar94/rubin-fink-146-tno-recoveries
 - **Zenodo Permanent Archive (DOI):** https://doi.org/10.5281/zenodo.25183887
 
+![Top 12 highest-a recovered TNOs with 3-sigma (99.73%) posterior bars led by ETNO 2025 LS2 (a = 552.3 AU, q = 43.16 AU)](findings/assets/rubin-fink-146-tno-recoveries/rubin_146_top12_etnos.webp)

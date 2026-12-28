@@ -11,14 +11,10 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-12"
 viewer: figure
 images:
-  cutout: null
-  cutouts:
-  - src: findings/assets/roman-commissioning-release-coverage-audit/fig_audit.webp
-    label: "Left: L2 exposures per program (53 programs sorted); orange bars are imaging programs with zero L3 coadds, grey are DARK/GRISM-only. Right: L2 vs L4 detector-exposures per program (log-log, dashed = equality); points below the diagonal carry the GRISM/PRISM/DARK L2-only share."
   crosshair: false
   fov_arcsec: 600
   scale_label: "Counts from keys.tsv only; no area is shown or claimed"
-  figure: findings/assets/roman-commissioning-release-coverage-audit/fig_audit.webp
+  figure: "findings/assets/roman-commissioning-release-coverage-audit/fig_audit.webp"
   figure_caption: "Per-program L2 exposure counts and the L2-to-L4 detector-exposure comparison. The drop below equality is entirely the GRISM/PRISM/DARK token share (see text)."
 coords:
   ra_deg: null

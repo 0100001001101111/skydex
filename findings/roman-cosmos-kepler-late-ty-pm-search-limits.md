@@ -11,20 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-cosmos-kepler-late-ty-pm-search-limits/kepler_plane.png
-    label: 'Kepler bulk plane: PS1 z-y versus proper motion for rows with valid PS1 colours. The frozen late-T/Y box corner (z-y >= 1.30, mu >= 25) contains no valid row that also passes i-F146 >= 2.50; open red circles are the published 804-object list.'
-  - src: findings/assets/roman-cosmos-kepler-late-ty-pm-search-limits/cosmos_plane.png
-    label: 'COSMOS bulk plane: Roman master F062-F158 versus proper motion where F062 is detected. The Tier-A corner (>= 5.50, pm >= 20) is empty; the 8 pm ultracool-class rows (blue crosses, plotted at 5.6) all have F062 undetected and are already published.'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-cosmos-kepler-late-ty-pm-search-limits/kepler_plane.png"
+  figure_caption: "Kepler bulk plane: PS1 z-y versus proper motion for rows with valid PS1 colours. The frozen late-T/Y box corner (z-y >= 1.30, mu >= 25) contains no valid row that also passes i-F146 >= 2.50; open red circles are the published 804-object list."
 coords:
   ra_deg: null
   dec_deg: null
@@ -121,3 +114,5 @@ High confidence in the scoped statement: zero new passers under the frozen box i
 - Gaia DR4: not checked. No finalist exists to trigger the finalists-only Gaia check under the frozen rules; DR3 tiers above come from bulk join columns only (every listed row G-none). SIMBAD/VSX: not checked for any row (no passer triggered a live check; bulk SIMBAD columns carry no entry for the listed rows). Nothing has been sent to any index.
 - Pixel verification: not run, because no subset is claimed. The latent-image predecessor test is likewise not run for any row; the bulk-level statement is in Evidence.
 - Spectral types and distances: none inferred beyond the stated template-consistent colour descriptions. The two published Tier-B UCD rows and the T5 control retain their pm published classifications, flagged known.
+
+![COSMOS bulk plane: Roman master F062-F158 versus proper motion where F062 is detected. The Tier-A corner (>= 5.50, pm >= 20) is empty; the 8 pm ultracool-class rows (blue crosses, plotted at 5.6) all have F062 undetected and are already published.](findings/assets/roman-cosmos-kepler-late-ty-pm-search-limits/cosmos_plane.png)

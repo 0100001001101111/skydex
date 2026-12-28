@@ -13,23 +13,12 @@ discoverer: "Angad Gill (@gillasg)"
 discovered_date: "2026-12-11"
 viewer: figure
 images:
+  cutouts:
+  - src: "findings/assets/roman-1061-abell3128-dropouts/preview-stamp.webp"
+    label: "First panel: cand13 · F213 21.29 AB · Optical (Legacy DR10) + F106 + F146 + F158 + F213"
+    crosshair: false
   figure: "findings/assets/roman-1061-abell3128-dropouts/hero.webp"
   figure_caption: "Optical (Legacy Survey DR10 g/r/z) versus Roman F213 for the two cleanest optically empty dropout candidates (cand24, cand21). Each box is 4.51 arcsec; the 2 arcsec scale bar is on the optical panel."
-  cutouts:
-    - src: "findings/assets/roman-1061-abell3128-dropouts/cand13.webp"
-      label: "cand13 · F213 21.29 AB · Optical (Legacy DR10) + F106 + F146 + F158 + F213"
-    - src: "findings/assets/roman-1061-abell3128-dropouts/cand15.webp"
-      label: "cand15 · F213 22.21 AB · Optical (Legacy DR10) + F106 + F146 + F158 + F213"
-    - src: "findings/assets/roman-1061-abell3128-dropouts/cand20.webp"
-      label: "cand20 · F213 23.35 AB · Optical (Legacy DR10) + F106 + F146 + F158 + F213"
-    - src: "findings/assets/roman-1061-abell3128-dropouts/cand21.webp"
-      label: "cand21 · F213 23.51 AB · Optical (Legacy DR10) + F106 + F146 + F158 + F213"
-    - src: "findings/assets/roman-1061-abell3128-dropouts/cand22.webp"
-      label: "cand22 · F213 23.54 AB · Optical (Legacy DR10) + F106 + F146 + F158 + F213"
-    - src: "findings/assets/roman-1061-abell3128-dropouts/cand23.webp"
-      label: "cand23 · F213 23.60 AB · Optical (Legacy DR10) + F106 + F146 + F158 + F213"
-    - src: "findings/assets/roman-1061-abell3128-dropouts/cand24.webp"
-      label: "cand24 · F213 23.71 AB · Optical (Legacy DR10) + F106 + F146 + F158 + F213"
 summary_rows:
   - label: cand13
     value: "03h29m20.4s -52d57m06s"
@@ -115,3 +104,17 @@ cand08 and all failed pool members (12 arcs; cand14, cand16, cand17, cand18, can
 Selection table: findings/code/roman-1061-abell3128-dropouts/candidates.csv (extracted from run-2 candidates.json). Full method, batch controls, and crossmatch records: reports/roman-1061-full-run2.md (source repository). Inputs are public (Roman S3, Legacy DR10, DES DR2, Gaia DR3/DR4, NED, SIMBAD).
 
 ## Corrections
+
+![cand13 · F213 21.29 AB · Optical (Legacy DR10) + F106 + F146 + F158 + F213](findings/assets/roman-1061-abell3128-dropouts/cand13.webp)
+
+![cand15 · F213 22.21 AB · Optical (Legacy DR10) + F106 + F146 + F158 + F213](findings/assets/roman-1061-abell3128-dropouts/cand15.webp)
+
+![cand20 · F213 23.35 AB · Optical (Legacy DR10) + F106 + F146 + F158 + F213](findings/assets/roman-1061-abell3128-dropouts/cand20.webp)
+
+![cand21 · F213 23.51 AB · Optical (Legacy DR10) + F106 + F146 + F158 + F213](findings/assets/roman-1061-abell3128-dropouts/cand21.webp)
+
+![cand22 · F213 23.54 AB · Optical (Legacy DR10) + F106 + F146 + F158 + F213](findings/assets/roman-1061-abell3128-dropouts/cand22.webp)
+
+![cand23 · F213 23.60 AB · Optical (Legacy DR10) + F106 + F146 + F158 + F213](findings/assets/roman-1061-abell3128-dropouts/cand23.webp)
+
+![cand24 · F213 23.71 AB · Optical (Legacy DR10) + F106 + F146 + F158 + F213](findings/assets/roman-1061-abell3128-dropouts/cand24.webp)

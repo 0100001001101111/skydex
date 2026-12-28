@@ -31,19 +31,15 @@ identifiers:
   - "2014 DM206"
   - "K14DK6M"
 images:
+  cutouts:
+  - src: "findings/assets/three-eso-vista-w91-near-ir-tno-locks-and-video-census/preview-stamp.webp"
+    label: "First panel: North-up East-left VIKING Z detections, same-night −27 to −28 min VIKING Y retrograde-motion confirmations (cyan circles), confidence maps, off-epoch VIKING, and Legacy DR10 z / KiDS g/r/i checks for 2022 HQ19 (2010, 2011) and 2014 WZ601 (2013, 2015)"
+    crosshair: false
   crosshair: false
   fov_arcsec: 17.3
   scale_label: "17.3″ × 17.3″ North-up East-left ESO VISTA/VIRCAM (W91) VIKING cutouts"
-  cutout_label: "ESO VISTA/VIRCAM (W91) VIKING Z detections, same-night −28 min VIKING Y retrograde motion confirmations, confidence maps, off-epoch VIKING and Legacy DR10/KiDS checks, 10-body DE441 pawprint-timing and LOOO validation, and the combined 1.0065 deg² VIDEO Y-band blind shift-and-stack census"
-  cutouts:
-    - src: findings/assets/three-eso-vista-w91-near-ir-tno-locks-and-video-census/vista_w91_hq19_wz601_cutouts_ymove.webp
-      label: "North-up East-left VIKING Z detections, same-night −27 to −28 min VIKING Y retrograde-motion confirmations (cyan circles), confidence maps, off-epoch VIKING, and Legacy DR10 z / KiDS g/r/i checks for 2022 HQ19 (2010, 2011) and 2014 WZ601 (2013, 2015)"
-    - src: findings/assets/three-eso-vista-w91-near-ir-tno-locks-and-video-census/vista_w91_dm206_cutouts_ymove.webp
-      label: "North-up East-left VIKING Z interior-bridge detections (2015, 2016), same-night −28 min VIKING Y retrograde-motion confirmations (3.26σ & 9.01σ), confidence maps, off-epoch VIKING Z (+400 d blank −4.06σ) / Ks, and Legacy DR10 z / KiDS g/r/i checks for 2014 DM206"
-    - src: findings/assets/three-eso-vista-w91-near-ir-tno-locks-and-video-census/vista_w91_de441_looo_and_pawprint_validation.webp
-      label: "Three-panel astrometric & dynamical validation: (a) joint DE441 W91 2D O-C residuals and 2014 WZ601 Paw[2,3] (+141.3 s) residual collapse, (b) cold-start W91 LODOs vs worst existing MPC opposition LOOOs, and (c) outer Solar System (a, q) map"
-    - src: findings/assets/three-eso-vista-w91-near-ir-tno-locks-and-video-census/vista_w91_video_1deg2_nir_census_and_tv158.webp
-      label: "Combined 1.0065 deg² ESO VISTA/VIDEO blind Near-IR Y-band (1.02 μm) census: blind 54.99σ (29.3σ Winsorized) recovery of 113.6 AU ETNO (437360) 2013 TV158, 144-mover empirical PSF completeness (Y_50 = 23.31–23.50 Vega), and combined Σ_95 limits & Bowell HG horizons"
+  figure: "findings/assets/three-eso-vista-w91-near-ir-tno-locks-and-video-census/vista_w91_hq19_wz601_cutouts_ymove.webp"
+  figure_caption: "North-up East-left VIKING Z detections, same-night −27 to −28 min VIKING Y retrograde-motion confirmations (cyan circles), confidence maps, off-epoch VIKING, and Legacy DR10 z / KiDS g/r/i checks for 2022 HQ19 (2010, 2011) and 2014 WZ601 (2013, 2015)"
 summary_rows:
   - label: "2022 HQ19 (Distant Dwarf, H=6.16)"
     value: "5 → 7 opp (+2 new opps · +1,491.76 d / +4.08 yr) · RMS = 0.1332″"
@@ -150,3 +146,9 @@ The blind census ran 3D barycentric shift-and-stack over `50` interior tiles (`0
 ## Discussion and Attribution
 
 Data come from **ESO Paranal `VISTA/VIRCAM` (`W91`, `VHS-VISTA, Cerro Paranal`)** `VIKING` (PI **W. Sutherland**) and `VIDEO` (PI **M. J. Jarvis**) and **ESO VST `KiDS`**, calibrated with **Gaia DR3**, **Legacy DR10**, and **unWISE**. Discoveries and anchor astrometry are credited to **S. S. Sheppard (`807`)**, `304`, **L. H. Wasserman (`G37`)**, `W84`, and **Vera C. Rubin LSST (`X05`)** for `2022 HQ19`; **P. Bernardinelli / Dark Energy Survey (`W84`, `DES0703`)** for `2014 WZ601`; and **J. Moeyens (`W84`)** and **Vera C. Rubin Observatory (`X05`)** for `2014 DM206`. All three `archcheck --strict-public` `0E/0W` ADES 2022 `W91` PSVs are released openly here with `verify.py` (not submitted live to MPC).
+
+![North-up East-left VIKING Z interior-bridge detections (2015, 2016), same-night −28 min VIKING Y retrograde-motion confirmations (3.26σ & 9.01σ), confidence maps, off-epoch VIKING Z (+400 d blank −4.06σ) / Ks, and Legacy DR10 z / KiDS g/r/i checks for 2014 DM206](findings/assets/three-eso-vista-w91-near-ir-tno-locks-and-video-census/vista_w91_dm206_cutouts_ymove.webp)
+
+![Three-panel astrometric & dynamical validation: (a) joint DE441 W91 2D O-C residuals and 2014 WZ601 Paw 2,3  (+141.3 s) residual collapse, (b) cold-start W91 LODOs vs worst existing MPC opposition LOOOs, and (c) outer Solar System (a, q) map](findings/assets/three-eso-vista-w91-near-ir-tno-locks-and-video-census/vista_w91_de441_looo_and_pawprint_validation.webp)
+
+![Combined 1.0065 deg² ESO VISTA/VIDEO blind Near-IR Y-band (1.02 μm) census: blind 54.99σ (29.3σ Winsorized) recovery of 113.6 AU ETNO (437360) 2013 TV158, 144-mover empirical PSF completeness (Y_50 = 23.31–23.50 Vega), and combined Σ_95 limits & Bowell HG horizons](findings/assets/three-eso-vista-w91-near-ir-tno-locks-and-video-census/vista_w91_video_1deg2_nir_census_and_tv158.webp)

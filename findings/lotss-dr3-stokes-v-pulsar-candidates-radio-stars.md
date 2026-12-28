@@ -19,18 +19,15 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/lotss-dr3-stokes-v-pulsar-candidates-radio-stars/fig1_leakage_and_controls.webp
+  cutouts:
+  - src: "findings/assets/lotss-dr3-stokes-v-pulsar-candidates-radio-stars/fig2_pulsar_candidates_cutouts.webp"
+    label: "4-panel Stokes V, Stokes I + V contours, Pan-STARRS DR1, and unWISE cutouts for ILTJ020445.16+665407.7, ILTJ194051.98+181612.3, and ILTJ221845.50+473714.7 (PSR J2218+4737)"
+  - src: "findings/assets/lotss-dr3-stokes-v-pulsar-candidates-radio-stars/fig3_coherent_radio_stars.webp"
+    label: "4-panel 6-arcsec Stokes V, Stokes I + V contours, LegacySurvey DR9, and unWISE cutouts for top DR3 coherent radio stars AR Psc, NSV 16950, AD Leo, and 2MASS J14105288+0755406"
+  figure: "findings/assets/lotss-dr3-stokes-v-pulsar-candidates-radio-stars/fig1_leakage_and_controls.webp"
   figure_caption: "Left: Empirical radial I -> V fractional circular-polarization leakage measured across 189,669 bright (I >= 50 mJy/beam) AGN (19,584 20-arcsec LOW-res + 170,085 6-arcsec HIGH-res) with the frozen radial cut max(1.5%, 0.8% + 0.8%*r) and all 45 visually verified LoTSS DR3 detections. Right: Blind V-LoTSS DR2 positive control recovery (15/16 raw, 14/16 frozen, 100% Stokes V sign fidelity)."
   crosshair: false
-  cutout_label: "LoTSS DR3 Stokes V leakage calibration, pulsar candidate cutouts, and coherent radio star gallery"
   scale_label: "379 brand-new LoTSS DR3 pointings (6,601.9 deg², 32.0% of northern sky, 120-168 MHz)"
-  cutouts:
-    - src: findings/assets/lotss-dr3-stokes-v-pulsar-candidates-radio-stars/fig1_leakage_and_controls.webp
-      label: "Empirical radial I -> V leakage across 189,669 bright AGN and 15/16 raw (14/16 frozen) blind V-LoTSS DR2 positive controls"
-    - src: findings/assets/lotss-dr3-stokes-v-pulsar-candidates-radio-stars/fig2_pulsar_candidates_cutouts.webp
-      label: "4-panel Stokes V, Stokes I + V contours, Pan-STARRS DR1, and unWISE cutouts for ILTJ020445.16+665407.7, ILTJ194051.98+181612.3, and ILTJ221845.50+473714.7 (PSR J2218+4737)"
-    - src: findings/assets/lotss-dr3-stokes-v-pulsar-candidates-radio-stars/fig3_coherent_radio_stars.webp
-      label: "4-panel 6-arcsec Stokes V, Stokes I + V contours, LegacySurvey DR9, and unWISE cutouts for top DR3 coherent radio stars AR Psc, NSV 16950, AD Leo, and 2MASS J14105288+0755406"
 coords: null
 identifiers:
   - "ILTJ020445.16+665407.7"

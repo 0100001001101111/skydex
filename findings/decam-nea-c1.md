@@ -25,13 +25,13 @@ identifiers:
   - "MPC submission 2026-12-22T06:18:54.799_0000CRTS"
   - "Zenodo doi:10.5281/zenodo.25561346"
 images:
-  crosshair: false
   cutouts:
-    - src: findings/assets/decam-nea-c1/stack_20211006.webp
-      label: "DECam VR · 2021-10-06 UTC · 10 blocks of 8-9 frames, each stacked along the motion · object at the centre of every stamp"
-    - src: findings/assets/decam-nea-c1/stack_20211007.webp
-      label: "DECam VR · 2021-10-07 UTC · 10 blocks of 8-9 frames, each stacked along the motion · object at the centre of every stamp"
-  cutout_label: "CTIO DECam (W84) archival images · difference frames, 4x4 binned (1.05\"/px), averaged along the motion within each block"
+  - src: "findings/assets/decam-nea-c1/preview-stamp.webp"
+    label: "First panel: DECam VR · 2021-10-06 UTC · 10 blocks of 8-9 frames, each stacked along the motion · object at the centre of every stamp"
+    crosshair: false
+  crosshair: false
+  figure: "findings/assets/decam-nea-c1/stack_20211006.webp"
+  figure_caption: "DECam VR · 2021-10-06 UTC · 10 blocks of 8-9 frames, each stacked along the motion · object at the centre of every stamp"
 summary_rows:
   - label: orbit
     value: "a 0.932 AU · e 0.476 · i 11.2 deg"
@@ -167,3 +167,5 @@ Real: 99%, a judgment based on the count of single exposures on both nights, the
 `astrometry_20261223.psv` holds the best positions, `astrometry.psv` is the exact MPC report of 2026-12-22, `orbit.json` holds the fitted state vector and covariance, and `recheck_20261223.json` the checks on single exposures. The three scripts made those checks and positions. The images are public in the NOIRLab Astro Data Archive under program 2019A-0337. Stacks, check tables and code are in the Zenodo package (doi:10.5281/zenodo.25561346).
 
 ## Corrections
+
+![DECam VR · 2021-10-07 UTC · 10 blocks of 8-9 frames, each stacked along the motion · object at the centre of every stamp](findings/assets/decam-nea-c1/stack_20211007.webp)

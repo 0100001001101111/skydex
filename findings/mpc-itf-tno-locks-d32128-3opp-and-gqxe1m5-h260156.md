@@ -26,15 +26,15 @@ identifiers:
   - "Gqxe1M5"
   - "H260156"
 images:
+  cutouts:
+  - src: "findings/assets/mpc-itf-tno-locks-d32128-3opp-and-gqxe1m5-h260156/preview-stamp.webp"
+    label: "First panel: D32128 (W84 DECam): Legacy Survey DR10 blank static sky at both 2012-11-04 epochs (8.3″ WSW motion in 1.80 hr, 0 Gaia DR3 < 5″, SkyBoT HTTP 204), 7-detection NSC DR2 motion vs DE441 with 6.0× sigma(a) shrinkage, and 15-obs 3-opp DE441 O-C residuals with 3/3 cold-start full-opposition LOOO results"
+    crosshair: false
   crosshair: false
   fov_arcsec: 26.2
   scale_label: "26.2″ × 26.2″ North-up East-left Legacy Survey DR10 static-sky cutout plus DE441 orbit diagnostics"
-  cutout_label: "D32128 3-opposition 2012–2014 precovery verification (LS-DR10 blank sky, 1.80-hr motion, DE441 residuals, 3/3 LOOO) and Gqxe1M5 + H260156 linkage audit (residuals, 200-shift null, KiDS DR5.0 target, ecliptic orbits)"
-  cutouts:
-    - src: findings/assets/mpc-itf-tno-locks-d32128-3opp-and-gqxe1m5-h260156/d32128_3opp_precovery_and_orbit.webp
-      label: "D32128 (W84 DECam): Legacy Survey DR10 blank static sky at both 2012-11-04 epochs (8.3″ WSW motion in 1.80 hr, 0 Gaia DR3 < 5″, SkyBoT HTTP 204), 7-detection NSC DR2 motion vs DE441 with 6.0× sigma(a) shrinkage, and 15-obs 3-opp DE441 O-C residuals with 3/3 cold-start full-opposition LOOO results"
-    - src: findings/assets/mpc-itf-tno-locks-d32128-3opp-and-gqxe1m5-h260156/gqxe1m5_h260156_linkage_and_orbits.webp
-      label: "Gqxe1M5 + H260156 (W84 + T09, 1.80 yr): 9-obs 10-body DE441 O-C residuals (RMS_1D = 0.0676″, 5.81-hr velocity match 0.39 sigma), 200-shift empirical null audit across 9,672 pairs (0/200 matches, FAP < 1%) with GCT0307 exclusion and 2018-03-06 ESO KiDS DR5.0 target, and ecliptic orbits of both locked objects"
+  figure: "findings/assets/mpc-itf-tno-locks-d32128-3opp-and-gqxe1m5-h260156/d32128_3opp_precovery_and_orbit.webp"
+  figure_caption: "D32128 (W84 DECam): Legacy Survey DR10 blank static sky at both 2012-11-04 epochs (8.3″ WSW motion in 1.80 hr, 0 Gaia DR3 < 5″, SkyBoT HTTP 204), 7-detection NSC DR2 motion vs DE441 with 6.0× sigma(a) shrinkage, and 15-obs 3-opp DE441 O-C residuals with 3/3 cold-start full-opposition LOOO results"
 summary_rows:
   - label: "D32128 (3-Opp Precovery Lock)"
     value: "3 opp (2012–2014, 7n, 15 obs, 2.034 yr) · a = 72.122 ± 0.025 AU"
@@ -145,3 +145,5 @@ Both locks achieve sub-`0.10″` 1D residuals and pass strict cold-start holdout
 ## Discussion and Attribution
 
 We explicitly credit **D. Gerdes / Dark Energy Survey (`W84 7`)** for the existing 2-opposition (`2013–2014`, `8` obs, WAMO block `2019-04-29T16:48:57.001_0000D8uZ_01`) ITF tracklet `D32128`; our sole novel contribution on `D32128` is locking the 3rd opposition via 7 new `2012-11-04` DECam `NSC DR2` precoveries. We explicitly credit **F. Valdes / DECam (`W84 !`)** for `Gqxe1M5` and **S. Urakawa / COIAS / Subaru HSC (`T09 4`)** for `H260156`; our novel contribution is their `1.80-yr` linkage and `2018-03-06` KiDS DR5.0 follow-up target. Neither lock was submitted live to MPC; the 7 new `2012-11-04` `W84` precoveries are bundled as an `archcheck --strict-public` `0E/0W` ADES 2022 PSV alongside complete CSV/JSON tables and `verify.py`.
+
+![Gqxe1M5 + H260156 (W84 + T09, 1.80 yr): 9-obs 10-body DE441 O-C residuals (RMS_1D = 0.0676″, 5.81-hr velocity match 0.39 sigma), 200-shift empirical null audit across 9,672 pairs (0/200 matches, FAP < 1%) with GCT0307 exclusion and 2018-03-06 ESO KiDS DR5.0 target, and ecliptic orbits of both locked objects](findings/assets/mpc-itf-tno-locks-d32128-3opp-and-gqxe1m5-h260156/gqxe1m5_h260156_linkage_and_orbits.webp)

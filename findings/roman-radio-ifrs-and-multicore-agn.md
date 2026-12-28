@@ -28,26 +28,15 @@ discovered_date: '2026-12-13'
 viewer: data-plot
 images:
   cutouts:
-  - src: findings/assets/roman-radio-ifrs-and-multicore-agn/fig2_gold_ifrs_stamps_a.webp
-    label: 'Channel 1 Gold IFRS (Part 1): Roman WFI L2 multi-band cutouts (F062 | F158 | F184 | F213, 4.95"x4.95", asinh
-      stretch) for RAD_00135, RAD_00254, RAD_01539, RAD_01204, RAD_01324, and RAD_01640; cyan "+" marks radio centroid,
-      dashed circle marks 0.44" NIR aperture'
-  - src: findings/assets/roman-radio-ifrs-and-multicore-agn/fig3_gold_ifrs_stamps_b.webp
-    label: 'Channel 1 Gold IFRS (Part 2): Roman WFI L2 multi-band cutouts (F062 | F158 | F184 | F213) for RAD_01511,
-      RAD_01558 (W1-W2 = +1.55 mag HotDOG/obscured radio galaxy), RAD_01729, and RAD_00864'
-  - src: findings/assets/roman-radio-ifrs-and-multicore-agn/fig4_ch2_multicore_dualpsf.webp
-    label: 'Channel 2 Gold Multi-Core Radio-Loud AGN: Roman WFI L2 cutouts (F062 | F158 | F184 | F213) and same-detector
-      empirical dual-PSF parameters for RAD_01612 (1.03" achromatic twin), RAD_01001 (1.00" optically dark USS pair),
-      RAD_01317 (1.25" optically dark LoTSS merger), and RAD_00432 (1.51" W1-W2=+1.64 obscured AGN pair)'
-  cutout_label: Roman WFI L2 calibrated 0.11 arcsec/px cutouts (4.95"x4.95", asinh stretch); "+" marks radio centroid,
-    white circles mark Roman NIR component centroids
+  - src: "findings/assets/roman-radio-ifrs-and-multicore-agn/preview-stamp.webp"
+    label: "First panel: Channel 1 Gold IFRS (Part 1): Roman WFI L2 multi-band cutouts (F062 | F158 | F184 | F213, 4.95\"x4.95\", asinh stretch) for RAD_00135, RAD_00254, RAD_01539, RAD_01204, RAD_01324, and RAD_01640; cyan \"+\" marks radio centroid, dashed circle marks 0.44\" NIR aperture"
+    crosshair: false
+  - src: "findings/assets/roman-radio-ifrs-and-multicore-agn/fig3_gold_ifrs_stamps_b.webp"
+    label: "Channel 1 Gold IFRS (Part 2): Roman WFI L2 multi-band cutouts (F062 | F158 | F184 | F213) for RAD_01511, RAD_01558 (W1-W2 = +1.55 mag HotDOG/obscured radio galaxy), RAD_01729, and RAD_00864"
   fov_arcsec: 4.95
-  scale_label: 4.95 arcsec (0.11 arcsec/px native WFI scale; 1.0 arcsec scale bar in top-left panel)
-  figure: findings/assets/roman-radio-ifrs-and-multicore-agn/fig1_null_calibration_and_ifrs_plane.webp
-  figure_caption: '(A) Empirical cumulative match fraction vs radius for 723 real compact radio sources vs 2,900 4x
-    displaced-sky null controls in Roman red NIR bands (17.3x excess at r <= 0.5": 46.6% vs 2.69% null); (B) Radio flux
-    density vs Roman red NIR AB magnitude showing all 513 r <= 1.5" matches, 78 strict F062-dark IFRS (S_radio/S_NIR >=
-    500), and the 10 L2-verified gold IFRS colored by multi-frequency radio spectral index alpha.'
+  scale_label: "4.95 arcsec (0.11 arcsec/px native WFI scale; 1.0 arcsec scale bar in top-left panel)"
+  figure: "findings/assets/roman-radio-ifrs-and-multicore-agn/fig1_null_calibration_and_ifrs_plane.webp"
+  figure_caption: "(A) Empirical cumulative match fraction vs radius for 723 real compact radio sources vs 2,900 4x displaced-sky null controls in Roman red NIR bands (17.3x excess at r <= 0.5\": 46.6% vs 2.69% null); (B) Radio flux density vs Roman red NIR AB magnitude showing all 513 r <= 1.5\" matches, 78 strict F062-dark IFRS (S_radio/S_NIR >= 500), and the 10 L2-verified gold IFRS colored by multi-frequency radio spectral index alpha."
 coords:
   ra_deg: 319.602606
   dec_deg: -16.031045
@@ -257,3 +246,7 @@ Constructing same-detector empirical PSFs from 16–30 isolated high-S/N stars p
 
 - **Spectroscopic confirmation:** Deep NIR spectroscopy (JWST NIRSpec, Keck MOSFIRE/NIRES, VLT X-shooter/KMOS, or Roman grism where available) is required to determine exact redshifts for the 10 Channel 1 IFRS and to distinguish gravitational lensing (`RAD_01612`, `RAD_01001`) from kpc-scale dual-core mergers (`RAD_01317`, `RAD_00432`).
 - **High-resolution radio imaging:** Sub-arcsecond VLA A-array, VLBA, or e-MERLIN observations can localize the radio core(s) onto individual Roman NIR components in Channel 2 and confirm whether both cores in `RAD_01612` and `RAD_01001` are radio-emitting.
+
+![Channel 1 Gold IFRS (Part 1): Roman WFI L2 multi-band cutouts (F062 | F158 | F184 | F213, 4.95"x4.95", asinh stretch) for RAD_00135, RAD_00254, RAD_01539, RAD_01204, RAD_01324, and RAD_01640; cyan "+" marks radio centroid, dashed circle marks 0.44" NIR aperture](findings/assets/roman-radio-ifrs-and-multicore-agn/fig2_gold_ifrs_stamps_a.webp)
+
+![Channel 2 Gold Multi-Core Radio-Loud AGN: Roman WFI L2 cutouts (F062 | F158 | F184 | F213) and same-detector empirical dual-PSF parameters for RAD_01612 (1.03" achromatic twin), RAD_01001 (1.00" optically dark USS pair), RAD_01317 (1.25" optically dark LoTSS merger), and RAD_00432 (1.51" W1-W2=+1.64 obscured AGN pair)](findings/assets/roman-radio-ifrs-and-multicore-agn/fig4_ch2_multicore_dualpsf.webp)

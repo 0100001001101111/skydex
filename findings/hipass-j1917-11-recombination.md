@@ -9,7 +9,7 @@ uat: ["H II regions", "Radio spectroscopy", "H I line emission"]
 moving: false
 discoverer: "@uson1x"
 discovered_date: "2026-12-26"
-viewer: figure
+viewer: data-plot
 images:
   survey: dss2
   fov_arcsec: 2400
@@ -76,6 +76,27 @@ known_check:
   sources: ["NHICAT and NOIRCAT Table 3", "Donley et al. 2005", "EZOA 2019", "Alves et al. 2015", "SIGGMA", "GLOSTAR", "WISE H II", "NED", "SIMBAD", "arXiv", "OpenAlex", "Zenodo", "Skydex findings"]
   result: "Known H II region and known Parkes recombination-line background. EZOA explicitly discusses this missed HIPASS source near continuum. We found no earlier attribution of this catalogue entry to H167α in the sources checked."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/hipass-j1917-11-recombination/spectra.csv
+  plot:
+    mode: "scatter"
+    x_label: "Velocity (km/s)"
+    y_label: "Flux density (mJy/beam)"
+    y_ref: 0
+    x_ref: 58.4
+    series:
+    - label: "H166α"
+      color: "#1d4ed8"
+      style: "line"
+      points: [[-51.101879, 20.0177], [-37.950627, -37.5317], [-24.799375, 51.1026], [-11.648123, -13.9238], [1.50313, -2.80652], [14.654382, -5.26998], [27.805634, 10.5777], [40.956887, 18.4905], [54.108139, 131.387], [67.259391, 44.6924], [80.410643, -4.31177], [93.561896, -41.2611], [106.71315, 21.8902], [119.8644, 13.6282], [133.01565, 12.8432], [146.16691, -1.52243], [159.31816, 32.1785], [172.46941, -18.8094]]
+    - label: "H167α"
+      color: "#c83232"
+      style: "line"
+      points: [[-50.40177, 7.71974], [-37.012129, -25.0911], [-23.622489, 20.5306], [-10.232848, -10.2966], [3.156793, -21.1342], [16.546433, 23.7246], [29.936074, 5.2574], [43.325715, 81.0924], [56.715355, 114.964], [70.104996, 28.2885], [83.494637, -20.392], [96.884277, 9.97039], [110.27392, 19.5802], [123.66356, 9.50567], [137.0532, 2.78812], [150.44284, 8.73575], [163.83248, -7.59513], [177.22212, -10.4979]]
+    - label: "H168α"
+      color: "#d97706"
+      style: "line"
+      points: [[-55.404863, 35.3286], [-41.773971, -25.3913], [-28.143078, 8.03841], [-14.512186, 2.25182], [-0.881293, -2.9244], [12.7496, -29.7688], [26.380492, 15.4106], [40.011385, 45.941], [53.642277, 83.1855], [67.27317, 38.6404], [80.904063, -12.7713], [94.534955, -3.75645], [108.16585, -6.33859], [121.79674, -13.3459], [135.42763, -5.70436], [149.05853, 19.9431], [162.68942, 2.10172], [176.32031, 18.5936]]
 ---
 
 ## Plain-language summary

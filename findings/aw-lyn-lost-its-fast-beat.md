@@ -11,7 +11,7 @@ uat:
 moving: false
 discoverer: Haden Wasserbaech (@spartanhaden)
 discovered_date: '2026-12-24'
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 36
@@ -83,6 +83,33 @@ known_check:
   - The known beat-changing RR Lyrae stars in Soszynski et al. 2014b, Drake et al. 2014, Poleski 2014, Kains et al. 2015, Khruslov et al. 2017 and Khruslov 2026
   result: 'No earlier report of these changes found. Earlier records of AW Lyn: a two-beat star in VSX (0.3449 days), Catalina and Gaia DR4; a one-beat star in the GCVS (type RRAB, no period) and in Kinman et al. 2012 (type ab, 0.4645 days, the slow beat; no observing dates given). Gaia DR4 4072585576067484288 is a one-beat star of 0.48279 days in Cseresnjes et al. 2000 and VSX. CSS J211253.2+071036 is a two-beat star in VSX (0.34674 days); Zhang et al. 2025 give it one period, 0.47814 days. ADS finds the name AW Lyn in two papers: Kinman et al. 2012, and one we have not read because its publisher does not allow AI tools. Not checked: SIMBAD (offline).'
 reported_to: not yet
+viewer_data:
+  # graph drawn from findings/code/aw-lyn-lost-its-fast-beat/seasons.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Fast swing divided by slow swing"
+    series:
+    - label: "ATLAS"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[2015.8, 1.315, 0.169], [2016.72, 0.873, 0.036], [2017.82, 0.779, 0.043], [2018.73, 0.876, 0.038], [2019.67, 0.869, 0.045], [2020.67, 0.678, 0.035], [2021.66, 0.023, 0.012], [2022.68, 0.05, 0.016], [2023.69, 0.037, 0.011], [2024.67, 0.019, 0.011], [2025.66, 0.043, 0.012], [2026.66, 0.09, 0.023]]
+    - label: "ZTF"
+      color: "#c83232"
+      style: "points"
+      points: [[2018.66, 0.795, 0.018], [2019.65, 0.803, 0.01], [2020.64, 0.69, 0.012], [2021.62, 0.007, 0.012], [2022.62, 0.028, 0.006], [2023.62, 0.017, 0.007], [2024.63, 0.037, 0.013], [2025.62, 0.043, 0.033]]
+    - label: "Catalina"
+      color: "#d97706"
+      style: "points"
+      points: [[2005.3, 1.704, 0.217], [2008.82, 1.571, 0.246], [2011.07, 1.239, 0.154]]
+    - label: "TESS"
+      color: "#047857"
+      style: "points"
+      points: [[2019.98, 0.742, 0.015], [2022.0, 0.004, 0.005], [2022.98, 0.004, 0.007]]
+    - label: "Gaia"
+      color: "#7c3aed"
+      style: "points"
+      points: [[2014.7, 1.082, 0.146], [2018.76, 1.099, 0.21]]
 ---
 
 ## Plain-language summary

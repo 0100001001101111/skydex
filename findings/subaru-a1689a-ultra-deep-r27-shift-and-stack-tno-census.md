@@ -24,15 +24,15 @@ identifiers:
   - "Subaru J131134-011025"
   - "A1689A"
 images:
+  cutouts:
+  - src: "findings/assets/subaru-a1689a-ultra-deep-r27-shift-and-stack-tno-census/preview-stamp.webp"
+    label: "First panel: Subaru J131134-011025 (A1689A): 5-epoch Science, opposite-night static Reference, and sky-frame subtracted Difference cutouts (Method A), 22 clean blank-sky single-exposure SNRs, DE441 O-C residuals (18.5 mas) and dual-band/NB711 photometry, and exhaustive global DE441 exclusion profile"
+    crosshair: false
   crosshair: false
   fov_arcsec: 8.3
   scale_label: "8.3″ × 8.3″ native 0.2014″/px 8.2m Subaru/Suprime-Cam (T09) cutouts"
-  cutout_label: "Five-epoch Subaru/Suprime-Cam Method-A cutouts, 22-frame blank-sky single-exposure SNRs, DE441 O-C residuals and photometry, global dynamical exclusions, and the Abell 1689 r_50 = 27.19 ultra-deep shift-and-stack census"
-  cutouts:
-    - src: findings/assets/subaru-a1689a-ultra-deep-r27-shift-and-stack-tno-census/subaru_a1689a_cutouts_and_diagnostics.webp
-      label: "Subaru J131134-011025 (A1689A): 5-epoch Science, opposite-night static Reference, and sky-frame subtracted Difference cutouts (Method A), 22 clean blank-sky single-exposure SNRs, DE441 O-C residuals (18.5 mas) and dual-band/NB711 photometry, and exhaustive global DE441 exclusion profile"
-    - src: findings/assets/subaru-a1689a-ultra-deep-r27-shift-and-stack-tno-census/abell1689_r27_census_and_limits.webp
-      label: "Abell 1689 (o09134) 10-tile mosaic (0.2252 deg^2, 44x300 s = 3.62 hr), empirical completeness curves (r_50 = 27.11-27.19) and raw-pixel injections, global REAL/REV/SHUF SNR distribution across 1.10e11 trials, and calibrated >150 AU Sigma_95 upper limits with Bowell HG horizons"
+  figure: "findings/assets/subaru-a1689a-ultra-deep-r27-shift-and-stack-tno-census/subaru_a1689a_cutouts_and_diagnostics.webp"
+  figure_caption: "Subaru J131134-011025 (A1689A): 5-epoch Science, opposite-night static Reference, and sky-frame subtracted Difference cutouts (Method A), 22 clean blank-sky single-exposure SNRs, DE441 O-C residuals (18.5 mas) and dual-band/NB711 photometry, and exhaustive global DE441 exclusion profile"
 summary_rows:
   - label: "Subaru J131134-011025 (A1689A)"
     value: "2n (1.060 d; 1.21 d w/ NB711) · 5 ep · r_hel ≥ 36.2 AU"
@@ -133,3 +133,5 @@ Method-A colors (`r − i = +0.35` N0, `+0.65 ± 0.22` N1) and `~0.4–0.5 mag` 
 ## Discussion and Attribution
 
 Archival imaging originates from **8.2m Subaru/Suprime-Cam (`T09`)** `CADC SUBARUCADC` program **`o09134`** (`Abell 1689`, May 23–24, 2009; observers **Y. Matsuda, T. Yamada, and E. Nakamura**; Matsuda et al. 2010, MNRASL 403, L54), recalibrated to **Gaia DR3** and **Pan-STARRS1 DR2**. Because this is a short single-opposition arc, `A1689A` was not submitted live to MPC; its `archcheck --strict-public` `0E/0W` ADES 2022 `T09` PSV (`5` rows, `rms_1d = 17.3 mas`) is released openly with `verify.py` for future recovery.
+
+![Abell 1689 (o09134) 10-tile mosaic (0.2252 deg^2, 44x300 s = 3.62 hr), empirical completeness curves (r_50 = 27.11-27.19) and raw-pixel injections, global REAL/REV/SHUF SNR distribution across 1.10e11 trials, and calibrated >150 AU Sigma_95 upper limits with Bowell HG horizons](findings/assets/subaru-a1689a-ultra-deep-r27-shift-and-stack-tno-census/abell1689_r27_census_and_limits.webp)

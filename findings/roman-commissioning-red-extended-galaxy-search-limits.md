@@ -11,26 +11,17 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: figure
 images:
-  cutout: null
-  cutout_label: null
   cutouts:
-  - src: findings/assets/roman-commissioning-red-extended-galaxy-search-limits/passer_59.0315_m49.1997.webp
-    label: 'Program 1062 tentative passer RA 59.031507, Dec -49.199719: Roman L3 F158 coadd cutout, 12 arcsec across, red cross at catalogue position, circles at 0.2, 0.4 and 1.0 arcsec aperture radii'
-  - src: findings/assets/roman-commissioning-red-extended-galaxy-search-limits/passer_265.5867_p73.1238.webp
-    label: 'Program 1084 tentative passer RA 265.586673, Dec +73.123791: Roman L3 F158 coadd cutout, 12 arcsec across, red cross at catalogue position, circles at 0.2, 0.4 and 1.0 arcsec aperture radii'
-  - src: findings/assets/roman-commissioning-red-extended-galaxy-search-limits/passer_264.0365_p73.2458.webp
-    label: 'Program 1084 tentative passer RA 264.036508, Dec +73.245849: Roman L3 F158 coadd cutout, 12 arcsec across, red cross at catalogue position, circles at 0.2, 0.4 and 1.0 arcsec aperture radii'
-  - src: findings/assets/roman-commissioning-red-extended-galaxy-search-limits/colour_colour.webp
-    label: 'Programs 1062 and 1084 colour-colour density (sources with S/N at least 5 in F129 and at least 8 in F158/F184): red crosses are the frozen-cut redextended passers; dashed lines are the frozen thresholds F129-F158 = 0.50 and F158-F184 = 0.80 (EE-corrected aper02 colours)'
-  - src: findings/assets/roman-commissioning-red-extended-galaxy-search-limits/size_mag.webp
-    label: 'Size-magnitude planes per field (r50 in F158 versus aper02 magnitude): blue points are ext<0.1 stars, grey the parent subsample, black crosses the redextended passers; dashed red line is the 0.45 arcsec extendedness floor, dotted green line the 0.30 arcsec compactgal ceiling'
+  - src: "findings/assets/roman-commissioning-red-extended-galaxy-search-limits/preview-stamp.webp"
+    label: "First panel: Program 1062 tentative passer RA 59.031507, Dec -49.199719: Roman L3 F158 coadd cutout, 12 arcsec across, red cross at catalogue position, circles at 0.2, 0.4 and 1.0 arcsec aperture radii"
+    crosshair: false
   crosshair: false
   fov_arcsec: 12.1
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: 12 arcsec across (passer cutouts)
-  figure: findings/assets/roman-commissioning-red-extended-galaxy-search-limits/colour_colour.webp
-  figure_caption: 'Programs 1062 and 1084 colour-colour density with frozen thresholds (dashed) and redextended passers (red crosses)'
+  scale_label: "12 arcsec across (passer cutouts)"
+  figure: "findings/assets/roman-commissioning-red-extended-galaxy-search-limits/colour_colour.webp"
+  figure_caption: "Programs 1062 and 1084 colour-colour density with frozen thresholds (dashed) and redextended passers (red crosses)"
 coords:
   ra_deg: null
   dec_deg: null
@@ -122,3 +113,11 @@ SIMBAD (Harvard TAP) and NED (TAP) cone searches at 10 arcsec radius on 2026-12-
 ## Reproduce
 
 The attached code bundle contains the calibration, frozen selection with its controls and catalogue-level injections, the pixel verifier and reclassifier, the known-object cone searches, the figure and bundle makers, plus `run_all.sh`, the dated rules file (with amendments A1-A2) and the output tables (selection summary, counts by magnitude bin, injections, calibration loci, all passers in the multi-colour fields, the ranked 1049 subset, all pixel verdicts, known matches and the Skydex match list). L3 coadd images are not bundled; the pixel script range-reads only the needed coadds from the public bucket and retains nothing but the small cutout figures.
+
+![Program 1062 tentative passer RA 59.031507, Dec -49.199719: Roman L3 F158 coadd cutout, 12 arcsec across, red cross at catalogue position, circles at 0.2, 0.4 and 1.0 arcsec aperture radii](findings/assets/roman-commissioning-red-extended-galaxy-search-limits/passer_59.0315_m49.1997.webp)
+
+![Program 1084 tentative passer RA 265.586673, Dec +73.123791: Roman L3 F158 coadd cutout, 12 arcsec across, red cross at catalogue position, circles at 0.2, 0.4 and 1.0 arcsec aperture radii](findings/assets/roman-commissioning-red-extended-galaxy-search-limits/passer_265.5867_p73.1238.webp)
+
+![Program 1084 tentative passer RA 264.036508, Dec +73.245849: Roman L3 F158 coadd cutout, 12 arcsec across, red cross at catalogue position, circles at 0.2, 0.4 and 1.0 arcsec aperture radii](findings/assets/roman-commissioning-red-extended-galaxy-search-limits/passer_264.0365_p73.2458.webp)
+
+![Size-magnitude planes per field (r50 in F158 versus aper02 magnitude): blue points are ext<0.1 stars, grey the parent subsample, black crosses the redextended passers; dashed red line is the 0.45 arcsec extendedness floor, dotted green line the 0.30 arcsec compactgal ceiling](findings/assets/roman-commissioning-red-extended-galaxy-search-limits/size_mag.webp)

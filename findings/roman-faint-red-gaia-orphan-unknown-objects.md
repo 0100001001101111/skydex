@@ -36,17 +36,8 @@ reproduce:
 discovered_date: '2026-12-13'
 viewer: figure
 images:
-  cutouts:
-    - src: findings/assets/roman-faint-red-gaia-orphan-unknown-objects/fig_colour_mag.png
-      caption: 'Parent faint point-like colour-magnitude distributions per field with frozen extreme-colour gates (dashed) and finalists (stars).'
-    - src: findings/assets/roman-faint-red-gaia-orphan-unknown-objects/fig_counts_controls.png
-      caption: 'Left: clean-orphan counts per field/stratum (red/blue extreme) and how many have predicted G<21.5. Right: clean-orphan fraction real vs +-60 arcsec shifted controls by F158 magnitude bin (pooled).'
-    - src: findings/assets/roman-faint-red-gaia-orphan-unknown-objects/fig_pixel_contact_1049_1062.png
-      caption: 'Contact sheet of 1049/1062 finalist pixel stamps (L3 coadd F158+F062, two visits each). Cross = catalogue position; metrics in tables.txt.'
-    - src: findings/assets/roman-faint-red-gaia-orphan-unknown-objects/fig_pixel_contact_1084.png
-      caption: 'Contact sheet of 1084 finalist pixel stamps (L3 coadd F158+F106). The four FAILs (38644, 126416, 62598, 95804) show offset/neighbour-dominated peaks; two finalists have no panel (not verified).'
-  figure: findings/assets/roman-faint-red-gaia-orphan-unknown-objects/fig_counts_controls.png
-  figure_caption: 'Clean-orphan counts and shifted-position controls: faint extreme-colour orphans are the expected no-match population, and predicted-G calibrates how many should have been seen by Gaia.'
+  figure: "findings/assets/roman-faint-red-gaia-orphan-unknown-objects/fig_counts_controls.png"
+  figure_caption: "Clean-orphan counts and shifted-position controls: faint extreme-colour orphans are the expected no-match population, and predicted-G calibrates how many should have been seen by Gaia."
 coords:
   ra_deg: null
   dec_deg: null
@@ -132,3 +123,9 @@ Catalogue disposition: fresh 2-arcsec cones per finalist — SIMBAD through the 
 - LMC colours are the program-1006 epoch (2026-11-09/10), 8-20 days before the 1018 F146 epochs; LMC positions are the 1006 catalogue positions. Crowding in the LMC makes catalogue colours and Gaia completeness worse than in the deep fields; predicted-G calibration is per-field for this reason.
 - Two-parameter Gaia sources cannot be proper-motion propagated; they are handled by the catalogue tier and the 5-arcsec extended exclusion, exactly as stated in RULES.md.
 - No object here has a spectrum; no class, distance or redshift is claimed for any finalist.
+
+![Figure from the original submission](findings/assets/roman-faint-red-gaia-orphan-unknown-objects/fig_colour_mag.png)
+
+![Figure from the original submission](findings/assets/roman-faint-red-gaia-orphan-unknown-objects/fig_pixel_contact_1049_1062.png)
+
+![Figure from the original submission](findings/assets/roman-faint-red-gaia-orphan-unknown-objects/fig_pixel_contact_1084.png)

@@ -19,11 +19,15 @@ identifiers:
   - "2015 DR370"
   - "K15Db0R"
 images:
-  cutout: findings/assets/2015-dr370-precovery/2015_DR370_blinker.webp
-  cutout_label: "North-up East-left 24″ × 24″ single-epoch DECam (W84) precovery blinker for 2015 DR370: 2 interior oppositions (DECam Sci | Legacy Survey DR10 Static | Difference Sci − Ref)"
+  cutouts:
+  - src: "findings/assets/2015-dr370-precovery/preview-stamp.webp"
+    label: "First panel: North-up East-left 24″ × 24″ single-epoch DECam (W84) precovery blinker for 2015 DR370: 2 interior oppositions (DECam Sci | Legacy Survey DR10 Static | Difference Sci − Ref)"
+    crosshair: false
   crosshair: false
   fov_arcsec: 24.0
-  scale_label: '24" × 24" WCS-reprojected DECam single-epoch stamps (North up, East left) vs. Legacy Survey DR10 & Difference'
+  scale_label: "24\" × 24\" WCS-reprojected DECam single-epoch stamps (North up, East left) vs. Legacy Survey DR10 & Difference"
+  figure: "findings/assets/2015-dr370-precovery/2015_DR370_blinker.webp"
+  figure_caption: "North-up East-left 24″ × 24″ single-epoch DECam (W84) precovery blinker for 2015 DR370: 2 interior oppositions (DECam Sci | Legacy Survey DR10 Static | Difference Sci − Ref)"
 summary_rows:
   - label: orbit
     value: "a 394.419 ± 0.058 AU · q 40.1813 AU"

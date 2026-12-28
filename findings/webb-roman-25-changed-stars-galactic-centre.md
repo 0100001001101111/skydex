@@ -14,7 +14,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-23"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 30
@@ -53,7 +53,22 @@ summary_rows:
     value: "seven stars looked steady from 2010 to 2019"
     dim: "Five of them are now 1.1 to 2.2 mag fainter than the VLT saw them"
 viewer_data:
+  # graph drawn from findings/code/webb-roman-25-changed-stars-galactic-centre/stars.csv
   export_pill: "25 stars near the Milky Way's centre that dimmed or brightened 2.5- to 6-fold in Webb images"
+  plot:
+    mode: "scatter"
+    x_label: "Webb magnitude, 2022 to 2024"
+    y_label: "Webb magnitude, 2026"
+    invert_y: true
+    series:
+    - label: "Brightened"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[14.65, 13.59], [15.36, 14.18], [16.32, 15.27], [16.5, 15.39], [16.52, 15.52], [16.81, 15.71], [17.27, 16.09], [17.39, 16.39], [17.66, 16.41], [17.67, 16.52], [17.67, 16.2], [17.74, 16.38], [17.79, 16.68], [18.41, 16.56]]
+    - label: "Dimmed"
+      color: "#c83232"
+      style: "points"
+      points: [[14.4, 15.59], [15.15, 16.3], [15.33, 16.38], [15.43, 16.46], [15.52, 16.77], [15.57, 16.61], [15.65, 16.78], [16.16, 17.22], [16.2, 18.22], [16.41, 17.52], [16.42, 18.11]]
 reproduce:
   command: "python3 findings/code/webb-roman-25-changed-stars-galactic-centre/verify.py"
   files:

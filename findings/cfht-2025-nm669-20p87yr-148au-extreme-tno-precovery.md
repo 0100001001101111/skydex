@@ -25,17 +25,17 @@ identifiers:
   - "2025 NM669"
   - "_PN00Jw"
 images:
+  cutouts:
+  - src: "findings/assets/cfht-2025-nm669-20p87yr-148au-extreme-tno-precovery/preview-stamp.webp"
+    label: "First panel: Representative high-SNR CFHT/MegaCam (568) detections from all four archival programs (2004 04BL06, 2013-07 13BC01, 2013-08 13BF05, 2016-10 16BH42) plus marginal 2008 corroboration, paired with blank Legacy Survey DR10 static sky (24″ × 24″, N-up E-left)"
+    crosshair: false
+  - src: "findings/assets/cfht-2025-nm669-20p87yr-148au-extreme-tno-precovery/2025_nm669_2013_13bf05_8exp_discovery_grid.webp"
+    label: "Full 8-exposure 2013 CFHT 13BF05 (PI J. Richard) discovery grid showing all four primaries, all four −2.8 min twins, and four off-epoch Legacy Survey DR10 static references (22″ × 22″, N-up E-left)"
   crosshair: false
   fov_arcsec: 24.0
   scale_label: "24″ × 24″ and 22″ × 22″ North-up East-left CFHT/MegaCam (568) cutouts"
-  cutout_label: "Multi-opposition CFHT/MegaCam (568) precovery blinkers across 2004–2016 vs blank Legacy DR10 sky, full 8-exposure 2013 13BF05 discovery grid, and 3-panel reclassification, outlier, and cold-start LOOO diagnostic figure"
-  cutouts:
-    - src: findings/assets/cfht-2025-nm669-20p87yr-148au-extreme-tno-precovery/2025_nm669_2004_2013_2016_cfht_blinkers.webp
-      label: "Representative high-SNR CFHT/MegaCam (568) detections from all four archival programs (2004 04BL06, 2013-07 13BC01, 2013-08 13BF05, 2016-10 16BH42) plus marginal 2008 corroboration, paired with blank Legacy Survey DR10 static sky (24″ × 24″, N-up E-left)"
-    - src: findings/assets/cfht-2025-nm669-20p87yr-148au-extreme-tno-precovery/2025_nm669_2013_13bf05_8exp_discovery_grid.webp
-      label: "Full 8-exposure 2013 CFHT 13BF05 (PI J. Richard) discovery grid showing all four primaries, all four −2.8 min twins, and four off-epoch Legacy Survey DR10 static references (22″ × 22″, N-up E-left)"
-    - src: findings/assets/cfht-2025-nm669-20p87yr-148au-extreme-tno-precovery/2025_nm669_orbit_outlier_and_looo.webp
-      label: "Reclassification jump in (a, q) from 48.43 AU to 148.58 AU, 20.87-year O−C residuals exposing the 2.832″ (8.4σ) 2025-07-11 Lz outlier, and 4/4 cold-start LOOO blind holdouts (0.070″–0.382″ median)"
+  figure: "findings/assets/cfht-2025-nm669-20p87yr-148au-extreme-tno-precovery/2025_nm669_2004_2013_2016_cfht_blinkers.webp"
+  figure_caption: "Representative high-SNR CFHT/MegaCam (568) detections from all four archival programs (2004 04BL06, 2013-07 13BC01, 2013-08 13BF05, 2016-10 16BH42) plus marginal 2008 corroboration, paired with blank Legacy Survey DR10 static sky (24″ × 24″, N-up E-left)"
 summary_rows:
   - label: "Extreme TNO Reclassification"
     value: "a = 48.43 AU → 148.584 ± 0.017 AU (1 → 4 opp)"
@@ -159,3 +159,5 @@ Exact Bowell et al. (1989) IAU HG (`G = 0.15`) photometry across `21` CFHT `r` +
 ## Attribution and MPC Submission
 
 Prior discovery credit belongs exclusively to **Vera C. Rubin Observatory / LSST (`X05`, Program `2`, tracklet `RL025gJ`; MPEC 2026-Y46)**. Archival imaging originates from **CFHT/MegaCam (`568`)** CADC programs `04BL06` (PI J. J. Kavelaars), `13BC01` (PI W. Fraser), `13BF05` (PI J. Richard), `16BH42` (PI K. Meech), and `08BD96` (PI L. Albert). The 4-block per-PI ADES 2022 PSV (`20` rows; `4/4` blocks passing `archcheck --strict-public` `0E/0W`) was accepted live by MPC on `2026-12-22 UTC` (`obj_type = TNO`, `HTTP 200`, Submission ID **`2026-12-22T18:42:14.999_0000CRYT`**) and is bundled verbatim alongside `verify.py`.
+
+![Reclassification jump in (a, q) from 48.43 AU to 148.58 AU, 20.87-year O−C residuals exposing the 2.832″ (8.4σ) 2025-07-11 Lz outlier, and 4/4 cold-start LOOO blind holdouts (0.070″–0.382″ median)](findings/assets/cfht-2025-nm669-20p87yr-148au-extreme-tno-precovery/2025_nm669_orbit_outlier_and_looo.webp)

@@ -17,7 +17,7 @@ status: candidate
 coords:
   ra_deg: 215.2352
   dec_deg: 6.0417
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   figure: findings/assets/potomac-star-stream-speed/speeds.webp
@@ -75,6 +75,21 @@ known_check:
   - "Web searches for a published speed of Potomac, Brazos, Schuylkill or Ravi"
   result: "No published speed found. The discovery paper mentions a small, cold group of DESI stars along Potomac, without a number. The entry soan-stream-length estimates +100 to +160 km/s for Potomac."
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/potomac-star-stream-speed/stars.csv
+  plot:
+    mode: "scatter"
+    x_label: "Place along the stream (degrees)"
+    y_label: "Speed from Earth (km/s)"
+    series:
+    - label: "Not on it"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[-16.29, -51.6, 8.3], [-12.26, 47.9, 2.7], [-6.31, -188.3, 3.1], [-5.27, -53.4, 4.0], [-2.23, 157.5, 3.4], [0.76, -96.3, 4.9], [1.8, -117.7, 3.1], [3.47, 176.7, 2.8], [12.14, -223.5, 3.7], [15.42, 195.3, 1.6], [15.97, -189.9, 6.9]]
+    - label: "On the shared line"
+      color: "#c83232"
+      style: "points"
+      points: [[-9.99, 148.2, 1.1], [-6.31, 131.6, 1.6], [-5.86, 127.2, 6.9], [-5.61, 126.3, 1.2], [-4.95, 125.5, 2.2], [-4.43, 127.7, 2.9], [-4.39, 129.7, 5.1], [-3.35, 113.8, 3.3], [0.4, 133.3, 9.7], [4.1, 123.9, 9.1], [13.16, 115.7, 5.2]]
 ---
 
 ## Plain-language summary

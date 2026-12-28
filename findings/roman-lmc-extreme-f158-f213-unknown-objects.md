@@ -11,21 +11,10 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-13"
 viewer: figure
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-lmc-extreme-f158-f213-unknown-objects/colour_colour.webp
-    label: "TierP colour-colour locus (F106-F158 vs F158-F213, subsample) with the frozen extreme box threshold and matched SIMBAD Mi* points"
-  - src: findings/assets/roman-lmc-extreme-f158-f213-unknown-objects/funnel_controls.webp
-    label: "Frozen-box counts: real passers against shifted-box, shuffled and blue-mirror controls (log scale)"
-  - src: findings/assets/roman-lmc-extreme-f158-f213-unknown-objects/colour_mag.webp
-    label: "F158-F213 versus F158 for the TierP subsample, box X passers, and the F158=18 saturation boundary"
-  - src: findings/assets/roman-lmc-extreme-f158-f213-unknown-objects/pixel_montage.webp
-    label: "L2 F158 cutouts for the TierP extreme passers pixel-checked (all of them, cap 60); red cross = catalogue position"
   crosshair: false
   fov_arcsec: 6.1
-  survey: auto
-  figure: findings/assets/roman-lmc-extreme-f158-f213-unknown-objects/funnel_controls.webp
+  survey: "auto"
+  figure: "findings/assets/roman-lmc-extreme-f158-f213-unknown-objects/funnel_controls.webp"
   figure_caption: "Real box-X counts against colour-shifted, shuffled and blue-mirror controls (log scale)"
 coords:
   ra_deg: null
@@ -105,3 +94,9 @@ Distinct from the LMC PN census (PR 946: very blue optical box, PN recovery head
 
 ## Reproduce
 The attached code bundle contains the step-zero audit and model colours, the fresh SIMBAD cone script, the parent builder, the frozen census with controls and recovery, pixel verification with the predecessor latent tests, per-passer disposition, figures, this entry generator and the tables bundle. run_all.sh lists the commands in order; reproduce.files names every staged code file. Every number in the entry is in the attached tables bundle.
+
+![TierP colour-colour locus (F106-F158 vs F158-F213, subsample) with the frozen extreme box threshold and matched SIMBAD Mi* points](findings/assets/roman-lmc-extreme-f158-f213-unknown-objects/colour_colour.webp)
+
+![F158-F213 versus F158 for the TierP subsample, box X passers, and the F158=18 saturation boundary](findings/assets/roman-lmc-extreme-f158-f213-unknown-objects/colour_mag.webp)
+
+![L2 F158 cutouts for the TierP extreme passers pixel-checked (all of them, cap 60); red cross = catalogue position](findings/assets/roman-lmc-extreme-f158-f213-unknown-objects/pixel_montage.webp)

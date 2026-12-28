@@ -11,22 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-pfac-cepheid-template-search-limits/screen_plane.png
-    label: 'Frozen Cepheid-template screen plane: best peak-to-peak template amplitude versus template delta-chi2 for all 2,649 searched stars (Tier 1 orange, others blue) and 6749 scrambles (green). Red dashed lines are the frozen A_ptp >= 0.30 and delta-chi2 >= 60 cuts (the full screen also requires template power, SNR, sine-ratio and phase-coverage cuts); nothing passes.'
-  - src: findings/assets/roman-pfac-cepheid-template-search-limits/folded_diagnostics.png
-    label: 'Phase-folded light curves at the best template period of each diagnostic star (points by filter; black curve is the best template shifted vertically by -A_ptp/2 for display against the filter-normalised y). All vetted Tier-1 diagnostics fail the frozen screen on amplitude, sine-ratio, power or replication; none shows a clean fast-rise/slow-decline Cepheid waveform. Viewed individually.'
-  - src: findings/assets/roman-pfac-cepheid-template-search-limits/injection_recovery.png
-    label: 'Injection recovery through the identical frozen template screen (100 constant-ensemble curves per configuration). Panels by true rise fraction r. Matched r=0.15 templates are the headline family; r=0.30 (mild asymmetry) recovery is suppressed by construction by the template-beats-sine cut, and r=0.22 is a mismatch test.'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-pfac-cepheid-template-search-limits/screen_plane.png"
+  figure_caption: "Frozen Cepheid-template screen plane: best peak-to-peak template amplitude versus template delta-chi2 for all 2,649 searched stars (Tier 1 orange, others blue) and 6749 scrambles (green). Red dashed lines are the frozen A_ptp >= 0.30 and delta-chi2 >= 60 cuts (the full screen also requires template power, SNR, sine-ratio and phase-coverage cuts); nothing passes."
 coords:
   ra_deg: null
   dec_deg: null
@@ -116,3 +107,7 @@ High confidence in the negative result for strongly skewed, large-amplitude temp
 - How many genuine yellow supergiants does the PFAC line of sight contain at AB 17-22? Tier 1 (2050 stars) is colour-selected only; parallaxes or spectroscopy would be needed to separate Cepheid progenitors from the dominant foreground/background mix.
 - Would a wavelength-dependent amplitude (larger in F087 than F184) template, or a smooth Fourier Cepheid family, recover signals that the pooled piecewise-linear screen rejects — and at what scramble cost on 12 nights?
 - What produces the largest Tier-1 template signals (e.g. rid 99675)? The vet table gives the per-filter/flag/ensemble/wild-cell breakdowns; deeper cadence (the 195 missing exposures) would test whether they are aliasing/systematic artefacts.
+
+![Phase-folded light curves at the best template period of each diagnostic star (points by filter; black curve is the best template shifted vertically by -A_ptp/2 for display against the filter-normalised y). All vetted Tier-1 diagnostics fail the frozen screen on amplitude, sine-ratio, power or replication; none shows a clean fast-rise/slow-decline Cepheid waveform. Viewed individually.](findings/assets/roman-pfac-cepheid-template-search-limits/folded_diagnostics.png)
+
+![Injection recovery through the identical frozen template screen (100 constant-ensemble curves per configuration). Panels by true rise fraction r. Matched r=0.15 templates are the headline family; r=0.30 (mild asymmetry) recovery is suppressed by construction by the template-beats-sine cut, and r=0.22 is a mismatch test.](findings/assets/roman-pfac-cepheid-template-search-limits/injection_recovery.png)

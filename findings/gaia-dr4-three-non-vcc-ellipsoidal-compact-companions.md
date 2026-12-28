@@ -93,7 +93,7 @@ After OpenAlex/Zenodo screening excluded two additional non-`vcc` survivors (`15
 | **579721530130028032** (`TYC 233-1711-1`) | **11.44** / 899 | 12.249283 | 23 | **0.6090** | **0.895** | **1.54–1.68** (1.61–1.76) | 1.12–1.24 | 52.8 / 42.5 | **`-0.54°`** / 0.718 | 5.3 | $1.5\times10^{31}$ |
 | **5614271783517764480** (`TIC 125891240`) | 12.84 / 2093 | 20.872598 | **76** | **0.7128** | **0.864** | **1.82–1.94** (1.94–2.06) | 1.24–1.34 | 60.8 / 52.4 | **`-0.16°`** / 0.526 | 1.8 | $3.3\times10^{31}$ |
 
-All three have `0` `RvsEpochParametersDouble` detections, `0` neighbors `< 6"`, single-star astrometry (`DR4 RUWE = 1.005` on `579721530130028032`; `DR3 RUWE = 1.022, 1.069` on `4302505002297183872` and `5614271783517764480` where DR4 parallax is blank), deeper gravity-darkened minima at superior conjunction (`φ = 0.5`, opposite to hot-companion irradiation), and held-out Gaia-to-TESS `R^2_hold = 0.53–0.72` with zero free phase (`candidates_summary.csv`). On `579721530130028032` (`5` sectors, `2019–2025`), sector phase stays locked within `-2.0°` to `+3.7°`; on `5614271783517764480`, early-vs-late Gaia G amplitude varies by `1.4%` over 5 yr and lacks the `71 ppt` secondary occultation predicted for a `1.93 M_sun` MS star at `i = 74.5°`.
+All three have `0` `RvsEpochParametersDouble` detections, `0` neighbors `< 6"`, deeper gravity-darkened minima at superior conjunction (`φ = 0.5`, opposite to hot-companion irradiation), and held-out Gaia-to-TESS `R^2_hold = 0.53–0.72` with zero free phase (`candidates_summary.csv`). For astrometry, `579721530130028032` has single-star `DR4 RUWE = 1.005`, whereas `4302505002297183872` and `5614271783517764480` carry Gaia DR4 NSS outer-body astrometric solutions (see Corrections below). On `579721530130028032` (`5` sectors, `2019–2025`), sector phase stays locked within `-2.0°` to `+3.7°`; on `5614271783517764480`, early-vs-late Gaia G amplitude varies by `1.4%` over 5 yr and lacks the `71 ppt` secondary occultation predicted for a `1.93 M_sun` MS star at `i = 74.5°`.
 
 ## Caveats & Falsifiable Follow-Up
 
@@ -106,3 +106,10 @@ All three have `0` `RvsEpochParametersDouble` detections, `0` neighbors `< 6"`, 
 ```bash
 python3 findings/code/gaia-dr4-three-non-vcc-ellipsoidal-compact-companions/reproduce.py
 ```
+
+## Corrections
+
+- **2026-12-29:** Independently verified and incorporated `hot-companion-test-and-third-bodies` by Cătălin (`@carpati360`):
+  1. **Outer-body Gaia DR4 NSS astrometry:** Our initial write-up erroneously described `4302505002297183872` and `5614271783517764480` as having single-star astrometry with blank DR4 parallax. In fact, Gaia DR4 blanks `gaia_source.parallax` specifically because both have NSS outer-body astrometric solutions: `4302505002297183872` sits in `nss_acceleration_astro` (`JerkColour`, `sig = 5.11`, `plx = 0.5814 mas`), and `5614271783517764480` sits in `nss_two_body_orbit` (`OrbitalPoorlyConstrained`, `P = 2,243 ± 547 d`, `e = 0.730`, `plx = 0.3954 mas` / `d = 2.53 kpc`) alongside a `>5σ` 2019 RV periastron peak (`59.8 → 66.7 → 61.8 km/s`) and an `8.4σ` `34.7 ppt` `1f` wave.
+  2. **Galactic dust ceilings:** Live IRSA Galactic dust ceilings (`SandF/SFD A_V = 1.84/2.14`, `0.14/0.17` at `b = +34.3°`, and `1.77/2.06`) retract our unphysical free-`A_V = 1.9–3.6` SED fits — closing the high-extinction B-star escape route on `4302505002297183872` (strengthening its compact-companion case, Roche floor `M1 >= 0.51–0.69 M_sun`), while normal `1.5–1.9 M_sun` F/A companions remain open on `579721530130028032` and `5614271783517764480`.
+  3. **Additional external confirmation:** Independent 90-year Harvard photographic plate analysis by `@SputnikKaputtnik` (`century-test-ellipsoidal-companions-harvard-plates`) confirmed phase-coherent tidal modulation on `579721530130028032` (`533` plates, `P = 12.249700 d`, `FAP = 5.9×10⁻⁸`). We credit `@carpati360` and `@SputnikKaputtnik`.

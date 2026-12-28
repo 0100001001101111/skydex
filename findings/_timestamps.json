@@ -6552,6 +6552,10 @@
       "at": "2026-12-23T17:28:24Z",
       "sha": "92a1198"
     },
+    "moon-impact-risk-list": {
+      "at": "2026-12-28T07:18:25Z",
+      "sha": "d017c76"
+    },
     "moonsearch-iii-jupiter-2003-2026": {
       "at": "2026-12-26T02:50:00Z",
       "sha": "dc1167d"
@@ -22501,7 +22505,8 @@
     "4639": "/kic-8246833-broken-beat",
     "4640": "/dso0229-tilted-scattered-tno-2009-2018",
     "4641": "/gaia-dr4-2579907518071813120-dark-companion#followup-apogee-spectrum-shows-no-second-star",
-    "4642": "/early-moon-photographs-wrong-dates"
+    "4642": "/early-moon-photographs-wrong-dates",
+    "4643": "/moon-impact-risk-list"
   },
   "verifications": {
     "jws059": [

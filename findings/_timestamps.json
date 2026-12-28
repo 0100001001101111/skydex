@@ -768,6 +768,10 @@
       "at": "2026-12-27T19:36:56Z",
       "sha": "faa1e8d"
     },
+    "bright-stars-vanish-autumn-2027": {
+      "at": "2026-12-28T18:58:46Z",
+      "sha": "cc321ad"
+    },
     "brundibar-six-asteroid-association": {
       "at": "2026-12-24T15:16:49Z",
       "sha": "e794941"
@@ -23380,7 +23384,8 @@
     "4853": "/epic-212677089-planet-candidate",
     "4854": "/makemake-mk2-jwst-g395h-spectral-distinction",
     "4855": "/hd-28426-heavy-unseen-companion#followup-giant-weighed-again",
-    "4856": "/hd178774-heavy-possibly-dark-companion#followup-heavy-companion-confirmed-pair-possible"
+    "4856": "/hd178774-heavy-possibly-dark-companion#followup-heavy-companion-confirmed-pair-possible",
+    "4857": "/bright-stars-vanish-autumn-2027"
   },
   "verifications": {
     "jws059": [

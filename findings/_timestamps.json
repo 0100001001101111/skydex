@@ -228,6 +228,10 @@
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
     },
+    "2m1807-spitzer-null": {
+      "at": "2026-12-28T17:11:54Z",
+      "sha": "395bea2"
+    },
     "2mass-j01265503-4817220": {
       "at": "2026-12-11T23:47:14Z",
       "sha": "30eb3b9"
@@ -23242,7 +23246,8 @@
     "4824": "/jupiter-irregular-moon-candidate-2003-2011",
     "4825": "/gaia-dr4-3955697590087749504-dark-companion",
     "4826": "/tyc-3236-180-1-neutron-star-candidate#followup-orbit-confirmed-one-speed-can-settle-it",
-    "4827": "/tyc-8923-1133-1-neutron-star-candidate#followup-giant-weighed-without-a-distance"
+    "4827": "/tyc-8923-1133-1-neutron-star-candidate#followup-giant-weighed-without-a-distance",
+    "4828": "/2m1807-spitzer-null"
   },
   "verifications": {
     "jws059": [

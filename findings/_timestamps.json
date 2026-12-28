@@ -6084,6 +6084,10 @@
       "at": "2026-12-25T18:49:49Z",
       "sha": "e89729c"
     },
+    "little-red-dots-desi-share": {
+      "at": "2026-12-28T03:10:30Z",
+      "sha": "1bcc0ac"
+    },
     "lmc-bar-four-massive-star-episodic-events": {
       "at": "2026-12-19T15:38:14Z",
       "sha": "0f0d3d7"
@@ -22214,7 +22218,8 @@
     "4582": "/ax0061-six-nights-beyond-neptune",
     "4583": "/jet-galaxies-type-ia-supernovae",
     "4584": "/j1553-0130-desi-candidate-quasar-triplet",
-    "4585": "/tic-154424475-eclipses#followup-companion-seen-in-the-spectra"
+    "4585": "/tic-154424475-eclipses#followup-companion-seen-in-the-spectra",
+    "4586": "/little-red-dots-desi-share"
   },
   "verifications": {
     "jws059": [

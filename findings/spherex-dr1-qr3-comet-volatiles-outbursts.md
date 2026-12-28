@@ -16,18 +16,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/spherex-dr1-qr3-comet-volatiles-outbursts/figure.webp
+  figure: "findings/assets/spherex-dr1-qr3-comet-volatiles-outbursts/figure.webp"
   figure_caption: "Uniform 44-comet CO2/H2O vs. heliocentric distance across dynamical classes (left) and 1,259 real-pixel 2D Haser injection completeness curves (right)."
   crosshair: false
   scale_label: "SPHEREx DR1+QR3 0.75-5.0 um comet volatile atlas, molecular spectra, and two-pass IR outburst evolution"
-  cutout_label: "44-comet CO2/H2O snow-line dichotomy and two-pass IR outburst spectra"
-  cutouts:
-    - src: findings/assets/spherex-dr1-qr3-comet-volatiles-outbursts/figure.webp
-      label: "44-comet CO2/H2O vs. heliocentric distance and 1,259 real-pixel Haser coma injection calibration"
-    - src: findings/assets/spherex-dr1-qr3-comet-volatiles-outbursts/comet_molecular_spectra.webp
-      label: "SPHEREx 2.4-5.0 um molecular spectra of 6 representative 2025-2026 comets (C/2024 J3, C/2025 A6, C/2023 R1, C/2022 N2, 235P, 240P-B)"
-    - src: findings/assets/spherex-dr1-qr3-comet-volatiles-outbursts/outburst_two_pass_evolution.webp
-      label: "Two-pass DR1 vs. QR3 0.75-5.0 um spectra of V1298 Cep, SPICY 30021, V1647 Ori, high-amplitude SPLICES variables, and non-variable null floor"
 coords: null
 identifiers:
   - "C/2025 N1"
@@ -114,3 +106,7 @@ In Part A, `3I/ATLAS` (`C/2025 N1`, Dec 2025, `r_h = 2.15 AU`) yields `H2O` (`34
 ## Discussion
 
 Linear sideband subtraction (`3I/ATLAS` `0.240`) and log-linear atlas subtraction (`0.224`) differ by `~7%` in `H2O` from `2.7 µm` continuum curvature; sequential LVF scanning introduces `1–33 d` inter-band gaps (`dt_h2o_co2_days` tabulated), and optical depth or `v_exp` shifts absolute `Q` (`CO2/H2O` is `v_exp`-invariant). Galactic-plane crowding (`|b| < 10 deg`) and `6.15"` pixels flag `34/179` variables (including `Gaia 17bpi`) as dual-aperture blends. Crucially, IRSA SPLICES classes show `77/179` NEOWISE variables (`67 OAGB + 10 CAGB`, including both bottom-panel stars in `outburst_two_pass_evolution.webp`, whose legend grouped all 145 unblended variables) are pulsating AGB/Mira stars driving `9/12` molecular changers; the `3` unblended non-AGB (`U`/`N`) molecular candidates (`J184946.18+052053.4`, `J184650.97+021647.6`, `J185013.17-011835.4`) require `R > 1,000` near-IR spectroscopy to distinguish YSOs from obscured evolved stars. Narrow `CO 2.3 µm` (`-15%`) and `Brα 4.05 µm` (`+25%`) injections recover at `0–8%` on faint `W1 ~ 10–13` stars at `R ~ 40–130`.
+
+![SPHEREx 2.4-5.0 um molecular spectra of 6 representative 2025-2026 comets (C/2024 J3, C/2025 A6, C/2023 R1, C/2022 N2, 235P, 240P-B)](findings/assets/spherex-dr1-qr3-comet-volatiles-outbursts/comet_molecular_spectra.webp)
+
+![Two-pass DR1 vs. QR3 0.75-5.0 um spectra of V1298 Cep, SPICY 30021, V1647 Ori, high-amplitude SPLICES variables, and non-variable null floor](findings/assets/spherex-dr1-qr3-comet-volatiles-outbursts/outburst_two_pass_evolution.webp)

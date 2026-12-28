@@ -18,18 +18,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-23"
 viewer: figure
 images:
-  figure: findings/assets/ligo-o1-o4c-inspiral-tidal-heating-siqm-eco-bounds/fig2_tidal_heating_hierarchical_o1_o4c.webp
+  figure: "findings/assets/ligo-o1-o4c-inspiral-tidal-heating-siqm-eco-bounds/fig2_tidal_heating_hierarchical_o1_o4c.webp"
   figure_caption: "Hierarchical O1–O4c constraints on horizon tidal heating (H_eff and 4PN H_0) across 87 clean BBHs. (a) Dual-approximant and 0.85 f_ISCO cutoff posteriors separating unbiased SEOBNRv5HM/PHM from the phenomenological XPHM/XAS negative shift. (b) Epoch progression (O1–O3 through O4c) and zero-spin null control split. (c) 4PN spin-independent H_0 tightening Chia et al. (2025) O1–O3 bounds by 31.5%. (d) 2D (mu_H, sigma_H) population hyper-posterior consistent with Kerr black holes (p_GR,2D = 0.570)."
   crosshair: false
   scale_label: "O1–O4c hierarchical inspiral tests across 87 clean BBHs (SEOBNRv5HM/PHM vs IMRPhenomXPHM)"
-  cutout_label: "Real-noise O4 injection calibration, spin-induced quadrupole boson-star exclusion, and 22-node ECO tidal-resonance null"
-  cutouts:
-    - src: findings/assets/ligo-o1-o4c-inspiral-tidal-heating-siqm-eco-bounds/fig1_injection_calibration_and_systematics.webp
-      label: "62-trial real O4 noise injection calibration (Kerr, cross-approx EOB-to-XPHM, reflective ECO, SIQM -20/0/+20, ECO resonance) and dual-approximant/cutoff shift distributions across 87 clean BBHs"
-    - src: findings/assets/ligo-o1-o4c-inspiral-tidal-heating-siqm-eco-bounds/fig3_siqm_delta_kappa_o1_o4c.webp
-      label: "Top spinning O1–O4c BBHs (including GW241011) and hierarchical delta_kappa_s bounds excluding generic boson stars (delta_kappa_s >= 9–150) at > 4.8 sigma, plus 2D SEOBNRv5 hyper-posterior (mu = -2.29, sigma < 3.77)"
-    - src: findings/assets/ligo-o1-o4c-inspiral-tidal-heating-siqm-eco-bounds/fig4_eco_tidal_resonance_spectrum.webp
-      label: "22-node O1–O4c common-mode ECO tidal-resonance phase-kink spectrum (max |z| = 2.75, Sidak p_glob = 0.125; O4c holdout null) and calibrated 95% CL upper bounds down to |A_res| < 0.650 rad"
 coords: null
 identifiers:
   - "GW241011_233834"

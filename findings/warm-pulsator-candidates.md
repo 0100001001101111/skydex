@@ -13,7 +13,7 @@ moving: false
 discoverer: Haden Wasserbaech (@spartanhaden)
 discovered_date: '2026-12-22'
 batch_count: 23
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 36
@@ -109,6 +109,26 @@ known_check:
   - AAVSO VSX, ADS full text by name, Skydex, and GitHub code search by Gaia number
   result: 'No period found for these 23. Gaia DR4 already labels 19 of them as variable white dwarfs, without a matching period, and J0841+2331 is marked variable in GALEX (Atlee et al. 2007). Two more stars of the same kind came out of the search but have public periods and are not claimed: see the text. Not checked: SIMBAD, which did not answer, and theses.'
 reported_to: not yet
+viewer_data:
+  # graph drawn from findings/code/warm-pulsator-candidates/epochs_1.csv
+  plot:
+    mode: "phase"
+    x_label: "Phase of the 207.05 s cycle"
+    y_label: "Magnitude relative to the median"
+    invert_y: true
+    series:
+    - label: "ZTF r (binned)"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[-0.43463425, 0.0132, 0.00503], [-0.31482711, 0.0042, 0.00604], [-0.18218949, 0.0, 0.0059], [-0.057208222, -0.0073, 0.00456], [0.065320088, -0.0068, 0.00442], [0.18501381, -0.00165, 0.0051], [0.31072265, 0.0028, 0.0054], [0.44430702, 0.00585, 0.00469]]
+    - label: "ZTF g (binned)"
+      color: "#c83232"
+      style: "points"
+      points: [[-0.43893344, 0.0098, 0.00518], [-0.31263167, -0.0013, 0.00685], [-0.18205696, -0.0021, 0.00388], [-0.065272609, -0.021, 0.00667], [0.060360992, -0.0163, 0.00606], [0.17872991, -0.0019, 0.00604], [0.30537878, 0.0054, 0.00571], [0.43870646, 0.00915, 0.00647]]
+    - label: "Gaia G (binned)"
+      color: "#d97706"
+      style: "points"
+      points: [[-0.39379687, 0.0049, 0.0171], [-0.28186857, 0.0001, 0.0156], [-0.16924108, 0.00285, 0.00388], [-0.041554418, -0.01555, 0.00629], [0.087594768, -0.00625, 0.00391], [0.18245115, -0.0108, 0.00273], [0.3068194, -0.0001, 0.00337], [0.4468898, 0.0074, 0.004]]
 ---
 
 ## Plain-language summary

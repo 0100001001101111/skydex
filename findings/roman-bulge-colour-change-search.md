@@ -11,21 +11,12 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-13"
 viewer: figure
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-bulge-colour-change-search/fig_epoch_colours.png
-    label: "Epoch primary colours with errors for the 24 pixel-vetted finalists (SEP left, empty: no SEP passers; OCT right). Frozen screen requires a colour change of at least 0.35 mag at at least 6 sigma."
-  - src: findings/assets/roman-bulge-colour-change-search/fig_D_vs_S.png
-    label: "Delta-colour versus significance for sampled eligible sources (points) and screen passers (x), per subfield. Red dashed lines are the frozen gates."
-  - src: findings/assets/roman-bulge-colour-change-search/montage_finalists.png
-    label: "L2 pixel stamps (25x25 px) for finalists at both epochs in both primary filters, catalogue position marked. Verdict in each panel title; viewed before verdicts were finalised."
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: findings/assets/roman-bulge-colour-change-search/fig_D_vs_S.png
+  figure: "findings/assets/roman-bulge-colour-change-search/fig_D_vs_S.png"
   figure_caption: null
 coords:
   ra_deg: null
@@ -108,3 +99,7 @@ Moderate for the catalogue measurements (frozen gates, controls and injections b
 ## Reproduce
 
 The attached code bundle contains the frozen dated rules, audit, catalogue screen, controls/injections, pixel vetting (with the ranged-read L2 reader copied read-only from muse_deepcolvar), disposition cones, figure/entry generator, run_all.sh and the staging script. Every number in this entry is in the attached tables bundle.
+
+![Epoch primary colours with errors for the 24 pixel-vetted finalists (SEP left, empty: no SEP passers; OCT right). Frozen screen requires a colour change of at least 0.35 mag at at least 6 sigma.](findings/assets/roman-bulge-colour-change-search/fig_epoch_colours.png)
+
+![L2 pixel stamps (25x25 px) for finalists at both epochs in both primary filters, catalogue position marked. Verdict in each panel title; viewed before verdicts were finalised.](findings/assets/roman-bulge-colour-change-search/montage_finalists.png)

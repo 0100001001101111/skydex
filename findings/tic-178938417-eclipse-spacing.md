@@ -15,13 +15,17 @@ discoverer: Wentao Li (@VictorLiwentao)
 github:
 - VictorLiwentao
 discovered_date: '2026-12-22'
-viewer: figure
+viewer: data-plot
 images:
-  cutout: findings/assets/tic-178938417-eclipse-spacing/tic.webp
-  cutout_label: "TIC 178938417 · Legacy Surveys DR10 grz · 7.08′"
+  cutouts:
+  - src: "findings/assets/tic-178938417-eclipse-spacing/preview-stamp.webp"
+    label: "DSS2 color, 425 arcsec across (N up, E left, about 1991)"
+    crosshair: false
+  - src: "findings/assets/tic-178938417-eclipse-spacing/tic.webp"
+    label: "TIC 178938417 · Legacy Surveys DR10 grz · 7.08′"
   fov_arcsec: 425
   scale_label: "1′"
-  figure: findings/assets/tic-178938417-eclipse-spacing/eclipse-timing.webp
+  figure: "findings/assets/tic-178938417-eclipse-spacing/eclipse-timing.webp"
   figure_caption: "Align the broad eclipses and the narrow dip arrives 23.66 minutes later in 2026 than in 2020. The dots show all 17 measured pairs."
 coords:
   ra_deg: 68.27588128
@@ -31,7 +35,17 @@ identifiers:
 - TIC 178938417
 - Gaia DR3 4894801780022148608
 - ASAS 043306-2400.8
-viewer_data: {}
+viewer_data:
+  # graph drawn from findings/code/tic-178938417-eclipse-spacing/results/pairs.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Broad-to-narrow eclipse gap (hours)"
+    series:
+    - label: "Eclipse pairs"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[2018.8857, 60.6101], [2018.9021, 60.6303], [2018.9184, 60.5788], [2018.9348, 60.6244], [2020.8979, 60.4729], [2020.9143, 60.5007], [2020.9306, 60.4989], [2020.947, 60.4723], [2025.8876, 60.7433], [2025.9694, 60.7535], [2026.0021, 60.7894], [2026.542, 60.7981], [2026.6401, 60.8615], [2026.6729, 60.8371], [2026.7547, 60.9053], [2026.7874, 60.9329], [2026.8201, 60.8989]]
 reproduce:
   command: cd findings/code/tic-178938417-eclipse-spacing && python3 replay.py && python3 figure.py
   files:

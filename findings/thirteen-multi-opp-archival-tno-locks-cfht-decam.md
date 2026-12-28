@@ -49,17 +49,17 @@ identifiers:
   - "2025 NW550"
   - "K25Nt0W"
 images:
+  cutouts:
+  - src: "findings/assets/thirteen-multi-opp-archival-tno-locks-cfht-decam/preview-stamp.webp"
+    label: "First panel: Science, blank DR10 reference, and Sci − Ref cutouts (13.9″ × 13.9″) for extreme TNOs 2025 NN190 (a = 95.39 AU) and 2025 MW349 (a = 78.56 AU, 5 opp) plus the 21.04 yr CFHT 568 + DECam W84 super-lock 2025 LW6"
+    crosshair: false
+  - src: "findings/assets/thirteen-multi-opp-archival-tno-locks-cfht-decam/bright_and_high_i_blinkers.webp"
+    label: "Science, blank DR10 reference, and Sci − Ref cutouts (13.9″ × 13.9″) for bright dwarf candidates 2025 MN397 and 2025 MW348, dual-CCD high-i 2025 MC350 (i = 24.38°), high-i 2025 NQ192 (i = 32.23°), and cross-facility 2025 NW550"
   crosshair: false
   fov_arcsec: 13.9
   scale_label: "13.9″ × 13.9″ North-up East-left (0.262″/px)"
-  cutout_label: "Representative Gaia DR3-registered archival CFHT (568) and CTIO/DECam (W84) cutouts paired with blank orthogonal Legacy Survey DR10 reference sky and difference frames, plus the 13-object DE441 dynamical (a, q) distribution and standalone blind 2026 X05 holdout residuals"
-  cutouts:
-    - src: findings/assets/thirteen-multi-opp-archival-tno-locks-cfht-decam/etnos_and_21yr_blinkers.webp
-      label: "Science, blank DR10 reference, and Sci − Ref cutouts (13.9″ × 13.9″) for extreme TNOs 2025 NN190 (a = 95.39 AU) and 2025 MW349 (a = 78.56 AU, 5 opp) plus the 21.04 yr CFHT 568 + DECam W84 super-lock 2025 LW6"
-    - src: findings/assets/thirteen-multi-opp-archival-tno-locks-cfht-decam/bright_and_high_i_blinkers.webp
-      label: "Science, blank DR10 reference, and Sci − Ref cutouts (13.9″ × 13.9″) for bright dwarf candidates 2025 MN397 and 2025 MW348, dual-CCD high-i 2025 MC350 (i = 24.38°), high-i 2025 NQ192 (i = 32.23°), and cross-facility 2025 NW550"
-    - src: findings/assets/thirteen-multi-opp-archival-tno-locks-cfht-decam/orbits_and_blind2026_residuals.webp
-      label: "DE441 10-body barycentric (a, q, i) distribution and standalone blind 2026 X05 holdout residuals (0.25σ–0.90σ) with σ_a tightening factors (18×–10,895×) for all thirteen TNOs"
+  figure: "findings/assets/thirteen-multi-opp-archival-tno-locks-cfht-decam/etnos_and_21yr_blinkers.webp"
+  figure_caption: "Science, blank DR10 reference, and Sci − Ref cutouts (13.9″ × 13.9″) for extreme TNOs 2025 NN190 (a = 95.39 AU) and 2025 MW349 (a = 78.56 AU, 5 opp) plus the 21.04 yr CFHT 568 + DECam W84 super-lock 2025 LW6"
 summary_rows:
   - label: "Extreme TNO Flagships"
     value: "2025 NN190 (95.39 AU) · 2025 MW349 (78.56 AU)"
@@ -259,3 +259,5 @@ All 13 TNOs lock onto 3–5-opposition DE441 barycentric orbits spanning `4.91�
 Prior 2026 `X05` second-opposition bridges are credited explicitly: G. Cerati (`arXiv:2611.38833v1` Table 2) for all 13 objects; D. Jiménez Alba (`@Belzedar94`, `rubin-fink-146-tno-recoveries`) for `2025 MW349`, `2025 MN397`, `2025 LW6`, `2025 NE192`, `2025 MW348`, and `2025 NZ190`; and E. Alfaro (`community.lsst.org/t/13100`) for `2025 MW348` and `2025 NZ190` (none included pre-2025 observations). `2025 MW348` also appears in `findings/rubin-alerce-cap25a.md` strictly as a 2025 known-object lookup control.
 
 Four provenance disclosures accompany this release: (1) On `2025 MA388`, live MPC already holds `20` published 2026 `X05` observations (`2026-03-15` to `2026-05-01`) alongside `19` 2025 `X05` observations (`39` total, `0` pre-2025); our `W84 [2019, 2021]` precoveries are therefore a `2→4`-opposition (`7.28 yr`) archival extension whose strict all-2026 LOOO predicts all 24 2026 rows to `0.359″` (`0.71σ`). (2) Both `2025 NZ190` and `2025 NW550` appear in Cerati `anc/table1_not_confirmed.csv` as *"not strong after image failures"* with zero published archival coordinates or ADES rows; our multi-opposition `W84` and `568+W84` locks independently recover both. (3) `2025 MC350` is a 3-opposition lock from two dithered DECam CCDs (`N27` and `S25`, `118.3 s` apart, `0.16″` retrograde motion); live MAST Pan-STARRS1 DR2 catalog and stack checks show zero sources within `3″` (center `SNR = -0.86` to `2.58`), ruling out a static red star. (4) FITS header provenance resolves queue/PI observers `P. Forshay` (`2025 LW6`, CFHT `800738`), `A. Drlica-Wagner` (`2025 MA388`, DECam `829279`), and `L. Wells` (`2025 NW550`, CFHT `2765073`), while `2025 MW348` preserves verbatim DECam `W. Cerry`. All 26 PSVs are archived here on SkyDex pending MPC submission.
+
+![DE441 10-body barycentric (a, q, i) distribution and standalone blind 2026 X05 holdout residuals (0.25σ–0.90σ) with σ_a tightening factors (18×–10,895×) for all thirteen TNOs](findings/assets/thirteen-multi-opp-archival-tno-locks-cfht-decam/orbits_and_blind2026_residuals.webp)

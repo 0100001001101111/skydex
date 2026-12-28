@@ -19,38 +19,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/survey_overview_hrd_controls.webp
+  figure: "findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/survey_overview_hrd_controls.webp"
   figure_caption: "Blind recovery of confirmed G < 16 Gaia DR4 black holes (13/15; 13/13 for P > 170 d plus OpenOrbit BH 32) and Gaia DR4 color-magnitude diagram of both survey arms"
   crosshair: false
-  cutout_label: "Gaia DR4 all-sky epoch astrometry and epoch photometry survey overview"
   scale_label: "2.75B epoch-photometry stars · 77.3M G < 16 epoch-astrometry stars"
-  cutouts:
-    - src: findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/survey_overview_hrd_controls.webp
-      label: "Blind G < 16 Gaia DR4 black hole recovery (13/15; 13/13 for P > 170 d) and all-sky Gaia DR4 CMD"
-    - src: findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/dark_companion_4574055683941436288.webp
-      label: "Gaia DR4 4574055683941436288: DESI DR1 metal-poor primary ([Fe/H] = -1.70, RV = -131.4 km/s) with M2 = 4.52 Msun (floor >= 2.26 Msun, ~55% phase)"
-    - src: findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/dark_companion_3438146029397802368.webp
-      label: "Gaia DR4 3438146029397802368: closed circular K-giant orbit (P = 939.6 d, 2.2 orbits, e = 0.04)"
-    - src: findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/dark_companion_5910684308584493056.webp
-      label: "Gaia DR4 5910684308584493056: closed elliptical subgiant orbit (P = 1,455.3 d, 1.4 orbits, e = 0.42)"
-    - src: findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/dark_companion_5446330728209366528.webp
-      label: "Gaia DR4 5446330728209366528: bright (G = 12.55) F-subgiant partial orbit (P = 4,469 d, e = 0.28)"
-    - src: findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/dark_companion_1988736232207535360.webp
-      label: "Gaia DR4 1988736232207535360: bright (G = 9.14) supergiant closed orbit (luminous-companion caveat)"
-    - src: findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/dark_companion_5865315748741603712.webp
-      label: "Gaia DR4 5865315748741603712: F-supergiant wide orbit (P = 4,267 d, e = 0.50; luminous-companion caveat)"
-    - src: findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/blind_recovery_openorbit_bh32.webp
-      label: "Blind rediscovery of unmodeled OpenOrbit BH 32 (Ceratosaurus, Gaia DR4 1960994248163670912) to 0.03% in period"
-    - src: findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/eclipsing_wd_4409006786607484672.webp
-      label: "Gaia DR4 4409006786607484672 (WDJ161752.97+015840.92): corrected 2.047 hr fold (prior period: J. Legault, PR 2340), single ~5 min eclipse + chromatic reflection (WD+BD/dM)"
-    - src: findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/eclipsing_wd_1563542510072616576.webp
-      label: "Gaia DR4 1563542510072616576: isolated WD+dM with 16.0 min 93% ZTF g flat-bottomed total eclipse (P = 11.91 hr)"
-    - src: findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/eclipsing_wd_463721468557060096.webp
-      label: "Gaia DR4 463721468557060096: post-common-envelope WD+dM with 8.8 min 85% total eclipse and reflection hump (P = 2.48 hr)"
-    - src: findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/eclipsing_wd_3677432671933683200.webp
-      label: "Gaia DR4 3677432671933683200: isolated eclipsing WD flagged NON_VARIABLE by Gaia DR4 (P = 4.90 hr, 9.6 min eclipse)"
-    - src: findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/eclipsing_field_period_corrections.webp
-      label: "Period-corrected field eclipsing binaries Gaia DR4 2031188307506843008 (2.2236 d) and LZ Lyr (1.6112 d)"
 coords: null
 summary_rows:
   - label: Archive scope
@@ -137,3 +109,27 @@ Full tables and automated checks are packaged in `findings/code/gaia-dr4-allsky-
 - 2026-12-22: Erratum to PR 2976 following independent multi-band and spectroscopic verification:
   1. **`Gaia DR4 4409006786607484672` (`WDJ161752.97+015840.92`) — factor-of-2 period alias corrected, double-WD claim withdrawn, and prior cataloging credited:** The initial PR 2976 entry folded this star at twice its true period (`4.09 hr`), mistaking a single eclipse and chromatic reflection wave for a `91%` primary + `52%` secondary double-white-dwarf eclipse (unphysical `143%` combined depth) + `10%` ellipsoidal modulation. Multi-band refolding (`ZTF zg/zr/zi` + `Gaia G/BP/RP`) proves `P = 0.08530146 d = 122.8341 min (2.047 hr)` with zero `4.09 hr` residual power (`Gaia G cos = 0.001 ± 0.002`), strong red-rising reflection opposite eclipse (`zg: -0.030±0.005`, `zr: -0.085±0.005`, `zi: -0.114±0.014`), and `R_2 >= 0.08–0.10 R_☉`, indicating an irradiated brown dwarf or very low-mass M-dwarf companion rather than a double white dwarf. We remove all "uncataloged" and "double white dwarf" claims for this star, update the uncataloged eclipsing-WD count from `4` to `3` (`batch_count` from `10` to `9`), replace `eclipsing_dwd_4409006786607484672.webp` with the `2.047 hr` multi-band fold `eclipsing_wd_4409006786607484672.webp`, and credit **Jocelyn Legault (`@joce`)** for prior cataloging of the `2.047 hr` period (`0.08530153 d`, heated-companion candidate) in `macrogrants/skydex` PR 2340 (`2026-12-19`).
   2. **`Gaia DR4 4574055683941436288` (`2MASS 17194583+2642480`) — DESI DR1 metal-poor primary spectrum and orbital mass consistency:** Updated from "solar-type G-dwarf" with "noRV" to a metal-poor primary based on its public DESI DR1 MWS spectrum (`TARGETID 2305843043292433439`, `2022-06-14`: `RV = -131.4 ± 0.7 km/s`, `[Fe/H] = -1.70 ± 0.03`, `[α/Fe] = +0.37 ± 0.02`, `T_eff = 5,768 ± 20 K`, `log g = 4.41 ± 0.06`). Updated the primary mass reference to `M_1 = 0.75 M_☉`, lowered the conservative Çetin (2026) companion mass floor from `>= 2.45` to `>= 2.26 M_☉`, corrected the fitted-orbit companion mass from the inconsistent `4.04 M_☉` to **`4.52 M_☉`** (`4.52–4.78 M_☉` for `M_1 = 0.75–0.95 M_☉`), noted the `~55%` orbital phase coverage (`1,911.4 / 3,489.8 d`) and predicted `~44.7 sin(i) km/s` peak-to-peak RV swing, and updated `dark_companion_4574055683941436288.webp` and `survey_overview_hrd_controls.webp`.
+
+![Gaia DR4 4574055683941436288: DESI DR1 metal-poor primary ( Fe/H  = -1.70, RV = -131.4 km/s) with M2 = 4.52 Msun (floor >= 2.26 Msun, ~55% phase)](findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/dark_companion_4574055683941436288.webp)
+
+![Gaia DR4 3438146029397802368: closed circular K-giant orbit (P = 939.6 d, 2.2 orbits, e = 0.04)](findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/dark_companion_3438146029397802368.webp)
+
+![Gaia DR4 5910684308584493056: closed elliptical subgiant orbit (P = 1,455.3 d, 1.4 orbits, e = 0.42)](findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/dark_companion_5910684308584493056.webp)
+
+![Gaia DR4 5446330728209366528: bright (G = 12.55) F-subgiant partial orbit (P = 4,469 d, e = 0.28)](findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/dark_companion_5446330728209366528.webp)
+
+![Gaia DR4 1988736232207535360: bright (G = 9.14) supergiant closed orbit (luminous-companion caveat)](findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/dark_companion_1988736232207535360.webp)
+
+![Gaia DR4 5865315748741603712: F-supergiant wide orbit (P = 4,267 d, e = 0.50; luminous-companion caveat)](findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/dark_companion_5865315748741603712.webp)
+
+![Blind rediscovery of unmodeled OpenOrbit BH 32 (Ceratosaurus, Gaia DR4 1960994248163670912) to 0.03% in period](findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/blind_recovery_openorbit_bh32.webp)
+
+![Gaia DR4 4409006786607484672 (WDJ161752.97+015840.92): corrected 2.047 hr fold (prior period: J. Legault, PR 2340), single ~5 min eclipse + chromatic reflection (WD+BD/dM)](findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/eclipsing_wd_4409006786607484672.webp)
+
+![Gaia DR4 1563542510072616576: isolated WD+dM with 16.0 min 93% ZTF g flat-bottomed total eclipse (P = 11.91 hr)](findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/eclipsing_wd_1563542510072616576.webp)
+
+![Gaia DR4 463721468557060096: post-common-envelope WD+dM with 8.8 min 85% total eclipse and reflection hump (P = 2.48 hr)](findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/eclipsing_wd_463721468557060096.webp)
+
+![Gaia DR4 3677432671933683200: isolated eclipsing WD flagged NON_VARIABLE by Gaia DR4 (P = 4.90 hr, 9.6 min eclipse)](findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/eclipsing_wd_3677432671933683200.webp)
+
+![Period-corrected field eclipsing binaries Gaia DR4 2031188307506843008 (2.2236 d) and LZ Lyr (1.6112 d)](findings/assets/gaia-dr4-allsky-epoch-astrometry-photometry-survey/eclipsing_field_period_corrections.webp)

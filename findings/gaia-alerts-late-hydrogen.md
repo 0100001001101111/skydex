@@ -14,7 +14,7 @@ uat:
 moving: false
 discoverer: Haden Wasserbaech (@spartanhaden)
 discovered_date: '2026-12-26'
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 36
@@ -91,6 +91,17 @@ known_check:
   - AAVSO VSX and Milliquas through VizieR
   result: 'None of the 47 has a supernova type in these lists. The names appear in discovery reports, in Terwel et al. (arXiv:2503.19558, AT 2017gpv, never classified) and in ATel 10238 (Gaia17atz confirmed as a transient by imaging). VSX lists Gaia17bzm as a dwarf nova (MASTER OT J011146.67-810821.2) and AT 2016iuw as "dwarf nova or supernova"; Gaia filed both as candidate cataclysmic variables. Gaia''s automatic variable class is "SN", without a type, for 30 of the 47. Automatic guesses in the alert texts are given under Earlier work. SIMBAD was offline.'
 reported_to: not yet
+viewer_data:
+  # graph drawn from findings/code/gaia-alerts-late-hydrogen/late_stacks.csv
+  plot:
+    mode: "spectrum"
+    x_label: "Wavelength (nm)"
+    y_label: "Relative flux"
+    series:
+    - label: "Spectrum"
+      color: "#1d4ed8"
+      style: "line"
+      points: [[644.2, 0.5516], [651.0, 0.5516], [658.3, 0.6048], [665.7, 0.6568], [673.1, 0.7879], [680.9, 0.9391], [688.8, 0.9859], [697.2, 0.9993], [705.7, 0.9573], [714.3, 0.7545], [723.3, 0.5905], [732.4, 0.5289], [741.9, 0.4805], [751.6, 0.4651], [761.6, 0.4329], [771.8, 0.4418], [782.3, 0.4155], [792.8, 0.3873], [803.6, 0.4094], [815.2, 0.3771], [826.9, 0.3565], [838.3, 0.3473], [850.5, 0.345], [862.9, 0.3659], [875.6, 0.3726], [888.6, 0.4291], [901.8, 0.4599], [915.2, 0.4899]]
 ---
 
 ## Plain-language summary

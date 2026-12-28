@@ -26,13 +26,15 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-12"
 viewer: data-plot
 images:
-  cutout: findings/assets/roman-kepler-transit-recovery-exomoon-limits/koi217_roman_f213_transit.webp
-  cutout_label: "KOI-217 b Roman F213 (2.13 um) transit recovery, OOT controls, and L2 wfi07 pixel cutouts"
+  cutouts:
+  - src: "findings/assets/roman-kepler-transit-recovery-exomoon-limits/preview-stamp.webp"
+    label: "First panel: KOI-217 b Roman F213 (2.13 um) transit recovery, OOT controls, and L2 wfi07 pixel cutouts"
+    crosshair: false
   fov_arcsec: 4.5
-  survey: Roman WFI F213
+  survey: "Roman WFI F213"
   blink_surveys: []
   scale_label: "2.3 arcsec per stamp"
-  figure: findings/assets/roman-kepler-transit-recovery-exomoon-limits/cool_giants_exomoon_limits.webp
+  figure: "findings/assets/roman-kepler-transit-recovery-exomoon-limits/cool_giants_exomoon_limits.webp"
   figure_caption: "Channel B 30 Kepler cool giants inside Roman footprints: real vs empirical control Hill-sphere dip S/N and per-planet physical exomoon radius/mass limits"
 coords:
   ra_deg: 294.865467
@@ -227,3 +229,5 @@ Run `sh findings/code/roman-kepler-transit-recovery-exomoon-limits/run_all.sh` w
 ## Corrections
 - 2026-12-12 (Amendment 1 in `RULES_2026-12-12.md`): Initial Channel A run normalized comparison stars across all eight filters against `F146` (which saturates at AB <= 16) and normalized per `(prog, det, filt)`, erasing transits filling a `1007` filter block. Switching to same-filter unsaturated `aper08_flux` calibration restored `0.52%` precision and recovered KOI-217 b's `F213` transit at `13.7 sigma` white (`6.3 sigma` red-noise).
 - 2026-12-12: Initial Kepler KIC lookup for KOI-217 b tested the wrong KIC ID before verifying `KIC 9595827` from `nea_kepler_koi.csv`; corrected immediately and verified `19,224 ppm` optical depth across 326 Kepler transits.
+
+![KOI-217 b Roman F213 (2.13 um) transit recovery, OOT controls, and L2 wfi07 pixel cutouts](findings/assets/roman-kepler-transit-recovery-exomoon-limits/koi217_roman_f213_transit.webp)

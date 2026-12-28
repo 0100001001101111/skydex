@@ -20,22 +20,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/fermi-xmm-viterbi-intermittent-timing-survey/figure.webp
+  figure: "findings/assets/fermi-xmm-viterbi-intermittent-timing-survey/figure.webp"
   figure_caption: "(a) Exact 2^24 -> O(B) ON/OFF DP and bit-exact FP64 8-state tiled CUDA Viterbi speedups (9,165x CPU / 2.36e8x GPU; 68.58x resident vs L4 PyTorch; FP64 err <= 2.84e-14). (b) Fermi-LAT 1,280-source 6.4-year disjoint holdout (w635-w968) vs exact FP64 training TS: all top 25 unassociated candidates collapse (median -6.0) while LS 5039, 1FGL J1018.6-5856, and LS I +61 303 pass. (c) Calibrated PF_95% sensitivity curves across 599 non-LMC-X-4 XMM-Newton ULXs/XRBs (DC = 100%, 50%, 25%, 10%). (d) Radial PSF core ratio S_nb(R)/S_nb(20\") separating 3/3 PULX controls and blind LMC X-4 from the NGC 7314 PSF-spoke artifact."
   crosshair: false
   scale_label: "1,280 Fermi-LAT 4FGL-DR4 sources (18.4 yr) & 600 XMM-Newton ULX/XRB targets (75.22 Ms)"
-  cutout_label: "GPU Viterbi benchmarks, Fermi-LAT controls & 1,280-source holdout, XMM-Newton spoke veto & blind LMC X-4 recovery"
-  cutouts:
-    - src: findings/assets/fermi-xmm-viterbi-intermittent-timing-survey/gpu_viterbi_benchmarks_and_parity.webp
-      label: "Fused CUDA Viterbi benchmarks: Fermi exact 2^24 -> O(B) reduction (59.61B upd/s) and XMM bit-exact FP64 8-state tiled Viterbi (68.58x resident, 200/200 argmax)"
-    - src: findings/assets/fermi-xmm-viterbi-intermittent-timing-survey/fermi_controls_and_calibration.webp
-      label: "Fermi-LAT controls (LS 5039, LS I +61 303 +112.6 TS Viterbi gain, 1FGL J1018.6-5856, targeted-only PSR J2339-0533), 256 scrambled + 64 sky nulls, and 10x intermittent injection gain"
-    - src: findings/assets/fermi-xmm-viterbi-intermittent-timing-survey/fermi_1280_survey_and_holdout.webp
-      label: "Fermi-LAT 1,280-source unassociated 4FGL-DR4 survey scatter, 6.4-yr holdout collapse of top 25 candidates, and folded profiles of top two rejected red-noise peaks"
-    - src: findings/assets/fermi-xmm-viterbi-intermittent-timing-survey/xmm_controls_spoke_veto_and_calibration.webp
-      label: "XMM-Newton 3/3 PULX controls (NGC 5907 ULX-1, NGC 7793 P13, NGC 300 ULX-1), NGC 7314 radial PSF spoke veto, 2,400 white+red nulls (0 FPs), and intermittent PULX completeness"
-    - src: findings/assets/fermi-xmm-viterbi-intermittent-timing-survey/xmm_600_survey_and_lmcx4_recovery.webp
-      label: "XMM-Newton 600-target / 1,260-visit (75.22 Ms) score distribution vs background, PF_95% curves across 599 targets, and blind 3/3-visit LMC X-4 dynamic spectrogram & folded profiles"
 coords: null
 identifiers: []
 summary_rows:
@@ -125,3 +113,13 @@ We streamed `958` Pass 8 Fermi-LAT weeks (`w010-w968`, 18.4 yr) across `1,280` u
 ## Discussion
 
 Three caveats apply. First, only `41` unassociated Fermi-LAT sources reach `W2_train >= 300`, leaving faint or period-wandering spiders (`PSR J2339-0533`) unconstrained; `7/415` XMM-Newton ObsIDs and `366/1,626` attempted target visits failed GTI/count minimums before scoring. Second, XMM-Newton EPIC-pn sensitivity covers `0.02-4.0 Hz`, `|fdot| <= 2.4e-7 Hz/s`, and bursts `>= 6.1 ks`, leaving millisecond spins or shorter flares untested. Third, stacked XMM-Newton + NuSTAR + NICER campaigns on the `70` deepest ULXs (`PF_95% <= 20%`) and multi-wavelength ephemerides for bright plane `4FGL-DR4` sources provide the decisive next tests.
+
+![Fused CUDA Viterbi benchmarks: Fermi exact 2^24 -> O(B) reduction (59.61B upd/s) and XMM bit-exact FP64 8-state tiled Viterbi (68.58x resident, 200/200 argmax)](findings/assets/fermi-xmm-viterbi-intermittent-timing-survey/gpu_viterbi_benchmarks_and_parity.webp)
+
+![Fermi-LAT controls (LS 5039, LS I +61 303 +112.6 TS Viterbi gain, 1FGL J1018.6-5856, targeted-only PSR J2339-0533), 256 scrambled + 64 sky nulls, and 10x intermittent injection gain](findings/assets/fermi-xmm-viterbi-intermittent-timing-survey/fermi_controls_and_calibration.webp)
+
+![Fermi-LAT 1,280-source unassociated 4FGL-DR4 survey scatter, 6.4-yr holdout collapse of top 25 candidates, and folded profiles of top two rejected red-noise peaks](findings/assets/fermi-xmm-viterbi-intermittent-timing-survey/fermi_1280_survey_and_holdout.webp)
+
+![XMM-Newton 3/3 PULX controls (NGC 5907 ULX-1, NGC 7793 P13, NGC 300 ULX-1), NGC 7314 radial PSF spoke veto, 2,400 white+red nulls (0 FPs), and intermittent PULX completeness](findings/assets/fermi-xmm-viterbi-intermittent-timing-survey/xmm_controls_spoke_veto_and_calibration.webp)
+
+![XMM-Newton 600-target / 1,260-visit (75.22 Ms) score distribution vs background, PF_95% curves across 599 targets, and blind 3/3-visit LMC X-4 dynamic spectrogram & folded profiles](findings/assets/fermi-xmm-viterbi-intermittent-timing-survey/xmm_600_survey_and_lmcx4_recovery.webp)

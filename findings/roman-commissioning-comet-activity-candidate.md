@@ -11,19 +11,16 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: figure
 images:
-  cutout: null
-  cutout_label: null
+  cutouts:
+  - src: "findings/assets/roman-commissioning-comet-activity-candidate/preview-stamp.webp"
+    label: "First panel: C/2024 R4 (PANSTARRS): red cross = predicted ephemeris position, white circle = brightest pixel (about 1.1 arcsec along-track from the prediction), cyan cross = r8 windowed centroid; r0108702036001001016_0001 detector 18 f146, 91x91 px cutout from the L2 cal image"
+    crosshair: false
   fov_arcsec: 120
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  cutouts:
-  - src: findings/assets/roman-commissioning-comet-activity-candidate/C_2024_R4__PANSTARRS__r0108702036001001016_0001_det18_f146.webp
-    label: 'C/2024 R4 (PANSTARRS): red cross = predicted ephemeris position, white circle = brightest pixel (about 1.1 arcsec along-track from the prediction), cyan cross = r8 windowed centroid; r0108702036001001016_0001 detector 18 f146, 91x91 px cutout from the L2 cal image'
-  - src: findings/assets/roman-commissioning-comet-activity-candidate/C_2024_R4__PANSTARRS__r0108702036001001017_0002_det16_f146.webp
-    label: 'C/2024 R4 (PANSTARRS): red cross = predicted ephemeris position, white circle = brightest pixel (about 1.1 arcsec along-track from the prediction), cyan cross = r8 windowed centroid; r0108702036001001017_0002 detector 16 f146, 91x91 px cutout from the L2 cal image'
-  figure: findings/assets/roman-commissioning-comet-activity-candidate/growth_curves.webp
-  figure_caption: 'Aperture growth curves F(r)/F(4px) for the measured positions (right: growth index G=F16/F4 for same-exposure control stars, ticks are the measured positions). Targets are the attempted comets.'
+  figure: "findings/assets/roman-commissioning-comet-activity-candidate/growth_curves.webp"
+  figure_caption: "Aperture growth curves F(r)/F(4px) for the measured positions (right: growth index G=F16/F4 for same-exposure control stars, ticks are the measured positions). Targets are the attempted comets."
 coords:
   ra_deg: 295.065425
   dec_deg: 43.637156
@@ -141,3 +138,7 @@ reported_to: not yet
 
 ## Open questions
 - Whether the coordinator wishes to publish this scoped search as an entry, hold it as a by-product, or extend the population (for example to asteroid-classed objects with cometary elements, or to a later MPC epoch).
+
+![C/2024 R4 (PANSTARRS): red cross = predicted ephemeris position, white circle = brightest pixel (about 1.1 arcsec along-track from the prediction), cyan cross = r8 windowed centroid; r0108702036001001016_0001 detector 18 f146, 91x91 px cutout from the L2 cal image](findings/assets/roman-commissioning-comet-activity-candidate/C_2024_R4__PANSTARRS__r0108702036001001016_0001_det18_f146.webp)
+
+![C/2024 R4 (PANSTARRS): red cross = predicted ephemeris position, white circle = brightest pixel (about 1.1 arcsec along-track from the prediction), cyan cross = r8 windowed centroid; r0108702036001001017_0002 detector 16 f146, 91x91 px cutout from the L2 cal image](findings/assets/roman-commissioning-comet-activity-candidate/C_2024_R4__PANSTARRS__r0108702036001001017_0002_det16_f146.webp)

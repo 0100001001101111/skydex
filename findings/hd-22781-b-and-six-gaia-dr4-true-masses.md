@@ -12,7 +12,7 @@ hunt: gaia-dr4-known-exoplanet-astrometry
 discoverer: "Siam Siraji (@SSJ2024)"
 discovered_date: "2026-12-14"
 
-viewer: figure
+viewer: data-plot
 
 images:
   cutout: null
@@ -106,6 +106,17 @@ known_check:
   result: "None of the 7 Tier-1 companions has a published orbital inclination or astrometric true mass in any of the checked catalogs or preprints as of 2026-12-14. Three additional Tier-1 passing companions (HD 20782 b, HD 210277 b, HD 92788 b) were found in Nov/Dec 2026 preprints (arXiv:2611.31419 and 2612.06266) and are separated into independent_confirmations_2026.csv rather than counted as novel."
 
 reported_to: "not yet"
+viewer_data:
+  # graph drawn from findings/code/hd-22781-b-and-six-gaia-dr4-true-masses/hd22781_gaia_dr4_rvs.csv
+  plot:
+    mode: "phase"
+    x_label: "Orbital phase from periastron"
+    y_label: "Radial velocity (km/s)"
+    series:
+    - label: "Gaia velocities of HD 22781"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[-0.47352339, 8.3335, 0.269], [-0.45602591, 8.36374, 0.257], [-0.034174503, 7.97126, 0.227], [-0.033840895, 7.43001, 0.302], [-0.0035353416, 9.51673, 0.266], [-0.0033952824, 9.21665, 0.234], [0.067603148, 8.97811, 0.258], [0.12185296, 8.75094, 0.259], [0.16318749, 8.73899, 0.241], [0.28827863, 8.37456, 0.241], [0.32088436, 8.14326, 0.235], [0.35107531, 8.62587, 0.277], [0.4141389, 8.02653, 0.236]]
 ---
 
 ## Evidence

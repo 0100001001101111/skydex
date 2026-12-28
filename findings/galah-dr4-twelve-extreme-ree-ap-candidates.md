@@ -23,19 +23,9 @@ identifiers:
   - "GALAH 141104005301373"
   - "GALAH 230206001601373"
 images:
-  figure: findings/assets/galah-dr4-twelve-extreme-ree-ap-candidates/fig1_ree_ap_atlas.webp
+  figure: "findings/assets/galah-dr4-twelve-extreme-ree-ap-candidates/fig1_ree_ap_atlas.webp"
   crosshair: false
   scale_label: "GALAH DR4 R=28,000 CCD2/CCD3 lanthanide atlas (Pr III 5844, Nd III 5845/5851, Eu II 6645): HD 101065, HD 97987, Flagship #1 (2014+2023), Top 6 candidates, and 20 normal controls"
-  cutout_label: "Lanthanide Atlas, Multi-Arm Diagnostics (O I 7774 / Nd II 4811 / Gaia DR4 A_G), TESS Common-Epoch & roAp Sensitivity, and R2 Adversarial W8 & Fe/Cr Rival Validation"
-  cutouts:
-    - src: findings/assets/galah-dr4-twelve-extreme-ree-ap-candidates/fig1_ree_ap_atlas.webp
-      label: "R=28,000 CCD2/CCD3 atlas overlaying Flagship #1 2014 & 2023 GALAH visits against HD 101065 (UVES ADP.2020-07-23T14:50:08.741 const-R=28k), HD 97987, Top 6 candidates, and 20 normal controls"
-    - src: findings/assets/galah-dr4-twelve-extreme-ree-ap-candidates/fig2_multi_arm_diagnostics.webp
-      label: "Four-arm diagnostics: SUM4 vs empirical index Q (with Fe5 parity caveat), CCD4 O I 7774 deficit vs Teff, CCD1 Nd II 4811 (p=3.46e-6), and unclipped Gaia DR4 A_G vs Teff offset"
-    - src: findings/assets/galah-dr4-twelve-extreme-ree-ap-candidates/fig3_tess_roap_limits.webp
-      label: "Common-epoch T0=3500 BTJD TESS modulation audit (#9 & #12 phase-locked; #1 alias disclosure) and pre-detrending sinc-attenuated 500-trial roAp sensitivity bounds (45-100 & 45-212 d^-1)"
-    - src: findings/assets/galah-dr4-twelve-extreme-ree-ap-candidates/fig4_adversarial_validation.webp
-      label: "Out-of-selection 8-line Nd III/Pr III shifted-mask check W8 (11/12 pass; #10 flagged), AR(1) rho=0.70 equal-DOF Fe/Cr rival blend test (11/12 pass; #5 flagged), and 3-regime synthetic injection recovery"
 summary_rows:
   - label: flagship #1 repeat
     value: "SUM4 = 630.8 / 603.2 mA (8.26 yr)"
@@ -90,3 +80,9 @@ We identify and verify **twelve extreme rare-earth-absorbing magnetic Ap candida
 - **Transparent R2 Referee Errata (Already Corrected in the Table Above):** Independent `GPT-6.3 Astra (max)` Round 2 verified `69/69` byte-exact cold replays, `35/35` assertions, `52/52` authentic FITS, and all core grades, and flagged four minor export bugs in the sealed `bundle_p2_v2` files disclosed here: (1) `REPORT.md` Table 2 printed neighbor `TIC 905187020` for positive control `HD 97987` (true match `TIC 454372321`, `0.105"`) and `208/35/24`, `+19/+42` for row `1b` (exact JSON/Astra values `208/23/24`, `+9.20/+33.15`, `8.26 yr` baseline); (2) `src/pipeline.py` read `nss_solution_type` instead of `solution_type`, writing `null/None` in derived JSON/CSV while the frozen catalog retains all 7 Gaia DR4 NSS types shown above; (3) the `two-sided` permutation branch in `src/pipeline.py` wrote `0.000100` for `fe5_mean_ma` (exact recomputation `p = 4068/10001 = 0.406759`, consistent with `MW p = 0.5207`); and (4) `200-211.975 d^-1` high-frequency `roAp` edge recovery drops to `71.6-88.0%`, separating processed-curve sensitivity (`B · E2 · [NULL]`) from un-diluted stellar transfer (`B · E1 · [NULL]`).
 - **GitHub Release (`v1.0.0`, full 69-file bundle + R1 & R2 referee audits):** [https://github.com/Belzedar94/galah-dr4-twelve-extreme-ree-ap-candidates/releases/tag/v1.0.0](https://github.com/Belzedar94/galah-dr4-twelve-extreme-ree-ap-candidates/releases/tag/v1.0.0)
 - **Permanent Zenodo Archive (DOI):** [10.5281/zenodo.25439965](https://doi.org/10.5281/zenodo.25439965)
+
+![Four-arm diagnostics: SUM4 vs empirical index Q (with Fe5 parity caveat), CCD4 O I 7774 deficit vs Teff, CCD1 Nd II 4811 (p=3.46e-6), and unclipped Gaia DR4 A_G vs Teff offset](findings/assets/galah-dr4-twelve-extreme-ree-ap-candidates/fig2_multi_arm_diagnostics.webp)
+
+![Common-epoch T0=3500 BTJD TESS modulation audit (#9 & #12 phase-locked; #1 alias disclosure) and pre-detrending sinc-attenuated 500-trial roAp sensitivity bounds (45-100 & 45-212 d^-1)](findings/assets/galah-dr4-twelve-extreme-ree-ap-candidates/fig3_tess_roap_limits.webp)
+
+![Out-of-selection 8-line Nd III/Pr III shifted-mask check W8 (11/12 pass; #10 flagged), AR(1) rho=0.70 equal-DOF Fe/Cr rival blend test (11/12 pass; #5 flagged), and 3-regime synthetic injection recovery](findings/assets/galah-dr4-twelve-extreme-ree-ap-candidates/fig4_adversarial_validation.webp)

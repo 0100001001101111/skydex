@@ -13,7 +13,7 @@ uat:
 moving: false
 discoverer: "Josh Ludan (@JMRLudan), with AI agents (Claude)"
 discovered_date: "2026-12-24"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 120
@@ -47,7 +47,22 @@ summary_rows:
     value: "candidate for cyclotron light"
     dim: "Like the stars of arXiv:2412.15153, which does not list this one. No spectrum"
 viewer_data:
+  # graph drawn from findings/code/wdj2120p1432-red-swing-79-minutes/ztf.csv
   export_pill: "White dwarf candidate with a 79-minute swing, strongest in red"
+  plot:
+    mode: "phase"
+    x_label: "Phase of the 78.73-minute cycle"
+    y_label: "Change in brightness (mag)"
+    invert_y: true
+    series:
+    - label: "ZTF r (binned)"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[-0.48235951, 0.139, 0.0269], [-0.42618509, 0.0985, 0.0354], [-0.37443924, 0.131, 0.0214], [-0.32521424, 0.047, 0.052], [-0.27269045, -0.017, 0.0289], [-0.22460127, -0.035, 0.0287], [-0.17622523, -0.03, 0.0215], [-0.12100549, -0.0995, 0.0199], [-0.078249003, -0.09, 0.0204], [-0.023555222, -0.104, 0.0248], [0.024985174, -0.077, 0.027], [0.073271669, -0.102, 0.0195], [0.12480964, -0.063, 0.0244], [0.17413339, -0.0675, 0.0192], [0.22572997, 0.011, 0.0249], [0.27303796, 0.047, 0.0298], [0.3212952, 0.099, 0.03], [0.36940793, 0.1445, 0.0307], [0.425489, 0.1215, 0.0292], [0.47152454, 0.157, 0.0201]]
+    - label: "ZTF g (binned)"
+      color: "#c83232"
+      style: "points"
+      points: [[-0.47061484, 0.0715, 0.0342], [-0.42724341, 0.081, 0.0216], [-0.37341587, 0.034, 0.0164], [-0.3274396, 0.007, 0.0172], [-0.27415292, 0.006, 0.0138], [-0.22404039, -0.0555, 0.02], [-0.1740026, -0.0595, 0.0184], [-0.12211577, -0.053, 0.0171], [-0.074937887, -0.045, 0.0242], [-0.025990454, -0.0525, 0.0212], [0.024589602, -0.063, 0.0157], [0.072230194, -0.037, 0.0208], [0.12339672, -0.058, 0.0254], [0.17531633, 0.003, 0.0216], [0.22606927, 0.001, 0.0223], [0.27377361, 0.047, 0.0277], [0.32291106, 0.0415, 0.0202], [0.37477671, 0.0755, 0.0194], [0.4207508, 0.0525, 0.0307], [0.47072557, 0.081, 0.0224]]
 reproduce:
   command: "python3 findings/code/wdj2120p1432-red-swing-79-minutes/verify.py"
   files:

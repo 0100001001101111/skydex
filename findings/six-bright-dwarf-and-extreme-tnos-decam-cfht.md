@@ -35,23 +35,25 @@ identifiers:
   - "2017 FC261"
   - "K17FQ1C"
 images:
+  cutouts:
+  - src: "findings/assets/six-bright-dwarf-and-extreme-tnos-decam-cfht/preview-stamp.webp"
+    label: "First panel: 2025 LK15 · Dwarf-planet candidate · 2022 W84 g (SNR 39.7 & 33.5) vs DR10 r"
+    crosshair: false
+  - src: "findings/assets/six-bright-dwarf-and-extreme-tnos-decam-cfht/2024_fx28.webp"
+    label: "2024 FX28 · Detached ETNO (a 192.2 AU, q 45.1 AU) · 2018 r & 2021 i vs DR10"
+  - src: "findings/assets/six-bright-dwarf-and-extreme-tnos-decam-cfht/2019_ep10.webp"
+    label: "2019 EP10 · 7-opp multi-facility lock · 2022 CFHT 568 w & 2024 W84 VR vs DR10"
+  - src: "findings/assets/six-bright-dwarf-and-extreme-tnos-decam-cfht/2015_ht198.webp"
+    label: "2015 HT198 · Bright 7:4 resonant/classical · 2017 W84 VR & 2019 i vs DR10"
+  - src: "findings/assets/six-bright-dwarf-and-extreme-tnos-decam-cfht/2014_hc211.webp"
+    label: "2014 HC211 · High-q detached TNO (q 41.9 AU) · 2021 i & 2019 i vs DR10"
+  - src: "findings/assets/six-bright-dwarf-and-extreme-tnos-decam-cfht/2017_fc261.webp"
+    label: "2017 FC261 · High-i scattered TNO (i 33.3°) · 2018 r & 2023 r vs DR10"
   crosshair: false
   fov_arcsec: 13.9
   scale_label: "13.9″ × 13.9″ North-up East-left (Science | DR10 ref)"
-  cutout_label: "Archival DECam (W84) and CFHT (568) detections paired with blank off-epoch Legacy Survey DR10 sky for all six TNOs"
-  cutouts:
-    - src: findings/assets/six-bright-dwarf-and-extreme-tnos-decam-cfht/2025_lk15.webp
-      label: "2025 LK15 · Dwarf-planet candidate · 2022 W84 g (SNR 39.7 & 33.5) vs DR10 r"
-    - src: findings/assets/six-bright-dwarf-and-extreme-tnos-decam-cfht/2024_fx28.webp
-      label: "2024 FX28 · Detached ETNO (a 192.2 AU, q 45.1 AU) · 2018 r & 2021 i vs DR10"
-    - src: findings/assets/six-bright-dwarf-and-extreme-tnos-decam-cfht/2019_ep10.webp
-      label: "2019 EP10 · 7-opp multi-facility lock · 2022 CFHT 568 w & 2024 W84 VR vs DR10"
-    - src: findings/assets/six-bright-dwarf-and-extreme-tnos-decam-cfht/2015_ht198.webp
-      label: "2015 HT198 · Bright 7:4 resonant/classical · 2017 W84 VR & 2019 i vs DR10"
-    - src: findings/assets/six-bright-dwarf-and-extreme-tnos-decam-cfht/2014_hc211.webp
-      label: "2014 HC211 · High-q detached TNO (q 41.9 AU) · 2021 i & 2019 i vs DR10"
-    - src: findings/assets/six-bright-dwarf-and-extreme-tnos-decam-cfht/2017_fc261.webp
-      label: "2017 FC261 · High-i scattered TNO (i 33.3°) · 2018 r & 2023 r vs DR10"
+  figure: "findings/assets/six-bright-dwarf-and-extreme-tnos-decam-cfht/2025_lk15.webp"
+  figure_caption: "2025 LK15 · Dwarf-planet candidate · 2022 W84 g (SNR 39.7 & 33.5) vs DR10 r"
 summary_rows:
   - label: "Sample"
     value: "6 TNOs (26 archival obs)"

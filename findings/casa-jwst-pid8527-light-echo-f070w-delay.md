@@ -30,21 +30,9 @@ identifiers:
   - "JWST-PID-8527-o044"
   - "JWST-PID-8527-o045"
 images:
-  figure: findings/assets/casa-jwst-pid8527-light-echo-f070w-delay/fig5_calibration.webp
+  figure: "findings/assets/casa-jwst-pid8527-light-echo-f070w-delay/fig5_calibration.webp"
   crosshair: false
   scale_label: "Response strength vs calibrated delay across 35 pre-selection prompt simulations (0/35 exceedances), 683 mas cancellation shift along echo propagation, and NIRCam module B vs module A split"
-  cutout_label: "JWST PID 8527 Cas A Luna Light Echo Movie, Multi-Lag Response Kernel, Supernova Light-Curve Comparisons, Robustness Diagnostics, and Delay Calibration / Module Split"
-  cutouts:
-    - src: findings/assets/casa-jwst-pid8527-light-echo-f070w-delay/fig5_calibration.webp
-      label: "Separation of response strength from delay (observed +13.0 vs 0/35 prompt simulations), directional translation curve reaching zero only at 683 mas along echo motion, and honest NIRCam module B vs module A (0.95 +/- 1.10) split"
-    - src: findings/assets/casa-jwst-pid8527-light-echo-f070w-delay/fig1_echo_movie.webp
-      label: "JWST NIRCam F444W moving dust echo frames (days 0, 75, 140 top; days 41, 56, 70 bottom) in the Cassiopeia A Luna field (30 arcsec zoom with 20 arcsec scale bar)"
-    - src: findings/assets/casa-jwst-pid8527-light-echo-f070w-delay/fig2_response.webp
-      label: "Recovered F070W response kernel to unit F444W echo across -75 to +105 day lags alongside 60 sky shifts and Greebo/Maki F200W comparison fields"
-    - src: findings/assets/casa-jwst-pid8527-light-echo-f070w-delay/fig3_lightcurves.webp
-      label: "Comparison of the recovered F070W delay curve against R-band supernova light curves (Ia/IIb curves consistent; tested II-P plateau templates SN 1999em / SN 2005cs and zero-lag prompt model disfavored)"
-    - src: findings/assets/casa-jwst-pid8527-light-echo-f070w-delay/fig4_robustness.webp
-      label: "Temporal and spatial robustness splits (leave-one-epoch-out, east/west halves, brightness cuts, PSF cross-convolution, and windowed centroid dependence)"
 summary_rows:
   - label: luna f070w delay
     value: "A · E1 · [PHYS] (+12.97 +/- 0.91)"
@@ -83,3 +71,11 @@ Using `12` training epochs plus retrospective July hold-out `o027` of public JWS
 - **Test 1:** Pair statistic (`o044` with `o042, o043`) inside **`[9.3, 17.0] x 10^-3`** at `>= 80%` joint pair coverage.
 - **Test 2:** Long-baseline (`o041`, `35-50 d`) strictly below near-baseline (`o043`, `3-20 d`).
 - Certified across `31/31` boundary rehearsals and `21/21` synthetic FITS builder tests in `ASTRA_AUDIT_R3.md`.
+
+![JWST NIRCam F444W moving dust echo frames (days 0, 75, 140 top; days 41, 56, 70 bottom) in the Cassiopeia A Luna field (30 arcsec zoom with 20 arcsec scale bar)](findings/assets/casa-jwst-pid8527-light-echo-f070w-delay/fig1_echo_movie.webp)
+
+![Recovered F070W response kernel to unit F444W echo across -75 to +105 day lags alongside 60 sky shifts and Greebo/Maki F200W comparison fields](findings/assets/casa-jwst-pid8527-light-echo-f070w-delay/fig2_response.webp)
+
+![Comparison of the recovered F070W delay curve against R-band supernova light curves (Ia/IIb curves consistent; tested II-P plateau templates SN 1999em / SN 2005cs and zero-lag prompt model disfavored)](findings/assets/casa-jwst-pid8527-light-echo-f070w-delay/fig3_lightcurves.webp)
+
+![Temporal and spatial robustness splits (leave-one-epoch-out, east/west halves, brightness cuts, PSF cross-convolution, and windowed centroid dependence)](findings/assets/casa-jwst-pid8527-light-echo-f070w-delay/fig4_robustness.webp)

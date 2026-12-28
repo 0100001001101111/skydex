@@ -11,24 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-pfac-periodic-variable-search-limits/power_amp.png
-    label: 'Frozen screen plane for the 2,649 searched stars (blue) and 2,000 within-filter time scrambles of constant-ensemble stars (orange). Red dashed lines are the frozen cuts (power 0.30, semi-amplitude 0.15). No real star and no scramble passes both cuts; the three real stars above the amplitude line fail on power and are the outlier-driven diagnostics discussed in the text.'
-  - src: findings/assets/roman-pfac-periodic-variable-search-limits/folded_diagnostics.png
-    label: 'Phase-folded catalogue light curves at the best Lomb-Scargle period for the five highest-amplitude stars. Each is flat within a few per cent apart from isolated low points or whole wild date-filter cells (e.g. rid 61772: 2026-10-07 F158 at -89 per cent, 2026-10-14 F087 at +103 per cent); none shows a coherent periodic waveform.'
-  - src: findings/assets/roman-pfac-periodic-variable-search-limits/ensemble_offsets.png
-    label: 'Per-(date,filter) ensemble offsets: median over searched stars of flux/median-flux - 1, in per cent. Five cells exceed the frozen 2 per cent correction threshold (red dashed); none reaches 10 per cent. This is the PFAC analogue of the EDFS F062 +16 per cent epoch offset found in wave 2 (program 1062, not this field).'
-  - src: findings/assets/roman-pfac-periodic-variable-search-limits/injection_recovery.png
-    label: 'Injection recovery through the identical frozen screen (150 constant-ensemble light curves per configuration). Left: sinusoids pass in 98.7 to 100 per cent of trials at semi-amplitude 0.20 and 0.40 at all periods 0.3 to 20 d, and in 0 per cent at 0.10 by construction of the amplitude cut. Right: 5 per cent duty-cycle eclipses pass in only 3 to 37 per cent of trials and almost never at the correct period, so the search is not a sensitive eclipsing-binary census.'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-pfac-periodic-variable-search-limits/power_amp.png"
+  figure_caption: "Frozen screen plane for the 2,649 searched stars (blue) and 2,000 within-filter time scrambles of constant-ensemble stars (orange). Red dashed lines are the frozen cuts (power 0.30, semi-amplitude 0.15). No real star and no scramble passes both cuts; the three real stars above the amplitude line fail on power and are the outlier-driven diagnostics discussed in the text."
 coords:
   ra_deg: null
   dec_deg: null
@@ -121,3 +110,9 @@ High confidence in the negative result for sinusoid-like variables at semi-ampli
 ## Reproduce
 
 The attached code bundle contains the frozen dated rules with amendments, the sample and light-curve builder (read-only aggregated Level-4 products), the frozen Lomb-Scargle search, the scramble and injection controls, the diagnostic vetting and catalogue checks, the figures, and this entry builder. run_all.sh lists the commands in order. Every number in the entry is in the attached tables bundle or is rebuilt by those scripts.
+
+![Phase-folded catalogue light curves at the best Lomb-Scargle period for the five highest-amplitude stars. Each is flat within a few per cent apart from isolated low points or whole wild date-filter cells (e.g. rid 61772: 2026-10-07 F158 at -89 per cent, 2026-10-14 F087 at +103 per cent); none shows a coherent periodic waveform.](findings/assets/roman-pfac-periodic-variable-search-limits/folded_diagnostics.png)
+
+![Per-(date,filter) ensemble offsets: median over searched stars of flux/median-flux - 1, in per cent. Five cells exceed the frozen 2 per cent correction threshold (red dashed); none reaches 10 per cent. This is the PFAC analogue of the EDFS F062 +16 per cent epoch offset found in wave 2 (program 1062, not this field).](findings/assets/roman-pfac-periodic-variable-search-limits/ensemble_offsets.png)
+
+![Injection recovery through the identical frozen screen (150 constant-ensemble light curves per configuration). Left: sinusoids pass in 98.7 to 100 per cent of trials at semi-amplitude 0.20 and 0.40 at all periods 0.3 to 20 d, and in 0 per cent at 0.10 by construction of the amplitude cut. Right: 5 per cent duty-cycle eclipses pass in only 3 to 37 per cent of trials and almost never at the correct period, so the search is not a sensitive eclipsing-binary census.](findings/assets/roman-pfac-periodic-variable-search-limits/injection_recovery.png)

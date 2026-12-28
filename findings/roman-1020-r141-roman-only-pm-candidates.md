@@ -24,18 +24,7 @@ reproduce:
 discovered_date: "2026-12-13"
 viewer: figure
 images:
-  cutouts:
-    - findings/assets/roman-1020-r141-roman-only-pm-candidates/fig_sigma.png
-    - findings/assets/roman-1020-r141-roman-only-pm-candidates/fig_gaia_diff.png
-    - findings/assets/roman-1020-r141-roman-only-pm-candidates/id33548_ep0.png
-    - findings/assets/roman-1020-r141-roman-only-pm-candidates/id33548_ep1.png
-    - findings/assets/roman-1020-r141-roman-only-pm-candidates/id12828_ep0.png
-    - findings/assets/roman-1020-r141-roman-only-pm-candidates/id12828_ep1.png
-    - findings/assets/roman-1020-r141-roman-only-pm-candidates/id12851_ep0.png
-    - findings/assets/roman-1020-r141-roman-only-pm-candidates/id12851_ep1.png
-    - findings/assets/roman-1020-r141-roman-only-pm-candidates/id58209_ep0.png
-    - findings/assets/roman-1020-r141-roman-only-pm-candidates/id58209_ep1.png
-  figure: findings/assets/roman-1020-r141-roman-only-pm-candidates/fig_pm_diagram.png
+  figure: "findings/assets/roman-1020-r141-roman-only-pm-candidates/fig_pm_diagram.png"
   figure_caption: "Roman-only PMs (7.70 d, s1020_p04) for 1872 eligible stationary clusters; passers coloured by Gaia DR4 verdict. Green stars = 4 headline UNKNOWN candidates. Note the 21 Gaia-INCONSISTENT passers: the systematic floor of this measurement."
 coords:
   ra_deg: null
@@ -118,3 +107,23 @@ The remaining 17 gated passers are Gaia-INCONSISTENT (known Gaia stars whose Rom
 ## Dedup statement
 
 keppmroman = Roman-only PMs in Kepler 1087; deeppmroman = deep fields 1049/1062/1084; bulgepmroman = bulge 1054 (folders empty at check). None covers 1020/1083. muse_gaiadr4ecliptic covers Gaia-DR4-selected categories in these same fields (its caches are reused here read-only for verdicts; no Roman-only PM was measured there). Ecliptic movers were searched and published by others (work/movers; 1083 stare/Orion tracklet searches) and are this entry's exclusion list, not its subject.
+
+![Figure from the original submission](findings/assets/roman-1020-r141-roman-only-pm-candidates/fig_sigma.png)
+
+![Figure from the original submission](findings/assets/roman-1020-r141-roman-only-pm-candidates/fig_gaia_diff.png)
+
+![Figure from the original submission](findings/assets/roman-1020-r141-roman-only-pm-candidates/id33548_ep0.png)
+
+![Figure from the original submission](findings/assets/roman-1020-r141-roman-only-pm-candidates/id33548_ep1.png)
+
+![Figure from the original submission](findings/assets/roman-1020-r141-roman-only-pm-candidates/id12828_ep0.png)
+
+![Figure from the original submission](findings/assets/roman-1020-r141-roman-only-pm-candidates/id12828_ep1.png)
+
+![Figure from the original submission](findings/assets/roman-1020-r141-roman-only-pm-candidates/id12851_ep0.png)
+
+![Figure from the original submission](findings/assets/roman-1020-r141-roman-only-pm-candidates/id12851_ep1.png)
+
+![Figure from the original submission](findings/assets/roman-1020-r141-roman-only-pm-candidates/id58209_ep0.png)
+
+![Figure from the original submission](findings/assets/roman-1020-r141-roman-only-pm-candidates/id58209_ep1.png)

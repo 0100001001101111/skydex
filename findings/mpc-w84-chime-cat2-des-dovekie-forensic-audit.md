@@ -16,18 +16,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/mpc-w84-chime-cat2-des-dovekie-forensic-audit/fig1_w84_ra12h_decam_residual.webp
+  figure: "findings/assets/mpc-w84-chime-cat2-des-dovekie-forensic-audit/fig1_w84_ra12h_decam_residual.webp"
   figure_caption: "418 MPC ITF station W84 lines vs DECam exposure log (+12 h collapses 0->418/418) and 411 MPC published matches (max 0.237\")."
   crosshair: false
   scale_label: "MPC ITF W84 (418 lines) · CHIME/FRB Cat 2 (5,045 rows) · DES-Dovekie (1,820 SNe Ia)"
-  cutout_label: "W84 +12 h DECam residual collapse, CHIME sin 60° declination inversion, and DES-Dovekie 6-pipeline scorecard"
-  cutouts:
-    - src: findings/assets/mpc-w84-chime-cat2-des-dovekie-forensic-audit/fig1_w84_ra12h_decam_residual.webp
-      label: "MPC ITF station W84: 418 des### lines off by -12 h (418/418 DECam match after +12 h; 411 MPC published matches <= 0.237\")"
-    - src: findings/assets/mpc-w84-chime-cat2-des-dovekie-forensic-audit/fig2_chime_sin60_dec_inversion.webp
-      label: "CHIME/FRB Catalog 2: 6 Jul-Aug 2018 bursts scaled by sin 60° = 0.866; FRB20180814A snaps from 3.37° to 0.06° off baseband truth"
-    - src: findings/assets/mpc-w84-chime-cat2-des-dovekie-forensic-audit/fig3_des_dovekie_pipeline_scorecard.webp
-      label: "DES-Dovekie 6-pipeline |ΔQ| audit scorecard (5 clean <= 2e-6) and cosmologix zHEL omission shifts (|Δθ| <= 0.13σ, Δχ² <= 0.84)"
 coords: null
 identifiers:
   - "MPC ITF Station W84 (418 des### lines, 35 known TNOs)"
@@ -112,3 +104,7 @@ All `418` `W84` lines have printed RA in `8–12 h` (true `20–24 h`), originat
 
 ## Discussion
 First, only `FRB20180814A` among the six CHIME bursts has external baseband truth (`73.664° ± 20"`, arXiv:2212.11941), so the other five rest on Catalog 1 and `previous_name`; this CHIME check was exploratory, the beam-range cause is inferred, RA shifts are unmodeled, and `FRB20200814G` remains unclaimed. Second, the `v2` benchmark reused tuned error families (`67.7%` ITF and `68.3%` Gaia recovery; blind to `1 h` ITF shifts and single-catalog CHIME scaling), and the MPC Explorer known-issues list could not be fetched. Third, all 35 `W84` tracklets are redundant corrupted copies of published TNOs (zero new objects), pointing to three concrete fixes: purging the 418 `W84` ITF lines, verifying CHIME's early-2018 beam grid, and propagating `zHEL` in `cosmologix`.
+
+![CHIME/FRB Catalog 2: 6 Jul-Aug 2018 bursts scaled by sin 60° = 0.866; FRB20180814A snaps from 3.37° to 0.06° off baseband truth](findings/assets/mpc-w84-chime-cat2-des-dovekie-forensic-audit/fig2_chime_sin60_dec_inversion.webp)
+
+![DES-Dovekie 6-pipeline |ΔQ| audit scorecard (5 clean <= 2e-6) and cosmologix zHEL omission shifts (|Δθ| <= 0.13σ, Δχ² <= 0.84)](findings/assets/mpc-w84-chime-cat2-des-dovekie-forensic-audit/fig3_des_dovekie_pipeline_scorecard.webp)

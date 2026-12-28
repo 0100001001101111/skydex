@@ -79,7 +79,6 @@ known_check:
   - "macrogrants/skydex live findings directory (1,000+ entries), open PRs, and local repo (0 hits on all 6 IDs; excluded prior SkyDex finding gaia-dr4-dark-2682965155260322688)"
   - "gaiadr4.bh_two_body_orbit, gaiadr3.nss_two_body_orbit, El-Badry et al. (2021) J/MNRAS/506/2269, WDS, MSC, ROSAT 2RXS, eRASS1, NVSS, SIMBAD (0 hits)"
   result: "Inner binary ELG-67A (2204857062397663872) was previously listed as a Tier-B Gaia DR4 binary in Srivastava (2026, Zenodo 10.5281/zenodo.24886962, Table 3), and all three inner binaries appear in Shahaf et al. (2026) GAMS Class-III with outer pairs in gaiadr4.nss_resolved_pair. None of the three have been reported or vetted as compact-object hierarchical triples, and neither ELG-67B nor ELG-67C appears in prior literature or SkyDex."
-reported_to: "not yet"
 ---
 
 ## Evidence

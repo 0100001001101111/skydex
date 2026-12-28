@@ -14,16 +14,14 @@ discoverer: "Sean League (@nadventr2)"
 discovered_date: "2026-10-09"
 viewer: data-plot
 images:
-  cutout: findings/assets/v345-lac-tess-eclipsing-binary-candidates/finder_close.webp
-  cutout_label: "Close finder chart of lead object TIC 414274124, 8 × 8 arcmin, DSS2 red (N up, E left)"
   crosshair: false
   fov_arcsec: 480
-  survey: auto
+  survey: "auto"
   blink_surveys:
-    - dss2
-    - ps1
+  - "dss2"
+  - "ps1"
   scale_label: "8 × 8 arcmin field"
-  figure: findings/assets/v345-lac-tess-eclipsing-binary-candidates/phase_lead.webp
+  figure: "findings/assets/v345-lac-tess-eclipsing-binary-candidates/phase_lead.webp"
   figure_caption: "Lead object TIC 414274124: TESS light curve folded on P = 7.5062619 d, with the secondary eclipse at phase 0.319."
 coords:
   ra_deg: 336.911958
@@ -438,3 +436,5 @@ These are candidates: TESS pixels are 21 arcsec wide, so a neighbor can supply t
 
 - 2026-12-24: expanded catalog.csv with verified per-star columns (Gaia DR3 source, G, BP-RP, parallax, RUWE, Tmag, spectral type, TIC v8.2 Teff, radius and contamination ratio, primary and secondary depths and durations, eclipse counts, TESS sectors, pixel/host check, neighbor and blend notes, Gaia RV/NSS notes, spectroscopy, timing, alias, residual-signal, VSX, cross-match, and ground-observing notes, and a short summary), keeping all earlier columns unchanged, and added star_notes.md with detailed notes for each of the 27 stars.
 - 2026-12-24: TIC 414274124, Gaia DR4 and archival follow-up (details in star_notes.md and the notes column of catalog.csv): DR4 parallax 0.6854 ± 0.0252 mas (about 1,459 pc, versus about 1,857 pc in DR3); 22 selected DR4 RV epochs span −68.40 to +66.27 km/s (range 134.7 km/s, rv_chisq_pvalue = 3.33e-16), not yet folded on the 7.5062619 d TESS period because the DR4 epoch RVs were not downloaded; DR4 RUWE = 1.93 with 0.403 mas excess noise (about 0.59 AU photocenter displacement, about five times wider (4.6–5.4 times) than the entire separation of the 7.51-day pair), consistent with a candidate wide, unresolved tertiary companion on a period longer than 5.5 yr (a candidate hierarchical triple; not a confirmed discovery, and scan-angle image interference remains an open alternative), while the 2.65 arcsec G = 18.31 neighbor is a likely chance alignment because its proper motion differs by about 2.0 mas/yr; the NED hit WISEA J222738.90+550728.6 is the star's own AllWISE mid-infrared counterpart, not a background galaxy.
+
+![Close finder chart of lead object TIC 414274124, 8 × 8 arcmin, DSS2 red (N up, E left)](findings/assets/v345-lac-tess-eclipsing-binary-candidates/finder_close.webp)

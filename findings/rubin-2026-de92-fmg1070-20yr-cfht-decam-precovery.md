@@ -30,19 +30,13 @@ identifiers:
   - "HSC0254"
   - "X05-Rubin-2026-DE92"
 images:
-  figure: findings/assets/rubin-2026-de92-fmg1070-20yr-cfht-decam-precovery/fig2_orbit.webp
+  cutouts:
+  - src: "findings/assets/rubin-2026-de92-fmg1070-20yr-cfht-decam-precovery/preview-stamp.webp"
+    label: "First panel: All 68 archival CFHT (2006, 2016) and DECam (2013-2023) matched-filter S/N stamps (18 arcsec, north up, east left) along the single orbit of 2026 DE92 = FMG1070 (credit: Rubin Observatory & F. M. Giorgi doi:10.5281/zenodo.25157200)"
+    crosshair: false
+  figure: "findings/assets/rubin-2026-de92-fmg1070-20yr-cfht-decam-precovery/fig2_orbit.webp"
   crosshair: false
   scale_label: "20.19-yr (78-position) barycentric orbit residuals across CFHT (2006, 2016), DECam (2013-2023), and Rubin (2026), pre-CFHT 2006 holdout check, and 15 held-out Subaru/HSC positions (Giorgi 2026, 0.0559 arcsec RMS)"
-  cutout_label: "Archival CFHT & DECam Stamps (68 Positions), 20.19-Yr Orbit Residuals & Subaru Holdout, 2,572 Shifted-Track & Off-Time Controls, and 300-Myr Neptune Diffusion"
-  cutouts:
-    - src: findings/assets/rubin-2026-de92-fmg1070-20yr-cfht-decam-precovery/fig1_stamps.webp
-      label: "All 68 archival CFHT (2006, 2016) and DECam (2013-2023) matched-filter S/N stamps (18 arcsec, north up, east left) along the single orbit of 2026 DE92 = FMG1070 (credit: Rubin Observatory & F. M. Giorgi doi:10.5281/zenodo.25157200)"
-    - src: findings/assets/rubin-2026-de92-fmg1070-20yr-cfht-decam-precovery/fig2_orbit.webp
-      label: "Residuals of all 78 positions (chi2 = 146.7 / 150, 0.1405 arcsec RMS), 2006 CFHT blind holdout ellipses and 11 night means, plus 15 held-out Subaru/HSC positions from Giorgi (2026) predicted to 0.0559 arcsec RMS"
-    - src: findings/assets/rubin-2026-de92-fmg1070-20yr-cfht-decam-precovery/fig3_controls.webp
-      label: "Shifted-track control test (target S/N 64.8 vs max 16.7 across 2,572 tracks) and off-time static-sky forced photometry (47/48 on-time frames exceed max 2.58 sigma of 216 off-time checks)"
-    - src: findings/assets/rubin-2026-de92-fmg1070-20yr-cfht-decam-precovery/fig4_dynamics.webp
-      label: "Barycentric (a, q) context among known a > 240 AU TNOs and 300-Myr clone evolution showing 130.9 AU central 68% spread under Neptune vs 1.1 AU with a massless Neptune"
 summary_rows:
   - label: cross-id & arc
     value: "A · E2 · [OBJ] (20.19 yr, 78 pos)"
@@ -76,3 +70,9 @@ summary_rows:
 | **300-Myr Neptune Diffusion** | `80` nominal clones vs `30` massless-Neptune clones | Central `68%` span **`130.9 AU`** vs **`1.1 AU`** (massless Neptune); confirms active Neptune-driven diffusion | **`B · E1 · [PHYS]`** |
 
 **Transparent Software Disclosure (`ASTRA_AUDIT_R3.md`):** Across three independent `GPT-6.3 Astra (max)` rounds (all archived verbatim), Astra confirmed both scientific grades (`A · E2 · [OBJ]` and `B · E1 · [PHYS]`), independently reproduced the `20.19-yr` orbit to `23 nano-arcseconds`, verified `174/174` Cold `1T == 4T` byte-exact files, `254/254` evaluator tests, `225/225` shipped tamper rejections, and `0` competing linkages on live SkyDex, while flagging two non-scientific parser/verifier fuzzing notes (`rmsCorr` mixed-case key in `prospective/evaluate.py`, and malformed `10^310` integer / Unicode-string `.npz` / post-re-pinned verifier tests) plus four short plot error bars obscured by markers. None affect any astrophysical measurement or cold replay.
+
+![All 68 archival CFHT (2006, 2016) and DECam (2013-2023) matched-filter S/N stamps (18 arcsec, north up, east left) along the single orbit of 2026 DE92 = FMG1070 (credit: Rubin Observatory & F. M. Giorgi doi:10.5281/zenodo.25157200)](findings/assets/rubin-2026-de92-fmg1070-20yr-cfht-decam-precovery/fig1_stamps.webp)
+
+![Shifted-track control test (target S/N 64.8 vs max 16.7 across 2,572 tracks) and off-time static-sky forced photometry (47/48 on-time frames exceed max 2.58 sigma of 216 off-time checks)](findings/assets/rubin-2026-de92-fmg1070-20yr-cfht-decam-precovery/fig3_controls.webp)
+
+![Barycentric (a, q) context among known a > 240 AU TNOs and 300-Myr clone evolution showing 130.9 AU central 68% spread under Neptune vs 1.1 AU with a massless Neptune](findings/assets/rubin-2026-de92-fmg1070-20yr-cfht-decam-precovery/fig4_dynamics.webp)

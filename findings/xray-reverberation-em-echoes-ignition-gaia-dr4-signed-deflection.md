@@ -21,18 +21,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-23"
 viewer: figure
 images:
-  figure: findings/assets/xray-reverberation-em-echoes-ignition-gaia-dr4-signed-deflection/xray_reverberation_controls_and_em_echo.webp
+  figure: "findings/assets/xray-reverberation-em-echoes-ignition-gaia-dr4-signed-deflection/xray_reverberation_controls_and_em_echo.webp"
   figure_caption: "Six-decade X-ray reverberation positive controls and cross-mass electromagnetic horizon-echo reflectivity bound R_EM(epsilon). (a) Blind NICER soft-lag recovery in stellar-mass BHXRBs MAXI J1820+070 (-3.13 ms at 7.0 Hz) and Swift J1727.8-1613 (-19.9 ms at 1.9 Hz). (b) Blind XMM-Newton EPIC-pn soft-lag recovery in NLS1 AGN 1H 0707-495 (-21.2 s), IRAS 13224-3809 (-43.1 s), and Ark 564. (c) Coherent 10-BH causal matched-filter significance vs. acausal null across dimensionless delay xi = Delta_t/(GM/c^3) in [15, 450]. (d) 95% CL upper bounds on R_EM(epsilon) for NICER (median 0.064), XMM-Newton (0.027), and the combined 6-decade stack (median 0.033, tightest 0.023), with photon-level synthetic injection calibration inset."
   crosshair: false
   scale_label: "6-decade X-ray reverberation (NICER + XMM-Newton), 7.46 Ms ignition sweep (NICER + RXTE), and 370.7M-star Gaia DR4 lensing"
-  cutout_label: "Hard-surface thermonuclear ignition forensic audit, Gaia DR4 signed E/B-mode parity and controls, and symmetric +M/-M local density bounds"
-  cutouts:
-    - src: findings/assets/xray-reverberation-em-echoes-ignition-gaia-dr4-signed-deflection/rxte_nicer_surface_ignition_bound.webp
-      label: "NICER + RXTE hard-surface thermonuclear ignition sweep across 7.46 Ms of 12 BHXRBs: (a) per-target GTI exposure, (b) real NS burst (Aql X-1) vs. vetoed BHXRB soft and particle flares, (c) forensic spectral-energy plane separating 3/3 NS controls from 0/5 BHXRB spikes, and (d) transplant-calibrated 95% CL burst-rate bounds reaching R_95 <= 0.040 day^-1 vs. the 1.0–5.9 day^-1 NS control band."
-    - src: findings/assets/xray-reverberation-em-echoes-ignition-gaia-dr4-signed-deflection/gaia_dr4_signed_deflection_eb_modes.webp
-      label: "Gaia DR4 signed 2D astrometric deflection field across 370.67M stars (1,070.7 deg^2): (a) radial E-mode vs. 90-degree curl B-mode PDF across 17.9M pixels (+E/-E = 0.983, E/B = 1.008), (b) signed Helmholtz moving-lens E vs. B PDF and candidate vetting funnel (2,885 -> 161 -> 0), (c) symmetric +M vs. -M synthetic injection response with 0.00% B-mode false positives, and (d) 4/4 parallax-gated globular cluster controls within |Z_E_lens| < 1.4 sigma."
-    - src: findings/assets/xray-reverberation-em-echoes-ignition-gaia-dr4-signed-deflection/imbh_and_negmass_density_bounds.webp
-      label: "Calibrated Gaia DR4 95% CL local number-density n_95(|M|) and dark-matter fraction f_DM,95(|M|) upper bounds for positive-mass IMBHs (+M, solid blue) vs. negative-mass repulsive wormholes (-M, dashed red), symmetric within +/-3% and reaching f_DM <= 0.209 (+M) / <= 0.202 (-M) at |M| = 10^5 M_sun, with field-by-field effective volume decomposition inset."
 coords: null
 identifiers:
   - "MAXI J1820+070"
@@ -141,3 +133,9 @@ All cuts, controls, and injection grids were frozen in `preregistered_manifest.j
 ## Discussion
 
 Three caveats apply: (1) $\mathcal{R}_{\rm EM}\le 0.033$ bounds coherent near-horizon X-ray reflection scaled to $GM/c^3$, not phase-incoherent coronal reprocessing; (2) short bursts ($\tau_{\rm dec}\lesssim 10\;\mathrm{s}$) have `<4%` cooling completeness in 16-s `RXTE` data, making $R_{95}\le 0.040\;\mathrm{day}^{-1}$ specific to $\tau_{\rm dec}=25\;\mathrm{s}$ profiles; and (3) `Gaia DR4` proper-motion lensing has `0.0%` efficiency at $|M|=10^2\,M_\odot$, with `56%` of the $10^5\,M_\odot$ volume contributed by the sharp LMC (`0.281 mas/yr`, `9.3x` sharper than the Bulge). Together, these calibrated nulls leave classical horizons intact across electromagnetic, thermonuclear, and signed-lensing domains.
+
+![NICER + RXTE hard-surface thermonuclear ignition sweep across 7.46 Ms of 12 BHXRBs: (a) per-target GTI exposure, (b) real NS burst (Aql X-1) vs. vetoed BHXRB soft and particle flares, (c) forensic spectral-energy plane separating 3/3 NS controls from 0/5 BHXRB spikes, and (d) transplant-calibrated 95% CL burst-rate bounds reaching R_95 <= 0.040 day^-1 vs. the 1.0–5.9 day^-1 NS control band.](findings/assets/xray-reverberation-em-echoes-ignition-gaia-dr4-signed-deflection/rxte_nicer_surface_ignition_bound.webp)
+
+![Gaia DR4 signed 2D astrometric deflection field across 370.67M stars (1,070.7 deg^2): (a) radial E-mode vs. 90-degree curl B-mode PDF across 17.9M pixels (+E/-E = 0.983, E/B = 1.008), (b) signed Helmholtz moving-lens E vs. B PDF and candidate vetting funnel (2,885 -> 161 -> 0), (c) symmetric +M vs. -M synthetic injection response with 0.00% B-mode false positives, and (d) 4/4 parallax-gated globular cluster controls within |Z_E_lens| < 1.4 sigma.](findings/assets/xray-reverberation-em-echoes-ignition-gaia-dr4-signed-deflection/gaia_dr4_signed_deflection_eb_modes.webp)
+
+![Calibrated Gaia DR4 95% CL local number-density n_95(|M|) and dark-matter fraction f_DM,95(|M|) upper bounds for positive-mass IMBHs (+M, solid blue) vs. negative-mass repulsive wormholes (-M, dashed red), symmetric within +/-3% and reaching f_DM <= 0.209 (+M) / <= 0.202 (-M) at |M| = 10^5 M_sun, with field-by-field effective volume decomposition inset.](findings/assets/xray-reverberation-em-echoes-ignition-gaia-dr4-signed-deflection/imbh_and_negmass_density_bounds.webp)

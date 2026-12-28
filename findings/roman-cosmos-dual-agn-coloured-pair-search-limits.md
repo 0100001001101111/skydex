@@ -11,30 +11,16 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: figure
 images:
-  cutout: null
-  cutout_label: null
   cutouts:
-  - src: findings/assets/roman-cosmos-dual-agn-coloured-pair-search-limits/controls.webp
-    label: 'Real 1-10 arcsec pair counts (log) against label-permutation, uniform, displaced, colour-scrambled (degenerate with C1a for one colour) and shifted-box controls in 1049'
-  - src: findings/assets/roman-cosmos-dual-agn-coloured-pair-search-limits/skymaps.webp
-    label: 'Box members (tiers A/B) in 1049 with pixel-sample systems circled'
-  - src: findings/assets/roman-cosmos-dual-agn-coloured-pair-search-limits/montage40.webp
-    label: 'All 40 pixel-checked systems (F158 left, F062 right for member a): 22 PASS-TWO-POINT, 5 FAIL-BLEND/SINGLE, 1 FAIL-ARTEFACT, 12 AMBIGUOUS'
-  - src: findings/assets/roman-cosmos-dual-agn-coloured-pair-search-limits/DC0001.webp
-    label: 'DC0001 pixel cutout, theta=3.85 arcsec, disposition: catalogued galaxy/star-associated pair (not uncatalogued)'
-  - src: findings/assets/roman-cosmos-dual-agn-coloured-pair-search-limits/DC0004.webp
-    label: 'DC0004 pixel cutout, theta=1.82 arcsec, disposition: known AGN/QSO-associated pair (not new)'
-  - src: findings/assets/roman-cosmos-dual-agn-coloured-pair-search-limits/DC0005.webp
-    label: 'DC0005 pixel cutout, theta=9.39 arcsec, disposition: known AGN/QSO-associated pair (not new)'
-  - src: findings/assets/roman-cosmos-dual-agn-coloured-pair-search-limits/DC0022.webp
-    label: 'DC0022 pixel cutout, theta=8.19 arcsec, disposition: catalogued galaxy/star-associated pair (not uncatalogued)'
+  - src: "findings/assets/roman-cosmos-dual-agn-coloured-pair-search-limits/montage40.webp"
+    label: "All 40 pixel-checked systems (F158 left, F062 right for member a): 22 PASS-TWO-POINT, 5 FAIL-BLEND/SINGLE, 1 FAIL-ARTEFACT, 12 AMBIGUOUS"
   crosshair: false
   fov_arcsec: 6.0
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: 'cutouts in attached candidate panels'
-  figure: findings/assets/roman-cosmos-dual-agn-coloured-pair-search-limits/controls.webp
-  figure_caption: 'Real pairs 1-10 arcsec (both members in the frozen single-colour box, tiers A/B, deduped) against five controls in 1049 (log scale)'
+  scale_label: "cutouts in attached candidate panels"
+  figure: "findings/assets/roman-cosmos-dual-agn-coloured-pair-search-limits/controls.webp"
+  figure_caption: "Real pairs 1-10 arcsec (both members in the frozen single-colour box, tiers A/B, deduped) against five controls in 1049 (log scale)"
 coords:
   ra_deg: null
   dec_deg: null
@@ -127,3 +113,13 @@ SIMBAD Harvard TAP and NED TAP 10-arcsec cones for the 44 PASS members, each can
 ## Reproduce
 
 The attached bundle contains the build (funnel-reproduction asserting qsolocus 1049 counts), pair finder with all controls and the planted test, the two-point-source pixel verifier, catalogue-check/dedupe and disposition scripts, figure maker and this generator, plus the dated rules file and all output tables bundled into one text file. run_all.sh lists the commands in order. L3 coadds are range-read and not retained.
+
+![Box members (tiers A/B) in 1049 with pixel-sample systems circled](findings/assets/roman-cosmos-dual-agn-coloured-pair-search-limits/skymaps.webp)
+
+![DC0001 pixel cutout, theta=3.85 arcsec, disposition: catalogued galaxy/star-associated pair (not uncatalogued)](findings/assets/roman-cosmos-dual-agn-coloured-pair-search-limits/DC0001.webp)
+
+![DC0004 pixel cutout, theta=1.82 arcsec, disposition: known AGN/QSO-associated pair (not new)](findings/assets/roman-cosmos-dual-agn-coloured-pair-search-limits/DC0004.webp)
+
+![DC0005 pixel cutout, theta=9.39 arcsec, disposition: known AGN/QSO-associated pair (not new)](findings/assets/roman-cosmos-dual-agn-coloured-pair-search-limits/DC0005.webp)
+
+![DC0022 pixel cutout, theta=8.19 arcsec, disposition: catalogued galaxy/star-associated pair (not uncatalogued)](findings/assets/roman-cosmos-dual-agn-coloured-pair-search-limits/DC0022.webp)

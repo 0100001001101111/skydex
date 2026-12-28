@@ -12,9 +12,9 @@ discovered_date: '2026-12-13'
 reported_to: not yet
 viewer: data-plot
 images:
-  cutout: findings/assets/orthogon-w6a-gaia-dr4-asb1-dark-remnants/w6a_dark_remnants_plate.webp
-  cutout_label: 'Three unpublished all-sky Gaia DR4 AstroSpectroSB1 wide eccentric subgiant dark compact-remnant binaries: Galactic footprint vs 5 recovered DR4 BHs, Shahaf AMRF Class-III plane with per-star dust-corrected A_III_obs floors, Period-Eccentricity-Mass plane (1.34-1.85 M_sun), and full-band 0.35-5.0 um unsaturated photospheric SEDs'
   crosshair: false
+  figure: "findings/assets/orthogon-w6a-gaia-dr4-asb1-dark-remnants/w6a_dark_remnants_plate.webp"
+  figure_caption: "Three unpublished all-sky Gaia DR4 AstroSpectroSB1 wide eccentric subgiant dark compact-remnant binaries: Galactic footprint vs 5 recovered DR4 BHs, Shahaf AMRF Class-III plane with per-star dust-corrected A_III_obs floors, Period-Eccentricity-Mass plane (1.34-1.85 M_sun), and full-band 0.35-5.0 um unsaturated photospheric SEDs"
 coords:
   ra_deg: 274.183812
   dec_deg: 17.912729

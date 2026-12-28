@@ -19,29 +19,16 @@ discovered_date: '2026-12-13'
 viewer: data-plot
 images:
   cutouts:
-  - src: findings/assets/euclid-dr1-faint-t-dwarf-candidates/lead.webp
-    label: No. 4 · Euclid DR1 J050617.000-303753.41 · J_E 21.51 · I_E − J_E 4.97, J_E − H_E −0.46 · panels VIS, Y, J (top), H, DES z, DES i (bottom) · N up, E left, 6 arcsec per panel
-  - src: findings/assets/euclid-dr1-faint-t-dwarf-candidates/sheet_01.webp
-    label: Candidates no. 1 to 8 (one per row) (no. 7 is the known brown dwarf CWISEP J151620.00+721747.9) · columns VIS, Y, J, H, DES z, DES i; blank cell = no DES coverage · N up, E left, 6 arcsec per
-      cell
-  - src: findings/assets/euclid-dr1-faint-t-dwarf-candidates/sheet_02.webp
-    label: Candidates no. 9 to 16 (one per row) · columns VIS, Y, J, H, DES z, DES i; blank cell = no DES coverage · N up, E left, 6 arcsec per cell
-  - src: findings/assets/euclid-dr1-faint-t-dwarf-candidates/sheet_03.webp
-    label: Candidates no. 17 to 24 (one per row) · columns VIS, Y, J, H, DES z, DES i; blank cell = no DES coverage · N up, E left, 6 arcsec per cell
-  - src: findings/assets/euclid-dr1-faint-t-dwarf-candidates/sheet_04.webp
-    label: Candidates no. 25 to 32 (one per row) (no. 26 is a known T3 dwarf from arXiv:2611.35138) · columns VIS, Y, J, H, DES z, DES i; blank cell = no DES coverage · N up, E left, 6 arcsec per cell
-  - src: findings/assets/euclid-dr1-faint-t-dwarf-candidates/sheet_05.webp
-    label: Candidates no. 33 to 40 (one per row) · columns VIS, Y, J, H, DES z, DES i; blank cell = no DES coverage · N up, E left, 6 arcsec per cell
-  - src: findings/assets/euclid-dr1-faint-t-dwarf-candidates/sheet_06.webp
-    label: Candidates no. 41 to 48 (one per row) · columns VIS, Y, J, H, DES z, DES i; blank cell = no DES coverage · N up, E left, 6 arcsec per cell
-  - src: findings/assets/euclid-dr1-faint-t-dwarf-candidates/sheet_07.webp
-    label: Candidates no. 49 to 56 (one per row) · columns VIS, Y, J, H, DES z, DES i; blank cell = no DES coverage · N up, E left, 6 arcsec per cell
-  - src: findings/assets/euclid-dr1-faint-t-dwarf-candidates/sheet_08.webp
-    label: Candidates no. 57 to 59 (one per row) · columns VIS, Y, J, H, DES z, DES i; blank cell = no DES coverage · N up, E left, 6 arcsec per cell
-  cutout_label: Euclid DR1 MER mosaics (VIS, NISP Y, J, H) and the DES z and i mosaics resampled to the Euclid tile grid · grey scale inverted · ticks mark the catalogue position
+  - src: "findings/assets/euclid-dr1-faint-t-dwarf-candidates/preview-stamp.webp"
+    label: "First panel: No. 4 · Euclid DR1 J050617.000-303753.41 · J_E 21.51 · I_E − J_E 4.97, J_E − H_E −0.46 · panels VIS, Y, J (top), H, DES z, DES i (bottom) · N up, E left, 6 arcsec per panel"
+    crosshair: false
+  - src: "findings/assets/euclid-dr1-faint-t-dwarf-candidates/sheet_06.webp"
+    label: "Candidates no. 41 to 48 (one per row) · columns VIS, Y, J, H, DES z, DES i; blank cell = no DES coverage · N up, E left, 6 arcsec per cell"
   crosshair: false
   fov_arcsec: 6
-  scale_label: 6 arcsec per cell
+  scale_label: "6 arcsec per cell"
+  figure: "findings/assets/euclid-dr1-faint-t-dwarf-candidates/lead.webp"
+  figure_caption: "No. 4 · Euclid DR1 J050617.000-303753.41 · J_E 21.51 · I_E − J_E 4.97, J_E − H_E −0.46 · panels VIS, Y, J (top), H, DES z, DES i (bottom) · N up, E left, 6 arcsec per panel"
 coords:
   ra_deg: 76.570836
   dec_deg: -30.631504
@@ -1843,3 +1830,17 @@ reported_to: not yet
 
 ## Corrections
 None yet.
+
+![Candidates no. 1 to 8 (one per row) (no. 7 is the known brown dwarf CWISEP J151620.00+721747.9) · columns VIS, Y, J, H, DES z, DES i; blank cell = no DES coverage · N up, E left, 6 arcsec per cell](findings/assets/euclid-dr1-faint-t-dwarf-candidates/sheet_01.webp)
+
+![Candidates no. 9 to 16 (one per row) · columns VIS, Y, J, H, DES z, DES i; blank cell = no DES coverage · N up, E left, 6 arcsec per cell](findings/assets/euclid-dr1-faint-t-dwarf-candidates/sheet_02.webp)
+
+![Candidates no. 17 to 24 (one per row) · columns VIS, Y, J, H, DES z, DES i; blank cell = no DES coverage · N up, E left, 6 arcsec per cell](findings/assets/euclid-dr1-faint-t-dwarf-candidates/sheet_03.webp)
+
+![Candidates no. 25 to 32 (one per row) (no. 26 is a known T3 dwarf from arXiv:2611.35138) · columns VIS, Y, J, H, DES z, DES i; blank cell = no DES coverage · N up, E left, 6 arcsec per cell](findings/assets/euclid-dr1-faint-t-dwarf-candidates/sheet_04.webp)
+
+![Candidates no. 33 to 40 (one per row) · columns VIS, Y, J, H, DES z, DES i; blank cell = no DES coverage · N up, E left, 6 arcsec per cell](findings/assets/euclid-dr1-faint-t-dwarf-candidates/sheet_05.webp)
+
+![Candidates no. 49 to 56 (one per row) · columns VIS, Y, J, H, DES z, DES i; blank cell = no DES coverage · N up, E left, 6 arcsec per cell](findings/assets/euclid-dr1-faint-t-dwarf-candidates/sheet_07.webp)
+
+![Candidates no. 57 to 59 (one per row) · columns VIS, Y, J, H, DES z, DES i; blank cell = no DES coverage · N up, E left, 6 arcsec per cell](findings/assets/euclid-dr1-faint-t-dwarf-candidates/sheet_08.webp)

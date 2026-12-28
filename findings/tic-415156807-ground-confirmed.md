@@ -13,15 +13,13 @@ discoverer: "Sean League, Alexandre Santana"
 discovered_date: "2026-10-27"
 viewer: data-plot
 images:
-  cutout: findings/assets/tic-415156807-ground-confirmed/finder_close.webp
-  cutout_label: "Close finder chart, 8 × 8 arcmin, DSS2 red (N up, E left); TIC 415156807 marked in red, neighbor TIC 415156814 in magenta"
   fov_arcsec: 480
-  survey: auto
+  survey: "auto"
   blink_surveys:
-    - dss2
-    - ps1
+  - "dss2"
+  - "ps1"
   scale_label: "1 arcmin bar"
-  figure: findings/assets/tic-415156807-ground-confirmed/ground_lightcurve.webp
+  figure: "findings/assets/tic-415156807-ground-confirmed/ground_lightcurve.webp"
   figure_caption: "Ground-based differential light curves from Setúbal on 2026 December 3–4: TIC 415156807 (top) fades by about 5%, while TIC 415156814 (bottom) shows no eclipse."
 coords:
   ra_deg: 337.200769
@@ -397,3 +395,5 @@ The weighted fit gives T0 = BJD(TDB) 2458754.405362 ± 0.000359 and P = 8.330366
 
 ## Discussion
 A 1.12% dip at phase 0.5 means a 4.165-day period with alternating depths is not excluded. Gaia DR3 gives RUWE 9.43 and multiple image peaks in 88% of scans, so the eclipsing component inside the aperture is unresolved. The early minimum could be a clock offset, the incomplete post-eclipse baseline, or a real timing change; further resolved minima with a synchronized clock, including at phase 0.5, are the decisive next test.
+
+![Close finder chart, 8 × 8 arcmin, DSS2 red (N up, E left); TIC 415156807 marked in red, neighbor TIC 415156814 in magenta](findings/assets/tic-415156807-ground-confirmed/finder_close.webp)

@@ -20,7 +20,7 @@ uat:
 moving: false
 discoverer: "Wentao Li (@VictorLiwentao)"
 discovered_date: "2026-12-24"
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   survey: auto
@@ -70,7 +70,17 @@ summary_rows:
   - label: independent check
     value: 9 of 9 verdicts agree
     dim: "HARPS and Keck/HIRES velocities"
-viewer_data: {}
+viewer_data:
+  # graph drawn from findings/code/gaia-dr4-substellar-orbits-velocity-test/lead_velocities.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Radial velocity (km/s)"
+    series:
+    - label: "APOGEE visits, KOI-7151"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[2017.3439, -8.83747, 0.109], [2017.4231, -8.65529, 0.108], [2017.4504, -8.66405, 0.103], [2017.4532, -8.58937, 0.112], [2017.456, -8.67762, 0.0811], [2017.5052, -8.57641, 0.124], [2017.5105, -8.72838, 0.104], [2017.5132, -8.65027, 0.0888], [2017.694, -8.51787, 0.101], [2018.1876, -8.64191, 0.118], [2018.2477, -8.77511, 0.133], [2018.3162, -9.13003, 0.116], [2018.3242, -9.13872, 0.104], [2018.3269, -9.11674, 0.109], [2018.3897, -9.36544, 0.121], [2018.4689, -9.52863, 0.0889], [2018.7285, -9.81203, 0.0937], [2019.2142, -9.61057, 0.0963]]
 reproduce:
   command: python3 findings/code/gaia-dr4-substellar-orbits-velocity-test/velocity_test.py
   files:

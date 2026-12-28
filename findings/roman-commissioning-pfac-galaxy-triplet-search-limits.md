@@ -11,17 +11,17 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
   cutouts:
-  - src: findings/assets/roman-commissioning-pfac-galaxy-triplet-search-limits/montage40.webp
-    label: 'L3 F158 (left) and F106 (right) stamps for the pixel-checked primary triples ranked by maximum pairwise separation (red crosses = catalogue positions, sid labels); cross-cell members are quant-checked in their own cell'
-  - src: findings/assets/roman-commissioning-pfac-galaxy-triplet-search-limits/zoom_edge.webp
-    label: 'Own-cell 71px zoom stamps for members outside the capped panel or in another cell (red cross = catalogue position, quoted offset in px): centred galaxies confirm the panel-truncated members, except the offset-fail members in the AMBIGUOUS triples'
+  - src: "findings/assets/roman-commissioning-pfac-galaxy-triplet-search-limits/preview-stamp.webp"
+    label: "First panel: L3 F158 (left) and F106 (right) stamps for the pixel-checked primary triples ranked by maximum pairwise separation (red crosses = catalogue positions, sid labels); cross-cell members are quant-checked in their own cell"
+    crosshair: false
+  - src: "findings/assets/roman-commissioning-pfac-galaxy-triplet-search-limits/zoom_edge.webp"
+    label: "Own-cell 71px zoom stamps for members outside the capped panel or in another cell (red cross = catalogue position, quoted offset in px): centred galaxies confirm the panel-truncated members, except the offset-fail members in the AMBIGUOUS triples"
   crosshair: false
   fov_arcsec: 30
-  scale_label: 'Montage panels are per-triple F158/F106 stamps of varying half-width (see attached verdicts)'
-  figure: findings/assets/roman-commissioning-pfac-galaxy-triplet-search-limits/fig_real_vs_C1.webp
-  figure_caption: 'Real triplet counts (blue) versus randomised-z control means (orange) by maximum-separation bin, P21 tier, dz range<=2Ut: the randomised-z control (same positions, permuted photo-z) matches the real counts.'
+  scale_label: "Montage panels are per-triple F158/F106 stamps of varying half-width (see attached verdicts)"
+  figure: "findings/assets/roman-commissioning-pfac-galaxy-triplet-search-limits/fig_real_vs_C1.webp"
+  figure_caption: "Real triplet counts (blue) versus randomised-z control means (orange) by maximum-separation bin, P21 tier, dz range<=2Ut: the randomised-z control (same positions, permuted photo-z) matches the real counts."
 coords:
   ra_deg: null
   dec_deg: null
@@ -140,3 +140,5 @@ SIMBAD matched 5 of 73 unique checked members; known-group-suspect triples: [3, 
 ## Reproduce
 
 The attached bundle contains the frozen rules, verification, triplet-counting/control, pixel, summary, catalogue-check, figure and draft scripts, plus reduced tables (grid counts real and vs controls, per-triple and per-member pixel verdicts with catalogue checks, summary, verification, SIMBAD log). Full triangle lists are not bundled; run_all.sh rebuilds them, starting from the wave-3 photo-z table verified read-only in step 01. L3 coadd images are not bundled; the pixel scripts range-read only the needed sky cells and delete them after rendering stamps.
+
+![L3 F158 (left) and F106 (right) stamps for the pixel-checked primary triples ranked by maximum pairwise separation (red crosses = catalogue positions, sid labels); cross-cell members are quant-checked in their own cell](findings/assets/roman-commissioning-pfac-galaxy-triplet-search-limits/montage40.webp)

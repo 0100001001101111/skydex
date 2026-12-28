@@ -11,20 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-edfs-pfac-radio-counterpart-census-limits/fig_sep_hist.png
-    label: 'Radio sources by separation to the nearest deduplicated Roman source (bins 0-1,1-2,2-3,3-5,5-10,10-20 arcsec), real positions against the mean of eight +-30/60 arcsec shifted controls. Left: PFAC 1084 VLASS (129 sources; excess only in the first bin). Right: EDFS 1062 RACS-low (92 sources; small first-bin excess, no excess at the frozen 5 arcsec radius).'
-  - src: findings/assets/roman-edfs-pfac-radio-counterpart-census-limits/fig_frac_mag.png
-    label: 'Roman-start radio-matched fraction of deduplicated F158 sources by F158 magnitude bin, real (primary radius: VLASS 2 arcsec in 1084, RACS 5 arcsec in 1062) against the shifted-control mean fraction. The excess is confined to bright bins (F158<25 in both fields); faint bins are consistent with chance.'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-edfs-pfac-radio-counterpart-census-limits/fig_sep_hist.png"
+  figure_caption: "Radio sources by separation to the nearest deduplicated Roman source (bins 0-1,1-2,2-3,3-5,5-10,10-20 arcsec), real positions against the mean of eight +-30/60 arcsec shifted controls. Left: PFAC 1084 VLASS (129 sources; excess only in the first bin). Right: EDFS 1062 RACS-low (92 sources; small first-bin excess, no excess at the frozen 5 arcsec radius)."
 coords:
   ra_deg: null
   dec_deg: null
@@ -144,3 +137,5 @@ High for the PFAC <=1 arcsec VLASS excess (80 vs a shifted range of 21-31, repea
 ## Reproduce
 
 The attached code bundle contains the dated frozen rules (with dated amendments), the canary drivers, the radio cone/grid fetchers, the clean-list and footprint builder, the Roman extraction, the matcher with shifted controls on both starts, the bright-match classifier, the pixel-stamp driver, this summary/entry builder, run_all.sh and the staging script. Output tables for every number in this entry are concatenated in the attached tables.txt; bulky per-source Roman row files are rebuilt by the scripts. Query log: every external query with UTC date, host, canary outcome and row count is in the work logs (00/00b/01/01b/05), with failures recorded as not checked rather than empty.
+
+![Roman-start radio-matched fraction of deduplicated F158 sources by F158 magnitude bin, real (primary radius: VLASS 2 arcsec in 1084, RACS 5 arcsec in 1062) against the shifted-control mean fraction. The excess is confined to bright bins (F158<25 in both fields); faint bins are consistent with chance.](findings/assets/roman-edfs-pfac-radio-counterpart-census-limits/fig_frac_mag.png)

@@ -10,17 +10,14 @@ batch_count: 2
 moving: false
 discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-13"
-viewer: figure
+viewer: data-plot
 images:
+  cutouts:
+  - src: "findings/assets/roman-gaia-dr4-exoplanet-companion-imaging/preview-stamp.webp"
+    label: "First panel: North-up, East-left Roman WFI direct-imaging and empirical single-star PSF-subtraction gallery (Raw asinh, PSF residual, Azimuthal-MAD S/N map) for: (top) newly resolved faint companion candidate around nearby M-dwarf Gaia-ASOI-03106 (d = 63.1 pc, F146 2/2 exposures, PASS_CLEAN, rho = 2.234 arcsec, Delta F146 = 5.16 mag, S/N = 10.5); (middle) 5-filter neighbor at rho = 2.415 arcsec plus crowded Bulge neighbors around Gaia-ASOI-00486 (F184, d = 166 pc); and (bottom) Gaia-ASOI-02869 demonstrating empirical PSF-subtraction suppression (< 5 sigma) of an L4 diffraction-spike knot at rho = 1.23 arcsec."
+    crosshair: false
   figure: "findings/assets/roman-gaia-dr4-exoplanet-companion-imaging/fig1_contrast_curves.webp"
   figure_caption: "Left: Empirical 5-sigma (50%-completeness) synthetic-injection contrast curves (Delta mag vs separation 0.15-3.0 arcsec) measured on unsaturated Gaia DR4 single stars (RUWE < 1.1) across Roman WFI F146, F213, F184, and F158, with Gaia's 0.7-2.0 arcsec blend window shaded and our pixel-confirmed newly resolved Gaia-ASOI companion candidates and blind WDS Kepler recoveries overlaid. Right: Blind positive-control validation on 15 known Gaia DR4 close visual binaries on the same Roman detectors showing 15/15 (100%) blind recovery with median separation error |Delta rho| = 0.047 arcsec (0.43 px)."
-  cutouts:
-    - src: "findings/assets/roman-gaia-dr4-exoplanet-companion-imaging/fig2_new_asoi_companions.webp"
-      label: "North-up, East-left Roman WFI direct-imaging and empirical single-star PSF-subtraction gallery (Raw asinh, PSF residual, Azimuthal-MAD S/N map) for: (top) newly resolved faint companion candidate around nearby M-dwarf Gaia-ASOI-03106 (d = 63.1 pc, F146 2/2 exposures, PASS_CLEAN, rho = 2.234 arcsec, Delta F146 = 5.16 mag, S/N = 10.5); (middle) 5-filter neighbor at rho = 2.415 arcsec plus crowded Bulge neighbors around Gaia-ASOI-00486 (F184, d = 166 pc); and (bottom) Gaia-ASOI-02869 demonstrating empirical PSF-subtraction suppression (< 5 sigma) of an L4 diffraction-spike knot at rho = 1.23 arcsec."
-    - src: "findings/assets/roman-gaia-dr4-exoplanet-companion-imaging/fig3_wds_blind_recoveries_and_controls.webp"
-      label: "Top row: Blind Roman F146 PSF-subtraction recoveries of four known WDS visual companions around Kepler-324/KOI-1831 (WDS 19059+4939 AB & AD at 1.97 and 2.77 arcsec), Kepler-228 (WDS 19451+4813 at 2.80 arcsec), and Kepler-118 (WDS 19569+4125 AB at 1.91 arcsec), all PASS_CLEAN. Bottom row: Negative and rejection controls showing Gaia-ASOI-00044 (wfi04 single-exposure 0.85 arcsec artifact absent on wfi08, rejected by P2), Gaia-ASOI-06703 (6-fold hexagonal diffraction spikes rejected by C3), and a clean F213 single-star residual (Gaia-ASOI-01963, 0 peaks >= 5.5 sigma)."
-    - src: "findings/assets/roman-gaia-dr4-exoplanet-companion-imaging/fig4_sample_overview.webp"
-      label: "Left: Filter coverage of all 158 verified on-detector Gaia DR4 exoplanet and substellar companion candidates across 15 Roman commissioning programs (4,089 imaging exposures). Right: Gaia G magnitude versus distance (d = 1000 / parallax) distinguishing 69 newly reported Gaia DR4 candidates from 89 known exoplanet hosts and highlighting the two pixel-confirmed newly resolved companion-bearing Gaia-ASOI systems."
 coords:
   ra_deg: 296.234062
   dec_deg: 41.811238
@@ -85,6 +82,30 @@ reproduce:
     - "findings/code/roman-gaia-dr4-exoplanet-companion-imaging/archive_vetting_top9.csv"
     - "findings/code/roman-gaia-dr4-exoplanet-companion-imaging/wds_asu_check.csv"
     - "findings/code/roman-gaia-dr4-exoplanet-companion-imaging/crossval_58_top3.csv"
+viewer_data:
+  # graph drawn from findings/code/roman-gaia-dr4-exoplanet-companion-imaging/contrast_curves_5sig.csv
+  plot:
+    mode: "scatter"
+    x_label: "Distance from the star (arcsec)"
+    y_label: "Faintest companion found (mag below star)"
+    invert_y: true
+    series:
+    - label: "F146"
+      color: "#1d4ed8"
+      style: "line"
+      points: [[0.25, 2.65], [0.35, 3.81], [0.5, 5.09], [0.75, 6.69], [1.0, 7.06], [1.5, 7.76], [2.0, 7.86], [3.0, 7.69]]
+    - label: "F213"
+      color: "#c83232"
+      style: "line"
+      points: [[0.35, 1.21], [0.5, 3.17], [0.75, 6.0], [1.0, 6.7], [1.5, 7.36], [2.0, 7.83], [3.0, 8.36]]
+    - label: "F184"
+      color: "#d97706"
+      style: "line"
+      points: [[0.5, 1.5], [0.75, 3.1], [1.0, 4.41], [1.5, 5.17], [2.0, 5.17], [3.0, 5.79]]
+    - label: "F158"
+      color: "#047857"
+      style: "line"
+      points: [[1.5, 1.88], [2.0, 2.12], [3.0, 3.17]]
 ---
 
 ## Overview and Scope
@@ -138,3 +159,9 @@ All selection cuts, PSF-subtraction thresholds, synthetic injection grids, posit
 ### Archive Cross-Validation & What Was Not Checked
 - **Checked & verified:** ESA Gaia DR4 (`gaia_source`, `gaia_exoplanet_candidates`, `vari_planetary_transit`, `nss_masses`), Harvard VizieR WDS (`B/wds/wds`, positive control `Albireo WDS 19307+2758` passed), NASA Exoplanet Archive (`pscomppars`), live Skydex index (`0` matches on all `9` vetted systems), and the 58-source archive cross-validator (`crossval_58_top3.csv`, queried `2026-12-13`).
 - **Timeouts / not checked:** CDS Strasbourg TAP mirror (`tapvizier.cds.unistra.fr`) timed out during initial WDS queries and was replaced by the verified Harvard VizieR ASU mirror (`vizier.cfa.harvard.edu`); NASA IRSA TAP (`irsa.ipac.caltech.edu`) timed out on `Gaia-ASOI-00486` and `Gaia-ASOI-02869` (recorded as failed in `crossval_58_top3.csv`); ESA `gaiadr4.nss_two_body_orbit` returned transient HTTP 503 during bulk query, while `gaiadr4.nss_masses` succeeded (`63/158` targets).
+
+![North-up, East-left Roman WFI direct-imaging and empirical single-star PSF-subtraction gallery (Raw asinh, PSF residual, Azimuthal-MAD S/N map) for: (top) newly resolved faint companion candidate around nearby M-dwarf Gaia-ASOI-03106 (d = 63.1 pc, F146 2/2 exposures, PASS_CLEAN, rho = 2.234 arcsec, Delta F146 = 5.16 mag, S/N = 10.5); (middle) 5-filter neighbor at rho = 2.415 arcsec plus crowded Bulge neighbors around Gaia-ASOI-00486 (F184, d = 166 pc); and (bottom) Gaia-ASOI-02869 demonstrating empirical PSF-subtraction suppression (< 5 sigma) of an L4 diffraction-spike knot at rho = 1.23 arcsec.](findings/assets/roman-gaia-dr4-exoplanet-companion-imaging/fig2_new_asoi_companions.webp)
+
+![Top row: Blind Roman F146 PSF-subtraction recoveries of four known WDS visual companions around Kepler-324/KOI-1831 (WDS 19059+4939 AB & AD at 1.97 and 2.77 arcsec), Kepler-228 (WDS 19451+4813 at 2.80 arcsec), and Kepler-118 (WDS 19569+4125 AB at 1.91 arcsec), all PASS_CLEAN. Bottom row: Negative and rejection controls showing Gaia-ASOI-00044 (wfi04 single-exposure 0.85 arcsec artifact absent on wfi08, rejected by P2), Gaia-ASOI-06703 (6-fold hexagonal diffraction spikes rejected by C3), and a clean F213 single-star residual (Gaia-ASOI-01963, 0 peaks >= 5.5 sigma).](findings/assets/roman-gaia-dr4-exoplanet-companion-imaging/fig3_wds_blind_recoveries_and_controls.webp)
+
+![Left: Filter coverage of all 158 verified on-detector Gaia DR4 exoplanet and substellar companion candidates across 15 Roman commissioning programs (4,089 imaging exposures). Right: Gaia G magnitude versus distance (d = 1000 / parallax) distinguishing 69 newly reported Gaia DR4 candidates from 89 known exoplanet hosts and highlighting the two pixel-confirmed newly resolved companion-bearing Gaia-ASOI systems.](findings/assets/roman-gaia-dr4-exoplanet-companion-imaging/fig4_sample_overview.webp)

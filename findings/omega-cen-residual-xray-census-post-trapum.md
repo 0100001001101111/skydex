@@ -18,7 +18,7 @@ images:
   cutout: null
   cutout_label: null
   fov_arcsec: 120
-  survey: auto
+  survey: "dss2"
   blink_surveys: []
   scale_label: null
   figure: null

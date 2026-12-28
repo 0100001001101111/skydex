@@ -11,19 +11,13 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-13"
 viewer: figure
 images:
-  cutout: null
-  cutout_label: null
   cutouts:
-  - src: findings/assets/roman-m13-f213-excess-unknown-objects/fig_locus_controls.webp
-    label: "F106-F158 vs F158-F213 locus (parent subsample) with gate passers by verdict, and real-vs-control counts per radial stratum (log scale)"
-  - src: findings/assets/roman-m13-f213-excess-unknown-objects/fig_radial_rate.webp
-    label: "Gate passers per 10k TierP by radial stratum; zero in the crowded core (r<5 arcmin)"
-  - src: findings/assets/roman-m13-f213-excess-unknown-objects/pixel_montage_v2.webp
+  - src: "findings/assets/roman-m13-f213-excess-unknown-objects/pixel_montage_v2.webp"
     label: "Visit-2 F158 L2 cutouts for the first 12 TierP gate passers by significance; red cross = catalogue position; title gives the Amendment-A3 v2 pixel verdict"
   crosshair: false
   fov_arcsec: 6.1
-  survey: auto
-  figure: findings/assets/roman-m13-f213-excess-unknown-objects/fig_locus_controls.webp
+  survey: "auto"
+  figure: "findings/assets/roman-m13-f213-excess-unknown-objects/fig_locus_controls.webp"
   figure_caption: "Locus and gate passers (left); real gate counts against shuffled, shifted and blue-mirror controls per radial stratum (right, log scale)"
 coords:
   ra_deg: null
@@ -182,3 +176,5 @@ Pixel-level injection not run (catalogue level only). TierS rows
 diagnostic only. The 15+ stratum locus rests on 2 bin centres
 (Amendment A2). No F213-detected parent beyond the startable
 date-1 qual sample was searched.
+
+![Gate passers per 10k TierP by radial stratum; zero in the crowded core (r<5 arcmin)](findings/assets/roman-m13-f213-excess-unknown-objects/fig_radial_rate.webp)

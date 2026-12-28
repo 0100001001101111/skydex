@@ -24,10 +24,14 @@ identifiers:
 - Gaia DR4 1934360709280006272
 - Gaia DR4 1934360709282087296
 images:
-  cutout: findings/assets/tyc-3223-690-1-quadruple/cutout.webp
-  cutout_label: Pan-STARRS DR1 colour cutout (72 arcsec, north up, east left) showing TYC 3223-690-1 (A) on the left and the 1.36-arcsec pair Ba+Bb 24.8 arcsec west.
-  fov_arcsec: 72.0
-  scale_label: 15 arcsec (about 1,707 au at 113.8 pc)
+  cutouts:
+  - src: "findings/assets/tyc-3223-690-1-quadruple/preview-stamp.webp"
+    label: "DSS2 color, 72 arcsec across (N up, E left, about 1991)"
+    crosshair: false
+  - src: "findings/assets/tyc-3223-690-1-quadruple/cutout.webp"
+    label: "Pan-STARRS DR1 colour cutout (72 arcsec, north up, east left) showing TYC 3223-690-1 (A) on the left and the 1.36-arcsec pair Ba+Bb 24.8 arcsec west."
+  fov_arcsec: 72
+  scale_label: "15 arcsec (about 1,707 au at 113.8 pc)"
 summary_rows:
 - label: Inner orbit (Aa+Ab)
   value: P = 794.24 d · e = 0.321 · a0 = 5.596 mas · K1 = 9.99 km/s

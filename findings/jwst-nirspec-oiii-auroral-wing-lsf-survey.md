@@ -17,18 +17,10 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/jwst-nirspec-oiii-auroral-wing-lsf-survey/figure.webp
+  figure: "findings/assets/jwst-nirspec-oiii-auroral-wing-lsf-survey/figure.webp"
   figure_caption: "Forensic case study of RXC J2248-ID (z=6.105) across PID 9223 (40.7 ks) and PID 2478 (1.5 ks): global p10 LSF produces a spurious +4.77s/+2.10s [O III] 4363 wing excess (center) that collapses completely to null under local H-gamma LSF self-calibration (right, f_LSF=1.20-1.22)."
   crosshair: false
   scale_label: "JWST NIRSpec [O III] 4363/5007 LSF self-calibration forensics, population bounds, and BLR AGN outliers"
-  cutout_label: "RXC J2248-ID LSF forensics, z=2.9-9.1 population bounds, and exploratory BLR AGN spectra"
-  cutouts:
-    - src: findings/assets/jwst-nirspec-oiii-auroral-wing-lsf-survey/figure.webp
-      label: "RXC J2248-ID two-program LSF forensic collapse (PID 9223 & PID 2478)"
-    - src: findings/assets/jwst-nirspec-oiii-auroral-wing-lsf-survey/population_bounds.webp
-      label: "Stacked NLR wings, global vs. H-gamma-calibrated Delta R, and individual 95% upper bounds"
-    - src: findings/assets/jwst-nirspec-oiii-auroral-wing-lsf-survey/blr_agn_candidates.webp
-      label: "Two unreplicated exploratory BLR AGN / LRD candidates (DeepDive-51909 & fresco-275627)"
 coords: null
 identifiers:
   - "RXC J2248-ID"
@@ -114,3 +106,7 @@ For the `85` well-conditioned NLR galaxies (`R_core = 0.01965 +/- 0.00044`, `T_e
 ## Discussion
 
 Differential NIRSpec MSA line-ratio studies comparing `4363 A` and `5007 A` must anchor the blue-end LSF locally on `H-gamma` to avoid false `+4 sigma` wing artifacts from shutter-illumination dispersion. Heavy blank-window null tails (`p99 Delta chi2 = 92.1`) further show that single-pixel LOO jackknifes and multi-exposure checks are mandatory. High-resolution (`G235H`/`G395H`) repeat spectroscopy of `DeepDive-51909` and `fresco-275627` is needed to distinguish ultra-dense inner-NLR gas (`n_e ~ 10^6-10^7 cm^-3`) from residual non-Gaussian BLR `H-gamma` or optical `Fe II` blending.
+
+![Stacked NLR wings, global vs. H-gamma-calibrated Delta R, and individual 95% upper bounds](findings/assets/jwst-nirspec-oiii-auroral-wing-lsf-survey/population_bounds.webp)
+
+![Two unreplicated exploratory BLR AGN / LRD candidates (DeepDive-51909 & fresco-275627)](findings/assets/jwst-nirspec-oiii-auroral-wing-lsf-survey/blr_agn_candidates.webp)

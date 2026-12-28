@@ -11,22 +11,16 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-12"
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
   cutouts:
-  - src: findings/assets/roman-commissioning-known-cluster-tangential-shear-measurement/pooled_profiles.png
-    label: "Pooled tangential profile (red), 45-degree control e_x (blue) and azimuth-scramble control mean (grey), next to catalogue-level planted-signal recovery"
-  - src: findings/assets/roman-commissioning-known-cluster-tangential-shear-measurement/per_cluster_profiles.png
-    label: "Per-cluster tangential (red) and 45-degree (blue) profiles in 30-60, 60-120, 120-240, 240-480 and 480-900 arcsec bins"
-  - src: findings/assets/roman-commissioning-known-cluster-tangential-shear-measurement/pixel_montage.png
+  - src: "findings/assets/roman-commissioning-known-cluster-tangential-shear-measurement/pixel_montage.png"
     label: "L3 F158 stamp spot-checks of 12 pooled source galaxies (catalogue PA vs stamp-moment PA in titles)"
   crosshair: false
   fov_arcsec: 360
-  survey: auto
+  survey: "auto"
   blink_surveys: []
-  scale_label: 360 arcsec across
-  figure: null
-  figure_caption: null
+  scale_label: "360 arcsec across"
+  figure: "findings/assets/roman-commissioning-known-cluster-tangential-shear-measurement/pooled_profiles.png"
+  figure_caption: "Pooled tangential profile (red), 45-degree control e_x (blue) and azimuth-scramble control mean (grey), next to catalogue-level planted-signal recovery"
 coords:
   ra_deg: 52.46083
   dec_deg: -52.58000
@@ -113,3 +107,5 @@ The 45-degree rotated component e_x uses identical sources and bins and should v
 - Pooled clusters span z about 0.06-1.4 with unknown source redshifts; pooling in angular bins mixes physical scales. Per-cluster profiles are the primary deliverable for any follow-up with redshifts.
 - Latent-image test: not applicable (shapes pooled over many exposures and visits; no single-date source is claimed).
 - Not checked: pixel-level shape re-measurement, PSF spatial variation within a detector beyond the median vector, blending beyond the neighbour-distance cut, and any external shear catalogue comparison.
+
+![Per-cluster tangential (red) and 45-degree (blue) profiles in 30-60, 60-120, 120-240, 240-480 and 480-900 arcsec bins](findings/assets/roman-commissioning-known-cluster-tangential-shear-measurement/per_cluster_profiles.png)

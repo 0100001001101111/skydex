@@ -12,18 +12,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-12'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-wfi-persistence-decay-law/persistence_law.png
-    label: 'Left: median lag-1 latent flux (ap02 equivalent, nJy) versus predecessor AB, saturated and unsaturated. Centre: median latent flux by lag for saturated AB 16-18 predecessors in programs 1084 (297 s) and 1049 (60 s). Right: per-detector median lag-1 fraction for saturated AB 16-18, with the 1.2e-4 reference line; detector blocks are confounded with date/filter (see text).'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-wfi-persistence-decay-law/persistence_law.png"
+  figure_caption: "Left: median lag-1 latent flux (ap02 equivalent, nJy) versus predecessor AB, saturated and unsaturated. Centre: median latent flux by lag for saturated AB 16-18 predecessors in programs 1084 (297 s) and 1049 (60 s). Right: per-detector median lag-1 fraction for saturated AB 16-18, with the 1.2e-4 reference line; detector blocks are confounded with date/filter (see text)."
 coords:
   ra_deg: null
   dec_deg: null

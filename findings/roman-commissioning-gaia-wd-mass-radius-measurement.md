@@ -11,18 +11,13 @@ discoverer: '@pmcao, Anna Cao, Alex Cao'
 discovered_date: '2026-12-13'
 viewer: data-plot
 images:
-  cutout: null
-  cutout_label: null
-  cutouts:
-  - src: findings/assets/roman-commissioning-gaia-wd-mass-radius-measurement/mass_radius.png
-    label: 'Left: photometric F158 radius versus implied mass from inverting the stated zero-temperature relation, with the relation curve. Points lie on the curve by construction (the mass is obtained by inverting the radius through it); there is no independent mass in these tables, so no independent mass-radius fit is claimed. Right: log10(R_F158/R_G) versus BP-RP blackbody temperature; the dashed line is the headline-primary median (-0.11 dex), grey line is zero. The same-sign offset in every object is the colour-model systematic discussed in the text.'
   crosshair: false
   fov_arcsec: null
-  survey: auto
+  survey: "auto"
   blink_surveys: []
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/roman-commissioning-gaia-wd-mass-radius-measurement/mass_radius.png"
+  figure_caption: "Left: photometric F158 radius versus implied mass from inverting the stated zero-temperature relation, with the relation curve. Points lie on the curve by construction (the mass is obtained by inverting the radius through it); there is no independent mass in these tables, so no independent mass-radius fit is claimed. Right: log10(R_F158/R_G) versus BP-RP blackbody temperature; the dashed line is the headline-primary median (-0.11 dex), grey line is zero. The same-sign offset in every object is the colour-model systematic discussed in the text."
 coords:
   ra_deg: null
   dec_deg: null

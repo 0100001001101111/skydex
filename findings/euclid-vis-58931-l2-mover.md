@@ -20,16 +20,14 @@ identifiers:
 reproduce:
   repo: "https://github.com/Belzedar94/euclid-vis-58931-l2-mover"
 images:
-  figure: findings/assets/euclid-vis-58931-l2-mover/euclid_58931_vis_long_cutouts.webp
+  cutouts:
+  - src: "findings/assets/euclid-vis-58931-l2-mover/preview-stamp.webp"
+    label: "First panel: Six independent 560.5s Euclid VIS cutouts showing the 1.85″ moving trail dead-center (S/N 8.6-11.8)"
+    crosshair: false
+  figure: "findings/assets/euclid-vis-58931-l2-mover/euclid_58931_vis_long_cutouts.webp"
   crosshair: false
   fov_arcsec: 5.3
   scale_label: "ESA Euclid VIS 560.5s long-exposure cutouts (0.10 arcsec/px, 1.85 arcsec motion trail)"
-  cutout_label: "Direct 560.5s Euclid VIS trail cutouts of EUC-VIS-58931 and blind control / injection calibration"
-  cutouts:
-    - src: findings/assets/euclid-vis-58931-l2-mover/euclid_58931_vis_long_cutouts.webp
-      label: "Six independent 560.5s Euclid VIS cutouts showing the 1.85″ moving trail dead-center (S/N 8.6-11.8)"
-    - src: findings/assets/euclid-vis-58931-l2-mover/euclid_58931_controls_calibration.webp
-      label: "Long-exposure controls: 20/22 on-trail >=5σ vs 0/176 static/reverse/cross-track nulls; 511/531 blind injections vs 0/531 blanks"
 summary_rows:
   - label: l2 orbit
     value: "a ~ 5.68 AU · e 0.174 · Δ ~ 4.80 AU · RMS 0.041″"
@@ -71,3 +69,5 @@ Because the object moves across **`1.85"`** (`~18.5` VIS pixels) during each `56
 
 - **GitHub Verification Repo (`v1.0.0`, full orbit fit + 382-row control table):** https://github.com/Belzedar94/euclid-vis-58931-l2-mover
 - **Zenodo Permanent Archive (DOI):** https://doi.org/10.5281/zenodo.25184018
+
+![Long-exposure controls: 20/22 on-trail >=5σ vs 0/176 static/reverse/cross-track nulls; 511/531 blind injections vs 0/531 blanks](findings/assets/euclid-vis-58931-l2-mover/euclid_58931_controls_calibration.webp)

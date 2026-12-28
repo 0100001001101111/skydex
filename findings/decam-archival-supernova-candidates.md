@@ -17,7 +17,7 @@ uat:
 moving: false
 discoverer: "Derek Gathright (@derek), with Claude (Anthropic)"
 discovered_date: "2026-12-23"
-viewer: figure
+viewer: data-plot
 
 images:
   figure: findings/assets/decam-archival-supernova-candidates/wall_of_100.webp
@@ -92,7 +92,29 @@ summary_rows:
     value: "5 lean type Ia, 2 lean type II"
     dim: "from brightness curves only; 3 more are maybes, 13 of the 24 with a distance can't be told"
 
-viewer_data: {}
+viewer_data:
+  # graph drawn from findings/code/decam-archival-supernova-candidates/photometry.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Date (MJD)"
+    y_label: "Flux (nanomaggies)"
+    series:
+    - label: "i band"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[56924.354, 3.713, 0.083], [56930.344, 5.904, 0.099], [56964.356, 10.403, 0.13], [56967.484, 10.752, 0.457], [56982.306, 9.037, 0.141], [56990.416, 8.759, 0.349], [57003.266, 6.674, 0.111], [57045.244, 4.159, 0.182]]
+    - label: "r band"
+      color: "#c83232"
+      style: "points"
+      points: [[56904.407, 0.073, 0.106], [56920.391, 3.027, 0.205], [56924.357, 4.634, 0.069], [56930.342, 7.181, 0.079], [56943.555, 11.003, 0.4], [57000.401, 6.621, 0.292], [57006.256, 5.807, 0.083]]
+    - label: "g band"
+      color: "#d97706"
+      style: "points"
+      points: [[56906.398, -0.086, 0.092], [56924.356, 5.687, 0.063], [56930.341, 8.207, 0.072], [56991.295, 4.069, 0.32], [56992.281, 4.457, 0.076], [57008.235, 3.043, 0.063]]
+    - label: "z band"
+      color: "#047857"
+      style: "points"
+      points: [[56915.372, 0.283, 0.49], [56915.379, 0.694, 0.292], [57002.203, 7.596, 0.205], [57003.265, 7.287, 0.182], [57005.195, 7.014, 0.201]]
 
 reproduce:
   command: "python3 findings/code/decam-archival-supernova-candidates/analyze.py"

@@ -11,11 +11,8 @@ discoverer: "@pmcao, Anna Cao, Alex Cao"
 discovered_date: "2026-12-12"
 viewer: figure
 images:
-  figure: findings/assets/roman-lmc-completeness-vs-crowding-limits/fig_summary.webp
+  figure: "findings/assets/roman-lmc-completeness-vs-crowding-limits/fig_summary.webp"
   figure_caption: "Left: d0 cut-source density map (10 arcsec cells). Centre: pixel-injection recovery (SNR>=5, frozen PSF fit on L2 subset) vs true magnitude per N30 quintile (Q3/Q4 cells have <=10 positions per magnitude and are shown with their binomial errors). Right: catalogue-level recovery (SNR>=10 plus sharpness, reliable bins only) per quintile."
-  cutouts:
-  - src: findings/assets/roman-lmc-completeness-vs-crowding-limits/fig_flux_nn.webp
-    label: "Secondary diagnostic (Amendment A4): flux-consistent pixel recovery (SNR>=5 and 0.5<=fitted/true<=2) vs magnitude for Q0-Q2 (left), and fitted/true flux median with 16-84 percentile range vs magnitude (right, symlog scale)."
 coords:
   ra_deg: null
   dec_deg: null
@@ -78,3 +75,5 @@ Latent-image (persistence) applicability: not applicable. No faint source is cla
 ## Reproduce
 
 The attached code bundle contains the dated frozen rules (with Amendments A1-A3), the crowding-metric builder, the catalogue-level injection script, the per-detector L2 pixel-injection script (L2/L4 files downloaded one detector at a time and deleted after use), the pixel analysis (cut-equivalent quintiles per Amendment A3) and the table/figure script, plus the concatenated output tables. run_all.sh lists the commands in order; every step is single-threaded under nice/ionice. The metric and catalogue injections read the cached LMC reference catalogues built by the earlier LMC work from the public bucket; if absent they must be rebuilt first.
+
+![Secondary diagnostic (Amendment A4): flux-consistent pixel recovery (SNR>=5 and 0.5<=fitted/true<=2) vs magnitude for Q0-Q2 (left), and fitted/true flux median with 16-84 percentile range vs magnitude (right, symlog scale).](findings/assets/roman-lmc-completeness-vs-crowding-limits/fig_flux_nn.webp)

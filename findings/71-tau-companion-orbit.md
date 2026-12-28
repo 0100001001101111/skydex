@@ -12,7 +12,7 @@ uat:
 moving: false
 discoverer: Haden Wasserbaech (@spartanhaden)
 discovered_date: '2026-12-24'
-viewer: figure
+viewer: data-plot
 images:
   cutout: null
   fov_arcsec: 60
@@ -102,6 +102,21 @@ known_check:
   - Simon & Ayres 2000 and Mathur's note, read in full
   result: 'Known before: see found_by. Two Skydex entries by V. Mathur (hyades-retained-black-holes-gaia-dr4-test and first-census-black-hole-binaries-within-490-light-years) list this star as an open case because of the 1965 orbit; his later Zenodo note closed it. Rowan et al. 2026 (PASP 138, 024203) proposed 71 Tau for interferometry. The catalogues above list only the 1965 orbit, and Gaia DR4 lists none. We found no published full orbit from modern data. Not checked: SIMBAD (offline), and the full text of Abt 1965, Abt & Levy 1974, Peterson et al. 1981, Radick et al. 1982 and Stern et al. 1994. That Abt & Levy no longer counted 71 Tau as a spectroscopic binary is quoted from Simon & Ayres; their abstract says that no convincing case of a companion heavier than its star was left.'
 reported_to: not yet
+viewer_data:
+  # graph drawn from findings/code/71-tau-companion-orbit/velocities.csv
+  plot:
+    mode: "timeseries"
+    x_label: "Year"
+    y_label: "Radial velocity (km/s)"
+    series:
+    - label: "Gaia DR4"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[2014.6877, 51.807], [2015.2341, 46.378], [2015.5347, 47.483], [2015.5349, 49.213], [2015.5587, 47.918], [2015.7797, 48.523], [2015.7799, 48.471], [2015.7804, 49.536], [2015.7806, 50.437], [2015.7811, 48.051], [2015.7813, 45.985], [2015.7819, 45.947], [2015.7874, 49.022], [2015.7881, 46.283], [2015.7886, 47.947], [2015.7888, 48.444], [2015.7893, 47.435], [2015.79, 48.548], [2016.0365, 48.301], [2016.0367, 47.698], [2016.0709, 48.576], [2016.6957, 46.662], [2017.0578, 48.164], [2017.113, 47.008], [2017.1942, 45.031], [2017.1944, 45.236], [2017.5805, 44.542], [2017.7242, 46.537], [2018.2217, 45.859], [2018.6085, 44.529], [2018.6872, 42.427], [2018.6874, 42.631], [2018.7516, 43.086], [2019.1103, 43.154], [2019.1924, 44.981], [2019.705, 42.793], [2019.7601, 45.184]]
+    - label: "TRES (Torres+ 2026)"
+      color: "#c83232"
+      style: "points"
+      points: [[2013.0804, 44.56], [2013.1461, 46.67], [2013.1573, 45.94], [2013.1816, 45.05], [2013.2255, 49.55], [2013.242, 45.38], [2013.2556, 47.44], [2013.2912, 47.98], [2013.7274, 47.47], [2017.9846, 37.62], [2018.0829, 42.21], [2018.1567, 39.3], [2018.255, 39.5], [2024.0155, 35.54], [2024.0458, 31.9], [2024.0733, 31.22], [2024.1196, 35.19]]
 ---
 
 ## Plain-language summary

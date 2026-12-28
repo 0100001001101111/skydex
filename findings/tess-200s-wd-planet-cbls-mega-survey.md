@@ -17,18 +17,13 @@ discoverer: "Brian Jordan (@bcjordan)"
 discovered_date: "2026-12-22"
 viewer: figure
 images:
-  figure: findings/assets/tess-200s-wd-planet-cbls-mega-survey/wd_planet_occurrence_and_completeness.webp
+  cutouts:
+  - src: "findings/assets/tess-200s-wd-planet-cbls-mega-survey/flagship_discoveries_dashboard.webp"
+    label: "Six Tier-1 vetted compact-binary discoveries: 11x11 WCS difference images and phase-folded TESS 200s profiles"
+  figure: "findings/assets/tess-200s-wd-planet-cbls-mega-survey/wd_planet_occurrence_and_completeness.webp"
   figure_caption: "All-sky TESS 200s FFI white dwarf sample (231,719 WDs), completeness, 95% CL giant-planet limits, and 4-stage vetting funnel"
   crosshair: false
-  cutout_label: "All-sky TESS 200s WD sample, completeness, 95% CL giant-planet limits, and vetting funnel"
   scale_label: "231,719 WDs · 35,562.5 WD-yr · S56-S110 200s FFI cubes"
-  cutouts:
-    - src: findings/assets/tess-200s-wd-planet-cbls-mega-survey/wd_planet_occurrence_and_completeness.webp
-      label: "All-sky WD sample (231,719 WDs), completeness map, 95% CL planet limits, and vetting funnel"
-    - src: findings/assets/tess-200s-wd-planet-cbls-mega-survey/flagship_discoveries_dashboard.webp
-      label: "Six Tier-1 vetted compact-binary discoveries: 11x11 WCS difference images and phase-folded TESS 200s profiles"
-    - src: findings/assets/tess-200s-wd-planet-cbls-mega-survey/phase1_cbls_gate_proof.webp
-      label: "Validation gate proof: blind WD 1856+534 b recovery, eclipsing controls, injection recovery, and GPU scaling"
 coords: null
 summary_rows:
   - label: All-sky footprint
@@ -120,3 +115,5 @@ Six compact-binary candidates passed every multi-sector forensic test (0.66–4.
 ## Discussion
 
 Twenty-nine finalists were rejected—28 automated kills (18 off-target blends at 8–143 arcsec including ~13.15 d Earthshine troughs, 8 same-CCD artifacts, and 6 already-published systems) plus post-audit demotion of TIC 47354042 (M_G = -0.69 SPB pulsator, 9.96 sigma sky contamination), while TIC 124573902 was promoted via ZTF and DESI confirmation. Eleven targets remain caveated in Tier-2 (attached CSV), notably isolated hot subdwarf TIC 189585273 (G = 13.23), which shows a -61.7% three-cadence Sector 110 dip at BTJD 4360.2713 (plus a -18.1% single-cadence dip 1.366 d earlier) but occurred in a single sector with two of three same-CCD controls showing concurrent 24.7 sigma and 16.0 sigma excursions, requiring momentum-dump and multi-epoch follow-up. Time-series spectroscopy of the southern Tier-1 eclipsers (TIC 124573902, TIC 144370604, TIC 72177745) and high-cadence photometry of crowded Tier-2 white dwarfs (TIC 420581415, TIC 1716834705) are the decisive next tests.
+
+![Validation gate proof: blind WD 1856+534 b recovery, eclipsing controls, injection recovery, and GPU scaling](findings/assets/tess-200s-wd-planet-cbls-mega-survey/phase1_cbls_gate_proof.webp)

@@ -5140,6 +5140,10 @@
       "at": "2026-12-12T15:43:27Z",
       "sha": "de1b826"
     },
+    "hd-168769-pass-corrected-for-companion": {
+      "at": "2026-12-28T05:53:14Z",
+      "sha": "55e080c"
+    },
     "hd-17230-b": {
       "at": "2026-12-12T04:27:19Z",
       "sha": "e38c03d"
@@ -22390,7 +22394,9 @@
     "4613": "/decam-archive-32-tnos-landi",
     "4614": "/ogiebo-survey-giant-planets#followup-masses-half-a-step-too-low-few-hidden-stars",
     "4615": "/ogiebo-survey-giant-planets#followup-masses-half-a-step-too-low-few-hidden-stars",
-    "4616": "/tic-149600955-01#followup-gaia-does-see-the-dip-on-this-star"
+    "4616": "/tic-149600955-01#followup-gaia-does-see-the-dip-on-this-star",
+    "4617": "/saturn-irregular-moon-candidate-2019-2023",
+    "4618": "/hd-168769-pass-corrected-for-companion"
   },
   "verifications": {
     "jws059": [

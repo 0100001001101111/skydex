@@ -15166,6 +15166,10 @@
       "at": "2026-12-22T17:26:37Z",
       "sha": "28acb3f"
     },
+    "jwst-brown-dwarf-phosphine-census/ulas-j1316-exomol-test": {
+      "at": "2026-12-28T14:11:56Z",
+      "sha": "e993216"
+    },
     "kepler-603-hidden-giant/sap-timing": {
       "at": "2026-12-13T21:06:13Z",
       "sha": "53e36be"
@@ -17881,6 +17885,9 @@
     "jupiter-itf-2011-2026/as09c2b-cfht-decam": [
       "findings/followups/jupiter-itf-2011-2026/assets/as09c2b-cfht-decam/case-k.png",
       "findings/followups/jupiter-itf-2011-2026/assets/as09c2b-cfht-decam/cfht.webp"
+    ],
+    "jwst-brown-dwarf-phosphine-census/ulas-j1316-exomol-test": [
+      "findings/followups/jwst-brown-dwarf-phosphine-census/assets/ulas-j1316-exomol-test/figure.webp"
     ],
     "kepler-603-hidden-giant/sap-timing": [
       "findings/followups/kepler-603-hidden-giant/assets/sap-timing/timing.png"
@@ -23031,7 +23038,8 @@
     "4759": "/decam-archive-32-tnos-landi",
     "4760": "/tic-93546001-eclipse-source#followup-two-near-twins-and-a-third-star",
     "4761": "/tic-230133616-planet-search-eclipsing-binary-candidate#followup-third-star",
-    "4762": "/tic-24185359-triple"
+    "4762": "/tic-24185359-triple",
+    "4763": "/jwst-brown-dwarf-phosphine-census#followup-ulas-j1316-exomol-test"
   },
   "verifications": {
     "jws059": [

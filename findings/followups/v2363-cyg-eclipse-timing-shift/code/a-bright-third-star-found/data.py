@@ -13,7 +13,7 @@ def passes():
         o.append((2010+(np.sum(w*t[ok])/w.sum()+float(r['obs_time_bary_corr']))/86400e9/365.25,m,max(w.sum()**-.5,sc),np.arctan2(np.sin(p).mean(),np.cos(p).mean()),float(r['parallax_factor_al']),float(r['g_mag'])))
     a=np.array(sorted(o)).T;return dict(t=a[0]-2017.5,y=a[1],s=a[2],psi=a[3],f=a[4],g=a[5])
 g=passes();tg=(g['t']+7.5)*365.25+2455197.5-2457000  # BTJD
-rv=pd.read_csv('rv.csv');rv=rv[rv.rv_validity_flag&rv.radial_velocity.notna()]
+rv=pd.read_csv('rv.csv');rv['obs_time_rv']-=1802.5;rv=rv[rv.rv_validity_flag&rv.radial_velocity.notna()]
 oc=pd.read_csv('oc_fitset.csv')
 p=pd.read_csv('ep/2133175393951494272.csv');tp=p.mjd.values-56999.5   # BTJD
 fl=p.g_flux.values.astype(float);j=np.array([abs(tp-x).argmin() for x in tg]);dt=abs(tp[j]-tg);good=(dt<.02)&np.isfinite(fl[j])&(fl[j]>0);g={k:v[good] for k,v in g.items()};tg=tg[good];g['F']=fl[j][good]/np.nanmedian(fl)

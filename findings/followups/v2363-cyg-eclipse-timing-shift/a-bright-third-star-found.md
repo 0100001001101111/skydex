@@ -157,3 +157,7 @@ A joint fit says the same. One orbit can follow both the clock and the Gaia path
 - **Watch the clock.** If the third star is behind the recent turnaround, the delay should keep changing smoothly through the closest approach.
 - **Measure the sharp lines again.** The third star should move opposite to the pair. A few precise speeds per year would weigh both.
 - **Gaia DR5** should show the years after January 2020, when the two probably came closer.
+
+## Correction
+
+December 28, 2026. The Gaia speeds in the joint orbit fit had wrong dates (1802.5 days too late). We fixed this and ran the fit again. The speeds now fit better, and all statements above stay the same: the loss is still 56, and the Gaia noise still goes up from 0.07 to 0.11 mas. The other results do not use these dates.

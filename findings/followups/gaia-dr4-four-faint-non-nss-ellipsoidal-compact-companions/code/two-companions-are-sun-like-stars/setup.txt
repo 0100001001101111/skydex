@@ -1,0 +1,4 @@
+4059904358752983296 P 15.6196, faintest time near giant-in-front 895.644, speeds say -0.006 of an orbit apart (error 0.014); double wave 100 mmag, visits 48
+4067241124914043008 P 9.7928, faintest time near giant-in-front 908.463, speeds say +0.002 of an orbit apart (error 0.024); double wave 68 mmag, visits 71
+4172758850638309504 P 20.2607, faintest time near giant-in-front 907.661, speeds say +0.021 of an orbit apart (error 0.015); double wave 73 mmag, visits 69
+4062725701241034624 P 8.6611, faintest time near giant-in-front 892.441, speeds say +0.002 of an orbit apart (error 0.014); double wave 81 mmag, visits 74

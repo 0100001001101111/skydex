@@ -1,0 +1,6 @@
+4067241124914043008 planted compact shift 1 chi2 compact 989.3, star 989.5, star better by -0.2
+4067241124914043008 planted compact shift 2 chi2 compact 972.6, star 969.1, star better by 3.6
+4067241124914043008 planted ms shift 1 chi2 compact 1025.1, star 745.7, star better by 279.4
+4172758850638309504 planted compact shift 1 chi2 compact 1171.5, star 1169.9, star better by 1.5
+4172758850638309504 planted compact shift 2 chi2 compact 1167.1, star 1166.6, star better by 0.5
+4172758850638309504 planted ms shift 1 chi2 compact 1196.9, star 1089.4, star better by 107.5

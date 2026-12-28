@@ -1,0 +1,20 @@
+4274 2MASS K ['14.026', '0.057', '14.886', 'AAA'] absolute K 5.53
+   dust in K 0.00: star 0.52 suns -> companion 1.51
+   dust in K 0.18: star 0.54 suns -> companion 1.53
+   dust in K 0.27: star 0.55 suns -> companion 1.55
+   one pass left out: companion 1.58 to 1.71
+   star 0.55: planted companion 1.20 gives 1.20 (1.11 to 1.32); as heavy as measured (1.54) in 0.3%
+   star 0.55: planted companion 1.35 gives 1.35 (1.25 to 1.49); as heavy as measured (1.54) in 8.3%
+   star 0.64: planted companion 1.20 gives 1.20 (1.11 to 1.32); as heavy as measured (1.63) in 0.0%
+   star 0.64: planted companion 1.35 gives 1.35 (1.26 to 1.48); as heavy as measured (1.63) in 2.3%
+   absolute G 7.48 | mass function of the light: measured 0.84 | best for two equal normal stars 0.065 (total 0.64), one normal star 0.020 (0.36), white dwarf of 1.38 plus a small star 0.72 (0.24)
+   white dwarf plus red dwarf that fit within the light: [(0.2, 1.58), (0.3, 1.6), (0.4, 1.97)]
+3123 2MASS K ['14.517', '0.090', '14.948', 'AAA'] absolute K 3.64
+   dust in K 0.00: star 0.91 suns -> companion 1.91
+   one pass left out: companion 1.78 to 2.14
+   star 0.86: planted companion 1.20 gives 1.24 (1.06 to 1.46); as heavy as measured (1.86) in 1.0%
+   star 0.86: planted companion 1.35 gives 1.38 (1.20 to 1.63); as heavy as measured (1.86) in 3.7%
+   star 0.91: planted companion 1.20 gives 1.24 (1.06 to 1.45); as heavy as measured (1.90) in 1.0%
+   star 0.91: planted companion 1.35 gives 1.38 (1.20 to 1.63); as heavy as measured (1.90) in 3.3%
+   absolute G 5.25 | mass function of the light: measured 0.87 | best for two equal normal stars 0.184 (total 1.00), one normal star 0.051 (0.58), white dwarf of 1.38 plus a small star 0.75 (0.44)
+   white dwarf plus red dwarf that fit within the light: [(0.2, 1.69), (0.3, 1.6), (0.4, 1.55)]

@@ -1,0 +1,5 @@
+4274206214370247936 no correction mass function 0.844 companion 1.636 | Gaia mass table 1.569
+4274206214370247936 Gaia table -0.0428 mass function 0.792 companion 1.571 | Gaia mass table 1.569
+312367065858785024 no correction mass function 1.183 companion 2.259 | Gaia mass table 1.855
+312367065858785024 Gaia table -0.0658 mass function 0.864 companion 1.854 | Gaia mass table 1.855
+312367065858785024 entry -0.0258 mass function 1.041 companion 2.083 | Gaia mass table 1.855

@@ -1,0 +1,12 @@
+4274 passes 78 extra noise 0.000 | no orbit chi2 4167, orbit 51.3 | P 1187 d e 0.529 size 4.136 mas tilt 84.4 parallax 1.9561 correction 0.0428 | mass function 0.839 companion 1.630 (without the correction 1.700)
+   round orbits: best periods [(1187.4, 390), (1260.9, 421), (1118.2, 432), (1338.9, 488), (1421.8, 569)]
+   redrawn passes: P 1187.829 (1157.047 to 1253.725; 95% 1137.629 to 1316.213) e 0.531 (0.502 to 0.566; 95% 0.481 to 0.603) size 4.166 (4.035 to 4.405; 95% 3.929 to 4.655) parallax 2.002 (1.938 to 2.054; 95% 1.870 to 2.121)
+      companion 1.655 (1.540 to 1.799; 95% 1.438 to 1.939) share above 1.38: 100%, above 1.44: 97%
+   other star masses: 0.40: 1.39 0.50: 1.49 0.56: 1.55 0.60: 1.59 0.65: 1.64 0.70: 1.68 0.80: 1.77 0.86: 1.82 0.95: 1.89
+   absolute G without dust correction 8.83
+3123 passes 94 extra noise 0.045 | no orbit chi2 1136, orbit 80.6 | P 1176 d e 0.450 size 1.390 mas tilt 121.4 parallax 0.6018 correction 0.0658 | mass function 0.872 companion 1.865 (without the correction 2.268)
+   round orbits: best periods [(1182.8, 125), (1256.0, 151), (1113.9, 161), (1333.8, 206), (1416.3, 267)]
+   redrawn passes: P 1174.839 (1161.372 to 1190.327; 95% 1146.620 to 1229.783) e 0.471 (0.394 to 0.564; 95% 0.278 to 0.691) size 1.419 (1.338 to 1.550; 95% 1.206 to 1.781) parallax 0.668 (0.613 to 0.729; 95% 0.561 to 0.778)
+      companion 1.963 (1.630 to 2.498; 95% 1.252 to 3.242) share above 1.38: 96%, above 1.44: 93%
+   other star masses: 0.40: 1.43 0.50: 1.53 0.56: 1.59 0.60: 1.63 0.65: 1.68 0.70: 1.72 0.80: 1.81 0.86: 1.86 0.95: 1.94
+   absolute G without dust correction 5.25

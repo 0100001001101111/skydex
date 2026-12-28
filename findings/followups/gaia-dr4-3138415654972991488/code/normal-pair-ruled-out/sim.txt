@@ -1,0 +1,4 @@
+3138 planted beta 1.0 recovered 0.995 +- 0.053 | dark ruled out by >=2.5: 11%, >=5.4: 0.7% | beta<=0.872: 0.0%, beta>=1.02: 35.3%
+3138 planted beta 0.88 recovered 0.877 +- 0.042 | dark ruled out by >=2.5: 89%, >=5.4: 62.0% | beta<=0.872: 42.7%, beta>=1.02: 0.0%
+4798 planted beta 1.0 recovered 1.005 +- 0.066 | dark ruled out by >=2.5: 4%, >=5.4: 0.7% | beta<=0.872: 0.7%, beta>=1.02: 40.0%
+4798 planted beta 0.87 recovered 0.875 +- 0.049 | dark ruled out by >=2.5: 76%, >=5.4: 51.3% | beta<=0.872: 49.3%, beta>=1.02: 0.7%

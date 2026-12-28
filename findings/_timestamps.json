@@ -14994,6 +14994,10 @@
       "at": "2026-12-24T07:45:22Z",
       "sha": "8ac7479"
     },
+    "poss2-plate-dates-and-times/where-the-day-is-lost": {
+      "at": "2026-12-28T02:10:41Z",
+      "sha": "0cc59d8"
+    },
     "psr-j1213-4415-spider-counterpart/tess-swift-heated-companion": {
       "at": "2026-12-24T05:31:14Z",
       "sha": "0904559"
@@ -17398,6 +17402,9 @@
     ],
     "pm-1-23-orbital-period-decrease/velocities-and-joint-model": [
       "findings/followups/pm-1-23-orbital-period-decrease/assets/velocities-and-joint-model/figure.png"
+    ],
+    "poss2-plate-dates-and-times/where-the-day-is-lost": [
+      "findings/followups/poss2-plate-dates-and-times/assets/where-the-day-is-lost/night-tests.webp"
     ],
     "psr-j1213-4415-spider-counterpart/tess-swift-heated-companion": [
       "findings/followups/psr-j1213-4415-spider-counterpart/assets/tess-swift-heated-companion/figure.webp"
@@ -22130,7 +22137,8 @@
     "4561": "/v-sagittae-2083-merger-orbit-test",
     "4562": "/grb-230309a-tess-optical#followup-grb-230309a-flare-templates",
     "4563": "/two-gaia-dr4-sb2-eclipse-confirmations#followup-tic-358108126-orbit-turns-as-einstein-predicts",
-    "4564": "/yz-cep-2015-infrared-brightening"
+    "4564": "/yz-cep-2015-infrared-brightening",
+    "4565": "/poss2-plate-dates-and-times#followup-where-the-day-is-lost"
   },
   "verifications": {
     "jws059": [

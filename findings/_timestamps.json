@@ -1624,6 +1624,10 @@
       "at": "2026-12-18T14:39:32Z",
       "sha": "fb745fd"
     },
+    "eclipse-depths-and-binary-period-changes": {
+      "at": "2026-12-28T00:14:31Z",
+      "sha": "f02534a"
+    },
     "edf-n-38": {
       "at": "2026-12-13T00:11:55Z",
       "sha": "d994c1e"
@@ -22002,7 +22006,8 @@
     "4541": "/ninety-seven-technology-searches",
     "4542": "/tic-181958251-eclipsing-binary#followup-blended-visits-spoil-gaia-orbit",
     "4543": "/flares-in-galaxy-centers-2014-2020",
-    "4544": "/gas-without-stars-fast-list-60-dwarf-galaxies"
+    "4544": "/gas-without-stars-fast-list-60-dwarf-galaxies",
+    "4545": "/eclipse-depths-and-binary-period-changes"
   },
   "verifications": {
     "jws059": [

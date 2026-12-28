@@ -17326,6 +17326,10 @@
       "at": "2026-12-24T23:24:17Z",
       "sha": "da5d511"
     },
+    "ucac4-628-101590/triple-confirmed-and-gaia-sees-the-giant-dim": {
+      "at": "2026-12-28T23:03:23Z",
+      "sha": "6274c79"
+    },
     "uranus-subaru-2008-2024/uranus-period-pair": {
       "at": "2026-12-25T23:41:27Z",
       "sha": "db808dd"
@@ -23692,7 +23696,8 @@
     "4935": "/gaia-dr4-9d-chemodynamical-cluster-traceback",
     "4936": "/tic-330951170-eclipsing-binary",
     "4937": "/gaia-dr4-4384027428613452672-dark-companion",
-    "4938": "/tic-295882857#followup-eclipse-delay-not-measured-yet"
+    "4938": "/tic-295882857#followup-eclipse-delay-not-measured-yet",
+    "4939": "/ucac4-628-101590#followup-triple-confirmed-and-gaia-sees-the-giant-dim"
   },
   "verifications": {
     "jws059": [

@@ -14410,6 +14410,10 @@
       "at": "2026-12-27T14:35:26Z",
       "sha": "ebc7982"
     },
+    "gaia-four-block-periods/period-change-seen-by-tess": {
+      "at": "2026-12-28T05:01:47Z",
+      "sha": "0cf39d0"
+    },
     "gaia-mond-wide-binaries/dr4-200pc-aqual-flame-eccentricity-audit": {
       "at": "2026-12-15T13:35:11Z",
       "sha": "eef6c37"
@@ -17222,6 +17226,9 @@
     ],
     "gaia-four-block-periods/j0630-1808-two-frequencies": [
       "findings/followups/gaia-four-block-periods/assets/j0630-1808-two-frequencies/figure.webp"
+    ],
+    "gaia-four-block-periods/period-change-seen-by-tess": [
+      "findings/followups/gaia-four-block-periods/assets/period-change-seen-by-tess/figure.webp"
     ],
     "gaia-mond-wide-binaries/dr4-200pc-aqual-flame-eccentricity-audit": [
       "findings/followups/gaia-mond-wide-binaries/assets/dr4-200pc-aqual-flame-eccentricity-audit/figure.webp"
@@ -22336,7 +22343,8 @@
     "4606": "/gaia-dr4-4492385055445277312",
     "4607": "/decam-archive-32-tnos-landi",
     "4608": "/coralie-speeds-two-units",
-    "4609": "/multi-mission-archival-space-surveys#followup-ccor-nova-v8056-sgr"
+    "4609": "/multi-mission-archival-space-surveys#followup-ccor-nova-v8056-sgr",
+    "4610": "/gaia-four-block-periods#followup-period-change-seen-by-tess"
   },
   "verifications": {
     "jws059": [

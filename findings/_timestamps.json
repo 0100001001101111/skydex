@@ -5680,6 +5680,10 @@
       "at": "2026-12-25T00:27:12Z",
       "sha": "0d68678"
     },
+    "hst-go17424-jwst-go8258-uv-lyc-candidate-catalog": {
+      "at": "2026-12-28T17:22:17Z",
+      "sha": "7a55744"
+    },
     "hst-go18004-go17730-highz-lyc-leakers-audit": {
       "at": "2026-12-19T20:29:38Z",
       "sha": "758cab0"
@@ -9775,6 +9779,10 @@
     "sparc-efe-covariance-rebinning-halo-benchmark": {
       "at": "2026-12-27T11:17:32Z",
       "sha": "e2222ec"
+    },
+    "spektr-rg-gaia-dr4": {
+      "at": "2026-12-28T17:21:58Z",
+      "sha": "f6abd12"
     },
     "spherex-c-type-asteroid-hydration-band": {
       "at": "2026-12-11T20:58:05Z",
@@ -23291,7 +23299,10 @@
     "4832": "/2016-ys-gaia-precovery",
     "4833": "/tess-variability-catalogue-wrong-stars",
     "4834": "/apophis-2029-tv-satellites",
-    "4835": "/gaia-wobble-matches-spin"
+    "4835": "/gaia-wobble-matches-spin",
+    "4836": "/spektr-rg-gaia-dr4",
+    "4837": "/2m1807-spitzer-null",
+    "4838": "/hst-go17424-jwst-go8258-uv-lyc-candidate-catalog"
   },
   "verifications": {
     "jws059": [

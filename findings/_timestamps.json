@@ -15210,6 +15210,10 @@
       "at": "2026-12-14T20:59:59Z",
       "sha": "9ddd049"
     },
+    "likely-six-solar-mass-black-hole/dark-if-giant-is-normal": {
+      "at": "2026-12-28T14:21:11Z",
+      "sha": "3c0bbef"
+    },
     "likely-six-solar-mass-black-hole/orbit-and-motion-confirmed": {
       "at": "2026-12-28T13:41:07Z",
       "sha": "393a574"
@@ -17913,6 +17917,9 @@
     ],
     "lens-first-silent-lensed-grb-search/full54-allsky-extension": [
       "findings/followups/lens-first-silent-lensed-grb-search/assets/full54-allsky-extension/fig_full54_extension.webp"
+    ],
+    "likely-six-solar-mass-black-hole/dark-if-giant-is-normal": [
+      "findings/followups/likely-six-solar-mass-black-hole/assets/dark-if-giant-is-normal/figure.webp"
     ],
     "lofar-dr3-j0902-4534-orc/live-lotss-flux-morphology-audit": [
       "findings/followups/lofar-dr3-j0902-4534-orc/assets/live-lotss-flux-morphology-audit/figure.webp"
@@ -23054,7 +23061,8 @@
     "4763": "/jwst-brown-dwarf-phosphine-census#followup-ulas-j1316-exomol-test",
     "4764": "/gaia-dr4-5309054365035430784",
     "4765": "/psr-j1221-0633-j2047-1053-companions",
-    "4766": "/gaia-dr4-activity-cycles-after-2020"
+    "4766": "/gaia-dr4-activity-cycles-after-2020",
+    "4767": "/likely-six-solar-mass-black-hole#followup-dark-if-giant-is-normal"
   },
   "verifications": {
     "jws059": [

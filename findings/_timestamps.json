@@ -1612,6 +1612,54 @@
       "at": "2026-12-23T09:18:39Z",
       "sha": "7a35a50"
     },
+    "dso0111-large-scattered-tno-2014-2017": {
+      "at": "2026-12-28T03:15:29Z",
+      "sha": "e59321c"
+    },
+    "dso0113-outer-kuiper-belt-tno-2013-2015": {
+      "at": "2026-12-28T03:15:23Z",
+      "sha": "b24f0c4"
+    },
+    "dso0115-red-stretched-orbit-tno-2013-2015": {
+      "at": "2026-12-28T03:15:16Z",
+      "sha": "3fcfd43"
+    },
+    "dso0118-tilted-large-tno-2013-2017": {
+      "at": "2026-12-28T03:15:50Z",
+      "sha": "77079dd"
+    },
+    "dso0120-large-cold-classical-tno-2011-2017": {
+      "at": "2026-12-28T03:16:42Z",
+      "sha": "ed023c3"
+    },
+    "dso0123-tilted-scattered-tno-2015-2026": {
+      "at": "2026-12-28T03:16:36Z",
+      "sha": "41ce811"
+    },
+    "dso0229-tilted-scattered-tno-2009-2018": {
+      "at": "2026-12-28T03:16:30Z",
+      "sha": "e1d3bd9"
+    },
+    "dso0230-tilted-kuiper-belt-tno-2012-2017": {
+      "at": "2026-12-28T03:16:24Z",
+      "sha": "e0da5f5"
+    },
+    "dso0233-very-steep-kuiper-belt-tno-2017-2021": {
+      "at": "2026-12-28T03:17:14Z",
+      "sha": "6b7b7e5"
+    },
+    "dso0235-polar-orbit-tno-2013-2022": {
+      "at": "2026-12-28T03:17:30Z",
+      "sha": "1fc9e94"
+    },
+    "dso0242-outer-belt-low-tilt-tno-2004-2025": {
+      "at": "2026-12-28T03:17:06Z",
+      "sha": "af69505"
+    },
+    "dso0286-very-distant-tno-2014-2015": {
+      "at": "2026-12-28T03:17:00Z",
+      "sha": "60f4350"
+    },
     "dusty-giants-century-hendrik": {
       "at": "2026-12-27T06:30:15Z",
       "sha": "04bea69"
@@ -22219,7 +22267,19 @@
     "4583": "/jet-galaxies-type-ia-supernovae",
     "4584": "/j1553-0130-desi-candidate-quasar-triplet",
     "4585": "/tic-154424475-eclipses#followup-companion-seen-in-the-spectra",
-    "4586": "/little-red-dots-desi-share"
+    "4586": "/little-red-dots-desi-share",
+    "4587": "/dso0111-large-scattered-tno-2014-2017",
+    "4588": "/dso0113-outer-kuiper-belt-tno-2013-2015",
+    "4589": "/dso0115-red-stretched-orbit-tno-2013-2015",
+    "4590": "/dso0118-tilted-large-tno-2013-2017",
+    "4591": "/dso0120-large-cold-classical-tno-2011-2017",
+    "4592": "/dso0123-tilted-scattered-tno-2015-2026",
+    "4593": "/dso0229-tilted-scattered-tno-2009-2018",
+    "4594": "/dso0230-tilted-kuiper-belt-tno-2012-2017",
+    "4595": "/dso0233-very-steep-kuiper-belt-tno-2017-2021",
+    "4596": "/dso0235-polar-orbit-tno-2013-2022",
+    "4597": "/dso0242-outer-belt-low-tilt-tno-2004-2025",
+    "4598": "/dso0286-very-distant-tno-2014-2015"
   },
   "verifications": {
     "jws059": [

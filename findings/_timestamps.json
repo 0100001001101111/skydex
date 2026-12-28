@@ -4176,6 +4176,10 @@
       "at": "2026-12-28T08:21:29Z",
       "sha": "2fda94f"
     },
+    "gaia-dr4-five-star-groups": {
+      "at": "2026-12-28T13:55:15Z",
+      "sha": "aacdd13"
+    },
     "gaia-dr4-five-uncataloged-dual-quasars": {
       "at": "2026-12-13T10:51:51Z",
       "sha": "88cbd8e"
@@ -7447,6 +7451,10 @@
     "psr-j1213-4415-spider-counterpart": {
       "at": "2026-12-16T02:12:27Z",
       "sha": "ddf121d"
+    },
+    "psr-j1712-1920-companion": {
+      "at": "2026-12-28T13:55:53Z",
+      "sha": "3fd99a2"
     },
     "psr-j1904-0708-black-widow-counterpart": {
       "at": "2026-12-13T10:46:20Z",
@@ -22998,7 +23006,9 @@
     "4753": "/no-clear-laser-line-865698-stars",
     "4754": "/likely-six-solar-mass-black-hole#followup-orbit-and-motion-confirmed",
     "4755": "/gaia-dr4-close-stellar-encounter-update",
-    "4756": "/gaia-dr4-ztf-edge-on-binaries-self-lensing-null"
+    "4756": "/gaia-dr4-ztf-edge-on-binaries-self-lensing-null",
+    "4757": "/psr-j1712-1920-companion",
+    "4758": "/gaia-dr4-five-star-groups"
   },
   "verifications": {
     "jws059": [

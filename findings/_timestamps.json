@@ -22676,7 +22676,8 @@
     "4677": "/dso0238-steep-centaur-2008-2026",
     "4678": "/dso0239-distant-centaur-2025-2026",
     "4680": "/banyal-dr3-tess-predictions-gaia-dr4-blind-test",
-    "4681": "/comet-zanotti-1739-missing-pieces"
+    "4681": "/comet-zanotti-1739-missing-pieces",
+    "4686": "/hd-168769-pass-corrected-for-companion"
   },
   "verifications": {
     "jws059": [

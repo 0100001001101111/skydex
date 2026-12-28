@@ -15066,6 +15066,18 @@
       "at": "2026-12-12T08:15:58Z",
       "sha": "7df81ec"
     },
+    "ogiebo-survey-giant-planets/masses-half-a-step-too-low-few-hidden-stars": {
+      "at": "2026-12-28T05:10:22Z",
+      "sha": "7c79855"
+    },
+    "ogiebo-survey-iv-giant-planets/gaia-spectra-checked-again-and-a-half-step-slip": {
+      "at": "2026-12-28T05:10:22Z",
+      "sha": "7c79855"
+    },
+    "ogiebo-survey-v-giant-planets/gaia-spectra-checked-again-and-a-half-step-slip": {
+      "at": "2026-12-28T05:10:22Z",
+      "sha": "7c79855"
+    },
     "ogle-2016-blg-0357/refit-controls-galactic-odds": {
       "at": "2026-12-24T04:48:44Z",
       "sha": "eed99d2"
@@ -22354,7 +22366,9 @@
     "4609": "/multi-mission-archival-space-surveys#followup-ccor-nova-v8056-sgr",
     "4610": "/gaia-four-block-periods#followup-period-change-seen-by-tess",
     "4611": "/j1506-101-minute-dips",
-    "4612": "/two-70-minute-variables"
+    "4612": "/two-70-minute-variables",
+    "4613": "/decam-archive-32-tnos-landi",
+    "4614": "/ogiebo-survey-giant-planets#followup-masses-half-a-step-too-low-few-hidden-stars"
   },
   "verifications": {
     "jws059": [

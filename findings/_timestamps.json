@@ -14886,6 +14886,10 @@
       "at": "2026-12-26T05:44:28Z",
       "sha": "b4965cb"
     },
+    "hd-37044-16-year-orbit-hierarchical-triple/ultraviolet-light-of-the-hidden-stars": {
+      "at": "2026-12-28T12:04:23Z",
+      "sha": "bb33f61"
+    },
     "hd-40397-530d-rv-planet-candidate/correction-hd-40397-530d-rv-planet-candidate": {
       "at": "2026-12-12T04:08:38Z",
       "sha": "e35432a"
@@ -22873,7 +22877,10 @@
     "4725": "/bd-38-3383-eclipse-timing-triples#followup-gaia-clock-confirms-the-candidate",
     "4726": "/gaia-dr4-blind-stream-search-north",
     "4727": "/saturn-irregular-moon-candidate-2019-2023",
-    "4728": "/cb54-herbig-haro-candidate-j070427-162137"
+    "4728": "/cb54-herbig-haro-candidate-j070427-162137",
+    "4729": "/hd-37044-16-year-orbit-hierarchical-triple#followup-ultraviolet-light-of-the-hidden-stars",
+    "4730": "/k-dwarf-one-off-infrared-burst-2016",
+    "4731": "/infrared-flash-2020-steady-visible-light"
   },
   "verifications": {
     "jws059": [

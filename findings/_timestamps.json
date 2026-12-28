@@ -5576,6 +5576,10 @@
       "at": "2026-12-13T17:22:30Z",
       "sha": "6703dce"
     },
+    "j1553-0130-desi-candidate-quasar-triplet": {
+      "at": "2026-12-28T03:04:52Z",
+      "sha": "45b5a70"
+    },
     "j1559-6326-red": {
       "at": "2026-12-27T05:06:38Z",
       "sha": "fbc36c7"
@@ -22204,7 +22208,8 @@
     "4580": "/infrared-flash-2020-steady-visible-light",
     "4581": "/gaia-dr4-495715027840552192-dark-companion",
     "4582": "/ax0061-six-nights-beyond-neptune",
-    "4583": "/jet-galaxies-type-ia-supernovae"
+    "4583": "/jet-galaxies-type-ia-supernovae",
+    "4584": "/j1553-0130-desi-candidate-quasar-triplet"
   },
   "verifications": {
     "jws059": [

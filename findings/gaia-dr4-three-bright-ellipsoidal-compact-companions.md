@@ -40,11 +40,11 @@ summary_rows:
     value: "Dec -22.5°, G = 12.07, P = 14.9223 d, f(M) = 0.838 M_sun, M2 >= 1.94 M_sun"
     dim: "Clean detached Southern lead; fixes DR3 0.569 d alias; R/RL1 = 0.78, vbroad = 35.2 vs v_sync = 31.2 km/s, BP/RP = 1.14"
   - label: "4298051567869380352 (TIC 69590117)"
-    value: "Dec +8.0°, G = 13.64, P = 15.2058 d, f(M) = 0.637 M_sun, M2 >= 2.27 M_sun*"
-    dim: "dBIC = +49.0, BP/RP = 1.22, G<->T R² = +0.877/+0.888; *caveat: R_FLAME/R_L1 = 0.55 vs A2 = 53.5 ppt (stripped-giant test needed)"
+    value: "Dec +8.0°, G = 13.64, P = 15.2058 d, f(M) = 0.637 M_sun, M2 ~ 1.25-2.34 M_sun*"
+    dim: "dBIC = +49.0, BP/RP = 1.22, G<->T R² = +0.877/+0.888; *tidal amplitude caps M1 <= 0.60-0.80 M_sun (see Corrections)"
   - label: "6026165022757146624 (TIC 191520404)"
-    value: "Dec -34.1°, G = 13.85, P = 14.6014 d, f(M) = 0.356 M_sun, M2 >= 1.73 M_sun*"
-    dim: "Southern 4-sector; 34 RVs (0 SB2), BP/RP = 1.05, G<->T R² = +0.869/+0.898; *caveat: R_FLAME/R_L1 = 0.58 vs A2 = 40.1 ppt"
+    value: "Dec -34.1°, G = 13.85, P = 14.6014 d, f(M) = 0.356 M_sun, M2 ~ 0.98-1.83 M_sun*"
+    dim: "Southern 4-sector; 34 RVs (0 SB2), BP/RP = 1.05; *tidal amplitude caps M1 <= 0.85-1.13 M_sun (see Corrections)"
   - label: "Benchmarks & Leakage"
     value: "0/15 real-impostor FPR (rank 0.960); blind N=44 ROC-AUC = 1.000"
     dim: "All 3 pass strict modeling audit (7/7 perturbations, 2-radius concealment, 0.0 leakage sentinel); 0% Skydex overlap"
@@ -121,4 +121,8 @@ Run `python3 findings/code/gaia-dr4-three-bright-ellipsoidal-compact-companions/
 
 ## Corrections
 
-None yet; initial candidate submission staged on 2026-12-19.
+- **2026-12-29:** Independently verified and incorporated `tidal-signal-needs-lighter-giants` by Cătălin (`@carpati360`):
+  1. **Tighter tidal giant-mass caps on `TIC 69590117` and `TIC 191520404`:** At our nominal `M1_FLAME = 2.02` and `2.07 M_sun` (`fill = 0.55, 0.58`), edge-on Morris & Naftilan ellipsoidal amplitudes cap at only `12.3–15.3 ppt` versus observed Gaia `G` `56.3` and `42.2 ppt`, forcing lighter giants (`M1 <= 0.60–0.80` and `0.85–1.13 M_sun`) and lowering companion mass estimates to `M2 = 1.25–2.34 M_sun` (`TIC 69590117`) and `0.98–1.83 M_sun` (`TIC 191520404`).
+  2. **Omitted eccentricity on flagship `TIC 12189121`:** Raw Gaia DR4 RVs (`N = 16`) and `nss_two_body_orbit` confirm mild eccentricity `e = 0.128 ± 0.039` (`p_F = 0.025`, revising `f(M)` from `0.839` to `0.994 M_sun`, with `M2 ~ 1.72–2.88 M_sun` intact).
+  3. **Luminous A/F companion status:** Normal `1.5–2.0 M_sun` A/F main-sequence companions remain unexcluded across all three systems pending high-resolution blue spectroscopy. We credit `@carpati360`.
+- **2026-12-19:** Initial candidate submission.

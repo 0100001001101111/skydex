@@ -15138,6 +15138,10 @@
       "at": "2026-12-22T05:28:59Z",
       "sha": "f56a9a8"
     },
+    "hd-111406-long-period-binary/companion-is-an-eclipsing-pair": {
+      "at": "2026-12-28T19:52:11Z",
+      "sha": "ffda591"
+    },
     "hd-134407/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -15145,6 +15149,10 @@
     "hd-134407/velocities-disfavour-single-red-dwarf": {
       "at": "2026-12-12T09:15:04Z",
       "sha": "c2761c0"
+    },
+    "hd-162635/orbit-real-period-open": {
+      "at": "2026-12-28T19:52:06Z",
+      "sha": "d00d516"
     },
     "hd-177732/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
@@ -23437,7 +23445,10 @@
     "4873": "/jupiter-seven-temporary-co-orbitals",
     "4874": "/98au-object",
     "4875": "/asteroid-2019-cd2-naked-eye-1957",
-    "4876": "/tic-154266038-probable-triple"
+    "4876": "/tic-154266038-probable-triple",
+    "4877": "/98au-object",
+    "4878": "/hd-111406-long-period-binary#followup-companion-is-an-eclipsing-pair",
+    "4879": "/hd-162635#followup-orbit-real-period-open"
   },
   "verifications": {
     "jws059": [

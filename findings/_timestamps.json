@@ -15982,6 +15982,10 @@
       "at": "2026-12-27T20:15:05Z",
       "sha": "9728c88"
     },
+    "tic-232615051-eclipses/red-dwarf-weighed-without-star-models": {
+      "at": "2026-12-28T03:38:38Z",
+      "sha": "87cc366"
+    },
     "tic-238868282-eclipses/host-weighed-companion-is-normal": {
       "at": "2026-12-25T15:13:21Z",
       "sha": "bca6146"
@@ -22293,7 +22297,8 @@
     "4598": "/dso0286-very-distant-tno-2014-2015",
     "4599": "/glow-before-ordinary-supernovae",
     "4600": "/francis-1",
-    "4601": "/magnetic-white-dwarf-lines-between-exposures#followup-j1637-1905-light-cycle"
+    "4601": "/magnetic-white-dwarf-lines-between-exposures#followup-j1637-1905-light-cycle",
+    "4602": "/tic-232615051-eclipses#followup-red-dwarf-weighed-without-star-models"
   },
   "verifications": {
     "jws059": [

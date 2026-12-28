@@ -24,7 +24,7 @@ coords:
 images:
   cutouts:
   - src: "findings/assets/ztf-archival-plutino-candidate-zls0003/preview-stamp.webp"
-    label: "First panel: zls0003 · The same three spots on the body's night (above) and in another year (below): the dot in the ring is gone, it moved on"
+    label: "zls0003 at the Mayall 4 m telescope, 2010-11-08"
     crosshair: false
   - src: "findings/assets/ztf-archival-plutino-candidate-zls0003/2010_body.webp"
     label: "zls0003 · 2010-11-08 · Mayall 4 m, Kitt Peak · single picture, S/N 15 · not in the report to the MPC"

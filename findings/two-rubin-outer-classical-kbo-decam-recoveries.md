@@ -27,13 +27,13 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/two-rubin-outer-classical-kbo-decam-recoveries/preview-stamp.webp"
-    label: "First panel: 2026 ES128 · Outer Classical (q 43.34 AU) · 2017 g pair & 2018 r"
+    label: "2026 ES128 in DECam g, 2017-03-02, S/N 7.6"
     crosshair: false
   - src: "findings/assets/two-rubin-outer-classical-kbo-decam-recoveries/cutout_2023_fv47.webp"
     label: "2023 FV47 · Cold Outer Classical (q 42.64 AU) · 2017 VR & 2019 VR (13.5σ)"
   crosshair: false
   fov_arcsec: 24.0
-  scale_label: "24″ × 24″ North-up East-left DECam single-epoch stamps vs. off-epoch Legacy Survey DR10"
+  scale_label: "24″ × 24″, north up, east left"
   figure: "findings/assets/two-rubin-outer-classical-kbo-decam-recoveries/diagnostic_orbit_looo.webp"
   figure_caption: "All 108 eight-planet N-body residuals including the 0.72″ W93 outlier (A), 6/6 exact N-body cold-start LOOO holdouts ≤ 1.585σ (B), high-q outer classical belt orbits (C), and blind X05+W84 predictions onto 2023 KMTNet W93 (D)."
 summary_rows:

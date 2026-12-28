@@ -13,13 +13,12 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/webb-three-cluster-fields/preview-stamp.webp"
-    label: "First panel: NIRCam F277W · north up, east left"
+    label: "JWST F277W, 2023-01-11, white bar 0.30 arcsec"
     crosshair: false
   figure: "findings/assets/webb-three-cluster-fields/figure.webp"
   survey: "auto"
   crosshair: false
   fov_arcsec: 1.58
-  scale_label: "0.30″ bar"
   figure_caption: "Each row uses one filter. The MACS J1423 difference uses a separate aperture measurement. The bottom row shows two independent November visits and one January visit."
 coords:
   ra_deg: 64.066185

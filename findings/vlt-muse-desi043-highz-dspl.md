@@ -25,13 +25,12 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/vlt-muse-desi043-highz-dspl/preview-stamp.webp"
-    label: "First panel: Hero plate: DES DR2 RGB + vacuum-calibrated VLT/MUSE dual-plane contours (z_s1 = 3.65519 quad B1-B4, z_s2 = 4.90587 pair A1-A2), Moffat 2.5 EPL critical curves, profiled velocities, and 3-night SNR_emp contact sheet"
+    label: "DESI-043.5347-28.7960 in DES DR2, with images A and B marked"
     crosshair: false
   - src: "findings/assets/vlt-muse-desi043-highz-dspl/forward_2d_psf_desi043.webp"
     label: "2D Moffat (beta = 2.5, 1.235\") joint forward model: A1/A2 fluxes (5,832/1,000 vs 5,855/980), annotated SW residual reduced by 2-knot 2SEP (chi^2 = 23,379.5; 97.8%/93.8% common-knot dominance), and full Plane B residuals"
   figure: "findings/assets/vlt-muse-desi043-highz-dspl/hero_desi043_dspl.webp"
   crosshair: false
-  scale_label: "24\" x 24\" VLT/MUSE + DES DR2 field: B1-B4 quad (z = 3.655), A1-A2 pair (z = 4.906), Moffat 2.5 critical curves & 3-night SNR_emp"
 summary_rows:
   - label: dual source planes
     value: "z_s1 = 3.6552 (Quad) · z_s2 = 4.9059 (Pair)"

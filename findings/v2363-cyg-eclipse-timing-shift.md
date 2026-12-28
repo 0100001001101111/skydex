@@ -26,7 +26,7 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/v2363-cyg-eclipse-timing-shift/preview-stamp.webp"
-    label: "First panel: TESS S14 and S82 pixel test: the eclipse signal is centred on the target within 0.6–1.8″ (blend_pixels)"
+    label: "V2363 Cyg in TESS sector 14, median flux"
     crosshair: false
   figure: "findings/assets/v2363-cyg-eclipse-timing-shift/oc.webp"
   figure_caption: "Eclipse-time residuals (O−C) against the Kepler ephemeris, 2002–2025, with the fitted models; lower panel shows residuals of the two best models"

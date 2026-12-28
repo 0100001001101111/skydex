@@ -20,7 +20,7 @@ coords:
 images:
   cutouts:
   - src: "findings/assets/v627-peg-1905-superoutburst/preview-stamp.webp"
-    label: "First panel: Harvard plates, 1905 Aug 6 (empty), Aug 9, 20, 24, Sep 1 (empty); DASCH DR7 scans, 2′ wide, N up, E left"
+    label: "V627 Peg in outburst, Harvard plate, 9 August 1905, 2 arcmin across"
     crosshair: false
   crosshair: false
   figure: "findings/assets/v627-peg-1905-superoutburst/lightcurve.webp"

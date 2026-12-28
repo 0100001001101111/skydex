@@ -31,7 +31,7 @@ images:
   - src: "findings/assets/tyc-3223-690-1-quadruple/cutout.webp"
     label: "Pan-STARRS DR1 colour cutout (72 arcsec, north up, east left) showing TYC 3223-690-1 (A) on the left and the 1.36-arcsec pair Ba+Bb 24.8 arcsec west."
   fov_arcsec: 72
-  scale_label: "15 arcsec (about 1,707 au at 113.8 pc)"
+  scale_label: "20\" (about 2,276 au)"
 summary_rows:
 - label: Inner orbit (Aa+Ab)
   value: P = 794.24 d · e = 0.321 · a0 = 5.596 mas · K1 = 9.99 km/s

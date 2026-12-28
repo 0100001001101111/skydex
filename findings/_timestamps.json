@@ -12124,6 +12124,10 @@
       "at": "2026-12-26T17:04:02Z",
       "sha": "20521d5"
     },
+    "yz-cep-2015-infrared-brightening": {
+      "at": "2026-12-28T01:51:41Z",
+      "sha": "b8160f6"
+    },
     "ztf-aql-j201029-dwarf-nova-candidate": {
       "at": "2026-12-11T15:56:45Z",
       "sha": "f55c7fa"
@@ -22125,7 +22129,8 @@
     "4560": "/hd-22877-almost-no-hydrogen",
     "4561": "/v-sagittae-2083-merger-orbit-test",
     "4562": "/grb-230309a-tess-optical#followup-grb-230309a-flare-templates",
-    "4563": "/two-gaia-dr4-sb2-eclipse-confirmations#followup-tic-358108126-orbit-turns-as-einstein-predicts"
+    "4563": "/two-gaia-dr4-sb2-eclipse-confirmations#followup-tic-358108126-orbit-turns-as-einstein-predicts",
+    "4564": "/yz-cep-2015-infrared-brightening"
   },
   "verifications": {
     "jws059": [

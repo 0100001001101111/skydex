@@ -10,7 +10,7 @@ hunt: ellipsoidal-compact-companions
 discoverer: "@SinatrasC, with Paradigma Discovery Well"
 discovered_date: "2026-12-19"
 reported_to: "not yet"
-short_description: "First raw-RVS orbits & ZTF/TESS chromatic vetting for 4 faint non-NSS Gaia DR4 vari_compact_companion giants"
+short_description: "Raw Gaia DR4 RVS orbits for 4 faint non-NSS giants: 2 demoted to luminous EBs, 2 open compact-companion leads"
 claim: "A competing-model spectroscopic and multi-survey vetting of faint (G = 13.1-18.5) ellipsoidal candidates absent from Gaia DR4 nss_two_body_orbit—explicitly crediting ESA gaiadr4.vari_compact_companion for the initial photometric-only selection of all four survivors and combining raw Gaia DR4 RvsEpochParametersSingle, Gaia EpochPhotometry (G/BP/RP), ZTF DR24 (g/r/i), and MAST TESS QLP—establishes the first radial-velocity orbits, mass functions, and chromatic gravity-darkening confirmations for four zero-SB2 K-giant compact-companion candidates (0% Skydex overlap) led by Gaia DR4 4059904358752983296 (f(M) = 0.645 M_sun, M2 >= 1.73 M_sun) and Gaia DR4 4067241124914043008 (triple-survey locked within 1.0 deg, M2 >= 1.38 M_sun; noting Roche-lobe-filling contact risk R1/RL1 = 1.01-1.04 on 4172758850638309504), with 0/19 real-impostor FPR and blinded synthetic ROC-AUC = 0.9925."
 coords:
   ra_deg: 262.010927
@@ -43,11 +43,11 @@ summary_rows:
     value: "G = 13.64, P = 15.6217 d, f(M) = 0.645 M_sun, M2 >= 1.73 M_sun"
     dim: "NS/mass-gap lead; R1/R_L1 = 0.96, BP/RP = 1.162, RV blind lock 1.6 deg, TESS S91-92 R^2 = 0.668"
   - label: "4067241124914043008 (TIC 128650927)"
-    value: "G = 14.65, P = 9.7916 d, f(M) = 0.324 M_sun, M2 >= 1.38 M_sun"
-    dim: "Triple-survey (Gaia+ZTF+TESS); R1/R_L1 = 0.88, g/r = 1.167, BP/RP = 1.251, RV/TESS lock 1.0/1.1 deg"
+    value: "[DEMOTED 2026-12-29] Luminous eclipsing binary (P = 9.7916 d)"
+    dim: "RV orbit holds, but blue-enhanced phi=0.0 occultation (+9.25σ Gaia G, +10.58σ ZTF r, +7.78σ TESS) proves sun-like star"
   - label: "4172758850638309504 (TIC 383915570)"
-    value: "G = 14.81, P = 20.2617 d, f(M) = 0.276 M_sun, M2 >= 1.08 M_sun"
-    dim: "Absent from VSX/NSS (in DR4 VCC); Roche-filling caveat R1/R_L1 = 1.01-1.04; g/r = 1.241, BP/RP = 1.245"
+    value: "[DEMOTED 2026-12-29] Luminous eclipsing binary (P = 20.2617 d)"
+    dim: "RV orbit holds, but blue-enhanced phi=0.0 occultation (+7.30σ Gaia G, +3.99σ ZTF g) proves luminous star"
   - label: "4062725701241034624 (TIC 1604343126)"
     value: "G = 13.13, P = 8.6619 d, 27 RVs, M2 >= 1.05 M_sun"
     dim: "Massive-WD/NS lead; R1/R_L1 = 0.86, BP/RP = 1.232, vbroad = 48 vs v_sync = 57 km/s, RV lock 0.3 deg"
@@ -126,4 +126,5 @@ Run `python3 findings/code/gaia-dr4-four-faint-non-nss-ellipsoidal-compact-compa
 
 ## Corrections
 
-None yet; initial candidate submission staged on 2026-12-19.
+- **2026-12-29 (2 of 4 demoted to luminous eclipsing binaries):** Following `two-companions-are-sun-like-stars` by Avi Agola (`@Phytonking`), we independently re-tested all four systems in raw Gaia DR4 `EpochPhotometry`, ZTF DR24 `g`/`r`, and TESS QLP Sectors 91–92 for localized secondary occultations at RV rising zero-crossing (`phi = 0.0`). While all four RV orbits hold, two systems show unmistakable blue-enhanced `phi = 0.0` occultations proving luminous sun-like/F-type companions (~3–6% of `G` light) rather than dark remnants: `Gaia DR4 4067241124914043008` (Gaia G `+82.0 ± 8.9 mmag` `+9.25σ`, BP `+111.3 mmag` `+5.78σ`, ZTF g/r `+117.6/+73.5 mmag` `+5.90/+10.58σ`, TESS S91/92 `+47.5/+66.6 mmag` `+3.54/+7.78σ`) and `Gaia DR4 4172758850638309504` (Gaia G `+49.7 ± 6.8 mmag` `+7.30σ`, ZTF g/r `+61.1/+38.7 mmag` `+3.99/+3.84σ`). Both are demoted from compact-companion candidacy. Lead `Gaia DR4 4059904358752983296` (`f(M) = 0.645 M_sun`; also zero dip across TESS S92 egress) and `Gaia DR4 4062725701241034624` (`M2 >= 1.05 M_sun`) show no secondary eclipse and remain open spectroscopic compact-companion leads. We credit `@Phytonking`.
+- **2026-12-19:** Initial candidate submission.

@@ -16870,6 +16870,10 @@
       "at": "2026-12-12T09:30:16Z",
       "sha": "6d1dbe5"
     },
+    "tyc-3236-180-1-neutron-star-candidate/orbit-confirmed-one-speed-can-settle-it": {
+      "at": "2026-12-28T17:06:26Z",
+      "sha": "e434792"
+    },
     "tyc-3669-1329-1-eccentric-triple-link/one-clock-for-gaia-and-tess": {
       "at": "2026-12-28T11:15:50Z",
       "sha": "96b2312"
@@ -16957,6 +16961,10 @@
     "tyc-8656-1674-1-eclipsing-binary-theia-1934/gaia-dr4-velocities-and-membership": {
       "at": "2026-12-15T03:53:52Z",
       "sha": "d1cbc15"
+    },
+    "tyc-8923-1133-1-neutron-star-candidate/giant-weighed-without-a-distance": {
+      "at": "2026-12-28T17:06:21Z",
+      "sha": "c2d33f5"
     },
     "tyc-901-644-1-dark-companion-uv/joint-mass-light-and-rvs-forecast": {
       "at": "2026-12-21T22:20:54Z",
@@ -23232,7 +23240,9 @@
     "4822": "/sheu26-dual-galaxy-lensed-quasar-time-delays",
     "4823": "/two-rubin-outer-classical-kbo-decam-recoveries",
     "4824": "/jupiter-irregular-moon-candidate-2003-2011",
-    "4825": "/gaia-dr4-3955697590087749504-dark-companion"
+    "4825": "/gaia-dr4-3955697590087749504-dark-companion",
+    "4826": "/tyc-3236-180-1-neutron-star-candidate#followup-orbit-confirmed-one-speed-can-settle-it",
+    "4827": "/tyc-8923-1133-1-neutron-star-candidate#followup-giant-weighed-without-a-distance"
   },
   "verifications": {
     "jws059": [

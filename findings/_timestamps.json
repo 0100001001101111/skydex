@@ -2104,6 +2104,10 @@
       "at": "2026-12-26T08:42:39Z",
       "sha": "4dd7225"
     },
+    "epic-212677089-planet-candidate": {
+      "at": "2026-12-28T18:52:59Z",
+      "sha": "698eaba"
+    },
     "epic-212677128-earth-size-candidate": {
       "at": "2026-12-26T11:35:26Z",
       "sha": "33f4d37"
@@ -6724,6 +6728,10 @@
       "at": "2026-12-25T22:10:32Z",
       "sha": "a04504d"
     },
+    "makemake-mk2-jwst-g395h-spectral-distinction": {
+      "at": "2026-12-28T18:53:16Z",
+      "sha": "9c04cd5"
+    },
     "makemake-mk2-orbit": {
       "at": "2026-12-25T11:42:42Z",
       "sha": "4e3eb1d"
@@ -7619,6 +7627,10 @@
     "qx-cas-eclipses-came-and-went": {
       "at": "2026-12-24T05:47:00Z",
       "sha": "880d65c"
+    },
+    "r1400-s059-confirmation": {
+      "at": "2026-12-28T18:52:12Z",
+      "sha": "66490c3"
     },
     "racs-vlass-j135259-2141-rising-radio-source": {
       "at": "2026-12-18T13:32:37Z",
@@ -23355,7 +23367,10 @@
     "4848": "/poss1-blue-plate-timestamp-audit",
     "4849": "/hidden-white-dwarfs-within-40-parsecs",
     "4850": "/hidden-white-dwarfs-within-40-parsecs",
-    "4851": "/weighing-85-dark-companions"
+    "4851": "/weighing-85-dark-companions",
+    "4852": "/r1400-s059-confirmation",
+    "4853": "/epic-212677089-planet-candidate",
+    "4854": "/makemake-mk2-jwst-g395h-spectral-distinction"
   },
   "verifications": {
     "jws059": [

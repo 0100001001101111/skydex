@@ -13526,6 +13526,10 @@
       "at": "2026-12-22T05:28:23Z",
       "sha": "520bc52"
     },
+    "gaia-dr4-1970157234485553024-lpv-rescue-and-xp-impostors/eclipse-repeats-2020-2025": {
+      "at": "2026-12-28T12:26:19Z",
+      "sha": "8d6620b"
+    },
     "gaia-dr4-1972391373387368064-double-dip/tess-saw-both-dips": {
       "at": "2026-12-27T11:40:31Z",
       "sha": "5ff4c6d"
@@ -17374,6 +17378,9 @@
     ],
     "gaia-dr4-1826385849976147840/independent-orbit-and-light-test": [
       "findings/followups/gaia-dr4-1826385849976147840/assets/independent-orbit-and-light-test/audit.webp"
+    ],
+    "gaia-dr4-1970157234485553024-lpv-rescue-and-xp-impostors/eclipse-repeats-2020-2025": [
+      "findings/followups/gaia-dr4-1970157234485553024-lpv-rescue-and-xp-impostors/assets/eclipse-repeats-2020-2025/figure.webp"
     ],
     "gaia-dr4-2283891946759932032-dark-companion/independent-orbit-refit": [
       "findings/followups/gaia-dr4-2283891946759932032-dark-companion/assets/independent-orbit-refit/refit.webp"
@@ -22891,7 +22898,8 @@
     "4731": "/infrared-flash-2020-steady-visible-light",
     "4732": "/tic-152825734-triple",
     "4733": "/23-star-tables-on-a-wrong-clock",
-    "4734": "/h310801-h360032-subaru-tno"
+    "4734": "/h310801-h360032-subaru-tno",
+    "4735": "/gaia-dr4-1970157234485553024-lpv-rescue-and-xp-impostors#followup-eclipse-repeats-2020-2025"
   },
   "verifications": {
     "jws059": [

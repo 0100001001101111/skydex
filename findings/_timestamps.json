@@ -5224,6 +5224,10 @@
       "at": "2026-12-25T01:09:47Z",
       "sha": "a34f660"
     },
+    "giant-planet-candidates-tic-468905918": {
+      "at": "2026-12-28T22:43:21Z",
+      "sha": "171202b"
+    },
     "gj-1128-gaia-dr4-cold-jupiter": {
       "at": "2026-12-16T12:47:14Z",
       "sha": "66a6ace"
@@ -23650,7 +23654,8 @@
     "4919": "/nu-leo-irregular-eclipse-clock",
     "4920": "/lp-698-18-temperate-planet-candidate",
     "4921": "/tic-190885165-triple",
-    "4922": "/5xmm-j174117-301637-hot-iron-line"
+    "4922": "/5xmm-j174117-301637-hot-iron-line",
+    "4923": "/giant-planet-candidates-tic-468905918"
   },
   "verifications": {
     "jws059": [

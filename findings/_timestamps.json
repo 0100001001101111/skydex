@@ -1624,6 +1624,10 @@
       "at": "2026-12-23T09:18:39Z",
       "sha": "7a35a50"
     },
+    "dso0109-steep-kuiper-belt-tno-2014": {
+      "at": "2026-12-28T08:31:40Z",
+      "sha": "2f05015"
+    },
     "dso0111-large-scattered-tno-2014-2017": {
       "at": "2026-12-28T03:15:29Z",
       "sha": "e59321c"
@@ -1644,9 +1648,17 @@
       "at": "2026-12-28T03:16:42Z",
       "sha": "ed023c3"
     },
+    "dso0121-red-scattered-tno-2014-2019": {
+      "at": "2026-12-28T08:30:47Z",
+      "sha": "7a7bc35"
+    },
     "dso0123-tilted-scattered-tno-2015-2026": {
       "at": "2026-12-28T03:16:36Z",
       "sha": "41ce811"
+    },
+    "dso0201-tilted-kuiper-belt-tno-2020": {
+      "at": "2026-12-28T08:31:49Z",
+      "sha": "209fe83"
     },
     "dso0229-tilted-scattered-tno-2009-2018": {
       "at": "2026-12-28T03:16:30Z",
@@ -1664,6 +1676,18 @@
       "at": "2026-12-28T03:17:30Z",
       "sha": "1fc9e94"
     },
+    "dso0237-neptune-crossing-tno-2012-2025": {
+      "at": "2026-12-28T08:31:59Z",
+      "sha": "81c9f93"
+    },
+    "dso0238-steep-centaur-2008-2026": {
+      "at": "2026-12-28T08:31:30Z",
+      "sha": "9512ed3"
+    },
+    "dso0239-distant-centaur-2025-2026": {
+      "at": "2026-12-28T08:31:21Z",
+      "sha": "6fc10d6"
+    },
     "dso0242-outer-belt-low-tilt-tno-2004-2025": {
       "at": "2026-12-28T03:17:06Z",
       "sha": "af69505"
@@ -1671,6 +1695,34 @@
     "dso0286-very-distant-tno-2014-2015": {
       "at": "2026-12-28T03:17:00Z",
       "sha": "60f4350"
+    },
+    "dso0291-kuiper-belt-tno-2014-2015": {
+      "at": "2026-12-28T08:30:16Z",
+      "sha": "b2b4f40"
+    },
+    "dso0293-kuiper-belt-tno-2014-2015": {
+      "at": "2026-12-28T08:29:55Z",
+      "sha": "80f3003"
+    },
+    "dso0296-kuiper-belt-tno-2014-2015": {
+      "at": "2026-12-28T08:29:46Z",
+      "sha": "f29d6d8"
+    },
+    "dso0298-very-steep-kuiper-belt-tno-2014-2015": {
+      "at": "2026-12-28T08:30:26Z",
+      "sha": "eb248e0"
+    },
+    "dso0302-tilted-kuiper-belt-tno-2014-2015": {
+      "at": "2026-12-28T08:30:57Z",
+      "sha": "f012b45"
+    },
+    "dso0304-flat-kuiper-belt-tno-2014-2015": {
+      "at": "2026-12-28T08:32:10Z",
+      "sha": "c2f08c1"
+    },
+    "dso0305-flat-kuiper-belt-tno-2014-2015": {
+      "at": "2026-12-28T08:29:19Z",
+      "sha": "512b6fd"
     },
     "dusty-giants-century-hendrik": {
       "at": "2026-12-27T06:30:15Z",
@@ -14926,6 +14978,10 @@
       "at": "2026-12-27T23:22:30Z",
       "sha": "a593051"
     },
+    "koi-6017-third-body/third-star-passed-close-in-2013": {
+      "at": "2026-12-28T08:29:36Z",
+      "sha": "fa8ad3d"
+    },
     "lens-first-silent-lensed-grb-search/full54-allsky-extension": {
       "at": "2026-12-14T20:59:59Z",
       "sha": "9ddd049"
@@ -22586,7 +22642,21 @@
     "4659": "/gaia-dr4-xp-lb2844-hot-subdwarf-confirmation",
     "4660": "/euclid-dr1-j042201-274904-cluster-lens",
     "4661": "/gaia-dr4-five-missed-ellipsoidal-dark-companions",
-    "4662": "/gaia-dr4-three-bright-detached-dark-companions"
+    "4662": "/gaia-dr4-three-bright-detached-dark-companions",
+    "4663": "/dso0305-flat-kuiper-belt-tno-2014-2015",
+    "4664": "/dso0293-kuiper-belt-tno-2014-2015",
+    "4665": "/dso0296-kuiper-belt-tno-2014-2015",
+    "4666": "/dso0298-very-steep-kuiper-belt-tno-2014-2015",
+    "4667": "/dso0302-tilted-kuiper-belt-tno-2014-2015",
+    "4668": "/dso0291-kuiper-belt-tno-2014-2015",
+    "4669": "/dso0304-flat-kuiper-belt-tno-2014-2015",
+    "4671": "/dso0121-red-scattered-tno-2014-2019",
+    "4672": "/koi-6017-third-body#followup-third-star-passed-close-in-2013",
+    "4673": "/dso0237-neptune-crossing-tno-2012-2025",
+    "4674": "/dso0201-tilted-kuiper-belt-tno-2020",
+    "4675": "/dso0109-steep-kuiper-belt-tno-2014",
+    "4677": "/dso0238-steep-centaur-2008-2026",
+    "4678": "/dso0239-distant-centaur-2025-2026"
   },
   "verifications": {
     "jws059": [

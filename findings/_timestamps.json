@@ -14898,6 +14898,10 @@
       "at": "2026-12-17T05:42:09Z",
       "sha": "9c0519d"
     },
+    "helium-stars-outside-wolf-rayet-catalog/around-the-strip-few-are-missing": {
+      "at": "2026-12-28T10:08:31Z",
+      "sha": "b86e709"
+    },
     "helium-stars-outside-wolf-rayet-catalog/radio-light-leaves-at-most-12-nebulae": {
       "at": "2026-12-28T07:53:26Z",
       "sha": "0d68da1"
@@ -17636,6 +17640,9 @@
     ],
     "hd-97841-ab-b/preprint-eclipse-timing-refit": [
       "findings/followups/hd-97841-ab-b/assets/preprint-eclipse-timing-refit/figure.webp"
+    ],
+    "helium-stars-outside-wolf-rayet-catalog/around-the-strip-few-are-missing": [
+      "findings/followups/helium-stars-outside-wolf-rayet-catalog/assets/around-the-strip-few-are-missing/map.webp"
     ],
     "helium-stars-outside-wolf-rayet-catalog/radio-light-leaves-at-most-12-nebulae": [
       "findings/followups/helium-stars-outside-wolf-rayet-catalog/assets/radio-light-leaves-at-most-12-nebulae/radio.webp"
@@ -22769,7 +22776,8 @@
     "4703": "/tic-206327745-vanishing-eclipses",
     "4704": "/tic-364590247-true-period",
     "4705": "/hecate-long-galaxies-too-faint",
-    "4706": "/galaxy-center-flare-and-switch-rates"
+    "4706": "/galaxy-center-flare-and-switch-rates",
+    "4707": "/helium-stars-outside-wolf-rayet-catalog"
   },
   "verifications": {
     "jws059": [

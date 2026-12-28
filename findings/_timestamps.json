@@ -10380,6 +10380,10 @@
       "at": "2026-12-11T02:07:53Z",
       "sha": "efd1532"
     },
+    "tic-22131853-triple": {
+      "at": "2026-12-28T12:30:07Z",
+      "sha": "eab911e"
+    },
     "tic-2232963-gaia-dr4-180991433684864000-triple": {
       "at": "2026-12-20T07:19:47Z",
       "sha": "e90562b"
@@ -22899,7 +22903,8 @@
     "4732": "/tic-152825734-triple",
     "4733": "/23-star-tables-on-a-wrong-clock",
     "4734": "/h310801-h360032-subaru-tno",
-    "4735": "/gaia-dr4-1970157234485553024-lpv-rescue-and-xp-impostors#followup-eclipse-repeats-2020-2025"
+    "4735": "/gaia-dr4-1970157234485553024-lpv-rescue-and-xp-impostors#followup-eclipse-repeats-2020-2025",
+    "4736": "/tic-22131853-triple"
   },
   "verifications": {
     "jws059": [

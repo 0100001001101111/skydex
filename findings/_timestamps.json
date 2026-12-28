@@ -15154,6 +15154,10 @@
       "at": "2026-12-26T21:32:37Z",
       "sha": "0dd2c03"
     },
+    "hd-28426-heavy-unseen-companion/giant-weighed-again": {
+      "at": "2026-12-28T18:55:56Z",
+      "sha": "6776a56"
+    },
     "hd-341496-gaia-astrometric-giant-transit/older-eclipses-and-star-sizes": {
       "at": "2026-12-26T05:44:28Z",
       "sha": "b4965cb"
@@ -15217,6 +15221,10 @@
     "hd165353-nearest-neutron-star-candidate/v19-light-limit-machine-checked-exclusions": {
       "at": "2026-12-17T05:42:09Z",
       "sha": "9c0519d"
+    },
+    "hd178774-heavy-possibly-dark-companion/heavy-companion-confirmed-pair-possible": {
+      "at": "2026-12-28T18:55:49Z",
+      "sha": "2379cc6"
     },
     "helium-stars-outside-wolf-rayet-catalog/around-the-strip-few-are-missing": {
       "at": "2026-12-28T10:08:31Z",
@@ -23370,7 +23378,9 @@
     "4851": "/weighing-85-dark-companions",
     "4852": "/r1400-s059-confirmation",
     "4853": "/epic-212677089-planet-candidate",
-    "4854": "/makemake-mk2-jwst-g395h-spectral-distinction"
+    "4854": "/makemake-mk2-jwst-g395h-spectral-distinction",
+    "4855": "/hd-28426-heavy-unseen-companion#followup-giant-weighed-again",
+    "4856": "/hd178774-heavy-possibly-dark-companion#followup-heavy-companion-confirmed-pair-possible"
   },
   "verifications": {
     "jws059": [

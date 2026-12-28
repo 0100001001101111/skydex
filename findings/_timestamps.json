@@ -12180,6 +12180,10 @@
       "at": "2026-12-18T00:35:12Z",
       "sha": "7424fad"
     },
+    "webb-nircam-false-motion": {
+      "at": "2026-12-28T08:54:51Z",
+      "sha": "e300f74"
+    },
     "webb-roman-25-changed-stars-galactic-centre": {
       "at": "2026-12-23T23:44:37Z",
       "sha": "e0365a0"
@@ -14670,9 +14674,17 @@
       "at": "2026-12-21T02:32:32Z",
       "sha": "ea54041"
     },
+    "gct-archive-407-tnos/gct0394-decam-2014-occultation": {
+      "at": "2026-12-28T08:54:51Z",
+      "sha": "e300f74"
+    },
     "gct0010/decam-2014-ps1": {
       "at": "2026-12-16T23:17:48Z",
       "sha": "eb86eda"
+    },
+    "gct0010/gct0010-ztf-2025-2026": {
+      "at": "2026-12-28T08:54:51Z",
+      "sha": "e300f74"
     },
     "gct0098/decam-precovery-2014-2019": {
       "at": "2026-12-11T06:52:31Z",
@@ -17520,9 +17532,19 @@
     "gct-archive-407-tnos/gct0351-rubin-x05-sixth-opposition-recovery": [
       "findings/followups/gct-archive-407-tnos/assets/gct0351-rubin-x05-sixth-opposition-recovery/gct0351_rubin_cutouts.webp"
     ],
+    "gct-archive-407-tnos/gct0394-decam-2014-occultation": [
+      "findings/followups/gct-archive-407-tnos/assets/gct0394-decam-2014-occultation/blink.webp",
+      "findings/followups/gct-archive-407-tnos/assets/gct0394-decam-2014-occultation/orbit.webp",
+      "findings/followups/gct-archive-407-tnos/assets/gct0394-decam-2014-occultation/test.webp"
+    ],
     "gct0010/decam-2014-ps1": [
       "findings/followups/gct0010/assets/decam-2014-ps1/earlier.webp",
       "findings/followups/gct0010/assets/decam-2014-ps1/neighbors.webp"
+    ],
+    "gct0010/gct0010-ztf-2025-2026": [
+      "findings/followups/gct0010/assets/gct0010-ztf-2025-2026/blink.webp",
+      "findings/followups/gct0010/assets/gct0010-ztf-2025-2026/history.webp",
+      "findings/followups/gct0010/assets/gct0010-ztf-2025-2026/test.webp"
     ],
     "gct0098/decam-precovery-2014-2019": [
       "findings/followups/gct0098/assets/decam-precovery-2014-2019/gct0098_precovery.png"
@@ -22681,7 +22703,9 @@
     "4683": "/d17n11-kbo-decam-2017",
     "4684": "/d17n31-kbo-decam-2017",
     "4685": "/d17s13-kbo-decam-2017",
-    "4686": "/hd-168769-pass-corrected-for-companion"
+    "4686": "/hd-168769-pass-corrected-for-companion",
+    "4687": "/webb-nircam-false-motion",
+    "4688": "/dso0004-distant-comet-candidate"
   },
   "verifications": {
     "jws059": [

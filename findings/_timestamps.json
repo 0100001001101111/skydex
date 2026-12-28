@@ -628,6 +628,10 @@
       "at": "2026-12-18T18:09:07Z",
       "sha": "6ec08e4"
     },
+    "banyal-dr3-tess-predictions-gaia-dr4-blind-test": {
+      "at": "2026-12-28T08:38:18Z",
+      "sha": "3aaeeaf"
+    },
     "batse-short-grb-qpo-model-sensitivity-audit": {
       "at": "2026-12-25T11:38:06Z",
       "sha": "cd5a01a"
@@ -22666,7 +22670,8 @@
     "4675": "/dso0109-steep-kuiper-belt-tno-2014",
     "4676": "/dso0186-tilted-kuiper-belt-tno-2017-2019",
     "4677": "/dso0238-steep-centaur-2008-2026",
-    "4678": "/dso0239-distant-centaur-2025-2026"
+    "4678": "/dso0239-distant-centaur-2025-2026",
+    "4680": "/banyal-dr3-tess-predictions-gaia-dr4-blind-test"
   },
   "verifications": {
     "jws059": [

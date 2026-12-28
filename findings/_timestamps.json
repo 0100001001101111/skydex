@@ -13902,6 +13902,10 @@
       "at": "2026-12-25T23:32:10Z",
       "sha": "77945ef"
     },
+    "gaia-dr4-3138415654972991488/normal-pair-ruled-out": {
+      "at": "2026-12-28T20:31:08Z",
+      "sha": "a50da2c"
+    },
     "gaia-dr4-3158024448422975104-k5v-compact-remnant/catalogue-check-and-periastron-uncertainty": {
       "at": "2026-12-20T18:59:12Z",
       "sha": "d84db07"
@@ -14057,6 +14061,10 @@
     "gaia-dr4-472003196296355712-heavy-ns-candidate/raw-apogee-lamost-tess-forensics": {
       "at": "2026-12-19T08:11:10Z",
       "sha": "831f311"
+    },
+    "gaia-dr4-4798783250633738496/companion-may-give-light": {
+      "at": "2026-12-28T20:30:45Z",
+      "sha": "219fbb9"
     },
     "gaia-dr4-4858371279004216192/light-of-the-companion": {
       "at": "2026-12-27T07:01:02Z",
@@ -23498,7 +23506,9 @@
     "4887": "/roman-lmc-short-brightening-event-search#followup-slow-brightenings-host-colours",
     "4888": "/fashi-dr1-dark-galaxy-candidates-dr2-audit#followup-dropped-entries-by-frequency",
     "4889": "/gaia-dr4-rotation-periods-kepler-tess",
-    "4890": "/kim-cluster"
+    "4890": "/kim-cluster",
+    "4891": "/gaia-dr4-4798783250633738496#followup-companion-may-give-light",
+    "4892": "/gaia-dr4-3138415654972991488#followup-normal-pair-ruled-out"
   },
   "verifications": {
     "jws059": [

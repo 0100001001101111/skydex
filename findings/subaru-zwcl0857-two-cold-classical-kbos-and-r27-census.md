@@ -30,7 +30,7 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/subaru-zwcl0857-two-cold-classical-kbos-and-r27-census/preview-stamp.webp"
-    label: "First panel: Subaru J090035+204046 (ZWCL0857A): 4 native 0.2014″/px CR-clipped Method-A2 W-S-I+ epochs (i = 24.52, 24.61, 24.62, 24.60), blank opposite-night DeepRef plus 2007-02 W-S-I+ (o07121) and 2015-12 W-C-RC (o15228) Subaru static controls, 21/21 positive single-frame SNRs with per-frame PS1 ZP5 cirrus dips, and global DE441 exclusions (a<=5 7.35 sigma, Q<=30 4.21 sigma, a<=25 3.86 sigma, r<=29 2.98 sigma)"
+    label: "J090035+204046 in Subaru i, 2009, S/N 15.2"
     crosshair: false
   crosshair: false
   fov_arcsec: 8.3

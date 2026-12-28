@@ -26,7 +26,7 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/subaru-cfhqs0210a-distant-56au-dual-band-tno-and-r27-census/preview-stamp.webp"
-    label: "First panel: Subaru J021049-044534 (CFHQS0210A): 5 native 0.2014″/px epochs (blind 44x W-S-Z+ plus 4x W-S-I+ Method A2), full 31-frame stack, opposite-night static templates and blank Legacy DR10 checks, 31/31 positive single-exposure SNRs with seeing FWHM, and global DE441 exclusion curves (a<=5 490.5 sigma, r<=29 308.3 sigma, Q<=30 374.3 sigma, a<=25 339.5 sigma)"
+    label: "J021049-044534 in Subaru z, 44 exposures stacked, S/N 10.6"
     crosshair: false
   crosshair: false
   fov_arcsec: 8.3

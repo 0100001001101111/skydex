@@ -48,7 +48,7 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/thirteen-archival-cfht-megacam-kbos-scl2241-full-mosaic/preview-stamp.webp"
-    label: "First panel: All 8 core high-confidence KBOs: flagship 6n/7ep CFHT J224139-094838 (SCL08E), 4n/4ep SCL08H, 3n/4ep SCL08F, 2n/3ep SCL08G, and the four 13-17 yr precoveries (2021 RR269, 2021 RT269, 2019 QU110, 2021 RH237) with off-epoch refs and blank Legacy DR10 sky checks"
+    label: "J224139-094838 in CFHT MegaCam g, first night, magnitude 24.86"
     crosshair: false
   crosshair: false
   fov_arcsec: 7.7

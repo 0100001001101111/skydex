@@ -33,11 +33,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/sheu26-dual-galaxy-lensed-quasar-time-delays/preview-stamp.webp"
-    label: "First panel: J0316-4106 Euclid DR1 VIS (0.10 arcsec/px) & HST F160W (0.128 arcsec/px) imaging/residuals, 6-band flux ratios with PSF/loss sensitivity bars, and companion HST cutouts of J0457-7820 and J0719+5255"
+    label: "J0316-4106 in Euclid VIS, with images A, B and C marked"
     crosshair: false
   figure: "findings/assets/sheu26-dual-galaxy-lensed-quasar-time-delays/fig1_j0316_euclid_hst_imaging.webp"
   crosshair: false
-  scale_label: "Euclid DR1 VIS & HST F160W imaging + residuals (p98=14.0/11.7) + 6-band flux ratios for J0316-4106, plus HST cutouts of J0457-7820 and J0719+5255"
 summary_rows:
   - label: j0316-4106 (novel #1)
     value: "dt_CA = -130.6 +/- 6.3 d · A · E1 · [OBJ]"

@@ -15,7 +15,7 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/tess-qlp-single-duo-transit-candidates-hendrik/preview-stamp.webp"
-    label: "First panel: Lead, TIC 60649942: the three transits (QLP black, TESS-SPOC blue, own TESScut green) and difference images"
+    label: "TIC 60649942 in a TESS sector 55 difference image"
     crosshair: false
   figure: "findings/assets/tess-qlp-single-duo-transit-candidates-hendrik/tic-60649942.webp"
   figure_caption: "Lead, TIC 60649942: the three transits (QLP black, TESS-SPOC blue, own TESScut green) and difference images"

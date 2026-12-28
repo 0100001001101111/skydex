@@ -26,7 +26,7 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/subaru-a1689a-ultra-deep-r27-shift-and-stack-tno-census/preview-stamp.webp"
-    label: "First panel: Subaru J131134-011025 (A1689A): 5-epoch Science, opposite-night static Reference, and sky-frame subtracted Difference cutouts (Method A), 22 clean blank-sky single-exposure SNRs, DE441 O-C residuals (18.5 mas) and dual-band/NB711 photometry, and exhaustive global DE441 exclusion profile"
+    label: "J131134-011025 in Subaru i, first epoch, S/N 10.8"
     crosshair: false
   crosshair: false
   fov_arcsec: 8.3

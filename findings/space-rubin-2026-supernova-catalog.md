@@ -22,7 +22,7 @@ viewer: figure
 images:
   cutouts:
   - src: "findings/assets/space-rubin-2026-supernova-catalog/preview-stamp.webp"
-    label: "First panel: One candidate from each of the five telescopes: comparison image, event and difference"
+    label: "JWST F150W, 30 September 2025, with the supernova candidate marked"
     crosshair: false
   - src: "findings/assets/space-rubin-2026-supernova-catalog/rubin_roman_2026_plate.webp"
     label: "All eight Rubin and Roman transients from 2026, with images and measured brightness"
@@ -33,7 +33,6 @@ images:
   figure: "findings/assets/space-rubin-2026-supernova-catalog/hero_supernova_gallery.webp"
   figure_caption: "Comparison, event and difference images for one candidate from each telescope. JWST is shown in two filters."
   crosshair: false
-  scale_label: "Scale bars are 1 or 2 arcsec, as marked"
 coords: null
 identifiers:
   - AT 2026apty

@@ -37,7 +37,7 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/six-bright-dwarf-and-extreme-tnos-decam-cfht/preview-stamp.webp"
-    label: "First panel: 2025 LK15 · Dwarf-planet candidate · 2022 W84 g (SNR 39.7 & 33.5) vs DR10 r"
+    label: "2025 LK15 in DECam g, 2022-06-29, S/N 39.7"
     crosshair: false
   - src: "findings/assets/six-bright-dwarf-and-extreme-tnos-decam-cfht/2024_fx28.webp"
     label: "2024 FX28 · Detached ETNO (a 192.2 AU, q 45.1 AU) · 2018 r & 2021 i vs DR10"
@@ -51,7 +51,7 @@ images:
     label: "2017 FC261 · High-i scattered TNO (i 33.3°) · 2018 r & 2023 r vs DR10"
   crosshair: false
   fov_arcsec: 13.9
-  scale_label: "13.9″ × 13.9″ North-up East-left (Science | DR10 ref)"
+  scale_label: "13.9″ × 13.9″, north up, east left"
   figure: "findings/assets/six-bright-dwarf-and-extreme-tnos-decam-cfht/2025_lk15.webp"
   figure_caption: "2025 LK15 · Dwarf-planet candidate · 2022 W84 g (SNR 39.7 & 33.5) vs DR10 r"
 summary_rows:

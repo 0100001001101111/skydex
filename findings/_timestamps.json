@@ -6488,6 +6488,10 @@
       "at": "2026-12-23T00:41:31Z",
       "sha": "320b0ae"
     },
+    "lotss-j1606-5320-radio-ring": {
+      "at": "2026-12-28T16:29:58Z",
+      "sha": "b316bb5"
+    },
     "lp-368-128-gaia-carmenes-jwst": {
       "at": "2026-12-16T12:47:28Z",
       "sha": "637a345"
@@ -23192,7 +23196,8 @@
     "4794": "/jupiter-irregular-moon-candidate-2003-2011",
     "4795": "/gaia-dr4-nineteen-star-groups",
     "4796": "/gaia-dr4-4059525989337726976-ellipsoidal-wd#followup-the-companion-is-a-normal-star",
-    "4797": "/gaia-dr4-high-mass-function-ellipsoidal-giants#followup-ultraviolet-light-rules-out-one-normal-star"
+    "4797": "/gaia-dr4-high-mass-function-ellipsoidal-giants#followup-ultraviolet-light-rules-out-one-normal-star",
+    "4799": "/lotss-j1606-5320-radio-ring"
   },
   "verifications": {
     "jws059": [

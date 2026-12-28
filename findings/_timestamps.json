@@ -13386,6 +13386,10 @@
       "at": "2026-12-27T08:27:32Z",
       "sha": "70cbda9"
     },
+    "gaia-dr4-2091067362782109440-dark-companion/orbit-holds-two-parallaxes-mixed": {
+      "at": "2026-12-28T06:46:00Z",
+      "sha": "df47a48"
+    },
     "gaia-dr4-2147472313583736704/hidden-ultraviolet-light": {
       "at": "2026-12-27T05:16:31Z",
       "sha": "4fa7449"
@@ -13674,6 +13678,10 @@
       "at": "2026-12-25T22:57:23Z",
       "sha": "44d849d"
     },
+    "gaia-dr4-5657994653655153408-dark-companion/orbit-holds-mass-error-too-small": {
+      "at": "2026-12-28T06:46:00Z",
+      "sha": "df47a48"
+    },
     "gaia-dr4-5750619883999186176/orbit-and-parallax-hold-host-below-main-sequence": {
       "at": "2026-12-18T06:15:29Z",
       "sha": "5facc4c"
@@ -13734,6 +13742,10 @@
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
     },
+    "gaia-dr4-6338423851089642752-dark-companion/gaia-flag-explained-white-dwarf-mass-holds": {
+      "at": "2026-12-28T06:46:00Z",
+      "sha": "df47a48"
+    },
     "gaia-dr4-6497287883844626688-southern-wd-dimmers/atlas-decam-tess-2013-2026": {
       "at": "2026-12-23T08:16:24Z",
       "sha": "ecea900"
@@ -13777,6 +13789,14 @@
     "gaia-dr4-728670102601913728/radio-xray-limits-and-spherex-reconfirmation": {
       "at": "2026-12-10T15:27:51Z",
       "sha": "d4e4c18"
+    },
+    "gaia-dr4-772129433561390976-dark-companion/orbit-holds-mass-depends-on-parallax": {
+      "at": "2026-12-28T06:46:00Z",
+      "sha": "df47a48"
+    },
+    "gaia-dr4-838400126104355456-dark-companion/orbit-holds-neutron-star-is-a-coin-toss": {
+      "at": "2026-12-28T06:46:00Z",
+      "sha": "df47a48"
     },
     "gaia-dr4-867734477859253760-nearby-m-dwarf-eclipsing-binaries/masses-and-sizes": {
       "at": "2026-12-23T19:05:57Z",
@@ -22433,7 +22453,8 @@
     "4621": "/ttno01-distant-object-candidate-a291-au-tess-ztf-pan-starrs-stacks",
     "4622": "/desi-lens-chances-two-steps",
     "4623": "/yz-cep-2015-infrared-brightening",
-    "4624": "/gaia-four-block-periods#followup-eleven-minute-star"
+    "4624": "/gaia-four-block-periods#followup-eleven-minute-star",
+    "4626": "/gaia-dr4-2091067362782109440-dark-companion#followup-orbit-holds-two-parallaxes-mixed"
   },
   "verifications": {
     "jws059": [

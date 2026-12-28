@@ -1,0 +1,10 @@
+extra scatter 0 km/s: speeds follow the orbit 128.4 (sky 30.5, e 0.62, K 89) | speeds constant 118.5 (sky 27.9) | difference 9.9
+extra scatter 10 km/s: speeds follow the orbit 127.8 (sky 30.1, e 0.61, K 87) | speeds constant 119.0 (sky 27.9) | difference 8.7
+extra scatter 20 km/s: speeds follow the orbit 128.3 (sky 29.3, e 0.55, K 79) | speeds constant 123.1 (sky 27.9) | difference 5.2
+speed of the star from the sky orbit: 66 (56 to 213) km/s
+nine speeds, chi2 of a constant: real 10.2
+extra scatter 0: planted 62.9-day orbit gives 32 (5-95%: 13-57), as calm as real in 2.6%; planted constant star 5, as calm in 95%
+extra scatter 10: planted 62.9-day orbit gives 34 (5-95%: 13-65), as calm as real in 2.1%; planted constant star 8, as calm in 66%
+extra scatter 20: planted 62.9-day orbit gives 43 (5-95%: 15-89), as calm as real in 1.2%; planted constant star 18, as calm in 18%
+
+real	0m45.210s

@@ -1,0 +1,25 @@
+spectroscopic binaries
+  5644464269733971584 G 11.5 P 12.5 K 48 | speeds 47 error 4.0 | chi2 of the calmest nine of ten: 560, <= 10.2 in 0.0%
+  5328637319957869056 G 11.6 P 10.9 K 53 | speeds 36 error 4.2 | chi2 of the calmest nine of ten: 353, <= 10.2 in 0.0%
+  5847460710675950720 G 11.5 P 11.8 K 45 | speeds 43 error 8.5 | chi2 of the calmest nine of ten: 56, <= 10.2 in 6.0%
+  5355082258229949824 G 11.5 P 17.1 K 45 | speeds 30 error 4.2 | chi2 of the calmest nine of ten: 340, <= 10.2 in 0.0%
+  3053889663498841088 G 12.1 P 18.1 K 49 | speeds 44 error 7.8 | chi2 of the calmest nine of ten: 97, <= 10.2 in 0.4%
+  5930944395243231488 G 11.7 P 10.2 K 46 | speeds 19 error 4.0 | chi2 of the calmest nine of ten: 286, <= 10.2 in 0.0%
+  159936992899812480 G 11.8 P 18.7 K 52 | speeds 19 error 6.2 | chi2 of the calmest nine of ten: 68, <= 10.2 in 0.0%
+  5546405046770282624 G 11.3 P 10.5 K 66 | speeds 34 error 4.7 | chi2 of the calmest nine of ten: 451, <= 10.2 in 0.0%
+  2007450087605918848 G 12.2 P 36.1 K 58 | speeds 25 error 5.7 | chi2 of the calmest nine of ten: 225, <= 10.2 in 0.0%
+  255949509333102336 G 11.6 P 10.3 K 67 | speeds 16 error 3.3 | chi2 of the calmest nine of ten: 1107, <= 10.2 in 0.0%
+  5520532610449278464 G 11.7 P 14.3 K 55 | speeds 42 error 6.1 | chi2 of the calmest nine of ten: 323, <= 10.2 in 0.0%
+  462133881146791424 G 11.6 P 36.7 K 52 | speeds 59 error 3.3 | chi2 of the calmest nine of ten: 330, <= 10.2 in 0.0%
+  251963672304298624 G 11.9 P 18.1 K 56 | speeds 36 error 3.2 | chi2 of the calmest nine of ten: 362, <= 10.2 in 0.0%
+  5579760827927043840 G 11.6 P 11.0 K 51 | speeds 46 error 3.6 | chi2 of the calmest nine of ten: 691, <= 10.2 in 0.0%
+  421503726743446528 G 12.0 P 11.5 K 49 | speeds 39 error 4.2 | chi2 of the calmest nine of ten: 362, <= 10.2 in 0.0%
+  5309333847144794368 G 11.8 P 12.5 K 53 | speeds 31 error 5.1 | chi2 of the calmest nine of ten: 328, <= 10.2 in 0.0%
+  3101135888602160128 G 11.9 P 25.8 K 53 | speeds 41 error 12.4 | chi2 of the calmest nine of ten: 48, <= 10.2 in 1.0%
+  3428376898647648384 G 12.0 P 10.5 K 66 | speeds 23 error 6.8 | chi2 of the calmest nine of ten: 246, <= 10.2 in 0.0%
+  stars 18 mean share as calm 0.4%
+sky orbits
+  358343316376239872 G 10.2 P 28.3 K 33 | speeds 55 error 3.9 | chi2 of the calmest nine of ten: 45, <= 10.2 in 1.6%
+  506983918214360704 G 12.3 P 108.2 K 27 | speeds 46 error 22.0 | chi2 of the calmest nine of ten: 13, <= 10.2 in 32.4%
+  2212776187510392192 G 11.0 P 55.4 K 25 | speeds 40 error 5.4 | chi2 of the calmest nine of ten: 11, <= 10.2 in 43.2%
+  stars 3 mean share as calm 25.7%

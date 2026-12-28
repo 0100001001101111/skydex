@@ -16618,6 +16618,10 @@
       "at": "2026-12-23T09:57:14Z",
       "sha": "e38b3b2"
     },
+    "wasp-80b-wasp-17b-hats-6b-period-change-claims/six-hd189733-times-on-utc": {
+      "at": "2026-12-28T07:43:15Z",
+      "sha": "aea116d"
+    },
     "wd-1917-386/speckle-paper-check": {
       "at": "2026-12-10T00:09:16Z",
       "sha": "01813a1"
@@ -18216,6 +18220,9 @@
     ],
     "wallaby-four-isolated-hi-dark-halos/j132506-channel-validity": [
       "findings/followups/wallaby-four-isolated-hi-dark-halos/assets/j132506-channel-validity/noise.png"
+    ],
+    "wasp-80b-wasp-17b-hats-6b-period-change-claims/six-hd189733-times-on-utc": [
+      "findings/followups/wasp-80b-wasp-17b-hats-6b-period-change-claims/assets/six-hd189733-times-on-utc/figure.webp"
     ],
     "wdj1203-0351-dark-compact-companion-candidate/companion-1p3-msun-upper-limit": [
       "findings/followups/wdj1203-0351-dark-compact-companion-candidate/assets/companion-1p3-msun-upper-limit/orbit-and-mass.png"
@@ -22516,7 +22523,9 @@
     "4643": "/moon-impact-risk-list",
     "4644": "/psr-j1904-0708-black-widow-counterpart#followup-gamma-ray-eclipse",
     "4645": "/yz-cep-2015-infrared-brightening",
-    "4646": "/tic-458388454-planet-candidate"
+    "4646": "/tic-458388454-planet-candidate",
+    "4647": "/hd-22877-almost-no-hydrogen",
+    "4648": "/wasp-80b-wasp-17b-hats-6b-period-change-claims#followup-six-hd189733-times-on-utc"
   },
   "verifications": {
     "jws059": [

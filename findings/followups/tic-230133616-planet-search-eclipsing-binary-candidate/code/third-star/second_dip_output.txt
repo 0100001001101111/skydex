@@ -1,0 +1,6 @@
+37 sectors. Strongest dip: phase 0.4412, depth 219 +- 54 ppm, strength 4.03
+chance of a dip as strong at any phase, from 5000 runs with shifted sectors: 5.7% (pass mark 1%, strength 4.56)
+   2019-20: 231 +- 93 ppm
+   2021-22: 205 +- 90 ppm
+   2024: 224 +- 101 ppm
+fake dips that pass the mark, 200 for each depth: 100 ppm 1%, 150 ppm 4%, 200 ppm 18%, 250 ppm 48%, 300 ppm 80%, 400 ppm 100%

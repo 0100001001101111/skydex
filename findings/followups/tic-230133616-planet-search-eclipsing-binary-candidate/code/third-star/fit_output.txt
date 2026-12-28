@@ -1,0 +1,17 @@
+1. Gaia DR4 positions: 67 passes, 2014.9 to 2020.0, parallax 0.879 mas
+   extra scatter 0.66 mas along 61 +- 4 deg, and 0.09 mas in every direction
+   gain in log-likelihood 28.2; largest of 200 runs with shuffled angles 5.2
+   scatter inside one pass (about 40 s): 0.43 mas along that direction (33 passes), 0.09 mas across it (21 passes)
+   Gaia's own image-shape values (all_source_astrometry): ipd_gof_harmonic_amplitude 1.875, ipd_gof_harmonic_phase 61.7 deg, RUWE 4.62; in DR3 0.020, 140 deg, 3.79
+   an amplitude this high in DR4: 31 of 757 other stars of similar brightness within 1.5 deg, 1 of the 550 with RUWE below 1.2, 16 of the 25 with RUWE above 4. Median DR3 amplitude 0.022 and 0.027 for the same two groups
+2. Main dips: 30 full dips, period 23.752981 +- 0.000021 d, mid-dip BTJD 3465.0115 +- 0.0009, scatter 4.2 min, median error 4.7 min, chi2 24 for 28
+   sectors 16 to 26: 9 full dips, on average +4.7 +- 1.5 min from the times that the first entry predicts (prediction error 4.7 min); largest distance from the joint period 8 min, errors 4 to 6 min
+3. Gaia DR4 speeds: 42, chi2 73.1 for a constant speed, 41.3 for the orbit; K 5.4 (4.3 to 6.5) km/s, eccentricity 0.20 (0.09 to 0.33)
+4. A third star that gives a share of the light, assumed as warm as the bright star and steady in speed
+   share 0.0: dip fit chi2 139 for 175; bright star 2.52 Suns wide, its mass from the dip's length 2.8 (1.7 to 5.0); companion mass from the speeds 0.09 (0.07 to 0.11), above 0.075 in 77%; companion 0.187 (0.179 to 0.196) Suns wide, so a mass of 0.16 (0.15 to 0.17)
+   share 0.1: dip fit chi2 139 for 175; bright star 2.39 Suns wide, its mass from the dip's length 2.9 (1.7 to 5.2); companion mass from the speeds 0.10 (0.08 to 0.12), above 0.075 in 87%; companion 0.185 (0.177 to 0.194) Suns wide, so a mass of 0.16 (0.15 to 0.17)
+   share 0.2: dip fit chi2 139 for 175; bright star 2.26 Suns wide, its mass from the dip's length 2.3 (1.4 to 4.2); companion mass from the speeds 0.11 (0.09 to 0.14), above 0.075 in 94%; companion 0.186 (0.178 to 0.195) Suns wide, so a mass of 0.16 (0.15 to 0.17)
+   share 0.3: dip fit chi2 139 for 175; bright star 2.11 Suns wide, its mass from the dip's length 2.1 (1.3 to 3.7); companion mass from the speeds 0.13 (0.10 to 0.16), above 0.075 in 98%; companion 0.186 (0.177 to 0.194) Suns wide, so a mass of 0.16 (0.15 to 0.17)
+   share 0.4: dip fit chi2 139 for 175; bright star 1.95 Suns wide, its mass from the dip's length 1.7 (1.1 to 3.0); companion mass from the speeds 0.15 (0.12 to 0.19), above 0.075 in 99%; companion 0.185 (0.177 to 0.194) Suns wide, so a mass of 0.16 (0.15 to 0.17)
+   share 0.5: dip fit chi2 139 for 175; bright star 1.78 Suns wide, its mass from the dip's length 1.4 (0.9 to 2.5); companion mass from the speeds 0.19 (0.15 to 0.23), above 0.075 in 100%; companion 0.185 (0.176 to 0.193) Suns wide, so a mass of 0.16 (0.15 to 0.17)
+   share 0.6: dip fit chi2 141 for 175; bright star 1.60 Suns wide, its mass from the dip's length 1.0 (0.7 to 1.8); companion mass from the speeds 0.24 (0.18 to 0.30), above 0.075 in 100%; companion 0.185 (0.177 to 0.194) Suns wide, so a mass of 0.16 (0.15 to 0.17)

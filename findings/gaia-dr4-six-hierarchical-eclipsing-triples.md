@@ -7,6 +7,11 @@ claim: "Independent 4.2-7.1 yr TESS QLP primary and secondary eclipse timing con
 claim_type: link
 status: candidate
 kind: hierarchical-triple-stars
+uat:
+  - "Eclipsing binary stars"
+  - "Trinary stars"
+  - "Astrometric binary stars"
+  - "Eclipsing binary minima timing method"
 moving: false
 discoverer: "@SinatrasC, with Paradigma Discovery Well"
 discovered_date: "2026-12-13"
@@ -40,8 +45,8 @@ summary_rows:
     value: "P_out = 409.1 d, i = 86.7 deg (4.5 cyc)"
     dim: "5 conjunctions 2027-2029; credits DR4 Orbital + SB1 + nss_masses"
   - label: "5310112679343233792 (TIC 385160546)"
-    value: "P_out = 1364.8 d, i = 92.4 deg (1.63 cyc)"
-    dim: "conjunction 2028-11-28 +/- 135 d; WCS 0.10-0.16 px"
+    value: "P_out = 1364.8 d (clock 1263 d), i = 92.4 deg"
+    dim: "conjunction updated 2028-02-05 +/- 45 d (ASAS-SN+TESS); WCS 0.10-0.16 px"
   - label: "5289872044643453312 & 5242718595136922368"
     value: "cubic turnovers d3 = +178 & +365 s/yr^3"
     dim: "in-phase P+S over 7.14 yr (24 sec) & 6.04 yr (8 sec)"
@@ -129,4 +134,4 @@ All six systems cross-link an ESA Gaia DR4 outer astrometric orbit or `JerkColou
 - Raw QLP light curves, TESSCut TPFs, and Gaia DR4 NSS tables are publicly available via MAST and ESA Gaia TAP.
 
 ## Corrections
-- None yet.
+- **2026-12-29:** Independently verified and incorporated `clocks-with-asas-sn` by Avi Agola (`@Phytonking`). Extending the eclipse-timing baseline to 2016–2026 with ASAS-SN confirms all six third bodies while refining three orbits and demonstrating that our TESS-only cubic ephemerides should not be extrapolated outside 2018–2025: (1) `TIC 420736997` (`569333962747278336`) direct TESS ETVs give pair LTTE `-437.2 ± 35.9 s` anti-phase to Gaia `SB1` (`3.7σ` above Gaia's photometric-`m1` `nss_masses` prediction `293.9 s`), supporting heavier dynamical masses (`~3.4 + 2.7 M_sun`, `l_3 ~ 70%`); (2) `TIC 388404465` (`5515988225810384384`) closes at `P_out = 2,088 d` (`5.72 yr`, replacing `> 6–7 yr`); and (3) `TIC 385160546` (`5310112679343233792`) clock-only period `1,262.8 d` advances the next outer conjunction window to `2028-02-05 ± 45 d`. We credit `@Phytonking`.

@@ -14018,6 +14018,10 @@
       "at": "2026-12-26T06:13:54Z",
       "sha": "ffe1b6d"
     },
+    "gaia-dr4-4044526172423743488/speeds-rule-out-the-63-day-orbit": {
+      "at": "2026-12-28T21:50:10Z",
+      "sha": "144189b"
+    },
     "gaia-dr4-4059525989337726976-ellipsoidal-wd/the-companion-is-a-normal-star": {
       "at": "2026-12-28T16:26:11Z",
       "sha": "ae228c9"
@@ -23584,7 +23588,8 @@
     "4903": "/poss2-plate-dates-and-times#followup-xj434-two-epochs",
     "4904": "/poss2-plate-dates-and-times#followup-sf02803-fifteen-trails",
     "4905": "/gaia-dr4-2191868389796910336-dark-companion",
-    "4906": "/gct0010#followup-gct0010-ztf-90-exposures"
+    "4906": "/gct0010#followup-gct0010-ztf-90-exposures",
+    "4907": "/gaia-dr4-4044526172423743488#followup-speeds-rule-out-the-63-day-orbit"
   },
   "verifications": {
     "jws059": [

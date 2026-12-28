@@ -1,0 +1,56 @@
+start tilt 1 0.0 chi2 42.5 m [0.931 0.928 0.677] mutual 2.4 outer P 1870
+   S65 which 1 observed +5.4 predicted +2.0 +- 1.5
+   S65 which 2 observed -30.1 predicted -32.3 +- 1.8
+   S65 which 2 observed -29.6 predicted -32.6 +- 1.8
+   S66 which 1 observed +4.1 predicted +0.6 +- 1.7
+   S66 which 1 observed +1.9 predicted -1.0 +- 1.8
+   S66 which 2 observed -30.5 predicted -32.7 +- 1.8
+   S67 which 1 observed +1.3 predicted -2.8 +- 1.9
+   S67 which 2 observed -28.9 predicted -32.4 +- 1.9
+   S67 which 2 observed -29.2 predicted -32.0 +- 2.0
+   S93 which 1 observed +8.3 predicted +4.4 +- 2.1
+   S93 which 2 observed -43.3 predicted -45.7 +- 2.7
+   S94 which 1 observed +7.9 predicted +3.5 +- 2.1
+   S94 which 2 observed -42.4 predicted -44.5 +- 2.7
+start tilt 1 10.0 chi2 42.7 m [0.93  0.927 0.674] mutual 2.7 outer P 1866
+   S65 which 1 observed +5.4 predicted +1.8 +- 1.6
+   S65 which 2 observed -30.1 predicted -32.5 +- 1.8
+   S65 which 2 observed -29.6 predicted -32.7 +- 1.8
+   S66 which 1 observed +4.1 predicted +0.4 +- 1.6
+   S66 which 1 observed +1.9 predicted -1.2 +- 1.7
+   S66 which 2 observed -30.5 predicted -32.7 +- 1.8
+   S67 which 1 observed +1.3 predicted -3.0 +- 1.9
+   S67 which 2 observed -28.9 predicted -32.4 +- 1.8
+   S67 which 2 observed -29.2 predicted -31.9 +- 1.9
+   S93 which 1 observed +8.3 predicted +4.4 +- 2.1
+   S93 which 2 observed -43.3 predicted -45.6 +- 2.4
+   S94 which 1 observed +7.9 predicted +3.5 +- 2.1
+   S94 which 2 observed -42.4 predicted -44.4 +- 2.5
+start tilt 2 0.0 chi2 50.5 m [0.925 0.925 0.665] mutual 6.9 outer P 1853
+   S65 which 1 observed +5.4 predicted +1.3 +- 1.6
+   S65 which 2 observed -30.1 predicted -32.1 +- 1.6
+   S65 which 2 observed -29.6 predicted -32.1 +- 1.5
+   S66 which 1 observed +4.1 predicted -0.2 +- 1.7
+   S66 which 1 observed +1.9 predicted -1.9 +- 1.9
+   S66 which 2 observed -30.5 predicted -31.9 +- 1.5
+   S67 which 1 observed +1.3 predicted -3.8 +- 2.1
+   S67 which 2 observed -28.9 predicted -31.5 +- 1.5
+   S67 which 2 observed -29.2 predicted -30.8 +- 1.6
+   S93 which 1 observed +8.3 predicted +3.5 +- 1.8
+   S93 which 2 observed -43.3 predicted -44.2 +- 2.1
+   S94 which 1 observed +7.9 predicted +2.6 +- 1.9
+   S94 which 2 observed -42.4 predicted -42.7 +- 2.2
+start tilt 2 10.0 chi2 49.7 m [0.923 0.922 0.666] mutual 7.0 outer P 1858
+   S65 which 1 observed +5.4 predicted +1.5 +- 1.5
+   S65 which 2 observed -30.1 predicted -31.9 +- 1.7
+   S65 which 2 observed -29.6 predicted -32.0 +- 1.7
+   S66 which 1 observed +4.1 predicted +0.0 +- 1.6
+   S66 which 1 observed +1.9 predicted -1.6 +- 1.7
+   S66 which 2 observed -30.5 predicted -31.9 +- 1.7
+   S67 which 1 observed +1.3 predicted -3.5 +- 1.8
+   S67 which 2 observed -28.9 predicted -31.5 +- 1.8
+   S67 which 2 observed -29.2 predicted -30.9 +- 1.8
+   S93 which 1 observed +8.3 predicted +3.5 +- 2.2
+   S93 which 2 observed -43.3 predicted -44.2 +- 2.3
+   S94 which 1 observed +7.9 predicted +2.6 +- 2.2
+   S94 which 2 observed -42.4 predicted -42.8 +- 2.4

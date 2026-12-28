@@ -125,4 +125,5 @@ High confidence in all five HI-bearing UDGs: bidirectional `g <-> r` transfer (`
 
 ## Corrections
 
+- `2026-12-29`: Independently verified and incorporated `agc-219134-stream` (and cross-survey check `fashi-alfalfa-position-dependence#kwon-recovery`) by Wentao Li (`@VictorLiwentao`). Live VizieR `AGES` (Cortese et al. 2008), `Kwon+25` (`Note = 'near Z097-027'`, `dmin = 0.359 Mpc`), and SDSS DR17 confirm that `AGC 219134` sits `54.8"` (`Δv = +73 km/s`, inside `W50 = 298 km/s`) from `AGES J113614+195910` inside the Abell 1367 H I gas stream (`278–345 kpc` from SDSS cluster galaxies vs our `917 kpc` isolation metric). We flag `AGC 219134` as stream-confused rather than an isolated dark halo (preserving its `M_HI/L_g > 463.8` optical limit) and note the `1/5` FASHI DR2 recovery caveat on the Kwon+25 `Q = 0` starless candidates pending interferometric mapping. All five newly resolved HI-bearing UDGs and the other four starless beams remain optically and spectroscopically clean. We credit `@VictorLiwentao`.
 - `2026-12-18`: Initial submission.

@@ -1,0 +1,16 @@
+dwarfs 2029 NUV-G at BP-RP .2 .4 .6 .8 1.0: [2.47 2.93 3.86 5.29 7.24] scatter 0.27
+5679054763795183616 NUV seen 19.63 +- 0.09, E(B-V) map 0.101 Gaia 0.201, distance 2.55 kpc, f(M) 1.266
+  lightest case: giant .25, edge-on  companion 1.67 suns: NUV of one normal star 17.9 to 18.7 -> too bright by 0.9 to 1.7 mag; of two equal stars 24.8 to 25.6
+  giant 1.0, edge-on                 companion 2.49 suns: NUV of one normal star 16.4 to 17.1 -> too bright by 2.5 to 3.2 mag; of two equal stars 19.5 to 20.3
+  fit with a normal star             companion 2.01 suns: NUV of one normal star 16.7 to 17.5 -> too bright by 2.1 to 2.9 mag; of two equal stars 22.0 to 22.7
+  heaviest normal star the NUV allows (0.5 mag slack, more dust): 1.56 suns
+549479634609573248 NUV seen 22.09 +- 0.28, E(B-V) map 0.159 Gaia 0.220, distance 3.69 kpc, f(M) 1.068
+  lightest case: giant .25, edge-on  companion 1.46 suns: NUV of one normal star 20.2 to 20.7 -> too bright by 1.4 to 1.9 mag; of two equal stars 29.2 to 29.7
+  giant 1.0, edge-on                 companion 2.24 suns: NUV of one normal star 17.6 to 18.1 -> too bright by 4.0 to 4.5 mag; of two equal stars 21.9 to 22.4
+  fit with a normal star             companion 1.60 suns: NUV of one normal star 19.4 to 19.9 -> too bright by 2.2 to 2.6 mag; of two equal stars 26.7 to 27.2
+  heaviest normal star the NUV allows (0.5 mag slack, more dust): 1.30 suns
+4454395141998171008 NUV seen 19.81 +- 0.09, E(B-V) map 0.036 Gaia 0.155, distance 1.17 kpc, f(M) 0.767
+  lightest case: giant .25, edge-on  companion 1.14 suns: NUV of one normal star 19.0 to 19.9 -> too bright by -0.1 to 0.8 mag; of two equal stars 27.1 to 28.0
+  giant 1.0, edge-on                 companion 1.83 suns: NUV of one normal star 15.1 to 16.0 -> too bright by 3.8 to 4.7 mag; of two equal stars 21.2 to 22.1
+  fit with a normal star             companion 1.40 suns: NUV of one normal star 17.1 to 18.0 -> too bright by 1.8 to 2.7 mag; of two equal stars 27.1 to 28.0
+  heaviest normal star the NUV allows (0.5 mag slack, more dust): 1.20 suns

@@ -7456,6 +7456,10 @@
       "at": "2026-12-16T02:12:27Z",
       "sha": "ddf121d"
     },
+    "psr-j1221-0633-j2047-1053-companions": {
+      "at": "2026-12-28T14:16:44Z",
+      "sha": "310164e"
+    },
     "psr-j1712-1920-companion": {
       "at": "2026-12-28T13:55:53Z",
       "sha": "3fd99a2"
@@ -23044,7 +23048,8 @@
     "4761": "/tic-230133616-planet-search-eclipsing-binary-candidate#followup-third-star",
     "4762": "/tic-24185359-triple",
     "4763": "/jwst-brown-dwarf-phosphine-census#followup-ulas-j1316-exomol-test",
-    "4764": "/gaia-dr4-5309054365035430784"
+    "4764": "/gaia-dr4-5309054365035430784",
+    "4765": "/psr-j1221-0633-j2047-1053-companions"
   },
   "verifications": {
     "jws059": [

@@ -14750,6 +14750,14 @@
       "at": "2026-12-17T05:42:09Z",
       "sha": "9c0519d"
     },
+    "helium-stars-outside-wolf-rayet-catalog/radio-light-leaves-at-most-12-nebulae": {
+      "at": "2026-12-28T07:53:26Z",
+      "sha": "0d68da1"
+    },
+    "helium-stars-outside-wolf-rayet-catalog/three-seen-from-hawaii-are-wolf-rayet-stars": {
+      "at": "2026-12-28T07:53:26Z",
+      "sha": "0d68da1"
+    },
     "hestia-anomalous-ir-excess-k-dwarfs/d1-correction": {
       "at": "2026-12-11T09:31:44Z",
       "sha": "75c641e"
@@ -17452,6 +17460,12 @@
     ],
     "hd-97841-ab-b/preprint-eclipse-timing-refit": [
       "findings/followups/hd-97841-ab-b/assets/preprint-eclipse-timing-refit/figure.webp"
+    ],
+    "helium-stars-outside-wolf-rayet-catalog/radio-light-leaves-at-most-12-nebulae": [
+      "findings/followups/helium-stars-outside-wolf-rayet-catalog/assets/radio-light-leaves-at-most-12-nebulae/radio.webp"
+    ],
+    "helium-stars-outside-wolf-rayet-catalog/three-seen-from-hawaii-are-wolf-rayet-stars": [
+      "findings/followups/helium-stars-outside-wolf-rayet-catalog/assets/three-seen-from-hawaii-are-wolf-rayet-stars/three-spectra.webp"
     ],
     "hip-16212-septuple/sb2-a-and-astrometry-audit": [
       "findings/followups/hip-16212-septuple/assets/sb2-a-and-astrometry-audit/figure.webp"
@@ -22525,7 +22539,8 @@
     "4645": "/yz-cep-2015-infrared-brightening",
     "4646": "/tic-458388454-planet-candidate",
     "4647": "/hd-22877-almost-no-hydrogen",
-    "4648": "/wasp-80b-wasp-17b-hats-6b-period-change-claims#followup-six-hd189733-times-on-utc"
+    "4648": "/wasp-80b-wasp-17b-hats-6b-period-change-claims#followup-six-hd189733-times-on-utc",
+    "4649": "/helium-stars-outside-wolf-rayet-catalog"
   },
   "verifications": {
     "jws059": [

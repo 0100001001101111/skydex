@@ -3332,6 +3332,10 @@
       "at": "2026-12-16T10:45:46Z",
       "sha": "01367b6"
     },
+    "gaia-dr4-3955697590087749504-dark-companion": {
+      "at": "2026-12-28T17:03:50Z",
+      "sha": "1bddda4"
+    },
     "gaia-dr4-3976098620318789888-fast-white-dwarf": {
       "at": "2026-12-12T18:02:25Z",
       "sha": "2c24851"
@@ -23227,7 +23231,8 @@
     "4821": "/three-rubin-kbo-decam-itf-multiopp",
     "4822": "/sheu26-dual-galaxy-lensed-quasar-time-delays",
     "4823": "/two-rubin-outer-classical-kbo-decam-recoveries",
-    "4824": "/jupiter-irregular-moon-candidate-2003-2011"
+    "4824": "/jupiter-irregular-moon-candidate-2003-2011",
+    "4825": "/gaia-dr4-3955697590087749504-dark-companion"
   },
   "verifications": {
     "jws059": [

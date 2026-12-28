@@ -1,0 +1,4 @@
+neighbour stars 40 dark-companion wobble 0.1054 mas
+added 0.0 of it: found median 0.0130 mas, 16-84% 0.0073-0.0243, min 0.0046 max 0.0521 | as small as the real 0.0528 mas: 40 of 40 | gain over no wobble: median 2 max 16; real star 59: 0 as large | dark case disfavoured by: median 36.7, max 72.9, as much as the real 18.3: 36
+added 0.5 of it: found median 0.0527 mas, 16-84% 0.0431-0.0668, min 0.0276 max 0.0860 | as small as the real 0.0528 mas: 60 of 120 | gain over no wobble: median 31 max 100; real star 59: 14 as large | dark case disfavoured by: median 16.5, max 41.3, as much as the real 18.3: 42
+added 1.0 of it: found median 0.1058 mas, 16-84% 0.0931-0.1189, min 0.0688 max 0.1594 | as small as the real 0.0528 mas: 0 of 120 | gain over no wobble: median 119 max 374; real star 59: 107 as large | dark case disfavoured by: median 0.4, max 9.2, as much as the real 18.3: 0

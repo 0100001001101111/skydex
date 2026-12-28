@@ -1,0 +1,9 @@
+used 32 P 12.3702 d K 79.59 mean -20.3 scatter/error 3.08 largest leftovers [ 96.2 -35.3  21.7 -19.8]
+used 27 P 12.3702 d K 83.39 mean -23.1 scatter/error 2.49 largest leftovers [102.7 -28.9  21.3 -41.2]
+used 28 P 12.3703 d K 84.68 mean -23.6 scatter/error 2.54 largest leftovers [104.3  20.8 -27.4 -41.9]
+used 28 P 12.3703 d K 84.68 mean -23.6 scatter/error 2.54 largest leftovers [104.3  20.8 -27.4 -41.9]
+extra speed noise 7.00, K 84.68 +- 2.14, f(M) 0.778 +- 0.059
+a1 sin i 0.0963 au; at raw parallax 1.028 -> 0.0990 mas, corrected 1.094 -> 0.1054 mas
+passes 68 extra noise 0.010 no wobble chi2 118.1 best 58.9 with a1 sin i = 0.0528 mas (tilt 55)
+raw chi2 against light/giant motion 0.0:+59.2 0.3:+9.0 0.4:+2.1 0.5:+0.2 0.6:+0.1 0.7:+1.2 0.8:+3.7 0.9:+8.1 1.0:+13.8
+corrected chi2 against light/giant motion 0.0:+59.2 0.3:+7.3 0.4:+1.1 0.5:+0.0 0.6:+0.4 0.7:+2.2 0.8:+5.7 0.9:+11.1 1.0:+18.3

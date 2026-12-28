@@ -1,0 +1,11 @@
+159946613624145408 P 12.3690, shift -0.0025
+  Gaia BP  phase 0.0: dip +9 +- 12 mmag (8)  phase 0.5: dip +6 +- 12 mmag (12)  other phases:  -0.6 +1.4 -1.4 +nan +0.1 -1.9
+  Gaia G   phase 0.0: dip +12 +- 7 mmag (8)  phase 0.5: dip -3 +- 7 mmag (12)  other phases:  +0.3 +1.3 -0.5 +nan -0.8 -1.9
+  Gaia RP  phase 0.0: dip +15 +- 9 mmag (6)  phase 0.5: dip -7 +- 10 mmag (11)  other phases:  +0.5 +0.5 +0.1 +nan -0.5 -0.6
+  ZTF g    phase 0.0: dip +7 +- 10 mmag (71)  phase 0.5: dip -13 +- 10 mmag (69)  other phases:  +0.5 -2.4 +1.9 +1.0 +0.3 +0.0
+  ZTF r    phase 0.0: dip +14 +- 6 mmag (87)  phase 0.5: dip -3 +- 6 mmag (94)  other phases:  +1.0 -0.9 -0.9 -0.3 +1.7 -1.0
+  TESS     phase 0.0: dip -5 +- 1 mmag (28)  phase 0.5: dip -6 +- 2 mmag (12)  other phases:  +3.6 -3.5 +5.8 +0.8 -0.2 +0.7
+  TESS     phase 0.0: dip -4 +- 1 mmag (27)  phase 0.5: dip -8 +- 1 mmag (16)  other phases:  +4.9 -2.0 +3.1 +6.6 -2.3 +2.9
+  TESS     phase 0.0: dip +9 +- 6 mmag (27)  phase 0.5: dip +1 +- 5 mmag (28)  other phases:  -0.4 +0.1 -0.0 -0.4 +1.2 -2.2
+  TESS     phase 0.0: dip -27 +- 4 mmag (13)  phase 0.5: dip -8 +- 3 mmag (25)  other phases:  +1.1 -1.6 +1.0 +0.8 -0.9 +1.2
+  TESS     phase 0.0: dip -0 +- 3 mmag (9)  phase 0.5: dip -4 +- 2 mmag (31)  other phases:  -0.1 -1.0 +1.5 +nan +3.8 -1.4

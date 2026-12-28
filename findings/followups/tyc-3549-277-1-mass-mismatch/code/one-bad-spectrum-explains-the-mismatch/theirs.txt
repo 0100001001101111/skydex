@@ -1,0 +1,5 @@
+entry method: scatter 1.16 without the odd visit; odd visit -24.3
+  correlation with Gaia speeds -0.64, slope -0.18
+our method: scatter 5.03; correlation with Gaia speeds 0.74, slope 0.91
+planted speeds with scatter 5.0: entry method slope -0.65, leftover 2.84
+planted speeds with scatter 5.0: ours method slope 1.02, leftover 3.54

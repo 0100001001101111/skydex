@@ -1,0 +1,4 @@
+===== tyc visits 27 | K if dark 3.21 | Gaia speed table K 4.73 +- 0.99, chi2 17.6/25
+  spectra: K 3.93 +- 0.91, chi2/pixel 0.74, flat orbit costs 18.5, dark costs 0.5 | curve [123.9, 89.2, 59.9, 36.3, 18.5, 6.7, 0.6, 0.0, 4.6, 14.8, 30.8, 52.3, 79.5, 112.3, 151.0, 195.4, 245.6]
+  redrawn visits: scatter 1.54 | even, odd visits 2.50 5.30; first, second half 1.91 5.62 | shuffled dates mean -0.1 scatter 1.1
+  planted 3.21: found 3.24 scatter 0.80; planted 5.43: found 5.47 scatter 0.77

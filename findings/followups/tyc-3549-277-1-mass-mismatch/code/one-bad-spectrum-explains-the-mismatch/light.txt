@@ -1,0 +1,7 @@
+K of a dark companion 3.21 km/s
+K 3.21:  star 1.34 companion 0.25 light share 0.000; star 1.50 companion 0.27 light share 0.000
+K 3.60:  star 1.34 companion 0.28 light share 0.019; star 1.50 companion 0.30 light share 0.018
+K 4.00:  star 1.34 companion 0.32 light share 0.038; star 1.50 companion 0.34 light share 0.037
+K 4.50:  star 1.34 companion 0.36 light share 0.061; star 1.50 companion 0.39 light share 0.059
+K 5.00:  star 1.34 companion 0.41 light share 0.084; star 1.50 companion 0.44 light share 0.081
+K 5.43:  star 1.34 companion 0.45 light share 0.104; star 1.50 companion 0.49 light share 0.100

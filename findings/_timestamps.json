@@ -15482,6 +15482,10 @@
       "at": "2026-12-27T23:04:46Z",
       "sha": "8a256f0"
     },
+    "seven-plate-cameras-wrong-times/supercosmos-times-a-day-off": {
+      "at": "2026-12-28T00:52:46Z",
+      "sha": "468e401"
+    },
     "sfjc-archival-tno-precoveries/2026gz131-decam-2018-2019-nights": {
       "at": "2026-12-23T09:29:29Z",
       "sha": "ee2294a"
@@ -17602,6 +17606,9 @@
     ],
     "seven-plate-cameras-wrong-times/listed-time-is-often-the-middle": [
       "findings/followups/seven-plate-cameras-wrong-times/assets/listed-time-is-often-the-middle/overlap.webp"
+    ],
+    "seven-plate-cameras-wrong-times/supercosmos-times-a-day-off": [
+      "findings/followups/seven-plate-cameras-wrong-times/assets/supercosmos-times-a-day-off/times.webp"
     ],
     "six-bright-dwarf-and-extreme-tnos-decam-cfht/lk15-decam-2018": [
       "findings/followups/six-bright-dwarf-and-extreme-tnos-decam-cfht/assets/lk15-decam-2018/evidence.webp",
@@ -22031,7 +22038,8 @@
     "4547": "/hip-8726-26d",
     "4548": "/two-gaia-dr4-sb2-tess-eclipsers#followup-tic-141819874-third-star-weighed",
     "4549": "/gaia-supernovae-missed-or-untyped-2014-2020",
-    "4550": "/binary-evolution-pulsators-gaia-dr4#followup-extra-mode-alias-and-one-gaia-visit"
+    "4550": "/binary-evolution-pulsators-gaia-dr4#followup-extra-mode-alias-and-one-gaia-visit",
+    "4551": "/seven-plate-cameras-wrong-times"
   },
   "verifications": {
     "jws059": [

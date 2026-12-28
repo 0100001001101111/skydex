@@ -556,6 +556,10 @@
       "at": "2026-12-24T16:32:08Z",
       "sha": "4648bfd"
     },
+    "at-2018mpu-earlier-flare": {
+      "at": "2026-12-28T23:40:22Z",
+      "sha": "8ceb77c"
+    },
     "at-2019njt-late-radio-flare-hendrik": {
       "at": "2026-12-25T05:32:52Z",
       "sha": "2e99b67"
@@ -5267,6 +5271,10 @@
     "grb-251115a-251214b-lensed": {
       "at": "2026-12-12T01:03:43Z",
       "sha": "983dbfc"
+    },
+    "gsdv-eclipsing-binary-cygnus": {
+      "at": "2026-12-28T23:41:26Z",
+      "sha": "7d18f1b"
     },
     "gum-31-comet-shaped-dark-drop": {
       "at": "2026-12-23T16:02:31Z",
@@ -13398,6 +13406,10 @@
       "at": "2026-12-27T21:54:54Z",
       "sha": "8441ee9"
     },
+    "dso0004-distant-comet-candidate/decam-january-2022": {
+      "at": "2026-12-28T23:42:29Z",
+      "sha": "e71394d"
+    },
     "dusty-giants-century-hendrik/the-fades-have-almost-no-colour": {
       "at": "2026-12-27T09:25:47Z",
       "sha": "cafe8b5"
@@ -14621,6 +14633,10 @@
     "gaia-dr4-five-ellipsoidal-dark-companions/hd-300315-disc-and-stripped-giant": {
       "at": "2026-12-16T20:18:59Z",
       "sha": "d3624ac"
+    },
+    "gaia-dr4-five-ellipsoidal-dark-companions/tic-373611762-hidden-pair-ruled-out": {
+      "at": "2026-12-28T23:40:41Z",
+      "sha": "382e657"
     },
     "gaia-dr4-five-missed-ellipsoidal-dark-companions/three-companions-shine-and-get-eclipsed": {
       "at": "2026-12-28T14:23:03Z",
@@ -17749,6 +17765,9 @@
       "findings/followups/desi-j1502-hydrogen-only-star-candidate/assets/iron-in-the-other-15-candidates/iron-appears.webp",
       "findings/followups/desi-j1502-hydrogen-only-star-candidate/assets/iron-in-the-other-15-candidates/mean-iron.webp"
     ],
+    "dso0004-distant-comet-candidate/decam-january-2022": [
+      "findings/followups/dso0004-distant-comet-candidate/assets/decam-january-2022/figure.webp"
+    ],
     "elg-1-j155337/dyson-atlas-wise-photometry": [
       "findings/followups/elg-1-j155337/assets/dyson-atlas-wise-photometry/residuals.png"
     ],
@@ -18071,6 +18090,9 @@
     ],
     "gaia-dr4-five-ellipsoidal-dark-companions/hd-300315-disc-and-stripped-giant": [
       "findings/followups/gaia-dr4-five-ellipsoidal-dark-companions/assets/hd-300315-disc-and-stripped-giant/figure.webp"
+    ],
+    "gaia-dr4-five-ellipsoidal-dark-companions/tic-373611762-hidden-pair-ruled-out": [
+      "findings/followups/gaia-dr4-five-ellipsoidal-dark-companions/assets/tic-373611762-hidden-pair-ruled-out/figure.webp"
     ],
     "gaia-dr4-galah-dr4-4clock-escaped-cluster-siblings/erass1-xray-and-3pot-confirmation-ngc2451b": [
       "findings/followups/gaia-dr4-galah-dr4-4clock-escaped-cluster-siblings/assets/erass1-xray-and-3pot-confirmation-ngc2451b/figure.webp"
@@ -23713,7 +23735,11 @@
     "4940": "/lmc-bar-four-massive-star-episodic-events",
     "4941": "/sixty-stars-pattern-przybylskis-star",
     "4942": "/tyc-3549-277-1-mass-mismatch#followup-one-bad-spectrum-explains-the-mismatch",
-    "4943": "/gaia-dr4-multisurvey-audit"
+    "4943": "/gaia-dr4-multisurvey-audit",
+    "4944": "/at-2018mpu-earlier-flare",
+    "4945": "/gaia-dr4-five-ellipsoidal-dark-companions#followup-tic-373611762-hidden-pair-ruled-out",
+    "4946": "/gsdv-eclipsing-binary-cygnus",
+    "4947": "/dso0004-distant-comet-candidate#followup-decam-january-2022"
   },
   "verifications": {
     "jws059": [

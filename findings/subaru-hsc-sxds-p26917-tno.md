@@ -20,15 +20,14 @@ coords:
 identifiers:
   - "HSC-SXDS-26917"
 images:
+  cutouts:
+  - src: "findings/assets/subaru-hsc-sxds-p26917-tno/preview-stamp.webp"
+    label: "Subaru HSC g band, 2014-10-01, S/N 23.7, 0.168 arcsec per pixel"
+    crosshair: false
   crosshair: false
   fov_arcsec: 10.8
-  scale_label: "Calibrated Subaru HSC-SSP PDR3 single-exposure cutouts (0.168 arcsec/px)"
-  cutout_label: "Multi-epoch Subaru HSC detections of HSC-SXDS-26917 and barycentric orbit residual / LOO verification"
-  cutouts:
-    - src: findings/assets/subaru-hsc-sxds-p26917-tno/p26917_hsc_cutouts_2014_2015.webp
-      label: "Six calibrated Subaru HSC single-exposure cutouts across g, i, y bands (S/N 5.5-23.7, m = 23.7-25.0)"
-    - src: findings/assets/subaru-hsc-sxds-p26917-tno/p26917_orbit_residuals_loo.webp
-      label: "30-observation barycentric fit (RMS = 0.0412″) and leave-one-night-out blind forecast (10.4-130.4 mas)"
+  figure: "findings/assets/subaru-hsc-sxds-p26917-tno/p26917_hsc_cutouts_2014_2015.webp"
+  figure_caption: "Six calibrated Subaru HSC single-exposure cutouts across g, i, y bands (S/N 5.5-23.7, m = 23.7-25.0)"
 summary_rows:
   - label: orbit
     value: "a 47.07 AU · q 37.86 AU · e 0.196 · i 17.45°"
@@ -53,6 +52,7 @@ viewer_data:
     peri: 291.081205
     M0: 336.365444
     n: 0.00305403
+    epoch: 2457307.9577
 ---
 
 ## Summary
@@ -76,3 +76,5 @@ viewer_data:
 
 - **GitHub Verification Repo (`v1.0.0`, 30 detections + dry-run ADES PSV):** https://github.com/Belzedar94/subaru-hsc-sxds-p26917-tno
 - **Zenodo Permanent Archive (DOI):** https://doi.org/10.5281/zenodo.25183803
+
+![30-observation barycentric fit (RMS = 0.0412″) and leave-one-night-out blind forecast (10.4-130.4 mas)](findings/assets/subaru-hsc-sxds-p26917-tno/p26917_orbit_residuals_loo.webp)

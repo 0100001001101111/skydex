@@ -18,21 +18,14 @@ coords:
 identifiers:
   - "2026 BT17"
 images:
+  cutouts:
+  - src: "findings/assets/2026-bt17-etno-precovery/preview-stamp.webp"
+    label: "DECam r (86 s), 2015-02-18, apSNR +7.9, native detector pixels"
+    crosshair: false
   crosshair: false
   fov_arcsec: 12.4
-  scale_label: "Archival ON-epoch (left) vs same-filter OFF-epoch blank sky (right), native detector WCS"
-  cutout_label: "Single-exposure DECam (W84) and CFHT MegaPrime (T14) ON-epoch detections vs same-filter OFF-epoch blank sky across all 5 precovery oppositions"
-  cutouts:
-    - src: findings/assets/2026-bt17-etno-precovery/epoch_2015_r.webp
-      label: "DECam r (86 s, W84) · 2015-02-18 · apSNR +7.9 · r = 23.48 · OFF 2018 r = 0.0 sigma"
-    - src: findings/assets/2026-bt17-etno-precovery/epoch_2018a_z.webp
-      label: "DECam z (97 s, W84) · 2018-02-25 · apSNR +5.7 · OFF 2015 z = 0.0 sigma (0/200 decoys)"
-    - src: findings/assets/2026-bt17-etno-precovery/epoch_2018b_cfht.webp
-      label: "CFHT MegaPrime r (90 s, T14) · 2018-12-09 · 3 obs · apSNR +8.4 · r = 23.63 · OFF DECam r = 0.0 sigma"
-    - src: findings/assets/2026-bt17-etno-precovery/epoch_2020_i.webp
-      label: "DECam i (90 s, W84) · 2020-02-06 · apSNR +5.1 · i = 23.16 · OFF 2021 i = +0.2 sigma"
-    - src: findings/assets/2026-bt17-etno-precovery/epoch_2021_i.webp
-      label: "DECam i (222 s, W84) · 2021-03-01 · 2 nights · apSNR +4.7 · i = 23.43 · OFF 2019 i = -0.3 sigma"
+  figure: "findings/assets/2026-bt17-etno-precovery/epoch_2015_r.webp"
+  figure_caption: "DECam r (86 s, W84) · 2015-02-18 · apSNR +7.9 · r = 23.48 · OFF 2018 r = 0.0 sigma"
 summary_rows:
   - label: orbit
     value: "a 236.36 AU · q 42.24 AU · e 0.821 · i 24.35°"
@@ -60,6 +53,7 @@ viewer_data:
     peri: 288.397422
     M0: 1.605607
     n: 0.0002712338
+    epoch: 2461151.60
 ---
 
 ## Summary
@@ -103,3 +97,11 @@ Holding out each archival opposition completely and fitting the remaining 5 oppo
 - **GitHub Verification Repo (`v1.0.0`, 100% offline reproducible via `scripts/reproduce_all_numbers.py`):** https://github.com/Belzedar94/etno-2026-bt17-decam-cfht-precovery
 - **Zenodo Permanent Archive (DOI):** https://doi.org/10.5281/zenodo.25167264
 - **MPC ADES 2022 Submission Status:** Separate `W84` (12 obs) and `T14` (3 obs) ADES 2022 PSV files have been dry-run validated (`HTTP 200`) against `https://minorplanetcenter.net/submit_psv_test` and are ready for SARC archival pre-approval prior to production MPC submission.
+
+![DECam z (97 s, W84) · 2018-02-25 · apSNR +5.7 · OFF 2015 z = 0.0 sigma (0/200 decoys)](findings/assets/2026-bt17-etno-precovery/epoch_2018a_z.webp)
+
+![CFHT MegaPrime r (90 s, T14) · 2018-12-09 · 3 obs · apSNR +8.4 · r = 23.63 · OFF DECam r = 0.0 sigma](findings/assets/2026-bt17-etno-precovery/epoch_2018b_cfht.webp)
+
+![DECam i (90 s, W84) · 2020-02-06 · apSNR +5.1 · i = 23.16 · OFF 2021 i = +0.2 sigma](findings/assets/2026-bt17-etno-precovery/epoch_2020_i.webp)
+
+![DECam i (222 s, W84) · 2021-03-01 · 2 nights · apSNR +4.7 · i = 23.43 · OFF 2019 i = -0.3 sigma](findings/assets/2026-bt17-etno-precovery/epoch_2021_i.webp)

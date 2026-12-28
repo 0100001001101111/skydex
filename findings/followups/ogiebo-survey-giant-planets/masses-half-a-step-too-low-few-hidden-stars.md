@@ -304,7 +304,7 @@ The survey tries many values of K in steps of 3 km/s and adds up the chances unt
 
 - **On a perfect test curve** the recipe is low by exactly 1.50 km/s, whatever the noise.
 - **On the real stars** the survey's K is lower than ours by 1.55 km/s (median of 82 well-measured stars). The gap is about the same for precise and for noisy stars.
-- **It explains a puzzle in the survey.** The authors saw that their spectra give masses too low by about 0.6 of the error on average, and did not know why. Our fit of the same spectra gives -0.16 ± 0.11. For known planet hosts it gives +0.06 ± 0.15. So Gaia is fine.
+- **It explains much of an offset that the survey reports.** The authors saw that their spectra give masses too low by about 0.6 of the error on average. We found no cause for it in their public files. Our fit of the same spectra gives -0.16 ± 0.11. For known planet hosts it gives +0.06 ± 0.15. So Gaia is fine.
 
 The repair adds 1.5 km/s to K. That is 7 to 18 Jupiter masses, depending on the star and the period. It moves the average of the survey's values from -0.66 to -0.29 of the error, so it explains a bit more than half. We did not find the rest.
 

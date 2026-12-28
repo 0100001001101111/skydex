@@ -10916,6 +10916,10 @@
       "at": "2026-12-20T15:33:10Z",
       "sha": "c18c48a"
     },
+    "tic-330951170-eclipsing-binary": {
+      "at": "2026-12-28T22:55:14Z",
+      "sha": "07d162f"
+    },
     "tic-330951195-planet-candidate": {
       "at": "2026-12-24T10:35:14Z",
       "sha": "ad0619c"
@@ -16906,6 +16910,10 @@
       "at": "2026-12-26T07:12:02Z",
       "sha": "dfb1a16"
     },
+    "tic-330951195-planet-candidate/false-positive-blended-eclipsing-binary": {
+      "at": "2026-12-28T22:55:14Z",
+      "sha": "07d162f"
+    },
     "tic-330951195-planet-candidate/interactive-3d-galactic-map": {
       "at": "2026-12-25T09:31:35Z",
       "sha": "8c023db"
@@ -16981,6 +16989,10 @@
     "tic-422106434-ground-confirmed/star-page-links-and-next-eclipses": {
       "at": "2026-12-24T10:15:47Z",
       "sha": "c9ec76c"
+    },
+    "tic-422223672-planet-candidate/deep-vetting-2026-12-28": {
+      "at": "2026-12-28T22:55:14Z",
+      "sha": "07d162f"
     },
     "tic-422223672-planet-candidate/interactive-3d-galactic-map": {
       "at": "2026-12-25T09:31:35Z",
@@ -18928,11 +18940,17 @@
     "tic-299941037-m-dwarf-eclipsing-binary/third-star-timing-and-gaia": [
       "findings/followups/tic-299941037-m-dwarf-eclipsing-binary/assets/third-star-timing-and-gaia/figure.webp"
     ],
+    "tic-330951195-planet-candidate/false-positive-blended-eclipsing-binary": [
+      "findings/followups/tic-330951195-planet-candidate/assets/false-positive-blended-eclipsing-binary/localization.webp"
+    ],
     "tic-333716609/older-eclipse-seasons": [
       "findings/followups/tic-333716609/assets/older-eclipse-seasons/figure.webp"
     ],
     "tic-369602295-eclipses/dasch-plates": [
       "findings/followups/tic-369602295-eclipses/assets/dasch-plates/dasch_eclipse_search.png"
+    ],
+    "tic-422223672-planet-candidate/deep-vetting-2026-12-28": [
+      "findings/followups/tic-422223672-planet-candidate/assets/deep-vetting-2026-12-28/transits.webp"
     ],
     "tic-447960604-transit-candidate/second-set-of-dips": [
       "findings/followups/tic-447960604-transit-candidate/assets/second-set-of-dips/six_dips.png"
@@ -23667,7 +23685,8 @@
     "4932": "/gaia-dr4-5249484573076025472-mass-gap-dark-companion",
     "4933": "/gaia-dr4-six-hierarchical-eclipsing-triples",
     "4934": "/alfalfa-lsdr10-hi-udgs-and-dark-halos",
-    "4935": "/gaia-dr4-9d-chemodynamical-cluster-traceback"
+    "4935": "/gaia-dr4-9d-chemodynamical-cluster-traceback",
+    "4936": "/tic-330951170-eclipsing-binary"
   },
   "verifications": {
     "jws059": [

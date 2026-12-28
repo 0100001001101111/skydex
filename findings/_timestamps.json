@@ -4512,6 +4512,10 @@
       "at": "2026-12-13T13:52:11Z",
       "sha": "8a1d0f2"
     },
+    "gaia-dr4-tess-186-eclipsing-pairs": {
+      "at": "2026-12-28T06:00:53Z",
+      "sha": "3c08e86"
+    },
     "gaia-dr4-tess-426-eclipsing-triples": {
       "at": "2026-12-24T10:23:34Z",
       "sha": "8b8cbde"
@@ -22401,7 +22405,8 @@
     "4616": "/tic-149600955-01#followup-gaia-does-see-the-dip-on-this-star",
     "4617": "/saturn-irregular-moon-candidate-2019-2023",
     "4618": "/hd-168769-pass-corrected-for-companion",
-    "4619": "/victoria-plate-spectra-dates-and-times"
+    "4619": "/victoria-plate-spectra-dates-and-times",
+    "4620": "/gaia-dr4-tess-186-eclipsing-pairs"
   },
   "verifications": {
     "jws059": [

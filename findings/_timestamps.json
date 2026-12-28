@@ -3848,6 +3848,10 @@
       "at": "2026-12-25T20:45:08Z",
       "sha": "19dc44e"
     },
+    "gaia-dr4-activity-cycles-after-2020": {
+      "at": "2026-12-28T14:18:20Z",
+      "sha": "2d4d301"
+    },
     "gaia-dr4-allsky-astrometric-microlensing-acgw-nanograv": {
       "at": "2026-12-22T21:26:42Z",
       "sha": "e7cb42c"
@@ -23049,7 +23053,8 @@
     "4762": "/tic-24185359-triple",
     "4763": "/jwst-brown-dwarf-phosphine-census#followup-ulas-j1316-exomol-test",
     "4764": "/gaia-dr4-5309054365035430784",
-    "4765": "/psr-j1221-0633-j2047-1053-companions"
+    "4765": "/psr-j1221-0633-j2047-1053-companions",
+    "4766": "/gaia-dr4-activity-cycles-after-2020"
   },
   "verifications": {
     "jws059": [

@@ -72,7 +72,7 @@ known_check:
     - "NED within 3 arcmin, nearby galaxies and clusters only"
     - "ADS/SciX full text by coordinate-style names"
     - "Skydex findings and attached data tables (no position within 2 arcmin)"
-  result: "No earlier report found. SIMBAD was offline and was not checked."
+  result: "No earlier report found. SIMBAD (28 December 2026, within 60 arcsec, allowing for star motion) lists nothing here. That does not rule out a report in a paper it has not indexed."
 reported_to: "not yet"
 ---
 

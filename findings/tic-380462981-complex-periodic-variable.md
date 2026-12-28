@@ -200,7 +200,7 @@ known_check:
     - "ExoFOP-TESS"
     - "OpenAlex by TIC and Gaia names"
     - "Skydex"
-  result: "No earlier report found. NED lists only the infrared source WISEA J175330.21-631234.6 at this position. SIMBAD was offline and was not checked. Gaia DR4 flags the star as variable without a class."
+  result: "No earlier report found. NED lists only the infrared source WISEA J175330.21-631234.6 at this position. SIMBAD (28 December 2026, within 60 arcsec, allowing for star motion) lists the star only as a high proper-motion star, with no period or variable class. One of its papers, Kerr et al. 2021 (ApJ 917, 23), gives it a 19% chance of being younger than 50 million years. Gaia DR4 flags the star as variable without a class."
 reported_to: "not yet"
 ---
 
@@ -217,4 +217,4 @@ The star came out of a search of TESS light curves for dips too sharp for starsp
 The dip stays at the same point of the slow modulation through sectors 100, 101 and the first week of 102, spanning two detector changes. It is last seen at BTJD 4134.6 and is absent from 4135.5, in the middle of sector 102, while the modulation continues and the background stays steady. Both signals lie within 3 arcsec of the star, and the dip gets shallower as the aperture grows, which is not what a neighbour would do. In quick folds of older data the dip is absent in sectors 12 and 13, near 1% in 39 and 66, and near 3% in 93.
 
 ## Discussion
-A planet or eclipsing companion would not normally vanish like this, but a spectrum has not been taken, so the star's youth and the nature of the clumps are untested. Very faint blended stars within 3 arcsec cannot be excluded. A spectrum showing youth, or the dip returning at the same rhythm, would be the deciding test. SIMBAD will be checked when it is back, and this page will be updated or withdrawn if the star is already known.
+A planet or eclipsing companion would not normally vanish like this, but a spectrum has not been taken, so the star's youth and the nature of the clumps are untested. Very faint blended stars within 3 arcsec cannot be excluded. A spectrum showing youth, or the dip returning at the same rhythm, would be the deciding test. SIMBAD can lag behind recent papers, so an earlier report is not fully ruled out.

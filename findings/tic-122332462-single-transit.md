@@ -129,7 +129,7 @@ known_check:
     - "ADS/SciX full text by TIC and Gaia names"
     - "Gaia DR4"
     - "Skydex"
-  result: "No earlier report found. SIMBAD was offline and was not checked."
+  result: "No earlier report found. SIMBAD (28 December 2026, within 60 arcsec, allowing for star motion) lists the star only as a high proper-motion star, with one paper, a Gaia catalogue. SDSS DR20 has no spectrum of it."
 reported_to: "not yet"
 ---
 

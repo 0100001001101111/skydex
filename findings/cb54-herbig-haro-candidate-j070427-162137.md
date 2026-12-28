@@ -59,7 +59,7 @@ known_check:
     - "HASH planetary nebula list"
     - "Papers on CB 54 and recent Herbig-Haro surveys on arXiv"
     - "Skydex"
-  result: "No optical knots reported at this position in the sources read. CB 54 itself is well studied, with a known CO outflow, water masers and shocked H2 near its core. NED lists only infrared sources here, including the Spitzer source SSTSL2 J070427.47-162137.1 within 3 arcsec, with no nebula or jet classification. SIMBAD was offline and was not checked."
+  result: "No optical knots reported at this position in the sources read. CB 54 itself is well studied, with a known CO outflow, water masers and shocked H2 near its core. NED lists only infrared sources here, including the Spitzer source SSTSL2 J070427.47-162137.1 within 3 arcsec, with no nebula or jet classification. SIMBAD (28 December 2026, within 60 arcsec, allowing for star motion) lists nothing at the knots. The nearest entries are ordinary field stars 33 arcsec and more away, most of them from a study of CB 54."
 reported_to: "not yet"
 ---
 
@@ -76,4 +76,4 @@ The knots came out of a search of VPHAS+ images for compact H-alpha emission. I 
 Both telescopes show the same two fuzzy knots, bright in r, very faint in g and i, with no star at the centre. That pattern means line emission, not starlight or a reflection. A matching AllWISE source is brighter at 4.6 than at 3.4 microns, as shocked gas often is.
 
 ## Discussion
-The link to CB 54 rests only on position. The knots' long axis misses the protostars by about 29 degrees, and I found no convincing matching knot on the other side. A compact nebula of another kind is not excluded. A spectrum or an [S II] image showing shocked gas would be the deciding test. SIMBAD will be checked when it is back, and this page will be updated or withdrawn if the knots are already known.
+The link to CB 54 rests only on position. The knots' long axis misses the protostars by about 29 degrees, and I found no convincing matching knot on the other side. A compact nebula of another kind is not excluded. A spectrum or an [S II] image showing shocked gas would be the deciding test. A paper that SIMBAD has not indexed could still mention the knots.

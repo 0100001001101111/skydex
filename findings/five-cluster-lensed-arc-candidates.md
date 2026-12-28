@@ -75,7 +75,7 @@ known_check:
     - "ADS/SciX full text by coordinate-style names"
     - "Web search"
     - "Skydex findings and their attached lens, cluster and Euclid data tables"
-  result: "No match for any of the five. SIMBAD was offline on both days and was not checked. Full-text searches can miss names that appear only in online tables."
+  result: "No match for any of the five. SIMBAD (28 December 2026) lists nothing within 20 arcsec of any of the five lenses. Full-text searches can miss names that appear only in online tables."
 reported_to: "C1 was described by email to a lensing researcher on 26 December 2026, no reply yet; the others have not been reported"
 ---
 

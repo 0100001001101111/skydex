@@ -3,7 +3,7 @@ id: tic-168553269-complex-periodic-variable
 name: "TIC 168553269"
 batch_count: null
 short_description: "Red dwarf with a jagged brightness pattern every 11 hours, perhaps from clumps of gas or dust"
-claim: "TIC 168553269 is a candidate complex periodic variable: a repeating 11.083 h light curve with several sharp features and an amplitude of about 8% peak to peak, seen in TESS sector 92, with the same rhythm recovered independently in ZTF photometry from 2021, 2024 and 2025; RUWE is 2.55, so it may be an unresolved pair, and SIMBAD has not been checked."
+claim: "TIC 168553269 is a candidate complex periodic variable: a repeating 11.083 h light curve with several sharp features and an amplitude of about 8% peak to peak, seen in TESS sector 92, with the same rhythm recovered independently in ZTF photometry from 2021, 2024 and 2025; RUWE is 2.55, so it may be an unresolved pair, and no spectrum has been taken."
 claim_type: new discovery
 status: candidate
 kind: complex-periodic-variable-candidate
@@ -164,7 +164,7 @@ identifiers:
   - "Gaia DR4 6765662080734517120"
 summary_rows:
   - label: "Status"
-    value: "Multi-epoch candidate, SIMBAD pending"
+    value: "Multi-epoch candidate, no spectrum"
     dim: "RUWE 2.55: may be two unresolved stars"
   - label: "ZTF check"
     value: "11.079 h over 7 years"
@@ -208,7 +208,7 @@ known_check:
     - "ExoFOP-TESS"
     - "OpenAlex by TIC name"
     - "Skydex"
-  result: "No earlier report found. SIMBAD was offline and was not checked. ZTF alerts exist at this position (ZTF22ablrmyz, ZTF19abdbehe) without a period or class in the sources read. Gaia DR4 flags the star as variable, class solar-like."
+  result: "No earlier report found. SIMBAD (28 December 2026, within 60 arcsec, allowing for star motion) lists the star only as a high proper-motion star, with no period or variable class. One of its papers, Lee et al. 2022 (MNRAS 511, 6179), lists the star as a candidate member of the young Beta Pictoris moving group. No published period was found. ZTF alerts exist at this position (ZTF22ablrmyz, ZTF19abdbehe) without a period or class in the sources read. Gaia DR4 flags the star as variable, class solar-like."
 reported_to: "not yet"
 ---
 
@@ -225,4 +225,4 @@ The star came out of a search of TESS light curves for shapes too sharp for star
 The folded shape is the same in all four quarters (correlation 0.99 or higher), and odd and even cycles agree within the errors. The signal comes from within 4 arcsec of the star and does not follow the background light. Two stars within 3 arcsec are about 45 times fainter in G, too faint to cause an 8% change. The strongest rhythm in all the ZTF data is 11.079 h. It also comes out on top in 2021 and 2025 alone, and second to its daily alias in 2024. In 2018 to 2019 the signal is at half that, 5.539 h, as if the star then had two similar humps per turn, and in 2022 to 2023 it is weak.
 
 ## Discussion
-The rhythm lasts for years, but its shape changes, and the sharp dips are resolved in only one TESS sector. The TESS and ZTF rhythms differ by about 0.04%, more than the TESS error, perhaps because the pattern drifts. The RUWE of 2.55 suggests an unresolved companion, and either star of such a pair could be the source. No spectrum has been taken, so youth is untested. A second TESS sector and a spectrum would be the deciding tests. SIMBAD will be checked when it is back, and this page will be updated or withdrawn if the star is already known.
+The rhythm lasts for years, but its shape changes, and the sharp dips are resolved in only one TESS sector. The TESS and ZTF rhythms differ by about 0.04%, more than the TESS error, perhaps because the pattern drifts. The RUWE of 2.55 suggests an unresolved companion, and either star of such a pair could be the source. The star's motion matches the Beta Pictoris moving group, about 25 million years old (Lee et al. 2022), which fits this kind of variable, but no spectrum has been taken to confirm its youth. A second TESS sector and a spectrum would be the deciding tests. SIMBAD can lag behind recent papers, so an earlier report is not fully ruled out.

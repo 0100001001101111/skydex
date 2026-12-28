@@ -33,11 +33,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/jwst-uranus-inner-moons-jpl-ura184-perdita-s2025u1/preview-stamp.webp"
-    label: "First panel: 8 October 2026 JWST NIRCam F140M stamps for Perdita, Cupid, Mab, Rosalind, Puck, and Belinda comparing ura115 (teal circles) against current JPL ura184 (red squares)"
+    label: "Perdita in JWST NIRCam F140M, 8 October 2026"
     crosshair: false
   figure: "findings/assets/jwst-uranus-inner-moons-jpl-ura184-perdita-s2025u1/fig1_oct2026_stamps.webp"
   crosshair: false
-  scale_label: "8 October 2026 JWST NIRCam F140M cutouts showing inner Uranian moons centered on 2019 kernel ura115 (teal circles) while current JPL kernel ura184 (red squares) misses by up to 1.9 arcsec on Perdita"
 summary_rows:
   - label: post-2024 ura184 drift
     value: "A · E2 · [INFRA] (109-476 mas)"

@@ -24,13 +24,12 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/jwst-venus-a1689-arc41a-t1t2/preview-stamp.webp"
-    label: "First panel: Six-band JWST NIRCam VENUS (2026 Jun 11/12) difference mosaic near [CBB2010b] 41a showing red T1 (Q3 = 25.53) and blue T2 (Q3 = 21.78) separated by 1.244 arcsec, plus pre-event E2 (2025) - E1 (2023) null checks"
+    label: "Abell 1689 arc 41a in JWST F150W, 2023-02-15"
     crosshair: false
   - src: "findings/assets/jwst-venus-a1689-arc41a-t1t2/dithers.webp"
     label: "SIP-registered Level-2b cal per-dither contact sheet across F090W, F150W, F210M, F356W, F410M, and F444W, explicitly flagging and excluding saturated F444W D3 on T1 while recovering T1 at +9.56 local SD in the 3-clean-dither stack"
   figure: "findings/assets/jwst-venus-a1689-arc41a-t1t2/figure.webp"
   crosshair: false
-  scale_label: "JWST NIRCam multi-band difference imaging (T1-T2 separation 1.244 arcsec at PA 142.83 deg near [CBB2010b] 41a)"
 summary_rows:
   - label: twin transients
     value: "T1 Q3 = 25.53 (red) · T2 Q3 = 21.78 (blue)"

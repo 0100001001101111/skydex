@@ -33,13 +33,12 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/msh-15-52-carbon-monoxide-ejecta-knots/preview-stamp.webp"
-    label: "First panel: 2004: Spitzer 4.5 microns, stars removed (top); Chandra X-rays (bottom)"
+    label: "Knot 3 in Spitzer at 4.5 microns, 2004, 18 arcsec across"
     crosshair: false
   crosshair: false
   fov_arcsec: 78
   survey: "auto"
   blink_surveys: []
-  scale_label: "each square 18 arcsec wide; north up, east left"
   figure: "findings/assets/msh-15-52-carbon-monoxide-ejecta-knots/followup-figure.webp"
   figure_caption: "Top: infrared and X-ray knots; speed of the sharp line against carbon monoxide. Bottom: motion of three knots"
 

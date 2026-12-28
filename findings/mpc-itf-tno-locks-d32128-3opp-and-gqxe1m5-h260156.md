@@ -28,11 +28,11 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/mpc-itf-tno-locks-d32128-3opp-and-gqxe1m5-h260156/preview-stamp.webp"
-    label: "First panel: D32128 (W84 DECam): Legacy Survey DR10 blank static sky at both 2012-11-04 epochs (8.3″ WSW motion in 1.80 hr, 0 Gaia DR3 < 5″, SkyBoT HTTP 204), 7-detection NSC DR2 motion vs DE441 with 6.0× sigma(a) shrinkage, and 15-obs 3-opp DE441 O-C residuals with 3/3 cold-start full-opposition LOOO results"
+    label: "Empty sky in Legacy Survey DR10 where D32128 was recorded on 2012-11-04"
     crosshair: false
   crosshair: false
   fov_arcsec: 26.2
-  scale_label: "26.2″ × 26.2″ North-up East-left Legacy Survey DR10 static-sky cutout plus DE441 orbit diagnostics"
+  scale_label: "26.2″ × 26.2″, north up, east left"
   figure: "findings/assets/mpc-itf-tno-locks-d32128-3opp-and-gqxe1m5-h260156/d32128_3opp_precovery_and_orbit.webp"
   figure_caption: "D32128 (W84 DECam): Legacy Survey DR10 blank static sky at both 2012-11-04 epochs (8.3″ WSW motion in 1.80 hr, 0 Gaia DR3 < 5″, SkyBoT HTTP 204), 7-detection NSC DR2 motion vs DE441 with 6.0× sigma(a) shrinkage, and 15-obs 3-opp DE441 O-C residuals with 3/3 cold-start full-opposition LOOO results"
 summary_rows:

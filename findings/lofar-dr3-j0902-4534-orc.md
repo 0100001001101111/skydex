@@ -25,11 +25,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/lofar-dr3-j0902-4534-orc/preview-stamp.webp"
-    label: "First panel: J0902+4534: LoTSS DR3 & DR2 6″ maps, Legacy DR10 overlay, single-night P134+44, 4-cardinal radial profile, and 0/30 extended-double + blank nulls"
+    label: "J0902+4534 in LoTSS DR3 at 6 arcsec resolution"
     crosshair: false
   figure: "findings/assets/lofar-dr3-j0902-4534-orc/J0902_4534_orc_hero.webp"
   crosshair: false
-  scale_label: "LOFAR LoTSS DR3 6″ & DR2 6″ intensity, Legacy DR10 + 6″ contours, single-night P134+44, 4-cardinal edge-brightening, and 0/30 matched nulls"
 summary_rows:
   - label: geometry & scale
     value: "69.0″ × 51.9″ (368 × 277 kpc)"

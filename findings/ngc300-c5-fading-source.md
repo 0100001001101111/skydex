@@ -107,10 +107,9 @@ reported_to: not yet
 images:
   cutouts:
   - src: "findings/assets/ngc300-c5-fading-source/preview-stamp.webp"
-    label: "First panel: Each panel 8″ × 8″, N up E left: HST ACS F606W and F814W (2014-06-30) | Roman WFI F062 and F158 (2026-11-05). Red circle: c5; cyan dashed: red neighbour 0.71″ SE"
+    label: "c5 in HST F606W, 2014, 8 arcsec across"
     crosshair: false
   crosshair: false
-  scale_label: "Each panel 8\" (≈ 75 pc at an assumed 1.93 Mpc)"
   figure: "findings/assets/ngc300-c5-fading-source/cutout.webp"
   figure_caption: "Each panel 8″ × 8″, N up E left: HST ACS F606W and F814W (2014-06-30) | Roman WFI F062 and F158 (2026-11-05). Red circle: c5; cyan dashed: red neighbour 0.71″ SE"
 ---

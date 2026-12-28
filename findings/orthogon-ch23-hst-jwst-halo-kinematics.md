@@ -15,7 +15,7 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/orthogon-ch23-hst-jwst-halo-kinematics/preview-stamp.webp"
-    label: "First panel: Three unpublished Three-Lock Milky Way halo discoveries (ORTHOGON-WD-EGS1, ORTHOGON-WD-GDN1, ORTHOGON-UCD-A2744-1): multi-epoch raw HST vs JWST 3\"x3\" cutouts with proper-motion arrows, 9–10 band optical-to-NIR SEDs with Planck blackbody fits (single-epoch undiluted optical HAP for WD-EGS1), and Reduced Proper Motion (H_F115W vs F115W-F444W) separation of degenerate halo white dwarfs and ultracool subdwarf"
+    label: "WD-EGS1 in HST F814W, 3 arcsec across"
     crosshair: false
   crosshair: false
   figure: "findings/assets/orthogon-ch23-hst-jwst-halo-kinematics/ch23_halo_kinematics_plate.webp"

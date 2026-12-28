@@ -24,11 +24,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/lotss-dr3-j0118-1029-giant-radio-galaxy/preview-stamp.webp"
-    label: "First panel: J0118+1029: LoTSS DR3 20″/6″, NVSS, DR10 host (+32.7σ VLASS core) & optically empty SW hotspot, and 0/30 matched DR3-NEW nulls"
+    label: "J0118+1029 in LoTSS DR3 at 144 MHz, 28 arcmin across"
     crosshair: false
   figure: "findings/assets/lotss-dr3-j0118-1029-giant-radio-galaxy/J0118_1029_grg_hero.webp"
   crosshair: false
-  scale_label: "LOFAR DR3 20″ & 6″, VLA NVSS 1.4 GHz, Legacy DR10 + VLASS 3 GHz core & SW hotspot, and 0/30 matched-model null calibration"
 summary_rows:
   - label: size & morphology
     value: "18.80′ (4.96 ± 0.37 Mpc photo-z)"

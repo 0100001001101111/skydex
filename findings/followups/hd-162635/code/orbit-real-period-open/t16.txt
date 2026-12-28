@@ -1,0 +1,4 @@
+0013 points 1066 strongest waves: 0.448 d (2013 ppm), 1.139 d (935 ppm), 1.042 d (641 ppm), 0.737 d (611 ppm) ; left-over noise 1311
+0039 points 2319 strongest waves: 0.448 d (1957 ppm), 1.048 d (839 ppm), 1.144 d (566 ppm), 0.398 d (504 ppm) ; left-over noise 1547
+0066 points 8326 strongest waves: 0.448 d (2033 ppm), 1.155 d (767 ppm), 1.046 d (708 ppm), 0.836 d (662 ppm) ; left-over noise 2120
+0093 points 8789 strongest waves: 0.448 d (1922 ppm), 1.042 d (804 ppm), 0.736 d (612 ppm), 1.139 d (601 ppm) ; left-over noise 2210

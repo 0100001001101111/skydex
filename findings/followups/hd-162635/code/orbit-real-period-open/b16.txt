@@ -1,0 +1,19 @@
+real: orbit better than a straight line by 8446, better than a curved line by 571; period 7.95 yr, e 0.53, size 1.211 mas, tilt 103, parallax 0.871
+neighbour stars 24: gain over a straight line median 17, max 56; over a curved line median 13, max 51; as good as real: 0
+Gaia + Tycho-2, star 5.3   chi2 49.3 (58) P 8.31 yr e 0.542 tilt 103.5 a 1.244 mas parallax 0.869+0.055 companion 1.14
+Gaia only                  chi2 49.0 (58) P 8.11 yr e 0.532 tilt 103.4 a 1.227 mas parallax 0.869+0.055 companion 1.14
+star 4.8                   chi2 49.3 (58) P 8.30 yr e 0.542 tilt 103.5 a 1.244 mas parallax 0.869+0.055 companion 1.07
+star 5.8                   chi2 49.3 (58) P 8.31 yr e 0.542 tilt 103.5 a 1.244 mas parallax 0.869+0.055 companion 1.20
+raw parallax               chi2 49.3 (58) P 8.31 yr e 0.542 tilt 103.5 a 1.244 mas parallax 0.869+0.000 companion 1.22
+period 4.5                 chi2 96.7 (58) P 4.50 yr e 0.090 tilt 98.9 a 0.921 mas parallax 0.878+0.055 companion 1.27
+period 5.0                 chi2 67.7 (58) P 5.00 yr e 0.212 tilt 100.3 a 0.952 mas parallax 0.873+0.055 companion 1.22
+period 5.5                 chi2 57.4 (58) P 5.50 yr e 0.302 tilt 101.2 a 0.992 mas parallax 0.871+0.055 companion 1.20
+period 6.0                 chi2 53.0 (58) P 6.00 yr e 0.368 tilt 101.8 a 1.036 mas parallax 0.870+0.055 companion 1.18
+period 6.6                 chi2 50.6 (58) P 6.60 yr e 0.429 tilt 102.4 a 1.090 mas parallax 0.870+0.055 companion 1.16
+period 7.5                 chi2 49.5 (58) P 7.50 yr e 0.497 tilt 103.1 a 1.172 mas parallax 0.869+0.055 companion 1.15
+period 9.0                 chi2 49.5 (58) P 9.00 yr e 0.574 tilt 103.8 a 1.305 mas parallax 0.869+0.055 companion 1.13
+period 11.0                chi2 50.5 (58) P 11.00 yr e 0.641 tilt 104.4 a 1.477 mas parallax 0.869+0.055 companion 1.12
+period 13.0                chi2 51.3 (58) P 13.00 yr e 0.686 tilt 104.8 a 1.641 mas parallax 0.868+0.055 companion 1.11
+period 16.0                chi2 52.6 (58) P 16.00 yr e 0.733 tilt 105.2 a 1.874 mas parallax 0.868+0.055 companion 1.10
+planted 0.6 in 24 stars: found median 0.61, 16-84% 0.57-0.62; period 6.3-12.6; parallax error median 0.003
+planted 1.2 in 24 stars: found median 1.20, 16-84% 1.17-1.23; period 7.1-10.0; parallax error median 0.003

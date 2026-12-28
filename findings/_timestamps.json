@@ -4704,6 +4704,10 @@
       "at": "2026-12-16T06:24:27Z",
       "sha": "c417c85"
     },
+    "gaia-supernovae-missed-or-untyped-2014-2020": {
+      "at": "2026-12-28T00:36:55Z",
+      "sha": "e950482"
+    },
     "gaia-tess-atlas-j1138-5139-slow-clock": {
       "at": "2026-12-18T08:00:08Z",
       "sha": "89ac3e1"
@@ -22018,7 +22022,8 @@
     "4545": "/eclipse-depths-and-binary-period-changes",
     "4546": "/gaia-dr4-unreported-supernovae",
     "4547": "/hip-8726-26d",
-    "4548": "/two-gaia-dr4-sb2-tess-eclipsers#followup-tic-141819874-third-star-weighed"
+    "4548": "/two-gaia-dr4-sb2-tess-eclipsers#followup-tic-141819874-third-star-weighed",
+    "4549": "/gaia-supernovae-missed-or-untyped-2014-2020"
   },
   "verifications": {
     "jws059": [

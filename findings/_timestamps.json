@@ -7988,6 +7988,10 @@
       "at": "2026-12-23T21:45:56Z",
       "sha": "ff7f30d"
     },
+    "roman-1089-j1202348m191545": {
+      "at": "2026-12-28T17:46:01Z",
+      "sha": "98703f2"
+    },
     "roman-1089-j1202551m191005": {
       "at": "2026-12-18T22:28:48Z",
       "sha": "25181c7"
@@ -23315,6 +23319,7 @@
     "4836": "/spektr-rg-gaia-dr4",
     "4837": "/2m1807-spitzer-null",
     "4838": "/hst-go17424-jwst-go8258-uv-lyc-candidate-catalog",
+    "4839": "/roman-1089-j1202348m191545",
     "4840": "/j0406-2517-galaxy-flare-2016",
     "4841": "/roman-1089-j1200407m184937",
     "4842": "/gaia-dr4-lower-mass-gap-bh-candidate-and-eclipsing-triple#followup-closer-star-lighter-companion",

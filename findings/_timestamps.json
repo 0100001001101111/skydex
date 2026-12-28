@@ -16414,6 +16414,10 @@
       "at": "2026-12-26T08:11:24Z",
       "sha": "324709e"
     },
+    "three-more-triples-gaia-dr4-outer-orbit-timing/tic-101816646-forecast-passes-tess-s110-s111": {
+      "at": "2026-12-28T16:32:05Z",
+      "sha": "0f407dd"
+    },
     "three-triples-gaia-dr4-outer-orbit-timing/eclipse-clock-confirmed": {
       "at": "2026-12-26T08:11:24Z",
       "sha": "324709e"
@@ -23197,7 +23201,9 @@
     "4795": "/gaia-dr4-nineteen-star-groups",
     "4796": "/gaia-dr4-4059525989337726976-ellipsoidal-wd#followup-the-companion-is-a-normal-star",
     "4797": "/gaia-dr4-high-mass-function-ellipsoidal-giants#followup-ultraviolet-light-rules-out-one-normal-star",
-    "4799": "/lotss-j1606-5320-radio-ring"
+    "4798": "/2015-dr370-precovery",
+    "4799": "/lotss-j1606-5320-radio-ring",
+    "4800": "/three-more-triples-gaia-dr4-outer-orbit-timing#followup-tic-101816646-forecast-passes-tess-s110-s111"
   },
   "verifications": {
     "jws059": [

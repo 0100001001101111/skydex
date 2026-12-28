@@ -52,7 +52,7 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/eleven-multi-opp-archival-tno-locks-cfht-decam/preview-stamp.webp"
-    label: "First panel: Science, blank DR10 reference, and Sci − Ref cutouts (13.9″ × 13.9″) for extreme TNO 2025 LD3 (a = 95.20 AU) and bright dwarf-planet candidates 2025 MA352, 2025 OF345, 2025 NR190, and 2025 ND560"
+    label: "2025 LD3 in DECam g, 2019-06-09, S/N 9.4"
     crosshair: false
   - src: "findings/assets/eleven-multi-opp-archival-tno-locks-cfht-decam/detached_and_high_i_blinkers.webp"
     label: "Science, blank DR10 reference, and Sci − Ref cutouts (13.9″ × 13.9″) for detached, high-inclination, and multi-facility TNO locks 2025 NL192, 2025 NN191, 2025 MG352, 2025 NJ552, and 2025 OL344"

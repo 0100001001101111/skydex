@@ -36,11 +36,10 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/desi-dr1-euclid-dr1-lowz-lrd-candidates-euc-lrd-1/preview-stamp.webp"
-    label: "First panel: Euclid DR1 VIS 0.10 arcsec/px PSF-vs-Sersic decomposition (n=1 and fixed-box n=3) and idealized VIS resolution degeneracy test (816 pc at 0.10 arcsec)"
+    label: "EUC-LRD-1 (z = 0.960) in Euclid VIS"
     crosshair: false
   figure: "findings/assets/desi-dr1-euclid-dr1-lowz-lrd-candidates-euc-lrd-1/fig2_joint_desi_nisp_spectra.webp"
   crosshair: false
-  scale_label: "Joint DESI DR1 + Euclid DR1 NISP BGS/RGS spectroscopy showing dual-grism broad Halpha in EUC-LRD-1 (FWHM = 6343.6 +/- 576.1 km/s, Delta BIC = +159.59/+78.39) and companion NIR lines"
 summary_rows:
   - label: euc-lrd-1 halpha (dual-grism)
     value: "6343.6 +/- 576.1 km/s · A · E2 · [PHYS]"

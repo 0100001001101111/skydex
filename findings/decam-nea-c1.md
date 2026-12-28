@@ -27,7 +27,7 @@ identifiers:
 images:
   cutouts:
   - src: "findings/assets/decam-nea-c1/preview-stamp.webp"
-    label: "First panel: DECam VR · 2021-10-06 UTC · 10 blocks of 8-9 frames, each stacked along the motion · object at the centre of every stamp"
+    label: "DECam VR, 2021-10-06, first of 10 blocks stacked along the motion"
     crosshair: false
   crosshair: false
   figure: "findings/assets/decam-nea-c1/stack_20211006.webp"

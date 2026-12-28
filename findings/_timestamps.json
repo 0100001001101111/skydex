@@ -16086,6 +16086,10 @@
       "at": "2026-12-21T05:08:58Z",
       "sha": "087dfbc"
     },
+    "rubin-galplane-tno-j1907-2327/fink-visits-and-chance-rate": {
+      "at": "2026-12-28T14:55:47Z",
+      "sha": "d967519"
+    },
     "rubin-x05-com1-edfs-b66-retrograde-polar-comet/decam-precovery-2025": {
       "at": "2026-12-27T21:43:16Z",
       "sha": "d4ebf26"
@@ -18413,6 +18417,9 @@
     ],
     "rubin-dp2-four-large-tnos/tess-han-candidate-6-dp2-u001": [
       "findings/followups/rubin-dp2-four-large-tnos/assets/tess-han-candidate-6-dp2-u001/comparison.png"
+    ],
+    "rubin-galplane-tno-j1907-2327/fink-visits-and-chance-rate": [
+      "findings/followups/rubin-galplane-tno-j1907-2327/assets/fink-visits-and-chance-rate/iband-recovery.png"
     ],
     "rubin-x05-com1-edfs-b66-retrograde-polar-comet/decam-precovery-2025": [
       "findings/followups/rubin-x05-com1-edfs-b66-retrograde-polar-comet/assets/decam-precovery-2025/decam.webp"
@@ -23105,7 +23112,8 @@
     "4775": "/ogle-blg-ecl-032340",
     "4776": "/contact-binary-timing-cycles-gaia-dr4",
     "4777": "/hd-157785-22d",
-    "4778": "/epic-212761920-planet-candidate"
+    "4778": "/epic-212761920-planet-candidate",
+    "4779": "/rubin-galplane-tno-j1907-2327#followup-fink-visits-and-chance-rate"
   },
   "verifications": {
     "jws059": [

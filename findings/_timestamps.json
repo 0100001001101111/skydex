@@ -512,6 +512,10 @@
       "at": "2026-12-16T20:20:57Z",
       "sha": "0da133d"
     },
+    "asteroid-2019-cd2-naked-eye-1957": {
+      "at": "2026-12-28T19:38:28Z",
+      "sha": "c222e9d"
+    },
     "asteroid-32965-1996-px4": {
       "at": "2026-12-27T14:50:32Z",
       "sha": "25a5aed"
@@ -23427,7 +23431,8 @@
     "4871": "/g-264-012-c-21-hour-year",
     "4872": "/h502983-detached-tno-57-au",
     "4873": "/jupiter-seven-temporary-co-orbitals",
-    "4874": "/98au-object"
+    "4874": "/98au-object",
+    "4875": "/asteroid-2019-cd2-naked-eye-1957"
   },
   "verifications": {
     "jws059": [

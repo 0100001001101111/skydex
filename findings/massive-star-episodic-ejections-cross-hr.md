@@ -152,3 +152,7 @@ After correcting ZTF's `3.38×` cadence advantage (`47.0%` vs Gaia `13.9%` for `
 ## Discussion
 
 Small counts ($k = 2\text{--}10$) carry `~40–65%` Garwood uncertainties, and `THA 34-2` emerged from solar conjunction already `1.96 mag` below baseline in `zr` (true minimum likely deeper than `2.90 mag`). Optical photometry cannot distinguish stochastic wind clumps from inclined colliding-wind binary plumes; radial-velocity monitoring and monitoring around early 2028 (`~2.95 yr` after the March 2025 recurrence) will test whether `THA 34-2` is a `~3 yr` colliding-wind binary, while Rubin LSST 3-day cadence (`C > 70%`) will measure `WC8` cloud rates across the Southern Galactic plane.
+
+## Corrections
+
+- **2026-12-29:** Verified and fixed four coordinate transcription typos in `findings/code/massive-star-episodic-ejections-cross-hr/catalog_15.csv` reported in `four-catalogue-positions` by Parithosh (`@parithosh`): replaced the erroneous `(ra_deg, dec_deg)` pairs with live Gaia DR4 coordinates for `WR 112` (`274.139541, -18.978446`; `19.8"` offset), `WS1` (`204.119213, -63.760766`; `1.333°` offset), `WRAY 17-96` (`265.397648, -30.110779`; `86.1"` offset), and `SP77 45-62` (`82.970881, -66.843831`; `118.1"` offset). Independent checks against live Gaia DR4, IRSA 2MASS, and IRSA NEOWISE-R confirm all physical light curves, magnitudes, and rates were already extracted at the true Gaia DR4 positions (zero physical impact). We credit `@parithosh`.

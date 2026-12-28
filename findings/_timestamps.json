@@ -13834,6 +13834,10 @@
       "at": "2026-12-26T06:13:54Z",
       "sha": "ffe1b6d"
     },
+    "gaia-dr4-4059525989337726976-ellipsoidal-wd/the-companion-is-a-normal-star": {
+      "at": "2026-12-28T16:26:11Z",
+      "sha": "ae228c9"
+    },
     "gaia-dr4-4072589080760933376/dasch-plates": {
       "at": "2026-12-11T02:28:54Z",
       "sha": "7f30e0f"
@@ -14385,6 +14389,10 @@
     "gaia-dr4-heavy-sb1-light-test/orbital-line-widths": {
       "at": "2026-12-25T04:34:19Z",
       "sha": "b5785fd"
+    },
+    "gaia-dr4-high-mass-function-ellipsoidal-giants/ultraviolet-light-rules-out-one-normal-star": {
+      "at": "2026-12-28T16:26:42Z",
+      "sha": "661e2fb"
     },
     "gaia-dr4-hip11526-massive-faint-companion/apogee-spectrum-rules-out-red-dwarf-groups": {
       "at": "2026-12-28T07:58:43Z",
@@ -23182,7 +23190,9 @@
     "4792": "/gaia-dr4-5703765158055858944-dark-companion",
     "4793": "/decam-archive-32-tnos-landi",
     "4794": "/jupiter-irregular-moon-candidate-2003-2011",
-    "4795": "/gaia-dr4-nineteen-star-groups"
+    "4795": "/gaia-dr4-nineteen-star-groups",
+    "4796": "/gaia-dr4-4059525989337726976-ellipsoidal-wd#followup-the-companion-is-a-normal-star",
+    "4797": "/gaia-dr4-high-mass-function-ellipsoidal-giants#followup-ultraviolet-light-rules-out-one-normal-star"
   },
   "verifications": {
     "jws059": [

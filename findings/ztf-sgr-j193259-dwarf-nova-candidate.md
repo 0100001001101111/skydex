@@ -27,7 +27,6 @@ images:
   - "ps1"
   - "dss2"
   - "unwise"
-  scale_label: "60\"×60\" PS1 / 90\"×90\" DSS2 & unWISE (N up, E left)"
 coords:
   ra_deg: 293.245637
   dec_deg: -24.589440

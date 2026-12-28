@@ -24,7 +24,7 @@ coords:
 images:
   cutouts:
   - src: "findings/assets/ztf-archival-plutino-candidate-zls0013/preview-stamp.webp"
-    label: "First panel: zls0013 · The same three spots on the body's night (above) and on another date (below): the dot in the ring is gone, it moved on"
+    label: "zls0013 at the Blanco 4 m telescope, 2014-03-28"
     crosshair: false
   - src: "findings/assets/ztf-archival-plutino-candidate-zls0013/2014_body.webp"
     label: "zls0013 · 2014-03-28 · Blanco 4 m, Cerro Tololo · single picture, S/N 14 · not in the report to the MPC"

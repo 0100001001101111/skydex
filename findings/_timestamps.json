@@ -612,6 +612,10 @@
       "at": "2026-12-25T23:57:27Z",
       "sha": "ab6b91b"
     },
+    "ax0061-six-nights-beyond-neptune": {
+      "at": "2026-12-28T02:56:59Z",
+      "sha": "df22b09"
+    },
     "ay-muscae-eclipses-are-back": {
       "at": "2026-12-24T07:53:54Z",
       "sha": "3fc2fb5"
@@ -22194,7 +22198,8 @@
     "4578": "/infrared-flash-2020-steady-visible-light",
     "4579": "/k-dwarf-one-off-infrared-burst-2016",
     "4580": "/infrared-flash-2020-steady-visible-light",
-    "4581": "/gaia-dr4-495715027840552192-dark-companion"
+    "4581": "/gaia-dr4-495715027840552192-dark-companion",
+    "4582": "/ax0061-six-nights-beyond-neptune"
   },
   "verifications": {
     "jws059": [

@@ -13,13 +13,12 @@ viewer: figure
 images:
   cutouts:
   - src: "findings/assets/roman-commissioning-blue-compact-source-search-limits/preview-stamp.webp"
-    label: "First panel: The tentative program 1062 source (RA 58.988976, Dec -48.994842): Roman L3 F062 (left), F158 (centre), F184 (right) cutouts, 4.2 arcsec across, red cross at the catalogue position; asinh stretch. Compact bright core slightly west of the cross with a faint south-east neighbour; broader than a star by the growth test but the core looks point-like, so it is flagged suspect in the text"
+    label: "Program 1062 source in Roman F062, 4.2 arcsec across"
     crosshair: false
   crosshair: false
   fov_arcsec: 4.2
   survey: "auto"
   blink_surveys: []
-  scale_label: "4.2 arcsec across (cutouts)"
   figure: "findings/assets/roman-commissioning-blue-compact-source-search-limits/colour_colour_1084.webp"
   figure_caption: "Program 1084 colour-colour density: red dots are the 4 frozen-cut passers, black crosses the 2 automated pixel passers (both visually rejected); dashed lines are the frozen thresholds; white locus is blackbody colours (Av=0)"
 coords:

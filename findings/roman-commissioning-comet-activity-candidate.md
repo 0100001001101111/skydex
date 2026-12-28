@@ -13,7 +13,7 @@ viewer: figure
 images:
   cutouts:
   - src: "findings/assets/roman-commissioning-comet-activity-candidate/preview-stamp.webp"
-    label: "First panel: C/2024 R4 (PANSTARRS): red cross = predicted ephemeris position, white circle = brightest pixel (about 1.1 arcsec along-track from the prediction), cyan cross = r8 windowed centroid; r0108702036001001016_0001 detector 18 f146, 91x91 px cutout from the L2 cal image"
+    label: "C/2024 R4 (PANSTARRS) in Roman F146"
     crosshair: false
   fov_arcsec: 120
   survey: "auto"

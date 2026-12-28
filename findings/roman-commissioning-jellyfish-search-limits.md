@@ -13,13 +13,12 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/roman-commissioning-jellyfish-search-limits/preview-stamp.webp"
-    label: "First panel: Strongest away-direction member passer rechecked at large scale (passer 15, Abell 3128 field, RA 52.90159 Dec -52.58617, F158): the centre galaxy has a second galaxy SW along the away (cyan) direction; classified tidal, not a jellyfish candidate. Red arrow points toward the cluster centre"
+    label: "Passer 15 in Roman F158, classified tidal, 24 arcsec across"
     crosshair: false
   crosshair: false
   fov_arcsec: 24
   survey: "auto"
   blink_surveys: []
-  scale_label: "24 arcsec across"
   figure: "findings/assets/roman-commissioning-jellyfish-search-limits/tidal_pair.webp"
   figure_caption: "Strongest away-direction member passer rechecked at large scale (passer 15, Abell 3128 field, RA 52.90159 Dec -52.58617, F158): the centre galaxy has a second galaxy SW along the away (cyan) direction; classified tidal, not a jellyfish candidate. Red arrow points toward the cluster centre"
 coords:

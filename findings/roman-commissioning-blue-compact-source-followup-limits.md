@@ -13,13 +13,12 @@ viewer: figure
 images:
   cutouts:
   - src: "findings/assets/roman-commissioning-blue-compact-source-followup-limits/preview-stamp.webp"
-    label: "First panel: Tentative program 1062 source RA 58.988976 Dec -48.994842, best-visit L3 cutouts in all six filters (F062 to F184): red cross is the stacked catalogue position and the white circle is the per-filter catalogue centroid. The centroid shifts with filter, which the forced photometry shows drives the catalogue colours."
+    label: "Program 1062 source in Roman F062, 4.2 arcsec across"
     crosshair: false
   crosshair: false
   fov_arcsec: 4.2
   survey: "auto"
   blink_surveys: []
-  scale_label: "4.2 arcsec across (cutouts)"
   figure: "findings/assets/roman-commissioning-blue-compact-source-followup-limits/point_tier_pixels.webp"
   figure_caption: "Point-like tier pixel classes for 111 unique positions and median growth ratios to the stellar control"
 coords:

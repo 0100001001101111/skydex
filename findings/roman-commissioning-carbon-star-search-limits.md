@@ -13,7 +13,7 @@ viewer: figure
 images:
   cutouts:
   - src: "findings/assets/roman-commissioning-carbon-star-search-limits/preview-stamp.webp"
-    label: "First panel: Program 1062 example cutout 1062_057m50x48y62_250 in the colour filters, cross at catalogue position; verdict in tables"
+    label: "Example source in Roman F158, program 1049"
     crosshair: false
   crosshair: false
   fov_arcsec: 6.1

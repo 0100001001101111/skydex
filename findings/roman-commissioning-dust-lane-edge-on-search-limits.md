@@ -13,13 +13,12 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/roman-commissioning-dust-lane-edge-on-search-limits/preview-stamp.webp"
-    label: "First panel: DL-1049-07 (program 1049, frozen top-20): a large smooth edge-on disk in F158 and F062 with no dark lane splitting it at either stretch"
+    label: "DL-1049-07 in Roman F158, 9.96 arcsec across"
     crosshair: false
   crosshair: false
   fov_arcsec: 9.96
   survey: "auto"
   blink_surveys: []
-  scale_label: "9.96 arcsec across (181 pixels at 0.055 arcsec); asinh panels left/centre, linear F158 right"
   figure: "findings/assets/roman-commissioning-dust-lane-edge-on-search-limits/dl-1049-07.webp"
   figure_caption: "DL-1049-07 (program 1049, frozen top-20): a large smooth edge-on disk in F158 and F062 with no dark lane splitting it at either stretch"
 coords:

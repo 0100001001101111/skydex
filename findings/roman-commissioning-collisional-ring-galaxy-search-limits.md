@@ -13,13 +13,12 @@ viewer: data-plot
 images:
   cutouts:
   - src: "findings/assets/roman-commissioning-collisional-ring-galaxy-search-limits/preview-stamp.webp"
-    label: "First panel: CR-1049-21 (program 1049, top-20 rank 8): faint outer annulus in F158 and F062 about a centred nucleus - resonance ring, not collisional; the same object as RG-1049-17 in the published ring-galaxy census"
+    label: "CR-1049-21 in Roman F158, 7.2 arcsec across"
     crosshair: false
   crosshair: false
   fov_arcsec: 9.96
   survey: "auto"
   blink_surveys: []
-  scale_label: "Zoom cutouts are 7.2 arcsec crops (asinh left, faint-linear centre, second filter right); montage panels are 9.96 arcsec stamps"
   figure: "findings/assets/roman-commissioning-collisional-ring-galaxy-search-limits/cr-1049-21.webp"
   figure_caption: "CR-1049-21 (program 1049, top-20 rank 8): faint outer annulus in F158 and F062 about a centred nucleus - resonance ring, not collisional; the same object as RG-1049-17 in the published ring-galaxy census"
 coords:

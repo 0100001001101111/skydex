@@ -13,7 +13,7 @@ viewer: figure
 images:
   cutouts:
   - src: "findings/assets/roman-commissioning-compact-galaxy-search-limits/preview-stamp.webp"
-    label: "First panel: Program 1049 RA 150.0976 Dec +2.4310: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class artefact; verdict rejected_pixel_artefact"
+    label: "Rejected artefact in Roman F158, about 6 arcsec across"
     crosshair: false
   - src: "findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1049_compact-galaxy_can_150.2623_2.7452.webp"
     label: "Program 1049 RA 150.2623 Dec +2.7452: L3 F158 stamp (110 px, about 6 arcsec across), red cross at catalogue position; class compact-galaxy candidate; verdict known_object_match"
@@ -43,7 +43,6 @@ images:
   fov_arcsec: 6.1
   survey: "auto"
   blink_surveys: []
-  scale_label: "about 6 arcsec across"
   figure: "findings/assets/roman-commissioning-compact-galaxy-search-limits/ex_1084_compact-galaxy_can_265.8242_72.9465.webp"
   figure_caption: "Program 1084 tentative candidate at RA 265.824234, Dec +72.946498 in the Roman L3 F158 coadd: resolved fuzzy profile (growth 2.17 against star median 1.33), red cross at the catalogue position, circles at 0.2, 0.4 and 1.0 arcsec"
 coords:

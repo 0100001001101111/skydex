@@ -6660,6 +6660,10 @@
       "at": "2026-12-27T07:28:51Z",
       "sha": "e0ccae2"
     },
+    "nine-stars-months-of-flicker": {
+      "at": "2026-12-28T02:28:20Z",
+      "sha": "4f024b7"
+    },
     "nine-white-dwarfs-minute-periods-hendrik": {
       "at": "2026-12-27T07:29:17Z",
       "sha": "813b995"
@@ -22169,7 +22173,8 @@
     "4569": "/white-dwarf-slow-waves-cooling-age",
     "4570": "/three-gaia-dr4-sb2-tess-eclipsers#followup-tic-317250623-triple-solved",
     "4571": "/six-heavy-white-dwarf-waves",
-    "4572": "/gaia-dr4-5442952410011890176"
+    "4572": "/gaia-dr4-5442952410011890176",
+    "4573": "/nine-stars-months-of-flicker"
   },
   "verifications": {
     "jws059": [

@@ -14366,6 +14366,10 @@
       "at": "2026-12-13T21:02:36Z",
       "sha": "81cf007"
     },
+    "chandra-swift-nicer-xray-fxt-ulx-qpe-survey/flaring-star-at-the-edge-of-nicers-field": {
+      "at": "2026-12-29T22:57:07Z",
+      "sha": "ed94653"
+    },
     "chiminigagua-moon/chiminigagua-nine-dates": {
       "at": "2026-12-26T03:06:59Z",
       "sha": "b27e79b"
@@ -25778,7 +25782,8 @@
     "5396": "/tic-140309502-two-clock-dynamical-triple",
     "5397": "/gaia-dr4-4595533166121030528-eccentric-dark-companion",
     "5398": "/eleven-nova-like-eruptions-2007-2021",
-    "5399": "/tic-339398136-01#followup-gaia-transit-periods-often-wrong-82-from-tess"
+    "5399": "/tic-339398136-01#followup-gaia-transit-periods-often-wrong-82-from-tess",
+    "5400": "/chandra-swift-nicer-xray-fxt-ulx-qpe-survey#followup-flaring-star-at-the-edge-of-nicers-field"
   },
   "verifications": {
     "jws059": [

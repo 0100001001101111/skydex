@@ -6832,6 +6832,10 @@
       "at": "2026-12-20T15:33:05Z",
       "sha": "4085784"
     },
+    "kic-5111964-second-planet-candidate": {
+      "at": "2026-12-29T21:34:29Z",
+      "sha": "9babe36"
+    },
     "kic-5808229": {
       "at": "2026-12-10T20:09:18Z",
       "sha": "4ad3909"
@@ -25700,7 +25704,8 @@
     "5373": "/spherex-j172654-341118-nova-candidate",
     "5375": "/validated-planets-batch-001#followup-all-130-dips-hold-three-planets-need-a-second-look",
     "5376": "/tic-125287507-planet-candidate",
-    "5377": "/roman-j215444-475048"
+    "5377": "/roman-j215444-475048",
+    "5378": "/kic-5111964-second-planet-candidate"
   },
   "verifications": {
     "jws059": [

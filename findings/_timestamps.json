@@ -6108,6 +6108,10 @@
       "at": "2026-12-29T13:32:50Z",
       "sha": "f651ce6"
     },
+    "j0155p7644-eclipse": {
+      "at": "2026-12-29T15:01:18Z",
+      "sha": "280a74f"
+    },
     "j0222-6826-twelve-year-birth-and-fade": {
       "at": "2026-12-13T14:14:09Z",
       "sha": "7e7878c"
@@ -6419,6 +6423,10 @@
     "jwst-capers-cosmos-8201-brown-dwarf": {
       "at": "2026-12-14T11:45:52Z",
       "sha": "6eda778"
+    },
+    "jwst-cluster-field-transients-rxcj0018c-a2744b": {
+      "at": "2026-12-29T15:00:12Z",
+      "sha": "2a4e418"
     },
     "jwst-cosmos-web-47-moving-object": {
       "at": "2026-12-11T10:20:53Z",
@@ -25033,7 +25041,9 @@
     "5233": "/sdss-dr20-compact-binaries-vlass41-racs-radio-transients#followup-nights-with-shifted-speeds",
     "5234": "/k2-tess-13-eclipsing-binaries",
     "5235": "/ushas-cluster",
-    "5236": "/warm-dust-sn-1979c-sn-2009hd-webb"
+    "5236": "/warm-dust-sn-1979c-sn-2009hd-webb",
+    "5237": "/jwst-cluster-field-transients-rxcj0018c-a2744b",
+    "5238": "/j0155p7644-eclipse"
   },
   "verifications": {
     "jws059": [

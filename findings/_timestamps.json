@@ -112,6 +112,10 @@
       "at": "2026-12-11T21:13:41Z",
       "sha": "e393a50"
     },
+    "2025-lp2-decam-rubin-recovery": {
+      "at": "2026-12-29T06:58:38Z",
+      "sha": "9e56b41"
+    },
     "2025-md398-precovery": {
       "at": "2026-12-12T00:49:34Z",
       "sha": "a7e89c9"
@@ -24339,7 +24343,8 @@
     "5072": "/d17n31-kbo-decam-2017",
     "5073": "/d17s13-kbo-decam-2017",
     "5074": "/gaia-dr4-5695932855700778880",
-    "5075": "/j1809-1252-radio-brightening"
+    "5075": "/j1809-1252-radio-brightening",
+    "5076": "/2025-lp2-decam-rubin-recovery"
   },
   "verifications": {
     "jws059": [

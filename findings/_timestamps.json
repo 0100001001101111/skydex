@@ -5192,6 +5192,10 @@
       "at": "2026-12-27T02:05:08Z",
       "sha": "1facdf5"
     },
+    "gct-neptune-trojans-l4": {
+      "at": "2026-12-29T02:35:37Z",
+      "sha": "329adbb"
+    },
     "gct0010": {
       "at": "2026-12-11T03:54:48Z",
       "sha": "2cf86b1"
@@ -23969,6 +23973,7 @@
     "4992": "/stars-at-the-hearts-of-nebulae",
     "4993": "/gaia-dr4-870745967190617344#followup-one-spectrum-in-march-2027-can-decide",
     "4994": "/nq-vulpeculae-slow-fading-2024-2025",
+    "4995": "/gct-archive-407-tnos",
     "4996": "/infrared-eruption-candidates-2014-2023"
   },
   "verifications": {

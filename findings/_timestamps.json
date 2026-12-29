@@ -5872,6 +5872,10 @@
       "at": "2026-12-22T05:11:22Z",
       "sha": "1ecf26b"
     },
+    "infrared-eruption-candidates-2014-2023": {
+      "at": "2026-12-29T02:32:52Z",
+      "sha": "393ef6a"
+    },
     "infrared-flash-2020-steady-visible-light": {
       "at": "2026-12-28T02:40:09Z",
       "sha": "2f52bd8"
@@ -23964,7 +23968,8 @@
     "4991": "/chinese-plate-archive-start-time-audit",
     "4992": "/stars-at-the-hearts-of-nebulae",
     "4993": "/gaia-dr4-870745967190617344#followup-one-spectrum-in-march-2027-can-decide",
-    "4994": "/nq-vulpeculae-slow-fading-2024-2025"
+    "4994": "/nq-vulpeculae-slow-fading-2024-2025",
+    "4996": "/infrared-eruption-candidates-2014-2023"
   },
   "verifications": {
     "jws059": [

@@ -15566,6 +15566,10 @@
       "at": "2026-12-09T23:27:21Z",
       "sha": "273fcf8"
     },
+    "gaia-ztf-j0526-5934-moderate-chirp/pan-starrs-2010-2015-confirms-the-shrinking-orbit": {
+      "at": "2026-12-29T09:20:36Z",
+      "sha": "3c92023"
+    },
     "gaia24bux-early-rise/dss-plates": {
       "at": "2026-12-11T02:21:21Z",
       "sha": "5c562bb"
@@ -24471,7 +24475,8 @@
     "5104": "/tic-44892284-temperate-planet-candidate",
     "5105": "/gavo-usnob-945-misdated-plates",
     "5106": "/millisecond-pulsar-maxi-j1807-648-hz-hendrik",
-    "5108": "/stsci-dss2-ukst-timing-audit"
+    "5108": "/stsci-dss2-ukst-timing-audit",
+    "5109": "/gaia-ztf-j0526-5934-moderate-chirp#followup-pan-starrs-2010-2015-confirms-the-shrinking-orbit"
   },
   "verifications": {
     "jws059": [

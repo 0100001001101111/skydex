@@ -6004,6 +6004,10 @@
       "at": "2026-12-27T14:10:52Z",
       "sha": "08f70e7"
     },
+    "j0411-0141-radio-brightening": {
+      "at": "2026-12-29T07:10:35Z",
+      "sha": "41508ce"
+    },
     "j050740-bright-state-waveform": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
@@ -7819,6 +7823,10 @@
     "published-leaking-galaxies-webb-distances": {
       "at": "2026-12-27T21:01:18Z",
       "sha": "7503ec4"
+    },
+    "pulsar-31-7-hz-grs-1747-312-terzan-6-hendrik": {
+      "at": "2026-12-29T07:10:41Z",
+      "sha": "27db820"
     },
     "pulsar-jerk-constant-xi-audit": {
       "at": "2026-12-25T00:47:56Z",
@@ -9931,6 +9939,10 @@
     "six-galaxies-extended-line-gas-hendrik": {
       "at": "2026-12-27T07:33:17Z",
       "sha": "85a2fa9"
+    },
+    "six-gamma-ray-bursts-unreported-gev-afterglows-hendrik": {
+      "at": "2026-12-29T07:10:59Z",
+      "sha": "3819d9b"
     },
     "six-heavy-white-dwarf-waves": {
       "at": "2026-12-28T02:25:03Z",
@@ -24353,7 +24365,10 @@
     "5078": "/2015-mb150-decam-recovery",
     "5079": "/d17s13-kbo-decam-2017",
     "5080": "/slltnz3",
-    "5081": "/gaia-dr4-5652543721681115776-mdwarf-wd-binary#followup-companion-gives-no-light-white-dwarf-above-0-9"
+    "5081": "/gaia-dr4-5652543721681115776-mdwarf-wd-binary#followup-companion-gives-no-light-white-dwarf-above-0-9",
+    "5082": "/pulsar-31-7-hz-grs-1747-312-terzan-6-hendrik",
+    "5083": "/j0411-0141-radio-brightening",
+    "5084": "/six-gamma-ray-bursts-unreported-gev-afterglows-hendrik"
   },
   "verifications": {
     "jws059": [

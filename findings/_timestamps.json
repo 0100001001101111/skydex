@@ -18162,6 +18162,10 @@
       "at": "2026-12-13T20:59:01Z",
       "sha": "e780015"
     },
+    "ztf18accdoui-unreported-nuclear-qso-flare/known-changing-look-quasar-green-2022": {
+      "at": "2026-12-29T10:45:24Z",
+      "sha": "6b586fb"
+    },
     "ztf21aaoeqai-unreported-optical-radio-transient/mosfit-model-comparison": {
       "at": "2026-12-24T11:55:48Z",
       "sha": "1ec0fb0"
@@ -19833,6 +19837,9 @@
     ],
     "ztf-oph-j182542-eclipsing-hot-subdwarf-candidate/tess-sector-80": [
       "findings/followups/ztf-oph-j182542-eclipsing-hot-subdwarf-candidate/assets/tess-sector-80/maps.jpg"
+    ],
+    "ztf18accdoui-unreported-nuclear-qso-flare/known-changing-look-quasar-green-2022": [
+      "findings/followups/ztf18accdoui-unreported-nuclear-qso-flare/assets/known-changing-look-quasar-green-2022/lightcurve.png"
     ],
     "ztf21aaoeqai-unreported-optical-radio-transient/mosfit-model-comparison": [
       "findings/followups/ztf21aaoeqai-unreported-optical-radio-transient/assets/mosfit-model-comparison/model-fits.webp",
@@ -24571,7 +24578,8 @@
     "5134": "/wd-0121-429-gaia-dr4-tess-magnetic-double-white-dwarf#followup-archive-spectra-show-two-white-dwarfs",
     "5135": "/four-distant-worlds-roman-1400-orbits",
     "5136": "/moon-edge-double-stars-gaia-check",
-    "5137": "/abell4038-euclid-dr1-13-udgs"
+    "5137": "/abell4038-euclid-dr1-13-udgs",
+    "5138": "/ztf18accdoui-unreported-nuclear-qso-flare#followup-known-changing-look-quasar-green-2022"
   },
   "verifications": {
     "jws059": [

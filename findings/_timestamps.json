@@ -4108,6 +4108,10 @@
       "at": "2026-12-11T03:56:28Z",
       "sha": "dfbab63"
     },
+    "gaia-dr4-cleaning-drops-microlensing-peaks": {
+      "at": "2026-12-29T05:43:50Z",
+      "sha": "00986aa"
+    },
     "gaia-dr4-close-stellar-encounter-update": {
       "at": "2026-12-28T13:19:17Z",
       "sha": "68f5ab4"
@@ -24241,7 +24245,8 @@
     "5050": "/gamma-ray-outburst-j1444-infrared-counterpart-2026-hendrik",
     "5051": "/no-missed-type-ia-supernova-milky-way",
     "5052": "/gaia-dr4-3131768140812632192#followup-orbit-holds-at-2-4-suns-hidden-f-stars-not-excluded",
-    "5053": "/wdj054243-spherex-dusty-wd"
+    "5053": "/wdj054243-spherex-dusty-wd",
+    "5054": "/gaia-dr4-cleaning-drops-microlensing-peaks"
   },
   "verifications": {
     "jws059": [

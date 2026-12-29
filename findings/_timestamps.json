@@ -10500,6 +10500,10 @@
       "at": "2026-12-13T01:41:00Z",
       "sha": "3286496"
     },
+    "swift-j0623-1939-1941": {
+      "at": "2026-12-29T12:27:28Z",
+      "sha": "5a8a0de"
+    },
     "swift-j0931-red-giant-feeds-dense-object": {
       "at": "2026-12-24T06:04:25Z",
       "sha": "c650e57"
@@ -24777,7 +24781,8 @@
     "5176": "/gaia-dr4-five-uncataloged-dual-quasars#followup-three-pairs-in-desi-legacy-lens-lists",
     "5177": "/tess-pc-20-hidden-ebs#followup-two-signatures-absent-in-more-sectors",
     "5179": "/tic-60416549-39d",
-    "5180": "/hd-200143-b#followup-spots-weaken-the-orbit-in-the-speeds"
+    "5180": "/hd-200143-b#followup-spots-weaken-the-orbit-in-the-speeds",
+    "5181": "/swift-j0623-1939-1941"
   },
   "verifications": {
     "jws059": [

@@ -14798,6 +14798,10 @@
       "at": "2026-12-26T09:45:39Z",
       "sha": "58ca090"
     },
+    "four-distant-worlds-roman-1400-orbits/d031-billion-years": {
+      "at": "2026-12-29T20:04:41Z",
+      "sha": "db3230e"
+    },
     "four-live-rubin-tnos-and-second-opp-locks-2026/nvst7803-2025-2026-season": {
       "at": "2026-12-23T20:52:43Z",
       "sha": "05680e9"
@@ -25599,7 +25603,8 @@
     "5351": "/tic-44892284-temperate-planet-candidate",
     "5352": "/roman-pid1400-xmmlss-four-compact-red-candidates",
     "5353": "/three-hidden-white-dwarfs-red-dwarf-orbits",
-    "5354": "/pks-2225-253"
+    "5354": "/pks-2225-253",
+    "5355": "/four-distant-worlds-roman-1400-orbits#followup-d031-billion-years"
   },
   "verifications": {
     "jws059": [

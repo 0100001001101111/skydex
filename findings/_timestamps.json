@@ -9912,6 +9912,10 @@
       "at": "2026-12-18T11:35:57Z",
       "sha": "9c9c9bf"
     },
+    "roman-pid1400-eridanus-j021448-234931": {
+      "at": "2026-12-29T22:04:15Z",
+      "sha": "bd82e80"
+    },
     "roman-pid1400-tidal-impostors-and-lsb-udgs": {
       "at": "2026-12-29T19:23:09Z",
       "sha": "0ad905e"
@@ -25733,7 +25737,9 @@
     "5383": "/gaia-lights-that-came-and-went-2014-2017",
     "5384": "/planet-candidates-tic-242033323",
     "5385": "/roman-pid1400-xmmlss-four-deep-lenses",
-    "5386": "/d31-subaru-2008"
+    "5386": "/d31-subaru-2008",
+    "5387": "/sn-2018ivc-brightens-again-2020-2024",
+    "5388": "/roman-pid1400-eridanus-j021448-234931"
   },
   "verifications": {
     "jws059": [

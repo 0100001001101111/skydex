@@ -15030,6 +15030,10 @@
       "at": "2026-12-16T18:29:33Z",
       "sha": "31bdbe5"
     },
+    "gaia-dr4-red-giant-planets-missing-wobble/smaller-giants-planted-orbits": {
+      "at": "2026-12-29T03:05:30Z",
+      "sha": "4e5c649"
+    },
     "gaia-dr4-rotating-wd-8065408/tess-ztf-clock": {
       "at": "2026-12-13T21:36:58Z",
       "sha": "e1ada28"
@@ -23991,7 +23995,8 @@
     "4998": "/rx-j0136-3510-radio-brightening",
     "4999": "/sfjc-roman-xmm-lss-tnos",
     "5000": "/halo-dark-companions-five-gaia-dr4#followup-masses-hold-a-speed-now-cannot-pick-the-orbit",
-    "5002": "/hd-23484-tess-s105-monotransit"
+    "5002": "/hd-23484-tess-s105-monotransit",
+    "5003": "/gaia-dr4-red-giant-planets-missing-wobble#followup-smaller-giants-planted-orbits"
   },
   "verifications": {
     "jws059": [

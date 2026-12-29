@@ -13798,9 +13798,17 @@
       "at": "2026-12-25T21:42:09Z",
       "sha": "28baa50"
     },
+    "gaia-152503091702757632-rv-model/a-close-pair-spoils-the-gaia-data": {
+      "at": "2026-12-29T00:09:02Z",
+      "sha": "2d59477"
+    },
     "gaia-2018134493102158336-deep-recurrence/shallow-second-eclipse": {
       "at": "2026-12-24T23:51:19Z",
       "sha": "7d995f2"
+    },
+    "gaia-3427396997566485504-rv-model/the-star-does-not-wobble-as-the-orbit-needs": {
+      "at": "2026-12-29T00:09:08Z",
+      "sha": "09c1c03"
     },
     "gaia-bh-4041396/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
@@ -23765,7 +23773,9 @@
     "4950": "/ztf-archival-plutino-candidate-zls0047",
     "4951": "/epic-212677089-planet-candidate",
     "4952": "/epic-206120023-planet-candidate",
-    "4953": "/epic-220291685-planet-candidate"
+    "4953": "/epic-220291685-planet-candidate",
+    "4954": "/gaia-152503091702757632-rv-model#followup-a-close-pair-spoils-the-gaia-data",
+    "4955": "/gaia-3427396997566485504-rv-model#followup-the-star-does-not-wobble-as-the-orbit-needs"
   },
   "verifications": {
     "jws059": [

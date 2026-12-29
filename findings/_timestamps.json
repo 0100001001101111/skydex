@@ -15570,6 +15570,10 @@
       "at": "2026-12-28T08:54:51Z",
       "sha": "e300f74"
     },
+    "gct-archive-407-tnos/gct0495-twenty-years": {
+      "at": "2026-12-29T07:15:32Z",
+      "sha": "6e188a0"
+    },
     "gct-archive-407-tnos/sloan-55-nights": {
       "at": "2026-12-29T06:24:30Z",
       "sha": "aca1b17"
@@ -18718,6 +18722,10 @@
       "findings/followups/gct-archive-407-tnos/assets/gct0394-decam-2014-occultation/blink.webp",
       "findings/followups/gct-archive-407-tnos/assets/gct0394-decam-2014-occultation/orbit.webp",
       "findings/followups/gct-archive-407-tnos/assets/gct0394-decam-2014-occultation/test.webp"
+    ],
+    "gct-archive-407-tnos/gct0495-twenty-years": [
+      "findings/followups/gct-archive-407-tnos/assets/gct0495-twenty-years/blink.webp",
+      "findings/followups/gct-archive-407-tnos/assets/gct0495-twenty-years/residuals.webp"
     ],
     "gct-archive-407-tnos/sloan-55-nights": [
       "findings/followups/gct-archive-407-tnos/assets/sloan-55-nights/blink.webp",
@@ -24369,7 +24377,8 @@
     "5082": "/pulsar-31-7-hz-grs-1747-312-terzan-6-hendrik",
     "5083": "/j0411-0141-radio-brightening",
     "5084": "/six-gamma-ray-bursts-unreported-gev-afterglows-hendrik",
-    "5085": "/roman-j021930-newborn-supernova"
+    "5085": "/roman-j021930-newborn-supernova",
+    "5086": "/gct-archive-407-tnos#followup-gct0495-twenty-years"
   },
   "verifications": {
     "jws059": [

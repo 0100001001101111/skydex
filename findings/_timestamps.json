@@ -12620,6 +12620,10 @@
       "at": "2026-12-21T17:23:00Z",
       "sha": "3a5002b"
     },
+    "ushas-cluster": {
+      "at": "2026-12-29T14:52:12Z",
+      "sha": "07a565f"
+    },
     "uvudf-2d-pixel-model-highz-lyc-null": {
       "at": "2026-12-18T11:37:07Z",
       "sha": "8f00209"
@@ -25023,7 +25027,8 @@
     "5231": "/roman-j050122-571621",
     "5232": "/tic-429286485#followup-the-february-2027-transit-may-come-nine-hours-earlier",
     "5233": "/sdss-dr20-compact-binaries-vlass41-racs-radio-transients#followup-nights-with-shifted-speeds",
-    "5234": "/k2-tess-13-eclipsing-binaries"
+    "5234": "/k2-tess-13-eclipsing-binaries",
+    "5235": "/ushas-cluster"
   },
   "verifications": {
     "jws059": [

@@ -11576,6 +11576,10 @@
       "at": "2026-12-14T19:02:57Z",
       "sha": "3d92220"
     },
+    "tic-9458494-triple-star-candidate": {
+      "at": "2026-12-29T08:08:39Z",
+      "sha": "a23246f"
+    },
     "tic-97024806-six-detached-eclipsing-binaries": {
       "at": "2026-12-15T02:57:53Z",
       "sha": "cbaf033"
@@ -15761,6 +15765,10 @@
     "hd-245040-red-giant-eclipsing-triple/giant-hides-the-pair": {
       "at": "2026-12-26T21:32:37Z",
       "sha": "0dd2c03"
+    },
+    "hd-259440-compact-companion-mass/orbit-found-blind-but-be-stars-wobble-too": {
+      "at": "2026-12-29T08:08:18Z",
+      "sha": "84eb367"
     },
     "hd-28426-heavy-unseen-companion/giant-weighed-again": {
       "at": "2026-12-28T18:55:56Z",
@@ -24420,7 +24428,9 @@
     "5093": "/gaia-dr4-4074003632489440384",
     "5094": "/gaia-dr4-1786059813581014400",
     "5095": "/j1458-3730-radio-fading",
-    "5096": "/j1458-3730-radio-fading"
+    "5096": "/j1458-3730-radio-fading",
+    "5097": "/tic-9458494-triple-star-candidate",
+    "5098": "/hd-259440-compact-companion-mass#followup-orbit-found-blind-but-be-stars-wobble-too"
   },
   "verifications": {
     "jws059": [

@@ -15218,6 +15218,10 @@
       "at": "2026-12-25T22:59:32Z",
       "sha": "0a12b83"
     },
+    "gaia-dr4-multiplanet-3d-orbits-and-ten-rv-masses/hd-23079-b-orbital-period": {
+      "at": "2026-12-29T09:32:47Z",
+      "sha": "b14384f"
+    },
     "gaia-dr4-ns-3068726065385555072/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -24476,7 +24480,8 @@
     "5105": "/gavo-usnob-945-misdated-plates",
     "5106": "/millisecond-pulsar-maxi-j1807-648-hz-hendrik",
     "5108": "/stsci-dss2-ukst-timing-audit",
-    "5109": "/gaia-ztf-j0526-5934-moderate-chirp#followup-pan-starrs-2010-2015-confirms-the-shrinking-orbit"
+    "5109": "/gaia-ztf-j0526-5934-moderate-chirp#followup-pan-starrs-2010-2015-confirms-the-shrinking-orbit",
+    "5111": "/gaia-dr4-multiplanet-3d-orbits-and-ten-rv-masses#followup-hd-23079-b-orbital-period"
   },
   "verifications": {
     "jws059": [

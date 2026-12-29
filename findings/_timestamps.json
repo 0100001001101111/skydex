@@ -14610,6 +14610,10 @@
       "at": "2026-12-25T22:57:23Z",
       "sha": "44d849d"
     },
+    "gaia-dr4-5652543721681115776-mdwarf-wd-binary/companion-gives-no-light-white-dwarf-above-0-9": {
+      "at": "2026-12-29T07:02:58Z",
+      "sha": "60ec9ba"
+    },
     "gaia-dr4-5657994653655153408-dark-companion/orbit-holds-mass-error-too-small": {
       "at": "2026-12-28T06:46:00Z",
       "sha": "df47a48"
@@ -24344,7 +24348,9 @@
     "5073": "/d17s13-kbo-decam-2017",
     "5074": "/gaia-dr4-5695932855700778880",
     "5075": "/j1809-1252-radio-brightening",
-    "5076": "/2025-lp2-decam-rubin-recovery"
+    "5076": "/2025-lp2-decam-rubin-recovery",
+    "5080": "/slltnz3",
+    "5081": "/gaia-dr4-5652543721681115776-mdwarf-wd-binary#followup-companion-gives-no-light-white-dwarf-above-0-9"
   },
   "verifications": {
     "jws059": [

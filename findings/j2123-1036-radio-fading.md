@@ -131,3 +131,7 @@ Two readings are possible. The first is a real blazar whose jet faded or switche
 Cautions. We did not measure the redshift ourselves, and an unrelated blazar behind the galaxy cannot be excluded without a high-resolution image. The date of the 8.4 GHz measurement is not known to us, so we cannot say when the fading began. The VLBA non-detection may mean fading, or a source too extended for that instrument. The galaxy was still an X-ray source in 2015, so its nucleus may still be active. An optical spectrum, new X-ray data and a deep radio image would help to decide.
 
 **Use of AI:** N. Gregorcic Möller started the project, set its goal and directed it. Claude (Anthropic) designed and ran the search, wrote the code, carried out the analysis and checks, and drafted this text. The author takes responsibility for the content.
+
+## Corrections
+
+- 2026-12-29: Added evidence against the passing-event reading. RBS 1032, given above as a parallel, was [supersoft in X-rays](https://doi.org/10.1088/2041-8205/792/2/L29). RBS 1742 was not: its hardness ratio (HR1) in the ROSAT 2RXS catalogue is 0.08 ± 0.06. This, and the X-rays still seen in 2015, are easier to explain with a jet. The measurements and the claim do not change.

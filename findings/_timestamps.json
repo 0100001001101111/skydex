@@ -18010,6 +18010,10 @@
       "at": "2026-12-28T07:43:15Z",
       "sha": "aea116d"
     },
+    "wd-0121-429-gaia-dr4-tess-magnetic-double-white-dwarf/archive-spectra-show-two-white-dwarfs": {
+      "at": "2026-12-29T10:36:59Z",
+      "sha": "cb0444b"
+    },
     "wd-1917-386/speckle-paper-check": {
       "at": "2026-12-10T00:09:16Z",
       "sha": "01813a1"
@@ -24555,7 +24559,8 @@
     "5129": "/decam-short-arc-tno-batch-2026",
     "5130": "/musca-two-outburst-stars",
     "5131": "/hot-stars-redder-when-brighter-gaia-dr4",
-    "5133": "/sfjc-archival-tno-precoveries"
+    "5133": "/sfjc-archival-tno-precoveries",
+    "5134": "/wd-0121-429-gaia-dr4-tess-magnetic-double-white-dwarf#followup-archive-spectra-show-two-white-dwarfs"
   },
   "verifications": {
     "jws059": [

@@ -17478,6 +17478,10 @@
       "at": "2026-12-24T21:09:55Z",
       "sha": "e58c5f6"
     },
+    "tic-396004353-circumbinary-etv-candidate/gaia-2014-eclipses-49-seconds-late": {
+      "at": "2026-12-29T08:41:58Z",
+      "sha": "d8a4b96"
+    },
     "tic-415156807-ground-confirmed/interactive-3d-galactic-map": {
       "at": "2026-12-25T09:31:35Z",
       "sha": "8c023db"
@@ -24445,7 +24449,8 @@
     "5098": "/hd-259440-compact-companion-mass#followup-orbit-found-blind-but-be-stars-wobble-too",
     "5099": "/j0404-1630-radio-fading",
     "5100": "/cos-z13-2-vanished-jwst-transient",
-    "5101": "/two-white-dwarfs-minute-spin-periods-hendrik"
+    "5101": "/two-white-dwarfs-minute-spin-periods-hendrik",
+    "5103": "/tic-396004353-circumbinary-etv-candidate#followup-gaia-2014-eclipses-49-seconds-late"
   },
   "verifications": {
     "jws059": [

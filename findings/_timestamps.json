@@ -6016,6 +6016,10 @@
       "at": "2026-12-28T10:29:27Z",
       "sha": "856cc33"
     },
+    "j0404-1630-radio-fading": {
+      "at": "2026-12-29T08:19:16Z",
+      "sha": "15941fe"
+    },
     "j0406-2517-galaxy-flare-2016": {
       "at": "2026-12-27T14:10:52Z",
       "sha": "08f70e7"
@@ -24430,7 +24434,8 @@
     "5095": "/j1458-3730-radio-fading",
     "5096": "/j1458-3730-radio-fading",
     "5097": "/tic-9458494-triple-star-candidate",
-    "5098": "/hd-259440-compact-companion-mass#followup-orbit-found-blind-but-be-stars-wobble-too"
+    "5098": "/hd-259440-compact-companion-mass#followup-orbit-found-blind-but-be-stars-wobble-too",
+    "5099": "/j0404-1630-radio-fading"
   },
   "verifications": {
     "jws059": [

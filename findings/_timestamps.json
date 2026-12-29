@@ -2656,6 +2656,10 @@
       "at": "2026-12-25T08:56:56Z",
       "sha": "a728e7d"
     },
+    "f-star-month-long-outbursts": {
+      "at": "2026-12-29T17:25:09Z",
+      "sha": "d189011"
+    },
     "fairall-0867-changing-look-sy19-to-sy12": {
       "at": "2026-12-20T13:36:51Z",
       "sha": "4656671"
@@ -7787,6 +7791,10 @@
     "ogle-lmc-ecl-01166-fading-eclipses": {
       "at": "2026-12-13T21:31:18Z",
       "sha": "323d4db"
+    },
+    "ogle-lmc-ecl-15824-19587-unequal-eclipses": {
+      "at": "2026-12-29T17:24:20Z",
+      "sha": "c0b2f03"
     },
     "ogle-lmc-ecl-26996-fading-eclipses": {
       "at": "2026-12-13T21:57:43Z",
@@ -25372,7 +25380,9 @@
     "5304": "/tic-198487336-eclipsing-binary",
     "5305": "/hd-181327-astrometric-planet-candidate#followup-line-shape-boost-in-the-speeds-does-not-hold",
     "5306": "/sn-2018ivc-brightens-again-2020-2024",
-    "5309": "/four-white-dwarfs-gas-ring-candidates"
+    "5309": "/four-white-dwarfs-gas-ring-candidates",
+    "5310": "/ogle-lmc-ecl-15824-19587-unequal-eclipses",
+    "5311": "/f-star-month-long-outbursts"
   },
   "verifications": {
     "jws059": [

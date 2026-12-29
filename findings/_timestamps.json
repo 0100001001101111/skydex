@@ -14746,6 +14746,10 @@
       "at": "2026-12-29T00:09:08Z",
       "sha": "09c1c03"
     },
+    "gaia-4288183244850920192-white-dwarf-lensing-2024/cyan-on-the-decline": {
+      "at": "2026-12-29T18:31:36Z",
+      "sha": "4b87d1a"
+    },
     "gaia-bh-4041396/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -25466,7 +25470,8 @@
     "5326": "/chandra-flare-j174408-292020",
     "5327": "/2026-bt17-etno-precovery#followup-decam-2022",
     "5328": "/gaia-dr4-rv-vet-24-short-period-orbits#followup-why-gaia-lists-these-false-orbits",
-    "5329": "/gaia-dr4-5931796001411431808-stripped-giant-dark-companion#followup-tess-at-predicted-conjunctions"
+    "5329": "/gaia-dr4-5931796001411431808-stripped-giant-dark-companion#followup-tess-at-predicted-conjunctions",
+    "5330": "/gaia-4288183244850920192-white-dwarf-lensing-2024#followup-cyan-on-the-decline"
   },
   "verifications": {
     "jws059": [

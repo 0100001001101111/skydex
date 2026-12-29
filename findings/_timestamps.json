@@ -16670,6 +16670,10 @@
       "at": "2026-12-29T16:30:46Z",
       "sha": "5a57248"
     },
+    "hd-23484-tess-s105-monotransit/gaia-dr4-and-flagged-tess-data-narrow-the-orbit": {
+      "at": "2026-12-29T23:45:38Z",
+      "sha": "bfafd88"
+    },
     "hd-241325/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -19904,6 +19908,9 @@
     ],
     "hd-22877-almost-no-hydrogen/dust-probably-changed-since-1996": [
       "findings/followups/hd-22877-almost-no-hydrogen/assets/dust-probably-changed-since-1996/dust.webp"
+    ],
+    "hd-23484-tess-s105-monotransit/gaia-dr4-and-flagged-tess-data-narrow-the-orbit": [
+      "findings/followups/hd-23484-tess-s105-monotransit/assets/gaia-dr4-and-flagged-tess-data-narrow-the-orbit/hd23484_followup_diagnostics.png"
     ],
     "hd-7977-missed-the-solar-system/old-plates-and-third-body": [
       "findings/followups/hd-7977-missed-the-solar-system/assets/old-plates-and-third-body/century.webp",
@@ -25840,7 +25847,8 @@
     "5408": "/jwst-dja-v46-six-highz-broadline-agn-lrd#followup-all-six-hold-the-brightest-has-an-earlier-paper",
     "5409": "/validated-planets-batch-002-part-2",
     "5410": "/gaia-dr4-2191868389796910336-dark-companion",
-    "5411": "/gaia-dr4-long-orbits-hipparcos-test#followup-true-periods-from-the-ground-show-which-are-safe"
+    "5411": "/gaia-dr4-long-orbits-hipparcos-test#followup-true-periods-from-the-ground-show-which-are-safe",
+    "5413": "/hd-23484-tess-s105-monotransit#followup-gaia-dr4-and-flagged-tess-data-narrow-the-orbit"
   },
   "verifications": {
     "jws059": [

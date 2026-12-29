@@ -6132,6 +6132,10 @@
       "at": "2026-12-27T05:06:38Z",
       "sha": "fbc36c7"
     },
+    "j1619p0452-galaxy-flare-2017": {
+      "at": "2026-12-29T10:11:24Z",
+      "sha": "596fff8"
+    },
     "j1642-alternating-minima": {
       "at": "2026-12-28T15:55:58Z",
       "sha": "cdacadc"
@@ -17194,6 +17198,10 @@
       "at": "2026-12-27T15:10:19Z",
       "sha": "b929084"
     },
+    "ten-nuclei-glowing-iron-hendrik/visible-flare-of-j0905-in-2016": {
+      "at": "2026-12-29T10:12:00Z",
+      "sha": "308a454"
+    },
     "tess-20s-sub10min-compact-binary-survey/lp-787-49-clock-follows-the-orbit": {
       "at": "2026-12-27T15:20:30Z",
       "sha": "e83e3d4"
@@ -19522,6 +19530,9 @@
     ],
     "spherex-wd-j180159-draco-debris-disk/euclid-dr1-and-neowise-pm-lock": [
       "findings/followups/spherex-wd-j180159-draco-debris-disk/assets/euclid-dr1-and-neowise-pm-lock/euclid_neowise_triple_lock.webp"
+    ],
+    "ten-nuclei-glowing-iron-hendrik/visible-flare-of-j0905-in-2016": [
+      "findings/followups/ten-nuclei-glowing-iron-hendrik/assets/visible-flare-of-j0905-in-2016/figure.webp"
     ],
     "tess-20s-sub10min-compact-binary-survey/lp-787-49-clock-follows-the-orbit": [
       "findings/followups/tess-20s-sub10min-compact-binary-survey/assets/lp-787-49-clock-follows-the-orbit/figure.webp"
@@ -24521,7 +24532,9 @@
     "5122": "/desi-dr1-laser-line-search#followup-repeated-exposures-1-31-million-stars",
     "5123": "/microlens-mass-gaia17ddp-hendrik",
     "5124": "/j0258-6504-galaxy-core-2017",
-    "5125": "/gaia-dr4-5333595086614834560"
+    "5125": "/gaia-dr4-5333595086614834560",
+    "5126": "/j1619p0452-galaxy-flare-2017",
+    "5127": "/ten-nuclei-glowing-iron-hendrik#followup-visible-flare-of-j0905-in-2016"
   },
   "verifications": {
     "jws059": [

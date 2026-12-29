@@ -14202,6 +14202,10 @@
       "at": "2026-12-12T04:23:46Z",
       "sha": "46084a3"
     },
+    "gaia-dr4-3604705445250272384/two-real-orbits-inner-companion-at-the-star-limit": {
+      "at": "2026-12-29T03:27:47Z",
+      "sha": "d98f2dc"
+    },
     "gaia-dr4-3613605854438077568-dark-companion/archive-position-test": {
       "at": "2026-12-25T12:34:13Z",
       "sha": "0e5d86e"
@@ -24054,7 +24058,9 @@
     "5009": "/alternating-minute-cycles",
     "5010": "/fast-moving-pulsator-candidates",
     "5011": "/eleven-multi-opp-archival-tno-locks-cfht-decam#followup-decam-2019-jul-2025-nj552",
-    "5012": "/decam-dtn0012#followup-independent-blind-redetection-dtn0012"
+    "5012": "/decam-dtn0012#followup-independent-blind-redetection-dtn0012",
+    "5013": "/eleven-nova-like-eruptions-2007-2021",
+    "5014": "/gaia-dr4-3604705445250272384#followup-two-real-orbits-inner-companion-at-the-star-limit"
   },
   "verifications": {
     "jws059": [

@@ -6096,6 +6096,10 @@
       "at": "2026-12-29T07:34:04Z",
       "sha": "bb02051"
     },
+    "j1458-3730-radio-fading": {
+      "at": "2026-12-29T07:55:09Z",
+      "sha": "72c12c4"
+    },
     "j1506-101-minute-dips": {
       "at": "2026-12-28T05:05:42Z",
       "sha": "6a1dc32"
@@ -24414,7 +24418,8 @@
     "5091": "/v934-her-neutron-star-mass#followup-mass-holds-in-own-fit-and-in-real-giants",
     "5092": "/j1423-67-minute-blue-variable",
     "5093": "/gaia-dr4-4074003632489440384",
-    "5094": "/gaia-dr4-1786059813581014400"
+    "5094": "/gaia-dr4-1786059813581014400",
+    "5095": "/j1458-3730-radio-fading"
   },
   "verifications": {
     "jws059": [

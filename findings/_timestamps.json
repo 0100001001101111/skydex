@@ -492,6 +492,10 @@
       "at": "2026-12-25T03:37:40Z",
       "sha": "05e5489"
     },
+    "apophis-2029-camera-spacing": {
+      "at": "2026-12-29T12:43:40Z",
+      "sha": "6aea64f"
+    },
     "apophis-2029-tv-satellites": {
       "at": "2026-12-28T17:19:13Z",
       "sha": "0f856e1"
@@ -563,6 +567,10 @@
     "asteroid-2019-cd2-naked-eye-1957": {
       "at": "2026-12-28T19:38:28Z",
       "sha": "c222e9d"
+    },
+    "asteroid-2024-xa-eclipse": {
+      "at": "2026-12-29T12:44:06Z",
+      "sha": "9781c89"
     },
     "asteroid-32965-1996-px4": {
       "at": "2026-12-27T14:50:32Z",
@@ -5200,6 +5208,10 @@
       "at": "2026-12-18T08:00:08Z",
       "sha": "89ac3e1"
     },
+    "gaia-tess-self-lensing-window-audit": {
+      "at": "2026-12-29T12:44:19Z",
+      "sha": "856de3d"
+    },
     "gaia-troi-00948-eclipse-source": {
       "at": "2026-12-09T19:01:04Z",
       "sha": "8bcae57"
@@ -5539,6 +5551,10 @@
     "harvard-plate-dates-and-times": {
       "at": "2026-12-27T17:20:36Z",
       "sha": "4453855"
+    },
+    "harvard-plate-header-dates": {
+      "at": "2026-12-29T12:44:35Z",
+      "sha": "73197df"
     },
     "harvard-plates-four-bh-outbursts": {
       "at": "2026-12-25T20:25:36Z",
@@ -7136,6 +7152,10 @@
       "at": "2026-12-29T05:28:33Z",
       "sha": "3aa9886"
     },
+    "minerva-uds-moving-source": {
+      "at": "2026-12-29T12:44:46Z",
+      "sha": "900c8ea"
+    },
     "minute-flares-rate-by-galactic-latitude-rubin-dp2": {
       "at": "2026-12-24T05:55:37Z",
       "sha": "b4ada8e"
@@ -7803,6 +7823,10 @@
     "pbt08-tno-candidate": {
       "at": "2026-12-09T22:39:40Z",
       "sha": "1374ce4"
+    },
+    "pds-occultation-longitudes": {
+      "at": "2026-12-29T12:43:47Z",
+      "sha": "65d271f"
     },
     "periodic-quasar-black-hole-binary-claims-tested": {
       "at": "2026-12-11T20:42:12Z",
@@ -12796,6 +12820,10 @@
       "at": "2026-12-24T01:48:09Z",
       "sha": "a800677"
     },
+    "wallaby-5044-independent-checks": {
+      "at": "2026-12-29T12:44:13Z",
+      "sha": "27f4de5"
+    },
     "wallaby-dr2-lsdr10-south-hi-udgs-and-dark-audit": {
       "at": "2026-12-20T10:20:16Z",
       "sha": "eacc521"
@@ -15718,6 +15746,10 @@
       "at": "2026-12-15T01:08:01Z",
       "sha": "6a4ad58"
     },
+    "gaia-four-block-periods/28-more-short-cycles": {
+      "at": "2026-12-29T12:43:33Z",
+      "sha": "0d341fa"
+    },
     "gaia-four-block-periods/eleven-minute-star": {
       "at": "2026-12-28T06:19:25Z",
       "sha": "be0c611"
@@ -15825,6 +15857,10 @@
     "gct-archive-407-tnos/gct0394-decam-2014-occultation": {
       "at": "2026-12-28T08:54:51Z",
       "sha": "e300f74"
+    },
+    "gct-archive-407-tnos/gct0394-decam-2015-and-2017": {
+      "at": "2026-12-29T12:43:09Z",
+      "sha": "17a45a4"
     },
     "gct-archive-407-tnos/gct0495-twenty-years": {
       "at": "2026-12-29T07:15:32Z",
@@ -19043,6 +19079,10 @@
       "findings/followups/gct-archive-407-tnos/assets/gct0394-decam-2014-occultation/blink.webp",
       "findings/followups/gct-archive-407-tnos/assets/gct0394-decam-2014-occultation/orbit.webp",
       "findings/followups/gct-archive-407-tnos/assets/gct0394-decam-2014-occultation/test.webp"
+    ],
+    "gct-archive-407-tnos/gct0394-decam-2015-and-2017": [
+      "findings/followups/gct-archive-407-tnos/assets/gct0394-decam-2015-and-2017/blink.webp",
+      "findings/followups/gct-archive-407-tnos/assets/gct0394-decam-2015-and-2017/scores.webp"
     ],
     "gct-archive-407-tnos/gct0495-twenty-years": [
       "findings/followups/gct-archive-407-tnos/assets/gct0495-twenty-years/blink.webp",
@@ -24797,7 +24837,17 @@
     "5181": "/swift-j0623-1939-1941",
     "5182": "/j0437-1341-radio-brightening",
     "5183": "/asteroid-pairs-paths-meet-in-the-past",
-    "5184": "/gaia-periodic-fields#followup-three-red-cycle-checks"
+    "5184": "/gaia-periodic-fields#followup-three-red-cycle-checks",
+    "5185": "/pds-occultation-longitudes",
+    "5186": "/minerva-uds-moving-source",
+    "5187": "/apophis-2029-camera-spacing",
+    "5188": "/harvard-plate-header-dates",
+    "5189": "/gaia-four-block-periods",
+    "5190": "/gaia-tess-self-lensing-window-audit",
+    "5191": "/wallaby-5044-independent-checks",
+    "5192": "/asteroid-2024-xa-eclipse",
+    "5193": "/gct-archive-407-tnos#followup-gct0394-decam-2015-and-2017",
+    "5194": "/gaia-four-block-periods#followup-28-more-short-cycles"
   },
   "verifications": {
     "jws059": [

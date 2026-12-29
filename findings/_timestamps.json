@@ -16274,6 +16274,10 @@
       "at": "2026-12-28T04:58:35Z",
       "sha": "3e81398"
     },
+    "ngc-253-hsc-73317313-fade/independent-analysis-failed-supernova": {
+      "at": "2026-12-29T11:38:29Z",
+      "sha": "6a35f4b"
+    },
     "ngc-3621-hsc-44261340-fade/archive-sweep-2004-2013": {
       "at": "2026-12-19T03:23:03Z",
       "sha": "06c1ca2"
@@ -24657,7 +24661,8 @@
     "5153": "/gaia-dr4-3113613180915060352",
     "5154": "/j1421-3021-radio-brightening",
     "5155": "/gaia-dr4-six-candidates-second-companion",
-    "5156": "/sdss-j2204-0031-quasar-break"
+    "5156": "/sdss-j2204-0031-quasar-break",
+    "5157": "/ngc-253-hsc-73317313-fade#followup-independent-analysis-failed-supernova"
   },
   "verifications": {
     "jws059": [

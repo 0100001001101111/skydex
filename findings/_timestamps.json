@@ -3820,6 +3820,10 @@
       "at": "2026-12-17T12:20:07Z",
       "sha": "11c407b"
     },
+    "gaia-dr4-550280040417499008": {
+      "at": "2026-12-29T15:12:19Z",
+      "sha": "008f7eb"
+    },
     "gaia-dr4-5568058450791837312": {
       "at": "2026-12-26T14:43:00Z",
       "sha": "03e06c6"
@@ -25069,7 +25073,8 @@
     "5241": "/gaia-dr4-1985364889036975488",
     "5242": "/red-dwarf-j1112p0908",
     "5243": "/j1740-1747-hot-star-double-period",
-    "5244": "/rrc-second-beat-smaller-colour-lead"
+    "5244": "/rrc-second-beat-smaller-colour-lead",
+    "5245": "/gaia-dr4-550280040417499008"
   },
   "verifications": {
     "jws059": [

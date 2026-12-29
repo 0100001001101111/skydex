@@ -3332,6 +3332,10 @@
       "at": "2026-12-20T18:37:22Z",
       "sha": "6b1a9cf"
     },
+    "gaia-dr4-2147347308558810496-dark-companion": {
+      "at": "2026-12-29T16:07:24Z",
+      "sha": "7db2667"
+    },
     "gaia-dr4-2147472313583736704": {
       "at": "2026-12-15T15:07:45Z",
       "sha": "dc68779"
@@ -25150,7 +25154,8 @@
     "5260": "/hip-11000-b#followup-coralie-alone-shows-the-slow-rise",
     "5261": "/roman-j210333-071708",
     "5262": "/jws059#followup-same-object-as-2025-mf442",
-    "5263": "/sz-lyncis-companion-gaia-dr4-mass"
+    "5263": "/sz-lyncis-companion-gaia-dr4-mass",
+    "5264": "/gaia-dr4-2147347308558810496-dark-companion"
   },
   "verifications": {
     "jws059": [

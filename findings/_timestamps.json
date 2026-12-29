@@ -1604,6 +1604,10 @@
       "at": "2026-12-24T08:14:23Z",
       "sha": "8ed4fa5"
     },
+    "does-dust-around-white-dwarfs-fade": {
+      "at": "2026-12-29T03:59:15Z",
+      "sha": "a6ca87d"
+    },
     "dr11-gaia-dr4-milky-way-satellite-search-limits": {
       "at": "2026-12-20T08:37:05Z",
       "sha": "7cc149e"
@@ -16150,6 +16154,10 @@
       "at": "2026-12-24T07:45:22Z",
       "sha": "8ac7479"
     },
+    "poss1-blue-plate-timestamp-audit/asteroid-timing-of-disputed-clocks": {
+      "at": "2026-12-29T03:58:58Z",
+      "sha": "e5b52c7"
+    },
     "poss2-plate-dates-and-times/sf02803-fifteen-trails": {
       "at": "2026-12-28T21:23:12Z",
       "sha": "31be71e"
@@ -18856,6 +18864,11 @@
     ],
     "pm-1-23-orbital-period-decrease/velocities-and-joint-model": [
       "findings/followups/pm-1-23-orbital-period-decrease/assets/velocities-and-joint-model/figure.png"
+    ],
+    "poss1-blue-plate-timestamp-audit/asteroid-timing-of-disputed-clocks": [
+      "findings/followups/poss1-blue-plate-timestamp-audit/assets/asteroid-timing-of-disputed-clocks/O1199_archive.webp",
+      "findings/followups/poss1-blue-plate-timestamp-audit/assets/asteroid-timing-of-disputed-clocks/O1199_catalogue.webp",
+      "findings/followups/poss1-blue-plate-timestamp-audit/assets/asteroid-timing-of-disputed-clocks/disputed_cutouts.jpg"
     ],
     "poss2-plate-dates-and-times/where-the-day-is-lost": [
       "findings/followups/poss2-plate-dates-and-times/assets/where-the-day-is-lost/night-tests.webp"
@@ -24087,7 +24100,9 @@
     "5017": "/hdap-heidelberg-scan-timing-and-filter-audit",
     "5018": "/tic-1400897859-01",
     "5019": "/sixty-stars-pattern-przybylskis-star",
-    "5020": "/gaia-dr4-6420781429541419136#followup-a-1998-position-prefers-a-lighter-companion"
+    "5020": "/gaia-dr4-6420781429541419136#followup-a-1998-position-prefers-a-lighter-companion",
+    "5021": "/does-dust-around-white-dwarfs-fade",
+    "5022": "/poss1-blue-plate-timestamp-audit#followup-asteroid-timing-of-disputed-clocks"
   },
   "verifications": {
     "jws059": [

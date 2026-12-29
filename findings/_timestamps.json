@@ -12584,6 +12584,10 @@
       "at": "2026-12-11T10:36:45Z",
       "sha": "08d6146"
     },
+    "wdj054243-spherex-dusty-wd": {
+      "at": "2026-12-29T04:21:05Z",
+      "sha": "c0797ce"
+    },
     "wdj0551-1230": {
       "at": "2026-12-17T23:32:55Z",
       "sha": "71374c5"
@@ -24118,7 +24122,8 @@
     "5023": "/roman-lmc-052026-694505-unequal-minima",
     "5024": "/cwise-j080805-154013",
     "5025": "/close-period-pulsators",
-    "5026": "/nine-sector-37-minute-star"
+    "5026": "/nine-sector-37-minute-star",
+    "5027": "/wdj054243-spherex-dusty-wd"
   },
   "verifications": {
     "jws059": [

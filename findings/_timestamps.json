@@ -10772,6 +10772,10 @@
       "at": "2026-12-26T10:46:24Z",
       "sha": "1ee52a0"
     },
+    "spherex-j172654-341118-nova-candidate": {
+      "at": "2026-12-29T21:05:36Z",
+      "sha": "f5852f7"
+    },
     "spherex-j173431.5-332837": {
       "at": "2026-12-26T10:46:24Z",
       "sha": "1ee52a0"
@@ -25684,7 +25688,8 @@
     "5369": "/lp-768-113-b#followup-gaia-orbit-holds-speeds-support-it-at-two-sigma",
     "5370": "/eleven-nova-like-eruptions-2007-2021",
     "5371": "/huang-decam-distant-body-candidates",
-    "5372": "/huang-rubin-dp2-distant-body-candidates"
+    "5372": "/huang-rubin-dp2-distant-body-candidates",
+    "5373": "/spherex-j172654-341118-nova-candidate"
   },
   "verifications": {
     "jws059": [

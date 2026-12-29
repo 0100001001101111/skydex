@@ -1036,6 +1036,10 @@
       "at": "2026-12-10T21:43:52Z",
       "sha": "a57c85f"
     },
+    "cos-z13-2-vanished-jwst-transient": {
+      "at": "2026-12-29T08:30:00Z",
+      "sha": "356d724"
+    },
     "cosmos2025-665004": {
       "at": "2026-12-09T18:37:52Z",
       "sha": "0790e25"
@@ -24435,7 +24439,8 @@
     "5096": "/j1458-3730-radio-fading",
     "5097": "/tic-9458494-triple-star-candidate",
     "5098": "/hd-259440-compact-companion-mass#followup-orbit-found-blind-but-be-stars-wobble-too",
-    "5099": "/j0404-1630-radio-fading"
+    "5099": "/j0404-1630-radio-fading",
+    "5100": "/cos-z13-2-vanished-jwst-transient"
   },
   "verifications": {
     "jws059": [

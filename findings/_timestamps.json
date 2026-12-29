@@ -792,6 +792,10 @@
       "at": "2026-12-15T19:31:51Z",
       "sha": "1f77983"
     },
+    "binary-orbit-rounding-law": {
+      "at": "2026-12-29T15:25:02Z",
+      "sha": "20f0fe1"
+    },
     "blue-stragglers-extra-h-alpha-light": {
       "at": "2026-12-27T14:51:33Z",
       "sha": "9e69377"
@@ -10579,6 +10583,10 @@
     "starspot-convective-cliff-law": {
       "at": "2026-12-21T22:57:35Z",
       "sha": "0b83d5a"
+    },
+    "stellar-flare-fading-law": {
+      "at": "2026-12-29T15:25:02Z",
+      "sha": "20f0fe1"
     },
     "stony-asteroid-size-color": {
       "at": "2026-12-24T08:00:59Z",
@@ -25094,7 +25102,9 @@
     "5246": "/epic-224884865-eclipsing-triple",
     "5247": "/gct-roman-forty-tnos",
     "5248": "/hip-64443-b#followup-the-planet-holds-but-the-star-may-drift",
-    "5249": "/2003-qd112-not-uranus-quasi-satellite#followup-qd112-work-by-planet-audit"
+    "5249": "/2003-qd112-not-uranus-quasi-satellite#followup-qd112-work-by-planet-audit",
+    "5250": "/epic-224884865-eclipsing-triple",
+    "5251": "/binary-orbit-rounding-law"
   },
   "verifications": {
     "jws059": [

@@ -452,6 +452,10 @@
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
     },
+    "alternating-minute-cycles": {
+      "at": "2026-12-29T03:20:25Z",
+      "sha": "c6ebcac"
+    },
     "an-cam-third-star": {
       "at": "2026-12-26T18:25:39Z",
       "sha": "fac4e68"
@@ -2623,6 +2627,10 @@
     "fast-line-widths-hubble-constant-drift": {
       "at": "2026-12-26T16:19:58Z",
       "sha": "1617a86"
+    },
+    "fast-moving-pulsator-candidates": {
+      "at": "2026-12-29T03:20:52Z",
+      "sha": "4703dfc"
     },
     "fast-white-dwarf-rate": {
       "at": "2026-12-26T14:55:28Z",
@@ -24023,7 +24031,9 @@
     "5005": "/roman-j034258-470415",
     "5006": "/hd-103794-brightening-hendrik#followup-harvard-plate-cycle",
     "5007": "/gaia-dr4-unreported-supernovae",
-    "5008": "/roman-1400-xmm-lss-tnos#followup-decam-s067-s009"
+    "5008": "/roman-1400-xmm-lss-tnos#followup-decam-s067-s009",
+    "5009": "/alternating-minute-cycles",
+    "5010": "/fast-moving-pulsator-candidates"
   },
   "verifications": {
     "jws059": [

@@ -2592,6 +2592,10 @@
       "at": "2026-12-26T20:23:50Z",
       "sha": "8e5417f"
     },
+    "euclid-j084559-655944-dwarf-galaxy-candidate": {
+      "at": "2026-12-29T15:31:41Z",
+      "sha": "bfab26a"
+    },
     "euclid-j101734-672502-m81-dwarf-candidate": {
       "at": "2026-12-26T18:39:49Z",
       "sha": "7f06bc0"
@@ -3239,6 +3243,10 @@
     "gaia-dr4-1904898294485587456": {
       "at": "2026-12-18T16:21:44Z",
       "sha": "128a262"
+    },
+    "gaia-dr4-1926043930311357312-dark-companion": {
+      "at": "2026-12-29T15:31:34Z",
+      "sha": "95f8bbe"
     },
     "gaia-dr4-1965355216217558016": {
       "at": "2026-12-11T03:54:51Z",
@@ -6775,6 +6783,10 @@
     "lhs-1140-c-jwst": {
       "at": "2026-12-10T18:47:33Z",
       "sha": "96eac58"
+    },
+    "lights-of-2018-gaia-ztf-comparison-pictures": {
+      "at": "2026-12-29T15:30:40Z",
+      "sha": "93c1f86"
     },
     "ligo-o1-o4c-coherent-gw-echoes-and-antichirp-limits": {
       "at": "2026-12-23T01:28:02Z",
@@ -25104,7 +25116,10 @@
     "5248": "/hip-64443-b#followup-the-planet-holds-but-the-star-may-drift",
     "5249": "/2003-qd112-not-uranus-quasi-satellite#followup-qd112-work-by-planet-audit",
     "5250": "/epic-224884865-eclipsing-triple",
-    "5251": "/binary-orbit-rounding-law"
+    "5251": "/binary-orbit-rounding-law",
+    "5252": "/lights-of-2018-gaia-ztf-comparison-pictures",
+    "5253": "/euclid-j084559-655944-dwarf-galaxy-candidate",
+    "5254": "/gaia-dr4-1926043930311357312-dark-companion"
   },
   "verifications": {
     "jws059": [

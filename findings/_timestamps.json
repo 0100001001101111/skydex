@@ -5432,6 +5432,10 @@
       "at": "2026-12-29T15:42:19Z",
       "sha": "914b4df"
     },
+    "gct-roman-twenty-nine-tnos": {
+      "at": "2026-12-29T16:31:42Z",
+      "sha": "3b70c28"
+    },
     "gct0010": {
       "at": "2026-12-11T03:54:48Z",
       "sha": "2cf86b1"
@@ -16330,6 +16334,10 @@
       "at": "2026-12-27T07:04:58Z",
       "sha": "015c761"
     },
+    "hd-23484-tess-s105-monotransit/archive-speeds-cap-the-planet-near-saturn-mass": {
+      "at": "2026-12-29T16:30:46Z",
+      "sha": "5a57248"
+    },
     "hd-241325/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -25298,7 +25306,10 @@
     "5288": "/roman-p1400-xmmlss-outer-halo-ufd-limits",
     "5289": "/outer-halo-22stream-6d-subhalo-kink-null",
     "5290": "/gaia-dr4-ext-epoch-vetted-hvs-cluster-census-null",
-    "5291": "/gaia-dr4-allsky-semi-relativistic-hvs-null#followup-raw-epoch-rvs-veto-and-blind-cone"
+    "5291": "/gaia-dr4-allsky-semi-relativistic-hvs-null#followup-raw-epoch-rvs-veto-and-blind-cone",
+    "5292": "/tic-138438781-eclipsing-binary",
+    "5293": "/hd-23484-tess-s105-monotransit#followup-archive-speeds-cap-the-planet-near-saturn-mass",
+    "5294": "/gct-roman-forty-tnos"
   },
   "verifications": {
     "jws059": [

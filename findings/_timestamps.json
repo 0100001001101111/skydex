@@ -10604,6 +10604,10 @@
       "at": "2026-12-27T04:47:25Z",
       "sha": "dd02dd7"
     },
+    "sz-lyncis-companion-gaia-dr4-mass": {
+      "at": "2026-12-29T14:24:46Z",
+      "sha": "0f3ca0c"
+    },
     "tabby-q13-coverage": {
       "at": "2026-12-22T05:29:15Z",
       "sha": "0fd0c74"
@@ -24961,7 +24965,8 @@
     "5215": "/epic-232275832-host-reassignment",
     "5216": "/how-often-bright-giants-go-dark",
     "5217": "/hd-71251-83d#followup-the-slow-signal-is-not-the-activity-of-the-star",
-    "5218": "/gaia-four-block-periods"
+    "5218": "/gaia-four-block-periods",
+    "5219": "/sz-lyncis-companion-gaia-dr4-mass"
   },
   "verifications": {
     "jws059": [

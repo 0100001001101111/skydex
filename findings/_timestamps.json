@@ -7400,6 +7400,10 @@
       "at": "2026-12-27T19:58:12Z",
       "sha": "1c692ca"
     },
+    "old-novae-that-nearly-go-out": {
+      "at": "2026-12-29T03:37:53Z",
+      "sha": "b7e45b1"
+    },
     "omega-cen-fast-ehb-stars-gaia-refutation": {
       "at": "2026-12-24T16:03:13Z",
       "sha": "781d212"
@@ -24052,6 +24056,7 @@
     "4998": "/rx-j0136-3510-radio-brightening",
     "4999": "/sfjc-roman-xmm-lss-tnos",
     "5000": "/halo-dark-companions-five-gaia-dr4#followup-masses-hold-a-speed-now-cannot-pick-the-orbit",
+    "5001": "/euclid-sdssv-gaia-dr4-shs-null-limits",
     "5002": "/hd-23484-tess-s105-monotransit",
     "5003": "/gaia-dr4-red-giant-planets-missing-wobble#followup-smaller-giants-planted-orbits",
     "5004": "/roman-j033124-525200",
@@ -24065,7 +24070,8 @@
     "5012": "/decam-dtn0012#followup-independent-blind-redetection-dtn0012",
     "5013": "/eleven-nova-like-eruptions-2007-2021",
     "5014": "/gaia-dr4-3604705445250272384#followup-two-real-orbits-inner-companion-at-the-star-limit",
-    "5015": "/2025-wx46-roman-recovery"
+    "5015": "/2025-wx46-roman-recovery",
+    "5016": "/nq-vulpeculae-slow-fading-2024-2025"
   },
   "verifications": {
     "jws059": [

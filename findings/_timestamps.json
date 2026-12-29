@@ -972,6 +972,10 @@
       "at": "2026-12-27T11:19:45Z",
       "sha": "16875be"
     },
+    "close-period-pulsators": {
+      "at": "2026-12-29T04:15:52Z",
+      "sha": "c873a8e"
+    },
     "close-white-dwarf-pairs-euclid-gaia-dr4": {
       "at": "2026-12-26T14:57:18Z",
       "sha": "306144a"
@@ -7211,6 +7215,10 @@
     "nine-nebulae-around-stars-hendrik": {
       "at": "2026-12-27T07:28:51Z",
       "sha": "e0ccae2"
+    },
+    "nine-sector-37-minute-star": {
+      "at": "2026-12-29T04:16:11Z",
+      "sha": "987d949"
     },
     "nine-stars-months-of-flicker": {
       "at": "2026-12-28T02:28:20Z",
@@ -24108,7 +24116,9 @@
     "5021": "/does-dust-around-white-dwarfs-fade",
     "5022": "/poss1-blue-plate-timestamp-audit#followup-asteroid-timing-of-disputed-clocks",
     "5023": "/roman-lmc-052026-694505-unequal-minima",
-    "5024": "/cwise-j080805-154013"
+    "5024": "/cwise-j080805-154013",
+    "5025": "/close-period-pulsators",
+    "5026": "/nine-sector-37-minute-star"
   },
   "verifications": {
     "jws059": [

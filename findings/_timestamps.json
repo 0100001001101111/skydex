@@ -6084,6 +6084,10 @@
       "at": "2026-12-27T07:04:58Z",
       "sha": "015c761"
     },
+    "how-often-novae-glow-in-radio-waves-vlass": {
+      "at": "2026-12-29T19:35:01Z",
+      "sha": "7be6319"
+    },
     "hr8077-hr9107-companions-seen": {
       "at": "2026-12-26T17:24:13Z",
       "sha": "08f5d84"
@@ -7947,6 +7951,10 @@
     "orcus-vanth-jwst-resolved-water-ice-contrast": {
       "at": "2026-12-27T22:47:31Z",
       "sha": "7161a8c"
+    },
+    "ordinary-novae-cloud-weight-vlass": {
+      "at": "2026-12-29T19:35:01Z",
+      "sha": "7be6319"
     },
     "orphan-pan-starrs-tracklet-linked-2014-2022-p10ek85": {
       "at": "2026-12-28T02:18:44Z",
@@ -13007,6 +13015,10 @@
     "v542-lyrae-eclipses-changing": {
       "at": "2026-12-24T08:32:29Z",
       "sha": "04de6be"
+    },
+    "v612-scuti-heavy-cloud-radio-light": {
+      "at": "2026-12-29T19:35:01Z",
+      "sha": "7be6319"
     },
     "v627-peg-1905-superoutburst": {
       "at": "2026-12-24T08:24:20Z",
@@ -25562,7 +25574,8 @@
     "5342": "/roman-pid1400-tidal-impostors-and-lsb-udgs",
     "5343": "/wisea-j191326-750436-and-34-changed-xray-sources",
     "5344": "/gaia-dr4-3127346046786473984",
-    "5345": "/kbonus-v3-transit-catalogue"
+    "5345": "/kbonus-v3-transit-catalogue",
+    "5346": "/how-often-novae-glow-in-radio-waves-vlass"
   },
   "verifications": {
     "jws059": [

@@ -9828,6 +9828,10 @@
       "at": "2026-12-18T11:35:57Z",
       "sha": "9c9c9bf"
     },
+    "roman-pid1400-tidal-impostors-and-lsb-udgs": {
+      "at": "2026-12-29T19:23:09Z",
+      "sha": "0ad905e"
+    },
     "roman-pm-moving-group-search-limits": {
       "at": "2026-12-16T21:42:42Z",
       "sha": "237e549"
@@ -25526,7 +25530,8 @@
     "5338": "/tic-138438781-eclipsing-binary",
     "5339": "/gaia-dr4-no-long-orbit-excess",
     "5340": "/hd-17230-b#followup-a-known-red-dwarf-causes-the-signal",
-    "5341": "/hd-80960-14d"
+    "5341": "/hd-80960-14d",
+    "5342": "/roman-pid1400-tidal-impostors-and-lsb-udgs"
   },
   "verifications": {
     "jws059": [

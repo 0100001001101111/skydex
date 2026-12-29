@@ -15502,6 +15502,10 @@
       "at": "2026-12-23T09:25:26Z",
       "sha": "60afc09"
     },
+    "gct-archive-407-tnos/decam-gct0265-gct0275": {
+      "at": "2026-12-29T06:24:30Z",
+      "sha": "aca1b17"
+    },
     "gct-archive-407-tnos/gct0053-resonance-and-gct0516-retrograde-audit": {
       "at": "2026-12-19T05:58:25Z",
       "sha": "803b947"
@@ -15525,6 +15529,10 @@
     "gct-archive-407-tnos/gct0394-decam-2014-occultation": {
       "at": "2026-12-28T08:54:51Z",
       "sha": "e300f74"
+    },
+    "gct-archive-407-tnos/sloan-55-nights": {
+      "at": "2026-12-29T06:24:30Z",
+      "sha": "aca1b17"
     },
     "gct0010/decam-2014-ps1": {
       "at": "2026-12-16T23:17:48Z",
@@ -16846,6 +16854,10 @@
       "at": "2026-12-28T01:47:46Z",
       "sha": "e7d2430"
     },
+    "s44-01-decam-webb-tno/s44-01-occultation-check": {
+      "at": "2026-12-29T06:24:30Z",
+      "sha": "aca1b17"
+    },
     "sadie-bd01-254/gaia-velocities-confirm-binary": {
       "at": "2026-12-25T06:58:02Z",
       "sha": "e015f78"
@@ -17673,6 +17685,10 @@
     "tyc-7182-1579-1-gaia-dr4-ellipsoidal-compact-companion/second-star-in-the-spectra": {
       "at": "2026-12-17T19:55:33Z",
       "sha": "e803f04"
+    },
+    "tyc-7797-2531-1/period-is-10-to-20-years-companion-near-1-9-suns": {
+      "at": "2026-12-29T06:24:48Z",
+      "sha": "03ae3e2"
     },
     "tyc-8656-1674-1-eclipsing-binary-theia-1934/gaia-dr4-velocities-and-membership": {
       "at": "2026-12-15T03:53:52Z",
@@ -18641,6 +18657,10 @@
     "galaxy-center-flare-and-switch-rates/five-of-the-13-seen-a-third-time": [
       "findings/followups/galaxy-center-flare-and-switch-rates/assets/five-of-the-13-seen-a-third-time/three-times.webp"
     ],
+    "gct-archive-407-tnos/decam-gct0265-gct0275": [
+      "findings/followups/gct-archive-407-tnos/assets/decam-gct0265-gct0275/blink.webp",
+      "findings/followups/gct-archive-407-tnos/assets/decam-gct0265-gct0275/nights.webp"
+    ],
     "gct-archive-407-tnos/gct0053-resonance-and-gct0516-retrograde-audit": [
       "findings/followups/gct-archive-407-tnos/assets/gct0053-resonance-and-gct0516-retrograde-audit/gct-diagnostics.webp"
     ],
@@ -18658,6 +18678,10 @@
       "findings/followups/gct-archive-407-tnos/assets/gct0394-decam-2014-occultation/blink.webp",
       "findings/followups/gct-archive-407-tnos/assets/gct0394-decam-2014-occultation/orbit.webp",
       "findings/followups/gct-archive-407-tnos/assets/gct0394-decam-2014-occultation/test.webp"
+    ],
+    "gct-archive-407-tnos/sloan-55-nights": [
+      "findings/followups/gct-archive-407-tnos/assets/sloan-55-nights/blink.webp",
+      "findings/followups/gct-archive-407-tnos/assets/sloan-55-nights/nights.webp"
     ],
     "gct0010/decam-2014-ps1": [
       "findings/followups/gct0010/assets/decam-2014-ps1/earlier.webp",
@@ -19297,6 +19321,10 @@
     "s44-01-decam-webb-tno/s44-01-four-decam-nights": [
       "findings/followups/s44-01-decam-webb-tno/assets/s44-01-four-decam-nights/june20.webp",
       "findings/followups/s44-01-decam-webb-tno/assets/s44-01-four-decam-nights/test.webp"
+    ],
+    "s44-01-decam-webb-tno/s44-01-occultation-check": [
+      "findings/followups/s44-01-decam-webb-tno/assets/s44-01-occultation-check/uncertainty.webp",
+      "findings/followups/s44-01-decam-webb-tno/assets/s44-01-occultation-check/webb.webp"
     ],
     "sdss-dr20-compact-binaries-vlass41-racs-radio-transients/j1532-5426-star-type": [
       "findings/followups/sdss-dr20-compact-binaries-vlass41-racs-radio-transients/assets/j1532-5426-star-type/figure.webp"
@@ -24277,7 +24305,9 @@
     "5058": "/vdbergh83-uxor-transitional-disk-seesaw",
     "5059": "/rubin-unlisted-near-earth-asteroids",
     "5060": "/giant-arc-vanishes-in-new-data#followup-rings-recounted-at-the-papers-places",
-    "5061": "/gaia20cgf-at-2020jvp"
+    "5061": "/gaia20cgf-at-2020jvp",
+    "5062": "/tyc-7797-2531-1#followup-period-is-10-to-20-years-companion-near-1-9-suns",
+    "5063": "/gct-archive-407-tnos#followup-decam-gct0265-gct0275"
   },
   "verifications": {
     "jws059": [

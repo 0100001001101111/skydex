@@ -8692,6 +8692,10 @@
       "at": "2026-12-25T08:52:55Z",
       "sha": "daa460a"
     },
+    "roman-j022819-062746": {
+      "at": "2026-12-29T01:02:56Z",
+      "sha": "7e3324b"
+    },
     "roman-j033008-07-524751-2": {
       "at": "2026-12-12T15:02:43Z",
       "sha": "998da65"
@@ -13050,6 +13054,10 @@
       "at": "2026-12-15T05:23:59Z",
       "sha": "06ab5ff"
     },
+    "2025-ow342-4opp-recovery/neptune-5-2-resonance": {
+      "at": "2026-12-29T01:02:09Z",
+      "sha": "5a64014"
+    },
     "2025-xn6-earth-quasi-satellite/earth-control-and-census-cut": {
       "at": "2026-12-15T05:23:59Z",
       "sha": "06ab5ff"
@@ -13261,6 +13269,10 @@
     "bps-cs-22959-0126-and-ree-ap-r2-survey/tess-pixel-centroid-and-85d-wd-binary": {
       "at": "2026-12-15T17:24:01Z",
       "sha": "5ab96c7"
+    },
+    "carina-red-clump-background-group-candidate/red-sources-sit-on-small-dust-clouds": {
+      "at": "2026-12-29T01:04:13Z",
+      "sha": "e715b33"
     },
     "cd40-5690-hermes-orbit/mathur-2026-audit": {
       "at": "2026-12-12T04:23:34Z",
@@ -13781,6 +13793,10 @@
     "first-j0911-5158-vanished-dwarf-galaxy-radio/rosat-1990-soft-xray-host": {
       "at": "2026-12-24T03:25:27Z",
       "sha": "a734c0d"
+    },
+    "five-multifacility-detached-outer-tnos-w84-cfht-hsc/neptune-5-2-resonance": {
+      "at": "2026-12-29T01:02:04Z",
+      "sha": "8e3d583"
     },
     "five-year-eclipse-ztf19aasilxd-hendrik/a-dip-in-the-middle-of-the-bright-phase": {
       "at": "2026-12-27T16:41:51Z",
@@ -15618,6 +15634,10 @@
       "at": "2026-12-28T14:11:56Z",
       "sha": "e993216"
     },
+    "jwst-cosmos3d-three-nircam-transients/hubble-fade-and-webb-spectrum": {
+      "at": "2026-12-29T01:05:08Z",
+      "sha": "0e8d219"
+    },
     "kepler-603-hidden-giant/sap-timing": {
       "at": "2026-12-13T21:06:13Z",
       "sha": "53e36be"
@@ -16126,6 +16146,10 @@
       "at": "2026-12-19T22:42:09Z",
       "sha": "d1ce65a"
     },
+    "roman-1049-j1002006p021644/third-date-15-december": {
+      "at": "2026-12-29T01:04:34Z",
+      "sha": "19ccb74"
+    },
     "roman-1083-orion-capricornus-tracklets/j053227.2-053505": {
       "at": "2026-12-12T07:08:52Z",
       "sha": "40b2860"
@@ -16373,6 +16397,10 @@
     "roman-j175114-290014-bulge-brightening-candidates/latent-image-check": {
       "at": "2026-12-12T06:10:26Z",
       "sha": "639c54b"
+    },
+    "roman-lmc-15min-ir-variable/irregular-variation-after-the-pulse": {
+      "at": "2026-12-29T01:04:07Z",
+      "sha": "041fdf2"
     },
     "roman-lmc-j052043-691331/two-fades": {
       "at": "2026-12-22T05:28:49Z",
@@ -17685,6 +17713,9 @@
     "2025-ne552-precovery/neptune-7-3-resonance": [
       "findings/followups/2025-ne552-precovery/assets/neptune-7-3-resonance/figure.webp"
     ],
+    "2025-ow342-4opp-recovery/neptune-5-2-resonance": [
+      "findings/followups/2025-ow342-4opp-recovery/assets/neptune-5-2-resonance/figure.webp"
+    ],
     "2026-dy92/dy92-chile-fit": [
       "findings/followups/2026-dy92/assets/dy92-chile-fit/forecast.webp",
       "findings/followups/2026-dy92/assets/dy92-chile-fit/motion.webp"
@@ -17775,6 +17806,10 @@
     ],
     "bps-cs-22959-0126-and-ree-ap-r2-survey/tess-13sigma-roemer-timing-and-galex-wd": [
       "findings/followups/bps-cs-22959-0126-and-ree-ap-r2-survey/assets/tess-13sigma-roemer-timing-and-galex-wd/figure.webp"
+    ],
+    "carina-red-clump-background-group-candidate/red-sources-sit-on-small-dust-clouds": [
+      "findings/followups/carina-red-clump-background-group-candidate/assets/red-sources-sit-on-small-dust-clouds/cutout.webp",
+      "findings/followups/carina-red-clump-background-group-candidate/assets/red-sources-sit-on-small-dust-clouds/figure.webp"
     ],
     "cep-ob3b-yso-j22572702/dss-plates": [
       "findings/followups/cep-ob3b-yso-j22572702/assets/dss-plates/plates_lightcurve.png"
@@ -17978,6 +18013,9 @@
     ],
     "first-j0911-5158-vanished-dwarf-galaxy-radio/rosat-1990-soft-xray-host": [
       "findings/followups/first-j0911-5158-vanished-dwarf-galaxy-radio/assets/rosat-1990-soft-xray-host/figure.webp"
+    ],
+    "five-multifacility-detached-outer-tnos-w84-cfht-hsc/neptune-5-2-resonance": [
+      "findings/followups/five-multifacility-detached-outer-tnos-w84-cfht-hsc/assets/neptune-5-2-resonance/figure.webp"
     ],
     "flares-in-galaxy-centers-2014-2020/infrared-glow-after-known-flares": [
       "findings/followups/flares-in-galaxy-centers-2014-2020/assets/infrared-glow-after-known-flares/glow.webp"
@@ -18441,6 +18479,9 @@
     "jwst-brown-dwarf-phosphine-census/ulas-j1316-exomol-test": [
       "findings/followups/jwst-brown-dwarf-phosphine-census/assets/ulas-j1316-exomol-test/figure.webp"
     ],
+    "jwst-cosmos3d-three-nircam-transients/hubble-fade-and-webb-spectrum": [
+      "findings/followups/jwst-cosmos3d-three-nircam-transients/assets/hubble-fade-and-webb-spectrum/figure.webp"
+    ],
     "kepler-603-hidden-giant/sap-timing": [
       "findings/followups/kepler-603-hidden-giant/assets/sap-timing/timing.png"
     ],
@@ -18723,6 +18764,9 @@
     "roman-1020-kbo-candidates/two-visit-links": [
       "findings/followups/roman-1020-kbo-candidates/assets/two-visit-links/two_visit_links.webp"
     ],
+    "roman-1049-j1002006p021644/third-date-15-december": [
+      "findings/followups/roman-1049-j1002006p021644/assets/third-date-15-december/figure.webp"
+    ],
     "roman-1083-orion-capricornus-tracklets/j053227.2-053505": [
       "findings/followups/roman-1083-orion-capricornus-tracklets/assets/j053227.2-053505/cutout.webp",
       "findings/followups/roman-1083-orion-capricornus-tracklets/assets/j053227.2-053505/field.webp",
@@ -18889,6 +18933,9 @@
     ],
     "roman-j164117-363601-transit-like-eclipses/cfht-subaru-membership-and-binary-cmd": [
       "findings/followups/roman-j164117-363601-transit-like-eclipses/assets/cfht-subaru-membership-and-binary-cmd/diagnostic.webp"
+    ],
+    "roman-lmc-15min-ir-variable/irregular-variation-after-the-pulse": [
+      "findings/followups/roman-lmc-15min-ir-variable/assets/irregular-variation-after-the-pulse/figure.webp"
     ],
     "roman-lmc-j052043-691331/two-fades": [
       "findings/followups/roman-lmc-j052043-691331/assets/two-fades/comparison.webp"
@@ -23818,7 +23865,14 @@
     "4962": "/sfjc-roman-cosmos-tnos",
     "4963": "/orthogon-w6a-gaia-dr4-asb1-dark-remnants#followup-the-top-candidate-may-not-be-a-neutron-star",
     "4964": "/roman-1400-xmm-lss-tnos#followup-decam-s140-s068-s117",
-    "4965": "/toi-3908-eclipses-tilting-into-view"
+    "4965": "/toi-3908-eclipses-tilting-into-view",
+    "4966": "/roman-j022819-062746",
+    "4967": "/2025-ow342-4opp-recovery#followup-neptune-5-2-resonance",
+    "4968": "/five-multifacility-detached-outer-tnos-w84-cfht-hsc#followup-neptune-5-2-resonance",
+    "4969": "/roman-1049-j1002006p021644#followup-third-date-15-december",
+    "4970": "/carina-red-clump-background-group-candidate#followup-red-sources-sit-on-small-dust-clouds",
+    "4971": "/roman-lmc-15min-ir-variable#followup-irregular-variation-after-the-pulse",
+    "4972": "/jwst-cosmos3d-three-nircam-transients#followup-hubble-fade-and-webb-spectrum"
   },
   "verifications": {
     "jws059": [

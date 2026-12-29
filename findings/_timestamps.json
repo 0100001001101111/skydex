@@ -1944,6 +1944,10 @@
       "at": "2026-12-28T00:14:31Z",
       "sha": "f02534a"
     },
+    "eclipsing-pairs-tess-ztf-gaia-2026-12": {
+      "at": "2026-12-29T22:29:13Z",
+      "sha": "8563f13"
+    },
     "edf-n-38": {
       "at": "2026-12-13T00:11:55Z",
       "sha": "d994c1e"
@@ -25757,7 +25761,8 @@
     "5391": "/wisea-j191326-750436-and-34-changed-xray-sources",
     "5392": "/roman-pid1400-xmmlss-four-deep-lenses",
     "5393": "/jmrd-jovian-moons-2001-2026#followup-jmrd227-j1wc1",
-    "5394": "/j230641-244055-white-dwarf-clock"
+    "5394": "/j230641-244055-white-dwarf-clock",
+    "5395": "/eclipsing-pairs-tess-ztf-gaia-2026-12"
   },
   "verifications": {
     "jws059": [

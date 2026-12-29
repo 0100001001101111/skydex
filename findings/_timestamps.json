@@ -15542,6 +15542,10 @@
       "at": "2026-12-11T06:52:31Z",
       "sha": "fca7e1a"
     },
+    "giant-arc-vanishes-in-new-data/rings-recounted-at-the-papers-places": {
+      "at": "2026-12-29T06:17:29Z",
+      "sha": "1fc076f"
+    },
     "grb-230309a-tess-optical/grb-230309a-flare-templates": {
       "at": "2026-12-28T01:47:46Z",
       "sha": "e7d2430"
@@ -24271,7 +24275,8 @@
     "5056": "/wdj222015-daz-debris-disk",
     "5057": "/gaia-dr4-1106573382943852032#followup-dark-companion-holds-at-the-white-dwarf-limit",
     "5058": "/vdbergh83-uxor-transitional-disk-seesaw",
-    "5059": "/rubin-unlisted-near-earth-asteroids"
+    "5059": "/rubin-unlisted-near-earth-asteroids",
+    "5060": "/giant-arc-vanishes-in-new-data#followup-rings-recounted-at-the-papers-places"
   },
   "verifications": {
     "jws059": [

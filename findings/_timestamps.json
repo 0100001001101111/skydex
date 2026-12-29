@@ -17382,6 +17382,10 @@
       "at": "2026-12-12T15:56:14Z",
       "sha": "581dbe5"
     },
+    "roman-commissioning-stellar-flare-candidates/three-lmc-events-flare-or-lens": {
+      "at": "2026-12-29T19:02:55Z",
+      "sha": "190f358"
+    },
     "roman-commissioning-tde-search-null/artefact-tests-and-9166": {
       "at": "2026-12-12T15:10:12Z",
       "sha": "b5c5b74"
@@ -20135,6 +20139,9 @@
     ],
     "roman-commissioning-icl-search-limits/kli2012-490-excess-assessment": [
       "findings/followups/roman-commissioning-icl-search-limits/assets/kli2012-490-excess-assessment/kli2012-490-tests.png"
+    ],
+    "roman-commissioning-stellar-flare-candidates/three-lmc-events-flare-or-lens": [
+      "findings/followups/roman-commissioning-stellar-flare-candidates/assets/three-lmc-events-flare-or-lens/light-of-three-stars.png"
     ],
     "roman-commissioning-tde-search-null/artefact-tests-and-9166": [
       "findings/followups/roman-commissioning-tde-search-null/assets/artefact-tests-and-9166/pixel_frames.webp"
@@ -25492,7 +25499,8 @@
     "5331": "/hip-39330-gaia-dr4-epoch-null#followup-speed-signal-follows-stellar-activity",
     "5332": "/venus-companions-checked-2001-ck32-capture-2034",
     "5333": "/roman-desi-dr1-spec-lenses-dual-agn#followup-eight-filters-on-j162107",
-    "5334": "/lights-of-2018-gaia-ztf-comparison-pictures"
+    "5334": "/lights-of-2018-gaia-ztf-comparison-pictures",
+    "5335": "/roman-commissioning-stellar-flare-candidates#followup-three-lmc-events-flare-or-lens"
   },
   "verifications": {
     "jws059": [

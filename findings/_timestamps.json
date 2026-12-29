@@ -1876,6 +1876,10 @@
       "at": "2026-12-28T08:29:19Z",
       "sha": "512b6fd"
     },
+    "dss-quick-v-southern-plate-dates": {
+      "at": "2026-12-29T13:50:27Z",
+      "sha": "092fb79"
+    },
     "dusty-giants-century-hendrik": {
       "at": "2026-12-27T06:30:15Z",
       "sha": "04bea69"
@@ -24929,7 +24933,8 @@
     "5206": "/j0142-3723-radio-brightening",
     "5207": "/lola-orbit-9124",
     "5208": "/hen-3-40-eruption-1919",
-    "5210": "/g-62-34-b#followup-a-planet-or-a-small-star-fits-as-well"
+    "5210": "/g-62-34-b#followup-a-planet-or-a-small-star-fits-as-well",
+    "5211": "/dss-quick-v-southern-plate-dates"
   },
   "verifications": {
     "jws059": [

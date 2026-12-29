@@ -106,6 +106,8 @@ Around this galaxy, 40 other sources have a median RACS-mid to NVSS ratio of 1.0
 | RACS-low | 2019-2020 | 0.8875 | 1.6 ± 0.35 |
 | RACS-mid | 2020-2022 | 1.3675 | 0.85 ± 0.17 |
 
+RACS-mid also has a faint catalogued source 22" to the southeast (RACS-MID J145825.6-373028, 1.0 ± 0.2 mJy/beam), which the 45" beam of NVSS could not have separated. With RACS-mid blurred to 45", the galaxy and this neighbour together give 2.0 ± 0.7 mJy/beam, about 34 times below NVSS. The factor of about 80 is for the galaxy alone.
+
 Dates are survey ranges; we did not retrieve the exact day of each observation. Errors are the local noise of each map.
 
 The NVSS position is about 1" from the galaxy in AllWISE. At 108 Mpc the NVSS power is about 1.1 × 10²³ W/Hz at 1.4 GHz, and the RACS-mid power is about 1.2 × 10²¹ W/Hz. In the same NVSS and RACS-mid maps, FIRST J141918.9+394036 was more than seven times less powerful in the 1990s.
@@ -119,5 +121,9 @@ Sacchi et al. (2024) found an X-ray source 3" from the galaxy in the first eROSI
 The fading is seen by two independent pairs of telescopes, so an error in one old map cannot explain it. Its cause is open. A star torn apart by a black hole, the late glow of a gamma-ray burst, and a jet that switched off are all possible. A small jet pointed at us, which can vary strongly, is also possible, and the present X-ray emission shows that the galaxy may still have an active nucleus. The X-ray emission and the old radio emission need not have the same origin.
 
 Two cautions. The present radio detections are weak (about 5 sigma each) and may come from ordinary star formation in the galaxy. The date of the peak is unknown, since the source may have been brighter before NVSS. An optical spectrum, a deep radio image and a search of older radio archives would help to separate the explanations.
+
+## Corrections
+
+- **2026-12-29:** Added the faint RACS-mid source 22" from the galaxy, and the drop measured at the NVSS resolution with both sources included (about 34 times). The first version did not mention this neighbour. The measured values and the conclusion are unchanged.
 
 **Use of AI:** N. Gregorcic Möller started the project, set its goal and directed it. Claude (Anthropic) designed and ran the search, wrote the code, carried out the analysis and checks, and drafted this text. The author takes responsibility for the content.

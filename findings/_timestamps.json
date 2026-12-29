@@ -11320,6 +11320,10 @@
       "at": "2026-12-28T10:35:41Z",
       "sha": "781fe73"
     },
+    "tic-198487336-eclipsing-binary": {
+      "at": "2026-12-29T17:04:33Z",
+      "sha": "fed290f"
+    },
     "tic-201816114-transit-candidate": {
       "at": "2026-12-11T00:25:57Z",
       "sha": "11a61e1"
@@ -11895,6 +11899,10 @@
     "tic-435680606-vultur-confirmation": {
       "at": "2026-12-11T03:34:51Z",
       "sha": "84efbf7"
+    },
+    "tic-445026197-eclipsing-binary": {
+      "at": "2026-12-29T17:04:33Z",
+      "sha": "fed290f"
     },
     "tic-447960604-transit-candidate": {
       "at": "2026-12-22T18:03:50Z",
@@ -16329,6 +16337,10 @@
     "hd-177732/reply-to-scorecard": {
       "at": "2026-12-12T10:16:22Z",
       "sha": "da1921e"
+    },
+    "hd-181327-astrometric-planet-candidate/line-shape-boost-in-the-speeds-does-not-hold": {
+      "at": "2026-12-29T17:04:27Z",
+      "sha": "3dabd00"
     },
     "hd-200143-b/spots-weaken-the-orbit-in-the-speeds": {
       "at": "2026-12-29T12:23:03Z",
@@ -25348,7 +25360,9 @@
     "5300": "/roman-1049-wfi17-moving-source",
     "5301": "/gaia-dr4-1157310724961055104#followup-tess-favors-a-25-day-eclipse-period",
     "5302": "/six-asteroid-pairs-beyond-2-5-au",
-    "5303": "/j2019-2007-irradiation"
+    "5303": "/j2019-2007-irradiation",
+    "5304": "/tic-198487336-eclipsing-binary",
+    "5305": "/hd-181327-astrometric-planet-candidate#followup-line-shape-boost-in-the-speeds-does-not-hold"
   },
   "verifications": {
     "jws059": [

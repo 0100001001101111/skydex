@@ -12384,6 +12384,10 @@
       "at": "2026-12-25T06:18:33Z",
       "sha": "a0a98d9"
     },
+    "vdbergh83-uxor-transitional-disk-seesaw": {
+      "at": "2026-12-29T06:01:25Z",
+      "sha": "42c7123"
+    },
     "vela-glider": {
       "at": "2026-12-27T04:41:51Z",
       "sha": "1ebbf72"
@@ -24261,7 +24265,8 @@
     "5054": "/gaia-dr4-cleaning-drops-microlensing-peaks",
     "5055": "/ztf20acymymc-cwnu2348-warm-dust-dipper",
     "5056": "/wdj222015-daz-debris-disk",
-    "5057": "/gaia-dr4-1106573382943852032#followup-dark-companion-holds-at-the-white-dwarf-limit"
+    "5057": "/gaia-dr4-1106573382943852032#followup-dark-companion-holds-at-the-white-dwarf-limit",
+    "5058": "/vdbergh83-uxor-transitional-disk-seesaw"
   },
   "verifications": {
     "jws059": [

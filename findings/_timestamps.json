@@ -11408,6 +11408,10 @@
       "at": "2026-12-20T19:03:57Z",
       "sha": "4f20360"
     },
+    "toi-3908-eclipses-tilting-into-view": {
+      "at": "2026-12-29T01:00:53Z",
+      "sha": "cd338e9"
+    },
     "toi-4040-b": {
       "at": "2026-12-20T14:45:32Z",
       "sha": "eefd329"
@@ -23813,7 +23817,8 @@
     "4961": "/ztf-white-dwarf-eclipse-survey",
     "4962": "/sfjc-roman-cosmos-tnos",
     "4963": "/orthogon-w6a-gaia-dr4-asb1-dark-remnants#followup-the-top-candidate-may-not-be-a-neutron-star",
-    "4964": "/roman-1400-xmm-lss-tnos#followup-decam-s140-s068-s117"
+    "4964": "/roman-1400-xmm-lss-tnos#followup-decam-s140-s068-s117",
+    "4965": "/toi-3908-eclipses-tilting-into-view"
   },
   "verifications": {
     "jws059": [

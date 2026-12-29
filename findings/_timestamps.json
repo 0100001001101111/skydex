@@ -8488,6 +8488,10 @@
       "at": "2026-12-24T10:10:53Z",
       "sha": "2c310ba"
     },
+    "roman-1400-nine-faint-distant-worlds": {
+      "at": "2026-12-29T13:03:17Z",
+      "sha": "9e61aa2"
+    },
     "roman-1400-t-dwarfs-proper-motion": {
       "at": "2026-12-27T19:49:34Z",
       "sha": "e91506d"
@@ -24854,7 +24858,8 @@
     "5194": "/gaia-four-block-periods#followup-28-more-short-cycles",
     "5195": "/asteroid-pairs-paths-meet-in-the-past",
     "5196": "/rubin-fast-fading-transient-j041544-hendrik",
-    "5197": "/tic-416525826-49d"
+    "5197": "/tic-416525826-49d",
+    "5198": "/roman-1400-nine-faint-distant-worlds"
   },
   "verifications": {
     "jws059": [

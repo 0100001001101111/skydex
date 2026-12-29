@@ -9244,6 +9244,10 @@
       "at": "2026-12-29T21:48:32Z",
       "sha": "77b1dca"
     },
+    "roman-five-distant-methane-tdwarfs": {
+      "at": "2026-12-29T22:10:06Z",
+      "sha": "a3d448a"
+    },
     "roman-fornax-a": {
       "at": "2026-12-17T12:19:57Z",
       "sha": "d1fc55f"
@@ -25744,7 +25748,8 @@
     "5386": "/d31-subaru-2008",
     "5387": "/sn-2018ivc-brightens-again-2020-2024",
     "5388": "/roman-pid1400-eridanus-j021448-234931",
-    "5389": "/145480-2005-tb190-moon-candidate"
+    "5389": "/145480-2005-tb190-moon-candidate",
+    "5390": "/roman-five-distant-methane-tdwarfs"
   },
   "verifications": {
     "jws059": [

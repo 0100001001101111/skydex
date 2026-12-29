@@ -6852,6 +6852,10 @@
       "at": "2026-12-14T14:48:21Z",
       "sha": "f3d5f0e"
     },
+    "lola-orbit-9124": {
+      "at": "2026-12-29T13:38:40Z",
+      "sha": "99f9855"
+    },
     "long-eclipse-star-ngc-1502": {
       "at": "2026-12-25T01:09:24Z",
       "sha": "912b9fc"
@@ -24914,7 +24918,8 @@
     "5203": "/j0437-1341-radio-brightening",
     "5204": "/apophis-2029-camera-spacing#followup-apophis-castor-twin-shadows",
     "5205": "/roman-j021930-newborn-supernova",
-    "5206": "/j0142-3723-radio-brightening"
+    "5206": "/j0142-3723-radio-brightening",
+    "5207": "/lola-orbit-9124"
   },
   "verifications": {
     "jws059": [

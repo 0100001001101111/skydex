@@ -24662,7 +24662,9 @@
     "5154": "/j1421-3021-radio-brightening",
     "5155": "/gaia-dr4-six-candidates-second-companion",
     "5156": "/sdss-j2204-0031-quasar-break",
-    "5157": "/ngc-253-hsc-73317313-fade#followup-independent-analysis-failed-supernova"
+    "5157": "/ngc-253-hsc-73317313-fade#followup-independent-analysis-failed-supernova",
+    "5158": "/harvard-star-clock-and-site-errors",
+    "5159": "/gct0737"
   },
   "verifications": {
     "jws059": [

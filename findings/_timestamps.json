@@ -2764,6 +2764,10 @@
       "at": "2026-12-23T21:48:50Z",
       "sha": "3cd4761"
     },
+    "five-euclid-cluster-arc-candidates": {
+      "at": "2026-12-29T11:16:18Z",
+      "sha": "e3a0b12"
+    },
     "five-extreme-detached-tnos-decam-multifacility": {
       "at": "2026-12-18T18:55:00Z",
       "sha": "95c73c6"
@@ -12523,6 +12527,10 @@
     "v991-her": {
       "at": "2026-12-26T14:27:16Z",
       "sha": "9e0ff10"
+    },
+    "validated-planets-batch-001": {
+      "at": "2026-12-29T11:16:11Z",
+      "sha": "ff1e64a"
     },
     "van-maanen-2-dr4-orbit-perspective-artefact": {
       "at": "2026-12-15T14:40:21Z",
@@ -24596,7 +24604,9 @@
     "5140": "/decam-archive-32-tnos-landi",
     "5141": "/aruna-cluster",
     "5142": "/harvard-star-clock-and-site-errors",
-    "5143": "/agni-cluster"
+    "5143": "/agni-cluster",
+    "5144": "/five-euclid-cluster-arc-candidates",
+    "5145": "/validated-planets-batch-001"
   },
   "verifications": {
     "jws059": [

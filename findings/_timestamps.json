@@ -10168,6 +10168,10 @@
       "at": "2026-12-24T10:00:39Z",
       "sha": "b752029"
     },
+    "star-engines-gaia-recount": {
+      "at": "2026-12-29T05:17:38Z",
+      "sha": "58dc804"
+    },
     "star-groups-travel-together": {
       "at": "2026-12-27T20:29:48Z",
       "sha": "6e75e8a"
@@ -24195,7 +24199,8 @@
     "5040": "/x-ray-pulsations-mxb-1658-298-568-hz-hendrik",
     "5041": "/new-x-ray-source-globular-cluster-m84-hendrik",
     "5042": "/thirteen-galaxy-nuclei-hidden-by-gas-x-ray-hendrik",
-    "5043": "/quick-v-plate-timestamp-corrections"
+    "5043": "/quick-v-plate-timestamp-corrections",
+    "5044": "/star-engines-gaia-recount"
   },
   "verifications": {
     "jws059": [

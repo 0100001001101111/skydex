@@ -5384,6 +5384,10 @@
       "at": "2026-12-29T15:18:12Z",
       "sha": "b26a39a"
     },
+    "gct-roman-thirty-four-tnos": {
+      "at": "2026-12-29T15:42:19Z",
+      "sha": "914b4df"
+    },
     "gct0010": {
       "at": "2026-12-11T03:54:48Z",
       "sha": "2cf86b1"
@@ -25119,7 +25123,8 @@
     "5251": "/binary-orbit-rounding-law",
     "5252": "/lights-of-2018-gaia-ztf-comparison-pictures",
     "5253": "/euclid-j084559-655944-dwarf-galaxy-candidate",
-    "5254": "/gaia-dr4-1926043930311357312-dark-companion"
+    "5254": "/gaia-dr4-1926043930311357312-dark-companion",
+    "5256": "/gct-roman-thirty-four-tnos"
   },
   "verifications": {
     "jws059": [

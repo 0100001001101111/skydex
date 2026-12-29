@@ -8204,6 +8204,10 @@
       "at": "2026-12-17T13:46:05Z",
       "sha": "3e34d71"
     },
+    "planet-candidates-tic-242033323": {
+      "at": "2026-12-29T21:56:45Z",
+      "sha": "90cef26"
+    },
     "planet-y-tilted-kuiper-belt-retest": {
       "at": "2026-12-25T08:54:36Z",
       "sha": "c86aaa4"
@@ -25722,7 +25726,8 @@
     "5380": "/kic-5111964-second-planet-candidate",
     "5381": "/roman-five-compact-red-f213-candidates",
     "5382": "/toi-5639-b#followup-long-transits-are-a-warning-sign",
-    "5383": "/gaia-lights-that-came-and-went-2014-2017"
+    "5383": "/gaia-lights-that-came-and-went-2014-2017",
+    "5384": "/planet-candidates-tic-242033323"
   },
   "verifications": {
     "jws059": [

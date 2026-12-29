@@ -13774,6 +13774,10 @@
       "at": "2026-12-09T23:43:55Z",
       "sha": "5e074f3"
     },
+    "desi-dr1-laser-line-search/repeated-exposures-1-31-million-stars": {
+      "at": "2026-12-29T10:04:05Z",
+      "sha": "29c1267"
+    },
     "desi-j1502-hydrogen-only-star-candidate/iron-in-the-other-15-candidates": {
       "at": "2026-12-27T21:54:54Z",
       "sha": "8441ee9"
@@ -24505,7 +24509,8 @@
     "5116": "/wr-106-fades-1941-1948",
     "5117": "/j2309-0004-heavy-companion#followup-swing-holds-soar-speeds-have-a-star-only-error",
     "5118": "/roman-xmm-lss-nine-distant",
-    "5119": "/nova-phoenicis-1939"
+    "5119": "/nova-phoenicis-1939",
+    "5122": "/desi-dr1-laser-line-search#followup-repeated-exposures-1-31-million-stars"
   },
   "verifications": {
     "jws059": [

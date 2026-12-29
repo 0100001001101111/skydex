@@ -24904,7 +24904,8 @@
     "5201": "/gaia-dr4-long-orbits-hipparcos-test",
     "5202": "/lsdr9-northern-etg-tidal-shells-pgc058202-pgc028509",
     "5203": "/j0437-1341-radio-brightening",
-    "5204": "/apophis-2029-camera-spacing#followup-apophis-castor-twin-shadows"
+    "5204": "/apophis-2029-camera-spacing#followup-apophis-castor-twin-shadows",
+    "5205": "/roman-j021930-newborn-supernova"
   },
   "verifications": {
     "jws059": [

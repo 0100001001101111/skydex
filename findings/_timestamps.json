@@ -18386,6 +18386,10 @@
       "at": "2026-12-26T14:30:26Z",
       "sha": "2176e70"
     },
+    "tic-339398136-01/gaia-transit-periods-often-wrong-82-from-tess": {
+      "at": "2026-12-29T22:41:50Z",
+      "sha": "5edbaa5"
+    },
     "tic-339809752-gaia-dr4-eclipse-timing/light-comes-from-the-pair": {
       "at": "2026-12-26T08:39:11Z",
       "sha": "8604190"
@@ -25772,7 +25776,9 @@
     "5394": "/j230641-244055-white-dwarf-clock",
     "5395": "/eclipsing-pairs-tess-ztf-gaia-2026-12",
     "5396": "/tic-140309502-two-clock-dynamical-triple",
-    "5397": "/gaia-dr4-4595533166121030528-eccentric-dark-companion"
+    "5397": "/gaia-dr4-4595533166121030528-eccentric-dark-companion",
+    "5398": "/eleven-nova-like-eruptions-2007-2021",
+    "5399": "/tic-339398136-01#followup-gaia-transit-periods-often-wrong-82-from-tess"
   },
   "verifications": {
     "jws059": [

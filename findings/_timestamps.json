@@ -5852,6 +5852,10 @@
       "at": "2026-12-26T11:32:01Z",
       "sha": "1905379"
     },
+    "hot-stars-redder-when-brighter-gaia-dr4": {
+      "at": "2026-12-29T10:28:52Z",
+      "sha": "98557de"
+    },
     "hot-subdwarf-binary-candidates-gaia-dr4-ztf": {
       "at": "2026-12-15T08:08:40Z",
       "sha": "ab1beff"
@@ -24549,7 +24553,8 @@
     "5127": "/ten-nuclei-glowing-iron-hendrik#followup-visible-flare-of-j0905-in-2016",
     "5128": "/roman-j102138-190409",
     "5129": "/decam-short-arc-tno-batch-2026",
-    "5130": "/musca-two-outburst-stars"
+    "5130": "/musca-two-outburst-stars",
+    "5131": "/hot-stars-redder-when-brighter-gaia-dr4"
   },
   "verifications": {
     "jws059": [

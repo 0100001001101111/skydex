@@ -13938,6 +13938,10 @@
       "at": "2026-12-15T05:23:59Z",
       "sha": "06ab5ff"
     },
+    "2026-bt17-etno-precovery/decam-2022": {
+      "at": "2026-12-29T17:53:32Z",
+      "sha": "3d3294b"
+    },
     "2026-dy92/dy92-chile-fit": {
       "at": "2026-12-26T03:05:51Z",
       "sha": "7768c1a"
@@ -18871,6 +18875,9 @@
     ],
     "2025-ow342-4opp-recovery/neptune-5-2-resonance": [
       "findings/followups/2025-ow342-4opp-recovery/assets/neptune-5-2-resonance/figure.webp"
+    ],
+    "2026-bt17-etno-precovery/decam-2022": [
+      "findings/followups/2026-bt17-etno-precovery/assets/decam-2022/figure.webp"
     ],
     "2026-dy92/dy92-chile-fit": [
       "findings/followups/2026-dy92/assets/dy92-chile-fit/forecast.webp",
@@ -25448,7 +25455,8 @@
     "5322": "/j0238-1549-radio-brightening",
     "5323": "/gj806b-jwst-go4931-miri-thermal-emission",
     "5325": "/tic-125287507-planet-candidate",
-    "5326": "/chandra-flare-j174408-292020"
+    "5326": "/chandra-flare-j174408-292020",
+    "5327": "/2026-bt17-etno-precovery#followup-decam-2022"
   },
   "verifications": {
     "jws059": [

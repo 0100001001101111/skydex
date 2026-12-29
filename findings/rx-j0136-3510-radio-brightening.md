@@ -46,6 +46,9 @@ summary_rows:
   - label: "2021-2022, 1.6555 GHz"
     value: "48.8 mJy/beam"
     dim: "RACS-high catalogue, peak"
+  - label: "2023-2025, 0.8875 GHz"
+    value: "35.2 to 55.8 mJy/beam"
+    dim: "VAST Extragalactic DR1, ten visits; still bright in April 2025"
   - label: "Low frequency, 0.2 GHz"
     value: "5.4 mJy/beam"
     dim: "GLEAM-X DR2 wide band, observed 2018-2020"
@@ -70,20 +73,22 @@ reproduce:
       label: Measures the position in the NVSS, SUMSS, RACS-low and RACS-mid maps
     - path: findings/code/rx-j0136-3510-radio-brightening/map_values.csv
       label: Values measured in the four maps
+    - path: findings/code/rx-j0136-3510-radio-brightening/vast_light_curve.csv
+      label: Ten VAST catalogue peaks and the scatter of 27 nearby sources in each image
   repo: null
-  data_inputs: "NVSS, SUMSS, RACS-low and RACS-mid HiPS maps (CDS); VLASS, RACS and GLEAM-X catalogues (VizieR)"
+  data_inputs: "NVSS, SUMSS, RACS-low and RACS-mid HiPS maps (CDS); VLASS, RACS and GLEAM-X catalogues (VizieR); RACS and VAST catalogues (CASDA)"
 credit:
-  observed_by: "NRAO VLA (NVSS, VLASS), Molonglo Observatory (SUMSS), CSIRO ASKAP (RACS), MWA (GLEAM-X)"
+  observed_by: "NRAO VLA (NVSS, VLASS), Molonglo Observatory (SUMSS), CSIRO ASKAP (RACS, VAST), MWA (GLEAM-X)"
   measured_by: "Survey catalogues; map values and comparison by Claude (Anthropic)"
   found_by: "Nikolaj Gregorcic Möller, using Claude (Anthropic)"
 data:
-  survey: "NVSS, SUMSS, RACS, VLASS, GLEAM-X"
-  release: "RACS-low DR1, RACS-mid, RACS-high, VLASS epoch 1 quick look, GLEAM-X DR2"
+  survey: "NVSS, SUMSS, RACS, VAST, VLASS, GLEAM-X"
+  release: "RACS-low DR1, RACS-mid, RACS-high, VAST Extragalactic DR1, VLASS epoch 1 quick look, GLEAM-X DR2"
   usage_rules: "Public survey data."
 known_check:
   date: "2026-12-28"
-  sources: ["SciX/ADS full text and object index", "OpenAlex full text", "Klare et al. 2026 (arXiv:2608.15711)", "Chen et al. 2018, 2020, 2022 (southern narrow-line Seyfert 1 galaxies)", "Shao et al. 2025", "Nyland et al. 2020", "Kunert-Bajraszewska et al. 2025", "Gordon et al. 2023 (VLASS)", "Milliquas v8", "Skydex"]
-  result: "The galaxy is well known in X-rays, and its present radio emission is listed in VLASS, RACS and Milliquas. The papers since 2017 that these searches returned for it are X-ray studies, and none of the sources describes a radio brightening. SIMBAD and NED could not be queried directly that day."
+  sources: ["SciX/ADS full text and object index", "OpenAlex full text", "NED (reference list)", "de Ruiter et al. 2026 (VAST Extragalactic DR1)", "Klare et al. 2026 (arXiv:2608.15711)", "Chen et al. 2018, 2020, 2022 (southern narrow-line Seyfert 1 galaxies)", "Shao et al. 2025", "Nyland et al. 2020", "Kunert-Bajraszewska et al. 2025", "Gordon et al. 2023 (VLASS)", "Milliquas v8", "Skydex"]
+  result: "The galaxy is well known in X-rays, and its present radio emission is listed in VLASS, RACS and Milliquas. The papers since 2017 that these searches returned for it are X-ray studies, and none of the sources describes a radio brightening. NED was checked the same evening, once it answered; SIMBAD could not be queried."
 reported_to: "not yet"
 ---
 
@@ -109,11 +114,19 @@ We compared the SUMSS maps (1997-2003) with the RACS-low maps (2019-2020) over t
 | RACS-low | 2020 | 0.8875 | 51.1 ± 0.2 |
 | RACS-mid | 2020-2022 | 1.3675 | 59.7 |
 | RACS-high | 2021-2022 | 1.6555 | 48.8 |
+| RACS-low, second epoch | May 2022 | 0.8875 | 49.9 ± 3.5 |
+| VAST, ten visits | July 2023 to April 2025 | 0.8875 | 35.2 to 55.8 |
 
 The errors are the catalogue's and leave out the calibration of each survey, about 10%. The radio source lies 0.6" from the galaxy's nucleus in Gaia. The 1.4 GHz ceiling of the 1990s corresponds to a radio-quiet galaxy (radio loudness below 6), and the present brightness to a radio-loud one (about 80 to 190). At 0.2 GHz the source is much fainter, 5.4 mJy/beam, so its spectrum rises steeply up to about 1 GHz, as in compact, young or flaring jets.
 
+In VAST the source stays near 47 mJy/beam, reaches 55.8 in October 2024 and falls to 35.2 in February 2025, a drop of 37% in about 124 days. In the same ten images, 27 compact sources within 1° scatter by only about 2%, so the change is not instrumental.
+
 ## Discussion
 
-The data do not show when the source brightened, only that it happened between the 1990s and 2019. A newly launched jet is one explanation; a flare of an older jet that points toward us is another, and these data cannot separate them. The recent surveys were not simultaneous, so the shape of the spectrum is approximate. Radio monitoring and very-long-baseline images, which would measure the size of the source, can decide.
+The data do not show when the source brightened, only that it happened between the 1990s and 2019. A newly launched jet is one explanation; a flare of an older jet that points toward us is another, and these data cannot separate them. The fast change in VAST points to a very compact source, as a jet would be, but scintillation in the gas of our own galaxy may cause part or all of it at this frequency. The recent surveys were not simultaneous, so the shape of the spectrum is approximate. Radio monitoring and very-long-baseline images, which would measure the size of the source, can decide.
 
 **Use of AI:** N. Gregorcic Möller started the project, set its goal and directed it. Claude (Anthropic) designed and ran the search, wrote the code, carried out the analysis and checks, and drafted this text. The author takes responsibility for the content.
+
+## Corrections
+
+- 2026-12-28: added ten VAST measurements (2023-2025) and the second RACS-low epoch, which show that the source is still bright and changes within months. The literature check now includes NED and the VAST data release paper. The 1990s values and the size of the rise did not change.

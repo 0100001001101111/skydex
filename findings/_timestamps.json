@@ -11180,6 +11180,10 @@
       "at": "2026-12-24T12:13:01Z",
       "sha": "5a1ac8c"
     },
+    "three-hidden-white-dwarfs-red-dwarf-orbits": {
+      "at": "2026-12-29T19:59:53Z",
+      "sha": "90e41fe"
+    },
     "three-itf-asteroid-arc-extensions": {
       "at": "2026-12-25T06:36:48Z",
       "sha": "d7153df"
@@ -25589,7 +25593,8 @@
     "5349": "/decam-2025-four-distant-worlds",
     "5350": "/lp-698-18-temperate-planet-candidate",
     "5351": "/tic-44892284-temperate-planet-candidate",
-    "5352": "/roman-pid1400-xmmlss-four-compact-red-candidates"
+    "5352": "/roman-pid1400-xmmlss-four-compact-red-candidates",
+    "5353": "/three-hidden-white-dwarfs-red-dwarf-orbits"
   },
   "verifications": {
     "jws059": [

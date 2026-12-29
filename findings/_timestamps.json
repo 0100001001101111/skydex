@@ -3260,6 +3260,10 @@
       "at": "2026-12-15T15:07:45Z",
       "sha": "dc68779"
     },
+    "gaia-dr4-2159768220835801600": {
+      "at": "2026-12-29T07:30:20Z",
+      "sha": "572057b"
+    },
     "gaia-dr4-2178638967116430080-eclipsing-448d": {
       "at": "2026-12-26T11:29:15Z",
       "sha": "0a01d63"
@@ -17822,6 +17826,10 @@
       "at": "2026-12-25T09:31:35Z",
       "sha": "8c023db"
     },
+    "v934-her-neutron-star-mass/mass-holds-in-own-fit-and-in-real-giants": {
+      "at": "2026-12-29T07:31:08Z",
+      "sha": "ca3f932"
+    },
     "vanished-giant-2022-hendrik/still-there-and-equally-faint-from-red-to-infrared": {
       "at": "2026-12-27T17:49:29Z",
       "sha": "7f01891"
@@ -24389,7 +24397,9 @@
     "5086": "/gct-archive-407-tnos#followup-gct0495-twenty-years",
     "5087": "/andromeda-xray-transient-j0043-4140",
     "5088": "/sk-69-98-211-day-eclipses",
-    "5089": "/decam-archive-32-tnos-landi"
+    "5089": "/decam-archive-32-tnos-landi",
+    "5090": "/gaia-dr4-2159768220835801600",
+    "5091": "/v934-her-neutron-star-mass#followup-mass-holds-in-own-fit-and-in-real-giants"
   },
   "verifications": {
     "jws059": [

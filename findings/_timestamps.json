@@ -2676,6 +2676,10 @@
       "at": "2026-12-29T03:20:52Z",
       "sha": "4703dfc"
     },
+    "fast-optical-transient-at2021ary-radio-source-hendrik": {
+      "at": "2026-12-29T12:07:20Z",
+      "sha": "6125aab"
+    },
     "fast-white-dwarf-rate": {
       "at": "2026-12-26T14:55:28Z",
       "sha": "8cfeb0d"
@@ -6660,6 +6664,14 @@
       "at": "2026-12-20T10:19:43Z",
       "sha": "b354dac"
     },
+    "lensed-sn-pairs-rxcj2211-macsj0553-hendrik": {
+      "at": "2026-12-29T12:06:54Z",
+      "sha": "1b90305"
+    },
+    "lensed-star-rxcj0032-hendrik": {
+      "at": "2026-12-29T12:06:54Z",
+      "sha": "1b90305"
+    },
     "lhs-1140-b-jwst-transmission": {
       "at": "2026-12-10T20:32:43Z",
       "sha": "995e527"
@@ -9676,6 +9688,10 @@
       "at": "2026-12-29T09:59:30Z",
       "sha": "a7b9b61"
     },
+    "roman-xmmlss-nir-einstein-ring-j022204": {
+      "at": "2026-12-29T12:06:03Z",
+      "sha": "bf578f3"
+    },
     "roman-xray-optically-dark-and-dual-agn": {
       "at": "2026-12-18T14:49:44Z",
       "sha": "d8e714a"
@@ -9963,6 +9979,10 @@
     "sdssv-euclid-six-lowz-little-red-dots": {
       "at": "2026-12-15T08:33:46Z",
       "sha": "0d2e00b"
+    },
+    "second-transient-lensed-galaxy-macs-j0417-hendrik": {
+      "at": "2026-12-29T12:05:54Z",
+      "sha": "06fb007"
     },
     "seoul-daylight-steps": {
       "at": "2026-12-23T18:31:32Z",
@@ -10380,6 +10400,10 @@
       "at": "2026-12-29T05:17:38Z",
       "sha": "58dc804"
     },
+    "star-flash-2017-then-hot-dust-j131629-hendrik": {
+      "at": "2026-12-29T12:07:39Z",
+      "sha": "dd2e5d1"
+    },
     "star-groups-travel-together": {
       "at": "2026-12-27T20:29:48Z",
       "sha": "6e75e8a"
@@ -10391,6 +10415,10 @@
     "star-reddened-twice-fine-dust": {
       "at": "2026-12-25T01:09:00Z",
       "sha": "1f3c7c9"
+    },
+    "star-vanishing-every-six-months-since-2020-hendrik": {
+      "at": "2026-12-29T12:06:43Z",
+      "sha": "b13acf8"
     },
     "stardiscovery-tess-eb-batch1": {
       "at": "2026-12-12T13:28:27Z",
@@ -11499,6 +11527,10 @@
     "tic-415156807-ground-confirmed": {
       "at": "2026-12-24T09:59:51Z",
       "sha": "f9c3c49"
+    },
+    "tic-415969582-triple": {
+      "at": "2026-12-29T12:05:14Z",
+      "sha": "73c3886"
     },
     "tic-416525826-49d": {
       "at": "2026-12-28T01:20:53Z",
@@ -13180,6 +13212,10 @@
       "at": "2026-12-13T22:06:22Z",
       "sha": "4f57336"
     },
+    "x-ray-pulsar-70-ms-sagittarius-hendrik": {
+      "at": "2026-12-29T12:07:30Z",
+      "sha": "79201ab"
+    },
     "x-ray-pulsations-mxb-1658-298-568-hz-hendrik": {
       "at": "2026-12-29T05:09:23Z",
       "sha": "a19f845"
@@ -13219,6 +13255,10 @@
     "xray-flash-eridanus-august-2025-hendrik": {
       "at": "2026-12-29T05:07:48Z",
       "sha": "eacaf26"
+    },
+    "xray-pulsar-ngc-3109-june-2025-hendrik": {
+      "at": "2026-12-29T12:06:32Z",
+      "sha": "7eb3adb"
     },
     "xray-reverberation-em-echoes-ignition-gaia-dr4-signed-deflection": {
       "at": "2026-12-23T06:28:49Z",
@@ -14350,6 +14390,10 @@
       "at": "2026-12-23T06:19:40Z",
       "sha": "766fb39"
     },
+    "gaia-dr4-1476464453328299264/known-tess-eclipsing-binary-prsa-2022": {
+      "at": "2026-12-29T12:06:22Z",
+      "sha": "2073887"
+    },
     "gaia-dr4-159946613624145408-probable-neutron-star-impostor/small-wobble-confirmed-no-eclipse": {
       "at": "2026-12-28T18:24:56Z",
       "sha": "738c9dc"
@@ -14966,6 +15010,10 @@
       "at": "2026-12-13T07:17:50Z",
       "sha": "02c586c"
     },
+    "gaia-dr4-at2017kjq-microlensing/known-ogle-event-mroz-2020": {
+      "at": "2026-12-29T12:06:22Z",
+      "sha": "2073887"
+    },
     "gaia-dr4-bh-5256805503783961472/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -15161,6 +15209,10 @@
     "gaia-dr4-five-missed-ellipsoidal-dark-companions/three-companions-shine-and-get-eclipsed": {
       "at": "2026-12-28T14:23:03Z",
       "sha": "3a13396"
+    },
+    "gaia-dr4-five-uncataloged-dual-quasars/three-pairs-in-desi-legacy-lens-lists": {
+      "at": "2026-12-29T12:07:57Z",
+      "sha": "993a6b7"
     },
     "gaia-dr4-four-faint-non-nss-ellipsoidal-compact-companions/two-companions-are-sun-like-stars": {
       "at": "2026-12-28T15:46:34Z",
@@ -15638,6 +15690,10 @@
       "at": "2026-12-27T21:51:28Z",
       "sha": "9ddbc66"
     },
+    "gaia-dr4-ztf-disk-microlensing-dark-lens/aquila-event-is-ogle-mroz-2020": {
+      "at": "2026-12-29T12:06:22Z",
+      "sha": "2073887"
+    },
     "gaia-dr4-ztf-pn-binary-central-stars/decam-check-of-southern-gaia-only-periods": {
       "at": "2026-12-16T02:33:29Z",
       "sha": "686f076"
@@ -15777,6 +15833,10 @@
     "giant-arc-vanishes-in-new-data/rings-recounted-at-the-papers-places": {
       "at": "2026-12-29T06:17:29Z",
       "sha": "1fc076f"
+    },
+    "giant-planet-candidates-tic-468905918/three-listed-in-tess-ten-thousand": {
+      "at": "2026-12-29T12:06:22Z",
+      "sha": "2073887"
     },
     "grb-230309a-tess-optical/grb-230309a-flare-templates": {
       "at": "2026-12-28T01:47:46Z",
@@ -17334,6 +17394,10 @@
       "at": "2026-12-26T21:06:11Z",
       "sha": "10e5d9a"
     },
+    "tess-pc-20-hidden-ebs/two-signatures-absent-in-more-sectors": {
+      "at": "2026-12-29T12:07:11Z",
+      "sha": "1f612b2"
+    },
     "tess-prior-candidate-statistical-validations-2026/independent-spoc-euclid-dr1-and-companion-audit": {
       "at": "2026-12-14T20:03:13Z",
       "sha": "9558f50"
@@ -18058,6 +18122,10 @@
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
     },
+    "vultur-sb1-eclipsing-candidates/tic-440606996-known-ijspeert-2021": {
+      "at": "2026-12-29T12:06:22Z",
+      "sha": "2073887"
+    },
     "vultur-tess-candidates/second-transit-search": {
       "at": "2026-12-10T00:01:27Z",
       "sha": "b178844"
@@ -18635,6 +18703,9 @@
     "gaia-dr4-1334427239149680128/orbit-holds-giant-pulsation-mass": [
       "findings/followups/gaia-dr4-1334427239149680128/assets/orbit-holds-giant-pulsation-mass/orbit_check.webp"
     ],
+    "gaia-dr4-1476464453328299264/known-tess-eclipsing-binary-prsa-2022": [
+      "findings/followups/gaia-dr4-1476464453328299264/assets/known-tess-eclipsing-binary-prsa-2022/fold.png"
+    ],
     "gaia-dr4-1826385849976147840/independent-orbit-and-light-test": [
       "findings/followups/gaia-dr4-1826385849976147840/assets/independent-orbit-and-light-test/audit.webp"
     ],
@@ -18745,6 +18816,9 @@
     ],
     "gaia-dr4-astrometric-eclipses/hd-201172-asteroseismic-orbit": [
       "findings/followups/gaia-dr4-astrometric-eclipses/assets/hd-201172-asteroseismic-orbit/figure.webp"
+    ],
+    "gaia-dr4-at2017kjq-microlensing/known-ogle-event-mroz-2020": [
+      "findings/followups/gaia-dr4-at2017kjq-microlensing/assets/known-ogle-event-mroz-2020/lightcurve.png"
     ],
     "gaia-dr4-bh-5256805503783961472/gaia-dr4-5256805503783961472-mass-rv-sensitivity": [
       "findings/followups/gaia-dr4-bh-5256805503783961472/assets/gaia-dr4-5256805503783961472-mass-rv-sensitivity/cutout.webp",
@@ -18881,6 +18955,9 @@
     "gaia-dr4-ylgr-stream-kink-spur/ylgr-crossing-velocities": [
       "findings/followups/gaia-dr4-ylgr-stream-kink-spur/assets/ylgr-crossing-velocities/motions.webp",
       "findings/followups/gaia-dr4-ylgr-stream-kink-spur/assets/ylgr-crossing-velocities/spectra.webp"
+    ],
+    "gaia-dr4-ztf-disk-microlensing-dark-lens/aquila-event-is-ogle-mroz-2020": [
+      "findings/followups/gaia-dr4-ztf-disk-microlensing-dark-lens/assets/aquila-event-is-ogle-mroz-2020/lightcurve.png"
     ],
     "gaia-four-block-periods/eleven-minute-star": [
       "findings/followups/gaia-four-block-periods/assets/eleven-minute-star/figure.webp"
@@ -24677,7 +24754,20 @@
     "5161": "/hip-7743-b-candidate#followup-new-speeds-and-gaia-agree-on-the-planet",
     "5162": "/sixty-stars-pattern-przybylskis-star",
     "5163": "/x-ray-pulses-485s-95s-hendrik",
-    "5164": "/contact-binary-timing-cycles-gaia-dr4"
+    "5164": "/contact-binary-timing-cycles-gaia-dr4",
+    "5165": "/roman-xmmlss-nir-einstein-ring-j022204",
+    "5166": "/tic-415969582-triple",
+    "5167": "/lensed-sn-pairs-rxcj2211-macsj0553-hendrik",
+    "5168": "/second-transient-lensed-galaxy-macs-j0417-hendrik",
+    "5169": "/star-vanishing-every-six-months-since-2020-hendrik",
+    "5170": "/star-flash-2017-then-hot-dust-j131629-hendrik",
+    "5171": "/x-ray-pulsar-70-ms-sagittarius-hendrik",
+    "5172": "/xray-pulsar-ngc-3109-june-2025-hendrik",
+    "5173": "/fast-optical-transient-at2021ary-radio-source-hendrik",
+    "5174": "/gaia-dr4-5873531711922525568-dwarf-nova-hendrik",
+    "5175": "/gaia-dr4-1476464453328299264#followup-known-tess-eclipsing-binary-prsa-2022",
+    "5176": "/gaia-dr4-five-uncataloged-dual-quasars#followup-three-pairs-in-desi-legacy-lens-lists",
+    "5177": "/tess-pc-20-hidden-ebs#followup-two-signatures-absent-in-more-sectors"
   },
   "verifications": {
     "jws059": [

@@ -11436,6 +11436,10 @@
       "at": "2026-12-27T05:52:46Z",
       "sha": "1f35cba"
     },
+    "tic-152368325": {
+      "at": "2026-12-29T23:52:27Z",
+      "sha": "f89a141"
+    },
     "tic-152825734-triple": {
       "at": "2026-12-28T12:11:34Z",
       "sha": "3ebfef2"
@@ -12227,6 +12231,10 @@
     "tic-66955501-eclipse-timing": {
       "at": "2026-12-11T03:47:34Z",
       "sha": "2f08537"
+    },
+    "tic-72182758": {
+      "at": "2026-12-29T23:52:27Z",
+      "sha": "f89a141"
     },
     "tic-72765965-01": {
       "at": "2026-12-18T00:30:11Z",
@@ -18061,6 +18069,10 @@
     "spherex-hephaistos/technosignature-claims-scorecard-j": {
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
+    },
+    "spherex-j160650.2-521220/line-in-the-color-of-hot-magnesium": {
+      "at": "2026-12-29T23:52:08Z",
+      "sha": "1937fb4"
     },
     "spherex-wd-j180159-draco-debris-disk/euclid-dr1-and-neowise-pm-lock": {
       "at": "2026-12-12T05:57:32Z",
@@ -25849,7 +25861,12 @@
     "5410": "/gaia-dr4-2191868389796910336-dark-companion",
     "5411": "/gaia-dr4-long-orbits-hipparcos-test#followup-true-periods-from-the-ground-show-which-are-safe",
     "5412": "/gaia-dr4-4072589080760933376",
-    "5413": "/hd-23484-tess-s105-monotransit#followup-gaia-dr4-and-flagged-tess-data-narrow-the-orbit"
+    "5413": "/hd-23484-tess-s105-monotransit#followup-gaia-dr4-and-flagged-tess-data-narrow-the-orbit",
+    "5414": "/tic-152368325",
+    "5415": "/roman-five-distant-methane-tdwarfs",
+    "5416": "/moonsearch-iii-jupiter-2003-2026",
+    "5417": "/roman-five-compact-red-f213-candidates",
+    "5418": "/spherex-j160650.2-521220#followup-line-in-the-color-of-hot-magnesium"
   },
   "verifications": {
     "jws059": [

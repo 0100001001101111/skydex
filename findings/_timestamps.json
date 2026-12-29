@@ -11080,6 +11080,10 @@
       "at": "2026-12-25T18:48:16Z",
       "sha": "8886ca3"
     },
+    "three-double-period-variables": {
+      "at": "2026-12-29T17:33:34Z",
+      "sha": "ec817f6"
+    },
     "three-eso-vista-w91-near-ir-tno-locks-and-video-census": {
       "at": "2026-12-25T01:16:07Z",
       "sha": "75d950d"
@@ -16749,6 +16753,10 @@
     "majipoor-tic7907570-dr4-eclipsing-brown-dwarf/second-eclipse-is-tidal-wave": {
       "at": "2026-12-25T07:25:09Z",
       "sha": "7c7a9ae"
+    },
+    "majipoor-toi7602-outer-sub-saturn/archive-harps-speeds-cap-the-mass": {
+      "at": "2026-12-29T17:33:56Z",
+      "sha": "40edf7c"
     },
     "makemake-methane-recurrence/makemake-branch-test": {
       "at": "2026-12-26T01:16:48Z",
@@ -25403,7 +25411,9 @@
     "5313": "/m51-j132950-471248-lbv-candidate",
     "5314": "/gaia-dr4-hidden-pairs-black-hole-candidate",
     "5315": "/gct-roman-twenty-nine-tnos",
-    "5316": "/warm-dust-sn-1979c-sn-2009hd-webb"
+    "5316": "/warm-dust-sn-1979c-sn-2009hd-webb",
+    "5317": "/three-double-period-variables",
+    "5318": "/majipoor-toi7602-outer-sub-saturn#followup-archive-harps-speeds-cap-the-mass"
   },
   "verifications": {
     "jws059": [

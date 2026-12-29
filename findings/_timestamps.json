@@ -15970,6 +15970,10 @@
       "at": "2026-12-18T15:36:18Z",
       "sha": "c14c17d"
     },
+    "orthogon-w5-gaia-dr4-euclid-dark-remnants/the-giant-companion-is-not-shown-to-be-dark": {
+      "at": "2026-12-29T01:16:30Z",
+      "sha": "681265f"
+    },
     "orthogon-w6a-gaia-dr4-asb1-dark-remnants/the-top-candidate-may-not-be-a-neutron-star": {
       "at": "2026-12-29T00:46:52Z",
       "sha": "d8ca69b"
@@ -23874,7 +23878,8 @@
     "4971": "/roman-lmc-15min-ir-variable#followup-irregular-variation-after-the-pulse",
     "4972": "/jwst-cosmos3d-three-nircam-transients#followup-hubble-fade-and-webb-spectrum",
     "4973": "/sfjc-roman-xmm-lss-tnos",
-    "4974": "/roman-1400-xmm-lss-tnos"
+    "4974": "/roman-1400-xmm-lss-tnos",
+    "4975": "/orthogon-w5-gaia-dr4-euclid-dark-remnants#followup-the-giant-companion-is-not-shown-to-be-dark"
   },
   "verifications": {
     "jws059": [

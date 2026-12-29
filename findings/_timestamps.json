@@ -8376,6 +8376,10 @@
       "at": "2026-12-27T21:54:13Z",
       "sha": "eddf98d"
     },
+    "remnant-candidates-radio-color-lofar-meerkat": {
+      "at": "2026-12-29T20:33:00Z",
+      "sha": "47ca895"
+    },
     "repeated-outbursts-hendrik": {
       "at": "2026-12-27T07:27:21Z",
       "sha": "b57d104"
@@ -10495,6 +10499,10 @@
     "six-white-dwarfs-light-past-hydrogen-red-limit": {
       "at": "2026-12-27T14:30:26Z",
       "sha": "ac16e26"
+    },
+    "sixteen-old-supernovae-webb-red-points": {
+      "at": "2026-12-29T20:33:00Z",
+      "sha": "47ca895"
     },
     "sixteen-white-dwarfs-eclipsed-gaia-decam-tess": {
       "at": "2026-12-26T11:42:11Z",
@@ -25630,7 +25638,8 @@
     "5358": "/lights-of-2018-gaia-ztf-comparison-pictures",
     "5359": "/bd-12-3458-b#followup-a-faint-neighbour-can-cause-the-signal",
     "5360": "/ten-stars-in-desi-quasar-list",
-    "5361": "/palomar-two-plate-vanishing-star-search-001"
+    "5361": "/palomar-two-plate-vanishing-star-search-001",
+    "5362": "/remnant-candidates-radio-color-lofar-meerkat"
   },
   "verifications": {
     "jws059": [

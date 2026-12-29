@@ -4404,6 +4404,10 @@
       "at": "2026-12-24T19:03:38Z",
       "sha": "6c04bd3"
     },
+    "gaia-dr4-euclid-dr1-massgap-alias-and-vis-triage": {
+      "at": "2026-12-29T16:25:45Z",
+      "sha": "bf59843"
+    },
     "gaia-dr4-euclid-planet-nine-exclusion": {
       "at": "2026-12-15T14:16:01Z",
       "sha": "b5f44ea"
@@ -4768,6 +4772,10 @@
       "at": "2026-12-11T07:19:47Z",
       "sha": "9e47d1b"
     },
+    "gaia-dr4-parallax-bias-accreted-halo-planet-null": {
+      "at": "2026-12-29T16:26:22Z",
+      "sha": "c400dc5"
+    },
     "gaia-dr4-periastron-heartbeats": {
       "at": "2026-12-10T06:49:20Z",
       "sha": "f51a39a"
@@ -4983,6 +4991,10 @@
     "gaia-dr4-tess-cycles57-competing-model-slb-audit": {
       "at": "2026-12-18T11:36:50Z",
       "sha": "cf33f2c"
+    },
+    "gaia-dr4-tess-edge-on-self-lensing-null-and-hidden-eclipses": {
+      "at": "2026-12-29T16:26:34Z",
+      "sha": "f942384"
     },
     "gaia-dr4-tess-extragalactic-halo-planet-cliff": {
       "at": "2026-12-20T23:19:51Z",
@@ -25250,7 +25262,10 @@
     "5279": "/roman-p1400-south-three-halo-lsb-dwarfs",
     "5280": "/ngc5897-pal13-outer-halo-gc-tails",
     "5281": "/gaia-dr4-srsc01071-agn-refutation-and-radio-binary-orbits",
-    "5282": "/gaia-dr4-rvs-bit23-hidden-binaries-and-compact-null"
+    "5282": "/gaia-dr4-rvs-bit23-hidden-binaries-and-compact-null",
+    "5283": "/gaia-dr4-euclid-dr1-massgap-alias-and-vis-triage",
+    "5284": "/gaia-dr4-tess-edge-on-self-lensing-null-and-hidden-eclipses",
+    "5285": "/gaia-dr4-parallax-bias-accreted-halo-planet-null"
   },
   "verifications": {
     "jws059": [

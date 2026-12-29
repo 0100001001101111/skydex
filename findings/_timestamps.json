@@ -10356,6 +10356,10 @@
       "at": "2026-12-14T02:43:01Z",
       "sha": "ed6c1a7"
     },
+    "six-asteroid-pairs-beyond-2-5-au": {
+      "at": "2026-12-29T17:01:07Z",
+      "sha": "300ff61"
+    },
     "six-band-galaxy-residual-information-matrix": {
       "at": "2026-12-17T01:57:22Z",
       "sha": "6ac5d72"
@@ -25342,7 +25346,8 @@
     "5298": "/gaia-dr4-tess-426-eclipsing-triples#followup-less-secure-stars-timed-in-ztf",
     "5299": "/gct-roman-eight-distant",
     "5300": "/roman-1049-wfi17-moving-source",
-    "5301": "/gaia-dr4-1157310724961055104#followup-tess-favors-a-25-day-eclipse-period"
+    "5301": "/gaia-dr4-1157310724961055104#followup-tess-favors-a-25-day-eclipse-period",
+    "5302": "/six-asteroid-pairs-beyond-2-5-au"
   },
   "verifications": {
     "jws059": [

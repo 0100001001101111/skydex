@@ -4572,6 +4572,10 @@
       "at": "2026-12-21T10:46:27Z",
       "sha": "75acb98"
     },
+    "gaia-dr4-hidden-pairs-black-hole-candidate": {
+      "at": "2026-12-29T17:29:09Z",
+      "sha": "3cf6688"
+    },
     "gaia-dr4-high-mass-function-ellipsoidal-giants": {
       "at": "2026-12-21T12:38:55Z",
       "sha": "3141d54"
@@ -7167,6 +7171,10 @@
     "m51-1936-harvard": {
       "at": "2026-12-28T22:25:37Z",
       "sha": "3b60563"
+    },
+    "m51-j132950-471248-lbv-candidate": {
+      "at": "2026-12-29T17:28:39Z",
+      "sha": "e53ef44"
     },
     "m62-vla1-partner-star-first-velocities": {
       "at": "2026-12-11T20:52:04Z",
@@ -15325,6 +15333,14 @@
     "gaia-dr4-6847340813826419200/lightcurve-extension-2026": {
       "at": "2026-12-10T00:10:42Z",
       "sha": "0775010"
+    },
+    "gaia-dr4-70-star-groups/magvas-75-b-star-in-gas-cloud": {
+      "at": "2026-12-29T17:28:20Z",
+      "sha": "4ee60e5"
+    },
+    "gaia-dr4-70-star-groups/magvas-78-known-since-2019": {
+      "at": "2026-12-29T17:28:20Z",
+      "sha": "4ee60e5"
     },
     "gaia-dr4-728670102601913728/91yr-galex-uv-phase-flip-and-dust-physics": {
       "at": "2026-12-11T03:54:55Z",
@@ -25382,7 +25398,10 @@
     "5306": "/sn-2018ivc-brightens-again-2020-2024",
     "5309": "/four-white-dwarfs-gas-ring-candidates",
     "5310": "/ogle-lmc-ecl-15824-19587-unequal-eclipses",
-    "5311": "/f-star-month-long-outbursts"
+    "5311": "/f-star-month-long-outbursts",
+    "5312": "/gaia-dr4-70-star-groups",
+    "5313": "/m51-j132950-471248-lbv-candidate",
+    "5314": "/gaia-dr4-hidden-pairs-black-hole-candidate"
   },
   "verifications": {
     "jws059": [

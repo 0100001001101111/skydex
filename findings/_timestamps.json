@@ -5320,6 +5320,10 @@
       "at": "2026-12-18T15:36:27Z",
       "sha": "ff24523"
     },
+    "gaia-lights-that-came-and-went-2014-2017": {
+      "at": "2026-12-29T21:53:52Z",
+      "sha": "7f448ed"
+    },
     "gaia-mond-wide-binaries": {
       "at": "2026-12-09T06:12:33Z",
       "sha": "361e2db"
@@ -25717,7 +25721,8 @@
     "5379": "/lights-of-2018-gaia-ztf-comparison-pictures",
     "5380": "/kic-5111964-second-planet-candidate",
     "5381": "/roman-five-compact-red-f213-candidates",
-    "5382": "/toi-5639-b#followup-long-transits-are-a-warning-sign"
+    "5382": "/toi-5639-b#followup-long-transits-are-a-warning-sign",
+    "5383": "/gaia-lights-that-came-and-went-2014-2017"
   },
   "verifications": {
     "jws059": [

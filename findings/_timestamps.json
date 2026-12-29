@@ -9508,6 +9508,10 @@
       "at": "2026-12-22T21:08:58Z",
       "sha": "6b8a742"
     },
+    "roman-j215444-475048": {
+      "at": "2026-12-29T21:30:35Z",
+      "sha": "49f3ef0"
+    },
     "roman-kepler-bright-point-sources-gaia-orphans": {
       "at": "2026-12-18T14:56:45Z",
       "sha": "8247513"
@@ -25694,7 +25698,9 @@
     "5371": "/huang-decam-distant-body-candidates",
     "5372": "/huang-rubin-dp2-distant-body-candidates",
     "5373": "/spherex-j172654-341118-nova-candidate",
-    "5375": "/validated-planets-batch-001#followup-all-130-dips-hold-three-planets-need-a-second-look"
+    "5375": "/validated-planets-batch-001#followup-all-130-dips-hold-three-planets-need-a-second-look",
+    "5376": "/tic-125287507-planet-candidate",
+    "5377": "/roman-j215444-475048"
   },
   "verifications": {
     "jws059": [

@@ -7704,6 +7704,10 @@
       "at": "2026-12-25T00:47:56Z",
       "sha": "418ed61"
     },
+    "pulsating-stars-with-companions": {
+      "at": "2026-12-29T01:51:52Z",
+      "sha": "967d7af"
+    },
     "pysr-asteroseismic-cn-alpha-dnu-law": {
       "at": "2026-12-21T11:41:03Z",
       "sha": "bb25dbf"
@@ -23921,7 +23925,8 @@
     "4983": "/fdr0002",
     "4984": "/gaia-dr4-3128293958949443328#followup-two-dwarfs-can-still-hide",
     "4985": "/tyc-1179-1576-1-neutron-star-candidate#followup-orbit-and-mass-hold-two-stars-still-possible",
-    "4986": "/gaia-dr4-3128293958949443328#followup-two-dwarfs-can-still-hide"
+    "4986": "/gaia-dr4-3128293958949443328#followup-two-dwarfs-can-still-hide",
+    "4987": "/pulsating-stars-with-companions"
   },
   "verifications": {
     "jws059": [

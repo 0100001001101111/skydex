@@ -11,7 +11,7 @@ uat:
 - Long period comets
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank)
+discoverer: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 discovered_date: '2026-12-17'
 viewer: solar-orbit
 coords:

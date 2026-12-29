@@ -9308,6 +9308,10 @@
       "at": "2026-12-22T16:38:35Z",
       "sha": "c0eed59"
     },
+    "roman-j210333-071708": {
+      "at": "2026-12-29T15:56:19Z",
+      "sha": "ce09a35"
+    },
     "roman-j210514-072018": {
       "at": "2026-12-22T21:08:58Z",
       "sha": "6b8a742"
@@ -16462,6 +16466,10 @@
       "at": "2026-12-22T17:26:37Z",
       "sha": "28acb3f"
     },
+    "jws059/same-object-as-2025-mf442": {
+      "at": "2026-12-29T15:55:32Z",
+      "sha": "1f571a5"
+    },
     "jwst-brown-dwarf-phosphine-census/ulas-j1316-exomol-test": {
       "at": "2026-12-28T14:11:56Z",
       "sha": "e993216"
@@ -19437,6 +19445,9 @@
     "jupiter-itf-2011-2026/as09c2b-cfht-decam": [
       "findings/followups/jupiter-itf-2011-2026/assets/as09c2b-cfht-decam/case-k.png",
       "findings/followups/jupiter-itf-2011-2026/assets/as09c2b-cfht-decam/cfht.webp"
+    ],
+    "jws059/same-object-as-2025-mf442": [
+      "findings/followups/jws059/assets/same-object-as-2025-mf442/figure.webp"
     ],
     "jwst-brown-dwarf-phosphine-census/ulas-j1316-exomol-test": [
       "findings/followups/jwst-brown-dwarf-phosphine-census/assets/ulas-j1316-exomol-test/figure.webp"
@@ -25136,7 +25147,10 @@
     "5257": "/sz-lyncis-companion-gaia-dr4-mass",
     "5258": "/roman-j092223-265148",
     "5259": "/decam-archive-32-tnos-landi",
-    "5260": "/hip-11000-b#followup-coralie-alone-shows-the-slow-rise"
+    "5260": "/hip-11000-b#followup-coralie-alone-shows-the-slow-rise",
+    "5261": "/roman-j210333-071708",
+    "5262": "/jws059#followup-same-object-as-2025-mf442",
+    "5263": "/sz-lyncis-companion-gaia-dr4-mass"
   },
   "verifications": {
     "jws059": [

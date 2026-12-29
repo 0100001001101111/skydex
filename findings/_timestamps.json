@@ -16914,6 +16914,10 @@
       "at": "2026-12-25T21:22:03Z",
       "sha": "49f0524"
     },
+    "jmrd-jovian-moons-2001-2026/jmrd265-j1wc5-hsc": {
+      "at": "2026-12-29T23:19:20Z",
+      "sha": "fdffa9b"
+    },
     "jpb25-webb-three-visit-distance/jpb25-published-astrometry": {
       "at": "2026-12-28T01:47:46Z",
       "sha": "e7d2430"
@@ -16921,6 +16925,10 @@
     "jupiter-itf-2011-2026/as09c2b-cfht-decam": {
       "at": "2026-12-22T17:26:37Z",
       "sha": "28acb3f"
+    },
+    "jupiter-saturn-itf-2003-2026/s2023-s23-subaru-cfht": {
+      "at": "2026-12-29T23:19:20Z",
+      "sha": "fdffa9b"
     },
     "jws059/same-object-as-2025-mf442": {
       "at": "2026-12-29T15:55:32Z",
@@ -16933,6 +16941,10 @@
     "jwst-cosmos3d-three-nircam-transients/hubble-fade-and-webb-spectrum": {
       "at": "2026-12-29T01:05:08Z",
       "sha": "0e8d219"
+    },
+    "jwst-dja-v46-six-highz-broadline-agn-lrd/all-six-hold-the-brightest-has-an-earlier-paper": {
+      "at": "2026-12-29T23:18:57Z",
+      "sha": "5f6c85a"
     },
     "kepler-603-hidden-giant/sap-timing": {
       "at": "2026-12-13T21:06:13Z",
@@ -19939,6 +19951,9 @@
     "j1812-1926-decade-opaque-occultation/mid-infrared-fade-and-2011-dip": [
       "findings/followups/j1812-1926-decade-opaque-occultation/assets/mid-infrared-fade-and-2011-dip/figure.webp"
     ],
+    "jmrd-jovian-moons-2001-2026/jmrd265-j1wc5-hsc": [
+      "findings/followups/jmrd-jovian-moons-2001-2026/assets/jmrd265-j1wc5-hsc/j8.png"
+    ],
     "jpb25-webb-three-visit-distance/jpb25-published-astrometry": [
       "findings/followups/jpb25-webb-three-visit-distance/assets/jpb25-published-astrometry/motion.webp",
       "findings/followups/jpb25-webb-three-visit-distance/assets/jpb25-published-astrometry/rates.webp"
@@ -19946,6 +19961,9 @@
     "jupiter-itf-2011-2026/as09c2b-cfht-decam": [
       "findings/followups/jupiter-itf-2011-2026/assets/as09c2b-cfht-decam/case-k.png",
       "findings/followups/jupiter-itf-2011-2026/assets/as09c2b-cfht-decam/cfht.webp"
+    ],
+    "jupiter-saturn-itf-2003-2026/s2023-s23-subaru-cfht": [
+      "findings/followups/jupiter-saturn-itf-2003-2026/assets/s2023-s23-subaru-cfht/s23.png"
     ],
     "jws059/same-object-as-2025-mf442": [
       "findings/followups/jws059/assets/same-object-as-2025-mf442/figure.webp"
@@ -25804,7 +25822,9 @@
     "5402": "/cosmos-6087-z845-nirspec-rescue",
     "5403": "/j0238-1549-radio-brightening#followup-faded-at-3-ghz-since-2017",
     "5404": "/wisea-j191326-750436-and-34-changed-xray-sources",
-    "5406": "/j1059-0855-radio-brightening"
+    "5406": "/j1059-0855-radio-brightening",
+    "5407": "/moonsearch-iii-jupiter-2003-2026",
+    "5408": "/jwst-dja-v46-six-highz-broadline-agn-lrd#followup-all-six-hold-the-brightest-has-an-earlier-paper"
   },
   "verifications": {
     "jws059": [

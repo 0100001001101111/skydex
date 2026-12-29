@@ -32,7 +32,7 @@ summary_rows:
     value: "19.1 ± 0.2 mJy"
     dim: "VLASS epoch 1 quick look, total; absolute scale uncertain by about 10%"
   - label: "26 April 2019, 0.8875 GHz"
-    value: "18.4 ± 0.9 mJy"
+    value: "18.4 ± 2.0 mJy"
     dim: "RACS-low catalogue, total"
   - label: "24 January 2021, 1.3675 GHz"
     value: "18.7 ± 1.2 mJy"
@@ -52,7 +52,7 @@ viewer_data:
       - label: "2017-2019 (VLASS total)"
         points: [[3.0, 19.058, 0.244]]
       - label: "2019 to 2022 (RACS-low, RACS-mid and RACS-high totals)"
-        points: [[0.8875, 18.398, 0.892], [1.3675, 18.7, 1.2], [1.6555, 13.6, 1.4]]
+        points: [[0.8875, 18.398, 1.998], [1.3675, 18.7, 1.2], [1.6555, 13.6, 1.4]]
 reproduce:
   command: "python findings/code/j0550-1726-radio-brightening/check_radio.py"
   files:
@@ -95,7 +95,7 @@ We compared the NVSS maps (1993-1996) with the RACS-mid maps, at nearly the same
 |---|---|---|---|
 | NVSS (map peak) | 1993-1996 | 1.4 | 1.9 ± 0.5 mJy |
 | VLASS epoch 1 | 2017-2019 | 3.0 | 19.1 ± 0.2 mJy |
-| RACS-low | 26 April 2019 | 0.8875 | 18.4 ± 0.9 mJy |
+| RACS-low | 26 April 2019 | 0.8875 | 18.4 ± 2.0 mJy |
 | RACS-mid | 24 January 2021 | 1.3675 | 18.7 ± 1.2 mJy |
 | RACS-high | 2021-2022 | 1.6555 | 13.6 ± 1.4 mJy |
 

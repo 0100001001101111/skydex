@@ -33,7 +33,7 @@ summary_rows:
   - label: "2017-2019, 3 GHz"
     value: "27.9 ± 0.4 mJy"
     dim: "VLASS epoch 1 quick look, total; absolute scale uncertain by about 10%"
-  - label: "1 May 2019, 0.8875 GHz"
+  - label: "30 April 2019, 0.8875 GHz"
     value: "5.5 ± 1.2 mJy"
     dim: "RACS-low catalogue, total"
   - label: "24 January 2021, 1.3675 GHz"
@@ -97,7 +97,7 @@ We compared the NVSS maps (1993-1996) with the RACS-mid maps, at nearly the same
 |---|---|---|---|
 | NVSS | 1993-1996 | 1.4 | 2.6 ± 0.5 mJy |
 | VLASS epoch 1 | 2017-2019 | 3.0 | 27.9 ± 0.4 mJy |
-| RACS-low | 1 May 2019 | 0.8875 | 5.5 ± 1.2 mJy |
+| RACS-low | 30 April 2019 | 0.8875 | 5.5 ± 1.2 mJy |
 | RACS-mid | 24 January 2021 | 1.3675 | 18.9 ± 1.2 mJy |
 | RACS-high | 2021-2022 | 1.6555 | 13.6 ± 1.5 mJy |
 

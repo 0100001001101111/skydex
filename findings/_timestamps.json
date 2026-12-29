@@ -416,6 +416,10 @@
       "at": "2026-12-23T17:11:46Z",
       "sha": "0faa1e4"
     },
+    "agni-cluster": {
+      "at": "2026-12-29T11:09:14Z",
+      "sha": "3a9ce43"
+    },
     "agu-maxi-daily-timing": {
       "at": "2026-12-12T05:21:21Z",
       "sha": "64e85cc"
@@ -511,6 +515,10 @@
     "archival-tnos-matched-to-rubin-designations": {
       "at": "2026-12-22T04:05:00Z",
       "sha": "d2746c1"
+    },
+    "aruna-cluster": {
+      "at": "2026-12-29T11:08:22Z",
+      "sha": "ac10015"
     },
     "asas-180735-5929-probable-nova-of-2007": {
       "at": "2026-12-26T19:29:25Z",
@@ -5503,6 +5511,10 @@
     "harvard-plates-four-bh-outbursts": {
       "at": "2026-12-25T20:25:36Z",
       "sha": "f4a262d"
+    },
+    "harvard-star-clock-and-site-errors": {
+      "at": "2026-12-29T11:08:15Z",
+      "sha": "646d4e3"
     },
     "hd-102579-b-eclipses": {
       "at": "2026-12-10T18:42:40Z",
@@ -24581,7 +24593,10 @@
     "5137": "/abell4038-euclid-dr1-13-udgs",
     "5138": "/ztf18accdoui-unreported-nuclear-qso-flare#followup-known-changing-look-quasar-green-2022",
     "5139": "/j2123-1036-radio-fading",
-    "5140": "/decam-archive-32-tnos-landi"
+    "5140": "/decam-archive-32-tnos-landi",
+    "5141": "/aruna-cluster",
+    "5142": "/harvard-star-clock-and-site-errors",
+    "5143": "/agni-cluster"
   },
   "verifications": {
     "jws059": [

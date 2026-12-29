@@ -9592,6 +9592,10 @@
       "at": "2026-12-24T18:40:50Z",
       "sha": "c59baf4"
     },
+    "rubin-repeated-flashes-cosmos": {
+      "at": "2026-12-29T04:35:31Z",
+      "sha": "218e748"
+    },
     "rubin-x05-com1-edfs-b66-retrograde-polar-comet": {
       "at": "2026-12-21T13:59:26Z",
       "sha": "fce5f9f"
@@ -12604,6 +12608,10 @@
       "at": "2026-12-22T18:46:00Z",
       "sha": "3b32368"
     },
+    "wdj074523-dz-collapsing-disk": {
+      "at": "2026-12-29T04:35:47Z",
+      "sha": "37ed3dc"
+    },
     "wdj0811-6151": {
       "at": "2026-12-17T23:31:51Z",
       "sha": "28f88f9"
@@ -12651,6 +12659,10 @@
     "wdj1321-1301": {
       "at": "2026-12-26T13:19:31Z",
       "sha": "2af8024"
+    },
+    "wdj133914-db-dusty-wd-spherex": {
+      "at": "2026-12-29T04:36:43Z",
+      "sha": "adc3582"
     },
     "wdj1350p2555-eclipsing-white-dwarf": {
       "at": "2026-12-22T20:56:52Z",
@@ -24134,7 +24146,10 @@
     "5027": "/wdj054243-spherex-dusty-wd",
     "5028": "/hip-116374-b",
     "5029": "/l-64-33#followup-the-speeds-now-agree-with-a-brown-dwarf",
-    "5030": "/gaia-dr4-627356222135703424-ns-candidate"
+    "5030": "/gaia-dr4-627356222135703424-ns-candidate",
+    "5031": "/wdj074523-dz-collapsing-disk",
+    "5032": "/rubin-repeated-flashes-cosmos",
+    "5033": "/wdj133914-db-dusty-wd-spherex"
   },
   "verifications": {
     "jws059": [

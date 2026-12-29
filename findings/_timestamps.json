@@ -472,6 +472,10 @@
       "at": "2026-12-27T04:59:20Z",
       "sha": "1b1947a"
     },
+    "andromeda-xray-transient-j0043-4140": {
+      "at": "2026-12-29T07:24:28Z",
+      "sha": "fc4b774"
+    },
     "ap-col-gaia-dr4-jwst-1184": {
       "at": "2026-12-16T20:11:57Z",
       "sha": "a51a313"
@@ -9967,6 +9971,10 @@
     "sk-66-108-two-dips": {
       "at": "2026-12-29T01:56:44Z",
       "sha": "e86bd77"
+    },
+    "sk-69-98-211-day-eclipses": {
+      "at": "2026-12-29T07:25:09Z",
+      "sha": "cb4fdc9"
     },
     "skb1601": {
       "at": "2026-12-13T09:36:42Z",
@@ -24378,7 +24386,9 @@
     "5083": "/j0411-0141-radio-brightening",
     "5084": "/six-gamma-ray-bursts-unreported-gev-afterglows-hendrik",
     "5085": "/roman-j021930-newborn-supernova",
-    "5086": "/gct-archive-407-tnos#followup-gct0495-twenty-years"
+    "5086": "/gct-archive-407-tnos#followup-gct0495-twenty-years",
+    "5087": "/andromeda-xray-transient-j0043-4140",
+    "5088": "/sk-69-98-211-day-eclipses"
   },
   "verifications": {
     "jws059": [

@@ -3496,6 +3496,10 @@
       "at": "2026-12-10T21:51:55Z",
       "sha": "ff82bc3"
     },
+    "gaia-dr4-4074003632489440384": {
+      "at": "2026-12-29T07:48:52Z",
+      "sha": "7512e79"
+    },
     "gaia-dr4-4105390841170571136-eclipsing-431d": {
       "at": "2026-12-26T11:29:15Z",
       "sha": "0a01d63"
@@ -24404,7 +24408,8 @@
     "5089": "/decam-archive-32-tnos-landi",
     "5090": "/gaia-dr4-2159768220835801600",
     "5091": "/v934-her-neutron-star-mass#followup-mass-holds-in-own-fit-and-in-real-giants",
-    "5092": "/j1423-67-minute-blue-variable"
+    "5092": "/j1423-67-minute-blue-variable",
+    "5093": "/gaia-dr4-4074003632489440384"
   },
   "verifications": {
     "jws059": [

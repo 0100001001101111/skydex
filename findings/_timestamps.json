@@ -5248,6 +5248,10 @@
       "at": "2026-12-28T00:08:20Z",
       "sha": "964a649"
     },
+    "gavo-usnob-945-misdated-plates": {
+      "at": "2026-12-29T08:58:09Z",
+      "sha": "c90c3b9"
+    },
     "gc-eruptive-16yr-baseline-candidate": {
       "at": "2026-12-13T03:07:56Z",
       "sha": "6fdb965"
@@ -11459,6 +11463,10 @@
     "tic-448567661-four-dips": {
       "at": "2026-12-27T14:25:15Z",
       "sha": "7775fd9"
+    },
+    "tic-44892284-temperate-planet-candidate": {
+      "at": "2026-12-29T08:58:00Z",
+      "sha": "fce5251"
     },
     "tic-450056815": {
       "at": "2026-12-12T15:49:54Z",
@@ -24455,7 +24463,9 @@
     "5100": "/cos-z13-2-vanished-jwst-transient",
     "5101": "/two-white-dwarfs-minute-spin-periods-hendrik",
     "5102": "/j2123-1036-radio-fading",
-    "5103": "/tic-396004353-circumbinary-etv-candidate#followup-gaia-2014-eclipses-49-seconds-late"
+    "5103": "/tic-396004353-circumbinary-etv-candidate#followup-gaia-2014-eclipses-49-seconds-late",
+    "5104": "/tic-44892284-temperate-planet-candidate",
+    "5105": "/gavo-usnob-945-misdated-plates"
   },
   "verifications": {
     "jws059": [

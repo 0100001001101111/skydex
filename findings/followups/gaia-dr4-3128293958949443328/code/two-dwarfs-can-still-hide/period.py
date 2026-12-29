@@ -12,4 +12,4 @@ if __name__=='__main__':
         for k in PP:
             d,x=get(k,ZM[k],HO[k]);print(k,'time covered by passes %.0f d, by speeds %.0f d'%(np.ptp(d['t'])*365.25,np.ptp(d['tv'])*365.25));R=p.map(at,[(k,P,d,x) for P in PP[k]],chunksize=1);m=min(r[1] for r in R)
             for r in R:print('   P %.1f chi2 %+.1f e %.2f companion %.2f'%(r[0],r[1]-m,*r[2:]))
-            w=[r for r in R if r[1]-m<200];open(f'pts_{k}.csv','w').write('P,dchi2\n'+'\n'.join('%.1f,%.1f'%(r[0],r[1]-m) for r in w)+'\n')
+            w=[r for r in R if r[1]-m<2000];open(f'pts_{k}.csv','w').write('P,dchi2\n'+'\n'.join('%.1f,%.1f'%(r[0],r[1]-m) for r in w)+'\n')

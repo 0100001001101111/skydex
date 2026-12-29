@@ -61,11 +61,26 @@ plot:
       color: "#2855A7"
       style: line
       points:
+        - [60.0, 1614.6]
+        - [100.0, 1738.7]
+        - [150.0, 1421.1]
+        - [182.6, 1713.3]
+        - [200.0, 1603.0]
+        - [240.0, 1568.9]
+        - [270.0, 1377.2]
+        - [290.0, 319.1]
         - [296.0, 74.1]
         - [299.0, 16.8]
         - [301.4, 0.0]
         - [304.0, 22.4]
         - [307.0, 102.2]
+        - [313.0, 372.7]
+        - [340.0, 1402.0]
+        - [365.2, 1364.4]
+        - [450.0, 1499.3]
+        - [600.0, 1337.7]
+        - [900.0, 1632.3]
+        - [1500.0, 1581.9]
 evidence:
   - label: "Parallax correction, measured"
     value: "0.050 mas; Gaia table 0.068"
@@ -138,5 +153,5 @@ We use 0.050 mas. That lies between the two values of the entry, but closer to t
 
 ## Next steps
 
-- To tell two dwarfs from a dark object by size alone, the ratio must be known to about 0.03. It is 0.08 now, and the speeds are the weak part. About ten speeds with an error of 0.5 km/s would do it.
+- To tell two dwarfs from a dark object by size alone, the ratio must be known to about 0.03. It is 0.08 now, and the speeds are the weak part. A few speeds with an error of 0.5 km/s would help most.
 - An infrared spectrum, as the entry proposes, is still the direct test.

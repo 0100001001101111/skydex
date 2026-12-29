@@ -18702,6 +18702,10 @@
       "at": "2026-12-27T10:33:28Z",
       "sha": "1f18cc3"
     },
+    "tyche-2026-wallaby-lsdr10-isolated-hi-dark-galaxies/j131011-published-pair": {
+      "at": "2026-12-29T20:35:20Z",
+      "sha": "b7a0f5c"
+    },
     "ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/gaia-dr4-chromaticity-and-uv-audit": {
       "at": "2026-12-14T18:53:21Z",
       "sha": "953c505"
@@ -20596,6 +20600,9 @@
     ],
     "tyche-2026-wallaby-lsdr10-isolated-hi-dark-galaxies/gas-lies-on-galaxies": [
       "findings/followups/tyche-2026-wallaby-lsdr10-isolated-hi-dark-galaxies/assets/gas-lies-on-galaxies/figure.webp"
+    ],
+    "tyche-2026-wallaby-lsdr10-isolated-hi-dark-galaxies/j131011-published-pair": [
+      "findings/followups/tyche-2026-wallaby-lsdr10-isolated-hi-dark-galaxies/assets/j131011-published-pair/pair.webp"
     ],
     "ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/gaia-dr4-chromaticity-and-uv-audit": [
       "findings/followups/ucac2-9255556-heaviest-neutron-star-or-lightest-black-hole/assets/gaia-dr4-chromaticity-and-uv-audit/fig1_residuals_vs_color.webp",
@@ -25639,7 +25646,8 @@
     "5359": "/bd-12-3458-b#followup-a-faint-neighbour-can-cause-the-signal",
     "5360": "/ten-stars-in-desi-quasar-list",
     "5361": "/palomar-two-plate-vanishing-star-search-001",
-    "5362": "/remnant-candidates-radio-color-lofar-meerkat"
+    "5362": "/remnant-candidates-radio-color-lofar-meerkat",
+    "5363": "/tyche-2026-wallaby-lsdr10-isolated-hi-dark-galaxies#followup-j131011-published-pair"
   },
   "verifications": {
     "jws059": [

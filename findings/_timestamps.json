@@ -17414,6 +17414,10 @@
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
     },
+    "roman-desi-dr1-spec-lenses-dual-agn/eight-filters-on-j162107": {
+      "at": "2026-12-29T18:55:45Z",
+      "sha": "ac319b6"
+    },
     "roman-gaia-dr4-grav-lens-candidates/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
@@ -20147,6 +20151,11 @@
     "roman-cosmos-distant-object-ct1/roman-cosmos-turning-track": [
       "findings/followups/roman-cosmos-distant-object-ct1/assets/roman-cosmos-turning-track/blink.webp",
       "findings/followups/roman-cosmos-distant-object-ct1/assets/roman-cosmos-turning-track/motion.webp"
+    ],
+    "roman-desi-dr1-spec-lenses-dual-agn/eight-filters-on-j162107": [
+      "findings/followups/roman-desi-dr1-spec-lenses-dual-agn/assets/eight-filters-on-j162107/f106.png",
+      "findings/followups/roman-desi-dr1-spec-lenses-dual-agn/assets/eight-filters-on-j162107/f158.png",
+      "findings/followups/roman-desi-dr1-spec-lenses-dual-agn/assets/eight-filters-on-j162107/f184.png"
     ],
     "roman-j034145-472204-sn/broad-line-hubble-pair-december": [
       "findings/followups/roman-j034145-472204-sn/assets/broad-line-hubble-pair-december/figure.webp"
@@ -25481,7 +25490,8 @@
     "5329": "/gaia-dr4-5931796001411431808-stripped-giant-dark-companion#followup-tess-at-predicted-conjunctions",
     "5330": "/gaia-4288183244850920192-white-dwarf-lensing-2024#followup-cyan-on-the-decline",
     "5331": "/hip-39330-gaia-dr4-epoch-null#followup-speed-signal-follows-stellar-activity",
-    "5332": "/venus-companions-checked-2001-ck32-capture-2034"
+    "5332": "/venus-companions-checked-2001-ck32-capture-2034",
+    "5333": "/roman-desi-dr1-spec-lenses-dual-agn#followup-eight-filters-on-j162107"
   },
   "verifications": {
     "jws059": [

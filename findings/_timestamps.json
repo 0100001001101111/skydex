@@ -14514,6 +14514,10 @@
       "at": "2026-12-23T19:05:57Z",
       "sha": "3e3b0de"
     },
+    "gaia-dr4-870745967190617344/one-spectrum-in-march-2027-can-decide": {
+      "at": "2026-12-29T02:13:40Z",
+      "sha": "672fd48"
+    },
     "gaia-dr4-948585824160038912-ellipsoidal-dark-companion/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
@@ -23954,7 +23958,8 @@
     "4989": "/sk-66-108-two-dips",
     "4990": "/roman-1054-bulge-ir-variables-wfi02-05#followup-thirteen-stars-with-a-brighter-neighbour",
     "4991": "/chinese-plate-archive-start-time-audit",
-    "4992": "/stars-at-the-hearts-of-nebulae"
+    "4992": "/stars-at-the-hearts-of-nebulae",
+    "4993": "/gaia-dr4-870745967190617344#followup-one-spectrum-in-march-2027-can-decide"
   },
   "verifications": {
     "jws059": [

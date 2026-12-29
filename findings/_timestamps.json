@@ -16898,6 +16898,10 @@
       "at": "2026-12-15T22:07:03Z",
       "sha": "d011906"
     },
+    "lp-768-113-b/gaia-orbit-holds-speeds-support-it-at-two-sigma": {
+      "at": "2026-12-29T20:48:23Z",
+      "sha": "35376be"
+    },
     "lspm-j2310-2652-modulation/gaia-dr4-pre-ztf-recovery": {
       "at": "2026-12-16T05:55:12Z",
       "sha": "194a8d5"
@@ -25668,7 +25672,8 @@
     "5365": "/shared-light-test-hidden-white-dwarfs-100-parsecs",
     "5366": "/2mass-j2035-4940-7d",
     "5367": "/sn-2018ivc-brightens-again-2020-2024",
-    "5368": "/j1512-1843-radio-brightening"
+    "5368": "/j1512-1843-radio-brightening",
+    "5369": "/lp-768-113-b#followup-gaia-orbit-holds-speeds-support-it-at-two-sigma"
   },
   "verifications": {
     "jws059": [

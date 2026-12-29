@@ -13462,6 +13462,10 @@
       "at": "2026-12-26T11:45:23Z",
       "sha": "4b4c48a"
     },
+    "decam-dtn0012/independent-blind-redetection-dtn0012": {
+      "at": "2026-12-29T03:23:36Z",
+      "sha": "9df69ae"
+    },
     "decam-dtn0013/dtn0013-vst-second-telescope": {
       "at": "2026-12-26T11:45:23Z",
       "sha": "4b4c48a"
@@ -13537,6 +13541,10 @@
     "dusty-giants-century-hendrik/the-fades-have-almost-no-colour": {
       "at": "2026-12-27T09:25:47Z",
       "sha": "cafe8b5"
+    },
+    "eleven-multi-opp-archival-tno-locks-cfht-decam/decam-2019-jul-2025-nj552": {
+      "at": "2026-12-29T03:22:53Z",
+      "sha": "6353585"
     },
     "elg-1-j155337/dyson-atlas-wise-photometry": {
       "at": "2026-12-12T19:36:32Z",
@@ -17952,6 +17960,11 @@
     "decam-archival-supernova-candidates/hydrogen-rich-superluminous-test": [
       "findings/followups/decam-archival-supernova-candidates/assets/hydrogen-rich-superluminous-test/figure.webp"
     ],
+    "decam-dtn0012/independent-blind-redetection-dtn0012": [
+      "findings/followups/decam-dtn0012/assets/independent-blind-redetection-dtn0012/dtn0012_2020_10_18.png",
+      "findings/followups/decam-dtn0012/assets/independent-blind-redetection-dtn0012/dtn0012_2021_09_09.png",
+      "findings/followups/decam-dtn0012/assets/independent-blind-redetection-dtn0012/dtn0012_2021_10_06.png"
+    ],
     "decam-etno-psdn01/archive-precovery-audit": [
       "findings/followups/decam-etno-psdn01/assets/archive-precovery-audit/fig_psdn01_precovery.png"
     ],
@@ -17977,6 +17990,12 @@
     ],
     "dso0004-distant-comet-candidate/decam-january-2022": [
       "findings/followups/dso0004-distant-comet-candidate/assets/decam-january-2022/figure.webp"
+    ],
+    "eleven-multi-opp-archival-tno-locks-cfht-decam/decam-2019-jul-2025-nj552": [
+      "findings/followups/eleven-multi-opp-archival-tno-locks-cfht-decam/assets/decam-2019-jul-2025-nj552/nj552_2019_07_07.png",
+      "findings/followups/eleven-multi-opp-archival-tno-locks-cfht-decam/assets/decam-2019-jul-2025-nj552/nj552_2019_07_08.png",
+      "findings/followups/eleven-multi-opp-archival-tno-locks-cfht-decam/assets/decam-2019-jul-2025-nj552/nj552_2019_07_09.png",
+      "findings/followups/eleven-multi-opp-archival-tno-locks-cfht-decam/assets/decam-2019-jul-2025-nj552/nj552_2019_jul_stack.png"
     ],
     "elg-1-j155337/dyson-atlas-wise-photometry": [
       "findings/followups/elg-1-j155337/assets/dyson-atlas-wise-photometry/residuals.png"
@@ -24033,7 +24052,9 @@
     "5007": "/gaia-dr4-unreported-supernovae",
     "5008": "/roman-1400-xmm-lss-tnos#followup-decam-s067-s009",
     "5009": "/alternating-minute-cycles",
-    "5010": "/fast-moving-pulsator-candidates"
+    "5010": "/fast-moving-pulsator-candidates",
+    "5011": "/eleven-multi-opp-archival-tno-locks-cfht-decam#followup-decam-2019-jul-2025-nj552",
+    "5012": "/decam-dtn0012#followup-independent-blind-redetection-dtn0012"
   },
   "verifications": {
     "jws059": [

@@ -16150,6 +16150,10 @@
       "at": "2026-12-11T19:25:30Z",
       "sha": "6055129"
     },
+    "hd-71251-83d/the-slow-signal-is-not-the-activity-of-the-star": {
+      "at": "2026-12-29T14:17:47Z",
+      "sha": "405fecb"
+    },
     "hd-7977-missed-the-solar-system/old-plates-and-third-body": {
       "at": "2026-12-27T11:18:32Z",
       "sha": "af59457"
@@ -24954,7 +24958,9 @@
     "5212": "/lost-minus-signs-18-star-tables",
     "5213": "/tic-26692196-orange-dwarf-eclipsing-pair",
     "5214": "/dwarf-nova-hydra-1938-1945",
-    "5215": "/epic-232275832-host-reassignment"
+    "5215": "/epic-232275832-host-reassignment",
+    "5216": "/how-often-bright-giants-go-dark",
+    "5217": "/hd-71251-83d#followup-the-slow-signal-is-not-the-activity-of-the-star"
   },
   "verifications": {
     "jws059": [

@@ -5248,6 +5248,10 @@
       "at": "2026-12-28T22:43:21Z",
       "sha": "171202b"
     },
+    "giant-stars-hidden-for-months": {
+      "at": "2026-12-29T01:35:05Z",
+      "sha": "ccd8bbe"
+    },
     "gj-1128-gaia-dr4-cold-jupiter": {
       "at": "2026-12-16T12:47:14Z",
       "sha": "66a6ace"
@@ -23889,7 +23893,8 @@
     "4974": "/roman-1400-xmm-lss-tnos",
     "4975": "/orthogon-w5-gaia-dr4-euclid-dark-remnants#followup-the-giant-companion-is-not-shown-to-be-dark",
     "4977": "/white-dwarfs-that-burst-for-hours",
-    "4978": "/rx-j0136-3510-radio-brightening"
+    "4978": "/rx-j0136-3510-radio-brightening",
+    "4979": "/giant-stars-hidden-for-months"
   },
   "verifications": {
     "jws059": [

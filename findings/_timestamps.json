@@ -15322,6 +15322,10 @@
       "at": "2026-12-15T05:55:05Z",
       "sha": "2064c57"
     },
+    "gaia-dr4-5931796001411431808-stripped-giant-dark-companion/tess-at-predicted-conjunctions": {
+      "at": "2026-12-29T18:06:48Z",
+      "sha": "0dee89b"
+    },
     "gaia-dr4-6101159755902291968-dark-companion/scan-angle-test": {
       "at": "2026-12-24T22:19:43Z",
       "sha": "fc0d828"
@@ -25461,7 +25465,8 @@
     "5325": "/tic-125287507-planet-candidate",
     "5326": "/chandra-flare-j174408-292020",
     "5327": "/2026-bt17-etno-precovery#followup-decam-2022",
-    "5328": "/gaia-dr4-rv-vet-24-short-period-orbits#followup-why-gaia-lists-these-false-orbits"
+    "5328": "/gaia-dr4-rv-vet-24-short-period-orbits#followup-why-gaia-lists-these-false-orbits",
+    "5329": "/gaia-dr4-5931796001411431808-stripped-giant-dark-companion#followup-tess-at-predicted-conjunctions"
   },
   "verifications": {
     "jws059": [

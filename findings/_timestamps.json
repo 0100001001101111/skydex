@@ -15994,6 +15994,10 @@
       "at": "2026-12-24T00:43:43Z",
       "sha": "7922a92"
     },
+    "gaia-dr4-long-orbits-hipparcos-test/true-periods-from-the-ground-show-which-are-safe": {
+      "at": "2026-12-29T23:34:33Z",
+      "sha": "1c96e7b"
+    },
     "gaia-dr4-lower-mass-gap-bh-candidate-and-eclipsing-triple/closer-star-lighter-companion": {
       "at": "2026-12-28T17:43:25Z",
       "sha": "962cf26"
@@ -25834,7 +25838,8 @@
     "5406": "/j1059-0855-radio-brightening",
     "5407": "/moonsearch-iii-jupiter-2003-2026",
     "5408": "/jwst-dja-v46-six-highz-broadline-agn-lrd#followup-all-six-hold-the-brightest-has-an-earlier-paper",
-    "5409": "/validated-planets-batch-002-part-2"
+    "5409": "/validated-planets-batch-002-part-2",
+    "5411": "/gaia-dr4-long-orbits-hipparcos-test#followup-true-periods-from-the-ground-show-which-are-safe"
   },
   "verifications": {
     "jws059": [

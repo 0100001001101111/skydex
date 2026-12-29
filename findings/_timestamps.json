@@ -1884,6 +1884,10 @@
       "at": "2026-12-27T06:30:15Z",
       "sha": "04bea69"
     },
+    "dwarf-nova-hydra-1938-1945": {
+      "at": "2026-12-29T13:56:18Z",
+      "sha": "c82febc"
+    },
     "dwarfs-too-faint-for-their-distance": {
       "at": "2026-12-26T15:07:16Z",
       "sha": "a818327"
@@ -24944,7 +24948,8 @@
     "5210": "/g-62-34-b#followup-a-planet-or-a-small-star-fits-as-well",
     "5211": "/dss-quick-v-southern-plate-dates",
     "5212": "/lost-minus-signs-18-star-tables",
-    "5213": "/tic-26692196-orange-dwarf-eclipsing-pair"
+    "5213": "/tic-26692196-orange-dwarf-eclipsing-pair",
+    "5214": "/dwarf-nova-hydra-1938-1945"
   },
   "verifications": {
     "jws059": [

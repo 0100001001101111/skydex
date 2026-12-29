@@ -10096,6 +10096,10 @@
       "at": "2026-12-12T13:28:27Z",
       "sha": "39f4921"
     },
+    "stars-at-the-hearts-of-nebulae": {
+      "at": "2026-12-29T02:09:05Z",
+      "sha": "1fcad9e"
+    },
     "stars-probably-torn-apart-by-black-holes": {
       "at": "2026-12-26T11:34:24Z",
       "sha": "139726a"
@@ -23949,7 +23953,8 @@
     "4988": "/roman-lmc-short-period-variable-candidates#followup-independent-lists-compared",
     "4989": "/sk-66-108-two-dips",
     "4990": "/roman-1054-bulge-ir-variables-wfi02-05#followup-thirteen-stars-with-a-brighter-neighbour",
-    "4991": "/chinese-plate-archive-start-time-audit"
+    "4991": "/chinese-plate-archive-start-time-audit",
+    "4992": "/stars-at-the-hearts-of-nebulae"
   },
   "verifications": {
     "jws059": [

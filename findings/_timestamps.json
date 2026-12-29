@@ -3388,6 +3388,10 @@
       "at": "2026-12-12T02:53:26Z",
       "sha": "207d7a4"
     },
+    "gaia-dr4-3113613180915060352": {
+      "at": "2026-12-29T11:32:02Z",
+      "sha": "63a441c"
+    },
     "gaia-dr4-312367065858785024": {
       "at": "2026-12-18T06:25:55Z",
       "sha": "bce8c6c"
@@ -6155,6 +6159,10 @@
     "j133451-tic-link": {
       "at": "2026-12-13T17:22:30Z",
       "sha": "6703dce"
+    },
+    "j1421-3021-radio-brightening": {
+      "at": "2026-12-29T11:32:51Z",
+      "sha": "3a47d57"
     },
     "j1423-67-minute-blue-variable": {
       "at": "2026-12-29T07:34:04Z",
@@ -9931,6 +9939,10 @@
     "sdss-j170059-hot-wd-reflection-binary": {
       "at": "2026-12-13T20:48:59Z",
       "sha": "5029f1e"
+    },
+    "sdss-j2204-0031-quasar-break": {
+      "at": "2026-12-29T11:33:58Z",
+      "sha": "6109af8"
     },
     "sdss-sky-fibres-storm-glow": {
       "at": "2026-12-27T15:12:45Z",
@@ -24641,7 +24653,11 @@
     "5149": "/gaia-dr4-441232710559724032",
     "5150": "/gaia-dr4-long-orbits-hipparcos-test",
     "5151": "/gaia-dr4-six-candidates-second-companion",
-    "5152": "/gaia-dr4-458580156490421248"
+    "5152": "/gaia-dr4-458580156490421248",
+    "5153": "/gaia-dr4-3113613180915060352",
+    "5154": "/j1421-3021-radio-brightening",
+    "5155": "/gaia-dr4-six-candidates-second-companion",
+    "5156": "/sdss-j2204-0031-quasar-break"
   },
   "verifications": {
     "jws059": [

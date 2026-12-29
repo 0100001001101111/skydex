@@ -528,6 +528,10 @@
       "at": "2026-12-24T05:27:24Z",
       "sha": "25d26af"
     },
+    "ashvin-cluster": {
+      "at": "2026-12-29T06:30:13Z",
+      "sha": "e9a1c80"
+    },
     "askap-j1448-6856-earlier-optical-high-state": {
       "at": "2026-12-25T03:37:11Z",
       "sha": "e7a59e6"
@@ -2691,6 +2695,10 @@
     "first-census-black-hole-binaries-within-490-light-years": {
       "at": "2026-12-11T20:41:11Z",
       "sha": "64f3be6"
+    },
+    "first-j0849-4755-faded-radio-source": {
+      "at": "2026-12-29T06:30:53Z",
+      "sha": "073f745"
     },
     "first-j0911-5158-vanished-dwarf-galaxy-radio": {
       "at": "2026-12-14T08:33:31Z",
@@ -24307,7 +24315,10 @@
     "5060": "/giant-arc-vanishes-in-new-data#followup-rings-recounted-at-the-papers-places",
     "5061": "/gaia20cgf-at-2020jvp",
     "5062": "/tyc-7797-2531-1#followup-period-is-10-to-20-years-companion-near-1-9-suns",
-    "5063": "/gct-archive-407-tnos#followup-decam-gct0265-gct0275"
+    "5063": "/gct-archive-407-tnos#followup-decam-gct0265-gct0275",
+    "5064": "/ashvin-cluster",
+    "5065": "/first-j0849-4755-faded-radio-source",
+    "5067": "/no-missed-type-ia-supernova-milky-way"
   },
   "verifications": {
     "jws059": [

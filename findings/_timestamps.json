@@ -2236,6 +2236,10 @@
       "at": "2026-12-29T00:02:39Z",
       "sha": "da01013"
     },
+    "epic-224884865-eclipsing-triple": {
+      "at": "2026-12-29T15:17:52Z",
+      "sha": "ebacc9a"
+    },
     "epic-228872473-second-planet-candidate": {
       "at": "2026-12-26T10:32:02Z",
       "sha": "657e81a"
@@ -5363,6 +5367,10 @@
     "gct-roman-eight-distant": {
       "at": "2026-12-29T14:37:47Z",
       "sha": "bc7fdf6"
+    },
+    "gct-roman-forty-tnos": {
+      "at": "2026-12-29T15:18:12Z",
+      "sha": "b26a39a"
     },
     "gct0010": {
       "at": "2026-12-11T03:54:48Z",
@@ -16310,6 +16318,10 @@
       "at": "2026-12-16T01:52:18Z",
       "sha": "6bf3076"
     },
+    "hip-64443-b/the-planet-holds-but-the-star-may-drift": {
+      "at": "2026-12-29T15:17:46Z",
+      "sha": "e6222bf"
+    },
     "hip-7743-b-candidate/new-speeds-and-gaia-agree-on-the-planet": {
       "at": "2026-12-29T11:54:24Z",
       "sha": "0cfb71a"
@@ -25074,7 +25086,10 @@
     "5242": "/red-dwarf-j1112p0908",
     "5243": "/j1740-1747-hot-star-double-period",
     "5244": "/rrc-second-beat-smaller-colour-lead",
-    "5245": "/gaia-dr4-550280040417499008"
+    "5245": "/gaia-dr4-550280040417499008",
+    "5246": "/epic-224884865-eclipsing-triple",
+    "5247": "/gct-roman-forty-tnos",
+    "5248": "/hip-64443-b#followup-the-planet-holds-but-the-star-may-drift"
   },
   "verifications": {
     "jws059": [

@@ -8156,6 +8156,10 @@
       "at": "2026-12-11T10:37:30Z",
       "sha": "7ea9b82"
     },
+    "pks-2225-253": {
+      "at": "2026-12-29T20:03:27Z",
+      "sha": "bf27b1e"
+    },
     "planck-dust-map-supernova-host-leakage-h0": {
       "at": "2026-12-24T11:28:31Z",
       "sha": "44d7c8a"
@@ -25594,7 +25598,8 @@
     "5350": "/lp-698-18-temperate-planet-candidate",
     "5351": "/tic-44892284-temperate-planet-candidate",
     "5352": "/roman-pid1400-xmmlss-four-compact-red-candidates",
-    "5353": "/three-hidden-white-dwarfs-red-dwarf-orbits"
+    "5353": "/three-hidden-white-dwarfs-red-dwarf-orbits",
+    "5354": "/pks-2225-253"
   },
   "verifications": {
     "jws059": [

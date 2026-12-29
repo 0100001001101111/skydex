@@ -5964,6 +5964,10 @@
       "at": "2026-12-13T14:15:19Z",
       "sha": "baf86a1"
     },
+    "j0916-3858-radio-brightening": {
+      "at": "2026-12-29T02:48:14Z",
+      "sha": "42fa714"
+    },
     "j0920-1933-new-nuclear-radio-source": {
       "at": "2026-12-24T04:54:33Z",
       "sha": "d811f10"
@@ -23974,7 +23978,9 @@
     "4993": "/gaia-dr4-870745967190617344#followup-one-spectrum-in-march-2027-can-decide",
     "4994": "/nq-vulpeculae-slow-fading-2024-2025",
     "4995": "/gct-archive-407-tnos",
-    "4996": "/infrared-eruption-candidates-2014-2023"
+    "4996": "/infrared-eruption-candidates-2014-2023",
+    "4997": "/j0916-3858-radio-brightening",
+    "4998": "/rx-j0136-3510-radio-brightening"
   },
   "verifications": {
     "jws059": [

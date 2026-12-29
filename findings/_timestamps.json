@@ -13156,6 +13156,10 @@
       "at": "2026-12-28T08:01:26Z",
       "sha": "a56c0f0"
     },
+    "ztf20acymymc-cwnu2348-warm-dust-dipper": {
+      "at": "2026-12-29T05:46:18Z",
+      "sha": "1539aaf"
+    },
     "ztf21aaoeqai-unreported-optical-radio-transient": {
       "at": "2026-12-18T13:32:12Z",
       "sha": "0f21cde"
@@ -24246,7 +24250,8 @@
     "5051": "/no-missed-type-ia-supernova-milky-way",
     "5052": "/gaia-dr4-3131768140812632192#followup-orbit-holds-at-2-4-suns-hidden-f-stars-not-excluded",
     "5053": "/wdj054243-spherex-dusty-wd",
-    "5054": "/gaia-dr4-cleaning-drops-microlensing-peaks"
+    "5054": "/gaia-dr4-cleaning-drops-microlensing-peaks",
+    "5055": "/ztf20acymymc-cwnu2348-warm-dust-dipper"
   },
   "verifications": {
     "jws059": [

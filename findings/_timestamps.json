@@ -8072,6 +8072,10 @@
       "at": "2026-12-21T02:24:22Z",
       "sha": "b858d3c"
     },
+    "palomar-two-plate-vanishing-star-search-001": {
+      "at": "2026-12-29T20:22:31Z",
+      "sha": "aac4c42"
+    },
     "pantheon-plus-repeat-variance": {
       "at": "2026-12-22T00:39:15Z",
       "sha": "9cb2a1a"
@@ -10951,6 +10955,10 @@
     "ten-nuclei-glowing-iron-hendrik": {
       "at": "2026-12-27T07:28:16Z",
       "sha": "f8c5b72"
+    },
+    "ten-stars-in-desi-quasar-list": {
+      "at": "2026-12-29T20:22:13Z",
+      "sha": "7c2bc4d"
     },
     "tess-1230-uncovered-galaxies-kilonova-null": {
       "at": "2026-12-19T11:46:36Z",
@@ -25620,7 +25628,9 @@
     "5356": "/goodss-jades429142-red-transient-candidate",
     "5357": "/abell2744-uncover14709-dropout-supernova",
     "5358": "/lights-of-2018-gaia-ztf-comparison-pictures",
-    "5359": "/bd-12-3458-b#followup-a-faint-neighbour-can-cause-the-signal"
+    "5359": "/bd-12-3458-b#followup-a-faint-neighbour-can-cause-the-signal",
+    "5360": "/ten-stars-in-desi-quasar-list",
+    "5361": "/palomar-two-plate-vanishing-star-search-001"
   },
   "verifications": {
     "jws059": [

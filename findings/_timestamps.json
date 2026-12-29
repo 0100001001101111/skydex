@@ -9808,6 +9808,10 @@
       "at": "2026-12-28T23:14:32Z",
       "sha": "ec569d2"
     },
+    "sk-66-108-two-dips": {
+      "at": "2026-12-29T01:56:44Z",
+      "sha": "e86bd77"
+    },
     "skb1601": {
       "at": "2026-12-13T09:36:42Z",
       "sha": "a3e2913"
@@ -16186,6 +16190,10 @@
       "at": "2026-12-29T01:04:34Z",
       "sha": "19ccb74"
     },
+    "roman-1054-bulge-ir-variables-wfi02-05/thirteen-stars-with-a-brighter-neighbour": {
+      "at": "2026-12-29T01:55:55Z",
+      "sha": "13c70f5"
+    },
     "roman-1083-orion-capricornus-tracklets/j053227.2-053505": {
       "at": "2026-12-12T07:08:52Z",
       "sha": "40b2860"
@@ -16453,6 +16461,10 @@
     "roman-lmc-short-brightening-event-search/wfi17-602-transit-like": {
       "at": "2026-12-27T18:39:37Z",
       "sha": "ed0e583"
+    },
+    "roman-lmc-short-period-variable-candidates/independent-lists-compared": {
+      "at": "2026-12-29T01:55:22Z",
+      "sha": "ce9ae60"
     },
     "roman-lmc-short-period-variable-candidates/rlmcv-08-006039-second-date": {
       "at": "2026-12-27T17:08:08Z",
@@ -18806,6 +18818,9 @@
     ],
     "roman-1049-j1002006p021644/third-date-15-december": [
       "findings/followups/roman-1049-j1002006p021644/assets/third-date-15-december/figure.webp"
+    ],
+    "roman-1054-bulge-ir-variables-wfi02-05/thirteen-stars-with-a-brighter-neighbour": [
+      "findings/followups/roman-1054-bulge-ir-variables-wfi02-05/assets/thirteen-stars-with-a-brighter-neighbour/light-of-star-and-neighbour.png"
     ],
     "roman-1083-orion-capricornus-tracklets/j053227.2-053505": [
       "findings/followups/roman-1083-orion-capricornus-tracklets/assets/j053227.2-053505/cutout.webp",
@@ -23926,7 +23941,10 @@
     "4984": "/gaia-dr4-3128293958949443328#followup-two-dwarfs-can-still-hide",
     "4985": "/tyc-1179-1576-1-neutron-star-candidate#followup-orbit-and-mass-hold-two-stars-still-possible",
     "4986": "/gaia-dr4-3128293958949443328#followup-two-dwarfs-can-still-hide",
-    "4987": "/pulsating-stars-with-companions"
+    "4987": "/pulsating-stars-with-companions",
+    "4988": "/roman-lmc-short-period-variable-candidates#followup-independent-lists-compared",
+    "4989": "/sk-66-108-two-dips",
+    "4990": "/roman-1054-bulge-ir-variables-wfi02-05#followup-thirteen-stars-with-a-brighter-neighbour"
   },
   "verifications": {
     "jws059": [

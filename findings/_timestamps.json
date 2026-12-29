@@ -13666,6 +13666,10 @@
       "at": "2026-12-27T03:24:41Z",
       "sha": "39a2391"
     },
+    "apophis-2029-camera-spacing/apophis-castor-twin-shadows": {
+      "at": "2026-12-29T13:23:01Z",
+      "sha": "2373f13"
+    },
     "aqr33a/gct-catalogue-cross-identification": {
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
@@ -16394,6 +16398,10 @@
       "at": "2026-12-24T02:55:47Z",
       "sha": "473b14f"
     },
+    "minerva-uds-moving-source/uds-25a-webb-long-channel": {
+      "at": "2026-12-29T13:23:01Z",
+      "sha": "2373f13"
+    },
     "mm-sip-crn-gaia-dr4-5-orbits/independent-epoch-and-velocity-tests": {
       "at": "2026-12-15T04:59:13Z",
       "sha": "d835e59"
@@ -16657,6 +16665,10 @@
     "pbt08-tno-candidate/gct-catalogue-cross-identification": {
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
+    },
+    "pds-occultation-longitudes/pds-iota-chord-test": {
+      "at": "2026-12-29T13:23:01Z",
+      "sha": "2373f13"
     },
     "pg-0812-482/zero-points-and-pulsations": {
       "at": "2026-12-24T05:14:49Z",
@@ -18480,6 +18492,9 @@
     "allsky-3-erosita-dark-tdes-gaia-dr4/spherex-host-spectra": [
       "findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/assets/spherex-host-spectra/spherex_host_spectra.webp"
     ],
+    "apophis-2029-camera-spacing/apophis-castor-twin-shadows": [
+      "findings/followups/apophis-2029-camera-spacing/assets/apophis-castor-twin-shadows/main.webp"
+    ],
     "asas-j091029-4855-single-lined-dark-companion/orbit-size-and-ultraviolet-checks": [
       "findings/followups/asas-j091029-4855-single-lined-dark-companion/assets/orbit-size-and-ultraviolet-checks/figure.webp"
     ],
@@ -19305,6 +19320,10 @@
     "mct-0413-4029/sudden-drops-slow-recoveries": [
       "findings/followups/mct-0413-4029/assets/sudden-drops-slow-recoveries/figure.webp"
     ],
+    "minerva-uds-moving-source/uds-25a-webb-long-channel": [
+      "findings/followups/minerva-uds-moving-source/assets/uds-25a-webb-long-channel/long.webp",
+      "findings/followups/minerva-uds-moving-source/assets/uds-25a-webb-long-channel/tests.webp"
+    ],
     "mm-sip-crn-gaia-dr4-5-orbits/independent-epoch-and-velocity-tests": [
       "findings/followups/mm-sip-crn-gaia-dr4-5-orbits/assets/independent-epoch-and-velocity-tests/audit.webp"
     ],
@@ -19439,6 +19458,10 @@
     ],
     "pantheon-plus-repeat-variance/unite-velocity-variance": [
       "findings/followups/pantheon-plus-repeat-variance/assets/unite-velocity-variance/unite.png"
+    ],
+    "pds-occultation-longitudes/pds-iota-chord-test": [
+      "findings/followups/pds-occultation-longitudes/assets/pds-iota-chord-test/detail.webp",
+      "findings/followups/pds-occultation-longitudes/assets/pds-iota-chord-test/main.webp"
     ],
     "pg-0812-482/zero-points-and-pulsations": [
       "findings/followups/pg-0812-482/assets/zero-points-and-pulsations/figure.webp"
@@ -24880,7 +24903,8 @@
     "5200": "/hd-119638-b#followup-thirteen-years-fits-better-than-thirty-two",
     "5201": "/gaia-dr4-long-orbits-hipparcos-test",
     "5202": "/lsdr9-northern-etg-tidal-shells-pgc058202-pgc028509",
-    "5203": "/j0437-1341-radio-brightening"
+    "5203": "/j0437-1341-radio-brightening",
+    "5204": "/apophis-2029-camera-spacing#followup-apophis-castor-twin-shadows"
   },
   "verifications": {
     "jws059": [

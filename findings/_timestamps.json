@@ -6276,6 +6276,10 @@
       "at": "2026-12-22T18:45:53Z",
       "sha": "ba8e9fa"
     },
+    "j1740-1747-hot-star-double-period": {
+      "at": "2026-12-29T15:08:32Z",
+      "sha": "e21732a"
+    },
     "j180536-eclipsing-dwarf-nova-83-minutes": {
       "at": "2026-12-24T17:10:33Z",
       "sha": "835ff94"
@@ -25059,7 +25063,8 @@
     "5239": "/red-dwarf-j0444-5903",
     "5240": "/2mass-j18083208-1725549",
     "5241": "/gaia-dr4-1985364889036975488",
-    "5242": "/red-dwarf-j1112p0908"
+    "5242": "/red-dwarf-j1112p0908",
+    "5243": "/j1740-1747-hot-star-double-period"
   },
   "verifications": {
     "jws059": [

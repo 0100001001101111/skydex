@@ -7816,6 +7816,10 @@
       "at": "2026-12-13T21:00:40Z",
       "sha": "8aa4226"
     },
+    "quick-v-plate-timestamp-corrections": {
+      "at": "2026-12-29T05:11:49Z",
+      "sha": "41051c6"
+    },
     "quintuplet-emission-line-star-faded": {
       "at": "2026-12-24T11:28:50Z",
       "sha": "40ceaee"
@@ -24190,7 +24194,8 @@
     "5039": "/xray-flash-eridanus-august-2025-hendrik",
     "5040": "/x-ray-pulsations-mxb-1658-298-568-hz-hendrik",
     "5041": "/new-x-ray-source-globular-cluster-m84-hendrik",
-    "5042": "/thirteen-galaxy-nuclei-hidden-by-gas-x-ray-hendrik"
+    "5042": "/thirteen-galaxy-nuclei-hidden-by-gas-x-ray-hendrik",
+    "5043": "/quick-v-plate-timestamp-corrections"
   },
   "verifications": {
     "jws059": [

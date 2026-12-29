@@ -13622,6 +13622,10 @@
       "at": "2026-12-17T09:23:01Z",
       "sha": "a21e093"
     },
+    "2003-qd112-not-uranus-quasi-satellite/qd112-work-by-planet-audit": {
+      "at": "2026-12-29T15:21:50Z",
+      "sha": "2480a05"
+    },
     "2004-nt33-companion/jwst-gaia-dr4-chord-test": {
       "at": "2026-12-25T09:45:36Z",
       "sha": "22128a5"
@@ -25089,7 +25093,8 @@
     "5245": "/gaia-dr4-550280040417499008",
     "5246": "/epic-224884865-eclipsing-triple",
     "5247": "/gct-roman-forty-tnos",
-    "5248": "/hip-64443-b#followup-the-planet-holds-but-the-star-may-drift"
+    "5248": "/hip-64443-b#followup-the-planet-holds-but-the-star-may-drift",
+    "5249": "/2003-qd112-not-uranus-quasi-satellite#followup-qd112-work-by-planet-audit"
   },
   "verifications": {
     "jws059": [

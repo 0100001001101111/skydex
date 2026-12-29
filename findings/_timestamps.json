@@ -936,6 +936,10 @@
       "at": "2026-12-26T02:11:51Z",
       "sha": "d1e3322"
     },
+    "chinese-plate-archive-start-time-audit": {
+      "at": "2026-12-29T02:04:27Z",
+      "sha": "1dc95a1"
+    },
     "ckb0801": {
       "at": "2026-12-14T13:46:05Z",
       "sha": "2add7f1"
@@ -23944,7 +23948,8 @@
     "4987": "/pulsating-stars-with-companions",
     "4988": "/roman-lmc-short-period-variable-candidates#followup-independent-lists-compared",
     "4989": "/sk-66-108-two-dips",
-    "4990": "/roman-1054-bulge-ir-variables-wfi02-05#followup-thirteen-stars-with-a-brighter-neighbour"
+    "4990": "/roman-1054-bulge-ir-variables-wfi02-05#followup-thirteen-stars-with-a-brighter-neighbour",
+    "4991": "/chinese-plate-archive-start-time-audit"
   },
   "verifications": {
     "jws059": [

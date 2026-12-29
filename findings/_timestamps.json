@@ -9112,6 +9112,10 @@
       "at": "2026-12-11T19:52:00Z",
       "sha": "06a840e"
     },
+    "roman-j050122-571621": {
+      "at": "2026-12-29T14:43:16Z",
+      "sha": "966af04"
+    },
     "roman-j052051-691151-pulsating-white-dwarf-candidate": {
       "at": "2026-12-11T23:30:02Z",
       "sha": "8694238"
@@ -17342,6 +17346,10 @@
       "at": "2026-12-26T14:26:38Z",
       "sha": "973dd41"
     },
+    "sdss-dr20-compact-binaries-vlass41-racs-radio-transients/nights-with-shifted-speeds": {
+      "at": "2026-12-29T14:43:37Z",
+      "sha": "c833443"
+    },
     "sdss-j023012-quintuple/sdss-j023012-quintuple-binding-and-reflex": {
       "at": "2026-12-13T20:45:34Z",
       "sha": "d02bf50"
@@ -17905,6 +17913,10 @@
     "tic-424431647-01/independent-recovery": {
       "at": "2026-12-13T06:37:50Z",
       "sha": "fa79917"
+    },
+    "tic-429286485/the-february-2027-transit-may-come-nine-hours-earlier": {
+      "at": "2026-12-29T14:43:09Z",
+      "sha": "4296011"
     },
     "tic-430806628-ground-confirmed/interactive-3d-galactic-map": {
       "at": "2026-12-25T09:31:35Z",
@@ -25002,7 +25014,11 @@
     "5220": "/validated-planets-batch-002-part-1",
     "5221": "/przybylski-pattern-stars-that-flicker",
     "5224": "/wasp103b-jwst-go5022-reproducible-benchmark",
-    "5226": "/gct-roman-eight-distant"
+    "5226": "/gct-roman-eight-distant",
+    "5230": "/przybylski-pattern-stars-that-flicker",
+    "5231": "/roman-j050122-571621",
+    "5232": "/tic-429286485#followup-the-february-2027-transit-may-come-nine-hours-earlier",
+    "5233": "/sdss-dr20-compact-binaries-vlass41-racs-radio-transients#followup-nights-with-shifted-speeds"
   },
   "verifications": {
     "jws059": [

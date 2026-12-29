@@ -16186,6 +16186,10 @@
       "at": "2026-12-11T06:52:23Z",
       "sha": "d3e5920"
     },
+    "roman-1400-xmm-lss-tnos/decam-s140-s068-s117": {
+      "at": "2026-12-29T00:57:00Z",
+      "sha": "6abb46d"
+    },
     "roman-1400-xmm-lss-tnos/longer-roman-arcs": {
       "at": "2026-12-28T23:44:08Z",
       "sha": "e08e93e"
@@ -18794,6 +18798,9 @@
       "findings/followups/roman-1083-tnos-mpc-2026-12-10/assets/second-batch/PBR312_pixcheck.webp",
       "findings/followups/roman-1083-tnos-mpc-2026-12-10/assets/second-batch/PBR327_pixcheck.webp",
       "findings/followups/roman-1083-tnos-mpc-2026-12-10/assets/second-batch/PBR603_pixcheck.webp"
+    ],
+    "roman-1400-xmm-lss-tnos/decam-s140-s068-s117": [
+      "findings/followups/roman-1400-xmm-lss-tnos/assets/decam-s140-s068-s117/stacks.webp"
     ],
     "roman-1400-xmm-lss-tnos/r1400-s107-webb-arc": [
       "findings/followups/roman-1400-xmm-lss-tnos/assets/r1400-s107-webb-arc/motion.webp",
@@ -23805,7 +23812,8 @@
     "4960": "/5xmm-j174117-301637-hot-iron-line",
     "4961": "/ztf-white-dwarf-eclipse-survey",
     "4962": "/sfjc-roman-cosmos-tnos",
-    "4963": "/orthogon-w6a-gaia-dr4-asb1-dark-remnants#followup-the-top-candidate-may-not-be-a-neutron-star"
+    "4963": "/orthogon-w6a-gaia-dr4-asb1-dark-remnants#followup-the-top-candidate-may-not-be-a-neutron-star",
+    "4964": "/roman-1400-xmm-lss-tnos#followup-decam-s140-s068-s117"
   },
   "verifications": {
     "jws059": [

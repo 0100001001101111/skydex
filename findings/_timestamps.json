@@ -11392,6 +11392,10 @@
       "at": "2026-12-29T03:42:28Z",
       "sha": "44a4b7e"
     },
+    "tic-140309502-two-clock-dynamical-triple": {
+      "at": "2026-12-29T22:34:04Z",
+      "sha": "360df94"
+    },
     "tic-144537883-eclipsing-binary": {
       "at": "2026-12-13T23:57:49Z",
       "sha": "064733a"
@@ -25762,7 +25766,8 @@
     "5392": "/roman-pid1400-xmmlss-four-deep-lenses",
     "5393": "/jmrd-jovian-moons-2001-2026#followup-jmrd227-j1wc1",
     "5394": "/j230641-244055-white-dwarf-clock",
-    "5395": "/eclipsing-pairs-tess-ztf-gaia-2026-12"
+    "5395": "/eclipsing-pairs-tess-ztf-gaia-2026-12",
+    "5396": "/tic-140309502-two-clock-dynamical-triple"
   },
   "verifications": {
     "jws059": [

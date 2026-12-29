@@ -6084,6 +6084,10 @@
       "at": "2026-12-10T14:46:53Z",
       "sha": "7afe884"
     },
+    "j0142-3723-radio-brightening": {
+      "at": "2026-12-29T13:32:50Z",
+      "sha": "f651ce6"
+    },
     "j0222-6826-twelve-year-birth-and-fade": {
       "at": "2026-12-13T14:14:09Z",
       "sha": "7e7878c"
@@ -6315,6 +6319,10 @@
     "j2309-0004-heavy-companion": {
       "at": "2026-12-27T14:28:41Z",
       "sha": "97189d6"
+    },
+    "j2321-0342-radio-brightening": {
+      "at": "2026-12-29T13:32:50Z",
+      "sha": "f651ce6"
     },
     "jades-171147-hidden-galaxy": {
       "at": "2026-12-25T21:05:19Z",
@@ -24905,7 +24913,8 @@
     "5202": "/lsdr9-northern-etg-tidal-shells-pgc058202-pgc028509",
     "5203": "/j0437-1341-radio-brightening",
     "5204": "/apophis-2029-camera-spacing#followup-apophis-castor-twin-shadows",
-    "5205": "/roman-j021930-newborn-supernova"
+    "5205": "/roman-j021930-newborn-supernova",
+    "5206": "/j0142-3723-radio-brightening"
   },
   "verifications": {
     "jws059": [

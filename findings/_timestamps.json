@@ -16874,6 +16874,10 @@
       "at": "2026-12-29T09:57:42Z",
       "sha": "48e2d69"
     },
+    "jmrd-jovian-moons-2001-2026/jmrd227-j1wc1": {
+      "at": "2026-12-29T22:18:07Z",
+      "sha": "11c72aa"
+    },
     "jmrd-jovian-moons-2001-2026/jmrd241-jcc8sep": {
       "at": "2026-12-25T21:22:03Z",
       "sha": "49f0524"
@@ -25751,7 +25755,8 @@
     "5389": "/145480-2005-tb190-moon-candidate",
     "5390": "/roman-five-distant-methane-tdwarfs",
     "5391": "/wisea-j191326-750436-and-34-changed-xray-sources",
-    "5392": "/roman-pid1400-xmmlss-four-deep-lenses"
+    "5392": "/roman-pid1400-xmmlss-four-deep-lenses",
+    "5393": "/jmrd-jovian-moons-2001-2026#followup-jmrd227-j1wc1"
   },
   "verifications": {
     "jws059": [

@@ -3024,6 +3024,10 @@
       "at": "2026-12-11T20:38:58Z",
       "sha": "d97543b"
     },
+    "gaia-compact-star-dimming": {
+      "at": "2026-12-29T16:40:40Z",
+      "sha": "974baaa"
+    },
     "gaia-crf4-m31-m33-massive-stars": {
       "at": "2026-12-25T20:24:40Z",
       "sha": "a74bdcc"
@@ -25318,7 +25322,8 @@
     "5293": "/hd-23484-tess-s105-monotransit#followup-archive-speeds-cap-the-planet-near-saturn-mass",
     "5294": "/gct-roman-forty-tnos",
     "5295": "/lost-minus-signs-18-star-tables",
-    "5296": "/tyc-4192-01243-1#followup-gaia-velocities-favor-534-day-inner-orbit"
+    "5296": "/tyc-4192-01243-1#followup-gaia-velocities-favor-534-day-inner-orbit",
+    "5297": "/gaia-compact-star-dimming"
   },
   "verifications": {
     "jws059": [

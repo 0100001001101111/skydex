@@ -4776,6 +4776,10 @@
       "at": "2026-12-28T16:21:41Z",
       "sha": "d319633"
     },
+    "gaia-dr4-no-long-orbit-excess": {
+      "at": "2026-12-29T19:14:15Z",
+      "sha": "b69631c"
+    },
     "gaia-dr4-north-six-young-cluster-escapers": {
       "at": "2026-12-19T15:32:48Z",
       "sha": "4670e19"
@@ -25514,7 +25518,9 @@
     "5334": "/lights-of-2018-gaia-ztf-comparison-pictures",
     "5335": "/roman-commissioning-stellar-flare-candidates#followup-three-lmc-events-flare-or-lens",
     "5336": "/ngc-7689-1975",
-    "5337": "/aim-of-28-radio-messages-to-stars-1974-2017"
+    "5337": "/aim-of-28-radio-messages-to-stars-1974-2017",
+    "5338": "/tic-138438781-eclipsing-binary",
+    "5339": "/gaia-dr4-no-long-orbit-excess"
   },
   "verifications": {
     "jws059": [

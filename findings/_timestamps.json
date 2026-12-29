@@ -11292,6 +11292,10 @@
       "at": "2026-12-27T04:49:23Z",
       "sha": "6369566"
     },
+    "tic-26692196-orange-dwarf-eclipsing-pair": {
+      "at": "2026-12-29T13:54:04Z",
+      "sha": "5f2c622"
+    },
     "tic-268944177-gaia-dr4-2014955323917666944-triple": {
       "at": "2026-12-20T15:33:47Z",
       "sha": "29f5158"
@@ -24939,7 +24943,8 @@
     "5208": "/hen-3-40-eruption-1919",
     "5210": "/g-62-34-b#followup-a-planet-or-a-small-star-fits-as-well",
     "5211": "/dss-quick-v-southern-plate-dates",
-    "5212": "/lost-minus-signs-18-star-tables"
+    "5212": "/lost-minus-signs-18-star-tables",
+    "5213": "/tic-26692196-orange-dwarf-eclipsing-pair"
   },
   "verifications": {
     "jws059": [

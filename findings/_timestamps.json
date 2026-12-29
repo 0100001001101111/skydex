@@ -10320,6 +10320,10 @@
       "at": "2026-12-24T08:00:59Z",
       "sha": "0efb2e3"
     },
+    "stsci-dss2-ukst-timing-audit": {
+      "at": "2026-12-29T09:11:36Z",
+      "sha": "179842c"
+    },
     "subaru-a1689a-ultra-deep-r27-shift-and-stack-tno-census": {
       "at": "2026-12-23T14:55:31Z",
       "sha": "c187d2c"
@@ -24466,7 +24470,8 @@
     "5103": "/tic-396004353-circumbinary-etv-candidate#followup-gaia-2014-eclipses-49-seconds-late",
     "5104": "/tic-44892284-temperate-planet-candidate",
     "5105": "/gavo-usnob-945-misdated-plates",
-    "5106": "/millisecond-pulsar-maxi-j1807-648-hz-hendrik"
+    "5106": "/millisecond-pulsar-maxi-j1807-648-hz-hendrik",
+    "5108": "/stsci-dss2-ukst-timing-audit"
   },
   "verifications": {
     "jws059": [

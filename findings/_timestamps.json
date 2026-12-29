@@ -7228,6 +7228,10 @@
       "at": "2026-12-27T07:04:58Z",
       "sha": "015c761"
     },
+    "nq-vulpeculae-slow-fading-2024-2025": {
+      "at": "2026-12-29T02:22:46Z",
+      "sha": "c540913"
+    },
     "nsc-dr2-fast-star-motions": {
       "at": "2026-12-27T02:38:06Z",
       "sha": "a5f1a20"
@@ -23959,7 +23963,8 @@
     "4990": "/roman-1054-bulge-ir-variables-wfi02-05#followup-thirteen-stars-with-a-brighter-neighbour",
     "4991": "/chinese-plate-archive-start-time-audit",
     "4992": "/stars-at-the-hearts-of-nebulae",
-    "4993": "/gaia-dr4-870745967190617344#followup-one-spectrum-in-march-2027-can-decide"
+    "4993": "/gaia-dr4-870745967190617344#followup-one-spectrum-in-march-2027-can-decide",
+    "4994": "/nq-vulpeculae-slow-fading-2024-2025"
   },
   "verifications": {
     "jws059": [

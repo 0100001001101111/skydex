@@ -549,7 +549,7 @@ reproduce:
   - path: findings/code/moonsearch-iii-jupiter-2003-2026/archive-only-29.csv
     label: MLJ05 and JQ-6FCE8A2D18 · predicting 20 ITF positions from archive images alone
   repo: null
-  data_inputs: Use the eight ADES files for astrometry and observations.csv for the fitted directions and errors. The first six have web galleries. The two additions include archive-only predictions of the ITF data.
+  data_inputs: Use the eight ADES files for astrometry and observations.csv for the fitted directions and errors. All eight candidate pages include archival images and an interactive Jupiter-centred fit. The two additions include archive-only predictions of the ITF data.
 credit:
   observed_by: MPC contributors and observers at Las Campanas, CFHT, CTIO Blanco and Subaru.
   measured_by: MPC contributors measured the 90 ITF positions. Anton Sibilev measured 95 archival positions with software developed with OpenAI Codex.
@@ -575,7 +575,7 @@ Can old telescope images predict where a possible moon appeared years later? For
 
 ## Introduction
 
-Following [MoonSearch I](https://skydex.org/jupiter-saturn-itf-2003-2026) and [II](https://skydex.org/jupiter-irregulars-itf-2003-2026), I tested how well each orbit predicts a missing season. The 29 December update adds MLJ05 and JQ-6FCE8A2D18. The [first six solutions](https://sso.fullnode.pro/n-sats/#moonsearch-iii) are unchanged.
+Following [MoonSearch I](https://skydex.org/jupiter-saturn-itf-2003-2026) and [II](https://skydex.org/jupiter-irregulars-itf-2003-2026), I tested how well each orbit predicts a missing season. The 29 December update adds MLJ05 and JQ-6FCE8A2D18. The first six solutions are unchanged. Each name in the table opens the images, astrometry and interactive fit for that candidate.
 
 ## Methods
 
@@ -592,10 +592,10 @@ Errors are radial RMS in arcseconds. The last column gives the largest error whe
 | [JW-56EA46](https://sso.fullnode.pro/n-sats/jw-56ea46/) | 16 + 20 | 21.77 | 0.206 | 0.317 (2003) |
 | [JD-30932A4A89-B](https://sso.fullnode.pro/n-sats/jd-30932a4a89-b/) | 8 + 29 | 19.73 | 0.244 | 0.404 (2005) |
 | [J-F303DF](https://sso.fullnode.pro/n-sats/j-f303df/) | 13 + 9 | 22.90 | 0.310 | 0.557 (2011) |
-| [JQ-6FCE8A2D18](https://github.com/WoshuaJolk/skydex/blob/main/findings/code/moonsearch-iii-jupiter-2003-2026/JQ-6FCE8A2D18.psv) | 10 + 9 | 22.90 | 0.181 | 0.822 (Dec 2003) |
+| [JQ-6FCE8A2D18](https://sso.fullnode.pro/n-sats/jq-6fce8a2d18/) | 10 + 9 | 22.90 | 0.181 | 0.822 (Dec 2003) |
 | [J-C1C88A](https://sso.fullnode.pro/n-sats/j-c1c88a/) | 12 + 6 | 22.95 | 0.247 | 1.299 (2003) |
 | [JW-2D4E47](https://sso.fullnode.pro/n-sats/jw-2d4e47/) | 8 + 7 | 8.83 | 0.179 | 1.539 (2024) |
-| [MLJ05](https://github.com/WoshuaJolk/skydex/blob/main/findings/code/moonsearch-iii-jupiter-2003-2026/MLJ05.psv) | 10 + 9 | 21.82 | 0.358 | 2.186 (2003) |
+| [MLJ05](https://sso.fullnode.pro/n-sats/mlj05/) | 10 + 9 | 21.82 | 0.358 | 2.186 (2003) |
 | [JD-E853F0683D](https://sso.fullnode.pro/n-sats/jd-e853f0683d/) | 13 + 6 | 9.88 | 0.162 | 55.306 (2017) |
 
 The two additions span six seasons each. For MLJ05 I measured 24 exposures at CFHT, Subaru and Blanco. For JQ-6FCE8A2D18 I used 42 CFHT exposures. PyRoOrb fitted to the archival measurements alone predicted their ten ITF positions with 0.319″ and 0.501″ RMS respectively.
@@ -617,3 +617,5 @@ These tests retain the selected orbital branches. Further observations could dis
 ## Corrections
 
 29 December 2026 · Added MLJ05 and JQ-6FCE8A2D18, their 38 positions, 12 season tests and two archive-only checks. The first six orbits and the gallery are unchanged.
+
+29 December 2026 · Linked the MLJ05 and JQ-6FCE8A2D18 galleries, data files and interactive fits. Added the corresponding web fit uncertainties to observations.csv. All measurements and published orbital solutions are unchanged.

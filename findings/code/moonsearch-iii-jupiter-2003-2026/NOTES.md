@@ -2,7 +2,7 @@
 
 ## Reading the release
 
-The [first six candidate pages](https://sso.fullnode.pro/n-sats/#moonsearch-iii) show the images, comparison fields, residuals and links to interactive PyRoOrb fits. The [methods and acknowledgements](https://sso.fullnode.pro/n-sats/methods/#dec26) describe the measurements. The local labels carry no official designation or discovery priority.
+The [eight candidate pages](https://sso.fullnode.pro/n-sats/#moonsearch-iii) show the images, comparison fields, residuals and links to interactive PyRoOrb fits. The [study history](https://sso.fullnode.pro/n-sats/methods/#studies) describes each release, including the [29 December measurements and checks](https://sso.fullnode.pro/n-sats/methods/#dec29). The local labels carry no official designation or discovery priority.
 
 Use catalog.csv as the index. Its 185 positions include 90 from the MPC Isolated Tracklet File and 95 measured in archival images. There are 91 candidate and UTC date combinations across 43 dates. Thirty measurements combine exposures at the expected motion. Each stack contributes one position. Two single exposures replace ITF measurements. The release includes 173 magnitudes. Missing values are unknown, including the blended 8 February 2003 stack for J-C1C88A. Treat archive magnitudes as approximate, often tied to Pan-STARRS1 r even for other instrumental filters. Colour, faint-source selection and blending can dominate the quoted random errors.
 
@@ -15,7 +15,7 @@ Use catalog.csv as the index. Its 185 positions include 90 from the MPC Isolated
 
 ## Two additions on 29 December 2026
 
-The two new ADES files keep all 20 MPC positions and all 18 archival measurements. Their photometry is complete. Frame identifiers and times refer to constituent exposures. A stack is a single measurement at the epoch in its ADES row. The short labels MLJ05 and JQ6FCE8 mark archive measurements. I retained the original MPC labels and record IDs on the ITF rows. The catalogue links directly to the new data here. The web comparison columns are blank for these two new solutions.
+The two new ADES files keep all 20 MPC positions and all 18 archival measurements. Their photometry is complete. Frame identifiers and times refer to constituent exposures. A stack is a single measurement at the epoch in its ADES row. The short labels MLJ05 and JQ6FCE8 mark archive measurements. I retained the original MPC labels and record IDs on the ITF rows. The catalogue links to the [MLJ05](https://sso.fullnode.pro/n-sats/mlj05/) and [JQ-6FCE8A2D18](https://sso.fullnode.pro/n-sats/jq-6fce8a2d18/) galleries. The interactive fits use PyRoOrb 0.9.4 with the ITF starting states and effective axis errors in the web_sigma columns. With all 19 positions retained, the radial RMS is 0.360″ for MLJ05 and 0.176″ for JQ-6FCE8A2D18. The separate archive-only tests below use PyRoOrb 0.9.5.
 
 For each new joint fit, Jupiter Fitter P6 used an initial uncertainty of 0.35″ per coordinate, no rejection and the group factor above. The ADES files also carry individual centroid uncertainties, covariance information and photometric errors where available. I repeated the fits with the individual astrometric errors and separately with PyRoOrb 0.9.5 in Jupiter mode using its own ADES weights, automatic initialization, gravity and no extra asteroid perturbers or MPC orbit. Different weights and force models give different residuals. PyRoOrb retained all 19 measurements in each case.
 

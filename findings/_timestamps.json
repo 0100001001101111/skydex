@@ -2676,6 +2676,10 @@
       "at": "2026-12-23T19:06:29Z",
       "sha": "35eeee7"
     },
+    "fashi-dr1-desi-optical-velocity-check": {
+      "at": "2026-12-29T17:36:36Z",
+      "sha": "07690ea"
+    },
     "fashi-dr2-flux-errors-and-snr": {
       "at": "2026-12-25T03:36:34Z",
       "sha": "2f321b3"
@@ -25413,7 +25417,9 @@
     "5315": "/gct-roman-twenty-nine-tnos",
     "5316": "/warm-dust-sn-1979c-sn-2009hd-webb",
     "5317": "/three-double-period-variables",
-    "5318": "/majipoor-toi7602-outer-sub-saturn#followup-archive-harps-speeds-cap-the-mass"
+    "5318": "/majipoor-toi7602-outer-sub-saturn#followup-archive-harps-speeds-cap-the-mass",
+    "5319": "/fashi-dr1-desi-optical-velocity-check",
+    "5320": "/epic-224884865-eclipsing-triple"
   },
   "verifications": {
     "jws059": [

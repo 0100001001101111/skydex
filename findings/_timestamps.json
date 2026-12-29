@@ -3644,6 +3644,10 @@
       "at": "2026-12-11T06:41:28Z",
       "sha": "b7a9412"
     },
+    "gaia-dr4-458580156490421248": {
+      "at": "2026-12-29T11:30:12Z",
+      "sha": "bec6109"
+    },
     "gaia-dr4-4637526573201659264-uv-eclipse": {
       "at": "2026-12-27T05:30:07Z",
       "sha": "a59be71"
@@ -24636,7 +24640,8 @@
     "5148": "/tic-253929998-eclipsing-binary#followup-pair-orbits-the-b-star-about-ten-years",
     "5149": "/gaia-dr4-441232710559724032",
     "5150": "/gaia-dr4-long-orbits-hipparcos-test",
-    "5151": "/gaia-dr4-six-candidates-second-companion"
+    "5151": "/gaia-dr4-six-candidates-second-companion",
+    "5152": "/gaia-dr4-458580156490421248"
   },
   "verifications": {
     "jws059": [

@@ -8752,6 +8752,10 @@
       "at": "2026-12-12T15:03:59Z",
       "sha": "c1ef569"
     },
+    "roman-j033124-525200": {
+      "at": "2026-12-29T03:14:57Z",
+      "sha": "6c0c396"
+    },
     "roman-j033138-522330-lsb-galaxy-candidate": {
       "at": "2026-12-12T06:03:19Z",
       "sha": "1a3263e"
@@ -8771,6 +8775,10 @@
     "roman-j034248-473222-dwarf-candidate": {
       "at": "2026-12-12T03:56:35Z",
       "sha": "56b93f5"
+    },
+    "roman-j034258-470415": {
+      "at": "2026-12-29T03:14:51Z",
+      "sha": "cd2fc2a"
     },
     "roman-j035439-492257-transient": {
       "at": "2026-12-11T19:52:00Z",
@@ -15430,6 +15438,10 @@
       "at": "2026-12-29T02:53:40Z",
       "sha": "f962c2b"
     },
+    "hd-103794-brightening-hendrik/harvard-plate-cycle": {
+      "at": "2026-12-29T03:15:55Z",
+      "sha": "8b81478"
+    },
     "hd-107693-zeta-aurigae-giant-eclipse/tess-edges": {
       "at": "2026-12-22T05:28:59Z",
       "sha": "f56a9a8"
@@ -16297,6 +16309,10 @@
     "roman-1083-tnos-mpc-2026-12-10/second-batch": {
       "at": "2026-12-11T06:52:23Z",
       "sha": "d3e5920"
+    },
+    "roman-1400-xmm-lss-tnos/decam-s067-s009": {
+      "at": "2026-12-29T03:16:44Z",
+      "sha": "2772c42"
     },
     "roman-1400-xmm-lss-tnos/decam-s140-s068-s117": {
       "at": "2026-12-29T00:57:00Z",
@@ -18496,6 +18512,9 @@
     "grb-251115a-251214b-lensed/vlt-uvot-astrometry-sie-audit": [
       "findings/followups/grb-251115a-251214b-lensed/assets/vlt-uvot-astrometry-sie-audit/fig_vlt_uvot_sie_audit.webp"
     ],
+    "hd-103794-brightening-hendrik/harvard-plate-cycle": [
+      "findings/followups/hd-103794-brightening-hendrik/assets/harvard-plate-cycle/comparison.webp"
+    ],
     "hd-107693-zeta-aurigae-giant-eclipse/tess-edges": [
       "findings/followups/hd-107693-zeta-aurigae-giant-eclipse/assets/tess-edges/controls.webp"
     ],
@@ -18941,6 +18960,9 @@
       "findings/followups/roman-1083-tnos-mpc-2026-12-10/assets/second-batch/PBR312_pixcheck.webp",
       "findings/followups/roman-1083-tnos-mpc-2026-12-10/assets/second-batch/PBR327_pixcheck.webp",
       "findings/followups/roman-1083-tnos-mpc-2026-12-10/assets/second-batch/PBR603_pixcheck.webp"
+    ],
+    "roman-1400-xmm-lss-tnos/decam-s067-s009": [
+      "findings/followups/roman-1400-xmm-lss-tnos/assets/decam-s067-s009/s067.webp"
     ],
     "roman-1400-xmm-lss-tnos/decam-s140-s068-s117": [
       "findings/followups/roman-1400-xmm-lss-tnos/assets/decam-s140-s068-s117/stacks.webp"
@@ -23996,7 +24018,12 @@
     "4999": "/sfjc-roman-xmm-lss-tnos",
     "5000": "/halo-dark-companions-five-gaia-dr4#followup-masses-hold-a-speed-now-cannot-pick-the-orbit",
     "5002": "/hd-23484-tess-s105-monotransit",
-    "5003": "/gaia-dr4-red-giant-planets-missing-wobble#followup-smaller-giants-planted-orbits"
+    "5003": "/gaia-dr4-red-giant-planets-missing-wobble#followup-smaller-giants-planted-orbits",
+    "5004": "/roman-j033124-525200",
+    "5005": "/roman-j034258-470415",
+    "5006": "/hd-103794-brightening-hendrik#followup-harvard-plate-cycle",
+    "5007": "/gaia-dr4-unreported-supernovae",
+    "5008": "/roman-1400-xmm-lss-tnos#followup-decam-s067-s009"
   },
   "verifications": {
     "jws059": [

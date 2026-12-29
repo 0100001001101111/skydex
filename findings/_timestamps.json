@@ -8144,6 +8144,10 @@
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
     },
+    "red-dwarf-j0444-5903": {
+      "at": "2026-12-29T15:03:40Z",
+      "sha": "ba229a7"
+    },
     "red-quasars-spherex-hendrik": {
       "at": "2026-12-27T07:28:09Z",
       "sha": "cd80dcd"
@@ -25043,7 +25047,9 @@
     "5235": "/ushas-cluster",
     "5236": "/warm-dust-sn-1979c-sn-2009hd-webb",
     "5237": "/jwst-cluster-field-transients-rxcj0018c-a2744b",
-    "5238": "/j0155p7644-eclipse"
+    "5238": "/j0155p7644-eclipse",
+    "5239": "/red-dwarf-j0444-5903",
+    "5240": "/2mass-j18083208-1725549"
   },
   "verifications": {
     "jws059": [

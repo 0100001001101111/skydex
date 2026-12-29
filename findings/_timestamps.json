@@ -14382,6 +14382,10 @@
       "at": "2026-12-26T02:51:50Z",
       "sha": "4975352"
     },
+    "g-62-34-b/a-planet-or-a-small-star-fits-as-well": {
+      "at": "2026-12-29T13:46:53Z",
+      "sha": "391d158"
+    },
     "gaia-083726-001811-candidate-triple/white-dwarf-member-and-1999-position": {
       "at": "2026-12-25T21:42:09Z",
       "sha": "28baa50"
@@ -24924,7 +24928,8 @@
     "5205": "/roman-j021930-newborn-supernova",
     "5206": "/j0142-3723-radio-brightening",
     "5207": "/lola-orbit-9124",
-    "5208": "/hen-3-40-eruption-1919"
+    "5208": "/hen-3-40-eruption-1919",
+    "5210": "/g-62-34-b#followup-a-planet-or-a-small-star-fits-as-well"
   },
   "verifications": {
     "jws059": [

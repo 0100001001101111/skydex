@@ -6096,6 +6096,10 @@
       "at": "2026-12-29T07:10:35Z",
       "sha": "41508ce"
     },
+    "j0437-1341-radio-brightening": {
+      "at": "2026-12-29T12:32:59Z",
+      "sha": "78e844a"
+    },
     "j050740-bright-state-waveform": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
@@ -24782,7 +24786,8 @@
     "5177": "/tess-pc-20-hidden-ebs#followup-two-signatures-absent-in-more-sectors",
     "5179": "/tic-60416549-39d",
     "5180": "/hd-200143-b#followup-spots-weaken-the-orbit-in-the-speeds",
-    "5181": "/swift-j0623-1939-1941"
+    "5181": "/swift-j0623-1939-1941",
+    "5182": "/j0437-1341-radio-brightening"
   },
   "verifications": {
     "jws059": [

@@ -7132,6 +7132,10 @@
       "at": "2026-12-27T14:01:32Z",
       "sha": "0a969d5"
     },
+    "new-x-ray-source-globular-cluster-m84-hendrik": {
+      "at": "2026-12-29T05:09:17Z",
+      "sha": "8b605c1"
+    },
     "ngc-1309-luminous-source-fade": {
       "at": "2026-12-27T13:48:57Z",
       "sha": "3b6e6f0"
@@ -10488,6 +10492,10 @@
       "at": "2026-12-24T12:13:01Z",
       "sha": "5a1ac8c"
     },
+    "thirteen-galaxy-nuclei-hidden-by-gas-x-ray-hendrik": {
+      "at": "2026-12-29T05:10:15Z",
+      "sha": "7d05679"
+    },
     "thirteen-multi-opp-archival-tno-locks-cfht-decam": {
       "at": "2026-12-20T17:32:59Z",
       "sha": "23b596e"
@@ -12919,6 +12927,10 @@
     "x-persei-gaia-orbit-neutron-star-mass": {
       "at": "2026-12-13T22:06:22Z",
       "sha": "4f57336"
+    },
+    "x-ray-pulsations-mxb-1658-298-568-hz-hendrik": {
+      "at": "2026-12-29T05:09:23Z",
+      "sha": "a19f845"
     },
     "xcoldgass-co21-redshift-audit": {
       "at": "2026-12-26T20:24:24Z",
@@ -24175,7 +24187,10 @@
     "5036": "/gaia-dr4-1819170609817506304#followup-dark-companion-holds-white-dwarf-is-enough",
     "5037": "/wisea-j061654-infrared-flare-march-2015",
     "5038": "/j184300-034753-flare-forecast-2028",
-    "5039": "/xray-flash-eridanus-august-2025-hendrik"
+    "5039": "/xray-flash-eridanus-august-2025-hendrik",
+    "5040": "/x-ray-pulsations-mxb-1658-298-568-hz-hendrik",
+    "5041": "/new-x-ray-source-globular-cluster-m84-hendrik",
+    "5042": "/thirteen-galaxy-nuclei-hidden-by-gas-x-ray-hendrik"
   },
   "verifications": {
     "jws059": [

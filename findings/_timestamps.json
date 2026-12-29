@@ -10500,6 +10500,10 @@
       "at": "2026-12-24T23:18:05Z",
       "sha": "72409d5"
     },
+    "sn-2018ivc-brightens-again-2020-2024": {
+      "at": "2026-12-29T17:10:14Z",
+      "sha": "035384b"
+    },
     "sn-2019bao-late-radio-brightening": {
       "at": "2026-12-15T23:18:39Z",
       "sha": "7a7eeb7"
@@ -25362,7 +25366,8 @@
     "5302": "/six-asteroid-pairs-beyond-2-5-au",
     "5303": "/j2019-2007-irradiation",
     "5304": "/tic-198487336-eclipsing-binary",
-    "5305": "/hd-181327-astrometric-planet-candidate#followup-line-shape-boost-in-the-speeds-does-not-hold"
+    "5305": "/hd-181327-astrometric-planet-candidate#followup-line-shape-boost-in-the-speeds-does-not-hold",
+    "5306": "/sn-2018ivc-brightens-again-2020-2024"
   },
   "verifications": {
     "jws059": [

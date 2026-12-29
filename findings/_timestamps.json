@@ -10044,6 +10044,10 @@
       "at": "2026-12-13T21:00:16Z",
       "sha": "d7b5ff9"
     },
+    "southern-soot-star-suspects": {
+      "at": "2026-12-29T04:45:25Z",
+      "sha": "1942696"
+    },
     "southern-tess-200s-kilonova-search-158gal": {
       "at": "2026-12-19T15:34:42Z",
       "sha": "e166206"
@@ -24149,7 +24153,8 @@
     "5030": "/gaia-dr4-627356222135703424-ns-candidate",
     "5031": "/wdj074523-dz-collapsing-disk",
     "5032": "/rubin-repeated-flashes-cosmos",
-    "5033": "/wdj133914-db-dusty-wd-spherex"
+    "5033": "/wdj133914-db-dusty-wd-spherex",
+    "5034": "/southern-soot-star-suspects"
   },
   "verifications": {
     "jws059": [

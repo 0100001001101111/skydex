@@ -6956,6 +6956,10 @@
       "at": "2026-12-11T03:54:25Z",
       "sha": "c6304d8"
     },
+    "lv-j0055-2310-characterization-scheve": {
+      "at": "2026-12-29T13:08:36Z",
+      "sha": "7b7c4fe"
+    },
     "lyd-1": {
       "at": "2026-12-24T17:33:32Z",
       "sha": "8f9eeab"
@@ -15982,6 +15986,10 @@
       "at": "2026-12-28T19:52:11Z",
       "sha": "ffda591"
     },
+    "hd-119638-b/thirteen-years-fits-better-than-thirty-two": {
+      "at": "2026-12-29T13:08:03Z",
+      "sha": "9530abd"
+    },
     "hd-134407/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -24859,7 +24867,9 @@
     "5195": "/asteroid-pairs-paths-meet-in-the-past",
     "5196": "/rubin-fast-fading-transient-j041544-hendrik",
     "5197": "/tic-416525826-49d",
-    "5198": "/roman-1400-nine-faint-distant-worlds"
+    "5198": "/roman-1400-nine-faint-distant-worlds",
+    "5199": "/lv-j0055-2310-characterization-scheve",
+    "5200": "/hd-119638-b#followup-thirteen-years-fits-better-than-thirty-two"
   },
   "verifications": {
     "jws059": [

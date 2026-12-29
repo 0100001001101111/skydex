@@ -2088,6 +2088,10 @@
       "at": "2026-12-20T15:04:03Z",
       "sha": "ba71b34"
     },
+    "epic-206120023-planet-candidate": {
+      "at": "2026-12-29T00:02:45Z",
+      "sha": "a9c6b42"
+    },
     "epic-210564155-b": {
       "at": "2026-12-20T14:44:05Z",
       "sha": "bcc9113"
@@ -2143,6 +2147,10 @@
     "epic-212761920-planet-candidate": {
       "at": "2026-12-28T11:15:06Z",
       "sha": "9514857"
+    },
+    "epic-220291685-planet-candidate": {
+      "at": "2026-12-29T00:02:39Z",
+      "sha": "da01013"
     },
     "epic-228872473-second-planet-candidate": {
       "at": "2026-12-26T10:32:02Z",
@@ -23754,7 +23762,10 @@
     "4947": "/dso0004-distant-comet-candidate#followup-decam-january-2022",
     "4948": "/roman-1400-xmm-lss-tnos#followup-longer-roman-arcs",
     "4949": "/ireland-earth-grazer-2025-02-06",
-    "4950": "/ztf-archival-plutino-candidate-zls0047"
+    "4950": "/ztf-archival-plutino-candidate-zls0047",
+    "4951": "/epic-212677089-planet-candidate",
+    "4952": "/epic-206120023-planet-candidate",
+    "4953": "/epic-220291685-planet-candidate"
   },
   "verifications": {
     "jws059": [

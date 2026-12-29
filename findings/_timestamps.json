@@ -15810,6 +15810,10 @@
       "at": "2026-12-28T08:29:36Z",
       "sha": "fa8ad3d"
     },
+    "l-64-33/the-speeds-now-agree-with-a-brown-dwarf": {
+      "at": "2026-12-29T04:26:12Z",
+      "sha": "8027bd7"
+    },
     "lens-first-silent-lensed-grb-search/full54-allsky-extension": {
       "at": "2026-12-14T20:59:59Z",
       "sha": "9ddd049"
@@ -24123,7 +24127,9 @@
     "5024": "/cwise-j080805-154013",
     "5025": "/close-period-pulsators",
     "5026": "/nine-sector-37-minute-star",
-    "5027": "/wdj054243-spherex-dusty-wd"
+    "5027": "/wdj054243-spherex-dusty-wd",
+    "5028": "/hip-116374-b",
+    "5029": "/l-64-33#followup-the-speeds-now-agree-with-a-brown-dwarf"
   },
   "verifications": {
     "jws059": [

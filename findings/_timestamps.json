@@ -5620,6 +5620,10 @@
       "at": "2026-12-28T19:56:34Z",
       "sha": "831b6e5"
     },
+    "hdap-heidelberg-scan-timing-and-filter-audit": {
+      "at": "2026-12-29T03:40:57Z",
+      "sha": "0d2226f"
+    },
     "heavy-fast-spinners": {
       "at": "2026-12-22T21:39:25Z",
       "sha": "e4968ee"
@@ -24071,7 +24075,8 @@
     "5013": "/eleven-nova-like-eruptions-2007-2021",
     "5014": "/gaia-dr4-3604705445250272384#followup-two-real-orbits-inner-companion-at-the-star-limit",
     "5015": "/2025-wx46-roman-recovery",
-    "5016": "/nq-vulpeculae-slow-fading-2024-2025"
+    "5016": "/nq-vulpeculae-slow-fading-2024-2025",
+    "5017": "/hdap-heidelberg-scan-timing-and-filter-audit"
   },
   "verifications": {
     "jws059": [

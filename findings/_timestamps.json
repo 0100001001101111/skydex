@@ -16030,6 +16030,10 @@
       "at": "2026-12-16T01:52:18Z",
       "sha": "6bf3076"
     },
+    "hip-7743-b-candidate/new-speeds-and-gaia-agree-on-the-planet": {
+      "at": "2026-12-29T11:54:24Z",
+      "sha": "0cfb71a"
+    },
     "hip-90717-ca-ii-335d/forecast-2027": {
       "at": "2026-12-20T16:05:42Z",
       "sha": "d831993"
@@ -24665,7 +24669,8 @@
     "5157": "/ngc-253-hsc-73317313-fade#followup-independent-analysis-failed-supernova",
     "5158": "/harvard-star-clock-and-site-errors",
     "5159": "/gct0737",
-    "5160": "/gct-neptune-trojans-l4"
+    "5160": "/gct-neptune-trojans-l4",
+    "5161": "/hip-7743-b-candidate#followup-new-speeds-and-gaia-agree-on-the-planet"
   },
   "verifications": {
     "jws059": [

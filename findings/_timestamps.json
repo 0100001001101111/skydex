@@ -5500,6 +5500,10 @@
       "at": "2026-12-27T06:21:26Z",
       "sha": "d3f183d"
     },
+    "hd-23484-tess-s105-monotransit": {
+      "at": "2026-12-29T02:57:10Z",
+      "sha": "aab51e0"
+    },
     "hd-241325": {
       "at": "2026-12-09T20:37:21Z",
       "sha": "1929413"
@@ -23986,7 +23990,8 @@
     "4997": "/j0916-3858-radio-brightening",
     "4998": "/rx-j0136-3510-radio-brightening",
     "4999": "/sfjc-roman-xmm-lss-tnos",
-    "5000": "/halo-dark-companions-five-gaia-dr4#followup-masses-hold-a-speed-now-cannot-pick-the-orbit"
+    "5000": "/halo-dark-companions-five-gaia-dr4#followup-masses-hold-a-speed-now-cannot-pick-the-orbit",
+    "5002": "/hd-23484-tess-s105-monotransit"
   },
   "verifications": {
     "jws059": [

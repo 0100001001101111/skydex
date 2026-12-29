@@ -9636,6 +9636,10 @@
       "at": "2026-12-29T04:35:31Z",
       "sha": "218e748"
     },
+    "rubin-unlisted-near-earth-asteroids": {
+      "at": "2026-12-29T06:08:12Z",
+      "sha": "8fcd32d"
+    },
     "rubin-x05-com1-edfs-b66-retrograde-polar-comet": {
       "at": "2026-12-21T13:59:26Z",
       "sha": "fce5f9f"
@@ -24266,7 +24270,8 @@
     "5055": "/ztf20acymymc-cwnu2348-warm-dust-dipper",
     "5056": "/wdj222015-daz-debris-disk",
     "5057": "/gaia-dr4-1106573382943852032#followup-dark-companion-holds-at-the-white-dwarf-limit",
-    "5058": "/vdbergh83-uxor-transitional-disk-seesaw"
+    "5058": "/vdbergh83-uxor-transitional-disk-seesaw",
+    "5059": "/rubin-unlisted-near-earth-asteroids"
   },
   "verifications": {
     "jws059": [

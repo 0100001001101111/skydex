@@ -9920,6 +9920,10 @@
       "at": "2026-12-29T19:54:58Z",
       "sha": "5a188cc"
     },
+    "roman-pid1400-xmmlss-four-deep-lenses": {
+      "at": "2026-12-29T21:57:56Z",
+      "sha": "c9369e5"
+    },
     "roman-pm-moving-group-search-limits": {
       "at": "2026-12-16T21:42:42Z",
       "sha": "237e549"
@@ -25727,7 +25731,9 @@
     "5381": "/roman-five-compact-red-f213-candidates",
     "5382": "/toi-5639-b#followup-long-transits-are-a-warning-sign",
     "5383": "/gaia-lights-that-came-and-went-2014-2017",
-    "5384": "/planet-candidates-tic-242033323"
+    "5384": "/planet-candidates-tic-242033323",
+    "5385": "/roman-pid1400-xmmlss-four-deep-lenses",
+    "5386": "/d31-subaru-2008"
   },
   "verifications": {
     "jws059": [

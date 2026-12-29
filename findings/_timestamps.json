@@ -3592,6 +3592,10 @@
       "at": "2026-12-09T18:37:52Z",
       "sha": "0790e25"
     },
+    "gaia-dr4-441232710559724032": {
+      "at": "2026-12-29T11:28:44Z",
+      "sha": "e544354"
+    },
     "gaia-dr4-4422243433432653824-nearby-m-dwarf-eclipsing-binary": {
       "at": "2026-12-13T06:02:01Z",
       "sha": "1e85848"
@@ -4584,6 +4588,10 @@
       "at": "2026-12-12T00:05:51Z",
       "sha": "f097941"
     },
+    "gaia-dr4-long-orbits-hipparcos-test": {
+      "at": "2026-12-29T11:27:57Z",
+      "sha": "29c0f3a"
+    },
     "gaia-dr4-low-lat-skydex-pup1-and-rrl-null": {
       "at": "2026-12-15T08:35:23Z",
       "sha": "5ba33f7"
@@ -4811,6 +4819,10 @@
     "gaia-dr4-sgra-ejection-asymmetry-null": {
       "at": "2026-12-20T04:01:28Z",
       "sha": "e6b7dae"
+    },
+    "gaia-dr4-six-candidates-second-companion": {
+      "at": "2026-12-29T11:28:17Z",
+      "sha": "a010aa2"
     },
     "gaia-dr4-six-eccentric-heartbeat-binaries": {
       "at": "2026-12-13T15:26:30Z",
@@ -6771,6 +6783,10 @@
     "local-bubble-3d-magnetic-tomography": {
       "at": "2026-12-26T05:42:52Z",
       "sha": "e6b41c4"
+    },
+    "lofar-dr3-eighteen-faint-patches": {
+      "at": "2026-12-29T11:26:41Z",
+      "sha": "af8ee97"
     },
     "lofar-dr3-j0902-4534-orc": {
       "at": "2026-12-14T14:48:21Z",
@@ -9667,6 +9683,10 @@
     "rr245-companion-test": {
       "at": "2026-12-26T04:19:46Z",
       "sha": "8aad6da"
+    },
+    "rrd-mode-partitioning-petersen-law": {
+      "at": "2026-12-29T11:27:24Z",
+      "sha": "eec77a1"
     },
     "rs-ophiuchi-1914": {
       "at": "2026-12-24T13:44:50Z",
@@ -17474,6 +17494,10 @@
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
     },
+    "tic-253929998-eclipsing-binary/pair-orbits-the-b-star-about-ten-years": {
+      "at": "2026-12-29T11:27:14Z",
+      "sha": "923c671"
+    },
     "tic-265143271-probable-eclipsing-binary-m-dwarf-search-null/eclipse-timing": {
       "at": "2026-12-28T11:03:47Z",
       "sha": "4169910"
@@ -24606,7 +24630,13 @@
     "5142": "/harvard-star-clock-and-site-errors",
     "5143": "/agni-cluster",
     "5144": "/five-euclid-cluster-arc-candidates",
-    "5145": "/validated-planets-batch-001"
+    "5145": "/validated-planets-batch-001",
+    "5146": "/lofar-dr3-eighteen-faint-patches",
+    "5147": "/rrd-mode-partitioning-petersen-law",
+    "5148": "/tic-253929998-eclipsing-binary#followup-pair-orbits-the-b-star-about-ten-years",
+    "5149": "/gaia-dr4-441232710559724032",
+    "5150": "/gaia-dr4-long-orbits-hipparcos-test",
+    "5151": "/gaia-dr4-six-candidates-second-companion"
   },
   "verifications": {
     "jws059": [

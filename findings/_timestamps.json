@@ -12948,6 +12948,10 @@
       "at": "2026-12-10T08:24:07Z",
       "sha": "d737ee7"
     },
+    "xray-flash-eridanus-august-2025-hendrik": {
+      "at": "2026-12-29T05:07:48Z",
+      "sha": "eacaf26"
+    },
     "xray-reverberation-em-echoes-ignition-gaia-dr4-signed-deflection": {
       "at": "2026-12-23T06:28:49Z",
       "sha": "3568a9d"
@@ -24169,7 +24173,9 @@
     "5034": "/southern-soot-star-suspects",
     "5035": "/four-distant-worlds-roman-1400-orbits",
     "5036": "/gaia-dr4-1819170609817506304#followup-dark-companion-holds-white-dwarf-is-enough",
-    "5037": "/wisea-j061654-infrared-flare-march-2015"
+    "5037": "/wisea-j061654-infrared-flare-march-2015",
+    "5038": "/j184300-034753-flare-forecast-2028",
+    "5039": "/xray-flash-eridanus-august-2025-hendrik"
   },
   "verifications": {
     "jws059": [

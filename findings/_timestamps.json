@@ -7592,6 +7592,10 @@
       "at": "2026-12-16T06:00:59Z",
       "sha": "0d7726c"
     },
+    "ngc-7689-1975": {
+      "at": "2026-12-29T19:07:06Z",
+      "sha": "5984ea2"
+    },
     "ngc-7793-luminous-blue-variable-candidate": {
       "at": "2026-12-24T01:10:13Z",
       "sha": "1d35c8a"
@@ -25500,7 +25504,8 @@
     "5332": "/venus-companions-checked-2001-ck32-capture-2034",
     "5333": "/roman-desi-dr1-spec-lenses-dual-agn#followup-eight-filters-on-j162107",
     "5334": "/lights-of-2018-gaia-ztf-comparison-pictures",
-    "5335": "/roman-commissioning-stellar-flare-candidates#followup-three-lmc-events-flare-or-lens"
+    "5335": "/roman-commissioning-stellar-flare-candidates#followup-three-lmc-events-flare-or-lens",
+    "5336": "/ngc-7689-1975"
   },
   "verifications": {
     "jws059": [

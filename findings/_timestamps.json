@@ -7172,6 +7172,10 @@
       "at": "2026-12-22T21:33:09Z",
       "sha": "82f9071"
     },
+    "musca-two-outburst-stars": {
+      "at": "2026-12-29T10:25:19Z",
+      "sha": "ad3c78d"
+    },
     "mwc-656-gaia-astrometric-limit": {
       "at": "2026-12-13T16:35:45Z",
       "sha": "b337126"
@@ -24544,7 +24548,8 @@
     "5126": "/j1619p0452-galaxy-flare-2017",
     "5127": "/ten-nuclei-glowing-iron-hendrik#followup-visible-flare-of-j0905-in-2016",
     "5128": "/roman-j102138-190409",
-    "5129": "/decam-short-arc-tno-batch-2026"
+    "5129": "/decam-short-arc-tno-batch-2026",
+    "5130": "/musca-two-outburst-stars"
   },
   "verifications": {
     "jws059": [

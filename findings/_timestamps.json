@@ -15938,6 +15938,10 @@
       "at": "2026-12-14T05:09:01Z",
       "sha": "fb4c304"
     },
+    "gaia-dr4-rv-vet-24-short-period-orbits/why-gaia-lists-these-false-orbits": {
+      "at": "2026-12-29T18:04:26Z",
+      "sha": "b6930ae"
+    },
     "gaia-dr4-sb2-heartbeats/earlier-listing-hd-82126": {
       "at": "2026-12-11T19:15:07Z",
       "sha": "be7cd78"
@@ -25456,7 +25460,8 @@
     "5323": "/gj806b-jwst-go4931-miri-thermal-emission",
     "5325": "/tic-125287507-planet-candidate",
     "5326": "/chandra-flare-j174408-292020",
-    "5327": "/2026-bt17-etno-precovery#followup-decam-2022"
+    "5327": "/2026-bt17-etno-precovery#followup-decam-2022",
+    "5328": "/gaia-dr4-rv-vet-24-short-period-orbits#followup-why-gaia-lists-these-false-orbits"
   },
   "verifications": {
     "jws059": [

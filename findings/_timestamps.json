@@ -14114,6 +14114,10 @@
       "at": "2026-12-26T17:02:11Z",
       "sha": "f238ac7"
     },
+    "gaia-dr4-1106573382943852032/dark-companion-holds-at-the-white-dwarf-limit": {
+      "at": "2026-12-29T05:57:57Z",
+      "sha": "d8adf10"
+    },
     "gaia-dr4-1289291943235160448-dark-companion/gaia-refit-cfht-epochs": {
       "at": "2026-12-24T05:13:39Z",
       "sha": "91e87dc"
@@ -24256,7 +24260,8 @@
     "5053": "/wdj054243-spherex-dusty-wd",
     "5054": "/gaia-dr4-cleaning-drops-microlensing-peaks",
     "5055": "/ztf20acymymc-cwnu2348-warm-dust-dipper",
-    "5056": "/wdj222015-daz-debris-disk"
+    "5056": "/wdj222015-daz-debris-disk",
+    "5057": "/gaia-dr4-1106573382943852032#followup-dark-companion-holds-at-the-white-dwarf-limit"
   },
   "verifications": {
     "jws059": [

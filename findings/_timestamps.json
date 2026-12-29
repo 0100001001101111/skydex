@@ -156,6 +156,10 @@
       "at": "2026-12-13T21:43:37Z",
       "sha": "8fb428b"
     },
+    "2026-du71-12yr-precovery": {
+      "at": "2026-12-29T01:44:01Z",
+      "sha": "b503b37"
+    },
     "2026-dy92": {
       "at": "2026-12-25T23:42:18Z",
       "sha": "7a8ecb8"
@@ -23894,7 +23898,9 @@
     "4975": "/orthogon-w5-gaia-dr4-euclid-dark-remnants#followup-the-giant-companion-is-not-shown-to-be-dark",
     "4977": "/white-dwarfs-that-burst-for-hours",
     "4978": "/rx-j0136-3510-radio-brightening",
-    "4979": "/giant-stars-hidden-for-months"
+    "4979": "/giant-stars-hidden-for-months",
+    "4980": "/sky-hunt-itf-links-2026-12",
+    "4981": "/2026-du71-12yr-precovery"
   },
   "verifications": {
     "jws059": [

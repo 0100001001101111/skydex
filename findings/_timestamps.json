@@ -4424,6 +4424,10 @@
       "at": "2026-12-10T21:01:05Z",
       "sha": "d4b48b0"
     },
+    "gaia-dr4-ext-epoch-vetted-hvs-cluster-census-null": {
+      "at": "2026-12-29T16:29:10Z",
+      "sha": "e86f716"
+    },
     "gaia-dr4-extragalactic-halo-bds": {
       "at": "2026-12-16T05:03:53Z",
       "sha": "bbc1ef0"
@@ -7948,6 +7952,10 @@
       "at": "2026-12-26T12:41:26Z",
       "sha": "2c1666a"
     },
+    "outer-halo-22stream-6d-subhalo-kink-null": {
+      "at": "2026-12-29T16:29:35Z",
+      "sha": "af732f8"
+    },
     "outer-solar-system-decam-euclid-survey": {
       "at": "2026-12-24T05:35:59Z",
       "sha": "bc08005"
@@ -9624,6 +9632,10 @@
       "at": "2026-12-12T20:31:24Z",
       "sha": "ce092c1"
     },
+    "roman-p1400-f146-rapid-transient-null": {
+      "at": "2026-12-29T16:28:10Z",
+      "sha": "c77600e"
+    },
     "roman-p1400-f213-obscured-agn-and-lrds": {
       "at": "2026-12-29T16:22:56Z",
       "sha": "e80a411"
@@ -9643,6 +9655,14 @@
     "roman-p1400-xmm-lss-nuclear-flares-clagn": {
       "at": "2026-12-29T16:22:06Z",
       "sha": "3af9a8e"
+    },
+    "roman-p1400-xmmlss-5band-strong-lens-null": {
+      "at": "2026-12-29T16:27:58Z",
+      "sha": "724954d"
+    },
+    "roman-p1400-xmmlss-outer-halo-ufd-limits": {
+      "at": "2026-12-29T16:28:44Z",
+      "sha": "5c23a94"
     },
     "roman-past-grb-host-candidates": {
       "at": "2026-12-13T03:07:44Z",
@@ -15322,6 +15342,10 @@
       "at": "2026-12-15T17:24:01Z",
       "sha": "5ab96c7"
     },
+    "gaia-dr4-allsky-semi-relativistic-hvs-null/raw-epoch-rvs-veto-and-blind-cone": {
+      "at": "2026-12-29T16:28:34Z",
+      "sha": "7ab9762"
+    },
     "gaia-dr4-apogee-nsc-and-cluster-ejecta/galactic-bar-and-cn-age-redteam-audit": {
       "at": "2026-12-15T17:24:01Z",
       "sha": "5ab96c7"
@@ -19193,6 +19217,9 @@
     ],
     "gaia-dr4-accreted-halo-planet-audit/epic211407755-k2-tpf-beb-refutation": [
       "findings/followups/gaia-dr4-accreted-halo-planet-audit/assets/epic211407755-k2-tpf-beb-refutation/figure.webp"
+    ],
+    "gaia-dr4-allsky-semi-relativistic-hvs-null/raw-epoch-rvs-veto-and-blind-cone": [
+      "findings/followups/gaia-dr4-allsky-semi-relativistic-hvs-null/assets/raw-epoch-rvs-veto-and-blind-cone/figure.webp"
     ],
     "gaia-dr4-astrometric-eclipses/hd-18947-oscillations": [
       "findings/followups/gaia-dr4-astrometric-eclipses/assets/hd-18947-oscillations/seismo.webp"
@@ -25265,7 +25292,13 @@
     "5282": "/gaia-dr4-rvs-bit23-hidden-binaries-and-compact-null",
     "5283": "/gaia-dr4-euclid-dr1-massgap-alias-and-vis-triage",
     "5284": "/gaia-dr4-tess-edge-on-self-lensing-null-and-hidden-eclipses",
-    "5285": "/gaia-dr4-parallax-bias-accreted-halo-planet-null"
+    "5285": "/gaia-dr4-parallax-bias-accreted-halo-planet-null",
+    "5286": "/roman-p1400-f146-rapid-transient-null",
+    "5287": "/roman-p1400-xmmlss-5band-strong-lens-null",
+    "5288": "/roman-p1400-xmmlss-outer-halo-ufd-limits",
+    "5289": "/outer-halo-22stream-6d-subhalo-kink-null",
+    "5290": "/gaia-dr4-ext-epoch-vetted-hvs-cluster-census-null",
+    "5291": "/gaia-dr4-allsky-semi-relativistic-hvs-null#followup-raw-epoch-rvs-veto-and-blind-cone"
   },
   "verifications": {
     "jws059": [

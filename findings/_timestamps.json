@@ -2240,6 +2240,10 @@
       "at": "2026-12-26T10:32:02Z",
       "sha": "657e81a"
     },
+    "epic-232275832-host-reassignment": {
+      "at": "2026-12-29T14:10:02Z",
+      "sha": "4c8131f"
+    },
     "epic-247409339-second-planet-candidate": {
       "at": "2026-12-26T10:52:32Z",
       "sha": "8b69dd5"
@@ -24949,7 +24953,8 @@
     "5211": "/dss-quick-v-southern-plate-dates",
     "5212": "/lost-minus-signs-18-star-tables",
     "5213": "/tic-26692196-orange-dwarf-eclipsing-pair",
-    "5214": "/dwarf-nova-hydra-1938-1945"
+    "5214": "/dwarf-nova-hydra-1938-1945",
+    "5215": "/epic-232275832-host-reassignment"
   },
   "verifications": {
     "jws059": [

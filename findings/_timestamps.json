@@ -12780,6 +12780,10 @@
       "at": "2026-12-25T14:01:49Z",
       "sha": "8425959"
     },
+    "wdj222015-daz-debris-disk": {
+      "at": "2026-12-29T05:49:20Z",
+      "sha": "8d4deb2"
+    },
     "wdj2257-5416": {
       "at": "2026-12-22T18:45:46Z",
       "sha": "fef1c46"
@@ -24251,7 +24255,8 @@
     "5052": "/gaia-dr4-3131768140812632192#followup-orbit-holds-at-2-4-suns-hidden-f-stars-not-excluded",
     "5053": "/wdj054243-spherex-dusty-wd",
     "5054": "/gaia-dr4-cleaning-drops-microlensing-peaks",
-    "5055": "/ztf20acymymc-cwnu2348-warm-dust-dipper"
+    "5055": "/ztf20acymymc-cwnu2348-warm-dust-dipper",
+    "5056": "/wdj222015-daz-debris-disk"
   },
   "verifications": {
     "jws059": [

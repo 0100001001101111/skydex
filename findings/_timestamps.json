@@ -15946,6 +15946,10 @@
       "at": "2026-12-18T15:36:18Z",
       "sha": "c14c17d"
     },
+    "orthogon-w6a-gaia-dr4-asb1-dark-remnants/the-top-candidate-may-not-be-a-neutron-star": {
+      "at": "2026-12-29T00:46:52Z",
+      "sha": "d8ca69b"
+    },
     "pantheon-plus-repeat-variance/unite-delensing-variance": {
       "at": "2026-12-25T04:34:13Z",
       "sha": "f6bf32d"
@@ -23800,7 +23804,8 @@
     "4958": "/decam-archive-32-tnos-landi",
     "4960": "/5xmm-j174117-301637-hot-iron-line",
     "4961": "/ztf-white-dwarf-eclipse-survey",
-    "4962": "/sfjc-roman-cosmos-tnos"
+    "4962": "/sfjc-roman-cosmos-tnos",
+    "4963": "/orthogon-w6a-gaia-dr4-asb1-dark-remnants#followup-the-top-candidate-may-not-be-a-neutron-star"
   },
   "verifications": {
     "jws059": [

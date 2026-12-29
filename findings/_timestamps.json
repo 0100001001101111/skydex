@@ -13184,6 +13184,10 @@
       "at": "2026-12-29T05:09:23Z",
       "sha": "a19f845"
     },
+    "x-ray-pulses-485s-95s-hendrik": {
+      "at": "2026-12-29T12:02:39Z",
+      "sha": "b0865a5"
+    },
     "xcoldgass-co21-redshift-audit": {
       "at": "2026-12-26T20:24:24Z",
       "sha": "a117560"
@@ -24671,7 +24675,9 @@
     "5159": "/gct0737",
     "5160": "/gct-neptune-trojans-l4",
     "5161": "/hip-7743-b-candidate#followup-new-speeds-and-gaia-agree-on-the-planet",
-    "5162": "/sixty-stars-pattern-przybylskis-star"
+    "5162": "/sixty-stars-pattern-przybylskis-star",
+    "5163": "/x-ray-pulses-485s-95s-hendrik",
+    "5164": "/contact-binary-timing-cycles-gaia-dr4"
   },
   "verifications": {
     "jws059": [

@@ -6156,6 +6156,14 @@
       "at": "2026-12-23T23:57:29Z",
       "sha": "f444720"
     },
+    "huang-decam-distant-body-candidates": {
+      "at": "2026-12-29T20:58:48Z",
+      "sha": "3aa147f"
+    },
+    "huang-rubin-dp2-distant-body-candidates": {
+      "at": "2026-12-29T20:58:40Z",
+      "sha": "d4264bc"
+    },
     "hubble-tension-distance-growing-cepheid-error": {
       "at": "2026-12-24T16:00:58Z",
       "sha": "0a7a041"
@@ -25674,7 +25682,9 @@
     "5367": "/sn-2018ivc-brightens-again-2020-2024",
     "5368": "/j1512-1843-radio-brightening",
     "5369": "/lp-768-113-b#followup-gaia-orbit-holds-speeds-support-it-at-two-sigma",
-    "5370": "/eleven-nova-like-eruptions-2007-2021"
+    "5370": "/eleven-nova-like-eruptions-2007-2021",
+    "5371": "/huang-decam-distant-body-candidates",
+    "5372": "/huang-rubin-dp2-distant-body-candidates"
   },
   "verifications": {
     "jws059": [

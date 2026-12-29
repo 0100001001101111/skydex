@@ -6224,6 +6224,10 @@
       "at": "2026-12-11T08:55:30Z",
       "sha": "898492c"
     },
+    "j0238-1549-radio-brightening": {
+      "at": "2026-12-29T17:43:33Z",
+      "sha": "c1f0db5"
+    },
     "j0248-6054-outer-arc": {
       "at": "2026-12-27T05:37:42Z",
       "sha": "091a47d"
@@ -6251,6 +6255,10 @@
     "j0437-1341-radio-brightening": {
       "at": "2026-12-29T12:32:59Z",
       "sha": "78e844a"
+    },
+    "j0440-2314-radio-brightening": {
+      "at": "2026-12-29T17:43:33Z",
+      "sha": "c1f0db5"
     },
     "j050740-bright-state-waveform": {
       "at": "2026-12-10T18:42:40Z",
@@ -25419,7 +25427,9 @@
     "5317": "/three-double-period-variables",
     "5318": "/majipoor-toi7602-outer-sub-saturn#followup-archive-harps-speeds-cap-the-mass",
     "5319": "/fashi-dr1-desi-optical-velocity-check",
-    "5320": "/epic-224884865-eclipsing-triple"
+    "5320": "/epic-224884865-eclipsing-triple",
+    "5321": "/2mass-j16293509-2436104",
+    "5322": "/j0238-1549-radio-brightening"
   },
   "verifications": {
     "jws059": [

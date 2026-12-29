@@ -11656,6 +11656,10 @@
       "at": "2026-12-26T01:19:17Z",
       "sha": "360ea1a"
     },
+    "tic-60416549-39d": {
+      "at": "2026-12-29T12:17:04Z",
+      "sha": "0551ef6"
+    },
     "tic-61710094-01": {
       "at": "2026-12-19T16:09:18Z",
       "sha": "562eb1c"
@@ -24767,7 +24771,8 @@
     "5174": "/gaia-dr4-5873531711922525568-dwarf-nova-hendrik",
     "5175": "/gaia-dr4-1476464453328299264#followup-known-tess-eclipsing-binary-prsa-2022",
     "5176": "/gaia-dr4-five-uncataloged-dual-quasars#followup-three-pairs-in-desi-legacy-lens-lists",
-    "5177": "/tess-pc-20-hidden-ebs#followup-two-signatures-absent-in-more-sectors"
+    "5177": "/tess-pc-20-hidden-ebs#followup-two-signatures-absent-in-more-sectors",
+    "5179": "/tic-60416549-39d"
   },
   "verifications": {
     "jws059": [

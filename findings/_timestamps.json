@@ -400,6 +400,10 @@
       "at": "2026-12-27T17:35:10Z",
       "sha": "881c09b"
     },
+    "abell4038-euclid-dr1-13-udgs": {
+      "at": "2026-12-29T10:42:02Z",
+      "sha": "e2dc9f0"
+    },
     "accreted-halo-exoplanet-census-2026": {
       "at": "2026-12-15T14:56:41Z",
       "sha": "266c38e"
@@ -7091,6 +7095,10 @@
     "mnic-v69-eclipses-come-and-go": {
       "at": "2026-12-23T17:28:24Z",
       "sha": "92a1198"
+    },
+    "moon-edge-double-stars-gaia-check": {
+      "at": "2026-12-29T10:41:22Z",
+      "sha": "f7b821b"
     },
     "moon-impact-risk-list": {
       "at": "2026-12-28T07:18:25Z",
@@ -24561,7 +24569,9 @@
     "5131": "/hot-stars-redder-when-brighter-gaia-dr4",
     "5133": "/sfjc-archival-tno-precoveries",
     "5134": "/wd-0121-429-gaia-dr4-tess-magnetic-double-white-dwarf#followup-archive-spectra-show-two-white-dwarfs",
-    "5135": "/four-distant-worlds-roman-1400-orbits"
+    "5135": "/four-distant-worlds-roman-1400-orbits",
+    "5136": "/moon-edge-double-stars-gaia-check",
+    "5137": "/abell4038-euclid-dr1-13-udgs"
   },
   "verifications": {
     "jws059": [

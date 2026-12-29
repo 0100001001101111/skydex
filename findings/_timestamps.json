@@ -18546,6 +18546,10 @@
       "at": "2026-12-11T15:57:12Z",
       "sha": "c485cc6"
     },
+    "toi-5639-b/long-transits-are-a-warning-sign": {
+      "at": "2026-12-29T21:50:46Z",
+      "sha": "81cd041"
+    },
     "tootie-dec2014-c33/decam-trail-remeasurement": {
       "at": "2026-12-16T22:49:20Z",
       "sha": "8e7d3a9"
@@ -25712,7 +25716,8 @@
     "5378": "/kic-5111964-second-planet-candidate",
     "5379": "/lights-of-2018-gaia-ztf-comparison-pictures",
     "5380": "/kic-5111964-second-planet-candidate",
-    "5381": "/roman-five-compact-red-f213-candidates"
+    "5381": "/roman-five-compact-red-f213-candidates",
+    "5382": "/toi-5639-b#followup-long-transits-are-a-warning-sign"
   },
   "verifications": {
     "jws059": [

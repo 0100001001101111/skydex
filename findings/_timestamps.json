@@ -15894,6 +15894,10 @@
       "at": "2026-12-26T20:23:45Z",
       "sha": "3aba829"
     },
+    "gaia-dr4-tess-426-eclipsing-triples/less-secure-stars-timed-in-ztf": {
+      "at": "2026-12-29T16:42:54Z",
+      "sha": "e8e9dd8"
+    },
     "gaia-dr4-tess-426-eclipsing-triples/third-star-eclipses": {
       "at": "2026-12-26T22:09:35Z",
       "sha": "bdf05fd"
@@ -25323,7 +25327,8 @@
     "5294": "/gct-roman-forty-tnos",
     "5295": "/lost-minus-signs-18-star-tables",
     "5296": "/tyc-4192-01243-1#followup-gaia-velocities-favor-534-day-inner-orbit",
-    "5297": "/gaia-compact-star-dimming"
+    "5297": "/gaia-compact-star-dimming",
+    "5298": "/gaia-dr4-tess-426-eclipsing-triples#followup-less-secure-stars-timed-in-ztf"
   },
   "verifications": {
     "jws059": [

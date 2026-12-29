@@ -10432,6 +10432,10 @@
       "at": "2026-12-21T21:20:43Z",
       "sha": "4c95ea1"
     },
+    "shared-light-test-hidden-white-dwarfs-100-parsecs": {
+      "at": "2026-12-29T20:38:33Z",
+      "sha": "5ee9360"
+    },
     "shcg001-rubin-decam-subaru-tno": {
       "at": "2026-12-23T17:12:57Z",
       "sha": "ca250c7"
@@ -25652,7 +25656,8 @@
     "5361": "/palomar-two-plate-vanishing-star-search-001",
     "5362": "/remnant-candidates-radio-color-lofar-meerkat",
     "5363": "/tyche-2026-wallaby-lsdr10-isolated-hi-dark-galaxies#followup-j131011-published-pair",
-    "5364": "/gaia-dr4-extreme-eccentric-orbits#followup-two-orbit-checks-ucac4-hd231134"
+    "5364": "/gaia-dr4-extreme-eccentric-orbits#followup-two-orbit-checks-ucac4-hd231134",
+    "5365": "/shared-light-test-hidden-white-dwarfs-100-parsecs"
   },
   "verifications": {
     "jws059": [

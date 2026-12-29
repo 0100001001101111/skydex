@@ -3476,6 +3476,10 @@
       "at": "2026-12-18T06:25:55Z",
       "sha": "bce8c6c"
     },
+    "gaia-dr4-3127346046786473984": {
+      "at": "2026-12-29T19:25:26Z",
+      "sha": "ef39c52"
+    },
     "gaia-dr4-3128293958949443328": {
       "at": "2026-12-15T02:38:11Z",
       "sha": "5b5b38d"
@@ -3880,6 +3884,10 @@
       "at": "2026-12-12T18:02:25Z",
       "sha": "2c24851"
     },
+    "gaia-dr4-5596846826320220416": {
+      "at": "2026-12-29T19:25:26Z",
+      "sha": "ef39c52"
+    },
     "gaia-dr4-5597869062894792192": {
       "at": "2026-12-13T03:34:40Z",
       "sha": "f87ac2d"
@@ -3971,6 +3979,10 @@
     "gaia-dr4-5869043054451259520": {
       "at": "2026-12-13T03:34:40Z",
       "sha": "f87ac2d"
+    },
+    "gaia-dr4-5871366945353751040": {
+      "at": "2026-12-29T19:25:26Z",
+      "sha": "ef39c52"
     },
     "gaia-dr4-5873531711922525568-dwarf-nova-hendrik": {
       "at": "2026-12-12T20:22:20Z",
@@ -6735,6 +6747,10 @@
     "kbonus-hz-earth-like": {
       "at": "2026-12-11T21:41:55Z",
       "sha": "5617940"
+    },
+    "kbonus-v3-transit-catalogue": {
+      "at": "2026-12-29T19:24:15Z",
+      "sha": "ac1d5c8"
     },
     "kbonus-validated-planets": {
       "at": "2026-12-11T12:04:30Z",
@@ -11404,6 +11420,10 @@
       "at": "2026-12-11T03:34:51Z",
       "sha": "84efbf7"
     },
+    "tic-202837138": {
+      "at": "2026-12-29T19:25:26Z",
+      "sha": "ef39c52"
+    },
     "tic-203332157-mid-ir-excess": {
       "at": "2026-12-13T21:45:38Z",
       "sha": "86b8da3"
@@ -11467,6 +11487,10 @@
     "tic-229071119-eclipsing-binary": {
       "at": "2026-12-26T06:11:05Z",
       "sha": "e580974"
+    },
+    "tic-229344358": {
+      "at": "2026-12-29T19:25:26Z",
+      "sha": "ef39c52"
     },
     "tic-229715396-01": {
       "at": "2026-12-19T01:27:30Z",
@@ -13623,6 +13647,10 @@
     "wisea-j093730-obscured-agn-candidate": {
       "at": "2026-12-13T03:34:15Z",
       "sha": "e1d9dff"
+    },
+    "wisea-j191326-750436-and-34-changed-xray-sources": {
+      "at": "2026-12-29T19:24:35Z",
+      "sha": "028dcaa"
     },
     "wiseu-j081601-194048-cold-brown-dwarf-candidate": {
       "at": "2026-12-27T06:22:14Z",
@@ -25531,7 +25559,10 @@
     "5339": "/gaia-dr4-no-long-orbit-excess",
     "5340": "/hd-17230-b#followup-a-known-red-dwarf-causes-the-signal",
     "5341": "/hd-80960-14d",
-    "5342": "/roman-pid1400-tidal-impostors-and-lsb-udgs"
+    "5342": "/roman-pid1400-tidal-impostors-and-lsb-udgs",
+    "5343": "/wisea-j191326-750436-and-34-changed-xray-sources",
+    "5344": "/gaia-dr4-3127346046786473984",
+    "5345": "/kbonus-v3-transit-catalogue"
   },
   "verifications": {
     "jws059": [

@@ -9832,6 +9832,10 @@
       "at": "2026-12-26T04:19:46Z",
       "sha": "8aad6da"
     },
+    "rrc-second-beat-smaller-colour-lead": {
+      "at": "2026-12-29T15:10:29Z",
+      "sha": "61794d3"
+    },
     "rrd-mode-partitioning-petersen-law": {
       "at": "2026-12-29T11:27:24Z",
       "sha": "eec77a1"
@@ -25064,7 +25068,8 @@
     "5240": "/2mass-j18083208-1725549",
     "5241": "/gaia-dr4-1985364889036975488",
     "5242": "/red-dwarf-j1112p0908",
-    "5243": "/j1740-1747-hot-star-double-period"
+    "5243": "/j1740-1747-hot-star-double-period",
+    "5244": "/rrc-second-beat-smaller-colour-lead"
   },
   "verifications": {
     "jws059": [

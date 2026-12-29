@@ -2796,6 +2796,10 @@
       "at": "2026-12-14T21:53:55Z",
       "sha": "227cb25"
     },
+    "four-distant-worlds-roman-1400-orbits": {
+      "at": "2026-12-29T04:54:58Z",
+      "sha": "e1c0e47"
+    },
     "four-live-rubin-tnos-and-second-opp-locks-2026": {
       "at": "2026-12-20T12:02:12Z",
       "sha": "f9d794d"
@@ -12868,6 +12872,10 @@
       "at": "2026-12-11T16:03:19Z",
       "sha": "cf9434e"
     },
+    "wisea-j061654-infrared-flare-march-2015": {
+      "at": "2026-12-29T04:56:01Z",
+      "sha": "fdb52c3"
+    },
     "wisea-j063409-class1-outburst": {
       "at": "2026-12-11T03:51:41Z",
       "sha": "60ca69f"
@@ -14077,6 +14085,10 @@
     "gaia-dr4-1768914166695591296/technosignature-claims-scorecard": {
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
+    },
+    "gaia-dr4-1819170609817506304/dark-companion-holds-white-dwarf-is-enough": {
+      "at": "2026-12-29T04:54:52Z",
+      "sha": "da5529f"
     },
     "gaia-dr4-1826385849976147840/independent-orbit-and-light-test": {
       "at": "2026-12-15T05:37:00Z",
@@ -24154,7 +24166,10 @@
     "5031": "/wdj074523-dz-collapsing-disk",
     "5032": "/rubin-repeated-flashes-cosmos",
     "5033": "/wdj133914-db-dusty-wd-spherex",
-    "5034": "/southern-soot-star-suspects"
+    "5034": "/southern-soot-star-suspects",
+    "5035": "/four-distant-worlds-roman-1400-orbits",
+    "5036": "/gaia-dr4-1819170609817506304#followup-dark-companion-holds-white-dwarf-is-enough",
+    "5037": "/wisea-j061654-infrared-flare-march-2015"
   },
   "verifications": {
     "jws059": [

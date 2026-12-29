@@ -15758,6 +15758,10 @@
       "at": "2026-12-15T07:10:27Z",
       "sha": "4f6aad3"
     },
+    "gaia-dr4-extreme-eccentric-orbits/two-orbit-checks-ucac4-hd231134": {
+      "at": "2026-12-29T20:36:52Z",
+      "sha": "14b2d26"
+    },
     "gaia-dr4-fifteen-exoplanet-astrometric-orbits/rv-imaging-and-fov-redteam-audit": {
       "at": "2026-12-15T17:24:01Z",
       "sha": "5ab96c7"
@@ -25647,7 +25651,8 @@
     "5360": "/ten-stars-in-desi-quasar-list",
     "5361": "/palomar-two-plate-vanishing-star-search-001",
     "5362": "/remnant-candidates-radio-color-lofar-meerkat",
-    "5363": "/tyche-2026-wallaby-lsdr10-isolated-hi-dark-galaxies#followup-j131011-published-pair"
+    "5363": "/tyche-2026-wallaby-lsdr10-isolated-hi-dark-galaxies#followup-j131011-published-pair",
+    "5364": "/gaia-dr4-extreme-eccentric-orbits#followup-two-orbit-checks-ucac4-hd231134"
   },
   "verifications": {
     "jws059": [

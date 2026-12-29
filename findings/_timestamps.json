@@ -3712,6 +3712,10 @@
       "at": "2026-12-28T14:14:31Z",
       "sha": "b652457"
     },
+    "gaia-dr4-5333595086614834560": {
+      "at": "2026-12-29T10:09:40Z",
+      "sha": "9f3003d"
+    },
     "gaia-dr4-5343665685410154112-dark-companion": {
       "at": "2026-12-25T02:14:24Z",
       "sha": "8188ae8"
@@ -24516,7 +24520,8 @@
     "5119": "/nova-phoenicis-1939",
     "5122": "/desi-dr1-laser-line-search#followup-repeated-exposures-1-31-million-stars",
     "5123": "/microlens-mass-gaia17ddp-hendrik",
-    "5124": "/j0258-6504-galaxy-core-2017"
+    "5124": "/j0258-6504-galaxy-core-2017",
+    "5125": "/gaia-dr4-5333595086614834560"
   },
   "verifications": {
     "jws059": [

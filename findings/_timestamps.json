@@ -13032,6 +13032,10 @@
       "at": "2026-12-23T12:34:23Z",
       "sha": "25913ee"
     },
+    "venus-companions-checked-2001-ck32-capture-2034": {
+      "at": "2026-12-29T18:47:46Z",
+      "sha": "36cd548"
+    },
     "venus-jcmt-2022-2025-phosphine-null-fourier-audit": {
       "at": "2026-12-24T13:13:02Z",
       "sha": "e4409c5"
@@ -25476,7 +25480,8 @@
     "5328": "/gaia-dr4-rv-vet-24-short-period-orbits#followup-why-gaia-lists-these-false-orbits",
     "5329": "/gaia-dr4-5931796001411431808-stripped-giant-dark-companion#followup-tess-at-predicted-conjunctions",
     "5330": "/gaia-4288183244850920192-white-dwarf-lensing-2024#followup-cyan-on-the-decline",
-    "5331": "/hip-39330-gaia-dr4-epoch-null#followup-speed-signal-follows-stellar-activity"
+    "5331": "/hip-39330-gaia-dr4-epoch-null#followup-speed-signal-follows-stellar-activity",
+    "5332": "/venus-companions-checked-2001-ck32-capture-2034"
   },
   "verifications": {
     "jws059": [

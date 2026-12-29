@@ -7376,6 +7376,10 @@
       "at": "2026-12-19T15:32:06Z",
       "sha": "a84d461"
     },
+    "nova-phoenicis-1939": {
+      "at": "2026-12-29T09:59:25Z",
+      "sha": "bdf151a"
+    },
     "novae-a-year-milky-way-andromeda": {
       "at": "2026-12-27T07:04:58Z",
       "sha": "015c761"
@@ -9587,6 +9591,10 @@
     "roman-xmm-lss-598-supernova-candidates": {
       "at": "2026-12-25T08:51:16Z",
       "sha": "d1fbae5"
+    },
+    "roman-xmm-lss-nine-distant": {
+      "at": "2026-12-29T09:59:30Z",
+      "sha": "a7b9b61"
     },
     "roman-xray-optically-dark-and-dual-agn": {
       "at": "2026-12-18T14:49:44Z",
@@ -13068,6 +13076,10 @@
       "at": "2026-12-11T19:02:27Z",
       "sha": "48f9fe1"
     },
+    "wr-106-fades-1941-1948": {
+      "at": "2026-12-29T09:58:32Z",
+      "sha": "aface75"
+    },
     "wt-490-a-photocentre-orbit": {
       "at": "2026-12-12T20:44:37Z",
       "sha": "e5a2659"
@@ -16005,6 +16017,10 @@
     "j230641-244055-white-dwarf-clock/forecast-for-14-november-2026": {
       "at": "2026-12-27T03:35:03Z",
       "sha": "6780ebf"
+    },
+    "j2309-0004-heavy-companion/swing-holds-soar-speeds-have-a-star-only-error": {
+      "at": "2026-12-29T09:57:42Z",
+      "sha": "48e2d69"
     },
     "jmrd-jovian-moons-2001-2026/jmrd241-jcc8sep": {
       "at": "2026-12-25T21:22:03Z",
@@ -24485,7 +24501,11 @@
     "5112": "/does-dust-around-white-dwarfs-fade",
     "5113": "/four-distant-worlds-roman-1400-orbits",
     "5114": "/helium-stars-outside-wolf-rayet-catalog",
-    "5115": "/desi-dr1-asteroids-in-fibres"
+    "5115": "/desi-dr1-asteroids-in-fibres",
+    "5116": "/wr-106-fades-1941-1948",
+    "5117": "/j2309-0004-heavy-companion#followup-swing-holds-soar-speeds-have-a-star-only-error",
+    "5118": "/roman-xmm-lss-nine-distant",
+    "5119": "/nova-phoenicis-1939"
   },
   "verifications": {
     "jws059": [

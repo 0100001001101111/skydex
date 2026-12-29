@@ -14178,6 +14178,10 @@
       "at": "2026-12-15T05:18:47Z",
       "sha": "2e12a82"
     },
+    "bd-12-3458-b/a-faint-neighbour-can-cause-the-signal": {
+      "at": "2026-12-29T20:17:58Z",
+      "sha": "f8d28fa"
+    },
     "bd-29-2346-brown-dwarf-mass/periastron-seen-in-2016": {
       "at": "2026-12-26T04:16:06Z",
       "sha": "f548e2f"
@@ -25615,7 +25619,8 @@
     "5355": "/four-distant-worlds-roman-1400-orbits#followup-d031-billion-years",
     "5356": "/goodss-jades429142-red-transient-candidate",
     "5357": "/abell2744-uncover14709-dropout-supernova",
-    "5358": "/lights-of-2018-gaia-ztf-comparison-pictures"
+    "5358": "/lights-of-2018-gaia-ztf-comparison-pictures",
+    "5359": "/bd-12-3458-b#followup-a-faint-neighbour-can-cause-the-signal"
   },
   "verifications": {
     "jws059": [

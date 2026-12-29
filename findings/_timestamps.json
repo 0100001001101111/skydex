@@ -6932,6 +6932,10 @@
       "at": "2026-12-19T15:34:25Z",
       "sha": "65a44c7"
     },
+    "lsdr9-northern-etg-tidal-shells-pgc058202-pgc028509": {
+      "at": "2026-12-29T13:17:13Z",
+      "sha": "0169a4e"
+    },
     "lspm-j0340-1734-brown-dwarf-candidate-hyades": {
       "at": "2026-12-11T21:12:46Z",
       "sha": "f9049a1"
@@ -24870,7 +24874,8 @@
     "5198": "/roman-1400-nine-faint-distant-worlds",
     "5199": "/lv-j0055-2310-characterization-scheve",
     "5200": "/hd-119638-b#followup-thirteen-years-fits-better-than-thirty-two",
-    "5201": "/gaia-dr4-long-orbits-hipparcos-test"
+    "5201": "/gaia-dr4-long-orbits-hipparcos-test",
+    "5202": "/lsdr9-northern-etg-tidal-shells-pgc058202-pgc028509"
   },
   "verifications": {
     "jws059": [

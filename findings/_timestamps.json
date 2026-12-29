@@ -5544,6 +5544,10 @@
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
     },
+    "gj806b-jwst-go4931-miri-thermal-emission": {
+      "at": "2026-12-29T17:47:05Z",
+      "sha": "fcc2695"
+    },
     "gliese-12-02": {
       "at": "2026-12-13T08:23:16Z",
       "sha": "de8fac0"
@@ -25429,7 +25433,8 @@
     "5319": "/fashi-dr1-desi-optical-velocity-check",
     "5320": "/epic-224884865-eclipsing-triple",
     "5321": "/2mass-j16293509-2436104",
-    "5322": "/j0238-1549-radio-brightening"
+    "5322": "/j0238-1549-radio-brightening",
+    "5323": "/gj806b-jwst-go4931-miri-thermal-emission"
   },
   "verifications": {
     "jws059": [

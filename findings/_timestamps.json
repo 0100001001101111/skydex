@@ -16430,6 +16430,10 @@
       "at": "2026-12-28T19:52:06Z",
       "sha": "d00d516"
     },
+    "hd-17230-b/a-known-red-dwarf-causes-the-signal": {
+      "at": "2026-12-29T19:17:48Z",
+      "sha": "0a968aa"
+    },
     "hd-177732/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -25520,7 +25524,8 @@
     "5336": "/ngc-7689-1975",
     "5337": "/aim-of-28-radio-messages-to-stars-1974-2017",
     "5338": "/tic-138438781-eclipsing-binary",
-    "5339": "/gaia-dr4-no-long-orbit-excess"
+    "5339": "/gaia-dr4-no-long-orbit-excess",
+    "5340": "/hd-17230-b#followup-a-known-red-dwarf-causes-the-signal"
   },
   "verifications": {
     "jws059": [

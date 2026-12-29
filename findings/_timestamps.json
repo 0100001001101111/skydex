@@ -14734,6 +14734,10 @@
       "at": "2026-12-29T05:57:57Z",
       "sha": "d8adf10"
     },
+    "gaia-dr4-1157310724961055104/tess-favors-a-25-day-eclipse-period": {
+      "at": "2026-12-29T16:56:46Z",
+      "sha": "49516b4"
+    },
     "gaia-dr4-1289291943235160448-dark-companion/gaia-refit-cfht-epochs": {
       "at": "2026-12-24T05:13:39Z",
       "sha": "91e87dc"
@@ -19123,6 +19127,9 @@
     ],
     "gaia-dr3-long-period-orbit-eclipses/priori-tess-three-systems": [
       "findings/followups/gaia-dr3-long-period-orbit-eclipses/assets/priori-tess-three-systems/TIC-285767040-source.png"
+    ],
+    "gaia-dr4-1157310724961055104/tess-favors-a-25-day-eclipse-period": [
+      "findings/followups/gaia-dr4-1157310724961055104/assets/tess-favors-a-25-day-eclipse-period/figure.webp"
     ],
     "gaia-dr4-1289291943235160448-dark-companion/gaia-refit-cfht-epochs": [
       "findings/followups/gaia-dr4-1289291943235160448-dark-companion/assets/gaia-refit-cfht-epochs/orbit-mass-velocity.webp"
@@ -25334,7 +25341,8 @@
     "5297": "/gaia-compact-star-dimming",
     "5298": "/gaia-dr4-tess-426-eclipsing-triples#followup-less-secure-stars-timed-in-ztf",
     "5299": "/gct-roman-eight-distant",
-    "5300": "/roman-1049-wfi17-moving-source"
+    "5300": "/roman-1049-wfi17-moving-source",
+    "5301": "/gaia-dr4-1157310724961055104#followup-tess-favors-a-25-day-eclipse-period"
   },
   "verifications": {
     "jws059": [

@@ -15742,6 +15742,10 @@
       "at": "2026-12-27T09:00:33Z",
       "sha": "27d83cc"
     },
+    "gaia-periodic-fields/three-red-cycle-checks": {
+      "at": "2026-12-29T12:41:29Z",
+      "sha": "dff3678"
+    },
     "gaia-periodic-fields/wdj0008-2541-not-a-blap": {
       "at": "2026-12-27T13:59:54Z",
       "sha": "8dff860"
@@ -24792,7 +24796,8 @@
     "5180": "/hd-200143-b#followup-spots-weaken-the-orbit-in-the-speeds",
     "5181": "/swift-j0623-1939-1941",
     "5182": "/j0437-1341-radio-brightening",
-    "5183": "/asteroid-pairs-paths-meet-in-the-past"
+    "5183": "/asteroid-pairs-paths-meet-in-the-past",
+    "5184": "/gaia-periodic-fields#followup-three-red-cycle-checks"
   },
   "verifications": {
     "jws059": [

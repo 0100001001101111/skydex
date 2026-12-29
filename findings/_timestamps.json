@@ -9700,6 +9700,10 @@
       "at": "2026-12-18T12:54:13Z",
       "sha": "222d195"
     },
+    "sfjc-roman-cosmos-tnos": {
+      "at": "2026-12-29T00:44:50Z",
+      "sha": "8d84cc3"
+    },
     "sfjc-roman-xmm-lss-tnos": {
       "at": "2026-12-28T22:06:50Z",
       "sha": "061bb8f"
@@ -12939,6 +12943,10 @@
     "ztf-vul-j202404-dwarf-nova-candidate": {
       "at": "2026-12-11T15:54:38Z",
       "sha": "528d085"
+    },
+    "ztf-white-dwarf-eclipse-survey": {
+      "at": "2026-12-29T00:44:09Z",
+      "sha": "f74ab9c"
     },
     "ztf18accdoui-unreported-nuclear-qso-flare": {
       "at": "2026-12-28T08:01:26Z",
@@ -23790,7 +23798,9 @@
     "4956": "/sfjc-roman-xmm-lss-tnos",
     "4957": "/2mass-j191739-nova-candidate-of-1999",
     "4958": "/decam-archive-32-tnos-landi",
-    "4960": "/5xmm-j174117-301637-hot-iron-line"
+    "4960": "/5xmm-j174117-301637-hot-iron-line",
+    "4961": "/ztf-white-dwarf-eclipse-survey",
+    "4962": "/sfjc-roman-cosmos-tnos"
   },
   "verifications": {
     "jws059": [

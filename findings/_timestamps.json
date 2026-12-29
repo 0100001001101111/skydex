@@ -3756,6 +3756,10 @@
       "at": "2026-12-29T11:30:12Z",
       "sha": "bec6109"
     },
+    "gaia-dr4-4595533166121030528-eccentric-dark-companion": {
+      "at": "2026-12-29T22:39:25Z",
+      "sha": "1cc5508"
+    },
     "gaia-dr4-4637526573201659264-uv-eclipse": {
       "at": "2026-12-27T05:30:07Z",
       "sha": "a59be71"
@@ -25767,7 +25771,8 @@
     "5393": "/jmrd-jovian-moons-2001-2026#followup-jmrd227-j1wc1",
     "5394": "/j230641-244055-white-dwarf-clock",
     "5395": "/eclipsing-pairs-tess-ztf-gaia-2026-12",
-    "5396": "/tic-140309502-two-clock-dynamical-triple"
+    "5396": "/tic-140309502-two-clock-dynamical-triple",
+    "5397": "/gaia-dr4-4595533166121030528-eccentric-dark-companion"
   },
   "verifications": {
     "jws059": [

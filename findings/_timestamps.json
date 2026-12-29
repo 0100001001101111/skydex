@@ -292,6 +292,10 @@
       "at": "2026-12-12T06:03:07Z",
       "sha": "e0f7442"
     },
+    "2mass-j191739-nova-candidate-of-1999": {
+      "at": "2026-12-29T00:32:06Z",
+      "sha": "ec9e257"
+    },
     "2mass-j20421922-4213277": {
       "at": "2026-12-28T14:29:13Z",
       "sha": "54074cc"
@@ -23776,7 +23780,8 @@
     "4953": "/epic-220291685-planet-candidate",
     "4954": "/gaia-152503091702757632-rv-model#followup-a-close-pair-spoils-the-gaia-data",
     "4955": "/gaia-3427396997566485504-rv-model#followup-the-star-does-not-wobble-as-the-orbit-needs",
-    "4956": "/sfjc-roman-xmm-lss-tnos"
+    "4956": "/sfjc-roman-xmm-lss-tnos",
+    "4957": "/2mass-j191739-nova-candidate-of-1999"
   },
   "verifications": {
     "jws059": [

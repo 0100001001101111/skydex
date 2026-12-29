@@ -18342,6 +18342,10 @@
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
     },
+    "tyc-4192-01243-1/gaia-velocities-favor-534-day-inner-orbit": {
+      "at": "2026-12-29T16:34:41Z",
+      "sha": "6ed9c2b"
+    },
     "tyc-5538-1204-1/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
@@ -20285,6 +20289,9 @@
     ],
     "tyc-3778-1167-1/gaia-dr4-dynamics-2021-window": [
       "findings/followups/tyc-3778-1167-1/assets/gaia-dr4-dynamics-2021-window/figure.webp"
+    ],
+    "tyc-4192-01243-1/gaia-velocities-favor-534-day-inner-orbit": [
+      "findings/followups/tyc-4192-01243-1/assets/gaia-velocities-favor-534-day-inner-orbit/figure.webp"
     ],
     "tyc-5808-328-1-gaia-dr4-865nm-transient/detector-scatter-and-population-controls": [
       "findings/followups/tyc-5808-328-1-gaia-dr4-865nm-transient/assets/detector-scatter-and-population-controls/scatter.webp"
@@ -25309,7 +25316,9 @@
     "5291": "/gaia-dr4-allsky-semi-relativistic-hvs-null#followup-raw-epoch-rvs-veto-and-blind-cone",
     "5292": "/tic-138438781-eclipsing-binary",
     "5293": "/hd-23484-tess-s105-monotransit#followup-archive-speeds-cap-the-planet-near-saturn-mass",
-    "5294": "/gct-roman-forty-tnos"
+    "5294": "/gct-roman-forty-tnos",
+    "5295": "/lost-minus-signs-18-star-tables",
+    "5296": "/tyc-4192-01243-1#followup-gaia-velocities-favor-534-day-inner-orbit"
   },
   "verifications": {
     "jws059": [

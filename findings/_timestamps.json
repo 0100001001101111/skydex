@@ -5352,6 +5352,10 @@
       "at": "2026-12-29T02:35:37Z",
       "sha": "329adbb"
     },
+    "gct-roman-eight-distant": {
+      "at": "2026-12-29T14:37:47Z",
+      "sha": "bc7fdf6"
+    },
     "gct0010": {
       "at": "2026-12-11T03:54:48Z",
       "sha": "2cf86b1"
@@ -12943,6 +12947,10 @@
     "wasp-80b-wasp-17b-hats-6b-period-change-claims": {
       "at": "2026-12-24T07:58:44Z",
       "sha": "cff2075"
+    },
+    "wasp103b-jwst-go5022-reproducible-benchmark": {
+      "at": "2026-12-29T14:35:53Z",
+      "sha": "52595f3"
     },
     "wd-0121-429-gaia-dr4-tess-magnetic-double-white-dwarf": {
       "at": "2026-12-19T20:02:45Z",
@@ -24992,7 +25000,9 @@
     "5218": "/gaia-four-block-periods",
     "5219": "/sz-lyncis-companion-gaia-dr4-mass",
     "5220": "/validated-planets-batch-002-part-1",
-    "5221": "/przybylski-pattern-stars-that-flicker"
+    "5221": "/przybylski-pattern-stars-that-flicker",
+    "5224": "/wasp103b-jwst-go5022-reproducible-benchmark",
+    "5226": "/gct-roman-eight-distant"
   },
   "verifications": {
     "jws059": [

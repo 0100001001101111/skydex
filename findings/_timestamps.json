@@ -18786,6 +18786,10 @@
       "at": "2026-12-29T07:31:08Z",
       "sha": "ca3f932"
     },
+    "validated-planets-batch-001/all-130-dips-hold-three-planets-need-a-second-look": {
+      "at": "2026-12-29T21:20:58Z",
+      "sha": "12b7f57"
+    },
     "vanished-giant-2022-hendrik/still-there-and-equally-faint-from-red-to-infrared": {
       "at": "2026-12-27T17:49:29Z",
       "sha": "7f01891"
@@ -25689,7 +25693,8 @@
     "5370": "/eleven-nova-like-eruptions-2007-2021",
     "5371": "/huang-decam-distant-body-candidates",
     "5372": "/huang-rubin-dp2-distant-body-candidates",
-    "5373": "/spherex-j172654-341118-nova-candidate"
+    "5373": "/spherex-j172654-341118-nova-candidate",
+    "5375": "/validated-planets-batch-001#followup-all-130-dips-hold-three-planets-need-a-second-look"
   },
   "verifications": {
     "jws059": [

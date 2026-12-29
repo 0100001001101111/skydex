@@ -5196,6 +5196,10 @@
       "at": "2026-12-26T05:42:23Z",
       "sha": "e4c9893"
     },
+    "gamma-ray-outburst-j1444-infrared-counterpart-2026-hendrik": {
+      "at": "2026-12-29T05:28:26Z",
+      "sha": "0ccfb1e"
+    },
     "gas-without-stars-fast-list-60-dwarf-galaxies": {
       "at": "2026-12-28T00:08:20Z",
       "sha": "964a649"
@@ -6960,6 +6964,18 @@
       "at": "2026-12-24T23:52:19Z",
       "sha": "b1bbbb8"
     },
+    "millisecond-pulsar-329-hz-sax-j1747-hendrik": {
+      "at": "2026-12-29T05:27:44Z",
+      "sha": "a2a01ac"
+    },
+    "millisecond-pulsar-432-hz-sax-j1753-hendrik": {
+      "at": "2026-12-29T05:26:57Z",
+      "sha": "5d4c364"
+    },
+    "millisecond-pulsar-maxi-j1807-648-hz-hendrik": {
+      "at": "2026-12-29T05:28:33Z",
+      "sha": "3aa9886"
+    },
     "minute-flares-rate-by-galactic-latitude-rubin-dp2": {
       "at": "2026-12-24T05:55:37Z",
       "sha": "b4ada8e"
@@ -7144,6 +7160,10 @@
       "at": "2026-12-25T07:31:21Z",
       "sha": "2b76e7e"
     },
+    "ngc-1916-core-variable-candidates": {
+      "at": "2026-12-29T05:25:45Z",
+      "sha": "747740f"
+    },
     "ngc-253-hsc-73317313-fade": {
       "at": "2026-12-25T00:27:12Z",
       "sha": "0d68678"
@@ -7263,6 +7283,10 @@
     "no-coming-star-merger-in-376395-pairs": {
       "at": "2026-12-27T21:33:01Z",
       "sha": "2b5188a"
+    },
+    "no-missed-type-ia-supernova-milky-way": {
+      "at": "2026-12-29T05:29:17Z",
+      "sha": "d2aaa01"
     },
     "no-numbered-asteroid-missing-since-2000": {
       "at": "2026-12-27T21:22:17Z",
@@ -12796,6 +12820,10 @@
       "at": "2026-12-11T20:44:15Z",
       "sha": "05c7129"
     },
+    "white-dwarf-clocks-no-drift": {
+      "at": "2026-12-29T05:24:51Z",
+      "sha": "4c25005"
+    },
     "white-dwarf-companions-fast-stars": {
       "at": "2026-12-24T11:03:27Z",
       "sha": "cd3c3bc"
@@ -14241,6 +14269,10 @@
     "gaia-dr4-3128293958949443328/two-dwarfs-can-still-hide": {
       "at": "2026-12-29T01:46:02Z",
       "sha": "70d0650"
+    },
+    "gaia-dr4-3131768140812632192/orbit-holds-at-2-4-suns-hidden-f-stars-not-excluded": {
+      "at": "2026-12-29T05:29:36Z",
+      "sha": "f6a6591"
     },
     "gaia-dr4-3138415654972991488/normal-pair-ruled-out": {
       "at": "2026-12-28T20:31:08Z",
@@ -24200,7 +24232,16 @@
     "5041": "/new-x-ray-source-globular-cluster-m84-hendrik",
     "5042": "/thirteen-galaxy-nuclei-hidden-by-gas-x-ray-hendrik",
     "5043": "/quick-v-plate-timestamp-corrections",
-    "5044": "/star-engines-gaia-recount"
+    "5044": "/star-engines-gaia-recount",
+    "5045": "/white-dwarf-clocks-no-drift",
+    "5046": "/ngc-1916-core-variable-candidates",
+    "5047": "/millisecond-pulsar-432-hz-sax-j1753-hendrik",
+    "5048": "/millisecond-pulsar-329-hz-sax-j1747-hendrik",
+    "5049": "/millisecond-pulsar-maxi-j1807-648-hz-hendrik",
+    "5050": "/gamma-ray-outburst-j1444-infrared-counterpart-2026-hendrik",
+    "5051": "/no-missed-type-ia-supernova-milky-way",
+    "5052": "/gaia-dr4-3131768140812632192#followup-orbit-holds-at-2-4-suns-hidden-f-stars-not-excluded",
+    "5053": "/wdj054243-spherex-dusty-wd"
   },
   "verifications": {
     "jws059": [

@@ -3848,6 +3848,10 @@
       "at": "2026-12-11T03:54:28Z",
       "sha": "224741b"
     },
+    "gaia-dr4-627356222135703424-ns-candidate": {
+      "at": "2026-12-29T04:34:05Z",
+      "sha": "f74cc89"
+    },
     "gaia-dr4-6308812594204740352": {
       "at": "2026-12-10T07:40:08Z",
       "sha": "35ac767"
@@ -24129,7 +24133,8 @@
     "5026": "/nine-sector-37-minute-star",
     "5027": "/wdj054243-spherex-dusty-wd",
     "5028": "/hip-116374-b",
-    "5029": "/l-64-33#followup-the-speeds-now-agree-with-a-brown-dwarf"
+    "5029": "/l-64-33#followup-the-speeds-now-agree-with-a-brown-dwarf",
+    "5030": "/gaia-dr4-627356222135703424-ns-candidate"
   },
   "verifications": {
     "jws059": [

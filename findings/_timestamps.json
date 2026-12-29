@@ -6404,6 +6404,10 @@
       "at": "2026-12-28T05:05:42Z",
       "sha": "6a1dc32"
     },
+    "j1512-1843-radio-brightening": {
+      "at": "2026-12-29T20:45:49Z",
+      "sha": "8bd4da8"
+    },
     "j1553-0130-desi-candidate-quasar-triplet": {
       "at": "2026-12-28T03:04:52Z",
       "sha": "45b5a70"
@@ -25663,7 +25667,8 @@
     "5364": "/gaia-dr4-extreme-eccentric-orbits#followup-two-orbit-checks-ucac4-hd231134",
     "5365": "/shared-light-test-hidden-white-dwarfs-100-parsecs",
     "5366": "/2mass-j2035-4940-7d",
-    "5367": "/sn-2018ivc-brightens-again-2020-2024"
+    "5367": "/sn-2018ivc-brightens-again-2020-2024",
+    "5368": "/j1512-1843-radio-brightening"
   },
   "verifications": {
     "jws059": [

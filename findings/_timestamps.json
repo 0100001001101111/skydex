@@ -15418,6 +15418,10 @@
       "at": "2026-12-12T06:35:58Z",
       "sha": "f1020ce"
     },
+    "halo-dark-companions-five-gaia-dr4/masses-hold-a-speed-now-cannot-pick-the-orbit": {
+      "at": "2026-12-29T02:53:40Z",
+      "sha": "f962c2b"
+    },
     "hd-107693-zeta-aurigae-giant-eclipse/tess-edges": {
       "at": "2026-12-22T05:28:59Z",
       "sha": "f56a9a8"
@@ -23980,7 +23984,9 @@
     "4995": "/gct-archive-407-tnos",
     "4996": "/infrared-eruption-candidates-2014-2023",
     "4997": "/j0916-3858-radio-brightening",
-    "4998": "/rx-j0136-3510-radio-brightening"
+    "4998": "/rx-j0136-3510-radio-brightening",
+    "4999": "/sfjc-roman-xmm-lss-tnos",
+    "5000": "/halo-dark-companions-five-gaia-dr4#followup-masses-hold-a-speed-now-cannot-pick-the-orbit"
   },
   "verifications": {
     "jws059": [

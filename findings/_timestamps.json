@@ -4,6 +4,10 @@
       "at": "2026-12-27T12:42:15Z",
       "sha": "08db5d8"
     },
+    "145480-2005-tb190-moon-candidate": {
+      "at": "2026-12-29T22:05:42Z",
+      "sha": "4ce69f6"
+    },
     "1h-1249-637-gaia-dr4-astrometric-orbit": {
       "at": "2026-12-13T21:46:05Z",
       "sha": "4e40e8c"
@@ -25739,7 +25743,8 @@
     "5385": "/roman-pid1400-xmmlss-four-deep-lenses",
     "5386": "/d31-subaru-2008",
     "5387": "/sn-2018ivc-brightens-again-2020-2024",
-    "5388": "/roman-pid1400-eridanus-j021448-234931"
+    "5388": "/roman-pid1400-eridanus-j021448-234931",
+    "5389": "/145480-2005-tb190-moon-candidate"
   },
   "verifications": {
     "jws059": [

@@ -3520,6 +3520,10 @@
       "at": "2026-12-11T19:04:22Z",
       "sha": "f3b195e"
     },
+    "gaia-dr4-4302673571170467584": {
+      "at": "2026-12-29T06:35:39Z",
+      "sha": "030b43d"
+    },
     "gaia-dr4-4310876271511486208-eclipsing-1291d": {
       "at": "2026-12-26T11:29:15Z",
       "sha": "0a01d63"
@@ -24318,8 +24322,10 @@
     "5063": "/gct-archive-407-tnos#followup-decam-gct0265-gct0275",
     "5064": "/ashvin-cluster",
     "5065": "/first-j0849-4755-faded-radio-source",
+    "5066": "/alternating-minute-cycles",
     "5067": "/no-missed-type-ia-supernova-milky-way",
-    "5068": "/dso0305-flat-kuiper-belt-tno-2014-2015"
+    "5068": "/dso0305-flat-kuiper-belt-tno-2014-2015",
+    "5069": "/gaia-dr4-4302673571170467584"
   },
   "verifications": {
     "jws059": [

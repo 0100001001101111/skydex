@@ -6392,6 +6392,10 @@
       "at": "2026-12-11T21:01:59Z",
       "sha": "c5734ea"
     },
+    "j1059-0855-radio-brightening": {
+      "at": "2026-12-29T23:11:48Z",
+      "sha": "0c4252b"
+    },
     "j1121-1039-colour": {
       "at": "2026-12-27T05:05:36Z",
       "sha": "c13b602"
@@ -25799,7 +25803,8 @@
     "5401": "/jades-gs-2026-t2-fast-nuclear-transient",
     "5402": "/cosmos-6087-z845-nirspec-rescue",
     "5403": "/j0238-1549-radio-brightening#followup-faded-at-3-ghz-since-2017",
-    "5404": "/wisea-j191326-750436-and-34-changed-xray-sources"
+    "5404": "/wisea-j191326-750436-and-34-changed-xray-sources",
+    "5406": "/j1059-0855-radio-brightening"
   },
   "verifications": {
     "jws059": [

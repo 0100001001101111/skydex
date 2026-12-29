@@ -9228,6 +9228,10 @@
       "at": "2026-12-18T14:47:41Z",
       "sha": "69eec43"
     },
+    "roman-five-compact-red-f213-candidates": {
+      "at": "2026-12-29T21:48:32Z",
+      "sha": "77b1dca"
+    },
     "roman-fornax-a": {
       "at": "2026-12-17T12:19:57Z",
       "sha": "d1fc55f"
@@ -25707,7 +25711,8 @@
     "5377": "/roman-j215444-475048",
     "5378": "/kic-5111964-second-planet-candidate",
     "5379": "/lights-of-2018-gaia-ztf-comparison-pictures",
-    "5380": "/kic-5111964-second-planet-candidate"
+    "5380": "/kic-5111964-second-planet-candidate",
+    "5381": "/roman-five-compact-red-f213-candidates"
   },
   "verifications": {
     "jws059": [

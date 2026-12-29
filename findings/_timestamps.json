@@ -12700,6 +12700,26 @@
       "at": "2026-12-29T11:16:11Z",
       "sha": "ff1e64a"
     },
+    "validated-planets-batch-002-part-1": {
+      "at": "2026-12-29T14:27:16Z",
+      "sha": "e686a05"
+    },
+    "validated-planets-batch-002-part-2": {
+      "at": "2026-12-29T14:27:16Z",
+      "sha": "e686a05"
+    },
+    "validated-planets-batch-002-part-3": {
+      "at": "2026-12-29T14:27:16Z",
+      "sha": "e686a05"
+    },
+    "validated-planets-batch-002-part-4": {
+      "at": "2026-12-29T14:27:16Z",
+      "sha": "e686a05"
+    },
+    "validated-planets-batch-002-part-5": {
+      "at": "2026-12-29T14:27:16Z",
+      "sha": "e686a05"
+    },
     "van-maanen-2-dr4-orbit-perspective-artefact": {
       "at": "2026-12-15T14:40:21Z",
       "sha": "a6e5f6e"
@@ -24966,7 +24986,8 @@
     "5216": "/how-often-bright-giants-go-dark",
     "5217": "/hd-71251-83d#followup-the-slow-signal-is-not-the-activity-of-the-star",
     "5218": "/gaia-four-block-periods",
-    "5219": "/sz-lyncis-companion-gaia-dr4-mass"
+    "5219": "/sz-lyncis-companion-gaia-dr4-mass",
+    "5220": "/validated-planets-batch-002-part-1"
   },
   "verifications": {
     "jws059": [

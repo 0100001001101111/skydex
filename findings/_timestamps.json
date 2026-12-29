@@ -14522,6 +14522,10 @@
       "at": "2026-12-28T06:46:00Z",
       "sha": "df47a48"
     },
+    "gaia-dr4-6420781429541419136/a-1998-position-prefers-a-lighter-companion": {
+      "at": "2026-12-29T03:56:07Z",
+      "sha": "7eeed77"
+    },
     "gaia-dr4-6497287883844626688-southern-wd-dimmers/atlas-decam-tess-2013-2026": {
       "at": "2026-12-23T08:16:24Z",
       "sha": "ecea900"
@@ -24082,7 +24086,8 @@
     "5016": "/nq-vulpeculae-slow-fading-2024-2025",
     "5017": "/hdap-heidelberg-scan-timing-and-filter-audit",
     "5018": "/tic-1400897859-01",
-    "5019": "/sixty-stars-pattern-przybylskis-star"
+    "5019": "/sixty-stars-pattern-przybylskis-star",
+    "5020": "/gaia-dr4-6420781429541419136#followup-a-1998-position-prefers-a-lighter-companion"
   },
   "verifications": {
     "jws059": [

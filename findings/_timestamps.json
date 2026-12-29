@@ -6128,6 +6128,10 @@
       "at": "2026-12-13T14:10:30Z",
       "sha": "db4bd43"
     },
+    "j0550-1726-radio-brightening": {
+      "at": "2026-12-29T13:19:56Z",
+      "sha": "e638683"
+    },
     "j065845-dwarf-nova-warm-companion-period-gap": {
       "at": "2026-12-24T15:46:15Z",
       "sha": "264e561"
@@ -24875,7 +24879,8 @@
     "5199": "/lv-j0055-2310-characterization-scheve",
     "5200": "/hd-119638-b#followup-thirteen-years-fits-better-than-thirty-two",
     "5201": "/gaia-dr4-long-orbits-hipparcos-test",
-    "5202": "/lsdr9-northern-etg-tidal-shells-pgc058202-pgc028509"
+    "5202": "/lsdr9-northern-etg-tidal-shells-pgc058202-pgc028509",
+    "5203": "/j0437-1341-radio-brightening"
   },
   "verifications": {
     "jws059": [

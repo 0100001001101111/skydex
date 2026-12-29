@@ -6576,6 +6576,10 @@
       "at": "2026-12-11T19:33:56Z",
       "sha": "6c2059b"
     },
+    "k2-tess-13-eclipsing-binaries": {
+      "at": "2026-12-29T14:48:36Z",
+      "sha": "5d7d1a6"
+    },
     "kbonus-hz-earth-like": {
       "at": "2026-12-11T21:41:55Z",
       "sha": "5617940"
@@ -25018,7 +25022,8 @@
     "5230": "/przybylski-pattern-stars-that-flicker",
     "5231": "/roman-j050122-571621",
     "5232": "/tic-429286485#followup-the-february-2027-transit-may-come-nine-hours-earlier",
-    "5233": "/sdss-dr20-compact-binaries-vlass41-racs-radio-transients#followup-nights-with-shifted-speeds"
+    "5233": "/sdss-dr20-compact-binaries-vlass41-racs-radio-transients#followup-nights-with-shifted-speeds",
+    "5234": "/k2-tess-13-eclipsing-binaries"
   },
   "verifications": {
     "jws059": [

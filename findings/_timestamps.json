@@ -8964,6 +8964,10 @@
       "at": "2026-12-12T12:02:35Z",
       "sha": "024f033"
     },
+    "roman-lmc-052026-694505-unequal-minima": {
+      "at": "2026-12-29T04:03:40Z",
+      "sha": "2c84047"
+    },
     "roman-lmc-15min-ir-variable": {
       "at": "2026-12-11T01:42:48Z",
       "sha": "e95911d"
@@ -24102,7 +24106,8 @@
     "5019": "/sixty-stars-pattern-przybylskis-star",
     "5020": "/gaia-dr4-6420781429541419136#followup-a-1998-position-prefers-a-lighter-companion",
     "5021": "/does-dust-around-white-dwarfs-fade",
-    "5022": "/poss1-blue-plate-timestamp-audit#followup-asteroid-timing-of-disputed-clocks"
+    "5022": "/poss1-blue-plate-timestamp-audit#followup-asteroid-timing-of-disputed-clocks",
+    "5023": "/roman-lmc-052026-694505-unequal-minima"
   },
   "verifications": {
     "jws059": [

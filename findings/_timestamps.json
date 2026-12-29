@@ -400,6 +400,10 @@
       "at": "2026-12-27T17:35:10Z",
       "sha": "881c09b"
     },
+    "abell2744-uncover14709-dropout-supernova": {
+      "at": "2026-12-29T20:07:12Z",
+      "sha": "978510f"
+    },
     "abell4038-euclid-dr1-13-udgs": {
       "at": "2026-12-29T10:42:02Z",
       "sha": "e2dc9f0"
@@ -5587,6 +5591,10 @@
     "glow-before-ordinary-supernovae": {
       "at": "2026-12-28T03:21:51Z",
       "sha": "b519579"
+    },
+    "goodss-jades429142-red-transient-candidate": {
+      "at": "2026-12-29T20:07:27Z",
+      "sha": "67b265b"
     },
     "gqrq1jp-decam-link": {
       "at": "2026-12-23T17:51:19Z",
@@ -25604,7 +25612,9 @@
     "5352": "/roman-pid1400-xmmlss-four-compact-red-candidates",
     "5353": "/three-hidden-white-dwarfs-red-dwarf-orbits",
     "5354": "/pks-2225-253",
-    "5355": "/four-distant-worlds-roman-1400-orbits#followup-d031-billion-years"
+    "5355": "/four-distant-worlds-roman-1400-orbits#followup-d031-billion-years",
+    "5356": "/goodss-jades429142-red-transient-candidate",
+    "5357": "/abell2744-uncover14709-dropout-supernova"
   },
   "verifications": {
     "jws059": [

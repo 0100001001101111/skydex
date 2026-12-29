@@ -9192,6 +9192,10 @@
       "at": "2026-12-11T20:15:51Z",
       "sha": "7093691"
     },
+    "roman-j092223-265148": {
+      "at": "2026-12-29T15:51:44Z",
+      "sha": "a97288b"
+    },
     "roman-j092338-265538-transient": {
       "at": "2026-12-11T23:34:40Z",
       "sha": "0064734"
@@ -16337,6 +16341,10 @@
     "hi-dark-apertif-fashi-wallaby-census/radio-agn-and-isolation-redteam-audit": {
       "at": "2026-12-15T17:24:01Z",
       "sha": "5ab96c7"
+    },
+    "hip-11000-b/coralie-alone-shows-the-slow-rise": {
+      "at": "2026-12-29T15:51:06Z",
+      "sha": "f1be36a"
     },
     "hip-16212-septuple/sb2-a-and-astrometry-audit": {
       "at": "2026-12-13T03:46:48Z",
@@ -25125,7 +25133,10 @@
     "5253": "/euclid-j084559-655944-dwarf-galaxy-candidate",
     "5254": "/gaia-dr4-1926043930311357312-dark-companion",
     "5256": "/gct-roman-thirty-four-tnos",
-    "5257": "/sz-lyncis-companion-gaia-dr4-mass"
+    "5257": "/sz-lyncis-companion-gaia-dr4-mass",
+    "5258": "/roman-j092223-265148",
+    "5259": "/decam-archive-32-tnos-landi",
+    "5260": "/hip-11000-b#followup-coralie-alone-shows-the-slow-rise"
   },
   "verifications": {
     "jws059": [

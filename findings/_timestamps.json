@@ -312,6 +312,10 @@
       "at": "2026-12-29T00:32:06Z",
       "sha": "ec9e257"
     },
+    "2mass-j2035-4940-7d": {
+      "at": "2026-12-29T20:42:59Z",
+      "sha": "121377d"
+    },
     "2mass-j20421922-4213277": {
       "at": "2026-12-28T14:29:13Z",
       "sha": "54074cc"
@@ -25657,7 +25661,9 @@
     "5362": "/remnant-candidates-radio-color-lofar-meerkat",
     "5363": "/tyche-2026-wallaby-lsdr10-isolated-hi-dark-galaxies#followup-j131011-published-pair",
     "5364": "/gaia-dr4-extreme-eccentric-orbits#followup-two-orbit-checks-ucac4-hd231134",
-    "5365": "/shared-light-test-hidden-white-dwarfs-100-parsecs"
+    "5365": "/shared-light-test-hidden-white-dwarfs-100-parsecs",
+    "5366": "/2mass-j2035-4940-7d",
+    "5367": "/sn-2018ivc-brightens-again-2020-2024"
   },
   "verifications": {
     "jws059": [

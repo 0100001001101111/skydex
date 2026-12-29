@@ -424,6 +424,10 @@
       "at": "2026-12-12T05:21:21Z",
       "sha": "64e85cc"
     },
+    "aim-of-28-radio-messages-to-stars-1974-2017": {
+      "at": "2026-12-29T19:12:15Z",
+      "sha": "80064ef"
+    },
     "akari-list-gaps-milky-way-center": {
       "at": "2026-12-27T22:04:46Z",
       "sha": "668d0b7"
@@ -1023,6 +1027,10 @@
     "close-white-dwarf-pairs-euclid-gaia-dr4": {
       "at": "2026-12-26T14:57:18Z",
       "sha": "306144a"
+    },
+    "closest-rr-lyrae-partners-of-2026-gaia-test": {
+      "at": "2026-12-29T19:12:15Z",
+      "sha": "80064ef"
     },
     "cneos-22-two-glm-pulses": {
       "at": "2026-12-25T11:43:27Z",
@@ -25505,7 +25513,8 @@
     "5333": "/roman-desi-dr1-spec-lenses-dual-agn#followup-eight-filters-on-j162107",
     "5334": "/lights-of-2018-gaia-ztf-comparison-pictures",
     "5335": "/roman-commissioning-stellar-flare-candidates#followup-three-lmc-events-flare-or-lens",
-    "5336": "/ngc-7689-1975"
+    "5336": "/ngc-7689-1975",
+    "5337": "/aim-of-28-radio-messages-to-stars-1974-2017"
   },
   "verifications": {
     "jws059": [

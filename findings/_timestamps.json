@@ -124,6 +124,10 @@
       "at": "2026-12-12T00:44:49Z",
       "sha": "83e76d7"
     },
+    "2025-nh552-6yr-precovery": {
+      "at": "2026-12-29T01:45:11Z",
+      "sha": "eb4f574"
+    },
     "2025-nm236": {
       "at": "2026-12-14T21:03:43Z",
       "sha": "8c04839"
@@ -2623,6 +2627,10 @@
     "fast-white-dwarf-speeds": {
       "at": "2026-12-26T14:56:05Z",
       "sha": "3d0dcff"
+    },
+    "fdr0002": {
+      "at": "2026-12-29T01:46:53Z",
+      "sha": "7ff6f4f"
     },
     "fermi-4fgl-dr4-antistar-candidates": {
       "at": "2026-12-09T21:40:24Z",
@@ -14078,6 +14086,10 @@
       "at": "2026-12-28T22:15:11Z",
       "sha": "521f48c"
     },
+    "gaia-dr4-3128293958949443328/two-dwarfs-can-still-hide": {
+      "at": "2026-12-29T01:46:02Z",
+      "sha": "70d0650"
+    },
     "gaia-dr4-3138415654972991488/normal-pair-ruled-out": {
       "at": "2026-12-28T20:31:08Z",
       "sha": "a50da2c"
@@ -17281,6 +17293,10 @@
     "two-young-stars-nearly-vanished-2026-hendrik/spins-in-6-days-and-flared-in-2020": {
       "at": "2026-12-27T13:39:12Z",
       "sha": "2353cc5"
+    },
+    "tyc-1179-1576-1-neutron-star-candidate/orbit-and-mass-hold-two-stars-still-possible": {
+      "at": "2026-12-29T01:47:36Z",
+      "sha": "6f1a9e1"
     },
     "tyc-1477-344-1/archival-rv-check": {
       "at": "2026-12-10T01:20:52Z",
@@ -23900,7 +23916,12 @@
     "4978": "/rx-j0136-3510-radio-brightening",
     "4979": "/giant-stars-hidden-for-months",
     "4980": "/sky-hunt-itf-links-2026-12",
-    "4981": "/2026-du71-12yr-precovery"
+    "4981": "/2026-du71-12yr-precovery",
+    "4982": "/2025-nh552-6yr-precovery",
+    "4983": "/fdr0002",
+    "4984": "/gaia-dr4-3128293958949443328#followup-two-dwarfs-can-still-hide",
+    "4985": "/tyc-1179-1576-1-neutron-star-candidate#followup-orbit-and-mass-hold-two-stars-still-possible",
+    "4986": "/gaia-dr4-3128293958949443328#followup-two-dwarfs-can-still-hide"
   },
   "verifications": {
     "jws059": [

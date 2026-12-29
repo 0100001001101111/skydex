@@ -5440,6 +5440,10 @@
       "at": "2026-12-29T16:31:42Z",
       "sha": "3b70c28"
     },
+    "gct-roman-xmm-lss-tnos": {
+      "at": "2026-12-29T16:49:26Z",
+      "sha": "28484bf"
+    },
     "gct0010": {
       "at": "2026-12-11T03:54:48Z",
       "sha": "2cf86b1"
@@ -25328,7 +25332,9 @@
     "5295": "/lost-minus-signs-18-star-tables",
     "5296": "/tyc-4192-01243-1#followup-gaia-velocities-favor-534-day-inner-orbit",
     "5297": "/gaia-compact-star-dimming",
-    "5298": "/gaia-dr4-tess-426-eclipsing-triples#followup-less-secure-stars-timed-in-ztf"
+    "5298": "/gaia-dr4-tess-426-eclipsing-triples#followup-less-secure-stars-timed-in-ztf",
+    "5299": "/gct-roman-eight-distant",
+    "5300": "/roman-1049-wfi17-moving-source"
   },
   "verifications": {
     "jws059": [

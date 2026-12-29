@@ -8832,6 +8832,10 @@
       "at": "2026-12-29T13:03:17Z",
       "sha": "9e61aa2"
     },
+    "roman-1400-rp0005": {
+      "at": "2026-12-29T23:20:57Z",
+      "sha": "e708bdf"
+    },
     "roman-1400-t-dwarfs-proper-motion": {
       "at": "2026-12-27T19:49:34Z",
       "sha": "e91506d"
@@ -25822,6 +25826,7 @@
     "5402": "/cosmos-6087-z845-nirspec-rescue",
     "5403": "/j0238-1549-radio-brightening#followup-faded-at-3-ghz-since-2017",
     "5404": "/wisea-j191326-750436-and-34-changed-xray-sources",
+    "5405": "/roman-1400-rp0005",
     "5406": "/j1059-0855-radio-brightening",
     "5407": "/moonsearch-iii-jupiter-2003-2026",
     "5408": "/jwst-dja-v46-six-highz-broadline-agn-lrd#followup-all-six-hold-the-brightest-has-an-earlier-paper"

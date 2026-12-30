@@ -1,0 +1,13 @@
+{
+  "data_sha256": {
+    "bedard20_grid_eval.csv": "5c0f71347526c6c3d75d26fd861fb5a9fca23ed6637e7232b6f90abc77af4c7d",
+    "esdss_disjoint_clean_da.csv": "2f742f622ddc41e755aa2b048d8bae4115b25146c8bf4a78571eed3532a7788c",
+    "parsons17_debs.csv": "cf6aa234f64b6a390b3b971d5112e5eda3224afa099bac14c2b40800002d6162",
+    "pasquini23_hyades_espresso.csv": "137843d7677689215f2a03af7eb47327c839ead9fc5425a72603ceff985f0e68",
+    "pysr_pareto_frontier.csv": "2354e515438f8211202a727e5f8ba6c624d58b2054bdf4912ae75f59a913a0ab",
+    "raddi25_uves_wb.csv": "615defe9ec453143bc808f1455d30c13fbbaf1899f08ea2f92e5af6747c39f8c",
+    "sdss_gaia_dr4_wb_clean.csv": "66539e2ec3d8706142f24aedffab37271dae8ef01f4bec95666220880e706622",
+    "sdssv_clean_da.csv": "25bbce9327da263023f2246ffede2c5c69ed590b05e5aa8ec57aa9e70674e630",
+    "visual_astrometric_benchmarks.csv": "70d5168bdc42a4035bfa1d404b6e4e9da9eaa4a193f34cd19979210b8ef5e69a"
+  }
+}

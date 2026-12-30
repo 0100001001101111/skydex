@@ -12248,6 +12248,10 @@
       "at": "2026-12-19T12:27:30Z",
       "sha": "9e012df"
     },
+    "tic-281704058-21d": {
+      "at": "2026-12-30T10:25:31Z",
+      "sha": "2bb7d00"
+    },
     "tic-282901810-transit-candidate": {
       "at": "2026-12-22T18:03:50Z",
       "sha": "3116e3b"
@@ -26907,7 +26911,8 @@
     "5620": "/tic-300547055-25d",
     "5621": "/allsky-3-erosita-dark-tdes-gaia-dr4#followup-j145622-dark-at-first-erosita-visit",
     "5622": "/five-short-eclipse-cycles#followup-all-five-periods-hold-and-the-odd-sectors-are-explained",
-    "5623": "/tess-toi-2824-3062-eclipse-sources"
+    "5623": "/tess-toi-2824-3062-eclipse-sources",
+    "5624": "/tic-281704058-21d"
   },
   "verifications": {
     "jws059": [

@@ -1,0 +1,57 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single public DECam exposures of program 2018B-0905
+! line (NOIRLab Astro Data Archive, Community Pipeline images).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time.
+! line Positions were registered on Gaia DR3 stars at the epoch of each exposure.
+! line remarks give the exposure number and the CCD.
+! line Magnitudes use Pan-STARRS1 stars on the same CCD.
+! line The 309 rows in this file are the same object.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0423|CCD|W84|2018-08-13T09:27:40.3Z|355.887648|-29.636521|0.09|0.09|Gaia3|23.64|0.14|i|PS1_DR1|300|0.90||DECam exp 765067 CCD N5; i 300s; S/N 8.0
+DSO0423|CCD|W84|2018-08-13T09:33:08.2Z|355.887656|-29.636532|0.10|0.10|Gaia3|23.62|0.14|i|PS1_DR1|300|0.89||DECam exp 765068 CCD N12; i 300s; S/N 7.8
+DSO0423|CCD|W84|2018-08-14T05:22:19.8Z|355.874060|-29.646908|0.08|0.08|Gaia3|24.06|0.11|r|PS1_DR1|300|0.98||DECam exp 765275 CCD N12; r 300s; S/N 9.5
+DSO0423|CCD|W84|2018-08-14T05:27:48.8Z|355.873985|-29.646977|0.08|0.08|Gaia3|24.01|0.10|r|PS1_DR1|300|1.02||DECam exp 765276 CCD N24; r 300s; S/N 10.6
+DSO0423|CCD|W84|2018-08-14T05:38:47.0Z|355.873832|-29.647070|0.10|0.10|Gaia3|24.28|0.13|r|PS1_DR1|300|0.91||DECam exp 765278 CCD N5; r 300s; S/N 8.2
+DSO0423|CCD|W84|2018-08-14T05:44:15.8Z|355.873834|-29.647160|0.09|0.09|Gaia3|24.16|0.11|r|PS1_DR1|300|0.98||DECam exp 765279 CCD N12; r 300s; S/N 9.5
+DSO0423|CCD|W84|2018-08-14T05:49:45.1Z|355.873707|-29.647154|0.08|0.08|Gaia3|24.09|0.10|r|PS1_DR1|300|1.03||DECam exp 765280 CCD N24; r 300s; S/N 10.8
+DSO0423|CCD|W84|2018-08-14T05:55:13.7Z|355.873702|-29.647209|0.08|0.08|Gaia3|24.03|0.10|r|PS1_DR1|300|1.04||DECam exp 765281 CCD N23; r 300s; S/N 10.8
+DSO0423|CCD|W84|2018-08-14T06:00:43.0Z|355.873597|-29.647259|0.09|0.09|Gaia3|24.19|0.12|r|PS1_DR1|300|0.94||DECam exp 765282 CCD N19; r 300s; S/N 8.8
+DSO0423|CCD|W84|2018-08-14T06:06:12.1Z|355.873521|-29.647295|0.09|0.09|Gaia3|24.17|0.11|r|PS1_DR1|300|0.98||DECam exp 765283 CCD N23; r 300s; S/N 9.5
+DSO0423|CCD|W84|2018-08-14T06:11:41.6Z|355.873457|-29.647354|0.09|0.09|Gaia3|24.08|0.12|r|PS1_DR1|300|0.97||DECam exp 765284 CCD N12; r 300s; S/N 9.4
+# observatory
+! mpcCode 309
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 2.6
+! detector CCD
+# comment
+! line Archival data: r exposures (360 s) of OmegaCAM on the VST, KiDS survey, program
+! line 177.A-3016, raw images of the ESO archive (public).
+! line Each row is a stack of the exposures of one night along the motion (note K).
+! line obsTime is the mean UTC mid-exposure time. exp is the total exposure time.
+! line Exposures 2018-11-25T00:46:29 to 01:06:42 and 2018-11-27T01:59:01 to 02:12:30 (start).
+! line Positions were registered on Gaia DR3 stars at the epoch of the images.
+! line Magnitudes use Pan-STARRS1 stars on the same CCD.
+! line The W84 rows in this file are the same object.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0423|CCD|309|2018-11-25T00:59:35.9Z|354.149703|-30.014935|0.20|0.20|Gaia3|24.24|0.18|r|PS1_DR1|1440|0.77|K|stack of 4: OmegaCAM CCD 84; r 4 x 360s; S/N 5.9
+DSO0423|CCD|309|2018-11-27T02:08:46.0Z|354.140661|-29.998708|0.11|0.11|Gaia3|24.14|0.13|r|PS1_DR1|1080|0.92|K|stack of 3: OmegaCAM CCD 84; r 3 x 360s; S/N 8.4

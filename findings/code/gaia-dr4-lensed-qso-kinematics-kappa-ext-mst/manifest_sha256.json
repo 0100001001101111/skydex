@@ -1,0 +1,22 @@
+{
+  "figure.webp": {
+    "sha256": "40613e965d562fb5c771c99141ebdb7b89da9162522c1ac0fcba5d8e026c7007",
+    "bytes": 138850
+  },
+  "kinematics_and_blending.json": {
+    "sha256": "94d1a41ce7c5bde82c6defa02ec8cdfe98ade56d044d7b890752b67db8c1b2da",
+    "bytes": 89907
+  },
+  "master_41_lens_audit.csv": {
+    "sha256": "19c9bcbb1be32cfb2e684bf46274af90592a9073051983e7e1f3463bdc813898",
+    "bytes": 10522
+  },
+  "mst_h0_summary.json": {
+    "sha256": "f214dd9a1a91369b3799dc83c43e084a66868822494f17de299281ffd68bb4d7",
+    "bytes": 37040
+  },
+  "random_120_sightlines.csv": {
+    "sha256": "d342330be9d10c2c95783b99f1c40ff896b0247cadbbfc0afd40a28605a8500c",
+    "bytes": 10583
+  }
+}

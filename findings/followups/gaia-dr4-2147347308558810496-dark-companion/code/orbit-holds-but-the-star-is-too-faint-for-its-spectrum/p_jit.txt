@@ -1,0 +1,10 @@
+jit visits 78 best chi2 26.5
+  P days 1748 1822 1917 2036 2192
+  e 0.537 0.569 0.602 0.635 0.668
+  a mas 3.44 3.62 3.85 4.11 4.44
+  parallax 1.297 1.338 1.381 1.424 1.465
+  mass function 0.61 0.69 0.79 0.90 1.02
+  companion, Gaia parallax 1.32 1.43 1.56 1.71 1.86
+  companion, corrected    1.24 1.34 1.45 1.58 1.72
+  share of heavier than 1.38 (corrected) 0.73
+  halves of the chain: logP 1.6637 1.6618 +- 0.0572

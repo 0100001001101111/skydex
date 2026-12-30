@@ -1,0 +1,9 @@
+dust 0.0198 offset 1.02 colour 1.318
+dust 0.07 offset 0.90 colour 1.252
+fainter for its colour by 1.0217309519867195
+SDSS stars as faint or fainter 0.0130
+faint controls with score below 0: 9 below -62.4: 1
+      gaia_dr3_source_id   kind         x      fe_h  zgr_fe_h      score
+98    844566840147676928  faint  0.924129  0.320349 -0.990209 -74.158297
+110  5277301500002024320  faint  0.934395 -0.316296 -0.625371 -32.947170
+105  4841333010598270976  faint  0.845048 -1.578847 -1.343029 -15.501930

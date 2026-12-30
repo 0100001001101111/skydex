@@ -1,0 +1,4 @@
+#Table1
+mjd,telescope,exptime,n_exp,snr,xcsao_v_rad,xcsao_e_v_rad,xcsao_teff,xcsao_e_teff,xcsao_logg,xcsao_fe_h,xcsao_e_fe_h,xcsao_rxc,teff,e_teff,logg,e_logg,fe_h,e_fe_h,flag_warn,flag_bad,bn_v_r,e_bn_v_r,spec_file
+60423,apo25m,730,1,3.196537,-30.65175,21.31277,4753.462,350.4823,5.101799,0.1137377,0.8052177,5.249262,4443.663,183.2242,4.563623,0.1073023,-0.3102438,0.156501,False,False,-24.37403,10.52333,spec-104529-60423-63050395027177683.fits
+

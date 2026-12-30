@@ -1,0 +1,13 @@
+stars 1370
+dust removed (0.09 in colour, 0.18 in G) parallax 1.433 absolute G 7.43 speed 75 km/s
+dust removed (0.09 in colour, 0.18 in G) parallax 1.379 absolute G 7.35 speed 78 km/s
+  same colour 428 absolute G 2.5/16/50/84/97.5: [0.64 6.1  6.4  6.58 6.96] fainter than the star: 1.9%
+    speed 0 to 60: 342 stars, median 6.39, fainter than the star 2%
+    speed 60 to 100: 70 stars, median 6.46, fainter than the star 0%
+    speed 100 to 1000: 16 stars, median 6.45, fainter than the star 6%
+no dust parallax 1.433 absolute G 7.61 speed 75 km/s
+no dust parallax 1.379 absolute G 7.53 speed 78 km/s
+  same colour 404 absolute G 2.5/16/50/84/97.5: [0.78 6.45 6.69 6.86 7.14] fainter than the star: 1.2%
+    speed 0 to 60: 317 stars, median 6.65, fainter than the star 1%
+    speed 60 to 100: 60 stars, median 6.70, fainter than the star 0%
+    speed 100 to 1000: 27 stars, median 6.85, fainter than the star 7%

@@ -1,0 +1,10 @@
+loga visits 78 best chi2 41.6
+  P days 1771 1834 1911 2005 2121
+  e 0.549 0.574 0.600 0.627 0.654
+  a mas 3.49 3.65 3.83 4.03 4.28
+  parallax 1.313 1.347 1.382 1.416 1.450
+  mass function 0.63 0.70 0.78 0.87 0.96
+  companion, Gaia parallax 1.35 1.44 1.55 1.67 1.79
+  companion, corrected    1.26 1.35 1.44 1.55 1.66
+  share of heavier than 1.38 (corrected) 0.74
+  halves of the chain: logP 1.6571 1.6575 +- 0.0457

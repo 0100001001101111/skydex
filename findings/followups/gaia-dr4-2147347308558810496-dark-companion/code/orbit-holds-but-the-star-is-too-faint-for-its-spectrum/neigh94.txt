@@ -1,0 +1,4 @@
+stars 60 planted 51
+my parallax - Gaia: median 0.001, scatter 0.006, largest 0.055
+planted parallax 0.94: returned median 0.943 scatter 0.011 range 0.925 to 0.978, quoted error 0.034
+P 1755 to 2258 a 3.54 to 4.35 planted mass 3.48, inside 95% range 51 of 51, median of medians 3.49

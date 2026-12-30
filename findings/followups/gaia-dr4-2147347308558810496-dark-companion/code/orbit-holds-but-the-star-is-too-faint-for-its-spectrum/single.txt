@@ -1,0 +1,3 @@
+visit span -2.5754405670038523 2.5102172811753007
+DR3 span visits 36 parallax 1.230 +- 0.051 chi2 1093
+all visits 78 parallax 1.331 +- 0.034 chi2 6034

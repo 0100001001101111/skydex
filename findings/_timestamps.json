@@ -20102,6 +20102,10 @@
       "at": "2026-12-28T10:45:12Z",
       "sha": "8b4daae"
     },
+    "tic-362104293-triple/fitted-to-2022-the-model-predicts-all-later-eclipses": {
+      "at": "2026-12-30T19:32:22Z",
+      "sha": "b123420"
+    },
     "tic-364590247-true-period/masses-confirmed-heavy-solution-excluded": {
       "at": "2026-12-27T23:25:20Z",
       "sha": "95a1f4b"
@@ -27956,7 +27960,8 @@
     "5753": "/roman-1400-035m06-tno-diffimg-audit-null",
     "5754": "/kic-2437595-6d",
     "5755": "/gct-roman-xmm-lss-tnos",
-    "5756": "/nsv-19992-second-binary"
+    "5756": "/nsv-19992-second-binary",
+    "5757": "/tic-362104293-triple#followup-fitted-to-2022-the-model-predicts-all-later-eclipses"
   },
   "verifications": {
     "jws059": [

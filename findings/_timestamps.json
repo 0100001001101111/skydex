@@ -18626,6 +18626,10 @@
       "at": "2026-12-24T02:55:47Z",
       "sha": "473b14f"
     },
+    "millisecond-pulsar-432-hz-sax-j1753-hendrik/432-hz-pulse-found-again": {
+      "at": "2026-12-30T21:12:26Z",
+      "sha": "a7bf4c2"
+    },
     "minerva-uds-moving-source/uds-25a-webb-long-channel": {
       "at": "2026-12-29T13:23:01Z",
       "sha": "2373f13"
@@ -27985,7 +27989,8 @@
     "5766": "/sdss-j152808-213846#followup-the-star-was-brighter-on-the-hydrogen-night-as-predicted",
     "5767": "/koi-190-retrograde-third-star#followup-better-eclipse-times-and-a-tilted-binary-support-the-backwards-orbit",
     "5768": "/roman-p1042-j174752-643851",
-    "5769": "/carina-red-clump-background-group-candidate"
+    "5769": "/carina-red-clump-background-group-candidate",
+    "5770": "/millisecond-pulsar-432-hz-sax-j1753-hendrik#followup-432-hz-pulse-found-again"
   },
   "verifications": {
     "jws059": [

@@ -13364,6 +13364,10 @@
       "at": "2026-12-19T14:39:03Z",
       "sha": "9a41197"
     },
+    "toi-5013-precessing-hierarchical-triple": {
+      "at": "2026-12-30T12:07:35Z",
+      "sha": "58925de"
+    },
     "toi-5069-b": {
       "at": "2026-12-18T14:23:11Z",
       "sha": "2606462"
@@ -27434,7 +27438,8 @@
     "5645": "/dso0137-kuiper-belt-tno-50-au-2020",
     "5646": "/dso0038-kuiper-belt-tno-2017-2020",
     "5647": "/gaia-dr4-four-uv-verified-detached-dark-companions#followup-orbits-hold-but-hidden-pairs-of-dwarfs-pass-every-test",
-    "5648": "/rubin-discoveries-decam-precoveries#followup-2025-nj192-four-nights"
+    "5648": "/rubin-discoveries-decam-precoveries#followup-2025-nj192-four-nights",
+    "5649": "/toi-5013-precessing-hierarchical-triple"
   },
   "verifications": {
     "jws059": [

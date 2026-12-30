@@ -1,0 +1,20 @@
+drop 1 between 58190 and 58305, drop 2 between 60723 and 60900: 7.0 years apart (6.6 to 7.4)
+zg level in 2021-22, 2022-23, 2023-24 against 2024-25: +0.018 +0.012 +0.002
+  days 60-200 first +0.067+-0.006 (48) second, pixels +0.068+-0.003 (28) catalogue +0.062+-0.006 (17)
+  days 200-330 first +0.063+-0.006 (19) second, pixels +0.065+-0.004 (10)
+  days 440-560 first +0.047+-0.007 (24) second, pixels +0.051+-0.005 (20)
+  days 560-700 first +0.032+-0.010 (13) -
+  days 790-1050 first +0.027+-0.003 (127) -
+  days 1150-1300 first +0.018+-0.003 (26) -
+zr level in 2021-22, 2022-23, 2023-24 against 2024-25: +0.009 +0.007 +0.001
+  days 60-200 first +0.067+-0.005 (50) second, pixels +0.067+-0.005 (34) catalogue +0.062+-0.006 (17)
+  days 200-330 first +0.052+-0.006 (20) second, pixels +0.063+-0.009 (9)
+  days 440-560 first +0.046+-0.006 (24) second, pixels +0.048+-0.006 (21)
+  days 560-700 first +0.037+-0.004 (15) -
+  days 790-1050 first +0.019+-0.002 (137) -
+  days 1150-1300 first +0.009+-0.005 (22) -
+i band: all images before the drop (35) against after (29): +0.044 +- 0.015
+  shuffled as large: 0.0000
+last images {'zg': 61340.2563194, 'zr': 61340.3592245, 'zi': 61341.3284606}
+image of 17 February 2025: {60723.1477083: -0.038} February 2025: {60706.1269329: -0.011}
+from 7 October 2026 on: {'zg': {'median': 0.056, 'size': 5.0}, 'zr': {'median': 0.061, 'size': 5.0}, 'zi': {'median': 0.03, 'size': 8.0}}

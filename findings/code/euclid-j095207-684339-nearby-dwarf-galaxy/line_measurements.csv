@@ -1,0 +1,4 @@
+line,rest_vacuum_angstrom,centre_angstrom,velocity_km_s,velocity_err_km_s,signal_to_noise
+H-beta,4862.68,4871.69,556,10,6.1
+[O III],5008.24,5017.41,549,14,3.6
+H-alpha,6564.61,6576.77,555,2,20.7

@@ -15098,6 +15098,10 @@
       "at": "2026-12-24T01:37:59Z",
       "sha": "a6ae241"
     },
+    "decam-archive-32-tnos-landi/sllt-z1-z4-orbits-2019": {
+      "at": "2026-12-30T11:17:51Z",
+      "sha": "5eb3ab3"
+    },
     "decam-archive-tnos-mpc-2026-11-15/gct-catalogue-cross-identification": {
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
@@ -20136,6 +20140,9 @@
     ],
     "decam-archival-supernova-candidates/hydrogen-rich-superluminous-test": [
       "findings/followups/decam-archival-supernova-candidates/assets/hydrogen-rich-superluminous-test/figure.webp"
+    ],
+    "decam-archive-32-tnos-landi/sllt-z1-z4-orbits-2019": [
+      "findings/followups/decam-archive-32-tnos-landi/assets/sllt-z1-z4-orbits-2019/figure.webp"
     ],
     "decam-dtn0012/independent-blind-redetection-dtn0012": [
       "findings/followups/decam-dtn0012/assets/independent-blind-redetection-dtn0012/dtn0012_2020_10_18.png",
@@ -26970,7 +26977,8 @@
     "5632": "/jwst-brown-dwarf-phosphine-census#followup-jwst-phosphine-extended-search",
     "5633": "/atlas-asteroid-positions-stars-of-2015",
     "5634": "/ngc7392-northeast-plume",
-    "5635": "/infrared-stars-brighter-since-1983"
+    "5635": "/infrared-stars-brighter-since-1983",
+    "5636": "/decam-archive-32-tnos-landi#followup-sllt-z1-z4-orbits-2019"
   },
   "verifications": {
     "jws059": [

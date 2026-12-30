@@ -12152,6 +12152,10 @@
       "at": "2026-12-30T10:22:18Z",
       "sha": "8cf47ef"
     },
+    "tess-toi-4844-source-and-depth": {
+      "at": "2026-12-30T15:43:19Z",
+      "sha": "64a5447"
+    },
     "tess-transit-crn-16-validated-exoplanets": {
       "at": "2026-12-15T14:07:38Z",
       "sha": "04f8dcb"
@@ -27695,7 +27699,8 @@
     "5693": "/validated-planets-batch-010-part-1",
     "5694": "/eclipsing-pairs-equuleus-to-pisces-2026-12",
     "5695": "/two-multifrequency-fields",
-    "5696": "/two-multifrequency-fields"
+    "5696": "/two-multifrequency-fields",
+    "5697": "/tess-toi-4844-source-and-depth"
   },
   "verifications": {
     "jws059": [

@@ -1,0 +1,4 @@
+parts 9 dwarf: strongest 8.08 at 4.277483 d | next parts [8.08 5.72 5.57 5.39]
+quiet places 133 median 5.83 highest [9.42 7.06 6.7  6.64 6.59 6.49]
+[((-6, 0), 9.42, 6.755), ((-4, -4), 7.06, 6.7404), ((8, -10), 6.7, 5.1714), ((6, -12), 6.64, 8.1185)]
+Gumbel curve through them: chance per star 1.1e-03 ; among 1630 stars 0.83

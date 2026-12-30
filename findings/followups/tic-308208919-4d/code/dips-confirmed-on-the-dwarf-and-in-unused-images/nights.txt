@@ -1,0 +1,12 @@
+312 2026-12-14 03:59 Paranal altitude 34 sun -41  +-3 min
+312 2026-12-14 03:59 La Silla/Las Campanas altitude 36 sun -37  +-3 min
+313 2026-12-18 10:39 Siding Spring altitude 66 sun -17  +-3 min
+318 2027-01-08 19:59 Sutherland altitude 40 sun -23  +-3 min
+325 2027-02-07 18:39 Sutherland altitude 32 sun -13  +-3 min
+348 2027-05-17 03:47 Sutherland altitude 44 sun -20  +-4 min
+349 2027-05-21 10:26 La Silla/Las Campanas altitude 53 sun -12  +-4 min
+354 2027-06-11 19:41 Siding Spring altitude 70 sun -16  +-4 min
+355 2027-06-16 02:20 Sutherland altitude 50 sun -40  +-4 min
+356 2027-06-20 08:59 Paranal altitude 58 sun -32  +-4 min
+356 2027-06-20 08:59 La Silla/Las Campanas altitude 60 sun -33  +-4 min
+357 2027-06-24 15:38 Siding Spring altitude 31 sun -68  +-4 min

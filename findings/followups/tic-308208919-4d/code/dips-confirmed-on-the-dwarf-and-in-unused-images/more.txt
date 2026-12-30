@@ -1,0 +1,21 @@
+early offset min 0 (-1..1) strength 6.8
+mid offset min 0 (-1..1) strength 5.2
+late offset min -2 (-3..-1) strength 5.9
+all: strength 10.0 P 4.277483 offset 0 min
+centre of lost light, pixels from the dwarf: x -0.10 y -0.05
+ -64..-56 min  -0.22 +- 0.88 %
+ -56..-48 min  -1.02 +- 0.83 %
+ -48..-40 min  0.83 +- 0.82 %
+ -40..-32 min  -1.74 +- 0.93 %
+ -32..-24 min  -0.06 +- 0.80 %
+ -24..-16 min  -0.24 +- 0.86 %
+ -16.. -8 min  -3.44 +- 0.81 %
+  -8..  0 min  -3.38 +- 0.84 %
+   0..  8 min  -5.25 +- 0.95 %
+   8.. 16 min  -2.67 +- 0.82 %
+  16.. 24 min  0.31 +- 0.91 %
+  24.. 32 min  -0.45 +- 0.85 %
+  32.. 40 min  0.32 +- 0.82 %
+  40.. 48 min  1.69 +- 0.93 %
+  48.. 56 min  -1.17 +- 0.82 %
+  56.. 64 min  -1.38 +- 0.87 %

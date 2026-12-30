@@ -1,0 +1,18 @@
+/* blind search for short repeating dips, all positions at once.
+   usage: bls data.bin out.bin nt np f0 f1 df dur ; data: times (double, nt), values/noise times 30 (int8, nt x np) */
+#include <stdio.h>
+#include <stdlib.h>
+#include <math.h>
+#include <string.h>
+#include <stdint.h>
+int main(int c,char**v){int nt=atoi(v[3]),np=atoi(v[4]);double f0=atof(v[5]),f1=atof(v[6]),df=atof(v[7]),dur=atof(v[8]);
+double*t=malloc(8L*nt);int8_t*y=malloc((long)nt*np);FILE*f=fopen(v[1],"rb");
+if(fread(t,8,nt,f)!=nt||fread(y,1,(long)nt*np,f)!=(long)nt*np)return 1;fclose(f);
+float*best=calloc(np*2,4);double*bf=calloc(np*2,8),*bp=calloc(np*2,8);int mb=20000;int16_t*A=malloc(2L*mb*np);int*B=malloc(4L*mb);
+long nf=(long)((f1-f0)/df);
+for(long m=0;m<nf;m++){double fr=f0+m*df;int nb=(int)(1/(fr*dur/3)); /* bins of a third of the dip */
+ memset(A,0,2L*nb*np);memset(B,0,4L*nb);
+ for(int i=0;i<nt;i++){double p=t[i]*fr;p-=floor(p);int k=(int)(p*nb);if(k>=nb)k=nb-1;int16_t*a=A+(long)k*np;int8_t*yy=y+(long)i*np;B[k]++;for(int j=0;j<np;j++)a[j]+=yy[j];}
+ for(int k=0;k<nb;k++){int k1=(k+1)%nb,k2=(k+2)%nb,b=B[k]+B[k1]+B[k2];if(b<30)continue;float ib=1.f/(900.f*b);int16_t*a0=A+(long)k*np,*a1=A+(long)k1*np,*a2=A+(long)k2*np;
+  for(int j=0;j<np;j++){float a=a0[j]+a1[j]+a2[j],q=a*a*ib;int s=2*j+(a>=0);if(q>best[s]){best[s]=q;bf[s]=fr;bp[s]=(k+1.5)/nb;}}}}
+f=fopen(v[2],"wb");fwrite(best,4,np*2,f);fwrite(bf,8,np*2,f);fwrite(bp,8,np*2,f);fclose(f);return 0;}

@@ -1,0 +1,19 @@
+(-11, -11) with 4.67 %  without 0.76 %
+(-11, -3) with 3.93 %  without 0.01 %
+(-11, 3) with 3.74 %  without -0.15 %
+(-11, 9) with 3.16 %  without -0.73 %
+(-7, -11) with 3.41 %  without -0.51 %
+(-7, 11) with 3.19 %  without -0.71 %
+(-3, -11) with 4.18 %  without 0.26 %
+(-3, 11) with 3.55 %  without -0.37 %
+(3, -11) with 3.27 %  without -0.63 %
+(4, 5) with 3.19 %  without -0.69 %
+(4, 11) with 3.95 %  without 0.11 %
+(9, -11) with 4.29 %  without 0.38 %
+(9, -5) with 3.90 %  without -0.02 %
+(9, 2) with 3.72 %  without -0.15 %
+(10, 9) with 4.85 %  without 0.95 %
+(-5, 4) with 3.91 %  without 0.04 %
+(-4, -4) with 3.50 %  without -0.39 %
+(6, -3) with 3.17 %  without -0.59 %
+planted 4.00 %, difference read back 3.89 +- 0.01 (single place 0.04) | scatter of the plain values 0.49

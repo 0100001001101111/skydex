@@ -7644,6 +7644,10 @@
       "at": "2026-12-11T20:55:54Z",
       "sha": "d84f904"
     },
+    "mgab-v3510-double-wave": {
+      "at": "2026-12-30T06:51:27Z",
+      "sha": "f0b477e"
+    },
     "microlens-mass-asassn-v-j1405-hendrik": {
       "at": "2026-12-27T04:56:34Z",
       "sha": "2d14690"
@@ -11655,6 +11659,10 @@
     "three-gaia-white-dwarf-dipper-lookalikes-are-eclipsing-binaries": {
       "at": "2026-12-12T01:03:35Z",
       "sha": "efb9085"
+    },
+    "three-hidden-quasars-j2246-3716-j0908-1804-j2230-2734-hendrik": {
+      "at": "2026-12-30T06:50:23Z",
+      "sha": "e84755c"
     },
     "three-hidden-second-supernovae": {
       "at": "2026-12-24T12:13:01Z",
@@ -16890,6 +16898,10 @@
       "at": "2026-12-29T12:43:33Z",
       "sha": "0d341fa"
     },
+    "gaia-four-block-periods/eighty-minutes-in-the-south": {
+      "at": "2026-12-30T06:51:15Z",
+      "sha": "91af106"
+    },
     "gaia-four-block-periods/eleven-minute-star": {
       "at": "2026-12-28T06:19:25Z",
       "sha": "be0c611"
@@ -18541,6 +18553,10 @@
     "shared-light-test-hidden-white-dwarfs-100-parsecs/eclipsing-white-dwarf-at-56-parsecs": {
       "at": "2026-12-30T02:26:50Z",
       "sha": "54b5b60"
+    },
+    "short-cycles-in-three-red-stars/tess-breaks-the-daily-alias": {
+      "at": "2026-12-30T06:50:55Z",
+      "sha": "19629a0"
     },
     "six-bright-dwarf-and-extreme-tnos-decam-cfht/lk15-decam-2018": {
       "at": "2026-12-25T00:30:28Z",
@@ -20386,6 +20402,9 @@
     "gaia-false-quasar-redshift-stars/two-more-eclipse-clocks": [
       "findings/followups/gaia-false-quasar-redshift-stars/assets/two-more-eclipse-clocks/profiles.webp"
     ],
+    "gaia-four-block-periods/eighty-minutes-in-the-south": [
+      "findings/followups/gaia-four-block-periods/assets/eighty-minutes-in-the-south/fold.webp"
+    ],
     "gaia-four-block-periods/eleven-minute-star": [
       "findings/followups/gaia-four-block-periods/assets/eleven-minute-star/figure.webp"
     ],
@@ -21170,6 +21189,9 @@
     ],
     "seven-plate-cameras-wrong-times/supercosmos-times-a-day-off": [
       "findings/followups/seven-plate-cameras-wrong-times/assets/supercosmos-times-a-day-off/times.webp"
+    ],
+    "short-cycles-in-three-red-stars/tess-breaks-the-daily-alias": [
+      "findings/followups/short-cycles-in-three-red-stars/assets/tess-breaks-the-daily-alias/fold.webp"
     ],
     "six-bright-dwarf-and-extreme-tnos-decam-cfht/lk15-decam-2018": [
       "findings/followups/six-bright-dwarf-and-extreme-tnos-decam-cfht/assets/lk15-decam-2018/evidence.webp",
@@ -26623,7 +26645,11 @@
     "5562": "/roman-xmm-lss-598-supernova-candidates#followup-j0217-0507-blue-fast-fade",
     "5563": "/three-bright-galaxy-candidates-redshift-8-to-9-roman-hendrik",
     "5565": "/validated-planets-batch-006-part-3#followup-232-more-dips-hold-one-period-is-open",
-    "5566": "/tic-336601627-01"
+    "5566": "/tic-336601627-01",
+    "5567": "/three-hidden-quasars-j2246-3716-j0908-1804-j2230-2734-hendrik",
+    "5568": "/mgab-v3510-double-wave",
+    "5569": "/short-cycles-in-three-red-stars#followup-tess-breaks-the-daily-alias",
+    "5570": "/gaia-four-block-periods#followup-eighty-minutes-in-the-south"
   },
   "verifications": {
     "jws059": [

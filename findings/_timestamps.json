@@ -14332,6 +14332,26 @@
       "at": "2026-12-30T12:48:17Z",
       "sha": "d95fa32"
     },
+    "validated-planets-batch-010-part-1": {
+      "at": "2026-12-30T15:20:46Z",
+      "sha": "ac79dc0"
+    },
+    "validated-planets-batch-010-part-2": {
+      "at": "2026-12-30T15:20:46Z",
+      "sha": "ac79dc0"
+    },
+    "validated-planets-batch-010-part-3": {
+      "at": "2026-12-30T15:20:46Z",
+      "sha": "ac79dc0"
+    },
+    "validated-planets-batch-010-part-4": {
+      "at": "2026-12-30T15:20:46Z",
+      "sha": "ac79dc0"
+    },
+    "validated-planets-batch-010-part-5": {
+      "at": "2026-12-30T15:20:46Z",
+      "sha": "ac79dc0"
+    },
     "van-maanen-2-dr4-orbit-perspective-artefact": {
       "at": "2026-12-15T14:40:21Z",
       "sha": "a6e5f6e"
@@ -27667,7 +27687,8 @@
     "5689": "/gaia-dr4-250444804371038976-hot-dust-2024",
     "5690": "/wdj0152-2326#followup-the-fade-is-much-deeper-in-blue-light",
     "5691": "/iras-18407-1400-infrared-light-of-1983",
-    "5692": "/wdj0239p2656-fade-2024-2025"
+    "5692": "/wdj0239p2656-fade-2024-2025",
+    "5693": "/validated-planets-batch-010-part-1"
   },
   "verifications": {
     "jws059": [

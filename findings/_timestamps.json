@@ -12296,6 +12296,10 @@
       "at": "2026-12-24T00:57:18Z",
       "sha": "1674c64"
     },
+    "tic-13344668b-tess-s98-transit-ephemeris": {
+      "at": "2026-12-30T12:09:29Z",
+      "sha": "55b95aa"
+    },
     "tic-134813099-gaia-dr4-6151196331055251712-triple": {
       "at": "2026-12-20T15:32:59Z",
       "sha": "61cc8b8"
@@ -27439,7 +27443,8 @@
     "5646": "/dso0038-kuiper-belt-tno-2017-2020",
     "5647": "/gaia-dr4-four-uv-verified-detached-dark-companions#followup-orbits-hold-but-hidden-pairs-of-dwarfs-pass-every-test",
     "5648": "/rubin-discoveries-decam-precoveries#followup-2025-nj192-four-nights",
-    "5649": "/toi-5013-precessing-hierarchical-triple"
+    "5649": "/toi-5013-precessing-hierarchical-triple",
+    "5650": "/tic-13344668b-tess-s98-transit-ephemeris"
   },
   "verifications": {
     "jws059": [

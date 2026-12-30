@@ -1,0 +1,26 @@
+1. second exposure over first, 23 Nov 2017 (6 minutes apart in g, 4 in r, 8 in i)
+   f0 g 171123_052220 171123_052816 star ratio 1.122+-0.039 | 19 field stars of .3-6 times its flux: worst 2.2 sigma, spread 1.24 ratios 0.894 to 1.166
+   f0 r 171123_052021 171123_052419 star ratio 1.171+-0.043 | 16 field stars of .3-6 times its flux: worst 1.9 sigma, spread 0.85 ratios 0.944 to 1.036
+   f0 i 171123_051821 171123_052618 star ratio 1.086+-0.073 | 11 field stars of .3-6 times its flux: worst 1.8 sigma, spread 0.85 ratios 0.978 to 1.024
+    f0 three colours together: star 5.1 sigma; 30 field stars, largest 1.4
+   f1 g 171123_052220 171123_052816 star ratio 1.150+-0.046 | 18 field stars of .3-6 times its flux: worst 2.5 sigma, spread 1.27 ratios 0.826 to 1.106
+   f1 r 171123_052021 171123_052419 star ratio 1.170+-0.051 | 16 field stars of .3-6 times its flux: worst 1.7 sigma, spread 0.91 ratios 0.940 to 1.042
+   f1 i 171123_051821 171123_052618 star ratio 1.009+-0.081 | 11 field stars of .3-6 times its flux: worst 1.3 sigma, spread 0.79 ratios 0.976 to 1.026
+    f1 three colours together: star 4.3 sigma; 30 field stars, largest 1.7
+   f2 g 171123_052220 171123_052816 star ratio 1.183+-0.059 | 18 field stars of .3-6 times its flux: worst 3.0 sigma, spread 1.25 ratios 0.775 to 1.158
+   f2 r 171123_052021 171123_052419 star ratio 1.182+-0.069 | 16 field stars of .3-6 times its flux: worst 1.9 sigma, spread 0.92 ratios 0.923 to 1.065
+   f2 i 171123_051821 171123_052618 star ratio 0.974+-0.110 | 11 field stars of .3-6 times its flux: worst 1.5 sigma, spread 0.80 ratios 0.973 to 1.045
+    f2 three colours together: star 3.7 sigma; 30 field stars, largest 1.5
+2. fade in magnitudes, and field stars with the same steps
+  Oct 2016           g 0.33+-0.01 (field 0.025, 18) r 0.15+-0.02 (field 0.012, 18) i 0.11+-0.02 (field 0.009, 17) z -0.00+-0.05 (field 0.012, 19)
+  23 Nov 2017        g 1.02+-0.08 (field 0.022, 18) r 0.77+-0.08 (field 0.011, 18) i 0.75+-0.04 (field 0.012, 18)
+  Dec 2017-Feb 2018  i 0.66+-0.07 (field 0.017, 18) z 0.44+-0.09 (field 0.021, 15)
+  Sep-Oct 2018       g 1.93+-0.07 (field 0.045, 17) r 0.99+-0.04 (field 0.020, 17) z 0.38+-0.06 (field 0.029, 19)
+  Nov-Dec 2018       g 0.86+-0.02 (field 0.030, 18) r 0.67+-0.03 (field 0.015, 18) i 0.89+-0.06 (field 0.015, 18)
+   reddening in g-r against normal, nearest exposures
+   161005_055738 161005_055539  +0.19+-0.02 | field stars typical 0.021, largest 0.061 of 15
+   161028_071233 161028_071035  +0.15+-0.03 | field stars typical 0.034, largest 0.150 of 16
+   171123_052220 171123_052419  +0.40+-0.04 | field stars typical 0.041, largest 0.064 of 13
+   171123_052816 171123_052419  +0.25+-0.04 | field stars typical 0.036, largest 0.157 of 13
+   180112_020422 180112_020223  +0.28+-0.17 | field stars typical 0.119, largest 0.579 of 18
+   181202_025820 181202_025622  +0.19+-0.03 | field stars typical 0.030, largest 1.428 of 18

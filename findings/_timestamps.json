@@ -18618,6 +18618,10 @@
       "at": "2026-12-24T05:14:49Z",
       "sha": "c18cb54"
     },
+    "phl-1494/second-fade-is-real-and-copies-the-first": {
+      "at": "2026-12-30T12:56:47Z",
+      "sha": "986ca5c"
+    },
     "planet-y-tilted-kuiper-belt-retest/independent-replication": {
       "at": "2026-12-27T13:09:37Z",
       "sha": "ccf0f17"
@@ -27528,7 +27532,8 @@
     "5659": "/gct-roman-bulge-tnos",
     "5660": "/jwst-venus-remaining6-dja-v46-z14-frontier-null",
     "5661": "/dja-v46-delta-boss-protocluster-lyc-audit",
-    "5662": "/tic-362104293-triple"
+    "5662": "/tic-362104293-triple",
+    "5663": "/phl-1494#followup-second-fade-is-real-and-copies-the-first"
   },
   "verifications": {
     "jws059": [

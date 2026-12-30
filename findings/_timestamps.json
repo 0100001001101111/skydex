@@ -4152,6 +4152,10 @@
       "at": "2026-12-23T17:34:21Z",
       "sha": "e80b228"
     },
+    "gaia-dr4-6108289367253698688-dark-companion": {
+      "at": "2026-12-30T06:03:44Z",
+      "sha": "5d494cc"
+    },
     "gaia-dr4-6108504974611129088": {
       "at": "2026-12-15T15:07:24Z",
       "sha": "a90c374"
@@ -26468,7 +26472,8 @@
     "5542": "/gaia-dr3-2436461352756899200-dark-companion",
     "5543": "/gaia-dr3-4479473799640011520-dark-companion",
     "5544": "/gaia-dr3-945184931616864256-contact-eclipsing-binary",
-    "5545": "/gaia-dr4-5425224258185959680-dark-companion"
+    "5545": "/gaia-dr4-5425224258185959680-dark-companion",
+    "5546": "/gaia-dr4-6108289367253698688-dark-companion"
   },
   "verifications": {
     "jws059": [

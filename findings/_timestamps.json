@@ -8640,6 +8640,10 @@
       "at": "2026-12-30T06:08:54Z",
       "sha": "051c3d0"
     },
+    "quasar-j1433-1418-two-points-116-mas-hendrik": {
+      "at": "2026-12-30T09:20:59Z",
+      "sha": "0cec993"
+    },
     "quasar-varstrometry-gaia-dr4": {
       "at": "2026-12-13T21:00:40Z",
       "sha": "8aa4226"
@@ -13084,6 +13088,10 @@
       "at": "2026-12-27T05:43:30Z",
       "sha": "a61678b"
     },
+    "two-planetary-nebula-candidates-crater-ii-and-andromeda-halo-hendrik": {
+      "at": "2026-12-30T09:20:59Z",
+      "sha": "0cec993"
+    },
     "two-rr-lyrae-second-beat-led-for-a-while": {
       "at": "2026-12-25T03:35:36Z",
       "sha": "245b202"
@@ -14199,6 +14207,10 @@
     "white-dwarf-escape-dynamics": {
       "at": "2026-12-17T05:01:36Z",
       "sha": "3bc8bbb"
+    },
+    "white-dwarf-j0732-2056-changing-lithium-line-hendrik": {
+      "at": "2026-12-30T09:20:59Z",
+      "sha": "0cec993"
     },
     "white-dwarf-pairs-gw-decay-factor-21-correction": {
       "at": "2026-12-11T20:45:25Z",
@@ -26771,7 +26783,9 @@
     "5591": "/wdj133914-db-dusty-wd-spherex#followup-calcium-and-magnesium-2019",
     "5592": "/two-variable-orbit-tests",
     "5593": "/galactic-plane-obscured-clbv-episodic-outbursts#followup-spectra-of-2010-and-mn39-again",
-    "5594": "/roberts-gaia-dr4-triples-blind-tess-forecasts-scored"
+    "5594": "/roberts-gaia-dr4-triples-blind-tess-forecasts-scored",
+    "5595": "/quasar-j1433-1418-two-points-116-mas-hendrik",
+    "5596": "/millisecond-pulsar-maxi-j1807-648-hz-hendrik"
   },
   "verifications": {
     "jws059": [

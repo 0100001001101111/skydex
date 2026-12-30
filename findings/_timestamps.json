@@ -7360,6 +7360,10 @@
       "at": "2026-12-24T17:33:32Z",
       "sha": "8f9eeab"
     },
+    "m101-oc1": {
+      "at": "2026-12-30T04:06:34Z",
+      "sha": "7b04b8a"
+    },
     "m31-hsc-31470216-pulsation": {
       "at": "2026-12-25T22:11:04Z",
       "sha": "77875be"
@@ -26276,7 +26280,8 @@
     "5508": "/gaia-compact-star-dimming",
     "5509": "/gaia-dr4-dyson-audit-2026#followup-the-eight-open-stars",
     "5510": "/hestia-anomalous-ir-excess-k-dwarfs#followup-the-extra-light-sits-on-all-nine-stars",
-    "5511": "/rm-1018-wd4658081462134783488"
+    "5511": "/rm-1018-wd4658081462134783488",
+    "5512": "/m101-oc1"
   },
   "verifications": {
     "jws059": [

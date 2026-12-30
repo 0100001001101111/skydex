@@ -1,0 +1,7 @@
+period 52.084 (52.080-52.088), misfit of phases 7.4 for 5 bands; companion in front at BJD 2457006.26 + 52.084 n
+  recedes fastest 23 Nov 2026 | companion in front 06 Dec 2026 | approaches fastest 19 Dec 2026 | companion behind 01 Jan 2027
+  recedes fastest 14 Jan 2027 | companion in front 27 Jan 2027 | approaches fastest 09 Feb 2027 | companion behind 22 Feb 2027
+  recedes fastest 07 Mar 2027 | companion in front 20 Mar 2027 | approaches fastest 03 Apr 2027 | companion behind 16 Apr 2027
+  recedes fastest 29 Apr 2027 | companion in front 12 May 2027 | approaches fastest 25 May 2027 | companion behind 07 Jun 2027
+  recedes fastest 20 Jun 2027 | companion in front 03 Jul 2027 | approaches fastest 16 Jul 2027 | companion behind 29 Jul 2027
+  recedes fastest 11 Aug 2027 | companion in front 24 Aug 2027 | approaches fastest 06 Sep 2027 | companion behind 19 Sep 2027

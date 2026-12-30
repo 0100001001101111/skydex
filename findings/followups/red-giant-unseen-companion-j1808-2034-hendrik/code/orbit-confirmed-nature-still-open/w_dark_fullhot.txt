@@ -1,0 +1,3 @@
+dark fullhot steps 501 accept 0.27 halves M2 4.66 4.79 | best chi2 1655.3
+   giant M 1.70 [1.14, 2.68] R 27.50 [23.66, 32.56] | companion M 4.72 [3.60, 6.19] | tilt 86.34 [82.98, 88.20] | fill 0.69 [0.68, 0.71]
+   share BP 0.00 [0.00, 0.00] RP 0.00 [0.00, 0.00] g 0.00 [0.00, 0.00] | best: M1 1.95 M2 4.88 chi2 BP 89.6 G 129.7 RP 167.5 waves g 650.022 r 614.453 | measured g 0.083+-0.003 r 0.088+-0.003

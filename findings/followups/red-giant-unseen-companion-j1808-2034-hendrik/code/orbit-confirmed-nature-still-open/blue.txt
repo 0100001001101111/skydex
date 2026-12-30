@@ -1,0 +1,8 @@
+stars 3900 target sep 0.2 [ 2.72076e+02 -2.05800e+01  3.00000e+00  1.64800e+01  2.00000e-02
+  1.50340e+01  3.10000e-02  1.36040e+01  2.10000e-02  1.27690e+01
+  2.00000e-02]
+  g-r at r-i: target 1.446 at 1.430, offset -0.096, scatter 0.035, n 377, slope 0.86, share of stars as blue 0.072
+  g-r at i-z: target 1.446 at 0.835, offset -0.039, scatter 0.045, n 624, slope 1.41, share of stars as blue 0.293
+  g-r at r-z: target 1.446 at 2.265, offset -0.076, scatter 0.034, n 259, slope 0.51, share of stars as blue 0.108
+  g-i at i-z: target 2.876 at 0.835, offset +0.036, scatter 0.090, n 624, slope 3.23, share of stars as blue 0.681
+  r-i at i-z: target 1.430 at 0.835, offset +0.073, scatter 0.046, n 624, slope 1.70, share of stars as blue 0.971

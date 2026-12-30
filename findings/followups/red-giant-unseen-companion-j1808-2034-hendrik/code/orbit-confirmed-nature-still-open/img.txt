@@ -1,0 +1,7 @@
+vZ centroid E 0.10 N -0.05 arcsec; peak 17368; width 0.46
+vY centroid E 0.11 N -0.04 arcsec; peak 25677; width 0.47
+vJ centroid E 0.30 N -0.28 arcsec; peak 22032; width 0.75
+vH centroid E 0.80 N -1.06 arcsec; peak 14749; width 1.47
+2J centroid E 0.22 N -0.21 arcsec; peak 936; width 1.37
+2H centroid E 0.64 N -0.81 arcsec; peak 1964; width 1.57
+2K centroid E 0.88 N -1.07 arcsec; peak 2693; width 1.56

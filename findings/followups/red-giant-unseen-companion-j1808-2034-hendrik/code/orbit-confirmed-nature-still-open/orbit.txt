@@ -1,0 +1,36 @@
+visits 22 S/N a pixel [3.2 2.9 1.1 2.9 3.1 2.7 2.2 2.8 1.8 1.8 3.4 1.1 3.1 3.3 2.7 1.9 2.6 1.9
+ 2.  2.6 1.7 2.9]
+  104.877 48.033 8.074 true
+  299.726 59.724 7.357 true
+  322.472 -37.85 8.451 true
+  454.504 13.644 11.34 true
+  505.245 36.089 6.543 true
+  646.713 -60.85 5.977 true
+  646.787 -82.08 5.813 false
+  696.443 -75.00 18.05 true
+  696.517 -82.52 8.316 false
+  830.037 85.633 9.137 false
+  1022.568 1.1304 5.900 true
+  1066.114 -77.48 6.744 true
+  1205.661 -24.74 14.38 true
+  1347.385 92.062 6.218 true
+  1347.459 81.536 6.154 true
+  1365.637 -33.81 8.194 false
+  1551.221 60.510 9.568 true
+  1581.386 26.410 9.696 false
+  1716.851 80.256 7.660 false
+  1738.451 -87.08 7.875 true
+  1768.427 126.47 7.286 true
+  1768.501 61.989 9.372 true
+P 26.03 gain over no motion 53.6 K 31.2 phase of fastest recession 0.737
+P 52.06 gain over no motion 311.7 K 78.6 phase of fastest recession 0.880
+P 52.18 gain over no motion 318.8 K 76.0 phase of fastest recession 0.836
+P 104.10 gain over no motion 113.0 K 34.7 phase of fastest recession 0.964
+P 51.70 gain over no motion 251.1 K 81.2 phase of fastest recession 0.000
+P 51.90 gain over no motion 294.3 K 78.8 phase of fastest recession 0.944
+P 52.00 gain over no motion 305.5 K 78.9 phase of fastest recession 0.908
+P 52.10 gain over no motion 316.3 K 77.6 phase of fastest recession 0.863
+P 52.30 gain over no motion 290.6 K 74.3 phase of fastest recession 0.813
+P 52.50 gain over no motion 214.0 K 74.3 phase of fastest recession 0.691
+P 39.00 gain over no motion 36.1 K 52.7 phase of fastest recession 0.446
+P 65.00 gain over no motion 43.2 K 18.3 phase of fastest recession 0.427

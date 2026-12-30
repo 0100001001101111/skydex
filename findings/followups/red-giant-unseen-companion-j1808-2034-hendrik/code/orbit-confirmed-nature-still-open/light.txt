@@ -1,0 +1,30 @@
+normal                      point    chi2 1653.7 | giant 1.97 companion 4.98 R 29.0 tilt 86 | BP 90 G 129 RP 167 g 653 r 612
+normal                      pair     chi2 1603.4 | giant 1.83 companion 4.42 R 30.7 tilt 73 | BP 91 G 139 RP 162 g 588 r 616
+normal                      body0.7  chi2 1625.2 | giant 1.74 companion 5.50 R 27.3 tilt 87 | BP 88 G 127 RP 167 g 647 r 592
+normal                      body1.0  chi2 1597.0 | giant 1.90 companion 5.74 R 28.1 tilt 88 | BP 87 G 125 RP 166 g 646 r 567
+normal                      body1.5  chi2 1588.9 | giant 1.19 companion 3.76 R 23.8 tilt 89 | BP 86 G 123 RP 166 g 648 r 561
+normal                      body2.2  chi2 1610.3 | giant 2.45 companion 5.47 R 31.8 tilt 77 | BP 87 G 131 RP 170 g 647 r 571
+weaker gravity darkening    point    chi2 1641.2 | giant 1.56 companion 4.64 R 27.2 tilt 86 | BP 90 G 130 RP 166 g 642 r 611
+weaker gravity darkening    pair     chi2 1610.0 | giant 1.45 companion 4.15 R 28.5 tilt 74 | BP 91 G 141 RP 165 g 588 r 619
+weaker gravity darkening    body0.7  chi2 1611.8 | giant 1.43 companion 5.24 R 26.0 tilt 87 | BP 88 G 128 RP 165 g 636 r 589
+weaker gravity darkening    body1.0  chi2 1584.1 | giant 1.45 companion 5.37 R 26.0 tilt 88 | BP 87 G 125 RP 164 g 635 r 567
+weaker gravity darkening    body1.5  chi2 1578.1 | giant 1.09 companion 3.76 R 23.6 tilt 89 | BP 86 G 123 RP 164 g 640 r 562
+weaker gravity darkening    body2.2  chi2 1601.5 | giant 1.99 companion 5.14 R 30.0 tilt 77 | BP 88 G 131 RP 169 g 637 r 572
+stronger gravity darkening  point    chi2 1670.2 | giant 2.52 companion 5.39 R 31.1 tilt 86 | BP 90 G 129 RP 169 g 663 r 616
+stronger gravity darkening  pair     chi2 1603.9 | giant 2.25 companion 4.71 R 32.8 tilt 72 | BP 91 G 138 RP 160 g 588 r 617
+stronger gravity darkening  body0.7  chi2 1642.2 | giant 2.16 companion 5.82 R 28.9 tilt 87 | BP 88 G 128 RP 169 g 657 r 596
+stronger gravity darkening  body1.0  chi2 1612.3 | giant 2.58 companion 6.37 R 30.7 tilt 88 | BP 87 G 126 RP 169 g 657 r 568
+stronger gravity darkening  body1.5  chi2 1602.3 | giant 1.75 companion 4.30 R 26.9 tilt 89 | BP 86 G 125 RP 169 g 659 r 559
+stronger gravity darkening  body2.2  chi2 1622.6 | giant 3.04 companion 5.88 R 33.7 tilt 76 | BP 87 G 131 RP 172 g 656 r 570
+half the colour effect      point    chi2 1599.2 | giant 2.13 companion 5.08 R 30.2 tilt 86 | BP 90 G 130 RP 160 g 607 r 610
+half the colour effect      pair     chi2 1623.5 | giant 1.61 companion 3.86 R 29.1 tilt 73 | BP 90 G 141 RP 166 g 589 r 625
+half the colour effect      body0.7  chi2 1567.0 | giant 1.86 companion 5.62 R 28.3 tilt 87 | BP 88 G 126 RP 158 g 600 r 590
+half the colour effect      body1.0  chi2 1531.1 | giant 2.29 companion 6.30 R 30.4 tilt 88 | BP 87 G 122 RP 155 g 598 r 562
+half the colour effect      body1.5  chi2 1515.2 | giant 1.59 companion 4.29 R 26.8 tilt 88 | BP 86 G 118 RP 153 g 599 r 556
+half the colour effect      body2.2  chi2 1546.7 | giant 2.44 companion 5.35 R 32.1 tilt 77 | BP 87 G 126 RP 160 g 601 r 568
+no colour effect            point    chi2 1595.0 | giant 2.25 companion 5.16 R 31.2 tilt 85 | BP 90 G 136 RP 164 g 590 r 612
+no colour effect            pair     chi2 1630.0 | giant 1.02 companion 1.87 R 24.4 tilt 85 | BP 88 G 133 RP 161 g 586 r 605
+no colour effect            body0.7  chi2 1556.7 | giant 2.97 companion 6.80 R 34.2 tilt 86 | BP 89 G 132 RP 160 g 583 r 585
+no colour effect            body1.0  chi2 1512.3 | giant 2.51 companion 6.80 R 31.7 tilt 87 | BP 86 G 124 RP 155 g 575 r 561
+no colour effect            body1.5  chi2 1485.9 | giant 1.89 companion 4.83 R 28.8 tilt 88 | BP 86 G 117 RP 150 g 575 r 555
+no colour effect            body2.2  chi2 1514.8 | giant 1.84 companion 3.76 R 29.3 tilt 80 | BP 86 G 120 RP 153 g 579 r 564

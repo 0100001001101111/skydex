@@ -1,0 +1,13 @@
+Gaia smooth waves 3 | dip with companion in front nan+-nan, behind 0.0210+-0.0053 | elsewhere scatter 0.0099 largest 0.0133
+Gaia smooth waves 4 | dip with companion in front nan+-nan, behind 0.0264+-0.0075 | elsewhere scatter 0.0152 largest 0.0243
+Gaia smooth waves 5 | dip with companion in front nan+-nan, behind 0.0560+-0.0107 | elsewhere scatter 0.0185 largest 0.0247
+     g front nan+-nan behind 0.0311+-0.0126
+     bp front nan+-nan behind 0.0151+-0.0272
+     rp front nan+-nan behind 0.0251+-0.0099
+ZTF smooth waves 3 | dip with companion in front 0.0286+-0.0046, behind 0.0167+-0.0043 | elsewhere scatter 0.0117 largest 0.0191
+ZTF smooth waves 4 | dip with companion in front 0.0172+-0.0048, behind 0.0010+-0.0046 | elsewhere scatter 0.0096 largest 0.0234
+ZTF smooth waves 5 | dip with companion in front 0.0115+-0.0057, behind 0.0141+-0.0056 | elsewhere scatter 0.0102 largest 0.0209
+     zg front 0.0250+-0.0103 behind -0.0037+-0.0109
+     zr front 0.0151+-0.0054 behind 0.0020+-0.0051
+controls gaia 62 dip at deeper minimum: middle -0.0001 scatter 0.0123, 5-95% -0.0222 to 0.0162, median error 0.0065; at the other minimum middle nan | list [-0.045, -0.024, -0.024, -0.022, -0.018, -0.018, -0.018, -0.017, -0.017, -0.017, -0.016, -0.013, -0.011, -0.011, -0.008, -0.008, -0.008, -0.005, -0.004, -0.004, -0.004, -0.004, -0.003, -0.002, -0.002, -0.002, -0.001, -0.001, -0.001, -0.001, -0.0, -0.0, 0.001, 0.001, 0.001, 0.001, 0.002, 0.002, 0.002, 0.003, 0.004, 0.005, 0.005, 0.006, 0.008, 0.008, 0.009, 0.009, 0.01, 0.011, 0.011, 0.012, 0.013, 0.013, 0.013, 0.013, 0.016, 0.016, 0.016, 0.017, 0.021, 0.033]
+controls ztf 32 dip at deeper minimum: middle 0.0002 scatter 0.0098, 5-95% -0.0144 to 0.0148, median error 0.0089; at the other minimum middle -0.0017 | list [-0.023, -0.017, -0.012, -0.011, -0.01, -0.01, -0.009, -0.008, -0.007, -0.007, -0.007, -0.006, -0.006, -0.003, -0.001, -0.0, 0.001, 0.002, 0.002, 0.002, 0.003, 0.003, 0.004, 0.004, 0.004, 0.005, 0.006, 0.01, 0.013, 0.015, 0.015, 0.018]

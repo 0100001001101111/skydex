@@ -1,0 +1,3 @@
+dark fullcool steps 630 accept 0.24 halves M2 5.30 5.47 | best chi2 1654.0
+   giant M 2.35 [1.42, 4.17] R 31.02 [25.65, 38.84] | companion M 5.40 [4.08, 7.24] | tilt 85.89 [81.85, 89.47] | fill 0.71 [0.68, 0.73]
+   share BP 0.00 [0.00, 0.00] RP 0.00 [0.00, 0.00] g 0.00 [0.00, 0.00] | best: M1 1.97 M2 4.80 chi2 BP 90.2 G 129.6 RP 167.0 waves g 653.434 r 611.174 | measured g 0.083+-0.003 r 0.088+-0.003

@@ -1,0 +1,4 @@
+Gaia BP/RP: our star 0.986 +- 0.058 | 48 controls, middle 1.354, scatter 0.210, their errors 0.092 | as low as ours: 3
+ZTF g/r: our star 0.934 +- 0.033 | 49 controls, middle 1.117, scatter 0.152, their errors 0.077 | as low as ours: 11
+Gaia BP/RP, best measured: our star 0.986 +- 0.058 | 10 controls, middle 1.239, scatter 0.212, their errors 0.063 | as low as ours: 1
+ZTF g/r, best measured: our star 0.934 +- 0.033 | 14 controls, middle 1.124, scatter 0.121, their errors 0.056 | as low as ours: 2

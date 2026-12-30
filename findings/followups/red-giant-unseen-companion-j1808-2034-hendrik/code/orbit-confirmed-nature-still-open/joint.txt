@@ -1,0 +1,18 @@
+P 51.60 light chi2 660.2 spectra gain 216.5 K 82.7; fastest recession falls 0.195 of an orbit after a minimum (0.25 expected)
+P 51.68 light chi2 644.2 spectra gain 244.5 K 81.4; fastest recession falls 0.201 of an orbit after a minimum (0.25 expected)
+P 51.76 light chi2 602.0 spectra gain 269.5 K 80.5; fastest recession falls 0.224 of an orbit after a minimum (0.25 expected)
+P 51.84 light chi2 541.7 spectra gain 285.6 K 79.3; fastest recession falls 0.245 of an orbit after a minimum (0.25 expected)
+P 51.92 light chi2 414.1 spectra gain 297.1 K 78.8; fastest recession falls 0.261 of an orbit after a minimum (0.25 expected)
+P 52.00 light chi2 278.6 spectra gain 305.5 K 78.9; fastest recession falls 0.260 of an orbit after a minimum (0.25 expected)
+P 52.08 light chi2 192.8 spectra gain 314.1 K 78.0; fastest recession falls 0.247 of an orbit after a minimum (0.25 expected)
+P 52.16 light chi2 324.5 spectra gain 319.7 K 76.2; fastest recession falls 0.241 of an orbit after a minimum (0.25 expected)
+P 52.24 light chi2 446.0 spectra gain 308.6 K 75.2; fastest recession falls 0.245 of an orbit after a minimum (0.25 expected)
+P 52.32 light chi2 524.3 spectra gain 283.4 K 74.1; fastest recession falls 0.257 of an orbit after a minimum (0.25 expected)
+P 52.40 light chi2 600.4 spectra gain 247.0 K 73.2; fastest recession falls 0.269 of an orbit after a minimum (0.25 expected)
+P 52.48 light chi2 633.4 spectra gain 218.5 K 74.7; fastest recession falls 0.206 of an orbit after a minimum (0.25 expected)
+P 52.56 light chi2 618.6 spectra gain 200.5 K 72.1; fastest recession falls 0.216 of an orbit after a minimum (0.25 expected)
+common period near 52.07999999999999
+light only: P 52.055 (52.055-52.060)
+minimum at T=6.83; cos1 0.0146 sin1 -0.0028 cos2 0.0829 sin2 0.0009 cos3 0.0114 errors 0.0014 (mag, + = fainter at T)
+  phase from light, sign +1: K 109.7+-6.4 gain -180.4
+  phase from light, sign -1: K 78.2+-2.0 gain 310.5

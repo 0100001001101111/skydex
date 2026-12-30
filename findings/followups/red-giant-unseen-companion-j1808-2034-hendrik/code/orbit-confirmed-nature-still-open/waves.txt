@@ -1,0 +1,5 @@
+our star {'P': np.float64(52.06832967809001), 'g': array([7.82e-02, 1.60e-03, 6.90e-03, 7.20e+01]), 'bp': array([7.83e-02, 4.20e-03, 1.85e-02, 7.30e+01]), 'rp': array([7.94e-02, 1.90e-03, 7.80e-03, 7.30e+01])}
+  ZTF {'P': np.float64(52.0786), 'zg': array([8.26e-02, 2.70e-03, 3.79e-02, 4.80e+02]), 'zr': array([8.85e-02, 1.30e-03, 1.98e-02, 6.00e+02])}
+  BP/RP 0.986+-0.058  g/r 0.934+-0.033
+Gaia BP/RP good controls 58 of 202 median 1.343 scatter 0.193 (median error 0.092), 5-95% 0.94-1.60; at or below our 0.986: 4
+ZTF g/r good controls 50 of 59 median 1.109 scatter 0.158 (median error 0.077), 5-95% 0.42-1.31; at or below our 0.934: 12

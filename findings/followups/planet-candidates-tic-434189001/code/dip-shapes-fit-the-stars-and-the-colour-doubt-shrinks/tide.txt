@@ -1,0 +1,9 @@
+P1 circle 1.5: +238+-180 ppm (formal 52; planted wave comes back at 1.00) | a companion of 100 Jupiters gives 133 ppm | 3 sigma limit about 586 Jupiters
+P1 circle 2.0: +233+-164 ppm (formal 62; planted wave comes back at 1.00) | a companion of 100 Jupiters gives 133 ppm | 3 sigma limit about 545 Jupiters
+P1 circle 2.8: +155+-125 ppm (formal 86; planted wave comes back at 1.00) | a companion of 100 Jupiters gives 133 ppm | 3 sigma limit about 398 Jupiters
+P2 circle 1.5: +307+-103 ppm (formal 71; planted wave comes back at 1.00) | a companion of 100 Jupiters gives 638 ppm | 3 sigma limit about 96 Jupiters
+P2 circle 2.0: +339+-130 ppm (formal 84; planted wave comes back at 1.00) | a companion of 100 Jupiters gives 638 ppm | 3 sigma limit about 114 Jupiters
+P2 circle 2.8: +569+-270 ppm (formal 141; planted wave comes back at 1.00) | a companion of 100 Jupiters gives 638 ppm | 3 sigma limit about 216 Jupiters
+P3 circle 1.5: -40+-118 ppm (formal 85; planted wave comes back at 1.00) | a companion of 100 Jupiters gives 411 ppm | 3 sigma limit about 86 Jupiters
+P3 circle 2.0: -11+-182 ppm (formal 132; planted wave comes back at 1.00) | a companion of 100 Jupiters gives 411 ppm | 3 sigma limit about 133 Jupiters
+P3 circle 2.8: +128+-314 ppm (formal 208; planted wave comes back at 1.00) | a companion of 100 Jupiters gives 411 ppm | 3 sigma limit about 260 Jupiters

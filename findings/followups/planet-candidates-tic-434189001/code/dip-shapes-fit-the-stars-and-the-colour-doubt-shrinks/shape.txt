@@ -1,0 +1,12 @@
+P1 k 0.125 (68% 0.122 to 0.128; 95% 0.118 to 0.131) | b 0.731 (68% 0.667 to 0.773; 95% 0.529 to 0.801)
+   a/R 11.674 (68% 10.887 to 12.639; 95% 10.305 to 14.315) expected for this star 10.36
+   density of the star from the dip 1.795 (68% 1.456 to 2.277; 95% 1.234 to 3.309) Sun; from the catalogue 1.25+-0.26
+   four chains a/R [11.79 11.63 11.74 11.61] chi2 125 for 159
+P2 k 0.133 (68% 0.131 to 0.135; 95% 0.129 to 0.138) | b 0.613 (68% 0.547 to 0.666; 95% 0.442 to 0.705)
+   a/R 5.772 (68% 5.459 to 6.106; 95% 5.203 to 6.548) expected for this star 5.98
+   density of the star from the dip 1.079 (68% 0.913 to 1.277; 95% 0.790 to 1.575) Sun; from the catalogue 1.20+-0.24
+   four chains a/R [5.8  5.75 5.78 5.78] chi2 124 for 159
+P3 k 0.153 (68% 0.151 to 0.155; 95% 0.149 to 0.157) | b 0.257 (68% 0.089 to 0.415; 95% 0.016 to 0.525)
+   a/R 7.991 (68% 7.538 to 8.247; 95% 7.071 to 8.382) expected for this star 7.56
+   density of the star from the dip 2.137 (68% 1.794 to 2.350; 95% 1.481 to 2.467) Sun; from the catalogue 1.81+-0.36
+   four chains a/R [8.02 7.96 7.98 7.99] chi2 115 for 159

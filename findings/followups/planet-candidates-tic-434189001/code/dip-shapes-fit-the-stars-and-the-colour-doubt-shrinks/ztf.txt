@@ -1,0 +1,12 @@
+P1 g: 1.65+-0.18 % (formal 0.18; 19 images in the dip of 1259; scatter 0.72 %) | wrong phases -0.02+-0.16, max 0.33 | 2 neighbours -0.01+-0.19, -0.14 to 0.12
+P1 r: 1.73+-0.22 % (formal 0.22; 21 images in the dip of 1533; scatter 0.82 %) | wrong phases -0.05+-0.18, max 0.43 | 3 neighbours -0.17+-0.04, -0.19 to 0.49
+P1 i: 1.65+-0.58 % (formal 0.58; 4 images in the dip of 271; scatter 0.89 %) | wrong phases -0.11+-0.50, max 0.97 | 3 neighbours 0.04+-0.50, -0.37 to 0.38
+   green minus red -0.09+-0.28 % = -0.3 sigma
+P2 g: 2.31+-0.11 % (formal 0.11; 47 images in the dip of 1086; scatter 0.66 %) | wrong phases -0.07+-0.10, max 0.10 | 11 neighbours -0.07+-0.09, -0.13 to 0.33
+P2 r: 2.06+-0.13 % (formal 0.10; 63 images in the dip of 1425; scatter 0.70 %) | wrong phases -0.12+-0.13, max 0.14 | 16 neighbours -0.01+-0.13, -0.33 to 0.22
+P2 i: 1.96+-0.35 % (formal 0.35; 11 images in the dip of 245; scatter 0.97 %) | wrong phases -0.08+-0.34, max 0.67 | 14 neighbours -0.02+-0.43, -1.00 to 0.61
+   green minus red +0.24+-0.17 % = 1.5 sigma
+P3 g: 4.46+-3.70 % (formal 3.70; 0 images in the dip of 69; scatter 1.65 %) | wrong phases -0.34+-0.96, max 2.51 | 9 neighbours 0.24+-1.79, -2.54 to 2.80
+P3 r: 3.49+-1.12 % (formal 0.67; 3 images in the dip of 79; scatter 1.33 %) | wrong phases -0.35+-1.12, max 2.90 | 11 neighbours 0.03+-0.27, -0.37 to 0.46
+P3 i no data
+   green minus red +0.97+-3.86 % = 0.3 sigma

@@ -1,0 +1,8 @@
+sector 56, other light at pixel (7,11), 0.78 times as bright: +205+-175 ppm; in units of the light of the star +160
+sector 56, other light at pixel (2,11), 0.03 times as bright: -8122+-3776 ppm; in units of the light of the star -242
+sector 56, other light at pixel (2,7), 0.02 times as bright: +7024+-6323 ppm; in units of the light of the star +119
+sector 83, other light at pixel (3,2), 2.87 times as bright: +90+-51 ppm; in units of the light of the star +258
+star P1 at the period and timing of TIC 28438952: +153+-50 ppm
+star P3 at the period and timing of TIC 28438952: +136+-81 ppm
+light curve of the entry: +325+-80 ppm (its smoothing takes out slow waves); planted 600 ppm on top is only smoothed by our own fit
+mass from the wave 48+-16 Jupiters; speed it needs 8.9 km/s; Gaia (entry) -1.8+-3.0 km/s = -10+-16 Jupiters

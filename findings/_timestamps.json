@@ -19082,6 +19082,10 @@
       "at": "2026-12-15T17:31:21Z",
       "sha": "9a1bced"
     },
+    "tic-308208919-4d/dips-confirmed-on-the-dwarf-and-in-unused-images": {
+      "at": "2026-12-30T09:22:45Z",
+      "sha": "c3074d2"
+    },
     "tic-308544372-01/gaia-does-see-the-dip-on-this-star": {
       "at": "2026-12-28T05:39:43Z",
       "sha": "e193031"
@@ -26785,7 +26789,8 @@
     "5593": "/galactic-plane-obscured-clbv-episodic-outbursts#followup-spectra-of-2010-and-mn39-again",
     "5594": "/roberts-gaia-dr4-triples-blind-tess-forecasts-scored",
     "5595": "/quasar-j1433-1418-two-points-116-mas-hendrik",
-    "5596": "/millisecond-pulsar-maxi-j1807-648-hz-hendrik"
+    "5596": "/millisecond-pulsar-maxi-j1807-648-hz-hendrik",
+    "5597": "/tic-308208919-4d#followup-dips-confirmed-on-the-dwarf-and-in-unused-images"
   },
   "verifications": {
     "jws059": [

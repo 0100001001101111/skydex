@@ -2036,6 +2036,10 @@
       "at": "2026-12-27T14:35:44Z",
       "sha": "c1a661f"
     },
+    "elara-nh-psf-diameter": {
+      "at": "2026-12-30T11:24:02Z",
+      "sha": "3fd793e"
+    },
     "eleven-multi-opp-archival-tno-locks-cfht-decam": {
       "at": "2026-12-20T16:11:43Z",
       "sha": "a1972a6"
@@ -15814,6 +15818,10 @@
       "at": "2026-12-28T06:46:00Z",
       "sha": "df47a48"
     },
+    "gaia-dr4-2147347308558810496-dark-companion/orbit-holds-but-the-star-is-too-faint-for-its-spectrum": {
+      "at": "2026-12-30T11:23:39Z",
+      "sha": "c44d45d"
+    },
     "gaia-dr4-2147472313583736704/hidden-ultraviolet-light": {
       "at": "2026-12-27T05:16:31Z",
       "sha": "4fa7449"
@@ -26930,6 +26938,7 @@
     "5584": "/star-flash-2017-then-hot-dust-j131629-hendrik#followup-flash-came-from-the-stars-own-place",
     "5585": "/atlas-asteroid-positions-stars-of-2015",
     "5586": "/hst-roman-22yr-cosmos-proper-motions-halo-wds-bds#followup-webb-fourth-look",
+    "5587": "/elara-nh-psf-diameter",
     "5588": "/roman-hst-cosmos-faint-proper-motion-candidates#followup-webb-fourth-epoch",
     "5589": "/quasar-j0039-2632-two-points-fading-in-step-hendrik",
     "5590": "/four-stripped-star-orbits-hendrik#followup-disc-lines-move-and-weigh-both-stars",
@@ -26978,7 +26987,8 @@
     "5633": "/atlas-asteroid-positions-stars-of-2015",
     "5634": "/ngc7392-northeast-plume",
     "5635": "/infrared-stars-brighter-since-1983",
-    "5636": "/decam-archive-32-tnos-landi#followup-sllt-z1-z4-orbits-2019"
+    "5636": "/decam-archive-32-tnos-landi#followup-sllt-z1-z4-orbits-2019",
+    "5639": "/gaia-dr4-2147347308558810496-dark-companion#followup-orbit-holds-but-the-star-is-too-faint-for-its-spectrum"
   },
   "verifications": {
     "jws059": [

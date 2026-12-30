@@ -15806,6 +15806,22 @@
       "at": "2026-12-28T23:42:29Z",
       "sha": "e71394d"
     },
+    "dso0748-neptune-crossing-tno-2006-2023/dso0748-same-object-reported-25-december": {
+      "at": "2026-12-30T16:09:18Z",
+      "sha": "96a7e9b"
+    },
+    "dso0920-classical-tno-2007-2021/dso0920-same-object-reported-26-december": {
+      "at": "2026-12-30T16:09:18Z",
+      "sha": "96a7e9b"
+    },
+    "dso0922-scattered-tno-85-au-2007-2020/dso0922-same-object-reported-26-december": {
+      "at": "2026-12-30T16:09:18Z",
+      "sha": "96a7e9b"
+    },
+    "dso0923-steep-kuiper-belt-tno-2005-2017/dso0923-same-object-reported-25-december": {
+      "at": "2026-12-30T16:09:18Z",
+      "sha": "96a7e9b"
+    },
     "dusty-giants-century-hendrik/the-fades-have-almost-no-colour": {
       "at": "2026-12-27T09:25:47Z",
       "sha": "cafe8b5"
@@ -27733,7 +27749,8 @@
     "5705": "/gaia-2062595376051254016-waveform",
     "5706": "/decam-archive-32-tnos-landi",
     "5707": "/wise-j092521-90-673224-8-infrared-drop-2026",
-    "5708": "/five-stars-that-vanished-and-came-back"
+    "5708": "/five-stars-that-vanished-and-came-back",
+    "5709": "/dso0748-neptune-crossing-tno-2006-2023#followup-dso0748-same-object-reported-25-december"
   },
   "verifications": {
     "jws059": [

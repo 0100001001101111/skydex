@@ -7528,6 +7528,10 @@
       "at": "2026-12-11T09:58:58Z",
       "sha": "cd9c075"
     },
+    "kepler-74b-tess-transit-timing": {
+      "at": "2026-12-30T15:01:51Z",
+      "sha": "e56c688"
+    },
     "kepler-ai-search-two-planet-candidates-recheck": {
       "at": "2026-12-13T21:47:53Z",
       "sha": "49ca413"
@@ -27641,7 +27645,8 @@
     "5683": "/wolf-1130-gaia-dr4-white-dwarf-mass-independent-check",
     "5684": "/two-multifrequency-fields",
     "5685": "/second-star-in-three-cepheids",
-    "5686": "/gaia-four-block-periods#followup-ztf-tess-recheck-117"
+    "5686": "/gaia-four-block-periods#followup-ztf-tess-recheck-117",
+    "5687": "/kepler-74b-tess-transit-timing"
   },
   "verifications": {
     "jws059": [

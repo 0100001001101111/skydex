@@ -13720,6 +13720,10 @@
       "at": "2026-12-30T05:48:28Z",
       "sha": "a61ee2b"
     },
+    "validated-planets-batch-008": {
+      "at": "2026-12-30T10:04:10Z",
+      "sha": "0d61cb1"
+    },
     "van-maanen-2-dr4-orbit-perspective-artefact": {
       "at": "2026-12-15T14:40:21Z",
       "sha": "a6e5f6e"
@@ -26836,6 +26840,7 @@
     "5605": "/three-fading-binaries#followup-ztf-settles-the-periods-and-two-sectors-are-blank",
     "5606": "/four-preregistered-tess-transit-forecasts-s110-s111",
     "5607": "/decam-archive-32-tnos-landi",
+    "5608": "/epic-212422536-b-c",
     "5609": "/two-white-dwarfs-hydrogen-changes-with-rotation-j0853-0022-j0802-0936-hendrik",
     "5610": "/tic-397353657-triple"
   },

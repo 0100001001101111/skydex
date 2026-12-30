@@ -1132,6 +1132,10 @@
       "at": "2026-12-24T06:59:46Z",
       "sha": "64af59e"
     },
+    "ctb-102-kronberger-80": {
+      "at": "2026-12-30T01:54:21Z",
+      "sha": "8752118"
+    },
     "cwise-five-t-dwarfs-spherex-methane": {
       "at": "2026-12-18T11:39:42Z",
       "sha": "7e56923"
@@ -8916,6 +8920,10 @@
       "at": "2026-12-30T00:36:36Z",
       "sha": "4c0755e"
     },
+    "roman-1400-rp2003": {
+      "at": "2026-12-30T01:56:08Z",
+      "sha": "2ed40c4"
+    },
     "roman-1400-shared-motion": {
       "at": "2026-12-30T00:21:58Z",
       "sha": "b279f4f"
@@ -10379,6 +10387,10 @@
     "rubin-repeated-flashes-cosmos": {
       "at": "2026-12-29T04:35:31Z",
       "sha": "218e748"
+    },
+    "rubin-six-distant-worlds-eight-refound": {
+      "at": "2026-12-30T01:56:33Z",
+      "sha": "92849c6"
     },
     "rubin-unlisted-near-earth-asteroids": {
       "at": "2026-12-29T06:08:12Z",
@@ -13311,6 +13323,18 @@
     "validated-planets-batch-003": {
       "at": "2026-12-29T23:24:39Z",
       "sha": "40f0bb3"
+    },
+    "validated-planets-batch-004-part-1": {
+      "at": "2026-12-30T01:55:28Z",
+      "sha": "f139b9c"
+    },
+    "validated-planets-batch-004-part-2": {
+      "at": "2026-12-30T01:55:28Z",
+      "sha": "f139b9c"
+    },
+    "validated-planets-batch-004-part-3": {
+      "at": "2026-12-30T01:55:28Z",
+      "sha": "f139b9c"
     },
     "van-maanen-2-dr4-orbit-perspective-artefact": {
       "at": "2026-12-15T14:40:21Z",
@@ -26090,7 +26114,11 @@
     "5466": "/hip-7743-b-candidate",
     "5467": "/roman-lmc-nineteen-variable-stars",
     "5468": "/ztf19accmadp-3p54d-eclipsing-wd-mdwarf",
-    "5469": "/three-hidden-white-dwarfs-red-dwarf-orbits#followup-j2150-white-dwarf-eclipse-and-tilts"
+    "5469": "/three-hidden-white-dwarfs-red-dwarf-orbits#followup-j2150-white-dwarf-eclipse-and-tilts",
+    "5470": "/ctb-102-kronberger-80",
+    "5471": "/validated-planets-batch-004-part-1",
+    "5472": "/roman-1400-rp2003",
+    "5473": "/rubin-six-distant-worlds-eight-refound"
   },
   "verifications": {
     "jws059": [

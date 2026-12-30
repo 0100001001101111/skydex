@@ -1,0 +1,34 @@
+zg images 218 bright comparison stars 9 last 2026.345663643532
+zr images 224 bright comparison stars 9 last 2026.3126902236825
+2022-24 against 2018-22 and 2024-26
+   zg star +0.140+-0.034 (37 against 181) | 18 field stars: 0.067 typical, -0.188 to +0.136
+   zr star +0.103+-0.032 (38 against 186) | 18 field stars: 0.017 typical, -0.043 to +0.022
+   both +0.120+-0.023 = 5.1 sigma | field stars -0.039 to +0.034, largest 2.7 sigma
+   shuffled images as faint: 0 of 2000
+2022-24 against 2018-22
+   zg star +0.169+-0.035 (37 against 103) | 18 field stars: 0.078 typical, -0.196 to +0.132
+   zr star +0.111+-0.034 (38 against 94) | 18 field stars: 0.026 typical, -0.051 to +0.067
+   both +0.138+-0.025 = 5.7 sigma | field stars -0.049 to +0.076, largest 5.6 sigma
+2024-26 against 2018-22
+   zg star +0.081+-0.025 (78 against 103) | 18 field stars: 0.100 typical, -0.341 to +0.134
+   zr star +0.015+-0.024 (92 against 94) | 18 field stars: 0.031 typical, -0.056 to +0.098
+   both +0.046+-0.017 = 2.7 sigma | field stars -0.069 to +0.097, largest 9.0 sigma
+shorter periods, both colours, against the mean of 2018-22
+   2018.2-2018.60 +0.041+-0.057 (12)
+   2018.8-2019.20 -0.053+-0.027 (32)
+   2019.2-2019.60 +0.048+-0.040 (14)
+   2019.8-2020.60 +0.033+-0.032 (29)
+   2020.8-2021.20 -0.022+-0.025 (38)
+   2021.2-2021.60 +0.028+-0.027 (36)
+   2021.8-2022.60 -0.016+-0.030 (36)
+   2022.8-2023.20 +0.107+-0.056 (12)
+   2023.2-2023.60 +0.145+-0.040 (21)
+   2023.8-2024.15 +0.161+-0.054 (14)
+   2024.2-2024.60 +0.128+-0.041 (28)
+   2024.8-2025.20 +0.034+-0.026 (49)
+   2025.2-2025.60 +0.057+-0.029 (46)
+   2025.8-2026.15 +0.052+-0.030 (42)
+   2026.2-2026.60 +0.033+-0.030 (33)
+Gaia mean 2018.2-2020.05: +0.115 (14 visits) above normal; used to put ZTF on the scale of the normal level
+ZTF zero against normal level: +0.124+-0.031
+14 DECam exposures plotted

@@ -1,0 +1,24 @@
+c4d_140311_023337_g_v2     mask {0: 169} | concentration star 0.123, field 0.088+-0.038 | centre pixels star/profile 0.99 | misfit 1.3
+c4d_140311_023434_i_v2     mask {0: 169} | concentration star 0.027, field 0.083+-0.009 | centre pixels star/profile 1.00 | misfit 2.1
+c4d_160514_020130_g_v1     mask {0: 169} | concentration star 0.230, field 0.220+-0.242 | centre pixels star/profile 1.12 | misfit 1.7
+c4d_160514_020401_r_v1 star not measured {0: 92, 5: 77} (0, 18)
+c4d_160518_003358_g_v1     mask {0: 169} | concentration star 0.221, field 0.298+-0.019 | centre pixels star/profile 0.99 | misfit 1.9
+c4d_160518_003613_r_v1     mask {0: 169} | concentration star 0.243, field 0.243+-0.004 | centre pixels star/profile 1.01 | misfit 1.2
+c4d_160518_021800_g_v1     mask {0: 169} | concentration star 0.367, field 0.372+-0.030 | centre pixels star/profile 0.95 | misfit 1.4
+c4d_160518_022141_r_v1     mask {0: 169} | concentration star 0.322, field 0.331+-0.007 | centre pixels star/profile 0.98 | misfit 1.3
+c4d_190127_074219_z_v1     mask {0: 169} | concentration star 0.083, field 0.128+-0.011 | centre pixels star/profile 1.02 | misfit 1.7
+c4d_190128_043459_r_ls9    mask {0: 169} | concentration star 0.216, field 0.174+-0.011 | centre pixels star/profile 1.01 | misfit 1.4
+c4d_190129_042911_r_v1     mask {0: 169} | concentration star 0.124, field 0.111+-0.010 | centre pixels star/profile 1.00 | misfit 1.1
+c4d_190214_053922_g_v1     mask {0: 169} | concentration star 0.212, field 0.219+-0.012 | centre pixels star/profile 1.00 | misfit 1.1
+c4d_190217_045740_z_v1     mask {0: 169} | concentration star 0.048, field 0.067+-0.010 | centre pixels star/profile 1.01 | misfit 1.4
+c4d_190224_075001_z_v1     mask {0: 169} | concentration star 0.034, field 0.069+-0.011 | centre pixels star/profile 1.01 | misfit 1.9
+c4d_190607_001420_g_v1     mask {0: 169} | concentration star 0.132, field 0.132+-0.025 | centre pixels star/profile 0.99 | misfit 1.4
+c4d_200206_080256_g_v1     mask {0: 169} | concentration star 0.281, field 0.274+-0.010 | centre pixels star/profile 1.00 | misfit 1.1
+c4d_200224_044842_g_v1 star not measured {0: 52, 1: 117} (0, 18)
+c4d_201126_082223_i_v1 star not measured no mask (0, 18)
+c4d_210205_041028_i_v1     mask no mask | concentration star 0.179, field 0.175+-0.006 | centre pixels star/profile 0.99 | misfit 1.1
+c4d_210325_031450_i_v1     mask no mask | concentration star 0.328, field 0.541+-0.651 | centre pixels star/profile 0.64 | misfit 0.8
+c4d_210325_031714_i_v1     mask no mask | concentration star 0.786, field 0.082+-0.016 | centre pixels star/profile 0.70 | misfit 1.5
+c4d_230303_064900_r_v1     mask no mask | concentration star 0.044, field 0.063+-0.008 | centre pixels star/profile 1.00 | misfit 1.3
+c4d_240108_074711_z_ls11   mask no mask | concentration star 0.129, field 0.106+-0.016 | centre pixels star/profile 0.99 | misfit 1.3
+c4d_240111_063633_g_ls11   mask no mask | concentration star 0.146, field 0.137+-0.009 | centre pixels star/profile 1.00 | misfit 0.9

@@ -1,0 +1,19 @@
+visits {60900.0: 150, 61080.0: 122, 61260.0: 107}
+1.1-1.4 minus star, by visit: [(np.float64(0.009), np.float64(0.01)), (np.float64(-0.0), np.float64(0.008)), (np.float64(-0.012), np.float64(0.011))]
+2.0-2.42 minus star, by visit: [(np.float64(0.014), np.float64(0.014)), (np.float64(0.007), np.float64(0.009)), (np.float64(0.033), np.float64(0.01))]
+2.4-3.85 minus star, by visit: [(np.float64(0.07), np.float64(0.007)), (np.float64(0.078), np.float64(0.007)), (np.float64(0.089), np.float64(0.008))]
+3.85-5.05 minus star, by visit: [(np.float64(0.153), np.float64(0.012)), (np.float64(0.142), np.float64(0.013)), (np.float64(0.154), np.float64(0.015))]
+all data, one body: T 770 (740-800) chi2 14.7 for 16; 11.6 micron 0.15 mJy (seen 0.51 ± 0.13); dust/star light 0.124
+flat opaque disk seen face on, inner edge 1200 K, outer 200 K: 3.35 0.031, 4.6 0.051, 11.6 micron 0.080 mJy
+flat opaque disk seen face on, inner edge 1400 K, outer 200 K: 3.35 0.043, 4.6 0.064, 11.6 micron 0.085 mJy
+flat opaque disk seen face on, inner edge 1800 K, outer 200 K: 3.35 0.065, 4.6 0.082, 11.6 micron 0.091 mJy
+stars against CatWISE at 3.35:
+   s2 0.087 ± 0.006 against 0.078
+   s5 0.048 ± 0.006 against 0.042
+   s6 0.047 ± 0.013 against 0.079
+   s12 0.075 ± 0.005 against 0.078
+   s20 0.060 ± 0.006 against 0.051
+   s29 0.049 ± 0.008 against 0.061
+   s17 0.031 ± 0.007 against 0.049
+   s23 nan ± nan against 0.125
+   mean ratio 0.983 ± 0.039

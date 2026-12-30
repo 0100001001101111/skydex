@@ -1,0 +1,11 @@
+red WISE sources 1363 area with VHS 9.41 deg2
+excess W1 16.39 W2 14.88 colour 1.51, K limit 18.13
+W2 excess as bright (+-0.4 mag), any colour above 0.8: 359 = 38.2 per deg2; also faint enough in Ks: 153 = 16.27 per deg2
+    chance within 0.16 arcsec of any of 13,930 white dwarfs: 0.0033; faint in Ks 0.00141
+    chance within 0.26 arcsec of any of 13,930 white dwarfs: 0.0087; faint in Ks 0.00371
+and W1-W2 within 0.3 of the excess: 115 = 12.2 per deg2; also faint enough in Ks: 72 = 7.66 per deg2
+    chance within 0.16 arcsec of any of 13,930 white dwarfs: 0.0011; faint in Ks 0.00066
+    chance within 0.26 arcsec of any of 13,930 white dwarfs: 0.0028; faint in Ks 0.00175
+W2 as bright or brighter, W1-W2 within 0.3: 176 = 18.7 per deg2; also faint enough in Ks: 50 = 5.32 per deg2
+    chance within 0.16 arcsec of any of 13,930 white dwarfs: 0.0016; faint in Ks 0.00046
+    chance within 0.26 arcsec of any of 13,930 white dwarfs: 0.0043; faint in Ks 0.00121

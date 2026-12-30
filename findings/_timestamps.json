@@ -17650,6 +17650,10 @@
       "at": "2026-12-27T10:46:04Z",
       "sha": "7b1ce0b"
     },
+    "old-novae-line-near-4-5-microns/magnesium-or-aluminum-eight-novae": {
+      "at": "2026-12-30T05:47:02Z",
+      "sha": "49df35f"
+    },
     "omega-cen-gaia-dr4-fast-core-stars-spurious/ocs-paper-h-joint-context": {
       "at": "2026-12-18T15:36:18Z",
       "sha": "c14c17d"
@@ -20585,6 +20589,9 @@
     ],
     "ogle-smc-ecl-04567-deepening-eclipses/later-tess-field": [
       "findings/followups/ogle-smc-ecl-04567-deepening-eclipses/assets/later-tess-field/fold.png"
+    ],
+    "old-novae-line-near-4-5-microns/magnesium-or-aluminum-eight-novae": [
+      "findings/followups/old-novae-line-near-4-5-microns/assets/magnesium-or-aluminum-eight-novae/where-the-line-stands.webp"
     ],
     "pantheon-plus-repeat-variance/unite-delensing-variance": [
       "findings/followups/pantheon-plus-repeat-variance/assets/unite-delensing-variance/goods-s.webp",
@@ -26374,7 +26381,8 @@
     "5526": "/three-fading-binaries",
     "5527": "/moonsearch-iii-jupiter-2003-2026",
     "5528": "/at-2022sfb",
-    "5529": "/hidden-white-dwarfs-within-40-parsecs#followup-no-second-lines-in-gaia-spectra"
+    "5529": "/hidden-white-dwarfs-within-40-parsecs#followup-no-second-lines-in-gaia-spectra",
+    "5530": "/old-novae-line-near-4-5-microns"
   },
   "verifications": {
     "jws059": [

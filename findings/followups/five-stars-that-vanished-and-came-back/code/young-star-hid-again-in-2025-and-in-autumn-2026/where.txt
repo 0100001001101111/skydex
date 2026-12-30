@@ -1,0 +1,2 @@
+Apr-May 2025, 23 exposures: extra 0.48 mJy, 0+-0.5 arcsec east and 0+-0.5 north of the star; the place of the neighbour is worse than the star by chi2 106
+Sep-Nov 2026, 51 exposures: extra 0.47 mJy, 0+-0.4 arcsec east and 0+-0.3 north of the star; the place of the neighbour is worse than the star by chi2 488

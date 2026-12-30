@@ -1,0 +1,23 @@
+And images 91 normal 33 calibrators 12
+CMa images 45 normal 34 calibrators 17
+Per images 86 normal 34 calibrators 16
+VulG images 90 normal 36 calibrators 25
+VulY images 399 normal 231 calibrators 24
+VulY 2019.084-2019.185: 106.8+-27.9 % (1 images) | 10 field stars: median 95.9, scatter 22.9, 55 to 124
+VulY 2019.246-2019.328: 10.5+-7.2 % (6 images) | 10 field stars: median 101.3, scatter 5.1, 94 to 111
+VulY 2019.328-2019.413: 14.0+-4.5 % (9 images) | 10 field stars: median 100.0, scatter 1.9, 87 to 103
+VulY 2019.413-2019.580: 47.5+-2.9 % (40 images) | 10 field stars: median 99.7, scatter 2.2, 96 to 102
+VulY 2024.667-2024.998: 99.2+-4.2 % (17 images) | 10 field stars: median 100.0, scatter 5.1, 92 to 107
+VulY 2025.138-2025.162: 70.6+-25.9 % (1 images) | 10 field stars: median 98.9, scatter 19.1, 70 to 132
+VulY 2025.214-2025.274: 31.9+-9.4 % (4 images) | 10 field stars: median 99.3, scatter 9.8, 88 to 109
+VulY 2025.329-2025.373: 7.3+-8.2 % (4 images) | 10 field stars: median 99.2, scatter 7.5, 90 to 105
+VulY 2025.381-2025.411: 29.8+-7.8 % (3 images) | 10 field stars: median 99.6, scatter 7.8, 93 to 117
+VulY 2025.414-2025.496: 31.1+-4.2 % (13 images) | 10 field stars: median 98.3, scatter 2.1, 94 to 106
+VulY 2025.496-2025.581: 61.6+-4.2 % (15 images) | 10 field stars: median 99.1, scatter 4.6, 93 to 103
+VulY 2025.581-2025.666: 73.8+-4.6 % (9 images) | 10 field stars: median 98.7, scatter 2.8, 92 to 101
+VulY 2025.666-2025.748: 77.0+-4.9 % (9 images) | 10 field stars: median 101.8, scatter 2.8, 92 to 111
+VulY 2025.748-2025.915: 92.3+-5.1 % (12 images) | 10 field stars: median 100.0, scatter 5.8, 94 to 106
+VulG 2021.200-2022.400: 16.2+-1.4 % (54 images) | 25 field stars: median 99.5, scatter 2.6, 96 to 104
+Per 2022.250-2023.350: 4.8+-1.7 % (52 images) | 23 field stars: median 99.8, scatter 1.9, 96 to 108
+CMa 2019.400-2019.850: 7.2+-2.8 % (11 images) | 9 field stars: median 99.3, scatter 0.9, 94 to 103
+And 2021.000-2021.800: 1.8+-1.6 % (58 images) | 5 field stars: median 100.3, scatter 4.6, 92 to 103

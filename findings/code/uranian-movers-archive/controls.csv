@@ -1,0 +1,12 @@
+search,positive,inverted,comparison
+HSC 2024 point,29,13,Before removing known bodies or duplicate detections. Native camera stream only.
+HSC 2024 robust,16,0,Before removing known bodies or duplicate detections. Native camera stream only.
+"2008 legacy, at least two accepted dates",263,373,"All original hypotheses, including shared endpoints, before merging."
+2008 direct three-night search,68,32,Three primary nights before merging. Multiple solutions may share detections.
+2008 unassigned rate search,203,143,"Zero offset. Passing unflagged rows in the exported review lists, before grouping."
+2002 split and profile screen,25,12,Two or more dates from a selected set of signed trials. The two input samples differ in size.
+2005 split and profile screen,54,238,Two or more dates from a selected set of signed trials. The two input samples differ in size.
+2007 motion table,110,79,"Outside the glare bands. Inputs are 584 unprotected valid rows of each sign, before removing duplicate positions."
+2024 outer search,41,29,Science exposure pairs only. Positive and inverted groups have different input sizes.
+December field scan,29,25,Isolated possible pairs without a prior label.
+2008 original exposures,15,33,"Selected paths with chronological, parity and frame omission tests. Controls excluded."

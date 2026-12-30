@@ -20394,6 +20394,10 @@
       "at": "2026-12-24T21:39:44Z",
       "sha": "6fb4fd4"
     },
+    "wdj1108-1547/decam-confirms-2019-and-a-new-fade-in-2023-24": {
+      "at": "2026-12-30T14:31:53Z",
+      "sha": "a2c4774"
+    },
     "wdj1203-0351-dark-compact-companion-candidate/companion-1p3-msun-upper-limit": {
       "at": "2026-12-24T06:53:54Z",
       "sha": "2167b4d"
@@ -27609,7 +27613,10 @@
     "5674": "/gaia-four-block-periods#followup-ten-earlier-fields-retested",
     "5675": "/five-eclipse-period-checks#followup-one-box-or-two-j0209",
     "5676": "/gaia-dr4-728670102601913728#followup-aavsonet-bsga-dec2026-photometry",
-    "5677": "/second-star-in-three-cepheids"
+    "5677": "/second-star-in-three-cepheids",
+    "5678": "/koi-2275-16d",
+    "5679": "/decam-archive-32-tnos-landi",
+    "5680": "/wdj1108-1547#followup-decam-confirms-2019-and-a-new-fade-in-2023-24"
   },
   "verifications": {
     "jws059": [

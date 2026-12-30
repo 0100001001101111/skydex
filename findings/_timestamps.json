@@ -12500,6 +12500,10 @@
       "at": "2026-12-18T04:47:01Z",
       "sha": "9605abd"
     },
+    "tic-397353657-triple": {
+      "at": "2026-12-30T10:02:08Z",
+      "sha": "2a269be"
+    },
     "tic-399391543-eclipsing-triple-candidate": {
       "at": "2026-12-28T10:35:41Z",
       "sha": "781fe73"
@@ -26832,7 +26836,8 @@
     "5605": "/three-fading-binaries#followup-ztf-settles-the-periods-and-two-sectors-are-blank",
     "5606": "/four-preregistered-tess-transit-forecasts-s110-s111",
     "5607": "/decam-archive-32-tnos-landi",
-    "5609": "/two-white-dwarfs-hydrogen-changes-with-rotation-j0853-0022-j0802-0936-hendrik"
+    "5609": "/two-white-dwarfs-hydrogen-changes-with-rotation-j0853-0022-j0802-0936-hendrik",
+    "5610": "/tic-397353657-triple"
   },
   "verifications": {
     "jws059": [

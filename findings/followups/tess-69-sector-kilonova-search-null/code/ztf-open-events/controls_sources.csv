@@ -1,0 +1,24 @@
+name,verdict,offset_east_arcsec,offset_north_arcsec,ra_deg,dec_deg,snr,shape,null_time_nights
+SN2020cxd,quiet otherwise,0.5,5.5,261.62205,71.09407,111.2,0.98,0
+SN2020cxd,quiet otherwise,0.0,8.5,261.62162,71.09490,34.3,0.87,0
+SN2020cxd,quiet otherwise,-2.5,6.0,261.61948,71.09421,33.3,0.89,0
+SN2020cxd,quiet otherwise,3.0,7.5,261.62419,71.09462,32.0,0.83,0
+SN2020cxd,quiet otherwise,3.5,4.5,261.62462,71.09379,30.8,0.82,0
+SN2020cxd,quiet otherwise,-1.5,3.0,261.62033,71.09337,30.6,0.88,0
+SN2020cxd,quiet otherwise,2.0,1.5,261.62333,71.09296,23.1,0.74,0
+SN2022npv,quiet otherwise,2.0,1.5,283.36951,68.47542,127.3,0.98,0
+SN2022npv,remains of a star,-0.5,3.5,283.36762,68.47597,18.7,0.38,0
+SN2022npv,remains of a star,-1.0,0.5,283.36724,68.47514,13.5,0.24,0
+SN2022npv,remains of a star,1.5,-1.5,283.36914,68.47458,13.0,0.19,0
+SN2022npv,remains of a star,2.5,4.5,283.36989,68.47625,11.4,0.28,0
+SN2022npv,remains of a star,4.5,-0.5,283.37141,68.47486,8.3,0.24,0
+SN2022npv,remains of a star,5.0,2.5,283.37179,68.47569,7.6,0.24,1
+SN2024jgr,quiet otherwise,-2.0,-14.0,254.17269,46.30692,91.9,0.99,0
+SN2024jgr,remains of a star,1.0,-14.5,254.17389,46.30678,23.0,0.44,0
+SN2024jgr,remains of a star,-1.0,-17.0,254.17309,46.30609,15.1,0.34,0
+SN2024jgr,remains of a star,-4.5,-16.0,254.17168,46.30637,9.4,0.25,0
+SN2024jgr,remains of a star,0.0,-11.5,254.17349,46.30762,9.2,0.23,0
+SN2024jgr,remains of a star,-4.5,-12.0,254.17168,46.30748,7.6,0.17,0
+SN2024jgr,remains of a star,12.0,31.5,254.17832,46.31956,7.4,0.30,0
+SN2024jgr_offN,remains of a star,11.0,1.0,254.17791,46.33609,7.5,0.17,0
+SN2024jgr_offW,remains of a star,-26.5,13.5,254.12664,46.31456,5.2,0.46,2

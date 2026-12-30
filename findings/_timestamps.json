@@ -19266,6 +19266,18 @@
       "at": "2026-12-29T21:20:58Z",
       "sha": "12b7f57"
     },
+    "validated-planets-batch-003/credit-correction-2026-12-30": {
+      "at": "2026-12-30T05:25:54Z",
+      "sha": "78e07f8"
+    },
+    "validated-planets-batch-004-part-1/credit-correction-2026-12-30": {
+      "at": "2026-12-30T05:25:54Z",
+      "sha": "78e07f8"
+    },
+    "validated-planets-batch-004-part-2/credit-correction-2026-12-30": {
+      "at": "2026-12-30T05:25:54Z",
+      "sha": "78e07f8"
+    },
     "vanished-giant-2022-hendrik/still-there-and-equally-faint-from-red-to-infrared": {
       "at": "2026-12-27T17:49:29Z",
       "sha": "7f01891"
@@ -26325,6 +26337,7 @@
     "5497": "/tic-125287507-planet-candidate",
     "5498": "/roman-lmc-052138-694423-recurrent-dips",
     "5499": "/validated-planets-batch-005-part-1",
+    "5500": "/validated-planets-batch-002-part-4",
     "5501": "/sdss-j2204-0031-quasar-break#followup-the-spectrum-of-october-2017",
     "5502": "/weighing-85-dark-companions#followup-eleven-orbits-fail-and-23-hold",
     "5503": "/hip-7743-b-candidate",

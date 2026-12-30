@@ -7544,6 +7544,10 @@
       "at": "2026-12-29T14:48:36Z",
       "sha": "5d7d1a6"
     },
+    "kana-heart": {
+      "at": "2026-12-30T16:36:46Z",
+      "sha": "988509d"
+    },
     "kbonus-hz-earth-like": {
       "at": "2026-12-11T21:41:55Z",
       "sha": "5617940"
@@ -27778,7 +27782,8 @@
     "5712": "/tic-281704058-21d#followup-separate-analysis-finds-the-same-dips-and-period",
     "5713": "/decam-archive-32-tnos-landi",
     "5715": "/don-quixote-carbon-dioxide-at-4-au",
-    "5716": "/tic-389564766"
+    "5716": "/tic-389564766",
+    "5717": "/kana-heart"
   },
   "verifications": {
     "jws059": [

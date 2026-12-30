@@ -6956,6 +6956,10 @@
       "at": "2026-12-22T16:58:36Z",
       "sha": "2cc7de2"
     },
+    "jwst-primer-jw1837a": {
+      "at": "2026-12-30T06:59:40Z",
+      "sha": "de6ad90"
+    },
     "jwst-published-z14-candidates-audit": {
       "at": "2026-12-17T14:05:51Z",
       "sha": "ca74b45"
@@ -17394,6 +17398,10 @@
       "at": "2026-12-15T09:42:26Z",
       "sha": "f28be0d"
     },
+    "huang-rubin-dp2-distant-body-candidates/four-leads-in-roman-images": {
+      "at": "2026-12-30T06:59:07Z",
+      "sha": "c689ab5"
+    },
     "hv17020/archival-tracks": {
       "at": "2026-12-23T06:24:14Z",
       "sha": "a336436"
@@ -26649,7 +26657,10 @@
     "5567": "/three-hidden-quasars-j2246-3716-j0908-1804-j2230-2734-hendrik",
     "5568": "/mgab-v3510-double-wave",
     "5569": "/short-cycles-in-three-red-stars#followup-tess-breaks-the-daily-alias",
-    "5570": "/gaia-four-block-periods#followup-eighty-minutes-in-the-south"
+    "5570": "/gaia-four-block-periods#followup-eighty-minutes-in-the-south",
+    "5571": "/tic-300240005-planet-candidate",
+    "5572": "/jwst-primer-jw1837a",
+    "5573": "/huang-rubin-dp2-distant-body-candidates#followup-four-leads-in-roman-images"
   },
   "verifications": {
     "jws059": [

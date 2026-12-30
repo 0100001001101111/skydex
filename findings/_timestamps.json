@@ -14786,6 +14786,10 @@
       "at": "2026-12-29T13:23:01Z",
       "sha": "2373f13"
     },
+    "applause-dr4-timing-transpose-midpoint-color-audit/potsdam-star-time-second-clock": {
+      "at": "2026-12-30T10:06:13Z",
+      "sha": "3bad2d8"
+    },
     "aqr33a/gct-catalogue-cross-identification": {
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
@@ -26842,7 +26846,8 @@
     "5607": "/decam-archive-32-tnos-landi",
     "5608": "/epic-212422536-b-c",
     "5609": "/two-white-dwarfs-hydrogen-changes-with-rotation-j0853-0022-j0802-0936-hendrik",
-    "5610": "/tic-397353657-triple"
+    "5610": "/tic-397353657-triple",
+    "5612": "/applause-dr4-timing-transpose-midpoint-color-audit#followup-potsdam-star-time-second-clock"
   },
   "verifications": {
     "jws059": [

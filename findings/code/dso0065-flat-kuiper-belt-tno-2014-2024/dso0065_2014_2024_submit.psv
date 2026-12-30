@@ -1,0 +1,106 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single public DECam exposures of programs 2014A-0415 (field Z5029, i, 250
+! line s, 2014 February 23 and 24) and 2024A-613294 (PI Parra Ramos, r, 200 s, 2024 February
+! line 17). NOIRLab Community Pipeline calibrated images.
+! line Each row is one exposure. obsTime is the UTC mid-exposure time.
+! line Positions are tied to Gaia DR3 stars at the epoch of each exposure. remarks give the
+! line exposure number and CCD. Magnitudes use Pan-STARRS1 stars on the same CCD (r for VR).
+! line The T09 and 309 rows in this file are the same object.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0065|CCD|W84|2014-02-23T06:32:43.2Z|184.501245|+4.133248|0.08|0.08|Gaia3|23.60|0.15|i|PS1_DR1|250|0.86||DECam exp 287543 CCD S22; i 250s; S/N 7.3
+DSO0065|CCD|W84|2014-02-23T06:37:22.8Z|184.501153|+4.133320|0.20|0.20|Gaia3|23.75|0.19|i|PS1_DR1|250|0.76||DECam exp 287544 CCD S22; i 250s; S/N 5.8
+DSO0065|CCD|W84|2014-02-23T06:42:01.3Z|184.501152|+4.133342|0.09|0.09|Gaia3|23.50|0.14|i|PS1_DR1|250|0.88||DECam exp 287545 CCD S22; i 250s; S/N 7.5
+DSO0065|CCD|W84|2014-02-23T06:46:39.1Z|184.501086|+4.133313|0.08|0.08|Gaia3|23.54|0.14|i|PS1_DR1|250|0.89||DECam exp 287546 CCD S22; i 250s; S/N 7.8
+DSO0065|CCD|W84|2014-02-23T06:55:56.7Z|184.501033|+4.133377|0.07|0.07|Gaia3|23.51|0.13|i|PS1_DR1|250|0.91||DECam exp 287548 CCD S17; i 250s; S/N 8.2
+DSO0065|CCD|W84|2014-02-23T07:00:36.0Z|184.500965|+4.133412|0.09|0.09|Gaia3|23.66|0.16|i|PS1_DR1|250|0.83||DECam exp 287549 CCD S22; i 250s; S/N 6.7
+DSO0065|CCD|W84|2014-02-23T07:09:53.5Z|184.500820|+4.133468|0.07|0.07|Gaia3|23.51|0.13|i|PS1_DR1|250|0.93||DECam exp 287551 CCD S17; i 250s; S/N 8.5
+DSO0065|CCD|W84|2014-02-23T07:19:10.9Z|184.500701|+4.133532|0.20|0.20|Gaia3|23.95|0.20|i|PS1_DR1|250|0.72||DECam exp 287553 CCD S22; i 250s; S/N 5.3
+DSO0065|CCD|W84|2014-02-23T07:23:50.9Z|184.500681|+4.133589|0.20|0.20|Gaia3|23.88|0.21|i|PS1_DR1|250|0.72||DECam exp 287554 CCD S23; i 250s; S/N 5.3
+DSO0065|CCD|W84|2014-02-23T07:28:30.4Z|184.500663|+4.133573|0.10|0.10|Gaia3|23.39|0.15|i|PS1_DR1|250|0.87||DECam exp 287555 CCD S17; i 250s; S/N 7.4
+DSO0065|CCD|W84|2014-02-23T07:33:09.1Z|184.500606|+4.133595|0.11|0.11|Gaia3|23.63|0.18|i|PS1_DR1|250|0.79||DECam exp 287556 CCD S16; i 250s; S/N 6.2
+DSO0065|CCD|W84|2014-02-23T07:37:49.0Z|184.500506|+4.133610|0.09|0.09|Gaia3|23.46|0.15|i|PS1_DR1|250|0.88||DECam exp 287557 CCD S22; i 250s; S/N 7.5
+DSO0065|CCD|W84|2014-02-23T07:47:09.4Z|184.500420|+4.133684|0.10|0.10|Gaia3|23.60|0.16|i|PS1_DR1|250|0.83||DECam exp 287559 CCD S17; i 250s; S/N 6.7
+DSO0065|CCD|W84|2014-02-23T07:51:48.5Z|184.500304|+4.133689|0.07|0.07|Gaia3|23.38|0.12|i|PS1_DR1|250|0.94||DECam exp 287560 CCD S16; i 250s; S/N 8.7
+DSO0065|CCD|W84|2014-02-23T07:56:32.1Z|184.500297|+4.133729|0.07|0.07|Gaia3|23.31|0.12|i|PS1_DR1|250|0.94||DECam exp 287561 CCD S26; i 250s; S/N 8.7
+DSO0065|CCD|W84|2014-02-23T08:01:10.6Z|184.500261|+4.133740|0.20|0.20|Gaia3|23.81|0.19|i|PS1_DR1|250|0.76||DECam exp 287562 CCD S27; i 250s; S/N 5.7
+DSO0065|CCD|W84|2014-02-24T07:02:02.8Z|184.484844|+4.141670|0.06|0.06|Gaia3|23.54|0.12|i|PS1_DR1|250|0.95||DECam exp 287831 CCD S10; i 250s; S/N 9.0
+DSO0065|CCD|W84|2014-02-24T07:06:41.3Z|184.484828|+4.141754|0.08|0.08|Gaia3|23.73|0.15|i|PS1_DR1|250|0.86||DECam exp 287832 CCD S16; i 250s; S/N 7.3
+DSO0065|CCD|W84|2014-02-24T07:11:19.7Z|184.484733|+4.141739|0.07|0.07|Gaia3|23.56|0.13|i|PS1_DR1|250|0.91||DECam exp 287833 CCD S17; i 250s; S/N 8.1
+DSO0065|CCD|W84|2024-02-17T07:58:58.0Z|197.862733|-1.549649|0.20|0.20|Gaia3|24.61|0.21|r|PS1_DR1|200|0.73||DECam exp 1277070 CCD S4; r 200s; S/N 5.4
+DSO0065|CCD|W84|2024-02-17T08:02:49.0Z|197.862791|-1.549612|0.10|0.10|Gaia3|24.14|0.16|r|PS1_DR1|200|0.86||DECam exp 1277071 CCD S5; r 200s; S/N 7.2
+DSO0065|CCD|W84|2024-02-17T08:06:39.5Z|197.862714|-1.549604|0.10|0.10|Gaia3|24.35|0.18|r|PS1_DR1|200|0.80||DECam exp 1277072 CCD N5; r 200s; S/N 6.3
+DSO0065|CCD|W84|2024-02-17T08:18:10.8Z|197.862587|-1.549568|0.10|0.10|Gaia3|24.17|0.15|r|PS1_DR1|200|0.87||DECam exp 1277075 CCD N4; r 200s; S/N 7.5
+DSO0065|CCD|W84|2024-02-17T08:22:02.1Z|197.862563|-1.549566|0.10|0.10|Gaia3|24.27|0.18|r|PS1_DR1|200|0.81||DECam exp 1277076 CCD N5; r 200s; S/N 6.5
+DSO0065|CCD|W84|2024-02-17T08:29:43.6Z|197.862555|-1.549419|0.20|0.20|Gaia3|24.41|0.20|r|PS1_DR1|200|0.74||DECam exp 1277078 CCD S6; r 200s; S/N 5.5
+DSO0065|CCD|W84|2024-02-17T08:33:35.6Z|197.862513|-1.549483|0.20|0.20|Gaia3|24.29|0.19|r|PS1_DR1|200|0.78||DECam exp 1277079 CCD S6; r 200s; S/N 6.0
+DSO0065|CCD|W84|2024-02-17T08:41:21.5Z|197.862388|-1.549401|0.10|0.10|Gaia3|24.02|0.16|r|PS1_DR1|200|0.86||DECam exp 1277081 CCD N6; r 200s; S/N 7.2
+# observatory
+! mpcCode T09
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 8.2
+! detector CCD
+# comment
+! line Archival data: single Subaru exposures. 2014 February 28: Suprime-Cam (g and i, 60 s,
+! line program o13236, observers Brown, Wong), processed images of the CADC Suprime-Cam Legacy
+! line Archive (public). 2019 April 3 and May 8: Hyper Suprime-Cam Subaru Strategic Program,
+! line Wide layer, Public Data Release 3 (i, 200 s), measured on the single-visit warp images.
+! line Each row is one exposure. obsTime is the UTC mid-exposure time.
+! line Suprime-Cam positions are tied to Gaia DR3 stars at the epoch, HSC positions to the Pan-
+! line STARRS1 DR1 astrometry of the survey. remarks give the exposure or visit number.
+! line Magnitudes are on the Pan-STARRS1 scale. The W84 and 309 rows in this file are the same
+! line object.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0065|CCD|T09|2014-02-28T13:53:13.7Z|184.413680|+4.177598|0.07|0.07|Gaia3|24.67|0.12|g|PS1_DR1|60|1.01||Suprime-Cam SUPA0144749 CCD 9; W-S-G+ 60s; S/N 10.3
+DSO0065|CCD|T09|2014-02-28T14:18:51.5Z|184.413379|+4.177726|0.11|0.11|Gaia3|25.03|0.15|g|PS1_DR1|60|0.90||Suprime-Cam SUPA0144765 CCD 9; W-S-G+ 60s; S/N 7.9
+DSO0065|CCD|T09|2014-02-28T14:53:54.0Z|184.412983|+4.177959|0.05|0.05|Gaia3|23.70|0.09|i|PS1_DR1|60|1.17||Suprime-Cam SUPA0144782 CCD 9; W-S-I+ 60s; S/N 14.6
+DSO0065|CCD|T09|2014-02-28T15:18:37.7Z|184.412691|+4.178085|0.06|0.06|Gaia3|23.72|0.08|i|PS1_DR1|60|1.20||Suprime-Cam SUPA0144798 CCD 9; W-S-I+ 60s; S/N 15.9
+DSO0065|CCD|T09|2019-04-03T10:25:53.7Z|190.473529|+1.639207|0.08|0.08|PS1_DR1|23.60|0.05|i|PS1_DR1|200|1.39||HSC visit 172236; i 200s; S/N 24.4; warp
+DSO0065|CCD|T09|2019-04-03T11:00:47.6Z|190.473074|+1.639401|0.08|0.08|PS1_DR1|23.41|0.06|i|PS1_DR1|200|1.35||HSC visit 172254; i 200s; S/N 22.5; warp
+DSO0065|CCD|T09|2019-05-08T10:07:37.2Z|189.859267|+1.870252|0.12|0.12|PS1_DR1|23.75|0.07|i|PS1_DR1|200|1.24||HSC visit 177598; i 200s; S/N 17.4; warp
+DSO0065|CCD|T09|2019-05-08T10:54:27.1Z|189.858779|+1.870398|0.08|0.08|PS1_DR1|23.65|0.06|i|PS1_DR1|200|1.31||HSC visit 177632; i 200s; S/N 20.3; warp
+DSO0065|CCD|T09|2019-05-08T12:15:31.1Z|189.857965|+1.870650|0.08|0.08|PS1_DR1|23.80|0.08|i|PS1_DR1|200|1.16||HSC visit 177674; i 200s; S/N 14.3; warp
+# observatory
+! mpcCode 309
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 2.6
+! detector CCD
+# comment
+! line Archival data: single exposures of OmegaCAM on the VST (r, 360 s, 2017 February 6) of
+! line the KiDS survey, program 177.A-3016, raw images of the ESO archive (public).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time.
+! line Positions are tied to Gaia DR3 stars at the epoch of each exposure. remarks give the
+! line exposure number and CCD. Magnitudes use Pan-STARRS1 stars on the same CCD. The W84 and
+! line T09 rows in this file are the same object.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0065|CCD|309|2017-02-06T06:25:25.6Z|188.711802|+2.326552|0.20|0.20|Gaia3|24.08|0.19|r|PS1_DR1|360|0.77||OmegaCAM OMEGA.2017-02-06T06:22:25.567 CCD 78; r 360s; S/N 5.9
+DSO0065|CCD|309|2017-02-06T06:32:10.1Z|188.711806|+2.326599|0.20|0.20|Gaia3|23.96|0.20|r|PS1_DR1|360|0.75||OmegaCAM OMEGA.2017-02-06T06:29:10.058 CCD 78; r 360s; S/N 5.6
+DSO0065|CCD|309|2017-02-06T06:38:55.1Z|188.711764|+2.326581|0.10|0.10|Gaia3|23.82|0.14|r|PS1_DR1|360|0.90||OmegaCAM OMEGA.2017-02-06T06:35:55.119 CCD 78; r 360s; S/N 8.0
+DSO0065|CCD|309|2017-02-06T06:45:40.1Z|188.711741|+2.326625|0.20|0.20|Gaia3|23.93|0.19|r|PS1_DR1|360|0.77||OmegaCAM OMEGA.2017-02-06T06:42:40.050 CCD 78; r 360s; S/N 5.9
+DSO0065|CCD|309|2017-02-06T06:52:24.9Z|188.711672|+2.326686|0.20|0.20|Gaia3|24.05|0.22|r|PS1_DR1|360|0.72||OmegaCAM OMEGA.2017-02-06T06:49:24.891 CCD 78; r 360s; S/N 5.2

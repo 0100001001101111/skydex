@@ -1,0 +1,32 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single public DECam exposures of program 2014B-0303 (VR, 2014 September)
+! line and of the Dark Energy Survey, program 2012B-0001 (g, r and i, 2015 to 2017). NOIRLab
+! line Community Pipeline calibrated images (public).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time.
+! line Positions are tied to Gaia DR3 stars at the epoch of each exposure. remarks give the
+! line exposure number and CCD. Magnitudes use Pan-STARRS1 stars on the same CCD (r for VR).
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0765|CCD|W84|2014-09-17T06:58:50.0Z|20.259649|-17.641960|0.08|0.08|Gaia3|24.33|0.11|VR|PS1_DR1|650|0.99||DECam exp 359954 CCD N16; VR 650s; S/N 9.7
+DSO0765|CCD|W84|2014-09-17T08:47:43.0Z|20.258363|-17.642837|0.20|0.20|Gaia3|24.30|0.19|VR|PS1_DR1|700|0.75||DECam exp 359963 CCD N16; VR 700s; S/N 5.7
+DSO0765|CCD|W84|2014-09-18T09:08:14.0Z|20.242212|-17.653671|0.09|0.09|Gaia3|23.95|0.12|VR|PS1_DR1|800|0.94||DECam exp 360157 CCD N15; VR 800s; S/N 8.7
+DSO0765|CCD|W84|2014-09-21T07:20:49.0Z|20.194722|-17.684642|0.08|0.08|Gaia3|24.31|0.11|VR|PS1_DR1|360|1.01||DECam exp 360922 CCD N15; VR 360s; S/N 10.1
+DSO0765|CCD|W84|2014-09-22T09:30:18.0Z|20.176633|-17.695943|0.08|0.08|Gaia3|24.33|0.11|VR|PS1_DR1|800|0.98||DECam exp 361136 CCD N15; VR 800s; S/N 9.5
+DSO0765|CCD|W84|2015-11-06T02:45:11.9Z|20.617450|-17.931869|0.20|0.20|Gaia3|23.73|0.22|i|PS1_DR1|90|0.69||DECam exp 490257 CCD S21; i 90s; S/N 4.9
+DSO0765|CCD|W84|2015-11-06T02:47:11.7Z|20.617423|-17.931848|0.20|0.20|Gaia3|24.18|0.22|r|PS1_DR1|90|0.69||DECam exp 490258 CCD N6; r 90s; S/N 4.9
+DSO0765|CCD|W84|2015-11-07T03:25:49.8Z|20.600091|-17.934782|0.20|0.20|Gaia3|24.08|0.21|g|PS1_DR1|90|0.71||DECam exp 490676 CCD N6; g 90s; S/N 5.1
+DSO0765|CCD|W84|2016-12-05T03:54:28.8Z|21.418358|-17.846674|0.12|0.12|Gaia3|23.94|0.17|r|PS1_DR1|90|0.81||DECam exp 599772 CCD S18; r 90s; S/N 6.4
+DSO0765|CCD|W84|2016-12-05T03:56:26.5Z|21.418481|-17.846684|0.20|0.20|Gaia3|24.34|0.22|g|PS1_DR1|90|0.69||DECam exp 599773 CCD S18; g 90s; S/N 4.9
+DSO0765|CCD|W84|2017-12-23T02:58:58.8Z|22.483514|-17.671881|0.20|0.20|Gaia3|24.03|0.23|g|PS1_DR1|90|0.68||DECam exp 706464 CCD N17; g 90s; S/N 4.8

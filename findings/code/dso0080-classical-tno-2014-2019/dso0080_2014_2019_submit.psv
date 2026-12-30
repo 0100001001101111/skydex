@@ -1,0 +1,58 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures of program 2014A-0415 (field Z5029 at RA 184.43,
+! line Dec +3.62; 250 s i; 2014 February 23 and 24 UT), NOIRLab Community Pipeline calibrated
+! line images (InstCal; public).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time.
+! line Positions are tied to Gaia DR3 stars at the epoch of each exposure. remarks give the
+! line exposure number and CCD. Magnitudes use Pan-STARRS1 stars on the same CCD. The T09 rows
+! line in this file are the same object.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0080|CCD|W84|2014-02-23T06:51:17.6Z|184.541708|+2.759464|0.08|0.08|Gaia3|23.66|0.15|i|PS1_DR1|250|0.85||DECam exp 287547 CCD N31; i 250s; S/N 7.0
+DSO0080|CCD|W84|2014-02-23T07:00:36.0Z|184.541601|+2.759470|0.20|0.20|Gaia3|23.84|0.20|i|PS1_DR1|250|0.73||DECam exp 287549 CCD N27; i 250s; S/N 5.4
+DSO0080|CCD|W84|2014-02-23T07:05:15.6Z|184.541630|+2.759524|0.09|0.09|Gaia3|23.69|0.17|i|PS1_DR1|250|0.81||DECam exp 287550 CCD N27; i 250s; S/N 6.4
+DSO0080|CCD|W84|2014-02-23T07:19:10.9Z|184.541408|+2.759638|0.08|0.08|Gaia3|23.60|0.15|i|PS1_DR1|250|0.86||DECam exp 287553 CCD N27; i 250s; S/N 7.2
+DSO0080|CCD|W84|2014-02-23T07:23:50.9Z|184.541359|+2.759650|0.09|0.09|Gaia3|23.55|0.16|i|PS1_DR1|250|0.84||DECam exp 287554 CCD N27; i 250s; S/N 6.9
+DSO0080|CCD|W84|2014-02-24T06:52:44.8Z|184.526374|+2.767771|0.09|0.09|Gaia3|23.73|0.16|i|PS1_DR1|250|0.82||DECam exp 287829 CCD N31; i 250s; S/N 6.7
+DSO0080|CCD|W84|2014-02-24T07:11:19.7Z|184.526178|+2.767848|0.06|0.06|Gaia3|23.37|0.12|i|PS1_DR1|250|0.97||DECam exp 287833 CCD N31; i 250s; S/N 9.3
+# observatory
+! mpcCode T09
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 8.2
+! detector CCD
+# comment
+! line Archival data: single exposures (visits) of the Hyper Suprime-Cam Subaru Strategic
+! line Program (HSC-SSP), Wide layer, Public Data Release 3; 2017 January 30 to 2019 May 8.
+! line Each row is one exposure. obsTime is the UTC mid-exposure time.
+! line Positions were measured on the single-visit resampled ('warp') images, on the astrometry
+! line of the survey (Pan-STARRS1 DR1; its catalogue agrees with Gaia DR3 to 0.01 arcsec).
+! line remarks give the visit number. Magnitudes are on the Pan-STARRS1 scale. The W84 rows in
+! line this file are the same object.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0080|CCD|T09|2017-01-30T15:22:00.2Z|188.845081|+1.606972|0.08|0.08|PS1_DR1|23.78|0.08|z|PS1_DR1|200|1.18||HSC visit 100880; z 200s; S/N 15.3; warp
+DSO0080|CCD|T09|2017-01-30T15:25:51.3Z|188.845056|+1.606974|0.08|0.08|PS1_DR1|24.05|0.10|z|PS1_DR1|200|1.08||HSC visit 100882; z 200s; S/N 11.9; warp
+DSO0080|CCD|T09|2017-02-02T14:59:49.1Z|188.820999|+1.624896|0.08|0.08|PS1_DR1|23.72|0.04|i|PS1_DR1|200|1.52||HSC visit 101972; i 200s; S/N 33.3; warp
+DSO0080|CCD|T09|2017-02-02T15:11:59.4Z|188.820922|+1.624943|0.08|0.08|PS1_DR1|23.80|0.05|i|PS1_DR1|200|1.49||HSC visit 101978; i 200s; S/N 30.6; warp
+DSO0080|CCD|T09|2017-02-23T14:04:57.9Z|188.577152|+1.776502|0.08|0.08|PS1_DR1|24.47|0.07|r|PS1_DR1|150|1.27||HSC visit 103260; r 150s; S/N 18.7; warp
+DSO0080|CCD|T09|2019-04-03T11:00:47.6Z|190.616533|+1.442452|0.08|0.08|PS1_DR1|23.56|0.06|i|PS1_DR1|200|1.34||HSC visit 172254; i 200s; S/N 21.8; warp
+DSO0080|CCD|T09|2019-05-08T10:07:37.2Z|190.032211|+1.685629|0.08|0.08|PS1_DR1|23.69|0.07|i|PS1_DR1|200|1.21||HSC visit 177598; i 200s; S/N 16.3; warp
+DSO0080|CCD|T09|2019-05-08T12:15:31.1Z|190.030963|+1.686075|0.10|0.10|PS1_DR1|24.10|0.12|i|PS1_DR1|200|0.96||HSC visit 177674; i 200s; S/N 9.2; warp

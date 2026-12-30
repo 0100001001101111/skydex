@@ -1,0 +1,65 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single public DECam exposures of programs 2014A-0035, 2015A-0610,
+! line 2016A-0189, 2017A-0389 and 2019A-0060 (2014 to 2019). NOIRLab images; the exposures of
+! line 2016 were bias and flat corrected by us.
+! line Each row is one exposure. obsTime is the UTC mid-exposure time.
+! line Positions are tied to Gaia DR3 stars at the epoch of each exposure. remarks give the
+! line exposure number and CCD. Magnitudes use Pan-STARRS1 stars on the same CCD (r for VR).
+! line The 568 rows in this file are the same object.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0259|CCD|W84|2014-05-09T03:01:37.3Z|237.600466|-20.206204|0.09|0.09|Gaia3|22.87|0.13|i|PS1_DR1|70|0.92||DECam exp 312547 CCD S27; i 70s; S/N 8.3
+DSO0259|CCD|W84|2014-05-09T03:06:37.1Z|237.600393|-20.206218|0.09|0.09|Gaia3|22.93|0.13|i|PS1_DR1|70|0.93||DECam exp 312550 CCD S17; i 70s; S/N 8.6
+DSO0259|CCD|W84|2014-05-09T03:08:15.8Z|237.600385|-20.206187|0.09|0.09|Gaia3|22.93|0.13|i|PS1_DR1|70|0.93||DECam exp 312551 CCD S22; i 70s; S/N 8.6
+DSO0259|CCD|W84|2014-05-09T03:13:40.0Z|237.600295|-20.206194|0.10|0.10|Gaia3|22.94|0.14|i|PS1_DR1|70|0.90||DECam exp 312555 CCD N31; i 70s; S/N 8.0
+DSO0259|CCD|W84|2015-06-21T04:17:25.2Z|238.109690|-20.423939|0.05|0.05|Gaia3|23.40|0.07|VR|PS1_DR1|300|1.22||DECam exp 452579 CCD N18; VR 300s; S/N 16.6
+DSO0259|CCD|W84|2015-06-21T05:07:06.9Z|238.109075|-20.423791|0.05|0.05|Gaia3|23.49|0.08|VR|PS1_DR1|300|1.16||DECam exp 452588 CCD N18; VR 300s; S/N 14.4
+DSO0259|CCD|W84|2015-06-21T05:56:46.2Z|238.108494|-20.423679|0.06|0.06|Gaia3|23.43|0.08|VR|PS1_DR1|300|1.15||DECam exp 452597 CCD N18; VR 300s; S/N 14.0
+DSO0259|CCD|W84|2015-06-24T02:05:42.7Z|238.059723|-20.414503|0.07|0.07|Gaia3|23.33|0.09|VR|PS1_DR1|300|1.10||DECam exp 453601 CCD N18; VR 300s; S/N 12.6
+DSO0259|CCD|W84|2015-06-24T02:55:23.0Z|238.059063|-20.414376|0.07|0.07|Gaia3|23.54|0.11|VR|PS1_DR1|300|0.99||DECam exp 453610 CCD N18; VR 300s; S/N 9.8
+DSO0259|CCD|W84|2016-03-06T09:15:48.9Z|241.115062|-21.069190|0.07|0.07|Gaia3|23.62|0.09|VR|Gaia3|150|1.09||DECam exp 523870 CCD N23; VR 150s; S/N 12.4
+DSO0259|CCD|W84|2016-03-06T09:18:48.4Z|241.115029|-21.069197|0.07|0.07|Gaia3|23.68|0.10|VR|Gaia3|150|1.07||DECam exp 523871 CCD N23; VR 150s; S/N 11.7
+DSO0259|CCD|W84|2017-05-01T03:59:33.3Z|241.857804|-21.325338|0.09|0.09|Gaia3|23.55|0.12|VR|PS1_DR1|150|0.94||DECam exp 645684 CCD S3; VR 150s; S/N 8.7
+DSO0259|CCD|W84|2019-05-15T06:37:36.0Z|244.366804|-21.959578|0.12|0.12|Gaia3|23.07|0.17|i|PS1_DR1|180|0.80||DECam exp 858253 CCD S14; i 180s; S/N 6.3
+DSO0259|CCD|W84|2019-05-15T06:51:29.0Z|244.366648|-21.959569|0.12|0.12|Gaia3|23.06|0.17|i|PS1_DR1|180|0.81||DECam exp 858257 CCD S20; i 180s; S/N 6.4
+DSO0259|CCD|W84|2019-05-15T07:26:34.0Z|244.366153|-21.959500|0.20|0.20|Gaia3|22.82|0.18|i|PS1_DR1|120|0.78||DECam exp 858270 CCD S27; i 120s; S/N 6.0
+DSO0259|CCD|W84|2019-05-15T07:29:03.0Z|244.366138|-21.959517|0.20|0.20|Gaia3|22.91|0.20|i|PS1_DR1|120|0.73||DECam exp 858271 CCD S22; i 120s; S/N 5.4
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival data: single public CFHT MegaPrime exposures of the CFHT Legacy Survey, runs
+! line 05AL06 (r, 2005 May 8 and 10) and 06AL03 (r, 2006 June 3 and 30), Elixir-processed
+! line images from the CADC archive.
+! line Each row is one exposure. obsTime is the UTC mid-exposure time.
+! line Positions are tied to Gaia DR3 stars at the epoch of each exposure. remarks give the
+! line exposure number and CCD. Magnitudes use Pan-STARRS1 stars on the same CCD. The W84 rows
+! line in this file are the same object.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0259|CCD|568|2005-05-08T10:00:22.6Z|225.662649|-16.393931|0.05|0.05|Gaia3|23.19|0.12|r|PS1_DR1|110|0.97||CFHT exp 792765 CCD ccd02; r 110s; S/N 9.3
+DSO0259|CCD|568|2005-05-08T10:46:21.9Z|225.661972|-16.393779|0.07|0.07|Gaia3|23.09|0.13|r|PS1_DR1|110|0.92||CFHT exp 792782 CCD ccd02; r 110s; S/N 8.4
+DSO0259|CCD|568|2005-05-10T11:21:58.0Z|225.621687|-16.383104|0.05|0.05|Gaia3|23.27|0.10|r|PS1_DR1|110|1.03||CFHT exp 792959 CCD ccd02; r 110s; S/N 10.7
+DSO0259|CCD|568|2006-06-03T09:48:03.6Z|226.468350|-16.727260|0.07|0.07|Gaia3|23.27|0.16|r|PS1_DR1|110.1|0.84||CFHT exp 850775 CCD ccd17; r 110.1s; S/N 6.9
+DSO0259|CCD|568|2006-06-03T10:11:48.0Z|226.468085|-16.727176|0.20|0.20|Gaia3|23.29|0.20|r|PS1_DR1|110|0.74||CFHT exp 850783 CCD ccd17; r 110s; S/N 5.4
+DSO0259|CCD|568|2006-06-30T07:29:41.2Z|226.065075|-16.628903|0.08|0.08|Gaia3|23.33|0.17|r|PS1_DR1|110.1|0.81||CFHT exp 853533 CCD ccd12; r 110.1s; S/N 6.4

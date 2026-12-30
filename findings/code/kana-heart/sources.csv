@@ -1,0 +1,10 @@
+file,date,dx,dy,url,sha256
+MegaPipe.362.296.R.MP9601.fits,2005–2011,0,0,https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHTSG%2FMegaPipe.362.296.R.MP9601.fits&CIRCLE=341.847288+57.946906+0.021,f53eb1509c5f95912bb5a0833e15f5cdd54f059ddf6283b6bfab153e05d52d07
+MegaPipe.362.296.R.MP9602.fits,2018-08-14,0,0,https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHTSG%2FMegaPipe.362.296.R.MP9602.fits&CIRCLE=341.847288+57.946906+0.021,3ea5299b6dbf8b4aba55b9c1edd6465b62612b257df0b7e128f59f5a1527cdac
+ip_379077_4.fits,2003-12-05,-1.04012,-1.10776,http://www.star.ucl.ac.uk/IGAPS/data/images/r379/r379077-4.fits.fz,dded3831f7d3aafa75d7724e0909b11a1b3017e57575e222544109b005458400
+ip_413609_2.fits,2004-08-06,-0.90003,-0.93214,http://www.star.ucl.ac.uk/IGAPS/data/images/r413/r413609-2.fits.fz,3f9a17bff2262da28fb8f01d975090148784d6df3cc143dc6365ae60ec389ae8
+ip_413612_2.fits,2004-08-06,-0.92351,-0.97491,http://www.star.ucl.ac.uk/IGAPS/data/images/r413/r413612-2.fits.fz,022e8c18d6bbb131a3a5eb4df5bf0c00bb095cf7909798399ac59f7dc36057ab
+ip_649231_4.fits,2008-12-05,-0.93945,-1.10657,http://www.star.ucl.ac.uk/IGAPS/data/images/r649/r649231-4.fits.fz,e5680177969a0fb030898202dcfae5791f9058616e9eddc3872f57c584b84c8d
+ip_687242_4.fits,2009-08-09,-0.90232,-1.07051,http://www.star.ucl.ac.uk/IGAPS/data/images/r687/r687242-4.fits.fz,ce4755d5d06a16514cf3a811b7b4ea8050961503b3ab5280c2b13a6cf19537fa
+ip_1021919_2.fits,2013-10-27,-0.91015,-0.87841,http://www.star.ucl.ac.uk/IGAPS/data/images/r102/r1021919-2.fits.fz,1f6ee94435bfff583737042a1d11b850713d79b1550fded9495b5a87690cc7a9
+ip_1021922_2.fits,2013-10-27,-0.9576,-0.88385,http://www.star.ucl.ac.uk/IGAPS/data/images/r102/r1021922-2.fits.fz,da49ba6f1d25a0d7afd8cd232fccc182317e430c7651a987f9c27b531b4fff89

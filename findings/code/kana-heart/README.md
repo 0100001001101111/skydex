@@ -1,0 +1,11 @@
+# Kana’s Heart
+
+Run measure.py with Python 3, numpy, scipy, astropy, requests and Pillow. It fetches the public images in sources.csv. Use --source DIR to supply the files locally. The default output directory is kana-replay.
+
+The cover is CFHT MegaPipe.362.296.R.MP9601, combining 802144p through 802147p and 1312756p according to the FITS history. The second stack, MP9602, has separate 2018 inputs. The cover spans 20 arcseconds, north up, east left. The native scale is about 0.186 arcseconds per pixel. A bilinear sky reprojection and one linear stretch from the 0.4th to the 86th percentile give the 512-pixel lossless WebP. No tracing or generated pixels were added.
+
+The plot uses medians in 0.5 by 1.1 arcsecond bins across the lobes, 1.95 arcseconds above the center in the search orientation. The axis runs 10.04 degrees north of west. Image units, including negative background-subtracted values, are native to each image. Compare the two sides of the notch within an image only. Fixed apertures are descriptive because the initial image was selected for shape. The INT shifts in sources.csv come from local 2MASS star fits, excluding the inner 50 detector pixels. Registration.csv gives residuals and reversed-axis controls. The CFHT stacks use their published astrometry.
+
+At Skydex commit 8c6fb0179393b53ed58a1b18a67f3299104e1c9d, the local review covered 3,820 finding texts, 1,344 follow-ups and 3,024 main positions. A scan of 17,743 delimited attachments recovered 972,171 numeric coordinate pairs with recognized headers. None was within 60 arcseconds. These checks miss unlabelled images and unsupported coordinate formats. The mention of NGC 7380 in gaia-dr4-nineteen-star-groups concerns stellar motions. SIMBAD, NED, Gaia DR3, 2MASS, VizieR dark-cloud lists, selected literature and indexed amateur searches yielded no prior identification of this specific shape. Neither physical separation nor absolute priority is established.
+
+Data and credits — CFHT MegaCam, MegaPipe processing at the Canadian Astronomy Data Centre, and IPHAS/IGAPS observations with the Isaac Newton Telescope on La Palma. See https://www.star.ucl.ac.uk/IGAPS/data.shtml and Greimel et al. (2021), https://arxiv.org/abs/2107.12897. Regional context from Sharma et al. (2022), https://arxiv.org/abs/2203.10243. The nickname is informal.

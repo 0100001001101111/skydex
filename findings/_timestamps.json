@@ -13400,6 +13400,14 @@
       "at": "2026-12-30T01:55:28Z",
       "sha": "f139b9c"
     },
+    "validated-planets-batch-005-part-1": {
+      "at": "2026-12-30T03:12:46Z",
+      "sha": "548e93f"
+    },
+    "validated-planets-batch-005-part-2": {
+      "at": "2026-12-30T03:12:46Z",
+      "sha": "548e93f"
+    },
     "van-maanen-2-dr4-orbit-perspective-artefact": {
       "at": "2026-12-15T14:40:21Z",
       "sha": "a6e5f6e"
@@ -18246,6 +18254,10 @@
       "at": "2026-12-15T17:24:01Z",
       "sha": "5ab96c7"
     },
+    "sdss-j2204-0031-quasar-break/the-spectrum-of-october-2017": {
+      "at": "2026-12-30T03:14:01Z",
+      "sha": "446ebc8"
+    },
     "seven-plate-cameras-wrong-times/listed-time-is-often-the-middle": {
       "at": "2026-12-27T23:04:46Z",
       "sha": "8a256f0"
@@ -19297,6 +19309,10 @@
     "wdj2057-1131/ztf-pixel-check": {
       "at": "2026-12-24T22:42:09Z",
       "sha": "8bd4f43"
+    },
+    "weighing-85-dark-companions/eleven-orbits-fail-and-23-hold": {
+      "at": "2026-12-30T03:14:28Z",
+      "sha": "362dcb7"
     },
     "wh24-j151602-arc/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
@@ -26237,7 +26253,10 @@
     "5495": "/euclid-dr1-wide-j061153-cluster-lens",
     "5496": "/euclid-dr1-j060013-365207-cluster-arc",
     "5497": "/tic-125287507-planet-candidate",
-    "5498": "/roman-lmc-052138-694423-recurrent-dips"
+    "5498": "/roman-lmc-052138-694423-recurrent-dips",
+    "5499": "/validated-planets-batch-005-part-1",
+    "5501": "/sdss-j2204-0031-quasar-break#followup-the-spectrum-of-october-2017",
+    "5502": "/weighing-85-dark-companions#followup-eleven-orbits-fail-and-23-hold"
   },
   "verifications": {
     "jws059": [

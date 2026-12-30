@@ -13456,6 +13456,18 @@
       "at": "2026-12-30T04:59:32Z",
       "sha": "46cabf5"
     },
+    "validated-planets-batch-007-part-1": {
+      "at": "2026-12-30T05:48:28Z",
+      "sha": "a61ee2b"
+    },
+    "validated-planets-batch-007-part-2": {
+      "at": "2026-12-30T05:48:28Z",
+      "sha": "a61ee2b"
+    },
+    "validated-planets-batch-007-part-3": {
+      "at": "2026-12-30T05:48:28Z",
+      "sha": "a61ee2b"
+    },
     "van-maanen-2-dr4-orbit-perspective-artefact": {
       "at": "2026-12-15T14:40:21Z",
       "sha": "a6e5f6e"
@@ -26382,7 +26394,8 @@
     "5527": "/moonsearch-iii-jupiter-2003-2026",
     "5528": "/at-2022sfb",
     "5529": "/hidden-white-dwarfs-within-40-parsecs#followup-no-second-lines-in-gaia-spectra",
-    "5530": "/old-novae-line-near-4-5-microns"
+    "5530": "/old-novae-line-near-4-5-microns",
+    "5531": "/validated-planets-batch-007-part-1"
   },
   "verifications": {
     "jws059": [

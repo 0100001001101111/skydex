@@ -1,0 +1,27 @@
+1. pixels, 2.5 px, straight line in airmass and seeing fitted to the quiet images (MJD 60440-61100)
+zg slope per airmass +0.015, per arcsec -0.018
+   before +0.016+-0.006(14) drop +0.048+-0.002(23) aut2020 +0.030+-0.002(38) dec2020 +0.049+-0.004(13) spr2021 +0.018+-0.002(23) ref +0.001+-0.002(58) 2025 -0.003+-0.001(54) | airmass before 1.46 drop 1.38 aut2020 1.40 dec2020 1.62 spr2021 1.49 ref 1.41 2025 1.49
+   step +0.032+-0.006
+zr slope per airmass +0.005, per arcsec +0.002
+   before -0.007+-0.003(18) drop +0.033+-0.002(20) aut2020 +0.023+-0.002(34) dec2020 +0.037+-0.002(11) spr2021 +0.019+-0.001(23) ref +0.003+-0.001(67) 2025 -0.001+-0.001(59) | airmass before 1.44 drop 1.38 aut2020 1.40 dec2020 1.71 spr2021 1.51 ref 1.43 2025 1.44
+   step +0.039+-0.004
+2. placebo: same window lengths (122 d, 137 d) slid through ZTF light curve 2022-01 to 2026-01
+                  size      min      max
+field filtercode
+867   zg           528  58206.0  60949.0
+      zr           621  58199.0  60951.0
+zg real +0.028; 171 placebo positions, largest +0.016, smallest -0.021, scatter 0.0088
+zr real +0.035; 199 placebo positions, largest +0.015, smallest -0.012, scatter 0.0058
+3. ASAS-SN g, change between windows for the star and each comparison star
+2018 drop                        br star +0.045+-0.009 (22 nights) | 8 comparison stars: rms 0.006, -0.008 to +0.013 | others in the blue list -0.009 -0.009 -0.002
+Dec 2020 bB too few nights 0 0
+Dec 2020 br too few nights 2 20
+Oct-Dec 2026 vs Jan-Sep 2026     br star +0.023+-0.010 (13 nights) | 8 comparison stars: rms 0.010, -0.016 to +0.015 | others in the blue list +0.022 -0.019 +0.006
+Oct-Dec 2026 vs Oct-Dec 2025     br star +0.055+-0.013 (13 nights) | 8 comparison stars: rms 0.014, -0.019 to +0.027 | others in the blue list +0.034 -0.013 +0.026
+Oct-Dec 2026 vs Jan-Sep 2026     cB star +0.042+-0.015 (15 nights) | 8 comparison stars: rms 0.005, -0.007 to +0.004 | others in the blue list +0.006 -0.001
+Oct-Dec 2026 vs Oct-Dec 2025     cB star +0.071+-0.016 (15 nights) | 8 comparison stars: rms 0.004, -0.007 to +0.005 | others in the blue list +0.014 +0.003
+4. repeat? ZTF field 867 by 60-day bins from Oct 2024, against 2022-01 to 2024-09
+zg last night 60949 60614:-0.000(13) 60674:+0.007(9) 60794:-0.006(12) 60854:+0.000(18) 60914:+0.010(16) 60974:+0.003(1)
+   longest gaps [(60650, 14), (60934, 15), (60684, 90)]
+zr last night 60951 60614:+0.008(15) 60674:+0.011(13) 60794:+0.003(14) 60854:+0.004(22) 60914:+0.006(16) 60974:+0.013(2)
+   longest gaps [(60934, 15), (60688, 82), (60311, 117)]

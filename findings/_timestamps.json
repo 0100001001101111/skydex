@@ -18542,6 +18542,10 @@
       "at": "2026-12-27T04:18:47Z",
       "sha": "7bf2bec"
     },
+    "tic-288263486-planet-candidate/a-red-dwarf-is-still-possible": {
+      "at": "2026-12-30T00:33:59Z",
+      "sha": "58838ad"
+    },
     "tic-295882857/eclipse-delay-not-measured-yet": {
       "at": "2026-12-28T23:01:17Z",
       "sha": "5a3c16a"
@@ -26042,7 +26046,8 @@
     "5452": "/gaia-dr4-distant-d6-survivor-candidates",
     "5453": "/jwst-nircam-fast-ramp-ir-flare-census",
     "5454": "/gaia-dr4-seven-unannounced-dark-companions",
-    "5455": "/gct-roman-xmm-lss-tnos"
+    "5455": "/gct-roman-xmm-lss-tnos",
+    "5457": "/tic-288263486-planet-candidate#followup-a-red-dwarf-is-still-possible"
   },
   "verifications": {
     "jws059": [

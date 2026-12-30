@@ -16942,6 +16942,10 @@
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
     },
+    "hestia-anomalous-ir-excess-k-dwarfs/the-extra-light-sits-on-all-nine-stars": {
+      "at": "2026-12-30T01:14:57Z",
+      "sha": "c5818fc"
+    },
     "hi-dark-apertif-fashi-wallaby-census/radio-agn-and-isolation-redteam-audit": {
       "at": "2026-12-15T17:24:01Z",
       "sha": "5ab96c7"
@@ -26064,7 +26068,8 @@
     "5459": "/roman-1400-rp0005",
     "5461": "/elg-4-j141635#followup-no-lithium-seen-and-h-alpha-is-dark",
     "5462": "/sfjc-roman-xmm-lss-tnos",
-    "5463": "/tic-161663730-01#followup-hint-of-a-heavy-companion-and-limits-for-21-sisters"
+    "5463": "/tic-161663730-01#followup-hint-of-a-heavy-companion-and-limits-for-21-sisters",
+    "5464": "/hestia-anomalous-ir-excess-k-dwarfs#followup-the-extra-light-sits-on-all-nine-stars"
   },
   "verifications": {
     "jws059": [

@@ -10808,6 +10808,10 @@
       "at": "2026-12-12T20:31:24Z",
       "sha": "ce092c1"
     },
+    "roman-p1042-j174752-643851": {
+      "at": "2026-12-30T20:50:11Z",
+      "sha": "00a4528"
+    },
     "roman-p1400-f146-rapid-transient-null": {
       "at": "2026-12-29T16:28:10Z",
       "sha": "c77600e"
@@ -27979,7 +27983,8 @@
     "5764": "/decam-archive-32-tnos-landi",
     "5765": "/tic-21184647-5h",
     "5766": "/sdss-j152808-213846#followup-the-star-was-brighter-on-the-hydrogen-night-as-predicted",
-    "5767": "/koi-190-retrograde-third-star#followup-better-eclipse-times-and-a-tilted-binary-support-the-backwards-orbit"
+    "5767": "/koi-190-retrograde-third-star#followup-better-eclipse-times-and-a-tilted-binary-support-the-backwards-orbit",
+    "5768": "/roman-p1042-j174752-643851"
   },
   "verifications": {
     "jws059": [

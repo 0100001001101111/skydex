@@ -1,0 +1,45 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single public DECam exposures of program 2018A-0393 (VR, 480 to 700 s,
+! line 2018 May 9, 11 and 12). NOIRLab Community Pipeline calibrated images.
+! line Each row is one exposure. obsTime is the UTC mid-exposure time.
+! line Positions are tied to Gaia DR3 stars at the epoch of each exposure. remarks give the
+! line exposure number and CCD. Magnitudes use Pan-STARRS1 stars on the same CCD (r for VR).
+! line The 309 rows in this file are the same object.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0751|CCD|W84|2018-05-09T01:39:39.0Z|191.945935|-2.244979|0.11|0.11|Gaia3|23.89|0.16|VR|PS1_DR1|700|0.83||DECam exp 744043 CCD N17; VR 700s; S/N 6.7
+DSO0751|CCD|W84|2018-05-11T02:09:08.0Z|191.917611|-2.234445|0.08|0.08|Gaia3|23.77|0.09|VR|PS1_DR1|500|1.11||DECam exp 744787 CCD N17; VR 500s; S/N 12.8
+DSO0751|CCD|W84|2018-05-12T01:22:49.0Z|191.904344|-2.229579|0.08|0.08|Gaia3|23.79|0.07|VR|PS1_DR1|480|1.16||DECam exp 745233 CCD N17; VR 480s; S/N 14.6
+# observatory
+! mpcCode 309
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 2.6
+! detector CCD
+# comment
+! line Archival data: single exposure of OmegaCAM on the VST (r, 360 s, 2018 January 28) of the
+! line KiDS survey, program 177.A-3016, raw image of the ESO archive (public).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time.
+! line Positions are tied to Gaia DR3 stars at the epoch of each exposure. remarks give the
+! line exposure number and CCD. Magnitudes use Pan-STARRS1 stars on the same CCD. The W84 rows
+! line in this file are the same object.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0751|CCD|309|2018-01-28T07:36:36.4Z|193.438837|-2.895001|0.10|0.10|Gaia3|23.70|0.14|r|PS1_DR1|360|0.91||OmegaCAM OMEGA.2018-01-28T07:33:36.382 CCD 68; r 360s; S/N 8.2

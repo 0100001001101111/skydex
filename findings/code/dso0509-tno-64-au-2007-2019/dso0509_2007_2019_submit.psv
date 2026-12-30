@@ -1,0 +1,46 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures of the Legacy Survey (program 2014B-0404; r) and
+! line of program 2019A-0305 (DELVE; g). NOIRLab Community Pipeline calibrated images.
+! line Each row is one exposure. obsTime is the UTC mid-exposure time.
+! line Positions are tied to Gaia DR3 stars at the epoch of each exposure. remarks give the
+! line exposure number and CCD. Magnitudes use Pan-STARRS1 stars on the same CCD (r for VR).
+! line The 568 rows in this file are the same object.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0509|CCD|W84|2016-04-09T03:54:35.1Z|185.314623|-9.006934|0.09|0.09|Gaia3|23.66|0.17|r|PS1_DR1|79|0.81||DECam exp 535557 CCD N23; r 79s; S/N 6.4
+DSO0509|CCD|W84|2018-05-16T00:43:20.3Z|188.562258|-9.472866|0.12|0.12|Gaia3|23.41|0.17|r|PS1_DR1|119|0.81||DECam exp 746598 CCD N25; r 119s; S/N 6.4
+DSO0509|CCD|W84|2019-03-02T07:31:50.8Z|191.921212|-10.563313|0.20|0.20|Gaia3|24.30|0.20|g|PS1_DR1|90|0.74||DECam exp 829225 CCD S3; g 90s; S/N 5.5
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival data: single public CFHT MegaPrime exposures of program 07AT13 (g and r, 2007
+! line April 13), Elixir-processed images from the CADC archive.
+! line Each row is one exposure. obsTime is the UTC mid-exposure time.
+! line Positions are tied to Gaia DR3 stars at the epoch of each exposure. remarks give the
+! line exposure number and CCD. Magnitudes use Pan-STARRS1 stars on the same CCD. The W84 rows
+! line in this file are the same object.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0509|CCD|568|2007-04-13T07:16:24.9Z|167.979512|-4.851122|0.05|0.05|Gaia3|24.27|0.11|g|PS1_DR1|240|1.00||CFHT exp 905825 CCD ccd13; g 240s; S/N 10.1
+DSO0509|CCD|568|2007-04-13T07:48:19.1Z|167.979116|-4.850895|0.05|0.05|Gaia3|23.79|0.10|r|PS1_DR1|480|1.02||CFHT exp 905830 CCD ccd13; r 480s; S/N 10.4

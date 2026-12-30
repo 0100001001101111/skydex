@@ -1,0 +1,58 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single public DECam exposures of programs 2014B-0404, 2019A-0915 and
+! line 2019B-1010 (2017 to 2019). NOIRLab Community Pipeline calibrated images.
+! line Each row is one exposure. obsTime is the UTC mid-exposure time.
+! line Positions are tied to Gaia DR3 stars at the epoch of each exposure. remarks give the
+! line exposure number and CCD. Magnitudes use Pan-STARRS1 stars on the same CCD (r for VR).
+! line The 568 rows in this file are the same object.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0603|CCD|W84|2017-10-25T05:42:24.0Z|30.412527|+11.285457|0.09|0.09|Gaia3|23.54|0.16|r|PS1_DR1|66|0.82||DECam exp 690565 CCD S9; r 66s; S/N 6.6
+DSO0603|CCD|W84|2018-08-09T08:49:24.0Z|32.959788|+12.063779|0.20|0.20|Gaia3|23.53|0.18|r|PS1_DR1|92|0.78||DECam exp 763401 CCD S31; r 92s; S/N 6.0
+DSO0603|CCD|W84|2019-07-06T10:04:32.0Z|34.249866|+12.366563|0.10|0.10|Gaia3|23.28|0.17|i|PS1_DR1|120|0.81||DECam exp 870855 CCD N24; i 120s; S/N 6.4
+DSO0603|CCD|W84|2019-07-06T10:22:51.0Z|34.249988|+12.366598|0.11|0.11|Gaia3|23.34|0.18|i|PS1_DR1|120|0.79||DECam exp 870862 CCD N24; i 120s; S/N 6.1
+DSO0603|CCD|W84|2019-07-06T10:25:24.0Z|34.250002|+12.366663|0.20|0.20|Gaia3|23.38|0.19|i|PS1_DR1|120|0.75||DECam exp 870863 CCD N24; i 120s; S/N 5.6
+DSO0603|CCD|W84|2019-09-02T09:20:36.0Z|34.366903|+12.346106|0.10|0.10|Gaia3|23.23|0.15|i|PS1_DR1|120|0.86||DECam exp 893085 CCD N28; i 120s; S/N 7.3
+DSO0603|CCD|W84|2019-09-02T09:23:05.0Z|34.366850|+12.346078|0.08|0.08|Gaia3|23.03|0.13|i|PS1_DR1|120|0.92||DECam exp 893086 CCD N28; i 120s; S/N 8.4
+DSO0603|CCD|W84|2019-09-02T09:28:03.0Z|34.366907|+12.346027|0.12|0.12|Gaia3|23.23|0.18|i|PS1_DR1|120|0.79||DECam exp 893088 CCD N28; i 120s; S/N 6.1
+DSO0603|CCD|W84|2019-09-02T09:30:31.0Z|34.366844|+12.346011|0.11|0.11|Gaia3|23.31|0.17|i|PS1_DR1|120|0.80||DECam exp 893089 CCD N28; i 120s; S/N 6.3
+DSO0603|CCD|W84|2019-09-02T09:45:21.0Z|34.366742|+12.345973|0.20|0.20|Gaia3|23.43|0.20|i|PS1_DR1|120|0.73||DECam exp 893095 CCD N28; i 120s; S/N 5.4
+DSO0603|CCD|W84|2019-09-02T09:50:19.0Z|34.366666|+12.345942|0.09|0.09|Gaia3|23.02|0.14|i|PS1_DR1|120|0.90||DECam exp 893097 CCD N28; i 120s; S/N 7.9
+DSO0603|CCD|W84|2019-09-02T09:52:47.0Z|34.366721|+12.345946|0.10|0.10|Gaia3|23.18|0.16|i|PS1_DR1|120|0.83||DECam exp 893098 CCD N28; i 120s; S/N 6.7
+DSO0603|CCD|W84|2019-09-02T09:57:46.0Z|34.366656|+12.345937|0.10|0.10|Gaia3|23.22|0.16|i|PS1_DR1|120|0.83||DECam exp 893100 CCD N28; i 120s; S/N 6.7
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival data: single public CFHT MegaPrime exposures of run 10BF11 (g and r, 2010
+! line October 1), Elixir-processed images from the CADC archive.
+! line Each row is one exposure. obsTime is the UTC mid-exposure time.
+! line Positions are tied to Gaia DR3 stars at the epoch of each exposure. remarks give the
+! line exposure number and CCD. Magnitudes use Pan-STARRS1 stars on the same CCD. The W84 rows
+! line in this file are the same object.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0603|CCD|568|2010-10-01T09:10:31.9Z|20.176200|+8.712477|0.07|0.07|Gaia3|24.66|0.16|g|PS1_DR1|345.1|0.85||CFHT exp 1247641 CCD ccd25; g 345.1s; S/N 7.0
+DSO0603|CCD|568|2010-10-01T09:17:05.9Z|20.176067|+8.712469|0.20|0.20|Gaia3|24.90|0.19|g|PS1_DR1|345.1|0.77||CFHT exp 1247642 CCD ccd35; g 345.1s; S/N 5.8
+DSO0603|CCD|568|2010-10-01T09:57:47.4Z|20.175540|+8.712221|0.06|0.06|Gaia3|23.85|0.12|r|PS1_DR1|345.1|0.98||CFHT exp 1247648 CCD ccd25; r 345.1s; S/N 9.4
+DSO0603|CCD|568|2010-10-01T10:04:20.6Z|20.175490|+8.712202|0.05|0.05|Gaia3|23.76|0.10|r|PS1_DR1|345.1|1.02||CFHT exp 1247649 CCD ccd35; r 345.1s; S/N 10.5

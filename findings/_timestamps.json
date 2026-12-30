@@ -17666,6 +17666,10 @@
       "at": "2026-12-30T06:07:25Z",
       "sha": "fc64dd3"
     },
+    "gaia-four-block-periods/ztf-tess-recheck-117": {
+      "at": "2026-12-30T14:52:59Z",
+      "sha": "eba0051"
+    },
     "gaia-mond-wide-binaries/dr4-200pc-aqual-flame-eccentricity-audit": {
       "at": "2026-12-15T13:35:11Z",
       "sha": "eef6c37"
@@ -21256,6 +21260,9 @@
     ],
     "gaia-four-block-periods/two-more-pulsator-periods": [
       "findings/followups/gaia-four-block-periods/assets/two-more-pulsator-periods/fold.webp"
+    ],
+    "gaia-four-block-periods/ztf-tess-recheck-117": [
+      "findings/followups/gaia-four-block-periods/assets/ztf-tess-recheck-117/example.webp"
     ],
     "gaia-mond-wide-binaries/dr4-200pc-aqual-flame-eccentricity-audit": [
       "findings/followups/gaia-mond-wide-binaries/assets/dr4-200pc-aqual-flame-eccentricity-audit/figure.webp"
@@ -27633,7 +27640,8 @@
     "5682": "/koi-4501-neighbour-7d",
     "5683": "/wolf-1130-gaia-dr4-white-dwarf-mass-independent-check",
     "5684": "/two-multifrequency-fields",
-    "5685": "/second-star-in-three-cepheids"
+    "5685": "/second-star-in-three-cepheids",
+    "5686": "/gaia-four-block-periods#followup-ztf-tess-recheck-117"
   },
   "verifications": {
     "jws059": [

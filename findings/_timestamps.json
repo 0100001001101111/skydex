@@ -3708,6 +3708,10 @@
       "at": "2026-12-25T07:50:00Z",
       "sha": "57333f8"
     },
+    "gaia-dr3-5291458055806647168-close-triple": {
+      "at": "2026-12-30T17:26:26Z",
+      "sha": "f8ab482"
+    },
     "gaia-dr3-5445804818053843200-eclipsing-star": {
       "at": "2026-12-30T12:11:56Z",
       "sha": "89fdcb1"
@@ -27823,7 +27827,8 @@
     "5724": "/five-stars-that-vanished-and-came-back#followup-young-star-hid-again-in-2025-and-in-autumn-2026",
     "5725": "/decam-dtn0034",
     "5726": "/euclid-j084559-655944-dwarf-galaxy-candidate",
-    "5727": "/validated-planets-batch-007-part-3#followup-toi-7822-neighbor-check"
+    "5727": "/validated-planets-batch-007-part-3#followup-toi-7822-neighbor-check",
+    "5728": "/gaia-dr3-5291458055806647168-close-triple"
   },
   "verifications": {
     "jws059": [

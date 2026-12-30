@@ -2524,6 +2524,10 @@
       "at": "2026-12-27T08:21:40Z",
       "sha": "aad5649"
     },
+    "euclid-dr1-j060013-365207-cluster-arc": {
+      "at": "2026-12-30T02:58:40Z",
+      "sha": "f28bede"
+    },
     "euclid-dr1-j0605-3042-orthogonal-polar-structure-galaxies": {
       "at": "2026-12-20T00:12:22Z",
       "sha": "11e3254"
@@ -2627,6 +2631,10 @@
     "euclid-dr1-two-spectroscopic-qso-companion-pairs": {
       "at": "2026-12-12T15:19:16Z",
       "sha": "2d56cc5"
+    },
+    "euclid-dr1-wide-j061153-cluster-lens": {
+      "at": "2026-12-30T02:58:46Z",
+      "sha": "6058f69"
     },
     "euclid-edfn-j180107-supernova": {
       "at": "2026-12-21T17:37:10Z",
@@ -3232,6 +3240,10 @@
       "at": "2026-12-16T20:42:51Z",
       "sha": "adafa9f"
     },
+    "gaia-dr4-1189013596560100224-dark-companion": {
+      "at": "2026-12-30T02:59:23Z",
+      "sha": "2ee5fe5"
+    },
     "gaia-dr4-1289291943235160448-dark-companion": {
       "at": "2026-12-22T19:39:25Z",
       "sha": "aa10e3d"
@@ -3283,6 +3295,10 @@
     "gaia-dr4-1708536306722167424-dark-companion": {
       "at": "2026-12-24T15:04:13Z",
       "sha": "f8b9e39"
+    },
+    "gaia-dr4-1742432880112513664-dark-companion": {
+      "at": "2026-12-30T02:59:29Z",
+      "sha": "1e0c064"
     },
     "gaia-dr4-1768914166695591296": {
       "at": "2026-12-10T07:40:02Z",
@@ -3347,6 +3363,10 @@
     "gaia-dr4-1972391373387368064-double-dip": {
       "at": "2026-12-26T11:29:37Z",
       "sha": "7b550cf"
+    },
+    "gaia-dr4-1976285499975087744-dark-companion": {
+      "at": "2026-12-30T02:59:03Z",
+      "sha": "77f76d2"
     },
     "gaia-dr4-1979834822280900224": {
       "at": "2026-12-13T03:34:40Z",
@@ -3836,6 +3856,10 @@
       "at": "2026-12-16T15:40:58Z",
       "sha": "e248f7c"
     },
+    "gaia-dr4-49335846948962048-dark-companion": {
+      "at": "2026-12-30T02:58:57Z",
+      "sha": "d93ad5d"
+    },
     "gaia-dr4-495715027840552192-dark-companion": {
       "at": "2026-12-28T02:46:34Z",
       "sha": "93e3ab7"
@@ -4063,6 +4087,10 @@
     "gaia-dr4-5952322268527918208-microlensing": {
       "at": "2026-12-13T14:27:41Z",
       "sha": "b12e99c"
+    },
+    "gaia-dr4-6069431045786675968-dark-companion": {
+      "at": "2026-12-30T02:58:52Z",
+      "sha": "6d0038b"
     },
     "gaia-dr4-6101159755902291968-dark-companion": {
       "at": "2026-12-23T17:34:21Z",
@@ -26196,7 +26224,14 @@
     "5486": "/gsdv-eclipsing-binary-cygnus",
     "5487": "/tic-300240005-planet-candidate",
     "5488": "/mitra-cluster",
-    "5489": "/savitr-cluster"
+    "5489": "/savitr-cluster",
+    "5490": "/gaia-dr4-1976285499975087744-dark-companion",
+    "5491": "/gaia-dr4-49335846948962048-dark-companion",
+    "5492": "/gaia-dr4-1742432880112513664-dark-companion",
+    "5493": "/gaia-dr4-1189013596560100224-dark-companion",
+    "5494": "/gaia-dr4-6069431045786675968-dark-companion",
+    "5495": "/euclid-dr1-wide-j061153-cluster-lens",
+    "5496": "/euclid-dr1-j060013-365207-cluster-arc"
   },
   "verifications": {
     "jws059": [

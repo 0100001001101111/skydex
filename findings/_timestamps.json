@@ -6676,6 +6676,10 @@
       "at": "2026-12-26T05:43:17Z",
       "sha": "cc947c3"
     },
+    "jwst-free-time-eclipses-toi849b-toi1075b": {
+      "at": "2026-12-30T00:00:47Z",
+      "sha": "de91642"
+    },
     "jwst-hst-54-planet-bvoc-refutation": {
       "at": "2026-12-09T18:32:35Z",
       "sha": "9f43bb3"
@@ -25867,7 +25871,9 @@
     "5416": "/moonsearch-iii-jupiter-2003-2026",
     "5417": "/roman-five-compact-red-f213-candidates",
     "5418": "/spherex-j160650.2-521220#followup-line-in-the-color-of-hot-magnesium",
-    "5419": "/decam-archive-32-tnos-landi"
+    "5419": "/decam-archive-32-tnos-landi",
+    "5420": "/gaia-dr4-5622490972222910080",
+    "5421": "/jwst-free-time-eclipses-toi849b-toi1075b"
   },
   "verifications": {
     "jws059": [

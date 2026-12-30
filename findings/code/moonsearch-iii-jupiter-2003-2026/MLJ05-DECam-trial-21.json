@@ -1,0 +1,614 @@
+{
+ "candidate": "MLJ05 / j17E18b",
+ "date": "2026-12-30",
+ "status": "Targeted check of the candidate. Research fit separate from the 19-position series.",
+ "credit": "Independent ITF linkage and DECam recovery by Jovian Moon Hunt. MoonSearch remeasurement by Anton Sibilev with OpenAI Codex.",
+ "source": "https://github.com/thunkii/jovian-moon-hunt/blob/00fe2a52c41996a6f3b24178fcb755ec426a3701/data/astrometry/extra_unpublished_moons.txt#L613-L617",
+ "acknowledgment": "https://github.com/thunkii/jovian-moon-hunt/blob/b5d26eff911cc793354271a65e174a3e4296ee6c/SOURCES.md#L75-L76",
+ "files": {
+  "ADES": "MLJ05-DECam-trial-21.ades.psv",
+  "reference": "https://sso.fullnode.pro/n-sats/mlj05/MLJ05-20261229.ades.psv",
+  "measurement_tests": "MLJ05-DECam-2019.csv",
+  "frames": "MLJ05-DECam-frames.csv"
+ },
+ "model": "Jupiter Fitter P6, DE440, J2/J4, four Galilean moons, Himalia and Amalthea",
+ "frame": "Heliocentric ICRS, au and au/day. Epoch JD TDB. Formal conditional covariance in x y z vx vy vz order.",
+ "weights": "0.35 arcsec per coordinate, effective night cap 3, all positions retained. The separate sensitivity check uses individual errors.",
+ "omission": "Refit on 18 positions excluding July 2019. The selected solution branch and the five comparison positions were known. Forecast made before remeasurement. Scores and order ranks are local checks, not false-alarm probabilities.",
+ "forecast": {
+  "epoch_JD_TDB": 2457835.734767272,
+  "state": [
+   -5.174103365450131,
+   -1.4399508732626267,
+   -0.43405058159252335,
+   0.0035424947593866514,
+   -0.007364200305030403,
+   -0.002977246002165464
+  ],
+  "covariance": [
+   [
+    8.772724304244934e-12,
+    7.349771900501279e-13,
+    -1.4134970574535796e-12,
+    -7.633626455709309e-14,
+    -1.696324191853137e-14,
+    -8.923448780623148e-14
+   ],
+   [
+    7.349771900501279e-13,
+    5.471746388583499e-12,
+    9.549754466977557e-13,
+    -4.7521321969702734e-14,
+    2.295246143577071e-14,
+    -2.133164824255107e-15
+   ],
+   [
+    -1.4134970574535796e-12,
+    9.549754466977557e-13,
+    1.925806044741131e-12,
+    -4.617126959197375e-15,
+    2.1293283918121882e-14,
+    6.423881650786436e-15
+   ],
+   [
+    -7.633626455709309e-14,
+    -4.7521321969702734e-14,
+    -4.617126959197375e-15,
+    1.260781564211022e-15,
+    2.3949421148869926e-16,
+    5.985029243245299e-16
+   ],
+   [
+    -1.696324191853137e-14,
+    2.295246143577071e-14,
+    2.1293283918121882e-14,
+    2.3949421148869926e-16,
+    8.705967959409857e-16,
+    -3.957737492502167e-16
+   ],
+   [
+    -8.923448780623148e-14,
+    -2.133164824255107e-15,
+    6.423881650786436e-15,
+    5.985029243245299e-16,
+    -3.957737492502167e-16,
+    2.070419640826962e-15
+   ]
+  ]
+ },
+ "reference": {
+  "epoch_JD_TDB": 2457835.734767272,
+  "state": [
+   -5.17410319030066,
+   -1.4399505201521856,
+   -0.4340506053518889,
+   0.003542488290017111,
+   -0.007364201613648972,
+   -0.002977254963342407
+  ],
+  "covariance": [
+   [
+    8.708764422163667e-12,
+    7.018019612754508e-13,
+    -1.4067553689393532e-12,
+    -7.535744043040757e-14,
+    -1.7386737743814568e-14,
+    -8.53714870312987e-14
+   ],
+   [
+    7.018019612754508e-13,
+    5.2880997339146154e-12,
+    9.617707555859073e-13,
+    -4.4610655896632293e-14,
+    2.4301608703245025e-14,
+    -1.1738574565363951e-15
+   ],
+   [
+    -1.4067553689393532e-12,
+    9.617707555859073e-13,
+    1.9250470438931934e-12,
+    -4.7678640631203505e-15,
+    2.130759896336849e-14,
+    6.034990331356318e-15
+   ],
+   [
+    -7.535744043040757e-14,
+    -4.4610655896632293e-14,
+    -4.7678640631203505e-15,
+    1.2111008253039845e-15,
+    2.233229289395853e-16,
+    5.544311291256412e-16
+   ],
+   [
+    -1.7386737743814568e-14,
+    2.4301608703245025e-14,
+    2.130759896336849e-14,
+    2.233229289395853e-16,
+    8.52979102643897e-16,
+    -3.602564403236928e-16
+   ],
+   [
+    -8.53714870312987e-14,
+    -1.1738574565363951e-15,
+    6.034990331356318e-15,
+    5.544311291256412e-16,
+    -3.602564403236928e-16,
+    1.8300051892428205e-15
+   ]
+  ]
+ },
+ "trial": {
+  "epoch_JD_TDB": 2457835.734767272,
+  "state": [
+   -5.1741031008499485,
+   -1.439950394463995,
+   -0.4340506157982404,
+   0.0035424857678942956,
+   -0.007364201777163509,
+   -0.0029772598368953663
+  ],
+  "covariance": [
+   [
+    8.63911930203682e-12,
+    6.711038508030125e-13,
+    -1.400068431869606e-12,
+    -7.43606846452585e-14,
+    -1.7911444635723773e-14,
+    -8.106266644509604e-14
+   ],
+   [
+    6.711038508030125e-13,
+    5.014341626450873e-12,
+    9.703060614404829e-13,
+    -4.042639332565057e-14,
+    2.660347839750373e-14,
+    -1.299399879647091e-15
+   ],
+   [
+    -1.400068431869606e-12,
+    9.703060614404829e-13,
+    1.9242955957380432e-12,
+    -4.943964289320269e-15,
+    2.130396861480295e-14,
+    5.663679152341799e-15
+   ],
+   [
+    -7.43606846452585e-14,
+    -4.042639332565057e-14,
+    -4.943964289320269e-15,
+    1.1429378922992033e-15,
+    1.9437639282229e-16,
+    5.218855785611884e-16
+   ],
+   [
+    -1.7911444635723773e-14,
+    2.660347839750373e-14,
+    2.130396861480295e-14,
+    1.9437639282229e-16,
+    8.243540003298336e-16,
+    -3.08036423724386e-16
+   ],
+   [
+    -8.106266644509604e-14,
+    -1.299399879647091e-15,
+    5.663679152341799e-15,
+    5.218855785611884e-16,
+    -3.08036423724386e-16,
+    1.547408697395186e-15
+   ]
+  ]
+ },
+ "positions": 21,
+ "utc_dates": 13,
+ "arc_first": "2003-02-06T11:14:59.983400Z",
+ "arc_last": "2024-12-03T13:41:19.968000Z",
+ "trial_elements": {
+  "center": "Jupiter system barycentre",
+  "a_au": 0.15312293450080713,
+  "e": 0.2858747589552041,
+  "i_ecliptic_j2000_deg": 150.862707375368,
+  "period_days": 708.2791001097045,
+  "q_km": 16358370.458752777
+ },
+ "radial_RMS_arcsec": {
+  "JF19": 0.3580832857304082,
+  "JF_trial": 0.3430469915637145,
+  "JF18_on_JMH5": 0.571824437173154,
+  "JF18_on_trial_addition": 0.20908856616525182,
+  "JF19_on_trial_addition": 0.14619104623663004,
+  "JF23_swap_five_for_original_July": 0.3835637545797463,
+  "PyRoOrb_094_ASSIST_19": 0.3596049548106632,
+  "PyRoOrb_094_ASSIST_trial": 0.34431736883369307,
+  "PyRoOrb_094_ASSIST_18_on_JMH5": 0.5628597270892258,
+  "JF_individual_19": 0.3670145740911988,
+  "JF_individual_trial": 0.35118952247595303
+ },
+ "seasonal_tests": "Omit the entire season. Score only members of the original 19 for both reductions. The branch is fixed. All residuals are angular O minus C.",
+ "seasons": {
+  "reference": [
+   {
+    "year": 2003,
+    "n_test": 3,
+    "rms_arcsec": 2.185548
+   },
+   {
+    "year": 2005,
+    "n_test": 1,
+    "rms_arcsec": 0.01595
+   },
+   {
+    "year": 2017,
+    "n_test": 8,
+    "rms_arcsec": 0.601961
+   },
+   {
+    "year": 2019,
+    "n_test": 1,
+    "rms_arcsec": 0.368338
+   },
+   {
+    "year": 2021,
+    "n_test": 2,
+    "rms_arcsec": 0.56516
+   },
+   {
+    "year": 2024,
+    "n_test": 4,
+    "rms_arcsec": 1.501555
+   }
+  ],
+  "trial": [
+   {
+    "year": 2003,
+    "n_test": 3,
+    "rms_arcsec": 1.870002
+   },
+   {
+    "year": 2005,
+    "n_test": 1,
+    "rms_arcsec": 0.014259
+   },
+   {
+    "year": 2017,
+    "n_test": 8,
+    "rms_arcsec": 0.581153
+   },
+   {
+    "year": 2019,
+    "n_test": 1,
+    "rms_arcsec": 0.368338
+   },
+   {
+    "year": 2021,
+    "n_test": 2,
+    "rms_arcsec": 0.375942
+   },
+   {
+    "year": 2024,
+    "n_test": 4,
+    "rms_arcsec": 1.497578
+   }
+  ],
+  "individual_reference": [
+   {
+    "year": 2003,
+    "n_test": 3,
+    "rms_arcsec": 1.570692
+   },
+   {
+    "year": 2005,
+    "n_test": 1,
+    "rms_arcsec": 0.079487
+   },
+   {
+    "year": 2017,
+    "n_test": 8,
+    "rms_arcsec": 0.614708
+   },
+   {
+    "year": 2019,
+    "n_test": 1,
+    "rms_arcsec": 0.284161
+   },
+   {
+    "year": 2021,
+    "n_test": 2,
+    "rms_arcsec": 0.203174
+   },
+   {
+    "year": 2024,
+    "n_test": 4,
+    "rms_arcsec": 0.859619
+   }
+  ],
+  "individual_trial": [
+   {
+    "year": 2003,
+    "n_test": 3,
+    "rms_arcsec": 1.246176
+   },
+   {
+    "year": 2005,
+    "n_test": 1,
+    "rms_arcsec": 0.077903
+   },
+   {
+    "year": 2017,
+    "n_test": 8,
+    "rms_arcsec": 0.588447
+   },
+   {
+    "year": 2019,
+    "n_test": 1,
+    "rms_arcsec": 0.284161
+   },
+   {
+    "year": 2021,
+    "n_test": 2,
+    "rms_arcsec": 0.186175
+   },
+   {
+    "year": 2024,
+    "n_test": 4,
+    "rms_arcsec": 0.850102
+   }
+  ]
+ },
+ "PyRoOrb_094_check_July6_arcsec": {
+  "omit2019": {
+   "en": [
+    [
+     -0.1669114481738453,
+     0.008284324893281791
+    ],
+    [
+     -0.14300356435651598,
+     -0.17695553457741653
+    ]
+   ],
+   "r": [
+    0.16711690988774203,
+    0.2275154514230791
+   ],
+   "rms": 0.19961380489168973
+  },
+  "original": {
+   "en": [
+    [
+     -0.10593579263047527,
+     0.04503823996628853
+    ],
+    [
+     -0.08201877031933465,
+     -0.14020192684256472
+    ]
+   ],
+   "r": [
+    0.11511227223675174,
+    0.1624304742807323
+   ],
+   "rms": 0.1407737443463299
+  },
+  "MLJ05-DECam-trial-21.ades": {
+   "en": [
+    [
+     -0.07998541281940008,
+     0.06309696230459849
+    ],
+    [
+     -0.05606440946040219,
+     -0.12214325490873534
+    ]
+   ],
+   "r": [
+    0.10187685171793333,
+    0.13439565739950057
+   ],
+   "rms": 0.11924991749221822
+  }
+ },
+ "predict_each_addition_with_other_data": {
+  "common": [
+   {
+    "utc": "2019-07-06T00:17:33.416011Z",
+    "n_train": 20,
+    "east_arcsec": -0.08902653979294446,
+    "north_arcsec": 0.05772612604219436,
+    "separation_arcsec": 0.10610386616586615
+   },
+   {
+    "utc": "2019-07-06T00:33:14.604046Z",
+    "n_train": 20,
+    "east_arcsec": -0.07209846237373968,
+    "north_arcsec": -0.1478771815120567,
+    "separation_arcsec": 0.16451701762616328
+   }
+  ],
+  "individual": [
+   {
+    "utc": "2019-07-06T00:17:33.416011Z",
+    "n_train": 20,
+    "east_arcsec": -0.01735108440127678,
+    "north_arcsec": 0.10025584028281598,
+    "separation_arcsec": 0.10174622175154091
+   },
+   {
+    "utc": "2019-07-06T00:33:14.604046Z",
+    "n_train": 20,
+    "east_arcsec": 0.0006196800142965636,
+    "north_arcsec": -0.1059365498811723,
+    "separation_arcsec": 0.10593836228697434
+   }
+  ]
+ },
+ "new_positions": [
+  {
+   "utc": "2019-07-06T00:17:33.416011Z",
+   "ra": 256.7089584779533,
+   "dec": -22.366710814417925,
+   "band": "r",
+   "rmsRA": 0.21702771232577647,
+   "rmsDec": 0.2945201361150302,
+   "corr": 0.2172575509774732,
+   "mag": 24.211748843580715,
+   "rmsMag": 0.5905155981854093,
+   "free_minus_forecast_EN_arcsec": [
+    -0.1726478424197535,
+    -0.003148629102242266
+   ],
+   "distance_to_time_adjusted_JMH_arcsec": 0.3751462262984516,
+   "mean_minus_JMH_seconds": 0.02721118927001953,
+   "split_distance_arcsec": 0.2768854244146973,
+   "artificial_sources": 220
+  },
+  {
+   "utc": "2019-07-06T00:33:14.604046Z",
+   "ra": 256.7076984889407,
+   "dec": -22.366808352517435,
+   "band": "i",
+   "rmsRA": 0.17994983000868334,
+   "rmsDec": 0.20249690758878422,
+   "corr": -0.24444504435634637,
+   "mag": 24.071478666115695,
+   "rmsMag": 0.5156591712762868,
+   "free_minus_forecast_EN_arcsec": [
+    -0.14874404603333896,
+    -0.18838389659768523
+   ],
+   "distance_to_time_adjusted_JMH_arcsec": 0.29670514022930183,
+   "mean_minus_JMH_seconds": -24.823153972625732,
+   "split_distance_arcsec": 0.26951714753410144,
+   "artificial_sources": 220
+  }
+ ],
+ "image_notes": "DECam W84. JMH denotes Jovian Moon Hunt. Pointing offsets are east and north on the tangent plane. Frame membership reconstructed by MoonSearch. Compare positions at a common epoch. The image tests use the original JMH dates and the new free positions use mean exposure midpoints.",
+ "controls": "Local score relative to median in units of 1.4826 times median absolute deviation. ge counts scores at least as strong. Time rank 1 is best. The order, offset and edge tests share data. The pair_cross columns use a separate pairwise PSF model. Its full control window does not fit on the detector for 6 July and the scores on this date are diagnostics only.",
+ "trial_residuals": [
+  {
+   "utc": "2003-02-06T11:14:59.983400Z",
+   "station": "T14",
+   "east_arcsec": 0.139225,
+   "north_arcsec": 0.187776
+  },
+  {
+   "utc": "2003-02-09T10:49:00.635440Z",
+   "station": "T14",
+   "east_arcsec": 0.171538,
+   "north_arcsec": 0.26224
+  },
+  {
+   "utc": "2003-02-25T12:24:30.278460Z",
+   "station": "T14",
+   "east_arcsec": 0.179257,
+   "north_arcsec": -0.203598
+  },
+  {
+   "utc": "2005-03-11T14:36:10.315000Z",
+   "station": "T09",
+   "east_arcsec": -0.000219,
+   "north_arcsec": 0.012061
+  },
+  {
+   "utc": "2017-02-24T13:29:14.365000Z",
+   "station": "T09",
+   "east_arcsec": -0.037734,
+   "north_arcsec": 0.011556
+  },
+  {
+   "utc": "2017-03-23T05:57:57.312000Z",
+   "station": "807",
+   "east_arcsec": -0.036863,
+   "north_arcsec": -0.071396
+  },
+  {
+   "utc": "2017-03-23T06:30:40.320000Z",
+   "station": "807",
+   "east_arcsec": -0.008508,
+   "north_arcsec": 0.33623
+  },
+  {
+   "utc": "2017-03-26T06:49:12.288000Z",
+   "station": "807",
+   "east_arcsec": 0.594085,
+   "north_arcsec": 0.0419
+  },
+  {
+   "utc": "2017-03-26T06:56:28.866653Z",
+   "station": "W84",
+   "east_arcsec": -0.031484,
+   "north_arcsec": -0.021774
+  },
+  {
+   "utc": "2017-03-26T07:54:40.032000Z",
+   "station": "807",
+   "east_arcsec": 0.622505,
+   "north_arcsec": 0.402195
+  },
+  {
+   "utc": "2017-04-24T04:58:03.936000Z",
+   "station": "304",
+   "east_arcsec": 0.144163,
+   "north_arcsec": 0.534448
+  },
+  {
+   "utc": "2017-04-24T06:14:04.992000Z",
+   "station": "304",
+   "east_arcsec": 0.06291,
+   "north_arcsec": 0.712057
+  },
+  {
+   "utc": "2019-07-05T00:28:25.236970Z",
+   "station": "W84",
+   "east_arcsec": -0.265097,
+   "north_arcsec": -0.037928
+  },
+  {
+   "utc": "2019-07-06T00:17:33.416011Z",
+   "station": "W84",
+   "east_arcsec": -0.08109,
+   "north_arcsec": 0.055691
+  },
+  {
+   "utc": "2019-07-06T00:33:14.604046Z",
+   "station": "W84",
+   "east_arcsec": -0.057166,
+   "north_arcsec": -0.129551
+  },
+  {
+   "utc": "2021-09-06T10:39:36.145000Z",
+   "station": "T09",
+   "east_arcsec": -0.128701,
+   "north_arcsec": 0.123249
+  },
+  {
+   "utc": "2021-09-06T10:54:04.915000Z",
+   "station": "T09",
+   "east_arcsec": -0.112697,
+   "north_arcsec": 0.10807
+  },
+  {
+   "utc": "2024-12-02T14:02:59.424000Z",
+   "station": "T09",
+   "east_arcsec": 0.263283,
+   "north_arcsec": 0.111523
+  },
+  {
+   "utc": "2024-12-02T14:11:49.056000Z",
+   "station": "T09",
+   "east_arcsec": 0.317021,
+   "north_arcsec": 0.107786
+  },
+  {
+   "utc": "2024-12-03T13:32:32.064000Z",
+   "station": "T09",
+   "east_arcsec": -0.053902,
+   "north_arcsec": -0.11499
+  },
+  {
+   "utc": "2024-12-03T13:41:19.968000Z",
+   "station": "T09",
+   "east_arcsec": -0.116863,
+   "north_arcsec": -0.13975
+  }
+ ]
+}

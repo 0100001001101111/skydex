@@ -548,24 +548,32 @@ reproduce:
     label: JQ-6FCE8A2D18 · 19 positions in ADES 2022
   - path: findings/code/moonsearch-iii-jupiter-2003-2026/archive-only-29.csv
     label: MLJ05 and JQ-6FCE8A2D18 · predicting 20 ITF positions from archive images alone
+  - path: findings/code/moonsearch-iii-jupiter-2003-2026/MLJ05-DECam-trial-21.ades.psv
+    label: MLJ05 · Trial ADES · 19 reference positions and two new stack centres
+  - path: findings/code/moonsearch-iii-jupiter-2003-2026/MLJ05-DECam-2019.csv
+    label: MLJ05 · Jovian Moon Hunt · five positions, predictions and image checks
+  - path: findings/code/moonsearch-iii-jupiter-2003-2026/MLJ05-DECam-frames.csv
+    label: MLJ05 · 28 DECam exposures · times, geometry and coverage
+  - path: findings/code/moonsearch-iii-jupiter-2003-2026/MLJ05-DECam-trial-21.json
+    label: MLJ05 · 21-position trial · state, uncertainty, residuals and holdouts
   repo: null
-  data_inputs: Use the eight ADES files for astrometry and observations.csv for the fitted directions and errors. All eight candidate pages include archival images and an interactive Jupiter-centred fit. The two additions include archive-only predictions of the ITF data.
+  data_inputs: Use the eight reference ADES files for astrometry and observations.csv for the fitted directions and errors. All eight candidate pages include archival images and an interactive Jupiter-centred fit. The two additions include archive-only predictions of the ITF data. Use the separate 21-position trial on its own. It contains all 19 MLJ05 reference positions.
 credit:
   observed_by: MPC contributors and observers at Las Campanas, CFHT, CTIO Blanco and Subaru.
-  measured_by: MPC contributors measured the 90 ITF positions. Anton Sibilev measured 95 archival positions with software developed with OpenAI Codex.
-  found_by: Anton Sibilev (@Recoil77) with OpenAI Codex, MoonSearch III. Aditya Singh previously paired j4c013a and j2139c2. Jovian Moon Hunt credits MoonSearch with the initial four linkages and lists additional positions for j17E21a. No priority claimed.
+  measured_by: MPC contributors measured the 90 ITF positions. Anton Sibilev measured 95 archival positions with software developed with OpenAI Codex. Jovian Moon Hunt reported five DECam positions for MLJ05. Sibilev remeasured the 6 July r and i stacks for the separate trial.
+  found_by: Anton Sibilev (@Recoil77) with OpenAI Codex, MoonSearch III. Aditya Singh previously paired j4c013a and j2139c2. Jovian Moon Hunt credits MoonSearch with the initial four linkages and lists additional positions for j17E21a. The team independently linked MLJ05 and recovered it on 5 and 6 July 2019. No priority claimed.
 data:
   survey: MPC Isolated Tracklet File, CFHT MegaCam via CADC, Blanco DECam via NOIRLab and Subaru Suprime-Cam and Hyper Suprime-Cam via SMOKA
-  release: Archive measurements from 2003 to 2022 and ITF positions through January 2026. First six solutions checked on 26 December 2026 and two additions on 29 December.
+  release: Archive measurements from 2003 to 2022 and ITF positions through January 2026. First six solutions checked on 26 December 2026 and two additions on 29 December. DECam follow-up checked on 30 December.
   usage_rules: Credit the original observers, CFHT, CADC and NOIRLab. The gallery shows processed Subaru HSC observations from programme o17231. Based in part on data collected at Subaru Telescope and obtained from the SMOKA, which is operated by the Astronomy Data Center, National Astronomical Observatory of Japan.
 known_check:
-  date: '2026-12-29'
+  date: '2026-12-30'
   sources:
   - MPC ITF and assigned observations
   - JPL and MPC satellite ephemerides, local orbit fits and SkyBoT at Subaru for the first gallery exposure
   - SkyDex entries, follow-ups and open proposals
   - Jovian Moon Hunt, James Mifflin and Aditya Singh
-  result: Jovian Moon Hunt lists the initial four MoonSearch III candidates. Aditya Singh previously paired two tracklets of J-F303DF. For the first six candidates the closest nominal known moon was 102.7″ away. The two additions miss all 1,209 tested Moon Hunt candidate positions by at least 227″. Uncertain and unpublished orbits may overlap.
+  result: Jovian Moon Hunt lists the initial four MoonSearch III candidates. Aditya Singh previously paired two tracklets of J-F303DF. For the first six candidates the closest nominal known moon was 102.7″ away. The 29 December comparison used 1,209 Moon Hunt positions. Their 30 December update includes all 19 positions for each of MLJ05 and JQ-6FCE8A2D18. The additional check on 30 December covers MLJ05 and these shared data. Uncertain and unpublished orbits may overlap.
 reported_to: not yet
 ---
 
@@ -606,6 +614,12 @@ For [JD-30932A4A89-B](https://sso.fullnode.pro/orbit-fit/n-sats/jd-30932a4a89-b)
 
 [Aditya Singh](https://github.com/adonis-singh/jovian-candidate/blob/2c2b949a491a0e079781d909b279dd99570ab9bb/orbit/controls.json#L14) previously listed the pair j4c013a and j2139c2. For [J-F303DF](https://sso.fullnode.pro/orbit-fit/n-sats/j-f303df), I linked it to as02c2b and measured nine positions from 73 exposures. The offsets for the three earlier CFHT nights were 0.20″, 0.41″ and 0.33″.
 
+### MLJ05 on 6 July 2019
+
+[Jovian Moon Hunt](https://github.com/thunkii/jovian-moon-hunt/blob/b5d26eff911cc793354271a65e174a3e4296ee6c/SOURCES.md#L75-L76) independently linked MLJ05 (j17E18b and j1c044a) and recovered it with DECam. Their [five archived measurements](https://github.com/thunkii/jovian-moon-hunt/blob/00fe2a52c41996a6f3b24178fcb755ec426a3701/data/astrometry/extra_unpublished_moons.txt#L613-L617) led me to recheck 28 exposures. The 5 July r stack probably overlaps the reference observation. I counted it once.
+
+Two groups of six frames on 6 July support an additional night. After withholding all of 2019, the orbit predicted the freely measured r and i centres to 0.173″ and 0.240″. The [21-position trial and motion checks](https://sso.fullnode.pro/n-sats/mlj05/#moon-hunt) give 0.343″ radial RMS. The prediction error for the omitted 2003 season fell from 2.186″ to 1.870″. This is a targeted check on the selected branch. The eight reference solutions above retain 185 positions.
+
 ## Discussion
 
 [Jovian Moon Hunt](https://github.com/thunkii/jovian-moon-hunt/blob/b4fade6e5bb8a3e226aeae74723f3823259581b3/SOURCES.md#L59-L65) credits MoonSearch for the original four linkages. Six of its nine extra JW-56EA46 positions may share exposures with my stacks. The other three agree to 0.291″ RMS.
@@ -619,3 +633,5 @@ These tests retain the selected orbital branches. Further observations could dis
 29 December 2026 · Added MLJ05 and JQ-6FCE8A2D18, their 38 positions, 12 season tests and two archive-only checks. The first six orbits and the gallery are unchanged.
 
 29 December 2026 · Linked the MLJ05 and JQ-6FCE8A2D18 galleries, data files and interactive fits. Added the corresponding web fit uncertainties to observations.csv. All measurements and published orbital solutions are unchanged.
+
+30 December 2026 · Credited Jovian Moon Hunt for the independent MLJ05 linkage and July recovery. Added a separate DECam trial and updated the comparison with their catalogue.

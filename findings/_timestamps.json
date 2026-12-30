@@ -20358,6 +20358,10 @@
       "at": "2026-12-24T22:42:09Z",
       "sha": "8bd4f43"
     },
+    "wdj0445-3855/the-2024-fade-is-real-and-follows-the-2017-one": {
+      "at": "2026-12-30T13:59:10Z",
+      "sha": "95cb464"
+    },
     "wdj0629-2805/skymapper-panstarrs-clock-test": {
       "at": "2026-12-24T21:39:44Z",
       "sha": "6fb4fd4"
@@ -27555,7 +27559,8 @@
     "5666": "/kuv-21168-7338#followup-the-drop-is-real-and-has-not-repeated-after-seven-years",
     "5667": "/tic-130157843-third-star-claim-independent-timing-check",
     "5668": "/j1801-3816-binary-motion",
-    "5669": "/decam-archive-32-tnos-landi"
+    "5669": "/decam-archive-32-tnos-landi",
+    "5670": "/wdj0445-3855#followup-the-2024-fade-is-real-and-follows-the-2017-one"
   },
   "verifications": {
     "jws059": [

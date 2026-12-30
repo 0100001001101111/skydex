@@ -16894,6 +16894,10 @@
       "at": "2026-12-28T15:46:34Z",
       "sha": "191eb42"
     },
+    "gaia-dr4-four-uv-verified-detached-dark-companions/orbits-hold-but-hidden-pairs-of-dwarfs-pass-every-test": {
+      "at": "2026-12-30T11:55:36Z",
+      "sha": "7197bd0"
+    },
     "gaia-dr4-galah-dr4-4clock-escaped-cluster-siblings/erass1-xray-and-3pot-confirmation-ngc2451b": {
       "at": "2026-12-19T15:41:11Z",
       "sha": "ca04a58"
@@ -18969,6 +18973,10 @@
     "rubin-alerce-cap25a/2025-ns546-identification": {
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
+    },
+    "rubin-discoveries-decam-precoveries/2025-nj192-four-nights": {
+      "at": "2026-12-30T11:56:36Z",
+      "sha": "1d6eff6"
     },
     "rubin-discoveries-decam-precoveries/2026ef124-decam-precovery-nights": {
       "at": "2026-12-23T09:01:18Z",
@@ -21726,6 +21734,9 @@
     ],
     "rsg-m33-lmc-great-dimmings-2026/hv5961-gaia-epochs": [
       "findings/followups/rsg-m33-lmc-great-dimmings-2026/assets/hv5961-gaia-epochs/epochs.webp"
+    ],
+    "rubin-discoveries-decam-precoveries/2025-nj192-four-nights": [
+      "findings/followups/rubin-discoveries-decam-precoveries/assets/2025-nj192-four-nights/stacks.webp"
     ],
     "rubin-dp2-four-large-tnos/gout-jwu001": [
       "findings/followups/rubin-dp2-four-large-tnos/assets/gout-jwu001/JWU001_2026-12-12_01.webp",
@@ -27311,7 +27322,9 @@
     "5641": "/dso0584-tilted-plutino-2016-2017",
     "5642": "/dso0672-tilted-tno-63-au-2014",
     "5643": "/bright-stars-that-fade-and-come-back",
-    "5644": "/decam-archive-32-tnos-landi"
+    "5644": "/decam-archive-32-tnos-landi",
+    "5647": "/gaia-dr4-four-uv-verified-detached-dark-companions#followup-orbits-hold-but-hidden-pairs-of-dwarfs-pass-every-test",
+    "5648": "/rubin-discoveries-decam-precoveries#followup-2025-nj192-four-nights"
   },
   "verifications": {
     "jws059": [

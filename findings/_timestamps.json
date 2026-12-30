@@ -8628,6 +8628,10 @@
       "at": "2026-12-30T06:08:54Z",
       "sha": "051c3d0"
     },
+    "quasar-j0039-2632-two-points-fading-in-step-hendrik": {
+      "at": "2026-12-30T08:38:43Z",
+      "sha": "ef8daef"
+    },
     "quasar-j0127-3037-two-points-93-mas-hendrik": {
       "at": "2026-12-30T07:29:52Z",
       "sha": "45d44da"
@@ -10931,6 +10935,10 @@
     "six-luminous-quasars-misread-redshifts-hendrik": {
       "at": "2026-12-30T06:06:13Z",
       "sha": "6a78524"
+    },
+    "six-luminous-quasars-spherex-redshifts-behind-taurus-hendrik": {
+      "at": "2026-12-30T08:38:43Z",
+      "sha": "ef8daef"
     },
     "six-stars-faded-away-hendrik": {
       "at": "2026-12-27T07:25:37Z",
@@ -15449,6 +15457,10 @@
     "four-live-rubin-tnos-and-second-opp-locks-2026/nvst7803-2025-2026-season": {
       "at": "2026-12-23T20:52:43Z",
       "sha": "05680e9"
+    },
+    "four-stripped-star-orbits-hendrik/disc-lines-move-and-weigh-both-stars": {
+      "at": "2026-12-30T08:38:32Z",
+      "sha": "3cda00e"
     },
     "fw-vul-fading-eclipses/velocities-back-the-third-star": {
       "at": "2026-12-26T02:51:50Z",
@@ -26731,7 +26743,9 @@
     "5584": "/star-flash-2017-then-hot-dust-j131629-hendrik#followup-flash-came-from-the-stars-own-place",
     "5585": "/atlas-asteroid-positions-stars-of-2015",
     "5586": "/hst-roman-22yr-cosmos-proper-motions-halo-wds-bds#followup-webb-fourth-look",
-    "5588": "/roman-hst-cosmos-faint-proper-motion-candidates#followup-webb-fourth-epoch"
+    "5588": "/roman-hst-cosmos-faint-proper-motion-candidates#followup-webb-fourth-epoch",
+    "5589": "/quasar-j0039-2632-two-points-fading-in-step-hendrik",
+    "5590": "/four-stripped-star-orbits-hendrik#followup-disc-lines-move-and-weigh-both-stars"
   },
   "verifications": {
     "jws059": [

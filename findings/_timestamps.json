@@ -1740,6 +1740,10 @@
       "at": "2026-12-13T14:28:30Z",
       "sha": "df848af"
     },
+    "dja-v46-delta-boss-protocluster-lyc-audit": {
+      "at": "2026-12-30T12:49:34Z",
+      "sha": "ae1a05a"
+    },
     "dja26u01-uranus-zone-high-inclination-centaur-9p4yr": {
       "at": "2026-12-22T01:46:52Z",
       "sha": "3518c0f"
@@ -6128,6 +6132,10 @@
       "at": "2026-12-29T02:35:37Z",
       "sha": "329adbb"
     },
+    "gct-roman-bulge-tnos": {
+      "at": "2026-12-30T12:48:12Z",
+      "sha": "f9e68f2"
+    },
     "gct-roman-eight-distant": {
       "at": "2026-12-29T14:37:47Z",
       "sha": "bc7fdf6"
@@ -7463,6 +7471,10 @@
     "jwst-venus-lrd2": {
       "at": "2026-12-12T18:15:09Z",
       "sha": "eb902c9"
+    },
+    "jwst-venus-remaining6-dja-v46-z14-frontier-null": {
+      "at": "2026-12-30T12:48:48Z",
+      "sha": "f3d7508"
     },
     "jwst-venus12-disjoint-z14-frontier-null": {
       "at": "2026-12-19T15:31:24Z",
@@ -14247,6 +14259,30 @@
     "validated-planets-batch-008": {
       "at": "2026-12-30T10:04:10Z",
       "sha": "0d61cb1"
+    },
+    "validated-planets-batch-009-part-1": {
+      "at": "2026-12-30T12:48:17Z",
+      "sha": "d95fa32"
+    },
+    "validated-planets-batch-009-part-2": {
+      "at": "2026-12-30T12:48:17Z",
+      "sha": "d95fa32"
+    },
+    "validated-planets-batch-009-part-3": {
+      "at": "2026-12-30T12:48:17Z",
+      "sha": "d95fa32"
+    },
+    "validated-planets-batch-009-part-4": {
+      "at": "2026-12-30T12:48:17Z",
+      "sha": "d95fa32"
+    },
+    "validated-planets-batch-009-part-5": {
+      "at": "2026-12-30T12:48:17Z",
+      "sha": "d95fa32"
+    },
+    "validated-planets-batch-009-part-6": {
+      "at": "2026-12-30T12:48:17Z",
+      "sha": "d95fa32"
     },
     "van-maanen-2-dr4-orbit-perspective-artefact": {
       "at": "2026-12-15T14:40:21Z",
@@ -27481,9 +27517,13 @@
     "5652": "/lights-of-2018-gaia-ztf-comparison-pictures",
     "5653": "/wdj0239p2656-fade-2024-2025#followup-the-fade-is-a-camera-effect-a-neighbour-shares-it",
     "5654": "/gaia-dr4-4202689889291874304-unseen-companion",
+    "5655": "/validated-planets-batch-009-part-1",
     "5656": "/wd-boltzmann-scale-height-mr-law",
     "5657": "/gaia-dr4-lensed-qso-kinematics-kappa-ext-mst",
-    "5658": "/tess-ep-wxt-full3arcmin-gwtc6-kilonova-search"
+    "5658": "/tess-ep-wxt-full3arcmin-gwtc6-kilonova-search",
+    "5659": "/gct-roman-bulge-tnos",
+    "5660": "/jwst-venus-remaining6-dja-v46-z14-frontier-null",
+    "5661": "/dja-v46-delta-boss-protocluster-lyc-audit"
   },
   "verifications": {
     "jws059": [

@@ -19430,6 +19430,10 @@
       "at": "2026-12-21T17:56:30Z",
       "sha": "91f25ab"
     },
+    "toi-2438-eclipse-timing/clean-white-dwarf-eclipse-in-all-eight-sectors": {
+      "at": "2026-12-30T10:43:21Z",
+      "sha": "97d456b"
+    },
     "toi-4336-a-b-jwst/toi-4336-a-b-background-check": {
       "at": "2026-12-11T15:57:12Z",
       "sha": "c485cc6"
@@ -26939,7 +26943,8 @@
     "5625": "/six-more-preregistered-tess-transit-forecasts-s110-s111",
     "5626": "/wdj0239p2656-fade-2024-2025",
     "5627": "/hip-54639-wolf-365#followup-wolf-365-light-or-hidden-body",
-    "5628": "/tic-21184647-5h"
+    "5628": "/tic-21184647-5h",
+    "5629": "/toi-2438-eclipse-timing#followup-clean-white-dwarf-eclipse-in-all-eight-sectors"
   },
   "verifications": {
     "jws059": [

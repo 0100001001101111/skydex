@@ -20698,6 +20698,10 @@
       "at": "2026-12-23T09:57:14Z",
       "sha": "e38b3b2"
     },
+    "wasp-121b-tres-1b-period-change-clock-errors/new-tess-timing-confirms-the-two-late-times": {
+      "at": "2026-12-30T21:59:40Z",
+      "sha": "a44c281"
+    },
     "wasp-80b-wasp-17b-hats-6b-period-change-claims/six-hd189733-times-on-utc": {
       "at": "2026-12-28T07:43:15Z",
       "sha": "aea116d"
@@ -28053,7 +28057,8 @@
     "5775": "/dso0065-flat-kuiper-belt-tno-2014-2024",
     "5776": "/tic-238891168#followup-twelve-sector-eclipse-search",
     "5777": "/gaia-dr4-eight-eccentric-eclipsers",
-    "5778": "/sky-hunt-itf-links-2026-12"
+    "5778": "/sky-hunt-itf-links-2026-12",
+    "5779": "/wasp-121b-tres-1b-period-change-clock-errors#followup-new-tess-timing-confirms-the-two-late-times"
   },
   "verifications": {
     "jws059": [

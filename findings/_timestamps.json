@@ -2272,6 +2272,10 @@
       "at": "2026-12-29T00:02:39Z",
       "sha": "da01013"
     },
+    "epic-220646573-two-planet-candidates": {
+      "at": "2026-12-30T00:15:10Z",
+      "sha": "3862944"
+    },
     "epic-224884865-eclipsing-triple": {
       "at": "2026-12-29T15:17:52Z",
       "sha": "ebacc9a"
@@ -6367,6 +6371,10 @@
     "j0750-0828": {
       "at": "2026-12-22T21:40:03Z",
       "sha": "806f130"
+    },
+    "j0753-4541-radio-brightening": {
+      "at": "2026-12-30T00:13:47Z",
+      "sha": "e5df01a"
     },
     "j0821-2348-changing-look-agn-xray": {
       "at": "2026-12-13T14:15:19Z",
@@ -10803,6 +10811,10 @@
     "spektr-rg-gaia-dr4": {
       "at": "2026-12-28T17:21:58Z",
       "sha": "f6abd12"
+    },
+    "spherex-2025-2026-protostellar-outbursts-and-fades": {
+      "at": "2026-12-30T00:14:06Z",
+      "sha": "c94de8d"
     },
     "spherex-c-type-asteroid-hydration-band": {
       "at": "2026-12-11T20:58:05Z",
@@ -25908,7 +25920,10 @@
     "5425": "/roman-p1400-xmmlss-five-lens-candidates",
     "5426": "/roman-p1400-wave2-compact-red-sources",
     "5427": "/interstellar-vs-real-black-holes-gr-audit",
-    "5428": "/kerr-flux-b9"
+    "5428": "/kerr-flux-b9",
+    "5429": "/j0753-4541-radio-brightening",
+    "5430": "/spherex-2025-2026-protostellar-outbursts-and-fades",
+    "5431": "/epic-220646573-two-planet-candidates"
   },
   "verifications": {
     "jws059": [

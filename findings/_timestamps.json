@@ -9932,6 +9932,10 @@
       "at": "2026-12-16T02:13:43Z",
       "sha": "f7fd741"
     },
+    "roman-lmc-wfi13-wfi04-faint-eclipsing-binaries": {
+      "at": "2026-12-30T05:51:52Z",
+      "sha": "522ad4d"
+    },
     "roman-lmc-young-cluster-search-limits": {
       "at": "2026-12-12T21:22:14Z",
       "sha": "ebd3afc"
@@ -26395,7 +26399,8 @@
     "5528": "/at-2022sfb",
     "5529": "/hidden-white-dwarfs-within-40-parsecs#followup-no-second-lines-in-gaia-spectra",
     "5530": "/old-novae-line-near-4-5-microns",
-    "5531": "/validated-planets-batch-007-part-1"
+    "5531": "/validated-planets-batch-007-part-1",
+    "5532": "/roman-lmc-wfi13-wfi04-faint-eclipsing-binaries"
   },
   "verifications": {
     "jws059": [

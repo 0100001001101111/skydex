@@ -99,12 +99,14 @@ evidence:
   - label: "Chance of the brightness match, both plates"
     value: "about 2.5%"
   - label: "Period from ZTF to September 2025"
-    value: "0.2544986 d; a doubled period shows no sign"
+    value: "0.2544986 d; odd and even cycles look the same"
 ---
+
+**Correction, 30 December 2026.** The first version of this report missed earlier work. Varun Mathur tested this star on 13 December 2026 (Skydex entry `sdss-j152808-213846-hydrogen-switch-independent-test`, doi:10.5281/zenodo.25165404). That entry already showed, with its own code, that the lines change in opposite directions without any model, that hydrogen follows the light curve in all eight exposures, and how likely this is by chance. Parts 1 and 3 below are a second, separate check of those results, not new ones. We searched the published code of that entry: it does not use the brightness of the fibre, so part 2 is new. No measured number has changed.
 
 ## Findings
 
-**The change in the spectrum is real, and the star was brighter in the very exposures that show hydrogen.** We used no model atmospheres. We measured the lines directly in every single SDSS exposure, and we used the raw light in the fibre as a check that the entry did not make.
+**The change in the spectrum is real, and the star was brighter in the very exposures that show hydrogen.** We used no model atmospheres. We measured the lines directly in every single SDSS exposure, and we used the raw light in the fibre as a check that neither earlier entry made.
 
 **1. The lines change.** The table gives line strengths in Angstrom. Positive means absorption. Negative hydrogen values do not mean emission: broad helium lines lie next to the hydrogen lines and push the reference level down.
 
@@ -133,7 +135,7 @@ For the changes within one visit, the last column counts fibres that brighten as
 
 So the link between hydrogen and a bright star no longer depends on carrying the ZTF clock back by ten years.
 
-**3. Hydrogen follows the phase across both years.** Sorted by spin phase, the summed hydrogen strength rises in all eight exposures without exception:
+**3. Hydrogen follows the phase across both years, as Mathur found first.** Sorted by spin phase, the summed hydrogen strength rises in all eight exposures without exception:
 
 | Phase | 0.58 | 0.63 | 0.68 | 0.73 | 0.78 | 0.87 | 0.92 | 0.96 |
 |---|---|---|---|---|---|---|---|---|
@@ -142,9 +144,9 @@ So the link between hydrogen and a bright star no longer depends on carrying the
 
 Errors are 3 to 5 each. The 2006 visit is not simply the same as 30 March 2011: its hydrogen is stronger by 3.6 sigma, and it also lies closer to the bright phase. Its helium agrees (-0.3 sigma).
 
-**This still does not prove the spin link.** If the three visits had random phases, they would line up this well in 0.9% of cases. But we chose this test after seeing the data. With one shared random shift instead, the chance is 12%. The planned test of the entry (15%) stays undecided, because the visits cover only phases 0.58 to 0.96.
+**This still does not prove the spin link.** If the three visits had random phases, they would line up this well in 0.9% of cases. But we chose this test after seeing the data. With one shared random shift instead, the chance is 12%. Mathur fits the hydrogen fraction against the brightness, which uses the data better, and finds 0.03 to 0.3% for random visits and 3 to 5% for a shared shift. The planned test of the original entry (15%) stays undecided, because the visits cover only phases 0.58 to 0.96.
 
-**4. The period holds.** Our own fit to 1,807 ZTF points up to September 2025 gives 0.2544986 days, equal to the entry within the errors. If the star had two bright spots, the true spin could be twice as long. We see no difference between odd and even cycles: 0.003 ± 0.002 mag in g and 0.005 ± 0.003 in r.
+**4. The period holds.** Our own fit to 1,807 ZTF points up to September 2025 gives 0.2544986 days, equal to the entry within the errors. If the star had two bright spots, the true spin could be twice as long. We see no difference between odd and even cycles: 0.003 ± 0.002 mag in g and 0.005 ± 0.003 in r. Two spots that are exactly alike would still fit, so this does not rule out the longer spin.
 
 ## Controls
 
@@ -157,10 +159,10 @@ Errors are 3 to 5 each. The 2006 visit is not simply the same as 30 March 2011: 
 - Light lost at the edge of the fibre changes from night to night by about 0.05 mag. This limits the brightness test, mainly in 2011, where few fibres are bright enough.
 - The bright star and the hydrogen are seen together on one night only. A pair of stars or a spectrum that changes for another reason is not tested here.
 - The two years used different spectrographs, and we have no star in common to compare their line strengths.
-- We did not test the model fits, the temperature or the hydrogen fractions of the entry.
+- We did not test the model fits, the temperature or the hydrogen fractions. Mathur did repeat the fits and got the same fractions.
 - SDSS up to data release 20 holds no newer spectrum of this star.
 
 ## Next steps
 
-- The test that the entry asks for is still the right one: spectra through one full turn of 6.1 hours, best from mid-April to early June 2027.
+- The test that the entry asks for is still the right one: spectra through one full turn of 6.1 hours, better two (12.5 hours over several nights, as Mathur asks), best from mid-April to early June 2027.
 - A shorter test also helps. Phases 0.0 to 0.55 have never been observed. A spot should make hydrogen fade again there. Two exposures near phases 0.1 and 0.3 would show it.

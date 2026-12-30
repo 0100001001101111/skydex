@@ -17002,6 +17002,10 @@
       "at": "2026-12-11T02:21:21Z",
       "sha": "5c562bb"
     },
+    "galactic-plane-obscured-clbv-episodic-outbursts/spectra-of-2010-and-mn39-again": {
+      "at": "2026-12-30T08:55:48Z",
+      "sha": "7b9db3b"
+    },
     "galah-dr4-four-przybylski-star-analogs/independent-galah-retest": {
       "at": "2026-12-15T18:35:22Z",
       "sha": "bb450e2"
@@ -20513,6 +20517,9 @@
     ],
     "gaia24bux-early-rise/dss-plates": [
       "findings/followups/gaia24bux-early-rise/assets/dss-plates/dss_plates.png"
+    ],
+    "galactic-plane-obscured-clbv-episodic-outbursts/spectra-of-2010-and-mn39-again": [
+      "findings/followups/galactic-plane-obscured-clbv-episodic-outbursts/assets/spectra-of-2010-and-mn39-again/mn39-brightness.webp"
     ],
     "galah-dr4-twelve-extreme-ree-ap-candidates/tic-453557701-tess-doublet": [
       "findings/followups/galah-dr4-twelve-extreme-ree-ap-candidates/assets/tic-453557701-tess-doublet/doublet.webp"
@@ -26758,7 +26765,8 @@
     "5589": "/quasar-j0039-2632-two-points-fading-in-step-hendrik",
     "5590": "/four-stripped-star-orbits-hendrik#followup-disc-lines-move-and-weigh-both-stars",
     "5591": "/wdj133914-db-dusty-wd-spherex#followup-calcium-and-magnesium-2019",
-    "5592": "/two-variable-orbit-tests"
+    "5592": "/two-variable-orbit-tests",
+    "5593": "/galactic-plane-obscured-clbv-episodic-outbursts#followup-spectra-of-2010-and-mn39-again"
   },
   "verifications": {
     "jws059": [

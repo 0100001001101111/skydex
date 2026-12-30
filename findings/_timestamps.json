@@ -11632,6 +11632,10 @@
       "at": "2026-12-09T21:39:31Z",
       "sha": "b1e6b51"
     },
+    "tess-toi-2824-3062-eclipse-sources": {
+      "at": "2026-12-30T10:22:18Z",
+      "sha": "8cf47ef"
+    },
     "tess-transit-crn-16-validated-exoplanets": {
       "at": "2026-12-15T14:07:38Z",
       "sha": "04f8dcb"
@@ -26902,7 +26906,8 @@
     "5619": "/tic-154995354-41d",
     "5620": "/tic-300547055-25d",
     "5621": "/allsky-3-erosita-dark-tdes-gaia-dr4#followup-j145622-dark-at-first-erosita-visit",
-    "5622": "/five-short-eclipse-cycles#followup-all-five-periods-hold-and-the-odd-sectors-are-explained"
+    "5622": "/five-short-eclipse-cycles#followup-all-five-periods-hold-and-the-odd-sectors-are-explained",
+    "5623": "/tess-toi-2824-3062-eclipse-sources"
   },
   "verifications": {
     "jws059": [

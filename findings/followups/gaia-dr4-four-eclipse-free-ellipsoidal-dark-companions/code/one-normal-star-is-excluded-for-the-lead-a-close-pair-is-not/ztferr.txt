@@ -1,0 +1,5 @@
+lead, spectrum redward of 500 nm: g-r minus prediction +0.033, scatter of giants 0.017, from its own noise 0.041
+  own noise per bin 0.042 (typical giant 0.009); 1 giants with noisy spectra: spread nan in units of the error
+lead, spectrum redward of 650 nm: g-r minus prediction -0.016, scatter of giants 0.028, from its own noise 0.128
+  own noise per bin 0.045 (typical giant 0.008); 2 giants with noisy spectra: spread nan in units of the error
+Gaia colour only: g-r minus field giants of the same BP-RP -0.001, scatter 0.040, n 102

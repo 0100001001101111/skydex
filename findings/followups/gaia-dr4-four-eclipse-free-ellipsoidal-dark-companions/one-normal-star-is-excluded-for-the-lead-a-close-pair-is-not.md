@@ -39,11 +39,45 @@ reproduce:
       label: "Its output"
     - path: findings/followups/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions/code/one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not/hide.csv
       label: "The same as a table"
+    - path: findings/followups/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions/code/one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not/run_xp.sh
+      label: "Update: runs the test with Gaia spectra"
+    - path: findings/followups/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions/code/one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not/bulk.sh
+      label: "Update: fetches the Gaia spectra"
+    - path: findings/followups/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions/code/one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not/pool.py
+      label: "Update: data of the comparison stars"
+    - path: findings/followups/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions/code/one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not/load.py
+      label: "Update: reads the spectra"
+    - path: findings/followups/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions/code/one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not/pair.py
+      label: "Update: blue light, seen and expected"
+    - path: findings/followups/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions/code/one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not/pair.txt
+      label: "Its output"
+    - path: findings/followups/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions/code/one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not/signif.py
+      label: "Update: noise carried through, control giants"
+    - path: findings/followups/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions/code/one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not/signif.txt
+      label: "Its output"
+    - path: findings/followups/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions/code/one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not/signif.csv
+      label: "The same as a table"
+    - path: findings/followups/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions/code/one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not/ell.py
+      label: "Update: finds control giants in orbits"
+    - path: findings/followups/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions/code/one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not/ell.csv
+      label: "List of possible control giants"
+    - path: findings/followups/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions/code/one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not/getxp.py
+      label: "Update: fetches their spectra"
+    - path: findings/followups/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions/code/one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not/getztf.py
+      label: "Update: fetches ZTF averages"
+    - path: findings/followups/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions/code/one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not/ztfcol.py
+      label: "Update: green minus red"
+    - path: findings/followups/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions/code/one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not/ztfcol.txt
+      label: "Its output"
+    - path: findings/followups/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions/code/one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not/ztferr.py
+      label: "Update: error of green minus red"
+    - path: findings/followups/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions/code/one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not/ztferr.txt
+      label: "Its output"
     - path: findings/followups/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions/code/one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not/p_gaia.csv
       label: "Plot: Gaia light curve of the lead"
     - path: findings/followups/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions/code/one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not/p_model.csv
       label: "Plot: tidal model"
-  data_inputs: "Gaia DR4 (distances, orbits), Gaia light curves of the entry, 2MASS, IGAPS and SkyMapper DR4 ultraviolet photometry, Gaia DR3 field giants"
+  data_inputs: "Gaia DR4 (distances, orbits), Gaia light curves of the entry, 2MASS, IGAPS and SkyMapper DR4 ultraviolet photometry, Gaia DR3 field giants and spectra, ZTF DR24"
 plot:
   mode: scatter
   x_label: "Phase (0 = giant in front)"
@@ -223,6 +257,8 @@ evidence:
     value: "-1.3 to -1.5 mag: excluded"
   - label: "Expected with two equal normal stars"
     value: "-0.2 to -0.3 mag: not excluded"
+  - label: "Update: blue excess in the Gaia DR3 spectrum"
+    value: "-0.103 +- 0.048 mag, not confirmed by ZTF"
 ---
 
 ## Findings
@@ -259,6 +295,27 @@ The errors are the scatter among the field giants. The two expected values belon
 - **Fourth star:** not decided. It has slightly more ultraviolet light than most field giants (231 of 253 have less).
 - **All four:** two equal normal stars in a close pair are not excluded. They are far fainter than one star of the same total mass.
 
+## Update, 30 December 2026: archive spectra cannot settle the close pair
+
+The published Gaia DR3 spectra could be downloaded shortly after this report was merged. We tested them for the blue light of a hidden pair. **They do not decide the question.** We write this down because the lead shows a tempting excess of blue light that does not hold up.
+
+Method: the light between 420 and 500 nm was predicted from the light redward of 500 nm, using the 600 most similar steady giants around each star. Then we added the light of real normal stars to those giants to see what a hidden pair would do.
+
+| Star | Excess at 460 to 500 nm (minus = bluer) | Excess at 420 to 460 nm |
+|---|---|---|
+| **Lead** | -0.103 ± 0.048 mag | -0.152 ± 0.092 mag |
+| 447047241583012736 | -0.006 ± 0.054 | -0.110 ± 0.109 |
+| 5964684210833080064 | -0.036 ± 0.039 | -0.061 ± 0.068 |
+| 5337911631850156032 | -0.014 ± 0.029 | -0.047 ± 0.056 |
+
+- **The excess of the lead looks strong at first.** All 600 comparison giants are less blue, and their own scatter is only 0.016 to 0.020 mag.
+- **But its spectrum is about five times noisier than theirs.** One likely reason is that Gaia averages visits while the star changes its brightness by about 20%. With this noise the excess is only 1.7 to 2.1 sigma.
+- **ZTF does not confirm it.** Averaged over years of images, green minus red is +0.033 ± 0.044 mag from the prediction, so not bluer. Compared only with giants of the same Gaia colour it is -0.001 ± 0.040 mag.
+- **Nine ordinary giants** in orbits of 15 to 150 days, with small mass functions and visible changes of light, show no excess beyond 2 sigma.
+- **A pair of 3.7 suns** would give only -0.01 to -0.03 mag at 460 to 500 nm and -0.02 to -0.07 mag at 420 to 460 nm. That is below the errors.
+
+The share of blue light that a pair would give depends on the dust in front of the star. The infrared colours give 3.05 mag of visual extinction, the Gaia estimate about 2.25 mag. Between 420 and 460 nm the pair would add 17% to 44% of the light that is seen now.
+
 ## Controls
 
 - **Tidal model.** For a small star our model gives a wave of 0.0213 mag, and the well-known simple formula 0.0203.
@@ -275,5 +332,5 @@ The errors are the scatter among the field giants. The two expected values belon
 
 ## Next steps
 
-- **A spectrum in blue light** (below 450 nm) of the lead can show or exclude a close pair of two stars of about 1.8 suns. By our estimate they would give about a third of the light at 365 nm and a fifth at 440 nm.
+- **A spectrum in blue light** (below 450 nm) of the lead can show or exclude a close pair of two stars of about 1.8 suns. By our estimate they would give about a third of the light at 365 nm and a fifth at 440 nm; the exact share depends on the dust. The published Gaia spectrum is too noisy for this (see the update).
 - X-rays would show whether gas falls onto a compact object.

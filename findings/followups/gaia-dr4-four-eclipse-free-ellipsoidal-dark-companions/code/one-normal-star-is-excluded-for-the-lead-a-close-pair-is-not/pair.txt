@@ -1,0 +1,76 @@
+
+A 2009208966914852096 G 13.84, 1887 giants in the pool, nearest 600 used
+  380-420 nm: seen -0.030 mag, scatter of giants 0.065 (own noise 0.289), bluer than 424 of 600
+  420-460 nm: seen -0.152 mag, scatter of giants 0.020 (own noise 0.074), bluer than 600 of 600
+  460-500 nm: seen -0.103 mag, scatter of giants 0.016 (own noise 0.034), bluer than 600 of 600
+  380-460 nm: seen -0.105 mag, scatter of giants 0.029 (own noise 0.089), bluer than 595 of 600
+   3.1 suns as 1 star(s), A_V 2.25 (14 templates): expected 380-420 -0.458, 420-460 -0.209, 460-500 -0.113, 380-460 -0.327 | share of light 420-460: 2.01, 540-560: 0.59
+   3.1 suns as 2 star(s), A_V 2.25 (286 templates): expected 380-420 -0.067, 420-460 -0.030, 460-500 -0.015, 380-460 -0.045 | share of light 420-460: 0.20, 540-560: 0.09
+   3.1 suns as 1 star(s), A_V 3.05 (14 templates): expected 380-420 -0.237, 420-460 -0.097, 460-500 -0.049, 380-460 -0.157 | share of light 420-460: 0.75, 540-560: 0.28
+   3.1 suns as 2 star(s), A_V 3.05 (286 templates): expected 380-420 -0.012, 420-460 -0.007, 460-500 -0.005, 380-460 -0.009 | share of light 420-460: 0.07, 540-560: 0.04
+   3.3 suns as 1 star(s), A_V 2.25 (11 templates): expected 380-420 -0.483, 420-460 -0.217, 460-500 -0.123, 380-460 -0.345 | share of light 420-460: 2.64, 540-560: 0.76
+   3.3 suns as 2 star(s), A_V 2.25 (290 templates): expected 380-420 -0.085, 420-460 -0.040, 460-500 -0.020, 380-460 -0.059 | share of light 420-460: 0.26, 540-560: 0.11
+   3.3 suns as 1 star(s), A_V 3.05 (11 templates): expected 380-420 -0.274, 420-460 -0.111, 460-500 -0.058, 380-460 -0.181 | share of light 420-460: 0.99, 540-560: 0.37
+   3.3 suns as 2 star(s), A_V 3.05 (290 templates): expected 380-420 -0.017, 420-460 -0.010, 460-500 -0.006, 380-460 -0.013 | share of light 420-460: 0.10, 540-560: 0.05
+   3.7 suns as 1 star(s), A_V 2.25 (13 templates): expected 380-420 -0.497, 420-460 -0.218, 460-500 -0.138, 380-460 -0.356 | share of light 420-460: 3.50, 540-560: 1.01
+   3.7 suns as 2 star(s), A_V 2.25 (231 templates): expected 380-420 -0.135, 420-460 -0.068, 460-500 -0.034, 380-460 -0.100 | share of light 420-460: 0.44, 540-560: 0.17
+   3.7 suns as 1 star(s), A_V 3.05 (13 templates): expected 380-420 -0.315, 420-460 -0.126, 460-500 -0.072, 380-460 -0.209 | share of light 420-460: 1.31, 540-560: 0.48
+   3.7 suns as 2 star(s), A_V 3.05 (231 templates): expected 380-420 -0.032, 420-460 -0.019, 460-500 -0.010, 380-460 -0.026 | share of light 420-460: 0.17, 540-560: 0.08
+   4.1 suns as 1 star(s), A_V 2.25 (10 templates): expected 380-420 -0.488, 420-460 -0.215, 460-500 -0.141, 380-460 -0.356 | share of light 420-460: 4.47, 540-560: 1.27
+   4.1 suns as 2 star(s), A_V 2.25 (182 templates): expected 380-420 -0.218, 420-460 -0.109, 460-500 -0.053, 380-460 -0.162 | share of light 420-460: 0.72, 540-560: 0.24
+   4.1 suns as 1 star(s), A_V 3.05 (10 templates): expected 380-420 -0.336, 420-460 -0.139, 460-500 -0.079, 380-460 -0.228 | share of light 420-460: 1.68, 540-560: 0.61
+   4.1 suns as 2 star(s), A_V 3.05 (182 templates): expected 380-420 -0.068, 420-460 -0.034, 460-500 -0.018, 380-460 -0.052 | share of light 420-460: 0.27, 540-560: 0.12
+
+B 447047241583012736 G 14.34, 1278 giants in the pool, nearest 600 used
+  380-420 nm: seen -0.517 mag, scatter of giants 0.106 (own noise 0.407), bluer than 597 of 600
+  420-460 nm: seen -0.110 mag, scatter of giants 0.033 (own noise 0.097), bluer than 595 of 600
+  460-500 nm: seen -0.006 mag, scatter of giants 0.019 (own noise 0.043), bluer than 372 of 600
+  380-460 nm: seen -0.200 mag, scatter of giants 0.042 (own noise 0.132), bluer than 597 of 600
+   2.4 suns as 1 star(s), A_V 3.08 (117 templates): expected 380-420 -0.345, 420-460 -0.131, 460-500 -0.053, 380-460 -0.203 | share of light 420-460: 0.46, 540-560: 0.12
+   2.4 suns as 2 star(s), A_V 3.08 (493 templates): expected 380-420 -0.025, 420-460 -0.009, 460-500 -0.004, 380-460 -0.013 | share of light 420-460: 0.04, 540-560: 0.02
+   2.4 suns as 1 star(s), A_V 3.09 (117 templates): expected 380-420 -0.344, 420-460 -0.131, 460-500 -0.052, 380-460 -0.202 | share of light 420-460: 0.46, 540-560: 0.12
+   2.4 suns as 2 star(s), A_V 3.09 (493 templates): expected 380-420 -0.025, 420-460 -0.009, 460-500 -0.004, 380-460 -0.013 | share of light 420-460: 0.04, 540-560: 0.02
+   2.7 suns as 1 star(s), A_V 3.08 (22 templates): expected 380-420 -0.448, 420-460 -0.178, 460-500 -0.079, 380-460 -0.270 | share of light 420-460: 0.75, 540-560: 0.19
+   2.7 suns as 2 star(s), A_V 3.08 (455 templates): expected 380-420 -0.049, 420-460 -0.018, 460-500 -0.008, 380-460 -0.027 | share of light 420-460: 0.07, 540-560: 0.03
+   2.7 suns as 1 star(s), A_V 3.09 (22 templates): expected 380-420 -0.446, 420-460 -0.177, 460-500 -0.078, 380-460 -0.268 | share of light 420-460: 0.75, 540-560: 0.19
+   2.7 suns as 2 star(s), A_V 3.09 (455 templates): expected 380-420 -0.049, 420-460 -0.018, 460-500 -0.008, 380-460 -0.027 | share of light 420-460: 0.07, 540-560: 0.03
+   3.0 suns as 1 star(s), A_V 3.08 (12 templates): expected 380-420 -0.488, 420-460 -0.207, 460-500 -0.103, 380-460 -0.312 | share of light 420-460: 1.15, 540-560: 0.29
+   3.0 suns as 2 star(s), A_V 3.08 (304 templates): expected 380-420 -0.087, 420-460 -0.032, 460-500 -0.013, 380-460 -0.048 | share of light 420-460: 0.11, 540-560: 0.04
+   3.0 suns as 1 star(s), A_V 3.09 (12 templates): expected 380-420 -0.488, 420-460 -0.207, 460-500 -0.102, 380-460 -0.311 | share of light 420-460: 1.14, 540-560: 0.29
+   3.0 suns as 2 star(s), A_V 3.09 (304 templates): expected 380-420 -0.087, 420-460 -0.032, 460-500 -0.013, 380-460 -0.047 | share of light 420-460: 0.11, 540-560: 0.04
+
+C 5964684210833080064 G 13.30, 1108 giants in the pool, nearest 600 used
+  380-420 nm: seen -0.189 mag, scatter of giants 0.084 (own noise 0.188), bluer than 583 of 600
+  420-460 nm: seen -0.061 mag, scatter of giants 0.027 (own noise 0.053), bluer than 587 of 600
+  460-500 nm: seen -0.036 mag, scatter of giants 0.021 (own noise 0.024), bluer than 578 of 600
+  380-460 nm: seen -0.101 mag, scatter of giants 0.034 (own noise 0.061), bluer than 588 of 600
+   2.1 suns as 1 star(s), A_V 2.88 (288 templates): expected 380-420 -0.274, 420-460 -0.111, 460-500 -0.051, 380-460 -0.189 | share of light 420-460: 0.92, 540-560: 0.31
+   2.1 suns as 2 star(s), A_V 2.88 (561 templates): expected 380-420 -0.017, 420-460 -0.005, 460-500 -0.004, 380-460 -0.010 | share of light 420-460: 0.07, 540-560: 0.04
+   2.1 suns as 1 star(s), A_V 3.67 (288 templates): expected 380-420 -0.119, 420-460 -0.038, 460-500 -0.019, 380-460 -0.072 | share of light 420-460: 0.35, 540-560: 0.15
+   2.1 suns as 2 star(s), A_V 3.67 (561 templates): expected 380-420 -0.000, 420-460 +0.000, 460-500 -0.002, 380-460 -0.000 | share of light 420-460: 0.03, 540-560: 0.02
+   2.3 suns as 1 star(s), A_V 2.88 (261 templates): expected 380-420 -0.305, 420-460 -0.130, 460-500 -0.062, 380-460 -0.221 | share of light 420-460: 1.39, 540-560: 0.44
+   2.3 suns as 2 star(s), A_V 2.88 (530 templates): expected 380-420 -0.032, 420-460 -0.009, 460-500 -0.007, 380-460 -0.018 | share of light 420-460: 0.11, 540-560: 0.06
+   2.3 suns as 1 star(s), A_V 3.67 (261 templates): expected 380-420 -0.160, 420-460 -0.053, 460-500 -0.026, 380-460 -0.100 | share of light 420-460: 0.53, 540-560: 0.22
+   2.3 suns as 2 star(s), A_V 3.67 (530 templates): expected 380-420 -0.003, 420-460 -0.001, 460-500 -0.002, 380-460 -0.002 | share of light 420-460: 0.04, 540-560: 0.03
+   2.5 suns as 1 star(s), A_V 2.88 (55 templates): expected 380-420 -0.330, 420-460 -0.143, 460-500 -0.074, 380-460 -0.250 | share of light 420-460: 1.94, 540-560: 0.60
+   2.5 suns as 2 star(s), A_V 2.88 (500 templates): expected 380-420 -0.054, 420-460 -0.016, 460-500 -0.010, 380-460 -0.030 | share of light 420-460: 0.16, 540-560: 0.08
+   2.5 suns as 1 star(s), A_V 3.67 (55 templates): expected 380-420 -0.211, 420-460 -0.069, 460-500 -0.035, 380-460 -0.131 | share of light 420-460: 0.74, 540-560: 0.29
+   2.5 suns as 2 star(s), A_V 3.67 (500 templates): expected 380-420 -0.009, 420-460 -0.002, 460-500 -0.003, 380-460 -0.005 | share of light 420-460: 0.06, 540-560: 0.04
+
+D 5337911631850156032 G 13.99, 1263 giants in the pool, nearest 600 used
+  380-420 nm: seen -0.099 mag, scatter of giants 0.084 (own noise 0.185), bluer than 518 of 600
+  420-460 nm: seen -0.047 mag, scatter of giants 0.025 (own noise 0.047), bluer than 575 of 600
+  460-500 nm: seen -0.014 mag, scatter of giants 0.014 (own noise 0.021), bluer than 511 of 600
+  380-460 nm: seen -0.052 mag, scatter of giants 0.039 (own noise 0.057), bluer than 539 of 600
+   3.7 suns as 1 star(s), A_V 2.00 (13 templates): expected 380-420 -0.571, 420-460 -0.198, 460-500 -0.087, 380-460 -0.348 | share of light 420-460: 0.93, 540-560: 0.26
+   3.7 suns as 2 star(s), A_V 2.00 (231 templates): expected 380-420 -0.108, 420-460 -0.033, 460-500 -0.011, 380-460 -0.060 | share of light 420-460: 0.12, 540-560: 0.04
+   3.7 suns as 1 star(s), A_V 2.40 (13 templates): expected 380-420 -0.436, 420-460 -0.132, 460-500 -0.053, 380-460 -0.246 | share of light 420-460: 0.57, 540-560: 0.18
+   3.7 suns as 2 star(s), A_V 2.40 (231 templates): expected 380-420 -0.060, 420-460 -0.018, 460-500 -0.006, 380-460 -0.033 | share of light 420-460: 0.07, 540-560: 0.03
+   4.5 suns as 1 star(s), A_V 2.00 (2 templates): expected 380-420 -0.539, 420-460 -0.228, 460-500 -0.123, 380-460 -0.374 | share of light 420-460: 1.51, 540-560: 0.41
+   4.5 suns as 2 star(s), A_V 2.00 (350 templates): expected 380-420 -0.254, 420-460 -0.082, 460-500 -0.029, 380-460 -0.147 | share of light 420-460: 0.29, 540-560: 0.09
+   4.5 suns as 1 star(s), A_V 2.40 (2 templates): expected 380-420 -0.466, 420-460 -0.167, 460-500 -0.079, 380-460 -0.291 | share of light 420-460: 0.92, 540-560: 0.28
+   4.5 suns as 2 star(s), A_V 2.40 (350 templates): expected 380-420 -0.157, 420-460 -0.047, 460-500 -0.016, 380-460 -0.087 | share of light 420-460: 0.17, 540-560: 0.06
+   5.9 suns as 1 star(s), A_V 2.00 (0 templates): expected 380-420 +nan, 420-460 +nan, 460-500 +nan, 380-460 +nan | share of light 420-460: nan, 540-560: nan
+   5.9 suns as 2 star(s), A_V 2.00 (10 templates): expected 380-420 -0.523, 420-460 -0.186, 460-500 -0.081, 380-460 -0.323 | share of light 420-460: 0.87, 540-560: 0.25
+   5.9 suns as 1 star(s), A_V 2.40 (0 templates): expected 380-420 +nan, 420-460 +nan, 460-500 +nan, 380-460 +nan | share of light 420-460: nan, 540-560: nan
+   5.9 suns as 2 star(s), A_V 2.40 (10 templates): expected 380-420 -0.392, 420-460 -0.123, 460-500 -0.049, 380-460 -0.225 | share of light 420-460: 0.53, 540-560: 0.17

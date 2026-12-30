@@ -1,0 +1,5 @@
+{1: (36216, [np.float64(804.0), np.float64(805.0), np.float64(1837.0), np.float64(1838.0)]), 2: (67309, [np.float64(804.0), np.float64(805.0), np.float64(1837.0), np.float64(1838.0)])}
+field 804, from redward of 500: 300 giants, scatter 0.017; lead g-r 1.692 (r 13.87) minus prediction +0.033; bluer than 5
+     3.1 x2 A_V 2.25: -0.012     3.7 x2 A_V 2.25: -0.028     3.7 x2 A_V 3.05: -0.008     4.1 x2 A_V 2.25: -0.045     3.1 x1 A_V 2.25: -0.093     3.1 x1 A_V 3.05: -0.039     3.7 x1 A_V 3.05: -0.053
+field 804, from redward of 650: 300 giants, scatter 0.028; lead g-r 1.692 (r 13.87) minus prediction -0.016; bluer than 214
+     3.1 x2 A_V 2.25: -0.031     3.7 x2 A_V 2.25: -0.075     3.7 x2 A_V 3.05: -0.029     4.1 x2 A_V 2.25: -0.123     3.1 x1 A_V 2.25: -0.263     3.1 x1 A_V 3.05: -0.120     3.7 x1 A_V 3.05: -0.175

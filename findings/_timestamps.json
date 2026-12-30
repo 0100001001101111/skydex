@@ -1760,6 +1760,10 @@
       "at": "2026-12-29T03:59:15Z",
       "sha": "a6ca87d"
     },
+    "don-quixote-carbon-dioxide-at-4-au": {
+      "at": "2026-12-30T16:31:42Z",
+      "sha": "7caf6bd"
+    },
     "dr11-gaia-dr4-milky-way-satellite-search-limits": {
       "at": "2026-12-20T08:37:05Z",
       "sha": "7cc149e"
@@ -13083,6 +13087,10 @@
     "tic-388560514": {
       "at": "2026-12-16T16:07:38Z",
       "sha": "bf4e005"
+    },
+    "tic-389564766": {
+      "at": "2026-12-30T16:32:27Z",
+      "sha": "1fb6262"
     },
     "tic-389723320": {
       "at": "2026-12-11T07:10:30Z",
@@ -27768,7 +27776,9 @@
     "5710": "/slltnn2",
     "5711": "/atlas-asteroid-positions-stars-of-2015",
     "5712": "/tic-281704058-21d#followup-separate-analysis-finds-the-same-dips-and-period",
-    "5713": "/decam-archive-32-tnos-landi"
+    "5713": "/decam-archive-32-tnos-landi",
+    "5715": "/don-quixote-carbon-dioxide-at-4-au",
+    "5716": "/tic-389564766"
   },
   "verifications": {
     "jws059": [

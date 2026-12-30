@@ -16098,6 +16098,10 @@
       "at": "2026-12-28T13:07:49Z",
       "sha": "0cbe01b"
     },
+    "gaia-dr4-dark-companions-third-stars/surplus-holds-in-new-systems": {
+      "at": "2026-12-30T04:18:19Z",
+      "sha": "85db338"
+    },
     "gaia-dr4-desi-serpens24-halo-stream/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
@@ -26304,7 +26308,8 @@
     "5513": "/roman-1400-rp3004",
     "5514": "/roman-1400-rp5006",
     "5515": "/gaia-false-quasar-redshift-stars#followup-two-more-eclipse-clocks",
-    "5516": "/toi-2438-eclipse-timing"
+    "5516": "/toi-2438-eclipse-timing",
+    "5517": "/gaia-dr4-dark-companions-third-stars#followup-surplus-holds-in-new-systems"
   },
   "verifications": {
     "jws059": [

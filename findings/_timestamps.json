@@ -1904,9 +1904,17 @@
       "at": "2026-12-23T09:29:47Z",
       "sha": "a7dd191"
     },
+    "dso0065-flat-kuiper-belt-tno-2014-2024": {
+      "at": "2026-12-30T21:34:26Z",
+      "sha": "bfa698b"
+    },
     "dso0068-tno-hsc-decam-2014-2020": {
       "at": "2026-12-23T09:19:21Z",
       "sha": "40fcd45"
+    },
+    "dso0080-classical-tno-2014-2019": {
+      "at": "2026-12-30T21:34:26Z",
+      "sha": "bfa698b"
     },
     "dso0082-kbo-decam-m2229-2014": {
       "at": "2026-12-23T09:19:14Z",
@@ -2035,6 +2043,22 @@
     "dso0242-outer-belt-low-tilt-tno-2004-2025": {
       "at": "2026-12-28T03:17:06Z",
       "sha": "af69505"
+    },
+    "dso0249-tno-milky-way-field-2018": {
+      "at": "2026-12-30T21:34:26Z",
+      "sha": "bfa698b"
+    },
+    "dso0252-tno-milky-way-field-2018": {
+      "at": "2026-12-30T21:34:26Z",
+      "sha": "bfa698b"
+    },
+    "dso0259-nearly-round-orbit-tno-2005-2019": {
+      "at": "2026-12-30T21:34:26Z",
+      "sha": "bfa698b"
+    },
+    "dso0261-tno-milky-way-field-2018": {
+      "at": "2026-12-30T21:34:26Z",
+      "sha": "bfa698b"
     },
     "dso0278-scattered-tno-near-perihelion-2014-2019": {
       "at": "2026-12-30T11:27:39Z",
@@ -2299,6 +2323,22 @@
     "dso0751-flat-tno-42-46-au-2018": {
       "at": "2026-12-30T11:58:50Z",
       "sha": "9188dd4"
+    },
+    "dso0763-steep-tno-40-au-2014": {
+      "at": "2026-12-30T21:34:26Z",
+      "sha": "bfa698b"
+    },
+    "dso0764-extreme-orbit-r1400-d031-2014": {
+      "at": "2026-12-30T21:34:26Z",
+      "sha": "bfa698b"
+    },
+    "dso0765-steep-kuiper-belt-tno-2014-2017": {
+      "at": "2026-12-30T21:34:26Z",
+      "sha": "bfa698b"
+    },
+    "dso0766-faint-tno-2014": {
+      "at": "2026-12-30T21:34:26Z",
+      "sha": "bfa698b"
     },
     "dso0777-flat-round-kuiper-belt-tno-2018": {
       "at": "2026-12-30T11:58:50Z",
@@ -28006,6 +28046,7 @@
     "5772": "/millisecond-pulsar-329-hz-sax-j1747-hendrik#followup-329-hz-pulse-found-again",
     "5773": "/toi-4451-b#followup-fixed-baseline-duration-sensitivity",
     "5774": "/wdj044018-dusty-wd#followup-new-infrared-spectrum-favours-warm-dust-but-no-flat-disk",
+    "5775": "/dso0065-flat-kuiper-belt-tno-2014-2024",
     "5776": "/tic-238891168#followup-twelve-sector-eclipse-search"
   },
   "verifications": {

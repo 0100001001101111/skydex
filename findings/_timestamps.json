@@ -12328,6 +12328,10 @@
       "at": "2026-12-24T00:57:18Z",
       "sha": "1674c64"
     },
+    "tic-130157843-third-star-claim-independent-timing-check": {
+      "at": "2026-12-30T13:50:10Z",
+      "sha": "584d38b"
+    },
     "tic-13344668b-tess-s98-transit-ephemeris": {
       "at": "2026-12-30T12:09:29Z",
       "sha": "55b95aa"
@@ -27544,7 +27548,8 @@
     "5663": "/phl-1494#followup-second-fade-is-real-and-copies-the-first",
     "5664": "/planet-candidates-tic-434189001",
     "5665": "/ninety-seven-technology-searches",
-    "5666": "/kuv-21168-7338#followup-the-drop-is-real-and-has-not-repeated-after-seven-years"
+    "5666": "/kuv-21168-7338#followup-the-drop-is-real-and-has-not-repeated-after-seven-years",
+    "5667": "/tic-130157843-third-star-claim-independent-timing-check"
   },
   "verifications": {
     "jws059": [

@@ -6860,6 +6860,10 @@
       "at": "2026-12-14T22:01:05Z",
       "sha": "9fcc21d"
     },
+    "kerr-flux-b9": {
+      "at": "2026-12-30T00:09:00Z",
+      "sha": "01d6ecf"
+    },
     "keystone-decam-four": {
       "at": "2026-12-21T01:09:09Z",
       "sha": "43f069b"
@@ -25903,7 +25907,8 @@
     "5424": "/wds-21179p2630-gaia-dr4-sextuple",
     "5425": "/roman-p1400-xmmlss-five-lens-candidates",
     "5426": "/roman-p1400-wave2-compact-red-sources",
-    "5427": "/interstellar-vs-real-black-holes-gr-audit"
+    "5427": "/interstellar-vs-real-black-holes-gr-audit",
+    "5428": "/kerr-flux-b9"
   },
   "verifications": {
     "jws059": [

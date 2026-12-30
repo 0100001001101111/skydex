@@ -18250,6 +18250,10 @@
       "at": "2026-12-28T08:29:36Z",
       "sha": "fa8ad3d"
     },
+    "kuv-21168-7338/the-drop-is-real-and-has-not-repeated-after-seven-years": {
+      "at": "2026-12-30T13:28:58Z",
+      "sha": "1068e59"
+    },
     "l-64-33/the-speeds-now-agree-with-a-brown-dwarf": {
       "at": "2026-12-29T04:26:12Z",
       "sha": "8027bd7"
@@ -27539,7 +27543,8 @@
     "5662": "/tic-362104293-triple",
     "5663": "/phl-1494#followup-second-fade-is-real-and-copies-the-first",
     "5664": "/planet-candidates-tic-434189001",
-    "5665": "/ninety-seven-technology-searches"
+    "5665": "/ninety-seven-technology-searches",
+    "5666": "/kuv-21168-7338#followup-the-drop-is-real-and-has-not-repeated-after-seven-years"
   },
   "verifications": {
     "jws059": [

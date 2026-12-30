@@ -3428,6 +3428,10 @@
       "at": "2026-12-27T12:30:16Z",
       "sha": "eb660a6"
     },
+    "five-stars-that-vanished-and-came-back": {
+      "at": "2026-12-30T16:05:24Z",
+      "sha": "e4c2a2a"
+    },
     "five-supernovae-late-light-hendrik": {
       "at": "2026-12-27T07:31:28Z",
       "sha": "0d37a11"
@@ -14939,6 +14943,10 @@
     "wise-j0458-6434ab-radio-brown-dwarf-pair": {
       "at": "2026-12-26T12:25:07Z",
       "sha": "55cce35"
+    },
+    "wise-j092521-90-673224-8-infrared-drop-2026": {
+      "at": "2026-12-30T16:05:06Z",
+      "sha": "f54d14c"
     },
     "wise-j191837-excess": {
       "at": "2026-12-13T17:59:59Z",
@@ -27723,7 +27731,9 @@
     "5701": "/at-1994ar-radio-counterpart",
     "5704": "/gaia-dr4-5545453625602237568-unseen-companion",
     "5705": "/gaia-2062595376051254016-waveform",
-    "5706": "/decam-archive-32-tnos-landi"
+    "5706": "/decam-archive-32-tnos-landi",
+    "5707": "/wise-j092521-90-673224-8-infrared-drop-2026",
+    "5708": "/five-stars-that-vanished-and-came-back"
   },
   "verifications": {
     "jws059": [

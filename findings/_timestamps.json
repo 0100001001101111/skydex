@@ -8628,6 +8628,10 @@
       "at": "2026-12-30T06:08:54Z",
       "sha": "051c3d0"
     },
+    "quasar-j0127-3037-two-points-93-mas-hendrik": {
+      "at": "2026-12-30T07:29:52Z",
+      "sha": "45d44da"
+    },
     "quasar-j1354-3148-hidden-behind-fast-wind-hendrik": {
       "at": "2026-12-30T06:08:54Z",
       "sha": "051c3d0"
@@ -11652,6 +11656,10 @@
       "at": "2026-12-29T17:33:34Z",
       "sha": "ec817f6"
     },
+    "three-double-quasars-j1108-0516-j0002-0343-j1929-7001-hendrik": {
+      "at": "2026-12-30T07:30:23Z",
+      "sha": "52a478f"
+    },
     "three-eso-vista-w91-near-ir-tno-locks-and-video-census": {
       "at": "2026-12-25T01:16:07Z",
       "sha": "75d950d"
@@ -12607,6 +12615,10 @@
     "tic-468900162-rapid-mdwarf-binaries": {
       "at": "2026-12-18T21:32:59Z",
       "sha": "535c58d"
+    },
+    "tic-49613628": {
+      "at": "2026-12-30T07:28:59Z",
+      "sha": "f9e49f1"
     },
     "tic-4994176-eclipsing-binary": {
       "at": "2026-12-27T19:53:25Z",
@@ -26686,7 +26698,10 @@
     "5576": "/j1512-1843-radio-brightening#followup-fading-since-2018-while-j0440-still-rises",
     "5577": "/j1425-6837-tess",
     "5578": "/tic-204875167-planet-candidate",
-    "5579": "/atlas-asteroid-positions-stars-of-2015"
+    "5579": "/atlas-asteroid-positions-stars-of-2015",
+    "5580": "/tic-49613628",
+    "5581": "/quasar-j0127-3037-two-points-93-mas-hendrik",
+    "5582": "/three-double-quasars-j1108-0516-j0002-0343-j1929-7001-hendrik"
   },
   "verifications": {
     "jws059": [

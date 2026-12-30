@@ -9800,6 +9800,10 @@
       "at": "2026-12-17T12:19:57Z",
       "sha": "d1fc55f"
     },
+    "roman-lmc-nineteen-variable-stars": {
+      "at": "2026-12-30T01:45:31Z",
+      "sha": "ba9e104"
+    },
     "roman-lmc-old-cluster-search-limits": {
       "at": "2026-12-12T21:08:28Z",
       "sha": "1fed260"
@@ -26075,7 +26079,8 @@
     "5463": "/tic-161663730-01#followup-hint-of-a-heavy-companion-and-limits-for-21-sisters",
     "5464": "/hestia-anomalous-ir-excess-k-dwarfs#followup-the-extra-light-sits-on-all-nine-stars",
     "5465": "/rubin-unlisted-near-earth-asteroids#followup-rubin-had-sent-three-of-the-19",
-    "5466": "/hip-7743-b-candidate"
+    "5466": "/hip-7743-b-candidate",
+    "5467": "/roman-lmc-nineteen-variable-stars"
   },
   "verifications": {
     "jws059": [

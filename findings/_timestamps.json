@@ -12924,6 +12924,10 @@
       "at": "2026-12-25T19:18:46Z",
       "sha": "c91f0af"
     },
+    "tic-362104293-triple": {
+      "at": "2026-12-30T12:52:05Z",
+      "sha": "b0dc172"
+    },
     "tic-364590247-true-period": {
       "at": "2026-12-27T20:30:10Z",
       "sha": "2ddfec5"
@@ -27523,7 +27527,8 @@
     "5658": "/tess-ep-wxt-full3arcmin-gwtc6-kilonova-search",
     "5659": "/gct-roman-bulge-tnos",
     "5660": "/jwst-venus-remaining6-dja-v46-z14-frontier-null",
-    "5661": "/dja-v46-delta-boss-protocluster-lyc-audit"
+    "5661": "/dja-v46-delta-boss-protocluster-lyc-audit",
+    "5662": "/tic-362104293-triple"
   },
   "verifications": {
     "jws059": [

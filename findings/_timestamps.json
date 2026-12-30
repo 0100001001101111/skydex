@@ -13108,6 +13108,10 @@
       "at": "2026-12-28T20:49:13Z",
       "sha": "bddf07a"
     },
+    "two-variable-orbit-tests": {
+      "at": "2026-12-30T08:48:08Z",
+      "sha": "8c77f95"
+    },
     "two-white-dwarfs-minute-spin-periods-hendrik": {
       "at": "2026-12-29T08:35:26Z",
       "sha": "6c87c4d"
@@ -26753,7 +26757,8 @@
     "5588": "/roman-hst-cosmos-faint-proper-motion-candidates#followup-webb-fourth-epoch",
     "5589": "/quasar-j0039-2632-two-points-fading-in-step-hendrik",
     "5590": "/four-stripped-star-orbits-hendrik#followup-disc-lines-move-and-weigh-both-stars",
-    "5591": "/wdj133914-db-dusty-wd-spherex#followup-calcium-and-magnesium-2019"
+    "5591": "/wdj133914-db-dusty-wd-spherex#followup-calcium-and-magnesium-2019",
+    "5592": "/two-variable-orbit-tests"
   },
   "verifications": {
     "jws059": [

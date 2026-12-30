@@ -7552,6 +7552,10 @@
       "at": "2026-12-27T15:02:04Z",
       "sha": "6d4ad2c"
     },
+    "mitra-cluster": {
+      "at": "2026-12-30T02:55:44Z",
+      "sha": "85cab60"
+    },
     "mm-sip-crn-gaia-dr4-5-orbits": {
       "at": "2026-12-14T17:22:23Z",
       "sha": "512c3eb"
@@ -10487,6 +10491,10 @@
     "saturn-prometheus-pandora-jpl-sat415-departure": {
       "at": "2026-12-22T16:56:27Z",
       "sha": "48c4a2d"
+    },
+    "savitr-cluster": {
+      "at": "2026-12-30T02:55:38Z",
+      "sha": "46fc601"
     },
     "sculptor-outer-halo-five-model-ippp-dwarf-limits": {
       "at": "2026-12-19T15:33:36Z",
@@ -26186,7 +26194,9 @@
     "5484": "/hip-7743-b-candidate",
     "5485": "/euclid-type-ia-supernovae-without-a-galaxy#followup-two-lie-toward-galaxy-clusters",
     "5486": "/gsdv-eclipsing-binary-cygnus",
-    "5487": "/tic-300240005-planet-candidate"
+    "5487": "/tic-300240005-planet-candidate",
+    "5488": "/mitra-cluster",
+    "5489": "/savitr-cluster"
   },
   "verifications": {
     "jws059": [

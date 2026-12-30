@@ -1,0 +1,36 @@
+
+2009208966914852096 P 43.7 d, TESS/Gaia waves cos1 -0.0129 cos2 +0.1217 cos3 -0.0058 (+-0.005), sin2 +0.0153; best chi2 2.1; samples 7103
+  size of the giant 23.98 (68% 22.61 to 25.40; 95% 21.48 to 26.88) suns
+  light of the giant 218.06 (68% 185.78 to 257.29; 95% 158.48 to 300.28) suns, A_K 0.35, M_K -3.45
+  mass of the giant 1.13 (68% 0.95 to 1.34; 95% 0.80 to 1.57)
+  mass of the companion 3.67 (68% 3.31 to 4.13; 95% 3.08 to 4.59)
+  filling 0.96 (68% 0.94 to 0.98; 95% 0.92 to 0.99)  tilt 70.02 (68% 61.67 to 82.28; 95% 56.95 to 88.69)
+  share of samples: giant below 0.6 suns 0.000, companion below 1.4 suns 0.0000, below 2.2: 0.000, above 3: 0.991
+  a companion the size of a point would be hidden behind the giant in 37% of the samples
+
+447047241583012736 P 59.5 d, TESS/Gaia waves cos1 -0.0184 cos2 +0.1027 cos3 -0.0091 (+-0.004), sin2 +0.0144; best chi2 1.0; samples 11668
+  size of the giant 34.70 (68% 31.98 to 38.01; 95% 29.62 to 41.89) suns
+  light of the giant 392.17 (68% 320.46 to 484.25; 95% 265.75 to 611.75) suns, A_K 0.35, M_K -4.16
+  mass of the giant 1.77 (68% 1.41 to 2.25; 95% 1.14 to 2.92)
+  mass of the companion 2.68 (68% 2.40 to 3.03; 95% 2.18 to 3.43)
+  filling 0.96 (68% 0.94 to 0.98; 95% 0.92 to 0.99)  tilt 77.14 (68% 67.18 to 85.97; 95% 60.16 to 89.43)
+  share of samples: giant below 0.6 suns 0.000, companion below 1.4 suns 0.0000, below 2.2: 0.032, above 3: 0.181
+  a companion the size of a point would be hidden behind the giant in 73% of the samples
+
+5964684210833080064 P 28.1 d, TESS/Gaia waves cos1 -0.0149 cos2 +0.1104 cos3 -0.0130 (+-0.004), sin2 +0.0168; best chi2 0.0; samples 14160
+  size of the giant 16.56 (68% 15.97 to 17.18; 95% 15.42 to 17.80) suns
+  light of the giant 106.64 (68% 93.45 to 121.43; 95% 82.26 to 137.42) suns, A_K 0.42, M_K -2.60
+  mass of the giant 0.92 (68% 0.82 to 1.03; 95% 0.73 to 1.15)
+  mass of the companion 2.27 (68% 2.13 to 2.53; 95% 2.03 to 2.83)
+  filling 0.95 (68% 0.93 to 0.98; 95% 0.92 to 0.99)  tilt 75.52 (68% 64.78 to 85.37; 95% 58.42 to 89.30)
+  share of samples: giant below 0.6 suns 0.000, companion below 1.4 suns 0.0000, below 2.2: 0.333, above 3: 0.004
+  a companion the size of a point would be hidden behind the giant in 58% of the samples
+
+5337911631850156032 P 102.4 d, TESS/Gaia waves cos1 -0.0020 cos2 +0.0304 cos3 -0.0021 (+-0.004), sin2 +0.0018; best chi2 0.0; samples 91366
+  size of the giant 49.02 (68% 43.58 to 55.86; 95% 39.39 to 64.25) suns
+  light of the giant 838.86 (68% 648.99 to 1111.34; 95% 515.39 to 1492.94) suns, A_K 0.27, M_K -4.91
+  mass of the giant 3.66 (68% 2.56 to 5.26; 95% 1.74 to 7.62)
+  mass of the companion 4.52 (68% 3.71 to 5.93; 95% 3.17 to 9.26)
+  filling 0.73 (68% 0.68 to 0.79; 95% 0.65 to 0.90)  tilt 67.20 (68% 48.70 to 82.82; 95% 33.09 to 88.79)
+  share of samples: giant below 0.6 suns 0.000, companion below 1.4 suns 0.0000, below 2.2: 0.000, above 3: 0.990
+  a companion the size of a point would be hidden behind the giant in 34% of the samples

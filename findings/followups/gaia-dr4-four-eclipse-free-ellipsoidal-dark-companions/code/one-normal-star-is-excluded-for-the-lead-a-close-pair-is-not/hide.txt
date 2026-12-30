@@ -1,0 +1,14 @@
+A giant M_V -0.95
+   U-g, companion 3.3 suns (lower): one star -1.31, two equal stars -0.22 | seen -0.23+-0.23
+   U-g, companion 3.7 suns (middle): one star -1.47, two equal stars -0.31 | seen -0.23+-0.23
+B giant M_V -1.42
+   U-g, companion 2.4 suns (lower): one star -0.48, two equal stars -0.05 | seen -0.07+-0.22
+   U-g, companion 2.7 suns (middle): one star -0.69, two equal stars -0.09 | seen -0.07+-0.22
+C giant M_V -0.14
+   u-g, companion 2.1 suns (lower): one star -0.50, two equal stars -0.06 | seen -0.17+-0.12
+   u-g, companion 2.3 suns (middle): one star -0.62, two equal stars -0.08 | seen -0.17+-0.12
+   v-g, companion 2.1 suns (lower): one star -0.31, two equal stars -0.03 | seen -0.20+-0.11
+   v-g, companion 2.3 suns (middle): one star -0.38, two equal stars -0.05 | seen -0.20+-0.11
+D giant M_V -2.29
+   v-g, companion 3.7 suns (lower): one star -0.60, two equal stars -0.08 | seen -0.32+-0.18
+   v-g, companion 4.5 suns (middle): one star -0.80, two equal stars -0.18 | seen -0.32+-0.18

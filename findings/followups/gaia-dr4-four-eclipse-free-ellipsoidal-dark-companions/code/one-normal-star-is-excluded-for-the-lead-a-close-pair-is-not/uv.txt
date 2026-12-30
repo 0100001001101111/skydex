@@ -1,0 +1,10 @@
+A ig: Umag-gmag = 2.29 | 14 field giants of the same colours: 2.52, scatter 0.23 | difference -0.23 = -1.0 scatters; bluer than 11 of 14
+    most ultraviolet field giants: [-0.3  -0.27 -0.25 -0.15 -0.12 -0.03]
+B ig: Umag-gmag = 3.31 | 52 field giants of the same colours: 3.38, scatter 0.22 | difference -0.07 = -0.3 scatters; bluer than 34 of 52
+    most ultraviolet field giants: [-0.4  -0.38 -0.35 -0.33 -0.3  -0.29]
+C sm: uPSF-gPSF = 2.94 | 78 field giants of the same colours: 3.11, scatter 0.12 | difference -0.17 = -1.4 scatters; bluer than 71 of 78
+    most ultraviolet field giants: [-0.33 -0.28 -0.28 -0.24 -0.24 -0.23]
+C sm: vPSF-gPSF = 3.16 | 72 field giants of the same colours: 3.36, scatter 0.11 | difference -0.20 = -1.8 scatters; bluer than 68 of 72
+    most ultraviolet field giants: [-0.31 -0.24 -0.21 -0.21 -0.18 -0.14]
+D sm: vPSF-gPSF = 2.93 | 253 field giants of the same colours: 3.25, scatter 0.18 | difference -0.32 = -1.8 scatters; bluer than 231 of 253
+    most ultraviolet field giants: [-0.98 -0.87 -0.85 -0.79 -0.64 -0.61]

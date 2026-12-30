@@ -16186,6 +16186,10 @@
       "at": "2026-12-25T04:34:19Z",
       "sha": "b5785fd"
     },
+    "gaia-dr4-hidden-pairs-black-hole-candidate/two-shining-stars-not-a-black-hole": {
+      "at": "2026-12-30T04:49:16Z",
+      "sha": "e554823"
+    },
     "gaia-dr4-high-mass-function-ellipsoidal-giants/ultraviolet-light-rules-out-one-normal-star": {
       "at": "2026-12-28T16:26:42Z",
       "sha": "661e2fb"
@@ -26323,7 +26327,8 @@
     "5520": "/walled-in-neighborhoods-17-spirals",
     "5521": "/five-short-eclipse-cycles",
     "5522": "/f-star-month-long-outbursts",
-    "5523": "/walled-in-neighborhoods-17-spirals"
+    "5523": "/walled-in-neighborhoods-17-spirals",
+    "5524": "/gaia-dr4-hidden-pairs-black-hole-candidate#followup-two-shining-stars-not-a-black-hole"
   },
   "verifications": {
     "jws059": [

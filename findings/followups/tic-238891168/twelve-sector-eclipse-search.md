@@ -118,6 +118,8 @@ evidence:
 
 ## Findings
 
+**Update, 30 Dec 2026: an earlier check exists.** Gilang Adam posted a separate entry, [tic-238891168-vultur-confirmation](https://skydex.org/tic-238891168-vultur-confirmation), on 11 December 2026. I missed it when I wrote this report. It finds the sector 68 eclipse in the QLP light curve (depth 25.9% at BTJD 3172.444) and quotes the same Gaia DR4 period. It did not repeat a pixel-level test. It does not change the results below.
+
 **Sectors 93-96 do not refute the period.** The parent entry left these four sectors open. I extracted them from the full-frame images together with the eight sectors already used. The search recovers both known eclipses and finds no other in good-quality data. Three other dips crossed the 8% threshold. Those in sectors 66 and 68 are entirely in quality-flagged frames, and the one in sector 94 (BTJD 3868.6-3869.3) occurs while scattered light raises the background about 100-fold.
 
 **The period window is reproduced.** I fitted the shape of each eclipse and tested every predicted repeat against the data. Between 145 and 160 d, only 152.737-152.821 d survives (parent: 152.735-152.823 d).

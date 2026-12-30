@@ -18518,6 +18518,10 @@
       "at": "2026-12-27T23:22:30Z",
       "sha": "a593051"
     },
+    "koi-190-retrograde-third-star/better-eclipse-times-and-a-tilted-binary-support-the-backwards-orbit": {
+      "at": "2026-12-30T20:39:19Z",
+      "sha": "5cd3d86"
+    },
     "koi-6017-third-body/third-star-passed-close-in-2013": {
       "at": "2026-12-28T08:29:36Z",
       "sha": "fa8ad3d"
@@ -27974,7 +27978,8 @@
     "5763": "/tic-60416549-39d",
     "5764": "/decam-archive-32-tnos-landi",
     "5765": "/tic-21184647-5h",
-    "5766": "/sdss-j152808-213846#followup-the-star-was-brighter-on-the-hydrogen-night-as-predicted"
+    "5766": "/sdss-j152808-213846#followup-the-star-was-brighter-on-the-hydrogen-night-as-predicted",
+    "5767": "/koi-190-retrograde-third-star#followup-better-eclipse-times-and-a-tilted-binary-support-the-backwards-orbit"
   },
   "verifications": {
     "jws059": [

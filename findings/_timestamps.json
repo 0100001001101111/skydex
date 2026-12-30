@@ -8748,6 +8748,10 @@
       "at": "2026-12-20T15:59:23Z",
       "sha": "1fb8985"
     },
+    "roberts-gaia-dr4-triples-blind-tess-forecasts-scored": {
+      "at": "2026-12-30T08:59:30Z",
+      "sha": "b1a473e"
+    },
     "robopol-fermi-lat-fig5a-duration-correlation-window-bias": {
       "at": "2026-12-20T20:46:29Z",
       "sha": "b19dc8c"
@@ -26766,7 +26770,8 @@
     "5590": "/four-stripped-star-orbits-hendrik#followup-disc-lines-move-and-weigh-both-stars",
     "5591": "/wdj133914-db-dusty-wd-spherex#followup-calcium-and-magnesium-2019",
     "5592": "/two-variable-orbit-tests",
-    "5593": "/galactic-plane-obscured-clbv-episodic-outbursts#followup-spectra-of-2010-and-mn39-again"
+    "5593": "/galactic-plane-obscured-clbv-episodic-outbursts#followup-spectra-of-2010-and-mn39-again",
+    "5594": "/roberts-gaia-dr4-triples-blind-tess-forecasts-scored"
   },
   "verifications": {
     "jws059": [

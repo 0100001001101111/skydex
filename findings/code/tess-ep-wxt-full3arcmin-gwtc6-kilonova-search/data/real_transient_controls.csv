@@ -1,0 +1,8 @@
+name,kind,sector,cadence,expected_peak_tmag,days_covered_0_10,lim5_6h_tmag,detected_raw,recovered_full_pipeline,best_channel,best_snr,best_tmag
+GRB230307A,merger_GRB_afterglow_KN,62,200s,17.5,2.616,20.13,True,True,native_prompt,76.22,17.64
+EP241030a_GRB241030A,EP_WXT_GRB_afterglow,85,200s,15.0,8.236,19.043,True,True,native_prompt,551.45,12.14
+AT2026angk_GRB261026B,short_GRB_afterglow,109,200s,17.5,5.218,18.24,True,True,native_prompt,52.1,14.67
+SN2018fhw,SN_Ia,1,30min,16.5,2.396,18.701,True,True,mf_2h,42.92,17.26
+SN2020fqv,SN_IIb,23,30min,15.6,3.312,19.883,False,False,,0.0,
+SN2020ftl,SN_Ia,23,30min,16.8,4.229,19.794,True,False,mf_6h,11.38,20.27
+SN2026aaoq,SN_IIP,107,200s,17.8,4.204,19.972,True,True,mf_2h,231.46,17.53

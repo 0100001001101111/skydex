@@ -1,0 +1,113 @@
+{
+  "checked_utc": "2026-12-30T01:16:33Z",
+  "checks": {
+    "arxiv_tess_einstein_probe": {
+      "http_status": 200,
+      "n_results": 5,
+      "titles": [
+        "A superflare of BP Tau simultaneously caught by EP X-ray and TESS optical observations",
+        "Optical spectroscopic and photometric classification of the X-ray transient EP240309a (EP J115415.8-501810) as an intermediate polar",
+        "Ellipsoidal modulation and multi-wavelength activity in the pre-cataclysmic binary RX J1553.0+4457",
+        "Stochastic Optical Variability and an rms-flux Relation in the Intermediate Polar EP240309a",
+        "A Highly Magnetic Ultra Massive White Dwarf with a 23-minute Rotation Period"
+      ],
+      "ids": [
+        "http://arxiv.org/abs/2608.22576v1",
+        "http://arxiv.org/abs/2405.01996v1",
+        "http://arxiv.org/abs/2605.02796v3",
+        "http://arxiv.org/abs/2604.07540v1",
+        "http://arxiv.org/abs/2601.10188v1"
+      ]
+    },
+    "arxiv_tess_kilonova_2025_2026": {
+      "http_status": 200,
+      "n_results": 2,
+      "titles": [
+        "Limits on the Ejecta Mass During the Search for Kilonovae Associated with Neutron Star-Black Hole Mergers: A case study of S230518h, GW230529, S230627c and the Low-Significance Candidate S240422ed",
+        "Searching for Gravitational-Wave Counterparts using the Transiting Exoplanet Survey Satellite"
+      ],
+      "ids": [
+        "http://arxiv.org/abs/2503.15422v1",
+        "http://arxiv.org/abs/2302.04881v1"
+      ]
+    },
+    "arxiv_ep260502a": {
+      "http_status": 200,
+      "n_results": 0,
+      "titles": [],
+      "ids": []
+    },
+    "openalex_tess_einstein_probe": {
+      "http_status": 200,
+      "n_results": 5,
+      "works": [
+        {
+          "title": "Science objectives of the Einstein Probe mission",
+          "year": 2025,
+          "doi": "https://doi.org/10.1007/s11433-024-2600-3"
+        },
+        {
+          "title": "The NASA Probe space mission concept, Cosmic Evolution Through UV Surveys (CETUS)",
+          "year": 2019,
+          "doi": "https://doi.org/10.48550/arxiv.1909.10437"
+        },
+        {
+          "title": "Time-Domain Astrophysics with the Transiting Exoplanet Survey Satellite",
+          "year": 2025,
+          "doi": null
+        },
+        {
+          "title": "Global MASTER-Net Highlights.",
+          "year": 2025,
+          "doi": "https://doi.org/10.22323/1.482.0005"
+        },
+        {
+          "title": "The \"Rubin 2036: Opportunities for Discovery\" Workshop: A Community Roadmap for the Future of the Vera C. Rubin Observatory After the LSST",
+          "year": 2026,
+          "doi": "https://doi.org/10.48550/arxiv.2610.28482"
+        }
+      ]
+    },
+    "openalex_tess_gwtc6": {
+      "http_status": 200,
+      "n_results": 5,
+      "works": [
+        {
+          "title": "ASAS-SN Rates IV: Constraints on the Kilonova Rate",
+          "year": 2026,
+          "doi": "https://doi.org/10.48550/arxiv.2603.26871"
+        },
+        {
+          "title": "Zero Operator Theory - A Teoria da Origem ZOT - Kilonova r-Process, Dez Constantes Universais, Biog\u00eanese. v1.5.3",
+          "year": 2026,
+          "doi": "https://doi.org/10.5281/zenodo.19463519"
+        },
+        {
+          "title": "Searching for Gravitational-wave Counterparts Using the Transiting Exoplanet Survey Satellite",
+          "year": 2023,
+          "doi": "https://doi.org/10.3847/2041-8213/acca70"
+        },
+        {
+          "title": "Pan-STARRS Follow-up of the Gravitational-wave Event S250818k and the Light Curve of SN2025ulz",
+          "year": 2025,
+          "doi": "https://doi.org/10.3847/2041-8213/ae2125"
+        },
+        {
+          "title": "Limits on the ejecta mass during the search for kilonovae associated with neutron star-black hole mergers: A case study of S230518h, GW230529, S230627c and the low-significance candidate S240422ed",
+          "year": 2025,
+          "doi": "https://doi.org/10.1103/6ld6-95xh"
+        }
+      ]
+    },
+    "live_skydex_hunt": {
+      "http_status": 200,
+      "mentions_ep260502a": false,
+      "mentions_s250813cp": false,
+      "mentions_gwtc6": false
+    },
+    "skydex_ep261114a": {
+      "http_status": 200,
+      "bytes": 7176
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "hecate_galaxies_in_gwtc6_patches": 6304,
+  "hecate_agnh_unknown_count": 5686,
+  "hecate_agnh_unknown_frac": 0.902,
+  "published_hecate_allsky_unknown_frac": 0.799,
+  "disclosure": "HECATE AGNh='?' exceeds 79.9% all-sky and reaches 90.2% in our Southern-weighted GWTC-6.0 patches; catalog AGN flags are never trusted as sole AGN vetoes."
+}

@@ -1,0 +1,31 @@
+{
+  "trigger": "EP260502a",
+  "counterpart_name": "SIPS J1809-7613",
+  "gaia_ra": 272.27889,
+  "gaia_dec": -76.2233,
+  "gaia_G": 13.256,
+  "gaia_BP_RP": 3.417,
+  "gaia_plx_mas": 36.6609,
+  "distance_pc": 27.28,
+  "wxt_offset_arcsec": 106.5,
+  "outside_prior_95arcsec_tesscut": true,
+  "prior_submission_native_z": 2.2,
+  "pixel_xy": [
+    20,
+    13
+  ],
+  "quiescent_flux_3x3_e_s": 2050.82,
+  "quiescent_tmag": 11.98,
+  "peak_btjd": 4162.75383,
+  "peak_mjd": 61162.25383,
+  "dt_peak_from_wxt_onset_min": 7.38,
+  "dt_peak_from_wxt_trig_min": -3.34,
+  "peak_net_flux_3x3_e_s": 5695.57,
+  "baseline_mad_3x3_e_s": 9.243,
+  "peak_native_z": 616.2,
+  "flare_only_peak_tmag": 10.87,
+  "delta_tmag_brightening": -1.443,
+  "equivalent_duration_sec": 2278.4,
+  "L_quiescent_tess_erg_s": 7.806e+30,
+  "E_flare_tess_erg": 1.778e+34
+}

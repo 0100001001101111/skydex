@@ -1,0 +1,8 @@
+4871 sector 106 column 1083.5 row 1856.9 | median light at star 160.4, time spread 333.33, error column 1.13
+4871 sector 107 column 1462.0 row 983.2 | median light at star 161.1, time spread 401.09, error column 1.13
+4871 sector 108 column 1275.3 row 502.1 | median light at star 133.0, time spread 76.88, error column 1.06
+4871 sector 31 column 521.1 row 166.5 | median light at star 121.8, time spread 37.09, error column 0.63
+4871 sector 32 column 1348.3 row 106.7 | median light at star 105.9, time spread 27.64, error column 0.56
+4871 sector 4 column 114.5 row 265.1 | median light at star 129.0, time spread 67.25, error column 0.37
+4871 sector 5 column 791.0 row 29.4 | median light at star 113.6, time spread 144.98, error column 0.33
+4871 sector 98 column 1804.2 row 199.7 | median light at star 123.5, time spread 79.43, error column 1.08

@@ -1,0 +1,6 @@
+light left in eclipse 0.283; absolute G of the cool star 10.50, of the hot star 9.49
+masses 0.45 + 0.20: distance 5.68 Rsun, speed 148 km/s, cool star at least 0.242 Rsun, could grow to 1.77 before losing gas, hot star at most 0.0115 Rsun (edge 1.8 min)
+masses 0.60 + 0.30: distance 6.33 Rsun, speed 165 km/s, cool star at least 0.270 Rsun, could grow to 2.03 before losing gas, hot star at most 0.0128 Rsun (edge 1.8 min)
+masses 0.80 + 0.35: distance 6.86 Rsun, speed 179 km/s, cool star at least 0.293 Rsun, could grow to 2.13 before losing gas, hot star at most 0.0139 Rsun (edge 1.8 min)
+masses 1.10 + 0.40: distance 7.50 Rsun, speed 195 km/s, cool star at least 0.320 Rsun, could grow to 2.22 before losing gas, hot star at most 0.0152 Rsun (edge 1.8 min)
+neighbour: 704 au apart on the sky, difference in motion 0.48 km/s

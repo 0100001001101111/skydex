@@ -1,0 +1,17 @@
+single eclipses usable 108
+period 2797.426095 +- 0.000116 min = 1.9426570 d, mid-eclipse 4240.44982 +- 0.00004, length 38.04 +- 0.14 min, each edge 1.2 +- 0.3 min
+depth by sector (e/s) {4: '19.4+-0.4', 5: '16.5+-0.5', 31: '17.1+-0.3', 32: '16.9+-0.3', 98: '16.9+-0.2', 106: '20.3+-0.4', 107: '19.3+-0.3', 108: '16.4+-0.4'}
+even 17.94+-0.27 odd 17.65+-0.23 | every single eclipse deeper than 0: 108 of 108 shallowest 14.2
+best dip per sector with free phase, published [25.3 25.2 40.8 42.5 77.6 59.1 59.3 53.7]
+best dip per sector with free phase, Gaia catalogue [3.3 3.1 4.6 5.  5.8 7.3 5.3 5. ]
+best dip per sector with free phase, half [17.6 17.7 27.5 29.9 53.4 40.3 42.  37.9]
+sector 4 on the star 25.3, other places at most 1.2, half a cycle later -0.44 +- 0.37 e/s
+sector 5 on the star 25.2, other places at most 1.8, half a cycle later -0.19 +- 0.29 e/s
+sector 31 on the star 40.8, other places at most 1.7, half a cycle later -0.59 +- 0.29 e/s
+sector 32 on the star 42.5, other places at most 1.7, half a cycle later -0.24 +- 0.25 e/s
+sector 98 on the star 77.6, other places at most 2.5, half a cycle later -0.24 +- 0.21 e/s
+sector 106 on the star 59.1, other places at most 1.8, half a cycle later -0.74 +- 0.33 e/s
+sector 107 on the star 59.3, other places at most 2.6, half a cycle later -0.36 +- 0.33 e/s
+sector 108 on the star 53.7, other places at most 1.7, half a cycle later 0.22 +- 0.28 e/s
+Gaia: [(11.6, 0.305, 174.5), (23.8, 0.997, 652.4), (18.5, 0.262, 695.1), (58.8, 0.995, 971.0), (-54.2, 1.102, 1347.8), (18.4, 0.281, 1699.5)]
+Gaia G wave once per orbit: cos 0.0043 sin 0.0023 +- 0.0017 mag (cos<0: brighter at mid-eclipse), scatter outside eclipse 0.008 mag

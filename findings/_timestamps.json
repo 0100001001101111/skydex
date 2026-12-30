@@ -16398,6 +16398,10 @@
       "at": "2026-12-17T09:27:15Z",
       "sha": "66564be"
     },
+    "gaia-dr3-5998117099570465152-recurrent-infrared-outbursts/fall-confirmed-by-second-method": {
+      "at": "2026-12-30T18:27:42Z",
+      "sha": "0ea38ed"
+    },
     "gaia-dr3-5998117099570465152-recurrent-infrared-outbursts/fall-within-weeks-august-2025": {
       "at": "2026-12-30T09:37:08Z",
       "sha": "402c931"
@@ -27914,7 +27918,8 @@
     "5743": "/abell2744-uncover14709-dropout-supernova",
     "5744": "/toi-2758-gaia-tess-period-test",
     "5745": "/five-uranian-moon-linkages",
-    "5746": "/closest-rr-lyrae-partners-of-2026-gaia-test"
+    "5746": "/closest-rr-lyrae-partners-of-2026-gaia-test",
+    "5747": "/gaia-dr3-5998117099570465152-recurrent-infrared-outbursts#followup-fall-confirmed-by-second-method"
   },
   "verifications": {
     "jws059": [

@@ -1,0 +1,47 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures (VR, 480 to 550 s) of programme 2017A-0367 (PI
+! line Sheppard), NOIRLab Community Pipeline calibrated images (public; NOIRLab Astro Data Lab).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time plus half
+! line the exposure time). Positions were registered on Gaia DR3 stars of the same CCD at the epoch
+! line of each exposure. Magnitudes are VR magnitudes on the scale of Pan-STARRS1 r stars on the
+! line same CCD. remarks give the exposure number and CCD. The 309 rows are the same object.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0928|CCD|W84|2017-03-23T03:44:48.9Z|172.404586|2.095376|0.05|0.05|Gaia3|23.24|0.07|VR|PS1_DR1|480|1.26||DECam exp 633165 CCD N1; VR 480s; S/N 18.2
+DSO0928|CCD|W84|2017-03-23T05:21:52.1Z|172.402993|2.096194|0.05|0.05|Gaia3|23.22|0.08|VR|PS1_DR1|530|1.17||DECam exp 633175 CCD N1; VR 530s; S/N 14.7
+DSO0928|CCD|W84|2017-03-24T04:36:35.4Z|172.380824|2.107495|0.05|0.05|Gaia3|23.19|0.07|VR|PS1_DR1|550|1.27||DECam exp 633369 CCD N1; VR 550s; S/N 18.7
+# observatory
+! mpcCode 309
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 2.6
+! detector CCD
+# comment
+! line Archival data: single OmegaCAM exposures on the VST (r, 360 s) of 2017 April 27, programme
+! line 177.A-3016 (KiDS), raw images of the ESO archive (public). Each row is one exposure.
+! line obsTime is the UTC mid-exposure time. Positions are tied to Gaia DR3 stars at the epoch
+! line of the exposure, magnitudes to Pan-STARRS1 r stars on the same CCD.
+! line remarks give the exposure and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0928|CCD|309|2017-04-27T01:03:46.6Z|171.724375|2.456531|0.08|0.08|Gaia3|23.41|0.10|r|PS1_DR1|360|1.08||OmegaCAM OMEGA.2017-04-27T01:00:46.633 CCD 78; r 360s; S/N 12.1
+DSO0928|CCD|309|2017-04-27T01:10:31.1Z|171.724303|2.456571|0.08|0.08|Gaia3|23.36|0.10|r|PS1_DR1|360|1.07||OmegaCAM OMEGA.2017-04-27T01:07:31.164 CCD 78; r 360s; S/N 11.8
+DSO0928|CCD|309|2017-04-27T01:17:16.1Z|171.724286|2.456609|0.08|0.08|Gaia3|23.55|0.12|r|PS1_DR1|360|0.99||OmegaCAM OMEGA.2017-04-27T01:14:16.135 CCD 78; r 360s; S/N 9.7
+DSO0928|CCD|309|2017-04-27T01:30:45.9Z|171.724079|2.456688|0.09|0.09|Gaia3|23.42|0.19|r|PS1_DR1|360|0.78||OmegaCAM OMEGA.2017-04-27T01:27:45.987 CCD 87; r 360s; S/N 6.0

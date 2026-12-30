@@ -1,0 +1,31 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival data: single CFHT MegaPrime exposures of 400 s (r, z) of programme 14BF14
+! line (PI G. Pratt), 2014 August 30 to September 1; Elixir images (CADC).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (MJD-OBS plus half of
+! line EXPTIME). Positions were registered on Gaia DR3 stars of the same CCD at the epoch of each
+! line exposure. Magnitudes use Pan-STARRS1 stars on the same CCD.
+! line remarks give the exposure number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1004|CCD|568|2014-08-30T07:33:54.1Z|312.258456|-19.058872|0.05|0.05|Gaia3|24.40|0.14|r|PS1_DR1|400|0.90||CFHT exp 1736534p CCD 23; r 400s; S/N 8.0
+DSO1004|CCD|568|2014-08-30T07:41:22.1Z|312.258376|-19.058886|0.05|0.05|Gaia3|24.52|0.17|r|PS1_DR1|400|0.80||CFHT exp 1736535p CCD 23; r 400s; S/N 6.3
+DSO1004|CCD|568|2014-08-30T07:48:50.4Z|312.258303|-19.058900|0.05|0.05|Gaia3|24.49|0.14|r|PS1_DR1|400|0.90||CFHT exp 1736536p CCD 23; r 400s; S/N 8.0
+DSO1004|CCD|568|2014-08-30T07:56:18.3Z|312.258183|-19.058934|0.05|0.06|Gaia3|24.38|0.17|r|PS1_DR1|400|0.82||CFHT exp 1736537p CCD 23; r 400s; S/N 6.5
+DSO1004|CCD|568|2014-08-31T09:05:10.5Z|312.240336|-19.063366|0.05|0.05|Gaia3|24.26|0.13|r|PS1_DR1|400|0.94||CFHT exp 1736675p CCD 23; r 400s; S/N 8.8
+DSO1004|CCD|568|2014-08-31T09:12:38.7Z|312.240255|-19.063410|0.05|0.05|Gaia3|24.30|0.14|r|PS1_DR1|400|0.89||CFHT exp 1736676p CCD 23; r 400s; S/N 7.7
+DSO1004|CCD|568|2014-08-31T09:20:06.9Z|312.240181|-19.063411|0.05|0.05|Gaia3|24.42|0.14|r|PS1_DR1|400|0.91||CFHT exp 1736677p CCD 23; r 400s; S/N 8.1
+DSO1004|CCD|568|2014-08-31T09:27:35.4Z|312.240116|-19.063435|0.07|0.07|Gaia3|24.63|0.20|r|PS1_DR1|400|0.75||CFHT exp 1736678p CCD 23; r 400s; S/N 5.6
+DSO1004|CCD|568|2014-09-01T07:22:59.8Z|312.224785|-19.067223|0.07|0.06|Gaia3|23.78|0.23|z|PS1_DR1|400|0.68||CFHT exp 1736808p CCD 23; z 400s; S/N 4.8
+DSO1004|CCD|568|2014-09-01T07:52:55.4Z|312.224451|-19.067323|0.08|0.08|Gaia3|23.69|0.23|z|PS1_DR1|400|0.68||CFHT exp 1736812p CCD 23; z 400s; S/N 4.8

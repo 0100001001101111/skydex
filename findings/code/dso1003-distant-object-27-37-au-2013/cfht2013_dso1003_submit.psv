@@ -1,0 +1,30 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival data: single CFHT MegaPrime exposures of 420 s (g, r) of programme 13AK01
+! line (PI S. Yi), 2013 February 8, 9 and 13; Elixir images (CADC).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (MJD-OBS plus half of
+! line EXPTIME). Positions were registered on Gaia DR3 stars of the same CCD at the epoch of each
+! line exposure. Magnitudes use Pan-STARRS1 stars on the same CCD.
+! line remarks give the exposure number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1003|CCD|568|2013-02-08T09:03:13.7Z|129.431007|28.567864|0.07|0.07|Gaia3|24.78|0.15|g|PS1_DR1|420|0.86||CFHT exp 1607581p CCD 35; g 420s; S/N 7.3
+DSO1003|CCD|568|2013-02-08T09:21:12.7Z|129.430663|28.567928|0.05|0.07|Gaia3|24.73|0.15|g|PS1_DR1|420|0.86||CFHT exp 1607583p CCD 23; g 420s; S/N 7.3
+DSO1003|CCD|568|2013-02-08T09:29:00.9Z|129.430463|28.567937|0.06|0.07|Gaia3|24.65|0.15|g|PS1_DR1|420|0.87||CFHT exp 1607584p CCD 33; g 420s; S/N 7.5
+DSO1003|CCD|568|2013-02-09T09:32:48.2Z|129.400220|28.571528|0.05|0.06|Gaia3|24.21|0.14|r|PS1_DR1|420|0.90||CFHT exp 1607757p CCD 34; r 420s; S/N 7.9
+DSO1003|CCD|568|2013-02-09T09:40:36.7Z|129.400086|28.571540|0.06|0.06|Gaia3|24.27|0.13|r|PS1_DR1|420|0.92||CFHT exp 1607758p CCD 35; r 420s; S/N 8.3
+DSO1003|CCD|568|2013-02-09T09:56:13.3Z|129.399751|28.571612|0.08|0.07|Gaia3|24.11|0.16|r|PS1_DR1|420|0.85||CFHT exp 1607760p CCD 35; r 420s; S/N 7.0
+DSO1003|CCD|568|2013-02-13T09:03:33.1Z|129.281991|28.584391|0.05|0.06|Gaia3|24.21|0.11|r|PS1_DR1|420|1.00||CFHT exp 1608627p CCD 35; r 420s; S/N 10.0
+DSO1003|CCD|568|2013-02-13T09:37:47.5Z|129.281233|28.584438|0.06|0.06|Gaia3|24.14|0.12|r|PS1_DR1|420|0.96||CFHT exp 1608631p CCD 25; r 420s; S/N 9.2
+DSO1003|CCD|568|2013-02-13T09:45:36.1Z|129.281097|28.584478|0.06|0.06|Gaia3|23.88|0.13|r|PS1_DR1|420|0.92||CFHT exp 1608632p CCD 24; r 420s; S/N 8.3

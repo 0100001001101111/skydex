@@ -20278,6 +20278,10 @@
       "at": "2026-12-10T00:09:16Z",
       "sha": "01813a1"
     },
+    "wdj0239p2656-fade-2024-2025/the-fade-is-a-camera-effect-a-neighbour-shares-it": {
+      "at": "2026-12-30T12:27:05Z",
+      "sha": "8578535"
+    },
     "wdj0357-3322/ztf-pixel-check": {
       "at": "2026-12-24T22:42:09Z",
       "sha": "8bd4f43"
@@ -27462,7 +27466,8 @@
     "5649": "/toi-5013-precessing-hierarchical-triple",
     "5650": "/tic-13344668b-tess-s98-transit-ephemeris",
     "5651": "/gaia-dr3-5445804818053843200-eclipsing-star",
-    "5652": "/lights-of-2018-gaia-ztf-comparison-pictures"
+    "5652": "/lights-of-2018-gaia-ztf-comparison-pictures",
+    "5653": "/wdj0239p2656-fade-2024-2025#followup-the-fade-is-a-camera-effect-a-neighbour-shares-it"
   },
   "verifications": {
     "jws059": [

@@ -4732,6 +4732,10 @@
       "at": "2026-12-21T04:28:49Z",
       "sha": "7c71e83"
     },
+    "gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions": {
+      "at": "2026-12-30T10:16:08Z",
+      "sha": "be28b36"
+    },
     "gaia-dr4-four-faint-non-nss-ellipsoidal-compact-companions": {
       "at": "2026-12-19T15:31:55Z",
       "sha": "ad762d2"
@@ -4739,6 +4743,10 @@
     "gaia-dr4-four-uncataloged-extreme-outbursts": {
       "at": "2026-12-28T08:10:56Z",
       "sha": "ca6dcaa"
+    },
+    "gaia-dr4-four-uv-verified-detached-dark-companions": {
+      "at": "2026-12-30T10:18:11Z",
+      "sha": "e8fc9c9"
     },
     "gaia-dr4-fourteen-microlensing-candidates": {
       "at": "2026-12-27T14:56:44Z",
@@ -11912,6 +11920,10 @@
       "at": "2026-12-11T03:34:51Z",
       "sha": "84efbf7"
     },
+    "tic-154995354-41d": {
+      "at": "2026-12-30T10:16:56Z",
+      "sha": "26c8a10"
+    },
     "tic-155657159-duotransit": {
       "at": "2026-12-11T11:38:36Z",
       "sha": "c42a457"
@@ -12279,6 +12291,10 @@
     "tic-300240005-planet-candidate": {
       "at": "2026-12-30T02:50:08Z",
       "sha": "131f361"
+    },
+    "tic-300547055-25d": {
+      "at": "2026-12-30T10:16:46Z",
+      "sha": "95464de"
     },
     "tic-301553359-five-detached-eclipsing-binaries": {
       "at": "2026-12-16T13:11:06Z",
@@ -14790,6 +14806,10 @@
       "at": "2026-12-15T05:23:31Z",
       "sha": "a78b829"
     },
+    "allsky-3-erosita-dark-tdes-gaia-dr4/j145622-dark-at-first-erosita-visit": {
+      "at": "2026-12-30T10:17:15Z",
+      "sha": "2a62a36"
+    },
     "allsky-3-erosita-dark-tdes-gaia-dr4/spherex-host-spectra": {
       "at": "2026-12-14T22:43:10Z",
       "sha": "58461b9"
@@ -15493,6 +15513,10 @@
     "five-multifacility-detached-outer-tnos-w84-cfht-hsc/neptune-5-2-resonance": {
       "at": "2026-12-29T01:02:04Z",
       "sha": "8e3d583"
+    },
+    "five-short-eclipse-cycles/all-five-periods-hold-and-the-odd-sectors-are-explained": {
+      "at": "2026-12-30T10:18:05Z",
+      "sha": "1f165fc"
     },
     "five-year-eclipse-ztf19aasilxd-hendrik/a-dip-in-the-middle-of-the-bright-phase": {
       "at": "2026-12-27T16:41:51Z",
@@ -26867,12 +26891,18 @@
     "5608": "/epic-212422536-b-c",
     "5609": "/two-white-dwarfs-hydrogen-changes-with-rotation-j0853-0022-j0802-0936-hendrik",
     "5610": "/tic-397353657-triple",
+    "5611": "/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions",
     "5612": "/applause-dr4-timing-transpose-midpoint-color-audit#followup-potsdam-star-time-second-clock",
+    "5613": "/gaia-dr4-four-uv-verified-detached-dark-companions",
     "5614": "/tic-61024636-second-transit",
     "5615": "/koi-2275-16d",
     "5616": "/koi-4193-94d",
     "5617": "/koi-7828-18d",
-    "5618": "/tess-vsx-431281-280968"
+    "5618": "/tess-vsx-431281-280968",
+    "5619": "/tic-154995354-41d",
+    "5620": "/tic-300547055-25d",
+    "5621": "/allsky-3-erosita-dark-tdes-gaia-dr4#followup-j145622-dark-at-first-erosita-visit",
+    "5622": "/five-short-eclipse-cycles#followup-all-five-periods-hold-and-the-odd-sectors-are-explained"
   },
   "verifications": {
     "jws059": [

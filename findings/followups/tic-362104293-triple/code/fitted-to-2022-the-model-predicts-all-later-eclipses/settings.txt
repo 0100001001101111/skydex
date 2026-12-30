@@ -1,0 +1,15 @@
+minus the model of the entry (offset of shared eclipses removed)
+  n  s  used  base  no shifts  line  cubic  short  circle1.8  circle3.3  spread
+  2 15 False  0.83       0.88  0.74   0.76   0.75       0.65       1.58    0.32
+ 76 55 False -2.20      -2.07 -2.18  -2.17  -2.26      -1.83      -2.36    0.17
+ 78 56 False -0.35      -0.33 -0.32   0.03  -0.13      -0.18      -0.54    0.18
+110 73 False  0.19       0.24  0.30   0.18   0.16      -0.04       0.21    0.11
+126 81 False -1.67      -1.60 -1.67  -1.33  -1.43      -1.53      -1.88    0.18
+131 84 False  0.50       0.48  0.47   0.50   0.38       0.57       0.86    0.16
+shared eclipses: spread of residual per setting {'base': np.float64(0.66), 'no shifts': np.float64(0.67), 'line': np.float64(0.66), 'cubic': np.float64(0.64), 'short': np.float64(0.69), 'circle1.8': np.float64(0.53), 'circle3.3': np.float64(0.79)}  rms base 0.71
+largest among the 50 shared:   n  s  base  circle1.8  no shifts
+ 51 41 -1.09      -0.84      -1.07
+124 80 -1.22      -1.03      -1.20
+  9 19  1.24       1.11       1.45
+ 74 54 -1.26      -1.26      -1.22
+125 81 -2.53      -2.35      -2.49

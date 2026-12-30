@@ -1,0 +1,14 @@
+all 50 eclipses -> blind ones
+  degree 1: rms of fit 7.89, blind whole 7.26, blind all 8.44 min
+  degree 2: rms of fit 3.79, blind whole 5.35, blind all 5.00 min
+  degree 3: rms of fit 2.64, blind whole 1.85, blind all 3.07 min
+  degree 4: rms of fit 1.35, blind whole 1.36, blind all 1.63 min
+  degree 5: rms of fit 0.63, blind whole 0.71, blind all 1.39 min
+  degree 6: rms of fit 0.52, blind whole 0.66, blind all 1.06 min
+  degree 7: rms of fit 0.33, blind whole 0.68, blind all 1.34 min
+eclipses to the end of 2022 -> 2023 and 2024
+  degree 1: rms of fit 3.45, forecast error rms 25.3 min
+  degree 2: rms of fit 1.78, forecast error rms 56.8 min
+  degree 3: rms of fit 0.72, forecast error rms 49.1 min
+  degree 4: rms of fit 0.38, forecast error rms 89.7 min
+  degree 5: rms of fit 0.34, forecast error rms 181.2 min

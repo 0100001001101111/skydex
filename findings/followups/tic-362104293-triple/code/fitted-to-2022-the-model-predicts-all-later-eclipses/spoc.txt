@@ -1,0 +1,17 @@
+shared whole eclipses 48: own - entry median -0.02 spread 0.15; minus model rms 0.42
+Empty DataFrame
+Columns: [sector, halfcycle, secondary, kind, cover, seen, err, depth, scatter, used, best, linear, model]
+Index: []
+cut
+ sector  halfcycle  cover  used
+     18          7   0.40 False
+     24         18   0.70  True
+     26         23   0.51 False
+     48         63   0.92  True
+     52         71   1.00 False
+     55         76   0.39 False
+     56         78   0.93 False
+     56         79   0.34 False
+     59         84   0.19 False
+     75        115   1.00 False
+sector 81: [[125.0, 8.04, 8.19, -0.96]]

@@ -19882,6 +19882,10 @@
       "at": "2026-12-22T05:28:54Z",
       "sha": "281d501"
     },
+    "tess-toi-4844-source-and-depth/the-wrong-light-share-is-real-and-rare": {
+      "at": "2026-12-30T22:25:46Z",
+      "sha": "c626dd3"
+    },
     "tess-validated-exoplanets-2026-12-19/toi-6722-gaia-period": {
       "at": "2026-12-26T23:02:03Z",
       "sha": "a3c7c51"
@@ -28073,7 +28077,8 @@
     "5779": "/wasp-121b-tres-1b-period-change-clock-errors#followup-new-tess-timing-confirms-the-two-late-times",
     "5780": "/tess-69-sector-kilonova-search-null#followup-ztf-open-events",
     "5781": "/tic-187312084-13d",
-    "5782": "/2025-ny668-decam-4opp-precovery"
+    "5782": "/2025-ny668-decam-4opp-precovery",
+    "5783": "/tess-toi-4844-source-and-depth#followup-the-wrong-light-share-is-real-and-rare"
   },
   "verifications": {
     "jws059": [

@@ -20454,6 +20454,10 @@
       "at": "2026-12-30T06:26:12Z",
       "sha": "b89e8f1"
     },
+    "validated-planets-batch-007-part-3/toi-7822-neighbor-check": {
+      "at": "2026-12-30T17:21:04Z",
+      "sha": "9fad761"
+    },
     "vanished-giant-2022-hendrik/still-there-and-equally-faint-from-red-to-infrared": {
       "at": "2026-12-27T17:49:29Z",
       "sha": "7f01891"
@@ -27818,7 +27822,8 @@
     "5722": "/roman-1400-rp2003",
     "5724": "/five-stars-that-vanished-and-came-back#followup-young-star-hid-again-in-2025-and-in-autumn-2026",
     "5725": "/decam-dtn0034",
-    "5726": "/euclid-j084559-655944-dwarf-galaxy-candidate"
+    "5726": "/euclid-j084559-655944-dwarf-galaxy-candidate",
+    "5727": "/validated-planets-batch-007-part-3#followup-toi-7822-neighbor-check"
   },
   "verifications": {
     "jws059": [

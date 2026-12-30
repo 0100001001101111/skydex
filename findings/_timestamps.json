@@ -5332,6 +5332,10 @@
       "at": "2026-12-11T07:39:37Z",
       "sha": "2d3ec5d"
     },
+    "gaia-dr4-lensed-qso-kinematics-kappa-ext-mst": {
+      "at": "2026-12-30T12:47:54Z",
+      "sha": "17bc8fa"
+    },
     "gaia-dr4-life-m-dwarf-companion-limits": {
       "at": "2026-12-16T17:40:24Z",
       "sha": "9ee03c2"
@@ -11988,6 +11992,10 @@
       "at": "2026-12-18T14:13:20Z",
       "sha": "54d6cfd"
     },
+    "tess-ep-wxt-full3arcmin-gwtc6-kilonova-search": {
+      "at": "2026-12-30T12:47:41Z",
+      "sha": "f462880"
+    },
     "tess-exomoon-trojan-limits": {
       "at": "2026-12-11T21:52:21Z",
       "sha": "de00187"
@@ -14503,6 +14511,10 @@
     "wd-1917-386": {
       "at": "2026-12-09T21:07:26Z",
       "sha": "6fed0f0"
+    },
+    "wd-boltzmann-scale-height-mr-law": {
+      "at": "2026-12-30T12:46:59Z",
+      "sha": "445e58a"
     },
     "wd-j1624-j1804-eclipse-candidates": {
       "at": "2026-12-27T18:58:29Z",
@@ -27468,7 +27480,10 @@
     "5651": "/gaia-dr3-5445804818053843200-eclipsing-star",
     "5652": "/lights-of-2018-gaia-ztf-comparison-pictures",
     "5653": "/wdj0239p2656-fade-2024-2025#followup-the-fade-is-a-camera-effect-a-neighbour-shares-it",
-    "5654": "/gaia-dr4-4202689889291874304-unseen-companion"
+    "5654": "/gaia-dr4-4202689889291874304-unseen-companion",
+    "5656": "/wd-boltzmann-scale-height-mr-law",
+    "5657": "/gaia-dr4-lensed-qso-kinematics-kappa-ext-mst",
+    "5658": "/tess-ep-wxt-full3arcmin-gwtc6-kilonova-search"
   },
   "verifications": {
     "jws059": [

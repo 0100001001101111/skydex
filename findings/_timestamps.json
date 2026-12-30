@@ -14964,6 +14964,10 @@
       "at": "2026-12-25T08:50:38Z",
       "sha": "ec54557"
     },
+    "wolf-1130-gaia-dr4-white-dwarf-mass-independent-check": {
+      "at": "2026-12-30T14:42:36Z",
+      "sha": "8c63821"
+    },
     "wolf-1455-ag-dor-five-body": {
       "at": "2026-12-11T19:02:27Z",
       "sha": "48f9fe1"
@@ -27626,7 +27630,9 @@
     "5679": "/decam-archive-32-tnos-landi",
     "5680": "/wdj1108-1547#followup-decam-confirms-2019-and-a-new-fade-in-2023-24",
     "5681": "/x-ray-lights-of-1990-gone-out",
-    "5682": "/koi-4501-neighbour-7d"
+    "5682": "/koi-4501-neighbour-7d",
+    "5683": "/wolf-1130-gaia-dr4-white-dwarf-mass-independent-check",
+    "5684": "/two-multifrequency-fields"
   },
   "verifications": {
     "jws059": [

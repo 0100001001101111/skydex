@@ -16050,6 +16050,10 @@
       "at": "2026-12-28T06:46:00Z",
       "sha": "df47a48"
     },
+    "gaia-dr4-5703765158055858944-dark-companion/distance-from-real-stars": {
+      "at": "2026-12-30T09:26:44Z",
+      "sha": "63bac0c"
+    },
     "gaia-dr4-5750619883999186176/orbit-and-parallax-hold-host-below-main-sequence": {
       "at": "2026-12-18T06:15:29Z",
       "sha": "5facc4c"
@@ -26790,7 +26794,8 @@
     "5594": "/roberts-gaia-dr4-triples-blind-tess-forecasts-scored",
     "5595": "/quasar-j1433-1418-two-points-116-mas-hendrik",
     "5596": "/millisecond-pulsar-maxi-j1807-648-hz-hendrik",
-    "5597": "/tic-308208919-4d#followup-dips-confirmed-on-the-dwarf-and-in-unused-images"
+    "5597": "/tic-308208919-4d#followup-dips-confirmed-on-the-dwarf-and-in-unused-images",
+    "5598": "/gaia-dr4-5703765158055858944-dark-companion#followup-distance-from-real-stars"
   },
   "verifications": {
     "jws059": [

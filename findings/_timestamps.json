@@ -7096,6 +7096,10 @@
       "at": "2026-12-20T15:33:05Z",
       "sha": "4085784"
     },
+    "kic-2436913-4d": {
+      "at": "2026-12-30T09:47:06Z",
+      "sha": "68531d8"
+    },
     "kic-5111964-second-planet-candidate": {
       "at": "2026-12-29T21:34:29Z",
       "sha": "9babe36"
@@ -10167,6 +10171,10 @@
     "roman-p1400-f213-obscured-agn-and-lrds": {
       "at": "2026-12-29T16:22:56Z",
       "sha": "e80a411"
+    },
+    "roman-p1400-j021811-051710": {
+      "at": "2026-12-30T09:47:48Z",
+      "sha": "1d37cda"
     },
     "roman-p1400-pgc073798-bipolar-tidal-shells": {
       "at": "2026-12-29T16:20:36Z",
@@ -26805,7 +26813,9 @@
     "5598": "/gaia-dr4-5703765158055858944-dark-companion#followup-distance-from-real-stars",
     "5599": "/two-variable-orbit-tests",
     "5600": "/gaia-dr3-5998117099570465152-recurrent-infrared-outbursts#followup-fall-within-weeks-august-2025",
-    "5601": "/roman-1020-j102209p192655-dropout"
+    "5601": "/roman-1020-j102209p192655-dropout",
+    "5602": "/kic-2436913-4d",
+    "5603": "/roman-p1400-j021811-051710"
   },
   "verifications": {
     "jws059": [

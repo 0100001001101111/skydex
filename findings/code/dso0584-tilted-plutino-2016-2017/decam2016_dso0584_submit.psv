@@ -1,0 +1,28 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures of programme 2012B-0001 (Dark Energy Survey, supernova
+! line fields; r 400 s, i 360 s), NOIRLab Community Pipeline calibrated images (public; fetched from the
+! line NOIRLab Astro Data Lab).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time plus half
+! line the exposure time). Positions were registered on Gaia DR3 stars of the same CCD at the epoch
+! line of each exposure. Magnitudes are on the scale of Pan-STARRS1 stars on the same CCD.
+! line remarks give the exposure number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0584|CCD|W84|2016-09-22T04:46:34.6Z|36.048608|-5.205998|0.10|0.10|Gaia3|24.12|0.21|r|PS1_DR1|400|0.72||DECam exp 575799 CCD N21; r 400s; S/N 5.3
+DSO0584|CCD|W84|2016-09-22T04:53:43.4Z|36.048471|-5.206051|0.09|0.09|Gaia3|24.10|0.19|r|PS1_DR1|400|0.76||DECam exp 575800 CCD N21; r 400s; S/N 5.7
+DSO0584|CCD|W84|2017-10-14T03:55:39.4Z|37.059367|-5.202010|0.10|0.10|Gaia3|24.25|0.16|r|PS1_DR1|400|0.83||DECam exp 686864 CCD N24; r 400s; S/N 6.8
+DSO0584|CCD|W84|2017-10-14T04:02:47.7Z|37.059252|-5.202054|0.12|0.13|Gaia3|24.27|0.17|r|PS1_DR1|400|0.81||DECam exp 686865 CCD N24; r 400s; S/N 6.5
+DSO0584|CCD|W84|2017-10-26T05:43:27.9Z|36.819772|-5.305342|0.11|0.11|Gaia3|24.29|0.15|r|PS1_DR1|400|0.87||DECam exp 690874 CCD N28; r 400s; S/N 7.4
+DSO0584|CCD|W84|2017-10-26T05:50:36.5Z|36.819624|-5.305422|0.11|0.11|Gaia3|24.17|0.17|r|PS1_DR1|400|0.81||DECam exp 690875 CCD N28; r 400s; S/N 6.5

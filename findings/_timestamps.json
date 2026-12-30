@@ -8356,6 +8356,10 @@
       "at": "2026-12-21T13:24:34Z",
       "sha": "5ac5eb8"
     },
+    "mpc-itf-link-2026-wv10": {
+      "at": "2026-12-30T18:07:13Z",
+      "sha": "721c633"
+    },
     "mpc-itf-links-2017-tc54-2026-wd10": {
       "at": "2026-12-16T14:35:45Z",
       "sha": "422a048"
@@ -17301,6 +17305,10 @@
     "gaia-dr4-five-uncataloged-dual-quasars/three-pairs-in-desi-legacy-lens-lists": {
       "at": "2026-12-29T12:07:57Z",
       "sha": "993a6b7"
+    },
+    "gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions/one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not": {
+      "at": "2026-12-30T18:06:33Z",
+      "sha": "1e39602"
     },
     "gaia-dr4-four-faint-non-nss-ellipsoidal-compact-companions/two-companions-are-sun-like-stars": {
       "at": "2026-12-28T15:46:34Z",
@@ -27896,7 +27904,9 @@
     "5737": "/decam-archive-32-tnos-landi",
     "5738": "/cra-recurrent-nova-1905-1948",
     "5739": "/v347-nor-nova-1943",
-    "5740": "/tic-337134552-eclipsing-red-dwarfs"
+    "5740": "/tic-337134552-eclipsing-red-dwarfs",
+    "5741": "/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions#followup-one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not",
+    "5742": "/mpc-itf-link-2026-wv10"
   },
   "verifications": {
     "jws059": [

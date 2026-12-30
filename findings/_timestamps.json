@@ -9752,6 +9752,10 @@
       "at": "2026-12-10T23:29:16Z",
       "sha": "3c8fbe8"
     },
+    "roman-1400-035m06-tno-diffimg-audit-null": {
+      "at": "2026-12-30T19:05:52Z",
+      "sha": "1b2dec0"
+    },
     "roman-1400-asteroid-orbits": {
       "at": "2026-12-30T06:21:01Z",
       "sha": "530b201"
@@ -27940,7 +27944,8 @@
     "5749": "/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions#followup-one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not",
     "5750": "/lost-comets-compared-with-known-asteroids",
     "5751": "/tic-397353657-triple#followup-two-more-early-eclipses-and-a-correct-clock-back-the-shift",
-    "5752": "/lynx-nova-1984"
+    "5752": "/lynx-nova-1984",
+    "5753": "/roman-1400-035m06-tno-diffimg-audit-null"
   },
   "verifications": {
     "jws059": [

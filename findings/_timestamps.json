@@ -628,6 +628,10 @@
       "at": "2026-12-17T12:47:34Z",
       "sha": "e586e46"
     },
+    "asteroid-positions-wrong-times": {
+      "at": "2026-12-30T23:58:25Z",
+      "sha": "bc403ca"
+    },
     "asteroid-station-time-offsets": {
       "at": "2026-12-25T09:11:18Z",
       "sha": "cca6ab6"
@@ -16378,6 +16382,10 @@
       "at": "2026-12-10T02:02:15Z",
       "sha": "352b0f2"
     },
+    "first-j0849-4755-faded-radio-source/the-core-may-be-gone-and-the-2021-flare-is-a-supernova": {
+      "at": "2026-12-30T23:58:20Z",
+      "sha": "8232aa8"
+    },
     "first-j0911-5158-vanished-dwarf-galaxy-radio/rosat-1990-soft-xray-host": {
       "at": "2026-12-24T03:25:27Z",
       "sha": "a734c0d"
@@ -28115,7 +28123,9 @@
     "5789": "/three-double-period-variables#followup-pulsating-stars-not-a-close-binary",
     "5790": "/ucac4-805-020623-quadruple-candidate",
     "5791": "/kepler-74b-tess-transit-timing",
-    "5792": "/decam-archive-32-tnos-landi"
+    "5792": "/decam-archive-32-tnos-landi",
+    "5795": "/asteroid-positions-wrong-times",
+    "5796": "/first-j0849-4755-faded-radio-source#followup-the-core-may-be-gone-and-the-2021-flare-is-a-supernova"
   },
   "verifications": {
     "jws059": [

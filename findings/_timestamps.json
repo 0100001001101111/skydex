@@ -18266,6 +18266,10 @@
       "at": "2026-12-15T05:11:54Z",
       "sha": "fc818cd"
     },
+    "roman-hst-cosmos-faint-proper-motion-candidates/webb-fourth-epoch": {
+      "at": "2026-12-30T08:34:20Z",
+      "sha": "f7785fb"
+    },
     "roman-j034145-472204-sn/broad-line-hubble-pair-december": {
       "at": "2026-12-28T22:06:42Z",
       "sha": "c66de0c"
@@ -21126,6 +21130,9 @@
       "findings/followups/roman-desi-dr1-spec-lenses-dual-agn/assets/eight-filters-on-j162107/f106.png",
       "findings/followups/roman-desi-dr1-spec-lenses-dual-agn/assets/eight-filters-on-j162107/f158.png",
       "findings/followups/roman-desi-dr1-spec-lenses-dual-agn/assets/eight-filters-on-j162107/f184.png"
+    ],
+    "roman-hst-cosmos-faint-proper-motion-candidates/webb-fourth-epoch": [
+      "findings/followups/roman-hst-cosmos-faint-proper-motion-candidates/assets/webb-fourth-epoch/figure.webp"
     ],
     "roman-j034145-472204-sn/broad-line-hubble-pair-december": [
       "findings/followups/roman-j034145-472204-sn/assets/broad-line-hubble-pair-december/figure.webp"
@@ -26723,7 +26730,8 @@
     "5583": "/red-giant-unseen-companion-j1808-2034-hendrik#followup-orbit-confirmed-nature-still-open",
     "5584": "/star-flash-2017-then-hot-dust-j131629-hendrik#followup-flash-came-from-the-stars-own-place",
     "5585": "/atlas-asteroid-positions-stars-of-2015",
-    "5586": "/hst-roman-22yr-cosmos-proper-motions-halo-wds-bds#followup-webb-fourth-look"
+    "5586": "/hst-roman-22yr-cosmos-proper-motions-halo-wds-bds#followup-webb-fourth-look",
+    "5588": "/roman-hst-cosmos-faint-proper-motion-candidates#followup-webb-fourth-epoch"
   },
   "verifications": {
     "jws059": [

@@ -17134,6 +17134,10 @@
       "at": "2026-12-15T17:24:01Z",
       "sha": "5ab96c7"
     },
+    "hidden-white-dwarfs-within-40-parsecs/no-second-lines-in-gaia-spectra": {
+      "at": "2026-12-30T05:38:17Z",
+      "sha": "8a82dab"
+    },
     "hip-11000-b/coralie-alone-shows-the-slow-rise": {
       "at": "2026-12-29T15:51:06Z",
       "sha": "f1be36a"
@@ -26369,7 +26373,8 @@
     "5525": "/validated-planets-batch-006-part-1",
     "5526": "/three-fading-binaries",
     "5527": "/moonsearch-iii-jupiter-2003-2026",
-    "5528": "/at-2022sfb"
+    "5528": "/at-2022sfb",
+    "5529": "/hidden-white-dwarfs-within-40-parsecs#followup-no-second-lines-in-gaia-spectra"
   },
   "verifications": {
     "jws059": [

@@ -1,0 +1,5 @@
+Balmer: rank correlation with brightness 0.976; three visits at random phases do as well 0.0091; one common random shift 0.116
+He I: rank correlation with brightness 0.762; three visits at random phases do as well 0.0751; one common random shift 0.260
+fibre brightness, both plates combined (Fisher): 0.0248
+g half-frequency amplitude 0.0027 ± 0.0023 mag; main 0.1078; 1.5x 0.0026
+r half-frequency amplitude 0.0051 ± 0.0029 mag; main 0.0889; 1.5x 0.0029

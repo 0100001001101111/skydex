@@ -1,0 +1,14 @@
+3949 g fibres 28 star [-0.033 -0.058 -0.106  0.096  0.101] predicted [-0.042 -0.079 -0.102  0.112  0.112] scatter [0.018 0.019 0.023 0.017 0.037]
+   night 2 minus night 1: star +0.164, predicted +0.186; others: robust scatter 0.047, full rms 0.062, largest 0.149, as large 0 of 28
+   within night 1, last minus first: star -0.073, predicted -0.060; others: robust 0.018, largest 0.115, as large and same sign 1 of 28
+3949 r fibres 30 star [-0.029 -0.039 -0.096  0.087  0.077] predicted [-0.039 -0.065 -0.081  0.094  0.09 ] scatter [0.031 0.03  0.023 0.033 0.049]
+   night 2 minus night 1: star +0.137, predicted +0.154; others: robust scatter 0.055, full rms 0.137, largest 0.595, as large 3 of 30
+   within night 1, last minus first: star -0.067, predicted -0.042; others: robust 0.023, largest 0.866, as large and same sign 3 of 30
+2161 g fibres 256 star [ 0.017  0.034 -0.051] predicted [ 0.028  0.006 -0.033] scatter [0.021 0.021 0.016]
+   last minus first: star -0.067, predicted -0.061; others: robust 0.032, as large and same sign 21 of 256
+2161 r fibres 256 star [ 0.035 -0.015 -0.02 ] predicted [ 0.025  0.004 -0.028] scatter [0.01  0.011 0.009]
+   last minus first: star -0.054, predicted -0.053; others: robust 0.015, as large and same sign 7 of 256
+scale of the predicted curve: 0.86 ± 0.28; chi2 constant 10.4 -> 0.9  (6 degrees of freedom)
+3949 alone 0.82 ± 0.30; other fibres: median +0.05, 68% half-range 0.37, scale >= star 1 of 28
+2161 alone 1.12 ± 0.73; other fibres: median +0.04, 68% half-range 0.39, scale >= star 13 of 255
+phase shift of full-size curve: best -0.03, 1-sigma -0.07..+0.01, 2-sigma -0.14..+0.04, chi2 0.6, at 0: 1.1, at 0.5: 36.6

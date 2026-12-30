@@ -164,7 +164,7 @@ def extract_uat_ids(meta: dict[str, Any]) -> list[int]:
 
 def resolve_thumbnail_url(meta: dict[str, Any]) -> str:
     """Resolve the same primary thumbnail used by FindingTile (cutout/figure or live sky plate)."""
-    raw_base = "https://raw.githubusercontent.com/macrogrants/skydex/main/"
+    raw_base = "https://raw.githubusercontent.com/WoshuaJolk/skydex/main/"
     images = meta.get("images") if isinstance(meta.get("images"), dict) else {}
     cutout = images.get("cutout")
     if isinstance(cutout, str) and cutout.strip():

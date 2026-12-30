@@ -28,7 +28,7 @@ class AutoMergeTests(unittest.TestCase):
             return 200, {"check_runs": []}
 
         with patch.object(am, "gh_json", side_effect=fake_gh):
-            self.assertTrue(am.pr_check_passed("macrogrants/skydex", "a" * 40, "tok"))
+            self.assertTrue(am.pr_check_passed("WoshuaJolk/skydex", "a" * 40, "tok"))
 
     def test_pr_check_passed_rejects_untrusted_creator(self):
         def fake_gh(method, path, token, payload=None):
@@ -45,7 +45,7 @@ class AutoMergeTests(unittest.TestCase):
             return 200, {"check_runs": []}
 
         with patch.object(am, "gh_json", side_effect=fake_gh):
-            self.assertFalse(am.pr_check_passed("macrogrants/skydex", "a" * 40, "tok"))
+            self.assertFalse(am.pr_check_passed("WoshuaJolk/skydex", "a" * 40, "tok"))
 
     def test_pr_check_passed_falls_back_to_legacy_check_run(self):
         def fake_gh(method, path, token, payload=None):
@@ -63,7 +63,7 @@ class AutoMergeTests(unittest.TestCase):
             }
 
         with patch.object(am, "gh_json", side_effect=fake_gh):
-            self.assertTrue(am.pr_check_passed("macrogrants/skydex", "a" * 40, "tok"))
+            self.assertTrue(am.pr_check_passed("WoshuaJolk/skydex", "a" * 40, "tok"))
 
     def test_brand_new_account_merges_under_cap_and_holds_at_cap(self):
         now_iso = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -89,7 +89,7 @@ class AutoMergeTests(unittest.TestCase):
              patch.object(am, "count_author_recent_new_finding_merges", return_value=0), \
              patch.object(am, "post_pr_comment"), \
              patch.object(am, "revalidate_site"):
-            merged, slugs, _, _ = am.process_pr("macrogrants/skydex", pr, "a" * 40, "tok", "")
+            merged, slugs, _, _ = am.process_pr("WoshuaJolk/skydex", pr, "a" * 40, "tok", "")
             self.assertTrue(merged)
             self.assertEqual(slugs, ["new-star"])
 
@@ -99,7 +99,7 @@ class AutoMergeTests(unittest.TestCase):
              patch.object(am, "count_author_recent_new_finding_merges", return_value=3), \
              patch.object(am, "post_pr_comment"), \
              patch.object(am, "revalidate_site"):
-            merged, _, _, _ = am.process_pr("macrogrants/skydex", pr, "a" * 40, "tok", "")
+            merged, _, _, _ = am.process_pr("WoshuaJolk/skydex", pr, "a" * 40, "tok", "")
             self.assertFalse(merged)
 
 

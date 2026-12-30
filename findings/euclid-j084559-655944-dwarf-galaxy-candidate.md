@@ -68,7 +68,7 @@ known_check:
     - "Galaxy cluster lists in VizieR within 3 arcmin"
     - "NED (only a background source 11 arcsec away)"
     - "Skydex findings and attached data tables"
-  result: "No earlier report found. SIMBAD could not be checked because the service was down."
+  result: "No earlier report found. SIMBAD (US mirror, checked 2026-12-31) lists no object within 30 arcsec."
 reported_to: "not yet"
 ---
 

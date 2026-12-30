@@ -144,7 +144,7 @@ known_check:
     - "TESS Ten Thousand Catalog (Kostov+ 2025), all tables"
     - "TESS eclipsing binaries (Prsa+ 2022), ATLAS variables (Heinze+ 2018), ZTF variables (Chen+ 2020), ASAS-SN eclipsing binaries (Rowan+ 2022)"
     - "ALeRCE, LAMOST, arXiv, OpenAlex, DataCite, Skydex"
-  result: "No earlier eclipse period found. ATLAS lists the star as a dubious variable with a period of 0.66 d, which does not match. ALeRCE holds 82 ZTF alerts from it (ZTF18abdeykc) and returned no class. Gaia DR4 lists a 1,053 d orbit for this star, which is not the eclipse period. The Gaia DR4 eclipsing binary table does not list the star. SIMBAD could not be checked because the service was down."
+  result: "No earlier eclipse period found. ATLAS lists the star as a dubious variable with a period of 0.66 d, which does not match. ALeRCE holds 82 ZTF alerts from it (ZTF18abdeykc) and returned no class. Gaia DR4 lists a 1,053 d orbit for this star, which is not the eclipse period. The Gaia DR4 eclipsing binary table does not list the star. SIMBAD (US mirror, checked 2026-12-31) lists no object within 30 arcsec."
 reported_to: "not yet"
 ---
 

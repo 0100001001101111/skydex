@@ -71,7 +71,7 @@ known_check:
     - "ESO archive, APOGEE DR17, DESI DR1 and CADC: no spectrum found (Gaia's own epoch spectra were used)"
     - "OpenAlex and DataCite by source number"
     - "Skydex findings and attached data tables"
-  result: "No source checked lists this orbit or names the star as a dark-companion candidate. SIMBAD was down and is unchecked."
+  result: "No source checked lists this orbit or names the star as a dark-companion candidate. SIMBAD (US mirror, checked 2026-12-31) does not list this star; its only object within 30 arcsec is a different star 25 arcsec away, the eclipsing binary Gaia DR3 4202689786214018944."
 reported_to: "not yet"
 ---
 

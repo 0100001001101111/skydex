@@ -68,7 +68,7 @@ known_check:
     - "Dwarf and low-surface-brightness galaxy catalogues in VizieR"
     - "OpenAlex full-text search on four names"
     - "Skydex findings and attached data tables"
-  result: "Catalogued as a source, and its redshift is public in DESI DR1, but no report found that identifies it as a nearby dwarf. SIMBAD and HyperLeda could not be checked."
+  result: "Catalogued as a source, and its redshift is public in DESI DR1, but no report found that identifies it as a nearby dwarf. SIMBAD (US mirror, checked 2026-12-31) lists no object within 30 arcsec. HyperLeda could not be checked."
 reported_to: "not yet"
 ---
 

@@ -1,0 +1,17 @@
+ZTF year 2018  day 1450 n 445 faintest at phase -0.167 +- 0.012, half range 0.20
+ZTF year 2019  day 1720 n 526 faintest at phase -0.222 +- 0.019, half range 0.20
+ZTF year 2020  day 2083 n 232 faintest at phase -0.173 +- 0.016, half range 0.23
+ZTF year 2021  day 2413 n 173 faintest at phase -0.204 +- 0.015, half range 0.19
+ZTF year 2022  day 2816 n 195 faintest at phase -0.172 +- 0.030, half range 0.20
+ZTF year 2023  day 3185 n 197 faintest at phase -0.188 +- 0.023, half range 0.19
+ZTF year 2024  day 3563 n 158 faintest at phase -0.171 +- 0.036, half range 0.29
+ZTF year 2025  day 3857 n 109 faintest at phase -0.180 +- 0.027, half range 0.20
+TESS 15        day 1724 n 872 faintest at phase -0.196 +- 0.029, half range 0.34
+TESS 55        day 2811 n 3771 faintest at phase -0.172 +- 0.022, half range 0.19
+TESS 82        day 3546 n 10872 faintest at phase -0.186 +- 0.014, half range 0.16
+Gaia early     day 295 n 66 faintest at phase -0.145 +- 0.039, half range 0.33
+Gaia late      day 1365 n 91 faintest at phase -0.095 +- 0.025, half range 0.22
+one clock: period 92.41002 min (92.40997 to 92.41007), faintest at BTJD 2499.9884, chi2 16.3 for 13 sets
+best other solution chi2 104 at 92.41042
+zg profile [0.19, 0.14, -0.03, -0.24, -0.21, -0.08, -0.09, -0.04, 0.08, 0.26] | first and second half of a doubled cycle differ by 0.07 mag (rms)
+zr profile [0.23, 0.14, -0.06, -0.17, -0.15, -0.1, -0.08, -0.1, 0.01, 0.22] | first and second half of a doubled cycle differ by 0.03 mag (rms)

@@ -1,0 +1,10 @@
+9893 faint points 4
+TESS alone, period peaks: [(420.1095, 16.0), (420.1107, 16.2), (420.2223, 19.2), (420.3339, 25.8), (420.4171, 15.0), (420.4255, 15.0), (420.4275, 15.0), (420.4455, 19.4), (420.5591, 16.7), (420.6715, 16.0), (420.6731, 16.3)]
+periods where all faint points share one eclipse 124 best TESS strength near the clock 25.8, elsewhere 0.0
+TESS alone, mid-eclipse 0.50 min (0.50 to 0.75) after the clock, strength 25.8
+random visits that all hit the eclipse: 0 of 20000; share of time in eclipse 0.033
+5185 faint points 4
+TESS alone, period peaks: [(508.4756, 14.0), (508.558, 15.7), (508.5588, 15.7), (508.6372, 14.5), (508.6412, 18.1), (508.72, 16.2), (508.724, 20.1), (508.7908, 12.7), (508.8032, 17.6), (508.8068, 21.6), (508.8476, 13.0), (508.8552, 13.1), (508.8724, 13.3), (508.8828, 13.5), (508.886, 18.4), (508.8888, 22.7), (508.892, 18.4), (508.938, 13.8), (508.9448, 13.8), (508.9544, 13.9), (508.9656, 13.8), (508.9688, 18.4), (508.9716, 22.9), (508.9748, 18.4), (509.0208, 13.1), (509.0368, 12.8), (509.0512, 17.8), (509.0536, 21.2), (509.0544, 21.5), (509.0576, 17.6), (509.1368, 19.5), (509.1408, 16.1), (509.2196, 17.2), (509.3016, 14.9), (509.3028, 14.8), (509.3036, 14.7), (509.384, 12.9)]
+periods where all faint points share one eclipse 45 best TESS strength near the clock 22.9, elsewhere 0.0
+TESS alone, mid-eclipse 0.00 min (-0.25 to 0.25) after the clock, strength 22.9
+random visits that all hit the eclipse: 0 of 20000; share of time in eclipse 0.032

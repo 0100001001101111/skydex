@@ -1,0 +1,2 @@
+9893 faint readings 4 groups of periods: [(420.3241, 420.3421)]
+5185 faint readings 4 groups of periods: [(508.9695, 508.9751)]

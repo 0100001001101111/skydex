@@ -1,0 +1,14 @@
+chips {np.str_('zi1818_7_3'): (0, 0.0), np.str_('zr783_15_3'): (268, 0.01), np.str_('zg1818_7_3'): (47, 0.91), np.str_('zi783_15_3'): (0, 0.0), np.str_('zg783_15_3'): (171, 0.04), np.str_('zr1818_7_3'): (60, 0.97)}
+chance 5.6439478263680086e-08
+9893 good exposures 107 | without a measurement 6 | in eclipse: 5 of them missing 5 | outside: 102 missing 1
+   in eclipse: 2092.9865 zg limit 20.4  0.3 min  no measurement
+   in eclipse: 1878.7347 zg limit 20.0  3.1 min  no measurement
+   in eclipse: 2972.7718 zr limit 20.9  3.7 min  no measurement
+   in eclipse: 2092.9860 zg limit 20.4  -0.3 min  no measurement
+   in eclipse: 1878.7342 zg limit 20.0  2.5 min  no measurement
+chips {np.str_('zr402_7_3'): (8, 0.0), np.str_('zg402_7_3'): (7, 0.0), np.str_('zi1395_11_2'): (0, 0.0), np.str_('zg1395_11_2'): (64, 1.0), np.str_('zr1395_11_2'): (58, 0.98)}
+chance 0.024590163934426233
+5185 good exposures 122 | without a measurement 1 | in eclipse: 3 of them missing 1 | outside: 119 missing 0
+   in eclipse: 3262.8449 zr limit 20.8  8.1 min  measured
+   in eclipse: 3215.8318 zr limit 19.9  2.4 min  no measurement
+   in eclipse: 1429.8375 zr limit 21.0  4.2 min  measured

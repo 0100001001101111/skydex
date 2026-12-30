@@ -1,0 +1,27 @@
+9893 period 420.3340645 ZTF points 136
+   3335.8274 zg +0.27 +- 0.07 flag 0  -93.0 min from mid-eclipse
+   1561.7414 zg +0.20 +- 0.07 flag 0  13.5 min from mid-eclipse
+   3469.6692 zr +0.20 +- 0.07 flag 0  126.1 min from mid-eclipse
+   1471.7508 zr +0.20 +- 0.07 flag 32768  -110.1 min from mid-eclipse
+   1534.8134 zg +0.16 +- 0.06 flag 32768  -92.0 min from mid-eclipse
+   1771.9023 zr +0.15 +- 0.07 flag 0  4.7 min from mid-eclipse
+   points within 12 min of mid: [(11.6, np.str_('zr'), -0.04), (4.7, np.str_('zr'), 0.15), (5.4, np.str_('zr'), 0.01)]
+   Gaia within 15 min: [(12.8, -0.05), (7.4, 0.0), (11.8, -0.02), (-4.3, 1.77), (-3.3, 1.78), (-8.2, 1.8), (-6.4, 1.78)]
+5185 period 508.9715629 ZTF points 149
+   1429.8375 zr +1.49 +- 0.15 flag 0  4.1 min from mid-eclipse
+   3262.8449 zr +0.66 +- 0.09 flag 0  8.2 min from mid-eclipse
+   2128.9213 zr +0.18 +- 0.06 flag 0  -61.0 min from mid-eclipse
+   3248.7384 zr +0.15 +- 0.06 flag 0  53.7 min from mid-eclipse
+   1773.8331 zr +0.14 +- 0.06 flag 0  128.4 min from mid-eclipse
+   2121.8701 zg +0.13 +- 0.05 flag 0  -35.3 min from mid-eclipse
+   points within 12 min of mid: [(4.1, np.str_('zr'), 1.49), (9.5, np.str_('zr'), 0.09), (10.2, np.str_('zr'), 0.0), (8.2, np.str_('zr'), 0.66)]
+   Gaia within 15 min: [(2.0, 1.32), (6.7, 1.16)]
+5185 period 508.8888587 ZTF points 149
+   1429.8375 zr +1.49 +- 0.15 flag 0  -166.1 min from mid-eclipse
+   3262.8449 zr +0.66 +- 0.09 flag 0  -242.0 min from mid-eclipse
+   2128.9213 zr +0.18 +- 0.06 flag 0  -67.6 min from mid-eclipse
+   3248.7384 zr +0.15 +- 0.06 flag 0  -199.8 min from mid-eclipse
+   1773.8331 zr +0.14 +- 0.06 flag 0  38.6 min from mid-eclipse
+   2121.8701 zg +0.13 +- 0.05 flag 0  -43.6 min from mid-eclipse
+   points within 12 min of mid: [(9.5, np.str_('zg'), 0.0), (4.1, np.str_('zr'), 0.03), (8.9, np.str_('zr'), 0.04), (4.2, np.str_('zr'), 0.09), (4.9, np.str_('zr'), 0.0), (-8.2, np.str_('zr'), -0.04), (7.1, np.str_('zr'), 0.0), (-6.8, np.str_('zr'), -0.02)]
+   Gaia within 15 min: [(5.8, 0.02), (0.2, -0.01)]

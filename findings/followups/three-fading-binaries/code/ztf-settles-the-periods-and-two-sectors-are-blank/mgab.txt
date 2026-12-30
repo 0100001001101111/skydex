@@ -1,0 +1,7 @@
+ZTF zg 730 [(np.float64(92.41), 0.171), (np.float64(81.8857), 0.13), (np.float64(86.823), 0.125), (np.float64(98.7657), 0.119), (np.float64(106.0386), 0.111)]
+ZTF zr 1250 [(np.float64(92.41), 0.176), (np.float64(98.7658), 0.128), (np.float64(86.8226), 0.127), (np.float64(81.8856), 0.119), (np.float64(106.0384), 0.111)]
+Gaia 157 spread 0.44 mag [(np.float64(52.2204), 0.193), (np.float64(92.4103), 0.184), (np.float64(120.1837), 0.165), (np.float64(50.9087), 0.163), (np.float64(51.1083), 0.16)]
+TESS 15 [(np.float64(92.421), 0.034), (np.float64(85.4789), 0.015), (np.float64(117.995), 0.013)] other places highest power 0.0220
+TESS 55 [(np.float64(92.3918), 0.015), (np.float64(100.4888), 0.003), (np.float64(113.1043), 0.002)] other places highest power 0.0050
+TESS 56 [(np.float64(101.1414), 0.001), (np.float64(156.7408), 0.001), (np.float64(126.0749), 0.001)] other places highest power 0.0020
+TESS 82 [(np.float64(92.3621), 0.014), (np.float64(91.3422), 0.002), (np.float64(91.8834), 0.002)] other places highest power 0.0080

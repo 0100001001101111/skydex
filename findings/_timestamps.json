@@ -3492,6 +3492,10 @@
       "at": "2026-12-27T03:47:21Z",
       "sha": "60d8735"
     },
+    "five-uranian-moon-linkages": {
+      "at": "2026-12-30T17:48:38Z",
+      "sha": "7172394"
+    },
     "five-year-eclipse-ztf19aasilxd-hendrik": {
       "at": "2026-12-27T07:31:11Z",
       "sha": "c726276"
@@ -12943,6 +12947,10 @@
     "tic-308544372-01": {
       "at": "2026-12-19T19:37:24Z",
       "sha": "add965d"
+    },
+    "tic-309149950-01": {
+      "at": "2026-12-30T17:49:42Z",
+      "sha": "8ab0803"
     },
     "tic-309964948-01": {
       "at": "2026-12-18T09:40:59Z",
@@ -27868,7 +27876,9 @@
     "5729": "/planet-candidates-tic-434189001#followup-dip-shapes-fit-the-stars-and-the-colour-doubt-shrinks",
     "5730": "/bright-stars-that-fade-and-come-back",
     "5731": "/uranian-movers-archive",
-    "5732": "/cfht-d4tnoa"
+    "5732": "/cfht-d4tnoa",
+    "5733": "/five-uranian-moon-linkages",
+    "5734": "/tic-309149950-01"
   },
   "verifications": {
     "jws059": [

@@ -16634,6 +16634,10 @@
       "at": "2026-12-29T06:24:30Z",
       "sha": "aca1b17"
     },
+    "gct-roman-xmm-lss-tnos/gcs0293-webb": {
+      "at": "2026-12-30T00:31:12Z",
+      "sha": "55af497"
+    },
     "gct0010/decam-2014-ps1": {
       "at": "2026-12-16T23:17:48Z",
       "sha": "eb86eda"
@@ -19995,6 +19999,9 @@
     "gct-archive-407-tnos/sloan-55-nights": [
       "findings/followups/gct-archive-407-tnos/assets/sloan-55-nights/blink.webp",
       "findings/followups/gct-archive-407-tnos/assets/sloan-55-nights/nights.webp"
+    ],
+    "gct-roman-xmm-lss-tnos/gcs0293-webb": [
+      "findings/followups/gct-roman-xmm-lss-tnos/assets/gcs0293-webb/figure.webp"
     ],
     "gct0010/decam-2014-ps1": [
       "findings/followups/gct0010/assets/decam-2014-ps1/earlier.webp",
@@ -26034,7 +26041,8 @@
     "5451": "/chandra-nicer-xmm-fast-xray-microflares",
     "5452": "/gaia-dr4-distant-d6-survivor-candidates",
     "5453": "/jwst-nircam-fast-ramp-ir-flare-census",
-    "5454": "/gaia-dr4-seven-unannounced-dark-companions"
+    "5454": "/gaia-dr4-seven-unannounced-dark-companions",
+    "5455": "/gct-roman-xmm-lss-tnos"
   },
   "verifications": {
     "jws059": [

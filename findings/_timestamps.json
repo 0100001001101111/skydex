@@ -26257,7 +26257,11 @@
     "5499": "/validated-planets-batch-005-part-1",
     "5501": "/sdss-j2204-0031-quasar-break#followup-the-spectrum-of-october-2017",
     "5502": "/weighing-85-dark-companions#followup-eleven-orbits-fail-and-23-hold",
-    "5503": "/hip-7743-b-candidate"
+    "5503": "/hip-7743-b-candidate",
+    "5504": "/2015-mb150-decam-recovery",
+    "5505": "/d17n11-kbo-decam-2017",
+    "5506": "/d17n31-kbo-decam-2017",
+    "5507": "/d17s13-kbo-decam-2017"
   },
   "verifications": {
     "jws059": [

@@ -2436,6 +2436,10 @@
       "at": "2026-12-28T00:14:31Z",
       "sha": "f02534a"
     },
+    "eclipsing-pairs-equuleus-to-pisces-2026-12": {
+      "at": "2026-12-30T15:23:42Z",
+      "sha": "3d9a4a4"
+    },
     "eclipsing-pairs-tess-ztf-gaia-2026-12": {
       "at": "2026-12-29T22:29:13Z",
       "sha": "8563f13"
@@ -27688,7 +27692,8 @@
     "5690": "/wdj0152-2326#followup-the-fade-is-much-deeper-in-blue-light",
     "5691": "/iras-18407-1400-infrared-light-of-1983",
     "5692": "/wdj0239p2656-fade-2024-2025",
-    "5693": "/validated-planets-batch-010-part-1"
+    "5693": "/validated-planets-batch-010-part-1",
+    "5694": "/eclipsing-pairs-equuleus-to-pisces-2026-12"
   },
   "verifications": {
     "jws059": [

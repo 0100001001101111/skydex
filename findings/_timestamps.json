@@ -632,6 +632,10 @@
       "at": "2026-12-14T22:40:35Z",
       "sha": "666d41a"
     },
+    "at-1994ar-radio-counterpart": {
+      "at": "2026-12-30T15:49:59Z",
+      "sha": "b8a2e9d"
+    },
     "at-2016aqe-luminous-nuclear-flare": {
       "at": "2026-12-27T14:12:16Z",
       "sha": "7c89cf1"
@@ -7911,6 +7915,10 @@
     "lp-890-9-c-jwst-prism": {
       "at": "2026-12-09T18:32:35Z",
       "sha": "9f43bb3"
+    },
+    "lroc-nac-skylight-upper-limit-2026": {
+      "at": "2026-12-30T15:49:07Z",
+      "sha": "7b73d83"
     },
     "ls-dr10-desi-gaia-dr4-stream-kinks-competing-models": {
       "at": "2026-12-19T15:30:57Z",
@@ -27706,7 +27714,9 @@
     "5696": "/two-multifrequency-fields",
     "5697": "/tess-toi-4844-source-and-depth",
     "5698": "/tic-21184647-5h#followup-new-tess-week-of-january-2026-shows-the-dip-at-2-sigma",
-    "5699": "/tic-21184647-5h#followup-new-tess-week-of-january-2026-shows-the-dip-at-2-sigma"
+    "5699": "/tic-21184647-5h#followup-new-tess-week-of-january-2026-shows-the-dip-at-2-sigma",
+    "5700": "/lroc-nac-skylight-upper-limit-2026",
+    "5701": "/at-1994ar-radio-counterpart"
   },
   "verifications": {
     "jws059": [

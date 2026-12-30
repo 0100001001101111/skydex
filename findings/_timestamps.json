@@ -384,6 +384,10 @@
       "at": "2026-12-27T04:17:37Z",
       "sha": "a4eee22"
     },
+    "77au-object": {
+      "at": "2026-12-30T06:13:18Z",
+      "sha": "20bffe0"
+    },
     "82347d3c": {
       "at": "2026-12-09T15:54:27Z",
       "sha": "2d00c43"
@@ -26584,7 +26588,8 @@
     "5555": "/gaia-dr4-312030271703261440-dark-companion",
     "5556": "/euclid-dr1-j052450-564815-cluster-lens",
     "5557": "/euclid-dr1-j031126-515234-cluster-lens",
-    "5558": "/gaia-dr4-1162338825994552960-dark-companion"
+    "5558": "/gaia-dr4-1162338825994552960-dark-companion",
+    "5559": "/77au-object"
   },
   "verifications": {
     "jws059": [

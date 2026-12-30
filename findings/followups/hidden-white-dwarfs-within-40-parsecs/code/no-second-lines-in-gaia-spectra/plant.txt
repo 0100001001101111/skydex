@@ -1,0 +1,103 @@
+spectra minus G colour of red dwarfs, by absolute G: {4: 0.6, 5: 0.72, 6: 0.88, 7: 1.1, 8: 1.34, 9: 1.56, 10: 1.72, 11: 1.8, 12: 1.91}
+TYC 455-2021-1 light expected in G 7.95%, in the spectra 12.79% | Gaia 0.20+-0.24% | seen 2.3: -0.07+-0.58 2.5: -0.02+-0.55 2.7: 0.07+-0.59
+    inner speed  0: planted pair recovered 12.74%, really seen -0.00+-0.68% (18.7 sigma short) | speeds pulled -11.8%, Gaia light would be 2.14% (8.1 sigma above the real value) | both 20.4
+    inner speed 10: planted pair recovered 12.84%, really seen -0.11+-0.71% (18.2 sigma short) | speeds pulled -11.4%, Gaia light would be 2.34% (8.9 sigma above the real value) | both 20.3
+    inner speed 20: planted pair recovered 12.78%, really seen -0.40+-0.89% (14.8 sigma short) | speeds pulled -10.2%, Gaia light would be 2.99% (11.6 sigma above the real value) | both 18.8
+    inner speed 30: planted pair recovered 13.20%, really seen -0.85+-0.96% (14.6 sigma short) | speeds pulled -8.9%, Gaia light would be 3.63% (14.3 sigma above the real value) | both 20.4
+    inner speed 45: planted pair recovered 13.04%, really seen -1.55+-1.44% (10.1 sigma short) | speeds pulled -5.4%, Gaia light would be 5.39% (21.6 sigma above the real value) | both 23.9
+    inner speed 60: planted pair recovered 12.84%, really seen -1.62+-1.63% (8.8 sigma short) | speeds pulled -3.0%, Gaia light would be 6.56% (26.5 sigma above the real value) | both 27.9
+    inner speed 90: planted pair recovered 13.02%, really seen -0.75+-1.89% (7.3 sigma short) | speeds pulled -1.6%, Gaia light would be 7.21% (29.2 sigma above the real value) | both 30.1
+    WEAKEST over all inner speeds: 18.8 sigma
+HD 105065 light expected in G 11.40%, in the spectra 15.69% | Gaia 0.53+-0.91% | seen 2.3: -1.17+-0.47 2.5: -1.24+-0.62 2.7: -1.44+-0.39
+    inner speed  0: planted pair recovered 15.69%, really seen -1.28+-0.57% (29.9 sigma short) | speeds pulled -6.7%, Gaia light would be 8.18% (8.4 sigma above the real value) | both 31.0
+    inner speed 10: planted pair recovered 15.77%, really seen -1.33+-0.57% (29.9 sigma short) | speeds pulled -6.7%, Gaia light would be 8.19% (8.4 sigma above the real value) | both 31.0
+    inner speed 20: planted pair recovered 15.68%, really seen -1.37+-0.76% (22.4 sigma short) | speeds pulled -6.6%, Gaia light would be 8.23% (8.5 sigma above the real value) | both 23.9
+    inner speed 30: planted pair recovered 15.83%, really seen -1.37+-0.68% (25.3 sigma short) | speeds pulled -6.3%, Gaia light would be 8.36% (8.6 sigma above the real value) | both 26.7
+    inner speed 45: planted pair recovered 15.68%, really seen -1.54+-0.89% (19.3 sigma short) | speeds pulled -5.7%, Gaia light would be 8.65% (8.9 sigma above the real value) | both 21.3
+    inner speed 60: planted pair recovered 15.51%, really seen -2.07+-1.00% (17.5 sigma short) | speeds pulled -4.5%, Gaia light would be 9.28% (9.6 sigma above the real value) | both 20.0
+    inner speed 90: planted pair recovered 14.98%, really seen -2.84+-1.07% (16.6 sigma short) | speeds pulled -2.4%, Gaia light would be 10.25% (10.7 sigma above the real value) | both 19.8
+    WEAKEST over all inner speeds: 19.8 sigma
+HD 23052 light expected in G 0.92%, in the spectra 2.48% | Gaia 0.11+-0.20% | seen 2.3: 0.81+-0.31 2.5: 0.78+-0.36 2.7: 0.72+-0.32
+    inner speed  0: planted pair recovered 2.47%, really seen 0.77+-0.36% (4.7 sigma short) | speeds pulled -3.6%, Gaia light would be -0.45% (-2.8 sigma above the real value) | both 4.7
+    inner speed 10: planted pair recovered 2.49%, really seen 0.88+-0.47% (3.4 sigma short) | speeds pulled -3.3%, Gaia light would be -0.36% (-2.3 sigma above the real value) | both 3.4
+    inner speed 20: planted pair recovered 2.50%, really seen 1.00+-0.59% (2.5 sigma short) | speeds pulled -2.8%, Gaia light would be -0.16% (-1.4 sigma above the real value) | both 2.5
+    inner speed 30: planted pair recovered 2.49%, really seen 0.95+-0.89% (1.7 sigma short) | speeds pulled -2.0%, Gaia light would be 0.14% (0.2 sigma above the real value) | both 1.7
+    inner speed 45: planted pair recovered 2.47%, really seen 0.94+-1.33% (1.2 sigma short) | speeds pulled -1.3%, Gaia light would be 0.43% (1.6 sigma above the real value) | both 2.0
+    inner speed 60: planted pair recovered 2.52%, really seen 0.82+-1.20% (1.4 sigma short) | speeds pulled -0.8%, Gaia light would be 0.63% (2.6 sigma above the real value) | both 3.0
+    inner speed 90: planted pair recovered 2.53%, really seen -0.27+-1.50% (1.9 sigma short) | speeds pulled -0.4%, Gaia light would be 0.78% (3.4 sigma above the real value) | both 3.9
+    WEAKEST over all inner speeds: 1.7 sigma
+HIP 116936 light expected in G 14.04%, in the spectra 17.94% | Gaia 1.43+-1.33% | seen 2.3: 2.08+-1.27 2.5: 2.34+-0.75 2.7: 1.91+-1.18
+    inner speed  0: planted pair recovered 17.94%, really seen 2.11+-1.02% (15.5 sigma short) | speeds pulled -26.2%, Gaia light would be -1.00% (-1.8 sigma above the real value) | both 15.5
+    inner speed 10: planted pair recovered 18.18%, really seen 2.51+-1.11% (14.1 sigma short) | speeds pulled -23.3%, Gaia light would be 0.89% (-0.4 sigma above the real value) | both 14.1
+    inner speed 20: planted pair recovered 18.25%, really seen 3.14+-1.58% (9.6 sigma short) | speeds pulled -17.9%, Gaia light would be 4.30% (2.2 sigma above the real value) | both 9.8
+    inner speed 30: planted pair recovered 18.10%, really seen 3.35+-2.03% (7.3 sigma short) | speeds pulled -12.8%, Gaia light would be 7.30% (4.4 sigma above the real value) | both 8.5
+    inner speed 45: planted pair recovered 17.58%, really seen 3.32+-2.46% (5.8 sigma short) | speeds pulled -9.7%, Gaia light would be 9.02% (5.7 sigma above the real value) | both 8.1
+    inner speed 60: planted pair recovered 18.00%, really seen 4.45+-3.17% (4.3 sigma short) | speeds pulled -3.7%, Gaia light would be 12.21% (8.1 sigma above the real value) | both 9.2
+    inner speed 90: planted pair recovered 18.25%, really seen 8.59+-4.36% (2.2 sigma short) | speeds pulled -0.8%, Gaia light would be 13.63% (9.2 sigma above the real value) | both 9.4
+    WEAKEST over all inner speeds: 8.1 sigma
+HD 1815 light expected in G 2.41%, in the spectra 5.27% | Gaia 0.01+-0.54% | seen 2.3: 0.07+-0.82 2.5: -0.01+-0.56 2.7: 0.26+-0.80
+    inner speed  0: planted pair recovered 5.27%, really seen 0.11+-0.75% (6.9 sigma short) | speeds pulled -8.4%, Gaia light would be -1.16% (-2.2 sigma above the real value) | both 6.9
+    inner speed 10: planted pair recovered 5.30%, really seen -0.20+-0.89% (6.2 sigma short) | speeds pulled -7.5%, Gaia light would be -0.76% (-1.4 sigma above the real value) | both 6.2
+    inner speed 20: planted pair recovered 5.32%, really seen -1.11+-1.39% (4.6 sigma short) | speeds pulled -5.5%, Gaia light would be 0.11% (0.2 sigma above the real value) | both 4.6
+    inner speed 30: planted pair recovered 5.27%, really seen -1.74+-1.94% (3.6 sigma short) | speeds pulled -3.8%, Gaia light would be 0.83% (1.5 sigma above the real value) | both 3.9
+    inner speed 45: planted pair recovered 5.38%, really seen -1.72+-2.62% (2.7 sigma short) | speeds pulled -2.8%, Gaia light would be 1.25% (2.3 sigma above the real value) | both 3.5
+    inner speed 60: planted pair recovered 5.31%, really seen -3.37+-2.93% (3.0 sigma short) | speeds pulled -1.5%, Gaia light would be 1.80% (3.3 sigma above the real value) | both 4.5
+    inner speed 90: planted pair recovered 5.37%, really seen -7.45+-2.79% (4.6 sigma short) | speeds pulled -0.4%, Gaia light would be 2.23% (4.1 sigma above the real value) | both 6.2
+    WEAKEST over all inner speeds: 3.5 sigma
+HIP 6339 light expected in G 2.33%, in the spectra 5.06% | Gaia -0.67+-0.58% | seen 2.3: -0.20+-0.64 2.5: -0.03+-0.86 2.7: 0.04+-0.81
+    inner speed  0: planted pair recovered 4.90%, really seen -0.07+-0.73% (6.8 sigma short) | speeds pulled -7.1%, Gaia light would be -0.63% (0.1 sigma above the real value) | both 6.8
+    inner speed 10: planted pair recovered 5.05%, really seen -0.30+-1.14% (4.7 sigma short) | speeds pulled -6.4%, Gaia light would be -0.30% (0.6 sigma above the real value) | both 4.7
+    inner speed 20: planted pair recovered 5.01%, really seen -0.88+-1.69% (3.5 sigma short) | speeds pulled -4.6%, Gaia light would be 0.44% (1.9 sigma above the real value) | both 4.0
+    inner speed 30: planted pair recovered 5.03%, really seen -1.52+-2.21% (3.0 sigma short) | speeds pulled -3.6%, Gaia light would be 0.87% (2.7 sigma above the real value) | both 4.0
+    inner speed 45: planted pair recovered 4.93%, really seen -3.94+-2.82% (3.1 sigma short) | speeds pulled -2.2%, Gaia light would be 1.46% (3.7 sigma above the real value) | both 4.8
+    inner speed 60: planted pair recovered 4.95%, really seen -4.54+-3.56% (2.7 sigma short) | speeds pulled -1.2%, Gaia light would be 1.84% (4.3 sigma above the real value) | both 5.1
+    inner speed 90: planted pair recovered 5.15%, really seen -4.88+-3.92% (2.6 sigma short) | speeds pulled -0.6%, Gaia light would be 2.08% (4.7 sigma above the real value) | both 5.4
+    WEAKEST over all inner speeds: 4.0 sigma
+HD 34540 light expected in G 1.22%, in the spectra 3.09% | Gaia -0.09+-0.21% | seen 2.3: -0.73+-0.37 2.5: -0.67+-0.33 2.7: -0.57+-0.31
+    inner speed  0: planted pair recovered 3.09%, really seen -0.66+-0.42% (9.0 sigma short) | speeds pulled -4.2%, Gaia light would be -0.41% (-1.5 sigma above the real value) | both 9.0
+    inner speed 10: planted pair recovered 3.10%, really seen -0.76+-0.38% (10.1 sigma short) | speeds pulled -3.8%, Gaia light would be -0.27% (-0.8 sigma above the real value) | both 10.1
+    inner speed 20: planted pair recovered 3.10%, really seen -0.93+-0.71% (5.7 sigma short) | speeds pulled -3.0%, Gaia light would be 0.04% (0.6 sigma above the real value) | both 5.7
+    inner speed 30: planted pair recovered 3.10%, really seen -1.08+-0.92% (4.5 sigma short) | speeds pulled -2.1%, Gaia light would be 0.42% (2.4 sigma above the real value) | both 5.1
+    inner speed 45: planted pair recovered 3.09%, really seen -1.64+-1.23% (3.8 sigma short) | speeds pulled -1.4%, Gaia light would be 0.69% (3.7 sigma above the real value) | both 5.3
+    inner speed 60: planted pair recovered 3.11%, really seen -2.01+-1.46% (3.5 sigma short) | speeds pulled -0.8%, Gaia light would be 0.92% (4.8 sigma above the real value) | both 5.9
+    inner speed 90: planted pair recovered 3.13%, really seen -0.74+-1.46% (2.7 sigma short) | speeds pulled -0.2%, Gaia light would be 1.13% (5.8 sigma above the real value) | both 6.4
+    WEAKEST over all inner speeds: 5.1 sigma
+HD 193216 light expected in G 1.27%, in the spectra 3.24% | Gaia 0.05+-0.20% | seen 2.3: 0.30+-0.48 2.5: 0.28+-0.50 2.7: 0.25+-0.47
+    inner speed  0: planted pair recovered 3.24%, really seen 0.28+-0.39% (7.5 sigma short) | speeds pulled -3.0%, Gaia light would be 0.10% (0.2 sigma above the real value) | both 7.5
+    inner speed 10: planted pair recovered 3.24%, really seen 0.30+-0.52% (5.6 sigma short) | speeds pulled -2.9%, Gaia light would be 0.14% (0.4 sigma above the real value) | both 5.7
+    inner speed 20: planted pair recovered 3.21%, really seen 0.41+-0.69% (4.1 sigma short) | speeds pulled -2.6%, Gaia light would be 0.27% (1.1 sigma above the real value) | both 4.2
+    inner speed 30: planted pair recovered 3.26%, really seen 0.70+-0.71% (3.6 sigma short) | speeds pulled -2.1%, Gaia light would be 0.45% (2.0 sigma above the real value) | both 4.2
+    inner speed 45: planted pair recovered 3.22%, really seen 1.41+-1.03% (1.8 sigma short) | speeds pulled -1.3%, Gaia light would be 0.75% (3.5 sigma above the real value) | both 3.9
+    inner speed 60: planted pair recovered 3.21%, really seen 1.93+-1.23% (1.0 sigma short) | speeds pulled -0.6%, Gaia light would be 1.04% (5.0 sigma above the real value) | both 5.1
+    inner speed 90: planted pair recovered 3.22%, really seen 1.67+-1.05% (1.5 sigma short) | speeds pulled -0.3%, Gaia light would be 1.17% (5.6 sigma above the real value) | both 5.8
+    WEAKEST over all inner speeds: 3.9 sigma
+HD 110743 light expected in G 2.27%, in the spectra 5.16% | Gaia -0.38+-0.60% | seen 2.3: 0.16+-0.76 2.5: 0.01+-0.67 2.7: -0.10+-0.55
+    inner speed  0: planted pair recovered 5.16%, really seen 0.02+-0.69% (7.4 sigma short) | speeds pulled -7.2%, Gaia light would be -0.84% (-0.8 sigma above the real value) | both 7.4
+    inner speed 10: planted pair recovered 5.18%, really seen 0.29+-0.86% (5.7 sigma short) | speeds pulled -6.4%, Gaia light would be -0.49% (-0.2 sigma above the real value) | both 5.7
+    inner speed 20: planted pair recovered 5.16%, really seen 1.15+-1.41% (2.8 sigma short) | speeds pulled -4.3%, Gaia light would be 0.42% (1.3 sigma above the real value) | both 3.1
+    inner speed 30: planted pair recovered 5.10%, really seen 1.77+-1.88% (1.8 sigma short) | speeds pulled -3.0%, Gaia light would be 1.00% (2.3 sigma above the real value) | both 2.9
+    inner speed 45: planted pair recovered 5.17%, really seen 0.70+-2.44% (1.8 sigma short) | speeds pulled -1.7%, Gaia light would be 1.57% (3.2 sigma above the real value) | both 3.7
+    inner speed 60: planted pair recovered 4.98%, really seen 0.33+-2.87% (1.6 sigma short) | speeds pulled -1.2%, Gaia light would be 1.78% (3.6 sigma above the real value) | both 3.9
+    inner speed 90: planted pair recovered 5.32%, really seen 3.72+-3.07% (0.5 sigma short) | speeds pulled -0.6%, Gaia light would be 2.03% (4.0 sigma above the real value) | both 4.1
+    WEAKEST over all inner speeds: 2.9 sigma
+HD 217135 light expected in G 1.32%, in the spectra 3.34% | Gaia -0.16+-0.44% | seen 2.3: -0.48+-0.76 2.5: -0.48+-0.61 2.7: -0.51+-0.77
+    inner speed  0: planted pair recovered 3.34%, really seen -0.49+-0.53% (7.2 sigma short) | speeds pulled -2.2%, Gaia light would be 0.51% (1.5 sigma above the real value) | both 7.3
+    inner speed 10: planted pair recovered 3.35%, really seen -0.54+-0.59% (6.5 sigma short) | speeds pulled -2.2%, Gaia light would be 0.52% (1.5 sigma above the real value) | both 6.7
+    inner speed 20: planted pair recovered 3.35%, really seen -0.69+-0.74% (5.4 sigma short) | speeds pulled -2.0%, Gaia light would be 0.56% (1.6 sigma above the real value) | both 5.7
+    inner speed 30: planted pair recovered 3.33%, really seen -0.96+-0.74% (5.8 sigma short) | speeds pulled -1.9%, Gaia light would be 0.63% (1.8 sigma above the real value) | both 6.1
+    inner speed 45: planted pair recovered 3.39%, really seen -1.49+-0.94% (5.2 sigma short) | speeds pulled -1.2%, Gaia light would be 0.86% (2.3 sigma above the real value) | both 5.7
+    inner speed 60: planted pair recovered 3.41%, really seen -1.78+-1.31% (4.0 sigma short) | speeds pulled -1.0%, Gaia light would be 0.95% (2.5 sigma above the real value) | both 4.7
+    inner speed 90: planted pair recovered 3.42%, really seen -2.40+-1.08% (5.4 sigma short) | speeds pulled -0.1%, Gaia light would be 1.27% (3.2 sigma above the real value) | both 6.3
+    WEAKEST over all inner speeds: 4.7 sigma
+control 1721626615421969408 light expected in G 3.33%, in the spectra 6.70% | Gaia 2.63+-0.21% | seen 1.85: 7.71+-1.11 2.1: 6.57+-0.76
+    simulated: speeds pulled -9.2%, Gaia light would be -0.19%
+control 1236929488664453376 light expected in G 3.66%, in the spectra 6.99% | Gaia 2.07+-0.23% | seen 1.85: 5.38+-0.72 2.1: 5.29+-0.62
+    simulated: speeds pulled -7.1%, Gaia light would be 1.21%
+control 1231250992143084800 light expected in G 5.32%, in the spectra 8.93% | Gaia 4.82+-0.94% | seen 1.85: 9.27+-0.82 2.1: 8.75+-0.83
+    simulated: speeds pulled -6.2%, Gaia light would be 2.96%
+control 2981167964436686592 light expected in G 5.66%, in the spectra 8.83% | Gaia 2.15+-0.25% | seen 1.85: 5.69+-0.90 2.1: 4.99+-0.57
+    simulated: speeds pulled -6.2%, Gaia light would be 3.48%
+control 2077071477420073984 light expected in G 4.66%, in the spectra 8.80% | Gaia 4.65+-0.36% | seen 1.85: 9.37+-0.94 2.1: 9.02+-1.08
+    simulated: speeds pulled -7.6%, Gaia light would be 1.73%
+control 4619603331077719296 light expected in G 4.44%, in the spectra 6.36% | Gaia 4.39+-0.33% | seen 1.85: 6.87+-1.00 2.1: 5.68+-0.78
+    simulated: speeds pulled -9.2%, Gaia light would be 0.86%

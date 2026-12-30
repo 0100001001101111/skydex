@@ -1,0 +1,17 @@
+TYC 455-2021-1  expected 12.8 seen -0.0+-0.5 | inner speed 0-10, spectra alone 18.2 | weakest 18.8 at 20 km/s | pair 35% fainter 12.5 at 20
+HD 105065       expected 15.7 seen -1.2+-0.6 | inner speed 0-10, spectra alone 29.9 | weakest 19.8 at 90 km/s | pair 35% fainter 14.0 at 90
+HD 23052        expected 2.5 seen 0.8+-0.4 | inner speed 0-10, spectra alone 3.4 | weakest 1.7 at 30 km/s | pair 35% fainter 0.8 at 30
+HIP 116936      expected 17.9 seen 2.3+-0.8 | inner speed 0-10, spectra alone 14.1 | weakest 8.1 at 45 km/s | pair 35% fainter 5.0 at 45
+HD 1815         expected 5.3 seen -0.0+-0.6 | inner speed 0-10, spectra alone 6.2 | weakest 3.5 at 45 km/s | pair 35% fainter 2.5 at 45
+HIP 6339        expected 5.1 seen -0.0+-0.9 | inner speed 0-10, spectra alone 4.7 | weakest 4.0 at 30 km/s | pair 35% fainter 3.0 at 20
+HD 34540        expected 3.1 seen -0.7+-0.3 | inner speed 0-10, spectra alone 9.0 | weakest 5.1 at 30 km/s | pair 35% fainter 3.8 at 30
+HD 193216       expected 3.2 seen 0.3+-0.5 | inner speed 0-10, spectra alone 5.6 | weakest 3.9 at 45 km/s | pair 35% fainter 2.3 at 45
+HD 110743       expected 5.2 seen 0.0+-0.7 | inner speed 0-10, spectra alone 5.7 | weakest 2.9 at 30 km/s | pair 35% fainter 1.9 at 30
+HD 217135       expected 3.3 seen -0.5+-0.6 | inner speed 0-10, spectra alone 6.5 | weakest 4.7 at 60 km/s | pair 35% fainter 3.5 at 60
+control 1721626615421969408 expected 6.7 seen 6.6+-0.8 ratio 0.98 | Gaia light expected 3.3 given 2.6 simulated -0.2
+control 1236929488664453376 expected 7.0 seen 5.3+-0.6 ratio 0.76 | Gaia light expected 3.7 given 2.1 simulated 1.2
+control 1231250992143084800 expected 8.9 seen 8.7+-0.8 ratio 0.98 | Gaia light expected 5.3 given 4.8 simulated 3.0
+control 2981167964436686592 expected 8.8 seen 5.0+-0.6 ratio 0.57 | Gaia light expected 5.7 given 2.1 simulated 3.5
+control 2077071477420073984 expected 8.8 seen 9.0+-1.1 ratio 1.02 | Gaia light expected 4.7 given 4.7 simulated 1.7
+control 4619603331077719296 expected 6.4 seen 5.7+-0.8 ratio 0.89 | Gaia light expected 4.4 given 4.4 simulated 0.9
+<class 'list'> 29

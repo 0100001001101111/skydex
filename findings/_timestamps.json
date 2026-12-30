@@ -10980,6 +10980,10 @@
       "at": "2026-12-30T08:38:43Z",
       "sha": "ef8daef"
     },
+    "six-more-preregistered-tess-transit-forecasts-s110-s111": {
+      "at": "2026-12-30T10:28:38Z",
+      "sha": "7876943"
+    },
     "six-stars-faded-away-hendrik": {
       "at": "2026-12-27T07:25:37Z",
       "sha": "e732f8d"
@@ -26912,7 +26916,8 @@
     "5621": "/allsky-3-erosita-dark-tdes-gaia-dr4#followup-j145622-dark-at-first-erosita-visit",
     "5622": "/five-short-eclipse-cycles#followup-all-five-periods-hold-and-the-odd-sectors-are-explained",
     "5623": "/tess-toi-2824-3062-eclipse-sources",
-    "5624": "/tic-281704058-21d"
+    "5624": "/tic-281704058-21d",
+    "5625": "/six-more-preregistered-tess-transit-forecasts-s110-s111"
   },
   "verifications": {
     "jws059": [

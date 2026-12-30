@@ -2720,6 +2720,10 @@
       "at": "2026-12-29T15:31:41Z",
       "sha": "bfab26a"
     },
+    "euclid-j095207-684339-nearby-dwarf-galaxy": {
+      "at": "2026-12-30T06:20:29Z",
+      "sha": "095cc38"
+    },
     "euclid-j101734-672502-m81-dwarf-candidate": {
       "at": "2026-12-26T18:39:49Z",
       "sha": "7f06bc0"
@@ -9079,6 +9083,10 @@
     "roman-1092-stare-variables": {
       "at": "2026-12-10T23:29:16Z",
       "sha": "3c8fbe8"
+    },
+    "roman-1400-asteroid-orbits": {
+      "at": "2026-12-30T06:21:01Z",
+      "sha": "530b201"
     },
     "roman-1400-j0225409m044643": {
       "at": "2026-12-24T10:10:53Z",
@@ -18374,6 +18382,10 @@
       "at": "2026-12-30T00:17:34Z",
       "sha": "4d4ee17"
     },
+    "roman-xmm-lss-598-supernova-candidates/j0217-0507-blue-fast-fade": {
+      "at": "2026-12-30T06:20:07Z",
+      "sha": "b15ba41"
+    },
     "rsg-five-galaxy-episodic-dimmings/all-14-rsg-audit-and-flat-z-rate": {
       "at": "2026-12-15T18:48:54Z",
       "sha": "c35f790"
@@ -21094,6 +21106,10 @@
     ],
     "roman-white-dwarf-infrared-excess-search/j1346-ztf-eclipses": [
       "findings/followups/roman-white-dwarf-infrared-excess-search/assets/j1346-ztf-eclipses/j1346_ztf.webp"
+    ],
+    "roman-xmm-lss-598-supernova-candidates/j0217-0507-blue-fast-fade": [
+      "findings/followups/roman-xmm-lss-598-supernova-candidates/assets/j0217-0507-blue-fast-fade/before_after.webp",
+      "findings/followups/roman-xmm-lss-598-supernova-candidates/assets/j0217-0507-blue-fast-fade/fade.webp"
     ],
     "rsg-m33-lmc-great-dimmings-2026/hv5961-gaia-epochs": [
       "findings/followups/rsg-m33-lmc-great-dimmings-2026/assets/hv5961-gaia-epochs/epochs.webp"
@@ -26589,7 +26605,10 @@
     "5556": "/euclid-dr1-j052450-564815-cluster-lens",
     "5557": "/euclid-dr1-j031126-515234-cluster-lens",
     "5558": "/gaia-dr4-1162338825994552960-dark-companion",
-    "5559": "/77au-object"
+    "5559": "/77au-object",
+    "5560": "/euclid-j095207-684339-nearby-dwarf-galaxy",
+    "5561": "/roman-1400-asteroid-orbits",
+    "5562": "/roman-xmm-lss-598-supernova-candidates#followup-j0217-0507-blue-fast-fade"
   },
   "verifications": {
     "jws059": [

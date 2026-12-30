@@ -4008,6 +4008,10 @@
       "at": "2026-12-22T23:32:33Z",
       "sha": "fa05461"
     },
+    "gaia-dr4-250444804371038976-hot-dust-2024": {
+      "at": "2026-12-30T15:12:56Z",
+      "sha": "8b45a68"
+    },
     "gaia-dr4-254813645102502272-structured-fade-2024": {
       "at": "2026-12-26T11:29:37Z",
       "sha": "7b550cf"
@@ -6935,6 +6939,10 @@
     "iras-17421-2659": {
       "at": "2026-12-28T14:31:11Z",
       "sha": "deb8b8e"
+    },
+    "iras-18407-1400-infrared-light-of-1983": {
+      "at": "2026-12-30T15:13:56Z",
+      "sha": "a096196"
     },
     "iras-planet-nine-source-stayed-put": {
       "at": "2026-12-12T14:06:52Z",
@@ -20402,6 +20410,10 @@
       "at": "2026-12-10T00:09:16Z",
       "sha": "01813a1"
     },
+    "wdj0152-2326/the-fade-is-much-deeper-in-blue-light": {
+      "at": "2026-12-30T15:12:29Z",
+      "sha": "35e0313"
+    },
     "wdj0239p2656-fade-2024-2025/the-fade-is-a-camera-effect-a-neighbour-shares-it": {
       "at": "2026-12-30T12:27:05Z",
       "sha": "8578535"
@@ -27651,7 +27663,11 @@
     "5685": "/second-star-in-three-cepheids",
     "5686": "/gaia-four-block-periods#followup-ztf-tess-recheck-117",
     "5687": "/kepler-74b-tess-transit-timing",
-    "5688": "/sops-ig-6-eclipses"
+    "5688": "/sops-ig-6-eclipses",
+    "5689": "/gaia-dr4-250444804371038976-hot-dust-2024",
+    "5690": "/wdj0152-2326#followup-the-fade-is-much-deeper-in-blue-light",
+    "5691": "/iras-18407-1400-infrared-light-of-1983",
+    "5692": "/wdj0239p2656-fade-2024-2025"
   },
   "verifications": {
     "jws059": [

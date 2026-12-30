@@ -2924,6 +2924,10 @@
       "at": "2026-12-18T10:49:20Z",
       "sha": "706b572"
     },
+    "five-short-eclipse-cycles": {
+      "at": "2026-12-30T04:43:37Z",
+      "sha": "2671fcf"
+    },
     "five-stars-temporary-infrared-glows": {
       "at": "2026-12-27T12:30:16Z",
       "sha": "eb660a6"
@@ -26317,7 +26321,9 @@
     "5518": "/m101-oc1",
     "5519": "/roap-tess-200s-gaia-ap",
     "5520": "/walled-in-neighborhoods-17-spirals",
-    "5522": "/f-star-month-long-outbursts"
+    "5521": "/five-short-eclipse-cycles",
+    "5522": "/f-star-month-long-outbursts",
+    "5523": "/walled-in-neighborhoods-17-spirals"
   },
   "verifications": {
     "jws059": [

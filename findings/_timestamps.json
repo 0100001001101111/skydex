@@ -11108,6 +11108,10 @@
       "at": "2026-12-13T20:48:55Z",
       "sha": "e92dcc5"
     },
+    "southern-pulsation-fields": {
+      "at": "2026-12-30T07:05:07Z",
+      "sha": "7c9001c"
+    },
     "southern-sdb-subluminous-short-period-binaries": {
       "at": "2026-12-13T21:00:16Z",
       "sha": "d7b5ff9"
@@ -12227,6 +12231,10 @@
     "tic-308025598-01": {
       "at": "2026-12-18T03:41:58Z",
       "sha": "04a17e1"
+    },
+    "tic-308208919-4d": {
+      "at": "2026-12-30T07:04:55Z",
+      "sha": "d7488fb"
     },
     "tic-308544372-01": {
       "at": "2026-12-19T19:37:24Z",
@@ -17449,6 +17457,10 @@
     "j1121-1039-colour/spectra-two-dips": {
       "at": "2026-12-27T22:26:21Z",
       "sha": "a07b9c9"
+    },
+    "j1512-1843-radio-brightening/fading-since-2018-while-j0440-still-rises": {
+      "at": "2026-12-30T07:06:00Z",
+      "sha": "e833d09"
     },
     "j1812-1926-decade-opaque-occultation/mid-infrared-fade-and-2011-dip": {
       "at": "2026-12-24T09:48:51Z",
@@ -26660,7 +26672,10 @@
     "5570": "/gaia-four-block-periods#followup-eighty-minutes-in-the-south",
     "5571": "/tic-300240005-planet-candidate",
     "5572": "/jwst-primer-jw1837a",
-    "5573": "/huang-rubin-dp2-distant-body-candidates#followup-four-leads-in-roman-images"
+    "5573": "/huang-rubin-dp2-distant-body-candidates#followup-four-leads-in-roman-images",
+    "5574": "/southern-pulsation-fields",
+    "5575": "/tic-308208919-4d",
+    "5576": "/j1512-1843-radio-brightening#followup-fading-since-2018-while-j0440-still-rises"
   },
   "verifications": {
     "jws059": [

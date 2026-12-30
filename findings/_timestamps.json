@@ -18686,6 +18686,10 @@
       "at": "2026-12-27T14:41:13Z",
       "sha": "0d6180f"
     },
+    "star-flash-2017-then-hot-dust-j131629-hendrik/flash-came-from-the-stars-own-place": {
+      "at": "2026-12-30T08:02:15Z",
+      "sha": "2369caf"
+    },
     "stardiscovery-tess-eb-batch1/correction-earlier-records": {
       "at": "2026-12-26T11:35:31Z",
       "sha": "71b4e20"
@@ -21253,6 +21257,9 @@
     ],
     "spherex-wd-j180159-draco-debris-disk/euclid-dr1-and-neowise-pm-lock": [
       "findings/followups/spherex-wd-j180159-draco-debris-disk/assets/euclid-dr1-and-neowise-pm-lock/euclid_neowise_triple_lock.webp"
+    ],
+    "star-flash-2017-then-hot-dust-j131629-hendrik/flash-came-from-the-stars-own-place": [
+      "findings/followups/star-flash-2017-then-hot-dust-j131629-hendrik/assets/flash-came-from-the-stars-own-place/place-of-the-extra-light.webp"
     ],
     "ten-nuclei-glowing-iron-hendrik/visible-flare-of-j0905-in-2016": [
       "findings/followups/ten-nuclei-glowing-iron-hendrik/assets/visible-flare-of-j0905-in-2016/figure.webp"
@@ -26706,7 +26713,8 @@
     "5580": "/tic-49613628",
     "5581": "/quasar-j0127-3037-two-points-93-mas-hendrik",
     "5582": "/three-double-quasars-j1108-0516-j0002-0343-j1929-7001-hendrik",
-    "5583": "/red-giant-unseen-companion-j1808-2034-hendrik#followup-orbit-confirmed-nature-still-open"
+    "5583": "/red-giant-unseen-companion-j1808-2034-hendrik#followup-orbit-confirmed-nature-still-open",
+    "5584": "/star-flash-2017-then-hot-dust-j131629-hendrik#followup-flash-came-from-the-stars-own-place"
   },
   "verifications": {
     "jws059": [

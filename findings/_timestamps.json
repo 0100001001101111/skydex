@@ -660,6 +660,10 @@
       "at": "2026-12-16T03:11:07Z",
       "sha": "0ceca0f"
     },
+    "at-2022sfb": {
+      "at": "2026-12-30T05:30:17Z",
+      "sha": "826b9f5"
+    },
     "at-2022vxg-difference-localization": {
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
@@ -26364,7 +26368,8 @@
     "5524": "/gaia-dr4-hidden-pairs-black-hole-candidate#followup-two-shining-stars-not-a-black-hole",
     "5525": "/validated-planets-batch-006-part-1",
     "5526": "/three-fading-binaries",
-    "5527": "/moonsearch-iii-jupiter-2003-2026"
+    "5527": "/moonsearch-iii-jupiter-2003-2026",
+    "5528": "/at-2022sfb"
   },
   "verifications": {
     "jws059": [

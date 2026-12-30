@@ -1,0 +1,62 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival data: single CFHT MegaPrime exposures of the CFHT Legacy Survey, Deep field D2
+! line (300 to 520 s), Elixir-processed images from the CADC archive (public).
+! line DECam rows of 2014 follow in a second block (station W84).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (MJD-OBS plus half of
+! line EXPTIME). Positions were registered on Gaia DR3 stars of the same CCD at the epoch of each
+! line exposure. Magnitudes use Pan-STARRS1 stars on the same CCD.
+! line remarks give the exposure number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0926|CCD|568|2007-01-20T11:13:00.1Z|150.287153|1.712251|0.10|0.10|Gaia3|24.15|0.23|i|PS1_DR1|520|0.68||CFHT exp 890263p CCD 29; i 520s; S/N 4.7
+DSO0926|CCD|568|2007-01-21T12:11:39.5Z|150.268339|1.715961|0.07|0.07|Gaia3|24.53|0.19|r|PS1_DR1|300|0.77||CFHT exp 890427p CCD 30; r 300s; S/N 5.9
+DSO0926|CCD|568|2007-01-21T12:17:29.1Z|150.268326|1.715972|0.06|0.06|Gaia3|24.45|0.15|r|PS1_DR1|300|0.87||CFHT exp 890428p CCD 30; r 300s; S/N 7.5
+DSO0926|CCD|568|2007-01-21T12:23:18.8Z|150.268220|1.715991|0.05|0.06|Gaia3|24.19|0.12|r|PS1_DR1|300|0.97||CFHT exp 890429p CCD 30; r 300s; S/N 9.4
+DSO0926|CCD|568|2007-02-13T08:55:28.7Z|149.816050|1.832987|0.07|0.07|Gaia3|24.02|0.15|i|PS1_DR1|360|0.86||CFHT exp 895578p CCD 34; i 360s; S/N 7.2
+DSO0926|CCD|568|2007-02-13T09:02:20.0Z|149.815951|1.833026|0.10|0.09|Gaia3|24.07|0.17|i|PS1_DR1|360|0.81||CFHT exp 895579p CCD 34; i 360s; S/N 6.5
+DSO0926|CCD|568|2007-02-13T09:16:05.3Z|149.815730|1.833063|0.07|0.06|Gaia3|23.88|0.16|i|PS1_DR1|360|0.83||CFHT exp 895581p CCD 34; i 360s; S/N 6.8
+DSO0926|CCD|568|2007-02-13T09:36:36.3Z|149.815412|1.833197|0.07|0.06|Gaia3|24.19|0.18|r|PS1_DR1|300|0.80||CFHT exp 895584p CCD 34; r 300s; S/N 6.2
+DSO0926|CCD|568|2007-02-13T09:42:27.6Z|149.815361|1.833210|0.06|0.06|Gaia3|24.28|0.15|r|PS1_DR1|300|0.86||CFHT exp 895585p CCD 34; r 300s; S/N 7.2
+DSO0926|CCD|568|2007-02-13T09:48:16.7Z|149.815273|1.833217|0.06|0.07|Gaia3|24.29|0.13|r|PS1_DR1|300|0.92||CFHT exp 895586p CCD 34; r 300s; S/N 8.3
+DSO0926|CCD|568|2007-02-13T09:54:06.3Z|149.815183|1.833257|0.07|0.06|Gaia3|24.56|0.17|r|PS1_DR1|300|0.81||CFHT exp 895587p CCD 34; r 300s; S/N 6.4
+DSO0926|CCD|568|2007-02-20T09:50:40.9Z|149.669278|1.880181|0.12|0.10|Gaia3|24.13|0.20|r|PS1_DR1|300|0.74||CFHT exp 896645p CCD 35; r 300s; S/N 5.5
+DSO0926|CCD|568|2007-02-20T10:00:27.5Z|149.669119|1.880287|0.09|0.14|Gaia3|23.96|0.19|r|PS1_DR1|300|0.77||CFHT exp 896646p CCD 35; r 300s; S/N 5.9
+DSO0926|CCD|568|2007-02-20T11:59:07.0Z|149.667378|1.880800|0.15|0.13|Gaia3|23.78|0.20|i|PS1_DR1|520|0.75||CFHT exp 896664p CCD 35; i 520s; S/N 5.6
+DSO0926|CCD|568|2007-02-22T09:43:34.6Z|149.627826|1.894316|0.08|0.10|Gaia3|24.10|0.20|i|PS1_DR1|520|0.74||CFHT exp 896822p CCD 35; i 520s; S/N 5.4
+DSO0926|CCD|568|2007-02-22T10:12:06.3Z|149.627367|1.894434|0.06|0.08|Gaia3|24.14|0.17|i|PS1_DR1|520|0.81||CFHT exp 896825p CCD 35; i 520s; S/N 6.5
+DSO0926|CCD|568|2007-02-22T10:21:36.3Z|149.627229|1.894496|0.05|0.05|Gaia3|23.87|0.11|i|PS1_DR1|520|1.01||CFHT exp 896826p CCD 35; i 520s; S/N 10.3
+DSO0926|CCD|568|2007-02-22T10:45:59.3Z|149.626909|1.894612|0.06|0.06|Gaia3|24.58|0.15|r|PS1_DR1|300|0.86||CFHT exp 896829p CCD 35; r 300s; S/N 7.3
+DSO0926|CCD|568|2007-02-22T11:03:28.4Z|149.626637|1.894694|0.05|0.05|Gaia3|24.28|0.12|r|PS1_DR1|300|0.99||CFHT exp 896832p CCD 35; r 300s; S/N 9.7
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single public DECam exposures, NOIRLab Community Pipeline images, fetched
+! line from the NOIRLab Astro Data Lab. obsTime is the UTC mid-exposure time. Positions were
+! line registered on Gaia DR3 stars of the same CCD. Magnitudes use Pan-STARRS1 stars on the same
+! line CCD. The remarks give the exposure number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0926|CCD|W84|2014-03-24T00:45:14.6Z|158.757238|-3.298843|0.07|0.08|Gaia3|24.20|0.13|VR|PS1_DR1|400|0.94||DECam exp 295504 CCD N27; VR 400s; S/N 8.8
+DSO0926|CCD|W84|2014-03-24T02:11:57.1Z|158.756139|-3.298326|0.06|0.06|Gaia3|24.38|0.12|VR|PS1_DR1|340|0.95||DECam exp 295517 CCD N27; VR 340s; S/N 9.0
+DSO0926|CCD|W84|2014-03-24T03:37:50.9Z|158.755012|-3.297800|0.09|0.09|Gaia3|24.71|0.15|VR|PS1_DR1|355|0.88||DECam exp 295530 CCD N27; VR 355s; S/N 7.6

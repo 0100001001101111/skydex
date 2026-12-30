@@ -1,0 +1,31 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival data: single CFHT MegaPrime exposures of 60 s (r) of programme 10BH96,
+! line 2010 October 4 to October 6; Elixir-processed images from the CADC archive (public).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (MJD-OBS plus half of
+! line EXPTIME). Positions were registered on Gaia DR3 stars of the same CCD at the epoch of each
+! line exposure. Magnitudes use Pan-STARRS1 stars on the same CCD.
+! line remarks give the exposure number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0991|CCD|568|2010-10-04T06:45:42.3Z|348.869206|6.761865|0.06|0.06|Gaia3|23.45|0.16|r|PS1_DR1|60|0.84||CFHT exp 1248338p CCD 19; r 60s; S/N 6.8
+DSO0991|CCD|568|2010-10-04T07:18:55.1Z|348.868782|6.761648|0.05|0.05|Gaia3|23.33|0.13|r|PS1_DR1|60|0.93||CFHT exp 1248356p CCD 19; r 60s; S/N 8.5
+DSO0991|CCD|568|2010-10-04T07:22:37.7Z|348.868725|6.761585|0.07|0.06|Gaia3|23.47|0.18|r|PS1_DR1|60|0.78||CFHT exp 1248358p CCD 19; r 60s; S/N 6.1
+DSO0991|CCD|568|2010-10-05T07:13:44.0Z|348.852114|6.752355|0.05|0.05|Gaia3|23.35|0.11|r|PS1_DR1|60|1.00||CFHT exp 1248577p CCD 20; r 60s; S/N 10.1
+DSO0991|CCD|568|2010-10-05T07:30:19.5Z|348.851941|6.752244|0.05|0.06|Gaia3|23.66|0.20|r|PS1_DR1|60|0.74||CFHT exp 1248586p CCD 20; r 60s; S/N 5.4
+DSO0991|CCD|568|2010-10-05T07:46:44.5Z|348.851679|6.752116|0.06|0.06|Gaia3|23.54|0.15|r|PS1_DR1|60|0.85||CFHT exp 1248595p CCD 20; r 60s; S/N 7.2
+DSO0991|CCD|568|2010-10-05T08:05:36.9Z|348.851498|6.752010|0.05|0.05|Gaia3|23.71|0.13|r|PS1_DR1|60|0.95||CFHT exp 1248604p CCD 20; r 60s; S/N 8.9
+DSO0991|CCD|568|2010-10-06T06:56:44.5Z|348.835771|6.743133|0.08|0.15|Gaia3|||||60|0.94||CFHT exp 1248815p CCD 32; r 60s; S/N 8.7
+DSO0991|CCD|568|2010-10-06T07:13:14.4Z|348.835554|6.743035|0.08|0.15|Gaia3|||||60|0.79||CFHT exp 1248824p CCD 32; r 60s; S/N 6.2
+DSO0991|CCD|568|2010-10-06T07:29:42.5Z|348.835359|6.742943|0.08|0.15|Gaia3|||||60|0.85||CFHT exp 1248833p CCD 32; r 60s; S/N 7.0

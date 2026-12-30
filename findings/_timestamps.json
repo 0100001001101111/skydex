@@ -8008,6 +8008,10 @@
       "at": "2026-12-24T17:24:03Z",
       "sha": "ba5925c"
     },
+    "ngc7392-northeast-plume": {
+      "at": "2026-12-30T11:00:56Z",
+      "sha": "8464045"
+    },
     "nine-carbon-stars-hiding-in-soot": {
       "at": "2026-12-25T02:20:07Z",
       "sha": "3587ede"
@@ -26960,7 +26964,8 @@
     "5630": "/gaia-dr4-unlisted-transients#followup-gaia-spectra-candidate-kinds-for-87-lights",
     "5631": "/seventeen-new-lights-euclid-dr1",
     "5632": "/jwst-brown-dwarf-phosphine-census#followup-jwst-phosphine-extended-search",
-    "5633": "/atlas-asteroid-positions-stars-of-2015"
+    "5633": "/atlas-asteroid-positions-stars-of-2015",
+    "5634": "/ngc7392-northeast-plume"
   },
   "verifications": {
     "jws059": [

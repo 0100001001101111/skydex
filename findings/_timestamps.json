@@ -17174,6 +17174,10 @@
       "at": "2026-12-14T20:59:59Z",
       "sha": "9ddd049"
     },
+    "lensed-sn-pairs-rxcj2211-macsj0553-hendrik/arc-at-redshift-2-5-to-2-65": {
+      "at": "2026-12-30T02:21:22Z",
+      "sha": "53660a5"
+    },
     "likely-six-solar-mass-black-hole/dark-if-giant-is-normal": {
       "at": "2026-12-28T14:21:11Z",
       "sha": "3c0bbef"
@@ -20216,6 +20220,10 @@
     ],
     "lens-first-silent-lensed-grb-search/full54-allsky-extension": [
       "findings/followups/lens-first-silent-lensed-grb-search/assets/full54-allsky-extension/fig_full54_extension.webp"
+    ],
+    "lensed-sn-pairs-rxcj2211-macsj0553-hendrik/arc-at-redshift-2-5-to-2-65": [
+      "findings/followups/lensed-sn-pairs-rxcj2211-macsj0553-hendrik/assets/arc-at-redshift-2-5-to-2-65/arc-and-difference.webp",
+      "findings/followups/lensed-sn-pairs-rxcj2211-macsj0553-hendrik/assets/arc-at-redshift-2-5-to-2-65/arc-distance.webp"
     ],
     "likely-six-solar-mass-black-hole/dark-if-giant-is-normal": [
       "findings/followups/likely-six-solar-mass-black-hole/assets/dark-if-giant-is-normal/figure.webp"
@@ -26119,7 +26127,8 @@
     "5471": "/validated-planets-batch-004-part-1",
     "5472": "/roman-1400-rp2003",
     "5473": "/rubin-six-distant-worlds-eight-refound",
-    "5474": "/roman-lmc-nineteen-variable-stars"
+    "5474": "/roman-lmc-nineteen-variable-stars",
+    "5475": "/lensed-sn-pairs-rxcj2211-macsj0553-hendrik#followup-arc-at-redshift-2-5-to-2-65"
   },
   "verifications": {
     "jws059": [

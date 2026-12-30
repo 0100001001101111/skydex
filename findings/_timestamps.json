@@ -13520,6 +13520,10 @@
       "at": "2026-12-20T02:15:54Z",
       "sha": "a34e812"
     },
+    "toi-2758-gaia-tess-period-test": {
+      "at": "2026-12-30T18:11:55Z",
+      "sha": "019de59"
+    },
     "toi-3879-b": {
       "at": "2026-12-20T19:03:57Z",
       "sha": "4f20360"
@@ -27907,7 +27911,8 @@
     "5740": "/tic-337134552-eclipsing-red-dwarfs",
     "5741": "/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions#followup-one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not",
     "5742": "/mpc-itf-link-2026-wv10",
-    "5743": "/abell2744-uncover14709-dropout-supernova"
+    "5743": "/abell2744-uncover14709-dropout-supernova",
+    "5744": "/toi-2758-gaia-tess-period-test"
   },
   "verifications": {
     "jws059": [

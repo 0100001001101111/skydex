@@ -245,6 +245,16 @@ reproduce:
 
 M12 is the one I'm most excited about. I traced it from two nights at CFHT in 2004 through three nights at Subaru in 2008 to a sixth night at CFHT in 2010. I sent M12 and four other linkages to the Minor Planet Center for review on December 30, 2026.
 
+## Orbit explorer
+
+[Open the interactive orbit map](https://uranus-orbits.snappy-shore-2778.chatgpt.site/)
+
+Drag to rotate the view around Uranus. Click any orbit and choose **Compare** to isolate a pair. Try [M12 and D31 in September 2008](https://uranus-orbits.snappy-shore-2778.chatgpt.site/#2008/M12,D31). The dotted line marks the shortest gap between the paths. The dots show where the fits place each object on the selected date.
+
+![M12 and the other candidate paths around Uranus, with the known moons in white and a magnified view of the inner system](findings/assets/five-uranian-moon-linkages/orbit-map.webp)
+
+The five tracks in this post are red. M5 and M6 are light red. Green marks the extant tracklets u24112b and u24116a. Light green marks u24112c, u24108b and D31.
+
 ## Introduction
 
 For M12, the September 29 images were the key test. The two panels show the first 30 and last 29 exposures from that night in 2008. The source stays close to the center in both groups.

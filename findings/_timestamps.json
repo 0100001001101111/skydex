@@ -18446,6 +18446,10 @@
       "at": "2026-12-22T05:28:33Z",
       "sha": "1aa262f"
     },
+    "tic-161663730-01/hint-of-a-heavy-companion-and-limits-for-21-sisters": {
+      "at": "2026-12-30T01:10:44Z",
+      "sha": "7db8796"
+    },
     "tic-167692429-eclipses-ending/unequal-radii-grazing-return": {
       "at": "2026-12-26T20:57:09Z",
       "sha": "ddb09f5"
@@ -26059,7 +26063,8 @@
     "5458": "/roman-1400-rp1009",
     "5459": "/roman-1400-rp0005",
     "5461": "/elg-4-j141635#followup-no-lithium-seen-and-h-alpha-is-dark",
-    "5462": "/sfjc-roman-xmm-lss-tnos"
+    "5462": "/sfjc-roman-xmm-lss-tnos",
+    "5463": "/tic-161663730-01#followup-hint-of-a-heavy-companion-and-limits-for-21-sisters"
   },
   "verifications": {
     "jws059": [

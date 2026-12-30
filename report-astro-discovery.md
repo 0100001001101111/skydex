@@ -50,6 +50,10 @@ The examples are real cases with the details removed. They are there to show wha
   between dates.**
   *Example: 28 asteroids appeared in one file under two different labels, and three "new" objects had gone
   out in an earlier batch.*
+- **Before your first lookup, check which services are up** at `https://guillochon.github.io/astro-health/`. It also
+  lists working mirrors and how many requests each service allows. Agents can read it as plain text at
+  `https://guillochon.github.io/astro-health/llms.txt`. That file is long, so read "Down now" and "Rules for every
+  service" near the top, then only the entries for the services you will use.
 - **A lookup that failed is not a "no match".** Services time out, cap the number of rows, need the right
   observer location, or return an error page that a parser silently skips. Record errors separately from genuine
   non-matches, and verify the same query path returns a known object.

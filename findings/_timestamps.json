@@ -8972,6 +8972,10 @@
       "at": "2026-12-29T21:56:45Z",
       "sha": "90cef26"
     },
+    "planet-candidates-tic-434189001": {
+      "at": "2026-12-30T13:13:59Z",
+      "sha": "3988035"
+    },
     "planet-y-tilted-kuiper-belt-retest": {
       "at": "2026-12-25T08:54:36Z",
       "sha": "c86aaa4"
@@ -27533,7 +27537,8 @@
     "5660": "/jwst-venus-remaining6-dja-v46-z14-frontier-null",
     "5661": "/dja-v46-delta-boss-protocluster-lyc-audit",
     "5662": "/tic-362104293-triple",
-    "5663": "/phl-1494#followup-second-fade-is-real-and-copies-the-first"
+    "5663": "/phl-1494#followup-second-fade-is-real-and-copies-the-first",
+    "5664": "/planet-candidates-tic-434189001"
   },
   "verifications": {
     "jws059": [

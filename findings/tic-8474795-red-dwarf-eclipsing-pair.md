@@ -157,7 +157,7 @@ known_check:
     - "ZTF low-mass eclipsing binaries (El-Badry+ 2022, 3,879 pairs)"
     - "TESS eclipsing binaries (Prsa+ 2022), ATLAS variables, ZTF variables, TEQUILA"
     - "SDSS DR20 spectra, arXiv, OpenAlex, DataCite descriptions, GitHub, Skydex"
-  result: "No earlier eclipse period found. Kostov+ 2025 lists the star, without a period, among about 900,000 unvetted software detections, together with three neighbours. ATLAS calls it a dubious variable. A ZTF list has it as a suspected variable with periods of 0.45 and 0.82 d. ALeRCE holds 24 ZTF alerts from it (ZTF18abnqitq) and labels it only as variable, not as eclipsing. SIMBAD could not be checked because the service was down. The files inside recent Zenodo records were not opened."
+  result: "No earlier eclipse period found. Kostov+ 2025 lists the star, without a period, among about 900,000 unvetted software detections, together with three neighbours. ATLAS calls it a dubious variable. A ZTF list has it as a suspected variable with periods of 0.45 and 0.82 d. ALeRCE holds 24 ZTF alerts from it (ZTF18abnqitq) and labels it only as variable, not as eclipsing. SIMBAD (US mirror, checked 2026-12-31) lists it only as a star, with one paper that has not been identified or read yet. The files inside recent Zenodo records were not opened."
 reported_to: "not yet"
 ---
 

@@ -27,6 +27,7 @@ coords:
   epoch_mjd: null
 identifiers:
   - "TIC 337134552"
+  - "G 4-8"
   - "Gaia DR4 72113570347479424"
   - "2MASS J02161627+1013110"
 summary_rows:
@@ -80,7 +81,7 @@ known_check:
     - "TESS eclipsing binaries (Prsa+ 2022)"
     - "ExoFOP, DataCite, OpenAlex, Skydex"
     - "Catalog of M and M eclipsing binaries (arXiv:2508.13941) and its follow-up (arXiv:2610.22625): their candidates come from TESS sectors 1 to 26"
-  result: "Gaia DR4 lists the 0.9831 d orbit from speeds alone, with no eclipses. The star is also in the unvetted table 2 of Kostov+ 2025 (possible eclipsing stars picked by software, with no period). No earlier source with the eclipses measured was found. TESS first observed this star in sector 42. SIMBAD was down and is unchecked."
+  result: "Gaia DR4 lists the 0.9831 d orbit from speeds alone, with no eclipses. The star is also in the unvetted table 2 of Kostov+ 2025 (possible eclipsing stars picked by software, with no period). No earlier source with the eclipses measured was found. TESS first observed this star in sector 42. SIMBAD (US mirror, checked 2026-12-31) lists the star as G 4-8, a high proper motion star with 11 papers, which have not been read yet. The third star beside it was already known (WDS 02163+1013). The WDS and Skiff spectral type entries do not mention eclipses."
 reported_to: "not yet"
 ---
 

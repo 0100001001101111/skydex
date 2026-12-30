@@ -74,7 +74,7 @@ known_check:
     - "TESS eclipsing binaries (Prsa+ 2022)"
     - "ExoFOP, DataCite, OpenAlex, Skydex"
     - "Catalog of M and M eclipsing binaries (arXiv:2508.13941) and its follow-up (arXiv:2610.22625): their candidates come from TESS sectors 1 to 26"
-  result: "The star is in the unvetted table 2 of Kostov+ 2025 (possible eclipsing stars picked by software, with no period). It was also on a TESS observing programme (G04039), whose results I could not see. No earlier source with a period or eclipses was found. TESS first observed this star in sector 31. SIMBAD was down and is unchecked."
+  result: "The star is in the unvetted table 2 of Kostov+ 2025 (possible eclipsing stars picked by software, with no period). It was also on a TESS observing programme (G04039), whose results I could not see. No earlier source with a period or eclipses was found. TESS first observed this star in sector 31. SIMBAD (US mirror, checked 2026-12-31) lists it only as a high proper motion star; its one paper is the general Gaia Catalogue of Nearby Stars (2021)."
 reported_to: "not yet"
 ---
 

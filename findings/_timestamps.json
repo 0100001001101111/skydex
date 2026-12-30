@@ -3040,6 +3040,10 @@
       "at": "2026-12-19T23:36:53Z",
       "sha": "6e4a516"
     },
+    "four-preregistered-tess-transit-forecasts-s110-s111": {
+      "at": "2026-12-30T09:54:51Z",
+      "sha": "887bb01"
+    },
     "four-red-dwarf-flares-rubin-hendrik": {
       "at": "2026-12-27T07:34:00Z",
       "sha": "5d96250"
@@ -26821,7 +26825,8 @@
     "5602": "/kic-2436913-4d",
     "5603": "/roman-p1400-j021811-051710",
     "5604": "/sfjc-archival-tno-precoveries",
-    "5605": "/three-fading-binaries#followup-ztf-settles-the-periods-and-two-sectors-are-blank"
+    "5605": "/three-fading-binaries#followup-ztf-settles-the-periods-and-two-sectors-are-blank",
+    "5606": "/four-preregistered-tess-transit-forecasts-s110-s111"
   },
   "verifications": {
     "jws059": [

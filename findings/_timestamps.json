@@ -8708,6 +8708,10 @@
       "at": "2026-12-22T23:43:10Z",
       "sha": "c58ad55"
     },
+    "ogle-gd-ecl-262255-period-decrease": {
+      "at": "2026-12-30T16:43:06Z",
+      "sha": "2309f5a"
+    },
     "ogle-hv2153-dpv-eclipse-amplitudes": {
       "at": "2026-12-18T08:00:26Z",
       "sha": "5f4fbea"
@@ -27783,7 +27787,9 @@
     "5713": "/decam-archive-32-tnos-landi",
     "5715": "/don-quixote-carbon-dioxide-at-4-au",
     "5716": "/tic-389564766",
-    "5717": "/kana-heart"
+    "5717": "/kana-heart",
+    "5719": "/hd-168769-pass-corrected-for-companion",
+    "5720": "/ogle-gd-ecl-262255-period-decrease"
   },
   "verifications": {
     "jws059": [

@@ -7636,6 +7636,10 @@
       "at": "2026-12-30T10:10:24Z",
       "sha": "6ba9eb9"
     },
+    "koi-4501-neighbour-7d": {
+      "at": "2026-12-30T14:37:02Z",
+      "sha": "a6a3a2c"
+    },
     "koi-5901-01": {
       "at": "2026-12-18T14:23:16Z",
       "sha": "b507e6d"
@@ -27621,7 +27625,8 @@
     "5678": "/koi-2275-16d",
     "5679": "/decam-archive-32-tnos-landi",
     "5680": "/wdj1108-1547#followup-decam-confirms-2019-and-a-new-fade-in-2023-24",
-    "5681": "/x-ray-lights-of-1990-gone-out"
+    "5681": "/x-ray-lights-of-1990-gone-out",
+    "5682": "/koi-4501-neighbour-7d"
   },
   "verifications": {
     "jws059": [

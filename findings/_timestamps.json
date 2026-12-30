@@ -11836,6 +11836,10 @@
       "at": "2026-12-12T00:04:48Z",
       "sha": "734f053"
     },
+    "sn2026obc-jwst-pid12786-chromatic-evolution": {
+      "at": "2026-12-30T22:40:39Z",
+      "sha": "843c99d"
+    },
     "snia-host-models-hubble-tension-audit": {
       "at": "2026-12-18T11:36:57Z",
       "sha": "74cdc48"
@@ -28078,7 +28082,8 @@
     "5780": "/tess-69-sector-kilonova-search-null#followup-ztf-open-events",
     "5781": "/tic-187312084-13d",
     "5782": "/2025-ny668-decam-4opp-precovery",
-    "5783": "/tess-toi-4844-source-and-depth#followup-the-wrong-light-share-is-real-and-rare"
+    "5783": "/tess-toi-4844-source-and-depth#followup-the-wrong-light-share-is-real-and-rare",
+    "5784": "/sn2026obc-jwst-pid12786-chromatic-evolution"
   },
   "verifications": {
     "jws059": [

@@ -8888,6 +8888,10 @@
       "at": "2026-12-29T23:20:57Z",
       "sha": "e708bdf"
     },
+    "roman-1400-shared-motion": {
+      "at": "2026-12-30T00:21:58Z",
+      "sha": "b279f4f"
+    },
     "roman-1400-t-dwarfs-proper-motion": {
       "at": "2026-12-27T19:49:34Z",
       "sha": "e91506d"
@@ -25983,7 +25987,8 @@
     "5440": "/tic-203332157-mid-ir-excess#followup-forensic-audit-2026",
     "5441": "/ham-radio-flare-blackouts-2026",
     "5442": "/roman-1400-nine-tracks",
-    "5443": "/tess-mdwarf-45star-transit-null-2026"
+    "5443": "/tess-mdwarf-45star-transit-null-2026",
+    "5444": "/roman-1400-shared-motion"
   },
   "verifications": {
     "jws059": [

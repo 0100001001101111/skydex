@@ -1,0 +1,16 @@
+HAT-P-16  TESS only      scatter 1.00  1 flagged:   -43.9 +-  52.9 s  (clock error predicts -66, none 0) [-44]
+HAT-P-16  TESS + others  scatter 1.37  1 flagged:   -71.2 +-  32.6 s  (clock error predicts -66, none 0) [-71]
+HAT-P-25  TESS only      scatter 1.13  1 flagged:   -26.4 +- 129.2 s  (clock error predicts -66, none 0) [-26]
+HAT-P-25  TESS + others  scatter 1.15  1 flagged:   -97.0 +-  59.1 s  (clock error predicts -66, none 0) [-97]
+HAT-P-29  TESS only      scatter 1.51  1 flagged:  -240.5 +- 306.9 s  (clock error predicts -66, none 0) [-241]
+HAT-P-29  TESS + others  scatter 2.90  1 flagged:   +21.5 +- 192.3 s  (clock error predicts -66, none 0) [22]
+HAT-P-35  TESS only      scatter 1.08  1 flagged:  -197.5 +- 124.5 s  (clock error predicts -66, none 0) [-197]
+HAT-P-35  TESS + others  scatter 1.12  1 flagged:  -109.7 +- 112.6 s  (clock error predicts -66, none 0) [-110]
+HAT-P-38  TESS only      scatter 1.11  1 flagged:   +11.2 +- 132.1 s  (clock error predicts -66, none 0) [11]
+HAT-P-38  TESS + others  scatter 1.21  1 flagged:  -100.3 +-  57.6 s  (clock error predicts -66, none 0) [-100]
+WASP-72   TESS only      scatter 1.13  7 flagged:    +4.5 +-  88.1 s  (clock error predicts +66, none 0) [ 106 -142  -38   34 -400   15  250]
+WASP-72   TESS + others  scatter 1.16  7 flagged:   +23.2 +-  88.7 s  (clock error predicts +66, none 0) [ 127 -122  -18   54 -382   33  268]
+TESS only, all six: share of the 66 s error seen = 0.73 +- 0.58 (1 = entry right, 0 = no clock error)
+TESS only, five HAT-P: share of the 66 s error seen = 0.88 +- 0.65 (1 = entry right, 0 = no clock error)
+TESS + others, all six: share of the 66 s error seen = 1.17 +- 0.36 (1 = entry right, 0 = no clock error)
+TESS + others, five HAT-P: share of the 66 s error seen = 1.23 +- 0.37 (1 = entry right, 0 = no clock error)

@@ -1,0 +1,39 @@
+TESS alone: 54 transits, chi2 44.6
+  rate -9.7 +- 27.0 ms/yr
+disputed times: 21, of which 9 are of transits not in the converted list
+extra error on every published time: 0 s
+  my TESS + converted 2004-08 times                              n  75 (0 cut) scatter 1.53  rate   -9.4 +-  3.4 ms/yr  dBIC(rescaled) +3.3
+  my TESS + disputed as listed                                   n  74 (1 cut) scatter 1.09  rate   -9.2 +-  2.9 ms/yr  dBIC(rescaled) +6.1
+  my TESS + disputed moved to TDB                                n  74 (1 cut) scatter 1.14  rate   -6.2 +-  3.0 ms/yr  dBIC(rescaled) -0.0
+  my TESS + converted + disputed moved (each transit once)       n  83 (1 cut) scatter 1.51  rate   -9.6 +-  3.3 ms/yr  dBIC(rescaled) +3.8
+  my TESS + both, free clock offset                              n  95 (1 cut) scatter 1.51  rate  -11.6 +-  3.2 ms/yr  dBIC(rescaled) +8.5  offset -81 +- 7 s
+  Kutluay TESS + converted 2004-08 times                         n  58 (0 cut) scatter 1.62  rate  -12.3 +-  4.1 ms/yr  dBIC(rescaled) +5.0
+  Kutluay TESS + disputed as listed                              n  57 (1 cut) scatter 1.13  rate  -12.4 +-  3.6 ms/yr  dBIC(rescaled) +8.0
+  Kutluay TESS + disputed moved to TDB                           n  57 (1 cut) scatter 1.18  rate   -9.8 +-  3.7 ms/yr  dBIC(rescaled) +2.8
+  Kutluay TESS + converted + disputed moved (each transit once)  n  66 (1 cut) scatter 1.59  rate  -12.5 +-  4.0 ms/yr  dBIC(rescaled) +5.7
+  Kutluay TESS + both, free clock offset                         n  78 (1 cut) scatter 1.57  rate  -14.6 +-  3.7 ms/yr  dBIC(rescaled) +11.0  offset -80 +- 7 s
+extra error on every published time: 15 s
+  my TESS + converted 2004-08 times                              n  75 (0 cut) scatter 1.21  rate   -8.1 +-  3.0 ms/yr  dBIC(rescaled) +2.9
+  my TESS + disputed as listed                                   n  74 (1 cut) scatter 1.03  rate   -8.7 +-  2.7 ms/yr  dBIC(rescaled) +5.8
+  my TESS + disputed moved to TDB                                n  74 (1 cut) scatter 1.07  rate   -5.5 +-  2.8 ms/yr  dBIC(rescaled) -0.6
+  my TESS + converted + disputed moved (each transit once)       n  83 (1 cut) scatter 1.22  rate   -8.3 +-  3.0 ms/yr  dBIC(rescaled) +3.0
+  my TESS + both, free clock offset                              n  95 (1 cut) scatter 1.23  rate  -10.4 +-  2.9 ms/yr  dBIC(rescaled) +7.8  offset -74 +- 11 s
+  Kutluay TESS + converted 2004-08 times                         n  58 (0 cut) scatter 1.24  rate  -11.8 +-  3.6 ms/yr  dBIC(rescaled) +6.5
+  Kutluay TESS + disputed as listed                              n  57 (1 cut) scatter 1.06  rate  -11.7 +-  3.4 ms/yr  dBIC(rescaled) +7.6
+  Kutluay TESS + disputed moved to TDB                           n  57 (1 cut) scatter 1.10  rate   -8.8 +-  3.5 ms/yr  dBIC(rescaled) +2.1
+  Kutluay TESS + converted + disputed moved (each transit once)  n  66 (1 cut) scatter 1.25  rate  -11.9 +-  3.6 ms/yr  dBIC(rescaled) +6.6
+  Kutluay TESS + both, free clock offset                         n  78 (1 cut) scatter 1.24  rate  -14.2 +-  3.4 ms/yr  dBIC(rescaled) +12.8  offset -71 +- 11 s
+extra error on every published time: 30 s
+  my TESS + converted 2004-08 times                              n  75 (0 cut) scatter 1.04  rate   -5.7 +-  2.8 ms/yr  dBIC(rescaled) -0.1
+  my TESS + disputed as listed                                   n  74 (1 cut) scatter 1.00  rate   -8.1 +-  2.7 ms/yr  dBIC(rescaled) +4.6
+  my TESS + disputed moved to TDB                                n  74 (1 cut) scatter 1.00  rate   -4.7 +-  2.7 ms/yr  dBIC(rescaled) -1.3
+  my TESS + converted + disputed moved (each transit once)       n  83 (1 cut) scatter 1.07  rate   -5.9 +-  2.8 ms/yr  dBIC(rescaled) -0.0
+  my TESS + both, free clock offset                              n  95 (1 cut) scatter 1.06  rate   -7.5 +-  2.8 ms/yr  dBIC(rescaled) +2.8  offset -75 +- 15 s
+  Kutluay TESS + converted 2004-08 times                         n  58 (0 cut) scatter 1.05  rate   -9.2 +-  3.4 ms/yr  dBIC(rescaled) +3.3
+  Kutluay TESS + disputed as listed                              n  57 (1 cut) scatter 1.00  rate  -10.8 +-  3.3 ms/yr  dBIC(rescaled) +6.7
+  Kutluay TESS + disputed moved to TDB                           n  57 (1 cut) scatter 1.03  rate   -7.6 +-  3.4 ms/yr  dBIC(rescaled) +1.0
+  Kutluay TESS + converted + disputed moved (each transit once)  n  66 (1 cut) scatter 1.09  rate   -9.3 +-  3.4 ms/yr  dBIC(rescaled) +3.2
+  Kutluay TESS + both, free clock offset                         n  78 (1 cut) scatter 1.07  rate  -11.2 +-  3.3 ms/yr  dBIC(rescaled) +7.5  offset -72 +- 15 s
+late 21 mean minus TESS line -13 s, own error 5, TESS line error 42
+old 21 mean minus TESS line -96 s, own error 7, TESS line error 44
+theirs 37 mean minus TESS line 22 s, own error 6, TESS line error 4

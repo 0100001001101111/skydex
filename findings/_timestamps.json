@@ -8120,6 +8120,10 @@
       "at": "2026-12-22T01:49:16Z",
       "sha": "e084474"
     },
+    "m33-wise-visit-retention": {
+      "at": "2026-12-30T18:34:44Z",
+      "sha": "89f6893"
+    },
     "m51-1936-harvard": {
       "at": "2026-12-28T22:25:37Z",
       "sha": "3b60563"
@@ -27919,7 +27923,8 @@
     "5744": "/toi-2758-gaia-tess-period-test",
     "5745": "/five-uranian-moon-linkages",
     "5746": "/closest-rr-lyrae-partners-of-2026-gaia-test",
-    "5747": "/gaia-dr3-5998117099570465152-recurrent-infrared-outbursts#followup-fall-confirmed-by-second-method"
+    "5747": "/gaia-dr3-5998117099570465152-recurrent-infrared-outbursts#followup-fall-confirmed-by-second-method",
+    "5748": "/m33-wise-visit-retention"
   },
   "verifications": {
     "jws059": [

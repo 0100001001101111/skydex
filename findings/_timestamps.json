@@ -6464,6 +6464,10 @@
       "at": "2026-12-28T02:40:09Z",
       "sha": "2f52bd8"
     },
+    "infrared-stars-brighter-since-1983": {
+      "at": "2026-12-30T11:14:19Z",
+      "sha": "de5dab3"
+    },
     "ingolstadt-1620-eclipse-timing": {
       "at": "2026-12-23T05:47:01Z",
       "sha": "c896e95"
@@ -26965,7 +26969,8 @@
     "5631": "/seventeen-new-lights-euclid-dr1",
     "5632": "/jwst-brown-dwarf-phosphine-census#followup-jwst-phosphine-extended-search",
     "5633": "/atlas-asteroid-positions-stars-of-2015",
-    "5634": "/ngc7392-northeast-plume"
+    "5634": "/ngc7392-northeast-plume",
+    "5635": "/infrared-stars-brighter-since-1983"
   },
   "verifications": {
     "jws059": [

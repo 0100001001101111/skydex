@@ -1,0 +1,6 @@
+times of the entry forward: chi2 196.6 for 81, rms 1.64 min, m 0.128 P 270.4 mutual 36 e 0.26
+times of the entry backward: chi2 196.5 for 81, rms 1.64 min, m 0.101 P 269.9 mutual 149 e 0.24
+raw-light times, no floor forward: chi2 136.9 for 82, rms 0.96 min, m 0.129 P 270.7 mutual 38 e 0.27
+raw-light times, no floor backward: chi2 142.3 for 82, rms 0.98 min, m 0.100 P 270.1 mutual 147 e 0.26
+raw-light times, 0.4 min floor forward: chi2 104.2 for 82, rms 0.96 min, m 0.129 P 270.8 mutual 38 e 0.27
+raw-light times, 0.4 min floor backward: chi2 108.2 for 82, rms 0.98 min, m 0.100 P 270.2 mutual 147 e 0.26

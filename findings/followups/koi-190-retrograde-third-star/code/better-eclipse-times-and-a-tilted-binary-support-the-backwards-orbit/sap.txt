@@ -1,0 +1,16 @@
+('l', 'PDCSAP', 2, 0.3) 83 err 0.96 vs entry sd 0.37 vs 1-min SAP(2,.45) sd 1.84
+('l', 'PDCSAP', 2, 0.45) 82 err 0.94 vs entry sd 0.21 vs 1-min SAP(2,.45) sd 1.78
+('l', 'PDCSAP', 3, 0.45) 82 err 0.94 vs entry sd 0.46 vs 1-min SAP(2,.45) sd 1.94
+('l', 'PDCSAP', 3, 0.7) 81 err 0.93 vs entry sd 0.24 vs 1-min SAP(2,.45) sd 1.50
+('l', 'SAP', 2, 0.3) 83 err 0.81 vs entry sd 1.32 vs 1-min SAP(2,.45) sd 0.49
+('l', 'SAP', 2, 0.45) 82 err 0.76 vs entry sd 1.32 vs 1-min SAP(2,.45) sd 0.48
+('l', 'SAP', 3, 0.45) 82 err 0.77 vs entry sd 1.32 vs 1-min SAP(2,.45) sd 0.50
+('l', 'SAP', 3, 0.7) 81 err 0.75 vs entry sd 1.32 vs 1-min SAP(2,.45) sd 0.45
+('s', 'PDCSAP', 2, 0.3) 61 err 0.76 vs entry sd 1.42 vs 1-min SAP(2,.45) sd 0.41
+('s', 'PDCSAP', 2, 0.45) 60 err 0.75 vs entry sd 1.41 vs 1-min SAP(2,.45) sd 0.39
+('s', 'PDCSAP', 3, 0.45) 60 err 0.76 vs entry sd 1.43 vs 1-min SAP(2,.45) sd 0.40
+('s', 'PDCSAP', 3, 0.7) 59 err 0.75 vs entry sd 1.40 vs 1-min SAP(2,.45) sd 0.41
+('s', 'SAP', 2, 0.3) 61 err 0.70 vs entry sd 1.44 vs 1-min SAP(2,.45) sd 0.10
+('s', 'SAP', 2, 0.45) 60 err 0.69 vs entry sd 1.43 vs 1-min SAP(2,.45) sd 0.00
+('s', 'SAP', 3, 0.45) 60 err 0.68 vs entry sd 1.43 vs 1-min SAP(2,.45) sd 0.15
+('s', 'SAP', 3, 0.7) 59 err 0.68 vs entry sd 1.45 vs 1-min SAP(2,.45) sd 0.28

@@ -1,0 +1,16 @@
+s SAP     depth: -0.49 ± 0.78 % per 1000 d, mean 1.0039, chi2/n 3.52, n 60
+s SAP     width: -0.66 ± 0.38 % per 1000 d, mean 1.0001, chi2/n 1.40, n 60
+l SAP     depth: -0.39 ± 0.49 % per 1000 d, mean 1.0050, chi2/n 2.79, n 82
+l SAP     width: -0.77 ± 0.25 % per 1000 d, mean 0.9992, chi2/n 1.17, n 82
+s PDCSAP  depth: -0.58 ± 0.87 % per 1000 d, mean 1.0028, chi2/n 3.68, n 60
+s PDCSAP  width: -0.57 ± 0.39 % per 1000 d, mean 0.9987, chi2/n 1.26, n 60
+l PDCSAP  depth: -0.38 ± 0.64 % per 1000 d, mean 1.0045, chi2/n 3.60, n 82
+l PDCSAP  width: -0.68 ± 0.29 % per 1000 d, mean 0.9988, chi2/n 1.23, n 82
+shape [0.01119279 0.07238308 0.06404783 0.19356294] full width at half depth (h) 3.4743879009612
+light fraction from target per quarter [(1, 1.0), (2, 1.0), (3, 1.0), (4, 1.0), (6, 1.0), (7, 1.0), (8, 1.0), (10, 1.0), (11, 1.0), (12, 1.0), (14, 1.0), (15, 1.0), (16, 1.0)]
+TESS S74 SAP_FLUX     eclipses [436, 437] O-C -7.9 ± 5.6 min, depth 0.72 ± 0.06, width 1.041 ± 0.065, CROWDSAP 0.54
+TESS S74 PDCSAP_FLUX  eclipses [436, 437] O-C -8.6 ± 5.7 min, depth 1.31 ± 0.11, width 1.048 ± 0.066, CROWDSAP 0.54
+TESS S80 SAP_FLUX     eclipses [450, 451] O-C -29.7 ± 9.2 min, depth 0.39 ± 0.05, width 1.042 ± 0.107, CROWDSAP 0.40
+TESS S80 PDCSAP_FLUX  eclipses [450, 451] O-C -25.0 ± 9.0 min, depth 0.95 ± 0.13, width 1.034 ± 0.105, CROWDSAP 0.40
+TESS S81 SAP_FLUX     eclipses [452, 453] O-C -0.9 ± 7.1 min, depth 0.40 ± 0.04, width 0.948 ± 0.084, CROWDSAP 0.41
+TESS S81 PDCSAP_FLUX  eclipses [452, 453] O-C -0.2 ± 7.1 min, depth 0.96 ± 0.11, width 0.947 ± 0.084, CROWDSAP 0.41

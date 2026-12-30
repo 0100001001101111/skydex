@@ -1,0 +1,24 @@
+own times 82 (1-min 60 ), new epochs [20] missing []
+raw 1-min       own: n 59 rms 1.09 min, chi2 133  | entry same epochs: n 59 rms 1.79 min, chi2 159
+raw 30-min      own: n 81 rms 1.08 min, chi2 149  | entry same epochs: n 81 rms 1.66 min, chi2 197
+raw combined    own: n 81 rms 1.05 min, chi2 167  | entry same epochs: n 81 rms 1.66 min, chi2 197
+cleaned 1-min   own: n 59 rms 1.18 min, chi2 128  | entry same epochs: n 59 rms 1.79 min, chi2 159
+cleaned 30-min  own: n 81 rms 1.67 min, chi2 193  | entry same epochs: n 81 rms 1.66 min, chi2 197
+largest shifts own-entry
+          d   own   ent src
+epoch
+4      2.21 -0.83 -3.03   l
+5      2.70  1.20 -1.50   l
+6      2.08  1.54 -0.54   l
+7      2.70  1.80 -0.90   l
+19    -3.82  1.67  5.49   s
+23    -2.19  2.02  4.22   s
+24     2.12  0.64 -1.47   s
+33    -2.12 -0.06  2.07   s
+38    -2.04  0.26  2.30   s
+41     3.56  0.31 -3.24   s
+47    -2.13  1.25  3.38   s
+63     2.39  0.71 -1.68   s
+74    -2.42 -0.37  2.06   s
+77    -2.88 -0.17  2.72   s
+78    -4.19 -0.79  3.39   s

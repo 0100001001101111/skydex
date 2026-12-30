@@ -1,0 +1,9 @@
+star absolute G 8.58 colour mass 0.37
+star 0.34 companion 0.39 as 1 star(s): light 0.32 of the total, seen/needed 0.40
+star 0.34 companion 0.39 as 2 star(s): light 0.10 of the total, seen/needed 0.82
+star 0.37 companion 0.40 as 1 star(s): light 0.38 of the total, seen/needed 0.27
+star 0.37 companion 0.40 as 2 star(s): light 0.11 of the total, seen/needed 0.79
+star 0.40 companion 0.42 as 1 star(s): light 0.44 of the total, seen/needed 0.15
+star 0.40 companion 0.42 as 2 star(s): light 0.13 of the total, seen/needed 0.75
+star 0.55 companion 0.49 as 1 star(s): light 0.78 of the total, seen/needed -0.64
+star 0.55 companion 0.49 as 2 star(s): light 0.20 of the total, seen/needed 0.57

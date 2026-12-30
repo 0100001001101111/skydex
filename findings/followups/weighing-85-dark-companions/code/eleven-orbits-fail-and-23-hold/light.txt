@@ -1,0 +1,57 @@
+controls (weighed by Gaia): light here / Gaia; mass here / Gaia
+  3798169910636154368 light +0.011 (up to 0.027) / 0.0126 | mass 1.44 / 1.424
+  1361792640455796096 light -0.004 (up to 0.094) / -0.0015 | mass 0.64 / 0.65
+  3227540933648285440 light -0.004 (up to 0.017) / 0.007 | mass 1.14 / 1.142
+  1522897482203494784 light +0.004 (up to 0.004) / -0.0034 | mass 1.31 / 1.307
+  668547707285277440 light +0.022 (up to 0.031) / 0.0251 | mass 1.06 / 1.058
+  5111424640348386944 light +0.084 (up to 0.140) / 0.0589 | mass 0.60 / 0.617
+  2595081092068004736 light +0.042 (up to 0.137) / -0.0123 | mass 0.61 / 0.617
+  6803255276634099456 light -0.016 (up to 0.108) / -0.0194 | mass 0.58 / 0.575
+  1819170609817506304 light +0.011 (up to 0.011) / 0.0244 | mass 1.20 / 1.195
+  1355264565043431040 light +0.024 (up to 0.024) / 0.0391 | mass 0.58 / 0.596
+  6475655404885617920 light -0.001 (up to 0.002) / 0.0274 | mass 1.45 / 1.456
+  4261885091414286336 light +0.003 (up to 0.073) / -0.0391 | mass 0.58 / 0.582
+  6512523099213318016 light +0.028 (up to 0.040) / 0.0162 | mass 0.58 / 0.584
+  2828547783337411200 light +0.007 (up to 0.021) / 0.0196 | mass 1.36 / 1.366
+  1957170078000152064 light -0.029 (up to -0.016) / -0.0198 | mass 1.25 / 1.255
+  2873594499850206592 light +0.008 (up to 0.008) / 0.0092 | mass 0.58 / 0.579
+  479062099605699200 light -0.007 (up to 0.042) / 0.0149 | mass 0.64 / 0.644
+  5996887295822366976 light +0.043 (up to 0.165) / 0.0202 | mass 1.27 / 1.268
+  4014632207905414784 light +0.027 (up to 0.056) / 0.0087 | mass 0.65 / 0.642
+  6148808535395675648 light +0.299 (up to 0.318) / 0.301 | mass 1.15 / 1.138
+  1308058064097406464 light +0.103 (up to 0.128) / 0.1011 | mass 0.53 / 0.541
+the 34
+  2374484527999034112 e 0.01 wobble ratio 0.92 (0.75-1.06) mass 0.66 (0.60-0.71) tilt 85 light 0.06 up to 0.19 pair 3.56 | dark, not a normal pair
+  6843893501273424768 e 0.05 wobble ratio 1.06 (0.72-1.38) mass 0.63 (0.54-0.76) tilt 79 light -0.04 up to 0.22 pair 1.12 | dark, not a normal pair
+  3719202126535830912 e 0.02 wobble ratio 1.01 (0.91-1.10) mass 0.84 (0.78-0.92) tilt 81 light -0.01 up to 0.05 pair 0.10 | dark, not a normal pair
+  1398724961154109056 e 0.12 wobble ratio 1.09 (0.98-1.20) mass 0.61 (0.51-0.73) tilt 84 light -0.05 up to 0.01 pair 0.34 | dark, not a normal pair
+  6758083902997983360 e 0.04 wobble ratio 1.07 (0.92-1.22) mass 0.70 (0.61-0.78) tilt 81 light -0.04 up to 0.04 pair 0.08 | dark, not a normal pair
+  74295173215442944 e 0.04 wobble ratio 0.96 (0.73-1.15) mass 1.03 (0.85-1.22) tilt 59 light 0.02 up to 0.19 pair 0.37 | dark, not a normal pair
+  5785618434329160064 e 0.02 wobble ratio 0.97 (0.66-1.27) mass 1.01 (0.84-1.23) tilt 73 light 0.02 up to 0.23 pair 0.18 | orbit real, pair not excluded
+  1583774486095457664 e 0.02 wobble ratio 1.05 (0.95-1.15) mass 1.39 (1.23-1.55) tilt 80 light -0.03 up to 0.03 pair 0.41 | dark, not a normal pair
+  2571987740112268288 e 0.10 wobble ratio 1.11 (1.05-1.18) mass 0.86 (0.73-0.99) tilt 88 light -0.06 up to -0.03 pair 0.06 | dark, not a normal pair
+  5681039691521742592 e 0.02 wobble ratio 1.00 (0.43-1.48) mass 1.11 (0.93-1.46) tilt 77 light 0.00 up to 0.45 pair 0.08 | orbit real, pair not excluded
+  3566106883398704384 e 0.06 wobble ratio 1.03 (0.06-2.28) mass 1.28 (0.91-4.87) tilt 58 light -0.02 up to 1.22 pair 0.14 | orbit real, wobble hidden by a third body
+  1377591557394804352 e 0.05 wobble ratio 1.07 (0.88-1.24) mass 1.13 (0.96-1.32) tilt 70 light -0.03 up to 0.07 pair 0.10 | dark, not a normal pair
+  2519941738735945856 e 0.02 wobble ratio 0.78 (0.34-1.15) mass 1.16 (1.01-1.37) tilt 79 light 0.13 up to 0.54 pair 0.06 | orbit real, pair not excluded
+  694268892029758080 e 0.01 wobble ratio 1.05 (0.61-1.51) mass 1.35 (1.20-1.57) tilt 73 light -0.03 up to 0.27 pair 0.10 | orbit real, pair not excluded
+  4514142951778396928 e 0.02 wobble ratio 1.01 (0.93-1.09) mass 1.14 (0.99-1.29) tilt 80 light -0.00 up to 0.04 pair 0.06 | dark, not a normal pair
+  6652919670247409408 e 0.04 wobble ratio 1.03 (0.88-1.14) mass 1.15 (0.93-1.38) tilt 75 light -0.02 up to 0.07 pair 0.09 | dark, not a normal pair
+  3403871056504716416 e 0.12 wobble ratio 0.46 (0.03-1.21) mass 1.15 (0.99-1.35) tilt 83 light 0.42 up to 1.14 pair 0.13 | orbit real, pair not excluded
+  3970171423716393472 e 0.00 wobble ratio 1.00 (0.92-1.08) mass 1.31 (1.19-1.43) tilt 88 light 0.00 up to 0.04 pair 0.08 | dark, not a normal pair
+  3338444273495299072 e 0.07 wobble ratio 1.25 (0.85-1.59) mass 1.45 (1.16-2.17) tilt 67 light -0.12 up to 0.09 pair 0.18 | dark, not a normal pair
+  2061264039276344064 e 0.05 wobble ratio 0.43 (0.03-1.05) mass 1.26 (1.07-1.53) tilt 80 light 0.43 up to 1.05 pair 0.08 | orbit real, pair not excluded
+  3249218492583389952 e 0.03 wobble ratio 0.98 (0.76-1.17) mass 1.19 (1.01-1.47) tilt 76 light 0.01 up to 0.15 pair 0.04 | orbit real, pair not excluded
+  6081751760764752640 e 0.02 wobble ratio 0.90 (0.64-1.15) mass 8.26 (6.87-10.04) tilt 83 light 0.10 up to 0.48 pair 9.00 | dark, not a normal pair
+  3529888107090420736 e 0.01 wobble ratio 1.11 (0.86-1.31) mass 1.28 (1.08-1.61) tilt 70 light -0.06 up to 0.08 pair 0.05 | orbit real, pair not excluded
+  5590736084278574464 e 0.27 wobble ratio 0.01 (0.00-0.01) mass 13.13 (10.07-16.78) tilt 73 light 31.44 up to 37.53 pair 9.00 | listed orbit fails
+  33444605391940480 e 0.57 wobble ratio 0.05 (0.00-0.24) mass 0.54 (0.44-0.65) tilt 87 light 1.36 up to 1.52 pair 0.76 | listed orbit fails
+  5997559853330361600 e 0.57 wobble ratio 0.16 (0.01-0.73) mass 1.26 (0.96-1.73) tilt 78 light 1.78 up to 3.15 pair 11.41 | listed orbit fails
+  5340036987808434560 e 0.24 wobble ratio 0.03 (0.00-0.17) mass 0.54 (0.45-0.64) tilt 88 light 1.33 up to 1.44 pair 0.55 | listed orbit fails
+  5090919951080312960 e 0.47 wobble ratio 0.13 (0.01-0.31) mass 2.71 (2.19-3.33) tilt 78 light 1.61 up to 2.33 pair 13.60 | listed orbit fails
+  2994821979007417600 e 0.68 wobble ratio 0.28 (0.01-1.13) mass 1.47 (1.17-2.40) tilt 76 light 0.88 up to 1.80 pair 1.66 | listed orbit fails
+  5865309941945173376 e 0.31 wobble ratio 0.28 (0.01-1.00) mass 1.53 (1.17-2.22) tilt 73 light 0.83 up to 1.63 pair 0.74 | listed orbit fails
+  2073222877489504896 e 0.63 wobble ratio 0.17 (0.01-0.50) mass 1.37 (1.12-1.69) tilt 77 light 0.93 up to 1.35 pair 0.36 | listed orbit fails
+  6237603754426999168 e 0.50 wobble ratio 0.81 (0.03-2.25) mass 1.67 (1.20-9.34) tilt 63 light 0.13 up to 1.46 pair 0.40 | listed orbit fails
+  5950332010681658496 e 0.39 wobble ratio 0.40 (0.02-1.60) mass 1.83 (1.43-3.15) tilt 74 light 0.57 up to 1.44 pair 0.49 | listed orbit fails
+  2168583864560727040 e 0.50 wobble ratio 0.46 (0.02-1.50) mass 1.74 (1.35-3.17) tilt 71 light 0.48 up to 1.38 pair 0.68 | listed orbit fails

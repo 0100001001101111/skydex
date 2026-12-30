@@ -19810,6 +19810,10 @@
       "at": "2026-12-27T15:20:30Z",
       "sha": "e83e3d4"
     },
+    "tess-69-sector-kilonova-search-null/ztf-open-events": {
+      "at": "2026-12-30T22:03:06Z",
+      "sha": "a05e8b8"
+    },
     "tess-8yr-compact-binary-etv-pdot-survey/j306-eclipse-of-2007": {
       "at": "2026-12-28T17:14:37Z",
       "sha": "9f6a171"
@@ -28058,7 +28062,8 @@
     "5776": "/tic-238891168#followup-twelve-sector-eclipse-search",
     "5777": "/gaia-dr4-eight-eccentric-eclipsers",
     "5778": "/sky-hunt-itf-links-2026-12",
-    "5779": "/wasp-121b-tres-1b-period-change-clock-errors#followup-new-tess-timing-confirms-the-two-late-times"
+    "5779": "/wasp-121b-tres-1b-period-change-clock-errors#followup-new-tess-timing-confirms-the-two-late-times",
+    "5780": "/tess-69-sector-kilonova-search-null#followup-ztf-open-events"
   },
   "verifications": {
     "jws059": [

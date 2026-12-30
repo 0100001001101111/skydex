@@ -8912,6 +8912,10 @@
       "at": "2026-12-29T23:20:57Z",
       "sha": "e708bdf"
     },
+    "roman-1400-rp1009": {
+      "at": "2026-12-30T00:36:36Z",
+      "sha": "4c0755e"
+    },
     "roman-1400-shared-motion": {
       "at": "2026-12-30T00:21:58Z",
       "sha": "b279f4f"
@@ -26047,7 +26051,9 @@
     "5453": "/jwst-nircam-fast-ramp-ir-flare-census",
     "5454": "/gaia-dr4-seven-unannounced-dark-companions",
     "5455": "/gct-roman-xmm-lss-tnos",
-    "5457": "/tic-288263486-planet-candidate#followup-a-red-dwarf-is-still-possible"
+    "5457": "/tic-288263486-planet-candidate#followup-a-red-dwarf-is-still-possible",
+    "5458": "/roman-1400-rp1009",
+    "5459": "/roman-1400-rp0005"
   },
   "verifications": {
     "jws059": [

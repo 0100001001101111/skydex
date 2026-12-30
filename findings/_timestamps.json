@@ -12056,6 +12056,10 @@
       "at": "2026-12-22T03:28:10Z",
       "sha": "a03d52a"
     },
+    "tic-21184647-5h": {
+      "at": "2026-12-30T10:36:30Z",
+      "sha": "f9bc8d7"
+    },
     "tic-212347535": {
       "at": "2026-12-15T19:08:48Z",
       "sha": "f697d4f"
@@ -26934,7 +26938,8 @@
     "5624": "/tic-281704058-21d",
     "5625": "/six-more-preregistered-tess-transit-forecasts-s110-s111",
     "5626": "/wdj0239p2656-fade-2024-2025",
-    "5627": "/hip-54639-wolf-365#followup-wolf-365-light-or-hidden-body"
+    "5627": "/hip-54639-wolf-365#followup-wolf-365-light-or-hidden-body",
+    "5628": "/tic-21184647-5h"
   },
   "verifications": {
     "jws059": [

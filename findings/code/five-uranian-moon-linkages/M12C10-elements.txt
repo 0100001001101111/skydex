@@ -1,0 +1,26 @@
+Orbital elements:  M12C10
+   Periuranus 2008 Jul 19.67510 +/- 0.0984 TT = 16:12:08 (JD 2454667.17510)
+Epoch 2008 Sep  1.396302 TT = JDT 2454710.896302                 Find_Orb
+M  13.79492067 +/- 0.031            (J2000 ecliptic)
+n   0.31552012 +/- 3.52e-5          Peri.  321.97318 +/- 0.06
+a   0.07524671 +/- 5.59e-6          Node   107.16478 +/- 0.038
+e   0.4088805 +/- 0.000179          Incl.   27.29092 +/- 0.054
+P   3.12376            U  5.9
+q 0.04447979 +/- 1.08e-5    Q 0.10601362 +/- 2.05e-5
+From 12 observations 2004 Sept. 15-2010 Sept. 8; mean residual 0".17
+# State vector (heliocentric equatorial J2000):
+#  +19.804608239313  -2.919266119205  -1.560280722419 AU
+#   +0.080691877585  +3.258983628360  +1.718589375765 mAU/day
+# State vector relative to central body:
+#   -0.011547113016   0.042186458278   0.016951727562 AU
+#   -0.550503570054  -0.130642220511   0.242993174791 mAU/day
+# Elements written: 30 Dec 2026 15:59:31 (JD 2461405.166335)
+# Full range of obs: 2004 Sept. 15-2010 Sept. 8 (12 observations)
+# Find_Orb ver: 2025 Nov 17
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-421
+# Score: 0.415027
+#  $Name=M12C10  $Ty=2033  $Tm=05  $Td=09.229097  $MA=249.39205
+#  $ecc=0.1629039  $Eqnx=2000.
+#  $a=18.6186874  $Peri=116.51360  $Node=0.69782  $Incl=4.36663
+#  $EpJD=2454710.896  $q=15.585631  $T=2463726.729097  $H=0.0
+# Sigmas avail: 1

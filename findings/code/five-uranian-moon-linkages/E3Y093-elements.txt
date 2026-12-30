@@ -1,0 +1,26 @@
+Orbital elements:  E3Y093
+   Periuranus 2024 Dec 7.73585 +/- 0.213 TT = 17:39:37 (JD 2460652.23585)
+Epoch 2024 Dec  2.3632 TT = JDT 2460646.8632                     Find_Orb
+M 359.10397400 +/- 0.035            (J2000 ecliptic)
+n   0.16677548 +/- 4.22e-5          Peri.  266.22060 +/- 0.58
+a   0.11510232 +/- 1.94e-5          Node    86.72776 +/- 0.8
+e   0.6887583 +/- 0.000102          Incl.   77.68444 +/- 0.52
+P   5.90979            U  6.1
+q 0.03582464 +/- 9.6e-6    Q 0.19438000 +/- 4.08e-5
+From 6 observations 2021 Sept. 8-2024 Dec. 3; mean residual 0".07
+# State vector (heliocentric equatorial J2000):
+#  +11.207603326283 +14.751739216559  +6.264653626344 AU
+#   -3.194069333522  +2.628649334084  +1.082304229882 mAU/day
+# State vector relative to central body:
+#    0.007149874782   0.007352542518  -0.034429490466 AU
+#    0.066423141641   0.746793808858   0.211984899479 mAU/day
+# Elements written: 30 Dec 2026 14:33:39 (JD 2461405.106701)
+# Full range of obs: 2021 Sept. 8-2024 Dec. 3 (6 observations)
+# Find_Orb ver: 2025 Nov 17
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-421
+# Score: 0.312347
+#  $Name=E3Y093  $Ty=2017  $Tm=05  $Td=10.537665  $MA=22.17772
+#  $ecc=0.2375619  $Eqnx=2000.
+#  $a=24.7036129  $Peri=171.64874  $Node=207.26056  $Incl=0.75568
+#  $EpJD=2460646.863  $q=18.834976  $T=2457884.037666  $H=0.0
+# Sigmas avail: 1

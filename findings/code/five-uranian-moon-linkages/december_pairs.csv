@@ -1,0 +1,2 @@
+track,search_id,split_screen,east_as_h,north_as_h,elapsed_h,utc_1,ra_deg_1,dec_deg_1,n_positions_1,detector_1,full_1,early_1,late_1,odd_1,even_1,reverse_1,utc_2,ra_deg_2,dec_deg_2,n_positions_2,detector_2,full_2,early_2,late_2,odd_2,even_2,reverse_2,source
+M4,P1953787,pass,-5.71112,-1.37833,23.79508,2024-12-02T11:16:37.488Z,51.64064204,18.650864881,2,059,6.152,2.741,5.309,4.452,4.528,-1.327,2024-12-03T11:04:19.794Z,51.600801756,18.641754446,2,059,6.088,4.232,2.204,4.386,4.608,-1.468,Reviewed astrometry

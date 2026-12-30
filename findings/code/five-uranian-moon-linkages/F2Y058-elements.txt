@@ -1,0 +1,26 @@
+Orbital elements:  F2Y058
+   Periuranus 2021 Nov 3.86768 +/- 1.93 TT = 20:49:27 (JD 2459522.36768)
+Epoch 2024 Dec  2.3632 TT = JDT 2460646.8632                     Find_Orb
+M  81.18594956 +/- 1.9              (J2000 ecliptic)
+n   0.07219766 +/- 0.00165          Peri.   89.20837 +/- 2.8
+a   0.20113615 +/- 0.00307          Node   290.07692 +/- 2.7
+e   0.6589563 +/- 0.00278           Incl.   43.04647 +/- 1.6
+P  13.65152            U  8.4
+q 0.06859620 +/- 0.000497    Q 0.33367609 +/- 0.00565
+From 6 observations 2021 Sept. 8-2024 Dec. 3; mean residual 0".01
+# State vector (heliocentric equatorial J2000):
+#  +11.003776435132 +14.873786988548  +6.194011357783 AU
+#   -3.362790214630  +1.836611327107  +0.717079801971 mAU/day
+# State vector relative to central body:
+#   -0.196677016369   0.129400314507  -0.105071759026 AU
+#   -0.102297739467  -0.045244198119  -0.153239528433 mAU/day
+# Elements written: 30 Dec 2026 14:06:50 (JD 2461405.088089)
+# Full range of obs: 2021 Sept. 8-2024 Dec. 3 (6 observations)
+# Find_Orb ver: 2025 Nov 17
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-421
+# Score: 0.095614
+#  $Name=F2Y058  $Ty=2045  $Tm=03  $Td=12.872954  $MA=275.55336
+#  $ecc=0.0689807  $Eqnx=2000.
+#  $a=19.5486949  $Peri=303.88698  $Node=204.14062  $Incl=1.31159
+#  $EpJD=2460646.863  $q=18.200212  $T=2468052.372955  $H=0.0
+# Sigmas avail: 1

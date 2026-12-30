@@ -1,0 +1,26 @@
+Orbital elements:  F4Y026
+   Periuranus 2025 Oct 26.48610 +/- 30.4 TT = 11:39:59 (JD 2460974.98610)
+Epoch 2024 Dec  2.3632 TT = JDT 2460646.8632                     Find_Orb
+M 318.79889160 +/- 14               (J2000 ecliptic)
+n   0.12556608 +/- 0.0336           Peri.  146.79733 +/- 13
+a   0.13907764 +/- 0.0248           Node   267.35138 +/- 3.3
+e   0.6124447 +/- 0.0208            Incl.   48.52575 +/- 7
+P   7.84931            U 10.5
+q 0.05390026 +/- 0.0125    Q 0.22425502 +/- 0.0371
+From 6 observations 2021 Sept. 8-2024 Dec. 3; mean residual 0".06
+# State vector (heliocentric equatorial J2000):
+#  +11.236756494230 +14.632976887328  +6.301272149489 AU
+#   -3.159139525223  +2.144410614658  +1.090280911191 mAU/day
+# State vector relative to central body:
+#    0.036303042729  -0.111409786713   0.002189032680 AU
+#    0.101352949940   0.262555089432   0.219961580788 mAU/day
+# Elements written: 30 Dec 2026 14:15:13 (JD 2461405.093909)
+# Full range of obs: 2021 Sept. 8-2024 Dec. 3 (6 observations)
+# Find_Orb ver: 2025 Nov 17
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-421
+# Score: 0.246833
+#  $Name=F4Y026  $Ty=2014  $Tm=09  $Td=01.024161  $MA=40.40918
+#  $ecc=0.0526124  $Eqnx=2000.
+#  $a=20.2835247  $Peri=312.37374  $Node=57.90958  $Incl=2.13474
+#  $EpJD=2460646.863  $q=19.216360  $T=2456901.524162  $H=0.0
+# Sigmas avail: 1

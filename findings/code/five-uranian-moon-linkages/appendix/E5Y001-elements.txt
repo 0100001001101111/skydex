@@ -1,0 +1,26 @@
+Orbital elements:  E5Y001
+   Periuranus 2024 Jul 18.97039 +/- 8.24 TT = 23:17:21 (JD 2460510.47039)
+Epoch 2024 Dec  2.3632 TT = JDT 2460646.8632                     Find_Orb
+M   9.28774934 +/- 0.42             (J2000 ecliptic)
+n   0.06809559 +/- 0.00437          Peri.   45.15883 +/- 2.9
+a   0.20913476 +/- 0.00895          Node   221.77597 +/- 0.8
+e   0.7881530 +/- 0.0183            Incl.   97.79962 +/- 0.21
+P  14.47388            U  9.1
+q 0.04430456 +/- 0.00195    Q 0.37396496 +/- 0.0198
+From 6 observations 2021 Sept. 8-2024 Dec. 3; mean residual 0".09
+# State vector (heliocentric equatorial J2000):
+#  +11.232074795109 +14.757459696726  +6.365817663458 AU
+#   -2.861400286571  +2.218233088346  +0.972090671028 mAU/day
+# State vector relative to central body:
+#    0.031621343609   0.013073022686   0.066734546649 AU
+#    0.399092188593   0.336377563120   0.101771340625 mAU/day
+# Elements written: 30 Dec 2026 14:32:59 (JD 2461405.106244)
+# Full range of obs: 2021 Sept. 8-2024 Dec. 3 (6 observations)
+# Find_Orb ver: 2025 Nov 17
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-421
+# Score: 0.471146
+#  $Name=E5Y001  $Ty=1998  $Tm=05  $Td=27.299952  $MA=121.49488
+#  $ecc=0.1149469  $Eqnx=2000.
+#  $a=18.3454740  $Peri=198.75776  $Node=84.41012  $Incl=0.17676
+#  $EpJD=2460646.863  $q=16.236719  $T=2450960.799952  $H=0.0
+# Sigmas avail: 1

@@ -1,0 +1,26 @@
+Orbital elements:  F1Y074
+   Periuranus 2020 Jul 20.02273 +/- 142 TT =  0:32:44 (JD 2459050.52273)
+Epoch 2024 Dec  2.3632 TT = JDT 2460646.8632                     Find_Orb
+M 162.38051630 +/- 15               (J2000 ecliptic)
+n   0.10172047 +/- 0.00273          Peri.  312.30456 +/- 19
+a   0.16004175 +/- 0.00286          Node   321.71842 +/- 24
+e   0.8595359 +/- 0.0494            Incl.  139.26747 +/- 11
+P   9.68937            U  9.3
+q 0.02248011 +/- 0.00786    Q 0.29760340 +/- 0.0102
+From 6 observations 2021 Sept. 8-2024 Dec. 3; mean residual 0".03
+# State vector (heliocentric equatorial J2000):
+#  +10.945378592965 +14.668476157771  +6.428017052699 AU
+#   -3.303209870944  +1.951049883976  +0.876556950894 mAU/day
+# State vector relative to central body:
+#   -0.255074858536  -0.075910516269   0.128933935890 AU
+#   -0.042717395781   0.069194358750   0.006237620490 mAU/day
+# Elements written: 30 Dec 2026 14:09:30 (JD 2461405.089939)
+# Full range of obs: 2021 Sept. 8-2024 Dec. 3 (6 observations)
+# Find_Orb ver: 2025 Nov 17
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-421
+# Score: 0.124514
+#  $Name=F1Y074  $Ty=2038  $Tm=10  $Td=26.074587  $MA=302.77243
+#  $ecc=0.0291621  $Eqnx=2000.
+#  $a=19.6968666  $Peri=84.20395  $Node=31.53892  $Incl=0.45411
+#  $EpJD=2460646.863  $q=19.122464  $T=2465722.574587  $H=0.0
+# Sigmas avail: 1

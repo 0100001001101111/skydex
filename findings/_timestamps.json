@@ -19662,6 +19662,10 @@
       "at": "2026-12-22T05:29:52Z",
       "sha": "9f59dff"
     },
+    "wdj133914-db-dusty-wd-spherex/calcium-and-magnesium-2019": {
+      "at": "2026-12-30T08:44:52Z",
+      "sha": "c5d29c5"
+    },
     "wdj1919-1102/flickers-and-fades-without-colour": {
       "at": "2026-12-25T21:16:12Z",
       "sha": "d9a6efd"
@@ -21526,6 +21530,9 @@
     ],
     "wdj125340-5003-eclipsing-wd-mdwarf-binary/gaia-ccd-egress": [
       "findings/followups/wdj125340-5003-eclipsing-wd-mdwarf-binary/assets/gaia-ccd-egress/egress.png"
+    ],
+    "wdj133914-db-dusty-wd-spherex/calcium-and-magnesium-2019": [
+      "findings/followups/wdj133914-db-dusty-wd-spherex/assets/calcium-and-magnesium-2019/figure.webp"
     ],
     "wdj1926-0034/gaia-ztf-atlas-12yr-timing-audit": [
       "findings/followups/wdj1926-0034/assets/gaia-ztf-atlas-12yr-timing-audit/diagnostic.webp"
@@ -26745,7 +26752,8 @@
     "5586": "/hst-roman-22yr-cosmos-proper-motions-halo-wds-bds#followup-webb-fourth-look",
     "5588": "/roman-hst-cosmos-faint-proper-motion-candidates#followup-webb-fourth-epoch",
     "5589": "/quasar-j0039-2632-two-points-fading-in-step-hendrik",
-    "5590": "/four-stripped-star-orbits-hendrik#followup-disc-lines-move-and-weigh-both-stars"
+    "5590": "/four-stripped-star-orbits-hendrik#followup-disc-lines-move-and-weigh-both-stars",
+    "5591": "/wdj133914-db-dusty-wd-spherex#followup-calcium-and-magnesium-2019"
   },
   "verifications": {
     "jws059": [

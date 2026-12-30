@@ -26171,7 +26171,8 @@
     "5480": "/roman-lmc-wfi01-faint-eclipsing-binaries",
     "5481": "/wallaby-non5044-peak-centric-3d-dark-hi-audit",
     "5482": "/gwtc6-o4c-20-subthreshold-multiwavelet-pe-audit",
-    "5483": "/asas-j091029-4855-single-lined-dark-companion#followup-eso-spectra-of-april-2024"
+    "5483": "/asas-j091029-4855-single-lined-dark-companion#followup-eso-spectra-of-april-2024",
+    "5484": "/hip-7743-b-candidate"
   },
   "verifications": {
     "jws059": [

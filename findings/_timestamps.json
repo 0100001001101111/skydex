@@ -26231,7 +26231,8 @@
     "5493": "/gaia-dr4-1189013596560100224-dark-companion",
     "5494": "/gaia-dr4-6069431045786675968-dark-companion",
     "5495": "/euclid-dr1-wide-j061153-cluster-lens",
-    "5496": "/euclid-dr1-j060013-365207-cluster-arc"
+    "5496": "/euclid-dr1-j060013-365207-cluster-arc",
+    "5497": "/tic-125287507-planet-candidate"
   },
   "verifications": {
     "jws059": [

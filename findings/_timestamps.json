@@ -12564,6 +12564,10 @@
       "at": "2026-12-18T14:23:42Z",
       "sha": "27be8cb"
     },
+    "toi-2438-eclipse-timing": {
+      "at": "2026-12-30T04:11:47Z",
+      "sha": "e1bcc00"
+    },
     "toi-2501-b": {
       "at": "2026-12-20T02:15:54Z",
       "sha": "a34e812"
@@ -26299,7 +26303,8 @@
     "5512": "/m101-oc1",
     "5513": "/roman-1400-rp3004",
     "5514": "/roman-1400-rp5006",
-    "5515": "/gaia-false-quasar-redshift-stars#followup-two-more-eclipse-clocks"
+    "5515": "/gaia-false-quasar-redshift-stars#followup-two-more-eclipse-clocks",
+    "5516": "/toi-2438-eclipse-timing"
   },
   "verifications": {
     "jws059": [

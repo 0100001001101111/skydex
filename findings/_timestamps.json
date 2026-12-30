@@ -5008,6 +5008,10 @@
       "at": "2026-12-19T08:15:11Z",
       "sha": "3095842"
     },
+    "gaia-dr4-seven-unannounced-dark-companions": {
+      "at": "2026-12-30T00:29:57Z",
+      "sha": "1995382"
+    },
     "gaia-dr4-sextuple-and-new-quintuples": {
       "at": "2026-12-11T13:40:08Z",
       "sha": "970a565"
@@ -26029,7 +26033,8 @@
     "5450": "/fermi-gbm-seven-untriggered-cosmic-grbs",
     "5451": "/chandra-nicer-xmm-fast-xray-microflares",
     "5452": "/gaia-dr4-distant-d6-survivor-candidates",
-    "5453": "/jwst-nircam-fast-ramp-ir-flare-census"
+    "5453": "/jwst-nircam-fast-ramp-ir-flare-census",
+    "5454": "/gaia-dr4-seven-unannounced-dark-companions"
   },
   "verifications": {
     "jws059": [

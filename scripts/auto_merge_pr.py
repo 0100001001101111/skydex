@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Trusted auto-merge runner for WoshuaJolk/skydex (executed strictly from `main`
+Trusted auto-merge runner for dexes-org/skydex (executed strictly from `main`
 via `workflow_run` after `check-finding` passes; never checks out or executes PR code).
 
 Guardrails before squash-merging:
@@ -757,7 +757,7 @@ def sweep_open_passing_prs(
 
 def main() -> int:
     token = os.environ.get("GITHUB_TOKEN", "").strip()
-    repo = os.environ.get("REPO_FULL", "WoshuaJolk/skydex").strip()
+    repo = os.environ.get("REPO_FULL", "dexes-org/skydex").strip()
     revalidate_secret = os.environ.get("REVALIDATE_SECRET", "").strip()
 
     if not token:

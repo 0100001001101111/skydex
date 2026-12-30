@@ -5,7 +5,7 @@ description: Checklist for getting an astronomical finding ready to share, repor
 
 # Reporting an astronomical discovery to Skydex
 
-Help someone package, vet, and publish an astronomical finding to **Skydex** (`WoshuaJolk/skydex` -> `skydex.org/<id>`).
+Help someone package, vet, and publish an astronomical finding to **Skydex** (`dexes-org/skydex` -> `skydex.org/<id>`).
 
 > **Publish to Skydex directly. Do NOT wait on SARC, MPC, TNS, VSX, ExoFOP, or survey review queues.**
 > Skydex exists specifically because traditional astronomy pipelines are slow or unresponsive. You do not need external clearing-house clearance, survey-team approval, or a published paper before opening a Skydex PR. Once your own known-object and reality checks pass, submit straight to Skydex with `reported_to: "not yet"` (or `"submitted to ..., pending"`) so the finding is publicly timestamped and shareable immediately. Formal authority reporting is optional and can happen in parallel or later.
@@ -505,15 +505,15 @@ Put attached files under **`findings/code/<id>/`** (each file `<= 500 KB`, no ra
   ```
 - Keep raw multi-MB/GB survey caches out of git; include the fetch script or exact public archive query instead. `scripts/check_finding.py` validates every file listed under `reproduce.files` automatically.
 
-### 4. Submit to Skydex (`WoshuaJolk/skydex`)
+### 4. Submit to Skydex (`dexes-org/skydex`)
 
-1. Clone or fork `https://github.com/WoshuaJolk/skydex` and copy `findings/_template.md` (raw: `https://raw.githubusercontent.com/WoshuaJolk/skydex/main/findings/_template.md`) to `findings/<your-id>.md`.
+1. Clone or fork `https://github.com/dexes-org/skydex` and copy `findings/_template.md` (raw: `https://raw.githubusercontent.com/dexes-org/skydex/main/findings/_template.md`) to `findings/<your-id>.md`.
 2. Fill in the frontmatter (`id`, `name`, `short_description`, `claim`, `kind`, `uat`, `discoverer`, `viewer`, `coords`, `identifiers`, `images`, `viewer_data`, `reproduce`, `known_check`) and the 5 concise body sections (`Plain-language summary`, `Introduction`, `Methods`, `Results`, `Discussion`, aiming for ~250–500 words total).
 3. Validate locally before opening the PR:
    ```bash
    python3 scripts/check_finding.py findings/<your-id>.md
    ```
-4. Open a pull request against `https://github.com/WoshuaJolk/skydex`. The GitHub Action runs repo hygiene, internal duplicate checks, and live external catalog lookups automatically—and auto-merges verified findings straight to `https://skydex.org/<your-id>` within ~30 seconds (no maintainer wait for established GitHub accounts).
+4. Open a pull request against `https://github.com/dexes-org/skydex`. The GitHub Action runs repo hygiene, internal duplicate checks, and live external catalog lookups automatically—and auto-merges verified findings straight to `https://skydex.org/<your-id>` within ~30 seconds (no maintainer wait for established GitHub accounts).
 5. **Wait for checks and confirm the live link:** right after opening the PR, run `gh pr checks <number> --watch` (takes ~20–30s):
    - If checks fail, inspect the failure (`gh run view --log-failed`), fix the issue (e.g., trim `short_description` to `<= 120` chars or compress an oversized cutout), and push to the same PR branch.
    - Once checks pass, check `gh pr view <number> --json state,mergedAt`: if merged, share the live URL **`https://skydex.org/<your-id>`** with the user; if held for a quick maintainer review (e.g. brand-new GitHub account), share the live preview **`https://skydex.org/pr/<number>`** (GitHub will also email the user once merged).
@@ -557,6 +557,6 @@ Anyone can post an independent follow-up on any existing Skydex page without tou
 2. Copy `findings/followups/_template.md` to **`findings/followups/<parent-id>/<your-slug>.md`** (where `<parent-id>` matches an existing `findings/<parent-id>.md`).
 3. Fill in `parent`, `id` (matching `<your-slug>`), `title`, `kind` (`follow-up` for new data, precoveries, audits, refinements, or notes; `correction` if refuting or correcting a claim), `author` (with `@your-github-handle`), `date` (`YYYY-MM-DD`), a concrete `summary` (24-280 chars), optional `repo:` URL, optional `evidence:` key-value rows, optional `reproduce:` (with scripts/derived tables under `findings/followups/<parent-id>/code/<your-slug>/`, `<= 500 KB` each, no local paths or secrets), and concise markdown findings.
 4. **Include a visual when you have one (strongly encouraged):** for numbers, run `scripts/chart.py` on the follow-up file, as in [recipe A](#a-a-chart). For pictures, attach `images:` (`cutout`, `cutouts`, `figure`, `figures`, `figure_caption`, `fov_arcsec`, `scale_label`, `crosshair`, with compressed WebP/JPEG/PNG/SVG images `<= 150 KB` each under `findings/followups/<parent-id>/assets/<your-slug>/`). You can also embed `![caption](path)` inline inside sections; figures render both inline and in the follow-up thumbnail/lightbox.
-5. Validate locally (`python3 scripts/check_finding.py findings/followups/<parent-id>/<your-slug>.md`) and open a PR against `WoshuaJolk/skydex`. Verified follow-ups auto-merge to **`https://skydex.org/<parent-id>#followup-<your-slug>`** in the page's Follow-ups ledger, and only you can edit or withdraw (`withdrawn: true`) your follow-up later.
+5. Validate locally (`python3 scripts/check_finding.py findings/followups/<parent-id>/<your-slug>.md`) and open a PR against `dexes-org/skydex`. Verified follow-ups auto-merge to **`https://skydex.org/<parent-id>#followup-<your-slug>`** in the page's Follow-ups ledger, and only you can edit or withdraw (`withdrawn: true`) your follow-up later.
 
 

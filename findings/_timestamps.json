@@ -11480,6 +11480,10 @@
       "at": "2026-12-13T14:16:31Z",
       "sha": "f485d89"
     },
+    "three-fading-binaries": {
+      "at": "2026-12-30T05:11:52Z",
+      "sha": "729aeee"
+    },
     "three-four-opp-extreme-and-detached-tnos-decam": {
       "at": "2026-12-20T02:41:42Z",
       "sha": "0ff3dd4"
@@ -26345,7 +26349,8 @@
     "5522": "/f-star-month-long-outbursts",
     "5523": "/walled-in-neighborhoods-17-spirals",
     "5524": "/gaia-dr4-hidden-pairs-black-hole-candidate#followup-two-shining-stars-not-a-black-hole",
-    "5525": "/validated-planets-batch-006-part-1"
+    "5525": "/validated-planets-batch-006-part-1",
+    "5526": "/three-fading-binaries"
   },
   "verifications": {
     "jws059": [

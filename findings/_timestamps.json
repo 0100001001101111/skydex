@@ -16206,6 +16206,10 @@
       "at": "2026-12-30T10:18:05Z",
       "sha": "1f165fc"
     },
+    "five-stars-that-vanished-and-came-back/young-star-hid-again-in-2025-and-in-autumn-2026": {
+      "at": "2026-12-30T17:02:25Z",
+      "sha": "971f443"
+    },
     "five-year-eclipse-ztf19aasilxd-hendrik/a-dip-in-the-middle-of-the-bright-phase": {
       "at": "2026-12-27T16:41:51Z",
       "sha": "758e55e"
@@ -27791,7 +27795,8 @@
     "5719": "/hd-168769-pass-corrected-for-companion",
     "5720": "/ogle-gd-ecl-262255-period-decrease",
     "5721": "/roman-1400-rp0005",
-    "5722": "/roman-1400-rp2003"
+    "5722": "/roman-1400-rp2003",
+    "5724": "/five-stars-that-vanished-and-came-back#followup-young-star-hid-again-in-2025-and-in-autumn-2026"
   },
   "verifications": {
     "jws059": [

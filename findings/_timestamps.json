@@ -9308,6 +9308,10 @@
       "at": "2026-12-29T15:06:52Z",
       "sha": "36692c9"
     },
+    "red-giant-eclipses-harvard-plates-tess": {
+      "at": "2026-12-30T17:53:16Z",
+      "sha": "71d5f2e"
+    },
     "red-giant-unseen-companion-j1808-2034-hendrik": {
       "at": "2026-12-30T06:08:54Z",
       "sha": "051c3d0"
@@ -27878,7 +27882,9 @@
     "5731": "/uranian-movers-archive",
     "5732": "/cfht-d4tnoa",
     "5733": "/five-uranian-moon-linkages",
-    "5734": "/tic-309149950-01"
+    "5734": "/tic-309149950-01",
+    "5735": "/red-giant-eclipses-harvard-plates-tess",
+    "5736": "/sops-ig-6-eclipses"
   },
   "verifications": {
     "jws059": [

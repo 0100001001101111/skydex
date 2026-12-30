@@ -8088,6 +8088,10 @@
       "at": "2026-12-24T17:33:32Z",
       "sha": "8f9eeab"
     },
+    "lynx-nova-1984": {
+      "at": "2026-12-30T19:00:57Z",
+      "sha": "e693560"
+    },
     "m101-oc1": {
       "at": "2026-12-30T04:06:34Z",
       "sha": "7b04b8a"
@@ -27935,7 +27939,8 @@
     "5748": "/m33-wise-visit-retention",
     "5749": "/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions#followup-one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not",
     "5750": "/lost-comets-compared-with-known-asteroids",
-    "5751": "/tic-397353657-triple#followup-two-more-early-eclipses-and-a-correct-clock-back-the-shift"
+    "5751": "/tic-397353657-triple#followup-two-more-early-eclipses-and-a-correct-clock-back-the-shift",
+    "5752": "/lynx-nova-1984"
   },
   "verifications": {
     "jws059": [

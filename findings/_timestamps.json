@@ -26261,7 +26261,8 @@
     "5504": "/2015-mb150-decam-recovery",
     "5505": "/d17n11-kbo-decam-2017",
     "5506": "/d17n31-kbo-decam-2017",
-    "5507": "/d17s13-kbo-decam-2017"
+    "5507": "/d17s13-kbo-decam-2017",
+    "5508": "/gaia-compact-star-dimming"
   },
   "verifications": {
     "jws059": [

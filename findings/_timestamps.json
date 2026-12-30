@@ -6632,6 +6632,10 @@
       "at": "2026-12-29T07:34:04Z",
       "sha": "bb02051"
     },
+    "j1425-6837-tess": {
+      "at": "2026-12-30T07:18:44Z",
+      "sha": "9d04d71"
+    },
     "j1433-97-minute-eclipse": {
       "at": "2026-12-29T16:17:16Z",
       "sha": "18cced9"
@@ -26675,7 +26679,8 @@
     "5573": "/huang-rubin-dp2-distant-body-candidates#followup-four-leads-in-roman-images",
     "5574": "/southern-pulsation-fields",
     "5575": "/tic-308208919-4d",
-    "5576": "/j1512-1843-radio-brightening#followup-fading-since-2018-while-j0440-still-rises"
+    "5576": "/j1512-1843-radio-brightening#followup-fading-since-2018-while-j0440-still-rises",
+    "5577": "/j1425-6837-tess"
   },
   "verifications": {
     "jws059": [

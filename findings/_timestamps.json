@@ -15550,6 +15550,10 @@
       "at": "2026-12-17T09:27:15Z",
       "sha": "66564be"
     },
+    "gaia-dr3-5998117099570465152-recurrent-infrared-outbursts/fall-within-weeks-august-2025": {
+      "at": "2026-12-30T09:37:08Z",
+      "sha": "402c931"
+    },
     "gaia-dr3-allwise-w3-screen-318425/w4-image-validation": {
       "at": "2026-12-18T09:35:38Z",
       "sha": "19ea008"
@@ -20221,6 +20225,9 @@
     ],
     "gaia-dr3-1376763865657488512/wise-offset-template-test": [
       "findings/followups/gaia-dr3-1376763865657488512/assets/wise-offset-template-test/offset.webp"
+    ],
+    "gaia-dr3-5998117099570465152-recurrent-infrared-outbursts/fall-within-weeks-august-2025": [
+      "findings/followups/gaia-dr3-5998117099570465152-recurrent-infrared-outbursts/assets/fall-within-weeks-august-2025/light.webp"
     ],
     "gaia-dr3-long-period-orbit-eclipses/priori-tess-three-systems": [
       "findings/followups/gaia-dr3-long-period-orbit-eclipses/assets/priori-tess-three-systems/TIC-285767040-source.png"
@@ -26796,7 +26803,8 @@
     "5596": "/millisecond-pulsar-maxi-j1807-648-hz-hendrik",
     "5597": "/tic-308208919-4d#followup-dips-confirmed-on-the-dwarf-and-in-unused-images",
     "5598": "/gaia-dr4-5703765158055858944-dark-companion#followup-distance-from-real-stars",
-    "5599": "/two-variable-orbit-tests"
+    "5599": "/two-variable-orbit-tests",
+    "5600": "/gaia-dr3-5998117099570465152-recurrent-infrared-outbursts#followup-fall-within-weeks-august-2025"
   },
   "verifications": {
     "jws059": [

@@ -8576,6 +8576,10 @@
       "at": "2026-12-09T09:11:44Z",
       "sha": "3f0ae51"
     },
+    "rm-1018-wd4658081462134783488": {
+      "at": "2026-12-30T03:46:27Z",
+      "sha": "988e457"
+    },
     "roap-tess-200s-gaia-ap": {
       "at": "2026-12-20T23:39:54Z",
       "sha": "07c5170"
@@ -26271,7 +26275,8 @@
     "5507": "/d17s13-kbo-decam-2017",
     "5508": "/gaia-compact-star-dimming",
     "5509": "/gaia-dr4-dyson-audit-2026#followup-the-eight-open-stars",
-    "5510": "/hestia-anomalous-ir-excess-k-dwarfs#followup-the-extra-light-sits-on-all-nine-stars"
+    "5510": "/hestia-anomalous-ir-excess-k-dwarfs#followup-the-extra-light-sits-on-all-nine-stars",
+    "5511": "/rm-1018-wd4658081462134783488"
   },
   "verifications": {
     "jws059": [

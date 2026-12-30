@@ -1,0 +1,23 @@
+light of the pair in TESS from colours 0.115 +- 0.018; best fit chi2 68 for 73 points [0.121 0.154 0.165 0.237 0.075 0.042]
+r1 0.124 (0.113 to 0.137) r2 0.155 (0.0925 to 0.163) tilt 80.5 (79.7 to 85.9) e 0.237 (0.0983 to 0.295) e sin w 0.236 (0.096 to 0.294) surface brightness 2/1 0.339 (0.138 to 0.506)
+temperature of star 2 over star 1 0.684 (0.523 to 0.783)
+share of solutions with e<0.2 0.28762541806020064 mass there 9.76 (5.81 to 13.9) mass in the others 6.98 (4.55 to 10.5)
+radii 4.19 (3.4 to 5.45) 5.02 (3.38 to 5.95) orbit (solar radii) 33.9 (29.3 to 40.7) pair mass from eclipses and colours 7.47 (4.82 to 13) distance 4.25 (3.85 to 4.72)
+   e sin w 0.05 chi2 78.4 r1 0.131 r2 0.087 light 0.102 0.006 pair mass 13.8
+   e sin w 0.10 chi2 64.5 r1 0.137 r2 0.092 light 0.104 0.006 pair mass 11.9
+   e sin w 0.15 chi2 67.6 r1 0.135 r2 0.113 light 0.099 0.012 pair mass 9.8
+   e sin w 0.20 chi2 68.3 r1 0.129 r2 0.138 light 0.092 0.030 pair mass 7.9
+   e sin w 0.25 chi2 65.2 r1 0.132 r2 0.148 light 0.086 0.046 pair mass 6.9
+   e sin w 0.30 chi2 62.9 r1 0.137 r2 0.155 light 0.081 0.063 pair mass 6.1
+   e sin w 0.35 chi2 65.3 r1 0.146 r2 0.158 light 0.079 0.078 pair mass 5.4
+   e sin w 0.40 chi2 75.4 r1 0.171 r2 0.147 light 0.093 0.082 pair mass 4.7
+   e sin w 0.45 chi2 90.1 r1 0.196 r2 0.134 light 0.111 0.085 pair mass 4.0
+Gaia orbit, no light , giant 1.0 : unseen mass 2.55 (2.07 to 3.23) speed of the giant expected 8.3 +- 1.2 km/s (Gaia 10.0 +- 1.5) orbit of the pair around the centre (au, along the line of sight) 0.511 (0.367 to 0.662)
+Gaia orbit, no light , giant 2.0 : unseen mass 3.35 (2.78 to 4.15) speed of the giant expected 8.3 +- 1.2 km/s (Gaia 10.0 +- 1.5) orbit of the pair around the centre (au, along the line of sight) 0.778 (0.562 to 0.999)
+Gaia orbit, no light , giant 3.0 : unseen mass 4.02 (3.37 to 4.9) speed of the giant expected 8.3 +- 1.2 km/s (Gaia 10.0 +- 1.5) orbit of the pair around the centre (au, along the line of sight) 0.974 (0.708 to 1.24)
+Gaia orbit, no light , giant 3.5 : unseen mass 4.31 (3.63 to 5.24) speed of the giant expected 8.3 +- 1.2 km/s (Gaia 10.0 +- 1.5) orbit of the pair around the centre (au, along the line of sight) 1.06 (0.769 to 1.35)
+Gaia orbit, with its light , giant 1.0 : unseen mass 4.11 (3.26 to 5.3) speed of the giant expected 10.4 +- 1.5 km/s (Gaia 10.0 +- 1.5) orbit of the pair around the centre (au, along the line of sight) 0.4 (0.287 to 0.523)
+Gaia orbit, with its light , giant 2.0 : unseen mass 5.41 (4.43 to 6.78) speed of the giant expected 10.7 +- 1.6 km/s (Gaia 10.0 +- 1.5) orbit of the pair around the centre (au, along the line of sight) 0.627 (0.452 to 0.809)
+Gaia orbit, with its light , giant 3.0 : unseen mass 6.52 (5.4 to 8.03) speed of the giant expected 10.9 +- 1.6 km/s (Gaia 10.0 +- 1.5) orbit of the pair around the centre (au, along the line of sight) 0.794 (0.578 to 1.02)
+Gaia orbit, with its light , giant 3.5 : unseen mass 7.04 (5.85 to 8.61) speed of the giant expected 11.0 +- 1.6 km/s (Gaia 10.0 +- 1.5) orbit of the pair around the centre (au, along the line of sight) 0.866 (0.631 to 1.11)
+room for each star at closest approach (Roche) 0.29 of the orbit; pair light in G 0.168 (0.146 to 0.192) TESS 0.115 (0.0995 to 0.131)

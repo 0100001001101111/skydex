@@ -1,0 +1,7 @@
+ZTF g      n 1541 scatter 0.0430 | main eclipse 0.2240 +- 0.0038 | at phase .5: 0.0158 +- 0.0038 | other phases: strongest 0.0218 (6.2 sigma) at 0.52, scatter of z 4.38
+ZTF r      n 2564 scatter 0.0180 | main eclipse 0.1018 +- 0.0017 | at phase .5: 0.0052 +- 0.0019 | other phases: strongest 0.0097 (5.1 sigma) at 0.52, scatter of z 3.62
+ASAS-SN g  n 5190 scatter 0.1291 | main eclipse 0.2402 +- 0.0106 | at phase .5: 0.0185 +- 0.0088 | other phases: strongest 0.0314 (3.1 sigma) at 0.29, scatter of z 1.97
+ASAS-SN V  n  910 scatter 0.0784 | main eclipse 0.1443 +- 0.0160 | at phase .5: -0.0017 +- 0.0133 | other phases: strongest 0.0163 (1.2 sigma) at 0.64, scatter of z 0.82
+Gaia BP    n   88 scatter 0.0196 | main eclipse 0.1483 +- 0.0074 | at phase .5: nan +- nan | other phases: strongest 0.0149 (3.6 sigma) at 0.52, scatter of z 2.11
+Gaia G     n   89 scatter 0.0097 | main eclipse 0.0754 +- 0.0022 | at phase .5: nan +- nan | other phases: strongest 0.0072 (5.4 sigma) at 0.51, scatter of z 3.21
+Gaia RP    n   84 scatter 0.0080 | main eclipse 0.0572 +- 0.0036 | at phase .5: nan +- nan | other phases: strongest 0.0082 (3.9 sigma) at 0.51, scatter of z 1.63

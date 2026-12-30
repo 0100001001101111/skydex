@@ -1,0 +1,7 @@
+ZTF g      main 0.2245 +- 0.0042 | second at .52: 0.0222 +- 0.0043 (by nights) ratio 0.099 | best place 0.520 | largest elsewhere 0.0052 (1.4 sigma, here 6.2)
+   around .52, days: -1.0:0.9993 -0.8:1.0032 -0.6:1.0054 -0.4:1.0039 -0.2:0.9910 -0.0:0.9870 +0.2:0.9933 +0.4:1.0006 +0.6:1.0013 +0.8:1.0100 +1.0:1.0054
+ZTF r      main 0.1017 +- 0.0015 | second at .52: 0.0097 +- 0.0020 (by nights) ratio 0.096 | best place 0.520 | largest elsewhere 0.0041 (1.9 sigma, here 5.2)
+   around .52, days: -1.0:0.9981 -0.8:1.0016 -0.6:0.9997 -0.4:0.9995 -0.2:0.9951 -0.0:0.9904 +0.2:0.9994 +0.4:1.0044 +0.6:0.9989 +0.8:1.0045 +1.0:1.0018
+ASAS-SN g  main 0.2423 +- 0.0085 | second at .52: 0.0193 +- 0.0073 (by nights) ratio 0.080 | best place 0.290 | largest elsewhere 0.0312 (3.1 sigma, here 2.3)
+   around .52, days: -1.0:0.9844 -0.8:1.0054 -0.6:0.9991 -0.4:1.0096 -0.2:0.9787 -0.0:0.9845 +0.2:0.9871 +0.4:0.9987 +0.6:0.9873 +0.8:1.0180 +1.0:1.0147
+both ZTF bands: best phase 0.520, chi2 gain 65; range within 1 of the best [0.52]; best elsewhere 4

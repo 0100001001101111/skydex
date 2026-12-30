@@ -5988,6 +5988,10 @@
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
     },
+    "gaia-short-cycles-split-tests": {
+      "at": "2026-12-30T14:10:02Z",
+      "sha": "1c56454"
+    },
     "gaia-short-period-followup-targets": {
       "at": "2026-12-16T06:24:27Z",
       "sha": "c417c85"
@@ -8971,6 +8975,10 @@
     "planck-pr4-act-dr6-hi4pi-birefringence-dust-stratification": {
       "at": "2026-12-17T13:46:05Z",
       "sha": "3e34d71"
+    },
+    "planet-candidate-tic-261220984": {
+      "at": "2026-12-30T14:09:33Z",
+      "sha": "07cb6ba"
     },
     "planet-candidates-tic-242033323": {
       "at": "2026-12-29T21:56:45Z",
@@ -17626,6 +17634,10 @@
       "at": "2026-12-28T05:01:47Z",
       "sha": "0cf39d0"
     },
+    "gaia-four-block-periods/ten-earlier-fields-retested": {
+      "at": "2026-12-30T14:08:47Z",
+      "sha": "64149ca"
+    },
     "gaia-four-block-periods/two-more-pulsator-periods": {
       "at": "2026-12-30T06:07:25Z",
       "sha": "fc64dd3"
@@ -21207,6 +21219,9 @@
     ],
     "gaia-four-block-periods/period-change-seen-by-tess": [
       "findings/followups/gaia-four-block-periods/assets/period-change-seen-by-tess/figure.webp"
+    ],
+    "gaia-four-block-periods/ten-earlier-fields-retested": [
+      "findings/followups/gaia-four-block-periods/assets/ten-earlier-fields-retested/fold.webp"
     ],
     "gaia-four-block-periods/two-more-pulsator-periods": [
       "findings/followups/gaia-four-block-periods/assets/two-more-pulsator-periods/fold.webp"
@@ -27573,7 +27588,10 @@
     "5668": "/j1801-3816-binary-motion",
     "5669": "/decam-archive-32-tnos-landi",
     "5670": "/wdj0445-3855#followup-the-2024-fade-is-real-and-follows-the-2017-one",
-    "5671": "/roman-xmm-lss-nine-distant#followup-rxl0204-12-year-orbit"
+    "5671": "/roman-xmm-lss-nine-distant#followup-rxl0204-12-year-orbit",
+    "5672": "/gaia-short-cycles-split-tests",
+    "5673": "/planet-candidate-tic-261220984",
+    "5674": "/gaia-four-block-periods#followup-ten-earlier-fields-retested"
   },
   "verifications": {
     "jws059": [

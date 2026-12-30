@@ -11620,6 +11620,10 @@
       "at": "2026-12-18T13:28:56Z",
       "sha": "9ae2bf4"
     },
+    "three-bright-galaxy-candidates-redshift-8-to-9-roman-hendrik": {
+      "at": "2026-12-30T06:22:57Z",
+      "sha": "a26fc52"
+    },
     "three-coias-two-night-tnos-archival-arcs": {
       "at": "2026-12-25T18:48:16Z",
       "sha": "8886ca3"
@@ -26608,7 +26612,8 @@
     "5559": "/77au-object",
     "5560": "/euclid-j095207-684339-nearby-dwarf-galaxy",
     "5561": "/roman-1400-asteroid-orbits",
-    "5562": "/roman-xmm-lss-598-supernova-candidates#followup-j0217-0507-blue-fast-fade"
+    "5562": "/roman-xmm-lss-598-supernova-candidates#followup-j0217-0507-blue-fast-fade",
+    "5563": "/three-bright-galaxy-candidates-redshift-8-to-9-roman-hendrik"
   },
   "verifications": {
     "jws059": [

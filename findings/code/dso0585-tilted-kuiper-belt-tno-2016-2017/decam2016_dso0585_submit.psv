@@ -1,0 +1,30 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures of programme 2012B-0001 (Dark Energy Survey, supernova
+! line fields; r 400 s, i 360 s), NOIRLab Community Pipeline calibrated images (public; fetched from the
+! line NOIRLab Astro Data Lab).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time plus half
+! line the exposure time). Positions were registered on Gaia DR3 stars of the same CCD at the epoch
+! line of each exposure. Magnitudes are on the scale of Pan-STARRS1 stars on the same CCD.
+! line remarks give the exposure number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0585|CCD|W84|2016-10-08T03:23:04.6Z|37.064685|-5.113273|0.12|0.12|Gaia3|23.67|0.16|i|PS1_DR1|360|0.83||DECam exp 581864 CCD N24; i 360s; S/N 6.7
+DSO0585|CCD|W84|2016-11-02T02:00:07.8Z|36.570822|-5.286293|0.10|0.10|Gaia3|24.23|0.16|r|PS1_DR1|400|0.84||DECam exp 588624 CCD N27; r 400s; S/N 6.9
+DSO0585|CCD|W84|2016-11-09T02:35:12.7Z|36.427503|-5.319753|0.09|0.09|Gaia3|23.43|0.13|i|PS1_DR1|360|0.92||DECam exp 591457 CCD N26; i 360s; S/N 8.3
+DSO0585|CCD|W84|2016-11-09T02:48:10.0Z|36.427228|-5.319811|0.11|0.10|Gaia3|23.74|0.17|i|PS1_DR1|360|0.81||DECam exp 591459 CCD N26; i 360s; S/N 6.4
+DSO0585|CCD|W84|2016-11-17T01:25:14.7Z|36.269201|-5.347629|0.09|0.09|Gaia3|24.16|0.16|r|PS1_DR1|400|0.83||DECam exp 593387 CCD N26; r 400s; S/N 6.8
+DSO0585|CCD|W84|2016-11-17T01:32:23.5Z|36.269139|-5.347651|0.09|0.09|Gaia3|24.31|0.15|r|PS1_DR1|400|0.86||DECam exp 593388 CCD N26; r 400s; S/N 7.2
+DSO0585|CCD|W84|2017-12-25T01:27:23.0Z|37.011173|-4.571908|0.08|0.08|Gaia3|24.36|0.16|r|PS1_DR1|400|0.85||DECam exp 707129 CCD S6; r 400s; S/N 7.1
+DSO0585|CCD|W84|2017-12-25T01:41:40.3Z|37.011080|-4.571772|0.08|0.08|Gaia3|24.28|0.16|r|PS1_DR1|400|0.85||DECam exp 707131 CCD S6; r 400s; S/N 7.0

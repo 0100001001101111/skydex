@@ -1,0 +1,63 @@
+# version=2022
+# observatory
+! mpcCode T09
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 8.2
+! detector CCD
+# comment
+! line Archival data: single Subaru Suprime-Cam exposures (V, 300 to 720 s) of the
+! line Subaru/XMM-Newton Deep Survey field (o02152, o04259), processed images of the CADC
+! line Suprime-Cam Legacy Archive (public).
+! line CFHT rows of 2004 to 2011 follow in a second block (station 568).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (UT-STR plus half of EXPTIME).
+! line Positions were registered on Gaia DR3 stars of the same CCD at the epoch of the exposure,
+! line with Pan-STARRS1 stars tied to them. Magnitudes use Pan-STARRS1 stars on the same CCD.
+! line remarks give the exposure number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0937|CCD|T09|2003-10-03T12:07:24.9Z|34.565793|-5.557738|0.05|0.05|Gaia3|25.05|0.13|V|PS1_DR1|300|0.96||Suprime-Cam SUPA0025046 CCD 7; W-J-V 300s; S/N 9.1
+DSO0937|CCD|T09|2003-10-03T12:13:22.0Z|34.565704|-5.557770|0.05|0.05|Gaia3|25.18|0.13|V|PS1_DR1|300|0.95||Suprime-Cam SUPA0025047 CCD 2; W-J-V 300s; S/N 8.8
+DSO0937|CCD|T09|2004-12-15T08:48:43.5Z|34.643682|-5.240611|0.05|0.05|Gaia3|25.23|0.12|V|PS1_DR1|720|1.01||Suprime-Cam SUPA0036283 CCD 7; W-J-V 720s; S/N 10.1
+DSO0937|CCD|T09|2005-01-06T06:29:17.4Z|34.453199|-5.142629|0.05|0.05|Gaia3|25.07|0.11|V|PS1_DR1|600|1.06||Suprime-Cam SUPA0036581 CCD 2; W-J-V 600s; S/N 11.4
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival data: single CFHT MegaPrime exposures of the CFHT Legacy Survey, Deep field D1
+! line (300 to 520 s), and of programme 11BO19 (400 s); Elixir-processed images, CADC archive.
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (MJD-OBS plus half of
+! line EXPTIME). Positions were registered on Gaia DR3 stars of the same CCD at the epoch of each
+! line exposure. Magnitudes use Pan-STARRS1 stars on the same CCD.
+! line remarks give the exposure number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0937|CCD|568|2004-08-17T14:06:06.9Z|36.467014|-4.524564|0.07|0.08|Gaia3|24.65|0.18|i|PS1_DR1|520|0.80||CFHT exp 758061p CCD 22; i 520s; S/N 6.3
+DSO0937|CCD|568|2004-08-22T12:16:40.5Z|36.448431|-4.565009|0.08|0.08|Gaia3|24.21|0.19|i|PS1_DR1|520|0.77||CFHT exp 759004p CCD 23; i 520s; S/N 5.8
+DSO0937|CCD|568|2004-09-05T12:34:37.3Z|36.347127|-4.688874|0.08|0.07|Gaia3|24.66|0.18|i|PS1_DR1|520|0.79||CFHT exp 760589p CCD 23; i 520s; S/N 6.2
+DSO0937|CCD|568|2004-09-05T13:03:13.4Z|36.346911|-4.689067|0.08|0.07|Gaia3|24.48|0.17|i|PS1_DR1|520|0.81||CFHT exp 760592p CCD 23; i 520s; S/N 6.4
+DSO0937|CCD|568|2004-09-13T11:37:40.9Z|36.259773|-4.762676|0.08|0.08|Gaia3|24.47|0.19|i|PS1_DR1|360|0.76||CFHT exp 761568p CCD 33; i 360s; S/N 5.7
+DSO0937|CCD|568|2004-09-22T12:10:08.2Z|36.137512|-4.846737|0.10|0.11|Gaia3|24.33|0.14|i|PS1_DR1|520|0.91||CFHT exp 762730p CCD 34; i 520s; S/N 8.2
+DSO0937|CCD|568|2005-10-27T08:23:48.3Z|36.926896|-4.504726|0.08|0.08|Gaia3|24.67|0.19|r|PS1_DR1|300|0.77||CFHT exp 820389p CCD 18; r 300s; S/N 5.9
+DSO0937|CCD|568|2005-12-01T06:39:14.8Z|36.257768|-4.635337|0.05|0.05|Gaia3|24.50|0.15|i|PS1_DR1|520|0.86||CFHT exp 827119p CCD 24; i 520s; S/N 7.2
+DSO0937|CCD|568|2005-12-01T06:50:06.3Z|36.257637|-4.635340|0.05|0.06|Gaia3|24.66|0.17|i|PS1_DR1|520|0.82||CFHT exp 827120p CCD 24; i 520s; S/N 6.6
+DSO0937|CCD|568|2005-12-01T06:59:42.6Z|36.257494|-4.635370|0.07|0.06|Gaia3|24.65|0.17|i|PS1_DR1|520|0.82||CFHT exp 827121p CCD 24; i 520s; S/N 6.6
+DSO0937|CCD|568|2005-12-01T07:09:21.7Z|36.257405|-4.635345|0.05|0.05|Gaia3|24.51|0.15|i|PS1_DR1|520|0.88||CFHT exp 827122p CCD 24; i 520s; S/N 7.6
+DSO0937|CCD|568|2005-12-01T07:20:01.5Z|36.257293|-4.635352|0.05|0.05|Gaia3|25.05|0.18|i|PS1_DR1|520|0.80||CFHT exp 827123p CCD 24; i 520s; S/N 6.3
+DSO0937|CCD|568|2005-12-01T07:39:12.6Z|36.257029|-4.635367|0.05|0.05|Gaia3|24.70|0.16|i|PS1_DR1|520|0.85||CFHT exp 827125p CCD 24; i 520s; S/N 7.1
+DSO0937|CCD|568|2005-12-01T07:54:38.9Z|36.256859|-4.635380|0.06|0.05|Gaia3|24.75|0.18|r|PS1_DR1|300|0.79||CFHT exp 827127p CCD 24; r 300s; S/N 6.2
+DSO0937|CCD|568|2011-10-28T10:45:54.8Z|45.526680|-0.645498|0.09|0.08|Gaia3|24.38|0.20|r|PS1_DR1|400|0.73||CFHT exp 1422116p CCD 35; r 400s; S/N 5.4
+DSO0937|CCD|568|2011-10-28T11:00:58.3Z|45.526476|-0.645608|0.10|0.11|Gaia3|24.30|0.23|r|PS1_DR1|400|0.68||CFHT exp 1422118p CCD 35; r 400s; S/N 4.8

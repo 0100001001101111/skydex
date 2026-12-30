@@ -1,0 +1,27 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: DECam images of programs 2017A-0367 (VR, 500 to 550 s),
+! line 2014B-0404 (DECam Legacy Survey) and 2020A-0399, NOIRLab Community
+! line Pipeline calibrated images (public).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time.
+! line Positions were registered on Gaia DR3 stars at the epoch of each exposure.
+! line remarks give the exposure number and the CCD. Magnitudes use Pan-STARRS1 stars on the same CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0525|CCD|W84|2016-04-08T02:36:51.8Z|168.454997|3.751092|0.20|0.20|Gaia3|23.45|0.18|r|PS1_DR1|125|0.78||DECam exp 535154 CCD S31; r 125s; S/N 6.0
+DSO0525|CCD|W84|2017-03-23T03:36:09.5Z|170.238486|2.909456|0.05|0.05|Gaia3|23.34|0.06|VR|PS1_DR1|500|1.34||DECam exp 633164 CCD N26; VR 500s; S/N 21.8
+DSO0525|CCD|W84|2017-03-23T05:12:23.1Z|170.237109|2.910021|0.05|0.05|Gaia3|23.35|0.09|VR|PS1_DR1|550|1.10||DECam exp 633174 CCD N26; VR 550s; S/N 12.7
+DSO0525|CCD|W84|2017-03-24T03:41:59.3Z|170.218587|2.917830|0.05|0.05|Gaia3|23.41|0.07|VR|PS1_DR1|530|1.27||DECam exp 633364 CCD N26; VR 530s; S/N 18.8
+DSO0525|CCD|W84|2018-05-13T00:42:16.1Z|170.963306|2.521475|0.20|0.20|Gaia3|23.96|0.22|g|PS1_DR1|200|0.69||DECam exp 745675 CCD N12; g 200s; S/N 4.9
+DSO0525|CCD|W84|2020-02-15T08:55:49.1Z|175.400290|0.454606|0.08|0.08|Gaia3|22.89|0.13|i|PS1_DR1|120|0.92||DECam exp 934186 CCD S17; i 120s; S/N 8.4

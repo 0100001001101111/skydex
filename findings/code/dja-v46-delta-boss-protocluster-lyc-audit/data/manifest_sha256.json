@@ -1,0 +1,26 @@
+{
+  "astrometry_summary.csv": {
+    "sha256": "8b45a315355af5e00b659608cbab3d3bfa13e8e1b3ce5b0240f4f97eac62bbbc",
+    "bytes": 1051
+  },
+  "injections_and_blank_sky.json": {
+    "sha256": "2578ccd09fd61f1143442c65445dc353327794e42ae9baeb609d296565a9e859",
+    "bytes": 40032
+  },
+  "positive_and_null_controls.csv": {
+    "sha256": "dc79bd1b6d8c672ca5c2ea1931ca6f5389a3e15931bba56ee1d6190900707385",
+    "bytes": 2003
+  },
+  "track1_dja_v46_photometry.csv": {
+    "sha256": "c77920943f62c4e91b1443821af63beefb6ff375576a95845d88227c1c77fa16",
+    "bytes": 101379
+  },
+  "track1_leads_forensics.csv": {
+    "sha256": "d8dce248b795818b1e102b33215268dabd615e72d800a28fdb5aac78785bf42c",
+    "bytes": 669
+  },
+  "track2_boss_f225w_photometry.csv": {
+    "sha256": "23670a8fe5c1f61f57d01f0bfb071cdfd22731528a8db3170678b8759eefc4f7",
+    "bytes": 11370
+  }
+}

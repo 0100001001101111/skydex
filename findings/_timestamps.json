@@ -992,6 +992,10 @@
       "at": "2026-12-16T03:42:00Z",
       "sha": "1acb054"
     },
+    "chandra-nicer-xmm-fast-xray-microflares": {
+      "at": "2026-12-30T00:27:09Z",
+      "sha": "88fd836"
+    },
     "chandra-swift-nicer-xray-fxt-ulx-qpe-survey": {
       "at": "2026-12-22T21:46:19Z",
       "sha": "586b4fa"
@@ -2796,6 +2800,10 @@
       "at": "2026-12-23T06:29:05Z",
       "sha": "96f7fb5"
     },
+    "fermi-gbm-seven-untriggered-cosmic-grbs": {
+      "at": "2026-12-30T00:26:14Z",
+      "sha": "50daff8"
+    },
     "fermi-lat-lattice-blind-pulsar-survey": {
       "at": "2026-12-22T20:06:48Z",
       "sha": "6bc3dc9"
@@ -4443,6 +4451,10 @@
     "gaia-dr4-disk-collapse-4153472": {
       "at": "2026-12-10T21:22:44Z",
       "sha": "23a0e89"
+    },
+    "gaia-dr4-distant-d6-survivor-candidates": {
+      "at": "2026-12-30T00:27:42Z",
+      "sha": "127113c"
     },
     "gaia-dr4-dormant-compact-lower-mass-gap": {
       "at": "2026-12-20T21:34:51Z",
@@ -6767,6 +6779,10 @@
     "jwst-n1-abell2744-nov2026-transient": {
       "at": "2026-12-25T20:03:17Z",
       "sha": "76cde5c"
+    },
+    "jwst-nircam-fast-ramp-ir-flare-census": {
+      "at": "2026-12-30T00:28:24Z",
+      "sha": "848bb6f"
     },
     "jwst-nircam-goods-s-37617": {
       "at": "2026-12-15T05:17:48Z",
@@ -26008,7 +26024,12 @@
     "5445": "/roman-1400-short-cycles",
     "5446": "/roman-1400-recurrent-dips",
     "5447": "/roman-pid1400-xmmlss-three-einstein-spirals",
-    "5448": "/kerr-flux-b9#followup-independent-ode-check-e44-and-slow-21-branch"
+    "5448": "/kerr-flux-b9#followup-independent-ode-check-e44-and-slow-21-branch",
+    "5449": "/roman-1400-nine-tracks",
+    "5450": "/fermi-gbm-seven-untriggered-cosmic-grbs",
+    "5451": "/chandra-nicer-xmm-fast-xray-microflares",
+    "5452": "/gaia-dr4-distant-d6-survivor-candidates",
+    "5453": "/jwst-nircam-fast-ramp-ir-flare-census"
   },
   "verifications": {
     "jws059": [

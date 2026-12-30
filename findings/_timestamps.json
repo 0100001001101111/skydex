@@ -14180,6 +14180,10 @@
       "at": "2026-12-11T18:10:21Z",
       "sha": "3e77b36"
     },
+    "uranian-movers-archive": {
+      "at": "2026-12-30T17:33:06Z",
+      "sha": "2f8a30c"
+    },
     "uranus-gamma-ring-arc-jwst-2023-2026": {
       "at": "2026-12-25T13:13:14Z",
       "sha": "16697ca"
@@ -27834,7 +27838,8 @@
     "5727": "/validated-planets-batch-007-part-3#followup-toi-7822-neighbor-check",
     "5728": "/gaia-dr3-5291458055806647168-close-triple",
     "5729": "/planet-candidates-tic-434189001#followup-dip-shapes-fit-the-stars-and-the-colour-doubt-shrinks",
-    "5730": "/bright-stars-that-fade-and-come-back"
+    "5730": "/bright-stars-that-fade-and-come-back",
+    "5731": "/uranian-movers-archive"
   },
   "verifications": {
     "jws059": [

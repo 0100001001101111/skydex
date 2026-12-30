@@ -12272,6 +12272,10 @@
       "at": "2026-12-14T04:10:28Z",
       "sha": "ff1a446"
     },
+    "tic-336601627-01": {
+      "at": "2026-12-30T06:33:33Z",
+      "sha": "6c2d8a7"
+    },
     "tic-339398136-01": {
       "at": "2026-12-17T03:39:23Z",
       "sha": "7ccaf8d"
@@ -26618,7 +26622,8 @@
     "5561": "/roman-1400-asteroid-orbits",
     "5562": "/roman-xmm-lss-598-supernova-candidates#followup-j0217-0507-blue-fast-fade",
     "5563": "/three-bright-galaxy-candidates-redshift-8-to-9-roman-hendrik",
-    "5565": "/validated-planets-batch-006-part-3#followup-232-more-dips-hold-one-period-is-open"
+    "5565": "/validated-planets-batch-006-part-3#followup-232-more-dips-hold-one-period-is-open",
+    "5566": "/tic-336601627-01"
   },
   "verifications": {
     "jws059": [

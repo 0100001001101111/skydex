@@ -11404,6 +11404,10 @@
       "at": "2026-12-29T16:20:11Z",
       "sha": "0fb0dac"
     },
+    "slltnx73": {
+      "at": "2026-12-30T11:35:25Z",
+      "sha": "66c97a6"
+    },
     "slltnz3": {
       "at": "2026-12-28T21:15:03Z",
       "sha": "402b865"
@@ -27306,7 +27310,8 @@
     "5640": "/dso0660-kuiper-belt-tno-2019-2023",
     "5641": "/dso0584-tilted-plutino-2016-2017",
     "5642": "/dso0672-tilted-tno-63-au-2014",
-    "5643": "/bright-stars-that-fade-and-come-back"
+    "5643": "/bright-stars-that-fade-and-come-back",
+    "5644": "/decam-archive-32-tnos-landi"
   },
   "verifications": {
     "jws059": [

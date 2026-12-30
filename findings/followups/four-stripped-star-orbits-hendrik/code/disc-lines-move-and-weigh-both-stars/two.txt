@@ -1,0 +1,16 @@
+LS1324 all visits 20 | one spectrum: K1 79.1 P 57.483 | two: K1 80.6 K2 35.1 P 57.484 phase -0.0619 chi2/pixel 0.67, gain 798 (no motion of the second: 696) | masses x sin3i: star 2.80 companion 6.43
+   gain by K2: -40:609 -20:686 -10:689 0:689 6:702 12:727 18:757 24:780 30:791 36:792 42:788 48:781 54:772 60:767 70:763 80:736 100:702 120:694
+SS406 all visits 20 | one spectrum: K1 82.9 P 111.560 | two: K1 83.5 K2 13.9 P 111.573 phase -0.1546 chi2/pixel 0.78, gain 1796 (no motion of the second: 1714) | masses x sin3i: star 1.53 companion 9.16
+   gain by K2: -40:1436 -20:1626 -10:1643 0:1711 6:1760 12:1788 18:1786 24:1768 30:1752 36:1724 42:1676 48:1610 54:1538 60:1488 70:1460 80:1458 100:1501 120:1507
+TYC6558 all visits 64 | one spectrum: K1 68.9 P 48.158 | two: K1 74.5 K2 15.0 P 48.160 phase 0.4462 chi2/pixel 0.75, gain 4368 (no motion of the second: 4245) | masses x sin3i: star 0.60 companion 2.97
+   gain by K2: -40:2902 -20:3694 -10:3959 0:4143 6:4218 12:4265 18:4277 24:4261 30:4226 36:4179 42:4127 48:4070 54:4001 60:3911 70:3720 80:3539 100:3288 120:3114
+TYC9028 all visits 69 | one spectrum: K1 79.9 P 14.834 | two: K1 79.2 K2 109.4 P 14.834 phase -0.0913 chi2/pixel 0.75, gain 428 (no motion of the second: 366) | masses x sin3i: star 5.98 companion 4.33
+   gain by K2: -40:410 -20:375 -10:358 0:369 6:381 12:389 18:389 24:378 30:365 36:358 42:362 48:373 54:380 60:384 70:398 80:412 100:412 120:411
+LS1324 noca visits 20 | one spectrum: K1 81.4 P 57.510 | two: K1 82.0 K2 73.0 P 57.520 phase -0.0776 chi2/pixel 0.65, gain 392 (no motion of the second: 300) | masses x sin3i: star 10.45 companion 11.75
+   gain by K2: -40:296 -20:322 -10:316 0:307 6:306 12:315 18:332 24:349 30:358 36:360 42:358 48:358 54:359 60:366 70:385 80:370 100:335 120:326
+SS406 noca visits 20 | one spectrum: K1 83.0 P 111.565 | two: K1 83.0 K2 13.0 P 111.579 phase -0.1542 chi2/pixel 0.72, gain 374 (no motion of the second: 350) | masses x sin3i: star 1.39 companion 8.83
+   gain by K2: -40:318 -20:370 -10:339 0:350 6:365 12:373 18:369 24:363 30:363 36:360 42:351 48:339 54:337 60:345 70:360 80:342 100:354 120:352
+TYC6558 noca visits 64 | one spectrum: K1 73.4 P 48.160 | two: K1 72.8 K2 54.8 P 48.157 phase 0.4481 chi2/pixel 0.73, gain 320 (no motion of the second: 270) | masses x sin3i: star 4.45 companion 5.91
+   gain by K2: -40:250 -20:286 -10:287 0:274 6:279 12:288 18:292 24:293 30:293 36:295 42:302 48:313 54:319 60:313 70:286 80:278 100:270 120:289
+TYC9028 noca visits 69 | one spectrum: K1 79.6 P 14.833 | two: K1 79.1 K2 111.8 P 14.833 phase -0.0879 chi2/pixel 0.74, gain 281 (no motion of the second: 216) | masses x sin3i: star 6.26 companion 4.43
+   gain by K2: -40:256 -20:200 -10:208 0:217 6:218 12:223 18:231 24:224 30:206 36:191 42:191 48:206 54:224 60:235 70:242 80:239 100:258 120:271

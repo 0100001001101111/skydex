@@ -1,0 +1,9 @@
+SS406 K1 83.5 | K2 14.3, redrawn visits 15.0 (16-84% 9.0 to 27.5; 0 of 40 at or below 0) | standing still costs 82 | halves 75 18 | single lines {'8498': (np.float64(21.3), 'cost of 0: 28'), '8542': (np.float64(16.9), 'cost of 0: 24'), '8662': (np.float64(6.4), 'cost of 0: 3')}
+    planted 0: found 0.4 +- 1.0; planted 13.9: found 13.9 +- 1.1
+    companion/star mass ratio 5.8 (3.0-9.3); masses x sin3i: star 1.58 (0.89-3.91) companion 9.2 (8.3-11.9)
+LS1324 K1 80.6 | K2 35.8, redrawn visits 41.8 (16-84% 27.1 to 68.4; 2 of 40 at or below 0) | standing still costs 102 | halves -9 54 | single lines {'8498': (np.float64(15.7), 'cost of 0: 13'), '8542': (np.float64(26.1), 'cost of 0: 27'), '8662': (np.float64(36.9), 'cost of 0: 19')}
+    planted 0: found -0.7 +- 1.5; planted 35.1: found 35.0 +- 1.0
+    companion/star mass ratio 2.3 (1.2-3.0); masses x sin3i: star 2.88 (1.87-9.04) companion 6.5 (5.6-10.7)
+TYC6558 K1 74.5 | K2 15.1, redrawn visits 15.8 (16-84% 12.0 to 19.1; 0 of 40 at or below 0) | standing still costs 125 | halves 14 16 | single lines {'8498': (np.float64(16.2), 'cost of 0: 36'), '8542': (np.float64(12.5), 'cost of 0: 28'), '8662': (np.float64(12.3), 'cost of 0: 22')}
+    planted 0: found 2.1 +- 1.0; planted 15.0: found 16.9 +- 1.2
+    companion/star mass ratio 4.9 (3.9-6.2); masses x sin3i: star 0.60 (0.45-0.83) companion 3.0 (2.8-3.3)

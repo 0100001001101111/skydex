@@ -1,0 +1,16 @@
+SS406 visits 20 | round: K 83.5+-1.9 P 111.596+-0.818 chi2 39 | stretched: K 83.4+-0.9 P 111.574+-0.080 e 0.000+-0.034 chi2 40 | mean error 0.9 | same fit to the velocities of the entry: K 84.5 P 111.640
+     g half-orbit wave 0.0237+-0.0035; faintest 0.293 of an orbit after fastest recession (0.25 expected) | orbit wave: minima differ by -0.0258
+     bp half-orbit wave 0.0220+-0.0041; faintest 0.290 of an orbit after fastest recession (0.25 expected) | orbit wave: minima differ by -0.0261
+     rp half-orbit wave 0.0195+-0.0043; faintest 0.296 of an orbit after fastest recession (0.25 expected) | orbit wave: minima differ by -0.0268
+LS1324 visits 20 | round: K 80.7+-1.3 P 57.491+-0.021 chi2 30 | stretched: K 79.1+-7.0 P 57.514+-0.081 e 0.047+-0.072 chi2 28 | mean error 4.5 | same fit to the velocities of the entry: K 80.1 P 57.577
+     g half-orbit wave 0.0092+-0.0039; faintest 0.456 of an orbit after fastest recession (0.25 expected) | orbit wave: minima differ by -0.0039
+     bp half-orbit wave 0.0125+-0.0046; faintest 0.461 of an orbit after fastest recession (0.25 expected) | orbit wave: minima differ by -0.0056
+     rp half-orbit wave 0.0111+-0.0040; faintest 0.478 of an orbit after fastest recession (0.25 expected) | orbit wave: minima differ by -0.0030
+TYC6558 visits 64 | round: K 74.3+-0.5 P 48.161+-0.008 chi2 82 | stretched: K 74.2+-0.8 P 48.160+-0.008 e 0.014+-0.010 chi2 79 | mean error 2.9 | same fit to the velocities of the entry: K 73.0 P 48.170
+     g half-orbit wave 0.0209+-0.0009; faintest 0.248 of an orbit after fastest recession (0.25 expected) | orbit wave: minima differ by -0.0036
+     bp half-orbit wave 0.0213+-0.0010; faintest 0.249 of an orbit after fastest recession (0.25 expected) | orbit wave: minima differ by -0.0004
+     rp half-orbit wave 0.0202+-0.0008; faintest 0.246 of an orbit after fastest recession (0.25 expected) | orbit wave: minima differ by -0.0006
+TYC9028 visits 69 | round: K 79.6+-0.7 P 14.834+-0.000 chi2 84 | stretched: K 79.6+-0.8 P 14.834+-0.001 e 0.004+-0.009 chi2 84 | mean error 4.1 | same fit to the velocities of the entry: K 78.4 P 14.833
+     g half-orbit wave 0.0018+-0.0002; faintest 0.248 of an orbit after fastest recession (0.25 expected) | orbit wave: minima differ by -0.0004
+     bp half-orbit wave 0.0017+-0.0002; faintest 0.256 of an orbit after fastest recession (0.25 expected) | orbit wave: minima differ by -0.0004
+     rp half-orbit wave 0.0015+-0.0002; faintest 0.261 of an orbit after fastest recession (0.25 expected) | orbit wave: minima differ by -0.0002

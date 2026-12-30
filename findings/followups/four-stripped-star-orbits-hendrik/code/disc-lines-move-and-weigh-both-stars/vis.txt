@@ -1,0 +1,3 @@
+SS406 20 visits; template 0 km/s: K2 4.7 (16-84% 0.3 to 13.8) scatter 8.1, shuffled +-3.5 | template 13 km/s: K2 16.0 (16-84% 11.6 to 20.8) scatter 10.1, shuffled +-4.2 | template 27 km/s: K2 21.3 (16-84% 15.9 to 26.7) scatter 14.4, shuffled +-5.2
+LS1324 20 visits; template 0 km/s: K2 9.9 (16-84% -0.4 to 17.7) scatter 31.6, shuffled +-11.1 | template 35 km/s: K2 47.5 (16-84% 22.2 to 63.6) scatter 23.9, shuffled +-17.1 | template 70 km/s: K2 51.6 (16-84% 29.1 to 66.6) scatter 50.0, shuffled +-26.4
+TYC6558 64 visits; template 0 km/s: K2 7.2 (16-84% 5.0 to 8.8) scatter 8.2, shuffled +-1.7 | template 14 km/s: K2 14.1 (16-84% 11.7 to 15.9) scatter 10.0, shuffled +-2.5 | template 29 km/s: K2 20.3 (16-84% 17.4 to 22.3) scatter 9.9, shuffled +-3.3

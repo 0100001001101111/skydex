@@ -16094,6 +16094,10 @@
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
     },
+    "gaia-dr4-dyson-audit-2026/the-eight-open-stars": {
+      "at": "2026-12-30T03:29:05Z",
+      "sha": "ec9f0cf"
+    },
     "gaia-dr4-euclid-planet-nine-exclusion/gaia-dr4-allsky-blindspot-closure": {
       "at": "2026-12-18T19:48:27Z",
       "sha": "4857353"
@@ -19969,6 +19973,9 @@
     ],
     "gaia-dr4-disk-collapse-4153472/poss-plates": [
       "findings/followups/gaia-dr4-disk-collapse-4153472/assets/poss-plates/poss_plates.png"
+    ],
+    "gaia-dr4-dyson-audit-2026/the-eight-open-stars": [
+      "findings/followups/gaia-dr4-dyson-audit-2026/assets/the-eight-open-stars/figure.webp"
     ],
     "gaia-dr4-euclid-planet-nine-exclusion/gaia-dr4-allsky-blindspot-closure": [
       "findings/followups/gaia-dr4-euclid-planet-nine-exclusion/assets/gaia-dr4-allsky-blindspot-closure/allsky_closure.webp"
@@ -26262,7 +26269,8 @@
     "5505": "/d17n11-kbo-decam-2017",
     "5506": "/d17n31-kbo-decam-2017",
     "5507": "/d17s13-kbo-decam-2017",
-    "5508": "/gaia-compact-star-dimming"
+    "5508": "/gaia-compact-star-dimming",
+    "5509": "/gaia-dr4-dyson-audit-2026#followup-the-eight-open-stars"
   },
   "verifications": {
     "jws059": [

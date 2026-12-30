@@ -19762,6 +19762,10 @@
       "at": "2026-12-24T20:29:06Z",
       "sha": "58826a4"
     },
+    "tic-21184647-5h/new-tess-week-of-january-2026-shows-the-dip-at-2-sigma": {
+      "at": "2026-12-30T15:44:42Z",
+      "sha": "fa3a656"
+    },
     "tic-219329329-transit-candidate/independent-recovery": {
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
@@ -27700,7 +27704,8 @@
     "5694": "/eclipsing-pairs-equuleus-to-pisces-2026-12",
     "5695": "/two-multifrequency-fields",
     "5696": "/two-multifrequency-fields",
-    "5697": "/tess-toi-4844-source-and-depth"
+    "5697": "/tess-toi-4844-source-and-depth",
+    "5698": "/tic-21184647-5h#followup-new-tess-week-of-january-2026-shows-the-dip-at-2-sigma"
   },
   "verifications": {
     "jws059": [

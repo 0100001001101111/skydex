@@ -1,0 +1,8 @@
+TYC 5015-00637-1 planted 0.000 returned 0.0002 +- 0.0103 (quoted error 0.0071) would pass the entry limit (<=0.025): 10 of 10
+TYC 5015-00637-1 planted 0.020 returned 0.0185 +- 0.0053 (quoted error 0.0070) would pass the entry limit (<=0.025): 9 of 10
+TYC 3947-02558-1 planted 0.000 returned -0.0005 +- 0.0147 (quoted error 0.0131) would pass the entry limit (<=0.025): 9 of 10
+TYC 3947-02558-1 planted 0.020 returned 0.0268 +- 0.0122 (quoted error 0.0135) would pass the entry limit (<=0.025): 3 of 10
+TYC 3934-00312-1 planted 0.000 returned -0.0030 +- 0.0089 (quoted error 0.0111) would pass the entry limit (<=0.025): 10 of 10
+TYC 3934-00312-1 planted 0.020 returned 0.0189 +- 0.0128 (quoted error 0.0112) would pass the entry limit (<=0.025): 7 of 10
+TYC 2455-01033-1 planted 0.000 returned 0.0023 +- 0.0200 (quoted error 0.0155) would pass the entry limit (<=0.025): 9 of 10
+TYC 2455-01033-1 planted 0.020 returned 0.0229 +- 0.0192 (quoted error 0.0155) would pass the entry limit (<=0.025): 6 of 10

@@ -11308,6 +11308,10 @@
       "at": "2026-12-15T08:33:46Z",
       "sha": "0d2e00b"
     },
+    "second-star-in-three-cepheids": {
+      "at": "2026-12-30T14:23:40Z",
+      "sha": "d173630"
+    },
     "second-transient-lensed-galaxy-macs-j0417-hendrik": {
       "at": "2026-12-29T12:05:54Z",
       "sha": "06fb007"
@@ -27604,7 +27608,8 @@
     "5673": "/planet-candidate-tic-261220984",
     "5674": "/gaia-four-block-periods#followup-ten-earlier-fields-retested",
     "5675": "/five-eclipse-period-checks#followup-one-box-or-two-j0209",
-    "5676": "/gaia-dr4-728670102601913728#followup-aavsonet-bsga-dec2026-photometry"
+    "5676": "/gaia-dr4-728670102601913728#followup-aavsonet-bsga-dec2026-photometry",
+    "5677": "/second-star-in-three-cepheids"
   },
   "verifications": {
     "jws059": [

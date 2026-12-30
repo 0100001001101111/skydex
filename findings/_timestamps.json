@@ -16654,6 +16654,10 @@
       "at": "2026-12-15T01:08:01Z",
       "sha": "6a4ad58"
     },
+    "gaia-false-quasar-redshift-stars/two-more-eclipse-clocks": {
+      "at": "2026-12-30T04:09:44Z",
+      "sha": "c3bfcd7"
+    },
     "gaia-four-block-periods/28-more-short-cycles": {
       "at": "2026-12-29T12:43:33Z",
       "sha": "0d341fa"
@@ -20115,6 +20119,9 @@
     ],
     "gaia-dr4-ztf-disk-microlensing-dark-lens/aquila-event-is-ogle-mroz-2020": [
       "findings/followups/gaia-dr4-ztf-disk-microlensing-dark-lens/assets/aquila-event-is-ogle-mroz-2020/lightcurve.png"
+    ],
+    "gaia-false-quasar-redshift-stars/two-more-eclipse-clocks": [
+      "findings/followups/gaia-false-quasar-redshift-stars/assets/two-more-eclipse-clocks/profiles.webp"
     ],
     "gaia-four-block-periods/eleven-minute-star": [
       "findings/followups/gaia-four-block-periods/assets/eleven-minute-star/figure.webp"
@@ -26291,7 +26298,8 @@
     "5511": "/rm-1018-wd4658081462134783488",
     "5512": "/m101-oc1",
     "5513": "/roman-1400-rp3004",
-    "5514": "/roman-1400-rp5006"
+    "5514": "/roman-1400-rp5006",
+    "5515": "/gaia-false-quasar-redshift-stars#followup-two-more-eclipse-clocks"
   },
   "verifications": {
     "jws059": [

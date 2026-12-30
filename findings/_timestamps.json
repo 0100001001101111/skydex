@@ -8884,6 +8884,10 @@
       "at": "2026-12-30T00:20:38Z",
       "sha": "69dc97c"
     },
+    "roman-1400-recurrent-dips": {
+      "at": "2026-12-30T00:23:12Z",
+      "sha": "c58999c"
+    },
     "roman-1400-rp0005": {
       "at": "2026-12-29T23:20:57Z",
       "sha": "e708bdf"
@@ -8891,6 +8895,10 @@
     "roman-1400-shared-motion": {
       "at": "2026-12-30T00:21:58Z",
       "sha": "b279f4f"
+    },
+    "roman-1400-short-cycles": {
+      "at": "2026-12-30T00:23:17Z",
+      "sha": "16806f3"
     },
     "roman-1400-t-dwarfs-proper-motion": {
       "at": "2026-12-27T19:49:34Z",
@@ -10023,6 +10031,10 @@
     "roman-pid1400-xmmlss-four-deep-lenses": {
       "at": "2026-12-29T21:57:56Z",
       "sha": "c9369e5"
+    },
+    "roman-pid1400-xmmlss-three-einstein-spirals": {
+      "at": "2026-12-30T00:23:06Z",
+      "sha": "d950be0"
     },
     "roman-pm-moving-group-search-limits": {
       "at": "2026-12-16T21:42:42Z",
@@ -17061,6 +17073,10 @@
     "kepler-603-hidden-giant/sap-timing": {
       "at": "2026-12-13T21:06:13Z",
       "sha": "53e36be"
+    },
+    "kerr-flux-b9/independent-ode-check-e44-and-slow-21-branch": {
+      "at": "2026-12-30T00:23:51Z",
+      "sha": "cd47892"
     },
     "kic-6448982-neutron-star-candidate/independent-blind-dr4-confirmation": {
       "at": "2026-12-19T03:29:35Z",
@@ -25988,7 +26004,11 @@
     "5441": "/ham-radio-flare-blackouts-2026",
     "5442": "/roman-1400-nine-tracks",
     "5443": "/tess-mdwarf-45star-transit-null-2026",
-    "5444": "/roman-1400-shared-motion"
+    "5444": "/roman-1400-shared-motion",
+    "5445": "/roman-1400-short-cycles",
+    "5446": "/roman-1400-recurrent-dips",
+    "5447": "/roman-pid1400-xmmlss-three-einstein-spirals",
+    "5448": "/kerr-flux-b9#followup-independent-ode-check-e44-and-slow-21-branch"
   },
   "verifications": {
     "jws059": [

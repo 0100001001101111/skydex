@@ -1,0 +1,7 @@
+7 1079 points; dip 0.53+-0.30 % | other phases: scatter 0.35, highest 0.67
+34 3326 points; dip 0.96+-0.22 % | other phases: scatter 0.23, highest 0.37
+44 3131 points; dip 1.31+-0.23 % | other phases: scatter 0.20, highest 0.18
+45 3088 points; dip 0.61+-0.19 % | other phases: scatter 0.19, highest 0.30
+46 3029 points; dip 0.81+-0.18 % | other phases: scatter 0.31, highest 0.66
+72 2919 points; dip 0.62+-0.20 % | other phases: scatter 0.20, highest 0.34
+1751 557 points; dip 0.25+-0.52 % | other phases: scatter 0.48, highest 0.89

@@ -1,0 +1,10 @@
+pc0 depth 0.79+-0.39 % = 2.0 sigma; 67 of 3000 random periods and phases as strong (spread of their sigmas 1.03); same period, 160 other phases: 0 as deep, scatter 0.23
+pc3 depth 0.72+-0.38 % = 1.9 sigma; 116 of 3000 random periods and phases as strong (spread of their sigmas 1.03); same period, 160 other phases: 0 as deep, scatter 0.23
+pc8 depth 0.67+-0.38 % = 1.8 sigma; 130 of 3000 random periods and phases as strong (spread of their sigmas 1.02); same period, 160 other phases: 0 as deep, scatter 0.25
+wide depth 0.78+-0.39 % = 2.0 sigma; 84 of 3000 random periods and phases as strong (spread of their sigmas 1.04); same period, 160 other phases: 0 as deep, scatter 0.23
+offset in minutes and depth: -50:-0.33 -45:-0.26 -40:-0.19 -35:-0.04 -30:0.12 -25:-0.09 -20:-0.14 -15:-0.32 -10:-0.10 -5:0.39 0:0.72 5:0.67 10:0.42 15:0.15 20:0.06 25:-0.29 30:-0.18 35:-0.47 40:-0.31 45:-0.02 50:-0.20
+dips covered 22 of 38 ; first cycle number 8204 time error of the prediction 4.8 min
+6 sectors: strongest 10.88 sigma at P 0.1937568, T0 2459466.1990, depth 0.78 %
+7 sectors: strongest 11.03 sigma at P 0.1937567, T0 2459466.1990, depth 0.78 %
+entry script: points kept 557 ; own, averaged at the same times:
+   correlation of the two light curves 0.80; own depth on the same points 0.81 %

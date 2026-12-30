@@ -18034,6 +18034,10 @@
       "at": "2026-12-12T06:29:58Z",
       "sha": "71d3f38"
     },
+    "red-giant-unseen-companion-j1808-2034-hendrik/orbit-confirmed-nature-still-open": {
+      "at": "2026-12-30T08:00:13Z",
+      "sha": "e859410"
+    },
     "rl00js0/independent-remeasurement-and-orbit": {
       "at": "2026-12-16T03:06:08Z",
       "sha": "f8f3640"
@@ -26701,7 +26705,8 @@
     "5579": "/atlas-asteroid-positions-stars-of-2015",
     "5580": "/tic-49613628",
     "5581": "/quasar-j0127-3037-two-points-93-mas-hendrik",
-    "5582": "/three-double-quasars-j1108-0516-j0002-0343-j1929-7001-hendrik"
+    "5582": "/three-double-quasars-j1108-0516-j0002-0343-j1929-7001-hendrik",
+    "5583": "/red-giant-unseen-companion-j1808-2034-hendrik#followup-orbit-confirmed-nature-still-open"
   },
   "verifications": {
     "jws059": [

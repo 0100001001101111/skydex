@@ -3668,6 +3668,10 @@
       "at": "2026-12-25T07:50:00Z",
       "sha": "57333f8"
     },
+    "gaia-dr3-5445804818053843200-eclipsing-star": {
+      "at": "2026-12-30T12:11:56Z",
+      "sha": "89fdcb1"
+    },
     "gaia-dr3-5989145703171514240-dipper": {
       "at": "2026-12-26T17:02:11Z",
       "sha": "f238ac7"
@@ -4231,6 +4235,10 @@
     "gaia-dr4-4156593143486667904": {
       "at": "2026-12-11T03:54:35Z",
       "sha": "0d86b84"
+    },
+    "gaia-dr4-4202689889291874304-unseen-companion": {
+      "at": "2026-12-30T12:11:56Z",
+      "sha": "89fdcb1"
     },
     "gaia-dr4-4204095103883846784-giant-two-fades": {
       "at": "2026-12-26T11:29:37Z",
@@ -12832,6 +12840,10 @@
       "at": "2026-12-30T06:33:33Z",
       "sha": "6c2d8a7"
     },
+    "tic-337134552-eclipsing-red-dwarfs": {
+      "at": "2026-12-30T12:11:56Z",
+      "sha": "89fdcb1"
+    },
     "tic-339398136-01": {
       "at": "2026-12-17T03:39:23Z",
       "sha": "7ccaf8d"
@@ -12999,6 +13011,10 @@
     "tic-399391543-eclipsing-triple-candidate": {
       "at": "2026-12-28T10:35:41Z",
       "sha": "781fe73"
+    },
+    "tic-399948127-eclipsing-red-dwarfs": {
+      "at": "2026-12-30T12:11:56Z",
+      "sha": "89fdcb1"
     },
     "tic-405406938-01": {
       "at": "2026-12-27T22:28:22Z",
@@ -27444,7 +27460,8 @@
     "5647": "/gaia-dr4-four-uv-verified-detached-dark-companions#followup-orbits-hold-but-hidden-pairs-of-dwarfs-pass-every-test",
     "5648": "/rubin-discoveries-decam-precoveries#followup-2025-nj192-four-nights",
     "5649": "/toi-5013-precessing-hierarchical-triple",
-    "5650": "/tic-13344668b-tess-s98-transit-ephemeris"
+    "5650": "/tic-13344668b-tess-s98-transit-ephemeris",
+    "5651": "/gaia-dr3-5445804818053843200-eclipsing-star"
   },
   "verifications": {
     "jws059": [

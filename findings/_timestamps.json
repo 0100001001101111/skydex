@@ -6256,6 +6256,10 @@
       "at": "2026-12-23T05:47:01Z",
       "sha": "c896e95"
     },
+    "interstellar-vs-real-black-holes-gr-audit": {
+      "at": "2026-12-30T00:07:21Z",
+      "sha": "27ec65a"
+    },
     "intrinsically-red-faint-population-orion-carina": {
       "at": "2026-12-18T14:48:52Z",
       "sha": "de50504"
@@ -9840,6 +9844,10 @@
       "at": "2026-12-29T16:22:37Z",
       "sha": "0fc4d8a"
     },
+    "roman-p1400-wave2-compact-red-sources": {
+      "at": "2026-12-30T00:07:27Z",
+      "sha": "29f75c3"
+    },
     "roman-p1400-xmm-lss-nuclear-flares-clagn": {
       "at": "2026-12-29T16:22:06Z",
       "sha": "3af9a8e"
@@ -9847,6 +9855,10 @@
     "roman-p1400-xmmlss-5band-strong-lens-null": {
       "at": "2026-12-29T16:27:58Z",
       "sha": "724954d"
+    },
+    "roman-p1400-xmmlss-five-lens-candidates": {
+      "at": "2026-12-30T00:07:46Z",
+      "sha": "497f24d"
     },
     "roman-p1400-xmmlss-outer-halo-ufd-limits": {
       "at": "2026-12-29T16:28:44Z",
@@ -13648,6 +13660,10 @@
       "at": "2026-12-18T00:35:12Z",
       "sha": "7424fad"
     },
+    "wds-21179p2630-gaia-dr4-sextuple": {
+      "at": "2026-12-30T00:07:03Z",
+      "sha": "a034204"
+    },
     "webb-nircam-false-motion": {
       "at": "2026-12-28T08:54:51Z",
       "sha": "e300f74"
@@ -13851,6 +13867,10 @@
     "xcoldgass-co21-redshift-audit": {
       "at": "2026-12-26T20:24:24Z",
       "sha": "a117560"
+    },
+    "xmm-galactic-plane-optical-dark-fast-xray-transients": {
+      "at": "2026-12-30T00:05:54Z",
+      "sha": "8dd76ab"
     },
     "xmm-j180858-hard-xray-recurrence": {
       "at": "2026-12-10T18:42:40Z",
@@ -15097,6 +15117,10 @@
     "gaia-dr4-1904898294485587456/ztf-release-check": {
       "at": "2026-12-22T05:28:23Z",
       "sha": "520bc52"
+    },
+    "gaia-dr4-1926043930311357312-dark-companion/dark-mass-stays-above-one-sun-with-any-red-dwarf": {
+      "at": "2026-12-30T00:06:28Z",
+      "sha": "db6f423"
     },
     "gaia-dr4-1970157234485553024-lpv-rescue-and-xp-impostors/eclipse-repeats-2020-2025": {
       "at": "2026-12-28T12:26:19Z",
@@ -25873,7 +25897,13 @@
     "5418": "/spherex-j160650.2-521220#followup-line-in-the-color-of-hot-magnesium",
     "5419": "/decam-archive-32-tnos-landi",
     "5420": "/gaia-dr4-5622490972222910080",
-    "5421": "/jwst-free-time-eclipses-toi849b-toi1075b"
+    "5421": "/jwst-free-time-eclipses-toi849b-toi1075b",
+    "5422": "/xmm-galactic-plane-optical-dark-fast-xray-transients",
+    "5423": "/gaia-dr4-1926043930311357312-dark-companion#followup-dark-mass-stays-above-one-sun-with-any-red-dwarf",
+    "5424": "/wds-21179p2630-gaia-dr4-sextuple",
+    "5425": "/roman-p1400-xmmlss-five-lens-candidates",
+    "5426": "/roman-p1400-wave2-compact-red-sources",
+    "5427": "/interstellar-vs-real-black-holes-gr-audit"
   },
   "verifications": {
     "jws059": [

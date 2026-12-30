@@ -1,0 +1,8 @@
+DSCT: 483 stars, g/r amplitude ratio median 1.45, middle 68%: 1.35 to 1.55, middle 95%: 1.19 to 1.67; median period 83 min
+EW: 429 stars, g/r amplitude ratio median 1.04, middle 68%: 0.95 to 1.28, middle 95%: 0.70 to 1.54; median period 710 min
+4607 cycle 1: g 29.9 r 21.7 mmag, ratio 1.37 +- 0.06, phase g minus r -0.006 +- 0.007
+4607 cycle 2: g 20.6 r 15.3 mmag, ratio 1.35 +- 0.08, phase g minus r +0.008 +- 0.010
+8588 cycle 1: g 27.6 r 18.4 mmag, ratio 1.50 +- 0.11, phase g minus r +0.017 +- 0.012
+8588 cycle 2: g 13.6 r 10.9 mmag, ratio 1.24 +- 0.16, phase g minus r +0.012 +- 0.021
+4567 cycle 1: g 41.2 r 30.6 mmag, ratio 1.35 +- 0.04, phase g minus r +0.005 +- 0.004
+4567 cycle 2: g 3.4 r 2.9 mmag, ratio 1.17 +- 0.37, phase g minus r +0.005 +- 0.051

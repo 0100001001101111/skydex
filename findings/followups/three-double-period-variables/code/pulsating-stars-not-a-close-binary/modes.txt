@@ -1,0 +1,25 @@
+4567 (79,) n 7051 highest peak in shuffled data 0.32 ppt
+   next cycle 63.011/d = 22.853 min, 0.85 ppt (f1+-1/T blend: False; 2f1=63.013)
+   next cycle 27.159/d = 53.021 min, 0.58 ppt (f1+-1/T blend: False; 2f1=63.013)
+   next cycle 35.667/d = 40.373 min, 0.53 ppt (f1+-1/T blend: False; 2f1=63.013)
+   next cycle 34.559/d = 41.668 min, 0.46 ppt (f1+-1/T blend: False; 2f1=63.013)
+   73.78 min cycle: 0.04 ppt, 0.4 x noise
+4567 (52,) n 1751 highest peak in shuffled data 0.43 ppt
+   next cycle 63.015/d = 22.852 min, 0.52 ppt (f1+-1/T blend: False; 2f1=63.013)
+   next cycle 27.159/d = 53.020 min, 0.47 ppt (f1+-1/T blend: False; 2f1=63.013)
+   next cycle 24.091/d = 59.773 min, 0.43 ppt (f1+-1/T blend: False; 2f1=63.013)
+   next cycle 34.784/d = 41.398 min, 0.42 ppt (f1+-1/T blend: False; 2f1=63.013)
+   73.78 min cycle: 0.07 ppt, 0.6 x noise
+4607 (79, 80) n 18043 highest peak in shuffled data 1.77 ppt
+   next cycle 29.679/d = 48.519 min, 1.49 ppt (f1+-1/T blend: False; 2f1=62.864)
+   next cycle 75.617/d = 19.043 min, 1.45 ppt (f1+-1/T blend: False; 2f1=62.864)
+   next cycle 61.287/d = 23.496 min, 1.43 ppt (f1+-1/T blend: False; 2f1=62.864)
+   next cycle 88.797/d = 16.217 min, 1.41 ppt (f1+-1/T blend: False; 2f1=62.864)
+8588 (75,) n 7120 highest peak in shuffled data 9.32 ppt
+   next cycle 10.579/d = 136.116 min, 8.14 ppt (f1+-1/T blend: False; 2f1=65.938)
+   next cycle 93.829/d = 15.347 min, 7.57 ppt (f1+-1/T blend: False; 2f1=65.938)
+   next cycle 84.046/d = 17.133 min, 7.51 ppt (f1+-1/T blend: False; 2f1=65.938)
+   next cycle 59.820/d = 24.072 min, 7.40 ppt (f1+-1/T blend: False; 2f1=65.938)
+4567 zg second cycle after removing the first: 3.3 mmag, 2.8 x noise, share of nearby as high 0.0013
+4567 zr second cycle after removing the first: 2.9 mmag, 1.6 x noise, share of nearby as high 0.0140
+4567 zi second cycle after removing the first: 1.5 mmag, 0.9 x noise, share of nearby as high 0.4350

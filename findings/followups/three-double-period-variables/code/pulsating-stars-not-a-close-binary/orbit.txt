@@ -1,0 +1,27 @@
+
+8588 G 17.27 BP-RP 0.23 parallax -0.030 +- 0.044 mas; proper motion 4.7 mas/yr
+   measured : no distance
+   3 sigma nearer: distance 9.9 kpc, M_G 2.25, radius 1.37 (1.00 to 1.67) Sun, speed across the sky 220 km/s
+      largest radius for a 0.2 Sun star in a 87.4 min orbit: 0.18 Sun
+      largest radius for a 0.5 Sun star in a 87.4 min orbit: 0.25 Sun
+      largest radius for a 1.5 Sun star in a 87.4 min orbit: 0.36 Sun
+
+4607 G 16.47 BP-RP 0.35 parallax 0.237 +- 0.026 mas; proper motion 8.8 mas/yr
+   measured: distance 4.2 kpc, M_G 3.29, radius 1.09 (0.76 to 1.36) Sun, speed across the sky 175 km/s
+      largest radius for a 0.2 Sun star in a 91.6 min orbit: 0.19 Sun
+      largest radius for a 0.5 Sun star in a 91.6 min orbit: 0.25 Sun
+      largest radius for a 1.5 Sun star in a 91.6 min orbit: 0.37 Sun
+   3 sigma nearer: distance 3.2 kpc, M_G 3.92, radius 0.82 (0.57 to 1.02) Sun, speed across the sky 131 km/s
+      largest radius for a 0.2 Sun star in a 91.6 min orbit: 0.19 Sun
+      largest radius for a 0.5 Sun star in a 91.6 min orbit: 0.25 Sun
+      largest radius for a 1.5 Sun star in a 91.6 min orbit: 0.37 Sun
+
+4567 G 13.06 BP-RP 0.24 parallax 0.584 +- 0.007 mas; proper motion 33.6 mas/yr
+   measured: distance 1.7 kpc, M_G 1.74, radius 1.62 (1.19 to 1.96) Sun, speed across the sky 273 km/s
+      largest radius for a 0.2 Sun star in a 91.4 min orbit: 0.19 Sun
+      largest radius for a 0.5 Sun star in a 91.4 min orbit: 0.25 Sun
+      largest radius for a 1.5 Sun star in a 91.4 min orbit: 0.37 Sun
+   3 sigma nearer: distance 1.7 kpc, M_G 1.82, radius 1.56 (1.14 to 1.89) Sun, speed across the sky 263 km/s
+      largest radius for a 0.2 Sun star in a 91.4 min orbit: 0.19 Sun
+      largest radius for a 0.5 Sun star in a 91.4 min orbit: 0.25 Sun
+      largest radius for a 1.5 Sun star in a 91.4 min orbit: 0.37 Sun

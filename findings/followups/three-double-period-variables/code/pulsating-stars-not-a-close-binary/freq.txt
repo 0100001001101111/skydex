@@ -1,0 +1,70 @@
+
+===== 4607 cycles per day 31.43176 29.34178
+zg n 1134 span 2766 d: A1 30.2 A2 20.6 +- 0.8 mmag; periods 45.81357 49.07681 min; phases at common periods 0.101 0.150
+      f1+f2  60.7735/d  2.4 mmag  2.2 x noise  share of nearby as high 0.0107
+      f1-f2  2.0900/d  1.2 mmag  1.0 x noise  share of nearby as high 0.3568
+      2f1    62.8635/d  0.7 mmag  0.7 x noise  share of nearby as high 0.6550
+      2f2    58.6836/d  1.2 mmag  1.0 x noise  share of nearby as high 0.3395
+      f1/2   15.7159/d  0.8 mmag  0.8 x noise  share of nearby as high 0.5513
+zr n 1120 span 2771 d: A1 21.8 A2 15.3 +- 0.8 mmag; periods 45.81356 49.07679 min; phases at common periods 0.106 0.142
+      f1+f2  60.7735/d  0.7 mmag  0.7 x noise  share of nearby as high 0.6212
+      f1-f2  2.0900/d  1.5 mmag  1.3 x noise  share of nearby as high 0.1755
+      2f1    62.8635/d  0.2 mmag  0.2 x noise  share of nearby as high 0.9670
+      2f2    58.6836/d  0.9 mmag  0.8 x noise  share of nearby as high 0.5268
+      f1/2   15.7159/d  0.4 mmag  0.4 x noise  share of nearby as high 0.8480
+TESS 25 (30 min): A1 5.41 A2 2.70 +- 0.79 ppt (smearing undone);
+TESS 26 (30 min): A1 3.89 A2 5.97 +- 1.11 ppt (smearing undone);
+TESS 40 (10 min): A1 3.51 A2 1.15 +- 0.76 ppt (smearing undone); f1+f2 1.16(1.1x) 2f1 0.90(0.9x) 2f2 1.26(1.2x) f1/2 0.41(0.4x)
+TESS 52 (10 min): A1 4.60 A2 2.77 +- 0.55 ppt (smearing undone); f1+f2 0.70(0.9x) 2f1 1.02(1.4x) 2f2 0.62(0.9x) f1/2 0.39(0.5x)
+TESS 53 (10 min): A1 5.06 A2 4.67 +- 0.73 ppt (smearing undone); f1+f2 0.99(1.0x) 2f1 0.54(0.6x) 2f2 0.72(0.8x) f1/2 0.14(0.1x)
+TESS 79 (3 min): A1 4.10 A2 2.87 +- 0.42 ppt (smearing undone); f1+f2 0.30(0.5x) 2f1 0.39(0.6x) 2f2 0.52(1.0x) f1/2 0.57(1.0x)
+TESS 80 (3 min): A1 4.76 A2 3.10 +- 0.52 ppt (smearing undone); f1+f2 1.97(2.8x) 2f1 1.17(1.7x) 2f2 0.63(0.8x) f1/2 0.86(1.1x)
+
+===== 8588 cycles per day 32.96905 29.69439
+zg n 864 span 2641 d: A1 28.5 A2 13.8 +- 1.0 mmag; periods 43.67726 48.49406 min; phases at common periods 0.244 -0.493
+      f1+f2  62.6634/d  2.5 mmag  1.6 x noise  share of nearby as high 0.0735
+      f1-f2  3.2747/d  0.3 mmag  0.2 x noise  share of nearby as high 0.9665
+      2f1    65.9381/d  1.0 mmag  0.6 x noise  share of nearby as high 0.6940
+      2f2    59.3888/d  1.8 mmag  1.1 x noise  share of nearby as high 0.2682
+      f1/2   16.4845/d  1.6 mmag  1.0 x noise  share of nearby as high 0.3785
+zi n 189 span 2103 d: A1 16.0 A2 5.7 +- 2.4 mmag; periods 43.67733 48.49401 min; phases at common periods 0.188 -0.482
+      f1+f2  62.6634/d  5.2 mmag  1.5 x noise  share of nearby as high 0.0867
+      f1-f2  3.2747/d  4.3 mmag  1.3 x noise  share of nearby as high 0.2135
+      2f1    65.9381/d  3.7 mmag  1.1 x noise  share of nearby as high 0.3222
+      2f2    59.3888/d  2.7 mmag  0.8 x noise  share of nearby as high 0.5317
+      f1/2   16.4845/d  0.9 mmag  0.3 x noise  share of nearby as high 0.9237
+zr n 806 span 2651 d: A1 18.6 A2 10.9 +- 1.1 mmag; periods 43.67728 48.49397 min; phases at common periods 0.227 0.495
+      f1+f2  62.6634/d  1.9 mmag  1.1 x noise  share of nearby as high 0.2685
+      f1-f2  3.2747/d  1.1 mmag  0.7 x noise  share of nearby as high 0.6510
+      2f1    65.9381/d  4.0 mmag  2.4 x noise  share of nearby as high 0.0040
+      2f2    59.3888/d  2.0 mmag  1.2 x noise  share of nearby as high 0.2175
+      f1/2   16.4845/d  0.7 mmag  0.4 x noise  share of nearby as high 0.8625
+TESS 14 (30 min): A1 14.02 A2 3.32 +- 2.07 ppt (smearing undone);
+TESS 15 (30 min): A1 10.48 A2 4.49 +- 2.32 ppt (smearing undone);
+TESS 21 (30 min): A1 10.95 A2 3.57 +- 1.65 ppt (smearing undone);
+TESS 41 (10 min): A1 7.37 A2 8.80 +- 2.48 ppt (smearing undone); f1+f2 3.92(1.1x) 2f1 4.43(1.3x) 2f2 2.67(0.8x) f1/2 2.54(0.7x)
+TESS 75 (3 min): A1 7.38 A2 4.92 +- 1.99 ppt (smearing undone); f1+f2 2.78(1.0x) 2f1 5.33(2.1x) 2f2 1.77(0.6x) f1/2 1.79(0.7x)
+
+===== 4567 cycles per day 31.50660 29.78001
+zg n 615 span 2766 d: A1 41.4 A2 4.6 +- 0.8 mmag; periods 45.70466 48.35440 min; phases at common periods -0.056 -0.477
+      f1+f2  61.2866/d  1.5 mmag  1.3 x noise  share of nearby as high 0.1718
+      f1-f2  1.7266/d  0.4 mmag  0.4 x noise  share of nearby as high 0.8835
+      2f1    63.0132/d  1.8 mmag  1.6 x noise  share of nearby as high 0.0833
+      2f2    59.5600/d  1.8 mmag  1.6 x noise  share of nearby as high 0.0805
+      f1/2   15.7533/d  0.8 mmag  0.7 x noise  share of nearby as high 0.6100
+zi n 268 span 2347 d: A1 23.9 A2 1.9 +- 1.3 mmag; periods 45.70471 48.35458 min; phases at common periods -0.061 -0.453
+      f1+f2  61.2866/d  0.7 mmag  0.4 x noise  share of nearby as high 0.8413
+      f1-f2  1.7266/d  1.6 mmag  0.9 x noise  share of nearby as high 0.4467
+      2f1    63.0132/d  1.4 mmag  0.8 x noise  share of nearby as high 0.5305
+      2f2    59.5600/d  1.7 mmag  1.0 x noise  share of nearby as high 0.3478
+      f1/2   15.7533/d  2.0 mmag  1.2 x noise  share of nearby as high 0.2315
+zr n 988 span 2771 d: A1 31.2 A2 2.3 +- 0.6 mmag; periods 45.70466 48.35447 min; phases at common periods -0.062 -0.481
+      f1+f2  61.2866/d  0.3 mmag  0.3 x noise  share of nearby as high 0.8850
+      f1-f2  1.7266/d  2.3 mmag  1.3 x noise  share of nearby as high 0.1215
+      2f1    63.0132/d  1.7 mmag  2.2 x noise  share of nearby as high 0.0088
+      2f2    59.5600/d  0.7 mmag  0.9 x noise  share of nearby as high 0.4612
+      f1/2   15.7533/d  0.9 mmag  1.0 x noise  share of nearby as high 0.3412
+TESS 25 (30 min): A1 15.48 A2 2.75 +- 0.11 ppt (smearing undone);
+TESS 26 (30 min): A1 16.92 A2 3.18 +- 0.14 ppt (smearing undone);
+TESS 52 (10 min): A1 15.83 A2 2.13 +- 0.09 ppt (smearing undone); f1+f2 0.10(0.8x) 2f1 0.52(5.3x) 2f2 0.18(1.4x) f1/2 0.03(0.2x)
+TESS 79 (3 min): A1 16.20 A2 2.24 +- 0.07 ppt (smearing undone); f1+f2 0.16(1.6x) 2f1 0.85(7.8x) 2f2 0.07(0.8x) f1/2 0.13(1.4x)

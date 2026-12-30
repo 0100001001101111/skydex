@@ -1,0 +1,17 @@
+4567 25 750 734 cadence 30.0 min light 1367 e/s scatter 7.1
+4567 26 542 526 cadence 30.0 min light 1242 e/s scatter 7.1
+4567 52 1791 1751 cadence 10.0 min light 1378 e/s scatter 14.8
+4567 79 7201 7051 cadence 3.3 min light 1343 e/s scatter 16.3
+4607 25 750 732 cadence 30.0 min light 153 e/s scatter 2.3
+4607 26 542 526 cadence 30.0 min light 123 e/s scatter 2.2
+4607 40 2539 2494 cadence 10.0 min light 152 e/s scatter 4.1
+4607 52 1791 1751 cadence 10.0 min light 161 e/s scatter 2.7
+4607 53 2052 2012 cadence 10.0 min light 118 e/s scatter 2.8
+4607 79 7201 7050 cadence 3.3 min light 150 e/s scatter 3.7
+4607 80 11120 10993 cadence 3.3 min light 110 e/s scatter 4.2
+8588 14 1237 1208 cadence 30.0 min light 39 e/s scatter 2.0
+8588 15 1190 1182 cadence 30.0 min light 31 e/s scatter 1.7
+8588 21 1262 1254 cadence 30.0 min light 28 e/s scatter 1.1
+8588 41 3658 3632 cadence 10.0 min light 26 e/s scatter 2.8
+8588 48 3254 3195 cadence 10.0 min light 1 e/s scatter 0.2
+8588 75 7272 7120 cadence 3.3 min light 31 e/s scatter 3.7

@@ -1604,6 +1604,18 @@
       "at": "2026-12-30T05:55:16Z",
       "sha": "08aa8a2"
     },
+    "desi-dr1-gaia-3092042235945236352-dark-companion": {
+      "at": "2026-12-30T05:56:40Z",
+      "sha": "3a3f4b8"
+    },
+    "desi-dr1-gaia-3244963210786057984-dark-companion": {
+      "at": "2026-12-30T05:57:07Z",
+      "sha": "65518f5"
+    },
+    "desi-dr1-gaia-3656703888452755328-dark-companion": {
+      "at": "2026-12-30T05:58:11Z",
+      "sha": "cfa8292"
+    },
     "desi-dr1-gaia-dr4-compact-binary-survey": {
       "at": "2026-12-22T16:58:47Z",
       "sha": "efc3318"
@@ -2564,6 +2576,10 @@
       "at": "2026-12-12T03:42:29Z",
       "sha": "29b8fff"
     },
+    "euclid-dr1-j234459-lensed-quasar": {
+      "at": "2026-12-30T05:58:47Z",
+      "sha": "1b090f9"
+    },
     "euclid-dr1-karp2026-einstein-rings-spiral-lens-j1744-j0919": {
       "at": "2026-12-20T19:18:58Z",
       "sha": "5b1e156"
@@ -3140,6 +3156,10 @@
       "at": "2026-12-25T20:24:40Z",
       "sha": "a74bdcc"
     },
+    "gaia-dr3-1100973226624010240-dark-companion": {
+      "at": "2026-12-30T05:59:50Z",
+      "sha": "83bab94"
+    },
     "gaia-dr3-118054327252408192-warm-dust": {
       "at": "2026-12-23T01:39:23Z",
       "sha": "0797fee"
@@ -3164,6 +3184,10 @@
       "at": "2026-12-25T07:50:35Z",
       "sha": "68d884f"
     },
+    "gaia-dr3-2436461352756899200-dark-companion": {
+      "at": "2026-12-30T06:01:00Z",
+      "sha": "5e6ec5f"
+    },
     "gaia-dr3-2505629258438186496": {
       "at": "2026-12-11T16:13:45Z",
       "sha": "81e3c5c"
@@ -3175,6 +3199,10 @@
     "gaia-dr3-430807592283603456-dipper": {
       "at": "2026-12-14T18:46:44Z",
       "sha": "873efe3"
+    },
+    "gaia-dr3-4479473799640011520-dark-companion": {
+      "at": "2026-12-30T06:01:42Z",
+      "sha": "3bfa967"
     },
     "gaia-dr3-4498863485336982272-luminous-variable-dust": {
       "at": "2026-12-25T07:50:00Z",
@@ -3215,6 +3243,10 @@
     "gaia-dr3-6900334216267177600-dimming-dusty-star": {
       "at": "2026-12-23T21:21:26Z",
       "sha": "c6d37d8"
+    },
+    "gaia-dr3-945184931616864256-contact-eclipsing-binary": {
+      "at": "2026-12-30T06:02:08Z",
+      "sha": "f49dc46"
     },
     "gaia-dr3-allwise-w3-screen-318425": {
       "at": "2026-12-17T13:13:32Z",
@@ -3967,6 +3999,10 @@
     "gaia-dr4-5415437921806122880-repeat-fade": {
       "at": "2026-12-13T16:30:38Z",
       "sha": "bd5f377"
+    },
+    "gaia-dr4-5425224258185959680-dark-companion": {
+      "at": "2026-12-30T06:02:45Z",
+      "sha": "db9eb2d"
     },
     "gaia-dr4-5442952410011890176": {
       "at": "2026-12-28T02:26:45Z",
@@ -26423,7 +26459,16 @@
     "5533": "/bd-42-3880-eccentric-heartbeat-eb",
     "5534": "/cd-46-2897-etv-triple-eclipsing-binary",
     "5535": "/gaia-false-quasar-redshift-stars#followup-j0838-balmer-timing",
-    "5536": "/desi-dr1-gaia-1549947731693985152-dark-companion"
+    "5536": "/desi-dr1-gaia-1549947731693985152-dark-companion",
+    "5537": "/desi-dr1-gaia-3092042235945236352-dark-companion",
+    "5538": "/desi-dr1-gaia-3244963210786057984-dark-companion",
+    "5539": "/desi-dr1-gaia-3656703888452755328-dark-companion",
+    "5540": "/euclid-dr1-j234459-lensed-quasar",
+    "5541": "/gaia-dr3-1100973226624010240-dark-companion",
+    "5542": "/gaia-dr3-2436461352756899200-dark-companion",
+    "5543": "/gaia-dr3-4479473799640011520-dark-companion",
+    "5544": "/gaia-dr3-945184931616864256-contact-eclipsing-binary",
+    "5545": "/gaia-dr4-5425224258185959680-dark-companion"
   },
   "verifications": {
     "jws059": [

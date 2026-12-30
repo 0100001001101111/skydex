@@ -1,0 +1,5 @@
+usable 347848 dark 3789 ordinary 265329
+strict 1789 below 0.8: 1637 0.85-2.5: 140 above 2.5: 2 | ecc median 0.09 | dM median 0.47 | z median 8.1 vt 49 | P [ 306.  927. 1868.] | match distance 0.75
+looser 656 below 0.8: 572 0.85-2.5: 68 above 2.5: 1 | ecc median 0.13 | dM median 0.38 | z median 5.1 vt 47 | P [  37.  286. 1501.] | match distance 1.0
+new 1344 below 0.8: 1150 0.85-2.5: 152 above 2.5: 10 | ecc median 0.13 | dM median 0.25 | z median 4.2 vt 43 | P [  58.  630. 1668.] | match distance 0.72
+ordinary partners used 26434

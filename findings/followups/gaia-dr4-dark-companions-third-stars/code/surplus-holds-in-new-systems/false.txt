@@ -1,0 +1,12 @@
+strict 0-0.8 Suns, eccentricity 0-0.5: 3282 orbits, refuted 0, confirmed dark 69; third stars 295, beside refuted 0
+strict 0-0.8 Suns, eccentricity 0.5-1: 46 orbits, refuted 0, confirmed dark 1; third stars 5, beside refuted 0
+strict 0.85-2.5 Suns, eccentricity 0-0.5: 264 orbits, refuted 1, confirmed dark 27; third stars 8, beside refuted 0
+strict 0.85-2.5 Suns, eccentricity 0.5-1: 367 orbits, refuted 0, confirmed dark 13; third stars 1, beside refuted 0
+strict 2.5-99 Suns, eccentricity 0-0.5: 8 orbits, refuted 0, confirmed dark 1; third stars 1, beside refuted 0
+strict 2.5-99 Suns, eccentricity 0.5-1: 4 orbits, refuted 0, confirmed dark 0; third stars 0, beside refuted 0
+looser 0-0.8 Suns, eccentricity 0-0.5: 2717 orbits, refuted 0, confirmed dark 15; third stars 199, beside refuted 0
+looser 0-0.8 Suns, eccentricity 0.5-1: 58 orbits, refuted 0, confirmed dark 1; third stars 6, beside refuted 0
+looser 0.85-2.5 Suns, eccentricity 0-0.5: 542 orbits, refuted 1, confirmed dark 5; third stars 18, beside refuted 0
+looser 0.85-2.5 Suns, eccentricity 0.5-1: 317 orbits, refuted 1, confirmed dark 3; third stars 7, beside refuted 0
+looser 2.5-99 Suns, eccentricity 0-0.5: 4 orbits, refuted 1, confirmed dark 0; third stars 0, beside refuted 0
+looser 2.5-99 Suns, eccentricity 0.5-1: 5 orbits, refuted 1, confirmed dark 0; third stars 0, beside refuted 0

@@ -1,0 +1,8 @@
+# Written before any third star was counted (30 Dec 2026)
+Question: is the surplus of distant third stars beside dark companions below 0.8 Suns there without GAMS, in stars the entry did not use?
+- Orbits: Gaia DR4 orbits with a size, parallax above 2 mas, solution Orbital or AstroSpectroSB1, one per star, main sequence (0.2-1.2 Suns, absolute G within 1 mag of the median at its colour).
+- Dark: A more than 3 sigma above the limit for two equal stars. Ordinary: A below the limit for one star.
+- Sets: "same" = dark and in the entry's lists; "new" = dark, not in them. Mass bins of the entry: below 0.8, 0.85-2.5.
+- Ordinary partners: 10 nearest in distance, brightness, colour, galactic latitude and period.
+- Third star: limits of the entry (1.5 arcsec to 20,000 au, G<20.5, parallax and motion limits).
+- Prediction if the entry is right: ratio 1.3-1.9 below 0.8 Suns in the new set, surplus beyond 1,000 au only. If heavy companions really lack third stars: ratio below 0.6 in the new heavy set.

@@ -1,0 +1,11 @@
+orbits 605174
+limits at 0.4 0.6 0.8 1.0 Suns, one star, two stars [0.244 0.302 0.37  0.386] [0.388 0.45  0.556 0.597]
+in strict 2492 looser 1147
+A above the two-star limit by 0 sigma: 19640 share of strict 1.0 looser 1.0
+A above the two-star limit by 1 sigma: 11968 share of strict 1.0 looser 1.0
+A above the two-star limit by 2 sigma: 8358 share of strict 1.0 looser 0.97
+A above the two-star limit by 2.33 sigma: 7409 share of strict 0.99 looser 0.95
+A above the two-star limit by 3 sigma: 5932 share of strict 0.98 looser 0.89
+below one-star limit 463143 strict among them 0.0
+companion mass here minus entry [-0.003  0.022  0.047]
+types {np.str_('AstroSpectroSB1'): np.int64(61320), np.str_('AstroSpectroSB2'): np.int64(580), np.str_('Orbital'): np.int64(377505), np.str_('OrbitalAlternative'): np.int64(98853), np.str_('OrbitalPoorlyConstrained'): np.int64(66839), np.str_('VIMO'): np.int64(77)}

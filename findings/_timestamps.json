@@ -14156,6 +14156,10 @@
       "at": "2026-12-28T08:01:26Z",
       "sha": "a56c0f0"
     },
+    "ztf19accmadp-3p54d-eclipsing-wd-mdwarf": {
+      "at": "2026-12-30T01:49:50Z",
+      "sha": "42e7cff"
+    },
     "ztf20acymymc-cwnu2348-warm-dust-dipper": {
       "at": "2026-12-29T05:46:18Z",
       "sha": "1539aaf"
@@ -18377,6 +18381,10 @@
     "three-gaia-dr4-sb2-tess-eclipsers/tic-317250623-triple-solved": {
       "at": "2026-12-28T01:11:22Z",
       "sha": "ce530f9"
+    },
+    "three-hidden-white-dwarfs-red-dwarf-orbits/j2150-white-dwarf-eclipse-and-tilts": {
+      "at": "2026-12-30T01:49:02Z",
+      "sha": "edfd981"
     },
     "three-more-triples-gaia-dr4-outer-orbit-timing/forecast-passed-and-slow-drift": {
       "at": "2026-12-26T08:11:24Z",
@@ -26080,7 +26088,9 @@
     "5464": "/hestia-anomalous-ir-excess-k-dwarfs#followup-the-extra-light-sits-on-all-nine-stars",
     "5465": "/rubin-unlisted-near-earth-asteroids#followup-rubin-had-sent-three-of-the-19",
     "5466": "/hip-7743-b-candidate",
-    "5467": "/roman-lmc-nineteen-variable-stars"
+    "5467": "/roman-lmc-nineteen-variable-stars",
+    "5468": "/ztf19accmadp-3p54d-eclipsing-wd-mdwarf",
+    "5469": "/three-hidden-white-dwarfs-red-dwarf-orbits#followup-j2150-white-dwarf-eclipse-and-tilts"
   },
   "verifications": {
     "jws059": [

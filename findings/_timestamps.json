@@ -6648,6 +6648,10 @@
       "at": "2026-12-13T20:44:19Z",
       "sha": "b567367"
     },
+    "hd-28495-quadruple-candidate": {
+      "at": "2026-12-30T22:58:33Z",
+      "sha": "c9b3321"
+    },
     "hd-319866-eclipses-on-and-off": {
       "at": "2026-12-23T16:21:14Z",
       "sha": "4d8859b"
@@ -6692,6 +6696,10 @@
       "at": "2026-12-11T18:10:26Z",
       "sha": "b91663d"
     },
+    "hd-65092-skf-475-quintuple": {
+      "at": "2026-12-30T22:59:55Z",
+      "sha": "066e6af"
+    },
     "hd-67065-hd-39660-dark-companions": {
       "at": "2026-12-11T18:14:09Z",
       "sha": "7fce4e6"
@@ -6707,6 +6715,10 @@
     "hd-73548-eccentric-eclipsing-binary": {
       "at": "2026-12-30T06:05:59Z",
       "sha": "19a200d"
+    },
+    "hd-74783-quadruple-candidate": {
+      "at": "2026-12-30T23:00:01Z",
+      "sha": "3cefd49"
     },
     "hd-7977-missed-the-solar-system": {
       "at": "2026-12-25T04:16:33Z",
@@ -7831,6 +7843,10 @@
     "landolt-standards-sa114-750-sa95-190": {
       "at": "2026-12-27T21:54:36Z",
       "sha": "f88f478"
+    },
+    "lds-191-wd-compact-quadruple": {
+      "at": "2026-12-30T22:57:47Z",
+      "sha": "fa1fd65"
     },
     "lens-first-silent-lensed-grb-search": {
       "at": "2026-12-14T16:30:57Z",
@@ -19898,6 +19914,10 @@
       "at": "2026-12-28T06:51:52Z",
       "sha": "5c683a1"
     },
+    "three-double-period-variables/pulsating-stars-not-a-close-binary": {
+      "at": "2026-12-30T22:58:52Z",
+      "sha": "dd12e23"
+    },
     "three-fading-binaries/ztf-settles-the-periods-and-two-sectors-are-blank": {
       "at": "2026-12-30T09:53:18Z",
       "sha": "82d720a"
@@ -28083,7 +28103,12 @@
     "5781": "/tic-187312084-13d",
     "5782": "/2025-ny668-decam-4opp-precovery",
     "5783": "/tess-toi-4844-source-and-depth#followup-the-wrong-light-share-is-real-and-rare",
-    "5784": "/sn2026obc-jwst-pid12786-chromatic-evolution"
+    "5784": "/sn2026obc-jwst-pid12786-chromatic-evolution",
+    "5785": "/lds-191-wd-compact-quadruple",
+    "5786": "/hd-28495-quadruple-candidate",
+    "5787": "/hd-74783-quadruple-candidate",
+    "5788": "/hd-65092-skf-475-quintuple",
+    "5789": "/three-double-period-variables#followup-pulsating-stars-not-a-close-binary"
   },
   "verifications": {
     "jws059": [

@@ -16990,6 +16990,10 @@
       "at": "2026-12-24T01:41:02Z",
       "sha": "846e563"
     },
+    "gaia-dr4-unlisted-transients/gaia-spectra-candidate-kinds-for-87-lights": {
+      "at": "2026-12-30T10:45:04Z",
+      "sha": "7f886fc"
+    },
     "gaia-dr4-unlisted-transients/luminous-type-ii-host-near-z005": {
       "at": "2026-12-24T00:39:46Z",
       "sha": "75ee0ce"
@@ -26944,7 +26948,8 @@
     "5626": "/wdj0239p2656-fade-2024-2025",
     "5627": "/hip-54639-wolf-365#followup-wolf-365-light-or-hidden-body",
     "5628": "/tic-21184647-5h",
-    "5629": "/toi-2438-eclipse-timing#followup-clean-white-dwarf-eclipse-in-all-eight-sectors"
+    "5629": "/toi-2438-eclipse-timing#followup-clean-white-dwarf-eclipse-in-all-eight-sectors",
+    "5630": "/gaia-dr4-unlisted-transients#followup-gaia-spectra-candidate-kinds-for-87-lights"
   },
   "verifications": {
     "jws059": [

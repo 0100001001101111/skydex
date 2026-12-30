@@ -7956,6 +7956,10 @@
       "at": "2026-12-25T05:36:35Z",
       "sha": "b3f6122"
     },
+    "lost-comets-compared-with-known-asteroids": {
+      "at": "2026-12-30T18:56:08Z",
+      "sha": "1c9126f"
+    },
     "lost-icy-28": {
       "at": "2026-12-28T19:23:36Z",
       "sha": "52161ef"
@@ -27925,7 +27929,8 @@
     "5746": "/closest-rr-lyrae-partners-of-2026-gaia-test",
     "5747": "/gaia-dr3-5998117099570465152-recurrent-infrared-outbursts#followup-fall-confirmed-by-second-method",
     "5748": "/m33-wise-visit-retention",
-    "5749": "/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions#followup-one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not"
+    "5749": "/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions#followup-one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not",
+    "5750": "/lost-comets-compared-with-known-asteroids"
   },
   "verifications": {
     "jws059": [

@@ -1,0 +1,17 @@
+J0142 1.1 2018-02-04 peak 12.26 point 14.34 total 16.17 rms 0.12 | scale 0.936+-0.024 scatter 0.068 n 8 total-scale 0.966 | corrected 15.32 total 16.74
+J0142 2.1 2020-10-29 peak 11.81 point 14.77 total 16.14 rms 0.14 | scale 1.000+-0.000 scatter 0.000 n 8 total-scale 1.000 | corrected 14.77 total 16.14
+J0142 3.1 2023-06-05 peak 10.59 point 12.85 total 14.32 rms 0.13 | scale 0.986+-0.016 scatter 0.044 n 8 total-scale 1.003 | corrected 13.03 total 14.28
+J0142 4.1 2026-01-27 peak 10.75 point 12.29 total 14.14 rms 0.17 | scale 0.882+-0.035 scatter 0.099 n 8 total-scale 0.946 | corrected 13.94 total 14.94
+J0440 1.2 2019-03-22 peak 6.00 point 6.65 total 6.85 rms 0.14 | scale 0.965+-0.023 scatter 0.076 n 11 total-scale 0.915 | corrected 6.89 total 7.48
+J0440 2.2 2021-11-25 peak 8.76 point 10.13 total 10.26 rms 0.12 | scale 1.000+-0.000 scatter 0.000 n 11 total-scale 1.000 | corrected 10.13 total 10.26
+J0440 3.2 2024-06-29 peak 10.92 point 11.85 total 11.86 rms 0.13 | scale 0.986+-0.038 scatter 0.124 n 11 total-scale 1.016 | corrected 12.02 total 11.68
+J0753 1.2 2019-05-16 peak 9.18 point 9.78 total 10.06 rms 0.15 | scale 0.881+-0.022 scatter 0.089 n 16 total-scale 0.891 | corrected 11.10 total 11.29
+J0753 2.2 2021-11-24 peak 8.59 point 8.67 total 8.82 rms 0.11 | scale 1.000+-0.000 scatter 0.000 n 16 total-scale 1.000 | corrected 8.67 total 8.82
+J0753 3.2 2024-06-07 peak 9.93 point 10.20 total 10.21 rms 0.13 | scale 0.967+-0.012 scatter 0.047 n 16 total-scale 0.952 | corrected 10.55 total 10.72
+J1059 1.1 2018-02-01 peak 15.08 point 17.65 total 18.38 rms 0.14 | scale 1.047+-0.017 scatter 0.050 n 9 total-scale 1.063 | corrected 16.86 total 17.29
+J1059 2.1 2020-11-24 peak 18.65 point 20.65 total 22.40 rms 0.21 | scale 1.000+-0.000 scatter 0.000 n 9 total-scale 1.000 | corrected 20.65 total 22.40
+J1059 3.1 2023-03-28 peak 18.59 point 20.61 total 21.00 rms 0.15 | scale 1.109+-0.027 scatter 0.080 n 9 total-scale 1.084 | corrected 18.59 total 19.37
+J1512 1.1 2018-02-05 peak 16.76 point 21.18 total 23.59 rms 0.15 | scale 1.036+-0.035 scatter 0.139 n 16 total-scale 1.108 | corrected 20.44 total 21.29
+J1512 2.1 2020-10-27 peak 15.17 point 15.64 total 15.42 rms 0.35 | scale 1.000+-0.000 scatter 0.000 n 16 total-scale 1.000 | corrected 15.64 total 15.42
+J1512 3.1 2023-06-09 peak 12.29 point 14.98 total 16.04 rms 0.14 | scale 1.149+-0.036 scatter 0.143 n 16 total-scale 1.183 | corrected 13.04 total 13.57
+J1512 4.1 2026-01-30 peak 8.75 point 10.21 total 10.77 rms 0.18 | scale 1.136+-0.049 scatter 0.196 n 16 total-scale 1.244 | corrected 8.98 total 8.66

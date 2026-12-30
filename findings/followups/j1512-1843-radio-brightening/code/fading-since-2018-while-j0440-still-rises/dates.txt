@@ -1,0 +1,40 @@
+RACS_0131-37
+    ASKAP-40114 image.i.RACS_0131-37.SB40114.cont.taylor.0.restored.conv.fits 59701.11253587963 887 MHz GOOD
+RACS_0431+25
+    ASKAP-38874 image.i.RACS_0431+25.SB38874.cont.taylor.0.restored.conv.fits 59673.35138888889 887 MHz GOOD
+    ASKAP-40243 image.i.RACS_0431+25.SB40243.cont.taylor.0.restored.conv.fits 59704.22040856481 887 MHz GOOD
+RACS_0754+43
+    ASKAP-38411 image.i.RACS_0754+43.SB38411.cont.taylor.0.restored.conv.fits 59659.47165393519 887 MHz GOOD
+RACS_1057-06
+    ASKAP-38893 image.i.RACS_1057-06.SB38893.cont.taylor.0.restored.conv.fits 59673.612431712965 887 MHz GOOD
+    ASKAP-40174 image.i.RACS_1057-06.SB40174.cont.taylor.0.restored.conv.fits 59702.537438657404 887 MHz GOOD
+RACS_1516-18
+    ASKAP-39091 image.i.RACS_1516-18.SB39091.cont.taylor.0.restored.conv.fits 59676.74234027778 887 MHz GOOD
+RACS_0144-37
+    ASKAP-20963 image.i.RACS_0144-37.SB20963.cont.taylor.0.restored.conv.fits 59221.4766875 1367 MHz GOOD
+    ASKAP-36115 image.i.RACS_0144-37.SB36115.cont.taylor.0.restored.conv.fits 59598.45025810185 1655 MHz GOOD
+    ASKAP-57110 image.i.RACS_0144-37.SB57110.cont.taylor.0.restored.conv.fits 60319.45574074074 943 MHz GOOD
+    ASKAP-72314 image.i.RACS_0144-37.SB72314.cont.taylor.0.restored.conv.fits 60762.2624375 1367 MHz GOOD
+RACS_0434+23
+    ASKAP-20638 image.i.RACS_0434+23.SB20638.cont.taylor.0.restored.conv.fits 59215.59613657407 1367 MHz GOOD
+    ASKAP-34895 image.i.RACS_0434+23.SB34895.cont.taylor.0.restored.conv.fits 59576.62881944444 1655 MHz GOOD
+    ASKAP-56114 image.i.RACS_0434+23.SB56114.cont.taylor.0.restored.conv.fits 60305.61786111111 943 MHz UNCERTAIN
+    ASKAP-67315 image.i.RACS_0434+23.SB67315.cont.taylor.0.restored.conv.fits 60613.78952662037 1367 MHz GOOD
+RACS_0744+46
+    ASKAP-22666 image.i.RACS_0744+46.SB22666.cont.taylor.0.restored.conv.fits 59253.60189814815 1367 MHz GOOD
+    ASKAP-25462 image.i.RACS_0744+46.SB25462.cont.taylor.0.restored.conv.fits 59304.441677083334 1367 MHz UNCERTAIN
+    ASKAP-34680 image.i.RACS_0744+46.SB34680.cont.taylor.0.restored.conv.fits 59572.76334837963 1655 MHz GOOD
+    ASKAP-57641 image.i.RACS_0744+46.SB57641.cont.taylor.0.restored.conv.fits 60327.64349074074 943 MHz UNCERTAIN
+    ASKAP-66371 image.i.RACS_0744+46.SB66371.cont.taylor.0.restored.conv.fits 60588.96927430556 1367 MHz UNCERTAIN
+    ASKAP-69246 image.i.RACS_0744+46.SB69246.cont.taylor.0.restored.conv.fits 60657.74473148148 1367 MHz GOOD
+RACS_1106-09
+    ASKAP-21491 image.i.RACS_1106-09.SB21491.cont.taylor.0.restored.conv.fits 59231.84584722222 1367 MHz GOOD
+    ASKAP-35755 image.i.RACS_1106-09.SB35755.cont.taylor.0.restored.conv.fits 59590.8662962963 1655 MHz GOOD
+    ASKAP-56517 image.i.RACS_1106-09.SB56517.cont.taylor.0.restored.conv.fits 60310.88347916667 943 MHz GOOD
+    ASKAP-67449 image.i.RACS_1106-09.SB67449.cont.taylor.0.restored.conv.fits 60617.054958333334 1367 MHz GOOD
+RACS_1511-18
+    ASKAP-24628 image.i.RACS_1511-18.SB24628.cont.taylor.0.restored.conv.fits 59287.79937847222 1367 MHz UNCERTAIN
+    ASKAP-35078 image.i.RACS_1511-18.SB35078.cont.taylor.0.restored.conv.fits 59580.064266203706 1655 MHz GOOD
+    ASKAP-41554 image.i.RACS_1511-18.SB41554.cont.taylor.0.restored.conv.fits 59741.56168402778 1367 MHz GOOD
+    ASKAP-58150 image.i.RACS_1511-18.SB58150.cont.taylor.0.restored.conv.fits 60337.9799212963 943 MHz GOOD
+    ASKAP-75445 image.i.RACS_1511-18.SB75445.cont.taylor.0.restored.conv.fits 60894.461006944446 1367 MHz GOOD

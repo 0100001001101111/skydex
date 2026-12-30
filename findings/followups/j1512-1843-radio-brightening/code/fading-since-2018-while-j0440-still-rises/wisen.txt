@@ -1,0 +1,6 @@
+w1 years 2014-2024; source minus its mean, corrected
+  J1512  +0.14 +0.18 +0.03 -0.12 -0.14 -0.11 -0.06 +0.05 -0.02 +0.00 +0.05
+  neighbours 10 scatter 0.006 0.008 0.006 0.005 0.008 0.008 0.012 0.012 0.008 0.007 0.009 largest range 0.04
+w2 years 2014-2024; source minus its mean, corrected
+  J1512  +0.23 +0.19 +0.08 -0.05 -0.10 -0.12 -0.12 -0.02 -0.05 -0.03 -0.00
+  neighbours 10 scatter 0.021 0.019 0.014 0.011 0.026 0.011 0.018 0.012 0.028 0.025 0.031 largest range 0.14

@@ -1,0 +1,35 @@
+J1512 source 22.1 16.9 14.2 9.7
+    7.4 arcmin   4.84  3.94  4.29  5.38  last/first 1.11
+    7.5 arcmin   6.00  6.20  5.37  5.43  last/first 0.90
+   10.8 arcmin  13.81 12.75 11.75 11.36  last/first 0.82
+   11.1 arcmin   4.48  6.52  4.00  4.65  last/first 1.04
+   12.2 arcmin  12.66  7.64 11.42 13.77  last/first 1.09
+   16.1 arcmin   3.61  3.57  3.57  3.99  last/first 1.11
+   16.6 arcmin   5.04  5.25  5.36  4.91  last/first 0.97
+   21.6 arcmin   4.68  4.71  5.08  4.62  last/first 0.99
+   25.4 arcmin   5.94  5.71  6.12  6.33  last/first 1.06
+   28.5 arcmin   6.33  7.23 10.32  7.77  last/first 1.23
+   29.6 arcmin   8.61  7.31  7.74  7.84  last/first 0.91
+   34.8 arcmin   3.10  3.76  4.11  5.04  last/first 1.63
+   38.0 arcmin  13.10 12.80 12.04 12.90  last/first 0.98
+   40.7 arcmin   7.72 12.06 10.47  9.21  last/first 1.19
+   41.4 arcmin   5.36  5.94  5.37  4.66  last/first 0.87
+   47.5 arcmin   5.05  4.82  4.22  4.76  last/first 0.94
+  only the 7 within 20 arcmin: 21.1 16.4 14.9 10.0
+  only the 11 within 30 arcmin: 22.3 17.4 14.4 9.7
+  yearly change source -10.0%, neighbours scatter 2.2%, largest 5.8%
+J0440 source 7.0 10.0 11.8
+   17.8 arcmin   7.51  7.24  6.83  last/first 0.91
+   18.1 arcmin   4.37  3.92  4.26  last/first 0.97
+   22.8 arcmin   9.88  9.58 10.56  last/first 1.07
+   23.7 arcmin  19.60 20.15 24.31  last/first 1.24
+   26.0 arcmin   8.88  8.60  8.60  last/first 0.97
+   27.8 arcmin  18.47 23.56 18.31  last/first 0.99
+   30.9 arcmin   3.30  3.06  3.06  last/first 0.93
+   37.4 arcmin   3.83  3.92  3.81  last/first 0.99
+   38.2 arcmin   3.41  3.71  3.24  last/first 0.95
+   40.8 arcmin   5.71  5.51  6.73  last/first 1.18
+   41.3 arcmin   6.55  6.82  7.00  last/first 1.07
+  only the 2 within 20 arcmin: 6.6 10.1 11.9
+  only the 6 within 30 arcmin: 6.9 10.1 11.6
+  yearly change source +10.0%, neighbours scatter 1.8%, largest 4.1%

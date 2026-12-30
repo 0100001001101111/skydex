@@ -1,0 +1,12 @@
+TOI-1655.01        SPOC entry 1125 n 17 depth 970+-60 z 16.1 half 0.5 other max 4.1 odd 936 even 1025
+TOI-2289.91        SPOC entry 460 n 9 depth 414+-74 z 5.6 half -2.6 other max 2.1 odd 447 even 346
+TOI-5504.91        SPOC entry 842 n 5 depth 674+-118 z 5.7 half -1.4 other max 3.6 odd 692 even 664
+TOI-4318.01        SPOC entry 293 n 40 depth 240+-33 z 7.2 half -1.2 other max 1.8 odd 219 even 262
+TOI-4322.01        SPOC entry 375 n 9 depth 298+-53 z 5.6 half 0.7 other max 2.5 odd 393 even 217
+TOI-6078.02        SPOC entry 757 n 4 depth 467+-79 z 5.9 half -0.8 other max 3.4 odd 358 even 507
+TIC 154940895.91   SPOC entry 633 n 51 depth 572+-81 z 7.1 half 2.3 other max 1.9 odd 457 even 693
+TIC 316447391.91   SPOC entry 1102 n 18 depth 922+-71 z 13.0 half -0.2 other max 2.1 odd 954 even 895
+TIC 453624696.93   SPOC entry 892 n 9 depth 791+-123 z 6.4 half -1.8 other max 2.0 odd 965 even 656
+TIC 70123637.91    SPOC entry 680 n 10 depth 573+-104 z 5.5 half -0.6 other max 3.2 odd 620 even 527
+TOI-6652.01        SPOC entry 457 n 16 depth 410+-84 z 4.9 half 0.0 other max 1.9 odd 420 even 401
+TIC 149927512.91   SPOC entry 1158 n 82 depth 943+-95 z 9.9 half 0.1 other max 2.9 odd 1055 even 845

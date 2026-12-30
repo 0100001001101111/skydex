@@ -1,0 +1,17 @@
+QLP 182 no data 0 [] above 5: 161 3.5-5: 18 below 3.5: 3 depth ratio 0.83
+everest 50 no data 2 ['EPIC 210678858.01', 'EPIC 211673349.01'] above 5: 47 3.5-5: 1 below 3.5: 0 depth ratio 0.77
+k2sff 50 no data 0 [] above 5: 44 3.5-5: 5 below 3.5: 1 depth ratio 0.79
+EPIC 210736056.91  006-part-1 k2sff   entry 1644 n 7 depth 1195+-367 z 3.3 w/o best 2.6 odd-even -0.6 half 0.2 other max 1.7
+EPIC 211535327.01  006-part-1 everest entry 977 n 7 depth 696+-46 z 15.2 w/o best 13.1 odd-even -3.1 half -0.3 other max 2.6
+EPIC 211535327.01  006-part-1 k2sff   entry 977 n 7 depth 672+-87 z 7.7 w/o best 7.2 odd-even -0.5 half 3.5 other max 2.2
+EPIC 211552050.01  007-part-1 k2sff   entry 715 n 20 depth 535+-24 z 22.3 w/o best 21.5 odd-even 3.8 half 0.7 other max 1.8
+TOI-2289.91        004-part-1 QLP     entry 460 n 9 depth 255+-77 z 3.3 w/o best 2.6 odd-even -1.7 half -1.7 other max 1.9
+TOI-4318.01        004-part-1 QLP     entry 293 n 38 depth 188+-51 z 3.7 w/o best 3.3 odd-even -1.7 half -0.2 other max 1.4
+TOI-4322.01        004-part-1 QLP     entry 375 n 8 depth 219+-62 z 3.6 w/o best 2.6 odd-even 1.4 half 0.4 other max 2.1
+TOI-5504.91        004-part-2 QLP     entry 842 n 4 depth 689+-227 z 3.0 w/o best 2.6 odd-even 0.0 half 0.6 other max 2.0
+TOI-6078.02        005-part-1 QLP     entry 757 n 3 depth 531+-136 z 3.9 w/o best 2.7 odd-even 0.5 half 1.0 other max 0.9
+TIC 154940895.91   006-part-2 QLP     entry 633 n 56 depth 446+-117 z 3.8 w/o best 3.6 odd-even -0.3 half 0.9 other max 1.7
+TIC 316447391.91   006-part-2 QLP     entry 1102 n 20 depth 574+-185 z 3.1 w/o best 2.7 odd-even 1.2 half 0.1 other max 2.5
+TIC 453624696.93   006-part-3 QLP     entry 892 n 11 depth 776+-209 z 3.7 w/o best 3.3 odd-even 0.8 half -1.1 other max 2.6
+TIC 70123637.91    006-part-3 QLP     entry 680 n 10 depth 524+-136 z 3.9 w/o best 3.1 odd-even 1.1 half -2.0 other max 5.1
+TOI-1655.01        006-part-3 QLP     entry 1125 n 18 depth 862+-51 z 16.9 w/o best 16.1 odd-even -0.4 half 3.6 other max 2.6

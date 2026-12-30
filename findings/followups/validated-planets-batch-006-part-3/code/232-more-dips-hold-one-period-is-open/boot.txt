@@ -1,0 +1,14 @@
+TOI-2465.01        transits  28 duration 3.06 h, resampled 2.5/16/50/84/97.5%: [2.68, 2.93, 3.06, 3.06, 3.19] | longest possible 2.60 h
+TOI-3398.01        transits  15 duration 2.53 h, resampled 2.5/16/50/84/97.5%: [2.53, 2.53, 2.65, 2.89, 2.89] | longest possible 2.58 h
+TOI-314.01         transits  10 duration 3.62 h, resampled 2.5/16/50/84/97.5%: [3.15, 3.15, 3.47, 3.78, 3.94] | longest possible 3.44 h
+TOI-5981.01        transits  23 duration 2.54 h, resampled 2.5/16/50/84/97.5%: [2.21, 2.32, 2.54, 2.54, 2.65] | longest possible 2.41 h
+TOI-6256.01        transits  19 duration 4.88 h, resampled 2.5/16/50/84/97.5%: [3.71, 4.3, 4.88, 4.88, 4.88] | longest possible 4.62 h
+TOI-2273.01        transits   6 duration 7.07 h, resampled 2.5/16/50/84/97.5%: [6.32, 7.07, 7.07, 7.07, 7.36] | longest possible 6.98 h
+TOI-7151.01        transits  14 duration 4.04 h, resampled 2.5/16/50/84/97.5%: [3.55, 3.71, 3.71, 4.04, 4.2] | longest possible 3.90 h
+TIC 316447391.91   transits  11 duration 1.72 h, resampled 2.5/16/50/84/97.5%: [1.48, 1.48, 1.72, 1.72, 1.95]
+TIC 453624696.93   transits   5 duration 3.40 h, resampled 2.5/16/50/84/97.5%: [2.72, 3.13, 3.26, 3.4, 3.4]
+TOI-6078.01        transits   5 duration 2.09 h, resampled 2.5/16/50/84/97.5%: [1.44, 2.09, 2.09, 2.69, 2.99]
+TOI-4637.01        transits   6 duration 2.46 h, resampled 2.5/16/50/84/97.5%: [1.92, 2.46, 2.46, 2.46, 2.57]
+TOI-2144.01        transits   8 duration 5.13 h, resampled 2.5/16/50/84/97.5%: [4.9, 5.13, 5.13, 5.57, 5.57]
+TOI-5633.01        transits   5 duration 3.54 h, resampled 2.5/16/50/84/97.5%: [3.38, 3.51, 3.54, 3.54, 3.54]
+TOI-6652.01        transits  16 duration 2.58 h, resampled 2.5/16/50/84/97.5%: [1.83, 2.15, 2.48, 2.69, 3.45]

@@ -1,0 +1,5 @@
+ExoFOP epoch falls on entry transit 1.0000010244170414
+transit number mod 3 = 0 n 4 depth 2297 +- 181 ['1:2034+-464', '4:3361+-591', '193:2106+-292', '196:2333+-297']
+transit number mod 3 = 1 n 0 depth nan +- inf []
+transit number mod 3 = 2 n 1 depth 2292 +- 297 ['195:2292+-297']
+{50, 91} period could be half (~8.64 d) 2759.69318133246

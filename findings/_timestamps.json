@@ -4512,6 +4512,10 @@
       "at": "2026-12-29T15:12:19Z",
       "sha": "008f7eb"
     },
+    "gaia-dr4-5545453625602237568-unseen-companion": {
+      "at": "2026-12-30T15:56:29Z",
+      "sha": "e37c453"
+    },
     "gaia-dr4-5568058450791837312": {
       "at": "2026-12-26T14:43:00Z",
       "sha": "03e06c6"
@@ -27716,7 +27720,8 @@
     "5698": "/tic-21184647-5h#followup-new-tess-week-of-january-2026-shows-the-dip-at-2-sigma",
     "5699": "/tic-21184647-5h#followup-new-tess-week-of-january-2026-shows-the-dip-at-2-sigma",
     "5700": "/lroc-nac-skylight-upper-limit-2026",
-    "5701": "/at-1994ar-radio-counterpart"
+    "5701": "/at-1994ar-radio-counterpart",
+    "5704": "/gaia-dr4-5545453625602237568-unseen-companion"
   },
   "verifications": {
     "jws059": [

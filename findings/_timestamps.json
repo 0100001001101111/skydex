@@ -5668,6 +5668,10 @@
       "at": "2026-12-21T10:40:47Z",
       "sha": "1cbb2ae"
     },
+    "gaia-dr4-spherex-2536139400439072384-2061363785601201280-dippers": {
+      "at": "2026-12-30T16:15:47Z",
+      "sha": "edc1af8"
+    },
     "gaia-dr4-spherex-6012744383779376640-compact-binaries": {
       "at": "2026-12-27T11:36:19Z",
       "sha": "4622192"
@@ -5675,6 +5679,10 @@
     "gaia-dr4-spherex-channel0-cl2-falsification-audit": {
       "at": "2026-12-27T10:39:41Z",
       "sha": "ca9b525"
+    },
+    "gaia-dr4-spherex-vsx-sr-refutation-warm-disk-dippers": {
+      "at": "2026-12-30T16:15:41Z",
+      "sha": "3d8ba7d"
     },
     "gaia-dr4-spherex-wave2-super-chandrasekhar-heroes": {
       "at": "2026-12-27T15:35:12Z",
@@ -27745,12 +27753,16 @@
     "5699": "/tic-21184647-5h#followup-new-tess-week-of-january-2026-shows-the-dip-at-2-sigma",
     "5700": "/lroc-nac-skylight-upper-limit-2026",
     "5701": "/at-1994ar-radio-counterpart",
+    "5702": "/gaia-dr4-spherex-2536139400439072384-2061363785601201280-dippers",
+    "5703": "/gaia-dr4-spherex-vsx-sr-refutation-warm-disk-dippers",
     "5704": "/gaia-dr4-5545453625602237568-unseen-companion",
     "5705": "/gaia-2062595376051254016-waveform",
     "5706": "/decam-archive-32-tnos-landi",
     "5707": "/wise-j092521-90-673224-8-infrared-drop-2026",
     "5708": "/five-stars-that-vanished-and-came-back",
-    "5709": "/dso0748-neptune-crossing-tno-2006-2023#followup-dso0748-same-object-reported-25-december"
+    "5709": "/dso0748-neptune-crossing-tno-2006-2023#followup-dso0748-same-object-reported-25-december",
+    "5710": "/slltnn2",
+    "5711": "/atlas-asteroid-positions-stars-of-2015"
   },
   "verifications": {
     "jws059": [

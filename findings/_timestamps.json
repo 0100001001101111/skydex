@@ -556,6 +556,10 @@
       "at": "2026-12-13T18:23:19Z",
       "sha": "54996e9"
     },
+    "asassn-15bl-year-long-outburst-hendrik": {
+      "at": "2026-12-30T06:08:54Z",
+      "sha": "051c3d0"
+    },
     "asassn-21js-blue-photometry": {
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
@@ -895,6 +899,10 @@
     "c-2026-s1-euclid-july-2025-precovery": {
       "at": "2026-12-26T21:43:04Z",
       "sha": "136bdb8"
+    },
+    "calcium-emission-without-hydrogen-ten-a-stars-hendrik": {
+      "at": "2026-12-30T06:08:54Z",
+      "sha": "051c3d0"
     },
     "canopus-nearest-future-supernova": {
       "at": "2026-12-27T20:26:18Z",
@@ -2520,6 +2528,10 @@
       "at": "2026-12-15T14:53:49Z",
       "sha": "3ef9208"
     },
+    "euclid-dr1-j031126-515234-cluster-lens": {
+      "at": "2026-12-30T06:10:10Z",
+      "sha": "07a3986"
+    },
     "euclid-dr1-j0337-5941-polar-ring": {
       "at": "2026-12-11T22:42:37Z",
       "sha": "ad141f6"
@@ -2551,6 +2563,10 @@
     "euclid-dr1-j050856-304140-double-arc": {
       "at": "2026-12-27T08:21:40Z",
       "sha": "aad5649"
+    },
+    "euclid-dr1-j052450-564815-cluster-lens": {
+      "at": "2026-12-30T06:09:24Z",
+      "sha": "2f17d71"
     },
     "euclid-dr1-j060013-365207-cluster-arc": {
       "at": "2026-12-30T02:58:40Z",
@@ -3015,6 +3031,10 @@
     "four-red-dwarf-flares-rubin-hendrik": {
       "at": "2026-12-27T07:34:00Z",
       "sha": "5d96250"
+    },
+    "four-stripped-star-orbits-hendrik": {
+      "at": "2026-12-30T06:08:54Z",
+      "sha": "051c3d0"
     },
     "four-white-dwarf-binaries-desi-hendrik": {
       "at": "2026-12-27T07:29:48Z",
@@ -3603,6 +3623,10 @@
     "gaia-dr4-3113613180915060352": {
       "at": "2026-12-29T11:32:02Z",
       "sha": "63a441c"
+    },
+    "gaia-dr4-312030271703261440-dark-companion": {
+      "at": "2026-12-30T06:08:18Z",
+      "sha": "33ab403"
     },
     "gaia-dr4-312367065858785024": {
       "at": "2026-12-18T06:25:55Z",
@@ -6016,6 +6040,10 @@
       "at": "2026-12-13T06:14:37Z",
       "sha": "8a40d45"
     },
+    "hd-34260-eclipsing-binary": {
+      "at": "2026-12-30T06:05:06Z",
+      "sha": "4290685"
+    },
     "hd-34855-quadruple": {
       "at": "2026-12-11T22:29:55Z",
       "sha": "4daa9a1"
@@ -6059,6 +6087,10 @@
     "hd-71251-83d": {
       "at": "2026-12-27T18:01:58Z",
       "sha": "90d18ea"
+    },
+    "hd-73548-eccentric-eclipsing-binary": {
+      "at": "2026-12-30T06:05:59Z",
+      "sha": "19a200d"
     },
     "hd-7977-missed-the-solar-system": {
       "at": "2026-12-25T04:16:33Z",
@@ -6372,6 +6404,10 @@
       "at": "2026-12-27T03:50:10Z",
       "sha": "beeaf9c"
     },
+    "hydrogen-poor-gas-disk-cs30311-0012-hendrik": {
+      "at": "2026-12-30T06:08:54Z",
+      "sha": "051c3d0"
+    },
     "hz-hosts-300k-hephaistos-f": {
       "at": "2026-12-09T18:32:35Z",
       "sha": "9f43bb3"
@@ -6427,6 +6463,10 @@
     "ireland-earth-grazer-2025-02-06": {
       "at": "2026-12-28T23:46:48Z",
       "sha": "5a92d30"
+    },
+    "iron-absorbed-quasar-gaia-star-j0355-1330-hendrik": {
+      "at": "2026-12-30T06:08:54Z",
+      "sha": "051c3d0"
     },
     "isolated-lg-dwarfs-satellite-search-null": {
       "at": "2026-12-17T15:39:20Z",
@@ -8032,6 +8072,10 @@
       "at": "2026-12-28T21:57:48Z",
       "sha": "aa2cc93"
     },
+    "nuclear-outburst-j041527-year-long-plateau-hendrik": {
+      "at": "2026-12-30T06:08:54Z",
+      "sha": "051c3d0"
+    },
     "nuclei-infrared-flares-hendrik": {
       "at": "2026-12-27T07:26:03Z",
       "sha": "2811c1f"
@@ -8548,6 +8592,18 @@
       "at": "2026-12-21T11:41:11Z",
       "sha": "6ec0028"
     },
+    "quasar-flare-behind-galaxy-j073858-hendrik": {
+      "at": "2026-12-30T06:08:54Z",
+      "sha": "051c3d0"
+    },
+    "quasar-flare-dust-echo-j042736-hendrik": {
+      "at": "2026-12-30T06:08:54Z",
+      "sha": "051c3d0"
+    },
+    "quasar-j1354-3148-hidden-behind-fast-wind-hendrik": {
+      "at": "2026-12-30T06:08:54Z",
+      "sha": "051c3d0"
+    },
     "quasar-varstrometry-gaia-dr4": {
       "at": "2026-12-13T21:00:40Z",
       "sha": "8aa4226"
@@ -8599,6 +8655,10 @@
     "red-dwarf-j1112p0908": {
       "at": "2026-12-29T15:06:52Z",
       "sha": "36692c9"
+    },
+    "red-giant-unseen-companion-j1808-2034-hendrik": {
+      "at": "2026-12-30T06:08:54Z",
+      "sha": "051c3d0"
     },
     "red-quasars-spherex-hendrik": {
       "at": "2026-12-27T07:28:09Z",
@@ -10792,6 +10852,10 @@
       "at": "2026-12-20T11:49:07Z",
       "sha": "6a0f3e4"
     },
+    "short-cycles-in-three-red-stars": {
+      "at": "2026-12-30T06:07:58Z",
+      "sha": "cf326a2"
+    },
     "short-grb-gw170817-late-radio-limits": {
       "at": "2026-12-20T13:36:05Z",
       "sha": "3297a10"
@@ -10827,6 +10891,10 @@
     "six-heavy-white-dwarf-waves": {
       "at": "2026-12-28T02:25:03Z",
       "sha": "8e923d2"
+    },
+    "six-luminous-quasars-misread-redshifts-hendrik": {
+      "at": "2026-12-30T06:06:13Z",
+      "sha": "6a78524"
     },
     "six-stars-faded-away-hendrik": {
       "at": "2026-12-27T07:25:37Z",
@@ -11228,9 +11296,21 @@
       "at": "2026-12-27T15:05:09Z",
       "sha": "3a058d8"
     },
+    "supernova-gaia15aat-year-long-plateau-hendrik": {
+      "at": "2026-12-30T06:08:54Z",
+      "sha": "051c3d0"
+    },
+    "supernova-j041843-year-long-switch-off-hendrik": {
+      "at": "2026-12-30T06:08:54Z",
+      "sha": "051c3d0"
+    },
     "supernova-precursor-flares-sn-2025uue-sn-2025xhp": {
       "at": "2026-12-25T11:46:28Z",
       "sha": "b2e6c4c"
+    },
+    "supernova-rise-at2023aecq-hendrik": {
+      "at": "2026-12-30T06:08:54Z",
+      "sha": "051c3d0"
     },
     "supernovae-that-changed-late": {
       "at": "2026-12-26T13:32:12Z",
@@ -11635,6 +11715,10 @@
     "tic-115551601-01": {
       "at": "2026-12-24T04:56:16Z",
       "sha": "739fdc7"
+    },
+    "tic-119301005-eclipsing-binary": {
+      "at": "2026-12-30T06:06:34Z",
+      "sha": "8649301"
     },
     "tic-121288508-eclipsing-companion": {
       "at": "2026-12-12T01:41:11Z",
@@ -12983,6 +13067,10 @@
     "tyc-1704-670-1-quadruple": {
       "at": "2026-12-13T02:12:23Z",
       "sha": "612936f"
+    },
+    "tyc-1716-599-1-eclipsing-binary": {
+      "at": "2026-12-30T06:07:31Z",
+      "sha": "1fc16f3"
     },
     "tyc-1924-1119-1": {
       "at": "2026-12-11T03:54:07Z",
@@ -16790,6 +16878,10 @@
       "at": "2026-12-28T05:01:47Z",
       "sha": "0cf39d0"
     },
+    "gaia-four-block-periods/two-more-pulsator-periods": {
+      "at": "2026-12-30T06:07:25Z",
+      "sha": "fc64dd3"
+    },
     "gaia-mond-wide-binaries/dr4-200pc-aqual-flame-eccentricity-audit": {
       "at": "2026-12-15T13:35:11Z",
       "sha": "eef6c37"
@@ -20270,6 +20362,9 @@
     ],
     "gaia-four-block-periods/period-change-seen-by-tess": [
       "findings/followups/gaia-four-block-periods/assets/period-change-seen-by-tess/figure.webp"
+    ],
+    "gaia-four-block-periods/two-more-pulsator-periods": [
+      "findings/followups/gaia-four-block-periods/assets/two-more-pulsator-periods/fold.webp"
     ],
     "gaia-mond-wide-binaries/dr4-200pc-aqual-flame-eccentricity-audit": [
       "findings/followups/gaia-mond-wide-binaries/assets/dr4-200pc-aqual-flame-eccentricity-audit/figure.webp"
@@ -26473,7 +26568,18 @@
     "5543": "/gaia-dr3-4479473799640011520-dark-companion",
     "5544": "/gaia-dr3-945184931616864256-contact-eclipsing-binary",
     "5545": "/gaia-dr4-5425224258185959680-dark-companion",
-    "5546": "/gaia-dr4-6108289367253698688-dark-companion"
+    "5546": "/gaia-dr4-6108289367253698688-dark-companion",
+    "5547": "/hd-34260-eclipsing-binary",
+    "5548": "/six-luminous-quasars-misread-redshifts-hendrik",
+    "5549": "/asassn-15bl-year-long-outburst-hendrik",
+    "5550": "/hd-73548-eccentric-eclipsing-binary",
+    "5551": "/tic-119301005-eclipsing-binary",
+    "5552": "/tyc-1716-599-1-eclipsing-binary",
+    "5553": "/short-cycles-in-three-red-stars",
+    "5554": "/gaia-four-block-periods#followup-two-more-pulsator-periods",
+    "5555": "/gaia-dr4-312030271703261440-dark-companion",
+    "5556": "/euclid-dr1-j052450-564815-cluster-lens",
+    "5557": "/euclid-dr1-j031126-515234-cluster-lens"
   },
   "verifications": {
     "jws059": [

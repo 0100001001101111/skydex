@@ -20678,6 +20678,10 @@
       "at": "2026-12-24T22:42:09Z",
       "sha": "8bd4f43"
     },
+    "wdj044018-dusty-wd/new-infrared-spectrum-favours-warm-dust-but-no-flat-disk": {
+      "at": "2026-12-30T21:30:54Z",
+      "sha": "2deb294"
+    },
     "wdj0445-3855/the-2024-fade-is-real-and-follows-the-2017-one": {
       "at": "2026-12-30T13:59:10Z",
       "sha": "95cb464"
@@ -28000,7 +28004,8 @@
     "5769": "/carina-red-clump-background-group-candidate",
     "5770": "/millisecond-pulsar-432-hz-sax-j1753-hendrik#followup-432-hz-pulse-found-again",
     "5772": "/millisecond-pulsar-329-hz-sax-j1747-hendrik#followup-329-hz-pulse-found-again",
-    "5773": "/toi-4451-b#followup-fixed-baseline-duration-sensitivity"
+    "5773": "/toi-4451-b#followup-fixed-baseline-duration-sensitivity",
+    "5774": "/wdj044018-dusty-wd#followup-new-infrared-spectrum-favours-warm-dust-but-no-flat-disk"
   },
   "verifications": {
     "jws059": [

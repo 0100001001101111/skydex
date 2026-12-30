@@ -12704,6 +12704,10 @@
       "at": "2026-12-21T08:35:29Z",
       "sha": "5cdb3c9"
     },
+    "tic-187312084-13d": {
+      "at": "2026-12-30T22:12:29Z",
+      "sha": "5d50b55"
+    },
     "tic-190885165-triple": {
       "at": "2026-12-28T22:32:45Z",
       "sha": "899fafd"
@@ -28063,7 +28067,8 @@
     "5777": "/gaia-dr4-eight-eccentric-eclipsers",
     "5778": "/sky-hunt-itf-links-2026-12",
     "5779": "/wasp-121b-tres-1b-period-change-clock-errors#followup-new-tess-timing-confirms-the-two-late-times",
-    "5780": "/tess-69-sector-kilonova-search-null#followup-ztf-open-events"
+    "5780": "/tess-69-sector-kilonova-search-null#followup-ztf-open-events",
+    "5781": "/tic-187312084-13d"
   },
   "verifications": {
     "jws059": [

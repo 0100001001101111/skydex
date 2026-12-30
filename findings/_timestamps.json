@@ -18182,6 +18182,10 @@
       "at": "2026-12-23T09:29:29Z",
       "sha": "ee2294a"
     },
+    "shared-light-test-hidden-white-dwarfs-100-parsecs/eclipsing-white-dwarf-at-56-parsecs": {
+      "at": "2026-12-30T02:26:50Z",
+      "sha": "54b5b60"
+    },
     "six-bright-dwarf-and-extreme-tnos-decam-cfht/lk15-decam-2018": {
       "at": "2026-12-25T00:30:28Z",
       "sha": "832f67e"
@@ -26128,7 +26132,8 @@
     "5472": "/roman-1400-rp2003",
     "5473": "/rubin-six-distant-worlds-eight-refound",
     "5474": "/roman-lmc-nineteen-variable-stars",
-    "5475": "/lensed-sn-pairs-rxcj2211-macsj0553-hendrik#followup-arc-at-redshift-2-5-to-2-65"
+    "5475": "/lensed-sn-pairs-rxcj2211-macsj0553-hendrik#followup-arc-at-redshift-2-5-to-2-65",
+    "5476": "/shared-light-test-hidden-white-dwarfs-100-parsecs#followup-eclipsing-white-dwarf-at-56-parsecs"
   },
   "verifications": {
     "jws059": [

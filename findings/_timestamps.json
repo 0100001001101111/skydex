@@ -11972,6 +11972,10 @@
       "at": "2026-12-15T00:12:02Z",
       "sha": "9a207ab"
     },
+    "tic-300240005-planet-candidate": {
+      "at": "2026-12-30T02:50:08Z",
+      "sha": "131f361"
+    },
     "tic-301553359-five-detached-eclipsing-binaries": {
       "at": "2026-12-16T13:11:06Z",
       "sha": "d715b47"
@@ -26181,7 +26185,8 @@
     "5483": "/asas-j091029-4855-single-lined-dark-companion#followup-eso-spectra-of-april-2024",
     "5484": "/hip-7743-b-candidate",
     "5485": "/euclid-type-ia-supernovae-without-a-galaxy#followup-two-lie-toward-galaxy-clusters",
-    "5486": "/gsdv-eclipsing-binary-cygnus"
+    "5486": "/gsdv-eclipsing-binary-cygnus",
+    "5487": "/tic-300240005-planet-candidate"
   },
   "verifications": {
     "jws059": [

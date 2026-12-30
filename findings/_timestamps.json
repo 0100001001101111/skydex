@@ -14308,6 +14308,10 @@
       "at": "2026-12-13T19:59:10Z",
       "sha": "5e19fdc"
     },
+    "ucac4-805-020623-quadruple-candidate": {
+      "at": "2026-12-30T23:00:18Z",
+      "sha": "233f9c8"
+    },
     "ultrablue-wd-candidate-orion-roman": {
       "at": "2026-12-18T14:48:41Z",
       "sha": "01705af"
@@ -28108,7 +28112,8 @@
     "5786": "/hd-28495-quadruple-candidate",
     "5787": "/hd-74783-quadruple-candidate",
     "5788": "/hd-65092-skf-475-quintuple",
-    "5789": "/three-double-period-variables#followup-pulsating-stars-not-a-close-binary"
+    "5789": "/three-double-period-variables#followup-pulsating-stars-not-a-close-binary",
+    "5790": "/ucac4-805-020623-quadruple-candidate"
   },
   "verifications": {
     "jws059": [

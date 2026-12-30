@@ -20110,6 +20110,10 @@
       "at": "2026-12-29T08:41:58Z",
       "sha": "d8a4b96"
     },
+    "tic-397353657-triple/two-more-early-eclipses-and-a-correct-clock-back-the-shift": {
+      "at": "2026-12-30T18:57:45Z",
+      "sha": "ad2b652"
+    },
     "tic-415156807-ground-confirmed/interactive-3d-galactic-map": {
       "at": "2026-12-25T09:31:35Z",
       "sha": "8c023db"
@@ -27930,7 +27934,8 @@
     "5747": "/gaia-dr3-5998117099570465152-recurrent-infrared-outbursts#followup-fall-confirmed-by-second-method",
     "5748": "/m33-wise-visit-retention",
     "5749": "/gaia-dr4-four-eclipse-free-ellipsoidal-dark-companions#followup-one-normal-star-is-excluded-for-the-lead-a-close-pair-is-not",
-    "5750": "/lost-comets-compared-with-known-asteroids"
+    "5750": "/lost-comets-compared-with-known-asteroids",
+    "5751": "/tic-397353657-triple#followup-two-more-early-eclipses-and-a-correct-clock-back-the-shift"
   },
   "verifications": {
     "jws059": [

@@ -1,0 +1,20 @@
+Sector 110, magnitude 7 to 14, header share above 0.9: 3521 stars, 42 with brightness share below 0.8 of it; with a normal catalogue number: 3451, 19
+Sector 109, magnitude 7 to 14, header share above 0.9: 3432 stars, 37 with brightness share below 0.8 of it; with a normal catalogue number: 3352, 12
+Sector 88, magnitude 7 to 14, header share above 0.9: 3673 stars, 17 with brightness share below 0.8 of it; with a normal catalogue number: 3673, 17
+stars seen in 110 and in 109 or 88: 2264 (2770 pairs)
+header share changed by more than a factor 1.5:
+        tic   tmag  crowdsap  share  crowdsap_other  share_other  other
+  112597907  7.273     0.373  0.359           0.592        0.697    109
+  114956508 11.721     0.027  0.028           0.065        0.090    109
+  126103756 12.971     0.253  0.256           0.399        0.467    109
+  128129189 13.529     0.100  0.123           0.264        0.383    109
+  154362255 13.800     0.220  0.284           0.578        0.805    109
+  176379866 13.901     0.456  0.414           0.179        0.143    109
+  176403136 12.587     0.408  0.386           0.231        0.221    109
+  213069350 11.830     0.236  0.247           0.147        0.207    109
+10000574379 13.085     0.645  0.496           0.309        0.265    109
+  140129494  7.356     0.493  0.488           0.274        0.207     88
+  141497301 10.999     0.210  0.182           0.122        0.108     88
+  143994382 12.537     0.994  0.296           0.360        0.372     88
+  154362255 13.800     0.220  0.284           0.475        0.567     88
+  259067121 13.949     0.198  0.255           0.318        0.411     88

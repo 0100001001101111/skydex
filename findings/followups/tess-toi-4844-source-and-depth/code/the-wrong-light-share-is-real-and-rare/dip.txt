@@ -1,0 +1,11 @@
+S61: 5 dips  loss 9.1 +- 0.6 e/s (halfway between dips -0.1 +- 0.4)  aperture light 1572  share header 0.452, from brightness 0.442
+     depth with header share 1.29%, with brightness share 1.31 +- 0.08%;  lost light 2 arcsec from target, 26 east star, 48 west star; own error 1
+S62: 5 dips  loss 14.0 +- 0.6 e/s (halfway between dips +0.5 +- 1.5)  aperture light 3429  share header 0.314, from brightness 0.315
+     depth with header share 1.30%, with brightness share 1.29 +- 0.05%;  lost light 3 arcsec from target, 26 east star, 49 west star; own error 1
+S88: 5 dips  loss 10.8 +- 0.6 e/s (halfway between dips +0.6 +- 0.5)  aperture light 2632  share header 0.360, from brightness 0.362
+     depth with header share 1.14%, with brightness share 1.13 +- 0.07%;  lost light 2 arcsec from target, 30 east star, 44 west star; own error 1
+S89: 6 dips  loss 12.2 +- 0.7 e/s (halfway between dips +1.0 +- 0.5)  aperture light 2615  share header 0.342, from brightness 0.360
+     depth with header share 1.37%, with brightness share 1.30 +- 0.08%;  lost light 3 arcsec from target, 26 east star, 50 west star; own error 2
+S110: 4 dips  loss 12.6 +- 1.2 e/s (halfway between dips +0.2 +- 1.5)  aperture light 3916  share header 0.994, from brightness 0.290
+     depth with header share 0.32%, with brightness share 1.10 +- 0.11%;  lost light 2 arcsec from target, 29 east star, 48 west star; own error 3
+mean corrected depth 1.24 +- 0.03%, chi2 6.3 for 4

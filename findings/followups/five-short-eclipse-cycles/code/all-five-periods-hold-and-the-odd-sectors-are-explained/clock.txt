@@ -1,0 +1,65 @@
+sector 14 strength 14.6 depth 6.0 e/s | other phases best 8.5 | other places best 2.5 | half cycle later -5.1 | even 2.72 odd 2.65 (depth, noise units, +- 0.28)
+sector 40 strength 21.5 depth 4.4 e/s | other phases best 4.9 | other places best 1.5 | half cycle later -1.4 | even 1.72 odd 1.38 (depth, noise units, +- 0.11)
+sector 41 strength 19.5 depth 3.7 e/s | other phases best 3.9 | other places best 1.3 | half cycle later -1.6 | even 1.50 odd 1.41 (depth, noise units, +- 0.11)
+sector 54 strength 19.5 depth 4.7 e/s | other phases best 4.0 | other places best 2.0 | half cycle later -1.7 | even 1.41 odd 1.55 (depth, noise units, +- 0.11)
+sector 55 strength 21.5 depth 4.1 e/s | other phases best 4.8 | other places best 1.4 | half cycle later -0.8 | even 1.66 odd 1.49 (depth, noise units, +- 0.11)
+sector 74 strength 32.2 depth 6.4 e/s | other phases best -0.1 | other places best 1.2 | half cycle later -1.1 | even 1.12 odd 1.19 (depth, noise units, +- 0.05)
+sector 75 strength 32.7 depth 6.0 e/s | other phases best 1.1 | other places best 1.7 | half cycle later -0.3 | even 1.12 odd 1.18 (depth, noise units, +- 0.05)
+sector 80 strength 25.7 depth 4.2 e/s | other phases best 0.5 | other places best 1.6 | half cycle later -1.9 | even 0.87 odd 0.99 (depth, noise units, +- 0.05)
+sector 81 strength 31.3 depth 5.3 e/s | other phases best 2.6 | other places best 2.5 | half cycle later -1.7 | even 1.15 odd 1.12 (depth, noise units, +- 0.05)
+sector 82 strength 30.9 depth 5.0 e/s | other phases best 1.0 | other places best 1.3 | half cycle later -0.4 | even 1.16 odd 1.10 (depth, noise units, +- 0.05)
+one more cycle over all TESS data changes the period by 0.00639 min
+TESS strength best 81.2 at +0.00 cycles; best at more than half a cycle away 53.6
+one clock: period 131.421090 min (+- 0.000013), mid-eclipse 3360.44116 (+- 3.1 s), length 12.2 min; entry 131.421107 3360.44126; gain Gaia 31 TESS 6679
+Gaia readings in eclipse: 4 expected by chance 4.0 median light 0.29 | outside median 1.03 | list [(-3.2, 0.33), (-2.7, 0.25), (-1.8, 0.12), (5.2, 0.65)]
+Gaia at 5000 random phases: best gain 32 against 31
+sector 96 blank, left out
+sector 2 strength 31.3 depth 16.8 e/s | other phases best 16.8 | other places best 0.9 | half cycle later -5.5 | even 6.34 odd 5.76 (depth, noise units, +- 0.30)
+sector 3 strength 23.9 depth 13.5 e/s | other phases best 13.4 | other places best 1.3 | half cycle later -2.0 | even 4.96 odd 4.92 (depth, noise units, +- 0.31)
+sector 29 strength 76.5 depth 18.5 e/s | other phases best 1.6 | other places best 0.8 | half cycle later -3.0 | even 6.02 odd 5.99 (depth, noise units, +- 0.11)
+sector 30 strength 78.5 depth 19.7 e/s | other phases best 3.8 | other places best 2.5 | half cycle later -3.0 | even 5.93 odd 6.08 (depth, noise units, +- 0.11)
+sector 69 strength 100.9 depth 18.8 e/s | other phases best 1.9 | other places best 11.6 | half cycle later -5.4 | even 4.11 odd 4.10 (depth, noise units, +- 0.06)
+sector 97 strength 133.9 depth 16.1 e/s | other phases best -1.7 | other places best 1.9 | half cycle later -5.2 | even 3.59 odd 3.63 (depth, noise units, +- 0.04)
+one more cycle over all TESS data changes the period by 0.00543 min
+TESS strength best 204.2 at +0.00 cycles; best at more than half a cycle away 159.2
+one clock: period 143.580713 min (+- 0.000002), mid-eclipse 3937.22595 (+- 1.3 s), length 12.2 min; entry 143.580729 3937.22612; gain Gaia 33 TESS 42074
+Gaia readings in eclipse: 7 expected by chance 8.1 median light 0.38 | outside median 1.04 | list [(-4.5, 0.22), (-3.9, 0.38), (-1.7, 0.17), (0.3, 1.11), (1.7, 0.14), (4.7, 0.68), (4.8, 0.48)]
+Gaia at 5000 random phases: best gain 34 against 33
+sector 6 strength 19.4 depth 13.2 e/s | other phases best 12.8 | other places best 2.1 | half cycle later -4.0 | even 5.46 odd 5.07 (depth, noise units, +- 0.43)
+sector 7 strength 35.2 depth 24.9 e/s | other phases best 23.8 | other places best 1.1 | half cycle later -15.2 | even 9.45 odd 8.80 (depth, noise units, +- 0.41)
+sector 33 strength 35.8 depth 11.7 e/s | other phases best 9.0 | other places best 0.8 | half cycle later 4.3 | even 3.37 odd 3.58 (depth, noise units, +- 0.14)
+sector 34 strength 45.9 depth 14.6 e/s | other phases best 9.0 | other places best 0.8 | half cycle later 2.1 | even 4.55 odd 4.37 (depth, noise units, +- 0.14)
+sector 61 strength 61.7 depth 12.4 e/s | other phases best 1.9 | other places best 1.0 | half cycle later 1.8 | even 2.60 odd 2.66 (depth, noise units, +- 0.06)
+sector 87 strength 57.2 depth 10.7 e/s | other phases best 3.3 | other places best 1.0 | half cycle later 3.2 | even 2.42 odd 2.33 (depth, noise units, +- 0.06)
+sector 88 strength 72.3 depth 13.8 e/s | other phases best 1.3 | other places best 2.3 | half cycle later 0.6 | even 2.98 odd 2.92 (depth, noise units, +- 0.06)
+sector 108 strength 74.9 depth 18.6 e/s | other phases best 6.4 | other places best 1.2 | half cycle later -1.0 | even 3.06 odd 3.20 (depth, noise units, +- 0.06)
+sector 109 strength 61.4 depth 12.8 e/s | other phases best 4.1 | other places best 3.0 | half cycle later 3.1 | even 2.54 odd 2.56 (depth, noise units, +- 0.06)
+sector 110 strength 48.3 depth 9.9 e/s | other phases best 2.1 | other places best 0.8 | half cycle later 1.8 | even 2.18 odd 2.25 (depth, noise units, +- 0.07)
+one more cycle over all TESS data changes the period by 0.00269 min
+TESS strength best 170.4 at +0.00 cycles; best at more than half a cycle away 110.9
+one clock: period 105.969591 min (+- 0.000002), mid-eclipse 3704.56398 (+- 1.3 s), length 10.0 min; entry 105.969584 3704.56407; gain Gaia 67 TESS 30620
+Gaia readings in eclipse: 7 expected by chance 9.7 median light 0.22 | outside median 1.01 | list [(-1.1, 0.23), (-0.5, 0.21), (0.8, 0.16), (2.3, 0.18), (2.9, 0.22), (3.3, 0.23), (3.9, 0.36)]
+Gaia at 5000 random phases: best gain 67 against 67
+sector 12 strength 9.6 depth 3.1 e/s | other phases best 7.4 | other places best 1.8 | half cycle later -4.7 | even 1.91 odd 1.68 (depth, noise units, +- 0.30)
+sector 13 strength 14.5 depth 5.4 e/s | other phases best 9.4 | other places best 2.3 | half cycle later -3.5 | even 2.72 odd 2.60 (depth, noise units, +- 0.29)
+sector 39 strength 6.6 depth 1.1 e/s | other phases best 2.1 | other places best 1.0 | half cycle later 1.7 | even 0.54 odd 0.43 (depth, noise units, +- 0.11)
+sector 66 strength 22.1 depth 3.6 e/s | other phases best 0.7 | other places best 1.7 | half cycle later 0.7 | even 0.81 odd 0.76 (depth, noise units, +- 0.05)
+sector 93 strength 26.7 depth 4.4 e/s | other phases best 0.1 | other places best 2.3 | half cycle later -0.2 | even 0.99 odd 0.98 (depth, noise units, +- 0.05)
+sector 100 strength 14.9 depth 2.4 e/s | other phases best 1.2 | other places best 1.4 | half cycle later 0.3 | even 0.54 odd 0.55 (depth, noise units, +- 0.05)
+sector 103 strength 30.7 depth 4.8 e/s | other phases best 0.1 | other places best 2.3 | half cycle later -0.0 | even 1.13 odd 1.17 (depth, noise units, +- 0.05)
+sector 104 strength 26.0 depth 4.3 e/s | other phases best -0.9 | other places best 2.7 | half cycle later -1.4 | even 0.93 odd 1.00 (depth, noise units, +- 0.05)
+one more cycle over all TESS data changes the period by 0.00317 min
+TESS strength best 58.2 at +0.00 cycles; best at more than half a cycle away 44.7
+one clock: period 108.525461 min (+- 0.000007), mid-eclipse 4083.83419 (+- 3.6 s), length 10.0 min; entry 108.525466 4083.83442; gain Gaia 53 TESS 3412
+Gaia readings in eclipse: 9 expected by chance 6.0 median light 0.37 | outside median 1.05 | list [(-3.6, 0.41), (-3.3, 0.54), (-2.4, 0.18), (-2.2, 0.28), (-1.6, 0.2), (-1.3, 0.27), (3.1, 0.74), (3.2, 0.59), (3.9, 0.37)]
+Gaia at 5000 random phases: best gain 53 against 53
+sector 65 no light curve (blank)
+sector 11 strength 12.4 depth 7.1 e/s | other phases best 8.8 | other places best 2.4 | half cycle later -7.1 | even 2.76 odd 2.46 (depth, noise units, +- 0.34)
+sector 38 strength 25.6 depth 6.6 e/s | other phases best 7.1 | other places best 2.2 | half cycle later -7.0 | even 1.80 odd 2.10 (depth, noise units, +- 0.11)
+sector 102 strength 31.5 depth 5.4 e/s | other phases best 2.9 | other places best 1.9 | half cycle later -3.9 | even 1.20 odd 1.06 (depth, noise units, +- 0.05)
+sector 103 strength 31.4 depth 5.4 e/s | other phases best 2.1 | other places best 3.3 | half cycle later -2.7 | even 1.16 odd 1.14 (depth, noise units, +- 0.05)
+one more cycle over all TESS data changes the period by 0.00235 min
+TESS strength best 52.8 at +0.00 cycles; best at more than half a cycle away 49.2
+one clock: period 93.419202 min (+- 0.000005), mid-eclipse 4145.85923 (+- 4.1 s), length 9.6 min; entry 93.419182 4145.85911; gain Gaia 33 TESS 2806
+Gaia readings in eclipse: 6 expected by chance 6.9 median light 0.38 | outside median 1.01 | list [(-4.1, 0.57), (-2.0, 0.57), (-1.8, 0.37), (-1.4, 0.23), (-1.0, 0.38), (3.0, 0.38)]
+Gaia at 5000 random phases: best gain 33 against 33

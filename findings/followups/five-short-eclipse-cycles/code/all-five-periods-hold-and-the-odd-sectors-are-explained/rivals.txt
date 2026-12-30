@@ -1,0 +1,5 @@
+6003 period step 0.00237 min | (change of period in min, TESS strength, Gaia gain): [(-0.0, 48.2, 32.7), (-0.00332, 47.7, 0.0), (-0.00677, 47.0, 0.9), (0.00332, 46.9, 0.0), (0.00677, 45.6, 3.7)]
+5579 period step 0.00271 min | (change of period in min, TESS strength, Gaia gain): [(-0.0, 162.4, 66.8), (-0.01219, 121.6, 0.1), (-0.01152, 117.9, 0.2), (0.01287, 116.3, 0.0), (-0.01084, 116.1, 2.8)]
+5919 period step 0.00321 min | (change of period in min, TESS strength, Gaia gain): [(-0.0, 53.5, 52.1), (-0.00769, 42.3, 12.7), (0.00769, 41.6, 7.3), (-0.00304, 40.9, 1.0), (-0.00224, 40.5, 0.4)]
+2101 period step 0.00648 min | (change of period in min, TESS strength, Gaia gain): [(-0.0, 76.1, 31.2), (0.01102, 50.6, 0.0), (-0.0107, 50.0, 0.0), (-0.01297, 48.5, 0.0), (0.01297, 48.2, 2.6)]
+4728 period step 0.00552 min | (change of period in min, TESS strength, Gaia gain): [(-0.0, 191.8, 33.4), (0.00773, 162.3, 0.0), (-0.01904, 160.5, 0.0), (-0.01546, 160.2, 0.0), (0.01849, 159.3, 0.0)]

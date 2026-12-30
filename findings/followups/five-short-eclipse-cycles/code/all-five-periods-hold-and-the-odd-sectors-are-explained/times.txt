@@ -1,0 +1,15 @@
+2101 late (+) or early (-) by, minutes: S14 1.36+-1.36 S40 -0.03+-0.29 S41 -0.74+-0.30 S54 1.21+-0.42 S55 0.83+-0.29 S74 -0.05+-0.17 S75 -0.10+-0.19 S80 0.00+-0.26 S81 -0.12+-0.19 S82 0.11+-0.28 Gaia 0.75+-2.39
+  line chi2 24.5 for 9; curve chi2 23.3 | period 131.421081 +- 0.000030 min, mid-eclipse 3202.09701 +- 0.13026 entry off by 0.9 sigma in period
+  1 June 2027: error 0.57 min; entry differs by -0.58 min
+4728 late (+) or early (-) by, minutes: S2 0.54+-0.48 S3 1.27+-0.48 S29 -0.66+-0.07 S30 -0.70+-0.09 S69 1.18+-0.08 S97 -0.42+-0.05 Gaia -1.00+-3.01
+  line chi2 355.6 for 5; curve chi2 183.2 | period 143.580727 +- 0.000034 min, mid-eclipse 3085.71240 +- 0.29429 entry off by 0.1 sigma in period
+  1 June 2027: error 0.69 min; entry differs by -0.37 min
+5579 late (+) or early (-) by, minutes: S6 1.53+-0.45 S7 0.84+-0.31 S33 0.97+-0.19 S34 0.55+-0.11 S61 -0.35+-0.19 S87 -0.39+-0.14 S88 -0.51+-0.06 S108 0.59+-0.08 S109 0.12+-0.08 S110 -0.18+-0.14 Gaia 0.50+-0.70
+  line chi2 202.5 for 9; curve chi2 89.9 | period 105.969579 +- 0.000016 min, mid-eclipse 3709.05299 +- 0.16060 entry off by 0.3 sigma in period
+  1 June 2027: error 0.30 min; entry differs by -0.17 min
+5919 late (+) or early (-) by, minutes: S12 1.76+-1.25 S13 1.27+-0.90 S39 1.07+-0.86 S66 -0.15+-0.27 S93 -0.41+-0.21 S100 1.05+-0.56 S103 0.25+-0.12 S104 -0.14+-0.15 Gaia -0.25+-0.96
+  line chi2 18.0 for 7; curve chi2 15.6 | period 108.525456 +- 0.000020 min, mid-eclipse 3969.12885 +- 0.12734 entry off by 0.5 sigma in period
+  1 June 2027: error 0.27 min; entry differs by -0.39 min
+6003 late (+) or early (-) by, minutes: S11 1.69+-0.34 S38 -0.17+-0.22 S102 0.40+-0.20 S103 -0.37+-0.13 Gaia 0.25+-0.98
+  line chi2 27.1 for 3; curve chi2 17.5 | period 93.419181 +- 0.000020 min, mid-eclipse 3644.89874 +- 0.27515 entry off by 0.1 sigma in period
+  1 June 2027: error 0.47 min; entry differs by -0.04 min

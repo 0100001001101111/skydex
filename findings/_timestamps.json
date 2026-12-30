@@ -728,6 +728,10 @@
       "at": "2026-12-27T18:14:35Z",
       "sha": "8450920"
     },
+    "atlas-asteroid-positions-stars-of-2015": {
+      "at": "2026-12-30T07:26:39Z",
+      "sha": "899f373"
+    },
     "atlas-known-black-holes-neutron-stars-gaia-dr4": {
       "at": "2026-12-13T21:37:55Z",
       "sha": "a3a5b05"
@@ -26681,7 +26685,8 @@
     "5575": "/tic-308208919-4d",
     "5576": "/j1512-1843-radio-brightening#followup-fading-since-2018-while-j0440-still-rises",
     "5577": "/j1425-6837-tess",
-    "5578": "/tic-204875167-planet-candidate"
+    "5578": "/tic-204875167-planet-candidate",
+    "5579": "/atlas-asteroid-positions-stars-of-2015"
   },
   "verifications": {
     "jws059": [

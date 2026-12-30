@@ -17678,6 +17678,10 @@
       "at": "2026-12-29T15:55:32Z",
       "sha": "1f571a5"
     },
+    "jwst-brown-dwarf-phosphine-census/jwst-phosphine-extended-search": {
+      "at": "2026-12-30T10:54:53Z",
+      "sha": "1c70bd4"
+    },
     "jwst-brown-dwarf-phosphine-census/ulas-j1316-exomol-test": {
       "at": "2026-12-28T14:11:56Z",
       "sha": "e993216"
@@ -26954,7 +26958,8 @@
     "5628": "/tic-21184647-5h",
     "5629": "/toi-2438-eclipse-timing#followup-clean-white-dwarf-eclipse-in-all-eight-sectors",
     "5630": "/gaia-dr4-unlisted-transients#followup-gaia-spectra-candidate-kinds-for-87-lights",
-    "5631": "/seventeen-new-lights-euclid-dr1"
+    "5631": "/seventeen-new-lights-euclid-dr1",
+    "5632": "/jwst-brown-dwarf-phosphine-census#followup-jwst-phosphine-extended-search"
   },
   "verifications": {
     "jws059": [

@@ -7676,6 +7676,10 @@
       "at": "2026-12-30T09:47:06Z",
       "sha": "68531d8"
     },
+    "kic-2437595-6d": {
+      "at": "2026-12-30T19:14:41Z",
+      "sha": "008a6a2"
+    },
     "kic-5111964-second-planet-candidate": {
       "at": "2026-12-29T21:34:29Z",
       "sha": "9babe36"
@@ -27945,7 +27949,8 @@
     "5750": "/lost-comets-compared-with-known-asteroids",
     "5751": "/tic-397353657-triple#followup-two-more-early-eclipses-and-a-correct-clock-back-the-shift",
     "5752": "/lynx-nova-1984",
-    "5753": "/roman-1400-035m06-tno-diffimg-audit-null"
+    "5753": "/roman-1400-035m06-tno-diffimg-audit-null",
+    "5754": "/kic-2437595-6d"
   },
   "verifications": {
     "jws059": [

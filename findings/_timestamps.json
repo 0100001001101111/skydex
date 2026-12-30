@@ -19562,6 +19562,10 @@
       "at": "2026-12-15T17:24:01Z",
       "sha": "5ab96c7"
     },
+    "sdss-j152808-213846/the-star-was-brighter-on-the-hydrogen-night-as-predicted": {
+      "at": "2026-12-30T20:05:05Z",
+      "sha": "86d65af"
+    },
     "sdss-j2204-0031-quasar-break/the-spectrum-of-october-2017": {
       "at": "2026-12-30T03:14:01Z",
       "sha": "446ebc8"
@@ -27965,7 +27969,8 @@
     "5758": "/four-white-dwarfs-gas-ring-candidates",
     "5759": "/kepler-74b-tess-transit-timing",
     "5760": "/koi-2275-16d",
-    "5761": "/bright-infrared-eruptions-in-no-list"
+    "5761": "/bright-infrared-eruptions-in-no-list",
+    "5762": "/sdss-j152808-213846#followup-the-star-was-brighter-on-the-hydrogen-night-as-predicted"
   },
   "verifications": {
     "jws059": [

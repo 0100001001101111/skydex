@@ -1,0 +1,7 @@
+7 images 1086 from 1491.66 to 1516.08 orbits -5029 to -4904 dips covered 52 of 126 gaps over 2.4 h (start, hours): [(1503.02, 41.0)]
+34 images 3372 from 2228.79 to 2254.06 orbits -1225 to -1095 dips covered 121 of 131 gaps over 2.4 h (start, hours): [(2240.91, 43.3)]
+44 images 3261 from 2500.19 to 2524.43 orbits 176 to 300 dips covered 117 of 125 gaps over 2.4 h (start, hours): [(2511.72, 35.7)]
+45 images 3191 from 2526.11 to 2550.62 orbits 310 to 435 dips covered 115 of 126 gaps over 2.4 h (start, hours): [(2537.98, 29.3), (2540.43, 26.2)]
+46 images 3320 from 2552.08 to 2578.70 orbits 444 to 580 dips covered 117 of 137 gaps over 2.4 h (start, hours): [(2564.62, 33.8), (2566.22, 43.0)]
+72 images 9577 from 3260.19 to 3285.59 orbits 4098 to 4228 dips covered 115 of 131 gaps over 2.4 h (start, hours): [(3260.26, 29.9), (3266.35, 5.2), (3273.0, 5.2), (3273.43, 32.0), (3279.33, 5.2)]
+1751 images 1823 from 4055.76 to 4062.99 orbits 8204 to 8241 dips covered 22 of 38 gaps over 2.4 h (start, hours): [(4056.5, 67.1), (4059.73, 5.2)]

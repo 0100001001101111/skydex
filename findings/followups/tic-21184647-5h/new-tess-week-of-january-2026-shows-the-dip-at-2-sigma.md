@@ -29,6 +29,10 @@ reproduce:
       label: "The new week against random times and periods"
     - path: findings/followups/tic-21184647-5h/code/new-tess-week-of-january-2026-shows-the-dip-at-2-sigma/week.txt
       label: "Its output"
+    - path: findings/followups/tic-21184647-5h/code/new-tess-week-of-january-2026-shows-the-dip-at-2-sigma/cover.py
+      label: "Counts the dips covered by images"
+    - path: findings/followups/tic-21184647-5h/code/new-tess-week-of-january-2026-shows-the-dip-at-2-sigma/cover.txt
+      label: "Its output"
     - path: findings/followups/tic-21184647-5h/code/new-tess-week-of-january-2026-shows-the-dip-at-2-sigma/p_old.csv
       label: "Plot: six old sectors"
     - path: findings/followups/tic-21184647-5h/code/new-tess-week-of-january-2026-shows-the-dip-at-2-sigma/p_week.csv
@@ -116,9 +120,9 @@ evidence:
 
 **The candidate passes a fresh test, but a weak one. TESS observed the star again in January 2026, and it is fainter at the predicted times, at 2 sigma. The dips in the old data hold up in a separate analysis.**
 
-The entry uses six TESS sectors from 2019 to 2023 and says that TESS is not scheduled to see the star again. But TESS did see it, on 15 to 22 January 2026, in a special pointing that the archive calls sector 1751. The images are public. This is more than two years, or about 3,900 orbits, after the last data of the entry.
+The entry uses six TESS sectors from 2019 to 2023 and says that TESS is not scheduled to see the star again. But TESS did see it, on 15 to 22 January 2026, in a special pointing that the archive calls sector 1751. The images are public. This is more than two years, or almost 4,000 orbits, after the last data of the entry.
 
-**1. The new week.** We took the period, the time, the length and the shape of the dip from the entry and changed nothing. The prediction is good to 5 minutes. The good images cover 22 of the 38 dips in that week.
+**1. The new week.** We took the period, the time, the length and the shape of the dip from the entry and changed nothing. The prediction is good to 5 minutes. The good images cover 22 of the 38 dips in that week, because there is a gap of 67 hours in the data.
 
 | Version of our light curve | Dip in January 2026 | Random periods and times that do as well |
 |---|---|---|
@@ -163,3 +167,5 @@ This is the version with three common trends. The four versions give 0.77 or 0.7
 
 - The entry lists good dates for a one-metre telescope in January 2027. The odd and even dips should be added up separately.
 - With the new week the best period stays 0.1937567 days, so these dates still hold.
+
+**Correction, 30 December 2026.** The first version said "about 3,900 orbits". The right number is about 3,970. The gap in the data was added too. No result changes.

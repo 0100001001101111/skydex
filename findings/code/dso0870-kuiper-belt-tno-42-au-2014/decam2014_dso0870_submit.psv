@@ -1,0 +1,29 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: public DECam exposures of programs 2014A-0339 (180 s, 2014 March) and
+! line 2014A-0306 (70 to 200 s, 2014 April). NOIRLab Community Pipeline calibrated images.
+! line Note K: every position comes from the sum of the exposures named in remarks, shifted
+! line along the motion of the object. obsTime is the mean UTC mid-exposure time, weighted like
+! line the exposures in the sum. No exposure is used in two sums.
+! line Positions are tied to Gaia DR3 stars, magnitudes to Pan-STARRS1 stars of the same CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0870|CCD|W84|2014-03-21T00:03:19.7Z|131.984750|+12.856541|0.12|0.12|Gaia3|24.12|0.16|g|PS1_DR1|720|0.84|K|sum of DECam exp 294726+294727+294729+294731; g 4 x 180s; S/N 7.0
+DSO0870|CCD|W84|2014-03-21T01:54:23.2Z|131.983904|+12.856918|0.11|0.11|Gaia3|24.13|0.15|r|PS1_DR1|720|0.86|K|sum of DECam exp 294759+294761+294762+294763; r 4 x 180s; S/N 7.2
+DSO0870|CCD|W84|2014-03-22T01:43:53.2Z|131.972046|+12.860952|0.12|0.12|Gaia3|24.66|0.16|g|PS1_DR1|540|0.82|K|sum of DECam exp 295029+295030+295031; g 3 x 180s; S/N 6.6
+DSO0870|CCD|W84|2014-03-22T02:15:24.6Z|131.971820|+12.861134|0.11|0.11|Gaia3|23.99|0.14|r|PS1_DR1|540|0.89|K|sum of DECam exp 295038+295039+295040; r 3 x 180s; S/N 7.7
+DSO0870|CCD|W84|2014-03-22T23:56:19.8Z|131.961440|+12.864748|0.07|0.07|Gaia3|23.51|0.12|i|PS1_DR1|540|0.97|K|sum of DECam exp 295283+295284+295285; i 3 x 180s; S/N 9.2
+DSO0870|CCD|W84|2014-04-20T23:57:55.7Z|131.781387|+12.947410|0.07|0.07|Gaia3|23.87|0.14|r|PS1_DR1|210|0.90|K|sum of DECam exp 302858+302859+302860; r 3 x 70s; S/N 7.9
+DSO0870|CCD|W84|2014-04-21T00:07:31.2Z|131.781360|+12.947441|0.07|0.07|Gaia3|23.69|0.12|i|PS1_DR1|420|0.94|K|sum of DECam exp 302861+302862+302863; i 3 x 140s; S/N 8.7
+DSO0870|CCD|W84|2014-04-21T00:18:49.0Z|131.781375|+12.947415|0.08|0.08|Gaia3|23.42|0.17|z|PS1_DR1|400|0.81|K|sum of DECam exp 302864+302865; z 2 x 200s; S/N 6.5

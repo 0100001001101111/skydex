@@ -1,0 +1,53 @@
+# version=2022
+# observatory
+! mpcCode T09
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 8.2
+! detector CCD
+# comment
+! line Archival data: single Subaru Suprime-Cam exposures (W-C-RC, 60 s) of programme o99005,
+! line processed images of the CADC Suprime-Cam Legacy Archive (public).
+! line DECam rows of 2017 to 2020 follow in a second block (station W84).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (UT-STR plus half of EXPTIME).
+! line Positions were registered on Gaia DR3 stars of the same CCD at the epoch of the exposure,
+! line with Pan-STARRS1 stars tied to them. Magnitudes use Pan-STARRS1 stars on the same CCD.
+! line remarks give the exposure number and the CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0616|CCD|T09|2003-08-22T09:07:52.9Z|341.450725|-16.159066|0.20|0.20|Gaia3|23.63|0.20|r|PS1_DR1|60|0.75||Suprime-Cam SUPA0023488 CCD 6; W-C-RC 60s; S/N 5.7
+DSO0616|CCD|T09|2003-08-22T09:41:25.0Z|341.450257|-16.159254|0.05|0.05|Gaia3|23.46|0.06|r|PS1_DR1|60|1.43||Suprime-Cam SUPA0023504 CCD 6; W-C-RC 60s; S/N 26.7
+DSO0616|CCD|T09|2003-08-22T09:57:02.9Z|341.450076|-16.159324|0.05|0.05|Gaia3|23.54|0.07|r|PS1_DR1|60|1.32||Suprime-Cam SUPA0023512 CCD 6; W-C-RC 60s; S/N 20.7
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: DECam images of programs 2014B-0404 (DECam Legacy Survey, 2017 and 2018)
+! line and 2020B-0909 (g, 600 s), NOIRLab Community Pipeline calibrated images
+! line (public; fetched through the Legacy Surveys DR11 sky viewer).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time.
+! line Positions were registered on Gaia DR3 stars at the epoch of each exposure.
+! line remarks give the exposure number and the CCD. Magnitudes use Pan-STARRS1 stars on the same CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0616|CCD|W84|2017-07-22T05:35:02.9Z|355.863112|-3.150779|0.09|0.09|Gaia3|23.46|0.17|r|PS1_DR1|46|0.81||DECam exp 660915 CCD N18; r 46s; S/N 6.5
+DSO0616|CCD|W84|2017-07-30T04:08:02.5Z|355.784095|-3.177058|0.20|0.20|Gaia3|22.79|0.20|z|PS1_DR1|219|0.73||DECam exp 663276 CCD N22; z 219s; S/N 5.4
+DSO0616|CCD|W84|2018-09-05T05:44:58.6Z|356.200388|-2.442041|0.09|0.09|Gaia3|23.84|0.15|g|PS1_DR1|56|0.87||DECam exp 769136 CCD S18; g 56s; S/N 7.5
+DSO0616|CCD|W84|2018-09-08T04:15:05.3Z|356.148502|-2.460462|0.08|0.08|Gaia3|23.30|0.12|r|PS1_DR1|40|0.95||DECam exp 770627 CCD S11; r 40s; S/N 8.8
+DSO0616|CCD|W84|2020-11-11T02:23:31.3Z|357.057604|-0.955969|0.05|0.05|Gaia3|24.03|0.06|g|PS1_DR1|600|1.27||DECam exp 953347 CCD N31; g 600s; S/N 18.6
+DSO0616|CCD|W84|2020-11-11T02:34:02.7Z|357.057531|-0.955983|0.05|0.05|Gaia3|24.05|0.06|g|PS1_DR1|600|1.25||DECam exp 953348 CCD N31; g 600s; S/N 18.0
+DSO0616|CCD|W84|2020-11-12T01:19:02.2Z|357.048230|-0.958812|0.05|0.05|Gaia3|24.12|0.06|g|PS1_DR1|600|1.23||DECam exp 953548 CCD N31; g 600s; S/N 17.0
+DSO0616|CCD|W84|2020-11-12T01:29:30.9Z|357.048156|-0.958824|0.06|0.06|Gaia3|24.26|0.07|g|PS1_DR1|600|1.18||DECam exp 953549 CCD N31; g 600s; S/N 15.1

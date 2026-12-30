@@ -1,0 +1,33 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: DECam images of programs 2019A-0915 and 2019B-1010 (120 s, r and i),
+! line NOIRLab Community Pipeline calibrated images (public; fetched through the
+! line Legacy Surveys DR11 sky viewer).
+! line Each row is measured on a stack (note K) of four or five consecutive 120 s exposures of one
+! line CCD and one filter, at most 11 minutes from the first to the last mid-exposure. The
+! line exposures were shifted by the motion of the object before they were added. obsTime is the
+! line UTC mean of the mid-exposure times (shutter-open time plus half the exposure time).
+! line No exposure is used in more than one row. remarks give the exposure numbers and the CCD.
+! line Positions were registered on Gaia DR3 stars at the epoch of each exposure.
+! line Magnitudes use Pan-STARRS1 stars on the same CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0601|CCD|W84|2019-07-06T10:00:49.7Z|33.336864|+13.063107|0.20|0.20|Gaia3|23.81|0.20|i|PS1_DR1|480|0.73|K|stack of DECam exp 870852-870855 CCD S3; i 4 x 120s; S/N 5.4
+DSO0601|CCD|W84|2019-07-06T10:12:57.1Z|33.336965|+13.063074|0.11|0.11|Gaia3|23.89|0.17|i|PS1_DR1|600|0.82|K|stack of DECam exp 870856-870860 CCD S3; i 5 x 120s; S/N 6.6
+DSO0601|CCD|W84|2019-07-06T10:25:22.3Z|33.337044|+13.063149|0.20|0.20|Gaia3|24.08|0.21|i|PS1_DR1|600|0.72|K|stack of DECam exp 870861-870865 CCD S3; i 5 x 120s; S/N 5.3
+DSO0601|CCD|W84|2019-09-01T09:26:03.0Z|33.380564|+13.080406|0.20|0.20|Gaia3|24.32|0.20|r|PS1_DR1|600|0.74|K|stack of DECam exp 892672-892676 CCD N2; r 5 x 120s; S/N 5.5
+DSO0601|CCD|W84|2019-09-01T09:38:27.1Z|33.380493|+13.080380|0.09|0.09|Gaia3|24.09|0.14|r|PS1_DR1|600|0.90|K|stack of DECam exp 892677-892681 CCD N2; r 5 x 120s; S/N 8.0
+DSO0601|CCD|W84|2019-09-01T09:50:51.5Z|33.380405|+13.080341|0.10|0.10|Gaia3|24.26|0.17|r|PS1_DR1|600|0.82|K|stack of DECam exp 892682-892686 CCD N2; r 5 x 120s; S/N 6.6
+DSO0601|CCD|W84|2019-09-02T09:35:27.9Z|33.372219|+13.077590|0.10|0.10|Gaia3|23.85|0.16|i|PS1_DR1|600|0.84|K|stack of DECam exp 893089-893093 CCD N2; i 5 x 120s; S/N 6.9
+DSO0601|CCD|W84|2019-09-02T09:47:50.6Z|33.372209|+13.077581|0.09|0.09|Gaia3|23.84|0.15|i|PS1_DR1|600|0.87|K|stack of DECam exp 893094-893098 CCD N2; i 5 x 120s; S/N 7.5

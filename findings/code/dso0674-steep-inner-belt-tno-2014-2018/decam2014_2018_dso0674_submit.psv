@@ -1,0 +1,43 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: DECam exposures of programme 2014A-0073 (g, 70 to 90 s, a few of 30 s; field at
+! line 09 03 02 -04 35, 2014 February 3 to 10), raw images of the public archive (NOIRLab
+! line Astro Data Archive), reduced by us; 2015A-0608 (HiTS, g 86 s, 2015 February) and
+! line 2017B-0103 (r 200 s, 2018 January), NOIRLab Community Pipeline calibrated images.
+! line Note K: the position comes from the sum of the exposures named in remarks, shifted
+! line along the motion of the object. obsTime is the mean UTC mid-exposure time,
+! line with the same weights as the sum. No exposure is used in two sums.
+! line exp is the total exposure time of the sum.
+! line Positions are tied to Gaia DR3 stars, magnitudes to Pan-STARRS1 stars of the same CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0674|CCD|W84|2014-02-03T05:42:18.6Z|136.359296|-4.639169|0.07|0.07|Gaia3|24.87|0.10|g|PS1_DR1|3040|1.04|K|stack of 44 DECam exp 280776 to 280819; g 30-70 s each; S/N 11.1
+DSO0674|CCD|W84|2014-02-03T07:05:46.2Z|136.357971|-4.638733|0.07|0.07|Gaia3|24.75|0.10|g|PS1_DR1|3050|1.06|K|stack of 43 DECam exp 280820 to 280917; g 70-90 s each; S/N 11.4
+DSO0674|CCD|W84|2014-02-04T05:34:50.3Z|136.336661|-4.631611|0.07|0.07|Gaia3|24.91|0.11|g|PS1_DR1|2620|1.00|K|stack of 38 DECam exp 281196 to 281236; g 30-70 s each; S/N 10.1
+DSO0674|CCD|W84|2014-02-04T06:39:25.6Z|136.335581|-4.631273|0.07|0.07|Gaia3|24.78|0.11|g|PS1_DR1|2590|1.01|K|stack of 37 DECam exp 281237 to 281282; g 70 s each; S/N 10.2
+DSO0674|CCD|W84|2014-02-05T05:44:41.6Z|136.313714|-4.623765|0.06|0.06|Gaia3|24.65|0.07|g|PS1_DR1|2830|1.20|K|stack of 41 DECam exp 281701 to 281748; g 30-70 s each; S/N 15.9
+DSO0674|CCD|W84|2014-02-05T07:05:23.5Z|136.312424|-4.623325|0.06|0.06|Gaia3|24.59|0.08|g|PS1_DR1|2870|1.19|K|stack of 41 DECam exp 281749 to 281841; g 70 s each; S/N 15.5
+DSO0674|CCD|W84|2014-02-06T05:33:18.9Z|136.291149|-4.615877|0.06|0.06|Gaia3|24.74|0.09|g|PS1_DR1|2620|1.12|K|stack of 38 DECam exp 282144 to 282181; g 30-70 s each; S/N 13.3
+DSO0674|CCD|W84|2014-02-06T06:36:26.9Z|136.290116|-4.615523|0.06|0.06|Gaia3|24.60|0.08|g|PS1_DR1|2590|1.15|K|stack of 37 DECam exp 282182 to 282221; g 70 s each; S/N 14.2
+DSO0674|CCD|W84|2014-02-07T05:36:33.5Z|136.268389|-4.607707|0.06|0.06|Gaia3|24.82|0.09|g|PS1_DR1|2620|1.12|K|stack of 38 DECam exp 282628 to 282666; g 30-70 s each; S/N 13.3
+DSO0674|CCD|W84|2014-02-07T06:46:32.1Z|136.267260|-4.607300|0.06|0.06|Gaia3|24.69|0.09|g|PS1_DR1|2590|1.11|K|stack of 37 DECam exp 282667 to 282712; g 70 s each; S/N 12.8
+DSO0674|CCD|W84|2014-02-08T05:35:27.2Z|136.245718|-4.599415|0.06|0.06|Gaia3|24.74|0.08|g|PS1_DR1|2900|1.16|K|stack of 42 DECam exp 283028 to 283070; g 30-70 s each; S/N 14.6
+DSO0674|CCD|W84|2014-02-08T06:51:11.1Z|136.244515|-4.598961|0.06|0.06|Gaia3|24.70|0.08|g|PS1_DR1|2940|1.14|K|stack of 42 DECam exp 283071 to 283143; g 70 s each; S/N 13.9
+DSO0674|CCD|W84|2015-02-18T04:14:39.3Z|137.832341|-4.574393|0.10|0.10|Gaia3|24.88|0.20|g|PS1_DR1|430|0.74|K|stack of 5 DECam exp 411231 to 411432; g 86 s each; S/N 5.5
+DSO0674|CCD|W84|2015-02-19T04:13:38.2Z|137.810425|-4.564538|0.11|0.11|Gaia3|24.61|0.18|g|PS1_DR1|430|0.80|K|stack of 5 DECam exp 411633 to 411834; g 86 s each; S/N 6.3
+DSO0674|CCD|W84|2015-02-22T03:56:07.8Z|137.745763|-4.533995|0.13|0.13|Gaia3|24.43|0.19|g|PS1_DR1|430|0.77|K|stack of 5 DECam exp 412480 to 412680; g 86 s each; S/N 5.9
+DSO0674|CCD|W84|2018-01-18T05:51:34.4Z|143.940588|-4.960909|0.11|0.11|Gaia3|24.25|0.19|r|PS1_DR1|200|0.77||DECam exp 713176 CCD S3; r 200s; S/N 5.9
+DSO0674|CCD|W84|2018-01-18T05:55:24.5Z|143.940539|-4.960946|0.10|0.10|Gaia3|24.24|0.18|r|PS1_DR1|200|0.78||DECam exp 713177 CCD S3; r 200s; S/N 6.0
+DSO0674|CCD|W84|2018-01-18T06:03:02.5Z|143.940436|-4.960897|0.09|0.09|Gaia3|24.14|0.15|r|PS1_DR1|200|0.86||DECam exp 713179 CCD S3; r 200s; S/N 7.3
+DSO0674|CCD|W84|2018-01-18T06:06:51.1Z|143.940389|-4.960845|0.08|0.08|Gaia3|23.90|0.11|r|PS1_DR1|200|1.02||DECam exp 713180 CCD S3; r 200s; S/N 10.5

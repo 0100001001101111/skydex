@@ -9736,6 +9736,10 @@
       "at": "2026-12-29T04:03:40Z",
       "sha": "2c84047"
     },
+    "roman-lmc-052138-694423-recurrent-dips": {
+      "at": "2026-12-30T03:09:42Z",
+      "sha": "2f57877"
+    },
     "roman-lmc-15min-ir-variable": {
       "at": "2026-12-11T01:42:48Z",
       "sha": "e95911d"
@@ -26232,7 +26236,8 @@
     "5494": "/gaia-dr4-6069431045786675968-dark-companion",
     "5495": "/euclid-dr1-wide-j061153-cluster-lens",
     "5496": "/euclid-dr1-j060013-365207-cluster-arc",
-    "5497": "/tic-125287507-planet-candidate"
+    "5497": "/tic-125287507-planet-candidate",
+    "5498": "/roman-lmc-052138-694423-recurrent-dips"
   },
   "verifications": {
     "jws059": [

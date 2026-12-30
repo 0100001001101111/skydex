@@ -19478,6 +19478,10 @@
       "at": "2026-12-30T05:25:54Z",
       "sha": "78e07f8"
     },
+    "validated-planets-batch-006-part-3/232-more-dips-hold-one-period-is-open": {
+      "at": "2026-12-30T06:26:12Z",
+      "sha": "b89e8f1"
+    },
     "vanished-giant-2022-hendrik/still-there-and-equally-faint-from-red-to-infrared": {
       "at": "2026-12-27T17:49:29Z",
       "sha": "7f01891"
@@ -26613,7 +26617,8 @@
     "5560": "/euclid-j095207-684339-nearby-dwarf-galaxy",
     "5561": "/roman-1400-asteroid-orbits",
     "5562": "/roman-xmm-lss-598-supernova-candidates#followup-j0217-0507-blue-fast-fade",
-    "5563": "/three-bright-galaxy-candidates-redshift-8-to-9-roman-hendrik"
+    "5563": "/three-bright-galaxy-candidates-redshift-8-to-9-roman-hendrik",
+    "5565": "/validated-planets-batch-006-part-3#followup-232-more-dips-hold-one-period-is-open"
   },
   "verifications": {
     "jws059": [

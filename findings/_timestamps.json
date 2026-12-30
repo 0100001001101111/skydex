@@ -784,6 +784,10 @@
       "at": "2026-12-11T19:02:32Z",
       "sha": "fa37b0c"
     },
+    "bd-42-3880-eccentric-heartbeat-eb": {
+      "at": "2026-12-30T05:53:30Z",
+      "sha": "b0d9cfd"
+    },
     "bd-48-95-neutron-star-candidate": {
       "at": "2026-12-13T20:59:09Z",
       "sha": "d2d9d6f"
@@ -939,6 +943,10 @@
     "cd-34-111": {
       "at": "2026-12-09T19:16:16Z",
       "sha": "9dc6be1"
+    },
+    "cd-46-2897-etv-triple-eclipsing-binary": {
+      "at": "2026-12-30T05:54:57Z",
+      "sha": "4ef37b4"
     },
     "cd-minus-32-1567-rvs-calcium-artifact": {
       "at": "2026-12-10T19:52:17Z",
@@ -1591,6 +1599,10 @@
     "desi-dr1-four-spectroscopic-strong-lenses": {
       "at": "2026-12-13T10:47:42Z",
       "sha": "9ab9cd2"
+    },
+    "desi-dr1-gaia-1549947731693985152-dark-companion": {
+      "at": "2026-12-30T05:55:16Z",
+      "sha": "08aa8a2"
     },
     "desi-dr1-gaia-dr4-compact-binary-survey": {
       "at": "2026-12-22T16:58:47Z",
@@ -16714,6 +16726,10 @@
       "at": "2026-12-15T01:08:01Z",
       "sha": "6a4ad58"
     },
+    "gaia-false-quasar-redshift-stars/j0838-balmer-timing": {
+      "at": "2026-12-30T05:54:14Z",
+      "sha": "61621df"
+    },
     "gaia-false-quasar-redshift-stars/two-more-eclipse-clocks": {
       "at": "2026-12-30T04:09:44Z",
       "sha": "c3bfcd7"
@@ -20199,6 +20215,9 @@
     ],
     "gaia-dr4-ztf-disk-microlensing-dark-lens/aquila-event-is-ogle-mroz-2020": [
       "findings/followups/gaia-dr4-ztf-disk-microlensing-dark-lens/assets/aquila-event-is-ogle-mroz-2020/lightcurve.png"
+    ],
+    "gaia-false-quasar-redshift-stars/j0838-balmer-timing": [
+      "findings/followups/gaia-false-quasar-redshift-stars/assets/j0838-balmer-timing/profiles.webp"
     ],
     "gaia-false-quasar-redshift-stars/two-more-eclipse-clocks": [
       "findings/followups/gaia-false-quasar-redshift-stars/assets/two-more-eclipse-clocks/profiles.webp"
@@ -26400,7 +26419,11 @@
     "5529": "/hidden-white-dwarfs-within-40-parsecs#followup-no-second-lines-in-gaia-spectra",
     "5530": "/old-novae-line-near-4-5-microns",
     "5531": "/validated-planets-batch-007-part-1",
-    "5532": "/roman-lmc-wfi13-wfi04-faint-eclipsing-binaries"
+    "5532": "/roman-lmc-wfi13-wfi04-faint-eclipsing-binaries",
+    "5533": "/bd-42-3880-eccentric-heartbeat-eb",
+    "5534": "/cd-46-2897-etv-triple-eclipsing-binary",
+    "5535": "/gaia-false-quasar-redshift-stars#followup-j0838-balmer-timing",
+    "5536": "/desi-dr1-gaia-1549947731693985152-dark-companion"
   },
   "verifications": {
     "jws059": [

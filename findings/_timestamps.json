@@ -15038,6 +15038,10 @@
       "at": "2026-12-16T05:42:39Z",
       "sha": "52c6be1"
     },
+    "euclid-type-ia-supernovae-without-a-galaxy/two-lie-toward-galaxy-clusters": {
+      "at": "2026-12-30T02:43:27Z",
+      "sha": "a0ad79b"
+    },
     "exoplanet-archive-default-transit-times-wrong-clock/clock-checks-and-correction-table": {
       "at": "2026-12-27T11:18:32Z",
       "sha": "af59457"
@@ -19686,6 +19690,9 @@
     ],
     "euclid-dr1-m81-three-resolved-dwarfs/subaru-hsc-ufd1-detection": [
       "findings/followups/euclid-dr1-m81-three-resolved-dwarfs/assets/subaru-hsc-ufd1-detection/figure.webp"
+    ],
+    "euclid-type-ia-supernovae-without-a-galaxy/two-lie-toward-galaxy-clusters": [
+      "findings/followups/euclid-type-ia-supernovae-without-a-galaxy/assets/two-lie-toward-galaxy-clusters/distance-from-clusters.webp"
     ],
     "exoplanet-archive-default-transit-times-wrong-clock/clock-checks-and-correction-table": [
       "findings/followups/exoplanet-archive-default-transit-times-wrong-clock/assets/clock-checks-and-correction-table/figure.webp"
@@ -26172,7 +26179,8 @@
     "5481": "/wallaby-non5044-peak-centric-3d-dark-hi-audit",
     "5482": "/gwtc6-o4c-20-subthreshold-multiwavelet-pe-audit",
     "5483": "/asas-j091029-4855-single-lined-dark-companion#followup-eso-spectra-of-april-2024",
-    "5484": "/hip-7743-b-candidate"
+    "5484": "/hip-7743-b-candidate",
+    "5485": "/euclid-type-ia-supernovae-without-a-galaxy#followup-two-lie-toward-galaxy-clusters"
   },
   "verifications": {
     "jws059": [

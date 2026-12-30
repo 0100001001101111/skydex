@@ -1176,6 +1176,10 @@
       "at": "2026-12-09T18:37:52Z",
       "sha": "0790e25"
     },
+    "cra-recurrent-nova-1905-1948": {
+      "at": "2026-12-30T17:56:16Z",
+      "sha": "06a8a3d"
+    },
     "crispy-chicken-gaia-dr4-1360196939846587136": {
       "at": "2026-12-18T18:09:07Z",
       "sha": "6ec08e4"
@@ -14295,6 +14299,10 @@
     "v345-lac-tess-eclipsing-binary-candidates": {
       "at": "2026-12-24T10:35:14Z",
       "sha": "ad0619c"
+    },
+    "v347-nor-nova-1943": {
+      "at": "2026-12-30T17:56:39Z",
+      "sha": "a3f1877"
     },
     "v357-cyg-four-northern-dual-mode-rr-lyrae": {
       "at": "2026-12-25T18:20:51Z",
@@ -27884,7 +27892,10 @@
     "5733": "/five-uranian-moon-linkages",
     "5734": "/tic-309149950-01",
     "5735": "/red-giant-eclipses-harvard-plates-tess",
-    "5736": "/sops-ig-6-eclipses"
+    "5736": "/sops-ig-6-eclipses",
+    "5737": "/decam-archive-32-tnos-landi",
+    "5738": "/cra-recurrent-nova-1905-1948",
+    "5739": "/v347-nor-nova-1943"
   },
   "verifications": {
     "jws059": [

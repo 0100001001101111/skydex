@@ -144,6 +144,10 @@
       "at": "2026-12-14T07:24:14Z",
       "sha": "ecb2ead"
     },
+    "2025-ny668-decam-4opp-precovery": {
+      "at": "2026-12-30T22:13:49Z",
+      "sha": "4a48927"
+    },
     "2025-nz546": {
       "at": "2026-12-14T16:25:18Z",
       "sha": "27c73e7"
@@ -28068,7 +28072,8 @@
     "5778": "/sky-hunt-itf-links-2026-12",
     "5779": "/wasp-121b-tres-1b-period-change-clock-errors#followup-new-tess-timing-confirms-the-two-late-times",
     "5780": "/tess-69-sector-kilonova-search-null#followup-ztf-open-events",
-    "5781": "/tic-187312084-13d"
+    "5781": "/tic-187312084-13d",
+    "5782": "/2025-ny668-decam-4opp-precovery"
   },
   "verifications": {
     "jws059": [

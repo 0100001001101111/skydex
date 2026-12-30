@@ -18810,6 +18810,10 @@
       "at": "2026-12-30T12:56:47Z",
       "sha": "986ca5c"
     },
+    "planet-candidates-tic-434189001/dip-shapes-fit-the-stars-and-the-colour-doubt-shrinks": {
+      "at": "2026-12-30T17:29:34Z",
+      "sha": "7030f53"
+    },
     "planet-y-tilted-kuiper-belt-retest/independent-replication": {
       "at": "2026-12-27T13:09:37Z",
       "sha": "ccf0f17"
@@ -27828,7 +27832,8 @@
     "5725": "/decam-dtn0034",
     "5726": "/euclid-j084559-655944-dwarf-galaxy-candidate",
     "5727": "/validated-planets-batch-007-part-3#followup-toi-7822-neighbor-check",
-    "5728": "/gaia-dr3-5291458055806647168-close-triple"
+    "5728": "/gaia-dr3-5291458055806647168-close-triple",
+    "5729": "/planet-candidates-tic-434189001#followup-dip-shapes-fit-the-stars-and-the-colour-doubt-shrinks"
   },
   "verifications": {
     "jws059": [

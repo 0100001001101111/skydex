@@ -10884,6 +10884,10 @@
       "at": "2026-12-27T06:22:59Z",
       "sha": "735aba5"
     },
+    "seventeen-new-lights-euclid-dr1": {
+      "at": "2026-12-30T10:46:40Z",
+      "sha": "de26fef"
+    },
     "sfjc-archival-tno-precoveries": {
       "at": "2026-12-18T12:54:13Z",
       "sha": "222d195"
@@ -26949,7 +26953,8 @@
     "5627": "/hip-54639-wolf-365#followup-wolf-365-light-or-hidden-body",
     "5628": "/tic-21184647-5h",
     "5629": "/toi-2438-eclipse-timing#followup-clean-white-dwarf-eclipse-in-all-eight-sectors",
-    "5630": "/gaia-dr4-unlisted-transients#followup-gaia-spectra-candidate-kinds-for-87-lights"
+    "5630": "/gaia-dr4-unlisted-transients#followup-gaia-spectra-candidate-kinds-for-87-lights",
+    "5631": "/seventeen-new-lights-euclid-dr1"
   },
   "verifications": {
     "jws059": [

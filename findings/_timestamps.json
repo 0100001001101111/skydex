@@ -820,6 +820,10 @@
       "at": "2026-12-21T22:58:16Z",
       "sha": "4bfccf4"
     },
+    "borra-trottier-modulations-recheck-2026": {
+      "at": "2026-12-30T00:17:59Z",
+      "sha": "388c2d7"
+    },
     "boscon-wd01": {
       "at": "2026-12-13T14:59:09Z",
       "sha": "4939df9"
@@ -1924,6 +1928,10 @@
       "at": "2026-12-26T15:07:16Z",
       "sha": "a818327"
     },
+    "dyson-100pc-gaia-allwise-2026": {
+      "at": "2026-12-30T00:17:10Z",
+      "sha": "de30755"
+    },
     "early-moon-photographs-wrong-dates": {
       "at": "2026-12-28T07:15:44Z",
       "sha": "1254fa6"
@@ -2203,6 +2211,10 @@
     "els25a": {
       "at": "2026-12-10T08:24:07Z",
       "sha": "d737ee7"
+    },
+    "enceladus-inms-methanogenesis-2026": {
+      "at": "2026-12-30T00:17:53Z",
+      "sha": "1fe003f"
     },
     "ep261114a-tess-optical-flare": {
       "at": "2026-12-20T15:04:03Z",
@@ -4436,6 +4448,10 @@
       "at": "2026-12-20T21:34:51Z",
       "sha": "ed9b84b"
     },
+    "gaia-dr4-dyson-audit-2026": {
+      "at": "2026-12-30T00:17:16Z",
+      "sha": "6e759fe"
+    },
     "gaia-dr4-eb-mass-ratio-calibration": {
       "at": "2026-12-22T16:56:46Z",
       "sha": "dcd1de8"
@@ -5732,6 +5748,10 @@
       "at": "2026-12-12T11:22:37Z",
       "sha": "eef3c33"
     },
+    "ham-radio-flare-blackouts-2026": {
+      "at": "2026-12-30T00:19:40Z",
+      "sha": "6d45ad7"
+    },
     "harps-odd-elements-tc-pm-th-u-null": {
       "at": "2026-12-23T04:52:03Z",
       "sha": "304fa26"
@@ -6704,6 +6724,10 @@
       "at": "2026-12-16T21:03:34Z",
       "sha": "03aae54"
     },
+    "jwst-industrial-gases-2026": {
+      "at": "2026-12-30T00:19:46Z",
+      "sha": "dcec162"
+    },
     "jwst-jades-gdn-26089-projected-pair": {
       "at": "2026-12-14T11:48:23Z",
       "sha": "a7f9041"
@@ -7411,6 +7435,10 @@
     "marion-survey-small-planets": {
       "at": "2026-12-25T05:11:37Z",
       "sha": "6ab1096"
+    },
+    "mars-methane-msl-tgo-2026": {
+      "at": "2026-12-30T00:19:53Z",
+      "sha": "c1fb12f"
     },
     "massive-star-episodic-ejections-cross-hr": {
       "at": "2026-12-17T11:19:20Z",
@@ -8851,6 +8879,10 @@
     "roman-1400-nine-faint-distant-worlds": {
       "at": "2026-12-29T13:03:17Z",
       "sha": "9e61aa2"
+    },
+    "roman-1400-nine-tracks": {
+      "at": "2026-12-30T00:20:38Z",
+      "sha": "69dc97c"
     },
     "roman-1400-rp0005": {
       "at": "2026-12-29T23:20:57Z",
@@ -11180,6 +11212,10 @@
       "at": "2026-12-09T18:31:46Z",
       "sha": "b2cb2bb"
     },
+    "tess-mdwarf-45star-transit-null-2026": {
+      "at": "2026-12-30T00:20:12Z",
+      "sha": "c94ead2"
+    },
     "tess-merger-triggers-kilonova-limits": {
       "at": "2026-12-20T15:07:05Z",
       "sha": "4723bf2"
@@ -13267,6 +13303,10 @@
     "venus-jcmt-2022-2025-phosphine-null-fourier-audit": {
       "at": "2026-12-24T13:13:02Z",
       "sha": "e4409c5"
+    },
+    "venus-phosphine-frozen-family-2026": {
+      "at": "2026-12-30T00:18:17Z",
+      "sha": "1874713"
     },
     "victoria-plate-spectra-dates-and-times": {
       "at": "2026-12-28T05:56:22Z",
@@ -17906,6 +17946,10 @@
       "at": "2026-12-12T21:03:53Z",
       "sha": "c46c6e1"
     },
+    "roman-xmm-lss-598-supernova-candidates/at-2026assw-detector-checks": {
+      "at": "2026-12-30T00:17:34Z",
+      "sha": "4d4ee17"
+    },
     "rsg-five-galaxy-episodic-dimmings/all-14-rsg-audit-and-flat-z-rate": {
       "at": "2026-12-15T18:48:54Z",
       "sha": "c35f790"
@@ -18369,6 +18413,10 @@
     "tic-201816114-transit-candidate/independent-recovery": {
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
+    },
+    "tic-203332157-mid-ir-excess/forensic-audit-2026": {
+      "at": "2026-12-30T00:19:17Z",
+      "sha": "7be2998"
     },
     "tic-203332157-mid-ir-excess/neowise-10yr-lightcurve": {
       "at": "2026-12-13T22:48:05Z",
@@ -25923,7 +25971,19 @@
     "5428": "/kerr-flux-b9",
     "5429": "/j0753-4541-radio-brightening",
     "5430": "/spherex-2025-2026-protostellar-outbursts-and-fades",
-    "5431": "/epic-220646573-two-planet-candidates"
+    "5431": "/epic-220646573-two-planet-candidates",
+    "5432": "/gaia-dr4-dyson-audit-2026",
+    "5433": "/dyson-100pc-gaia-allwise-2026",
+    "5434": "/borra-trottier-modulations-recheck-2026",
+    "5435": "/venus-phosphine-frozen-family-2026",
+    "5436": "/enceladus-inms-methanogenesis-2026",
+    "5437": "/roman-xmm-lss-598-supernova-candidates#followup-at-2026assw-detector-checks",
+    "5438": "/mars-methane-msl-tgo-2026",
+    "5439": "/jwst-industrial-gases-2026",
+    "5440": "/tic-203332157-mid-ir-excess#followup-forensic-audit-2026",
+    "5441": "/ham-radio-flare-blackouts-2026",
+    "5442": "/roman-1400-nine-tracks",
+    "5443": "/tess-mdwarf-45star-transit-null-2026"
   },
   "verifications": {
     "jws059": [

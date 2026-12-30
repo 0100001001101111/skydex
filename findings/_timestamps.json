@@ -14060,6 +14060,10 @@
       "at": "2026-12-26T14:48:29Z",
       "sha": "c1ca24e"
     },
+    "wdj0239p2656-fade-2024-2025": {
+      "at": "2026-12-30T10:30:32Z",
+      "sha": "1ac554b"
+    },
     "wdj0316p7435-two-fades": {
       "at": "2026-12-24T06:22:43Z",
       "sha": "81a3783"
@@ -14195,6 +14199,10 @@
     "wdj1926-0034": {
       "at": "2026-12-22T18:39:44Z",
       "sha": "7700b70"
+    },
+    "wdj2010p2126-sudden-drops": {
+      "at": "2026-12-30T10:30:32Z",
+      "sha": "1ac554b"
     },
     "wdj2034p2956": {
       "at": "2026-12-26T14:49:31Z",
@@ -17514,6 +17522,10 @@
       "at": "2026-12-16T01:52:18Z",
       "sha": "6bf3076"
     },
+    "hip-54639-wolf-365/wolf-365-light-or-hidden-body": {
+      "at": "2026-12-30T10:30:50Z",
+      "sha": "be3c82b"
+    },
     "hip-64443-b/the-planet-holds-but-the-star-may-drift": {
       "at": "2026-12-29T15:17:46Z",
       "sha": "e6222bf"
@@ -20770,6 +20782,9 @@
     ],
     "hip-54639-wolf-365/gemini-north-speckle-2025": [
       "findings/followups/hip-54639-wolf-365/assets/gemini-north-speckle-2025/speckle.webp"
+    ],
+    "hip-54639-wolf-365/wolf-365-light-or-hidden-body": [
+      "findings/followups/hip-54639-wolf-365/assets/wolf-365-light-or-hidden-body/figure.webp"
     ],
     "hip-90717-ca-ii-335d/forecast-2027": [
       "findings/followups/hip-90717-ca-ii-335d/assets/forecast-2027/forecast.webp"
@@ -26917,7 +26932,9 @@
     "5622": "/five-short-eclipse-cycles#followup-all-five-periods-hold-and-the-odd-sectors-are-explained",
     "5623": "/tess-toi-2824-3062-eclipse-sources",
     "5624": "/tic-281704058-21d",
-    "5625": "/six-more-preregistered-tess-transit-forecasts-s110-s111"
+    "5625": "/six-more-preregistered-tess-transit-forecasts-s110-s111",
+    "5626": "/wdj0239p2656-fade-2024-2025",
+    "5627": "/hip-54639-wolf-365#followup-wolf-365-light-or-hidden-body"
   },
   "verifications": {
     "jws059": [

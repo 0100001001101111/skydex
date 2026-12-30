@@ -18078,6 +18078,10 @@
       "at": "2026-12-28T14:55:47Z",
       "sha": "d967519"
     },
+    "rubin-unlisted-near-earth-asteroids/rubin-had-sent-three-of-the-19": {
+      "at": "2026-12-30T01:25:32Z",
+      "sha": "a6ba504"
+    },
     "rubin-x05-com1-edfs-b66-retrograde-polar-comet/decam-precovery-2025": {
       "at": "2026-12-27T21:43:16Z",
       "sha": "d4ebf26"
@@ -26069,7 +26073,8 @@
     "5461": "/elg-4-j141635#followup-no-lithium-seen-and-h-alpha-is-dark",
     "5462": "/sfjc-roman-xmm-lss-tnos",
     "5463": "/tic-161663730-01#followup-hint-of-a-heavy-companion-and-limits-for-21-sisters",
-    "5464": "/hestia-anomalous-ir-excess-k-dwarfs#followup-the-extra-light-sits-on-all-nine-stars"
+    "5464": "/hestia-anomalous-ir-excess-k-dwarfs#followup-the-extra-light-sits-on-all-nine-stars",
+    "5465": "/rubin-unlisted-near-earth-asteroids#followup-rubin-had-sent-three-of-the-19"
   },
   "verifications": {
     "jws059": [

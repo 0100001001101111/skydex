@@ -27722,7 +27722,8 @@
     "5700": "/lroc-nac-skylight-upper-limit-2026",
     "5701": "/at-1994ar-radio-counterpart",
     "5704": "/gaia-dr4-5545453625602237568-unseen-companion",
-    "5705": "/gaia-2062595376051254016-waveform"
+    "5705": "/gaia-2062595376051254016-waveform",
+    "5706": "/decam-archive-32-tnos-landi"
   },
   "verifications": {
     "jws059": [

@@ -14976,6 +14976,10 @@
       "at": "2026-12-13T22:06:22Z",
       "sha": "4f57336"
     },
+    "x-ray-lights-of-1990-gone-out": {
+      "at": "2026-12-30T14:34:48Z",
+      "sha": "51b8e12"
+    },
     "x-ray-pulsar-70-ms-sagittarius-hendrik": {
       "at": "2026-12-29T12:07:30Z",
       "sha": "79201ab"
@@ -27616,7 +27620,8 @@
     "5677": "/second-star-in-three-cepheids",
     "5678": "/koi-2275-16d",
     "5679": "/decam-archive-32-tnos-landi",
-    "5680": "/wdj1108-1547#followup-decam-confirms-2019-and-a-new-fade-in-2023-24"
+    "5680": "/wdj1108-1547#followup-decam-confirms-2019-and-a-new-fade-in-2023-24",
+    "5681": "/x-ray-lights-of-1990-gone-out"
   },
   "verifications": {
     "jws059": [

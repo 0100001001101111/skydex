@@ -1,0 +1,345 @@
+{
+  "svo_photometric_benchmarks": [
+    {
+      "name": "MoM-z14 (z_spec=14.44)",
+      "expected_pass": true,
+      "gate_ok": true,
+      "z_lbg": 15.15,
+      "dbic_lbg": 4.79,
+      "dbic_ge1444": 4.79,
+      "best_rival": "elg",
+      "z_elg": 4.0
+    },
+    {
+      "name": "JADES-GS-z14-0 (z_spec=14.32)",
+      "expected_pass": true,
+      "gate_ok": true,
+      "z_lbg": 14.4,
+      "dbic_lbg": 41.65,
+      "dbic_ge1444": 41.15,
+      "best_rival": "elg",
+      "z_elg": 3.4
+    },
+    {
+      "name": "CEERS-93316 (z_spec=4.91 ELG)",
+      "expected_pass": false,
+      "gate_ok": true,
+      "z_lbg": 16.65,
+      "dbic_lbg": -7.29,
+      "dbic_ge1444": -7.29,
+      "best_rival": "elg",
+      "z_elg": 4.1
+    },
+    {
+      "name": "VENUS Impostor: MACSJ1206-0847_POS_61",
+      "expected_pass": false,
+      "gate_ok": true,
+      "z_lbg": 16.8,
+      "dbic_lbg": -16.65,
+      "dbic_ge1444": -16.65,
+      "best_rival": "elg",
+      "z_elg": 4.1
+    },
+    {
+      "name": "VENUS Impostor: MACSJ1206-0847_POS_601",
+      "expected_pass": false,
+      "gate_ok": true,
+      "z_lbg": 22.5,
+      "dbic_lbg": -17.49,
+      "dbic_ge1444": -17.49,
+      "best_rival": "elg",
+      "z_elg": 6.6
+    },
+    {
+      "name": "VENUS Impostor: MACSJ0940+0744_POS_2824",
+      "expected_pass": false,
+      "gate_ok": true,
+      "z_lbg": 16.5,
+      "dbic_lbg": -11.73,
+      "dbic_ge1444": -11.73,
+      "best_rival": "elg",
+      "z_elg": 4.4
+    }
+  ],
+  "dq4194308_detector_census": {
+    "file": "jw06882022001_06101_00001_nrcblong_cal.fits",
+    "filter": "F356W",
+    "detector": "NRCBLONG",
+    "pa_v3_venus": 266.056,
+    "dq_bzero_applied": 2147483648,
+    "total_pixels": 4194304,
+    "n_exact_dq_4194308": 0,
+    "n_unreliable_bias_with_dnu0": 0,
+    "dq_at_pid5058_31_1554": 4097,
+    "dq_at_pid5058_79_715": 4097
+  },
+  "hlsp_inter_model_macs0308": {
+    "cluster": "MACSJ0308+2645",
+    "z_s": 16.0,
+    "method": "Exact WCS projection of searched NIRCam F277W footprint onto HLSP kappa/gamma WCS (caustic-excluded mu<=20)",
+    "glafic_v2": {
+      "n_wcs_samples": 122198,
+      "frac_inside_hlsp": 0.5379,
+      "area_inside_hlsp_arcmin2": 3.652,
+      "area_flank_outside_hlsp_arcmin2": 3.137,
+      "f277w_wht_ge05_eroded_arcmin2": 8.598,
+      "area_src_mu_le20_arcmin2": 3.4001,
+      "area_src_mu3_20_arcmin2": 0.4245
+    },
+    "zitrin_ltm_gauss_v1": {
+      "n_wcs_samples": 122198,
+      "frac_inside_hlsp": 0.493,
+      "area_inside_hlsp_arcmin2": 3.347,
+      "area_flank_outside_hlsp_arcmin2": 3.442,
+      "f277w_wht_ge05_eroded_arcmin2": 8.598,
+      "area_src_mu_le20_arcmin2": 3.6095,
+      "area_src_mu3_20_arcmin2": 0.3847
+    }
+  },
+  "venus_10band_completion_ledger": {
+    "total_public_10band_go6882": 43,
+    "previously_audited_10band": 37,
+    "audited_this_work_10band": 6,
+    "strictly_zero_overlap_core": 5,
+    "multi_pa_completion_ms0451": 1,
+    "prior_37_clusters": [
+      {
+        "obs_num": "o001",
+        "cluster": "RXCJ0018+1626",
+        "ra_deg": 4.6375,
+        "dec_deg": 16.435278
+      },
+      {
+        "obs_num": "o002",
+        "cluster": "MACSJ0025-1222",
+        "ra_deg": 6.37625,
+        "dec_deg": -12.380028
+      },
+      {
+        "obs_num": "o003",
+        "cluster": "RXCJ0032+1808",
+        "ra_deg": 8.047317,
+        "dec_deg": 18.128458
+      },
+      {
+        "obs_num": "o004",
+        "cluster": "MACSJ0035-2015",
+        "ra_deg": 8.859492,
+        "dec_deg": -20.262606
+      },
+      {
+        "obs_num": "o005",
+        "cluster": "A68",
+        "ra_deg": 9.278681,
+        "dec_deg": 9.156903
+      },
+      {
+        "obs_num": "o006",
+        "cluster": "A2813",
+        "ra_deg": 10.854583,
+        "dec_deg": -20.620778
+      },
+      {
+        "obs_num": "o007",
+        "cluster": "A209",
+        "ra_deg": 22.969167,
+        "dec_deg": -13.610556
+      },
+      {
+        "obs_num": "o008",
+        "cluster": "CLJ0152-1357",
+        "ra_deg": 28.17875,
+        "dec_deg": -13.958611
+      },
+      {
+        "obs_num": "o010",
+        "cluster": "RXCJ0232-4420",
+        "ra_deg": 38.075417,
+        "dec_deg": -44.345806
+      },
+      {
+        "obs_num": "o011",
+        "cluster": "AS295",
+        "ra_deg": 41.379167,
+        "dec_deg": -53.040278
+      },
+      {
+        "obs_num": "o012",
+        "cluster": "A383",
+        "ra_deg": 42.014167,
+        "dec_deg": -3.529083
+      },
+      {
+        "obs_num": "o013",
+        "cluster": "MACSJ0257-2325",
+        "ra_deg": 44.28663,
+        "dec_deg": -23.435011
+      },
+      {
+        "obs_num": "o014",
+        "cluster": "MACSJ0257-2209",
+        "ra_deg": 44.422083,
+        "dec_deg": -22.154
+      },
+      {
+        "obs_num": "o016",
+        "cluster": "PLCKG171-40.7",
+        "ra_deg": 48.237083,
+        "dec_deg": 8.372
+      },
+      {
+        "obs_num": "o018",
+        "cluster": "A3192",
+        "ra_deg": 59.72125,
+        "dec_deg": -29.929111
+      },
+      {
+        "obs_num": "o019",
+        "cluster": "MACSJ0451+0006",
+        "ra_deg": 72.9775,
+        "dec_deg": 0.105278
+      },
+      {
+        "obs_num": "o020",
+        "cluster": "MACSJ0429-0253",
+        "ra_deg": 67.400417,
+        "dec_deg": -2.885556
+      },
+      {
+        "obs_num": "o021",
+        "cluster": "A521",
+        "ra_deg": 73.52875,
+        "dec_deg": -10.223606
+      },
+      {
+        "obs_num": "o023",
+        "cluster": "MACSJ0553-3342",
+        "ra_deg": 88.354272,
+        "dec_deg": -33.708639
+      },
+      {
+        "obs_num": "o024",
+        "cluster": "RXCJ0600-2007",
+        "ra_deg": 90.060436,
+        "dec_deg": -20.108392
+      },
+      {
+        "obs_num": "o025",
+        "cluster": "RXCJ0911+1746",
+        "ra_deg": 137.7975,
+        "dec_deg": 17.775972
+      },
+      {
+        "obs_num": "o026",
+        "cluster": "MACSJ0940+0744",
+        "ra_deg": 145.22375,
+        "dec_deg": 7.740389
+      },
+      {
+        "obs_num": "o028",
+        "cluster": "MACSJ1115+0129",
+        "ra_deg": 168.967083,
+        "dec_deg": 1.499056
+      },
+      {
+        "obs_num": "o029",
+        "cluster": "MACSJ0717+3745",
+        "ra_deg": 109.383234,
+        "dec_deg": 37.75105
+      },
+      {
+        "obs_num": "o030",
+        "cluster": "PLCKG287+32.9",
+        "ra_deg": 177.711667,
+        "dec_deg": -28.081167
+      },
+      {
+        "obs_num": "o031",
+        "cluster": "MACSJ1206-0847",
+        "ra_deg": 181.55125,
+        "dec_deg": -8.800667
+      },
+      {
+        "obs_num": "o032",
+        "cluster": "MACSJ1311-0310",
+        "ra_deg": 197.757083,
+        "dec_deg": -3.177639
+      },
+      {
+        "obs_num": "o035",
+        "cluster": "SPTJ2325-41",
+        "ra_deg": 351.299712,
+        "dec_deg": -41.201447
+      },
+      {
+        "obs_num": "o036",
+        "cluster": "RXJ1532+3021",
+        "ra_deg": 233.224083,
+        "dec_deg": 30.349639
+      },
+      {
+        "obs_num": "o038",
+        "cluster": "MACSJ1931-2635",
+        "ra_deg": 292.957083,
+        "dec_deg": -26.576111
+      },
+      {
+        "obs_num": "o040",
+        "cluster": "MACSJ2129-0741",
+        "ra_deg": 322.359167,
+        "dec_deg": -7.690611
+      },
+      {
+        "obs_num": "o041",
+        "cluster": "SMACSJ2131-4019",
+        "ra_deg": 322.770042,
+        "dec_deg": -40.322631
+      },
+      {
+        "obs_num": "o043",
+        "cluster": "RXCJ2211-0350",
+        "ra_deg": 332.94125,
+        "dec_deg": -3.829083
+      },
+      {
+        "obs_num": "o045",
+        "cluster": "A2537",
+        "ra_deg": 347.0925,
+        "dec_deg": -2.192333
+      },
+      {
+        "obs_num": "o060",
+        "cluster": "PLCKG004-19.5",
+        "ra_deg": 289.26875,
+        "dec_deg": -33.524583
+      },
+      {
+        "obs_num": "o061",
+        "cluster": "MACSJ0159-0849",
+        "ra_deg": 29.955833,
+        "dec_deg": -8.833333
+      },
+      {
+        "obs_num": "o063",
+        "cluster": "RXCJ0949+1707",
+        "ra_deg": 147.465739,
+        "dec_deg": 17.119169
+      }
+    ]
+  },
+  "live_prior_art_gate": {
+    "checked_utc": "2026-12-30T02:15:43Z",
+    "skydex_hits_5_core_clusters": {
+      "MACSJ0308": 0,
+      "MACSJ0329": 0,
+      "SMACSJ2031": 0,
+      "MS2137": 0,
+      "MACSJ2214": 0
+    },
+    "skydex_hits_ms0451_pid5058_only": 1,
+    "arxiv_dja_v46_z14_hits": 0,
+    "arxiv_clusters_z14_hits": 0,
+    "openalex_dja_v46_hits": 0,
+    "openalex_clusters_z14_hits": 0
+  }
+}

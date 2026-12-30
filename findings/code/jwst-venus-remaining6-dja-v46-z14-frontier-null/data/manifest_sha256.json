@@ -1,0 +1,26 @@
+{
+  "dja_v46_delta_summary.json": {
+    "bytes": 18148,
+    "sha256": "ad1547f9a472ea99cf446bd9456bd5b2b0a461e4cb0916dd62236bc7e32a9214"
+  },
+  "lensing_mu_histograms.json": {
+    "bytes": 37763,
+    "sha256": "d7dad5ae265e73cc6c7fb3eb97f8e0ef7c335cf61aa7a6f23c90b0877c0c1ef8"
+  },
+  "sed_controls_and_dedup.json": {
+    "bytes": 8731,
+    "sha256": "3262384499eb005e2023090bdd5d9cbba3fd52a4676bc80d7ea1cede4bf120c2"
+  },
+  "venus_6clusters_audit.csv": {
+    "bytes": 2149,
+    "sha256": "1864502d95888a8bf5609d47a0baea28cb47415b31d9f902be935378cccf2e6c"
+  },
+  "venus_source_plane_uvlf.csv": {
+    "bytes": 5347,
+    "sha256": "1525e61b6726962d5996c4ac7715bedeb3b74301729fee88d965212da7da1d70"
+  },
+  "venus_stage2_dither_dq.csv": {
+    "bytes": 1039,
+    "sha256": "1c0edc270175b3d0ca3a97af4490524a1c3c6107e80e56c95ec2a254eeab5280"
+  }
+}

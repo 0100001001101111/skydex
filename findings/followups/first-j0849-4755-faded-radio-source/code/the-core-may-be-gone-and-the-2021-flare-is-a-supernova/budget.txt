@@ -1,0 +1,10 @@
+W3 4.59 mJy, of it dust 4.35; log L12 9.78 Lsun; SFR (Cluver 2017) 8.6 Msun/yr; expected 1.4 GHz 0.63 mJy (factor 2 either way)
+LoTSS total 1.96 mJy carried to 1.4 GHz with slope -0.7: 0.40 mJy
+LoTSS total 1.96 mJy carried to 1.4 GHz with slope -0.5: 0.63 mJy
+H-alpha / H-beta 6.17 +- 0.96 (2.86 without dust)
+VLASS all three 0.36 +- 0.10; 2021 and 2024 0.22 +- 0.12; 2019 minus later 0.48 +- 0.22
+core after 2021 below 0.58 mJy at 3 GHz (3 sigma); a steady 5.54 mJy source: 3.2 (slope -0.7) or 5.5 (flat) -> at least 6 and 10 times fainter
+1997 source at 144 MHz with slope -0.7: 27.2 mJy; LoTSS peak 1.08
+1997 source at 144 MHz with slope +0.0: 5.5 mJy; LoTSS peak 1.08
+1997 source at 144 MHz with slope +0.5: 1.8 mJy; LoTSS peak 1.08
+slope a steady source would need: +0.72

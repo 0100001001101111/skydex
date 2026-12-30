@@ -1,0 +1,14 @@
+13 nights and bands
+offset from the radio source: -1.73 east, -3.38 north arcsec, errors 0.05 0.05; 3.80 arcsec = 6.5 kpc
+Ia       chi2 0.7 / 9 {'t0': 59509.42, 'x1': -0.835, 'c': 0.093} {'t0': 0.513, 'x1': 0.985, 'c': 0.094} peak absolute B -18.97
+Ib/c     chi2 14.9 / 11 {'t0': 59490.377} {'t0': 0.579} peak absolute B -18.72
+II-P     chi2 10.3 / 11 {'t0': 59492.677} {'t0': 0.536} peak absolute B -18.84
+II-L     chi2 16.2 / 11 {'t0': 59492.901} {'t0': 0.265} peak absolute B -19.25
+IIn      chi2 56.2 / 11 {'t0': 59487.557} {'t0': 2.208} peak absolute B -18.74
+Ia 91bg  chi2 63.7 / 11 {'t0': 59493.933} {'t0': 0.485} peak absolute B -18.82
+
+brightness the templates predict on nights when ZTF saw nothing (limit); positive = template too bright
+Ia ztfr MJD 59473.5: -inf ztfg MJD 59473.5: -inf ztfg MJD 59475.5: -inf ztfr MJD 59483.5: -inf ztfr MJD 59487.5: -inf ztfr MJD 59496.5: -0.63
+Ib/c ztfr MJD 59473.5: -28.12 ztfg MJD 59473.5: -28.61 ztfg MJD 59475.5: -28.84 ztfr MJD 59483.5: -28.58 ztfr MJD 59487.5: -28.49 ztfr MJD 59496.5: -0.51
+II-P ztfr MJD 59473.5: -25.14 ztfg MJD 59473.5: -24.58 ztfg MJD 59475.5: -24.81 ztfr MJD 59483.5: -25.60 ztfr MJD 59487.5: -25.50 ztfr MJD 59496.5: -0.78
+II-L ztfr MJD 59473.5: -24.72 ztfg MJD 59473.5: -24.17 ztfg MJD 59475.5: -24.40 ztfr MJD 59483.5: -25.18 ztfr MJD 59487.5: -25.09 ztfr MJD 59496.5: -1.40

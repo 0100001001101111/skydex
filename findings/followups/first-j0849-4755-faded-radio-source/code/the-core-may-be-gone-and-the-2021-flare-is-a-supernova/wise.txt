@@ -1,0 +1,6 @@
+w1: 22 visits, scatter of the galaxy 0.025, largest -0.062, 2010 minus 2014-2024 -0.056 | 13 comparison objects: scatter [0.007 0.009 0.009 0.011 0.013 0.013 0.014 0.015 0.016 0.017 0.018 0.064
+ 0.115], step rms 0.088
+   from 2014 on: galaxy 0.019, comparison objects median 0.013
+w2: 22 visits, scatter of the galaxy 0.023, largest -0.057, 2010 minus 2014-2024 -0.003 | 13 comparison objects: scatter [0.014 0.017 0.023 0.024 0.026 0.026 0.035 0.04  0.043 0.049 0.05  0.05
+ 0.05 ], step rms 0.050
+   from 2014 on: galaxy 0.024, comparison objects median 0.027

@@ -1,0 +1,19 @@
+comparison stars: 50 dips, -21+-33 ppm; single values scatter 0.88 sigma, highest 2.4
+ sector  cycle   star   err  others  err_others  n
+      1    -69  804.0 260.0    39.0       180.0  2
+      2    -68  369.0 218.0     2.0       109.0  5
+      2    -67  498.0 218.0    43.0       109.0  5
+     29    -33  564.0 213.0    -7.0        99.0  5
+     68     18  906.0 197.0  -172.0       107.0  4
+     95     52  696.0 196.0   118.0       109.0  4
+     96     53  983.0 207.0  -104.0        99.0  5
+    103     65  469.0 216.0   154.0       105.0  5
+    104     66  803.0 216.0  -141.0       105.0  5
+    105     67 1100.0 218.0   -82.0       106.0  5
+    105     68 1081.0 265.0   -24.0       120.0  5
+star minus the others at the same moments: 763+-74 ppm, 10.4 sigma
+odd 6 dips: 735+-90 ppm
+even 5 dips: 754+-96 ppm
+sectors before 100 7 dips: 695+-81 ppm
+sectors from 100 4 dips: 842+-113 ppm
+entry, main light curve, minus own: mean 54 ppm, scatter 123

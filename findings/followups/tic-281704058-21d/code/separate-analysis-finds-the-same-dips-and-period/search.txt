@@ -1,0 +1,3 @@
+T claimed period: at the claimed time 10.7 sigma (11 moments); 1505 other phases with 5+ moments: highest 2.9, lowest -3.4, scatter 0.89
+T blind search 8-25 d: 21.1361 d 10.1 sigma (10 dips) | 10.5680 d 7.8 sigma (18 dips) | 18.2778 d 6.0 sigma (10 dips) | 22.1031 d 5.8 sigma (8 dips)
+45 shuffled copies (dips left in): median 6.8, highest 8.0

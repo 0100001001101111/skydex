@@ -1,0 +1,5 @@
+A main 10 dips: -46+-69 ppm (-0.7 sigma), chi2 11.8, planted 800 ppm come back at 0.99
+B main 9 dips: 3+-79 ppm (0.0 sigma), chi2 7.7, planted 800 ppm come back at 1.00
+C main 11 dips: 47+-62 ppm (0.8 sigma), chi2 3.4, planted 800 ppm come back at 1.00
+D main 10 dips: -64+-81 ppm (-0.8 sigma), chi2 5.1, planted 800 ppm come back at 0.99
+E main 10 dips: -93+-86 ppm (-1.1 sigma), chi2 8.1, planted 800 ppm come back at 1.00

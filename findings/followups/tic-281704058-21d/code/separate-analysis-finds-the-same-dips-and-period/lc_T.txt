@@ -1,0 +1,16 @@
+   star version  sector  cycle         t     depth   formal  scatter  planted
+0     T    main       1    -69  1334.821   803.623  244.060  259.840    0.990
+1     T    main       2    -68  1355.957   369.376  210.325  217.707    0.995
+2     T    main       2    -67  1377.093   497.500  182.722  217.707    0.992
+3     T    main      29    -33  2095.715   564.290  187.753  213.473    0.981
+4     T    main      68     18  3173.648   906.122  195.938  196.620    0.989
+5     T    main      95     52  3892.269   695.639  176.257  196.180    0.999
+6     T    main      96     53  3913.405   982.856  197.537  206.596    0.997
+7     T    main     103     65  4167.037   469.496  191.787  215.868      NaN
+8     T    main     104     66  4188.173   802.544  192.944  215.997    0.999
+9     T    main     105     67  4209.309  1099.886  187.291  218.238    0.996
+10    T    main     105     68  4230.444  1081.261  265.059  218.238    0.996
+T big 11 dips: 712+-64 ppm (11.1 sigma), chi2 14.9, planted 800 ppm come back at 1.00
+T main 11 dips: 744+-66 ppm (11.3 sigma), chi2 13.1, planted 800 ppm come back at 1.00
+T none 11 dips: 745+-66 ppm (11.2 sigma), chi2 13.2, planted 800 ppm come back at 1.00
+T small 11 dips: 725+-77 ppm (9.4 sigma), chi2 12.1, planted 800 ppm come back at 0.99

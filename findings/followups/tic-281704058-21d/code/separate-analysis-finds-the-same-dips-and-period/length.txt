@@ -1,0 +1,3 @@
+best length 1.6 h (1 sigma 1.6 to 1.7, 2 sigma 1.4 to 1.9), depth 771 ppm, points 1497
+length 4.1 h: chi2 worse by 101.5
+published length: chi2 worse than best by 0.0

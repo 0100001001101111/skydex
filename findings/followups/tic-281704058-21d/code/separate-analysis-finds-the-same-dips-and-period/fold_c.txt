@@ -1,0 +1,8 @@
+/* strongest stack over all phases for each period */
+#include <math.h>
+#include <string.h>
+void fold(int n,const double*t,const double*a,const double*w,int np,const double*per,double G,int least,double*z,int*jb,int*cb){
+ static __thread double s[4096],q[4096]; static __thread int c[4096];
+ for(int k=0;k<np;k++){int m=(int)(per[k]/G)+1; memset(s,0,8*m);memset(q,0,8*m);memset(c,0,4*m); double ip=1/per[k];
+  for(int i=0;i<n;i++){double x=t[i]*ip; int j=(int)((x-(long)x)*per[k]/G); s[j]+=a[i]*w[i];q[j]+=w[i]*w[i];c[j]++;}
+  z[k]=0;jb[k]=0;cb[k]=0; for(int j=0;j<m;j++) if(c[j]>=least){double v=s[j]/sqrt(q[j]); if(v>z[k]){z[k]=v;jb[k]=j;cb[k]=c[j];}}}}

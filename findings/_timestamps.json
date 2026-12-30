@@ -7156,6 +7156,10 @@
       "at": "2026-12-29T15:08:32Z",
       "sha": "e21732a"
     },
+    "j1801-3816-binary-motion": {
+      "at": "2026-12-30T13:53:45Z",
+      "sha": "b73b356"
+    },
     "j1805-108-minute-eclipse": {
       "at": "2026-12-29T16:17:41Z",
       "sha": "68a1416"
@@ -27549,7 +27553,8 @@
     "5664": "/planet-candidates-tic-434189001",
     "5665": "/ninety-seven-technology-searches",
     "5666": "/kuv-21168-7338#followup-the-drop-is-real-and-has-not-repeated-after-seven-years",
-    "5667": "/tic-130157843-third-star-claim-independent-timing-check"
+    "5667": "/tic-130157843-third-star-claim-independent-timing-check",
+    "5668": "/j1801-3816-binary-motion"
   },
   "verifications": {
     "jws059": [

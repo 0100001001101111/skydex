@@ -8980,6 +8980,14 @@
       "at": "2026-12-30T01:56:08Z",
       "sha": "2ed40c4"
     },
+    "roman-1400-rp3004": {
+      "at": "2026-12-30T04:07:50Z",
+      "sha": "0a5841d"
+    },
+    "roman-1400-rp5006": {
+      "at": "2026-12-30T04:08:17Z",
+      "sha": "13eb765"
+    },
     "roman-1400-shared-motion": {
       "at": "2026-12-30T00:21:58Z",
       "sha": "b279f4f"
@@ -26281,7 +26289,9 @@
     "5509": "/gaia-dr4-dyson-audit-2026#followup-the-eight-open-stars",
     "5510": "/hestia-anomalous-ir-excess-k-dwarfs#followup-the-extra-light-sits-on-all-nine-stars",
     "5511": "/rm-1018-wd4658081462134783488",
-    "5512": "/m101-oc1"
+    "5512": "/m101-oc1",
+    "5513": "/roman-1400-rp3004",
+    "5514": "/roman-1400-rp5006"
   },
   "verifications": {
     "jws059": [

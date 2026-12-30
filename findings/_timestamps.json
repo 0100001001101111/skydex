@@ -7152,6 +7152,10 @@
       "at": "2026-12-10T14:51:15Z",
       "sha": "4ce5cce"
     },
+    "koi-2275-16d": {
+      "at": "2026-12-30T10:11:22Z",
+      "sha": "3674ce0"
+    },
     "koi-2677-koi-5833-gaia-dr4-eccentric-binaries": {
       "at": "2026-12-24T02:44:30Z",
       "sha": "3573112"
@@ -7160,6 +7164,10 @@
       "at": "2026-12-22T02:34:48Z",
       "sha": "48fd5f9"
     },
+    "koi-4193-94d": {
+      "at": "2026-12-30T10:10:24Z",
+      "sha": "6ba9eb9"
+    },
     "koi-5901-01": {
       "at": "2026-12-18T14:23:16Z",
       "sha": "b507e6d"
@@ -7167,6 +7175,10 @@
     "koi-6017-third-body": {
       "at": "2026-12-10T08:28:57Z",
       "sha": "bec1faf"
+    },
+    "koi-7828-18d": {
+      "at": "2026-12-30T10:11:12Z",
+      "sha": "9208891"
     },
     "kpp-1497-two-inner-orbits": {
       "at": "2026-12-10T18:42:40Z",
@@ -11628,6 +11640,10 @@
       "at": "2026-12-28T17:18:38Z",
       "sha": "f212ca0"
     },
+    "tess-vsx-431281-280968": {
+      "at": "2026-12-30T10:12:54Z",
+      "sha": "02de394"
+    },
     "tess-whole-archive-self-lensing-bh-limit": {
       "at": "2026-12-22T00:19:13Z",
       "sha": "43c1fe6"
@@ -12667,6 +12683,10 @@
     "tic-60416549-39d": {
       "at": "2026-12-29T12:17:04Z",
       "sha": "0551ef6"
+    },
+    "tic-61024636-second-transit": {
+      "at": "2026-12-30T10:10:35Z",
+      "sha": "5e7093b"
     },
     "tic-61710094-01": {
       "at": "2026-12-19T16:09:18Z",
@@ -26847,7 +26867,12 @@
     "5608": "/epic-212422536-b-c",
     "5609": "/two-white-dwarfs-hydrogen-changes-with-rotation-j0853-0022-j0802-0936-hendrik",
     "5610": "/tic-397353657-triple",
-    "5612": "/applause-dr4-timing-transpose-midpoint-color-audit#followup-potsdam-star-time-second-clock"
+    "5612": "/applause-dr4-timing-transpose-midpoint-color-audit#followup-potsdam-star-time-second-clock",
+    "5614": "/tic-61024636-second-transit",
+    "5615": "/koi-2275-16d",
+    "5616": "/koi-4193-94d",
+    "5617": "/koi-7828-18d",
+    "5618": "/tess-vsx-431281-280968"
   },
   "verifications": {
     "jws059": [

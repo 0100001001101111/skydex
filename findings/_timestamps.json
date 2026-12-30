@@ -13432,6 +13432,22 @@
       "at": "2026-12-30T03:12:46Z",
       "sha": "548e93f"
     },
+    "validated-planets-batch-006-part-1": {
+      "at": "2026-12-30T04:59:32Z",
+      "sha": "46cabf5"
+    },
+    "validated-planets-batch-006-part-2": {
+      "at": "2026-12-30T04:59:32Z",
+      "sha": "46cabf5"
+    },
+    "validated-planets-batch-006-part-3": {
+      "at": "2026-12-30T04:59:32Z",
+      "sha": "46cabf5"
+    },
+    "validated-planets-batch-006-part-4": {
+      "at": "2026-12-30T04:59:32Z",
+      "sha": "46cabf5"
+    },
     "van-maanen-2-dr4-orbit-perspective-artefact": {
       "at": "2026-12-15T14:40:21Z",
       "sha": "a6e5f6e"
@@ -26328,7 +26344,8 @@
     "5521": "/five-short-eclipse-cycles",
     "5522": "/f-star-month-long-outbursts",
     "5523": "/walled-in-neighborhoods-17-spirals",
-    "5524": "/gaia-dr4-hidden-pairs-black-hole-candidate#followup-two-shining-stars-not-a-black-hole"
+    "5524": "/gaia-dr4-hidden-pairs-black-hole-candidate#followup-two-shining-stars-not-a-black-hole",
+    "5525": "/validated-planets-batch-006-part-1"
   },
   "verifications": {
     "jws059": [

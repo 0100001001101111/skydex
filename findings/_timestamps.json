@@ -18890,6 +18890,10 @@
       "at": "2026-12-28T06:51:52Z",
       "sha": "5c683a1"
     },
+    "three-fading-binaries/ztf-settles-the-periods-and-two-sectors-are-blank": {
+      "at": "2026-12-30T09:53:18Z",
+      "sha": "82d720a"
+    },
     "three-gaia-dr4-sb2-tess-eclipsers/tic-317250623-triple-solved": {
       "at": "2026-12-28T01:11:22Z",
       "sha": "ce530f9"
@@ -26816,7 +26820,8 @@
     "5601": "/roman-1020-j102209p192655-dropout",
     "5602": "/kic-2436913-4d",
     "5603": "/roman-p1400-j021811-051710",
-    "5604": "/sfjc-archival-tno-precoveries"
+    "5604": "/sfjc-archival-tno-precoveries",
+    "5605": "/three-fading-binaries#followup-ztf-settles-the-periods-and-two-sectors-are-blank"
   },
   "verifications": {
     "jws059": [

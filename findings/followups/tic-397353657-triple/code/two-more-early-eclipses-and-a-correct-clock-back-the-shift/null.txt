@@ -1,0 +1,6 @@
+scatter 0.00150 per image
+1144 (primary): shift -19 (-20 to -18); chi2 above best: on time 372.8, four-sector clock +7 719.0, mirror -12.6 34.4, entry -23.3 8.4, no eclipse at all 368.1; images 60
+1147 (secondary): shift -75 (-75 to -20); chi2 above best: on time 17.1, four-sector clock +7 41.0, mirror -12.6 2.8, entry -23.3 0.5, no eclipse at all -0.0; images 41
+1148 (primary): shift -24 (-24 to -24); chi2 above best: on time 912.5, four-sector clock +7 1372.4, mirror -12.6 233.8, entry -23.3 1.3, no eclipse at all 1234.4; images 102
+two cut ones together: -19; on time worse by 388.9, +7 by 758.9, -12.6 by 36.1, -23.3 by 7.9
+20-minute averages: spread 0.00060, expected from single images 0.00061 -> factor 0.97 on errors

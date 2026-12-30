@@ -1,0 +1,15 @@
+43 3348 good 3159 cadence 600 s 2474.172-2498.889 {'x': 8.0, 'y': 7.24, 'flux': np.float64(7582.12)} gaps over 1 h: [(2485.71, 2487.19)]
+44 3278 good 3204 cadence 600 s 2500.195-2524.439 {'x': 7.35, 'y': 7.3, 'flux': np.float64(7389.36)} gaps over 1 h: [(2511.72, 2513.21)]
+70 10629 good 9727 cadence 200 s 3208.352-3233.822 {'x': 7.87, 'y': 7.14, 'flux': np.float64(7453.44)} gaps over 1 h: [(3208.39, 3208.48), (3214.55, 3214.76), (3221.03, 3221.39), (3227.44, 3227.65)]
+71 10643 good 9738 cadence 200 s 3234.035-3259.939 {'x': 7.93, 'y': 7.12, 'flux': np.float64(7311.59)} gaps over 1 h: [(3234.07, 3234.47), (3240.5, 3240.71), (3246.99, 3247.44), (3253.37, 3253.59)]
+1751 1670 good 1392 cadence 200 s 4055.757-4062.620 {'x': 7.5, 'y': 7.93, 'flux': np.float64(7781.95)} gaps over 1 h: [(4056.5, 4059.29), (4059.73, 4059.94)]
+1142 pri 4053.016 0 good 0 quality {} range +0..+0 min
+1143 sec 4054.398 0 good 0 quality {} range +0..+0 min
+1144 pri 4055.780 79 good 78 quality {8: np.int64(1)} range -32..+228 min
+1145 sec 4057.162 0 good 0 quality {} range +0..+0 min
+1146 pri 4058.544 0 good 0 quality {} range +0..+0 min
+1147 sec 4059.926 61 good 59 quality {40: np.int64(1), 32: np.int64(1)} range +27..+227 min
+1148 pri 4061.308 139 good 139 quality {} range -230..+230 min
+1149 sec 4062.690 40 good 0 quality {2048: np.int64(40)} range -230..-100 min
+1150 pri 4064.072 0 good 0 quality {} range +0..+0 min
+1151 sec 4065.454 0 good 0 quality {} range +0..+0 min

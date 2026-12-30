@@ -19874,6 +19874,10 @@
       "at": "2026-12-28T05:39:43Z",
       "sha": "e193031"
     },
+    "tic-281704058-21d/separate-analysis-finds-the-same-dips-and-period": {
+      "at": "2026-12-30T16:19:30Z",
+      "sha": "d5ccd79"
+    },
     "tic-287927016-01/prior-art-credit": {
       "at": "2026-12-27T04:18:47Z",
       "sha": "7bf2bec"
@@ -27762,7 +27766,8 @@
     "5708": "/five-stars-that-vanished-and-came-back",
     "5709": "/dso0748-neptune-crossing-tno-2006-2023#followup-dso0748-same-object-reported-25-december",
     "5710": "/slltnn2",
-    "5711": "/atlas-asteroid-positions-stars-of-2015"
+    "5711": "/atlas-asteroid-positions-stars-of-2015",
+    "5712": "/tic-281704058-21d#followup-separate-analysis-finds-the-same-dips-and-period"
   },
   "verifications": {
     "jws059": [

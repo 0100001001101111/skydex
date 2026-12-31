@@ -3252,6 +3252,10 @@
       "at": "2026-12-16T12:21:12Z",
       "sha": "c0a87bb"
     },
+    "euclid-desi-j0940-6838-strong-lens-candidate": {
+      "at": "2026-12-31T13:35:32Z",
+      "sha": "7583ee9"
+    },
     "euclid-desi-j174417-lens-candidate": {
       "at": "2026-12-22T19:18:11Z",
       "sha": "0afefec"
@@ -3423,6 +3427,10 @@
     "euclid-dr1-j1142-7527-warped-disk": {
       "at": "2026-12-17T01:33:30Z",
       "sha": "0a264e7"
+    },
+    "euclid-dr1-j1209-hei10830-quasar-wind": {
+      "at": "2026-12-31T13:36:27Z",
+      "sha": "948cd32"
     },
     "euclid-dr1-j1355-6908-achromatic-dual-qso": {
       "at": "2026-12-12T03:42:29Z",
@@ -11696,6 +11704,10 @@
       "at": "2026-12-27T04:26:42Z",
       "sha": "5472554"
     },
+    "roman-wfi-first-light-multiepoch-tns-transients": {
+      "at": "2026-12-31T13:33:40Z",
+      "sha": "0e170bb"
+    },
     "roman-wfi-four-strong-lenses": {
       "at": "2026-12-15T08:33:46Z",
       "sha": "0d2e00b"
@@ -11875,6 +11887,10 @@
     "rubin-long-plateau-hendrik": {
       "at": "2026-12-27T06:52:28Z",
       "sha": "d1095b3"
+    },
+    "rubin-lsst-37-optical-transients-dec2026": {
+      "at": "2026-12-31T13:33:05Z",
+      "sha": "3132084"
     },
     "rubin-lsstcam-16-dec21-tns-transients": {
       "at": "2026-12-21T15:14:23Z",
@@ -12499,6 +12515,10 @@
     "spherex-dr1-realtime-variable-ice-protostars": {
       "at": "2026-12-12T23:17:38Z",
       "sha": "be32250"
+    },
+    "spherex-dr1-ten-interstellar-ice-sightlines": {
+      "at": "2026-12-31T13:34:44Z",
+      "sha": "813e966"
     },
     "spherex-euclid-j042312-wd-ultracool-dust": {
       "at": "2026-12-12T23:13:45Z",
@@ -29227,7 +29247,13 @@
     "5994": "/psr-j1740-5340a-third-body-period-formula",
     "5995": "/gaia-dr3-6177592959535821184-close-triple",
     "5996": "/gliese-12-02",
-    "5999": "/jwst-2025-2026-four-supernova-candidates"
+    "5999": "/jwst-2025-2026-four-supernova-candidates",
+    "6000": "/rubin-lsst-37-optical-transients-dec2026",
+    "6001": "/hip-4754-hidden-pair",
+    "6002": "/roman-wfi-first-light-multiepoch-tns-transients",
+    "6003": "/spherex-dr1-ten-interstellar-ice-sightlines",
+    "6004": "/euclid-desi-j0940-6838-strong-lens-candidate",
+    "6005": "/euclid-dr1-j1209-hei10830-quasar-wind"
   },
   "verifications": {
     "jws059": [

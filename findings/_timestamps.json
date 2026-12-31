@@ -6652,6 +6652,10 @@
       "at": "2026-12-12T16:27:59Z",
       "sha": "55cada0"
     },
+    "genetic-code-message-count": {
+      "at": "2026-12-31T12:22:12Z",
+      "sha": "ff2eb87"
+    },
     "giant-arc-vanishes-in-new-data": {
       "at": "2026-12-25T08:53:55Z",
       "sha": "c7d9565"
@@ -14987,6 +14991,10 @@
     "v377-andromedae-second-eclipse-wanders": {
       "at": "2026-12-24T08:50:16Z",
       "sha": "d49ec16"
+    },
+    "v393-carinae-orbit-gaia-dr4": {
+      "at": "2026-12-31T12:22:48Z",
+      "sha": "5cc2537"
     },
     "v405-aur-optical-pulse-drift": {
       "at": "2026-12-26T20:55:50Z",
@@ -29110,7 +29118,9 @@
     "5967": "/2006-bg305-2025-ol834-link",
     "5968": "/candidate-kinds-for-556-untyped-lights",
     "5969": "/planet-candidates-tic-352804248",
-    "5970": "/tess-683-toi-disintegrating-usp-census"
+    "5970": "/tess-683-toi-disintegrating-usp-census",
+    "5971": "/genetic-code-message-count",
+    "5972": "/v393-carinae-orbit-gaia-dr4"
   },
   "verifications": {
     "jws059": [

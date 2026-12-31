@@ -1,0 +1,24 @@
+corrected light: best density 0.10 suns, path 0.90, size ratio 0.12, chi2 50.5 for 57 points, extra scatter factor 1.04
+   density 0.003 best chi2 +84.6
+   density 0.006 best chi2 +51.1
+   density 0.016 best chi2 +21.5
+   density 0.040 best chi2 +2.7
+   density 0.100 best chi2 +0.0
+   density 0.251 best chi2 +0.8
+   density 0.631 best chi2 +0.8
+   density 1.585 best chi2 +3.9
+   density 3.981 best chi2 +32.2
+   density 10.000 best chi2 +57.9
+   density 25.119 best chi2 +75.5
+raw light: best density 0.06 suns, path 1.05, size ratio 0.21, chi2 46.5 for 57 points, extra scatter factor 1.08
+   density 0.003 best chi2 +75.1
+   density 0.006 best chi2 +43.1
+   density 0.016 best chi2 +17.0
+   density 0.040 best chi2 +1.5
+   density 0.100 best chi2 +0.2
+   density 0.251 best chi2 +1.2
+   density 0.631 best chi2 +2.1
+   density 1.585 best chi2 +6.0
+   density 3.981 best chi2 +32.5
+   density 10.000 best chi2 +55.5
+   density 25.119 best chi2 +70.3

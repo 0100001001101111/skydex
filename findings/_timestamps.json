@@ -800,6 +800,10 @@
       "at": "2026-12-28T08:38:18Z",
       "sha": "3aaeeaf"
     },
+    "barium-star-white-dwarf-masses-gaia-dr4": {
+      "at": "2026-12-31T10:59:55Z",
+      "sha": "0b698e5"
+    },
     "batse-short-grb-qpo-model-sensitivity-audit": {
       "at": "2026-12-25T11:38:06Z",
       "sha": "cd5a01a"
@@ -823,6 +827,10 @@
     "bd-38-3383-eclipse-timing-triples": {
       "at": "2026-12-11T19:02:32Z",
       "sha": "fa37b0c"
+    },
+    "bd-39-4926-companion-mass-gaia-dr4": {
+      "at": "2026-12-31T10:59:14Z",
+      "sha": "46cc7f4"
     },
     "bd-42-3880-eccentric-heartbeat-eb": {
       "at": "2026-12-30T05:53:30Z",
@@ -6688,6 +6696,10 @@
       "at": "2026-12-11T16:26:44Z",
       "sha": "572ae56"
     },
+    "hd-187878-companion-half-mass-gaia-dr4": {
+      "at": "2026-12-31T11:00:21Z",
+      "sha": "6fff3ee"
+    },
     "hd-200143-b": {
       "at": "2026-12-25T15:33:44Z",
       "sha": "2258f58"
@@ -6744,6 +6756,14 @@
       "at": "2026-12-30T22:58:33Z",
       "sha": "c9b3321"
     },
+    "hd-29461-companion-mass-gaia-dr4": {
+      "at": "2026-12-31T10:59:37Z",
+      "sha": "3461ba6"
+    },
+    "hd-31487-white-dwarf-mass-gaia-dr4": {
+      "at": "2026-12-31T10:58:45Z",
+      "sha": "21afdca"
+    },
     "hd-319866-eclipses-on-and-off": {
       "at": "2026-12-23T16:21:14Z",
       "sha": "4d8859b"
@@ -6775,6 +6795,10 @@
     "hd-439-quadruple-refinement": {
       "at": "2026-12-11T21:20:08Z",
       "sha": "51400c5"
+    },
+    "hd-4392-companion-half-mass-gaia-dr4": {
+      "at": "2026-12-31T11:00:15Z",
+      "sha": "4a1a0d0"
     },
     "hd-45618-heartbeat": {
       "at": "2026-12-10T06:49:26Z",
@@ -14215,6 +14239,10 @@
     "two-young-stars-nearly-vanished-2026-hendrik": {
       "at": "2026-12-27T07:25:14Z",
       "sha": "22abeb1"
+    },
+    "ty-pup-third-star-absent-gaia-dr4": {
+      "at": "2026-12-31T10:59:19Z",
+      "sha": "289a967"
     },
     "tyc-1068-2128-1-neutron-star-candidate": {
       "at": "2026-12-15T22:50:43Z",
@@ -28733,7 +28761,14 @@
     "5928": "/jupiter-irregular-moon-candidate-2003-2018#followup-seen-in-2009",
     "5929": "/koi-3226-4d",
     "5930": "/hip-862-23d",
-    "5931": "/nsvs-02502726-third-star-absent-gaia-dr4"
+    "5931": "/nsvs-02502726-third-star-absent-gaia-dr4",
+    "5932": "/ty-pup-third-star-absent-gaia-dr4",
+    "5933": "/bd-39-4926-companion-mass-gaia-dr4",
+    "5934": "/hd-31487-white-dwarf-mass-gaia-dr4",
+    "5935": "/barium-star-white-dwarf-masses-gaia-dr4",
+    "5936": "/hd-187878-companion-half-mass-gaia-dr4",
+    "5937": "/hd-29461-companion-mass-gaia-dr4",
+    "5938": "/hd-4392-companion-half-mass-gaia-dr4"
   },
   "verifications": {
     "jws059": [

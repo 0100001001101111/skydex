@@ -20126,6 +20126,10 @@
       "at": "2026-12-29T00:57:00Z",
       "sha": "6abb46d"
     },
+    "roman-1400-xmm-lss-tnos/edge-of-field": {
+      "at": "2026-12-31T14:54:35Z",
+      "sha": "cc41057"
+    },
     "roman-1400-xmm-lss-tnos/longer-roman-arcs": {
       "at": "2026-12-28T23:44:08Z",
       "sha": "e08e93e"
@@ -23249,6 +23253,9 @@
     ],
     "roman-1400-xmm-lss-tnos/decam-s140-s068-s117": [
       "findings/followups/roman-1400-xmm-lss-tnos/assets/decam-s140-s068-s117/stacks.webp"
+    ],
+    "roman-1400-xmm-lss-tnos/edge-of-field": [
+      "findings/followups/roman-1400-xmm-lss-tnos/assets/edge-of-field/images.webp"
     ],
     "roman-1400-xmm-lss-tnos/r1400-s107-webb-arc": [
       "findings/followups/roman-1400-xmm-lss-tnos/assets/r1400-s107-webb-arc/motion.webp",
@@ -29361,7 +29368,8 @@
     "6029": "/validated-planets-batch-002-part-2",
     "6030": "/uranus-inner-rings-jwst-moonlet-search",
     "6031": "/six-published-orbit-tilts-against-gaia-dr4",
-    "6032": "/tic-467407928#followup-a-second-eclipse-shows-the-orbit-is-32-days"
+    "6032": "/tic-467407928#followup-a-second-eclipse-shows-the-orbit-is-32-days",
+    "6033": "/roman-1400-xmm-lss-tnos"
   },
   "verifications": {
     "jws059": [

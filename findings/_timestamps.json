@@ -336,6 +336,10 @@
       "at": "2026-12-17T23:31:56Z",
       "sha": "8e290b3"
     },
+    "371-triple-stars-gaia-ztf": {
+      "at": "2026-12-31T04:02:32Z",
+      "sha": "ad35f4f"
+    },
     "3i-atlas-optical-forbidden-fe1-espresso-uves": {
       "at": "2026-12-24T12:26:47Z",
       "sha": "a63c7fb"
@@ -4784,6 +4788,10 @@
       "at": "2026-12-24T13:46:11Z",
       "sha": "1c5e048"
     },
+    "gaia-dr4-6126460514883217920-carbon-notch": {
+      "at": "2026-12-31T04:03:53Z",
+      "sha": "30c9fd3"
+    },
     "gaia-dr4-6131166214195933696-dark-companion": {
       "at": "2026-12-24T23:59:00Z",
       "sha": "d1af8b3"
@@ -6231,6 +6239,10 @@
     "galah-dr4-twelve-extreme-ree-ap-candidates": {
       "at": "2026-12-20T05:34:22Z",
       "sha": "556f794"
+    },
+    "galah-twelve-silicon-rich-giants": {
+      "at": "2026-12-31T04:03:46Z",
+      "sha": "36f27db"
     },
     "galaxy-center-flare-and-switch-rates": {
       "at": "2026-12-27T07:04:58Z",
@@ -7796,6 +7808,14 @@
       "at": "2026-12-28T19:13:58Z",
       "sha": "3949425"
     },
+    "kmt-2024-blg-1122-small-planet": {
+      "at": "2026-12-31T04:03:02Z",
+      "sha": "12e1d2a"
+    },
+    "kmt-2024-blg-2204-small-planet": {
+      "at": "2026-12-31T04:03:26Z",
+      "sha": "434adb6"
+    },
     "kmtnet-short-lenses-crossing-giants": {
       "at": "2026-12-24T08:59:26Z",
       "sha": "5f7d235"
@@ -8348,6 +8368,10 @@
       "at": "2026-12-10T03:11:52Z",
       "sha": "cc34d9e"
     },
+    "meteor-outburst-2024-july-6": {
+      "at": "2026-12-31T04:03:20Z",
+      "sha": "cd1f25e"
+    },
     "mg-b2016-112-second-black-hole-not-established": {
       "at": "2026-12-11T20:55:54Z",
       "sha": "d84f904"
@@ -8595,6 +8619,10 @@
     "ngc-1916-core-variable-candidates": {
       "at": "2026-12-29T05:25:45Z",
       "sha": "747740f"
+    },
+    "ngc-2146-lost-supernova-1937": {
+      "at": "2026-12-31T04:04:29Z",
+      "sha": "513ee18"
     },
     "ngc-253-hsc-73317313-fade": {
       "at": "2026-12-25T00:27:12Z",
@@ -9367,6 +9395,10 @@
     "quasar-varstrometry-gaia-dr4": {
       "at": "2026-12-13T21:00:40Z",
       "sha": "8aa4226"
+    },
+    "quasi-moons-of-vesta-and-ceres": {
+      "at": "2026-12-31T04:02:56Z",
+      "sha": "3330575"
     },
     "quick-v-plate-timestamp-corrections": {
       "at": "2026-12-29T05:11:49Z",
@@ -13903,6 +13935,10 @@
     "two-giants-blue-outbursts-hendrik": {
       "at": "2026-12-27T07:28:59Z",
       "sha": "dca95f2"
+    },
+    "two-giants-heavier-hidden-partners": {
+      "at": "2026-12-31T04:02:39Z",
+      "sha": "ad4fca5"
     },
     "two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly": {
       "at": "2026-12-11T20:43:22Z",
@@ -28237,7 +28273,16 @@
     "5822": "/lds-191-wd-compact-quadruple#followup-the-dark-companion-is-probably-a-normal-white-dwarf-that-shines",
     "5823": "/roman-xmm-lss-nine-distant#followup-rxl0182-12-year-orbit",
     "5824": "/five-uranian-moon-linkages#followup-dynamical-and-astrometric-audit",
-    "5825": "/roman-orion-38-cold-objects"
+    "5825": "/roman-orion-38-cold-objects",
+    "5826": "/two-giants-heavier-hidden-partners",
+    "5827": "/371-triple-stars-gaia-ztf",
+    "5828": "/kmt-2024-blg-1122-small-planet",
+    "5829": "/kmt-2024-blg-2204-small-planet",
+    "5830": "/gaia-dr4-6126460514883217920-carbon-notch",
+    "5831": "/quasi-moons-of-vesta-and-ceres",
+    "5832": "/meteor-outburst-2024-july-6",
+    "5833": "/galah-twelve-silicon-rich-giants",
+    "5834": "/ngc-2146-lost-supernova-1937"
   },
   "verifications": {
     "jws059": [

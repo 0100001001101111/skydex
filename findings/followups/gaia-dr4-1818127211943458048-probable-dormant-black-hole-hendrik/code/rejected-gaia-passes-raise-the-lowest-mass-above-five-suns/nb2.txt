@@ -1,0 +1,4 @@
+2014.82 stars 40 passes 79 used by Gaia 79 median miss 0.017 mas scatter 0.138 scaled 0.85 biggest 0.70
+2014.9 stars 38 passes 38 used by Gaia 38 median miss -0.019 mas scatter 0.118 scaled 0.69 biggest 0.46
+2014.97 stars 40 passes 77 used by Gaia 77 median miss -0.001 mas scatter 0.154 scaled 0.84 biggest 4.06
+target, miss of a straight path at 2014 passes [ 4.91  4.86  4.75 -0.43  5.  ] used [0. 0. 0. 8. 0.]

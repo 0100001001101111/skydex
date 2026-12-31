@@ -4256,6 +4256,10 @@
       "at": "2026-12-29T07:51:04Z",
       "sha": "2664dc5"
     },
+    "gaia-dr4-1818127211943458048-probable-dormant-black-hole-hendrik": {
+      "at": "2026-12-31T14:16:47Z",
+      "sha": "448abf0"
+    },
     "gaia-dr4-1819170609817506304": {
       "at": "2026-12-17T12:20:00Z",
       "sha": "aae22a0"
@@ -6728,6 +6732,10 @@
       "at": "2026-12-27T21:52:37Z",
       "sha": "a41de68"
     },
+    "grb-240403b-optical-flash-in-tess-images-hendrik": {
+      "at": "2026-12-31T14:17:54Z",
+      "sha": "cb10091"
+    },
     "grb-250118b-tess-optical": {
       "at": "2026-12-27T21:52:26Z",
       "sha": "80dfd34"
@@ -7692,6 +7700,10 @@
       "at": "2026-12-29T10:11:24Z",
       "sha": "596fff8"
     },
+    "j162109-394632-red-giant-at-1600-km-per-s-hendrik": {
+      "at": "2026-12-31T14:16:18Z",
+      "sha": "dc3281b"
+    },
     "j1642-alternating-minima": {
       "at": "2026-12-28T15:55:58Z",
       "sha": "cdacadc"
@@ -7787,6 +7799,10 @@
     "j2123-1036-radio-fading": {
       "at": "2026-12-29T08:44:44Z",
       "sha": "b57c2cd"
+    },
+    "j2134-2710-quasar-split-into-two-points-probable-quad-lens-hendrik": {
+      "at": "2026-12-31T14:16:37Z",
+      "sha": "9ee386a"
     },
     "j2215-64-minute-pulsation": {
       "at": "2026-12-28T10:29:39Z",
@@ -9276,6 +9292,10 @@
       "at": "2026-12-30T19:26:27Z",
       "sha": "61ef43a"
     },
+    "nsv-4926-short-outbursts-micronova-candidate-hendrik": {
+      "at": "2026-12-31T14:18:05Z",
+      "sha": "7ab5da2"
+    },
     "nsv30-21-year-eclipse-hendrik": {
       "at": "2026-12-27T04:54:15Z",
       "sha": "16111f4"
@@ -9376,6 +9396,14 @@
       "at": "2026-12-13T21:31:18Z",
       "sha": "323d4db"
     },
+    "ogle-lmc-ecl-03906-and-28161-pairs-with-vanishing-eclipses-hendrik": {
+      "at": "2026-12-31T14:18:17Z",
+      "sha": "8fdd3da"
+    },
+    "ogle-lmc-ecl-06385-triply-eclipsing-triple-star-hendrik": {
+      "at": "2026-12-31T14:18:17Z",
+      "sha": "8fdd3da"
+    },
     "ogle-lmc-ecl-12857-eclipses-of-both-pairs-appeared-and-vanished-hendrik": {
       "at": "2026-12-31T11:25:25Z",
       "sha": "68d13cd"
@@ -9383,6 +9411,10 @@
     "ogle-lmc-ecl-15824-19587-unequal-eclipses": {
       "at": "2026-12-29T17:24:20Z",
       "sha": "c0b2f03"
+    },
+    "ogle-lmc-ecl-17989-and-06595-eclipses-that-fade-and-grow-hendrik": {
+      "at": "2026-12-31T14:18:17Z",
+      "sha": "8fdd3da"
     },
     "ogle-lmc-ecl-20045-eclipses-of-second-pair-set-in-around-2011-hendrik": {
       "at": "2026-12-31T11:25:25Z",
@@ -9911,6 +9943,10 @@
     "qx-cas-eclipses-came-and-went": {
       "at": "2026-12-24T05:47:00Z",
       "sha": "880d65c"
+    },
+    "r-39-azv-393-brightening-hypergiant-in-the-small-magellanic-cloud-hendrik": {
+      "at": "2026-12-31T14:18:05Z",
+      "sha": "7ab5da2"
     },
     "r1400-s059-confirmation": {
       "at": "2026-12-28T18:52:12Z",
@@ -17738,6 +17774,10 @@
       "at": "2026-12-25T22:57:23Z",
       "sha": "44d849d"
     },
+    "gaia-dr4-5626179528799058176-dark-companion/cfht-position-remeasured": {
+      "at": "2026-12-31T14:19:32Z",
+      "sha": "2e9bfd5"
+    },
     "gaia-dr4-5652543721681115776-mdwarf-wd-binary/companion-gives-no-light-white-dwarf-above-0-9": {
       "at": "2026-12-29T07:02:58Z",
       "sha": "60ec9ba"
@@ -21065,6 +21105,10 @@
     "tic-355971237-eclipse-timing/gaia-clock-and-masses": {
       "at": "2026-12-28T10:45:12Z",
       "sha": "8b4daae"
+    },
+    "tic-356014478-third-star-period-gaia-dr4/the-two-periods-belong-to-two-stars": {
+      "at": "2026-12-31T14:17:09Z",
+      "sha": "093f176"
     },
     "tic-362104293-triple/fitted-to-2022-the-model-predicts-all-later-eclipses": {
       "at": "2026-12-30T19:32:22Z",
@@ -29275,7 +29319,16 @@
     "6010": "/ogle-lmc-ecl-12857-eclipses-of-both-pairs-appeared-and-vanished-hendrik#followup-tess-shows-pair-a-gone-in-2025",
     "6011": "/ogle-lmc-ecl-20045-eclipses-of-second-pair-set-in-around-2011-hendrik#followup-three-more-telescopes-see-the-new-eclipses-level-off",
     "6012": "/tic-356014478-third-star-period-gaia-dr4",
-    "6013": "/planet-candidates-tic-352804248"
+    "6013": "/planet-candidates-tic-352804248",
+    "6014": "/wasp-166-15d",
+    "6015": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik",
+    "6016": "/gaia-dr4-1818127211943458048-probable-dormant-black-hole-hendrik",
+    "6017": "/j1857-6926-three-points-on-an-arc-probable-lensed-quasar-hendrik",
+    "6018": "/ogle-lmc-ecl-03906-and-28161-pairs-with-vanishing-eclipses-hendrik",
+    "6019": "/nsv-4926-short-outbursts-micronova-candidate-hendrik",
+    "6020": "/grb-240403b-optical-flash-in-tess-images-hendrik",
+    "6021": "/tic-356014478-third-star-period-gaia-dr4#followup-the-two-periods-belong-to-two-stars",
+    "6022": "/gaia-dr4-5626179528799058176-dark-companion#followup-cfht-position-remeasured"
   },
   "verifications": {
     "jws059": [

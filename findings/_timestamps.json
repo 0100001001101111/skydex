@@ -20926,6 +20926,10 @@
       "at": "2026-12-28T06:51:52Z",
       "sha": "5c683a1"
     },
+    "three-cepheid-companion-masses-gaia-dr4/gaia-velocities-timing-and-distances-confirm-the-masses": {
+      "at": "2026-12-31T18:09:25Z",
+      "sha": "1a67541"
+    },
     "three-double-period-variables/pulsating-stars-not-a-close-binary": {
       "at": "2026-12-30T22:58:52Z",
       "sha": "dd12e23"
@@ -29502,7 +29506,8 @@
     "6072": "/gaia-dr4-1818127211943458048-probable-dormant-black-hole-hendrik#followup-rejected-gaia-passes-raise-the-lowest-mass-above-five-suns",
     "6073": "/tic-149600955-01",
     "6074": "/abell370-giant-arc-variable-sources-jwst",
-    "6075": "/dp1054-large-tno-2017-2021"
+    "6075": "/dp1054-large-tno-2017-2021",
+    "6076": "/three-cepheid-companion-masses-gaia-dr4#followup-gaia-velocities-timing-and-distances-confirm-the-masses"
   },
   "verifications": {
     "jws059": [

@@ -11540,6 +11540,10 @@
       "at": "2026-12-30T09:47:48Z",
       "sha": "1d37cda"
     },
+    "roman-p1400-j022325-041256": {
+      "at": "2026-12-31T18:35:48Z",
+      "sha": "5c23767"
+    },
     "roman-p1400-pgc073798-bipolar-tidal-shells": {
       "at": "2026-12-29T16:20:36Z",
       "sha": "de95920"
@@ -29512,7 +29516,8 @@
     "6074": "/abell370-giant-arc-variable-sources-jwst",
     "6075": "/dp1054-large-tno-2017-2021",
     "6076": "/three-cepheid-companion-masses-gaia-dr4#followup-gaia-velocities-timing-and-distances-confirm-the-masses",
-    "6077": "/tic-63940954-too-heavy-for-a-planet"
+    "6077": "/tic-63940954-too-heavy-for-a-planet",
+    "6078": "/roman-p1400-j022325-041256"
   },
   "verifications": {
     "jws059": [

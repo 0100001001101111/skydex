@@ -8076,6 +8076,10 @@
       "at": "2026-12-29T13:52:48Z",
       "sha": "0c46724"
     },
+    "lotss-dr3-eleven-diffuse-glows": {
+      "at": "2026-12-31T05:41:49Z",
+      "sha": "f181188"
+    },
     "lotss-dr3-five-megaparsec-grgs": {
       "at": "2026-12-17T12:19:44Z",
       "sha": "b111365"
@@ -28358,7 +28362,8 @@
     "5852": "/validated-planets-batch-002-part-5",
     "5853": "/ucac4-805-020623-quadruple-candidate#followup-no-eclipses-and-a-spin-out-of-step-with-the-orbit",
     "5854": "/validated-planets-batch-003#followup-credit-correction-2026-12-31",
-    "5855": "/lotss-j1517-4843-ring-shaped-lobe"
+    "5855": "/lotss-j1517-4843-ring-shaped-lobe",
+    "5856": "/lotss-dr3-eleven-diffuse-glows"
   },
   "verifications": {
     "jws059": [

@@ -1,0 +1,14 @@
+background 3 width 2.0: 1600 km/s at 11.4 sigma, next best elsewhere 6.7, at 1245 -1.8, at rest 2.9
+background 3 width 2.6: 1600 km/s at 11.2 sigma, next best elsewhere 6.8, at 1245 -1.7, at rest 2.7
+background 3 width 3.5: 1600 km/s at 10.7 sigma, next best elsewhere 6.6, at 1245 -1.4, at rest 2.4
+background 5 width 2.0: 1600 km/s at 11.4 sigma, next best elsewhere 6.9, at 1245 -1.8, at rest 2.9
+background 5 width 2.6: 1600 km/s at 11.2 sigma, next best elsewhere 6.9, at 1245 -1.7, at rest 2.7
+background 5 width 3.5: 1600 km/s at 10.8 sigma, next best elsewhere 6.7, at 1245 -1.5, at rest 2.5
+background 8 width 2.0: 1600 km/s at 11.3 sigma, next best elsewhere 6.9, at 1245 -2.0, at rest 2.7
+background 8 width 2.6: 1600 km/s at 11.2 sigma, next best elsewhere 7.0, at 1245 -2.0, at rest 2.5
+background 8 width 3.5: 1600 km/s at 10.7 sigma, next best elsewhere 7.0, at 1245 -1.8, at rest 2.2
+noise added again: middle 1600, 68% 1590 to 1610, away by more than 100 km/s in 0.0%
+made-up, lines at None : strongest 3.0 (99% below 4.6)
+made-up, lines at 0 : strongest 10.1 (99% below 13.3) found within 50 km/s in 100.0%
+made-up, lines at 1245 : strongest 11.5 (99% below 14.5) found within 50 km/s in 100.0%
+made-up, lines at 1600 : strongest 11.1 (99% below 14.7) found within 50 km/s in 100.0%

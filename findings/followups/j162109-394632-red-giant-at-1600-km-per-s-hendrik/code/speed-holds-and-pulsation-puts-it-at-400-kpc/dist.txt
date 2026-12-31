@@ -1,0 +1,12 @@
+LMC variables 13034
+period 33-40 d, colour 1.9-2.8: 288 stars, RP in the LMC 14.32 (14.00 to 14.86); distance 410 kpc (68%: 474 to 319, 95%: 1526 to 235)
+period 33-40 d, colour 1.9-2.3: 96 stars, RP in the LMC 14.65 (14.21 to 15.12); distance 351 kpc (68%: 431 to 283, 95%: 1729 to 209)
+period 33-40 d, colour 2.3-2.8: 192 stars, RP in the LMC 14.21 (13.96 to 14.56); distance 430 kpc (68%: 484 to 367, 95%: 1214 to 279)
+period 180-206 d, colour 1.9-2.8: 246 stars, RP in the LMC 14.38 (14.00 to 14.72); distance 398 kpc (68%: 474 to 340, 95%: 728 to 274)
+period 180-206 d, colour 1.9-2.3: 50 stars, RP in the LMC 14.58 (14.05 to 15.11); distance 364 kpc (68%: 464 to 285, 95%: 1802 to 272)
+period 180-206 d, colour 2.3-2.8: 196 stars, RP in the LMC 14.36 (13.96 to 14.64); distance 401 kpc (68%: 483 to 354, 95%: 680 to 307)
+all periods, same colour: RP 12.16 14.48 15.35 distance 1109 381 255
+distance 96 kpc: from the centre 94 kpc, speed 1786+-22 km/s, outward 1741, sideways 395+-63; closest straight-line pass by the centre 21 kpc (2.5%: 14), 50 million years ago
+distance 200 kpc: from the centre 198 kpc, speed 1911+-52 km/s, outward 1744, sideways 773+-130; closest straight-line pass by the centre 80 kpc (2.5%: 56), 92 million years ago
+distance 300 kpc: from the centre 298 kpc, speed 2121+-108 km/s, outward 1744, sideways 1196+-195; closest straight-line pass by the centre 169 kpc (2.5%: 125), 113 million years ago
+distance 450 kpc: from the centre 447 kpc, speed 2546+-211 km/s, outward 1744, sideways 1844+-295; closest straight-line pass by the centre 325 kpc (2.5%: 262), 119 million years ago

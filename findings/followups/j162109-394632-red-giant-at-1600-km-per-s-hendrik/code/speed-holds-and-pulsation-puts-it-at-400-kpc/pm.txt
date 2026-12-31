@@ -1,0 +1,3 @@
+star: 7.0
+quasars: 354, middle motion 0.01 0.00, typical error 0.12, real errors 1.04 times larger, as large as the star (7.0): 0, larger than 5: 0; size of motion 95% below 0.36 mas/yr, star 0.92, fraction above 0.92: 0.000
+Leo I: 331, middle motion -0.05 -0.17, typical error 0.19, real errors 1.05 times larger, as large as the star (7.0): 9, larger than 5: 9; size of motion 95% below 0.67 mas/yr, star 0.92, fraction above 0.92: 0.033

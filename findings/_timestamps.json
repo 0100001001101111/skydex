@@ -440,6 +440,10 @@
       "at": "2026-12-29T20:07:12Z",
       "sha": "978510f"
     },
+    "abell370-giant-arc-variable-sources-jwst": {
+      "at": "2026-12-31T18:03:30Z",
+      "sha": "e3b4ad9"
+    },
     "abell4038-euclid-dr1-13-udgs": {
       "at": "2026-12-29T10:42:02Z",
       "sha": "e2dc9f0"
@@ -29492,7 +29496,8 @@
     "6070": "/gct0747",
     "6071": "/tic-27450854-tic-87208124-candidates",
     "6072": "/gaia-dr4-1818127211943458048-probable-dormant-black-hole-hendrik#followup-rejected-gaia-passes-raise-the-lowest-mass-above-five-suns",
-    "6073": "/tic-149600955-01"
+    "6073": "/tic-149600955-01",
+    "6074": "/abell370-giant-arc-variable-sources-jwst"
   },
   "verifications": {
     "jws059": [

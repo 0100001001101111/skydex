@@ -12,6 +12,19 @@ uat:
 moving: false
 discoverer: Sumeet Badgujar (@Haikoitoh)
 discovered_date: '2026-12-29'
+summary_rows:
+- label: systems
+  value: '371'
+  dim: 1.2 to 7 year outer orbits
+- label: no earlier mention
+  value: '59'
+- label: expected by luck
+  value: about 14 of 371
+- label: test signals recovered
+  value: 93 of 110
+- label: outside check
+  value: 6 confirmed with TESS
+  dim: by Islam, arXiv:2612.32025
 identifiers: []
 reproduce:
   files:
@@ -117,3 +130,6 @@ Of 1,197 systems with a strong timing signal, 833 return the Gaia period, agains
 
 ## Discussion
 Gaia published the outer orbits. Of the 371 systems, 312 had an earlier mention, 167 of them in Zenodo records by A. Roberts (25668010, 25623996), V. Mathur (25104052) and S. Russell (25089021, 25017596). None of the 59 is in the full tables of Islam, which confirm six others of ours with TESS. The 59 may still hold a larger share of the chance matches. A specialist check of the 59 is the decisive next step.
+
+## Corrections
+2026-12-31: telescope pictures, a clearer chart where needed, and quick facts added. The claim is unchanged.

@@ -14,6 +14,23 @@ discovered_date: '2026-12-29'
 coords:
   ra_deg: 267.03571
   dec_deg: -24.09014
+summary_rows:
+- label: planet
+  value: about 7 Earths
+  dim: 3 to 15
+- label: star
+  value: 0.26 Suns
+  dim: 0.12 to 0.54
+- label: mass ratio
+  value: '0.00008'
+- label: seen from
+  value: Chile and South Africa
+  dim: each in two colours
+- label: main rival
+  value: two source stars
+  dim: worse by 250 to 340 in chi-squared
+- label: weak point
+  value: 14 main images
 identifiers:
 - KMT-2024-BLG-1122
 - OGLE-2024-BLG-0788
@@ -89,3 +106,6 @@ The source brightened for about 10 hours on 6 May 2024, 33 days before the main 
 
 ## Discussion
 Only 14 main images cover the signal. A free-floating planet that crossed the same star would look identical; that is unlikely within 33 days but not excluded. The masses are model estimates, and the survey teams may already be studying the event. Re-reduction of the images would decide.
+
+## Corrections
+2026-12-31: telescope pictures, a clearer chart where needed, and quick facts added. The claim is unchanged.

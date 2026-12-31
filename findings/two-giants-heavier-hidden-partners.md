@@ -12,6 +12,36 @@ uat:
 moving: false
 discoverer: Sumeet Badgujar (@Haikoitoh)
 discovered_date: '2026-12-29'
+summary_rows:
+- label: orbits
+  value: 360.0 and 391 days
+  dim: both nearly circular
+- label: unseen partners
+  value: 8.6 and 4 to 5.5 Suns
+  dim: 7.7 to 9.7 for the first
+- label: ultraviolet
+  value: 57 and 15 times brighter
+  dim: than typical stars of the same colour
+- label: two methods
+  value: speeds and positions agree
+  dim: Gaia DR4
+- label: black holes?
+  value: not shown
+  dim: hot stars are present in both
+images:
+  cutouts:
+  - src: findings/assets/two-giants-heavier-hidden-partners/giant_visible.webp
+    label: Visible light (DSS2)
+  - src: findings/assets/two-giants-heavier-hidden-partners/giant_galex.webp
+    label: Ultraviolet (GALEX)
+  - src: findings/assets/two-giants-heavier-hidden-partners/giant_swift.webp
+    label: Ultraviolet (Swift, 2022)
+  cutout_label: 'TYC 156-1747-1 in visible and ultraviolet light: DSS2 red, GALEX, Swift UVOT'
+  crosshair: true
+  fov_arcsec: 240
+coords:
+  ra_deg: 101.41522
+  dec_deg: 3.860137
 identifiers:
 - TYC 156-1747-1
 - Gaia DR4 3127620134419696896
@@ -92,3 +122,6 @@ TYC 156-1747-1 has a period of 360.0 +/- 0.4 d and a velocity semi-amplitude of 
 
 ## Discussion
 Both systems show hot light, so neither is evidence for a black hole. The masses depend on a model and could shift by about a third. The first period is close to one year, so its velocities cover only parts of the orbit, as the chart shows. Gaia already lists the 360-day velocity variation, without an orbit. A few blue spectra over one orbit would settle the nature of the companions.
+
+## Corrections
+2026-12-31: telescope pictures, a clearer chart where needed, and quick facts added. The claim is unchanged.

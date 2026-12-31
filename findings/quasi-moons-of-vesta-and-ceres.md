@@ -15,6 +15,18 @@ discovered_date: '2026-12-29'
 viewer: solar-orbit
 viewer_data:
   orbits_file: findings/code/quasi-moons-of-vesta-and-ceres/orbits.csv
+summary_rows:
+- label: around Vesta
+  value: 2015 RN81, 2010 ET95, 2006 AY55
+- label: around Ceres
+  value: 2013 AN220
+- label: orbit versions captured
+  value: 128 of 128 for each
+- label: earliest escape
+  value: 32,000 years ahead
+  dim: most stay about 100,000
+- label: without the host gravity
+  value: none is held
 identifiers:
 - 2015 RN81
 - 2010 ET95
@@ -63,3 +75,6 @@ All 21 versions of all four are captured now, and so are all 128 in the larger r
 
 ## Discussion
 Others discovered the asteroids; the new part is the link to their hosts. The orbits are mildly chaotic, so the dates are estimates, and the push of sunlight has not been measured for any of the four. Two other candidates, 2025 TA4 and 2008 RE125, failed the test. A repeat by an independent group would confirm it.
+
+## Corrections
+2026-12-31: telescope pictures, a clearer chart where needed, and quick facts added. The claim is unchanged.

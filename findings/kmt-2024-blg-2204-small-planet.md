@@ -14,6 +14,22 @@ discovered_date: '2026-12-29'
 coords:
   ra_deg: 271.31783
   dec_deg: -28.63503
+summary_rows:
+- label: planet
+  value: 3 to 4 Earths
+  dim: 1.6 to 8
+- label: star
+  value: 0.2 to 0.25 Suns
+  dim: 0.1 to 0.5
+- label: bump
+  value: 12% for five hours
+  dim: 1 September 2024
+- label: no planet?
+  value: worse by 830 in chi-squared
+- label: second colour
+  value: seen at 3 sigma
+- label: weak point
+  value: one telescope, one night
 identifiers:
 - KMT-2024-BLG-2204
 - OGLE-2024-BLG-1093
@@ -102,3 +118,6 @@ The bump came on 1 September 2024, when the source was magnified about 13 times,
 
 ## Discussion
 Both fields belong to one telescope, in Australia, and the images themselves have not been examined, so an instrumental cause is unlikely but not ruled out. The masses are model estimates, and the survey teams may already be studying the event. Re-reduction of the images would decide.
+
+## Corrections
+2026-12-31: telescope pictures, a clearer chart where needed, and quick facts added. The claim is unchanged.

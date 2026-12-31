@@ -13,6 +13,39 @@ discovered_date: '2026-12-29'
 coords:
   ra_deg: 94.64958
   dec_deg: 78.34464
+summary_rows:
+- label: peak
+  value: magnitude 12.35
+  dim: 17 January 1937
+- label: seen on
+  value: seven nights, two telescopes
+  dim: third camera supports it
+- label: gone by
+  value: 28 February 1937
+- label: repeat outbursts
+  value: none on 914 plates
+- label: spectrum
+  value: none
+  dim: so the type is unknown
+images:
+  cutouts:
+  - src: findings/assets/ngc-2146-lost-supernova-1937/sn_rh07486.webp
+    label: '5 Jan 1937: nothing'
+  - src: findings/assets/ngc-2146-lost-supernova-1937/sn_rh07493.webp
+    label: 14 Jan 1937
+  - src: findings/assets/ngc-2146-lost-supernova-1937/sn_rh07496.webp
+    label: 17 Jan 1937
+  - src: findings/assets/ngc-2146-lost-supernova-1937/sn_rh07514.webp
+    label: 31 Jan 1937
+  - src: findings/assets/ngc-2146-lost-supernova-1937/sn_rh07521.webp
+    label: 4 Feb 1937
+  - src: findings/assets/ngc-2146-lost-supernova-1937/sn_rh07527.webp
+    label: '11 Feb 1937: fading'
+  - src: findings/assets/ngc-2146-lost-supernova-1937/sn_rl01244.webp
+    label: '11 Mar 1937: gone'
+  cutout_label: NGC 2146 on Harvard plates (DASCH), negative images
+  crosshair: true
+  fov_arcsec: 318
 identifiers:
 - NGC 2146
 reproduce:
@@ -72,3 +105,6 @@ The star is absent on 5 January 1937, reaches magnitude 12.35 +/- 0.3 on 17 Janu
 
 ## Discussion
 There is no spectrum, so the type is unknown, and a nova in the outskirts of our own galaxy is very unlikely but not excluded. The reading of 28 January sits at the plate limit. All three cameras stood at one observatory. I worked from scans only. Inspection of the original plates at Harvard would test it.
+
+## Corrections
+2026-12-31: telescope pictures, a clearer chart where needed, and quick facts added. The claim is unchanged.

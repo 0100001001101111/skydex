@@ -14,6 +14,18 @@ discovered_date: '2026-12-29'
 coords:
   ra_deg: 240.45
   dec_deg: -16.63305
+summary_rows:
+- label: stars searched
+  value: 617,081
+- label: silicon
+  value: 1.9 to 3.1 times normal
+- label: VLT check of one
+  value: silicon lines 2.6 times stronger
+  dim: aluminium 5 times; 0 of 33 giants match
+- label: blind recovery
+  value: 4 of 8 known members
+- label: still missing
+  value: phosphorus itself
 identifiers:
 - 2MASS J16014799-1637590
 - Gaia DR3 6250313181132530688
@@ -45,16 +57,23 @@ reported_to: not yet
 viewer: data-plot
 viewer_data:
   plot:
-    made_from: {"file": "findings/code/galah-twelve-silicon-rich-giants/catalog.csv", "x": "silicon_excess_dex", "y": ["aluminium_excess_dex"]}
+    made_from: {"file": "findings/code/galah-twelve-silicon-rich-giants/uves_line_strengths.csv", "x": "iron_mA", "y": ["silicon_mA"], "by": "star"}
     mode: "scatter"
-    x_label: "Extra silicon over twins (dex)"
-    y_label: "Extra aluminium over twins (dex)"
+    x_label: "Strength of iron lines (milliangstrom)"
+    y_label: "Strength of silicon lines (milliangstrom)"
     series:
-      - label: "Extra aluminium over twins (dex)"
+      - label: "Other halo giants"
         style: points
         points:
-          [[0.4925, 0.4701], [0.4362, 0.4142], [0.4349, 0.528], [0.4191, 0.4229], [0.4061, 0.3267], [0.4013, 0.3764], [0.3879, 0.4048], [0.3718, 0.3755],
-           [0.37, 0.4384], [0.3674, 0.4559], [0.3319, 0.5732], [0.2854, 0.4204]]
+          [[76.2, 22.5], [51.6, 18.3], [50, 9.3], [51.4, 15.1], [84.6, 33.4], [6, -0.1], [40.6, 7.7], [52.2, 15.5],
+           [59.9, 15.6], [81.6, 35.3], [55.6, 13], [43.9, 10], [52.5, 22.8], [49.5, 17.3], [47, 6.3], [21.1, 2.5],
+           [55.5, 22.5], [59.3, 19], [50.1, 22], [64.1, 21.8], [67.8, 38.1], [33.8, 9.9], [80.4, 43.8], [83.9, 41.9],
+           [57.5, 22.2], [55.5, 14.9], [57.8, 17.1], [64.8, 28.8], [30.3, 7.8], [120.2, 65.8], [26.1, 3.6], [30.6, 4.9],
+           [45.9, 17.1]]
+      - label: "2MASS J23333921-0718061 (two nights)"
+        style: points
+        points:
+          [[69.4, 69.4], [69.7, 69]]
 ---
 
 ## Plain-language summary
@@ -71,3 +90,6 @@ The silicon excess is 1.9 to 3.1 times. All ten giants with the largest excess a
 
 ## Discussion
 Phosphorus has no usable line in the GALAH range, so membership is inferred. SIMBAD already labels seven of the twelve as chemically peculiar, and six are in the list of Escorza et al. (arXiv:2604.15197), who attribute their heavy elements to mass transfer. The abundances assume local thermodynamic equilibrium. Infrared spectra of three of them would test the link.
+
+## Corrections
+2026-12-31: telescope pictures, a clearer chart where needed, and quick facts added. The claim is unchanged.

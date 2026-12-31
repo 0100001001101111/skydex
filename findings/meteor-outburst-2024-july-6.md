@@ -12,6 +12,20 @@ uat:
 moving: false
 discoverer: Sumeet Badgujar (@Haikoitoh)
 discovered_date: '2026-12-29'
+summary_rows:
+- label: meteors
+  value: 8 in about two hours
+  dim: about 12 with looser quality
+- label: speed
+  value: 56.0 km/s
+- label: closest to the Sun
+  value: 0.188 au
+  dim: tilt 120 degrees
+- label: score
+  value: '15.3'
+  dim: best chance result 7.4 after known showers
+- label: nearest known comet
+  value: no match
 identifiers: []
 reproduce:
   files:
@@ -64,3 +78,6 @@ The eight meteors fell between 18:12 and 20:24 UT at solar longitude 104.82 to 1
 
 ## Discussion
 It rests on eight meteors and did not recur in 2025 or 2026. The search procedure was amended four times, once after the list was seen, and the paper lists the changes. The CAMS map shows an unlabelled concentration at the same place, so that team may already know of it. Records of other networks for that evening would test it.
+
+## Corrections
+2026-12-31: telescope pictures, a clearer chart where needed, and quick facts added. The claim is unchanged.

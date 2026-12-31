@@ -12032,6 +12032,10 @@
       "at": "2026-12-13T07:55:56Z",
       "sha": "ea791e0"
     },
+    "rxcj0032-z919-jwst-lensed-galaxy": {
+      "at": "2026-12-31T16:58:14Z",
+      "sha": "4069db2"
+    },
     "s-2023-s-7-s-22-2004-2020-sightings": {
       "at": "2026-12-27T12:16:53Z",
       "sha": "c7984f8"
@@ -29475,7 +29479,8 @@
     "6060": "/young-stars-long-eruptions-harvard",
     "6066": "/tic-27450854-tic-87208124-candidates",
     "6067": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-speed-holds-and-pulsation-puts-it-at-400-kpc",
-    "6068": "/roman-1089-1091-sixteen-distant-movers"
+    "6068": "/roman-1089-1091-sixteen-distant-movers",
+    "6069": "/rxcj0032-z919-jwst-lensed-galaxy"
   },
   "verifications": {
     "jws059": [

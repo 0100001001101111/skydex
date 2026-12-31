@@ -15404,6 +15404,14 @@
       "at": "2026-12-31T12:41:28Z",
       "sha": "24f8211"
     },
+    "validated-planets-batch-013-part-1": {
+      "at": "2026-12-31T19:30:54Z",
+      "sha": "7e67f9d"
+    },
+    "validated-planets-batch-013-part-2": {
+      "at": "2026-12-31T19:30:54Z",
+      "sha": "7e67f9d"
+    },
     "van-maanen-2-dr4-orbit-perspective-artefact": {
       "at": "2026-12-15T14:40:21Z",
       "sha": "a6e5f6e"
@@ -29560,7 +29568,8 @@
     "6086": "/gct-archive-407-tnos",
     "6087": "/roman-p1023-j134729-493529",
     "6088": "/jupiter-forty-one-moon-candidates",
-    "6089": "/tic-271650657-82d-or-165d"
+    "6089": "/tic-271650657-82d-or-165d",
+    "6090": "/validated-planets-batch-013-part-1"
   },
   "verifications": {
     "jws059": [

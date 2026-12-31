@@ -1,0 +1,18 @@
+passes 115 ccd 1007
+chi2 with orbit 93, without 1470, passes 115 parallax 7.041 +- 0.018
+size 0.701 mas, tilt 106.8, omega 160.5, node 164.0 (mod 180) | omega from speeds 160.5
+sky size mas                                0.701     0.680 ..    0.722
+tilt outer                                106.762   105.547 ..  108.058
+omega                                     160.476   158.540 ..  162.459
+M total                                     3.566     3.383 ..    3.771
+M A                                         1.300     1.206 ..    1.401
+M B                                         1.151     1.101 ..    1.206
+M C                                         1.116     1.067 ..    1.169
+tilt inner (or 180 minus it)               73.776    70.932 ..   77.242
+share sin i > 1 0.005
+light share of A (photocentre with A)       0.400     0.390 ..    0.409
+outer separation mas                       19.927    19.579 ..   20.308
+smallest angle between orbits               1.873     0.538 ..    4.121
+inner separation Rsun                      25.414    25.033 ..   25.811
+mass share of A                             0.364     0.355 ..    0.374
+omega sky minus speeds                    176.285     0.769 ..  179.287

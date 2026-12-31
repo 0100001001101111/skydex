@@ -1,0 +1,8 @@
+u=0 when B (brighter inner star) recedes fastest; conjunctions near 0.25 and 0.75
+S1 once a turn   900 ppm, twice  1553 ppm; cos2u -1548 sin2u   119; left  722 ppm; strongest period 5.00 d
+S28 once a turn  1619 ppm, twice   985 ppm; cos2u  -847 sin2u   501; left  722 ppm; strongest period 9.62 d
+S68 once a turn  1854 ppm, twice   807 ppm; cos2u  -699 sin2u  -404; left  697 ppm; strongest period 9.43 d
+S95 once a turn  4233 ppm, twice  1896 ppm; cos2u  1823 sin2u  -520; left  590 ppm; strongest period 10.20 d
+S103 once a turn  4461 ppm, twice  1607 ppm; cos2u    62 sin2u  1605; left  343 ppm; strongest period 9.80 d
+S105 once a turn  3346 ppm, twice   953 ppm; cos2u   259 sin2u  -917; left  729 ppm; strongest period 9.43 d
+light in 40 phase bins after a 1.2-day running median: scatter 55 ppm, lowest -111 at 0.525; at 0.25 39, at 0.75 122

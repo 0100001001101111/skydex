@@ -1,0 +1,12 @@
+chi2 three stars 35316; without A +87937, without B +37056, without C +12172
+planted:
+   KA true 21.2334 found 21.3366 +- 0.1189
+  KBC true 12.1560 found 12.2095 +- 0.1630
+ Pout true 921.0683 found 920.8071 +- 1.9272
+   KB true 61.8722 found 61.9753 +- 0.1675
+   KC true 63.7929 found 63.9051 +- 0.1649
+  Pin true 9.8559 found 9.8559 +- 0.0001
+odd KA 21.11 KBC 12.20 P 920.8 KB 61.67 KC 63.53 Pin 9.85585 strengths 0.59 0.34
+even KA 21.24 KBC 12.22 P 921.3 KB 61.98 KC 64.05 Pin 9.85591 strengths 0.59 0.33
+first KA 21.59 KBC 12.29 P 920.2 KB 62.01 KC 64.68 Pin 9.85584 strengths 0.59 0.33
+second KA 21.33 KBC 12.33 P 928.0 KB 61.71 KC 62.64 Pin 9.85621 strengths 0.58 0.34

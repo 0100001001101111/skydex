@@ -9228,6 +9228,10 @@
       "at": "2026-12-30T14:09:33Z",
       "sha": "07cb6ba"
     },
+    "planet-candidates-tic-224290890": {
+      "at": "2026-12-31T04:15:14Z",
+      "sha": "e1df7a2"
+    },
     "planet-candidates-tic-242033323": {
       "at": "2026-12-29T21:56:45Z",
       "sha": "90cef26"
@@ -28296,6 +28300,7 @@
     "5833": "/galah-twelve-silicon-rich-giants",
     "5834": "/ngc-2146-lost-supernova-1937",
     "5835": "/hd-28495-quadruple-candidate#followup-gaia-spectra-rule-out-the-near-twin-in-star-b",
+    "5836": "/planet-candidates-tic-224290890",
     "5837": "/371-triple-stars-gaia-ztf",
     "5838": "/validated-planets-batch-011-part-1",
     "5839": "/validated-planets-batch-008"

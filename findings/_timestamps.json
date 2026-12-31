@@ -6552,6 +6552,10 @@
       "at": "2026-12-27T14:50:16Z",
       "sha": "efad958"
     },
+    "harvard-plate-colours": {
+      "at": "2026-12-31T07:51:32Z",
+      "sha": "a3c1e08"
+    },
     "harvard-plate-dates-and-times": {
       "at": "2026-12-27T17:20:36Z",
       "sha": "4453855"
@@ -28412,7 +28416,8 @@
     "5867": "/hd-65092-skf-475-quintuple#followup-inner-orbits-hold-outer-link-is-loose-and-a-fast-spin",
     "5868": "/tic-187310205-7h",
     "5869": "/jupiter-irregular-moon-candidate-2003-2011",
-    "5870": "/slow-mover-near-saturn-september-2021"
+    "5870": "/slow-mover-near-saturn-september-2021",
+    "5871": "/harvard-plate-colours"
   },
   "verifications": {
     "jws059": [

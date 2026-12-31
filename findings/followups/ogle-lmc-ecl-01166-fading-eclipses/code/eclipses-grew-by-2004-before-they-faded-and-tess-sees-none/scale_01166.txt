@@ -1,0 +1,10 @@
+01166 reference (2004.6, 2009.6) largest dip 0.368
+2001.6-2003.6 n 96 size   31+- 3%, with free shift   38% at +0.39 h | wrong clock   -1+-2% | full eclipse planted:   99+-2%
+2003.6-2004.6 n 84 size   92+- 3%, with free shift   92% at -0.00 h | wrong clock   -1+-1% | full eclipse planted:   99+-1%
+2004.6-2006.6 n 116 size   96+- 1%, with free shift   96% at -0.00 h | wrong clock   -1+-1% | full eclipse planted:   99+-0%
+2006.6-2009.6 n 195 size  102+- 1%, with free shift  102% at -0.00 h | wrong clock   -1+-1% | full eclipse planted:   99+-1%
+2009.6-2011.6 n 278 size   78+- 1%, with free shift   78% at -0.00 h | wrong clock   -1+-1% | full eclipse planted:   99+-1%
+2011.6-2012.6 n 253 size   58+- 1%, with free shift   58% at -0.00 h | wrong clock   -1+-0% | full eclipse planted:   99+-0%
+2012.6-2014.6 n 121 size   39+- 1%, with free shift   39% at -0.00 h | wrong clock   -1+-1% | full eclipse planted:   99+-1%
+2014.6-2017.6 n 172 size    3+- 1%, with free shift    3% at +0.78 h | wrong clock   -1+-0% | full eclipse planted:   99+-0%
+2017.6-2025.0 n 230 size    1+- 1%, with free shift    0% at -3.12 h | wrong clock   -0+-0% | full eclipse planted:  100+-0%

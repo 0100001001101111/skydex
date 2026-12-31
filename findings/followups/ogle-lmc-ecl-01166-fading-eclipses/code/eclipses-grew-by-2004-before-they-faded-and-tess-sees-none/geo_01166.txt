@@ -1,0 +1,9 @@
+01166 [('OGLE-III I', 444), ('OGLE-III V', 47), ('OGLE-IV I', 845), ('OGLE-IV V', 130), ('Gaia G', 79)]
+const cost [7096.6 7096.6 7096.6 7096.6 7096.6 7096.6] N 1545
+  T0 5999.3442 P 3.248503 r1 0.126 r2 0.131 light2/1 1.32 ecosw 0.0420 esinw 0.180 tilt terms [0.131]
+lin cost [2224.4 2224.4 2224.4 2224.4 2224.4 2224.4] N 1545
+  T0 5999.3427 P 3.248497 r1 0.173 r2 0.103 light2/1 0.26 ecosw 0.0411 esinw -0.038 tilt terms [-0.1366 -0.3086]
+  eclipses possible [np.float64(1998.8), np.float64(2016.6)] deepest 2007.8
+quad cost [2115. 2115. 2115. 2115. 2115. 2115.] N 1545
+  T0 5999.3426 P 3.248493 r1 0.173 r2 0.117 light2/1 0.34 ecosw 0.0408 esinw -0.031 tilt terms [-0.1511 -0.2956 -0.3257]
+  eclipses possible [np.float64(1999.6), np.float64(2015.5)] deepest 2007.7

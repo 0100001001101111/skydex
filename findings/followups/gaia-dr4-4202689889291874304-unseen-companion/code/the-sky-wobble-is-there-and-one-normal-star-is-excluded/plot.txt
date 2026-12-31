@@ -1,0 +1,5 @@
+draw used: F 0.84 plx 0.251 tilt 85 P 1340
+[[-0.59, -0.45], [-0.36, -0.31], [-0.32, -0.31], [-0.31, -0.32], [-0.3, -0.24], [-0.29, -0.23], [-0.29, -0.2], [-0.22, -0.19], [-0.1, -0.11], [0.13, 0.1], [0.29, 0.28], [0.43, 0.34], [0.61, 0.54], [0.66, 0.6]]
+neighbour within 200 mas along the scan 20 mean speed residual 1.1 +- 1.0 km/s
+neighbour ahead 8 mean speed residual 2.0 +- 1.6 km/s
+neighbour behind 8 mean speed residual 2.0 +- 1.7 km/s

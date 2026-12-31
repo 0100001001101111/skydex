@@ -1,0 +1,16 @@
+table masses 0.078 2.75 M_G at 1.6: 2.53, 3.2: 0.52
+all    M1 0.8-2.0 companion 3.36 (68% 2.70-4.08, 95% 2.11-4.95), above 2.2: 0.965, above 3: 0.71 | one star: light 0.98 F -0.31 | equal pair: light 0.35 F 0.50 (-0.27-0.77) | total M_G 0.54
+all    M1 0.8     companion 2.79 (68% 2.28-3.36, 95% 1.74-4.09), above 2.2: 0.877, above 3: 0.35 | one star: light 0.89 F -0.14 | equal pair: light 0.19 F 0.76 (0.53-0.89) | total M_G 0.54
+all    M1 1.2     companion 3.19 (68% 2.64-3.80, 95% 2.06-4.57), above 2.2: 0.962, above 3: 0.64 | one star: light 0.97 F -0.30 | equal pair: light 0.30 F 0.58 (0.19-0.78) | total M_G 0.54
+all    M1 2.0     companion 3.88 (68% 3.26-4.55, 95% 2.58-5.39), above 2.2: 0.994, above 3: 0.92 | one star: light 1.00 F -0.45 | equal pair: light 0.68 F -0.02 (-0.46-0.50) | total M_G 0.54
+   seen F 0.84 (68% 0.70-1.03, 95% 0.60-1.26) at parallax +0.035: 0.74 (68% 0.62-0.89, 95% 0.53-1.08)
+no111  M1 0.8-2.0 companion 3.04 (68% 2.48-3.66, 95% 2.03-4.26), above 2.2: 0.941, above 3: 0.53 | one star: light 0.91 F -0.30 | equal pair: light 0.25 F 0.64 (0.30-0.84) | total M_G 0.49
+no111  M1 0.8     companion 2.51 (68% 2.07-2.99, 95% 1.72-3.49), above 2.2: 0.748, above 3: 0.16 | one star: light 0.77 F -0.00 | equal pair: light 0.12 F 0.85 (0.68-0.93) | total M_G 0.49
+no111  M1 1.2     companion 2.89 (68% 2.41-3.40, 95% 2.03-3.93), above 2.2: 0.934, above 3: 0.42 | one star: light 0.89 F -0.26 | equal pair: light 0.21 F 0.71 (0.50-0.85) | total M_G 0.49
+no111  M1 2.0     companion 3.53 (68% 2.99-4.11, 95% 2.55-4.70), above 2.2: 0.996, above 3: 0.84 | one star: light 0.97 F -0.47 | equal pair: light 0.40 F 0.36 (-0.43-0.62) | total M_G 0.49
+   seen F 0.90 (68% 0.75-1.07, 95% 0.64-1.29) at parallax +0.035: 0.79 (68% 0.66-0.93, 95% 0.57-1.10)
+clean  M1 0.8-2.0 companion 3.54 (68% 2.81-4.31, 95% 2.16-5.16), above 2.2: 0.971, above 3: 0.76 | one star: light 0.91 F -0.25 | equal pair: light 0.38 F 0.46 (-0.31-0.76) | total M_G 0.45
+clean  M1 0.8     companion 2.96 (68% 2.34-3.60, 95% 1.84-4.31), above 2.2: 0.893, above 3: 0.47 | one star: light 0.85 F -0.08 | equal pair: light 0.22 F 0.72 (0.49-0.89) | total M_G 0.45
+clean  M1 1.2     companion 3.38 (68% 2.71-4.04, 95% 2.17-4.80), above 2.2: 0.971, above 3: 0.71 | one star: light 0.91 F -0.23 | equal pair: light 0.33 F 0.55 (-0.12-0.78) | total M_G 0.45
+clean  M1 2.0     companion 4.08 (68% 3.33-4.82, 95% 2.71-5.63), above 2.2: 0.995, above 3: 0.93 | one star: light 0.94 F -0.38 | equal pair: light 0.86 F -0.27 (-0.45-0.52) | total M_G 0.45
+   seen F 0.77 (68% 0.62-0.98, 95% 0.50-1.28) at parallax +0.035: 0.67 (68% 0.55-0.84, 95% 0.45-1.07)

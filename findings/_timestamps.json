@@ -7004,6 +7004,10 @@
       "at": "2026-12-27T11:43:55Z",
       "sha": "8e3a339"
     },
+    "hip-98645-71d": {
+      "at": "2026-12-31T11:17:30Z",
+      "sha": "3ea6b26"
+    },
     "hip-99770-gaia-dr4-astrometric-bend": {
       "at": "2026-12-15T03:56:21Z",
       "sha": "28aec0e"
@@ -28784,7 +28788,8 @@
     "5939": "/koi-3226-4d#followup-dip-confirmed-shallow-first-year-mostly-fades",
     "5940": "/koi-7770-4d#followup-dip-confirmed-by-a-blind-search",
     "5941": "/bd-39-4926-companion-mass-gaia-dr4",
-    "5942": "/iras-r16489-3452-infrared-light-of-september-1983"
+    "5942": "/iras-r16489-3452-infrared-light-of-september-1983",
+    "5943": "/hip-98645-71d"
   },
   "verifications": {
     "jws059": [

@@ -19938,6 +19938,10 @@
       "at": "2026-12-11T07:37:19Z",
       "sha": "0b301f4"
     },
+    "ogle-lmc-ecl-01166-fading-eclipses/eclipses-grew-by-2004-before-they-faded-and-tess-sees-none": {
+      "at": "2026-12-31T19:45:48Z",
+      "sha": "61a5a78"
+    },
     "ogle-lmc-ecl-12857-eclipses-of-both-pairs-appeared-and-vanished-hendrik/tess-shows-pair-a-gone-in-2025": {
       "at": "2026-12-31T13:44:45Z",
       "sha": "ee4540b"
@@ -19945,6 +19949,10 @@
     "ogle-lmc-ecl-20045-eclipses-of-second-pair-set-in-around-2011-hendrik/three-more-telescopes-see-the-new-eclipses-level-off": {
       "at": "2026-12-31T13:44:24Z",
       "sha": "d171ac0"
+    },
+    "ogle-lmc-ecl-26996-fading-eclipses/macho-shows-the-eclipses-were-weak-in-the-1990s-too": {
+      "at": "2026-12-31T19:45:53Z",
+      "sha": "fa4d939"
     },
     "ogle-smc-ecl-04567-deepening-eclipses/later-tess-field": {
       "at": "2026-12-22T05:28:18Z",
@@ -29574,7 +29582,10 @@
     "6088": "/jupiter-forty-one-moon-candidates",
     "6089": "/tic-271650657-82d-or-165d",
     "6090": "/validated-planets-batch-013-part-1",
-    "6091": "/gaia-dr4-3451519075792675456-wide-triple"
+    "6091": "/gaia-dr4-3451519075792675456-wide-triple",
+    "6093": "/tic-27450854-tic-87208124-candidates",
+    "6094": "/ogle-lmc-ecl-26996-fading-eclipses#followup-macho-shows-the-eclipses-were-weak-in-the-1990s-too",
+    "6095": "/ogle-lmc-ecl-01166-fading-eclipses#followup-eclipses-grew-by-2004-before-they-faded-and-tess-sees-none"
   },
   "verifications": {
     "jws059": [

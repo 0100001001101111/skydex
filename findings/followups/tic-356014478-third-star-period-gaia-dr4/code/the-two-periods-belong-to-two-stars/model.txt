@@ -1,0 +1,22 @@
+TARS 201 eclipses
+  pair 1.0 Suns: third star 11.96 Suns (x/÷ 6.30), period 328.5+-0.6 d, e 0.074+-0.022, chi2 165; size of the light-travel part 16.8 min
+  pair 1.0, third star held at 0.2 Suns: chi2 307, e 0.35, period 327.6, light-travel part 1.3 min
+  pair 1.0, third star held at 0.3 Suns: chi2 242, e 0.27, period 327.8, light-travel part 1.9 min
+  pair 1.0, third star held at 0.5 Suns: chi2 197, e 0.20, period 328.1, light-travel part 2.9 min
+  pair 1.0, third star held at 0.7 Suns: chi2 182, e 0.16, period 328.2, light-travel part 3.8 min
+  pair 1.0, third star held at 0.9 Suns: chi2 175, e 0.14, period 328.3, light-travel part 4.5 min
+  pair 1.0, third star held at 1.2 Suns: chi2 170, e 0.12, period 328.3, light-travel part 5.5 min
+  pair 1.0, third star held at 3.0 Suns: chi2 165, e 0.09, period 328.5, light-travel part 9.2 min
+  pair 1.0, third star held at 10.0 Suns: chi2 165, e 0.07, period 328.5, light-travel part 15.7 min
+  light travel only: third body 189 Suns, e 0.11, chi2 165
+QLP 160 eclipses
+  pair 1.0 Suns: third star 14.20 Suns (x/÷ 6.23), period 328.8+-0.6 d, e 0.087+-0.018, chi2 102; size of the light-travel part 17.9 min
+  pair 1.0, third star held at 0.2 Suns: chi2 254, e 0.36, period 329.2, light-travel part 1.3 min
+  pair 1.0, third star held at 0.3 Suns: chi2 182, e 0.28, period 329.1, light-travel part 1.9 min
+  pair 1.0, third star held at 0.5 Suns: chi2 133, e 0.20, period 329.0, light-travel part 2.9 min
+  pair 1.0, third star held at 0.7 Suns: chi2 118, e 0.16, period 328.9, light-travel part 3.8 min
+  pair 1.0, third star held at 0.9 Suns: chi2 111, e 0.14, period 328.9, light-travel part 4.5 min
+  pair 1.0, third star held at 1.2 Suns: chi2 107, e 0.12, period 328.9, light-travel part 5.5 min
+  pair 1.0, third star held at 3.0 Suns: chi2 103, e 0.09, period 328.8, light-travel part 9.2 min
+  pair 1.0, third star held at 10.0 Suns: chi2 102, e 0.09, period 328.8, light-travel part 15.7 min
+  light travel only: third body 184 Suns, e 0.13, chi2 102

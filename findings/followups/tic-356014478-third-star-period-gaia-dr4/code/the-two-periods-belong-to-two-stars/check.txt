@@ -1,0 +1,15 @@
+period of one eclipse to the next 4.765684 d
+TIC star g depth 0.56 +- 0.62%, wrong moments as strong 539 of 2979 [(-134.48, 0.46, -0.57), (-134.4, 2.24, -0.44), (313.53, 1.75, -0.27), (346.94, 2.34, 0.5), (408.9, 1.79, 0.35), (1690.84, 1.38, -0.03)]
+TIC star bp depth -0.33 +- 0.60%, wrong moments as strong 1313 of 2320 [(-134.48, 0.47, 0.38), (408.9, 1.79, -0.2), (1690.84, 1.39, -0.54)]
+TIC star rp depth 0.92 +- 0.69%, wrong moments as strong 563 of 2357 [(-134.48, 0.47, -0.37), (408.9, 1.8, 0.23), (1690.84, 1.4, -0.8)]
+neighbour g depth 1.65 +- 0.41%, wrong moments as strong 0 of 2979 [(-134.48, 0.46, -2.17), (-134.4, 2.24, 0.07), (313.53, 1.75, -0.96), (346.94, 2.34, -0.38), (408.9, 1.79, -0.05), (1690.84, 1.39, 1.41)]
+neighbour bp depth 1.87 +- 0.88%, wrong moments as strong 0 of 2223 [(-134.48, 0.47, -2.71), (408.9, 1.79, -0.26), (1690.84, 1.39, 1.55)]
+neighbour rp depth 0.61 +- 0.55%, wrong moments as strong 253 of 2138 [(-134.48, 0.47, -2.03), (408.9, 1.8, 0.02), (1690.84, 1.4, 4.18)]
+neighbour M_G 5.51
+pair of two 0.4-Sun stars: longest eclipse 3.5 h (measured 4.0), share of the light 4.3%, deepest possible dip 2.2%
+pair of two 0.5-Sun stars: longest eclipse 3.9 h (measured 4.0), share of the light 9.5%, deepest possible dip 4.7%
+pair of two 0.6-Sun stars: longest eclipse 4.4 h (measured 4.0), share of the light 21.4%, deepest possible dip 10.7%
+pair of two 0.7-Sun stars: longest eclipse 4.8 h (measured 4.0), share of the light 59.1%, deepest possible dip 29.6%
+third star 0.5: distance 1.07 AU = 2.29 mas; if it is the bright star it moves 1.52 mas
+third star 0.7: distance 1.11 AU = 2.38 mas; if it is the bright star it moves 1.40 mas
+third star 1.0: distance 1.17 AU = 2.52 mas; if it is the bright star it moves 1.26 mas

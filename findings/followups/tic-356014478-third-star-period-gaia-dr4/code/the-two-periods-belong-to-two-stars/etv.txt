@@ -1,0 +1,22 @@
+TARS eclipses 201 median error 8.5 min; straight clock chi2 3338, scatter 32.3 min; second eclipse shift -2.2 min
+   period 652.7 d chi2 171
+   period 330.9 d chi2 182
+   period 1047.0 d chi2 1289
+   period 496.8 d chi2 1710
+   period 236.7 d chi2 2181
+   held 328.6 d: chi2 164, first wave 44.0 min, second 2.3 min
+   held 248.4 d: chi2 2686, first wave 21.2 min, second 9.2 min
+   sector 14 mean left over 21.4 min
+   sector 15 mean left over 37.1 min
+   sector 80 mean left over -13.6 min
+QLP eclipses 169 median error 7.0 min; straight clock chi2 3651, scatter 31.6 min; second eclipse shift -2.4 min
+   period 330.9 d chi2 122
+   period 652.7 d chi2 126
+   period 1047.0 d chi2 1462
+   period 496.8 d chi2 1616
+   period 236.7 d chi2 2501
+   held 328.6 d: chi2 104, first wave 43.6 min, second 2.9 min
+   held 248.4 d: chi2 3058, first wave 17.8 min, second 3.1 min
+   sector 14 mean left over 25.3 min
+   sector 15 mean left over 38.3 min
+   sector 80 mean left over -6.7 min

@@ -1,0 +1,6 @@
+TIC star passes 109 chi2 straight path 1354; best period 250.0 d chi2 96
+   328.6 d: size 0.036 mas, chi2 67 -> 62; planted orbits of 0.07 mas always look larger than that
+   248.4 d: size 0.555 mas, chi2 93
+neighbour passes 105 chi2 straight path 54; best period 27.1 d chi2 48
+   328.6 d: size 0.018 mas, chi2 54 -> 53; planted orbits of 0.05 mas always look larger than that
+   248.4 d: size 0.026 mas, chi2 54 -> 52; planted orbits of 0.07 mas always look larger than that

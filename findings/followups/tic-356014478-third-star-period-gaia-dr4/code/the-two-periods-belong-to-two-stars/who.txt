@@ -1,0 +1,13 @@
+TESS clock: P 9.531320 T0 2701.0872 depth 0.0094 0.0094 length 4.03 h ingress 1.62 h second at 0.49996
+TIC star (tested by the entry) 1636535307469148544
+  g  visits 112 in dip 2 depth 0.61 +- 0.55%; wrong clocks as strong 227 of 2991
+     in dip: [(-134.48, -0.57, 1.0), (313.53, -0.27, 0.61), (1690.84, -0.03, 0.11)]
+  bp visits 44 in dip 1 depth -0.49 +- 0.61%; wrong clocks as strong 1365 of 2229
+  rp visits 45 in dip 1 depth 0.70 +- 0.70%; wrong clocks as strong 642 of 2275
+  speeds 20: swing at the eclipse clock -5.9 +- 3.2 km/s, chi2 36 -> 32; values [(0.01, -21, 7), (0.02, -7, 14), (0.3, -9, 7), (0.3, -14, 10), (0.38, -43, 8), (0.41, -31, 9), (0.43, -26, 12), (0.45, -26, 8), (0.46, -11, 6), (0.46, -10, 7), (0.51, -22, 11), (0.56, -20, 10), (0.61, -36, 6), (0.61, -28, 11), (0.65, -61, 13), (0.71, -20, 6), (0.76, -29, 16), (0.91, -28, 9), (0.95, -30, 5), (0.97, -20, 8)]
+neighbour 1636535307469149056
+  g  visits 108 in dip 2 depth 1.99 +- 0.36%; wrong clocks as strong 0 of 2991
+     in dip: [(-134.48, -2.17, 1.0), (313.53, -0.96, 0.61), (1690.84, 1.41, 0.11)]
+  bp visits 42 in dip 1 depth 2.50 +- 0.90%; wrong clocks as strong 0 of 2130
+  rp visits 40 in dip 1 depth 1.83 +- 0.55%; wrong clocks as strong 0 of 2051
+  speeds 14: swing at the eclipse clock +22.0 +- 3.4 km/s, chi2 548 -> 505; values [(0.13, -23, 5), (0.14, -23, 6), (0.43, -27, 13), (0.46, -26, 8), (0.46, -20, 10), (0.51, -28, 7), (0.56, -21, 8), (0.71, -13, 8), (0.76, -7, 9), (0.89, -33, 8), (0.9, -21, 7), (0.91, 139, 7), (0.91, -30, 15), (0.96, -32, 8)]

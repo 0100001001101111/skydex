@@ -6964,6 +6964,10 @@
       "at": "2026-12-24T20:55:31Z",
       "sha": "8dcd692"
     },
+    "hip-862-23d": {
+      "at": "2026-12-31T10:56:11Z",
+      "sha": "08efbd2"
+    },
     "hip-8726-26d": {
       "at": "2026-12-28T00:34:06Z",
       "sha": "cab6390"
@@ -8955,6 +8959,10 @@
     "nsv30-21-year-eclipse-hendrik": {
       "at": "2026-12-27T04:54:15Z",
       "sha": "16111f4"
+    },
+    "nsvs-02502726-third-star-absent-gaia-dr4": {
+      "at": "2026-12-31T10:56:01Z",
+      "sha": "b25f965"
     },
     "nsvs-1908490-eclipses-switched-on": {
       "at": "2026-12-24T06:42:23Z",
@@ -28723,7 +28731,9 @@
     "5925": "/2022-lq7-jupiter-quasi-satellite",
     "5926": "/decam-archive-32-tnos-landi",
     "5928": "/jupiter-irregular-moon-candidate-2003-2018#followup-seen-in-2009",
-    "5929": "/koi-3226-4d"
+    "5929": "/koi-3226-4d",
+    "5930": "/hip-862-23d",
+    "5931": "/nsvs-02502726-third-star-absent-gaia-dr4"
   },
   "verifications": {
     "jws059": [

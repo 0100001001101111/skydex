@@ -10860,6 +10860,10 @@
       "at": "2026-12-16T02:13:43Z",
       "sha": "f7fd741"
     },
+    "roman-lmc-wfi06-wfi08-faint-eclipsing-binaries": {
+      "at": "2026-12-31T05:25:48Z",
+      "sha": "e823784"
+    },
     "roman-lmc-wfi13-wfi04-faint-eclipsing-binaries": {
       "at": "2026-12-30T05:51:52Z",
       "sha": "522ad4d"
@@ -28333,7 +28337,8 @@
     "5847": "/dsol001-oval-orbit-tno-2012-2018",
     "5848": "/tic-337134552-eclipsing-red-dwarfs#followup-gaia-spectra-show-the-second-star-and-give-masses",
     "5849": "/four-distant-worlds-roman-1400-orbits#followup-five-orbits-older-images",
-    "5850": "/roman-xmm-lss-nine-distant#followup-rxl0204-12-year-orbit"
+    "5850": "/roman-xmm-lss-nine-distant#followup-rxl0204-12-year-orbit",
+    "5851": "/roman-lmc-wfi06-wfi08-faint-eclipsing-binaries"
   },
   "verifications": {
     "jws059": [

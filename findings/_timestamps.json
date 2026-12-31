@@ -2864,6 +2864,10 @@
       "at": "2026-12-30T11:24:02Z",
       "sha": "3fd793e"
     },
+    "eleven-eclipsing-white-dwarf-candidates": {
+      "at": "2026-12-31T14:24:11Z",
+      "sha": "139f8a2"
+    },
     "eleven-multi-opp-archival-tno-locks-cfht-decam": {
       "at": "2026-12-20T16:11:43Z",
       "sha": "a1972a6"
@@ -6499,6 +6503,10 @@
     "gaia22cbg-ngc253-brightening": {
       "at": "2026-12-27T04:08:35Z",
       "sha": "34981d2"
+    },
+    "gaia22ebr-ztf18abtviwp-eclipsing-polar-candidates": {
+      "at": "2026-12-31T14:23:46Z",
+      "sha": "5a2711d"
     },
     "gaia23apy-ngc253-brightening": {
       "at": "2026-12-27T04:09:28Z",
@@ -29333,7 +29341,9 @@
     "6020": "/grb-240403b-optical-flash-in-tess-images-hendrik",
     "6021": "/tic-356014478-third-star-period-gaia-dr4#followup-the-two-periods-belong-to-two-stars",
     "6022": "/gaia-dr4-5626179528799058176-dark-companion#followup-cfht-position-remeasured",
-    "6023": "/ztf-asteroid-times-start-of-exposure"
+    "6023": "/ztf-asteroid-times-start-of-exposure",
+    "6024": "/gaia22ebr-ztf18abtviwp-eclipsing-polar-candidates",
+    "6025": "/eleven-eclipsing-white-dwarf-candidates"
   },
   "verifications": {
     "jws059": [

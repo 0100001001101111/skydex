@@ -19750,6 +19750,14 @@
       "at": "2026-12-11T07:37:19Z",
       "sha": "0b301f4"
     },
+    "ogle-lmc-ecl-12857-eclipses-of-both-pairs-appeared-and-vanished-hendrik/tess-shows-pair-a-gone-in-2025": {
+      "at": "2026-12-31T13:44:45Z",
+      "sha": "ee4540b"
+    },
+    "ogle-lmc-ecl-20045-eclipses-of-second-pair-set-in-around-2011-hendrik/three-more-telescopes-see-the-new-eclipses-level-off": {
+      "at": "2026-12-31T13:44:24Z",
+      "sha": "d171ac0"
+    },
     "ogle-smc-ecl-04567-deepening-eclipses/later-tess-field": {
       "at": "2026-12-22T05:28:18Z",
       "sha": "862500a"
@@ -29263,7 +29271,9 @@
     "6004": "/euclid-desi-j0940-6838-strong-lens-candidate",
     "6005": "/euclid-dr1-j1209-hei10830-quasar-wind",
     "6008": "/sdss5-dr20-84-changing-look-agns",
-    "6009": "/wr-142a-velocities-124-day-orbit"
+    "6009": "/wr-142a-velocities-124-day-orbit",
+    "6010": "/ogle-lmc-ecl-12857-eclipses-of-both-pairs-appeared-and-vanished-hendrik#followup-tess-shows-pair-a-gone-in-2025",
+    "6011": "/ogle-lmc-ecl-20045-eclipses-of-second-pair-set-in-around-2011-hendrik#followup-three-more-telescopes-see-the-new-eclipses-level-off"
   },
   "verifications": {
     "jws059": [

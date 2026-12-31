@@ -1,0 +1,12 @@
+dust 0.0 M_G 10.65 M_K 6.74 colour 2.93 G-K 3.91
+   MG at same c n 857 brighter by 0.83, scatter 0.35, share as high 0.02
+   MK at same c n 857 brighter by 0.88, scatter 0.38, share as high 0.03
+   MK at same GK n 971 brighter by 1.05, scatter 0.44, share as high 0.05
+   one star radius 0.342
+   two equal stars, each radius 0.257
+dust 0.04 M_G 10.57 M_K 6.73 colour 2.89 G-K 3.85
+   MG at same c n 855 brighter by 0.77, scatter 0.37, share as high 0.03
+   MK at same c n 855 brighter by 0.79, scatter 0.40, share as high 0.05
+   MK at same GK n 1055 brighter by 0.89, scatter 0.45, share as high 0.07
+   one star radius 0.344
+   two equal stars, each radius 0.259

@@ -1,0 +1,4 @@
+points 293 chi2 per point 1.33 density 5/16/50/84/95%%: [np.float64(1.0), np.float64(2.4), np.float64(6.7), np.float64(11.1), np.float64(14.8)] best size ratio 0.0788 at density 11.3 height 0.0 size ratio mean 0.0816
+one star (8.1) chi2 above best 0.3 size ratio 0.0791
+two equal stars (13.9) chi2 above best 1.0 size ratio 0.0806
+Sun-like (1) chi2 above best 0.4 size ratio 0.0934

@@ -1,0 +1,14 @@
+star best 8.3 sigma at 2.4272 d (start 1.710); next other period 5.7 at 13.661
+flip best 7.1 sigma at 1.8369 d (start 0.750); next other period 6.0 at 8.143
+bright best 6.7 sigma at 11.5207 d (start 4.710); next other period 5.6 at 7.530
+fine: 9.4 sigma, period 2.4276, time 3385.2055
+first half 6.8 sigma P 2.4270
+second half 6.9 sigma P 2.4275
+same period, 231 other start times: largest 2.8
+single dips: 27 mean 0.540%, chi2 about equal depth 33.7 for 26 positive 27
+[0.53 0.51 0.54 0.45 0.72 0.15 0.66 0.23 0.33 0.1  0.49 0.63 0.87 1.32
+ 0.84 0.51 0.48 0.68 0.54 0.66 0.61 0.86 0.04 0.33 0.6  0.56 0.44]
+even 0.554 +- 0.063
+odd 0.527 +- 0.060
+scatter of single dips / expected: real 1.30, 76 other phases: middle 2.12, share as large 0.89
+halfway: -0.110 +- 0.043%

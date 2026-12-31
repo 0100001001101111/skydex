@@ -1,0 +1,5 @@
+image model shift 0.06 0.01 width 0.66; light of the red dwarf -37 e/s (from its magnitude 67)
+sector 91: 7990 images, orbit number 1059 forecast error 0.21 d
+red noise factor 2.86
+forecast window +-0.42 d: best 1.81 +- 0.40 e/s (4.5 sigma) at -0.31 d; whole orbit best 6.6 sigma at 0.83 d
+a planted dip of 0.64% adds 1.0 sigma (formal), 0.3 with red noise

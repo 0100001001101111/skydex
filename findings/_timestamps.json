@@ -13652,6 +13652,10 @@
       "at": "2026-12-20T16:24:48Z",
       "sha": "8f39cca"
     },
+    "tic-27450854-tic-87208124-candidates": {
+      "at": "2026-12-31T16:45:46Z",
+      "sha": "114eff5"
+    },
     "tic-274809983-01": {
       "at": "2026-12-24T06:46:53Z",
       "sha": "ada1f0e"
@@ -19397,6 +19401,10 @@
     "j1512-1843-radio-brightening/fading-since-2018-while-j0440-still-rises": {
       "at": "2026-12-30T07:06:00Z",
       "sha": "e833d09"
+    },
+    "j162109-394632-red-giant-at-1600-km-per-s-hendrik/speed-holds-and-pulsation-puts-it-at-400-kpc": {
+      "at": "2026-12-31T16:46:33Z",
+      "sha": "d9443e5"
     },
     "j1812-1926-decade-opaque-occultation/mid-infrared-fade-and-2011-dip": {
       "at": "2026-12-24T09:48:51Z",
@@ -29460,7 +29468,9 @@
     "6057": "/tess-69-sector-kilonova-search-null#followup-grb-gw-check",
     "6058": "/gaia-dr4-unlisted-transients#followup-gaia-spectra-candidate-kinds-for-87-lights",
     "6059": "/six-published-orbit-tilts-against-gaia-dr4#followup-ground-speeds-confirm-all-six-tilts",
-    "6060": "/young-stars-long-eruptions-harvard"
+    "6060": "/young-stars-long-eruptions-harvard",
+    "6066": "/tic-27450854-tic-87208124-candidates",
+    "6067": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-speed-holds-and-pulsation-puts-it-at-400-kpc"
   },
   "verifications": {
     "jws059": [

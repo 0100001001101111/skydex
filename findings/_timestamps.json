@@ -28,6 +28,10 @@
       "at": "2026-12-15T02:11:42Z",
       "sha": "996243f"
     },
+    "2006-bg305-2025-ol834-link": {
+      "at": "2026-12-31T12:09:53Z",
+      "sha": "bc3f878"
+    },
     "2006-rh120-2020-cd3-minimoon-returns": {
       "at": "2026-12-14T23:38:24Z",
       "sha": "31748bb"
@@ -140,6 +144,10 @@
       "at": "2026-12-14T21:03:43Z",
       "sha": "8c04839"
     },
+    "2025-np607-precovery": {
+      "at": "2026-12-31T12:09:53Z",
+      "sha": "bc3f878"
+    },
     "2025-nr562": {
       "at": "2026-12-14T07:24:14Z",
       "sha": "ecb2ead"
@@ -151,6 +159,10 @@
     "2025-nz546": {
       "at": "2026-12-14T16:25:18Z",
       "sha": "27c73e7"
+    },
+    "2025-od831-precovery": {
+      "at": "2026-12-31T12:09:53Z",
+      "sha": "bc3f878"
     },
     "2025-ok742-detached-tno-precovery": {
       "at": "2026-12-11T13:42:01Z",
@@ -29082,7 +29094,8 @@
     "5963": "/ztf18acwgpoo-eclipsing-white-dwarf",
     "5964": "/ztf18abhnsyy-eclipsing-asynchronous-polar",
     "5965": "/hip-862-23d#followup-dips-too-long-for-the-companion",
-    "5966": "/hip-98645-71d#followup-dips-too-long-for-the-companion"
+    "5966": "/hip-98645-71d#followup-dips-too-long-for-the-companion",
+    "5967": "/2006-bg305-2025-ol834-link"
   },
   "verifications": {
     "jws059": [

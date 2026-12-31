@@ -972,6 +972,10 @@
       "at": "2026-12-30T06:08:54Z",
       "sha": "051c3d0"
     },
+    "candidate-kinds-for-556-untyped-lights": {
+      "at": "2026-12-31T12:11:29Z",
+      "sha": "d2ae22b"
+    },
     "canopus-nearest-future-supernova": {
       "at": "2026-12-27T20:26:18Z",
       "sha": "04bba9f"
@@ -9656,6 +9660,10 @@
       "at": "2026-12-29T21:56:45Z",
       "sha": "90cef26"
     },
+    "planet-candidates-tic-352804248": {
+      "at": "2026-12-31T12:12:09Z",
+      "sha": "f3f7869"
+    },
     "planet-candidates-tic-434189001": {
       "at": "2026-12-30T13:13:59Z",
       "sha": "3988035"
@@ -12711,6 +12719,10 @@
     "tess-20s-sub10min-compact-binary-survey": {
       "at": "2026-12-22T16:58:42Z",
       "sha": "4dfb977"
+    },
+    "tess-683-toi-disintegrating-usp-census": {
+      "at": "2026-12-31T12:12:59Z",
+      "sha": "4f536d4"
     },
     "tess-69-sector-kilonova-search-null": {
       "at": "2026-12-26T02:25:48Z",
@@ -29095,7 +29107,10 @@
     "5964": "/ztf18abhnsyy-eclipsing-asynchronous-polar",
     "5965": "/hip-862-23d#followup-dips-too-long-for-the-companion",
     "5966": "/hip-98645-71d#followup-dips-too-long-for-the-companion",
-    "5967": "/2006-bg305-2025-ol834-link"
+    "5967": "/2006-bg305-2025-ol834-link",
+    "5968": "/candidate-kinds-for-556-untyped-lights",
+    "5969": "/planet-candidates-tic-352804248",
+    "5970": "/tess-683-toi-disintegrating-usp-census"
   },
   "verifications": {
     "jws059": [

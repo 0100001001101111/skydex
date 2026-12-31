@@ -21174,6 +21174,10 @@
       "at": "2026-12-16T08:15:16Z",
       "sha": "8f7392b"
     },
+    "xray-pulsar-ngc-3109-june-2025-hendrik/dark-before-and-a-hot-star": {
+      "at": "2026-12-31T08:54:43Z",
+      "sha": "85b588e"
+    },
     "xte-j1858-034-wrong-gaia-counterpart/v4-error-circle-roche-conditions-donor-tables": {
       "at": "2026-12-17T09:22:00Z",
       "sha": "1d4641e"
@@ -23041,6 +23045,9 @@
     ],
     "xcoldgass-co21-redshift-audit/apex-figure-markers": [
       "findings/followups/xcoldgass-co21-redshift-audit/assets/apex-figure-markers/diagnostic.png"
+    ],
+    "xray-pulsar-ngc-3109-june-2025-hendrik/dark-before-and-a-hot-star": [
+      "findings/followups/xray-pulsar-ngc-3109-june-2025-hendrik/assets/dark-before-and-a-hot-star/three-results.webp"
     ],
     "ztf-auriga-five-new-variables/tess-ps1-wise": [
       "findings/followups/ztf-auriga-five-new-variables/assets/tess-ps1-wise/eclipsers.jpg"
@@ -28519,7 +28526,9 @@
     "5882": "/macs0600-c01#followup-december-dot-and-lens-models",
     "5883": "/noy-j0645-5711-u-chans-ears",
     "5884": "/gc-eruptive-16yr-baseline-candidate#followup-star-kept-its-brightness-one-pixel-misled",
-    "5885": "/decam-archive-32-tnos-landi"
+    "5885": "/decam-archive-32-tnos-landi",
+    "5886": "/decam-archive-32-tnos-landi",
+    "5887": "/xray-pulsar-ngc-3109-june-2025-hendrik#followup-dark-before-and-a-hot-star"
   },
   "verifications": {
     "jws059": [

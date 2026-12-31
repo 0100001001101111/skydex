@@ -1,0 +1,29 @@
+brighter star: radius 0.91 +- 0.05, mass 0.97 +- 0.08, density 1.29 (Sun = 1); longest dip on a round orbit 4.82 h
+companion: radius 0.62 +- 0.02, mass 0.63 +- 0.03, density 2.60 (Sun = 1); longest dip on a round orbit 3.82 h
+sector 2 orbit -81: 0% of the dip has data, points in the hours before/after (np.int64(0), np.int64(20))
+sector 2 orbit -80: 99% of the dip has data, points in the hours before/after (np.int64(40), np.int64(40))
+sector 28 orbit -49: 99% of the dip has data, points in the hours before/after (np.int64(40), np.int64(40))
+sector 29 orbit -48: 0% of the dip has data, points in the hours before/after (np.int64(0), np.int64(0))
+sector 69 orbit 0: 82% of the dip has data, points in the hours before/after (np.int64(40), np.int64(40))
+sector 69 orbit 1: 99% of the dip has data, points in the hours before/after (np.int64(40), np.int64(39))
+sector 96 orbit 33: 99% of the dip has data, points in the hours before/after (np.int64(40), np.int64(40))
+sector 104 orbit 45: 99% of the dip has data, points in the hours before/after (np.int64(40), np.int64(40))
+sector 105 orbit 46: 99% of the dip has data, points in the hours before/after (np.int64(40), np.int64(40))
+sector 106 orbit 47: 99% of the dip has data, points in the hours before/after (np.int64(27), np.int64(40))
+used: [(2, -80), (28, -49), (69, 0), (69, 1), (96, 33), (104, 45), (105, 46), (106, 47)]
+length (first to last contact) 4.7 h, 68% 4.5 to 4.9, 95% 4.4 to 5.4; best 4.8 h; depth 669 ppm; gain in ln L 38.4
+orbit circular                : brighter star fits the length 18043.5 times as well as the companion
+orbit small (Rayleigh 0.05)   : brighter star fits the length 161.6 times as well as the companion
+orbit wide (half normal 0.32) : brighter star fits the length 4.3 times as well as the companion
+orbit Kipping beta            : brighter star fits the length 5.5 times as well as the companion
+  without sector 2: 4.7 h (4.5 to 4.9); factor 5337.0 (round), 3.9 (wide)
+  without sector 28: 4.6 h (4.4 to 4.9); factor 645.7 (round), 3.8 (wide)
+  without sector 69: 4.6 h (4.5 to 4.9); factor 2924.5 (round), 4.0 (wide)
+  without sector 69: 4.7 h (4.5 to 5.1); factor 16540.2 (round), 4.4 (wide)
+  without sector 96: 4.7 h (4.5 to 4.9); factor 12596.2 (round), 4.1 (wide)
+  without sector 104: 4.7 h (4.5 to 5.0); factor 22060.0 (round), 4.1 (wide)
+  without sector 105: 4.7 h (4.5 to 5.0); factor 15044.0 (round), 4.5 (wide)
+  without sector 106: 4.7 h (4.5 to 5.0); factor 8936.5 (round), 4.4 (wide)
+the companion needs an orbit with eccentricity of at least 0.14 for 4.4 h, 0.16 for 4.5 h, 0.20 for 4.7 h
+planted, round orbits of the brighter star: true length inside the 68% range 45 of 60, middle error -0.02 h; factor for the brighter star (wide orbits): median 3, 16-84% 0.78 to 4.8; as high as the real one: 20 of 60; (round) 11 of 60
+planted, round orbits of the companion: true length inside the 68% range 41 of 60, middle error +0.01 h; factor for the brighter star (wide orbits): median 0.86, 16-84% 0.75 to 1.1; as high as the real one: 0 of 60; (round) 0 of 60

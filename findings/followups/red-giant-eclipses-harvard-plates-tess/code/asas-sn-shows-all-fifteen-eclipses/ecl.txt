@@ -1,0 +1,15 @@
+ 1 TYC 9377-23-1            nights  2456 scatter 0.012 | depth +0.090 in  9 eclipses, other phases rms 0.008 max 0.079 (221) -> 10.8 sigma | g +0.092(7) V +nan(0) | half an orbit later -0.007
+ 2 TYC 3648-1751-1          nights  1088 scatter 0.014 | depth +0.113 in  9 eclipses, other phases rms 0.005 max 0.014 (63) -> 22.1 sigma | g +0.113(8) V +nan(0) | half an orbit later -0.000
+ 3 V1540 Cyg                nights  1211 scatter 0.018 | depth +0.638 in 11 eclipses, other phases rms 0.006 max 0.018 (26) -> 116.0 sigma | g +0.688(9) V +0.453(3) | half an orbit later +0.008
+ 4 TYC 4313-1117-1          nights  3052 scatter 0.015 | depth +0.139 in 18 eclipses, other phases rms 0.004 max 0.014 (58) -> 36.7 sigma | g +0.148(12) V +0.119(6) | half an orbit later +0.012
+ 5 GSC 03672-00715          nights  2270 scatter 0.024 | depth +0.282 in 23 eclipses, other phases rms 0.008 max 0.028 (44) -> 34.6 sigma | g +0.306(17) V +0.214(7) | half an orbit later +0.003
+ 6 HD 297152                nights  3643 scatter 0.025 | depth +0.071 in 19 eclipses, other phases rms 0.013 max 0.075 (173) -> 5.3 sigma | g +0.072(16) V +0.063(3) | half an orbit later -0.001
+ 7 TYC 6560-136-1           nights  3443 scatter 0.045 | depth +0.230 in 30 eclipses, other phases rms 0.009 max 0.024 (100) -> 25.9 sigma | g +0.229(25) V +0.237(5) | half an orbit later +0.010
+ 8 TYC 3732-223-1           nights  1065 scatter 0.026 | depth +0.096 in 32 eclipses, other phases rms 0.003 max 0.007 (30) -> 35.8 sigma | g +0.102(26) V +0.067(6) | half an orbit later +0.004
+ 9 GSC 09037-02148          nights  3324 scatter 0.020 | depth +0.091 in 42 eclipses, other phases rms 0.003 max 0.006 (19) -> 30.5 sigma | g +0.097(35) V +0.061(9) | half an orbit later +0.004
+10 TYC 8364-1556-1          nights  1777 scatter 0.028 | depth +0.132 in 58 eclipses, other phases rms 0.008 max 0.024 (19) -> 16.3 sigma | g +0.138(43) V +0.108(18) | half an orbit later +0.024
+11 TYC 1632-425-1           nights  1648 scatter 0.049 | depth +0.095 in 52 eclipses, other phases rms 0.006 max 0.012 (23) -> 16.3 sigma | g +0.097(36) V +0.091(16) | half an orbit later +0.009
+12 2MASS J21040673+4715087  nights  1145 scatter 0.066 | depth +0.179 in 57 eclipses, other phases rms 0.005 max 0.010 (16) -> 37.6 sigma | g +0.186(46) V +0.139(11) | half an orbit later +0.009
+13 TYC 3258-1235-1          nights  1019 scatter 0.047 | depth +0.189 in 46 eclipses, other phases rms 0.011 max 0.042 (24) -> 17.0 sigma | g +0.198(41) V +0.112(5) | half an orbit later +0.030
+14 BD+00 691                nights  3424 scatter 0.023 | depth +0.102 in 91 eclipses, other phases rms 0.004 max 0.013 (27) -> 26.1 sigma | g +0.104(73) V +0.094(21) | half an orbit later +0.016
+15 BD+53 506                nights  2079 scatter 0.024 | depth +0.103 in 117 eclipses, other phases rms 0.004 max 0.010 (10) -> 23.5 sigma | g +0.107(88) V +0.087(31) | half an orbit later +0.007

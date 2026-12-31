@@ -944,6 +944,10 @@
       "at": "2026-12-28T18:58:46Z",
       "sha": "cc321ad"
     },
+    "bright-third-stars-two-eclipsing-triples": {
+      "at": "2026-12-31T11:34:43Z",
+      "sha": "151e9e7"
+    },
     "brundibar-six-asteroid-association": {
       "at": "2026-12-24T15:16:49Z",
       "sha": "e794941"
@@ -14360,6 +14364,10 @@
       "at": "2026-12-27T07:33:36Z",
       "sha": "75fea95"
     },
+    "two-eclipsing-star-pairs-orion-corot": {
+      "at": "2026-12-31T11:35:39Z",
+      "sha": "5497f07"
+    },
     "two-eclipsing-white-dwarfs-hendrik": {
       "at": "2026-12-27T07:29:54Z",
       "sha": "d04adef"
@@ -19209,6 +19217,10 @@
     "kerr-flux-b9/independent-ode-check-e44-and-slow-21-branch": {
       "at": "2026-12-30T00:23:51Z",
       "sha": "cd47892"
+    },
+    "kic-2436913-4d/hubble-shows-no-neighbour-beyond-0-3-arcsec": {
+      "at": "2026-12-31T11:33:40Z",
+      "sha": "34ea5ef"
     },
     "kic-6448982-neutron-star-candidate/independent-blind-dr4-confirmation": {
       "at": "2026-12-19T03:29:35Z",
@@ -29034,7 +29046,11 @@
     "5950": "/ztf-white-dwarf-eclipse-survey#followup-wdj0002p5221-confirmed-in-gaia",
     "5951": "/quasar-j0700-5704-four-images-redshift-1-245-almost-certainly-lensed-hendrik",
     "5952": "/ogle-lmc-ecl-12857-eclipses-of-both-pairs-appeared-and-vanished-hendrik",
-    "5953": "/j0625-6951-ten-soft-x-ray-eruptions-in-28-hours-qpe-candidate-hendrik"
+    "5953": "/j0625-6951-ten-soft-x-ray-eruptions-in-28-hours-qpe-candidate-hendrik",
+    "5954": "/barium-star-white-dwarf-masses-gaia-dr4",
+    "5955": "/bright-third-stars-two-eclipsing-triples",
+    "5956": "/kic-2436913-4d#followup-hubble-shows-no-neighbour-beyond-0-3-arcsec",
+    "5957": "/two-eclipsing-star-pairs-orion-corot"
   },
   "verifications": {
     "jws059": [

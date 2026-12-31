@@ -16522,6 +16522,10 @@
       "at": "2026-12-17T09:27:15Z",
       "sha": "66564be"
     },
+    "gaia-dr3-5291458055806647168-close-triple/the-third-body-is-probably-an-ordinary-k-dwarf": {
+      "at": "2026-12-31T01:59:50Z",
+      "sha": "d2f8257"
+    },
     "gaia-dr3-5998117099570465152-recurrent-infrared-outbursts/fall-confirmed-by-second-method": {
       "at": "2026-12-30T18:27:42Z",
       "sha": "0ea38ed"
@@ -28171,7 +28175,8 @@
     "5806": "/gaia-dr4-5545453625602237568-unseen-companion#followup-new-tess-data-agree-and-a-hidden-pair-is-hard-to-fit",
     "5807": "/roman-1400-t-dwarfs-proper-motion",
     "5808": "/uranus-subaru-2008-2024",
-    "5810": "/2025-mt387"
+    "5810": "/2025-mt387",
+    "5811": "/gaia-dr3-5291458055806647168-close-triple#followup-the-third-body-is-probably-an-ordinary-k-dwarf"
   },
   "verifications": {
     "jws059": [

@@ -352,6 +352,10 @@
       "at": "2026-12-13T16:06:41Z",
       "sha": "20da61a"
     },
+    "4xmm-j051837-692425-ngc-1916": {
+      "at": "2026-12-31T11:20:12Z",
+      "sha": "c082ae2"
+    },
     "4xmm-j124318-631605": {
       "at": "2026-12-21T21:20:43Z",
       "sha": "4c95ea1"
@@ -1972,6 +1976,10 @@
       "at": "2026-12-23T09:19:14Z",
       "sha": "5e50dad"
     },
+    "dso0083-tno-36-57-au-2014": {
+      "at": "2026-12-31T11:21:27Z",
+      "sha": "170486a"
+    },
     "dso0087-kbo-decam-hits-2014": {
       "at": "2026-12-23T09:19:06Z",
       "sha": "475a1a1"
@@ -1992,9 +2000,17 @@
       "at": "2026-12-23T09:18:39Z",
       "sha": "7a35a50"
     },
+    "dso0108-tno-34-51-au-2014": {
+      "at": "2026-12-31T11:21:27Z",
+      "sha": "170486a"
+    },
     "dso0109-steep-kuiper-belt-tno-2014": {
       "at": "2026-12-28T08:31:40Z",
       "sha": "2f05015"
+    },
+    "dso0110-tilted-tno-38-au-2014": {
+      "at": "2026-12-31T11:22:38Z",
+      "sha": "07b83aa"
     },
     "dso0111-large-scattered-tno-2014-2017": {
       "at": "2026-12-28T03:15:29Z",
@@ -2048,6 +2064,10 @@
       "at": "2026-12-28T08:32:30Z",
       "sha": "3e127b0"
     },
+    "dso0188-tno-39-46-au-2019": {
+      "at": "2026-12-31T11:21:27Z",
+      "sha": "170486a"
+    },
     "dso0199-kuiper-belt-tno-2013-2014": {
       "at": "2026-12-30T11:59:21Z",
       "sha": "53ac1a1"
@@ -2060,9 +2080,61 @@
       "at": "2026-12-28T08:31:49Z",
       "sha": "209fe83"
     },
+    "dso0204-tilted-tno-35-43-au-2019": {
+      "at": "2026-12-31T11:22:38Z",
+      "sha": "07b83aa"
+    },
     "dso0205-kuiper-belt-tno-43-au-2019": {
       "at": "2026-12-30T11:58:50Z",
       "sha": "9188dd4"
+    },
+    "dso0207-tno-36-55-au-2019": {
+      "at": "2026-12-31T11:21:27Z",
+      "sha": "170486a"
+    },
+    "dso0210-tno-43-64-au-2019": {
+      "at": "2026-12-31T11:22:38Z",
+      "sha": "07b83aa"
+    },
+    "dso0215-tno-39-62-au-2020": {
+      "at": "2026-12-31T11:21:27Z",
+      "sha": "170486a"
+    },
+    "dso0216-tno-49-65-au-2020": {
+      "at": "2026-12-31T11:22:38Z",
+      "sha": "07b83aa"
+    },
+    "dso0217-tno-37-39-au-2020": {
+      "at": "2026-12-31T11:21:27Z",
+      "sha": "170486a"
+    },
+    "dso0218-tno-47-59-au-2020": {
+      "at": "2026-12-31T11:21:27Z",
+      "sha": "170486a"
+    },
+    "dso0219-tno-38-46-au-2020": {
+      "at": "2026-12-31T11:21:27Z",
+      "sha": "170486a"
+    },
+    "dso0220-tno-45-61-au-2020": {
+      "at": "2026-12-31T11:21:27Z",
+      "sha": "170486a"
+    },
+    "dso0223-tno-34-37-au-2020": {
+      "at": "2026-12-31T11:21:27Z",
+      "sha": "170486a"
+    },
+    "dso0224-tno-40-64-au-2020": {
+      "at": "2026-12-31T11:21:27Z",
+      "sha": "170486a"
+    },
+    "dso0225-tno-38-63-au-2020": {
+      "at": "2026-12-31T11:22:38Z",
+      "sha": "07b83aa"
+    },
+    "dso0226-tno-37-62-au-2020": {
+      "at": "2026-12-31T11:22:38Z",
+      "sha": "07b83aa"
     },
     "dso0229-tilted-scattered-tno-2009-2018": {
       "at": "2026-12-28T03:16:30Z",
@@ -2524,9 +2596,25 @@
       "at": "2026-12-30T11:27:39Z",
       "sha": "5db28dd"
     },
+    "dso0997-tno-41-53-au-2005": {
+      "at": "2026-12-31T11:22:38Z",
+      "sha": "07b83aa"
+    },
+    "dso0998-tno-39-45-au-2005": {
+      "at": "2026-12-31T11:22:38Z",
+      "sha": "07b83aa"
+    },
+    "dso0999-tno-38-49-au-2005": {
+      "at": "2026-12-31T11:22:38Z",
+      "sha": "07b83aa"
+    },
     "dso1000-tno-36-45-au-2014": {
       "at": "2026-12-30T11:27:58Z",
       "sha": "b429450"
+    },
+    "dso1001-tno-33-44-au-2013": {
+      "at": "2026-12-31T11:22:38Z",
+      "sha": "07b83aa"
     },
     "dso1002-tno-37-50-au-2013": {
       "at": "2026-12-30T11:27:58Z",
@@ -2540,9 +2628,125 @@
       "at": "2026-12-30T11:27:58Z",
       "sha": "b429450"
     },
+    "dso1005-kuiper-belt-tno-2008-2010": {
+      "at": "2026-12-31T11:22:16Z",
+      "sha": "18f655c"
+    },
+    "dso1006-tilted-tno-37-43-au-2008": {
+      "at": "2026-12-31T11:23:43Z",
+      "sha": "eaffb69"
+    },
+    "dso1007-detached-tno-99-au-2008-2010": {
+      "at": "2026-12-31T11:22:16Z",
+      "sha": "18f655c"
+    },
+    "dso1008-tno-46-52-au-2008": {
+      "at": "2026-12-31T11:22:16Z",
+      "sha": "18f655c"
+    },
+    "dso1009-steep-scattered-disc-tno-56-au-2002-2003": {
+      "at": "2026-12-31T11:22:16Z",
+      "sha": "18f655c"
+    },
+    "dso1010-tno-41-71-au-2013": {
+      "at": "2026-12-31T11:22:16Z",
+      "sha": "18f655c"
+    },
+    "dso1011-scattered-disc-tno-32-au-2009-2010": {
+      "at": "2026-12-31T11:22:38Z",
+      "sha": "07b83aa"
+    },
+    "dso1012-steep-tno-31-au-2009-2010": {
+      "at": "2026-12-31T11:22:38Z",
+      "sha": "07b83aa"
+    },
+    "dso1013-tno-37-42-au-2008": {
+      "at": "2026-12-31T11:23:43Z",
+      "sha": "eaffb69"
+    },
+    "dso1014-scattered-disc-tno-71-au-2008-2023": {
+      "at": "2026-12-31T11:22:16Z",
+      "sha": "18f655c"
+    },
+    "dso1015-tno-42-69-au-2009": {
+      "at": "2026-12-31T11:22:16Z",
+      "sha": "18f655c"
+    },
+    "dso1016-tilted-kuiper-belt-tno-2006-2008": {
+      "at": "2026-12-31T11:22:16Z",
+      "sha": "18f655c"
+    },
+    "dso1017-tno-39-45-au-2006": {
+      "at": "2026-12-31T11:22:16Z",
+      "sha": "18f655c"
+    },
+    "dso1018-tilted-kuiper-belt-tno-42-au-2010": {
+      "at": "2026-12-31T11:22:16Z",
+      "sha": "18f655c"
+    },
+    "dso1019-scattered-disc-tno-35-au-2010": {
+      "at": "2026-12-31T11:23:43Z",
+      "sha": "eaffb69"
+    },
+    "dso1020-tno-46-50-au-2015": {
+      "at": "2026-12-31T11:22:16Z",
+      "sha": "18f655c"
+    },
+    "dso1021-tno-40-44-au-2015": {
+      "at": "2026-12-31T11:22:16Z",
+      "sha": "18f655c"
+    },
+    "dso1022-tilted-tno-37-42-au-2008": {
+      "at": "2026-12-31T11:23:43Z",
+      "sha": "eaffb69"
+    },
+    "dso1023-tilted-kuiper-belt-tno-36-au-2017": {
+      "at": "2026-12-31T11:23:43Z",
+      "sha": "eaffb69"
+    },
+    "dso1024-tno-33-40-au-2012": {
+      "at": "2026-12-31T11:22:16Z",
+      "sha": "18f655c"
+    },
+    "dso1030-tno-31-47-au-2018": {
+      "at": "2026-12-31T11:22:38Z",
+      "sha": "07b83aa"
+    },
+    "dso1031-tno-30-34-au-2019": {
+      "at": "2026-12-31T11:23:43Z",
+      "sha": "eaffb69"
+    },
+    "dso1032-tno-37-42-au-2019": {
+      "at": "2026-12-31T11:23:43Z",
+      "sha": "eaffb69"
+    },
     "dso1033-tno-38-54-au-2018": {
       "at": "2026-12-30T11:58:50Z",
       "sha": "9188dd4"
+    },
+    "dso1034-tno-35-53-au-2018": {
+      "at": "2026-12-31T11:23:43Z",
+      "sha": "eaffb69"
+    },
+    "dso1061-tno-31-43-au-2014": {
+      "at": "2026-12-31T11:23:43Z",
+      "sha": "eaffb69"
+    },
+    "dso1090-tno-51-9-au-2015": {
+      "at": "2026-12-31T11:23:43Z",
+      "sha": "eaffb69"
+    },
+    "dso1091-tno-55-9-au-2015": {
+      "at": "2026-12-31T11:23:43Z",
+      "sha": "eaffb69"
+    },
+    "dso1092-tno-45-4-au-2015": {
+      "at": "2026-12-31T11:23:43Z",
+      "sha": "eaffb69"
+    },
+    "dso1093-tno-33-5-au-2015": {
+      "at": "2026-12-31T11:23:43Z",
+      "sha": "eaffb69"
     },
     "dsol001-oval-orbit-tno-2012-2018": {
       "at": "2026-12-31T05:01:02Z",
@@ -8347,6 +8551,10 @@
     "m101-oc1": {
       "at": "2026-12-30T04:06:34Z",
       "sha": "7b04b8a"
+    },
+    "m13i-third-body-relation-audit": {
+      "at": "2026-12-31T11:19:36Z",
+      "sha": "f55f930"
     },
     "m31-hsc-31470216-pulsation": {
       "at": "2026-12-25T22:11:04Z",
@@ -21414,6 +21622,10 @@
       "at": "2026-12-13T20:59:01Z",
       "sha": "e780015"
     },
+    "ztf-white-dwarf-eclipse-survey/wdj0002p5221-confirmed-in-gaia": {
+      "at": "2026-12-31T11:22:07Z",
+      "sha": "56188ee"
+    },
     "ztf18accdoui-unreported-nuclear-qso-flare/known-changing-look-quasar-green-2022": {
       "at": "2026-12-29T10:45:24Z",
       "sha": "6b586fb"
@@ -23268,6 +23480,9 @@
     ],
     "ztf-oph-j182542-eclipsing-hot-subdwarf-candidate/tess-sector-80": [
       "findings/followups/ztf-oph-j182542-eclipsing-hot-subdwarf-candidate/assets/tess-sector-80/maps.jpg"
+    ],
+    "ztf-white-dwarf-eclipse-survey/wdj0002p5221-confirmed-in-gaia": [
+      "findings/followups/ztf-white-dwarf-eclipse-survey/assets/wdj0002p5221-confirmed-in-gaia/fold.webp"
     ],
     "ztf18accdoui-unreported-nuclear-qso-flare/known-changing-look-quasar-green-2022": [
       "findings/followups/ztf18accdoui-unreported-nuclear-qso-flare/assets/known-changing-look-quasar-green-2022/lightcurve.png"
@@ -28789,7 +29004,14 @@
     "5940": "/koi-7770-4d#followup-dip-confirmed-by-a-blind-search",
     "5941": "/bd-39-4926-companion-mass-gaia-dr4",
     "5942": "/iras-r16489-3452-infrared-light-of-september-1983",
-    "5943": "/hip-98645-71d"
+    "5943": "/hip-98645-71d",
+    "5944": "/dso1005-kuiper-belt-tno-2008-2010",
+    "5945": "/dso1006-tilted-tno-37-43-au-2008",
+    "5946": "/dso0110-tilted-tno-38-au-2014",
+    "5947": "/dso0083-tno-36-57-au-2014",
+    "5948": "/m13i-third-body-relation-audit",
+    "5949": "/4xmm-j051837-692425-ngc-1916",
+    "5950": "/ztf-white-dwarf-eclipse-survey#followup-wdj0002p5221-confirmed-in-gaia"
   },
   "verifications": {
     "jws059": [

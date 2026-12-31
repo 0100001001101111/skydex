@@ -1,0 +1,6 @@
+points 7825
+dip when the companion is in front 95 ppm, behind 68 ppm; at 200 random phases middle 111, 95% 180, largest 216
+planted dip of 0.2% lasting 3 h: found 2070 ppm
+planted dip of 0.5% lasting 3 h: found 5069 ppm
+planted dip of 2.0% lasting 3 h: found 20068 ppm
+separation 11.8 Suns; a red dwarf of 0.42 Suns would graze if tilt is within 5.7 deg of edge-on, full depth 31%

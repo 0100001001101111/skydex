@@ -1,0 +1,7 @@
+S14 star at [5.8 5.5] 1237 hours, rms 8355 ppm
+S20 star at [5.7 5.9] 1183 hours, rms 15203 ppm
+S21 star at [5.6 5.9] 1262 hours, rms 12830 ppm
+S40 star at [5.2 5.4] 1305 hours, rms 10303 ppm
+S41 star at [5.7 5.5] 1219 hours, rms 9731 ppm
+S47 star at [5.8 5.3] 1255 hours, rms 12160 ppm
+S74 star at [5.5 5.9] 868 hours, rms 16965 ppm

@@ -1,0 +1,16 @@
+speeds 42 chi2 40.2 P 4.25881+-0.00007 K 46.63+-0.58 e 0.059 round orbit chi2 67.4
+slope 0.21 +- 0.26 km/s per year, chi2 39.6
+passes 96 typical error 0.031
+slow curve order 1 chi2 with/without inner orbit 33420.9 35948.0 n 96 parallax 6.231 inner numbers [0.32  0.031 0.063 0.158] +- [0.145 0.139 0.179 0.168]
+slow curve order 2 chi2 with/without inner orbit 1792.9 1990.7 n 96 parallax 6.183 inner numbers [ 0.029  0.093 -0.046 -0.011] +- [0.035 0.033 0.042 0.041]
+slow curve order 3 chi2 with/without inner orbit 314.9 473.1 n 96 parallax 6.198 inner numbers [ 0.057  0.055 -0.073  0.004] +- [0.015 0.014 0.018 0.018]
+slow curve order 4 chi2 with/without inner orbit 75.4 203.4 n 96 parallax 6.196 inner numbers [ 0.065  0.046 -0.035 -0.054] +- [0.008 0.008 0.01  0.011]
+slow curve order 5 chi2 with/without inner orbit 56.4 201.1 n 96 parallax 6.193 inner numbers [ 0.079  0.057 -0.032 -0.061] +- [0.009 0.008 0.01  0.011]
+slow curve order 6 chi2 with/without inner orbit 53.5 201.0 n 96 parallax 6.190 inner numbers [ 0.08   0.061 -0.033 -0.061] +- [0.009 0.009 0.01  0.011]
+gain at the true period 144.7, 393 wrong periods: 95% 45.2 largest 79.8
+order 4 light loss 0.0 a1 sin i 0.1128 mas best tilt 97.5 node 220 chi2 78.4 (no orbit 203.4, reduced 0.92) tilt 5/16/50/84/95%% [np.float64(90.0), np.float64(92.5), np.float64(97.5), np.float64(102.5), np.float64(105.0)]
+order 4 light loss 0.055 a1 sin i 0.1128 mas best tilt 100.0 node 225 chi2 76.6 (no orbit 203.4, reduced 0.92) tilt 5/16/50/84/95%% [np.float64(90.0), np.float64(95.0), np.float64(97.5), np.float64(102.5), np.float64(105.0)]
+order 5 light loss 0.0 a1 sin i 0.1128 mas best tilt 102.5 node 225 chi2 56.7 (no orbit 201.1, reduced 0.70) tilt 5/16/50/84/95%% [np.float64(95.0), np.float64(97.5), np.float64(102.5), np.float64(107.5), np.float64(110.0)]
+order 5 light loss 0.055 a1 sin i 0.1128 mas best tilt 105.0 node 225 chi2 57.2 (no orbit 201.1, reduced 0.70) tilt 5/16/50/84/95%% [np.float64(95.0), np.float64(100.0), np.float64(105.0), np.float64(107.5), np.float64(112.5)]
+order 6 light loss 0.0 a1 sin i 0.1128 mas best tilt 102.5 node 225 chi2 54.3 (no orbit 201.0, reduced 0.69) tilt 5/16/50/84/95%% [np.float64(95.0), np.float64(97.5), np.float64(102.5), np.float64(107.5), np.float64(110.0)]
+order 6 light loss 0.055 a1 sin i 0.1128 mas best tilt 102.5 node 225 chi2 55.2 (no orbit 201.0, reduced 0.69) tilt 5/16/50/84/95%% [np.float64(95.0), np.float64(97.5), np.float64(105.0), np.float64(107.5), np.float64(112.5)]

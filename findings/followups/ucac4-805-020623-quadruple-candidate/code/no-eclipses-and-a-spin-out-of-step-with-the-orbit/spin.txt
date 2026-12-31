@@ -1,0 +1,9 @@
+S14 best 5.00 d (scatter within 10%: 4.94 to 5.06), scatter 2006, at the orbital period 7645, before 8355 ppm
+S20 best 4.86 d (scatter within 10%: 4.78 to 4.94), scatter 2286, at the orbital period 9262, before 15203 ppm
+S21 best 4.98 d (scatter within 10%: 4.88 to 5.08), scatter 3235, at the orbital period 8091, before 12830 ppm
+S40 best 5.04 d (scatter within 10%: 4.96 to 5.12), scatter 3403, at the orbital period 9476, before 10303 ppm
+S41 best 5.02 d (scatter within 10%: 4.96 to 5.08), scatter 2637, at the orbital period 8560, before 9731 ppm
+S47 best 5.00 d (scatter within 10%: 4.90 to 5.08), scatter 2385, at the orbital period 10174, before 12160 ppm
+S74 best 4.80 d (scatter within 10%: 4.54 to 5.32), scatter 8973, at the orbital period 10995, before 16965 ppm
+middle 5.00, mean 4.96 +- 0.09 (scatter between sectors)
+planted waves locked to the orbit: found 4.24 +- 0.01, longest 4.30

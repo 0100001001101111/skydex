@@ -7896,6 +7896,10 @@
       "at": "2026-12-30T10:11:12Z",
       "sha": "9208891"
     },
+    "kondojiro-carbon-dioxide-june-2025": {
+      "at": "2026-12-31T08:24:02Z",
+      "sha": "5223fd9"
+    },
     "kpp-1497-two-inner-orbits": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
@@ -28490,7 +28494,8 @@
     "5874": "/h367684-cold-classical-46au",
     "5875": "/wdj2010p2126-sudden-drops",
     "5876": "/gaia-dr4-6728764699590514176#followup-infrared-fades-2021-and-2026",
-    "5878": "/noy-j0645-5711-u-chans-ears"
+    "5878": "/noy-j0645-5711-u-chans-ears",
+    "5879": "/kondojiro-carbon-dioxide-june-2025"
   },
   "verifications": {
     "jws059": [

@@ -10388,6 +10388,10 @@
       "at": "2026-12-17T12:20:02Z",
       "sha": "cc8cda8"
     },
+    "roman-1089-1091-sixteen-distant-movers": {
+      "at": "2026-12-31T16:52:00Z",
+      "sha": "c6bb56e"
+    },
     "roman-1089-j1200249m185601": {
       "at": "2026-12-23T21:46:01Z",
       "sha": "58ee6a8"
@@ -29470,7 +29474,8 @@
     "6059": "/six-published-orbit-tilts-against-gaia-dr4#followup-ground-speeds-confirm-all-six-tilts",
     "6060": "/young-stars-long-eruptions-harvard",
     "6066": "/tic-27450854-tic-87208124-candidates",
-    "6067": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-speed-holds-and-pulsation-puts-it-at-400-kpc"
+    "6067": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-speed-holds-and-pulsation-puts-it-at-400-kpc",
+    "6068": "/roman-1089-1091-sixteen-distant-movers"
   },
   "verifications": {
     "jws059": [

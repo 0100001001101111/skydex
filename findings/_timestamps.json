@@ -7468,6 +7468,10 @@
       "at": "2026-12-28T16:19:35Z",
       "sha": "4d3d0d1"
     },
+    "jupiter-irregular-moon-candidate-2003-2018": {
+      "at": "2026-12-31T07:14:40Z",
+      "sha": "ff719eb"
+    },
     "jupiter-irregulars-itf-2003-2026": {
       "at": "2026-12-24T17:20:01Z",
       "sha": "7342471"
@@ -28386,7 +28390,8 @@
     "5861": "/catwise-ultracool-ml-candidates",
     "5862": "/j230641-244055-white-dwarf-clock",
     "5863": "/wdj2010p2126-sudden-drops#followup-two-fixed-levels-and-two-more-drops",
-    "5864": "/tic-446171342-01"
+    "5864": "/tic-446171342-01",
+    "5865": "/jupiter-irregular-moon-candidate-2003-2018"
   },
   "verifications": {
     "jws059": [

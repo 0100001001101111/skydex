@@ -1,0 +1,35 @@
+HD 87899  tilt 71.36, visits inside the DR3 window 44
+  DR3 motion published -198.42 -27.72; same visits, straight line -200.50 -27.69; errors in the HGCA 0.22 0.23
+  25-year motion: Hipparcos-Gaia -204.26 -28.36 +- 0.04 0.03; our pair motion + orbit -204.05 -28.33
+  change of motion (DR3 minus 25-year): used 5.84 0.64, expected from our orbit 3.53 0.64, difference 2.30 -0.00 mas/yr, in catalogue errors 10.3 -0.0; size of the change 5.87, expected 3.59
+  tilt from the change of motion alone: best 128.8, within 1 sigma 50.0 to 130.0 (published 89.3, ours 71.4); chi2 above best: published 230.8, ours 128.1
+HD 154697  tilt 146.54, visits inside the DR3 window 34
+  DR3 motion published 117.04 -88.51; same visits, straight line 116.79 -87.88; errors in the HGCA 0.26 0.20
+  25-year motion: Hipparcos-Gaia 108.29 -86.18 +- 0.03 0.02; our pair motion + orbit 108.15 -86.21
+  change of motion (DR3 minus 25-year): used 8.75 -2.33, expected from our orbit 8.62 -1.68, difference 0.12 -0.65 mas/yr, in catalogue errors 0.5 -3.2; size of the change 9.05, expected 8.79
+  tilt from the change of motion alone: best 147.2, within 1 sigma 40.5 to 148.3 (published 141.5, ours 146.5); chi2 above best: published 25.9, ours 0.8
+HD 103459  tilt 126.72, visits inside the DR3 window 34
+  DR3 motion published 130.64 -302.93; same visits, straight line 128.82 -303.80; errors in the HGCA 0.25 0.14
+  25-year motion: Hipparcos-Gaia 131.28 -308.69 +- 0.03 0.02; our pair motion + orbit 131.29 -308.61
+  change of motion (DR3 minus 25-year): used -0.64 5.76, expected from our orbit -2.48 4.81, difference 1.83 0.95 mas/yr, in catalogue errors 7.3 6.8; size of the change 5.80, expected 5.41
+  tilt from the change of motion alone: best 41.5, within 1 sigma 40.5 to 128.8 (published 110.3, ours 126.7); chi2 above best: published 83.1, ours 0.9
+HIP 39064  tilt 63.47, visits inside the DR3 window 31
+  DR3 motion published 176.03 -568.33; same visits, straight line 174.17 -567.15; errors in the HGCA 0.28 0.22
+  25-year motion: Hipparcos-Gaia 180.78 -553.65 +- 0.03 0.02; our pair motion + orbit 180.78 -553.90
+  change of motion (DR3 minus 25-year): used -4.74 -14.68, expected from our orbit -6.59 -13.25, difference 1.85 -1.43 mas/yr, in catalogue errors 6.7 -6.5; size of the change 15.43, expected 14.80
+  tilt from the change of motion alone: best 123.8, within 1 sigma 57.2 to 124.5 (published 57.2, ours 63.5); chi2 above best: published 0.9, ours 14.8
+HD 225155  tilt 62.93, visits inside the DR3 window 22
+  DR3 motion published 91.86 -18.01; same visits, straight line 92.30 -17.71; errors in the HGCA 0.47 0.32
+  25-year motion: Hipparcos-Gaia 99.99 -17.19 +- 0.03 0.02; our pair motion + orbit 100.02 -17.19
+  change of motion (DR3 minus 25-year): used -8.14 -0.82, expected from our orbit -7.73 -0.52, difference -0.41 -0.31 mas/yr, in catalogue errors -0.9 -1.0; size of the change 8.18, expected 7.74
+  tilt from the change of motion alone: best 112.8, within 1 sigma 60.3 to 114.2 (published 77.7, ours 62.9); chi2 above best: published 32.5, ours 0.9
+HD 11131  tilt 62.13, visits inside the DR3 window 26
+  DR3 motion published -159.85 -70.67; same visits, straight line -159.29 -69.20; errors in the HGCA 0.30 0.23
+  25-year motion: Hipparcos-Gaia -151.42 -91.89 +- 0.11 0.10; our pair motion + orbit -151.35 -91.37
+  change of motion (DR3 minus 25-year): used -8.43 21.23, expected from our orbit -7.95 22.08, difference -0.48 -0.86 mas/yr, in catalogue errors -1.5 -3.4; size of the change 22.84, expected 23.47
+  tilt from the change of motion alone: best 64.2, within 1 sigma 63.5 to 65.0 (published 58.2, ours 62.1); chi2 above best: published 42.3, ours 4.5
+HD 17155  tilt 71.75, visits inside the DR3 window 44
+  DR3 motion published 75.89 -527.89; same visits, straight line 76.04 -529.89; errors in the HGCA 0.11 0.15
+  25-year motion: Hipparcos-Gaia 73.93 -530.04 +- 0.03 0.03; our pair motion + orbit 73.90 -530.06
+  change of motion (DR3 minus 25-year): used 1.96 2.14, expected from our orbit 2.14 0.17, difference -0.19 1.97 mas/yr, in catalogue errors -1.6 13.0; size of the change 2.90, expected 2.15
+  tilt from the change of motion alone: best 116.5, within 1 sigma 64.8 to 117.5 (published 66.2, ours 71.7); chi2 above best: published 0.3, ours 29.2

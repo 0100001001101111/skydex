@@ -20814,6 +20814,10 @@
       "at": "2026-12-30T05:25:54Z",
       "sha": "78e07f8"
     },
+    "validated-planets-batch-003/credit-correction-2026-12-31": {
+      "at": "2026-12-31T05:34:41Z",
+      "sha": "3b82630"
+    },
     "validated-planets-batch-004-part-1/credit-correction-2026-12-30": {
       "at": "2026-12-30T05:25:54Z",
       "sha": "78e07f8"
@@ -20821,6 +20825,10 @@
     "validated-planets-batch-004-part-2/credit-correction-2026-12-30": {
       "at": "2026-12-30T05:25:54Z",
       "sha": "78e07f8"
+    },
+    "validated-planets-batch-006-part-1/credit-correction-2026-12-31": {
+      "at": "2026-12-31T05:34:41Z",
+      "sha": "3b82630"
     },
     "validated-planets-batch-006-part-3/232-more-dips-hold-one-period-is-open": {
       "at": "2026-12-30T06:26:12Z",
@@ -28343,7 +28351,8 @@
     "5849": "/four-distant-worlds-roman-1400-orbits#followup-five-orbits-older-images",
     "5850": "/roman-xmm-lss-nine-distant#followup-rxl0204-12-year-orbit",
     "5851": "/roman-lmc-wfi06-wfi08-faint-eclipsing-binaries",
-    "5853": "/ucac4-805-020623-quadruple-candidate#followup-no-eclipses-and-a-spin-out-of-step-with-the-orbit"
+    "5853": "/ucac4-805-020623-quadruple-candidate#followup-no-eclipses-and-a-spin-out-of-step-with-the-orbit",
+    "5854": "/validated-planets-batch-003#followup-credit-correction-2026-12-31"
   },
   "verifications": {
     "jws059": [

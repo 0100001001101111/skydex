@@ -29221,7 +29221,8 @@
     "5992": "/two-neutron-star-candidates-barium-dwarfs-gaia-dr4",
     "5993": "/hd-158485-pulse-orbit-light-ratio-gaia-dr4",
     "5994": "/psr-j1740-5340a-third-body-period-formula",
-    "5995": "/gaia-dr3-6177592959535821184-close-triple"
+    "5995": "/gaia-dr3-6177592959535821184-close-triple",
+    "5996": "/gliese-12-02"
   },
   "verifications": {
     "jws059": [

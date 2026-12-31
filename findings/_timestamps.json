@@ -18814,6 +18814,10 @@
       "at": "2026-12-26T14:32:59Z",
       "sha": "6050c0e"
     },
+    "j0509-2054-vanishing-binary-companion/x-rays-went-out": {
+      "at": "2026-12-31T09:58:55Z",
+      "sha": "d04a271"
+    },
     "j1013-0148/projection-test": {
       "at": "2026-12-20T12:45:56Z",
       "sha": "8e4b37f"
@@ -22229,6 +22233,9 @@
     ],
     "j0509-2054-vanishing-binary-companion/72-minute-cycle": [
       "findings/followups/j0509-2054-vanishing-binary-companion/assets/72-minute-cycle/figure.webp"
+    ],
+    "j0509-2054-vanishing-binary-companion/x-rays-went-out": [
+      "findings/followups/j0509-2054-vanishing-binary-companion/assets/x-rays-went-out/photons.webp"
     ],
     "j1013-0148/projection-test": [
       "findings/followups/j1013-0148/assets/projection-test/projection.png"
@@ -28659,7 +28666,9 @@
     "5906": "/gaia-dr3-4498863485336982272-luminous-variable-dust#followup-march-jump-again-and-a-fall-in-august-2025",
     "5908": "/2022-lq7-jupiter-quasi-satellite#followup-older-sightings",
     "5909": "/planet-candidates-tic-224290890#followup-one-of-the-three-is-a-hidden-pair-of-small-stars",
-    "5910": "/hd-157785-22d"
+    "5910": "/hd-157785-22d",
+    "5911": "/noy-j0645-5711-u-chans-ears",
+    "5912": "/j0509-2054-vanishing-binary-companion#followup-x-rays-went-out"
   },
   "verifications": {
     "jws059": [

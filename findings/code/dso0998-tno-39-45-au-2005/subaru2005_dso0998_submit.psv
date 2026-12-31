@@ -1,0 +1,34 @@
+# version=2022
+# observatory
+! mpcCode T09
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 8.2
+! detector CCD
+# comment
+! line Archival data: single Subaru Suprime-Cam exposures of programmes o05403 (2005 August 2 and
+! line 3, W-J-VR filter, 390 s) and o05310 (August 7, W-J-VR filter, 240 s), processed images
+! line from the CADC archive (public).
+! line On August 7 the light of a bright star nearby was removed before the fit (two rows).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (UT-STR plus half of EXPTIME).
+! line Positions were registered on Gaia DR3 stars of the same CCD at the epoch of the exposure,
+! line with Pan-STARRS1 stars tied to them. Magnitudes use Pan-STARRS1 stars on the same CCD.
+! line remarks give the exposure number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0998|CCD|T09|2005-08-02T12:26:55.6Z|341.249044|-8.476654|0.06|0.05|Gaia3|24.69|0.11|VR|PS1_DR1|390|1.03||Suprime-Cam SUPA0041214 CCD 2; W-J-VR 390s; S/N 10.7
+DSO0998|CCD|T09|2005-08-02T12:34:29.5Z|341.248966|-8.476694|0.07|0.07|Gaia3|24.99|0.15|VR|PS1_DR1|390|0.87||Suprime-Cam SUPA0041215 CCD 2; W-J-VR 390s; S/N 7.5
+DSO0998|CCD|T09|2005-08-02T12:42:02.7Z|341.248881|-8.476736|0.08|0.07|Gaia3|25.02|0.17|VR|PS1_DR1|390|0.83||Suprime-Cam SUPA0041216 CCD 2; W-J-VR 390s; S/N 6.7
+DSO0998|CCD|T09|2005-08-02T12:49:34.7Z|341.248812|-8.476777|0.07|0.07|Gaia3|25.12|0.17|VR|PS1_DR1|390|0.84||Suprime-Cam SUPA0041217 CCD 2; W-J-VR 390s; S/N 6.9
+DSO0998|CCD|T09|2005-08-02T12:57:13.1Z|341.248728|-8.476790|0.14|0.07|Gaia3|24.85|0.14|VR|PS1_DR1|390|0.92||Suprime-Cam SUPA0041218 CCD 2; W-J-VR 390s; S/N 8.3
+DSO0998|CCD|T09|2005-08-03T11:53:06.4Z|341.233821|-8.483094|0.06|0.06|Gaia3|24.78|0.10|VR|PS1_DR1|390|1.10||Suprime-Cam SUPA0041359 CCD 3; W-J-VR 390s; S/N 12.6
+DSO0998|CCD|T09|2005-08-03T12:00:39.0Z|341.233742|-8.483127|0.05|0.05|Gaia3|24.78|0.10|VR|PS1_DR1|390|1.10||Suprime-Cam SUPA0041360 CCD 2; W-J-VR 390s; S/N 12.6
+DSO0998|CCD|T09|2005-08-03T13:08:27.4Z|341.232982|-8.483440|0.05|0.05|Gaia3|24.73|0.08|VR|PS1_DR1|390|1.22||Suprime-Cam SUPA0041369 CCD 2; W-J-VR 390s; S/N 16.7
+DSO0998|CCD|T09|2005-08-03T13:15:58.7Z|341.232894|-8.483467|0.05|0.05|Gaia3|24.73|0.09|VR|PS1_DR1|390|1.17||Suprime-Cam SUPA0041370 CCD 2; W-J-VR 390s; S/N 14.9
+DSO0998|CCD|T09|2005-08-07T12:52:30.8Z|341.168873|-8.510397|0.12|0.12|Gaia3|||||240|0.71||Suprime-Cam SUPA0041793 CCD 2; W-J-VR 240s; S/N 5.1
+DSO0998|CCD|T09|2005-08-07T13:12:49.9Z|341.168606|-8.510526|0.08|0.08|Gaia3|||||240|0.85||Suprime-Cam SUPA0041797 CCD 2; W-J-VR 240s; S/N 7.1

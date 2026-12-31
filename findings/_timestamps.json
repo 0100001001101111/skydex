@@ -7908,6 +7908,10 @@
       "at": "2026-12-22T02:34:48Z",
       "sha": "48fd5f9"
     },
+    "koi-3226-4d": {
+      "at": "2026-12-31T10:07:22Z",
+      "sha": "7e7de0a"
+    },
     "koi-4193-94d": {
       "at": "2026-12-30T10:10:24Z",
       "sha": "6ba9eb9"
@@ -28675,7 +28679,8 @@
     "5912": "/j0509-2054-vanishing-binary-companion#followup-x-rays-went-out",
     "5913": "/noy-j0645-5711-u-chans-ears",
     "5914": "/koi-7770-4d",
-    "5915": "/sfjc-archival-tno-precoveries"
+    "5915": "/sfjc-archival-tno-precoveries",
+    "5916": "/koi-3226-4d"
   },
   "verifications": {
     "jws059": [

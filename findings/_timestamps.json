@@ -11532,6 +11532,10 @@
       "at": "2026-12-12T20:31:24Z",
       "sha": "ce092c1"
     },
+    "roman-p1023-j134729-493529": {
+      "at": "2026-12-31T19:19:11Z",
+      "sha": "df3395a"
+    },
     "roman-p1042-j174752-643851": {
       "at": "2026-12-30T20:50:11Z",
       "sha": "00a4528"
@@ -29540,7 +29544,8 @@
     "6082": "/jupiter-twelve-moons-longer-paths",
     "6083": "/jupiter-twelve-moons-longer-paths",
     "6084": "/six-published-orbit-tilts-against-gaia-dr4",
-    "6085": "/wr-142a-velocities-124-day-orbit#followup-gaia-positions-and-keck-speeds-share-one-orbit"
+    "6085": "/wr-142a-velocities-124-day-orbit#followup-gaia-positions-and-keck-speeds-share-one-orbit",
+    "6087": "/roman-p1023-j134729-493529"
   },
   "verifications": {
     "jws059": [

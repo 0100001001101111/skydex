@@ -1908,6 +1908,10 @@
       "at": "2026-12-31T09:11:37Z",
       "sha": "940b5c4"
     },
+    "dp1054-large-tno-2017-2021": {
+      "at": "2026-12-31T18:05:32Z",
+      "sha": "5c44822"
+    },
     "dp2684-large-tno-2024-2025": {
       "at": "2026-12-31T02:20:20Z",
       "sha": "f9377a5"
@@ -29497,7 +29501,8 @@
     "6071": "/tic-27450854-tic-87208124-candidates",
     "6072": "/gaia-dr4-1818127211943458048-probable-dormant-black-hole-hendrik#followup-rejected-gaia-passes-raise-the-lowest-mass-above-five-suns",
     "6073": "/tic-149600955-01",
-    "6074": "/abell370-giant-arc-variable-sources-jwst"
+    "6074": "/abell370-giant-arc-variable-sources-jwst",
+    "6075": "/dp1054-large-tno-2017-2021"
   },
   "verifications": {
     "jws059": [

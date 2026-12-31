@@ -7092,6 +7092,10 @@
       "at": "2026-12-13T21:42:45Z",
       "sha": "7a014c2"
     },
+    "hd-39979-companion-mass-gaia-dr4": {
+      "at": "2026-12-31T18:45:28Z",
+      "sha": "f825b67"
+    },
     "hd-40397-530d-rv-planet-candidate": {
       "at": "2026-12-11T15:57:09Z",
       "sha": "759fff2"
@@ -29523,7 +29527,8 @@
     "6077": "/tic-63940954-too-heavy-for-a-planet",
     "6078": "/roman-p1400-j022325-041256",
     "6079": "/tic-302959238-01",
-    "6080": "/tic-362841715#followup-two-moving-stars-in-gaia-spectra-and-a-real-long-orbit"
+    "6080": "/tic-362841715#followup-two-moving-stars-in-gaia-spectra-and-a-real-long-orbit",
+    "6081": "/hd-39979-companion-mass-gaia-dr4"
   },
   "verifications": {
     "jws059": [

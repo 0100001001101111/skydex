@@ -1,0 +1,7 @@
+visit,warm_bary_kms,cool_low_or_blend_bary_kms,cool_high_bary_kms,warm_error_scale_kms,cool_low_or_blend_error_scale_kms,cool_high_error_scale_kms,flag
+star1,-99.55,-102.57,-44.38,2,3,4,warm and cool-low overlap
+star2,-82.95,-122.80,-56.10,2,3,3,three distinguishable
+star3,-74.33,-96.73,,2,3,,one cool centroid only
+star4,-88.61,-102.18,-65.38,2,3,3,three distinguishable
+star5,-69.47,-113.48,-86.31,2,3,4,closest cool split
+star6,-96.45,-113.16,-44.94,2,3,3,three distinguishable

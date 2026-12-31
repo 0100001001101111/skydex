@@ -20990,6 +20990,10 @@
       "at": "2026-12-23T22:34:20Z",
       "sha": "2d16769"
     },
+    "wdj2010p2126-sudden-drops/two-fixed-levels-and-two-more-drops": {
+      "at": "2026-12-31T07:03:41Z",
+      "sha": "b07aab7"
+    },
     "wdj2057-1131/ztf-pixel-check": {
       "at": "2026-12-24T22:42:09Z",
       "sha": "8bd4f43"
@@ -28376,7 +28380,8 @@
     "5859": "/tic-422288503-2d#followup-dips-confirmed-but-the-star-may-be-two",
     "5860": "/hd-74783-quadruple-candidate#followup-narrow-orbit-confirmed-next-closest-approach-june-2028",
     "5861": "/catwise-ultracool-ml-candidates",
-    "5862": "/j230641-244055-white-dwarf-clock"
+    "5862": "/j230641-244055-white-dwarf-clock",
+    "5863": "/wdj2010p2126-sudden-drops#followup-two-fixed-levels-and-two-more-drops"
   },
   "verifications": {
     "jws059": [

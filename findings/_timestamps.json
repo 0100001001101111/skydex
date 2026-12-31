@@ -7964,6 +7964,10 @@
       "at": "2026-12-14T11:46:47Z",
       "sha": "5608093"
     },
+    "jwst-transmission-l98-59d-toi1468c-toi700d": {
+      "at": "2026-12-31T11:41:02Z",
+      "sha": "d2f7308"
+    },
     "jwst-trappist-1-asteroids-independent-search": {
       "at": "2026-12-11T21:03:18Z",
       "sha": "5613aaa"
@@ -29050,7 +29054,8 @@
     "5954": "/barium-star-white-dwarf-masses-gaia-dr4",
     "5955": "/bright-third-stars-two-eclipsing-triples",
     "5956": "/kic-2436913-4d#followup-hubble-shows-no-neighbour-beyond-0-3-arcsec",
-    "5957": "/two-eclipsing-star-pairs-orion-corot"
+    "5957": "/two-eclipsing-star-pairs-orion-corot",
+    "5958": "/jwst-transmission-l98-59d-toi1468c-toi700d"
   },
   "verifications": {
     "jws059": [

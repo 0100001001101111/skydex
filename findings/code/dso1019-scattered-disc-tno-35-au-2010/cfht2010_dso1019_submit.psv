@@ -1,0 +1,32 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival data: single CFHT MegaPrime exposures of 300 and 360 s (g, r, i) of programme
+! line 10AT18 (field of the gamma-ray burst GRB 100414A), 2010 April 19 to May 19;
+! line Elixir images (CADC).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (MJD-OBS plus half of
+! line EXPTIME). Positions were registered on Gaia DR3 stars of the same CCD at the epoch of each
+! line exposure. Magnitudes use Pan-STARRS1 stars on the same CCD.
+! line remarks give the exposure number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1019|CCD|568|2010-04-19T06:50:39.5Z|192.206125|8.924529|0.08|0.08|Gaia3|24.20|0.19|r|PS1_DR1|300|0.77||CFHT exp 1184807p CCD 12; r 300s; S/N 5.8
+DSO1019|CCD|568|2010-04-19T07:02:18.1Z|192.205924|8.924621|0.07|0.07|Gaia3|24.27|0.16|r|PS1_DR1|300|0.83||CFHT exp 1184809p CCD 12; r 300s; S/N 6.8
+DSO1019|CCD|568|2010-04-20T06:41:45.5Z|192.185726|8.930620|0.08|0.08|Gaia3|23.70|0.17|i|PS1_DR1|300|0.81||CFHT exp 1184880p CCD 12; i 300s; S/N 6.5
+DSO1019|CCD|568|2010-04-20T07:13:49.0Z|192.185259|8.930731|0.07|0.07|Gaia3|24.17|0.15|r|PS1_DR1|300|0.86||CFHT exp 1184885p CCD 12; r 300s; S/N 7.3
+DSO1019|CCD|568|2010-05-11T05:56:22.9Z|191.798744|9.016100|0.07|0.07|Gaia3|24.18|0.17|r|PS1_DR1|300|0.82||CFHT exp 1195814p CCD 16; r 300s; S/N 6.6
+DSO1019|CCD|568|2010-05-11T06:13:52.9Z|191.798572|9.016125|0.08|0.09|Gaia3|24.24|0.19|r|PS1_DR1|300|0.75||CFHT exp 1195817p CCD 16; r 300s; S/N 5.7
+DSO1019|CCD|568|2010-05-19T07:26:09.0Z|191.679700|9.025546|0.08|0.08|Gaia3|24.00|0.18|r|PS1_DR1|360|0.79||CFHT exp 1197781p CCD 17; r 360s; S/N 6.2
+DSO1019|CCD|568|2010-05-19T07:53:42.6Z|191.679433|9.025543|0.09|0.11|Gaia3|23.94|0.16|r|PS1_DR1|360|0.84||CFHT exp 1197785p CCD 17; r 360s; S/N 6.9
+DSO1019|CCD|568|2010-05-19T08:21:05.2Z|191.679200|9.025570|0.10|0.09|Gaia3|24.05|0.17|r|PS1_DR1|360|0.83||CFHT exp 1197789p CCD 17; r 360s; S/N 6.7
+DSO1019|CCD|568|2010-05-19T08:27:54.3Z|191.679107|9.025580|0.12|0.11|Gaia3|24.28|0.20|r|PS1_DR1|360|0.75||CFHT exp 1197790p CCD 17; r 360s; S/N 5.6

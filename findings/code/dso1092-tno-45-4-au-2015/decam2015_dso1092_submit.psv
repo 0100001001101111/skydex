@@ -1,0 +1,28 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: DECam exposures of programme 2015A-0107 (g, 90 to 120 s; field at 08 54 14 -04 35,
+! line 2015 February 8 to 15), raw images of the public archive (NOIRLab Astro Data Archive),
+! line reduced by us.
+! line Note K: the position comes from the sum of the exposures named in remarks, shifted
+! line along the motion of the object. obsTime is the mean UTC mid-exposure time,
+! line with the same weights as the sum. No exposure is used in two sums.
+! line exp is the total exposure time of the sum.
+! line Positions are tied to Gaia DR3 stars, magnitudes to Pan-STARRS1 stars of the same CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1092|CCD|W84|2015-02-09T06:25:52.0Z|132.984167|-4.720927|0.10|0.10|Gaia3|25.27|0.18|g|PS1_DR1|9360|0.79|K|stack of 78 DECam exp 408060 to 408137; g 120 s each; S/N 6.2
+DSO1092|CCD|W84|2015-02-13T06:14:45.5Z|132.910222|-4.698389|0.13|0.13|Gaia3|25.31|0.18|g|PS1_DR1|8230|0.80|K|stack of 80 DECam exp 409468 to 409547; g 100-110 s each; S/N 6.3
+DSO1092|CCD|W84|2015-02-14T06:09:31.8Z|132.891986|-4.692509|0.10|0.10|Gaia3|25.32|0.13|g|PS1_DR1|8050|0.93|K|stack of 80 DECam exp 409819 to 409898; g 100-110 s each; S/N 8.4
+DSO1092|CCD|W84|2015-02-15T05:45:46.4Z|132.873991|-4.686516|0.10|0.10|Gaia3|25.36|0.14|g|PS1_DR1|3790|0.89|K|stack of 42 DECam exp 410215 to 410256; g 90-100 s each; S/N 7.7
+DSO1092|CCD|W84|2015-02-15T07:05:01.2Z|132.873014|-4.686186|0.12|0.12|Gaia3|25.24|0.17|g|PS1_DR1|3690|0.82|K|stack of 41 DECam exp 410257 to 410297; g 90 s each; S/N 6.6

@@ -1,0 +1,36 @@
+# version=2022
+# observatory
+! mpcCode T09
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 8.2
+! detector CCD
+# comment
+! line Archival data: single Subaru Suprime-Cam exposures (W-S-Z+ filter, 360 and 480 s) of
+! line programme o08168 in the Subaru/XMM-Newton Deep Field, 2008 November 28, December 3 and 4;
+! line processed images from the CADC archive (public).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (UT-STR plus half of EXPTIME).
+! line Positions were registered on Gaia DR3 stars of the same CCD at the epoch of the exposure,
+! line with Pan-STARRS1 stars tied to them. Magnitudes use Pan-STARRS1 stars on the same CCD.
+! line remarks give the exposure number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1022|CCD|T09|2008-11-28T07:19:45.2Z|34.149437|-5.143081|0.14|0.14|Gaia3|24.50|0.20|z|PS1_DR1|480|0.76||Suprime-Cam SUPA0104760 CCD 0; W-S-Z+ 480s; S/N 5.7
+DSO1022|CCD|T09|2008-11-28T08:04:19.6Z|34.148824|-5.143035|0.09|0.09|Gaia3|24.11|0.14|z|PS1_DR1|480|0.91||Suprime-Cam SUPA0104766 CCD 0; W-S-Z+ 480s; S/N 8.2
+DSO1022|CCD|T09|2008-11-28T08:18:57.1Z|34.148722|-5.143046|0.11|0.11|Gaia3|24.45|0.20|z|PS1_DR1|360|0.75||Suprime-Cam SUPA0104768 CCD 0; W-S-Z+ 360s; S/N 5.6
+DSO1022|CCD|T09|2008-11-28T08:43:38.9Z|34.148402|-5.143056|0.13|0.13|Gaia3|24.23|0.18|z|PS1_DR1|360|0.80||Suprime-Cam SUPA0104772 CCD 0; W-S-Z+ 360s; S/N 6.3
+DSO1022|CCD|T09|2008-12-03T05:27:43.6Z|34.068739|-5.138931|0.10|0.10|Gaia3|24.35|0.18|z|PS1_DR1|360|0.81||Suprime-Cam SUPA0105339 CCD 9; W-S-Z+ 360s; S/N 6.4
+DSO1022|CCD|T09|2008-12-03T05:34:44.4Z|34.068658|-5.138930|0.11|0.11|Gaia3|24.21|0.19|z|PS1_DR1|360|0.76||Suprime-Cam SUPA0105340 CCD 9; W-S-Z+ 360s; S/N 5.8
+DSO1022|CCD|T09|2008-12-03T05:41:43.0Z|34.068602|-5.138941|0.11|0.11|Gaia3|24.35|0.19|z|PS1_DR1|360|0.77||Suprime-Cam SUPA0105341 CCD 9; W-S-Z+ 360s; S/N 5.9
+DSO1022|CCD|T09|2008-12-03T06:26:03.3Z|34.068101|-5.138885|0.08|0.08|Gaia3|24.20|0.13|z|PS1_DR1|480|0.97||Suprime-Cam SUPA0105346 CCD 9; W-S-Z+ 480s; S/N 9.2
+DSO1022|CCD|T09|2008-12-03T06:35:04.6Z|34.067994|-5.138854|0.08|0.08|Gaia3|24.11|0.12|z|PS1_DR1|480|0.98||Suprime-Cam SUPA0105347 CCD 9; W-S-Z+ 480s; S/N 9.5
+DSO1022|CCD|T09|2008-12-03T08:25:34.8Z|34.066728|-5.138805|0.10|0.10|Gaia3|24.73|0.18|z|PS1_DR1|480|0.79||Suprime-Cam SUPA0105359 CCD 0; W-S-Z+ 480s; S/N 6.1
+DSO1022|CCD|T09|2008-12-03T09:01:39.0Z|34.066328|-5.138736|0.09|0.09|Gaia3|24.52|0.15|z|PS1_DR1|480|0.87||Suprime-Cam SUPA0105363 CCD 0; W-S-Z+ 480s; S/N 7.5
+DSO1022|CCD|T09|2008-12-03T09:37:40.1Z|34.065921|-5.138705|0.09|0.09|Gaia3|24.49|0.15|z|PS1_DR1|480|0.90||Suprime-Cam SUPA0105367 CCD 0; W-S-Z+ 480s; S/N 8.0
+DSO1022|CCD|T09|2008-12-04T09:34:27.8Z|34.050348|-5.137208|0.09|0.09|Gaia3|24.29|0.15|z|PS1_DR1|360|0.88||Suprime-Cam SUPA0105468 CCD 0; W-S-Z+ 360s; S/N 7.6
+DSO1022|CCD|T09|2008-12-04T10:30:39.3Z|34.049721|-5.137165|0.09|0.09|Gaia3|24.12|0.15|z|PS1_DR1|360|0.88||Suprime-Cam SUPA0105476 CCD 0; W-S-Z+ 360s; S/N 7.6

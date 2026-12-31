@@ -1,0 +1,30 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: DECam exposures of programme 2015A-0107 (g, 90 to 120 s; field at 08 54 14 -04 35,
+! line 2015 February 8 to 15), raw images of the public archive (NOIRLab Astro Data Archive),
+! line reduced by us.
+! line Note K: the position comes from the sum of the exposures named in remarks, shifted
+! line along the motion of the object. obsTime is the mean UTC mid-exposure time,
+! line with the same weights as the sum. No exposure is used in two sums.
+! line exp is the total exposure time of the sum.
+! line Positions are tied to Gaia DR3 stars, magnitudes to Pan-STARRS1 stars of the same CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1093|CCD|W84|2015-02-10T05:56:59.9Z|133.976726|-4.594644|0.09|0.09|Gaia3|24.53|0.12|g|PS1_DR1|7320|0.96|K|stack of 67 DECam exp 408420 to 408501; g 100-120 s each; S/N 9.0
+DSO1093|CCD|W84|2015-02-13T05:43:06.9Z|133.908206|-4.565923|0.07|0.07|Gaia3|24.55|0.09|g|PS1_DR1|4030|1.11|K|stack of 40 DECam exp 409468 to 409507; g 100-110 s each; S/N 12.8
+DSO1093|CCD|W84|2015-02-13T07:10:46.6Z|133.906787|-4.565371|0.12|0.12|Gaia3|24.66|0.15|g|PS1_DR1|4200|0.88|K|stack of 40 DECam exp 409508 to 409547; g 100-110 s each; S/N 7.6
+DSO1093|CCD|W84|2015-02-14T05:42:19.9Z|133.885506|-4.556028|0.06|0.06|Gaia3|24.66|0.08|g|PS1_DR1|4000|1.15|K|stack of 40 DECam exp 409819 to 409858; g 100 s each; S/N 14.2
+DSO1093|CCD|W84|2015-02-14T07:08:18.5Z|133.884154|-4.555442|0.08|0.08|Gaia3|24.44|0.10|g|PS1_DR1|4050|1.05|K|stack of 40 DECam exp 409859 to 409898; g 100-110 s each; S/N 11.3
+DSO1093|CCD|W84|2015-02-15T05:45:47.5Z|133.862893|-4.545936|0.07|0.07|Gaia3|24.64|0.10|g|PS1_DR1|3790|1.07|K|stack of 42 DECam exp 410215 to 410256; g 90-100 s each; S/N 11.8
+DSO1093|CCD|W84|2015-02-15T07:05:10.0Z|133.861613|-4.545317|0.08|0.08|Gaia3|24.49|0.11|g|PS1_DR1|3690|1.03|K|stack of 41 DECam exp 410257 to 410297; g 90 s each; S/N 10.7

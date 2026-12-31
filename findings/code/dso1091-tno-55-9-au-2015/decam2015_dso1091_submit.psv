@@ -1,0 +1,37 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: DECam exposures of programme 2014B-0064 (g, 70 to 90 s; field at 09 03 02 -02 23,
+! line 2015 January 18 to 25), raw images of the public archive (NOIRLab Astro Data Archive),
+! line reduced by us.
+! line Note K: the position comes from the sum of the exposures named in remarks, shifted
+! line along the motion of the object. obsTime is the mean UTC mid-exposure time,
+! line with the same weights as the sum. No exposure is used in two sums.
+! line exp is the total exposure time of the sum.
+! line Positions are tied to Gaia DR3 stars, magnitudes to Pan-STARRS1 stars of the same CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1091|CCD|W84|2015-01-18T05:57:06.3Z|136.493592|-2.651061|0.06|0.06|Gaia3|24.74|0.08|g|PS1_DR1|2800|1.14|K|stack of 40 DECam exp 399808 to 399888; g 70 s each; S/N 14.0
+DSO1091|CCD|W84|2015-01-18T07:50:21.3Z|136.492393|-2.650894|0.06|0.06|Gaia3|24.76|0.08|g|PS1_DR1|2800|1.15|K|stack of 40 DECam exp 399889 to 399943; g 70 s each; S/N 14.1
+DSO1091|CCD|W84|2015-01-19T05:54:08.8Z|136.478567|-2.648868|0.06|0.06|Gaia3|24.82|0.08|g|PS1_DR1|2800|1.20|K|stack of 40 DECam exp 400476 to 400525; g 70 s each; S/N 15.7
+DSO1091|CCD|W84|2015-01-19T07:03:00.8Z|136.477810|-2.648767|0.06|0.06|Gaia3|24.89|0.09|g|PS1_DR1|2730|1.10|K|stack of 39 DECam exp 400526 to 400586; g 70 s each; S/N 12.7
+DSO1091|CCD|W84|2015-01-20T05:55:23.8Z|136.463412|-2.646523|0.07|0.07|Gaia3|24.82|0.10|g|PS1_DR1|3110|1.06|K|stack of 40 DECam exp 400858 to 400914; g 70-80 s each; S/N 11.5
+DSO1091|CCD|W84|2015-01-20T07:29:55.8Z|136.462373|-2.646386|0.06|0.06|Gaia3|24.69|0.09|g|PS1_DR1|3200|1.13|K|stack of 40 DECam exp 400915 to 400967; g 80 s each; S/N 13.6
+DSO1091|CCD|W84|2015-01-21T05:44:50.0Z|136.448279|-2.644097|0.06|0.06|Gaia3|24.69|0.09|g|PS1_DR1|2940|1.13|K|stack of 40 DECam exp 401247 to 401300; g 70-80 s each; S/N 13.6
+DSO1091|CCD|W84|2015-01-21T07:13:34.8Z|136.447317|-2.643939|0.07|0.07|Gaia3|24.78|0.09|g|PS1_DR1|2900|1.12|K|stack of 40 DECam exp 401301 to 401365; g 70-80 s each; S/N 13.1
+DSO1091|CCD|W84|2015-01-22T06:11:56.8Z|136.432701|-2.641423|0.08|0.08|Gaia3|24.89|0.10|g|PS1_DR1|3120|1.04|K|stack of 40 DECam exp 401609 to 401657; g 70-90 s each; S/N 10.9
+DSO1091|CCD|W84|2015-01-22T07:41:27.8Z|136.431708|-2.641296|0.06|0.06|Gaia3|24.54|0.08|g|PS1_DR1|3210|1.19|K|stack of 40 DECam exp 401658 to 401722; g 70-90 s each; S/N 15.4
+DSO1091|CCD|W84|2015-01-23T05:33:51.5Z|136.417710|-2.638824|0.06|0.06|Gaia3|24.84|0.08|g|PS1_DR1|2800|1.14|K|stack of 40 DECam exp 401947 to 401986; g 70 s each; S/N 13.7
+DSO1091|CCD|W84|2015-01-23T06:39:08.6Z|136.416990|-2.638704|0.06|0.06|Gaia3|24.56|0.07|g|PS1_DR1|2800|1.23|K|stack of 40 DECam exp 401987 to 402027; g 70 s each; S/N 17.0
+DSO1091|CCD|W84|2015-01-24T05:30:34.6Z|136.402296|-2.636020|0.06|0.06|Gaia3|24.55|0.08|g|PS1_DR1|2870|1.18|K|stack of 40 DECam exp 402354 to 402395; g 70-80 s each; S/N 15.1
+DSO1091|CCD|W84|2015-01-24T07:08:48.0Z|136.401216|-2.635814|0.07|0.07|Gaia3|24.65|0.09|g|PS1_DR1|3210|1.11|K|stack of 40 DECam exp 402396 to 402476; g 70-90 s each; S/N 12.8

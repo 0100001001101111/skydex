@@ -1,0 +1,24 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single public DECam exposures of program 2018B-0282 (VR filter,
+! line 2018 December 4, 6 and 7 UT). NOIRLab Community Pipeline calibrated images.
+! line Each row is one exposure. obsTime is the UTC mid-exposure time.
+! line Positions are tied to Gaia DR3 stars at the epoch of each exposure. remarks give
+! line the exposure number and CCD. VR magnitudes are on the scale of Pan-STARRS1 r
+! line stars of the same CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1034|CCD|W84|2018-12-04T04:11:53.2Z|70.201228|3.817941|0.09|0.09|Gaia3|23.97|0.16|VR|PS1_DR1|500|0.93||DECam exp 799344 CCD S9; VR 500s; S/N 8.4
+DSO1034|CCD|W84|2018-12-06T04:34:25.6Z|70.156351|3.809915|0.10|0.10|Gaia3|24.13|0.16|VR|PS1_DR1|600|0.94||DECam exp 800112 CCD S9; VR 600s; S/N 8.7
+DSO1034|CCD|W84|2018-12-07T04:14:09.5Z|70.134376|3.806173|0.12|0.12|Gaia3|24.17|0.13|VR|PS1_DR1|570|1.09||DECam exp 800423 CCD S9; VR 570s; S/N 12.3

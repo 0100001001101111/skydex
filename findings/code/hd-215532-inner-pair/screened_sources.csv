@@ -1,0 +1,145 @@
+gaia_source_id,name,role,shortlists,spectral_file,visits,simple_Ca,ccf_all_3plus,ccf_metal_3plus,ccf_Ca_3plus,residual_search,decision
+36615734367427072,HD  23952,exploratory,c,not requested,0,0,,,,0,ranking only
+45788547559850496,HD  27130,control,,HTTP 503,0,0,,,,0,reference or control
+53192796302413952,V* CF Tau,control,,usable,22,1,9,0,2,0,reference or control
+188109504461335808,HD  32949,exploratory,e,usable,29,1,,,,1,"additional residual scan, not advanced"
+237414870025641984,HD  22193A,exploratory,a,not requested,0,0,,,,0,ranking only
+240858982821530624,HD  19822A,exploratory,a,not requested,0,0,,,,0,ranking only
+242902429480582272,BD+46   755,exploratory,a,not requested,0,0,,,,0,ranking only
+292855304310830080,HD   7945,exploratory,f,not requested,0,0,,,,0,ranking only
+455772347387763840,V* V505 Per,control,,usable,84,1,0,0,1,0,reference or control
+492328325869953664,BD+65   319,exploratory,f,usable,24,1,,,,0,simple Ca screen only
+521216138459104256,HD  14382B,exploratory,d,not requested,0,0,,,,0,ranking only
+531900230389907072,HD   8136,exploratory,bef,usable,31,1,1,0,3,1,"additional residual scan, not advanced"
+537479839585461376,,exploratory,a,not requested,0,0,,,,0,ranking only
+543889717491144704,HD  19475A,exploratory,b,not requested,0,0,,,,0,ranking only
+543889717493219072,HD  19475B,exploratory,b,not requested,0,0,,,,0,ranking only
+594914611866653952,HD  73377,exploratory,e,not requested,0,0,,,,0,ranking only
+665777212860770560,MCC 523,exploratory,f,not requested,0,0,,,,0,ranking only
+684259109969889152,HD  69476,exploratory,f,not requested,0,0,,,,0,ranking only
+717107535246271872,HD  76261,exploratory,f,not requested,0,0,,,,0,ranking only
+763808875022579456,HD  97731A,exploratory,b,not requested,0,0,,,,0,ranking only
+770779542521697280,HD 100018 (sky match),exploratory,d,usable,20,1,5,5,6,0,"CCF inspected, not advanced"
+792013792114665984,V* RW UMa,exploratory,c,not requested,0,0,,,,0,ranking only
+1003011825829983360,HD  50688,exploratory,c,not requested,0,0,,,,0,ranking only
+1139059897091616512,BD+79   269A,exploratory,abdf,not requested,0,0,,,,0,ranking only
+1265941065036307584,HD 130685,exploratory,e,usable,21,1,,,,0,simple Ca screen only
+1295972678961206912,HD 132028,exploratory,e,usable,17,1,,,,0,simple Ca screen only
+1304133151183947904,HD 148554A,exploratory,d,not requested,0,0,,,,0,ranking only
+1548171990353109248,HD 105823,exploratory,e,not requested,0,0,,,,0,ranking only
+1732107430840096512,StKM 1-1869,exploratory,df,not requested,0,0,,,,0,ranking only
+1853010210466801920,BD+30  4336A,exploratory,a,not requested,0,0,,,,0,ranking only
+1859595396077330944,,exploratory,f,not requested,0,0,,,,0,ranking only
+1865846257106637824,HD 199220B,exploratory,b,not requested,0,0,,,,0,ranking only
+1865846257114183296,HD 199220A,exploratory,b,not requested,0,0,,,,0,ranking only
+1868150077570725504,HD 200531,exploratory,f,HTTP 503,0,0,,,,0,no usable file
+1931664053935715072,ASAS J231150+4316.5,exploratory,df,usable,24,1,0,0,0,0,"CCF inspected, not advanced"
+1982477434059696640,HD 214946,exploratory,d,not requested,0,0,,,,0,ranking only
+1985087983903535232,TYC 3625-1314-1,exploratory,f,not requested,0,0,,,,0,ranking only
+2021842286840796800,IRAS 19364+2525,exploratory,c,not requested,0,0,,,,0,ranking only
+2034389118941688832,,exploratory,b,not requested,0,0,,,,0,ranking only
+2034389123260508672,,exploratory,b,not requested,0,0,,,,0,ranking only
+2048162980277240064,,exploratory,c,not requested,0,0,,,,0,ranking only
+2058497942909632000,V* V482 Cyg,exploratory,a,not requested,0,0,,,,0,ranking only
+2070492618317543552,HD 197138,exploratory,e,usable,18,1,2,,,1,"additional residual scan, not advanced"
+2109170241915883776,BD+38  3109A,exploratory,d,not requested,0,0,,,,0,ranking only
+2131416557601850112,HD 176465B,exploratory,a,not requested,0,0,,,,0,ranking only
+2149821007859408000,HD 165988,exploratory,e,usable,27,1,,,,0,simple Ca screen only
+2169527108088349952,V* V1061 Cyg,control,,usable,37,1,2,1,0,0,reference or control
+2204160934098817280,HD 209123,exploratory,d,not requested,0,0,,,,0,ranking only
+2296386595036060416,BD+82   562,exploratory,e,usable,16,1,,,,1,"additional residual scan, not advanced"
+2430329616927363200,,exploratory,a,not requested,0,0,,,,0,ranking only
+2474611623102429824,HD   5401,exploratory,e,not requested,0,0,,,,0,ranking only
+2477163177274842624,,exploratory,f,not requested,0,0,,,,0,ranking only
+2509056882858684160,HD  10232,exploratory,f,not requested,0,0,,,,0,ranking only
+2708514648688731520,V* V414 Peg,exploratory,f,usable,15,1,,,,0,simple Ca screen only
+2802409673230418816,V* FO Psc,exploratory,cd,not requested,0,0,,,,0,ranking only
+2861244987109054336,HD 225260A,exploratory,a,not requested,0,0,,,,0,ranking only
+2871907402337438080,BD+31  4948,exploratory,a,not requested,0,0,,,,0,ranking only
+2872704479548186752,V* V353 Peg,exploratory,a,not requested,0,0,,,,0,ranking only
+2893534658618216960,CD-30  3078,exploratory,d,not requested,0,0,,,,0,ranking only
+2897984553974493312,HD  42815A,exploratory,bf,not requested,0,0,,,,0,ranking only
+2986308769709238272,HD  32602,exploratory,e,usable,38,1,0,,,0,"CCF inspected, not advanced"
+2993397527331711872,,exploratory,a,not requested,0,0,,,,0,ranking only
+2993397527337272448,,exploratory,a,not requested,0,0,,,,0,ranking only
+2994031288410324608,HD  42283,exploratory,ab,not requested,0,0,,,,0,ranking only
+3032920469230415360,TYC 5406-497-1,control,,usable,26,1,0,0,0,0,reference or control
+3068758775858327424,HD 66716 (sky match),exploratory,e,usable,23,1,,,,0,simple Ca screen only
+3218981269985120384,V* GG Ori,control,,usable,29,0,0,0,0,0,reference or control
+3234412606443085824,HD  35112,exploratory,f,not requested,0,0,,,,0,ranking only
+3355773092148236288,HD  47451,exploratory,f,not requested,0,0,,,,0,ranking only
+3413776384959602816,V* CD Tau,control,,usable,50,0,0,0,0,0,reference or control
+3475843094791921920,HD 107539,exploratory,f,not requested,0,0,,,,0,ranking only
+3484777279603755008,HD 100376,exploratory,c,not requested,0,0,,,,0,ranking only
+3634806603285152512,HD 115247,exploratory,bc,usable,32,1,5,16,22,0,"CCF inspected, not advanced"
+3745804290681454592,V* KT Com,exploratory,f,usable,33,1,,,,0,simple Ca screen only
+4012517224274239360,HD 108693A,exploratory,f,not requested,0,0,,,,0,ranking only
+4041035021153396864,HD 161529,exploratory,e,usable,17,1,,,,1,"additional residual scan, not advanced"
+4170909850027869696,HD 165360,exploratory,f,not requested,0,0,,,,0,ranking only
+4217212277523904640,HD 193018,exploratory,e,not requested,0,0,,,,0,ranking only
+4345775217221821312,*  18 Sco,control,,usable,26,1,0,0,0,0,reference or control
+4364259141555690624,BD-05  4400,exploratory,e,not requested,0,0,,,,0,ranking only
+4391599528969647232,HD 155121,exploratory,f,not requested,0,0,,,,0,ranking only
+4479997480721202560,HD 170449,exploratory,e,HTTP 503,0,0,,,,0,no usable file
+4481035625859822208,TYC 1032-1759-1,exploratory,c,usable,17,1,0,0,1,0,"CCF inspected, not advanced"
+4485904744368036096,HD 159858,exploratory,f,usable,15,1,,,,0,simple Ca screen only
+4576326312901650560,V* V885 Her,exploratory,f,not requested,0,0,,,,0,ranking only
+4614931093854496640,HD  35877,control,,no usable product,0,0,,,,0,reference or control
+4618008180223988352,HD  10800,control,,usable,35,1,0,0,0,0,reference or control
+4648210527690481152,V* UX Men,control,,usable,37,0,0,0,0,0,reference or control
+4660499219440904704,HD  35474,exploratory,cdf,usable,67,1,0,0,16,0,"CCF inspected, not advanced"
+4669434538076927872,,exploratory,a,not requested,0,0,,,,0,ranking only
+4755117967402573056,HD  18198,control,,usable,52,1,4,2,0,0,reference or control
+4757436665634860288,HD  35918A,exploratory,ab,not requested,0,0,,,,0,ranking only
+4759200866391984000,HD  37953A,exploratory,a,not requested,0,0,,,,0,ranking only
+4759200866393706624,HD  37953B,exploratory,a,not requested,0,0,,,,0,ranking only
+4764266827561857920,HD  33670A,exploratory,a,not requested,0,0,,,,0,ranking only
+4810788405781049600,HD  32517,exploratory,d,not requested,0,0,,,,0,ranking only
+4933562966514402176,V* AI Phe,control,,usable,45,1,0,0,0,0,reference or control
+4955751351679389952,HD  11057A,exploratory,abdf,not requested,0,0,,,,0,ranking only
+4956337838053704704,HD  12439,exploratory,ab,not requested,0,0,,,,0,ranking only
+4964637982612460032,HD  13410,exploratory,cf,usable,35,1,0,0,0,0,"CCF inspected, not advanced"
+5024171039699957504,CD-28 570 (sky match),exploratory,d,usable,25,1,0,0,,0,"CCF inspected, not advanced"
+5036256287395725696,CD-28   432,exploratory,e,not requested,0,0,,,,0,ranking only
+5108377034634353408,HD  23121A,exploratory,f,not requested,0,0,,,,0,ranking only
+5184938090858917504,HD  17251A,exploratory,f,not requested,0,0,,,,0,ranking only
+5235798406399267584,V* MR Mus,exploratory,df,not requested,0,0,,,,0,ranking only
+5256893327260758272,HD  85192,exploratory,d,not requested,0,0,,,,0,ranking only
+5375932022338269952,HD  99804,exploratory,f,not requested,0,0,,,,0,ranking only
+5442216596218064384,HD  91673,exploratory,bcf,not requested,0,0,,,,0,ranking only
+5457514307651862016,HD  93785A,exploratory,a,not requested,0,0,,,,0,ranking only
+5480618860881598336,HD  51210,exploratory,e,usable,28,1,12,,,1,"additional residual scan, not advanced"
+5606371311428081664,HD  55143A,exploratory,bd,not requested,0,0,,,,0,ranking only
+5608797967945616512,HD  51202A,exploratory,f,not requested,0,0,,,,0,ranking only
+5628951569406404480,HD  77257,exploratory,f,usable,25,1,,,,0,simple Ca screen only
+5630315754100784000,CD-32  6459,exploratory,e,not requested,0,0,,,,0,ranking only
+5638940701272862720,,exploratory,f,not requested,0,0,,,,0,ranking only
+5654773496901533952,HD  77127,exploratory,f,not requested,0,0,,,,0,ranking only
+5703375037583716736,,exploratory,b,not requested,0,0,,,,0,ranking only
+5739942011185493888,V* LQ Hya,control,,HTTP 503,0,0,,,,0,reference or control
+5801631141859370880,CD-74  1221,exploratory,f,not requested,0,0,,,,0,ranking only
+5906094466003931136,HD 131078A,exploratory,f,not requested,0,0,,,,0,ranking only
+5994826707951507200,HD 142527,exploratory,c,not requested,0,0,,,,0,ranking only
+6126031013859634560,HD 104533,exploratory,d,not requested,0,0,,,,0,ranking only
+6126031018172383616,HD 104534,exploratory,d,not requested,0,0,,,,0,ranking only
+6137442437022831232,HD 114948,exploratory,c,not requested,0,0,,,,0,ranking only
+6139368815754539136,HD 112833,exploratory,bf,usable,35,1,8,0,7,0,"CCF inspected, not advanced"
+6146742106370010240,HD 108431,exploratory,e,usable,16,1,,,,0,simple Ca screen only
+6243302076522733056,HD 144548,control,,usable,17,1,0,0,0,0,reference or control
+6289314026796038272,HD 122914,exploratory,ef,usable,23,1,0,,,1,"additional residual scan, not advanced"
+6366727170175711104,HD 188749,exploratory,f,usable,23,1,,,,0,simple Ca screen only
+6424681431643571840,TYC 9308-697-1,exploratory,e,not requested,0,0,,,,0,ranking only
+6426555304398038016,HD 196403,exploratory,b,not requested,0,0,,,,0,ranking only
+6428693034175633408,HD 186632B,exploratory,b,not requested,0,0,,,,0,ranking only
+6428693034179137664,HD 186632A,exploratory,b,not requested,0,0,,,,0,ranking only
+6429708364446140032,HD 195772,exploratory,d,not requested,0,0,,,,0,ranking only
+6430890678746009984,HD 191972,exploratory,f,not requested,0,0,,,,0,ranking only
+6503212194230117760,HD 215532,exploratory,f,usable,35,1,19,18,,0,advanced
+6576428673523917696,HD 202996,exploratory,e,usable,25,1,,,,0,simple Ca screen only
+6581797451364373120,HD 201243,exploratory,c,usable,17,1,0,0,0,0,"CCF inspected, not advanced"
+6653648612096067584,V* QX Tel,exploratory,df,not requested,0,0,,,,0,ranking only
+6678683014390392064,CD-40 14016,exploratory,d,not requested,0,0,,,,0,ranking only
+6793600636832231168,HD 196386,exploratory,c,not requested,0,0,,,,0,ranking only
+6838132025984906624,V* AD Cap,exploratory,c,not requested,0,0,,,,0,ranking only
+6851195632876830848,CD-25 14440,exploratory,e,usable,11,1,,,,0,simple Ca screen only
+6909655257371983360,HD 199009,exploratory,cd,usable,19,1,0,0,0,0,"CCF inspected, not advanced"

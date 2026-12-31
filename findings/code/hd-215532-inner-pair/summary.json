@@ -1,0 +1,43 @@
+{
+  "periods": {
+    "P_in": {
+      "days": 9.855641738884088,
+      "local_block_se_days": 0.00015930058438346252
+    },
+    "P_out": {
+      "days": 913.0560971885791,
+      "local_block_se_days": 8.542433300206403
+    }
+  },
+  "gaia": {
+    "spectra": 60,
+    "early": 35,
+    "later": 25,
+    "separated_later": 8,
+    "blocks": 5,
+    "max_error_kms": 2.9778180163917654,
+    "fourier_fractional_sse_reduction": {
+      "all": 0.4097232619145438,
+      "Ca": 0.6490285389141284,
+      "metal": 0.27909312599508374
+    }
+  },
+  "harps": {
+    "frames": 11,
+    "primary_frames": 8,
+    "first_to_last_pair_hours": 5.739820440066978,
+    "A_B_C_changes_kms": {
+      "A": 0.020702768000000482,
+      "B": 7.467713728000007,
+      "C": -7.508955740000005
+    },
+    "max_error_kms": 3.564582198,
+    "min_positive_blocks": 20,
+    "iron_lines": 185,
+    "optical_control_pass_counts": [
+      0,
+      0,
+      8
+    ]
+  }
+}

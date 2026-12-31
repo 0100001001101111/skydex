@@ -1,0 +1,17 @@
+band residuals and fits (free: temperature through the mass on the main sequence, dust, size)
+one star         chi2 5.9 (diff +0.0) star Teff 5996 A_V 0.23 offset -0.37 | light share of companions G 0.00 K 0.00 | residual/err [ 1.4 -1.   0.3 -0.5 -1.2  0.   0.2  0.5]
+   radius of the star 1.36 Suns
++ 0.68 + 0.68    chi2 8.8 (diff +2.9) star Teff 6126 A_V 0.00 offset +0.17 | light share of companions G 0.12 K 0.33 | residual/err [ 1.2 -0.2 -1.4 -1.5 -0.6  0.7  1.   1.1]
++ 0.60 + 0.60    chi2 5.7 (diff -0.2) star Teff 5990 A_V 0.02 offset -0.13 | light share of companions G 0.06 K 0.20 | residual/err [ 1.2 -0.5 -0.6 -1.1 -0.9  0.4  0.6  1. ]
++ 0.9 + 0.46     chi2 4.4 (diff -1.5) star Teff 5956 A_V 0.00 offset +0.14 | light share of companions G 0.30 K 0.40 | residual/err [ 1.2 -0.6 -0.4 -1.  -0.8  0.4  0.5  0.6]
++ single 1.2     chi2 62.3 (diff +56.4) star Teff 5380 A_V 0.48 offset +0.60 | light share of companions G 0.88 K 0.82 | residual/err [ 1.2 -2.6  1.   1.6  1.7  2.8  4.1  4.6]
++ single 1.36    chi2 657.3 (diff +651.4) star Teff 5380 A_V 1.11 offset +0.60 | light share of companions G 0.93 K 0.87 | residual/err [ 0.4 -6.6  3.5  7.9  8.7  9.4 13.2 14.2]
+speeds only, any tilt          companion 1.66 (68% 1.37-3.35, 95% 1.26-10.80), share above 1.44: 0.72; centre crosses the star 0.10
+speeds and stretch 1.36+-0.20  companion 1.44 (68% 1.33-1.69, 95% 1.25-2.15), share above 1.44: 0.50; centre crosses the star 0.18
+expected stretch signal, edge-on, 1.23 + 1.36: 1.26 ppt
+hidden pair 0.68+0.68, period 0.15 d: rhythm 15.1 ppt edge-on x sin^2 i; hidden below 0.3 ppt only if tilt < 8 deg
+hidden pair 0.68+0.68, period 0.25 d: rhythm 5.4 ppt edge-on x sin^2 i; hidden below 0.3 ppt only if tilt < 14 deg
+hidden pair 0.68+0.68, period 0.35 d: rhythm 2.8 ppt edge-on x sin^2 i; hidden below 0.3 ppt only if tilt < 19 deg
+hidden pair 0.68+0.68, period 0.50 d: rhythm 1.4 ppt edge-on x sin^2 i; hidden below 0.3 ppt only if tilt < 28 deg
+hidden pair 0.68+0.68, period 0.69 d: rhythm 0.7 ppt edge-on x sin^2 i; hidden below 0.3 ppt only if tilt < 40 deg
+tilt of the 3.47 d orbit from speeds and stretch: 73 deg (68% above 67, 95% above 51)

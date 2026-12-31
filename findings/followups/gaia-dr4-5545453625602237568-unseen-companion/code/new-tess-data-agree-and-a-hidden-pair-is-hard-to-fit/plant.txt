@@ -1,0 +1,8 @@
+planted cos1 -1.00, cos2 +1.30 -> found -1.00 +- 0.00, 1.30 +- 0.00
+wrong periods, nine sectors together: once-per-orbit size mean 0.29 max 0.89; twice mean 0.14 max 0.30 ppt
+strongest fast cycle: 0.2406 d, mean amplitude 0.27 ppt; typical noise level 0.17, 99.9% 0.26
+top cycles (d, ppt): [(np.float64(0.2406), np.float64(0.27)), (np.float64(0.0614), np.float64(0.26)), (np.float64(0.0685), np.float64(0.26)), (np.float64(0.0622), np.float64(0.25)), (np.float64(0.0461), np.float64(0.25)), (np.float64(0.0951), np.float64(0.25))]
+planted 0.4 ppt: above everything seen in 30 of 30
+planted 0.6 ppt: above everything seen in 30 of 30
+planted 0.8 ppt: above everything seen in 30 of 30
+planted 1.2 ppt: above everything seen in 30 of 30

@@ -1,0 +1,4 @@
+speeds 50 flat chi2 4295 best periods [(np.float64(3.4717), 49), (np.float64(8.2349), 2506), (np.float64(0.3372), 2559), (np.float64(0.2331), 2639), (np.float64(1.1748), 2645)]
+P 3.47175 +- 0.00006, K 101.4 +- 1.6, mean 14.5, chi2 46/46, f(m) 0.375 +- 0.018; oval (2nd harmonic) chi2 46, e about 0.009
+largest speed away at BJD 2457900.1726; star in front (mid-eclipse of companion) at 2457901.0405
+star 0.90 -> companion at least 1.17; star 1.00 -> companion at least 1.23; star 1.10 -> companion at least 1.29; star 1.23 -> companion at least 1.36; star 1.35 -> companion at least 1.42;

@@ -1,0 +1,31 @@
+12857 values 2453
+   ('macho_red', -600, 3000) n 367 A 0.15 B 0.39 scatter 0.0134
+   ('macho_blue', -600, 3000) n 643 A 0.16 B 0.37 scatter 0.0172
+   ('ogle3_i', 0, 3000) n 285 A 1.05 B 1.00 scatter 0.0141
+   ('ogle3_i', 3000, 5000) n 297 A 1.02 B 1.09 scatter 0.0136
+   ('ogle4_i', 5000, 6100) n 460 A 0.96 B 0.95 scatter 0.0087
+   ('ogle4_i', 6100, 7000) n 128 A 0.97 B 0.85 scatter 0.0113
+   ('ogle4_i', 7000, 7700) n 80 A 1.01 B 0.69 scatter 0.0105
+   ('ogle4_i', 7700, 9000) n 193 A 0.90 B 0.38 scatter 0.0109
+clock: delays at 5000, per 1000 d, per 1000 d^2, minutes. A [-1.3 -2.1  0.3] +- [0.9 0.4 0.2] B [ 1.   0.7 -0.1] +- [1.  0.6 0.2]
+shape depth 12857 free error of a delay, minutes: A 1.05 B 1.14
+both free
+   P 12.18 d gain 24.6 | A 6.1 min phase -59, B 0.9 min phase 108
+   P 23.36 d gain 16.6 | A 4.6 min phase 143, B 0.4 min phase 86
+   P 12.13 d gain 14.7 | A 4.2 min phase -82, B 1.0 min phase 33
+   P 143.43 d gain 14.0 | A 2.4 min phase -16, B 3.5 min phase 115
+A only
+   P 12.18 d gain 24.0 | A 6.1 min phase -59, B 0.9 min phase 108
+   P 23.36 d gain 16.5 | A 4.6 min phase 143, B 0.4 min phase 86
+   P 12.13 d gain 14.2 | A 4.3 min phase -25, B 0.5 min phase 110
+   P 23.56 d gain 11.4 | A 4.3 min phase 123, B 0.9 min phase 33
+B only
+   P 20.81 d gain 9.3 | A 0.5 min phase 122, B 3.8 min phase -88
+   P 144.00 d gain 9.1 | A 1.9 min phase -62, B 3.5 min phase 64
+   P 17.63 d gain 8.8 | A 0.6 min phase 165, B 3.4 min phase 164
+   P 17.22 d gain 7.8 | A 1.5 min phase -75, B 3.2 min phase -161
+opposite
+   P 12.18 d gain 23.0 | A 6.1 min phase -59, B 0.9 min phase 108
+   P 23.36 d gain 13.6 | A 4.6 min phase 143, B 0.4 min phase 86
+   P 12.13 d gain 13.1 | A 4.3 min phase -25, B 0.5 min phase 110
+   P 143.43 d gain 11.7 | A 2.4 min phase -16, B 3.5 min phase 115

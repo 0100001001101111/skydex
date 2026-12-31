@@ -1,0 +1,16 @@
+template depth: pair A 0.172 mag, pair B 0.129 mag
+1993.6 macho_red   134 values: pair A    3 +- 3 %, pair B   14 +- 4 %
+1993.4 macho_blue  233 values: pair A    0 +- 3 %, pair B   17 +- 3 %
+1994.9 macho_red   192 values: pair A    8 +- 3 %, pair B   32 +- 3 %
+1994.8 macho_blue  309 values: pair A    6 +- 3 %, pair B   27 +- 3 %
+1996.8 macho_red    89 values: pair A   17 +- 4 %, pair B   45 +- 5 %
+1996.8 macho_blue  189 values: pair A   22 +- 3 %, pair B   39 +- 4 %
+1998.8 macho_red    86 values: pair A   60 +- 5 %, pair B   59 +- 5 %
+1998.9 macho_blue  145 values: pair A   54 +- 5 %, pair B   64 +- 5 %
+2003.1 ogle_i      428 values: pair A  108 +- 2 %, pair B  105 +- 2 %
+2008.1 ogle_i      154 values: pair A  100 +- 3 %, pair B  111 +- 4 %
+2011.4 ogle_i      460 values: pair A   98 +- 1 %, pair B   98 +- 1 %
+2013.0 ogle_i      128 values: pair A  100 +- 2 %, pair B   84 +- 3 %
+2015.9 ogle_i       80 values: pair A  104 +- 3 %, pair B   70 +- 3 %
+2018.3 ogle_i      193 values: pair A   94 +- 2 %, pair B   40 +- 3 %
+2023.3 ogle_i       84 values: pair A   33 +- 3 %, pair B    2 +- 3 %

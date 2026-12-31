@@ -1,0 +1,14 @@
+12857 highest gain in 150 shuffled sets, median / 95% / max: both free 20.9 28.9 32.5; A only 15.3 21.0 26.6; opposite 17.8 25.3 29.8
+ real [24.6 24.  23. ] shuffled sets as high: [np.int64(29), np.int64(1), np.int64(16)]
+  P   30 d: found in 95% from 6 min; expected size (total mass 8, 16, 40 Suns) [1.6, 2.0, 2.7] min; highest real gain near it 1.2
+  P   50 d: found in 95% from 6 min; expected size (total mass 8, 16, 40 Suns) [2.2, 2.8, 3.8] min; highest real gain near it 4.3
+  P   75 d: found in 95% from 5 min; expected size (total mass 8, 16, 40 Suns) [2.9, 3.6, 4.9] min; highest real gain near it 6.4
+  P  100 d: found in 95% from 6 min; expected size (total mass 8, 16, 40 Suns) [3.5, 4.4, 6.0] min; highest real gain near it 3.0
+  P  150 d: found in 95% from 6 min; expected size (total mass 8, 16, 40 Suns) [4.6, 5.8, 7.9] min; highest real gain near it 4.6
+  P  217 d: found in 95% from 6 min; expected size (total mass 8, 16, 40 Suns) [5.9, 7.4, 10.1] min; highest real gain near it 1.0
+  P  300 d: found in 95% from 6 min; expected size (total mass 8, 16, 40 Suns) [7.3, 9.2, 12.5] min; highest real gain near it 2.3
+  P  450 d: found in 95% from 6 min; expected size (total mass 8, 16, 40 Suns) [9.6, 12.0, 16.3] min; highest real gain near it 3.9
+  P  700 d: found in 95% from 6 min; expected size (total mass 8, 16, 40 Suns) [12.8, 16.2, 21.9] min; highest real gain near it 3.9
+  P 1000 d: found in 95% from 6 min; expected size (total mass 8, 16, 40 Suns) [16.3, 20.5, 27.8] min; highest real gain near it 2.6
+  P 1500 d: found in 95% from 6 min; expected size (total mass 8, 16, 40 Suns) [21.3, 26.9, 36.5] min; highest real gain near it 2.5
+  P 2500 d: found in 95% from 8 min; expected size (total mass 8, 16, 40 Suns) [30.0, 37.8, 51.3] min; highest real gain near it 3.7

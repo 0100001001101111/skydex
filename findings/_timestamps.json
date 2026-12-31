@@ -2512,6 +2512,10 @@
       "at": "2026-12-30T11:58:50Z",
       "sha": "9188dd4"
     },
+    "dsol001-oval-orbit-tno-2012-2018": {
+      "at": "2026-12-31T05:01:02Z",
+      "sha": "43ed828"
+    },
     "dss-quick-v-southern-plate-dates": {
       "at": "2026-12-29T13:50:27Z",
       "sha": "092fb79"
@@ -28314,7 +28318,8 @@
     "5843": "/uranus-subaru-2008-2024",
     "5844": "/hd-215532-inner-pair#followup-masses-tilts-and-spots-of-the-three-stars",
     "5845": "/five-uranian-moon-linkages#followup-dynamical-and-astrometric-audit",
-    "5846": "/roman-1400-xmm-lss-tnos"
+    "5846": "/roman-1400-xmm-lss-tnos",
+    "5847": "/dsol001-oval-orbit-tno-2012-2018"
   },
   "verifications": {
     "jws059": [

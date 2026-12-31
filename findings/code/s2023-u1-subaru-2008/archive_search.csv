@@ -1,0 +1,18 @@
+survey,rows,compared,nearest,utc,centre_dist_arcmin,selection,archive
+SMOKA CAC,1079,1079,CACA00000936,1999-11-09T23:06:07,1351.84,1999 instrument log,https://smoka.nao.ac.jp/status/obslog/CAC_1999.txt
+SMOKA COM,3230,3230,COMA00004222,1999-12-22T03:54:10,2260.46,1999 instrument log,https://smoka.nao.ac.jp/status/obslog/COM_1999.txt
+SMOKA CSD,1110,1110,CSD022733.00,1999-03-23T22:09:07,523.67,1999 instrument log,https://smoka.nao.ac.jp/status/obslog/CSD_1999.txt
+SMOKA KCC,1404,1404,KCC067486,1999-11-14T08:52:16,1197.61,1999 instrument log,https://smoka.nao.ac.jp/status/obslog/KCC_1999.txt
+SMOKA KCD,6391,6391,KCD013246,1999-09-09T11:07:00,743.45,1999 instrument log,https://smoka.nao.ac.jp/status/obslog/KCD_1999.txt
+SMOKA MIR,4642,4638,MIRA00002391,1999-11-22T06:22:45,815.27,1999 instrument log,https://smoka.nao.ac.jp/status/obslog/MIR_1999.txt
+SMOKA OHS,33397,33397,OHSA00040240,1999-06-22T10:18:09,520.45,1999 instrument log,https://smoka.nao.ac.jp/status/obslog/OHS_1999.txt
+SMOKA SUP,347,347,SUPA0001291Y,1999-08-02T10:40:47,525.16,1999 instrument log,https://smoka.nao.ac.jp/status/obslog/SUP_1999.txt
+HST,269,269,o4yy17h6q,1999-06-02T20:09:38,134.69,"1999, RA 311 to 322 deg, Dec -21 to -14 deg",https://hst.esac.esa.int/tap-server/tap/
+CADC CFH12K MOSAIC,84,84,497273,1999-07-18T13:46:10,17.75,1999 sky footprints intersecting 4.1 degrees about 316.7 -17.3. Includes duplicate products.,https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/search/
+CADC aobir,4,4,500288,1999-08-24T09:56:48,7.48,1999 sky footprints intersecting 4.1 degrees about 316.7 -17.3. Includes duplicate products.,https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/search/
+ESO,181,181,ONTT.1999-10-09T03:56:58.850,1999-10-09T04:03:38,9.1,"1999, RA 311 to 322 deg, Dec -21 to -14 deg",https://archive.eso.org/tap_obs/
+Keck NIRC,229,229,N1.19990721.44709.fits,1999-07-21T12:26:49,8.92,"1999, RA 311 to 322 deg, Dec -21 to -14 deg",https://koa.ipac.caltech.edu/TAP/
+Keck LRIS,0,0,,,,"1999, RA 311 to 322 deg, Dec -21 to -14 deg",https://koa.ipac.caltech.edu/TAP/
+NOIRLab,0,0,,,,"1999, RA 311 to 322 deg, Dec -21 to -14 deg",https://astroarchive.noirlab.edu/
+KPNO 4m,105,105,NDWFSJ1437p3457_R_03_bpm.fits.fz,1999-04-11T01:30:00,6492.54,"1999 object frames, telescope kp4m, all sky",https://astroarchive.noirlab.edu/
+KPNO 4m Sep,0,0,,,,"All kp4m, 1999 Aug 31 to Sep 3",https://astroarchive.noirlab.edu/

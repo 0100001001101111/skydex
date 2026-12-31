@@ -50,3 +50,54 @@ print("September 2 withheld offset %.5f arcsec, conditional chi-square %.6f"%(se
 fo=read("findorb.json")
 assert fo["used"]==fo["count"]==20 and not fo["excluded"]
 print("Seeded Find_Orb replay (row errors only)",fo["used"],"used, chi-square",round(fo["chi2"],6))
+
+
+# The 1999 test is separate from the fit above. The first row of cf_offsets is
+# always the predicted track. All other rows use the same four times.
+from itertools import permutations
+
+
+def audit_rows(name):
+    with (root / name).open(encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def verify_1999():
+    with (root / "cf_times.csv").open() as f:
+        frames = csv.reader(f)
+        ids = next(frames)
+        a = [[float(n) for n in row] for row in frames]
+    assert ids == [r["obs"] for r in audit_rows("cf_frames.csv")]
+    assert len(a) == len(ids) == 4
+    actual = sum(row[i] for i, row in enumerate(a))
+    times = [sum(a[i][j] for i, j in enumerate(order)) for order in permutations(range(4))]
+    assert sum(s >= actual for s in times) == 1
+    assert all(row[i] == max(row) for i, row in enumerate(a))
+    local = audit_rows("cf_offsets.csv")
+    assert float(local[0]["east"]) == float(local[0]["north"]) == 0
+    score = float(local[0]["score"])
+    above = [r for r in local[1:] if float(r["score"]) >= score]
+    assert (len(local)-1, len(above), sum(int(r["correct"]) for r in above)) == (291, 6, 2)
+    field = {r["tile"]: r for r in audit_rows("cf_field.csv")}
+    trinculo = float(field.pop("Trinculo")["centre"])
+    assert abs(float(field.pop("U1")["centre"]) - score) < 1e-5
+    counts = [sum(int(r[k]) for r in field.values()) for k in ("valid", "high", "high_correct")]
+    assert len(field) == 118 and counts == [31476, 655, 87]
+    models = audit_rows("cf_scores.csv")
+    drops = [float(r["score"]) for r in models if len(r["frames"]) == 3]
+    assert len(drops) == 4 and min(drops) > 1.50
+    assert abs(float(models[0]["score"]) - score) < 1e-5
+    assert round(trinculo, 2) == 5.37
+    coverage = audit_rows("cf_coverage.csv")
+    assert len(coverage) == 78 and [r["obs"] for r in coverage if float(r["edge"]) > 0] == ids
+    prospects = audit_rows("prospero_fields.csv")
+    assert len(prospects) == 14
+    assert sum(r["utc_obs"].startswith("1999-09") for r in prospects) == 6
+    print("CFHT July 18, 1999, at the archived orbit: %+.2f, reverse %+.2f, Trinculo %+.2f"
+          % (score, float(local[0]["reversed"]), trinculo))
+    print("Correct exposure order ranked first of 24. Field comparisons meeting both tests:",
+          counts[2], "of", counts[0])
+    print("The 1999 forecast contributes no astrometry to the 20-position orbit.")
+
+
+verify_1999()

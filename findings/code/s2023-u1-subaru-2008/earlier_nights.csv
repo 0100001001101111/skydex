@@ -1,0 +1,21 @@
+utc,exposures,fixed,reverse,early,late,controls_ge,controls_n,forecast,comment
+1997-11-28,1,0.8065,,,,822,4096,plus04,CFHT MOS 412574o. Single image.
+1999-07-18,4,2.105,-0.7166,0.7118,1.3419,191,8184,plus04,CFHT CFH12K. Gaussian profile.
+2001-07-22,2,-0.8943,0.8914,,,6701,8109,plus04,CFHT CFH12K. Gaussian profile.
+2001-07-24,4,0.9907,-1.3468,-1.0976,0.687,1327,8192,plus04,CFHT CFH12K. Gaussian profile.
+2001-07-27,2,-0.9732,0.9146,,,6900,8170,plus04,CFHT CFH12K. Gaussian profile.
+2001-08-24,16,2.4604,-0.9852,1.4187,1.4871,133,8192,plus04,CFHT CFH12K. Gaussian profile.
+2002-08-14,6,0.9542,-0.2162,0.1206,1.2062,1362,8062,plus04,CTIO Mosaic. Gaussian profile.
+2002-08-31,5,1.8746,0.6988,0.6014,2.0607,166,5739,plus04,Subaru Suprime-Cam. Gaussian profile.
+2002-09-01,9,1.6158,-1.56,3.2495,-0.7598,735,8192,plus04,Subaru Suprime-Cam. Gaussian profile.
+2002-10-05,8,11.6008,-6.5062,10.6111,0.0057,225,5353,plus04,Subaru Suprime-Cam. EXCLUDED. Background contamination.
+2002-10-06,9,2.7175,-0.7845,0.9845,2.0456,76,8192,plus04,Subaru Suprime-Cam. Gaussian profile.
+2003-08-20,5,1.2109,-0.57,0.0715,1.4185,497,2995,plus04,CTIO Mosaic. Gaussian profile.
+2003-08-29,3,2.4756,-1.1618,,,194,7544,plus04,Subaru Suprime-Cam. Gaussian profile.
+2003-08-30,2,1.1948,-1.2373,,,893,8116,plus04,Subaru Suprime-Cam. Gaussian profile.
+2004-09-15,47,6.5862,-0.3001,5.2577,4.2241,0,312,plus07,CFHT MegaCam. Fixed prediction.
+2004-09-16,46,3.0826,0.2023,1.7236,1.512,1,312,plus07,CFHT MegaCam. Fixed prediction.
+2005-08-02,10,4.0518,0.4295,5.0256,2.3162,98,7979,plus04,Subaru Suprime-Cam. Gaussian profile.
+2005-08-03,7,5.4938,0.0101,2.6468,5.7942,0,8192,plus04,Subaru Suprime-Cam. Gaussian profile.
+2007-10-16,18,5.2811,-0.8462,4.9676,2.2894,0,7764,skydex,Subaru Suprime-Cam. Catalogue stack.
+2007-10-17,17,4.18,-1.656,2.5396,,2,6982,skydex,Subaru Suprime-Cam. Catalogue stack.

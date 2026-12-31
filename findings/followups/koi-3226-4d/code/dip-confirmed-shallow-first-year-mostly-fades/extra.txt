@@ -1,0 +1,4 @@
+PDC quarters 1-4: 72 +- 14 ppm, later 106 +- 8 ppm, difference 2.0 sigma; as large at 42 of 1000 other clocks
+PDC quarters 0-4: 81 +- 14 ppm, later 106 +- 8 ppm, difference 1.6 sigma; as large at 125 of 1000 other clocks
+SAP quarters 1-4: 81 +- 14 ppm, later 104 +- 8 ppm, difference 1.4 sigma; as large at 172 of 1000 other clocks
+SAP quarters 0-4: 89 +- 14 ppm, later 104 +- 8 ppm, difference 1.0 sigma; as large at 343 of 1000 other clocks

@@ -1,0 +1,3 @@
+blind search 2 to 10 d (36052 periods), 0 signals masked: strongest dip 11.0 sigma at 4.2940 d; strongest brightening -5.9
+blind search 2 to 10 d (36052 periods), 1 signals masked: strongest dip 7.6 sigma at 6.9366 d; strongest brightening -4.9
+blind search 2 to 10 d (36052 periods), 2 signals masked: strongest dip 4.8 sigma at 3.4833 d; strongest brightening -5.1

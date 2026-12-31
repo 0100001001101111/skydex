@@ -1,0 +1,32 @@
+
+=== 005544450 PDC .01, 4.29392 d
+  length 2.6 h: 225 dips, 55 +- 6 ppm, 8.5 sigma
+  length 3.5 h: 225 dips, 100 +- 7 ppm, 14.0 sigma
+  length 4.6 h: 225 dips, 55 +- 8 ppm, 7.2 sigma
+  scatter of single dips 1.03 errors; share above zero 82%; without the strongest 5%: 11.9 sigma
+  even 112 +- 10, odd 88 +- 10
+  quarters 1-4, 5-8, 9-12, 13-17: 72 +- 14, 101 +- 15, 114 +- 14, 104 +- 14 | spread chi2 4.6 for 3 | later minus first year 1.6 sigma
+  by quarter: Q0 207+-56, Q1 58+-39, Q2 50+-26, Q3 78+-27, Q4 99+-27, Q5 121+-24, Q7 89+-24, Q8 90+-29, Q9 106+-24, Q11 99+-24, Q12 142+-27, Q13 92+-26, Q15 108+-25, Q16 121+-28, Q17 84+-40
+  by place on the detector (quarter mod 4 = 1,2,3,0): 100 +- 13, 50 +- 26, 94 +- 12, 119 +- 14
+  400 other clocks: mean -0.03, scatter 0.92, highest 2.9, lowest -2.5 | first-year difference: scatter 0.97, as large as the real one (either sign) 35 of 400 | spread as large 78 of 400
+  clock free: best 14.0 sigma at 0.0 h and 0.0 h per 300 orbits from the entry
+    quarters 1-4: deepest +0.0 h, 5.1 sigma (on the clock 5.1)
+    quarters 5-8: deepest +0.0 h, 7.0 sigma (on the clock 7.0)
+    quarters 9-12: deepest +0.0 h, 7.9 sigma (on the clock 7.9)
+    quarters 13-17: deepest +0.0 h, 7.4 sigma (on the clock 7.4)
+
+=== 005544450 PDC .02, 6.93651 d
+  length 2.6 h: 126 dips, 45 +- 9 ppm, 5.3 sigma
+  length 3.5 h: 126 dips, 89 +- 9 ppm, 9.4 sigma
+  length 4.6 h: 126 dips, 54 +- 10 ppm, 5.4 sigma
+  scatter of single dips 0.99 errors; share above zero 79%; without the strongest 5%: 7.9 sigma
+  even 69 +- 13, odd 109 +- 13
+  quarters 1-4, 5-8, 9-12, 13-17: 79 +- 20, 107 +- 20, 84 +- 19, 85 +- 18 | spread chi2 1.2 for 3 | later minus first year 0.4 sigma
+  by quarter: Q1 63+-58, Q2 132+-37, Q3 48+-34, Q4 69+-37, Q5 109+-33, Q7 123+-32, Q8 81+-38, Q9 58+-30, Q11 122+-35, Q12 80+-36, Q13 59+-31, Q15 118+-31, Q16 44+-35, Q17 149+-52
+  by place on the detector (quarter mod 4 = 1,2,3,0): 80 +- 16, 132 +- 37, 104 +- 16, 71 +- 18
+  400 other clocks: mean -0.04, scatter 1.01, highest 3.1, lowest -3.1 | first-year difference: scatter 0.95, as large as the real one (either sign) 266 of 400 | spread as large 291 of 400
+  clock free: best 9.4 sigma at 0.0 h and 0.0 h per 300 orbits from the entry
+    quarters 1-4: deepest +0.0 h, 4.0 sigma (on the clock 4.0)
+    quarters 5-8: deepest +0.0 h, 5.4 sigma (on the clock 5.4)
+    quarters 9-12: deepest +0.0 h, 4.4 sigma (on the clock 4.4)
+    quarters 13-17: deepest +0.0 h, 4.8 sigma (on the clock 4.8)

@@ -1,0 +1,15 @@
+9564 KOI and 3001 eclipsing binaries
+  KOI-3226.01: K01589.02 KIC 5301750 period 12.88291 (x1/3), 460 ppm, 2.56 deg away, dips miss each other by 41.9 h
+  KOI-3226.01: K00402.01 KIC 3342592 period 17.17733 (x1/4), 24419 ppm, 3.45 deg away, dips miss each other by 37.0 h
+  KOI-3226.01: K04488.01 KIC 6721380 period 6.44174 (x2/3), 108 ppm, 3.34 deg away, dips miss each other by 22.3 h
+  KOI-3226.01: EB KIC 3342592 period 17.17733 (x1/4), 0 ppm, 3.45 deg away, dips miss each other by 37.0 h
+KOI-3226.01 - listed stars within half a degree: 81
+  KOI-7770.01: K01146.01 KIC 8351704 period 7.09712 (x1/2), 370 ppm, 4.13 deg away, dips miss each other by 24.4 h
+  KOI-7770.01: K00018.01 KIC 8191672 period 3.54847 (x1/1), 7252 ppm, 7.68 deg away, dips miss each other by 42.0 h
+  KOI-7770.01: K02549.01 KIC 10679583 period 3.54790 (x1/1), 185 ppm, 8.42 deg away, dips miss each other by 40.3 h
+  KOI-7770.01: K02739.02 KIC 4831728 period 7.09564 (x1/2), 108 ppm, 1.70 deg away, dips miss each other by 11.4 h
+  KOI-7770.01: K04198.01 KIC 9072639 period 1.18286 (x3/1), 22 ppm, 5.91 deg away, dips miss each other by 4.8 h
+  KOI-7770.01: K06404.01 KIC 4352168 period 10.64374 (x1/3), 436506 ppm, 2.57 deg away, dips miss each other by 12.4 h
+  KOI-7770.01: EB KIC 7968880 period 1.77392 (x2/1), 0 ppm, 4.45 deg away, dips miss each other by 5.7 h
+  KOI-7770.01: EB KIC 4352168 period 10.64375 (x1/3), 0 ppm, 2.57 deg away, dips miss each other by 12.4 h
+KOI-7770.01 - listed stars within half a degree: 109

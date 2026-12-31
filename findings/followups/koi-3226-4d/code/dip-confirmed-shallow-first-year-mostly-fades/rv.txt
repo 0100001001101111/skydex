@@ -1,0 +1,18 @@
+
+KOI-3226: 34 usable visits, 0 left out as wild ()
+  mean -21.0 km/s, scatter 12.4 km/s, typical error 5.5, chi2 132.0 for 33
+  5 pairs taken 1.8 hours apart: chi2 of their differences 12.4; differences [-12.6   8.2   7.  -15.  -17.3]
+  extra scatter needed: 9.0 km/s
+  swing in step with the dip: K = -6.0 +- 3.3 km/s, 3-sigma upper limit 7.5 km/s = 74 Jupiter masses (one Jupiter mass: 0.101 km/s)
+  free phase at the dip period: gain in ln L 2.1
+  any period from 0.8 to 300 days: strongest 0.834 d, gain 7.8; shuffled speeds: median 7.4, highest 9.5; 14 of 60 as strong
+
+KOI-7770: 41 usable visits, 2 left out as wild (-194, 245)
+  mean 16.5 km/s, scatter 23.3 km/s, typical error 15.8, chi2 76.9 for 38
+  8 pairs taken 1.8 hours apart: chi2 of their differences 16.4; differences [ 64.8 -34.  -25.8  20.9 -83.9 -21.3  -3.8  -9.8]
+  extra scatter needed: 15.5 km/s
+  swing in step with the dip: K = -8.2 +- 5.0 km/s, 3-sigma upper limit 11.7 km/s = 105 Jupiter masses (one Jupiter mass: 0.112 km/s)
+  free phase at the dip period: gain in ln L 2.3
+  any period from 0.8 to 300 days: strongest 0.831 d, gain 6.7; shuffled speeds: median 6.6, highest 8.4; 28 of 60 as strong
+
+3000 other stars with like brightness, heat and line width (DR3): goodness number median 5.7, middle two thirds 0.4 to 13.3; 44% at or above 6.6; speed range median 39 km/s, 49% at or above 39.7

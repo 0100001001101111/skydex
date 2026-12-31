@@ -1,0 +1,8 @@
+1981 white dwarfs; between 14,000 and 23,000 K and 0.50-0.75 Suns: 604
+typical misfit by band (mag) {'G': 0.003, 'BP': 0.012, 'RP': 0.008, 'u': -0.027, 'g': -0.007, 'r': 0.005, 'i': -0.007, 'z': -0.02} scatter [0.004 0.003 0.004 0.031 0.007 0.004 0.004 0.008]
+LDS 191 B misfit minus typical [ 0.01   0.007 -0.014 -0.101  0.022  0.006 -0.012 -0.022] raw mass 0.411 T 16132 chi2 36.6
+after removing the typical misfit: neighbours mass 0.596, chi2 middle 1.2, 90% 55.1; LDS 191 B mass 0.410 T 16118 chi2 22.2; share of neighbours with a worse fit 0.18
+masses of all 856 neighbours in this range: below 0.47 Suns: 13
+LDS 191 B calibrated leftover (mag) [ 0.01   0.007 -0.014 -0.102  0.022  0.006 -0.012 -0.022]
+0.62 + 0.65 Suns, 19,600 and 9,600 K looks like one star of 0.43 Suns, 16443 K; pattern [ 0.007  0.009 -0.013 -0.114  0.025  0.007 -0.012 -0.026] | strength 1 = this pair, 0 = single: LDS 191 B 0.95; singles middle 0.02, scatter 0.23; share of singles at least as high 0.043
+0.39 + 1.13 Suns, 11,500 and 28,800 K looks like one star of 0.42 Suns, 16266 K; pattern [ 0.007  0.011 -0.015 -0.144  0.036  0.005 -0.018 -0.027] | strength 1 = this pair, 0 = single: LDS 191 B 0.62; singles middle -0.01, scatter 0.18; share of singles at least as high 0.020

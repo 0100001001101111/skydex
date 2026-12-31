@@ -1,0 +1,3 @@
+classes {'DA': 418, '?': 94, 'DB': 91, 'DA:': 1}
+z62.npy as high as LDS 191 B: 26 of 604; classes of those {'DB': 23, '?': 3} | DA only: 0 of 418, middle -0.02 scatter 0.18, 95% range -0.42 to 0.33
+z39.npy as high as LDS 191 B: 12 of 604; classes of those {'DB': 10, '?': 1, 'DA': 1} | DA only: 1 of 418, middle -0.03 scatter 0.15, 95% range -0.39 to 0.28

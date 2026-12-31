@@ -1,0 +1,4 @@
+tables 24 0.2 1.334
+one white dwarf: chi2 11.8 in 10 bands; mass 0.429 (68% 0.412-0.434, 95% 0.402-0.439) temperature 1.72e+04 (68% 1.66e+04-1.76e+04, 95% 1.62e+04-1.79e+04)
+   misfit by band {'G': np.float64(1.4), 'BP': np.float64(0.6), 'RP': np.float64(-0.9), 'u': np.float64(-2.3), 'g': np.float64(1.0), 'r': np.float64(0.4), 'i': np.float64(-1.2), 'z': np.float64(-0.9), 'J': np.float64(0.5), 'K': np.float64(-0.2)}
+   then the dark companion:  0.285 (68% 0.278-0.286, 95% 0.274-0.288)

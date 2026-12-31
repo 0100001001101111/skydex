@@ -12496,6 +12496,10 @@
       "at": "2026-12-16T20:19:35Z",
       "sha": "aa5c9e4"
     },
+    "tess-hz-6492-13-candidates": {
+      "at": "2026-12-31T10:23:34Z",
+      "sha": "11fcc5d"
+    },
     "tess-k2-flare-biofluorescence-null": {
       "at": "2026-12-09T18:31:46Z",
       "sha": "b2cb2bb"
@@ -28691,7 +28695,8 @@
     "5916": "/koi-3226-4d",
     "5917": "/kondojiro-carbon-dioxide-june-2025",
     "5918": "/koi-4501-neighbour-7d#followup-the-faint-star-is-probably-like-the-sun",
-    "5919": "/lost-asteroids-that-are-stars"
+    "5919": "/lost-asteroids-that-are-stars",
+    "5920": "/tess-hz-6492-13-candidates"
   },
   "verifications": {
     "jws059": [

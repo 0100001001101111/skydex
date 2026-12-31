@@ -1,0 +1,5 @@
+equator speed for 1.75 solar radii at 8.685 h: 245 km/s; tilt for 39 km/s: 9 deg
+one star of B gives 1.1% of the TESS light of A; a wave of 322 ppm is 2.9% of it
+M_G of each star of B 8.25; ordinary dwarfs at colour 2.08: 8.79, at 2.26: 9.35
+pair B, if seen face-on: size 37 au, period 222 yr
+sixth star of 0.45 Suns at 155 au: moves C by about 0.73 km/s

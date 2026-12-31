@@ -1,0 +1,11 @@
+speed C (orbit removed) 24.70+-0.19; A 24.82+-0.21, chi2 A 21.5 of 24
+B relative motion mas/yr [np.float64(8.28), np.float64(7.71)] mean of B [-6.08  7.23] [-6.11  7.34]
+B against A: speed 1.25+-0.26 km/s, escape 2.38+-0.07, ratio 0.52 (0.42-0.64), separation 881 au, share above escape 0.000, least mass 0.77
+C against A alone: speed 0.74+-0.00 km/s, escape 0.94+-0.02, ratio 0.79 (0.77-0.80), separation 9099 au, share above escape 0.000, least mass 2.83
+C against A+B: speed 0.71+-0.11 km/s, escape 0.94+-0.02, ratio 0.75 (0.63-0.87), separation 9099 au, share above escape 0.022, least mass 2.56
+pair B itself: speed 6.28+-0.27 km/s, escape 8.01+-0.58, ratio 0.78 (0.72-0.85), separation 29 au, share above escape 0.006, least mass 0.64
+random bound orbits, eccentricity uniform : ratio >= 0.75 in 0.028
+random bound orbits, eccentricity thermal : ratio >= 0.75 in 0.038
+depth: parallax C-A 0.020+-0.012 mas = 0.54 pc
+stars within 1 mas/yr and 0.4 mas in parallax, 5 deg: 6; expected within 54.8 arcsec 0.00006; brighter than G 10: 0
+stars within 2 mas/yr and 0.4 mas in parallax, 5 deg: 17; expected within 54.8 arcsec 0.00016; brighter than G 10: 0

@@ -1,0 +1,20 @@
+passes 89 speeds 25 median err 0.88
+direction 0 tied chi2 pos 68.4 speed 46.4 P 967.20+-1.11 tp 402.10+-1.31 e 0.7542+-0.0094 i 65.33+-0.41 a 2.786+-0.031 plx 6.031 K(size) 7.19
+direction 0 free chi2 pos 68.4 speed 45.8 P 967.22+-1.11 tp 402.16+-1.31 e 0.7538+-0.0094 i 65.32+-0.41 a 2.784+-0.031 plx 6.031 K(size) 7.18 K free 7.60+-0.59
+direction 1 tied chi2 pos 75.9 speed 720.5 P 967.36+-1.12 tp 402.88+-1.33 e 0.7486+-0.0094 i 64.84+-0.42 a 2.741+-0.029 plx 6.033 K(size) 6.97
+direction 1 free chi2 pos 68.4 speed 45.8 P 967.22+-1.11 tp 402.16+-1.31 e 0.7538+-0.0094 i 65.32+-0.41 a 2.784+-0.031 plx 6.031 K(size) 7.18 K free -7.60+-0.59
+chosen direction 0 speeds, constant chi2 228.1
+shuffled speeds: K mean -0.09 sd 1.93, reach 7: 0 of 180, best chi2 182.9
+       P 967.104 (965.612 to 968.033)
+      tp 402.225 (401.113 to 403.478) 2018-08-08
+       e 0.756 (0.745 to 0.764)
+    tilt 65.200 (64.855 to 65.648)
+    size 2.786 (2.754 to 2.812)
+     plx 6.030 (6.022 to 6.037)
+       K 7.209 (7.019 to 7.364)
+      M2 0.349 (0.340 to 0.363)
+       a 2.305 (2.274 to 2.340)
+ closest 0.562 (0.544 to 0.588)
+  widest 4.046 (3.981 to 4.121)
+   next4 4270.438 (4264.733 to 4275.157) 2029-03-11
+   next5 5237.504 (5230.311 to 5243.130) 2031-11-03

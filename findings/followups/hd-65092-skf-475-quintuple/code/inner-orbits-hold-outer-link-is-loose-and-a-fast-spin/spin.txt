@@ -1,0 +1,20 @@
+A sector: size at 8.68 h, at 4.34 h, 99% level of other periods, best period 8.2-9.2 h, its size (ppm)
+  S7 16 44 70 8.242 62
+  S8 8 39 84 8.547 72
+  S34 112 20 51 8.677 112
+  S35 122 14 57 8.677 121
+  S61 155 118 61 8.683 155
+  S62 138 98 49 8.689 138
+  S88 322 107 64 8.683 323
+  S89 263 77 60 8.683 264
+C sector: size at 8.68 h, at 4.34 h, 99% level of other periods, best period 8.2-9.2 h, its size (ppm)
+  S7 11 5 65 8.259 34
+  S8 35 11 69 8.191 48
+  S34 24 23 66 8.230 52
+  S35 66 8 99 8.702 68
+  S61 7 8 75 8.989 45
+  S62 11 24 61 9.231 50
+  S88 35 12 50 8.734 57
+  S89 33 4 64 9.125 51
+A all sectors: strongest period 8.6846 h, power 713.1; next 4.3396 h power 141.8; at half period 141.8
+C all sectors: strongest period 14.9533 h, power 92.9; next 15.7791 h power 54.9; at half period 15.0

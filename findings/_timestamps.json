@@ -18586,6 +18586,10 @@
       "at": "2026-12-29T23:18:57Z",
       "sha": "5f6c85a"
     },
+    "k2-tess-13-eclipsing-binaries/two-are-triple-stars-and-one-hides-a-red-dwarf": {
+      "at": "2026-12-31T00:28:47Z",
+      "sha": "971609b"
+    },
     "kepler-603-hidden-giant/sap-timing": {
       "at": "2026-12-13T21:06:13Z",
       "sha": "53e36be"
@@ -28142,7 +28146,8 @@
     "5797": "/carte-du-ciel-plates-wrong-dates",
     "5798": "/decam-archive-32-tnos-landi",
     "5799": "/nsv-19992-second-binary#followup-aat-1996-velocity-test",
-    "5800": "/asteroid-positions-wrong-times"
+    "5800": "/asteroid-positions-wrong-times",
+    "5801": "/k2-tess-13-eclipsing-binaries#followup-two-are-triple-stars-and-one-hides-a-red-dwarf"
   },
   "verifications": {
     "jws059": [

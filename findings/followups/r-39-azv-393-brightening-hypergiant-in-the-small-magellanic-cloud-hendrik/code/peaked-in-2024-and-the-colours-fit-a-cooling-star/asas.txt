@@ -1,0 +1,16 @@
+comparison stars 10
+V cameras 2, scatter between cameras 0.000
+   2014.25:11.531 2014.75:11.514 2015.25:11.503 2015.75:11.510 2016.25:11.494 2016.75:11.437 2017.25:11.412 2017.75:11.448 2018.25:11.404 2018.75:11.419
+g cameras 3, scatter between cameras 0.015
+   2017.75:11.430 2018.25:11.406 2018.75:11.360 2019.25:11.388 2019.75:11.269 2020.25:11.302 2020.75:11.211 2021.25:11.236 2021.75:11.267 2022.25:11.266 2022.75:11.284 2023.25:11.226 2023.75:11.057 2024.25:10.943 2024.75:10.906 2025.25:10.957 2025.75:11.032 2026.25:11.092 2026.75:11.097
+control 4685911785034462080 {'V': '0.004 spread, last(2024) minus first -0.005', 'g': '0.004 spread, last(2024) minus first -0.002'}
+control 4687146708342464768 {'V': '0.002 spread, last(2024) minus first -0.002', 'g': '0.003 spread, last(2024) minus first 0.007'}
+control 4687181338653457536 {'V': '0.004 spread, last(2024) minus first 0.001', 'g': '0.002 spread, last(2024) minus first -0.007'}
+control 4687191547802502272 {'V': '0.004 spread, last(2024) minus first -0.009', 'g': '0.003 spread, last(2024) minus first -0.006'}
+control 4687332697595872512 {'V': '0.004 spread, last(2024) minus first -0.002', 'g': '0.004 spread, last(2024) minus first -0.007'}
+control 4687359566910916480 {'V': '0.003 spread, last(2024) minus first -0.007', 'g': '0.004 spread, last(2024) minus first 0.009'}
+control 4687521362619667200 {'V': '0.008 spread, last(2024) minus first 0.032', 'g': '0.004 spread, last(2024) minus first 0.014'}
+control 4688995537191579136 {'V': '0.010 spread, last(2024) minus first 0.033', 'g': '0.002 spread, last(2024) minus first -0.004'}
+control 4689033294189444096 {'V': '0.003 spread, last(2024) minus first 0.007'}
+control 4690515126623697920 {'V': '0.003 spread, last(2024) minus first -0.003', 'g': '0.003 spread, last(2024) minus first 0.005'}
+overlap g-V -0.025 in [2017.75 2018.25 2018.75]

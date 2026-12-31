@@ -1,0 +1,13 @@
+dwarfs M_G at 1.5, 4, 4.6, 5 Suns [ 2.69 -0.42 -0.76 -0.95]
+FO Car noise 0.042 size error 0.010; M2 from tilt and speeds, M1 +-20%: 4.69 (4.08-5.37) M_G Cepheid -4.13; light share of a dwarf 0.05 (0.03-0.06)
+   Gaia parallax: size seen 2.56+-0.12 au, size from speeds 2.65+-0.08; light share in G 0.01 (-0.04-0.06); prob of share above 0.121 (Gaia flux ratio) 0.0000
+   period-luminosity: size seen 2.67+-0.16 au, size from speeds 2.65+-0.08; light share in G -0.00 (-0.07-0.05); prob of share above 0.121 (Gaia flux ratio) 0.0000
+   joint, dwarf light: M2 4.68 (4.15-5.47) tilt 51.71 (47.83-55.26) M1 5.68 (4.91-7.18); mean fit 1.01 sigma | dark companion: M2 4.64 (4.07-5.22) | evidence dwarf/dark 0.28
+IT Car noise 0.039 size error 0.011; M2 from tilt and speeds, M1 +-20%: 1.56 (1.36-1.75) M_G Cepheid -3.74; light share of a dwarf 0.00 (0.00-0.00)
+   Gaia parallax: size seen 0.87+-0.03 au, size from speeds 0.92+-0.02; light share in G 0.01 (-0.01-0.03); prob of share above 0.121 (Gaia flux ratio) 0.0000
+   period-luminosity: size seen 0.85+-0.06 au, size from speeds 0.92+-0.02; light share in G 0.02 (-0.01-0.04); prob of share above 0.121 (Gaia flux ratio) 0.0000
+   joint, dwarf light: M2 1.55 (1.35-1.72) tilt 66.70 (64.05-69.35) M1 6.07 (4.87-7.15); mean fit 0.74 sigma | dark companion: M2 1.53 (1.34-1.71) | evidence dwarf/dark 1.38
+SY Nor noise 0.035 size error 0.009; M2 from tilt and speeds, M1 +-20%: 4.09 (3.45-4.92) M_G Cepheid -4.37; light share of a dwarf 0.03 (0.02-0.04)
+   Gaia parallax: size seen 0.98+-0.05 au, size from speeds 1.10+-0.05; light share in G 0.04 (-0.01-0.10); prob of share above 0.121 (Gaia flux ratio) 0.0081
+   period-luminosity: size seen 0.98+-0.07 au, size from speeds 1.10+-0.05; light share in G 0.04 (-0.02-0.11); prob of share above 0.121 (Gaia flux ratio) 0.0125
+   joint, dwarf light: M2 4.02 (3.44-4.65) tilt 133.68 (130.62-137.39) M1 6.86 (5.52-8.10); mean fit 0.71 sigma | dark companion: M2 3.80 (3.33-4.28) | evidence dwarf/dark 2.57

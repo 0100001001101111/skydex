@@ -1,0 +1,4 @@
+LMC stars 519: W = -5.788 -3.272 (log P - 1), scatter 0.092 mag
+FO Car W 7.266 parallax without metal term 0.239, with 0.229 +- 0.013 mas; Gaia with correction 0.238
+IT Car W 5.545 parallax without metal term 0.651, with 0.622 +- 0.037 mas; Gaia with correction 0.608
+SY Nor W 5.552 parallax without metal term 0.463, with 0.442 +- 0.026 mas; Gaia with correction 0.439

@@ -1,0 +1,9 @@
+FO Car flux matched 86 of 86, swing 0.47; with pulsation shift: chi2 76.5 -> 72.3 (2 more numbers), tilt 54 -> 54 (3s 47-60), size 0.611 -> 0.606
+   closest approach from positions minus from velocities: -1 +- 12 days
+IT Car flux matched 105 of 105, swing 0.28; with pulsation shift: chi2 94.0 -> 91.5 (2 more numbers), tilt 65 -> 66 (3s 60-72), size 0.528 -> 0.524
+   closest approach from positions minus from velocities: 5 +- 7 days
+SY Nor flux matched 103 of 103, swing 0.64; with pulsation shift: chi2 94.0 -> 92.6 (2 more numbers), tilt 135 -> 135 (3s 128-144), size 0.430 -> 0.429
+   closest approach from positions minus from velocities: -8 +- 8 days
+FO Car planted 40: mean tilt 53.4 (true 54), scatter 2.4, inside 1s 25, inside 3s 40
+IT Car planted 40: mean tilt 66.5 (true 66), scatter 2.6, inside 1s 21, inside 3s 39
+SY Nor planted 40: mean tilt 134.2 (true 134), scatter 3.5, inside 1s 27, inside 3s 40

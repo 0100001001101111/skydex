@@ -1,0 +1,9 @@
+FO Car all passes 86 noise 0.042; no orbit chi2 2930 -> 76 of 78; tilt 54 (1s 52-55, 3s 47-59) node 123 size 0.611 mas
+FO Car used only 82 noise 0.036; no orbit chi2 3308 -> 71 of 74; tilt 54 (1s 53-56, 3s 48-60) node 123 size 0.611 mas
+   timing free: best shift 0 d (1s 0 to 0) of period 1668; chi2 at the published time +0.0
+IT Car all passes 105 noise 0.039; no orbit chi2 911 -> 94 of 97; tilt 65 (1s 64-67, 3s 59-70) node 48 size 0.528 mas
+IT Car used only 87 noise 0.035; no orbit chi2 923 -> 76 of 79; tilt 66 (1s 65-68, 3s 60-71) node 48 size 0.551 mas
+   timing free: best shift 0 d (1s 0 to 0) of period 1249; chi2 at the published time +0.0
+SY Nor all passes 103 noise 0.035; no orbit chi2 2096 -> 94 of 95; tilt 135 (1s 133-137, 3s 128-143) node 129 size 0.430 mas
+SY Nor used only 101 noise 0.035; no orbit chi2 2039 -> 92 of 93; tilt 134 (1s 132-137, 3s 127-143) node 129 size 0.435 mas
+   timing free: best shift -11 d (1s -11 to 0) of period 552; chi2 at the published time +0.6

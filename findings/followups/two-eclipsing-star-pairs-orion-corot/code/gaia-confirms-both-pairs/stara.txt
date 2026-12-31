@@ -1,0 +1,16 @@
+CoRoT: dip 1.37%, middle at phase -0.0000, first to last contact 2.60 h
+Gaia G: dip 1.74 +- 0.20% (5 visits in the dip, 1 wild points left out) | middle free: 8.9 sigma at phase -0.002
+Gaia BP: dip 2.38 +- 1.19% (6 visits in the dip, 2 wild points left out)
+Gaia RP: dip 2.45 +- 0.65% (5 visits in the dip, 1 wild points left out)
+Gaia G: 8.8 sigma; 4000 other start moments: highest 0.6, as high 0
+ZTF zg: dip 1.38 +- 0.56% (412 points, 16 in the dip)
+ZTF zr: dip 2.16 +- 0.34% (576 points, 27 in the dip)
+CoRoT single dips: even 1.40 +- 0.07% (47), odd 1.51 +- 0.04% (47); difference 1.3 sigma
+  sin 1 (weight of the companion, light aimed forward)   +0.0530 +- 0.0383%
+  cos 1 (warmed side)                                    -0.0400 +- 0.0427%
+  sin 2                                                  +0.0098 +- 0.0171%
+  cos 2 (star stretched: negative)                       -0.1259 +- 0.0178%
+  second dip                                             +0.0197 +- 0.0372%
+companion: radius 0.180 (0.159 to 0.202) Suns = 1.8 Jupiters, for a star of 1.45 +- 0.15 Suns
+mass ratio from the stretch (light of neighbours taken out) 0.09 (0.06 to 0.14), mass 0.13 (0.09 to 0.20) Suns
+longest dip on a round orbit for this star: 3.0 h

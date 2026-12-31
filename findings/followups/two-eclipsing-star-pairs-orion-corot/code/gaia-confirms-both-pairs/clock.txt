@@ -1,0 +1,18 @@
+
+Star A, entry clock 1.466718 d, 2460500.499
+  CoRoT 2009/10  middle -0.0230 +- 0.0005 of an orbit (-0.81 +- 0.02 h), gain 2862.5, mean orbit -3623
+  TESS 2018/19   middle -0.0060 +- 0.0015 of an orbit (-0.21 +- 0.05 h), gain 52.8, mean orbit -1378
+  TESS 2020/21   middle -0.0030 +- 0.0030 of an orbit (-0.11 +- 0.10 h), gain 58.2, mean orbit -877
+  TESS 2024/25   middle +0.0060 +- 0.0067 of an orbit (+0.21 +- 0.23 h), gain 15.3, mean orbit 121
+  Gaia 2014-20   middle -0.0090 +- 0.0005 of an orbit (-0.32 +- 0.02 h), gain 43.5, mean orbit -1664
+  ZTF            middle -0.0010 +- 0.0089 of an orbit (-0.04 +- 0.31 h), gain 44.9, mean orbit -747
+  new clock: period 1.4667286 +- 0.0000005 d, middle BJD 2456770.6128 +- 0.0005; chi2 0.5 for 4; the entry period is off by -1.1e-05 d (21.6 errors)
+  chi2 of the entry clock itself: 2458.2 for 6
+
+Star B, main eclipse, entry clock 7.058593 d, 2460498.889
+  CoRoT 2010     middle +0.0010 +- 0.0005 of an orbit (+0.17 +- 0.08 h), gain 253.0, mean orbit -707
+  TESS 2018/19   middle -0.0010 +- 0.0005 of an orbit (-0.17 +- 0.08 h), gain 44.7, mean orbit -286
+  TESS 2020/21   middle -0.0005 +- 0.0015 of an orbit (-0.08 +- 0.25 h), gain 30.3, mean orbit -182
+  TESS 2024/25   middle -0.0025 +- 0.0005 of an orbit (-0.42 +- 0.08 h), gain 27.3, mean orbit 25
+  new clock: period 7.0585597 +- 0.0000068 d, middle BJD 2458254.2506 +- 0.0020; chi2 0.4 for 2; the entry period is off by 3.3e-05 d (4.9 errors)
+  chi2 of the entry clock itself: 33.1 for 4

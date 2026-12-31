@@ -1,0 +1,4 @@
+K dwarf case: one pair star as share of all light: BP 0.026, G 0.049, RP 0.065, TESS 0.066, J 0.105, K 0.124
+eclipse in J / in BP: 4.0 ; in dark case about 1
+K outer speed swing (half): third 28.4 km/s, pair 23.8 km/s; each pair star +-63 km/s every 4.53 d
+dark outer speed swing (half): third 32.5 km/s, pair 27.3 km/s; each pair star +-73 km/s every 4.53 d

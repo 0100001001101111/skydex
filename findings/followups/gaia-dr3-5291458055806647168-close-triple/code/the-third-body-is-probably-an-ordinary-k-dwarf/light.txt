@@ -1,0 +1,5 @@
+third body share of light allowed by wobble: 0.03+-0.04 or 0.88+-0.04
+dark    chi2 8.5 (light 3.1, wobble 4.2) | pair stars 0.69 each, third 1.12, A_V 0.07, size offset +0.03 | light of third: G 0.00 TESS 0.00 | wobble 0.417 mas | misfit by band [ 1.  -1.   0.4 -0.  -0.3  0.2  0.5 -0.7]
+K       chi2 1.9 (light 1.7, wobble 0.1) | pair stars 0.46 each, third 0.78, A_V 0.35, size offset -0.05 | light of third: G 0.90 TESS 0.86 | wobble 0.364 mas | misfit by band [ 0.6 -0.4  0.1  0.1 -0.9 -0.1  0.6 -0.1]
+pair    chi2 29.8 (light 3.5, wobble 10.5) | pair stars 0.71 each, third 1.05, A_V 0.00, size offset +0.42 | light of third: G 0.15 TESS 0.17 | wobble 0.259 mas | misfit by band [ 0.9 -1.3  0.4  0.3 -0.3  0.4  0.8 -0.2]
+uneven  chi2 16.9 (light 2.7, wobble 8.8) | pair stars 0.53 each, third 0.99, A_V 0.03, size offset +0.08 | light of third: G 0.79 TESS 0.75 | wobble 0.267 mas | misfit by band [ 1.  -0.9  0.3  0.2 -0.7 -0.   0.5 -0.1]

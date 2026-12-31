@@ -1,0 +1,9 @@
+neighbours 1475 star M_G 6.33 +- 0.04 (dust not removed)
+bp_rp: slope 2.96, line of single stars at the star's colour M_G 6.74 +- 0.02 from 341 stars; star is 0.41 mag above it; share of neighbours at least this high: 0.11; ridge half-width 0.17
+    predicted height, dark body + 0.69 pair      0.75 mag
+    predicted height, K dwarf 0.79 + 0.47 pair   0.38 mag
+    predicted height, K dwarf 0.85 + 0.50 pair   0.33 mag
+GK: slope 1.86, line of single stars at the star's colour M_G 6.85 +- 0.03 from 196 stars; star is 0.52 mag above it; share of neighbours at least this high: 0.12; ridge half-width 0.18
+    predicted height, dark body + 0.69 pair      0.75 mag
+    predicted height, K dwarf 0.79 + 0.47 pair   0.46 mag
+    predicted height, K dwarf 0.85 + 0.50 pair   0.45 mag

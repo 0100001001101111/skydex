@@ -1,0 +1,12 @@
+eclipses alone: chi2 of dates 146.8, of Gaia 80.0
+together: chi2 of dates 149.9, of Gaia 69.8 for 78 passes (no wobble at all: 212.4)
+  P1 entry 4.53407 together 4.53423 +- 0.00012
+  h1 entry -0.08685 together -0.08682 +- 0.00034
+  k1 entry -0.09875 together -0.09929 +- 0.00167
+  L1 entry 4.07348 together 4.07342 +- 0.00066
+  q3 entry 0.84486 together 0.84712 +- 0.03770
+  P2 entry 145.21285 together 144.98348 +- 0.13633
+  h2 entry -0.07103 together -0.04069 +- 0.02201
+  k2 entry 0.34160 together 0.34303 +- 0.01440
+  L2 entry 5.36952 together 5.31008 +- 0.04163
+view 87.7, wobble 0.356 +- 0.030 mas, parallax 1.279 +- 0.019

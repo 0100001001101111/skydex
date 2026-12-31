@@ -1,0 +1,18 @@
+view 90: wobble 0.344 +- 0.032 mas, parallax 1.275, gain 116.7, extra noise 0.052
+view 86: wobble 0.345 +- 0.032 mas, parallax 1.276, gain 120.1, extra noise 0.049
+view 94: wobble 0.340 +- 0.032 mas, parallax 1.275, gain 111.0, extra noise 0.056
+view 82: wobble 0.344 +- 0.031 mas, parallax 1.277, gain 120.8, extra noise 0.049
+view 98: wobble 0.333 +- 0.033 mas, parallax 1.275, gain 103.6, extra noise 0.062
+free view: gain 153.5 [0.183 0.292 0.088 0.073] extra noise 0.020
+phase turned (third body mean longitude, parts of an orbit):
+  -0.20 gain 23 size 0.206
+  -0.10 gain 112 size 0.335
+  -0.05 gain 153 size 0.363
+  -0.02 gain 140 size 0.357
+  +0.00 gain 117 size 0.344
+  +0.02 gain 91 size 0.327
+  +0.05 gain 59 size 0.293
+  +0.10 gain 24 size 0.218
+  +0.20 gain 1 size 0.039
+  +0.50 gain 130 size 0.332
+with errors of the eclipse fit: size 0.344 spread 0.008; gain 118 +- 13

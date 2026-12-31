@@ -1,0 +1,11 @@
+pair mass 1.0 instead of 1.4: dates before 2018 move by up to 0.0003 d
+pair mass 2.0 instead of 1.4: dates before 2018 move by up to 0.0003 d
+BTJD  -136.01 offset +0.022 d, spread 0.072 d, inside +-0.04 d in  38% of draws; Gaia -0.0033 +- 0.0036 mag
+BTJD   344.87 offset -0.037 d, spread 0.059 d, inside +-0.04 d in  42% of draws; Gaia +0.0161 +- 0.0166 mag
+BTJD   601.50 offset -0.110 d, spread 0.053 d, inside +-0.04 d in   8% of draws; Gaia -0.0014 +- 0.0022 mag
+BTJD   814.86 offset -0.035 d, spread 0.047 d, inside +-0.04 d in  48% of draws; Gaia +0.0012 +- 0.0020 mag
+BTJD   814.93 offset +0.039 d, spread 0.047 d, inside +-0.04 d in  46% of draws; Gaia -0.0024 +- 0.0016 mag
+BTJD  1256.88 offset -0.044 d, spread 0.034 d, inside +-0.04 d in  44% of draws; Gaia +0.0012 +- 0.0032 mag
+BTJD  1256.96 offset +0.030 d, spread 0.034 d, inside +-0.04 d in  59% of draws; Gaia +0.0089 +- 0.0031 mag
+BTJD  1318.60 offset +0.052 d, spread 0.032 d, inside +-0.04 d in  36% of draws; Gaia +0.0058 +- 0.0027 mag
+BTJD  1536.47 offset +0.100 d, spread 0.026 d, inside +-0.04 d in   0% of draws; Gaia -0.0041 +- 0.0034 mag

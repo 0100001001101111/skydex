@@ -1,0 +1,7 @@
+planted 0.000: found 0.033 +- 0.018; as small as 0.356 or smaller in 1.0000
+planted 0.356: found 0.356 +- 0.028; as small as 0.356 or smaller in 0.4973
+planted 0.400: found 0.398 +- 0.027; as small as 0.356 or smaller in 0.0593
+planted 0.417: found 0.416 +- 0.028; as small as 0.356 or smaller in 0.0180
+planted 0.439: found 0.438 +- 0.028; as small as 0.356 or smaller in 0.0020
+planted 0.460: found 0.459 +- 0.028; as small as 0.356 or smaller in 0.0007
+first and second half of the passes: ['0.333 +- 0.039', '0.390 +- 0.041']

@@ -1,0 +1,7 @@
+size of disc in days: M pair 0.46 0.0290, K pair 0.68 0.0376
+2023 K fit [0.031 0.544 0.859 0.092 0.1  ] chi2 144 for 100 bins; dark fit [0.041 1.47  1.575 0.42  0.493] | chi2 of K minus dark 4.5
+2025 K fit [0.033 0.431 0.893 0.082 0.1  ] chi2 108 for 100 bins; dark fit [0.041 1.468 1.618 0.42  0.58 ] | chi2 of K minus dark 3.5
+both K fit [0.032 0.518 0.875 0.089 0.1  ] chi2 120 for 100 bins; dark fit [0.041 1.47  1.616 0.42  0.58 ] | chi2 of K minus dark 8.5
+scatter of bins 1.05 x expected
+planted K : chi2 difference median -4.8, 16-84% -8.5 to -2.2, share at least as high as seen 0.00
+planted D : chi2 difference median 4.1, 16-84% 1.2 to 8.5, share at least as high as seen 0.17

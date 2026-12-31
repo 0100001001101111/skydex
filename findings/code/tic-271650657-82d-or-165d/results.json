@@ -1,0 +1,409 @@
+{
+ "corrected": {
+  "mid_btjd": [
+   3420.5417379580026,
+   0.0033534161408496953
+  ],
+  "period_d": [
+   165.0209294448172,
+   0.0005703703919826992
+  ],
+  "length_h": [
+   6.6786457462834505,
+   0.26856782723247397
+  ],
+  "edge_h": [
+   0.8884652131534065,
+   0.2244158455900477
+  ],
+  "depth_percent": [
+   0.12037329955353203,
+   0.0110255431412842
+  ]
+ },
+ "raw": {
+  "mid_btjd": [
+   3420.5447850531186,
+   0.003953181485572133
+  ],
+  "period_d": [
+   165.02128514028752,
+   0.0008571141172499507
+  ],
+  "length_h": [
+   6.544679982434379,
+   0.3020774050793943
+  ],
+  "edge_h": [
+   0.8732556112711023,
+   0.2819014972819869
+  ],
+  "depth_percent": [
+   0.10990705622101359,
+   0.010664859068293269
+  ]
+ },
+ "dips": [
+  {
+   "sector": 17,
+   "mid_btjd": 1770.3324435098307,
+   "depth_percent": 0.11675392521676349,
+   "raw_depth_percent": 0.11060002985984486,
+   "corrected_other_windows_as_deep": "0 of 211",
+   "raw_other_windows_as_deep": "0 of 211"
+  },
+  {
+   "sector": 77,
+   "mid_btjd": 3420.5417379580026,
+   "depth_percent": 0.1330203350152358,
+   "raw_depth_percent": 0.10505241867442627,
+   "corrected_other_windows_as_deep": "0 of 174",
+   "raw_other_windows_as_deep": "0 of 174"
+  },
+  {
+   "sector": 84,
+   "mid_btjd": 3585.56266740282,
+   "depth_percent": 0.11935345927568289,
+   "raw_depth_percent": 0.11058884230738049,
+   "corrected_other_windows_as_deep": "0 of 260",
+   "raw_other_windows_as_deep": "0 of 260"
+  }
+ ],
+ "shorter_periods": [
+  {
+   "period_d": 165.0209,
+   "extra_dips_expected_in_data": 0,
+   "depths_there_percent": []
+  },
+  {
+   "period_d": 82.5105,
+   "extra_dips_expected_in_data": 0,
+   "depths_there_percent": []
+  },
+  {
+   "period_d": 55.007,
+   "extra_dips_expected_in_data": 1,
+   "depths_there_percent": [
+    -0.01
+   ]
+  },
+  {
+   "period_d": 41.2552,
+   "extra_dips_expected_in_data": 4,
+   "depths_there_percent": [
+    0.042,
+    -0.003,
+    -0.01,
+    -0.039
+   ]
+  },
+  {
+   "period_d": 33.0042,
+   "extra_dips_expected_in_data": 3,
+   "depths_there_percent": [
+    0.001,
+    -0.011,
+    0.023
+   ]
+  },
+  {
+   "period_d": 27.5035,
+   "extra_dips_expected_in_data": 6,
+   "depths_there_percent": [
+    -0.007,
+    0.033,
+    -0.01,
+    0.034,
+    -0.007,
+    -0.059
+   ]
+  },
+  {
+   "period_d": 23.5744,
+   "extra_dips_expected_in_data": 9,
+   "depths_there_percent": [
+    0.028,
+    0.017,
+    0.008,
+    -0.011,
+    0.009,
+    0.039,
+    0.029,
+    -0.016,
+    0.011
+   ]
+  },
+  {
+   "period_d": 20.6276,
+   "extra_dips_expected_in_data": 8,
+   "depths_there_percent": [
+    0.042,
+    -0.003,
+    -0.01,
+    -0.028,
+    -0.015,
+    -0.021,
+    -0.026,
+    -0.039
+   ]
+  },
+  {
+   "period_d": 18.3357,
+   "extra_dips_expected_in_data": 9,
+   "depths_there_percent": [
+    0.01,
+    -0.031,
+    -0.01,
+    -0.001,
+    0.006,
+    -0.062,
+    -0.05,
+    -0.039,
+    -0.014
+   ]
+  },
+  {
+   "period_d": 16.5021,
+   "extra_dips_expected_in_data": 10,
+   "depths_there_percent": [
+    -0.009,
+    0.001,
+    -0.021,
+    -0.011,
+    0.018,
+    0.007,
+    0.081,
+    0.001,
+    0.023,
+    -0.002
+   ]
+  },
+  {
+   "period_d": 15.0019,
+   "extra_dips_expected_in_data": 11,
+   "depths_there_percent": [
+    -0.001,
+    0.013,
+    -0.0,
+    -0.025,
+    -0.001,
+    -0.005,
+    -0.017,
+    -0.0,
+    -0.013,
+    -0.031,
+    0.014
+   ]
+  },
+  {
+   "period_d": 13.7517,
+   "extra_dips_expected_in_data": 13,
+   "depths_there_percent": [
+    -0.007,
+    -0.007,
+    0.042,
+    0.033,
+    -0.003,
+    -0.005,
+    -0.01,
+    -0.01,
+    0.034,
+    -0.007,
+    0.011,
+    -0.059,
+    -0.039
+   ]
+  },
+  {
+   "period_d": 12.6939,
+   "extra_dips_expected_in_data": 11,
+   "depths_there_percent": [
+    -0.022,
+    -0.008,
+    -0.024,
+    -0.005,
+    0.01,
+    0.003,
+    -0.012,
+    0.029,
+    0.032,
+    0.012,
+    0.162
+   ]
+  },
+  {
+   "period_d": 11.7872,
+   "extra_dips_expected_in_data": 13,
+   "depths_there_percent": [
+    0.007,
+    0.028,
+    0.011,
+    0.017,
+    0.008,
+    -0.011,
+    -0.005,
+    0.009,
+    0.039,
+    0.029,
+    -0.016,
+    0.024,
+    0.011
+   ]
+  },
+  {
+   "period_d": 11.0014,
+   "extra_dips_expected_in_data": 13,
+   "depths_there_percent": [
+    -0.01,
+    0.019,
+    -0.018,
+    0.001,
+    -0.01,
+    -0.003,
+    -0.011,
+    0.063,
+    -0.023,
+    0.038,
+    0.006,
+    0.023,
+    0.068
+   ]
+  },
+  {
+   "period_d": 10.3138,
+   "extra_dips_expected_in_data": 12,
+   "depths_there_percent": [
+    0.002,
+    0.042,
+    -0.011,
+    -0.003,
+    0.021,
+    -0.01,
+    0.024,
+    -0.028,
+    -0.015,
+    -0.021,
+    -0.026,
+    -0.039
+   ]
+  },
+  {
+   "period_d": 9.7071,
+   "extra_dips_expected_in_data": 17,
+   "depths_there_percent": [
+    -0.011,
+    -0.015,
+    0.016,
+    0.007,
+    -0.022,
+    -0.004,
+    0.029,
+    0.011,
+    -0.01,
+    -0.001,
+    -0.044,
+    -0.013,
+    -0.021,
+    0.001,
+    -0.019,
+    -0.022,
+    0.013
+   ]
+  },
+  {
+   "period_d": 9.1678,
+   "extra_dips_expected_in_data": 20,
+   "depths_there_percent": [
+    0.018,
+    -0.007,
+    0.01,
+    0.033,
+    -0.031,
+    0.02,
+    0.001,
+    -0.01,
+    0.02,
+    -0.001,
+    0.034,
+    0.006,
+    -0.062,
+    -0.05,
+    -0.007,
+    -0.003,
+    -0.039,
+    -0.059,
+    -0.014,
+    -0.002
+   ]
+  },
+  {
+   "period_d": 8.6853,
+   "extra_dips_expected_in_data": 19,
+   "depths_there_percent": [
+    0.008,
+    0.02,
+    0.006,
+    -0.019,
+    -0.02,
+    0.006,
+    0.008,
+    0.021,
+    -0.017,
+    -0.022,
+    -0.019,
+    0.009,
+    -0.052,
+    0.008,
+    0.008,
+    0.002,
+    0.021,
+    0.005,
+    0.006
+   ]
+  },
+  {
+   "period_d": 8.251,
+   "extra_dips_expected_in_data": 20,
+   "depths_there_percent": [
+    -0.005,
+    -0.009,
+    -0.007,
+    0.042,
+    0.002,
+    -0.003,
+    0.001,
+    0.044,
+    -0.021,
+    -0.01,
+    -0.011,
+    -0.005,
+    0.018,
+    0.007,
+    0.081,
+    -0.009,
+    0.001,
+    0.023,
+    -0.039,
+    -0.002
+   ]
+  }
+ ],
+ "size_earths": [
+  3.3361373958141027,
+  0.24326164927541447
+ ],
+ "82.5_day_orbit": {
+  "distance_au": 0.36967856576494895,
+  "light_vs_earth": 5.070451011611477,
+  "central_crossing_h": 7.2300163588626285
+ },
+ "165_day_orbit": {
+  "distance_au": 0.5868281441853751,
+  "light_vs_earth": 2.0122098174463203,
+  "central_crossing_h": 9.10912932531939
+ },
+ "deepest_dip_neighbour_could_make_percent": {
+  "same_colour": 0.010280162981264725,
+  "very_red_star": 0.03184490810662238
+ }
+}

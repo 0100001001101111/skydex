@@ -20418,6 +20418,10 @@
       "at": "2026-12-25T09:31:35Z",
       "sha": "8c023db"
     },
+    "tic-422288503-2d/dips-confirmed-but-the-star-may-be-two": {
+      "at": "2026-12-31T05:59:11Z",
+      "sha": "7615ad2"
+    },
     "tic-424431647-01/independent-recovery": {
       "at": "2026-12-13T06:37:50Z",
       "sha": "fa79917"
@@ -28364,7 +28368,8 @@
     "5854": "/validated-planets-batch-003#followup-credit-correction-2026-12-31",
     "5855": "/lotss-j1517-4843-ring-shaped-lobe",
     "5856": "/lotss-dr3-eleven-diffuse-glows",
-    "5857": "/four-distant-worlds-roman-1400-orbits"
+    "5857": "/four-distant-worlds-roman-1400-orbits",
+    "5859": "/tic-422288503-2d#followup-dips-confirmed-but-the-star-may-be-two"
   },
   "verifications": {
     "jws059": [

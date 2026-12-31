@@ -29449,7 +29449,8 @@
     "6053": "/gaia-dr4-life-m-dwarf-companion-limits",
     "6054": "/perseverance-meda-phobos-offpath-atmospheric-shadow",
     "6056": "/tic-468697251-9d",
-    "6057": "/tess-69-sector-kilonova-search-null#followup-grb-gw-check"
+    "6057": "/tess-69-sector-kilonova-search-null#followup-grb-gw-check",
+    "6058": "/gaia-dr4-unlisted-transients#followup-gaia-spectra-candidate-kinds-for-87-lights"
   },
   "verifications": {
     "jws059": [

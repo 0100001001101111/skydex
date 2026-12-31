@@ -1,0 +1,14 @@
+gain over no motion: real dates 260; 200 shuffles: median 163, largest 235, as good 0
+distance of the stars 52.7 Suns wide (+- 4.1), radii together 3.04 +- 0.24
+distance 1695 pc: G brightness 3.27 before dust, 2.42 with 0.85 mag of dust -> 7.9 Suns
+distance 1531 pc: G brightness 3.49 before dust, 2.64 with 0.85 mag of dust -> 6.5 Suns
+two stars of radius 1.52 at 6366 K: 6.8 Suns
+TESS light lost in full (e/s) per sector {10: 296, 11: 330, 37: 337, 38: 296, 64: 348, 99: 314, 100: 355, 101: 332}
+short model length 7.9 h, depth 44.2%
+long model length 15.1 h, depth 38.0%
+largest separation 119 km/s at day 3.5, other side 103 at day 21.3
+short 2026-12-21 07:11 long 2027-01-01 17:52
+short 2027-01-15 17:16 long 2027-01-27 03:57
+short 2027-02-10 03:22 long 2027-02-21 14:03
+short 2027-03-07 13:28 long 2027-03-19 00:09
+short 2027-04-01 23:34 long 2027-04-13 10:14

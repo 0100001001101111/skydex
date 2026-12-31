@@ -1,0 +1,19 @@
+S10 light 1942 e/s, scatter 2065 ppm (half hour), lowest outside eclipse -5.78%
+    eclipse cycle 0: depth in the middle hour 6.50%, light lost 1.073 %*d, duration 3.50 h at half depth
+S100 light 4394 e/s, scatter 1528 ppm (half hour), lowest outside eclipse -2.96%
+    eclipse cycle 99: depth in the middle hour 3.50%, light lost 0.513 %*d, duration 3.50 h at half depth
+S101 light 2473 e/s, scatter 1992 ppm (half hour), lowest outside eclipse -5.06%
+    eclipse cycle 100: depth in the middle hour 6.01%, light lost 0.962 %*d, duration 3.50 h at half depth
+S11 light 3054 e/s, scatter 1450 ppm (half hour), lowest outside eclipse -5.25%
+    eclipse cycle 1: depth in the middle hour 4.99%, light lost 0.684 %*d, duration 3.50 h at half depth
+S37 light 3423 e/s, scatter 1445 ppm (half hour), lowest outside eclipse -3.55%
+    eclipse cycle 29: depth in the middle hour 4.44%, light lost 0.665 %*d, duration 3.50 h at half depth
+S38 light 2269 e/s, scatter 1655 ppm (half hour), lowest outside eclipse -4.01%
+    eclipse cycle 30: depth in the middle hour 5.14%, light lost 0.774 %*d, duration 3.50 h at half depth
+S64 light 3680 e/s, scatter 1202 ppm (half hour), lowest outside eclipse -3.55%
+    eclipse cycle 58: depth in the middle hour 4.04%, light lost 0.597 %*d, duration 3.00 h at half depth
+S99 light 1333 e/s, scatter 2818 ppm (half hour), lowest outside eclipse -9.27%
+    eclipse cycle 98: depth in the middle hour 10.06%, light lost 1.601 %*d, duration 4.00 h at half depth
+phases covered 100%, twice or more 100%
+strongest mean dips (percent, orbits, day after eclipse) [(3.854, 7, 11.4), (3.848, 7, 11.5), (3.83, 7, 11.45), (3.659, 7, 11.35), (3.454, 7, 11.55), (2.566, 7, 11.3), (2.335, 8, 11.6), (1.451, 7, 11.25)]
+at the long eclipse [[ 2.21246875  3.8296899   7.         11.45      ]]

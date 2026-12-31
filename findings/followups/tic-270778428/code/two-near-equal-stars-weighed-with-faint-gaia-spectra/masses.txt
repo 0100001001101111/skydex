@@ -1,0 +1,9 @@
+best: gain 631, K_A 62.6 K_B 48.0 km/s, system -28; no motion 371
+only one star moving and visible: 401 (A) 407 (B)
+masses A 1.30 B 1.70 Suns
+redrawn spectra: K_A 62.59 (55.70 to 66.71) K_B 48.84 (39.53 to 58.31) sum 110.97 (103.03 to 120.27) M_A 1.31 (0.94 to 1.84) M_B 1.62 (1.39 to 2.03) M_A+M_B 3.03 (2.42 to 3.86) ratio M_B/M_A 1.27 (0.94 to 1.67) system -28.00 (-36.00 to -24.00)
+gain over no motion on 100 clocks (steps of 1%): [260, 263, 267, 270, 271, 269, 261, 253, 244, 244, 244, 239, 234, 231, 228, 218, 205, 188, 185, 182, 175, 175, 176, 177, 177, 176, 170, 164, 166, 154, 148, 154, 158, 159, 158, 159, 155, 159, 164, 169, 176, 177, 175, 169, 163, 164, 163, 160, 159, 154, 152, 149, 151, 146, 138, 129, 124, 124, 120, 118, 113, 112, 119, 119, 126, 129, 128, 126, 126, 132, 140, 142, 149, 154, 160, 165, 166, 166, 169, 172, 183, 191, 201, 203, 200, 192, 191, 191, 197, 206, 214, 221, 221, 232, 239, 248, 251, 254, 257, 257]
+best clock at 0.04; clocks more than 5% off: largest 269, real 260
+simulated twins 60/50: K_A 59.8 +- 3.2, K_B 49.9 +- 3.2, gain over no motion 291 +- 32
+simulated one visible star 55, dark partner: K_A 55.0 +- 1.5, K_B 35.2 +- 37.3, gain over no motion 520 +- 43
+simulated two stars at rest: K_A 13.3 +- 23.1, K_B 16.5 +- 27.8, gain over no motion 2 +- 2

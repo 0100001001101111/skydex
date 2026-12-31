@@ -16514,6 +16514,10 @@
       "at": "2026-12-29T20:04:41Z",
       "sha": "db3230e"
     },
+    "four-distant-worlds-roman-1400-orbits/five-orbits-older-images": {
+      "at": "2026-12-31T05:14:52Z",
+      "sha": "e5813af"
+    },
     "four-distant-worlds-roman-1400-orbits/orbits-d026-d044-and-check": {
       "at": "2026-12-31T03:25:14Z",
       "sha": "666c060"
@@ -21462,6 +21466,9 @@
     "four-bright-rubin-kbo-decam-recoveries/md350-six-years": [
       "findings/followups/four-bright-rubin-kbo-decam-recoveries/assets/md350-six-years/first.webp",
       "findings/followups/four-bright-rubin-kbo-decam-recoveries/assets/md350-six-years/second.webp"
+    ],
+    "four-distant-worlds-roman-1400-orbits/five-orbits-older-images": [
+      "findings/followups/four-distant-worlds-roman-1400-orbits/assets/five-orbits-older-images/stacks.webp"
     ],
     "four-distant-worlds-roman-1400-orbits/orbits-d026-d044-and-check": [
       "findings/followups/four-distant-worlds-roman-1400-orbits/assets/orbits-d026-d044-and-check/stacks.webp"
@@ -28324,7 +28331,8 @@
     "5845": "/five-uranian-moon-linkages#followup-dynamical-and-astrometric-audit",
     "5846": "/roman-1400-xmm-lss-tnos",
     "5847": "/dsol001-oval-orbit-tno-2012-2018",
-    "5848": "/tic-337134552-eclipsing-red-dwarfs#followup-gaia-spectra-show-the-second-star-and-give-masses"
+    "5848": "/tic-337134552-eclipsing-red-dwarfs#followup-gaia-spectra-show-the-second-star-and-give-masses",
+    "5849": "/four-distant-worlds-roman-1400-orbits#followup-five-orbits-older-images"
   },
   "verifications": {
     "jws059": [

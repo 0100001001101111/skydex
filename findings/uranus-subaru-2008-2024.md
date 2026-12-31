@@ -190,21 +190,42 @@ reproduce:
     label: 2008 exposure splits and reversed motion
   - path: findings/code/uranus-subaru-2008-2024/response_grids.csv
     label: Subaru motion and reversed-motion response maps
+  - path: findings/code/uranus-subaru-2008-2024/tests.md
+    label: Measurement choices, earlier checks and limits
+  - path: findings/code/uranus-subaru-2008-2024/d102_predictions.csv
+    label: Predictions for the four earlier D102 positions from six orbital periods
+  - path: findings/code/uranus-subaru-2008-2024/hsc_transfer.csv
+    label: u24112b predictions and measured centers in 2021 and November 2024
+  - path: findings/code/uranus-subaru-2008-2024/hsc_frames.csv
+    label: 48 Subaru HSC exposures used for the two u24112b checks
+  - path: findings/code/uranus-subaru-2008-2024/season_fits.csv
+    label: 13 orbit fits with one observing season left out
+  - path: findings/code/uranus-subaru-2008-2024/omitted_positions.csv
+    label: 40 withheld centers and their prediction errors
+  - path: findings/code/uranus-subaru-2008-2024/early_images.csv
+    label: CFHT and Subaru scores at the withheld positions, with split stacks and paired controls
+  - path: findings/code/uranus-subaru-2008-2024/early_grids.csv
+    label: 12 local response grids centered on the predictions
+  - path: findings/code/uranus-subaru-2008-2024/models.csv
+    label: Fitted state vectors for the expanded arcs and competing identifications
+  - path: findings/code/uranus-subaru-2008-2024/model_residuals.csv
+    label: Position errors and contributions to chi-square by observation block
   - path: findings/code/uranus-subaru-2008-2024/check.py
-    label: Recalculate residual statistics and satellite distances
+    label: Check residuals, satellite distances, predictions, response grids and fit statistics
   repo: https://github.com/JM12344321/ObjectStorage/tree/52dbaded9e9de8badd140265c974fad95f74c30bba1229105b900c6edbbae836
   data_inputs: Subaru Suprime-Cam o08317, MPC T09 tracklets from 2–3 December 2024, archival CFHT and Gemini checks.
-    The exposure list gives Subaru product IDs and HDUs.
+    See exposures.csv for 2008 and hsc_frames.csv for 2021 and November 2024. The extended fits also use archival
+    directions from CFHT (2004), Cerro Paranal (2005), Subaru (2007) and Gemini North (January 2025).
 credit:
   observed_by: Subaru Telescope, NAOJ. D. Jewitt and R. Stevenson (2008), S. S. Sheppard and collaborators (2024). CFHT
     and Gemini North archival teams.
   measured_by: James Mifflin (archival stacks) and the original T09 observers (2024 astrometry).
   found_by: James Mifflin (archival linkages, with AI assistance). K. Ly drew attention to the 2024 tracklets.
 data:
-  survey: Subaru Suprime-Cam and Hyper Suprime-Cam, MPC, CFHT MegaCam, Gemini North
+  survey: Subaru Suprime-Cam and Hyper Suprime-Cam, MPC, CFHT MegaCam, ESO Cerro Paranal, Gemini North
   release: Public archive and MPC tracklet records
   usage_rules: Derived measurements and response maps. Credit the original observing teams, Subaru Telescope, SMOKA,
-    CFHT, Gemini and the Minor Planet Center.
+    CFHT, ESO, Gemini and the Minor Planet Center.
 known_check:
   date: '2026-12-20'
   sources:
@@ -219,35 +240,46 @@ reported_to: MPC helpdesk review requests TNONSHLP-300, TNONSHLP-297, TNONSHLP-2
 
 ## Plain-language summary
 
-I searched Subaru images from 2008 for four possible moons of Uranus that Scott Sheppard and colleagues observed in 2024. Two of the proposed matches, **u24112b** and **u24116a**, also predict where to look in images taken with other telescopes.
+I found two promising ways to connect the Subaru images across 16 years. For **u24112b**, an orbit based on 2004, 2007 and 2008 predicts where faint sources appear in both 2021 and 2024 to within 0.3″. **u24116a** also fits several seasons. Two other identifications remain open.
 
 ## Introduction
 
-The hard part is telling which moving source belongs to which tracklet over a 16-year gap. I [discussed these four identifications on MPML](https://groups.io/g/mpml/topic/evaluate_four_candidate_moons/122785537) and tested how often a plausible orbit arises by chance.
+I [discussed these four matches on MPML](https://groups.io/g/mpml/topic/evaluate_four_candidate_moons/122785537). At Gioele Cerati’s suggestion I tested 8,397 archival paths against seven tracklets. Of 956 groups sharing the first two nights, 403 matched at least one tracklet. Moving the tracklets two arcminutes in opposite directions gave 403 and 425 matches. A close fit alone tells us little.
 
 ## Methods
 
-I shifted and stacked Subaru Suprime-Cam exposures from September 1, 2 and 29, 2008. Each orbit below uses six positions from those three nights and four Subaru positions from December 2–3, 2024. The plot shows observed minus computed positions in the tangent plane.
+I shifted and stacked Subaru images from September 1, 2 and 29, 2008. The plot shows observed minus computed positions for six measurements from those nights and four from December 2–3, 2024.
 
-At Gioele Cerati’s suggestion I tested 8,397 archival paths against all seven 2024 tracklets. Of 956 groups sharing the first two nights, 403 linked to at least one tracklet. Displacing the tracklets by two arcminutes in opposite directions gave 403 and 425 matches. That makes predictions on other dates especially valuable.
+I then added archival positions and left out one observing season at a time. I knew the December tracklets when choosing the earlier matches. These tests are retrospective.
 
 ## Results
 
-| Tracklet | 2008 source | Frames | Period in reference fit | Radial RMS |
+| Tracklet | 2008 source | Frames | Reference period | Radial RMS |
 | --- | --- | ---: | ---: | ---: |
 | u24112b | R3 | 165 | 681 d | 0.128″ |
 | u24116a | R2 | 191 | 2,247 d | 0.094″ |
 | u24112c | D102 | 193 | 1,138 d | 0.199″ |
 | u24108b | D101 | 195 | 664 d | 0.093″ |
 
-**u24112b.** The orbit predicts the two provisional September 2004 CFHT positions to 0.160″ and 0.360″. **u24116a.** The January 2025 Gemini positions lie 0.258″ and 0.154″ from prediction. All four positions were withheld from the fits. The searches were retrospective.
+**u24112b.** Adding the two CFHT nights in 2004 made the biggest difference in November. I compared two forecasts with the same Subaru measurements. Both fits excluded all 2021 and 2024 observations.
 
-**u24112c.** Remeasuring the same ten positions gives nearly identical fits at 1,138 and 947 days (0.117″ and 0.120″). In a separate test using 172 earlier exposures, the 947-day family ranked first each time I left out one of three observing periods. Six of 1,024 displaced searches matched or exceeded the full score.
+| Night tested | Exposures | Miss using 2007–08 | Miss including 2004 |
+| --- | ---: | ---: | ---: |
+| 8 Sep 2021 | 12 | 0.507″ | 0.090″ |
+| 27 Nov 2024 | 36 | 3.147″ | 0.282″ |
 
-**u24108b.** D101 and D31 are distinct sources in the same 2008 images. Fitting a common orbit with u24108b increases χ² less for D101 than for D31 under all 15 weighting choices. D31 gives 0.162″ RMS in the primary comparison. With September 29 withheld, D101 misses that night by 1.479″ and D31 by 1.230″. The identification remains open.
+The September source is weaker in the second half of the images.
+
+**u24116a.** Leaving out 2004, 2005, 2007 or 2008 in turn gives prediction errors of 0.115″, 0.229″, 0.164″ and 0.181″ RMS. Leaving out December 2024 and January 2025 together gives 0.644″ RMS.
+
+**u24112c.** The 947-day orbit ranked first in the earlier image tests. Fit to 2008 and December 2024 alone, it misses the four proposed 2004 and 2007 positions by 4.12″ RMS. The October 16 prediction lacks usable image support when I leave out 2007.
+
+**u24108b.** D101 and D31 are distinct sources. With nightly positions and rates, D101 fits better (χ² 14.30 versus 46.56). Using ten directions with 0.20″ errors favors D31 (7.48 versus 5.37). Both comparisons have 14 degrees of freedom. This tests D31 against u24108b, separate from the [906-day D31 proposal](https://skydex.org/d31-subaru-2008).
 
 ## Discussion
 
-The most useful next test is another season where the competing orbits predict widely separated positions. The Subaru panels show measured filter responses, including the tentative October 17 signal for u24112c. Blue marks masked pixels. The attached grids include reversed-motion controls.
+I shifted each pair of 2004 and 2007 images together and compared the weaker night. For u24112b and u24116a, none of 1,595–2,048 usable shifts per test matched the predicted location. These overlapping controls measure local contrast. The [test notes](https://github.com/dexes-org/skydex/blob/main/findings/code/uranus-subaru-2008-2024/tests.md) give the split results and limits.
 
-The [reproduction repository](https://github.com/JM12344321/ObjectStorage/tree/52dbaded9e9de8badd140265c974fad95f74c30bba1229105b900c6edbbae836) contains the first three fits and the period comparison. The attached tables add the correlated D101 fit, date omissions and D31 comparison. State vectors use J2000 equatorial axes relative to the Uranus system barycenter. The four MPC references are requests for review.
+## Corrections
+
+2026-12-31 UTC. Added two Subaru nights for u24112b, season tests and alternative fits. The original plot and four reference orbits are unchanged.

@@ -137,3 +137,86 @@ for test in dict.fromkeys(r["test"] for r in d102):
     rms=math.sqrt(sum(float(r["computed_minus_measured_e_as"])**2+
                       float(r["computed_minus_measured_n_as"])**2 for r in a)/len(a))
     print(test,"earlier positions RMS %.3f arcsec"%rms)
+
+# Recreate the signed controls on the six archived paths. The coefficients
+# are positive, so taking absolute values considers all four sign pairs.
+trials=read("native_models.csv")
+controls=read("native_controls.csv")
+assert len(trials)==6 and len(controls)==200
+def combine(a,b,t):
+    x,y=float(t["weight21"]),float(t["weight24"])
+    assert min(x,y)>0
+    return (x*a+y*b)/math.hypot(x,y)
+def available(year):
+    return {r["offset_id"]:[abs(float(r[t["model"]+"_"+year])) for t in trials]
+            for r in controls if all(r[t["model"]+"_"+year] for t in trials)}
+sep,nov=available("21"),available("24")
+assert (len(sep),len(nov))==(200,174)
+for t in trials:
+    value=combine(float(t["z21"]),float(t["z24"]),t)
+    assert abs(value-float(t["combined"]))<1.e-8
+    if t["model"]=="12plus07_omit24":
+        for year,r in zip(["21","24"],read("hsc_transfer.csv")):
+            assert abs(float(t["z"+year])-float(r["fixed"]))<1.e-5
+
+pairs=[]
+for i,a in sep.items():
+    for j,b in nov.items():
+        score=max(combine(x,y,t) for x,y,t in zip(a,b,trials))
+        pairs.append((i,j,score,a,b))
+for t in trials:
+    for mode in ("cartesian","equal"):
+        subset=pairs if mode=="cartesian" else [p for p in pairs if p[0]==p[1]]
+        joint=[p for p in subset if p[2]>=float(t["combined"])]
+        both=sum(any(x>=float(t["z21"]) and y>=float(t["z24"]) for x,y in zip(a,b))
+                 for _,_,_,a,b in subset)
+        assert [len(subset),len(joint),both]==[int(t[mode+"_"+k]) for k in ("controls","joint_ge","both_ge")]
+        print(t["model"],mode,"joint %d/%d, both %d, distinct offsets in joint matches %d and %d" %
+              (len(joint),len(subset),both,len({p[0] for p in joint}),len({p[1] for p in joint})))
+
+# Recompute chi-square, ranks and the agreement of the two halves.
+for r in read("identity.csv"):
+    assert int(r["dof"]) == 14 and r["converged"] == "True"
+    assert abs(float(r["chi2"]) - float(r["old"]) - float(r["modern"])) < 1e-6
+    assert abs(sum(float(r["w"+str(i)])**2 for i in range(1,9)) - float(r["modern"])) < 1e-6
+for r in read("endpoints.csv"):
+    assert abs(sum(float(r[k]) for k in ("early","last","modern")) - float(r["chi2"])) < 1e-6
+for r in read("shared_light.csv"):
+    assert abs(float(r["gain_from_B"]) - (float(r["peak"])**2 - float(r["b"])**2)) < 1e-5
+for r in read("saved_vectors.csv"):
+    d = [float(q["observed_minus_computed_radial_as"]) for q in read("saved_forecasts.csv")
+         if q["path"] == r["path"] and q["day"].startswith("Dec")]
+    assert len(d) == 4
+    assert abs(math.sqrt(sum(v*v for v in d)/4) - float(r["December_RMS_as"])) < 1e-7
+controls = read("november_controls.csv")
+models = read("november_models.csv")
+for r in models:
+    scores = [float(q[r["test"]]) for q in controls if q["reference"] == r["reference"] and q[r["test"]]]
+    assert scores[0] == float(r["fixed"]) and len(scores)-1 == int(r["controls"])
+    assert sum(x >= scores[0] for x in scores[1:]) == int(r["ge"])
+for ref, main, expected in [("D101_01","D101_profiles_664",(0,0,89)),
+                             ("D102_02","D102_endpoints_948",(8,15,148))]:
+    keys = (["D101_profiles_664","D31_profiles_948"] if ref == "D101_01" else
+            [r["test"] for r in models if r["test"].startswith("D102_endpoints_")])
+    data = [[float(q[k]) for k in keys] for q in controls if q["reference"] == ref and all(q[k] for k in keys)]
+    counts = []
+    for sign in (False,True):
+        values = [max(map(abs,row)) if sign else max(row) for row in data]
+        counts.append(sum(v >= values[0] for v in values[1:]))
+    assert (*counts,len(data)-1) == expected
+    peaks = {r["subset"]:r for r in read("november_peaks.csv") if r["test"] == main}
+    dist = math.hypot(*(float(peaks["first"][k])-float(peaks["last"][k]) for k in ("peak_east_as","peak_north_as")))
+    frames = [r for r in read("november_frames.csv") if r["test"] == main]
+    assert len(set(r["exposure"] for r in frames)) == 36
+    assert sum(r["group"]=="NovB" for r in frames) == 12
+    assert min(float(r["drop_one_fixed_background"]) for r in frames) == float(peaks["all"]["min_omit"])
+    field = [r for r in read("november_grids.csv") if r["test"] == main]
+    assert len(field) == 625
+    for label,p in peaks.items():
+        assert abs(float(field[312][label])-float(p["score"])) < 1e-4
+    print(main,"half separation %.3f arcsec" % dist,"joint control counts",expected)
+    group = [r for r in read("november_transfers.csv") if r["path"] == ref and
+             r["combined"] and r["main_valid"] == r["interleaved_valid"] == "45"]
+    for k in ("main_in_other","interleaved_in_other"):
+        count = sum(float(r[k]) >= float(group[0][k]) for r in group[1:])
+        assert (count,len(group)-1) == ((0,79) if ref=="D101_01" else (4,148))

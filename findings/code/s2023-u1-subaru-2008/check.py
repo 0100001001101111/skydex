@@ -101,3 +101,68 @@ def verify_1999():
 
 
 verify_1999()
+
+
+def verify_early():
+    """Read centre pixels, cross-check epochs and count matched translations."""
+    nights = audit_rows("early_scores.csv")
+    frames = audit_rows("early_frames.csv")
+    positions = audit_rows("early_positions.csv")
+    maps = audit_rows("early_maps.csv")
+    paired = audit_rows("early_controls.csv")
+    original = audit_rows("early_reference.csv")
+    assert json.loads(original[0]["state"]) == data["state_icrf_au_auday"]
+    assert len(positions) == len(nights) == 6
+    assert len(frames) == len({r["frame"] for r in frames}) == 148
+    assert all(float(o["mjd"]) > 54710 for o in data["observations"])
+    for c, n in zip(positions, nights):
+        date = n["utc"]
+        assert date == c["utc"][:10]
+        stack = [r for r in maps if r["utc"] == date]
+        line = stack[len(stack)//2]
+        assert float(line["north_arcsec"]) == 0
+        pix = line["scores"].split()
+        assert abs(float(pix[len(pix)//2]) - float(n["fixed"])) < .000002
+        f = [r for r in frames if r["utc"] == date]
+        assert len(f) == int(n["available"]) == int(c["n"])
+        assert sum(int(r["used"]) for r in f) == int(n["used"])
+        weights = [float(r["center_weight"]) if r["center_weight"] else 1 / len(f) for r in f]
+        assert abs(sum(weights) - 1) < 1e-9
+        assert abs(sum(w * float(r["mjd"]) for w, r in zip(weights, f)) - float(c["mjd"])) < 1e-7
+        if date.startswith("2005"):
+            assert 3 < float(n["worst_omit_one"]) < float(n["fixed"])
+        print(date, "fixed %+.2f, reverse %+.2f" % (float(n["fixed"]), float(n["reverse"])))
+    for year, count in (("2004",312), ("2005",7975), ("2007",6634)):
+        score = min(float(r["fixed"]) for r in nights if r["utc"].startswith(year))
+        controls = [r for r in paired if r["year"] == year]
+        assert len(controls) == len({r["trial"] for r in controls}) == count
+        passed = sum(min(float(r["night_1"]), float(r["night_2"])) >= score for r in controls)
+        assert passed == 0
+        print(year, "nearby paths matching both nights", passed, "of", count)
+    fits = audit_rows("early_fits.csv")
+    checks = audit_rows("early_residuals.csv")
+    for row in checks:
+        expected = hypot(float(row["pred_minus_measured_E"]), float(row["pred_minus_measured_N"]))
+        assert abs(expected - float(row["gap"])) < 1e-8
+        assert int(row["held"]) == int(row["target"] not in row["trial"].split("+"))
+    for fit in fits:
+        assert int(fit["dof"]) == 34 + 2 * fit["trial"].count("+")
+    assert fits[-1]["trial"].split("+")[1:] == ["54389","54390","53263","53264"]
+    assert round(float(fits[-1]["chi2"]), 2) == 32.52
+    latest = max(o["mjd"] for o in data["observations"])
+    span = (latest - float(positions[0]["mjd"])) / 365.25
+    assert round(span, 2) == 21.10
+    print("Including September 2004, %.2f years. Separate 24-position fit, %.6f days." %
+          (span, float(fits[-1]["period"])))
+    for orbit, hits, total in (("plus04", 0, 2645), ("refit20", 89, 2539)):
+        vals = [float(r["fixed"]) for r in audit_rows("older_tests.csv")
+                if r["state"] == orbit and r["used_in_sum"] == "1"]
+        assert len(vals) == 7
+        target = sum(max(-3, min(3, v)) for v in vals)
+        controls = [float(r["sum_score"]) for r in audit_rows("older_controls.csv") if r["state"] == orbit]
+        assert len(controls) == total + 1 and abs(controls[0] - target) < 1e-6
+        assert sum(s >= target for s in controls[1:]) == hits
+        print("2002 and 2003 combined", orbit, hits, "of", total, "match the sum")
+
+
+verify_early()

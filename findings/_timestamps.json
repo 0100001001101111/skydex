@@ -19982,6 +19982,10 @@
       "at": "2026-12-21T17:56:30Z",
       "sha": "91f25ab"
     },
+    "r-39-azv-393-brightening-hypergiant-in-the-small-magellanic-cloud-hendrik/peaked-in-2024-and-the-colours-fit-a-cooling-star": {
+      "at": "2026-12-31T15:46:46Z",
+      "sha": "ea05f37"
+    },
     "racs-vlass-j135259-2141-rising-radio-source/optical-source-2020": {
       "at": "2026-12-23T07:24:27Z",
       "sha": "138df5f"
@@ -29398,7 +29402,8 @@
     "6039": "/sdss5-dr20-84-changing-look-agns",
     "6041": "/euclid-desi-j0940-6838-strong-lens-candidate",
     "6043": "/euclid-dr1-j1209-hei10830-quasar-wind",
-    "6045": "/white-dwarf-candidates-too-faint-for-gaia"
+    "6045": "/white-dwarf-candidates-too-faint-for-gaia",
+    "6046": "/r-39-azv-393-brightening-hypergiant-in-the-small-magellanic-cloud-hendrik#followup-peaked-in-2024-and-the-colours-fit-a-cooling-star"
   },
   "verifications": {
     "jws059": [

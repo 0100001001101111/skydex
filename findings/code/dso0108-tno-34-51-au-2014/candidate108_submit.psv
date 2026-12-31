@@ -1,0 +1,30 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures of program 2014A-0608 (HiTS; 160 s, g; field at
+! line RA 159.15, Dec -6.29), NOIRLab Community Pipeline calibrated images (public; fetched
+! line through the Legacy Surveys DR11 sky viewer).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time from
+! line the image table plus half the exposure time).
+! line Positions were re-registered on Gaia DR3 stars at the epoch of each exposure. remarks
+! line give the exposure number and CCD.
+! line Magnitudes use Pan-STARRS1 stars on the same CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0108|CCD|W84|2014-03-02T05:33:35.3Z|159.442726|-6.272460|0.14|0.14|Gaia3|23.84|0.17|g|PS1_DR1|160|0.81||DECam exp 289247 CCD S5; g 160s; S/N 6.5
+DSO0108|CCD|W84|2014-03-03T03:07:37.9Z|159.423598|-6.263605|0.10|0.10|Gaia3|24.00|0.14|g|PS1_DR1|160|0.89||DECam exp 289413 CCD S5; g 160s; S/N 7.8
+DSO0108|CCD|W84|2014-03-03T05:19:07.3Z|159.421623|-6.262660|0.10|0.10|Gaia3|23.89|0.13|g|PS1_DR1|160|0.92||DECam exp 289454 CCD S5; g 160s; S/N 8.4
+DSO0108|CCD|W84|2014-03-03T08:00:38.5Z|159.419166|-6.261570|0.14|0.14|Gaia3|24.07|0.18|g|PS1_DR1|160|0.78||DECam exp 289498 CCD S5; g 160s; S/N 6.0
+DSO0108|CCD|W84|2014-03-04T05:22:47.0Z|159.400197|-6.252685|0.13|0.13|Gaia3|23.74|0.16|g|PS1_DR1|160|0.83||DECam exp 289660 CCD S5; g 160s; S/N 6.8
+DSO0108|CCD|W84|2014-03-04T07:52:01.0Z|159.397995|-6.251615|0.14|0.14|Gaia3|23.98|0.18|g|PS1_DR1|160|0.77||DECam exp 289701 CCD S5; g 160s; S/N 5.9
+DSO0108|CCD|W84|2014-03-05T05:39:25.2Z|159.378727|-6.242467|0.15|0.15|Gaia3|23.76|0.19|g|PS1_DR1|160|0.76||DECam exp 289875 CCD S5; g 160s; S/N 5.7

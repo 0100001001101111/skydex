@@ -1,0 +1,32 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures of program 2020A-0353 (NGC 4636 deep fields,
+! line 400 s, r), NOIRLab Community Pipeline calibrated images (public; fetched through the
+! line Legacy Surveys DR11 sky viewer).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time from
+! line the image table plus half the exposure time).
+! line Positions were re-registered on Gaia DR3 stars at the epoch of each exposure. remarks
+! line give the exposure number and CCD.
+! line Row of exposure 939402: the object lies 1.7 arcsec from a fixed source and was measured
+! line on the difference between the frame and frames of the night before; this row carries
+! line a larger uncertainty.
+! line Magnitudes use Pan-STARRS1 stars on the same CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0215|CCD|W84|2020-02-26T08:59:52.1Z|187.820823|-1.226967|0.09|0.09|Gaia3|24.50|0.14|r|PS1_DR1|400|0.91||DECam exp 938844 CCD N14; r 400s; S/N 8.1
+DSO0215|CCD|W84|2020-02-27T05:16:45.8Z|187.807921|-1.221326|0.09|0.09|Gaia3|24.57|0.14|r|PS1_DR1|400|0.89||DECam exp 939034 CCD N14; r 400s; S/N 7.8
+DSO0215|CCD|W84|2020-02-27T06:28:25.1Z|187.807100|-1.221021|0.08|0.08|Gaia3|24.44|0.13|r|PS1_DR1|400|0.95||DECam exp 939044 CCD N14; r 400s; S/N 8.9
+DSO0215|CCD|W84|2020-02-27T07:40:10.7Z|187.806331|-1.220647|0.10|0.10|Gaia3|24.79|0.17|r|PS1_DR1|400|0.82||DECam exp 939054 CCD N14; r 400s; S/N 6.7
+DSO0215|CCD|W84|2020-02-27T08:51:54.0Z|187.805559|-1.220311|0.10|0.10|Gaia3|24.46|0.14|r|PS1_DR1|400|0.89||DECam exp 939064 CCD N14; r 400s; S/N 7.8
+DSO0215|CCD|W84|2020-02-28T05:25:24.9Z|187.792258|-1.214558|0.20|0.20|Gaia3|24.49|0.16|r|PS1_DR1|400|0.85||DECam exp 939402 CCD N14; r 400s; difference image, fixed source 1.7 arcsec away; S/N 7.0

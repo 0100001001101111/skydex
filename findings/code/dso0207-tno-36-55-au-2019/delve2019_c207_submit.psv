@@ -1,0 +1,35 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures of program 2019A-0305 (300 s, g and i), NOIRLab
+! line Community Pipeline calibrated images (public; fetched through the Legacy Surveys DR11
+! line sky viewer).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time from
+! line the image table plus half the exposure time).
+! line Positions were re-registered on Gaia DR3 stars at the epoch of each exposure. remarks
+! line give the exposure number and CCD.
+! line Magnitudes use Pan-STARRS1 stars on the same CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0207|CCD|W84|2019-02-25T06:29:42.9Z|150.743578|+3.386673|0.10|0.10|Gaia3|23.72|0.15|i|PS1_DR1|300|0.87||DECam exp 827407 CCD N21; i 300s; S/N 7.4
+DSO0207|CCD|W84|2019-02-26T05:18:33.8Z|150.724501|+3.394497|0.07|0.07|Gaia3|23.56|0.12|i|PS1_DR1|300|0.99||DECam exp 827744 CCD N21; i 300s; S/N 9.7
+DSO0207|CCD|W84|2019-02-26T05:24:03.0Z|150.724438|+3.394530|0.07|0.07|Gaia3|23.43|0.10|i|PS1_DR1|300|1.04||DECam exp 827745 CCD N21; i 300s; S/N 10.9
+DSO0207|CCD|W84|2019-02-26T05:29:30.9Z|150.724385|+3.394568|0.07|0.07|Gaia3|23.51|0.12|i|PS1_DR1|300|0.99||DECam exp 827746 CCD N21; i 300s; S/N 9.8
+DSO0207|CCD|W84|2019-02-26T05:34:59.0Z|150.724302|+3.394567|0.08|0.08|Gaia3|23.56|0.13|i|PS1_DR1|300|0.92||DECam exp 827747 CCD N21; i 300s; S/N 8.3
+DSO0207|CCD|W84|2019-02-26T05:40:27.6Z|150.724229|+3.394601|0.08|0.08|Gaia3|23.61|0.13|i|PS1_DR1|300|0.95||DECam exp 827748 CCD N22; i 300s; S/N 8.8
+DSO0207|CCD|W84|2019-02-26T05:45:56.4Z|150.724158|+3.394645|0.07|0.07|Gaia3|23.54|0.12|i|PS1_DR1|300|0.97||DECam exp 827749 CCD N22; i 300s; S/N 9.4
+DSO0207|CCD|W84|2019-02-26T05:51:25.0Z|150.724058|+3.394698|0.10|0.10|Gaia3|23.62|0.15|i|PS1_DR1|300|0.87||DECam exp 827750 CCD N21; i 300s; S/N 7.4
+DSO0207|CCD|W84|2019-02-26T05:56:53.5Z|150.723994|+3.394744|0.09|0.09|Gaia3|23.59|0.14|i|PS1_DR1|300|0.90||DECam exp 827751 CCD N21; i 300s; S/N 7.9
+DSO0207|CCD|W84|2019-02-26T06:02:21.7Z|150.723878|+3.394776|0.08|0.08|Gaia3|23.40|0.12|i|PS1_DR1|300|0.97||DECam exp 827752 CCD N21; i 300s; S/N 9.4
+DSO0207|CCD|W84|2019-02-28T05:27:15.8Z|150.684313|+3.411207|0.10|0.10|Gaia3|24.64|0.17|g|PS1_DR1|300|0.81||DECam exp 828482 CCD N21; g 300s; S/N 6.5
+DSO0207|CCD|W84|2019-03-01T05:01:24.7Z|150.664779|+3.419466|0.11|0.11|Gaia3|24.86|0.18|g|PS1_DR1|300|0.78||DECam exp 828825 CCD N21; g 300s; S/N 6.0

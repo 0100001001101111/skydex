@@ -1,0 +1,11 @@
+file,bytes,sha256,source,object
+19960607100060.fits,2157120,84669ba71e2e38d78c1ad55297e35f9f09727ecf8d270ced04ba4ae1167e81e6,https://archives.datacentral.org.au/api/download/,"SUWT2 @ 4511 BR=VERTICAL FMIN SW=1.37"""
+19960607100061.fits,2157120,e35c32bc823427bb1116b462d4e91eac9424b8a45d068caa3da49461aceb4d7d,https://archives.datacentral.org.au/api/download/,"SUWT2 @ 4511 BR=VERTICAL FMIN SW=1.37"""
+19960607100064.fits,2157120,bdac514a80a1814f0ad86c8f6bdd2b9b64d851a84c569d78d192e8857227d2dd,https://archives.datacentral.org.au/api/download/,"QUARTZ @ 4511 BR=VERTICAL FMIN SW=1.37"""
+19960607100065.fits,2157120,47dbfffe3d0de9e25ba8de9b29f673afe9ede4d88d2e1cb22eacdee84e605a82,https://archives.datacentral.org.au/api/download/,"QUARTZ @ 4511 BR=VERTICAL FMIN SW=1.37"""
+19960607100066.fits,2157120,c80be87770474e828190293b61f9603ff90a031c42f6290374ac4e44f7d79b14,https://archives.datacentral.org.au/api/download/,"QUARTZ @ 4511 BR=VERTICAL FMIN SW=1.37"""
+phwave.fits,12556800,9befb317a6d37bf8cf031e9ef1ba8a942f2f13786c953348f437aaffadf60f73,https://phoenix.astro.physik.uni-goettingen.de/data/v1.0/HiResFITS/WAVE_PHOENIX-ACES-AGSS-COND-2011.fits,PHOENIX
+ph9200.fits,6287040,65eb60b3ba4681bbdc984c333c367f6e6a238398d33ce5fae7cf15a6ae0f1f84,https://phoenix.astro.physik.uni-goettingen.de/data/v1.0/HiResFITS/PHOENIX-ACES-AGSS-COND-2011/Z-0.0/lte09200-4.00-0.0.PHOENIX-ACES-AGSS-COND-2011-HiRes.fits,PHOENIX
+ph6500.fits,6287040,b2270091e1f666ec0f3b9f18166c7f9580abec51e90e66bc2706697e22de15af,https://phoenix.astro.physik.uni-goettingen.de/data/v1.0/HiResFITS/PHOENIX-ACES-AGSS-COND-2011/Z-0.0/lte06500-4.00-0.0.PHOENIX-ACES-AGSS-COND-2011-HiRes.fits,PHOENIX
+ph5800.fits,6287040,cf182e56ee493b722f376f2a53a50ced00ed5e17898374aa29522ab48b9f95d3,https://phoenix.astro.physik.uni-goettingen.de/data/v1.0/HiResFITS/PHOENIX-ACES-AGSS-COND-2011/Z-0.0/lte05800-4.50-0.0.PHOENIX-ACES-AGSS-COND-2011-HiRes.fits,PHOENIX
+ph9000.fits,6287040,2751e4a05d23ceb25627cdceb047b182dad5d756b721935dc076265e4b15459a,https://phoenix.astro.physik.uni-goettingen.de/data/v1.0/HiResFITS/PHOENIX-ACES-AGSS-COND-2011/Z-0.0/lte09000-4.00-0.0.PHOENIX-ACES-AGSS-COND-2011-HiRes.fits,PHOENIX

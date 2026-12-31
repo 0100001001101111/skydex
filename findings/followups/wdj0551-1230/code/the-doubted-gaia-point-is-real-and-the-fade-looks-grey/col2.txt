@@ -1,0 +1,4 @@
+passes 6 mean share G 0.637 BP 0.611 RP 0.567
+grey               expected BP 0.667 RP 0.637, BP-RP 0.030 +- 0.115; measured 0.044, 0.1 sigma, share beyond 0.434
+normal dust        expected BP 0.597 RP 0.738, BP-RP -0.141 +- 0.114; measured 0.044, 1.6 sigma, share beyond 0.057
+very small grains  expected BP 0.522 RP 0.815, BP-RP -0.293 +- 0.115; measured 0.044, 2.9 sigma, share beyond 0.004

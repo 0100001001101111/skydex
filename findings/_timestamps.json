@@ -3744,6 +3744,10 @@
       "at": "2026-12-26T01:36:40Z",
       "sha": "b57958e"
     },
+    "fifty-four-eclipsing-cataclysmic-variables": {
+      "at": "2026-12-31T14:58:04Z",
+      "sha": "999ac31"
+    },
     "first-census-black-hole-binaries-within-490-light-years": {
       "at": "2026-12-11T20:41:11Z",
       "sha": "64f3be6"
@@ -29369,7 +29373,8 @@
     "6030": "/uranus-inner-rings-jwst-moonlet-search",
     "6031": "/six-published-orbit-tilts-against-gaia-dr4",
     "6032": "/tic-467407928#followup-a-second-eclipse-shows-the-orbit-is-32-days",
-    "6033": "/roman-1400-xmm-lss-tnos"
+    "6033": "/roman-1400-xmm-lss-tnos",
+    "6034": "/fifty-four-eclipsing-cataclysmic-variables"
   },
   "verifications": {
     "jws059": [

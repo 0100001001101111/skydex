@@ -1,0 +1,6 @@
+A -143 BTJD 82.726  6.70 h from middle, light 0.9995 +- 0.0011, shape 0.039; clock error 6.9 min; full depth 0.012
+A -99 BTJD 1016.801  1.12 h from middle, light 0.6393 +- 0.0009, shape 0.945; clock error 5.5 min; full depth 0.382
+A -99 BTJD 1016.875  2.89 h from middle, light 0.7817 +- 0.0011, shape 0.597; clock error 5.5 min; full depth 0.366
+B -141 BTJD 135.643  5.53 h from middle, light 0.9948 +- 0.0009, shape 0.084; clock error 5.5 min; full depth 0.062
+B -141 BTJD 135.718  7.31 h from middle, light 0.9994 +- 0.0010, shape 0.014; clock error 5.5 min; full depth 0.043
+outside eclipse scatter 0.0015206596273749584 [3118.9472431    21.23427119   10.49787282]

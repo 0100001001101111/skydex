@@ -1,0 +1,5 @@
+passes 71 used by Gaia 70
+straight path chi2 437 of 66; best orbit takes 390 away at P 1333 e 0.3
+share of misfit removed: real 0.89; shuffled residuals median 0.20, highest of 300 0.37
+best periods [(np.float64(1333.3), np.float64(390.0)), (np.float64(1548.4), np.float64(381.0)), (np.float64(1846.2), np.float64(374.0)), (np.float64(2285.7), np.float64(372.0)), (np.float64(3000.0), np.float64(358.0)), (np.float64(1170.7), np.float64(357.0)), (np.float64(1043.5), np.float64(275.0)), (np.float64(101.9), np.float64(257.0)), (np.float64(100.8), np.float64(256.0)), (np.float64(99.8), np.float64(256.0)), (np.float64(98.8), np.float64(246.0)), (np.float64(88.7), np.float64(245.0))]
+fine: P 1338 +- 37 e 0.48 +- 0.13; chi2 left 44 of 59

@@ -1,0 +1,7 @@
+spectra used 24 median signal/noise per point 1.5
+one fixed star, bary sign +0: strongest 12.6 sigma at 84 km/s
+one fixed star, bary sign +1: strongest 13.1 sigma at 88 km/s
+one fixed star, bary sign -1: strongest 13.4 sigma at 24 km/s
+frame sign +0: width 12: gain 231 K1 48 K2 60 system 40 strengths 0.83 0.60, no motion 74 | width 18: gain 295 K1 48 K2 60 system 40 strengths 0.77 0.53, no motion 105 | width 25: gain 336 K1 48 K2 60 system 40 strengths 0.70 0.47, no motion 146 | width 35: gain 361 K1 54 K2 72 system 40 strengths 0.60 0.41, no motion 213
+frame sign +1: width 12: gain 171 K1 18 K2 96 system 16 strengths 0.74 0.48, no motion 112 | width 18: gain 221 K1 18 K2 96 system 16 strengths 0.68 0.45, no motion 155 | width 25: gain 261 K1 18 K2 96 system 20 strengths 0.63 0.39, no motion 193 | width 35: gain 294 K1 30 K2 84 system 28 strengths 0.57 0.32, no motion 235
+frame sign -1: width 12: gain 171 K1 66 K2 48 system 40 strengths 0.73 0.50, no motion 81 | width 18: gain 245 K1 54 K2 66 system 40 strengths 0.71 0.48, no motion 107 | width 25: gain 305 K1 60 K2 66 system 40 strengths 0.67 0.46, no motion 125 | width 35: gain 341 K1 60 K2 72 system 40 strengths 0.58 0.41, no motion 180

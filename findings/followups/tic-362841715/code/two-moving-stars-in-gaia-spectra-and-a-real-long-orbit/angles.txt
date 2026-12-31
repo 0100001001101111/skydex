@@ -1,0 +1,9 @@
+half the step: eclipse times change by at most 1.12 min
+2160 systems; steady clock [22.7  5.2  8.2  5.7]
+third star [0.41 0.55 0.75]
+angle 0-15 from one plane: 352 systems; seven complete: median chi2 5.9, below 9.5 (95% for 4) 0.62; nine: median 10.0; seven of the entry: median 22.4
+angle 15-30 from one plane: 368 systems; seven complete: median chi2 4.5, below 9.5 (95% for 4) 0.71; nine: median 10.9; seven of the entry: median 15.0
+angle 30-45 from one plane: 366 systems; seven complete: median chi2 5.7, below 9.5 (95% for 4) 0.72; nine: median 17.4; seven of the entry: median 13.5
+angle 45-60 from one plane: 339 systems; seven complete: median chi2 12.8, below 9.5 (95% for 4) 0.27; nine: median 38.7; seven of the entry: median 25.5
+angle 60-75 from one plane: 401 systems; seven complete: median chi2 25.0, below 9.5 (95% for 4) 0.05; nine: median 68.6; seven of the entry: median 52.5
+angle 75-90 from one plane: 334 systems; seven complete: median chi2 35.3, below 9.5 (95% for 4) 0.04; nine: median 92.0; seven of the entry: median 77.0

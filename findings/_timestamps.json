@@ -18370,6 +18370,10 @@
       "at": "2026-12-28T18:55:56Z",
       "sha": "6776a56"
     },
+    "hd-28495-quadruple-candidate/gaia-spectra-rule-out-the-near-twin-in-star-b": {
+      "at": "2026-12-31T04:07:59Z",
+      "sha": "eff3ce6"
+    },
     "hd-341496-gaia-astrometric-giant-transit/older-eclipses-and-star-sizes": {
       "at": "2026-12-26T05:44:28Z",
       "sha": "b4965cb"
@@ -28282,7 +28286,8 @@
     "5831": "/quasi-moons-of-vesta-and-ceres",
     "5832": "/meteor-outburst-2024-july-6",
     "5833": "/galah-twelve-silicon-rich-giants",
-    "5834": "/ngc-2146-lost-supernova-1937"
+    "5834": "/ngc-2146-lost-supernova-1937",
+    "5835": "/hd-28495-quadruple-candidate#followup-gaia-spectra-rule-out-the-near-twin-in-star-b"
   },
   "verifications": {
     "jws059": [

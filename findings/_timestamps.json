@@ -7924,6 +7924,10 @@
       "at": "2026-12-26T18:24:40Z",
       "sha": "9d8347d"
     },
+    "jupiter-twelve-moons-longer-paths": {
+      "at": "2026-12-31T18:51:12Z",
+      "sha": "51fa846"
+    },
     "jws059": {
       "at": "2026-12-13T21:51:47Z",
       "sha": "1d6241e"
@@ -29528,7 +29532,8 @@
     "6078": "/roman-p1400-j022325-041256",
     "6079": "/tic-302959238-01",
     "6080": "/tic-362841715#followup-two-moving-stars-in-gaia-spectra-and-a-real-long-orbit",
-    "6081": "/hd-39979-companion-mass-gaia-dr4"
+    "6081": "/hd-39979-companion-mass-gaia-dr4",
+    "6082": "/jupiter-twelve-moons-longer-paths"
   },
   "verifications": {
     "jws059": [

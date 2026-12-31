@@ -6516,9 +6516,21 @@
       "at": "2026-12-26T23:27:58Z",
       "sha": "00c8a96"
     },
+    "h367684-cold-classical-46au": {
+      "at": "2026-12-31T08:12:09Z",
+      "sha": "efdc026"
+    },
+    "h392287-kuiper-belt-40au": {
+      "at": "2026-12-31T08:12:09Z",
+      "sha": "efdc026"
+    },
     "h455837-h503922-two-jupiter-trojans": {
       "at": "2026-12-26T21:43:04Z",
       "sha": "136bdb8"
+    },
+    "h477771-distant-object-58au": {
+      "at": "2026-12-31T08:12:09Z",
+      "sha": "efdc026"
     },
     "h502281-scattered-disc-candidate": {
       "at": "2026-12-26T21:43:04Z",
@@ -6535,6 +6547,22 @@
     "h504321-centaur-candidate": {
       "at": "2026-12-26T21:43:04Z",
       "sha": "136bdb8"
+    },
+    "h504510-distant-object-41au": {
+      "at": "2026-12-31T08:12:09Z",
+      "sha": "efdc026"
+    },
+    "h504842-distant-object-48au": {
+      "at": "2026-12-31T08:12:09Z",
+      "sha": "efdc026"
+    },
+    "h504843-distant-object-49au": {
+      "at": "2026-12-31T08:12:09Z",
+      "sha": "efdc026"
+    },
+    "h504851-distant-object-47au": {
+      "at": "2026-12-31T08:12:09Z",
+      "sha": "efdc026"
     },
     "halo-dark-companions-five-gaia-dr4": {
       "at": "2026-12-12T11:22:37Z",
@@ -15504,6 +15532,10 @@
       "at": "2026-12-25T04:56:55Z",
       "sha": "8b265f7"
     },
+    "ztf-itf-links-11-asteroids": {
+      "at": "2026-12-31T08:12:09Z",
+      "sha": "efdc026"
+    },
     "ztf-j0136-6047": {
       "at": "2026-12-26T17:04:24Z",
       "sha": "0354842"
@@ -17237,6 +17269,10 @@
     "gaia-dr4-6648697438221047680/dr4-dark-companion-scorecard": {
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
+    },
+    "gaia-dr4-6728764699590514176/infrared-fades-2021-and-2026": {
+      "at": "2026-12-31T08:12:03Z",
+      "sha": "4d9c70b"
     },
     "gaia-dr4-6790555608096181120-ellipsoidal-compact-companion/astrometric-wobble-white-dwarf-mass": {
       "at": "2026-12-16T18:31:06Z",
@@ -28430,7 +28466,10 @@
     "5870": "/slow-mover-near-saturn-september-2021",
     "5871": "/harvard-plate-colours",
     "5872": "/short-cycles-in-three-red-stars#followup-orbit-of-j1021",
-    "5873": "/tess-vsx-431281-280968#followup-two-equally-hot-stars-and-the-larger-one-pulsates"
+    "5873": "/tess-vsx-431281-280968#followup-two-equally-hot-stars-and-the-larger-one-pulsates",
+    "5874": "/h367684-cold-classical-46au",
+    "5875": "/wdj2010p2126-sudden-drops",
+    "5876": "/gaia-dr4-6728764699590514176#followup-infrared-fades-2021-and-2026"
   },
   "verifications": {
     "jws059": [

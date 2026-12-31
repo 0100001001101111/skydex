@@ -6700,6 +6700,10 @@
       "at": "2026-12-28T10:44:14Z",
       "sha": "d4af4fd"
     },
+    "gct0747": {
+      "at": "2026-12-31T17:17:02Z",
+      "sha": "8b60fde"
+    },
     "gdr4-desi-j1656p3458-milky-way-satellite-candidate": {
       "at": "2026-12-22T05:18:47Z",
       "sha": "bac4ca1"
@@ -29480,7 +29484,8 @@
     "6066": "/tic-27450854-tic-87208124-candidates",
     "6067": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-speed-holds-and-pulsation-puts-it-at-400-kpc",
     "6068": "/roman-1089-1091-sixteen-distant-movers",
-    "6069": "/rxcj0032-z919-jwst-lensed-galaxy"
+    "6069": "/rxcj0032-z919-jwst-lensed-galaxy",
+    "6070": "/gct0747"
   },
   "verifications": {
     "jws059": [

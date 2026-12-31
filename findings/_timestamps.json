@@ -8140,6 +8140,10 @@
       "at": "2026-12-25T05:36:35Z",
       "sha": "b3f6122"
     },
+    "lost-asteroids-wrong-dates-and-places": {
+      "at": "2026-12-31T09:36:13Z",
+      "sha": "a1a1974"
+    },
     "lost-comets-compared-with-known-asteroids": {
       "at": "2026-12-30T18:56:08Z",
       "sha": "1c9126f"
@@ -16765,6 +16769,10 @@
     "gaia-dr3-1376763865657488512/wise-offset-template-test": {
       "at": "2026-12-17T09:27:15Z",
       "sha": "66564be"
+    },
+    "gaia-dr3-4498863485336982272-luminous-variable-dust/march-jump-again-and-a-fall-in-august-2025": {
+      "at": "2026-12-31T09:37:28Z",
+      "sha": "227cc00"
     },
     "gaia-dr3-5291458055806647168-close-triple/the-third-body-is-probably-an-ordinary-k-dwarf": {
       "at": "2026-12-31T01:59:50Z",
@@ -28634,7 +28642,9 @@
     "5900": "/hip-8726-26d",
     "5901": "/waste-heat-270-nearest-star-systems",
     "5902": "/tic-61024636-second-transit#followup-old-light-leaves-50-days-as-the-leading-period",
-    "5903": "/j2321-0342-radio-brightening#followup-quasar-at-redshift-1-78"
+    "5903": "/j2321-0342-radio-brightening#followup-quasar-at-redshift-1-78",
+    "5904": "/lost-asteroids-wrong-dates-and-places",
+    "5906": "/gaia-dr3-4498863485336982272-luminous-variable-dust#followup-march-jump-again-and-a-fall-in-august-2025"
   },
   "verifications": {
     "jws059": [

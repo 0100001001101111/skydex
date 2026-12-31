@@ -17422,6 +17422,10 @@
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
     },
+    "gaia-dr4-1818127211943458048-probable-dormant-black-hole-hendrik/rejected-gaia-passes-raise-the-lowest-mass-above-five-suns": {
+      "at": "2026-12-31T17:37:04Z",
+      "sha": "655dd59"
+    },
     "gaia-dr4-1819170609817506304/dark-companion-holds-white-dwarf-is-enough": {
       "at": "2026-12-29T04:54:52Z",
       "sha": "da5529f"
@@ -29486,7 +29490,8 @@
     "6068": "/roman-1089-1091-sixteen-distant-movers",
     "6069": "/rxcj0032-z919-jwst-lensed-galaxy",
     "6070": "/gct0747",
-    "6071": "/tic-27450854-tic-87208124-candidates"
+    "6071": "/tic-27450854-tic-87208124-candidates",
+    "6072": "/gaia-dr4-1818127211943458048-probable-dormant-black-hole-hendrik#followup-rejected-gaia-passes-raise-the-lowest-mass-above-five-suns"
   },
   "verifications": {
     "jws059": [

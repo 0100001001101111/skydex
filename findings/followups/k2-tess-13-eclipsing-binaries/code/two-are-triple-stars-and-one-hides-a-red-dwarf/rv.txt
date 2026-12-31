@@ -1,0 +1,13 @@
+228835662 G11.1 P 2.332 passes 28/28 scatter 26.9 err 2.5 | flat chi2 3460 -> orbit 42 (dof 26) K +39.0 +- 0.9, extra noise 2.0, shuffled |K| 95% 15.6; twice-frequency chi2 3425
+248660220 G11.1 P 5.099 passes 6/12 scatter 14.6 err 2.3 | flat chi2 72 -> orbit 7 (dof 4) K +55.2 +- 8.8, extra noise 2.8, shuffled |K| 95% 50.2; twice-frequency chi2 68
+247590385 G11.4 P 2.347 passes 14/14 scatter 3.3 err 1.8 | flat chi2 54 -> orbit 52 (dof 12) K +1.3 +- 1.7, extra noise 3.0, shuffled |K| 95% 3.1; twice-frequency chi2 49
+246110750 G12.4 P 6.032 passes 9/9 scatter 11.9 err 3.0 | flat chi2 127 -> orbit 107 (dof 7) K +8.8 +- 5.8, extra noise 11.2, shuffled |K| 95% 11.9; twice-frequency chi2 126
+249894540 G12.6 P 6.408 passes 22/22 scatter 8.0 err 4.2 | flat chi2 40 -> orbit 39 (dof 20) K +1.2 +- 2.1, extra noise 5.2, shuffled |K| 95% 3.8; twice-frequency chi2 39
+250109480 G12.7 P 10.343 passes 31/32 scatter 16.5 err 6.1 | flat chi2 176 -> orbit 156 (dof 29) K +9.0 +- 3.6, extra noise 13.2, shuffled |K| 95% 7.5; twice-frequency chi2 174
+249798872 G12.7 P 5.768 passes 31/31 scatter 46.1 err 6.1 | flat chi2 1851 -> orbit 302 (dof 29) K +57.0 +- 5.9, extra noise 22.0, shuffled |K| 95% 22.5; twice-frequency chi2 1622
+249399381 G12.9 P 7.485 passes 25/25 scatter 27.3 err 4.5 | flat chi2 1013 -> orbit 38 (dof 23) K +38.8 +- 1.6, extra noise 3.2, shuffled |K| 95% 16.5; twice-frequency chi2 748
+246132219 G13.2 P 3.482 passes 21/31 scatter 23.3 err 8.1 | flat chi2 165 -> orbit 38 (dof 19) K +25.0 +- 3.5, extra noise 9.0, shuffled |K| 95% 14.2; twice-frequency chi2 165
+224884865 G13.4 P 1.173 passes 12/12 scatter 9.5 err 2.6 | flat chi2 169 -> orbit 93 (dof 10) K -9.1 +- 4.5, extra noise 8.2, shuffled |K| 95% 9.7; twice-frequency chi2 103
+211786195 G13.4 P 10.758 passes 13/18 scatter 49.2 err 8.1 | flat chi2 559 -> orbit 552 (dof 11) K -2.9 +- 18.4, extra noise 53.0, shuffled |K| 95% 33.8; twice-frequency chi2 483
+246127372 G13.5 P 3.578 passes 28/46 scatter 42.6 err 8.9 | flat chi2 569 -> orbit 466 (dof 26) K +28.4 +- 11.5, extra noise 38.2, shuffled |K| 95% 23.4; twice-frequency chi2 568
+212759326 29 0 too few

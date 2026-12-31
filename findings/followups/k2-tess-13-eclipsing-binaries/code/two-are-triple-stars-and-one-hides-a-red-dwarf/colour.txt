@@ -1,0 +1,13 @@
+228835662 main: green 0.060 +- 0.003 | K2 0.053 TESS 0.051   second: green -0.001 +- 0.003 | K2 0.002 TESS 0.004
+248660220 main: green 0.046 +- 0.004 | K2 nan TESS nan   second: green 0.017 +- 0.004 | K2 nan TESS nan
+247590385 main: green 0.146 +- 0.006 | K2 0.137 TESS 0.126   second: green 0.003 +- 0.006 | K2 0.013 TESS 0.025
+246110750 main: green 0.182 +- 0.003 | K2 0.158 TESS 0.147   second: green 0.093 +- 0.003 | K2 0.090 TESS 0.101
+249894540 main: green 0.026 +- 0.003 | K2 0.046 TESS 0.055   second: green 0.012 +- 0.003 | K2 0.030 TESS 0.041
+250109480 main: green 0.141 +- 0.005 | K2 0.127 TESS 0.116   second: green 0.072 +- 0.005 | K2 0.075 TESS 0.077
+249798872 main: green 0.148 +- 0.003 | K2 0.130 TESS 0.061   second: green 0.108 +- 0.003 | K2 0.101 TESS 0.052
+249399381 main: green 0.087 +- 0.005 | K2 0.072 TESS 0.054   second: green 0.002 +- 0.005 | K2 0.004 TESS 0.006
+246132219 main: green 0.031 +- 0.002 | K2 0.029 TESS 0.027   second: green 0.001 +- 0.002 | K2 0.001 TESS 0.001
+224884865 main: green 0.018 +- 0.007 | K2 0.017 TESS 0.009   second: green 0.014 +- 0.007 | K2 0.010 TESS 0.006
+211786195 main: green 0.161 +- 0.004 | K2 0.160 TESS 0.147   second: green 0.102 +- 0.004 | K2 0.114 TESS 0.095
+246127372 main: green 0.075 +- 0.008 | K2 0.064 TESS 0.054   second: green 0.036 +- 0.008 | K2 0.037 TESS 0.040
+212759326 main: green 0.107 +- 0.009 | K2 0.101 TESS 0.101   second: green 0.069 +- 0.009 | K2 0.069 TESS 0.069

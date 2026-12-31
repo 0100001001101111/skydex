@@ -1,0 +1,2 @@
+visit,mode,n,e_hit,c_hit,paired,bg_e,bg_c,e_ok,c_ok,thresholds_met
+L,arc,32,29,30,32,10,14,32,32,1

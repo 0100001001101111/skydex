@@ -1,0 +1,7 @@
+mask,arm,attempts,before,after,retained,added,lost,unmatched
+base,obs,1,1,1,1,0,0,0
+base,T,32,18,18,18,0,0,14
+primary,obs,1,1,0,0,0,1,0
+primary,T,32,18,20,18,2,0,12
+negative,obs,1,1,1,1,0,0,0
+negative,T,32,18,18,18,0,0,14

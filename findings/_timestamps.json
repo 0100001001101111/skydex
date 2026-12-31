@@ -19326,6 +19326,10 @@
       "at": "2026-12-30T12:56:47Z",
       "sha": "986ca5c"
     },
+    "planet-candidates-tic-224290890/one-of-the-three-is-a-hidden-pair-of-small-stars": {
+      "at": "2026-12-31T09:49:40Z",
+      "sha": "c9c9590"
+    },
     "planet-candidates-tic-434189001/dip-shapes-fit-the-stars-and-the-colour-doubt-shrinks": {
       "at": "2026-12-30T17:29:34Z",
       "sha": "7030f53"
@@ -28653,7 +28657,8 @@
     "5904": "/lost-asteroids-wrong-dates-and-places",
     "5905": "/harvard-plate-colours",
     "5906": "/gaia-dr3-4498863485336982272-luminous-variable-dust#followup-march-jump-again-and-a-fall-in-august-2025",
-    "5908": "/2022-lq7-jupiter-quasi-satellite#followup-older-sightings"
+    "5908": "/2022-lq7-jupiter-quasi-satellite#followup-older-sightings",
+    "5909": "/planet-candidates-tic-224290890#followup-one-of-the-three-is-a-hidden-pair-of-small-stars"
   },
   "verifications": {
     "jws059": [

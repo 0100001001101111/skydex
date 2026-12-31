@@ -21950,6 +21950,10 @@
       "at": "2026-12-12T05:57:35Z",
       "sha": "97742fb"
     },
+    "wr-142a-velocities-124-day-orbit/gaia-positions-and-keck-speeds-share-one-orbit": {
+      "at": "2026-12-31T19:09:16Z",
+      "sha": "29f678e"
+    },
     "xcoldgass-co21-redshift-audit/apex-figure-markers": {
       "at": "2026-12-26T20:39:41Z",
       "sha": "bcc3770"
@@ -29535,7 +29539,8 @@
     "6081": "/hd-39979-companion-mass-gaia-dr4",
     "6082": "/jupiter-twelve-moons-longer-paths",
     "6083": "/jupiter-twelve-moons-longer-paths",
-    "6084": "/six-published-orbit-tilts-against-gaia-dr4"
+    "6084": "/six-published-orbit-tilts-against-gaia-dr4",
+    "6085": "/wr-142a-velocities-124-day-orbit#followup-gaia-positions-and-keck-speeds-share-one-orbit"
   },
   "verifications": {
     "jws059": [

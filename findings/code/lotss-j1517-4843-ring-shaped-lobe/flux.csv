@@ -1,0 +1,5 @@
+survey,frequency_MHz,flux_mJy,err_mJy,share_of_random_circles_reaching_it
+LoLSS DR1,54,133.0,17.1,0.0045
+LoTSS DR3,144,33.8,1.7,0.0
+RACS-mid,1367,1.4,1.1,0.0971
+NVSS,1400,5.3,3.3,0.1182

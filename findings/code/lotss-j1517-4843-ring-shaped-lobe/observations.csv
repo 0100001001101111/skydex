@@ -1,0 +1,4 @@
+pointing,date,obsid,rms_uJy_beam,centre,rim,rim_minus_centre,scatter,copies_reaching,copies
+P227+50,2015-02-24,261311,193,84,394,310,58,1,400
+P229+48,2015-10-28,402203,150,62,402,340,46,0,400
+P231+50,2016-03-03,433024,186,103,368,265,46,1,400

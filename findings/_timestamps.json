@@ -21034,6 +21034,10 @@
       "at": "2026-12-26T07:12:02Z",
       "sha": "dfb1a16"
     },
+    "tic-270778428/two-near-equal-stars-weighed-with-faint-gaia-spectra": {
+      "at": "2026-12-31T15:16:24Z",
+      "sha": "a8ad58c"
+    },
     "tic-274809983-01/phase-curve-mass-limit": {
       "at": "2026-12-24T20:23:04Z",
       "sha": "6aef766"
@@ -29374,7 +29378,8 @@
     "6031": "/six-published-orbit-tilts-against-gaia-dr4",
     "6032": "/tic-467407928#followup-a-second-eclipse-shows-the-orbit-is-32-days",
     "6033": "/roman-1400-xmm-lss-tnos",
-    "6034": "/fifty-four-eclipsing-cataclysmic-variables"
+    "6034": "/fifty-four-eclipsing-cataclysmic-variables",
+    "6037": "/tic-270778428#followup-two-near-equal-stars-weighed-with-faint-gaia-spectra"
   },
   "verifications": {
     "jws059": [

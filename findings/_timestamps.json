@@ -8832,6 +8832,26 @@
       "at": "2026-12-27T07:04:58Z",
       "sha": "015c761"
     },
+    "noy-j0645-5711-u-chans-ears": {
+      "at": "2026-12-31T08:20:15Z",
+      "sha": "25ef66f"
+    },
+    "noy-j0806-4111-brushstroke": {
+      "at": "2026-12-31T08:20:15Z",
+      "sha": "25ef66f"
+    },
+    "noy-j0811-1435-paper-lantern": {
+      "at": "2026-12-31T08:20:15Z",
+      "sha": "25ef66f"
+    },
+    "noy-j1201-0345-u-chans-fluffy-tail": {
+      "at": "2026-12-31T08:20:15Z",
+      "sha": "25ef66f"
+    },
+    "noy-j1252-2500-berenices-strand": {
+      "at": "2026-12-31T08:20:15Z",
+      "sha": "25ef66f"
+    },
     "nq-vulpeculae-slow-fading-2024-2025": {
       "at": "2026-12-29T02:22:46Z",
       "sha": "c540913"
@@ -28469,7 +28489,8 @@
     "5873": "/tess-vsx-431281-280968#followup-two-equally-hot-stars-and-the-larger-one-pulsates",
     "5874": "/h367684-cold-classical-46au",
     "5875": "/wdj2010p2126-sudden-drops",
-    "5876": "/gaia-dr4-6728764699590514176#followup-infrared-fades-2021-and-2026"
+    "5876": "/gaia-dr4-6728764699590514176#followup-infrared-fades-2021-and-2026",
+    "5878": "/noy-j0645-5711-u-chans-ears"
   },
   "verifications": {
     "jws059": [

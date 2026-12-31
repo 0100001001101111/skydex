@@ -1,0 +1,21 @@
+brighter star: radius 1.11 +- 0.06, mass 0.94 +- 0.08, density 0.69 (Sun = 1); longest dip on a round orbit 8.70 h
+companion: radius 0.70 +- 0.03, mass 0.71 +- 0.04, density 2.03 (Sun = 1); longest dip on a round orbit 6.07 h
+sector 41 orbit -7: 93% of the dip has data, points in the hours before/after (np.int64(32), np.int64(0))
+sector 54 orbit -2: 100% of the dip has data, points in the hours before/after (np.int64(31), np.int64(32))
+sector 57 orbit -1: 100% of the dip has data, points in the hours before/after (np.int64(31), np.int64(32))
+sector 75 orbit 6: 100% of the dip has data, points in the hours before/after (np.int64(32), np.int64(31))
+sector 83 orbit 9: 100% of the dip has data, points in the hours before/after (np.int64(30), np.int64(32))
+used: [(54, -2), (57, -1), (75, 6), (83, 9)]
+length (first to last contact) 7.4 h, 68% 7.2 to 7.7, 95% 7.0 to 8.2; best 7.4 h; depth 554 ppm; gain in ln L 108.1
+orbit circular                : brighter star fits the length 7958.7 times as well as the companion
+orbit small (Rayleigh 0.05)   : brighter star fits the length 84.3 times as well as the companion
+orbit wide (half normal 0.32) : brighter star fits the length 4.2 times as well as the companion
+orbit Kipping beta            : brighter star fits the length 5.1 times as well as the companion
+  without sector 54: 7.5 h (7.3 to 7.7); factor 20036.1 (round), 4.0 (wide)
+  without sector 57: 7.9 h (7.5 to 8.5); factor 3339.7 (round), 5.3 (wide)
+  without sector 75: 7.4 h (7.2 to 7.6); factor 2032.2 (round), 4.2 (wide)
+  without sector 83: 7.2 h (6.9 to 7.5); factor 111.1 (round), 3.6 (wide)
+the companion needs an orbit with eccentricity of at least 0.14 for 7.0 h, 0.16 for 7.2 h, 0.19 for 7.4 h
+with a radius of 1.23 +- 0.13 for the brighter star: factors 3771.8, 59.0, 3.5, 4.4
+planted, round orbits of the brighter star: true length inside the 68% range 46 of 60, middle error -0.06 h; factor for the brighter star (wide orbits): median 4.5, 16-84% 0.72 to 11; as high as the real one: 31 of 60; (round) 30 of 60
+planted, round orbits of the companion: true length inside the 68% range 41 of 60, middle error -0.06 h; factor for the brighter star (wide orbits): median 0.63, 16-84% 0.52 to 0.9; as high as the real one: 0 of 60; (round) 0 of 60

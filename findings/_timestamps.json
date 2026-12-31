@@ -10880,6 +10880,10 @@
       "at": "2026-12-12T21:07:50Z",
       "sha": "e10118a"
     },
+    "roman-orion-38-cold-objects": {
+      "at": "2026-12-31T03:59:28Z",
+      "sha": "16c52fb"
+    },
     "roman-orion-j05345802-deep-dimming": {
       "at": "2026-12-12T19:50:44Z",
       "sha": "b47130d"
@@ -28232,7 +28236,8 @@
     "5821": "/uranus-subaru-2008-2024",
     "5822": "/lds-191-wd-compact-quadruple#followup-the-dark-companion-is-probably-a-normal-white-dwarf-that-shines",
     "5823": "/roman-xmm-lss-nine-distant#followup-rxl0182-12-year-orbit",
-    "5824": "/five-uranian-moon-linkages#followup-dynamical-and-astrometric-audit"
+    "5824": "/five-uranian-moon-linkages#followup-dynamical-and-astrometric-audit",
+    "5825": "/roman-orion-38-cold-objects"
   },
   "verifications": {
     "jws059": [

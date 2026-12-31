@@ -1,0 +1,110 @@
+{
+  "parent": "tess-69-sector-kilonova-search-null",
+  "frozen_on": "2026-12-31T09:27:15Z",
+  "frozen_scope": "ATLAS image search: query_atlas_images.py, convert_atlas.py, search_atlas.py, search_images.py, evaluate.py",
+  "query_window_days": [
+    -60,
+    60
+  ],
+  "core_window_days": [
+    -0.25,
+    1.0
+  ],
+  "detection_window_days": [
+    -0.25,
+    10.0
+  ],
+  "expected_fade_in_core_mag": 1.0,
+  "colour_margin_mag": {
+    "o": 0.5,
+    "r": 0.5,
+    "i": 0.5,
+    "c": 1.0,
+    "g": 1.0
+  },
+  "night_gap_days": 0.2,
+  "night_snr_min": 5.0,
+  "single_snr_min": 3.0,
+  "single_exposures_min": 2,
+  "single_groups_confirm_min": 2,
+  "baseline": {
+    "quiet_days": [
+      -5,
+      20
+    ],
+    "min_exposures": 10
+  },
+  "null_time_shifts_days": [
+    -45,
+    -35,
+    -25,
+    -15,
+    15,
+    25,
+    35,
+    45
+  ],
+  "null_time_max_nights_clean": 1,
+  "offset_max_confirmed": 2,
+  "null_offset_arcsec": 90,
+  "area_search": {
+    "radius_arcsec": 35,
+    "grid_arcsec": 0.5,
+    "cutout_arcsec": 300,
+    "expected_snr_min": 8.0,
+    "excluded_area_min": 0.95,
+    "source_separation_arcsec": 3.0,
+    "control_match_arcsec": 2.0,
+    "psf_weight_min": 0.8,
+    "infobits_max": 33554432,
+    "missing_images_max": 0.05,
+    "shape_min": 0.7,
+    "unavailable_timeouts_min": 3,
+    "unavailable_days_min": 2,
+    "unavailable_hours_min": 12
+  },
+  "declared_not_testable": {
+    "J0111-7114": "ATLAS beobachtete vor Dezember 2021 nur bis Dec -50",
+    "J0312-7507": "ATLAS beobachtete vor Dezember 2021 nur bis Dec -50",
+    "J0033-5636": "ATLAS beobachtete vor Dezember 2021 nur bis Dec -50",
+    "J0543-6255": "ATLAS beobachtete vor Dezember 2021 nur bis Dec -50",
+    "J0408-5520": "ATLAS beobachtete vor Dezember 2021 nur bis Dec -50",
+    "J0555-6337": "ATLAS beobachtete vor Dezember 2021 nur bis Dec -50",
+    "J0312-1030": "Im ZTF-Teil beurteilt",
+    "J0618-7137": "ATLAS beobachtete vor Dezember 2021 nur bis Dec -50",
+    "J1042-7309": "ATLAS beobachtete vor Dezember 2021 nur bis Dec -50",
+    "J0356-6147": "ATLAS beobachtete vor Dezember 2021 nur bis Dec -50",
+    "J0513-6349": "Im Kernfenster höchstens etwa eine Stunde nachts erreichbar, T 19.5",
+    "J1153+4327": "Im ZTF-Teil beurteilt"
+  },
+  "positive_controls": [
+    {
+      "name": "SN2018fpm",
+      "ra_deg": 336.09088,
+      "dec_deg": -33.69408,
+      "ra_published": 336.09017,
+      "dec_published": -33.69258,
+      "peak_btjd": 1352.349,
+      "T_peak": 15.59,
+      "quiet_until_days": -25
+    },
+    {
+      "name": "SN2019xdf",
+      "ra_deg": 141.96599,
+      "dec_deg": 68.41391,
+      "ra_published": 141.96608,
+      "dec_published": 68.41186,
+      "peak_btjd": 1846.837,
+      "T_peak": 17.99,
+      "quiet_until_days": -20
+    }
+  ],
+  "atlas_images": {
+    "flux_factor": 1.16,
+    "mag5sig_min": 17.0,
+    "err": 0,
+    "null_time_uses_scaled_errors": true,
+    "images_per_request_max": 1000
+  },
+  "injection_max_refuted_fraction": 0.05
+}

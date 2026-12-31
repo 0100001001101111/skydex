@@ -1,0 +1,5 @@
+name,day,filter,exposures,core,expected_mag,limit_8sigma_mag,highest_snr,offset_east_arcsec,offset_north_arcsec,shape
+SN2018fpm,9.59,o,4,no,,18.83,13.3,-0.5,2.0,0.72
+SN2019xdf,0.24,o,8,yes,19.49,19.50,71.2,0.5,-6.0,0.96
+SN2019xdf,4.22,o,4,no,,19.43,55.4,0.5,-6.0,0.96
+SN2019xdf,8.29,o,2,no,,19.08,38.7,0.5,-6.0,0.96

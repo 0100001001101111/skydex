@@ -1,0 +1,5 @@
+S42 crowding share of target light 0.85142022 flux share 0.77681893 Tmag 12.05300045
+S42 points 12264 scatter 0.004
+S43 pixel [5.1 5.8] 3005 cadence 600 s depths 0.115 0.0848 scatter 0.0023
+S70 pixel [5.8 5. ] 9845 cadence 200 s depths 0.1154 0.0835 scatter 0.0026
+S71 pixel [6.  5.2] 8792 cadence 200 s depths 0.1147 0.0854 scatter 0.0201

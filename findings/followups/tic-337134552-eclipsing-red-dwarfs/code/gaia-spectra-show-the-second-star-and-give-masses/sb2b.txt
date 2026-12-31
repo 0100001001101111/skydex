@@ -1,0 +1,6 @@
+best: gain 23.2 K1 63.2 K2 109.2 light share of the second 0.161 (one-star K1 63.1)
+profile in K2: [(-240, np.float64(-27.4)), (-220, np.float64(-33.7)), (-200, np.float64(-31.5)), (-180, np.float64(-31.4)), (-160, np.float64(-27.0)), (-140, np.float64(-21.8)), (-120, np.float64(-21.2)), (-100, np.float64(-20.0)), (-80, np.float64(-17.4)), (-60, np.float64(-0.1)), (-40, np.float64(-10.6)), (-20, np.float64(-7.7)), (0, np.float64(-1.5)), (20, np.float64(-0.7)), (40, np.float64(-2.2)), (60, np.float64(1.6)), (80, np.float64(4.8)), (100, np.float64(18.6)), (120, np.float64(15.3)), (140, np.float64(11.7)), (160, np.float64(8.8)), (180, np.float64(-1.8)), (200, np.float64(3.4)), (220, np.float64(3.4)), (240, np.float64(-4.6))]
+with 15%% still light: [ 13.    63.76 109.08   0.12  63.  ]
+one spectrum left out: K1 50.9..66.9 K2 100.1..111.2 gain 8.1..23.9
+planted single star: gain middle -35.0, 95% -19.6, largest -11.4; 0 of 100 reach the real gain 44 s
+planted pair: K1 63.0 +- 0.9 K2 108.3 +- 5.0 share 0.11 +- 0.03 gain 17 +- 9 middle K2 107.8, 68% 103.9..110.8

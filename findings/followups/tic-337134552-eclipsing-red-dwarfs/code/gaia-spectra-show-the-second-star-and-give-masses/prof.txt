@@ -1,0 +1,26 @@
+[[ 0.162  0.196 12.45   3.35 ]
+ [ 0.184  0.217 12.04   3.16 ]
+ [ 0.23   0.274 11.21   2.94 ]
+ [ 0.27   0.3   10.87   2.78 ]
+ [ 0.37   0.361 10.05   2.5  ]
+ [ 0.4    0.421  9.67   2.39 ]
+ [ 0.44   0.446  9.29   2.23 ]
+ [ 0.47   0.482  8.98   2.13 ]]
+ratio 0.40 chi2 +137.6 sum 0.1629 tilt 85.7 surface 0.715 share 0.103 | R1 0.391 R2 0.156 logg2 5.34
+ratio 0.50 chi2 +17.1 sum 0.1747 tilt 84.6 surface 0.700 share 0.149 | R1 0.391 R2 0.196 logg2 5.14
+ratio 0.55 chi2 +11.1 sum 0.1781 tilt 84.2 surface 0.702 share 0.175 | R1 0.386 R2 0.212 logg2 5.07
+ratio 0.60 chi2 +7.3 sum 0.1805 tilt 84.0 surface 0.704 share 0.202 | R1 0.380 R2 0.228 logg2 5.01
+ratio 0.65 chi2 +5.4 sum 0.1826 tilt 83.8 surface 0.708 share 0.230 | R1 0.373 R2 0.242 logg2 4.96
+ratio 0.70 chi2 +4.4 sum 0.1841 tilt 83.6 surface 0.712 share 0.259 | R1 0.365 R2 0.255 logg2 4.91
+ratio 0.75 chi2 +5.0 sum 0.1857 tilt 83.5 surface 0.716 share 0.287 | R1 0.357 R2 0.268 logg2 4.87
+ratio 0.80 chi2 +3.2 sum 0.1866 tilt 83.4 surface 0.720 share 0.315 | R1 0.349 R2 0.279 logg2 4.84
+ratio 0.85 chi2 +2.4 sum 0.1874 tilt 83.3 surface 0.723 share 0.343 | R1 0.341 R2 0.290 logg2 4.80
+ratio 0.90 chi2 +0.0 sum 0.1882 tilt 83.2 surface 0.728 share 0.371 | R1 0.334 R2 0.300 logg2 4.77
+ratio 1.00 chi2 +3.2 sum 0.1890 tilt 83.1 surface 0.736 share 0.424 | R1 0.318 R2 0.318 logg2 4.72
+ratio 1.10 chi2 +1.5 sum 0.1892 tilt 83.1 surface 0.744 share 0.474 | R1 0.304 R2 0.334 logg2 4.68
+K2 100 M 0.277 0.175 R 0.331 0.265 | normal sizes 0.304 0.208, sum measured/normal 1.16
+K2 104 M 0.302 0.184 R 0.339 0.271 | normal sizes 0.320 0.217, sum measured/normal 1.14
+K2 109 M 0.336 0.195 R 0.349 0.279 | normal sizes 0.340 0.230, sum measured/normal 1.10
+K2 114 M 0.372 0.206 R 0.359 0.288 | normal sizes 0.365 0.245, sum measured/normal 1.06
+K2 119 M 0.411 0.218 R 0.369 0.296 | normal sizes 0.428 0.259, sum measured/normal 0.97
+K2 124 M 0.452 0.230 R 0.379 0.304 | normal sizes 0.460 0.274, sum measured/normal 0.93

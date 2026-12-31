@@ -19578,6 +19578,10 @@
       "at": "2026-12-30T06:20:07Z",
       "sha": "b15ba41"
     },
+    "roman-xmm-lss-nine-distant/rxl0182-12-year-orbit": {
+      "at": "2026-12-31T03:47:53Z",
+      "sha": "961944b"
+    },
     "roman-xmm-lss-nine-distant/rxl0204-12-year-orbit": {
       "at": "2026-12-30T14:04:48Z",
       "sha": "37745f2"
@@ -22443,6 +22447,14 @@
     "roman-xmm-lss-598-supernova-candidates/j0217-0507-blue-fast-fade": [
       "findings/followups/roman-xmm-lss-598-supernova-candidates/assets/j0217-0507-blue-fast-fade/before_after.webp",
       "findings/followups/roman-xmm-lss-598-supernova-candidates/assets/j0217-0507-blue-fast-fade/fade.webp"
+    ],
+    "roman-xmm-lss-nine-distant/rxl0182-12-year-orbit": [
+      "findings/followups/roman-xmm-lss-nine-distant/assets/rxl0182-12-year-orbit/2014-2018-object.webp",
+      "findings/followups/roman-xmm-lss-nine-distant/assets/rxl0182-12-year-orbit/2014-2018-shifted.webp",
+      "findings/followups/roman-xmm-lss-nine-distant/assets/rxl0182-12-year-orbit/2024-object.webp",
+      "findings/followups/roman-xmm-lss-nine-distant/assets/rxl0182-12-year-orbit/2024-shifted.webp",
+      "findings/followups/roman-xmm-lss-nine-distant/assets/rxl0182-12-year-orbit/2025-object.webp",
+      "findings/followups/roman-xmm-lss-nine-distant/assets/rxl0182-12-year-orbit/2025-shifted.webp"
     ],
     "roman-xmm-lss-nine-distant/rxl0204-12-year-orbit": [
       "findings/followups/roman-xmm-lss-nine-distant/assets/rxl0204-12-year-orbit/2014-2016-object.webp",
@@ -28214,7 +28226,8 @@
     "5819": "/dso1000-tno-36-45-au-2014",
     "5820": "/four-distant-worlds-roman-1400-orbits#followup-orbits-d026-d044-and-check",
     "5821": "/uranus-subaru-2008-2024",
-    "5822": "/lds-191-wd-compact-quadruple#followup-the-dark-companion-is-probably-a-normal-white-dwarf-that-shines"
+    "5822": "/lds-191-wd-compact-quadruple#followup-the-dark-companion-is-probably-a-normal-white-dwarf-that-shines",
+    "5823": "/roman-xmm-lss-nine-distant#followup-rxl0182-12-year-orbit"
   },
   "verifications": {
     "jws059": [

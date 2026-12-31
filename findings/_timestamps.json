@@ -20310,6 +20310,10 @@
       "at": "2026-12-26T14:30:26Z",
       "sha": "2176e70"
     },
+    "tic-337134552-eclipsing-red-dwarfs/gaia-spectra-show-the-second-star-and-give-masses": {
+      "at": "2026-12-31T05:06:30Z",
+      "sha": "f4907ea"
+    },
     "tic-339398136-01/gaia-transit-periods-often-wrong-82-from-tess": {
       "at": "2026-12-29T22:41:50Z",
       "sha": "5edbaa5"
@@ -28319,7 +28323,8 @@
     "5844": "/hd-215532-inner-pair#followup-masses-tilts-and-spots-of-the-three-stars",
     "5845": "/five-uranian-moon-linkages#followup-dynamical-and-astrometric-audit",
     "5846": "/roman-1400-xmm-lss-tnos",
-    "5847": "/dsol001-oval-orbit-tno-2012-2018"
+    "5847": "/dsol001-oval-orbit-tno-2012-2018",
+    "5848": "/tic-337134552-eclipsing-red-dwarfs#followup-gaia-spectra-show-the-second-star-and-give-masses"
   },
   "verifications": {
     "jws059": [

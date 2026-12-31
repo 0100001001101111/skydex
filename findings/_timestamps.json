@@ -18830,6 +18830,10 @@
       "at": "2026-12-29T09:57:42Z",
       "sha": "48e2d69"
     },
+    "j2321-0342-radio-brightening/quasar-at-redshift-1-78": {
+      "at": "2026-12-31T09:26:40Z",
+      "sha": "45dcb43"
+    },
     "jmrd-jovian-moons-2001-2026/jmrd227-j1wc1": {
       "at": "2026-12-29T22:18:07Z",
       "sha": "11c72aa"
@@ -22218,6 +22222,9 @@
     ],
     "j1812-1926-decade-opaque-occultation/mid-infrared-fade-and-2011-dip": [
       "findings/followups/j1812-1926-decade-opaque-occultation/assets/mid-infrared-fade-and-2011-dip/figure.webp"
+    ],
+    "j2321-0342-radio-brightening/quasar-at-redshift-1-78": [
+      "findings/followups/j2321-0342-radio-brightening/assets/quasar-at-redshift-1-78/desi-spectrum.webp"
     ],
     "jmrd-jovian-moons-2001-2026/jmrd265-j1wc5-hsc": [
       "findings/followups/jmrd-jovian-moons-2001-2026/assets/jmrd265-j1wc5-hsc/j8.png"
@@ -28626,7 +28633,8 @@
     "5899": "/decam-archive-32-tnos-landi",
     "5900": "/hip-8726-26d",
     "5901": "/waste-heat-270-nearest-star-systems",
-    "5902": "/tic-61024636-second-transit#followup-old-light-leaves-50-days-as-the-leading-period"
+    "5902": "/tic-61024636-second-transit#followup-old-light-leaves-50-days-as-the-leading-period",
+    "5903": "/j2321-0342-radio-brightening#followup-quasar-at-redshift-1-78"
   },
   "verifications": {
     "jws059": [

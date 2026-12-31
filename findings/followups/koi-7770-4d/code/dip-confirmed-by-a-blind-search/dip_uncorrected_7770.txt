@@ -1,0 +1,16 @@
+
+=== 006198256 SAP .01, 3.54830 d
+  length 2.6 h: 361 dips, 64 +- 7 ppm, 9.6 sigma
+  length 3.5 h: 361 dips, 81 +- 7 ppm, 11.5 sigma
+  length 4.6 h: 361 dips, 48 +- 8 ppm, 6.3 sigma
+  scatter of single dips 0.92 errors; share above zero 75%; without the strongest 5%: 9.2 sigma
+  even 84 +- 10, odd 79 +- 10
+  quarters 1-4, 5-8, 9-12, 13-17: 76 +- 15, 77 +- 14, 96 +- 14, 75 +- 13 | spread chi2 1.6 for 3 | later minus first year 0.4 sigma
+  by quarter: Q1 30+-45, Q2 80+-28, Q3 92+-29, Q4 75+-29, Q5 89+-25, Q6 64+-26, Q7 77+-29, Q8 76+-32, Q9 122+-26, Q10 85+-26, Q11 64+-30, Q12 113+-32, Q13 82+-28, Q14 67+-26, Q15 58+-28, Q16 95+-29, Q17 81+-52
+  by place on the detector (quarter mod 4 = 1,2,3,0): 90 +- 14, 74 +- 13, 73 +- 14, 89 +- 15
+  400 other clocks: mean -0.04, scatter 0.98, highest 2.6, lowest -3.5 | first-year difference: scatter 0.94, as large as the real one (either sign) 263 of 400 | spread as large 241 of 400
+  clock free: best 11.5 sigma at 0.0 h and 0.0 h per 300 orbits from the entry
+    quarters 1-4: deepest +0.0 h, 4.9 sigma (on the clock 4.9)
+    quarters 5-8: deepest +0.0 h, 5.5 sigma (on the clock 5.5)
+    quarters 9-12: deepest +0.0 h, 6.9 sigma (on the clock 6.9)
+    quarters 13-17: deepest +0.0 h, 5.6 sigma (on the clock 5.6)

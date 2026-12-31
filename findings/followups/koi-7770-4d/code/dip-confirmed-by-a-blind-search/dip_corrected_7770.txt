@@ -1,0 +1,16 @@
+
+=== 006198256 PDC .01, 3.54830 d
+  length 2.6 h: 362 dips, 62 +- 7 ppm, 9.3 sigma
+  length 3.5 h: 362 dips, 79 +- 7 ppm, 11.2 sigma
+  length 4.6 h: 362 dips, 45 +- 8 ppm, 6.0 sigma
+  scatter of single dips 0.91 errors; share above zero 75%; without the strongest 5%: 9.0 sigma
+  even 83 +- 10, odd 75 +- 10
+  quarters 1-4, 5-8, 9-12, 13-17: 76 +- 15, 74 +- 14, 92 +- 14, 74 +- 13 | spread chi2 1.2 for 3 | later minus first year 0.2 sigma
+  by quarter: Q1 31+-45, Q2 82+-28, Q3 94+-28, Q4 69+-29, Q5 82+-25, Q6 65+-26, Q7 74+-29, Q8 77+-32, Q9 122+-26, Q10 75+-26, Q11 60+-29, Q12 113+-32, Q13 78+-28, Q14 68+-26, Q15 59+-28, Q16 88+-29, Q17 88+-51
+  by place on the detector (quarter mod 4 = 1,2,3,0): 88 +- 14, 72 +- 13, 72 +- 14, 86 +- 15
+  400 other clocks: mean -0.03, scatter 0.99, highest 2.4, lowest -3.5 | first-year difference: scatter 0.95, as large as the real one (either sign) 311 of 400 | spread as large 273 of 400
+  clock free: best 11.2 sigma at 0.0 h and 0.0 h per 300 orbits from the entry
+    quarters 1-4: deepest +0.0 h, 5.0 sigma (on the clock 5.0)
+    quarters 5-8: deepest +0.0 h, 5.4 sigma (on the clock 5.4)
+    quarters 9-12: deepest +0.0 h, 6.6 sigma (on the clock 6.6)
+    quarters 13-17: deepest +0.0 h, 5.5 sigma (on the clock 5.5)

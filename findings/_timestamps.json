@@ -7516,6 +7516,10 @@
       "at": "2026-12-29T13:19:56Z",
       "sha": "e638683"
     },
+    "j0625-6951-ten-soft-x-ray-eruptions-in-28-hours-qpe-candidate-hendrik": {
+      "at": "2026-12-31T11:25:49Z",
+      "sha": "cf31d34"
+    },
     "j065845-dwarf-nova-warm-companion-period-gap": {
       "at": "2026-12-24T15:46:15Z",
       "sha": "264e561"
@@ -9296,9 +9300,17 @@
       "at": "2026-12-13T21:31:18Z",
       "sha": "323d4db"
     },
+    "ogle-lmc-ecl-12857-eclipses-of-both-pairs-appeared-and-vanished-hendrik": {
+      "at": "2026-12-31T11:25:25Z",
+      "sha": "68d13cd"
+    },
     "ogle-lmc-ecl-15824-19587-unequal-eclipses": {
       "at": "2026-12-29T17:24:20Z",
       "sha": "c0b2f03"
+    },
+    "ogle-lmc-ecl-20045-eclipses-of-second-pair-set-in-around-2011-hendrik": {
+      "at": "2026-12-31T11:25:25Z",
+      "sha": "68d13cd"
     },
     "ogle-lmc-ecl-26996-fading-eclipses": {
       "at": "2026-12-13T21:57:43Z",
@@ -9780,6 +9792,10 @@
       "at": "2026-12-31T09:06:13Z",
       "sha": "d824801"
     },
+    "quasar-j0700-5704-four-images-redshift-1-245-almost-certainly-lensed-hendrik": {
+      "at": "2026-12-31T11:25:33Z",
+      "sha": "39ebf65"
+    },
     "quasar-j1354-3148-hidden-behind-fast-wind-hendrik": {
       "at": "2026-12-30T06:08:54Z",
       "sha": "051c3d0"
@@ -9787,6 +9803,10 @@
     "quasar-j1433-1418-two-points-116-mas-hendrik": {
       "at": "2026-12-30T09:20:59Z",
       "sha": "0cec993"
+    },
+    "quasar-j2127-6227-three-images-beside-lens-galaxy-redshift-1-705-hendrik": {
+      "at": "2026-12-31T11:25:33Z",
+      "sha": "39ebf65"
     },
     "quasar-varstrometry-gaia-dr4": {
       "at": "2026-12-13T21:00:40Z",
@@ -29011,7 +29031,10 @@
     "5947": "/dso0083-tno-36-57-au-2014",
     "5948": "/m13i-third-body-relation-audit",
     "5949": "/4xmm-j051837-692425-ngc-1916",
-    "5950": "/ztf-white-dwarf-eclipse-survey#followup-wdj0002p5221-confirmed-in-gaia"
+    "5950": "/ztf-white-dwarf-eclipse-survey#followup-wdj0002p5221-confirmed-in-gaia",
+    "5951": "/quasar-j0700-5704-four-images-redshift-1-245-almost-certainly-lensed-hendrik",
+    "5952": "/ogle-lmc-ecl-12857-eclipses-of-both-pairs-appeared-and-vanished-hendrik",
+    "5953": "/j0625-6951-ten-soft-x-ray-eruptions-in-28-hours-qpe-candidate-hendrik"
   },
   "verifications": {
     "jws059": [

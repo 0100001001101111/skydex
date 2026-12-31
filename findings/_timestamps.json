@@ -21250,6 +21250,10 @@
       "at": "2026-12-30T19:32:22Z",
       "sha": "b123420"
     },
+    "tic-362841715/two-moving-stars-in-gaia-spectra-and-a-real-long-orbit": {
+      "at": "2026-12-31T18:41:05Z",
+      "sha": "159671f"
+    },
     "tic-364590247-true-period/masses-confirmed-heavy-solution-excluded": {
       "at": "2026-12-27T23:25:20Z",
       "sha": "95a1f4b"
@@ -29518,7 +29522,8 @@
     "6076": "/three-cepheid-companion-masses-gaia-dr4#followup-gaia-velocities-timing-and-distances-confirm-the-masses",
     "6077": "/tic-63940954-too-heavy-for-a-planet",
     "6078": "/roman-p1400-j022325-041256",
-    "6079": "/tic-302959238-01"
+    "6079": "/tic-302959238-01",
+    "6080": "/tic-362841715#followup-two-moving-stars-in-gaia-spectra-and-a-real-long-orbit"
   },
   "verifications": {
     "jws059": [

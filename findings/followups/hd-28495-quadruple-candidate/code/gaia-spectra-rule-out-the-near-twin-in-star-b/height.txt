@@ -1,0 +1,16 @@
+all 5110 quiet 3461
+c                             2.662688
+GK                            3.609895
+MG                            9.493925
+MK                             5.88403
+ruwe                          4.911512
+ipd_gof_harmonic_amplitude    0.007686
+ipd_frac_multi_peak                  0
+vbroad                             NaN
+MG at same c : n 1151 B higher by 1.11  scatter 0.38  share as high 0.010
+MK at same c : n 1135 B higher by 1.08  scatter 0.40  share as high 0.018
+MG at same GK : n 1309 B higher by 1.03  scatter 0.45  share as high 0.025
+MK at same GK : n 1309 B higher by 1.03  scatter 0.45  share as high 0.025
+image shape number, ruwe<1.4 1297 10/50/90% [0.005 0.013 0.035] share >= B 0.78
+image shape number, ruwe 3-6 100 10/50/90% [0.006 0.023 0.066] share >= B 0.88
+broad-lined (>12 km/s) stars of this colour, RUWE<1.4: 21 median height 0.41 slow: 145 0.09 share of the broad at >=1.0: 0.05

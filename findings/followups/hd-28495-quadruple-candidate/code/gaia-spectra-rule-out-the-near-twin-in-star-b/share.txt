@@ -1,0 +1,17 @@
+total swing for 0.45 0.55 0.65 suns: [np.float64(15.3), np.float64(16.3), np.float64(17.3)]
+score > 0 favours the shining companion. share, total mass, third light | real | planted dark | planted shining
+(0.02, 0.55, 0.0) 11.3 | 14.0 +- 2.3 | 15.7 +- 2.3  real from shining -1.9 sd, from dark -1.2 sd
+(0.05, 0.55, 0.0) 28.1 | 34.6 +- 5.5 | 44.3 +- 5.5  real from shining -3.0 sd, from dark -1.2 sd
+(0.1, 0.55, 0.0) 48.1 | 58.7 +- 10.2 | 93.1 +- 10.0  real from shining -4.5 sd, from dark -1.0 sd
+(0.15, 0.55, 0.0) 53.3 | 67.2 +- 14.1 | 138.7 +- 13.5  real from shining -6.3 sd, from dark -1.0 sd
+(0.2, 0.55, 0.0) 49.6 | 65.7 +- 17.2 | 184.0 +- 16.3  real from shining -8.3 sd, from dark -0.9 sd
+(0.25, 0.55, 0.0) 43.5 | 58.9 +- 19.6 | 226.4 +- 18.7  real from shining -9.8 sd, from dark -0.8 sd
+(0.3, 0.55, 0.0) 38.3 | 48.8 +- 20.8 | 257.3 +- 20.3  real from shining -10.8 sd, from dark -0.5 sd
+(0.35, 0.55, 0.0) 28.7 | 33.6 +- 21.4 | 269.5 +- 21.7  real from shining -11.1 sd, from dark -0.2 sd
+(0.4, 0.55, 0.0) 12.7 | 12.1 +- 22.0 | 263.9 +- 23.1  real from shining -10.9 sd, from dark 0.0 sd
+(0.45, 0.55, 0.0) 3.7 | -6.5 +- 22.1 | 253.9 +- 23.8  real from shining -10.5 sd, from dark 0.5 sd
+(0.478, 0.55, 0.0) 6.1 | -10.1 +- 22.0 | 253.0 +- 23.9  real from shining -10.3 sd, from dark 0.7 sd
+(0.45, 0.45, 0.0) 10.8 | 3.4 +- 20.0 | 223.7 +- 21.3  real from shining -10.0 sd, from dark 0.4 sd
+(0.45, 0.65, 0.0) -2.1 | -16.3 +- 24.1 | 282.7 +- 26.1  real from shining -10.9 sd, from dark 0.6 sd
+(0.33, 0.55, 0.3) -27.3 | -31.2 +- 16.7 | 119.1 +- 15.8  real from shining -9.3 sd, from dark 0.2 sd
+(0.25, 0.55, 0.5) -34.2 | -39.1 +- 12.7 | 45.2 +- 11.4  real from shining -7.0 sd, from dark 0.4 sd

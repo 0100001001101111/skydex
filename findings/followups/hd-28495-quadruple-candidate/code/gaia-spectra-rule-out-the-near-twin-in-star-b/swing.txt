@@ -1,0 +1,11 @@
+forward minus backward score, real 85.0
+planted -1.50 km/s: -215.8 +- 27.8, real is 10.8 sd away
+planted -0.74 km/s: -105.5 +- 27.9, real is 6.8 sd away
+planted -0.37 km/s: -50.6 +- 27.9, real is 4.9 sd away
+planted 0.00 km/s: 4.5 +- 28.0, real is 2.9 sd away
+planted 0.37 km/s: 59.7 +- 28.0, real is 0.9 sd away
+planted 0.74 km/s: 114.6 +- 28.1, real is -1.1 sd away
+planted 1.10 km/s: 167.5 +- 28.1, real is -2.9 sd away
+planted 1.50 km/s: 224.7 +- 28.1, real is -5.0 sd away
+planted 2.50 km/s: 356.1 +- 28.1, real is -9.6 sd away
+real swing 0.56 +- 0.19 km/s

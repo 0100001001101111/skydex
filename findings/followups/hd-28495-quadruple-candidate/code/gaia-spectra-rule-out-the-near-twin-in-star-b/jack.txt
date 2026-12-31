@@ -1,0 +1,9 @@
+twin minus dark score, all 6.1; one spectrum left out: -10.4 to 16.4
+even real -21.5, planted twins 83.5 +- 17.8
+odd real -35.9, planted twins 76.2 +- 18.3
+first half real -24.3, planted twins 90.1 +- 16.3
+second half real -30.5, planted twins 72.0 +- 16.6
+star 0.3 suns, extra still light 0%: dark companion 18.2 Jupiters
+star 0.3 suns, extra still light 50%: dark companion 37.8 Jupiters
+star 0.4 suns, extra still light 0%: dark companion 22.0 Jupiters
+star 0.4 suns, extra still light 50%: dark companion 45.5 Jupiters

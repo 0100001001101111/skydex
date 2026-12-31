@@ -1,0 +1,18 @@
+S59 A at [6.  5.7] B at [4.3 6.4] cadences 1112
+   A scatter 0.00786 [(np.float64(6.9444), 0.936), (np.float64(3.2468), 0.024), (np.float64(1.0753), 0.02), (np.float64(2.3364), 0.007)]
+   B pixels scatter 0.01357 [(np.float64(11.6279), 0.318), (np.float64(4.2017), 0.043), (np.float64(2.3364), 0.019), (np.float64(1.7301), 0.011)]
+   B pixels, hp scatter 0.00211 [(np.float64(1.0753), 0.219), (np.float64(0.8741), 0.065), (np.float64(0.5336), 0.052), (np.float64(2.2936), 0.049)]
+   A, hp scatter 0.00139 [(np.float64(1.0661), 0.352), (np.float64(0.5342), 0.157), (np.float64(2.2936), 0.114), (np.float64(0.821), 0.077)]
+   B pixels minus A, hp scatter 0.00144 [(np.float64(1.0846), 0.101), (np.float64(4.3478), 0.039), (np.float64(13.8889), 0.035), (np.float64(0.8803), 0.033)]
+S73 A at [6.4 5.8] B at [4.7 6.8] cadences 912
+   A scatter 0.00403 [(np.float64(6.8493), 0.677), (np.float64(3.4247), 0.224), (np.float64(1.0638), 0.036), (np.float64(2.0492), 0.011)]
+   B pixels scatter 0.03754 [(np.float64(12.5), 0.29), (np.float64(3.937), 0.047), (np.float64(2.6738), 0.014), (np.float64(1.7921), 0.011)]
+   B pixels, hp scatter 0.00285 [(np.float64(1.6779), 0.099), (np.float64(2.2523), 0.089), (np.float64(1.0661), 0.071), (np.float64(4.0984), 0.056)]
+   A, hp scatter 0.00111 [(np.float64(1.0707), 0.38), (np.float64(1.7065), 0.167), (np.float64(0.5342), 0.099), (np.float64(1.3736), 0.093)]
+   B pixels minus A, hp scatter 0.00226 [(np.float64(13.8889), 0.137), (np.float64(1.9305), 0.066), (np.float64(4.2017), 0.066), (np.float64(1.0965), 0.053)]
+S86 A at [6.6 5.5] B at [4.8 6.1] cadences 730
+   A scatter 0.00743 [(np.float64(6.9444), 0.879), (np.float64(3.5714), 0.086), (np.float64(2.2727), 0.038), (np.float64(1.3514), 0.01)]
+   B pixels scatter 0.01833 [(np.float64(9.8039), 0.347), (np.float64(2.9762), 0.095), (np.float64(2.193), 0.028), (np.float64(1.1013), 0.023)]
+   B pixels, hp scatter 0.00252 [(np.float64(1.0823), 0.169), (np.float64(0.8666), 0.147), (np.float64(3.3333), 0.122), (np.float64(1.7241), 0.071)]
+   A, hp scatter 0.00085 [(np.float64(3.4722), 0.153), (np.float64(2.2422), 0.122), (np.float64(0.5336), 0.12), (np.float64(1.2953), 0.107)]
+   B pixels minus A, hp scatter 0.00230 [(np.float64(1.0776), 0.156), (np.float64(3.5461), 0.128), (np.float64(0.8636), 0.118), (np.float64(1.6502), 0.062)]

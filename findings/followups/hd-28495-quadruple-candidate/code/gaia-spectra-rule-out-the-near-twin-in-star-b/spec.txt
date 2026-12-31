@@ -1,0 +1,7 @@
+34 spectra; scatter per point middle 0.048 orbit phase range of the shape term -0.94 to 0.93
+speed swing of the light point 0.74 km/s
+points 29886 chi2 static 30813
+Gaia speeds on this clock: swing 1.75 +- 0.52
+shift by Gaia speeds: gain 29.3
+one star, swing: [(-8, np.float64(-522.2)), (-4, np.float64(-92.2)), (-2, np.float64(2.4)), (-1, np.float64(0.7)), (0, np.float64(0.0)), (1, np.float64(33.9)), (2, np.float64(69.9)), (4, np.float64(44.7)), (8, np.float64(-235.2))]
+two equal stars, half split K: [(2, np.float64(-1.1)), (4, np.float64(6.1)), (6, np.float64(31.5)), (7, np.float64(30.4)), (8, np.float64(18.4)), (9, np.float64(5.0)), (10, np.float64(-4.1)), (12, np.float64(-13.6)), (15, np.float64(-119.0)), (20, np.float64(-525.4))]

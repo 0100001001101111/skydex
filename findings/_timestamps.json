@@ -6980,6 +6980,10 @@
       "at": "2026-12-11T19:22:25Z",
       "sha": "df84a5e"
     },
+    "hd-141937-companion-brown-dwarf-tilt": {
+      "at": "2026-12-31T19:52:46Z",
+      "sha": "4225d21"
+    },
     "hd-150698-hd-326267-flyby": {
       "at": "2026-12-10T09:39:21Z",
       "sha": "5c3b70b"
@@ -29585,7 +29589,8 @@
     "6091": "/gaia-dr4-3451519075792675456-wide-triple",
     "6093": "/tic-27450854-tic-87208124-candidates",
     "6094": "/ogle-lmc-ecl-26996-fading-eclipses#followup-macho-shows-the-eclipses-were-weak-in-the-1990s-too",
-    "6095": "/ogle-lmc-ecl-01166-fading-eclipses#followup-eclipses-grew-by-2004-before-they-faded-and-tess-sees-none"
+    "6095": "/ogle-lmc-ecl-01166-fading-eclipses#followup-eclipses-grew-by-2004-before-they-faded-and-tess-sees-none",
+    "6096": "/hd-141937-companion-brown-dwarf-tilt"
   },
   "verifications": {
     "jws059": [

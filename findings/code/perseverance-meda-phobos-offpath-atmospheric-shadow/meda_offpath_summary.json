@@ -1,0 +1,98 @@
+{
+  "hunt_id": "DISCO-MARS-01D-DEFINITIVE-CLOCK-ANCHORED-OFFROVER-BLIND",
+  "repository_url": "https://github.com/0100001001101111/aletheia-mars-phobos-offpath-shadow",
+  "flywheel_node_url": "https://flywheel.paradigma.inc/n/wispy-resonance-8588",
+  "prior_art_credit": "Martin-Torres et al. (2013, 2013EGUGA..1512358M, Curiosity REMS UV on-path diffuse-sky Phobos eclipse dimming)",
+  "author_outreach": "Shared with Perseverance MEDA RDS leads Dr. Victor Apestigue and Dr. Daniel Toledo on 2026-12-31; awaiting their confirmation.",
+  "excluded_calibration_sol": 1061,
+  "arm_b_primary_blind_sols": [
+    {
+      "sol": 1729,
+      "perp_miss_km": 53.31,
+      "ground_miss_km": 59.62,
+      "pred_pair": "LAT-4 -> LAT-6",
+      "top7_dip_pct": 0.07,
+      "lead_dip_pct": 1.69,
+      "trail_dip_pct": 0.79,
+      "obs_dt_s": 51.2,
+      "model_dt_s": 66.8,
+      "claude_audit_obs_dt_s": 51.1,
+      "clean_shoulder": true,
+      "strict_0p7pct_pass": true
+    },
+    {
+      "sol": 403,
+      "perp_miss_km": 62.18,
+      "ground_miss_km": 70.6,
+      "outer_penumbra_edge_km": 29.0,
+      "pred_pair": "LAT-7 -> LAT-6",
+      "top7_dip_pct": 0.19,
+      "lead_dip_pct": 1.89,
+      "trail_dip_pct": 2.0,
+      "obs_dt_s": 15.0,
+      "model_dt_s": 15.6,
+      "claude_audit_obs_dt_s": 15.1,
+      "claude_audit_model_dt_s": 15.3,
+      "clean_shoulder": true,
+      "strict_0p7pct_pass": true
+    },
+    {
+      "sol": 1062,
+      "perp_miss_km": 49.43,
+      "ground_miss_km": 55.6,
+      "pred_pair": "LAT-2 -> LAT-3",
+      "top7_dip_pct": 0.21,
+      "lead_dip_pct": 1.02,
+      "trail_dip_pct": 1.48,
+      "obs_dt_s": 38.2,
+      "model_dt_s": 26.3,
+      "clean_shoulder": false,
+      "strict_0p7pct_pass": false
+    },
+    {
+      "sol": 1943,
+      "perp_miss_km": 65.23,
+      "ground_miss_km": 77.8,
+      "pred_pair": "LAT-2 -> LAT-8",
+      "top7_dip_pct": 0.19,
+      "lead_dip_pct": 0.58,
+      "trail_dip_pct": 1.06,
+      "obs_dt_s": 30.5,
+      "model_dt_s": 39.7,
+      "clean_shoulder": true,
+      "strict_0p7pct_pass": false
+    },
+    {
+      "sol": 1947,
+      "perp_miss_km": 59.33,
+      "ground_miss_km": 68.3,
+      "pred_pair": "LAT-4 -> LAT-6",
+      "top7_dip_pct": 0.2,
+      "lead_dip_pct": 0.34,
+      "trail_dip_pct": 1.13,
+      "obs_dt_s": 41.6,
+      "model_dt_s": 76.4,
+      "clean_shoulder": true,
+      "strict_0p7pct_pass": false
+    }
+  ],
+  "prior_01c_offrover_sol": {
+    "sol": 1942,
+    "perp_miss_km": 47.9,
+    "ground_miss_km": 55.4,
+    "pred_pair": "LAT-2 -> LAT-8",
+    "top7_dip_pct": 0.03,
+    "lead_dip_pct": 1.32,
+    "trail_dip_pct": 0.92,
+    "obs_dt_s": 23.7
+  },
+  "controls": {
+    "matched_stationary_controls_total": 10,
+    "matched_stationary_controls_fa": 0,
+    "proposer_quiet_rover_windows": 2391,
+    "proposer_quiet_rover_fa": 0,
+    "claude_pattern_specific_windows": 2049,
+    "claude_pattern_specific_fa": 0,
+    "ambient_p_ul95": 0.001252135654667308
+  }
+}

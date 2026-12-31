@@ -12084,6 +12084,10 @@
       "at": "2026-12-24T19:11:01Z",
       "sha": "314ddfc"
     },
+    "sdss5-dr20-84-changing-look-agns": {
+      "at": "2026-12-31T13:39:59Z",
+      "sha": "b758ded"
+    },
     "sdss5-mwm-eleven-heavy-ncapture-cemp-stars": {
       "at": "2026-12-17T11:19:25Z",
       "sha": "5d87aab"
@@ -15919,6 +15923,10 @@
     "wr-106-fades-1941-1948": {
       "at": "2026-12-29T09:58:32Z",
       "sha": "aface75"
+    },
+    "wr-142a-velocities-124-day-orbit": {
+      "at": "2026-12-31T13:41:01Z",
+      "sha": "14baf3b"
     },
     "wt-490-a-photocentre-orbit": {
       "at": "2026-12-12T20:44:37Z",
@@ -29253,7 +29261,9 @@
     "6002": "/roman-wfi-first-light-multiepoch-tns-transients",
     "6003": "/spherex-dr1-ten-interstellar-ice-sightlines",
     "6004": "/euclid-desi-j0940-6838-strong-lens-candidate",
-    "6005": "/euclid-dr1-j1209-hei10830-quasar-wind"
+    "6005": "/euclid-dr1-j1209-hei10830-quasar-wind",
+    "6008": "/sdss5-dr20-84-changing-look-agns",
+    "6009": "/wr-142a-velocities-124-day-orbit"
   },
   "verifications": {
     "jws059": [

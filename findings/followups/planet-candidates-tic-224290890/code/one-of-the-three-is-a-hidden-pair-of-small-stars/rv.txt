@@ -1,0 +1,6 @@
+224290890 valid 0 speeds: too few
+224290890 all with a speed 48 speeds, typical error 14.6 swing -27.7 +- 8.1 km/s, chi2 gain 94.7, rest per point 857.19; other periods scatter 99.0, as large 0.590
+377390231 valid 0 speeds: too few
+377390231 all with a speed 0 speeds: too few
+82202335 valid 14 speeds, typical error 9.0 swing 4.5 +- 3.4 km/s, chi2 gain 2.0, rest per point 1.11; other periods scatter 3.5, as large 0.087
+82202335 all with a speed 36 speeds, typical error 10.2 swing 36.5 +- 5.4 km/s, chi2 gain 339.4, rest per point 310.13; other periods scatter 32.3, as large 0.145

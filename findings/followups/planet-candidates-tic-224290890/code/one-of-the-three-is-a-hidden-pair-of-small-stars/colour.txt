@@ -1,0 +1,21 @@
+
+TIC 224290890 TESS shape: 3.41 h long, flat part 0.75, depth 11.6 +- 0.3 mmag
+ZTF g points 31 scatter 23 | depth -19.3 +- 23.5 from 2 | planted TESS depth: 14.0 +- 23.5, range -47.2 to 89.2, as low as real 6 of 200 | nothing planted: 2.5 +- 23.5, as deep as real 72 of 200
+   even 2.6 +- 23.3 (1) odd -41.2 +- 23.3 (1) | early -41.2 +- 23.3 late 2.6 +- 23.3 | shifted by -0.2/-0.1/+0.1/+0.2 h: [-19.3, -19.3, -19.3, -19.3]
+ZTF r points 259 scatter 17 | depth 16.3 +- 77.4 from 1 | planted TESS depth: 10.8 +- 77.4, range -524.6 to 555.7, as low as real 88 of 200 | nothing planted: -0.7 +- 77.4, as deep as real 16 of 200
+   even 16.3 +- 16.7 (1) odd nan +- nan (0) | early nan +- nan late 16.3 +- 16.7 | shifted by -0.2/-0.1/+0.1/+0.2 h: [16.3, 16.3, 16.3, 16.3]
+  both bands -16.3 +- 22.5; TESS minus ZTF 27.8 = 1.2 sigma
+
+TIC 377390231 TESS shape: 1.61 h long, flat part 0.25, depth 38.2 +- 1.3 mmag
+ZTF g points 762 scatter 20 | depth 9.2 +- 6.6 from 37 | planted TESS depth: 39.3 +- 6.6, range 25.4 to 55.3, as low as real 0 of 200 | nothing planted: 1.1 +- 6.6, as deep as real 28 of 200
+   even 23.6 +- 6.9 (18) odd 0.1 +- 5.5 (19) | early 11.5 +- 6.5 late 7.4 +- 5.7 | shifted by -0.2/-0.1/+0.1/+0.2 h: [7.7, 8.5, 10.7, 11.6]
+ZTF r points 1003 scatter 15 | depth 14.8 +- 4.6 from 30 | planted TESS depth: 38.2 +- 4.6, range 27.3 to 51.8, as low as real 0 of 200 | nothing planted: 0.0 +- 4.6, as deep as real 0 of 200
+   even 20.0 +- 9.7 (9) odd 13.4 +- 5.1 (21) | early 13.9 +- 6.0 late 16.1 +- 6.9 | shifted by -0.2/-0.1/+0.1/+0.2 h: [15.1, 15.5, 12.9, 10.4]
+  both bands 13.0 +- 3.8; TESS minus ZTF 25.2 = 6.3 sigma
+
+TIC 82202335 TESS shape: 2.28 h long, flat part 0.50, depth 16.3 +- 0.6 mmag
+ZTF g points 466 scatter 19 | depth 19.4 +- 9.6 from 11 | planted TESS depth: 16.8 +- 9.6, range -2.4 to 59.9, as low as real 128 of 200 | nothing planted: 0.6 +- 9.6, as deep as real 5 of 200
+   even 9.3 +- 8.9 (5) odd 37.7 +- 12.0 (6) | early 23.9 +- 10.6 late 15.6 +- 9.7 | shifted by -0.2/-0.1/+0.1/+0.2 h: [19.0, 19.8, 18.2, 15.4]
+ZTF r points 806 scatter 17 | depth 26.5 +- 7.3 from 19 | planted TESS depth: 15.7 +- 7.3, range -9.3 to 33.3, as low as real 185 of 200 | nothing planted: -0.6 +- 7.3, as deep as real 0 of 200
+   even 28.8 +- 5.2 (13) odd 22.4 +- 7.0 (6) | early 15.5 +- 6.4 late 34.7 +- 5.5 | shifted by -0.2/-0.1/+0.1/+0.2 h: [25.1, 25.7, 27.1, 27.0]
+  both bands 23.9 +- 5.8; TESS minus ZTF -7.6 = -1.3 sigma

@@ -1,0 +1,5 @@
+radius ratio 0.19 impact 0.00: depth g 51.4 r 49.0 TESS 45.5 mmag; g/TESS 1.13 r/TESS 1.08
+radius ratio 0.19 impact 0.77: depth g 32.3 r 33.4 TESS 35.0 mmag; g/TESS 0.92 r/TESS 0.96
+radius ratio 0.21 impact 0.85: depth g 29.7 r 31.2 TESS 33.6 mmag; g/TESS 0.88 r/TESS 0.93
+radius ratio 0.25 impact 0.95: depth g 25.2 r 27.0 TESS 29.7 mmag; g/TESS 0.85 r/TESS 0.91
+radius ratio 0.35 impact 1.10: depth g 22.1 r 23.9 TESS 26.8 mmag; g/TESS 0.82 r/TESS 0.89

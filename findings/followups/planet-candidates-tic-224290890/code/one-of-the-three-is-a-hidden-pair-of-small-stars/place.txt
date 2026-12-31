@@ -1,0 +1,11 @@
+A 15 dips 4 star width 0.78; lost light sits 2.8 +- 3.1 arcsec from the star picture strength 7 sigma
+A 21 dips 4 star width 0.85; lost light sits 3.7 +- 2.2 arcsec from the star picture strength 10 sigma
+A 22 dips 6 star width 0.80; lost light sits 13.4 +- 3.1 arcsec from the star picture strength 7 sigma
+A 48 dips 4 star width 0.73; lost light sits 1.5 +- 2.0 arcsec from the star picture strength 10 sigma
+A 75 dips 3 star width 0.60; lost light sits 1.6 +- 1.6 arcsec from the star picture strength 10 sigma
+A 76 dips 4 star width 0.72; lost light sits 2.9 +- 1.8 arcsec from the star picture strength 11 sigma
+B 21 dips 2 star width 0.49; lost light sits 4.5 +- 2.6 arcsec from the star picture strength 7 sigma
+B 48 dips 13 star width 0.57; lost light sits 1.8 +- 1.0 arcsec from the star picture strength 15 sigma
+B 75 dips 10 star width 0.55; lost light sits 0.5 +- 1.5 arcsec from the star picture strength 12 sigma
+C 21 dips 4 star width 0.62; lost light sits 0.9 +- 1.4 arcsec from the star picture strength 12 sigma
+C 48 dips 4 star width 0.55; lost light sits 1.0 +- 1.2 arcsec from the star picture strength 14 sigma

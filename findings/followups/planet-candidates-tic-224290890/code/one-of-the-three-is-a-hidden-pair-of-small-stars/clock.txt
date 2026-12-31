@@ -1,0 +1,20 @@
+TESS sector 21 aperture 1.5 shift -0.02 h (-0.06 to 0.02) depth 25.0 +- 2.8 mmag
+TESS sector 48 aperture 1.5 shift 0.00 h (-0.02 to 0.02) depth 29.6 +- 1.5 mmag
+TESS sector 75 aperture 1.5 shift -0.02 h (-0.06 to 0.00) depth 29.1 +- 1.8 mmag
+TESS sector 21 aperture 2.1 shift -0.02 h (-0.06 to 0.04) depth 21.7 +- 2.7 mmag
+TESS sector 48 aperture 2.1 shift 0.00 h (-0.02 to 0.04) depth 28.6 +- 1.7 mmag
+TESS sector 75 aperture 2.1 shift -0.06 h (-0.08 to -0.02) depth 28.6 +- 2.0 mmag
+Gaia G far below: [(0, np.float64(-1.24), np.float64(25.4)), (146, np.float64(4.33), np.float64(11.2)), (375, np.float64(-19.96), np.float64(26.8)), (469, np.float64(-16.98), np.float64(13.3)), (698, np.float64(10.82), np.float64(10.1)), (1112, np.float64(-0.37), np.float64(25.7)), (1596, np.float64(-0.43), np.float64(20.3))]
+Gaia G  day -300-800 best shift -0.65 h chi2 gain 53.9 depth 51+-7 | no shift: gain 0.7 depth 3.0+-3.5 from 1
+Gaia G  day 800-1800 best shift 0.20 h chi2 gain 88.9 depth 48+-5 | no shift: gain 88.6 depth 27.9+-3.0 from 2
+ZTF r   day 1100-1800 best shift -0.45 h chi2 gain 4.9 depth 14+-6 | no shift: gain 1.5 depth 8.6+-7.1 from 9
+ZTF r   day 1800-2600 best shift 0.35 h chi2 gain 11.0 depth 19+-6 | no shift: gain 7.2 depth 14.4+-5.4 from 15
+ZTF r   day 2600-3400 best shift -0.30 h chi2 gain 3.6 depth 16+-8 | no shift: gain 1.1 depth 9.2+-8.6 from 6
+ZTF r   day 3400-4500 best shift -2.95 h chi2 gain 2.1 depth 74+-51 | no shift: gain 0.0 depth 0.0+-0.0 from 0
+ZTF g   day 1100-2600 best shift 0.15 h chi2 gain 6.7 depth 14+-6 | no shift: gain 6.7 depth 13.8+-5.3 from 20
+ZTF g   day 2600-4500 best shift 0.65 h chi2 gain 1.6 depth 9+-7 | no shift: gain 0.2 depth 2.4+-5.9 from 16
+ZTF gr  day 1100-2600 best shift -0.15 h chi2 gain 16.0 depth 13+-3 | no shift: gain 14.9 depth 12.9+-3.3 from 44
+ZTF gr  day 2600-4500 best shift -2.40 h chi2 gain 2.2 depth 7+-5 | no shift: gain 0.9 depth 4.6+-4.9 from 22
+ZTF gr  day 1100-4500 best shift -0.20 h chi2 gain 16.6 depth 11+-3 | no shift: gain 13.8 depth 10.2+-2.8 from 66
+ZTF r   day 1100-4500 best shift -0.35 h chi2 gain 15.0 depth 13+-3 | no shift: gain 9.3 depth 11.7+-3.8 from 30
+ZTF g   day 1100-4500 best shift 0.25 h chi2 gain 5.1 depth 10+-4 | no shift: gain 4.8 depth 8.7+-4.0 from 36

@@ -1,0 +1,13 @@
+tc/A_15.fits pixel 7.44 7.51 dips 4 lost 3 e/s in 2 px median flux 405
+tc/A_21.fits pixel 7.77 7.65 dips 4 lost 3 e/s in 2 px median flux 412
+tc/A_22.fits pixel 7.01 7.16 dips 6 lost 4 e/s in 2 px median flux 366
+tc/A_41.fits pixel 7.30 7.75 dips 4 lost 0 e/s in 2 px median flux -0
+tc/A_48.fits pixel 7.96 7.15 dips 4 lost 3 e/s in 2 px median flux 391
+tc/A_49.fits pixel 7.85 7.93 dips 4 lost -0 e/s in 2 px median flux 1
+tc/A_75.fits pixel 7.11 7.70 dips 3 lost 4 e/s in 2 px median flux 421
+tc/A_76.fits pixel 7.20 7.19 dips 4 lost 4 e/s in 2 px median flux 389
+tc/B_21.fits pixel 7.76 7.78 dips 2 lost 4 e/s in 2 px median flux 176
+tc/B_48.fits pixel 7.39 7.94 dips 13 lost 4 e/s in 2 px median flux 179
+tc/B_75.fits pixel 7.80 7.09 dips 10 lost 4 e/s in 2 px median flux 175
+tc/C_21.fits pixel 7.96 7.45 dips 4 lost 6 e/s in 2 px median flux 547
+tc/C_48.fits pixel 7.05 7.35 dips 4 lost 7 e/s in 2 px median flux 544

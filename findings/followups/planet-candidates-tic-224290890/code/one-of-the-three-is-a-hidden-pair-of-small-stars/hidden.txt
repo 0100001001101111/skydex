@@ -1,0 +1,10 @@
+K7V    share of TESS light 0.404; best: loses 6% of its light, dips g 26 r 27 TESS 28 mmag, chi2 23.6
+M0V    share of TESS light 0.321; best: loses 8% of its light, dips g 24 r 26 TESS 30 mmag, chi2 17.1
+M1V    share of TESS light 0.214; best: loses 14% of its light, dips g 21 r 24 TESS 33 mmag, chi2 10.2
+M2V    share of TESS light 0.158; best: loses 20% of its light, dips g 18 r 23 TESS 34 mmag, chi2 6.3
+M3V    share of TESS light 0.090; best: loses 36% of its light, dips g 15 r 20 TESS 36 mmag, chi2 2.5
+M3.5V  share of TESS light 0.050; best: loses 68% of its light, dips g 12 r 18 TESS 37 mmag, chi2 0.6
+M4V    share of TESS light 0.036; best: loses 94% of its light, dips g 10 r 16 TESS 38 mmag, chi2 0.1
+M4.5V  share of TESS light 0.019; best: loses 100% of its light, dips g 5 r 8 TESS 21 mmag, chi2 30.8
+M5V    share of TESS light 0.014; best: loses 100% of its light, dips g 3 r 5 TESS 15 mmag, chi2 55.5
+one dark object before the bright star: chi2 22.7

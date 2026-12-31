@@ -15040,6 +15040,10 @@
       "at": "2026-12-25T09:01:56Z",
       "sha": "11b631f"
     },
+    "uranus-inner-rings-jwst-moonlet-search": {
+      "at": "2026-12-31T14:46:40Z",
+      "sha": "3c88ca8"
+    },
     "uranus-ring-waves-jwst-2025": {
       "at": "2026-12-25T09:01:23Z",
       "sha": "4e7832b"
@@ -29350,7 +29354,8 @@
     "6025": "/eleven-eclipsing-white-dwarf-candidates",
     "6026": "/two-eclipsing-star-pairs-orion-corot",
     "6028": "/six-published-orbit-tilts-against-gaia-dr4",
-    "6029": "/validated-planets-batch-002-part-2"
+    "6029": "/validated-planets-batch-002-part-2",
+    "6030": "/uranus-inner-rings-jwst-moonlet-search"
   },
   "verifications": {
     "jws059": [

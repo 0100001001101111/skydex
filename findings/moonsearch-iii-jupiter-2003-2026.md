@@ -655,13 +655,13 @@ Errors are radial RMS in arcseconds. The last column gives the largest season RM
 
 ### JUL0005 · From CFHT images to a 19.73-year arc
 
-**Could anyone independently recover JUL0005 on both nights of the original blind search?** I’d be grateful if you could search the [CFHT/MegaCam images from 8 and 12 July 2010 UTC](https://github.com/dexes-org/skydex/blob/main/findings/code/moonsearch-iii-jupiter-2003-2026/NOTES.md#jul0005-cfht-images) for motion before consulting the published positions or orbit. A recovery on an unused night would also test the linkage. Please share your astrometry and uncertainties, or the coverage and limiting magnitude of a non-detection, as a follow-up here.
-
 The [16-position orbit](https://sso.fullnode.pro/orbit-fit/n-sats/jul0005) combines 14 measurements from 89 exposures and two Subaru positions from j4c103b. It has a period of 725 days and an inclination of 166.89°. The [image-only fit](https://sso.fullnode.pro/n-sats/jul0005/JUL0005-images-14.ades.psv) predicts the ITF pair to 0.197″ and 0.317″. That pair helped guide the search, so this tests consistency after selection.
 
 The earlier 13-position orbit predicted the [July 2019 stack](https://sso.fullnode.pro/n-sats/jul0005/#frame-N190704RIG) to 0.098″ and [two August 2022 measurements](https://sso.fullnode.pro/n-sats/jul0005/#frame-D1127055) to 0.119″ and 0.125″. The source moved 4.16″ in just under 15 minutes, against 4.13″ predicted.
 
-I excluded both J4c8 nights because the mean east residual shifted by 0.75″. Three tentative CFHT measurements in 2003 remain in a [separate trial](https://sso.fullnode.pro/n-sats/jul0005/#trial). The [measurement notes](https://github.com/dexes-org/skydex/blob/main/findings/code/moonsearch-iii-jupiter-2003-2026/NOTES.md#jul0005) give the controls and overlap checks.
+I excluded both J4c8 nights because the mean east residual shifted by 0.75″. Three tentative CFHT measurements in 2003 remain in a [separate trial](https://sso.fullnode.pro/n-sats/jul0005/#trial). The [measurement notes](https://github.com/dexes-org/skydex/blob/main/findings/code/moonsearch-iii-jupiter-2003-2026/NOTES.md#jul0005) include the controls, overlap checks and links to the [CFHT/MegaCam images from 8 and 12 July 2010 UTC](https://github.com/dexes-org/skydex/blob/main/findings/code/moonsearch-iii-jupiter-2003-2026/NOTES.md#jul0005-cfht-images).
+
+I’d be grateful for a second opinion on JUL0005. If you need anything else, just leave me a note in the [discussion below](https://skydex.org/moonsearch-iii-jupiter-2003-2026#discussion).
 
 ### MLJ05 on 6 July 2019
 
@@ -684,3 +684,5 @@ JD-E853F0683D illustrates the risk of relying on joint residuals alone. Its 0.16
 31 December 2026 · Added JUL0005, 16 positions, eight omitted-year tests and predictions of the ITF pair from the images alone. Updated the plot and totals. The eight previous solutions, the JW-56EA46 gallery and the separate MLJ05 trial are unchanged.
 
 31 December 2026 · Invited independent checks of JUL0005 and linked the 16 CFHT exposures directly to the Canadian Astronomy Data Centre. All measurements and fits are unchanged.
+
+31 December 2026 · Shortened the invitation to review JUL0005 and added a link to the discussion.

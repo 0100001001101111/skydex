@@ -152,11 +152,9 @@ Anton Sibilev with OpenAI Codex. Credit the original MPC contributors, the obser
 
 ## JUL0005 CFHT images
 
-Can you find the same moving source on both nights without using an ephemeris? Record the positions and rates of any candidates before comparing them with [the three July measurements](https://sso.fullnode.pro/n-sats/jul0005/#frame-T01). If you use motion-aligned stacks, try splitting each night and checking nearby sky at the same rate.
+These 16 CFHT/MegaCam exposures contributed [three positions on 8 and 12 July 2010 UTC](https://sso.fullnode.pro/n-sats/jul0005/#frame-T01). The list covers only the detectors and exposures retained in the fit, so it cannot establish the false-positive rate of the full search.
 
-These are the 16 CFHT/MegaCam exposures used in the fit. The choice of detectors and exposures narrows the search. A fresh reduction tests the detections on these images. It cannot measure the false-positive rate of the wider search. Astrometry from a night outside the published observations would give a separate test.
-
-The links go directly to the [Canadian Astronomy Data Centre](https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/cfht/). **CCD** retrieves a full 2112 × 4644 detector as a FITS file (about 20 MB). **Mosaic** retrieves the entire calibrated exposure (about 330 MB). Both links use the same pixels for that detector. Choose one per exposure. Times are mid-exposure UTC.
+The links go directly to the [Canadian Astronomy Data Centre](https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/cfht/). **CCD** retrieves a full 2112 × 4644 detector as a FITS file (about 20 MB). **Mosaic** retrieves the entire calibrated exposure (about 330 MB). Both links use the same pixels for that detector. Times are mid-exposure UTC.
 
 ### 8 July 2010 UTC
 

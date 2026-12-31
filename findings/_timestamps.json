@@ -2768,6 +2768,10 @@
       "at": "2026-12-29T13:56:18Z",
       "sha": "c82febc"
     },
+    "dwarf-novae-old-outbursts-harvard": {
+      "at": "2026-12-31T11:49:17Z",
+      "sha": "e4ef71f"
+    },
     "dwarfs-too-faint-for-their-distance": {
       "at": "2026-12-26T15:07:16Z",
       "sha": "a818327"
@@ -29056,7 +29060,8 @@
     "5956": "/kic-2436913-4d#followup-hubble-shows-no-neighbour-beyond-0-3-arcsec",
     "5957": "/two-eclipsing-star-pairs-orion-corot",
     "5958": "/jwst-transmission-l98-59d-toi1468c-toi700d",
-    "5959": "/jupiter-irregular-moon-candidate-2003-2018"
+    "5959": "/jupiter-irregular-moon-candidate-2003-2018",
+    "5960": "/dwarf-novae-old-outbursts-harvard"
   },
   "verifications": {
     "jws059": [

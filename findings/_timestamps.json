@@ -18894,6 +18894,10 @@
       "at": "2026-12-28T01:47:46Z",
       "sha": "e7d2430"
     },
+    "jupiter-irregular-moon-candidate-2003-2018/seen-in-2009": {
+      "at": "2026-12-31T10:40:01Z",
+      "sha": "3be231a"
+    },
     "jupiter-itf-2011-2026/as09c2b-cfht-decam": {
       "at": "2026-12-22T17:26:37Z",
       "sha": "28acb3f"
@@ -22290,6 +22294,9 @@
     "jpb25-webb-three-visit-distance/jpb25-published-astrometry": [
       "findings/followups/jpb25-webb-three-visit-distance/assets/jpb25-published-astrometry/motion.webp",
       "findings/followups/jpb25-webb-three-visit-distance/assets/jpb25-published-astrometry/rates.webp"
+    ],
+    "jupiter-irregular-moon-candidate-2003-2018/seen-in-2009": [
+      "findings/followups/jupiter-irregular-moon-candidate-2003-2018/assets/seen-in-2009/seen-in-2009.webp"
     ],
     "jupiter-itf-2011-2026/as09c2b-cfht-decam": [
       "findings/followups/jupiter-itf-2011-2026/assets/as09c2b-cfht-decam/case-k.png",
@@ -28713,7 +28720,9 @@
     "5922": "/close-star-pairs-gaia-dr4-speeds-tess",
     "5923": "/two-red-dwarfs-with-a-hidden-partner",
     "5924": "/decam-archive-32-tnos-landi",
-    "5925": "/2022-lq7-jupiter-quasi-satellite"
+    "5925": "/2022-lq7-jupiter-quasi-satellite",
+    "5926": "/decam-archive-32-tnos-landi",
+    "5928": "/jupiter-irregular-moon-candidate-2003-2018#followup-seen-in-2009"
   },
   "verifications": {
     "jws059": [

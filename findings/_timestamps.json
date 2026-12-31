@@ -18994,6 +18994,10 @@
       "at": "2026-12-30T20:39:19Z",
       "sha": "5cd3d86"
     },
+    "koi-3226-4d/dip-confirmed-shallow-first-year-mostly-fades": {
+      "at": "2026-12-31T11:05:11Z",
+      "sha": "575b201"
+    },
     "koi-4501-neighbour-7d/the-faint-star-is-probably-like-the-sun": {
       "at": "2026-12-31T10:20:01Z",
       "sha": "24ec470"
@@ -19001,6 +19005,10 @@
     "koi-6017-third-body/third-star-passed-close-in-2013": {
       "at": "2026-12-28T08:29:36Z",
       "sha": "fa8ad3d"
+    },
+    "koi-7770-4d/dip-confirmed-by-a-blind-search": {
+      "at": "2026-12-31T11:05:05Z",
+      "sha": "c7e009d"
     },
     "kuv-21168-7338/the-drop-is-real-and-has-not-repeated-after-seven-years": {
       "at": "2026-12-30T13:28:58Z",
@@ -28768,7 +28776,9 @@
     "5935": "/barium-star-white-dwarf-masses-gaia-dr4",
     "5936": "/hd-187878-companion-half-mass-gaia-dr4",
     "5937": "/hd-29461-companion-mass-gaia-dr4",
-    "5938": "/hd-4392-companion-half-mass-gaia-dr4"
+    "5938": "/hd-4392-companion-half-mass-gaia-dr4",
+    "5939": "/koi-3226-4d#followup-dip-confirmed-shallow-first-year-mostly-fades",
+    "5940": "/koi-7770-4d#followup-dip-confirmed-by-a-blind-search"
   },
   "verifications": {
     "jws059": [

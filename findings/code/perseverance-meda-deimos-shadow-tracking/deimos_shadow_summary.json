@@ -1,0 +1,101 @@
+{
+  "hunt_id": "DISCO-MARS-05-DEIMOS-SHADOW-TRACKING",
+  "followup_hunt_id": "DISCO-MARS-05B-DEIMOS-OFFPATH-AND-SCALE",
+  "repository_url": "https://github.com/0100001001101111/aletheia-mars-deimos-shadow-tracking",
+  "companion_phobos_repo_url": "https://github.com/0100001001101111/aletheia-mars-phobos-offpath-shadow",
+  "companion_phobos_skydex_pr": "https://github.com/dexes-org/skydex/pull/6054",
+  "flywheel_node_url": "https://flywheel.paradigma.inc/n/cool-base-4705",
+  "companion_phobos_flywheel_url": "https://flywheel.paradigma.inc/n/wispy-resonance-8588",
+  "ground_shadow_direction": "EASTWARD (85-93 deg E, 1.1-2.3 km/s), same direction as Phobos and Earth's Moon",
+  "prior_art_credit": [
+    "Martin-Torres et al. (2013, 2013EGUGA..1512358M, Curiosity REMS UV Deimos eclipse)",
+    "Martinez et al. (2023, 2023EGUGA..2510117M, Perseverance MEDA TIRS Phobos/Deimos eclipses)"
+  ],
+  "author_outreach": "Shared with the NASA/INTA MEDA RDS leads and waiting on their confirmation.",
+  "claim_limits": {
+    "order_and_sign_only": true,
+    "exact_lag_sizes_predicted": false,
+    "dust_scale_height_profile_claim": false,
+    "observed_vs_h9_lag_ratio_approx": 1.6,
+    "phobos_template_h11_slope_24ch": 1.1436,
+    "phobos_template_h11_r_24ch": 0.9214,
+    "phobos_template_h11_rmse_clean22_s": 3.177
+  },
+  "blind_sols": [
+    {
+      "sol": 637,
+      "b_plane_km": 60.66,
+      "sun_el_deg": 31.6,
+      "top7_dip_pct": 0.527,
+      "pred_pair": "LAT-2 -> LAT-3",
+      "lead_dip_pct": 0.672,
+      "trail_dip_pct": 0.675,
+      "obs_dt_xcorr_s": 12.0,
+      "model_dt_xcorr_s": 6.0,
+      "cm_sub_fwd_minus_rev": 32.1,
+      "strict_gate_pass": true
+    },
+    {
+      "sol": 638,
+      "b_plane_km": 18.8,
+      "sun_el_deg": 41.7,
+      "top7_dip_pct": 0.962,
+      "pred_pair": "LAT-7 -> LAT-4",
+      "lead_dip_pct": 0.806,
+      "trail_dip_pct": 0.85,
+      "obs_dt_xcorr_s": 17.0,
+      "model_dt_xcorr_s": 11.0,
+      "cm_sub_fwd_minus_rev": 583.6,
+      "strict_gate_pass": true
+    },
+    {
+      "sol": 1037,
+      "b_plane_km": 12.61,
+      "sun_el_deg": 46.1,
+      "top7_dip_pct": 1.016,
+      "pred_pair": "LAT-2 -> LAT-6",
+      "lead_dip_pct": 0.724,
+      "trail_dip_pct": 0.744,
+      "obs_dt_xcorr_s": 24.0,
+      "model_dt_xcorr_s": 21.0,
+      "cm_sub_fwd_minus_rev": 357.3,
+      "strict_gate_pass": true
+    },
+    {
+      "sol": 1709,
+      "b_plane_km": 16.46,
+      "sun_el_deg": 68.4,
+      "top7_dip_pct": 0.955,
+      "pred_pair": "LAT-8 -> LAT-4",
+      "lead_dip_pct": 1.076,
+      "trail_dip_pct": 0.784,
+      "obs_dt_xcorr_s": 18.0,
+      "model_dt_xcorr_s": 22.0,
+      "cm_sub_fwd_minus_rev": 883.7,
+      "strict_gate_pass": false,
+      "fail_reason": "LAT-8 shoulder noise 0.37% > 0.25%; remaining 5 clean channels favor forward eastward motion"
+    }
+  ],
+  "controls_and_audits": {
+    "matched_stationary_controls_total": 8,
+    "matched_stationary_controls_fa": 0,
+    "ambient_quiet_rover_windows": 2200,
+    "ambient_quiet_rover_lat_only_fa": 1,
+    "ambient_p_ul95": 0.0021544681722788783,
+    "binom_p": 3.9937227900204215e-08,
+    "claude_blind_r_raw": 0.9,
+    "claude_blind_r_demeaned": 0.94,
+    "claude_shuffle_and_noise_p_lt": 5e-05,
+    "codex_rover_still_rows": "5088/5088",
+    "codex_lag_slope": 1.601
+  },
+  "offpath_census_05b": {
+    "archive_sols_scanned": "1-1979",
+    "offpath_near_misses_65_180km": [
+      1038,
+      1975
+    ],
+    "eligible_with_telemetry": 0,
+    "reason": "Both Sol 1038 (b_ground=114.2 km, MEDA off -411.4s..+2929.6s) and Sol 1975 (b_ground=115.0 km, MEDA off -275.1s..+1543.9s) fall inside standard MEDA telemetry sleep gaps verified directly in raw CAL_RDS byte slices."
+  }
+}

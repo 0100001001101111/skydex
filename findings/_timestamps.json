@@ -15786,6 +15786,10 @@
       "at": "2026-12-16T07:50:49Z",
       "sha": "12dbc61"
     },
+    "2022-lq7-jupiter-quasi-satellite/older-sightings": {
+      "at": "2026-12-31T09:48:00Z",
+      "sha": "35cb21a"
+    },
     "2022-oc-ztf/2014-pan-starrs-precovery": {
       "at": "2026-12-16T03:16:43Z",
       "sha": "7e06dc9"
@@ -21338,6 +21342,9 @@
     ],
     "2017-ht119/resonance-and-archive-search": [
       "findings/followups/2017-ht119/assets/resonance-and-archive-search/resonance_archive.png"
+    ],
+    "2022-lq7-jupiter-quasi-satellite/older-sightings": [
+      "findings/followups/2022-lq7-jupiter-quasi-satellite/assets/older-sightings/sightings-2011.webp"
     ],
     "2022-oc-ztf/2014-pan-starrs-precovery": [
       "findings/followups/2022-oc-ztf/assets/2014-pan-starrs-precovery/2014-12-03.webp",
@@ -28644,7 +28651,9 @@
     "5902": "/tic-61024636-second-transit#followup-old-light-leaves-50-days-as-the-leading-period",
     "5903": "/j2321-0342-radio-brightening#followup-quasar-at-redshift-1-78",
     "5904": "/lost-asteroids-wrong-dates-and-places",
-    "5906": "/gaia-dr3-4498863485336982272-luminous-variable-dust#followup-march-jump-again-and-a-fall-in-august-2025"
+    "5905": "/harvard-plate-colours",
+    "5906": "/gaia-dr3-4498863485336982272-luminous-variable-dust#followup-march-jump-again-and-a-fall-in-august-2025",
+    "5908": "/2022-lq7-jupiter-quasi-satellite#followup-older-sightings"
   },
   "verifications": {
     "jws059": [

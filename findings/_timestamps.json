@@ -19854,6 +19854,10 @@
       "at": "2026-12-30T02:26:50Z",
       "sha": "54b5b60"
     },
+    "short-cycles-in-three-red-stars/orbit-of-j1021": {
+      "at": "2026-12-31T08:01:26Z",
+      "sha": "d26c0d8"
+    },
     "short-cycles-in-three-red-stars/tess-breaks-the-daily-alias": {
       "at": "2026-12-30T06:50:55Z",
       "sha": "19629a0"
@@ -22657,6 +22661,9 @@
     ],
     "seven-plate-cameras-wrong-times/supercosmos-times-a-day-off": [
       "findings/followups/seven-plate-cameras-wrong-times/assets/supercosmos-times-a-day-off/times.webp"
+    ],
+    "short-cycles-in-three-red-stars/orbit-of-j1021": [
+      "findings/followups/short-cycles-in-three-red-stars/assets/orbit-of-j1021/figure.webp"
     ],
     "short-cycles-in-three-red-stars/tess-breaks-the-daily-alias": [
       "findings/followups/short-cycles-in-three-red-stars/assets/tess-breaks-the-daily-alias/fold.webp"
@@ -28417,7 +28424,8 @@
     "5868": "/tic-187310205-7h",
     "5869": "/jupiter-irregular-moon-candidate-2003-2011",
     "5870": "/slow-mover-near-saturn-september-2021",
-    "5871": "/harvard-plate-colours"
+    "5871": "/harvard-plate-colours",
+    "5872": "/short-cycles-in-three-red-stars#followup-orbit-of-j1021"
   },
   "verifications": {
     "jws059": [

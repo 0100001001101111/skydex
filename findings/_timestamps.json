@@ -14648,6 +14648,14 @@
       "at": "2026-12-30T15:20:46Z",
       "sha": "ac79dc0"
     },
+    "validated-planets-batch-011-part-1": {
+      "at": "2026-12-31T04:11:58Z",
+      "sha": "8904f3c"
+    },
+    "validated-planets-batch-011-part-2": {
+      "at": "2026-12-31T04:11:58Z",
+      "sha": "8904f3c"
+    },
     "van-maanen-2-dr4-orbit-perspective-artefact": {
       "at": "2026-12-15T14:40:21Z",
       "sha": "a6e5f6e"
@@ -28287,7 +28295,10 @@
     "5832": "/meteor-outburst-2024-july-6",
     "5833": "/galah-twelve-silicon-rich-giants",
     "5834": "/ngc-2146-lost-supernova-1937",
-    "5835": "/hd-28495-quadruple-candidate#followup-gaia-spectra-rule-out-the-near-twin-in-star-b"
+    "5835": "/hd-28495-quadruple-candidate#followup-gaia-spectra-rule-out-the-near-twin-in-star-b",
+    "5837": "/371-triple-stars-gaia-ztf",
+    "5838": "/validated-planets-batch-011-part-1",
+    "5839": "/validated-planets-batch-008"
   },
   "verifications": {
     "jws059": [

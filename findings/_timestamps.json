@@ -18662,6 +18662,10 @@
       "at": "2026-12-29T04:26:12Z",
       "sha": "8027bd7"
     },
+    "lds-191-wd-compact-quadruple/the-dark-companion-is-probably-a-normal-white-dwarf-that-shines": {
+      "at": "2026-12-31T03:34:50Z",
+      "sha": "4099905"
+    },
     "lens-first-silent-lensed-grb-search/full54-allsky-extension": {
       "at": "2026-12-14T20:59:59Z",
       "sha": "9ddd049"
@@ -28209,7 +28213,8 @@
     "5818": "/moonsearch-iii-jupiter-2003-2026",
     "5819": "/dso1000-tno-36-45-au-2014",
     "5820": "/four-distant-worlds-roman-1400-orbits#followup-orbits-d026-d044-and-check",
-    "5821": "/uranus-subaru-2008-2024"
+    "5821": "/uranus-subaru-2008-2024",
+    "5822": "/lds-191-wd-compact-quadruple#followup-the-dark-companion-is-probably-a-normal-white-dwarf-that-shines"
   },
   "verifications": {
     "jws059": [

@@ -1,0 +1,30 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival data: single CFHT MegaPrime exposures (runs 11BF25 and 12BF96, 2012; run 17BP99,
+! line 2017), Elixir-processed images from the CADC archive (public).
+! line Follow-up of DSOL001 (7 DECam rows 2014 and 2018 under code W84).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (MJD-OBS plus half of
+! line EXPTIME). Positions were re-registered on Gaia DR3 stars at the epoch of each exposure.
+! line Magnitudes are r band, from Pan-STARRS1 DR2 stars on the same CCD.
+! line remarks give the exposure, CCD, filter, exposure time and S/N.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSOL001|CCD|568|2012-01-28T05:21:08.2Z|19.030603|+26.140682|0.05|0.05|Gaia3|22.24|0.03|r|PS1_DR2|384|1.57||CFHT MegaPrime 1522055p ccd35; r 384s; S/N 37.1
+DSOL001|CCD|568|2012-02-15T06:16:40.8Z|19.338200|+26.117720|0.05|0.05|Gaia3|22.28|0.04|r|PS1_DR2|327|1.39||CFHT MegaPrime 1525521p ccd33; r 327s; S/N 24.5
+DSOL001|CCD|568|2012-09-12T14:45:36.7Z|22.701754|+28.012076|0.10|0.10|Gaia3|22.08|0.12|r|PS1_DR2|20|0.95||CFHT MegaPrime 1570498p ccd31; r 20s; S/N 9.0
+DSOL001|CCD|568|2017-08-18T14:27:35.2Z|33.476609|+31.427639|0.10|0.10|Gaia3|22.21|0.02|r|PS1_DR2|122|1.83||CFHT MegaPrime 2164376p ccd05; r 122s; S/N 67.6
+DSOL001|CCD|568|2017-08-24T13:16:53.0Z|33.440405|+31.463650|0.05|0.05|Gaia3|22.21|0.02|r|PS1_DR2|195|1.87||CFHT MegaPrime 2165468p ccd09; r 195s; S/N 74.4
+DSOL001|CCD|568|2017-08-24T13:20:34.8Z|33.440386|+31.463667|0.05|0.05|Gaia3|22.19|0.02|r|PS1_DR2|164|1.75||CFHT MegaPrime 2165469p ccd37; r 164s; S/N 56.6
+DSOL001|CCD|568|2017-09-13T14:32:14.0Z|33.199132|+31.533267|0.05|0.05|Gaia3|22.27|0.02|r|PS1_DR2|274|1.89||CFHT MegaPrime 2170829p ccd24; r 274s; S/N 77.4
+DSOL001|CCD|568|2017-11-24T10:05:20.0Z|31.547671|+31.134439|0.05|0.05|Gaia3|22.20|0.02|r|PS1_DR2|153|1.72||CFHT MegaPrime 2229696p ccd00; r 153s; S/N 52.3

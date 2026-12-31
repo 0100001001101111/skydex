@@ -1,0 +1,28 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures, NOIRLab Community Pipeline calibrated images (public;
+! line fetched through the Legacy Surveys DR11 sky viewer).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time from the image
+! line table plus half the exposure time).
+! line Positions use the Community Pipeline WCS (Gaia). Magnitudes use the Legacy Surveys CCD zero
+! line points (PS1-based). remarks give the exposure number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSOL001|CCD|W84|2014-08-13T09:48:40.4Z|27.138572|+29.404009|0.10|0.10|Gaia2|21.62|0.09|z|PS1_DR1|138|1.08||DECam exp 347513 CCD N6; star-like
+DSOL001|CCD|W84|2018-10-02T05:53:55.5Z|35.083429|+32.142221|0.10|0.10|Gaia2|21.25|0.07|z|PS1_DR1|80|1.18||DECam exp 779928 CCD S25; star-like
+DSOL001|CCD|W84|2018-10-02T05:55:43.6Z|35.083412|+32.142194|0.10|0.10|Gaia2|21.27|0.08|z|PS1_DR1|81|1.15||DECam exp 779929 CCD S30; star-like
+DSOL001|CCD|W84|2018-11-03T04:08:50.1Z|34.298926|+31.978034|0.10|0.10|Gaia2|23.11|0.08|g|PS1_DR1|200|1.11||DECam exp 790265 CCD S24; star-like
+DSOL001|CCD|W84|2018-11-03T04:11:35.5Z|34.298876|+31.978051|0.10|0.10|Gaia2|22.08|0.06|r|PS1_DR1|74|1.24||DECam exp 790266 CCD S24; star-like
+DSOL001|CCD|W84|2018-11-03T04:30:10.3Z|34.298549|+31.977979|0.10|0.10|Gaia2|22.20|0.07|r|PS1_DR1|91|1.16||DECam exp 790272 CCD S23; star-like
+DSOL001|CCD|W84|2018-11-04T04:38:03.2Z|34.272685|+31.969830|0.10|0.10|Gaia2|23.18|0.09|g|PS1_DR1|200|1.06||DECam exp 790582 CCD S23; star-like

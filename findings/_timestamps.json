@@ -14156,6 +14156,10 @@
       "at": "2026-12-30T09:20:59Z",
       "sha": "0cec993"
     },
+    "two-red-dwarfs-with-a-hidden-partner": {
+      "at": "2026-12-31T10:29:42Z",
+      "sha": "be7b804"
+    },
     "two-rr-lyrae-second-beat-led-for-a-while": {
       "at": "2026-12-25T03:35:36Z",
       "sha": "245b202"
@@ -28706,7 +28710,8 @@
     "5919": "/lost-asteroids-that-are-stars",
     "5920": "/tess-hz-6492-13-candidates",
     "5921": "/cfht-d4tnoj",
-    "5922": "/close-star-pairs-gaia-dr4-speeds-tess"
+    "5922": "/close-star-pairs-gaia-dr4-speeds-tess",
+    "5923": "/two-red-dwarfs-with-a-hidden-partner"
   },
   "verifications": {
     "jws059": [

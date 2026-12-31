@@ -20778,6 +20778,10 @@
       "at": "2026-12-28T23:03:23Z",
       "sha": "6274c79"
     },
+    "ucac4-805-020623-quadruple-candidate/no-eclipses-and-a-spin-out-of-step-with-the-orbit": {
+      "at": "2026-12-31T05:32:13Z",
+      "sha": "124a651"
+    },
     "uranus-subaru-2008-2024/uranus-period-pair": {
       "at": "2026-12-25T23:41:27Z",
       "sha": "db808dd"
@@ -28338,7 +28342,8 @@
     "5848": "/tic-337134552-eclipsing-red-dwarfs#followup-gaia-spectra-show-the-second-star-and-give-masses",
     "5849": "/four-distant-worlds-roman-1400-orbits#followup-five-orbits-older-images",
     "5850": "/roman-xmm-lss-nine-distant#followup-rxl0204-12-year-orbit",
-    "5851": "/roman-lmc-wfi06-wfi08-faint-eclipsing-binaries"
+    "5851": "/roman-lmc-wfi06-wfi08-faint-eclipsing-binaries",
+    "5853": "/ucac4-805-020623-quadruple-candidate#followup-no-eclipses-and-a-spin-out-of-step-with-the-orbit"
   },
   "verifications": {
     "jws059": [

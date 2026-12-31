@@ -13352,6 +13352,10 @@
       "at": "2026-12-24T10:35:14Z",
       "sha": "ad0619c"
     },
+    "tic-422288503-2d": {
+      "at": "2026-12-31T00:40:58Z",
+      "sha": "942aa74"
+    },
     "tic-424431647-01": {
       "at": "2026-12-11T04:50:27Z",
       "sha": "cee680b"
@@ -28147,7 +28151,8 @@
     "5798": "/decam-archive-32-tnos-landi",
     "5799": "/nsv-19992-second-binary#followup-aat-1996-velocity-test",
     "5800": "/asteroid-positions-wrong-times",
-    "5801": "/k2-tess-13-eclipsing-binaries#followup-two-are-triple-stars-and-one-hides-a-red-dwarf"
+    "5801": "/k2-tess-13-eclipsing-binaries#followup-two-are-triple-stars-and-one-hides-a-red-dwarf",
+    "5802": "/tic-422288503-2d"
   },
   "verifications": {
     "jws059": [

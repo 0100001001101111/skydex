@@ -149,3 +149,39 @@ SkyDex flagged two nearby fields at other epochs. I predicted each orbit at the 
 ## Credit
 
 Anton Sibilev with OpenAI Codex. Credit the original MPC contributors, the observing teams, CFHT and CADC, the Víctor M. Blanco 4 m Telescope and DECam at CTIO, NOIRLab, Gaia DR3 and Pan-STARRS1 DR2. See the [project acknowledgements](https://sso.fullnode.pro/n-sats/#sources) for the archive credits. Based in part on data collected at Subaru Telescope and obtained from the SMOKA, which is operated by the Astronomy Data Center, National Astronomical Observatory of Japan.
+
+## JUL0005 CFHT images
+
+Can you find the same moving source on both nights without using an ephemeris? Record the positions and rates of any candidates before comparing them with [the three July measurements](https://sso.fullnode.pro/n-sats/jul0005/#frame-T01). If you use motion-aligned stacks, try splitting each night and checking nearby sky at the same rate.
+
+These are the 16 CFHT/MegaCam exposures used in the fit. The choice of detectors and exposures narrows the search. A fresh reduction tests the detections on these images. It cannot measure the false-positive rate of the wider search. Astrometry from a night outside the published observations would give a separate test.
+
+The links go directly to the [Canadian Astronomy Data Centre](https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/cfht/). **CCD** retrieves a full 2112 × 4644 detector as a FITS file (about 20 MB). **Mosaic** retrieves the entire calibrated exposure (about 330 MB). Both links use the same pixels for that detector. Choose one per exposure. Times are mid-exposure UTC.
+
+### 8 July 2010 UTC
+
+| Product | Midpoint UTC | Seconds | CCD | Mosaic |
+| --- | --- | ---: | --- | ---: |
+| 1214580p | 12:22:40.186 | 180.092 | [ccd12](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1214580p.fits.fz?cutout=%5B13%5D%5B1%3A2112%2C1%3A4644%5D) | [335 MB](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1214580p.fits.fz) |
+| 1214582p | 12:30:16.730 | 180.052 | [ccd12](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1214582p.fits.fz?cutout=%5B13%5D%5B1%3A2112%2C1%3A4644%5D) | [335 MB](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1214582p.fits.fz) |
+| 1214584p | 12:37:55.611 | 180.075 | [ccd12](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1214584p.fits.fz?cutout=%5B13%5D%5B1%3A2112%2C1%3A4644%5D) | [335 MB](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1214584p.fits.fz) |
+| 1214586p | 12:45:34.226 | 180.064 | [ccd12](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1214586p.fits.fz?cutout=%5B13%5D%5B1%3A2112%2C1%3A4644%5D) | [336 MB](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1214586p.fits.fz) |
+| 1214588p | 12:53:13.232 | 180.060 | [ccd12](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1214588p.fits.fz?cutout=%5B13%5D%5B1%3A2112%2C1%3A4644%5D) | [336 MB](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1214588p.fits.fz) |
+| 1214590p | 13:00:49.517 | 180.072 | [ccd12](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1214590p.fits.fz?cutout=%5B13%5D%5B1%3A2112%2C1%3A4644%5D) | [335 MB](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1214590p.fits.fz) |
+| 1214592p | 13:08:28.828 | 180.055 | [ccd12](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1214592p.fits.fz?cutout=%5B13%5D%5B1%3A2112%2C1%3A4644%5D) | [335 MB](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1214592p.fits.fz) |
+
+### 12 July 2010 UTC
+
+| Product | Midpoint UTC | Seconds | CCD | Mosaic |
+| --- | --- | ---: | --- | ---: |
+| 1215116p | 12:26:40.623 | 180.064 | [ccd06](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1215116p.fits.fz?cutout=%5B7%5D%5B1%3A2112%2C1%3A4644%5D) | [324 MB](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1215116p.fits.fz) |
+| 1215124p | 12:59:45.522 | 180.058 | [ccd06](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1215124p.fits.fz?cutout=%5B7%5D%5B1%3A2112%2C1%3A4644%5D) | [323 MB](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1215124p.fits.fz) |
+| 1215126p | 13:07:35.679 | 180.063 | [ccd06](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1215126p.fits.fz?cutout=%5B7%5D%5B1%3A2112%2C1%3A4644%5D) | [323 MB](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1215126p.fits.fz) |
+| 1215127p | 13:11:24.334 | 180.059 | [ccd06](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1215127p.fits.fz?cutout=%5B7%5D%5B1%3A2112%2C1%3A4644%5D) | [323 MB](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1215127p.fits.fz) |
+| 1215129p | 13:19:01.420 | 180.050 | [ccd06](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1215129p.fits.fz?cutout=%5B7%5D%5B1%3A2112%2C1%3A4644%5D) | [322 MB](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1215129p.fits.fz) |
+| 1215130p | 13:22:49.658 | 180.056 | [ccd06](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1215130p.fits.fz?cutout=%5B7%5D%5B1%3A2112%2C1%3A4644%5D) | [322 MB](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1215130p.fits.fz) |
+| 1215135p | 13:41:51.633 | 180.058 | [ccd06](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1215135p.fits.fz?cutout=%5B7%5D%5B1%3A2112%2C1%3A4644%5D) | [321 MB](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1215135p.fits.fz) |
+| 1215141p | 14:04:45.382 | 180.052 | [ccd06](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1215141p.fits.fz?cutout=%5B7%5D%5B1%3A2112%2C1%3A4644%5D) | [320 MB](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1215141p.fits.fz) |
+| 1215151p | 14:42:51.778 | 180.072 | [ccd06](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1215151p.fits.fz?cutout=%5B7%5D%5B1%3A2112%2C1%3A4644%5D) | [325 MB](https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1215151p.fits.fz) |
+
+Source check on 31 December 2026. The product identifiers, sizes and archive checksums match all 16 mosaics used in this study. I compared the decoded pixels of 1214580p (ccd12) and 1215116p (ccd06) with the archive cutouts. Both arrays matched exactly.

@@ -8148,6 +8148,10 @@
       "at": "2026-12-25T05:36:35Z",
       "sha": "b3f6122"
     },
+    "lost-asteroids-that-are-stars": {
+      "at": "2026-12-31T10:22:01Z",
+      "sha": "38f8803"
+    },
     "lost-asteroids-wrong-dates-and-places": {
       "at": "2026-12-31T09:36:13Z",
       "sha": "a1a1974"
@@ -28686,7 +28690,8 @@
     "5915": "/sfjc-archival-tno-precoveries",
     "5916": "/koi-3226-4d",
     "5917": "/kondojiro-carbon-dioxide-june-2025",
-    "5918": "/koi-4501-neighbour-7d#followup-the-faint-star-is-probably-like-the-sun"
+    "5918": "/koi-4501-neighbour-7d#followup-the-faint-star-is-probably-like-the-sun",
+    "5919": "/lost-asteroids-that-are-stars"
   },
   "verifications": {
     "jws059": [

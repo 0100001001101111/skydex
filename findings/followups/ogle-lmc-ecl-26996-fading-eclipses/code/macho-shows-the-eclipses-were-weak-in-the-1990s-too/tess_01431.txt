@@ -1,0 +1,6 @@
+01431 planted 0% full light 9.8 e/s, median scatter 3.32; sectors kept 19 of 43 dropped [ 6  7  9 11 12 13 27 30 32 33 34 36 37 61 62 63 64 66 67 88 89 94 95 96]
+  2018.0-2019.7  6 sectors: size 111+-6%; primary 118+-10% secondary 98+-25%; wrong clock -17%
+  2020.0-2021.7  5 sectors: size 90+-66%; primary 6+-90% secondary 101+-82%; wrong clock -20%
+  2022.8-2024.0  3 sectors: size 95+-13%; primary 122+-20% secondary 34+-56%; wrong clock -19%
+  2024.8-2027.0  5 sectors: size 88+-8%; primary 81+-10% secondary 67+-9%; wrong clock -13%
+  2018.0-2027.0 19 sectors: size 100+-18%; primary 80+-25% secondary 81+-23%; wrong clock -16%

@@ -1,0 +1,9 @@
+26996 [('MACHO r', 401), ('MACHO b', 408), ('OGLE-IV I', 908), ('OGLE-IV V', 132), ('Gaia G', 75)]
+const cost [2509.6 2509.6 2509.6 2509.6 2509.6 2509.6] N 1924
+  T0 6000.4686 P 3.848024 r1 0.143 r2 0.124 light2/1 0.93 ecosw -0.0829 esinw 0.075 tilt terms [-0.2031]
+lin cost [2043.7 2043.7 2043.7 2043.7 2043.7 2043.7] N 1924
+  T0 6000.4615 P 3.848038 r1 0.134 r2 0.052 light2/1 0.11 ecosw -0.0788 esinw -0.045 tilt terms [0.0946 0.1591]
+  eclipses possible [np.float64(1994.4), np.float64(2018.0)] deepest 2006.3
+quad cost [2036.2 2036.2 2036.2 2036.2 2036.2 2036.2] N 1924
+  T0 6000.4615 P 3.848039 r1 0.113 r2 0.113 light2/1 0.56 ecosw -0.0787 esinw -0.044 tilt terms [0.1522 0.0869 0.0743]
+  eclipses possible [np.float64(1994.7), np.float64(2017.8)] deepest 2006.3

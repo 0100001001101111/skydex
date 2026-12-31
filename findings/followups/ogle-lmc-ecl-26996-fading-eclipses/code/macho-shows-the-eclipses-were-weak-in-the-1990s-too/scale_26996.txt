@@ -1,0 +1,9 @@
+26996 reference (2009.6, 2012.6) largest dip 0.158
+1992.6-1995.6 n 162 size   13+-12%, with free shift   16% at +1.39 h | wrong clock    1+-6% | full eclipse planted:  102+-5%
+1995.6-1997.6 n 340 size   18+- 5%, with free shift   18% at -0.00 h | wrong clock   -2+-4% | full eclipse planted:   99+-3%
+1997.6-2001.0 n 307 size   62+- 6%, with free shift   62% at -0.00 h | wrong clock   -2+-4% | full eclipse planted:   98+-4%
+2009.6-2011.6 n 322 size  103+- 3%, with free shift  103% at -0.00 h | wrong clock   -4+-3% | full eclipse planted:   96+-3%
+2011.6-2012.6 n 252 size   91+- 4%, with free shift   91% at -0.00 h | wrong clock    2+-5% | full eclipse planted:  100+-4%
+2012.6-2014.6 n 119 size   56+- 4%, with free shift   56% at -0.00 h | wrong clock   -0+-8% | full eclipse planted:  100+-8%
+2014.6-2017.6 n 177 size   32+- 4%, with free shift   32% at -0.00 h | wrong clock   -1+-4% | full eclipse planted:   98+-4%
+2017.6-2025.0 n 245 size    7+- 4%, with free shift    7% at +0.92 h | wrong clock   -1+-4% | full eclipse planted:   99+-4%

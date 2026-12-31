@@ -1,0 +1,5 @@
+star 361: ['361', '4:50:36.50', '-68:48:31.2', '79.33', '222.51', '99.999', '9.999', '17.996', '0', '0', '9.999', '57', '1', '0.044']
+same brightness 600 median scatter 0.0290, 90% 0.0360, 99% 0.5003; share above star 361: 0.062
+const expected scatter 0.0326 (0.0264-0.0402)
+lin expected scatter 0.0444 (0.0306-0.0586)
+quad expected scatter 0.0466 (0.0312-0.0664)

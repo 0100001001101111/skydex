@@ -1,0 +1,21 @@
+1992.6-1997.6 26996 r 252 size 15+-6% wrong clock -0+-7% scatter 0.027
+1992.6-1997.6 26996 b 254 size 24+-5% wrong clock -3+-4% scatter 0.020
+1992.6-1997.6 neighbour 1438 r 162 size 40+-37% wrong clock 4+-44% scatter 0.122
+1992.6-1997.6 neighbour 1438 b 91 size 36+-35% wrong clock -8+-24% scatter 0.103
+neighbour 2241 r no data
+neighbour 2241 b no data
+1992.6-1997.6 neighbour 1092 r 239 size 2+-10% wrong clock -1+-15% scatter 0.042
+1992.6-1997.6 neighbour 1092 b 247 size -4+-8% wrong clock 4+-8% scatter 0.036
+1997.6-2001.0 26996 r 154 size 63+-12% wrong clock 1+-7% scatter 0.035
+1997.6-2001.0 26996 b 155 size 52+-9% wrong clock 0+-7% scatter 0.027
+1997.6-2001.0 neighbour 1438 r 94 size 48+-44% wrong clock -7+-48% scatter 0.105
+1997.6-2001.0 neighbour 1438 b 46 size -84+-46% wrong clock -15+-53% scatter 0.087
+neighbour 2241 r no data
+neighbour 2241 b no data
+1997.6-2001.0 neighbour 1092 r 150 size 6+-18% wrong clock -5+-11% scatter 0.053
+1997.6-2001.0 neighbour 1092 b 150 size 7+-12% wrong clock -2+-6% scatter 0.034
+neighbour share of joint light 0.107, dip if it went dark 0.123 mag
+01166 outer orbit at most about 153 d (third star 25% of all mass)
+01166 outer orbit at most about 217 d (third star 50% of all mass)
+26996 outer orbit at most about 232 d (third star 25% of all mass)
+26996 outer orbit at most about 328 d (third star 50% of all mass)

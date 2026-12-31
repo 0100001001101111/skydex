@@ -1,0 +1,4 @@
+26996 without the old survey: cost [607.1 608.5 608.5 608.5 608.5] period 3.848025 window first 1976.6 last 2019.3 deepest 1996.2
+  fits as good (cost within 2): 27 first 1976.6-1989.3, deepest 1996.2-2004.0
+  1992.5-1995.8: predicted light cost 729.0, no eclipse 209.1, full eclipse 245.7; best size over ALL shifts of the orbit -21+-7% at shift -0.08 of an orbit
+  1995.8-2000.5: predicted light cost 3824.3, no eclipse 721.0, full eclipse 948.9; best size over ALL shifts of the orbit 29+-4% at shift +0.00 of an orbit

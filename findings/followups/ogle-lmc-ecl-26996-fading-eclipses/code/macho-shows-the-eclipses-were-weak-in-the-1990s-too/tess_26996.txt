@@ -1,0 +1,12 @@
+26996 planted 0% full light 9.9 e/s, median scatter 2.63; sectors kept 23 of 43 dropped [ 6  7  9 11 12 13 30 32 33 37 38 61 66 67 88 89 90 94 95 96]
+  2018.0-2019.7  6 sectors: size 2+-37%; primary -23+-34% secondary -39+-45%; wrong clock 1%
+  2020.0-2021.7  7 sectors: size -11+-21%; primary -3+-21% secondary -13+-32%; wrong clock -9%
+  2022.8-2024.0  6 sectors: size 5+-17%; primary 51+-41% secondary -39+-38%; wrong clock 6%
+  2024.8-2027.0  4 sectors: size 23+-50%; primary 60+-69% secondary 9+-35%; wrong clock -6%
+  2018.0-2027.0 23 sectors: size 2+-15%; primary 17+-19% secondary -23+-18%; wrong clock -3%
+26996 planted 50% full light 9.9 e/s, median scatter 2.55; sectors kept 23 of 43 dropped [ 6  7  9 11 12 13 30 32 33 37 38 61 66 67 88 89 90 94 95 96]
+  2018.0-2019.7  6 sectors: size 73+-47%; primary 53+-27% secondary -11+-95%; wrong clock 3%
+  2020.0-2021.7  7 sectors: size 55+-18%; primary 33+-17% secondary 29+-34%; wrong clock -8%
+  2022.8-2024.0  6 sectors: size 42+-62%; primary -9+-43% secondary -30+-93%; wrong clock 8%
+  2024.8-2027.0  4 sectors: size 17+-36%; primary 21+-30% secondary 27+-44%; wrong clock -2%
+  2018.0-2027.0 23 sectors: size 47+-21%; primary 25+-15% secondary 3+-35%; wrong clock 0%

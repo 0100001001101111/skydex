@@ -1,0 +1,4 @@
+26996 1992.6 1997.6 measurements in eclipse 43: expected mean 0.104, seen mean 0.022, median 0.016; deeper than half the expected: 7
+26996 1997.6 2001 measurements in eclipse 14: expected mean 0.117, seen mean 0.062, median 0.055; deeper than half the expected: 8
+26996 2009.6 2011.6 measurements in eclipse 28: expected mean 0.106, seen mean 0.112, median 0.115; deeper than half the expected: 27
+26996 2014.6 2025 measurements in eclipse 28: expected mean 0.118, seen mean 0.019, median 0.012; deeper than half the expected: 2

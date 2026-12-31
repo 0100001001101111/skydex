@@ -18934,6 +18934,10 @@
       "at": "2026-12-30T20:39:19Z",
       "sha": "5cd3d86"
     },
+    "koi-4501-neighbour-7d/the-faint-star-is-probably-like-the-sun": {
+      "at": "2026-12-31T10:20:01Z",
+      "sha": "24ec470"
+    },
     "koi-6017-third-body/third-star-passed-close-in-2013": {
       "at": "2026-12-28T08:29:36Z",
       "sha": "fa8ad3d"
@@ -28681,7 +28685,8 @@
     "5914": "/koi-7770-4d",
     "5915": "/sfjc-archival-tno-precoveries",
     "5916": "/koi-3226-4d",
-    "5917": "/kondojiro-carbon-dioxide-june-2025"
+    "5917": "/kondojiro-carbon-dioxide-june-2025",
+    "5918": "/koi-4501-neighbour-7d#followup-the-faint-star-is-probably-like-the-sun"
   },
   "verifications": {
     "jws059": [

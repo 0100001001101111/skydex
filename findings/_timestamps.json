@@ -13464,6 +13464,10 @@
       "at": "2026-12-29T17:04:33Z",
       "sha": "fed290f"
     },
+    "tic-446171342-01": {
+      "at": "2026-12-31T07:11:39Z",
+      "sha": "189c073"
+    },
     "tic-447960604-transit-candidate": {
       "at": "2026-12-22T18:03:50Z",
       "sha": "3116e3b"
@@ -28381,7 +28385,8 @@
     "5860": "/hd-74783-quadruple-candidate#followup-narrow-orbit-confirmed-next-closest-approach-june-2028",
     "5861": "/catwise-ultracool-ml-candidates",
     "5862": "/j230641-244055-white-dwarf-clock",
-    "5863": "/wdj2010p2126-sudden-drops#followup-two-fixed-levels-and-two-more-drops"
+    "5863": "/wdj2010p2126-sudden-drops#followup-two-fixed-levels-and-two-more-drops",
+    "5864": "/tic-446171342-01"
   },
   "verifications": {
     "jws059": [

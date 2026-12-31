@@ -11856,6 +11856,10 @@
       "at": "2026-12-28T21:15:03Z",
       "sha": "402b865"
     },
+    "slow-mover-near-saturn-september-2021": {
+      "at": "2026-12-31T07:38:04Z",
+      "sha": "8c9652c"
+    },
     "smash-dr2-gaia-dr4-outer-magellanic-satellite-limits": {
       "at": "2026-12-20T21:31:24Z",
       "sha": "a5ef597"
@@ -12803,6 +12807,10 @@
     "tic-186937636-01": {
       "at": "2026-12-21T08:35:29Z",
       "sha": "5cdb3c9"
+    },
+    "tic-187310205-7h": {
+      "at": "2026-12-31T07:36:52Z",
+      "sha": "7a23572"
     },
     "tic-187312084-13d": {
       "at": "2026-12-30T22:12:29Z",
@@ -28401,7 +28409,10 @@
     "5864": "/tic-446171342-01",
     "5865": "/jupiter-irregular-moon-candidate-2003-2018",
     "5866": "/validated-planets-batch-007-part-1",
-    "5867": "/hd-65092-skf-475-quintuple#followup-inner-orbits-hold-outer-link-is-loose-and-a-fast-spin"
+    "5867": "/hd-65092-skf-475-quintuple#followup-inner-orbits-hold-outer-link-is-loose-and-a-fast-spin",
+    "5868": "/tic-187310205-7h",
+    "5869": "/jupiter-irregular-moon-candidate-2003-2011",
+    "5870": "/slow-mover-near-saturn-september-2021"
   },
   "verifications": {
     "jws059": [

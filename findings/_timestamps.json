@@ -14204,6 +14204,10 @@
       "at": "2026-12-19T16:09:18Z",
       "sha": "562eb1c"
     },
+    "tic-63940954-too-heavy-for-a-planet": {
+      "at": "2026-12-31T18:12:57Z",
+      "sha": "bbb38ab"
+    },
     "tic-64599527-b-candidate": {
       "at": "2026-12-19T14:31:37Z",
       "sha": "db170f8"
@@ -29507,7 +29511,8 @@
     "6073": "/tic-149600955-01",
     "6074": "/abell370-giant-arc-variable-sources-jwst",
     "6075": "/dp1054-large-tno-2017-2021",
-    "6076": "/three-cepheid-companion-masses-gaia-dr4#followup-gaia-velocities-timing-and-distances-confirm-the-masses"
+    "6076": "/three-cepheid-companion-masses-gaia-dr4#followup-gaia-velocities-timing-and-distances-confirm-the-masses",
+    "6077": "/tic-63940954-too-heavy-for-a-planet"
   },
   "verifications": {
     "jws059": [

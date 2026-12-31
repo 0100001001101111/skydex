@@ -1,0 +1,4 @@
+TESS: middle 2054.3090 depth 15.30 mmag, whole length 5.26 h, flat bottom 3.19 h
+hours with more than half the depth: 4.22
+HATPI EPD 33 times 3105.698 3105.919 middle 3105.766 (68% 3105.740 to 3105.773; 95% 3105.727 to 3105.784)
+HATPI TFA 33 times 3105.698 3105.919 middle 3105.768 (68% 3105.742 to 3105.773; 95% 3105.729 to 3105.783)

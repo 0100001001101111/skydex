@@ -1,0 +1,4 @@
+COMPLETED 82 6 s
+COMPLETED 87 6 s
+WASP-5 G 11.99 known depth 13.4 mmag (percent 1.23); ASAS-SN 14.9 +- 1.6 from 112 visits; other phases: scatter 1.5, deepest 2.5
+WASP-6 G 11.97 known depth 22.9 mmag (percent 2.09); ASAS-SN 22.6 +- 1.8 from 57 visits; other phases: scatter 2.4, deepest 4.8

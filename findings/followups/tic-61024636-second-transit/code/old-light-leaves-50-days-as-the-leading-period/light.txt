@@ -1,0 +1,3 @@
+261 stars 11762 images; cameras {np.str_('227'): 2583, np.str_('228'): 9179}
+comparison stars 80
+columns TAMFLUX2 trends removed 4

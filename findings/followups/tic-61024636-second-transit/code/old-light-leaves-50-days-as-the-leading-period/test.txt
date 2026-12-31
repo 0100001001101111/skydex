@@ -1,0 +1,18 @@
+SuperWASP nights 129, 20-min noise 6.5, night-to-night 3.1 mmag
+n 29 P   36.257 WASP dips covered 3 ln odds   -2.01  Gaia  -0.00 [-3130.48 depth -7.3+-5.2] [-3021.71 depth 4.9+-5.7] [-2695.39 depth 5.8+-7.1]
+n 21 P   50.070 WASP dips covered 2 ln odds    2.79  Gaia  -0.00 [-3052.79 depth 8.7+-5.9] [-3002.72 depth 14.8+-5.4]
+n 20 P   52.573 WASP dips covered 1 ln odds   -5.80  Gaia  -0.00 [-2992.70 depth 1.6+-3.7]
+n 18 P   58.414 WASP dips covered 0 ln odds   -0.00  Gaia  -0.00
+n 17 P   61.851 WASP dips covered 0 ln odds   -0.02  Gaia  -1.43
+n 15 P   70.097 WASP dips covered 2 ln odds   -3.76  Gaia  -0.00 [-2992.70 depth 1.6+-3.7] [-2712.31 depth 9.3+-5.3]
+n 13 P   80.882 WASP dips covered 1 ln odds    0.12  Gaia  -0.00 [-2636.82 depth -47.3+-58.6]
+n 12 P   87.622 WASP dips covered 0 ln odds   -0.00  Gaia  -0.00
+n 10 P  105.146 WASP dips covered 1 ln odds   -5.80  Gaia  -0.00 [-2992.70 depth 1.6+-3.7]
+n  9 P  116.829 WASP dips covered 0 ln odds   -0.00  Gaia  -0.00
+n  7 P  150.209 WASP dips covered 1 ln odds   -0.34  Gaia  -0.00 [-3052.79 depth 8.7+-5.9]
+n  6 P  175.243 WASP dips covered 0 ln odds   -0.00  Gaia  -0.00
+n  5 P  210.292 WASP dips covered 1 ln odds   -3.72  Gaia  -0.00 [-2992.70 depth 1.6+-3.7]
+n  4 P  262.865 WASP dips covered 0 ln odds   -0.00  Gaia  -0.00
+n  3 P  350.487 WASP dips covered 0 ln odds   -0.00  Gaia  -0.00
+n  2 P  525.730 WASP dips covered 0 ln odds   -0.00  Gaia  -0.00
+n  1 P 1051.461 WASP dips covered 0 ln odds   -0.00  Gaia  -0.00

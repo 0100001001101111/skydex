@@ -13688,6 +13688,10 @@
       "at": "2026-12-31T12:59:32Z",
       "sha": "e294caa"
     },
+    "tic-271650657-82d-or-165d": {
+      "at": "2026-12-31T19:29:13Z",
+      "sha": "ecce6ed"
+    },
     "tic-271902973-01": {
       "at": "2026-12-22T18:43:01Z",
       "sha": "e8a0e91"
@@ -29555,7 +29559,8 @@
     "6085": "/wr-142a-velocities-124-day-orbit#followup-gaia-positions-and-keck-speeds-share-one-orbit",
     "6086": "/gct-archive-407-tnos",
     "6087": "/roman-p1023-j134729-493529",
-    "6088": "/jupiter-forty-one-moon-candidates"
+    "6088": "/jupiter-forty-one-moon-candidates",
+    "6089": "/tic-271650657-82d-or-165d"
   },
   "verifications": {
     "jws059": [

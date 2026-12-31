@@ -1,0 +1,10 @@
+g bright [np.float64(18.228), np.float64(18.224), np.float64(18.202), np.float64(18.218), np.float64(18.215)] faint [np.float64(18.374), np.float64(18.383), np.float64(18.381), np.float64(18.38), np.float64(18.386), np.float64(18.363)]
+r bright [np.float64(18.686), np.float64(18.672), np.float64(18.66), np.float64(18.674), np.float64(18.684)] faint [np.float64(18.812), np.float64(18.817), np.float64(18.804), np.float64(18.811), np.float64(18.797), np.float64(18.792)]
+depth g 0.161 +- 0.005 r 0.130 +- 0.006 ratio r/g 0.811 +- 0.028 (95%: 0.76-0.86)
+blackbody 25000 K cooling to 20000: g 0.443 r 0.385 ratio 0.870
+blackbody 25000 K cooling to 22500: g 0.203 r 0.177 ratio 0.875
+blackbody 37000 K cooling to 29600: g 0.370 r 0.335 ratio 0.904
+blackbody 37000 K cooling to 33300: g 0.171 r 0.155 ratio 0.908
+blackbody 60000 K cooling to 48000: g 0.317 r 0.297 ratio 0.936
+blackbody 60000 K cooling to 54000: g 0.148 r 0.139 ratio 0.939
+grey cover: 1.00; interstellar-like dust (Rv 3.1): 0.73

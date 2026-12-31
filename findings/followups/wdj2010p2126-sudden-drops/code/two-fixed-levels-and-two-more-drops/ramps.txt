@@ -1,0 +1,12 @@
+drop     start 2021-10-30 (2021-10-24..2021-11-02) length 5 d (0.5-30) change g +0.181 r +0.135
+drop     start 2022-10-29 (2022-10-20..2022-11-11) length 20 d (0.5-30) change g +0.191 r +0.166
+drop     start 2023-06-25 (2023-06-17..2023-07-07) length 14 d (2-30) change g +0.165 r +0.135
+drop     start 2024-05-31 (2024-05-27..2024-06-07) length 10 d (0.5-14) change g +0.144 r +0.117
+recovery start 2020-03-31 (2020-02-28..2020-04-16) length 90 d (60-140) change g -0.152 r -0.144
+recovery start 2022-02-08 (2021-12-30..2022-03-04) length 110 d (80-160) change g -0.189 r -0.149
+recovery start 2022-11-21 (2022-11-17..2023-01-28) length 160 d (10-190) change g -0.150 r -0.122
+recovery start 2023-09-13 (2023-07-31..2023-10-19) length 210 d (50-290) change g -0.170 r -0.118
+recovery start 2025-05-24 (2025-05-04..2025-06-13) length 110 d (60-160) change g -0.134 r -0.103
+planted length 3 -> found [np.float64(2.0), np.float64(2.0), np.float64(3.0), np.float64(3.0), np.float64(3.0), np.float64(3.0), np.float64(3.0), np.float64(3.0), np.float64(5.0), np.float64(10.0), np.float64(10.0), np.float64(20.0)]
+planted length 60 -> found [np.float64(40.0), np.float64(60.0), np.float64(60.0), np.float64(60.0), np.float64(60.0), np.float64(60.0), np.float64(60.0), np.float64(60.0), np.float64(60.0), np.float64(60.0), np.float64(80.0), np.float64(80.0)]
+planted length 100 -> found [np.float64(80.0), np.float64(80.0), np.float64(80.0), np.float64(100.0), np.float64(100.0), np.float64(100.0), np.float64(100.0), np.float64(100.0), np.float64(100.0), np.float64(100.0), np.float64(120.0), np.float64(120.0)]

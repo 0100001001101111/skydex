@@ -1,0 +1,31 @@
+iexu12030 1056 points of light
+if7g15030 439 points of light
+iexu12040 885 points of light
+if7g15040 901 points of light
+seen in all four images: 115 stars
+stars within 16 arcsec that are at most 6.23 mag fainter in either colour and not in Gaia DR3:
+  2.03 arcsec (-0.87 E -1.83 N): 5.64 mag fainter in F606W, 4.25 in F814W
+  2.62 arcsec (-2.38 E 1.11 N): 5.54 mag fainter in F606W, 4.74 in F814W
+  3.88 arcsec (0.69 E -3.81 N): 7.76 mag fainter in F606W, 6.21 in F814W
+  5.17 arcsec (5.11 E 0.77 N): 7.65 mag fainter in F606W, 5.71 in F814W
+  5.47 arcsec (0.63 E 5.43 N): 4.60 mag fainter in F606W, 3.47 in F814W
+  6.95 arcsec (6.25 E 3.03 N): 6.94 mag fainter in F606W, 5.26 in F814W
+  7.36 arcsec (7.14 E 1.80 N): 6.04 mag fainter in F606W, 4.36 in F814W
+  8.56 arcsec (5.40 E -6.64 N): 6.71 mag fainter in F606W, 5.38 in F814W
+  8.82 arcsec (8.78 E -0.85 N): 3.51 mag fainter in F606W, 3.44 in F814W
+  8.97 arcsec (-5.33 E 7.22 N): 4.20 mag fainter in F606W, 3.11 in F814W
+  9.79 arcsec (0.28 E 9.78 N): 5.48 mag fainter in F606W, 3.87 in F814W
+  11.35 arcsec (-0.29 E -11.34 N): 4.45 mag fainter in F606W, 3.36 in F814W
+  13.13 arcsec (12.52 E -3.96 N): 6.23 mag fainter in F606W, 4.55 in F814W
+  13.48 arcsec (-12.61 E -4.76 N): 7.37 mag fainter in F606W, 5.51 in F814W
+  13.52 arcsec (0.83 E -13.49 N): 5.43 mag fainter in F606W, 3.96 in F814W
+  13.56 arcsec (-12.77 E -4.56 N): 5.57 mag fainter in F606W, 4.31 in F814W
+  15.11 arcsec (-8.77 E -12.30 N): 7.92 mag fainter in F606W, 5.73 in F814W
+  15.49 arcsec (-3.86 E -15.01 N): 6.09 mag fainter in F606W, 3.59 in F814W
+  15.92 arcsec (-5.44 E 14.96 N): 6.83 mag fainter in F606W, 5.03 in F814W
+density: 0.0559 stars per square arcsec at most 6.23 mag fainter (85 stars); chance of one within 0.30 arcsec 1.58%; within 0.20 arcsec at most 5.48 mag fainter 0.63%; within 1 arcsec 17.6%
+
+stars like the target (F606W within 0.5 mag), colour minus the target colour:
+-0.026/-0.43 -0.031/-0.43 -0.038/-0.42 -0.098/-0.36 -0.045/-0.28 -0.021/-0.19 0.019/-0.17 0.022/-0.10 -0.052/-0.05 0.254/-0.04 -0.015/0.10 0.002/0.15 -0.046/0.15 -0.071/0.31 0.052/0.43
+main sequence at the target: colour -0.020 redder than the target, scatter 0.033 (14 stars), slope 0.047 mag per mag; target off by 0.6 times the scatter
+an equal pair would hide two stars 0.75 mag fainter: sequence there 0.145 redder than the target, scatter 0.038 (4 stars): 3.8 times the scatter

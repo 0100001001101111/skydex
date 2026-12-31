@@ -1,0 +1,45 @@
+Gaia DR4 within 16.6 arcsec: 31
+2.03 arcsec (-0.87 E -1.83 N) F606W +5.63 F814W +4.25, not in Gaia DR4 | from the missing light: 6.9 and 11.1 errors | must lose 16% (F814W) to 57% (F606W) of its light
+2.62 arcsec (-2.38 E 1.11 N) F606W +5.54 F814W +4.74, not in Gaia DR4 | from the missing light: 8.5 and 12.7 errors | must lose 25% (F814W) to 53% (F606W) of its light
+3.88 arcsec (0.69 E -3.81 N) F606W +7.76 F814W +6.21, not in Gaia DR4 | from the missing light: 14.7 and 22.5 errors | must lose 97% (F814W) to 405% (F606W) of its light
+3.95 arcsec (-2.68 E 2.90 N) F606W +-0.53 F814W +-0.48, G 17.54 | from the missing light: 13.2 and 20.3 errors | must lose 0% (F814W) to 0% (F606W) of its light
+4.83 arcsec (3.58 E -3.25 N) F606W +-0.10 F814W +-0.12, G 17.98 | from the missing light: 21.5 and 28.5 errors | must lose 0% (F814W) to 0% (F606W) of its light
+5.17 arcsec (5.11 E 0.78 N) F606W +7.65 F814W +5.71, not in Gaia DR4 | from the missing light: 24.9 and 30.4 errors | must lose 62% (F814W) to 368% (F606W) of its light
+5.47 arcsec (0.63 E 5.43 N) F606W +4.60 F814W +3.46, not in Gaia DR4 | from the missing light: 19.0 and 30.1 errors | must lose 8% (F814W) to 22% (F606W) of its light
+6.95 arcsec (6.25 E 3.03 N) F606W +6.94 F814W +5.26, not in Gaia DR4 | from the missing light: 31.3 and 40.0 errors | must lose 41% (F814W) to 192% (F606W) of its light
+7.05 arcsec (-4.22 E 5.64 N) F606W +2.13 F814W +1.60, G 20.05 | from the missing light: 24.7 and 37.7 errors | must lose 1% (F814W) to 2% (F606W) of its light
+7.36 arcsec (7.14 E 1.80 N) F606W +6.04 F814W +4.36, not in Gaia DR4 | from the missing light: 34.0 and 42.5 errors | must lose 18% (F814W) to 84% (F606W) of its light
+7.46 arcsec (1.72 E -7.26 N) F606W +0.14 F814W +0.14, G 18.23 | from the missing light: 27.4 and 42.5 errors | must lose 0% (F814W) to 0% (F606W) of its light
+8.53 arcsec (-8.19 E 2.38 N) F606W +-0.36 F814W +-0.26, G 17.72 | from the missing light: 34.0 and 45.5 errors | must lose 0% (F814W) to 0% (F606W) of its light
+8.56 arcsec (5.40 E -6.64 N) F606W +6.71 F814W +5.38, not in Gaia DR4 | from the missing light: 35.0 and 49.1 errors | must lose 45% (F814W) to 155% (F606W) of its light
+8.82 arcsec (8.78 E -0.85 N) F606W +3.51 F814W +3.44, G 21.87 | from the missing light: 40.8 and 50.8 errors | must lose 8% (F814W) to 8% (F606W) of its light
+8.97 arcsec (-5.33 E 7.22 N) F606W +4.20 F814W +3.11, not in Gaia DR4 | from the missing light: 32.0 and 48.3 errors | must lose 6% (F814W) to 15% (F606W) of its light
+9.30 arcsec (8.03 E 4.69 N) F606W +-0.86 F814W +-0.89, G 17.16 | from the missing light: 40.6 and 52.9 errors | must lose 0% (F814W) to 0% (F606W) of its light
+9.41 arcsec (9.38 E -0.75 N) F606W +2.01 F814W +1.71, G 19.99 | from the missing light: 43.4 and 54.1 errors | must lose 2% (F814W) to 2% (F606W) of its light
+9.79 arcsec (0.28 E 9.78 N) F606W +5.48 F814W +3.87, not in Gaia DR4 | from the missing light: 33.5 and 53.9 errors | must lose 11% (F814W) to 50% (F606W) of its light
+11.35 arcsec (-0.29 E -11.35 N) F606W +4.45 F814W +3.36, not in Gaia DR4 | from the missing light: 39.6 and 63.6 errors | must lose 7% (F814W) to 19% (F606W) of its light
+11.56 arcsec (7.80 E 8.53 N) F606W +0.62 F814W +0.52, G 18.67 | from the missing light: 46.5 and 65.0 errors | must lose 1% (F814W) to 1% (F606W) of its light
+12.02 arcsec (-10.53 E -5.82 N) F606W +1.71 F814W +1.49, G 19.74 | from the missing light: 47.9 and 65.5 errors | must lose 1% (F814W) to 2% (F606W) of its light
+12.23 arcsec (-12.19 E -0.96 N) F606W +2.77 F814W +2.26, G 20.65 | from the missing light: 50.6 and 66.2 errors | must lose 3% (F814W) to 4% (F606W) of its light
+12.46 arcsec (-1.15 E -12.41 N) F606W +-0.55 F814W +-0.50, G 17.55 | from the missing light: 43.3 and 69.6 errors | must lose 0% (F814W) to 0% (F606W) of its light
+12.88 arcsec (-8.69 E -9.51 N) F606W +2.34 F814W +1.71, G 20.18 | from the missing light: 48.5 and 70.8 errors | must lose 2% (F814W) to 3% (F606W) of its light
+13.12 arcsec (-8.93 E 9.61 N) F606W +-0.04 F814W +-0.29, G 17.97 | from the missing light: 48.8 and 71.3 errors | must lose 0% (F814W) to 0% (F606W) of its light
+13.13 arcsec (12.52 E -3.96 N) F606W +6.24 F814W +4.55, not in Gaia DR4 | from the missing light: 58.7 and 74.8 errors | must lose 21% (F814W) to 100% (F606W) of its light
+13.19 arcsec (-11.33 E 6.75 N) F606W +2.37 F814W +2.46, G 20.45 | from the missing light: 52.0 and 71.5 errors | must lose 3% (F814W) to 3% (F606W) of its light
+13.47 arcsec (-12.52 E 4.97 N) F606W +3.15 F814W +2.50, G 20.96 | from the missing light: 54.5 and 73.0 errors | must lose 3% (F814W) to 6% (F606W) of its light
+13.48 arcsec (-12.61 E -4.76 N) F606W +7.37 F814W +5.51, not in Gaia DR4 | from the missing light: 55.0 and 73.4 errors | must lose 51% (F814W) to 283% (F606W) of its light
+13.52 arcsec (0.83 E -13.49 N) F606W +5.43 F814W +3.96, not in Gaia DR4 | from the missing light: 47.4 and 75.8 errors | must lose 12% (F814W) to 48% (F606W) of its light
+13.56 arcsec (-12.77 E -4.56 N) F606W +5.57 F814W +4.31, not in Gaia DR4 | from the missing light: 55.4 and 73.9 errors | must lose 17% (F814W) to 54% (F606W) of its light
+13.62 arcsec (12.30 E 5.83 N) F606W +2.43 F814W +1.92, G 20.35 | from the missing light: 59.4 and 77.0 errors | must lose 2% (F814W) to 3% (F606W) of its light
+13.88 arcsec (10.36 E -9.24 N) F606W +2.52 F814W +2.08, G 20.44 | from the missing light: 57.5 and 78.8 errors | must lose 2% (F814W) to 3% (F606W) of its light
+14.01 arcsec (-0.23 E -14.01 N) F606W +0.10 F814W +0.11, G 18.18 | from the missing light: 48.8 and 78.4 errors | must lose 0% (F814W) to 0% (F606W) of its light
+14.41 arcsec (-10.92 E -9.40 N) F606W +-0.06 F814W +-0.00, G 18.03 | from the missing light: 55.7 and 79.1 errors | must lose 0% (F814W) to 0% (F606W) of its light
+14.72 arcsec (14.02 E -4.49 N) F606W +0.31 F814W +0.38, G 18.41 | from the missing light: 65.4 and 83.6 errors | must lose 0% (F814W) to 0% (F606W) of its light
+15.11 arcsec (-8.77 E -12.30 N) F606W +7.92 F814W +5.73, not in Gaia DR4 | from the missing light: 55.8 and 83.4 errors | must lose 63% (F814W) to 472% (F606W) of its light
+15.22 arcsec (12.72 E 8.36 N) F606W +-0.85 F814W +-0.82, G 17.17 | from the missing light: 64.4 and 85.7 errors | must lose 0% (F814W) to 0% (F606W) of its light
+15.23 arcsec (2.70 E 14.99 N) F606W +0.43 F814W +0.38, G 18.49 | from the missing light: 53.2 and 84.4 errors | must lose 0% (F814W) to 0% (F606W) of its light
+15.25 arcsec (15.08 E -2.27 N) F606W +3.35 F814W +2.54, G 21.09 | from the missing light: 68.6 and 86.6 errors | must lose 3% (F814W) to 7% (F606W) of its light
+15.47 arcsec (-15.10 E 3.35 N) F606W +0.83 F814W +0.67, G 18.85 | from the missing light: 64.1 and 84.1 errors | must lose 1% (F814W) to 1% (F606W) of its light
+15.49 arcsec (-3.86 E -15.01 N) F606W +6.09 F814W +3.59, not in Gaia DR4 | from the missing light: 54.1 and 86.2 errors | must lose 9% (F814W) to 88% (F606W) of its light
+15.92 arcsec (-5.44 E 14.96 N) F606W +6.83 F814W +5.03, not in Gaia DR4 | from the missing light: 55.3 and 87.3 errors | must lose 33% (F814W) to 173% (F606W) of its light
+the target itself: 2.6 and 1.9 errors

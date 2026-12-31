@@ -1,0 +1,10 @@
+2004-09-27 CLEAR1L/F814W stars 20 with a neighbour 2 | target there True share of its light per background error 0.00007
+2004-09-27 F606W/CLEAR2L stars 20 with a neighbour 2 | target there True share of its light per background error 0.00006
+2010-03-25 F606W stars 34 with a neighbour 14 | target there True share of its light per background error 0.00001
+2012-07-16 F606W stars 36 with a neighbour 13 | target there True share of its light per background error 0.00001
+2012-10-03 F475W/CLEAR2L stars 29 with a neighbour 2 | target there True share of its light per background error 0.00001
+2022-10-14 F606W stars 37 with a neighbour 1 | target there True share of its light per background error 0.00001
+2022-10-14 F814W stars 37 with a neighbour 0 | target there True share of its light per background error 0.00001
+2025-03-07 F606W stars 34 with a neighbour 1 | target there True share of its light per background error 0.00001
+2025-03-07 F814W stars 34 with a neighbour 2 | target there True share of its light per background error 0.00001
+34 stars seen in most images

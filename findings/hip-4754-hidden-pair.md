@@ -7,7 +7,7 @@ claim_type: new discovery
 kind: multiple-star
 uat: ["Spectroscopic binary stars", "Multiple stars", "Radial velocity"]
 moving: false
-discoverer: "Atlearia (@Atlearia)"
+discoverer: "Ning Ye (@Atlearia)"
 discovered_date: "2026-12-26"
 viewer: figure
 images:
@@ -87,8 +87,8 @@ reproduce:
   data_inputs: "Keck NIRSPEC exposures in frames.csv and blind_frames.csv, PHOENIX-ACES models, Gaia DR4 source 2784436545062394112 and Latham et al. (2002), VizieR J/AJ/124/1144. The README gives the commands."
 credit:
   observed_by: "Keck/NIRSPEC programs of Heasley and Prato, ESA Gaia/DPAC and Latham et al."
-  measured_by: "Atlearia"
-  found_by: "Atlearia"
+  measured_by: "Ning Ye (@Atlearia)"
+  found_by: "Ning Ye (@Atlearia)"
 data:
   survey: "Keck/NIRSPEC, Gaia RVS and historical radial velocities"
   release: "Keck Observatory Archive 2002–2004, Gaia DR4 and Latham et al. 2002"
@@ -131,4 +131,4 @@ Velocities are in km/s relative to the Solar System barycenter. Both RMS values 
 
 The two fits share the same Keck nights, and calibration and modeling can shift velocities by several km/s. One June peak overlaps the bright star, the September result depends on wavelength choice, and the optical data still allow a single moving cool spectrum. Repeated observations of both signals exchanging velocities around Ab’s predicted center would test the candidate pair and constrain its inner orbit.
 
-*Atlearia directed the analysis. OpenAI Codex assisted with the measurements, blind computational review, checks and writing.*
+*Ning Ye directed the analysis. OpenAI Codex assisted with the measurements, blind computational review, checks and writing.*

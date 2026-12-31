@@ -1,0 +1,4 @@
+ZTF zg 659 nights, scatter 0.041 mag; 124.4 d: gain 6.4 swing 0.0054 mag; best 107.7 at 29.5 d; share of periods better 0.12; at 62.2 d 0.9
+ZTF zi 85 nights, scatter 0.011 mag; 124.4 d: gain 11.2 swing 0.0080 mag; best 11.3 at 154.6 d; share of periods better 0.01; at 62.2 d 0.8
+ZTF zr 792 nights, scatter 0.020 mag; 124.4 d: gain 0.5 swing 0.0007 mag; best 41.9 at 182.9 d; share of periods better 0.79; at 62.2 d 4.2
+Gaia G 57 nights, scatter 0.004 mag; 124.4 d: gain 1.9 swing 0.0008 mag; best 17.1 at 19.7 d; share of periods better 0.38; at 62.2 d 2.6

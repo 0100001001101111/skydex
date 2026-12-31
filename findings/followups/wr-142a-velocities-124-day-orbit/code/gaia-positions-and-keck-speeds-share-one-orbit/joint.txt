@@ -1,0 +1,27 @@
+positions min 86.1 at P 124.45 phase 0.30; P 124.44 +- 0.37 (95% 123.75-125.20)
+Keck min 5.4 at P 125.00 phase 0.34; P 124.97 +- 0.12 (95% 124.75-125.20)
+together min 94.0 at P 124.85 phase 0.32; P 124.89 +- 0.11 (95% 124.70-125.10)
+price of agreement: chi2 +2.5 for 2 shared numbers (period, phase)
+same for Keck phases moved by 0..0.5 (repeats after half a turn): [2.5 3.2 4.5 5.9 7.3 8.1 8.1 8.1 8.2 8.1 8.1 8.1 8.1 8.2 8.1 8.1 8.1 8.1
+ 7.3 5.7 4.  2.9 2.  1.8 2.1]
+Gaia speeds at the phase of the joint orbit (P 124.85, 0.32), no freedom left but the size:
+   smooth  4 order 1 all  K 15 +- 7, shuffled dates larger 0.019
+   smooth  4 order 1 blue K 13 +- 9, shuffled dates larger 0.061
+   smooth  4 order 1 red  K 7 +- 9, shuffled dates larger 0.237
+   smooth  4 order 2 all  K 12 +- 8, shuffled dates larger 0.070
+   smooth  4 order 2 blue K 12 +- 8, shuffled dates larger 0.052
+   smooth  4 order 2 red  K 5 +- 9, shuffled dates larger 0.273
+   smooth  8 order 1 all  K 28 +- 11, shuffled dates larger 0.007
+   smooth  8 order 1 blue K 28 +- 12, shuffled dates larger 0.005
+   smooth  8 order 1 red  K 26 +- 17, shuffled dates larger 0.060
+   smooth  8 order 2 all  K 25 +- 12, shuffled dates larger 0.020
+   smooth  8 order 2 blue K 31 +- 11, shuffled dates larger 0.001
+   smooth  8 order 2 red  K 23 +- 16, shuffled dates larger 0.073
+   smooth 14 order 1 all  K 34 +- 14, shuffled dates larger 0.005
+   smooth 14 order 1 blue K 34 +- 14, shuffled dates larger 0.004
+   smooth 14 order 1 red  K 44 +- 25, shuffled dates larger 0.034
+   smooth 14 order 2 all  K 30 +- 14, shuffled dates larger 0.014
+   smooth 14 order 2 blue K 37 +- 13, shuffled dates larger 0.001
+   smooth 14 order 2 red  K 44 +- 25, shuffled dates larger 0.039
+parallax +0.00: size of light path 0.67 (0.54 to 0.83) au, star from speeds 0.60 (0.47 to 0.94) au, companion 10.16 (6.20 to 20.22) Suns, share of light -0.05 (-0.23 to 0.23), above 0.29: 0.015
+parallax +0.04: size of light path 0.62 (0.50 to 0.76) au, star from speeds 0.60 (0.47 to 0.94) au, companion 10.19 (6.19 to 20.62) Suns, share of light -0.02 (-0.18 to 0.25), above 0.29: 0.017

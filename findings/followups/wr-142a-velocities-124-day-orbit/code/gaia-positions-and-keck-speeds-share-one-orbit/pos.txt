@@ -1,0 +1,8 @@
+passes 95 kept 95 left out []
+extra error 0.140 mas; no orbit chi2 237 of 90; best 86 at P 124.4
+best other period: chi2 118 at 54.3 d
+fine: P 124.42 (124.04-124.80) chi2 86.0 of 85; with a second harmonic 84.9 (4 more numbers)
+  P 124.34 chi2 +0.0
+  P 124.82 chi2 +1.0
+  P 124.97 chi2 +1.9
+P 124.420 (124.040-124.820) size 0.348 (0.315-0.382) tilt from pole 50.155 (41.412-57.665) node 20.417 (5.212-174.118) parallax 0.518 (0.490-0.545) sense 0.0

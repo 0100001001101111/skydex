@@ -1,0 +1,20 @@
+pixel scatter over stated error 0.86; neighbouring pixels correlated 0.25
+smooth  4 order 1 all : K 18 phase 0.38 gain 18.9, chi2 135 of 42; planted 40 -> 40 +- 5, phase 0.30 +- 0.01; planted 0 -> 9; corrected K 18; shuffled dates as good 0.0768
+smooth  4 order 1 blue: K 16 phase 0.41 gain 6.4, chi2 74 of 42; planted 40 -> 36 +- 8, phase 0.30 +- 0.03; planted 0 -> 10; corrected K 18; shuffled dates as good 0.1694
+smooth  4 order 1 red : K 17 phase 0.48 gain 6.8, chi2 71 of 42; planted 40 -> 27 +- 8, phase 0.31 +- 0.05; planted 0 -> 9; corrected K 25; shuffled dates as good 0.1740
+smooth  4 order 2 all : K 17 phase 0.43 gain 17.2, chi2 147 of 42; planted 40 -> 33 +- 5, phase 0.31 +- 0.02; planted 0 -> 6; corrected K 21; shuffled dates as good 0.1240
+smooth  4 order 2 blue: K 14 phase 0.40 gain 3.9, chi2 49 of 42; planted 40 -> 32 +- 8, phase 0.31 +- 0.04; planted 0 -> 10; corrected K 18; shuffled dates as good 0.2220
+smooth  4 order 2 red : K 16 phase 0.49 gain 5.7, chi2 59 of 42; planted 40 -> 28 +- 8, phase 0.30 +- 0.05; planted 0 -> 9; corrected K 23; shuffled dates as good 0.1754
+smooth  8 order 1 all : K 29 phase 0.35 gain 33.7, chi2 199 of 42; planted 40 -> 51 +- 6, phase 0.30 +- 0.01; planted 0 -> 11; corrected K 23; shuffled dates as good 0.0392
+smooth  8 order 1 blue: K 31 phase 0.38 gain 14.3, chi2 84 of 42; planted 40 -> 46 +- 10, phase 0.30 +- 0.03; planted 0 -> 12; corrected K 26; shuffled dates as good 0.0352
+smooth  8 order 1 red : K 31 phase 0.38 gain 8.4, chi2 101 of 42; planted 40 -> 43 +- 13, phase 0.31 +- 0.04; planted 0 -> 14; corrected K 29; shuffled dates as good 0.2108
+smooth  8 order 2 all : K 28 phase 0.38 gain 26.9, chi2 189 of 42; planted 40 -> 43 +- 7, phase 0.31 +- 0.02; planted 0 -> 7; corrected K 26; shuffled dates as good 0.0792
+smooth  8 order 2 blue: K 33 phase 0.36 gain 12.1, chi2 56 of 42; planted 40 -> 44 +- 11, phase 0.31 +- 0.03; planted 0 -> 13; corrected K 30; shuffled dates as good 0.0174
+smooth  8 order 2 red : K 28 phase 0.38 gain 6.0, chi2 83 of 42; planted 40 -> 47 +- 13, phase 0.30 +- 0.04; planted 0 -> 15; corrected K 24; shuffled dates as good 0.2582
+smooth 14 order 1 all : K 35 phase 0.34 gain 36.7, chi2 226 of 42; planted 40 -> 57 +- 7, phase 0.30 +- 0.01; planted 0 -> 12; corrected K 24; shuffled dates as good 0.0436
+smooth 14 order 1 blue: K 37 phase 0.38 gain 15.2, chi2 79 of 42; planted 40 -> 53 +- 11, phase 0.30 +- 0.03; planted 0 -> 14; corrected K 28; shuffled dates as good 0.0222
+smooth 14 order 1 red : K 49 phase 0.37 gain 11.5, chi2 130 of 42; planted 40 -> 51 +- 17, phase 0.31 +- 0.04; planted 0 -> 19; corrected K 39; shuffled dates as good 0.1808
+smooth 14 order 2 all : K 33 phase 0.38 gain 28.8, chi2 208 of 42; planted 40 -> 47 +- 8, phase 0.31 +- 0.02; planted 0 -> 8; corrected K 28; shuffled dates as good 0.0850
+smooth 14 order 2 blue: K 39 phase 0.36 gain 12.8, chi2 53 of 42; planted 40 -> 50 +- 13, phase 0.31 +- 0.04; planted 0 -> 15; corrected K 32; shuffled dates as good 0.0098
+smooth 14 order 2 red : K 48 phase 0.36 gain 8.8, chi2 97 of 42; planted 40 -> 60 +- 19, phase 0.30 +- 0.04; planted 0 -> 21; corrected K 32; shuffled dates as good 0.1696
+periods 40-400 d: gain at 124.4 d 26.9, best 44.7 at 200.0 d; share of periods better 0.079

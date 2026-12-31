@@ -18442,6 +18442,10 @@
       "at": "2026-12-24T23:24:17Z",
       "sha": "da5d511"
     },
+    "hd-65092-skf-475-quintuple/inner-orbits-hold-outer-link-is-loose-and-a-fast-spin": {
+      "at": "2026-12-31T07:32:29Z",
+      "sha": "16390f3"
+    },
     "hd-67065-hd-39660-dark-companions/confirmation-note-heavy-companions-not-shown-dark": {
       "at": "2026-12-12T19:09:58Z",
       "sha": "8632495"
@@ -28396,7 +28400,8 @@
     "5863": "/wdj2010p2126-sudden-drops#followup-two-fixed-levels-and-two-more-drops",
     "5864": "/tic-446171342-01",
     "5865": "/jupiter-irregular-moon-candidate-2003-2018",
-    "5866": "/validated-planets-batch-007-part-1"
+    "5866": "/validated-planets-batch-007-part-1",
+    "5867": "/hd-65092-skf-475-quintuple#followup-inner-orbits-hold-outer-link-is-loose-and-a-fast-spin"
   },
   "verifications": {
     "jws059": [

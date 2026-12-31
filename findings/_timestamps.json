@@ -29349,7 +29349,8 @@
     "6024": "/gaia22ebr-ztf18abtviwp-eclipsing-polar-candidates",
     "6025": "/eleven-eclipsing-white-dwarf-candidates",
     "6026": "/two-eclipsing-star-pairs-orion-corot",
-    "6028": "/six-published-orbit-tilts-against-gaia-dr4"
+    "6028": "/six-published-orbit-tilts-against-gaia-dr4",
+    "6029": "/validated-planets-batch-002-part-2"
   },
   "verifications": {
     "jws059": [

@@ -1,0 +1,12 @@
+constant speed -19.8 km/s, chi2 26.9 for 17 visits
+extra error for chi2 = visits - 1: 5.2 km/s
+P 32.39 round orbit: K -4.5 +- 3.0 km/s, chi2 13.6
+P 64.78 round orbit: K 1.8 +- 2.9 km/s, chi2 15.5
+largest K allowed (3 sigma) on the 32.39-day orbit and the partner mass for a star of 2.0 / 2.5 Suns
+  e 0.0: K below 5 km/s -> partner below 0.11 / 0.13 Suns
+  e 0.2: K below 6 km/s -> partner below 0.16 / 0.18 Suns
+  e 0.4: K below 13 km/s -> partner below 0.30 / 0.35 Suns
+  e 0.6: K below 25 km/s -> partner below 0.57 / 0.65 Suns
+planted partner of 0.5 Suns: K 17 km/s, found (3 sigma) in 100%
+planted partner of 1.0 Suns: K 31 km/s, found (3 sigma) in 100%
+planted partner of 2.0 Suns: K 51 km/s, found (3 sigma) in 100%

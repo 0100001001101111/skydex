@@ -1,0 +1,13 @@
+wavelength frame: one fixed pattern, chi2 as given 10805, with Gaia motion added 10842, taken off 10813 (points 14511)
+s(t) [ 0.81  0.54 -0.2   0.37  0.38  0.51  0.39 -0.92 -0.37 -0.37 -0.5   0.55
+  0.94  0.95  0.41  0.41  0.29]
+chi2 minus smallest; rows K1, columns K2 [  0  20  40  60  80 100]
+[[176  86  56  46  32  34]
+ [ 73  50  41  32  16  19]
+ [ 43  42  36  24  10  18]
+ [ 32  34  24  12   3  17]
+ [ 24  23  12   3   0  22]
+ [ 21  19  11   7  11  40]]
+gain over no motion 175.6
+clock moved by 5% steps, gains: [168 175 165 157 149 146 173 163 156 168 174 152 150 191 205 211 218 143
+ 164] as good as the real clock: 4 of 19

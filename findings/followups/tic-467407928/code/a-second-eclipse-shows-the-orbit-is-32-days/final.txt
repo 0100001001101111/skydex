@@ -1,0 +1,22 @@
+S10 second dip minus main eclipse: -0.01 -0.03 pixel
+S10 main eclipse minus star 0.10 0.17
+S10 second dip minus star 0.09 0.14
+S100 second dip minus star -0.22 0.00
+S11 main eclipse minus star -0.21 0.02
+S37 main eclipse minus star -0.02 0.13
+S64 second dip minus main eclipse: 0.04 -0.21 pixel
+S64 main eclipse minus star -0.16 0.10
+S64 second dip minus star -0.12 -0.11
+S90 second dip minus star 0.12 0.10
+S99 second dip minus main eclipse: 0.34 0.29 pixel
+S99 main eclipse minus star 0.07 -0.03
+S99 second dip minus star 0.41 0.26
+blank windows 527: scatter 0.08%, largest dip 0.73%, above 1%: 0
+main model without foreign light: depth 35.73%, length 9.2 h, middle 0.000 d
+second model without foreign light: depth 2.61%, length 16.2 h, middle 15.794 d
+light of neighbours in RP relative to the star: [('88.8', 0.019), ('0.01', 1.0), ('13.9', 0.373), ('37.4', 0.028), ('72.5', 0.042), ('33.9', 0.263)]
+e 0.553, separation of the two line sets for 4.2 Suns: largest 131 km/s at day 2.7, and 127 km/s at day 29.6 after the eclipse
+next main 2027-01-20 14:14  second 2027-02-05 09:55
+next main 2027-02-21 23:38  second 2027-03-09 19:18
+next main 2027-03-26 09:01  second 2027-04-11 04:42
+rms second 0.101% main 0.143%

@@ -1,0 +1,16 @@
+S10 light 22860 e/s, scatter 913 ppm (half hour), lowest outside eclipse -1.47%
+    eclipse cycle 0: depth in the middle hour 20.33%, light lost 3.973 %*d, duration 4.50 h at half depth
+S100 light 22267 e/s, scatter 709 ppm (half hour), lowest outside eclipse -1.61%
+S11 light 22695 e/s, scatter 730 ppm (half hour), lowest outside eclipse -1.60%
+    eclipse cycle 1: depth in the middle hour 21.05%, light lost 4.150 %*d, duration 4.50 h at half depth
+S37 light 22202 e/s, scatter 696 ppm (half hour), lowest outside eclipse -0.38%
+    eclipse cycle 23: depth in the middle hour 20.15%, light lost 3.967 %*d, duration 4.50 h at half depth
+S38 left out: star off the detector
+S64 light 23067 e/s, scatter 729 ppm (half hour), lowest outside eclipse -1.39%
+    eclipse cycle 46: depth in the middle hour 20.69%, light lost 4.096 %*d, duration 5.00 h at half depth
+S90 light 23200 e/s, scatter 671 ppm (half hour), lowest outside eclipse -1.42%
+S99 light 20628 e/s, scatter 856 ppm (half hour), lowest outside eclipse -1.20%
+    eclipse cycle 77: depth in the middle hour 21.37%, light lost 4.191 %*d, duration 4.50 h at half depth
+phases covered 100%, twice or more 100%
+strongest mean dips (percent, orbits, day after eclipse) [(np.float64(1.282), 5, np.float64(15.85)), (np.float64(1.281), 5, np.float64(15.75)), (np.float64(1.267), 5, np.float64(15.8)), (np.float64(1.241), 5, np.float64(15.7)), (np.float64(1.179), 5, np.float64(15.9)), (np.float64(1.001), 5, np.float64(15.65)), (np.float64(0.909), 5, np.float64(15.95)), (np.float64(0.784), 5, np.float64(15.6))]
+at half orbit [[-0.7775781  -0.54978774  5.         16.2       ]]

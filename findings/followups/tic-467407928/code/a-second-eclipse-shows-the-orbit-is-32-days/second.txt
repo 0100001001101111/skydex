@@ -1,0 +1,19 @@
+S10 main cycle 0 BTJD 1575.67 depth(3h) 18.59% scatter 0.06% deepest 20.35% at +0.0 h |  0.0 0.0 -0.0 -0.1 -0.1 1.5 6.1 12.0 17.6 20.4 17.8 10.8 6.4 1.8 0.1 -0.0 -0.0 -0.0 0.0
+      peak pixel x 6 y 6, centre 5.54 5.74, value 767 e/s
+S10 second cycle 0 BTJD 1591.47 depth(3h) 1.45% scatter 0.07% deepest 1.52% at +0.5 h |  -0.0 -0.0 0.1 0.4 0.8 1.0 1.1 1.3 1.4 1.5 1.5 1.3 1.1 0.9 0.7 0.5 0.3 0.1 0.1
+      peak pixel x 6 y 6, centre 5.53 5.70, value 58 e/s
+S100 second cycle 77 BTJD 4085.59 depth(3h) 1.53% scatter 0.05% deepest 1.59% at +0.0 h |  -0.1 -0.0 0.1 0.4 0.7 1.0 1.2 1.4 1.5 1.6 1.5 1.4 1.2 1.0 0.7 0.4 0.2 0.0 0.0
+      peak pixel x 5 y 5, centre 5.03 5.31, value 64 e/s
+S11 main cycle 1 BTJD 1608.06 depth(3h) 19.17% scatter 0.09% deepest 20.98% at +0.0 h |  -0.0 0.1 0.1 0.1 0.1 2.1 7.0 13.2 18.7 21.0 17.8 11.9 5.8 1.3 -0.1 -0.0 0.0 0.1 0.3
+      peak pixel x 5 y 5, centre 5.00 5.41, value 796 e/s
+S64 main cycle 46 BTJD 3065.66 depth(3h) 18.95% scatter 0.05% deepest 20.68% at +0.0 h |  0.0 0.0 0.1 0.1 0.1 1.9 6.7 12.7 18.4 20.7 17.8 12.0 6.0 1.5 0.1 0.2 0.1 0.0 0.1
+      peak pixel x 5 y 5, centre 5.20 5.41, value 788 e/s
+S64 second cycle 45 BTJD 3049.07 depth(3h) 1.41% scatter 0.08% deepest 1.42% at +1.0 h |  0.1 0.1 0.3 0.5 0.7 0.9 1.1 1.3 1.4 1.4 1.4 1.3 1.2 0.9 0.7 0.4 0.2 0.0 -0.0
+      peak pixel x 5 y 5, centre 5.24 5.17, value 71 e/s
+S90 second cycle 67 BTJD 3761.68 depth(3h) 1.39% scatter 0.08% deepest 1.44% at +0.0 h |  -0.1 -0.1 0.1 0.4 0.7 0.9 1.2 1.3 1.4 1.4 1.4 1.2 1.1 0.8 0.6 0.3 0.1 -0.1 -0.1
+      peak pixel x 6 y 5, centre 5.69 5.49, value 64 e/s
+S99 main cycle 77 BTJD 4069.79 depth(3h) 19.49% scatter 0.10% deepest 21.34% at +0.0 h |  0.0 0.0 0.0 0.0 0.1 1.9 6.8 13.0 18.8 21.3 18.3 12.3 6.2 1.5 -0.1 -0.1 -0.1 0.0 0.3
+      peak pixel x 6 y 5, centre 5.92 5.43, value 845 e/s
+S99 second cycle 76 BTJD 4053.20 depth(3h) 1.46% scatter 0.18% deepest nan% at -9.0 h |  nan 0.6 0.7 0.8 1.3 1.3 1.3 1.5 1.5 1.5 1.4 1.3 1.1 0.9 0.7 0.4 0.2 0.0 0.0
+      peak pixel x 0 y 0, centre 0.00 0.00, value 87 e/s
+star at [[5.84738486 5.46033506]]

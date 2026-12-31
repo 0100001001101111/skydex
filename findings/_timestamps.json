@@ -8952,6 +8952,10 @@
       "at": "2026-12-25T11:12:32Z",
       "sha": "ea43b7c"
     },
+    "near-earth-asteroids-harvard-plates-before-discovery": {
+      "at": "2026-12-31T12:48:20Z",
+      "sha": "1cafe5e"
+    },
     "nearby-cool-pairs-20261212": {
       "at": "2026-12-13T18:23:19Z",
       "sha": "54996e9"
@@ -29137,7 +29141,9 @@
     "5974": "/gaia-supernovae-missed-or-untyped-2014-2020",
     "5975": "/two-eclipsing-star-pairs-orion-corot#followup-gaia-confirms-both-pairs",
     "5976": "/tess-69-sector-kilonova-search-null#followup-atlas-open-events",
-    "5977": "/validated-planets-batch-012"
+    "5977": "/validated-planets-batch-012",
+    "5978": "/near-earth-asteroids-harvard-plates-before-discovery",
+    "5979": "/s2023-u1-subaru-2008"
   },
   "verifications": {
     "jws059": [

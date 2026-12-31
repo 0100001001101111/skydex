@@ -20094,6 +20094,10 @@
       "at": "2026-12-26T23:02:03Z",
       "sha": "a3c7c51"
     },
+    "tess-vsx-431281-280968/two-equally-hot-stars-and-the-larger-one-pulsates": {
+      "at": "2026-12-31T08:03:09Z",
+      "sha": "3907f24"
+    },
     "tess-ztf-p9c0002/bok-mayall-exposures-2016-2018-pan-starrs-2011-2014": {
       "at": "2026-12-28T06:51:52Z",
       "sha": "5c683a1"
@@ -28425,7 +28429,8 @@
     "5869": "/jupiter-irregular-moon-candidate-2003-2011",
     "5870": "/slow-mover-near-saturn-september-2021",
     "5871": "/harvard-plate-colours",
-    "5872": "/short-cycles-in-three-red-stars#followup-orbit-of-j1021"
+    "5872": "/short-cycles-in-three-red-stars#followup-orbit-of-j1021",
+    "5873": "/tess-vsx-431281-280968#followup-two-equally-hot-stars-and-the-larger-one-pulsates"
   },
   "verifications": {
     "jws059": [

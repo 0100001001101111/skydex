@@ -16028,9 +16028,17 @@
       "at": "2026-12-29T00:44:09Z",
       "sha": "f74ab9c"
     },
+    "ztf18abhnsyy-eclipsing-asynchronous-polar": {
+      "at": "2026-12-31T12:05:03Z",
+      "sha": "d0acc49"
+    },
     "ztf18accdoui-unreported-nuclear-qso-flare": {
       "at": "2026-12-28T08:01:26Z",
       "sha": "a56c0f0"
+    },
+    "ztf18acwgpoo-eclipsing-white-dwarf": {
+      "at": "2026-12-31T12:05:09Z",
+      "sha": "cf92b96"
     },
     "ztf19accmadp-3p54d-eclipsing-wd-mdwarf": {
       "at": "2026-12-30T01:49:50Z",
@@ -19054,9 +19062,17 @@
       "at": "2026-12-29T11:54:24Z",
       "sha": "0cfb71a"
     },
+    "hip-862-23d/dips-too-long-for-the-companion": {
+      "at": "2026-12-31T12:05:37Z",
+      "sha": "e6bec40"
+    },
     "hip-90717-ca-ii-335d/forecast-2027": {
       "at": "2026-12-20T16:05:42Z",
       "sha": "d831993"
+    },
+    "hip-98645-71d/dips-too-long-for-the-companion": {
+      "at": "2026-12-31T12:05:30Z",
+      "sha": "657676d"
     },
     "hip-99770-gaia-dr4-astrometric-bend/hunt-audit": {
       "at": "2026-12-15T05:11:54Z",
@@ -29062,7 +29078,11 @@
     "5958": "/jwst-transmission-l98-59d-toi1468c-toi700d",
     "5959": "/jupiter-irregular-moon-candidate-2003-2018",
     "5960": "/dwarf-novae-old-outbursts-harvard",
-    "5962": "/j230641-244055-white-dwarf-clock"
+    "5962": "/j230641-244055-white-dwarf-clock",
+    "5963": "/ztf18acwgpoo-eclipsing-white-dwarf",
+    "5964": "/ztf18abhnsyy-eclipsing-asynchronous-polar",
+    "5965": "/hip-862-23d#followup-dips-too-long-for-the-companion",
+    "5966": "/hip-98645-71d#followup-dips-too-long-for-the-companion"
   },
   "verifications": {
     "jws059": [

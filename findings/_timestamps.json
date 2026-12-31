@@ -16112,6 +16112,10 @@
       "at": "2026-12-31T09:11:56Z",
       "sha": "ce1afa0"
     },
+    "young-stars-long-eruptions-harvard": {
+      "at": "2026-12-31T16:23:14Z",
+      "sha": "7d57ecb"
+    },
     "young-white-dwarf-red-dwarf-ngc-3532": {
       "at": "2026-12-24T11:40:51Z",
       "sha": "cbc9589"
@@ -29455,7 +29459,8 @@
     "6056": "/tic-468697251-9d",
     "6057": "/tess-69-sector-kilonova-search-null#followup-grb-gw-check",
     "6058": "/gaia-dr4-unlisted-transients#followup-gaia-spectra-candidate-kinds-for-87-lights",
-    "6059": "/six-published-orbit-tilts-against-gaia-dr4#followup-ground-speeds-confirm-all-six-tilts"
+    "6059": "/six-published-orbit-tilts-against-gaia-dr4#followup-ground-speeds-confirm-all-six-tilts",
+    "6060": "/young-stars-long-eruptions-harvard"
   },
   "verifications": {
     "jws059": [

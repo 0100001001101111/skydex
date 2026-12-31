@@ -4584,6 +4584,10 @@
       "at": "2026-12-09T19:05:23Z",
       "sha": "3caae52"
     },
+    "gaia-dr4-3451519075792675456-wide-triple": {
+      "at": "2026-12-31T19:40:02Z",
+      "sha": "2fe28ae"
+    },
     "gaia-dr4-345412574298262656": {
       "at": "2026-12-13T03:34:40Z",
       "sha": "f87ac2d"
@@ -29569,7 +29573,8 @@
     "6087": "/roman-p1023-j134729-493529",
     "6088": "/jupiter-forty-one-moon-candidates",
     "6089": "/tic-271650657-82d-or-165d",
-    "6090": "/validated-planets-batch-013-part-1"
+    "6090": "/validated-planets-batch-013-part-1",
+    "6091": "/gaia-dr4-3451519075792675456-wide-triple"
   },
   "verifications": {
     "jws059": [

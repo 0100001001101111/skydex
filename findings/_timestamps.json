@@ -18242,6 +18242,10 @@
       "at": "2026-12-27T11:43:17Z",
       "sha": "c8ae0b0"
     },
+    "gc-eruptive-16yr-baseline-candidate/star-kept-its-brightness-one-pixel-misled": {
+      "at": "2026-12-31T08:44:39Z",
+      "sha": "c1bd4f9"
+    },
     "gct-archive-407-tnos/2026gp133-gct0562-decam-2018-nights": {
       "at": "2026-12-23T09:25:26Z",
       "sha": "60afc09"
@@ -21962,6 +21966,9 @@
     ],
     "galaxy-center-flare-and-switch-rates/five-of-the-13-seen-a-third-time": [
       "findings/followups/galaxy-center-flare-and-switch-rates/assets/five-of-the-13-seen-a-third-time/three-times.webp"
+    ],
+    "gc-eruptive-16yr-baseline-candidate/star-kept-its-brightness-one-pixel-misled": [
+      "findings/followups/gc-eruptive-16yr-baseline-candidate/assets/star-kept-its-brightness-one-pixel-misled/figure.webp"
     ],
     "gct-archive-407-tnos/decam-gct0265-gct0275": [
       "findings/followups/gct-archive-407-tnos/assets/decam-gct0265-gct0275/blink.webp",
@@ -28510,7 +28517,8 @@
     "5880": "/harvard-plate-colours",
     "5881": "/tic-187310205-7h#followup-dips-found-again-in-the-raw-images",
     "5882": "/macs0600-c01#followup-december-dot-and-lens-models",
-    "5883": "/noy-j0645-5711-u-chans-ears"
+    "5883": "/noy-j0645-5711-u-chans-ears",
+    "5884": "/gc-eruptive-16yr-baseline-candidate#followup-star-kept-its-brightness-one-pixel-misled"
   },
   "verifications": {
     "jws059": [

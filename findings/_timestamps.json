@@ -892,6 +892,10 @@
       "at": "2026-12-29T15:25:02Z",
       "sha": "20f0fe1"
     },
+    "blue-straggler-wocs-1010-orbit-and-companion-masses": {
+      "at": "2026-12-31T15:57:53Z",
+      "sha": "c924dfb"
+    },
     "blue-stragglers-extra-h-alpha-light": {
       "at": "2026-12-27T14:51:33Z",
       "sha": "9e69377"
@@ -6680,6 +6684,10 @@
       "at": "2026-12-13T09:32:27Z",
       "sha": "a341103"
     },
+    "gct0713": {
+      "at": "2026-12-31T15:57:41Z",
+      "sha": "dced858"
+    },
     "gct0714": {
       "at": "2026-12-26T09:52:55Z",
       "sha": "ce61f32"
@@ -10448,6 +10456,10 @@
       "at": "2026-12-24T10:10:53Z",
       "sha": "2c310ba"
     },
+    "roman-1400-n71-four-image-lens-candidates": {
+      "at": "2026-12-31T15:58:18Z",
+      "sha": "9beb8fc"
+    },
     "roman-1400-nine-faint-distant-worlds": {
       "at": "2026-12-29T13:03:17Z",
       "sha": "9e61aa2"
@@ -13076,6 +13088,10 @@
       "at": "2026-12-30T06:22:57Z",
       "sha": "a26fc52"
     },
+    "three-cepheid-companion-masses-gaia-dr4": {
+      "at": "2026-12-31T15:58:28Z",
+      "sha": "1d34208"
+    },
     "three-coias-two-night-tnos-archival-arcs": {
       "at": "2026-12-25T18:48:16Z",
       "sha": "8886ca3"
@@ -13852,6 +13868,10 @@
       "at": "2026-12-30T12:52:05Z",
       "sha": "b0dc172"
     },
+    "tic-362841715": {
+      "at": "2026-12-31T15:58:45Z",
+      "sha": "df1bfdf"
+    },
     "tic-364590247-true-period": {
       "at": "2026-12-27T20:30:10Z",
       "sha": "2ddfec5"
@@ -14135,6 +14155,10 @@
     "tic-56130899-hidden-dwarf-nova": {
       "at": "2026-12-26T01:19:17Z",
       "sha": "360ea1a"
+    },
+    "tic-56155818": {
+      "at": "2026-12-31T15:58:45Z",
+      "sha": "df1bfdf"
     },
     "tic-60416549-39d": {
       "at": "2026-12-29T12:17:04Z",
@@ -29404,7 +29428,13 @@
     "6043": "/euclid-dr1-j1209-hei10830-quasar-wind",
     "6045": "/white-dwarf-candidates-too-faint-for-gaia",
     "6046": "/r-39-azv-393-brightening-hypergiant-in-the-small-magellanic-cloud-hendrik#followup-peaked-in-2024-and-the-colours-fit-a-cooling-star",
-    "6047": "/gct-archive-407-tnos"
+    "6047": "/gct-archive-407-tnos",
+    "6048": "/blue-straggler-wocs-1010-orbit-and-companion-masses",
+    "6049": "/three-cepheid-companion-masses-gaia-dr4",
+    "6050": "/gct0713",
+    "6051": "/roman-1400-n71-four-image-lens-candidates",
+    "6052": "/tic-362841715",
+    "6053": "/gaia-dr4-life-m-dwarf-companion-limits"
   },
   "verifications": {
     "jws059": [

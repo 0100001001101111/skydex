@@ -1068,6 +1068,10 @@
       "at": "2026-12-30T17:37:15Z",
       "sha": "7c7b366"
     },
+    "cfht-d4tnoj": {
+      "at": "2026-12-31T10:27:55Z",
+      "sha": "7074ddf"
+    },
     "cfht-wbl360c-faint-shift-and-stack-tno-and-24ccd-census": {
       "at": "2026-12-23T05:00:25Z",
       "sha": "f4722d0"
@@ -1139,6 +1143,10 @@
     "close-period-pulsators": {
       "at": "2026-12-29T04:15:52Z",
       "sha": "c873a8e"
+    },
+    "close-star-pairs-gaia-dr4-speeds-tess": {
+      "at": "2026-12-31T10:27:25Z",
+      "sha": "fa069f1"
     },
     "close-white-dwarf-pairs-euclid-gaia-dr4": {
       "at": "2026-12-26T14:57:18Z",
@@ -28696,7 +28704,9 @@
     "5917": "/kondojiro-carbon-dioxide-june-2025",
     "5918": "/koi-4501-neighbour-7d#followup-the-faint-star-is-probably-like-the-sun",
     "5919": "/lost-asteroids-that-are-stars",
-    "5920": "/tess-hz-6492-13-candidates"
+    "5920": "/tess-hz-6492-13-candidates",
+    "5921": "/cfht-d4tnoj",
+    "5922": "/close-star-pairs-gaia-dr4-speeds-tess"
   },
   "verifications": {
     "jws059": [

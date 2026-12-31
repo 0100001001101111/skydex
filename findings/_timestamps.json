@@ -16454,6 +16454,10 @@
       "at": "2026-12-29T20:04:41Z",
       "sha": "db3230e"
     },
+    "four-distant-worlds-roman-1400-orbits/orbits-d026-d044-and-check": {
+      "at": "2026-12-31T03:25:14Z",
+      "sha": "666c060"
+    },
     "four-live-rubin-tnos-and-second-opp-locks-2026/nvst7803-2025-2026-season": {
       "at": "2026-12-23T20:52:43Z",
       "sha": "05680e9"
@@ -21378,6 +21382,9 @@
     "four-bright-rubin-kbo-decam-recoveries/md350-six-years": [
       "findings/followups/four-bright-rubin-kbo-decam-recoveries/assets/md350-six-years/first.webp",
       "findings/followups/four-bright-rubin-kbo-decam-recoveries/assets/md350-six-years/second.webp"
+    ],
+    "four-distant-worlds-roman-1400-orbits/orbits-d026-d044-and-check": [
+      "findings/followups/four-distant-worlds-roman-1400-orbits/assets/orbits-d026-d044-and-check/stacks.webp"
     ],
     "four-live-rubin-tnos-and-second-opp-locks-2026/nvst7803-2025-2026-season": [
       "findings/followups/four-live-rubin-tnos-and-second-opp-locks-2026/assets/nvst7803-2025-2026-season/alerts.webp"
@@ -28200,7 +28207,8 @@
     "5816": "/toi-5013-precessing-hierarchical-triple#followup-gaia-spectra-show-the-fainter-star-is-the-one-eclipsed",
     "5817": "/moonsearch-iii-jupiter-2003-2026",
     "5818": "/moonsearch-iii-jupiter-2003-2026",
-    "5819": "/dso1000-tno-36-45-au-2014"
+    "5819": "/dso1000-tno-36-45-au-2014",
+    "5820": "/four-distant-worlds-roman-1400-orbits#followup-orbits-d026-d044-and-check"
   },
   "verifications": {
     "jws059": [

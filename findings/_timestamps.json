@@ -18338,6 +18338,10 @@
       "at": "2026-12-24T23:24:17Z",
       "sha": "da5d511"
     },
+    "hd-215532-inner-pair/masses-tilts-and-spots-of-the-three-stars": {
+      "at": "2026-12-31T04:37:53Z",
+      "sha": "e5cb575"
+    },
     "hd-221202-eclipses-returning/own-three-star-fit-and-old-light": {
       "at": "2026-12-27T02:49:43Z",
       "sha": "43b1e3b"
@@ -28307,7 +28311,9 @@
     "5840": "/five-uranian-moon-linkages#followup-dynamical-and-astrometric-audit",
     "5841": "/hd-157785-22d",
     "5842": "/validated-planets-batch-009-part-1",
-    "5843": "/uranus-subaru-2008-2024"
+    "5843": "/uranus-subaru-2008-2024",
+    "5844": "/hd-215532-inner-pair#followup-masses-tilts-and-spots-of-the-three-stars",
+    "5845": "/five-uranian-moon-linkages#followup-dynamical-and-astrometric-audit"
   },
   "verifications": {
     "jws059": [

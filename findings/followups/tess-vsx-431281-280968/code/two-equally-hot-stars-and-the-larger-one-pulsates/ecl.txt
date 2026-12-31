@@ -1,0 +1,5 @@
+points 2572 chi2 1739
+{'T': np.float64(3053.9433), 'P': np.float64(21.19954), 'ecosw': np.float64(-0.37653), 'esinw': np.float64(-0.13022), 'sum': np.float64(0.09968), 'ratio': np.float64(0.45377), 'cosi': np.float64(0.02344), 'L2': np.float64(0.16436)} e 0.398 w -160.9
+limb (0.2, 0.3) chi2 1735 [-0.3774 -0.1139  0.0983  0.4941  0.0108  0.1886]
+limb (0.5, 0.2) chi2 1742 [-0.3765 -0.1312  0.0992  0.4906  0.0062  0.1959]
+bootstrap {'T': np.float64(0.0006), 'P': np.float64(1e-05), 'ecosw': np.float64(0.00019), 'esinw': np.float64(0.00318), 'sum': np.float64(0.00054), 'ratio': np.float64(0.01304), 'cosi': np.float64(0.00343), 'L2': np.float64(0.00898)}

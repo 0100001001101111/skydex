@@ -1,0 +1,21 @@
+larger hidden first, wave from larger chi2 1481.4
+   Gaia pass: predicted 0.192 mag, seen 0.193
+   first eclipse, flat part   wave 0.21 +- 0.21 of its outside size (expected 0.73)
+   first eclipse, edges       wave 0.83 +- 0.16 of its outside size (expected 0.88)
+   second eclipse, flat part  wave 1.02 +- 0.18 of its outside size (expected 1.00)
+   second eclipse, edges      wave 1.16 +- 0.16 of its outside size (expected 1.00)
+larger hidden first, wave from smaller chi2 1515.5
+   Gaia pass: predicted 0.193 mag, seen 0.193
+   first eclipse, flat part   wave 0.22 +- 0.21 of its outside size (expected 1.00)
+   first eclipse, edges       wave 0.84 +- 0.16 of its outside size (expected 1.00)
+   second eclipse, flat part  wave 1.01 +- 0.19 of its outside size (expected 0.00)
+   second eclipse, edges      wave 1.15 +- 0.16 of its outside size (expected 0.58)
+smaller hidden first, wave from smaller chi2 1528.6
+   Gaia pass: predicted 0.183 mag, seen 0.193
+   first eclipse, flat part   wave 0.18 +- 0.20 of its outside size (expected 0.00)
+   first eclipse, edges       wave 0.78 +- 0.15 of its outside size (expected 0.54)
+   second eclipse, flat part  wave 0.95 +- 0.18 of its outside size (expected 1.00)
+   second eclipse, edges      wave 1.22 +- 0.15 of its outside size (expected 1.00)
+final: T 3053.9434 P 21.19953 e 0.3946 w 197.1 sum 0.0985 ratio 0.493 tilt 89.3 L2 0.188; r1 0.0660 r2 0.0325 surface ratio 0.95
+radii for total mass 3.2, 4.0, 4.8: [(np.float64(3.13), np.float64(1.54)), (np.float64(3.38), np.float64(1.66)), (np.float64(3.59), np.float64(1.77))] size of orbit [np.float64(0.221), np.float64(0.238), np.float64(0.253)]
+light scale per sector {10: 422, 37: 407, 63: 422, 64: 386, 90: 397, 111: 427} wave size (share of the light) {10: 0.0092, 37: 0.0082, 63: 0.0093, 64: 0.0057, 90: 0.0077, 111: 0.0096}

@@ -1,0 +1,13 @@
+S10 cycle -70 secondary depth 80.1 e/s, noise 4.4, light in circle 630
+S10 cycle -69 primary depth 90.0 e/s, noise 4.4, light in circle 630
+S37 cycle -35 primary depth 88.8 e/s, noise 5.8, light in circle 579
+S37 cycle -35 secondary depth 77.4 e/s, noise 4.8, light in circle 579
+S63 cycle -2 secondary depth 80.4 e/s, noise 8.4, light in circle 656
+S63 cycle -1 primary depth 91.8 e/s, noise 9.1, light in circle 656
+S63 cycle -1 secondary depth 80.2 e/s, noise 8.4, light in circle 656
+S64 cycle 0 primary depth 82.1 e/s, noise 8.4, light in circle 634
+S64 cycle 0 secondary depth 72.7 e/s, noise 8.4, light in circle 634
+S90 cycle 33 primary depth 85.6 e/s, noise 9.2, light in circle 605
+S90 cycle 33 secondary depth 74.8 e/s, noise 8.6, light in circle 605
+S111 cycle 62 secondary depth 81.3 e/s, noise 8.4, light in circle 448
+S111 cycle 63 primary depth 92.3 e/s, noise 7.9, light in circle 448

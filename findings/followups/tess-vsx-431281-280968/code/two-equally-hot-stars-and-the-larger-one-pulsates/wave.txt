@@ -1,0 +1,17 @@
+S10 wave 3.21 e/s at 0.13227 d; best period 0.13228 d (3.21); other periods 99% 0.58
+   centre of the wave: -0.1 0.1 px from the star star at [5.6 6. ]
+S37 wave 2.89 e/s at 0.13227 d; best period 0.13228 d (2.89); other periods 99% 0.47
+   centre of the wave: -0.1 0.1 px from the star star at [5.1 5.6]
+S63 wave 3.34 e/s at 0.13227 d; best period 0.13228 d (3.34); other periods 99% 0.47
+   centre of the wave: -0.1 0.1 px from the star star at [5.  5.1]
+S64 wave 3.09 e/s at 0.13227 d; best period 0.13228 d (3.09); other periods 99% 0.47
+   centre of the wave: -0.1 -0.0 px from the star star at [5.1 5.7]
+S90 wave 3.30 e/s at 0.13227 d; best period 0.13228 d (3.29); other periods 99% 0.47
+   centre of the wave: -0.1 -0.0 px from the star star at [5.6 5.8]
+S111 wave 3.69 e/s at 0.13227 d; best period 0.13228 d (3.69); other periods 99% 0.58
+   centre of the wave: 0.0 -0.1 px from the star star at [5.7 5.6]
+secondary flat part    windows 7: wave there / wave outside = 1.11 +- 0.16
+primary flat part      windows 7: wave there / wave outside = 0.11 +- 0.12
+control, outside       windows 8: wave there / wave outside = 0.99 +- 0.13
+control, outside 2     windows 7: wave there / wave outside = 0.70 +- 0.12
+control, outside 3     windows 6: wave there / wave outside = 0.88 +- 0.15

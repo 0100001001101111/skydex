@@ -1,0 +1,14 @@
+with the Gaia depth
+  hidden first: larger , wave from none   : chi2 1735.0 e 0.394 w 197 sum 0.0984 ratio(2/1) 0.492 cosi 0.0123 L2 0.187 limb (0.2, 0.3) (0.4, 0.25)
+  hidden first: larger , wave from larger : chi2 1481.4 e 0.395 w 197 sum 0.0985 ratio(2/1) 0.493 cosi 0.0125 L2 0.188 limb (0.2, 0.3) (0.2, 0.3)
+  hidden first: larger , wave from smaller: chi2 1515.5 e 0.395 w 197 sum 0.0985 ratio(2/1) 0.493 cosi 0.0126 L2 0.187 limb (0.2, 0.3) (0.4, 0.25)
+  hidden first: smaller, wave from none   : chi2 1777.3 e 0.388 w 193 sum 0.1017 ratio(2/1) 2.338 cosi 0.0341 L2 0.819 limb (0.2, 0.3) (0.2, 0.3)
+  hidden first: smaller, wave from smaller: chi2 1530.0 e 0.387 w 192 sum 0.1010 ratio(2/1) 2.163 cosi 0.0277 L2 0.795 limb (0.2, 0.3) (0.2, 0.3)
+  hidden first: smaller, wave from larger : chi2 1532.0 e 0.388 w 193 sum 0.1014 ratio(2/1) 2.274 cosi 0.0317 L2 0.811 limb (0.2, 0.3) (0.2, 0.3)
+without the Gaia depth
+  hidden first: larger , wave from none   : chi2 1734.9 e 0.394 w 197 sum 0.0982 ratio(2/1) 0.488 cosi 0.0129 L2 0.184 limb (0.2, 0.3) (0.4, 0.25)
+  hidden first: larger , wave from larger : chi2 1480.5 e 0.395 w 197 sum 0.0989 ratio(2/1) 0.490 cosi 0.0157 L2 0.185 limb (0.2, 0.3) (0.2, 0.3)
+  hidden first: larger , wave from smaller: chi2 1515.2 e 0.395 w 197 sum 0.0989 ratio(2/1) 0.486 cosi 0.0162 L2 0.183 limb (0.2, 0.3) (0.4, 0.25)
+  hidden first: smaller, wave from none   : chi2 1756.6 e 0.396 w 198 sum 0.1073 ratio(2/1) 3.242 cosi 0.0570 L2 0.894 limb (0.2, 0.3) (0.4, 0.25)
+  hidden first: smaller, wave from smaller: chi2 1525.9 e 0.390 w 195 sum 0.1045 ratio(2/1) 2.732 cosi 0.0460 L2 0.859 limb (0.2, 0.3) (0.4, 0.25)
+  hidden first: smaller, wave from larger : chi2 1509.2 e 0.393 w 196 sum 0.1039 ratio(2/1) 2.749 cosi 0.0466 L2 0.862 limb (0.2, 0.3) (0.2, 0.3)

@@ -1,0 +1,4 @@
+42 spectra
+mean speed -15, widths 58 129; line strengths [-0.157 -0.335 -0.247 -0.153] +- [0.033 0.033 0.035 0.015]; gain of the lines 419.8
+swing profile (chi2 above best): [(-120, np.float64(123.3)), (-100, np.float64(100.0)), (-80, np.float64(75.2)), (-60, np.float64(50.4)), (-40, np.float64(28.8)), (-20, np.float64(12.8)), (0, np.float64(3.3)), (20, np.float64(0.0)), (40, np.float64(2.6)), (60, np.float64(13.2)), (80, np.float64(34.0)), (100, np.float64(58.2)), (120, np.float64(81.2)), (140, np.float64(104.4)), (160, np.float64(127.4))]
+two stars best (np.float64(30582.16805052688), 50, 80, 0.18) one star at this pattern 30588.59963978682

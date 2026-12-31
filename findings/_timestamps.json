@@ -18454,6 +18454,10 @@
       "at": "2026-12-29T14:17:47Z",
       "sha": "405fecb"
     },
+    "hd-74783-quadruple-candidate/narrow-orbit-confirmed-next-closest-approach-june-2028": {
+      "at": "2026-12-31T06:23:46Z",
+      "sha": "5686ed1"
+    },
     "hd-7977-missed-the-solar-system/old-plates-and-third-body": {
       "at": "2026-12-27T11:18:32Z",
       "sha": "af59457"
@@ -28369,7 +28373,8 @@
     "5855": "/lotss-j1517-4843-ring-shaped-lobe",
     "5856": "/lotss-dr3-eleven-diffuse-glows",
     "5857": "/four-distant-worlds-roman-1400-orbits",
-    "5859": "/tic-422288503-2d#followup-dips-confirmed-but-the-star-may-be-two"
+    "5859": "/tic-422288503-2d#followup-dips-confirmed-but-the-star-may-be-two",
+    "5860": "/hd-74783-quadruple-candidate#followup-narrow-orbit-confirmed-next-closest-approach-june-2028"
   },
   "verifications": {
     "jws059": [

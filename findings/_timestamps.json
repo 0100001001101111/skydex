@@ -7924,6 +7924,10 @@
       "at": "2026-12-10T08:28:57Z",
       "sha": "bec1faf"
     },
+    "koi-7770-4d": {
+      "at": "2026-12-31T10:02:41Z",
+      "sha": "054569a"
+    },
     "koi-7828-18d": {
       "at": "2026-12-30T10:11:12Z",
       "sha": "9208891"
@@ -28668,7 +28672,10 @@
     "5909": "/planet-candidates-tic-224290890#followup-one-of-the-three-is-a-hidden-pair-of-small-stars",
     "5910": "/hd-157785-22d",
     "5911": "/noy-j0645-5711-u-chans-ears",
-    "5912": "/j0509-2054-vanishing-binary-companion#followup-x-rays-went-out"
+    "5912": "/j0509-2054-vanishing-binary-companion#followup-x-rays-went-out",
+    "5913": "/noy-j0645-5711-u-chans-ears",
+    "5914": "/koi-7770-4d",
+    "5915": "/sfjc-archival-tno-precoveries"
   },
   "verifications": {
     "jws059": [

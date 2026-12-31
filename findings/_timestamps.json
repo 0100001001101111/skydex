@@ -1104,6 +1104,14 @@
       "at": "2026-12-31T10:27:55Z",
       "sha": "7074ddf"
     },
+    "cfht-d4tnok": {
+      "at": "2026-12-31T12:57:44Z",
+      "sha": "7de43f4"
+    },
+    "cfht-d4tnol": {
+      "at": "2026-12-31T12:57:44Z",
+      "sha": "7de43f4"
+    },
     "cfht-wbl360c-faint-shift-and-stack-tno-and-24ccd-census": {
       "at": "2026-12-23T05:00:25Z",
       "sha": "f4722d0"
@@ -9159,6 +9167,10 @@
     "no-numbered-asteroid-missing-since-2000": {
       "at": "2026-12-27T21:22:17Z",
       "sha": "8d19763"
+    },
+    "no-repeated-passage-two-radio-burst-sources": {
+      "at": "2026-12-31T12:57:20Z",
+      "sha": "56533f6"
     },
     "nonwd-extragalactic-hvs-6d-null-limits": {
       "at": "2026-12-20T21:31:30Z",
@@ -29143,7 +29155,9 @@
     "5976": "/tess-69-sector-kilonova-search-null#followup-atlas-open-events",
     "5977": "/validated-planets-batch-012",
     "5978": "/near-earth-asteroids-harvard-plates-before-discovery",
-    "5979": "/s2023-u1-subaru-2008"
+    "5979": "/s2023-u1-subaru-2008",
+    "5980": "/cfht-d4tnok",
+    "5981": "/no-repeated-passage-two-radio-burst-sources"
   },
   "verifications": {
     "jws059": [

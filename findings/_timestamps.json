@@ -4108,6 +4108,10 @@
       "at": "2026-12-25T07:50:24Z",
       "sha": "f39e596"
     },
+    "gaia-dr3-6177592959535821184-close-triple": {
+      "at": "2026-12-31T13:20:49Z",
+      "sha": "79b91a2"
+    },
     "gaia-dr3-6392332562602474368-infrared-outburst": {
       "at": "2026-12-23T19:15:18Z",
       "sha": "ea827ba"
@@ -6920,6 +6924,10 @@
       "at": "2026-12-27T11:43:47Z",
       "sha": "7814959"
     },
+    "hd-158485-pulse-orbit-light-ratio-gaia-dr4": {
+      "at": "2026-12-31T13:20:11Z",
+      "sha": "160c554"
+    },
     "hd-162635": {
       "at": "2026-12-12T15:43:27Z",
       "sha": "de1b826"
@@ -7215,6 +7223,10 @@
     "hip-39330-gaia-dr4-epoch-null": {
       "at": "2026-12-18T17:13:31Z",
       "sha": "4447b64"
+    },
+    "hip-4754-hidden-pair": {
+      "at": "2026-12-31T13:19:04Z",
+      "sha": "331f067"
     },
     "hip-48714-b-rotation-refutation": {
       "at": "2026-12-16T21:07:22Z",
@@ -9771,6 +9783,10 @@
     "psr-j1712-1920-companion": {
       "at": "2026-12-28T13:55:53Z",
       "sha": "3fd99a2"
+    },
+    "psr-j1740-5340a-third-body-period-formula": {
+      "at": "2026-12-31T13:20:55Z",
+      "sha": "2983fea"
     },
     "psr-j1904-0708-black-widow-counterpart": {
       "at": "2026-12-13T10:46:20Z",
@@ -13732,6 +13748,10 @@
       "at": "2026-12-12T02:58:28Z",
       "sha": "1886942"
     },
+    "tic-356014478-third-star-period-gaia-dr4": {
+      "at": "2026-12-31T13:19:53Z",
+      "sha": "3d470c5"
+    },
     "tic-357504233-01": {
       "at": "2026-12-11T04:50:40Z",
       "sha": "ea80972"
@@ -14475,6 +14495,10 @@
     "two-nearby-wd-ns-candidate-orbits-confirmed-from-ground": {
       "at": "2026-12-12T15:33:14Z",
       "sha": "d55abd5"
+    },
+    "two-neutron-star-candidates-barium-dwarfs-gaia-dr4": {
+      "at": "2026-12-31T13:19:47Z",
+      "sha": "378036c"
     },
     "two-new-archival-cfht-megacam-tnos-wbl360-shift-and-stack": {
       "at": "2026-12-23T00:42:26Z",
@@ -29190,7 +29214,14 @@
     "5984": "/jwst-7700-deep-tno-stack",
     "5985": "/tess-archival-confirmations-2026",
     "5986": "/planet-candidates-tic-352804248#followup-one-of-three-hosts-is-a-close-double",
-    "5988": "/red-giant-eclipses-harvard-plates-tess"
+    "5988": "/red-giant-eclipses-harvard-plates-tess",
+    "5989": "/asteroids-listed-as-stars-around-1900",
+    "5990": "/hip-4754-hidden-pair",
+    "5991": "/tic-356014478-third-star-period-gaia-dr4",
+    "5992": "/two-neutron-star-candidates-barium-dwarfs-gaia-dr4",
+    "5993": "/hd-158485-pulse-orbit-light-ratio-gaia-dr4",
+    "5994": "/psr-j1740-5340a-third-body-period-formula",
+    "5995": "/gaia-dr3-6177592959535821184-close-triple"
   },
   "verifications": {
     "jws059": [

@@ -13512,6 +13512,10 @@
       "at": "2026-12-22T16:57:30Z",
       "sha": "88e64e6"
     },
+    "tic-270778428": {
+      "at": "2026-12-31T12:59:32Z",
+      "sha": "e294caa"
+    },
     "tic-271902973-01": {
       "at": "2026-12-22T18:43:01Z",
       "sha": "e8a0e91"
@@ -13995,6 +13999,10 @@
     "tic-467261978-cepheus-dips": {
       "at": "2026-12-23T12:18:16Z",
       "sha": "646bce9"
+    },
+    "tic-467407928": {
+      "at": "2026-12-31T12:59:32Z",
+      "sha": "e294caa"
     },
     "tic-468900162-rapid-mdwarf-binaries": {
       "at": "2026-12-18T21:32:59Z",
@@ -29157,7 +29165,8 @@
     "5978": "/near-earth-asteroids-harvard-plates-before-discovery",
     "5979": "/s2023-u1-subaru-2008",
     "5980": "/cfht-d4tnok",
-    "5981": "/no-repeated-passage-two-radio-burst-sources"
+    "5981": "/no-repeated-passage-two-radio-burst-sources",
+    "5982": "/tic-270778428"
   },
   "verifications": {
     "jws059": [

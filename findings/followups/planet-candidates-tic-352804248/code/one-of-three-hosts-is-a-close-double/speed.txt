@@ -1,0 +1,3 @@
+352804248 visits 34 used 34, median error 2.9 km/s: swing +0.6 +- 0.7 km/s; limit (max(K,0)+3 sigma) 2.6 km/s = 36 Jupiter masses; planted swings found from 3.0 km/s = 41
+423270845 visits 22 used 21, median error 10.2 km/s: swing -2.8 +- 3.0 km/s; limit (max(K,0)+3 sigma) 9.1 km/s = 62 Jupiter masses; planted swings found from 13.0 km/s = 89
+91027771 visits 36 used 36, median error 4.7 km/s: swing +0.1 +- 1.0 km/s; limit (max(K,0)+3 sigma) 3.0 km/s = 32 Jupiter masses; planted swings found from 4.0 km/s = 42

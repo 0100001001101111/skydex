@@ -1,0 +1,48 @@
+352804248 own light dips 4
+  b 0.05 cost +0.0 depth(k2) 0.242% length 6.67 h density 0.234 Sun shift +0.22 h
+  b 0.30 cost +0.0 depth(k2) 0.246% length 6.70 h density 0.204 Sun shift +0.22 h
+  b 0.50 cost +0.1 depth(k2) 0.254% length 6.77 h density 0.154 Sun shift +0.22 h
+  b 0.65 cost +0.3 depth(k2) 0.267% length 6.90 h density 0.105 Sun shift +0.22 h
+  b 0.75 cost +0.6 depth(k2) 0.281% length 7.07 h density 0.070 Sun shift +0.22 h
+  b 0.85 cost +0.9 depth(k2) 0.311% length 7.28 h density 0.039 Sun shift +0.18 h
+  redrawn dips (b 0.3): length 6.45 +- 0.31 h, depth 0.251 +- 0.011%
+352804248 entry light dips 5
+  b 0.05 cost +0.0 depth(k2) 0.323% length 6.19 h density 0.300 Sun shift +0.06 h
+  b 0.30 cost +0.1 depth(k2) 0.328% length 6.22 h density 0.262 Sun shift +0.06 h
+  b 0.50 cost +0.1 depth(k2) 0.339% length 6.30 h density 0.196 Sun shift +0.06 h
+  b 0.65 cost +0.2 depth(k2) 0.356% length 6.44 h density 0.133 Sun shift +0.06 h
+  b 0.75 cost +0.4 depth(k2) 0.376% length 6.65 h density 0.088 Sun shift +0.07 h
+  b 0.85 cost +1.1 depth(k2) 0.410% length 7.16 h density 0.044 Sun shift +0.12 h
+  redrawn dips (b 0.3): length 6.18 +- 0.12 h, depth 0.331 +- 0.020%
+423270845 own light dips 37
+  b 0.05 cost +0.0 depth(k2) 1.222% length 2.69 h density 1.094 Sun shift +0.03 h
+  b 0.30 cost +0.0 depth(k2) 1.243% length 2.72 h density 0.958 Sun shift +0.03 h
+  b 0.50 cost +0.1 depth(k2) 1.287% length 2.79 h density 0.716 Sun shift +0.03 h
+  b 0.65 cost +0.3 depth(k2) 1.356% length 2.90 h density 0.489 Sun shift +0.03 h
+  b 0.75 cost +0.8 depth(k2) 1.437% length 3.06 h density 0.324 Sun shift +0.03 h
+  b 0.85 cost +6.3 depth(k2) 1.604% length 3.43 h density 0.168 Sun shift +0.03 h
+  redrawn dips (b 0.3): length 2.71 +- 0.05 h, depth 1.244 +- 0.036%
+423270845 entry light dips 40
+  b 0.05 cost +0.1 depth(k2) 1.260% length 2.63 h density 1.181 Sun shift +0.05 h
+  b 0.30 cost +0.0 depth(k2) 1.281% length 2.66 h density 1.032 Sun shift +0.05 h
+  b 0.50 cost +0.0 depth(k2) 1.327% length 2.73 h density 0.770 Sun shift +0.04 h
+  b 0.65 cost +0.4 depth(k2) 1.395% length 2.84 h density 0.522 Sun shift +0.04 h
+  b 0.75 cost +2.2 depth(k2) 1.477% length 3.00 h density 0.346 Sun shift +0.04 h
+  b 0.85 cost +14.0 depth(k2) 1.655% length 3.35 h density 0.181 Sun shift +0.04 h
+  redrawn dips (b 0.3): length 2.65 +- 0.04 h, depth 1.269 +- 0.036%
+91027771 own light dips 9
+  b 0.05 cost +0.1 depth(k2) 0.455% length 5.87 h density 0.179 Sun shift -0.11 h
+  b 0.30 cost +0.1 depth(k2) 0.463% length 5.91 h density 0.157 Sun shift -0.11 h
+  b 0.50 cost +0.0 depth(k2) 0.480% length 6.01 h density 0.118 Sun shift -0.11 h
+  b 0.65 cost +0.0 depth(k2) 0.504% length 6.17 h density 0.080 Sun shift -0.12 h
+  b 0.75 cost +0.3 depth(k2) 0.532% length 6.40 h density 0.054 Sun shift -0.13 h
+  b 0.85 cost +2.8 depth(k2) 0.582% length 6.93 h density 0.028 Sun shift -0.11 h
+  redrawn dips (b 0.3): length 5.91 +- 0.14 h, depth 0.463 +- 0.057%
+91027771 entry light dips 9
+  b 0.05 cost +0.0 depth(k2) 0.545% length 5.76 h density 0.193 Sun shift -0.03 h
+  b 0.30 cost +0.0 depth(k2) 0.553% length 5.82 h density 0.167 Sun shift -0.04 h
+  b 0.50 cost +0.2 depth(k2) 0.573% length 5.91 h density 0.127 Sun shift -0.03 h
+  b 0.65 cost +0.9 depth(k2) 0.601% length 6.07 h density 0.087 Sun shift -0.03 h
+  b 0.75 cost +2.4 depth(k2) 0.634% length 6.31 h density 0.058 Sun shift -0.03 h
+  b 0.85 cost +8.0 depth(k2) 0.695% length 6.84 h density 0.031 Sun shift -0.03 h
+  redrawn dips (b 0.3): length 5.82 +- 0.08 h, depth 0.557 +- 0.024%

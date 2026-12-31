@@ -1,0 +1,9 @@
+BTJD 145.162 hours -0.14 scan 190 tel 1 left -0.320+-0.224, projection on the double 0.82
+BTJD 163.343 hours -0.07 scan 121 tel 0 left -0.394+-0.243, projection on the double 0.83
+BTJD 197.076 hours -0.68 scan 199 tel 0 left -0.264+-0.227, projection on the double 0.72
+BTJD 1786.303 hours -0.87 scan 351 tel 1 left -0.056+-0.219, projection on the double -0.96
+shift along the double in the dips: -0.24 +- 0.14 mas
+separation 40 mas, faint share 0.16: expected 0.10 mas if the bright star dims, 0.53 mas (other way) if the faint one does
+separation 40 mas, faint share 0.46: expected 0.29 mas if the bright star dims, 0.34 mas (other way) if the faint one does
+separation 110 mas, faint share 0.16: expected 0.28 mas if the bright star dims, 1.47 mas (other way) if the faint one does
+separation 110 mas, faint share 0.46: expected 0.80 mas if the bright star dims, 0.94 mas (other way) if the faint one does

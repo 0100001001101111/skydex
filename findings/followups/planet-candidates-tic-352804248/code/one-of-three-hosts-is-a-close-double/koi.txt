@@ -1,0 +1,34 @@
+211 doubles; Gaia lists both stars for 164
+single entries, by separation (12<G<15.8)
+0.00-0.05" dm -1-1 n  2 split  0 | high median  29.0 (max  39) amp 2.27 ruwe 4.48 multi 0
+0.05-0.10" dm -1-1 n  6 split  1 | high median  48.0 (max  75) amp 2.17 ruwe 7.71 multi 0
+0.05-0.10" dm 1-2.5 n  1 split  0 | high median   0.0 (max   0) amp 0.04 ruwe 0.98 multi 0
+0.10-0.15" dm 1-2.5 n  2 split  0 | high median  21.0 (max  42) amp 1.10 ruwe 7.40 multi 0
+0.10-0.15" dm 2.5-4 n  1 split  0 | high median  20.0 (max  20) amp 1.45 ruwe 1.76 multi 0
+0.15-0.20" dm -1-1 n  2 split  2 | high median  35.5 (max  45) amp 2.97 ruwe 8.54 multi 42
+0.15-0.20" dm 1-2.5 n  5 split  1 | high median   0.0 (max  79) amp 2.06 ruwe 28.41 multi 13
+0.15-0.20" dm 2.5-4 n  1 split  0 | high median   3.0 (max   3) amp 0.02 ruwe 0.97 multi 0
+0.20-0.30" dm -1-1 n  8 split  8 | high median  28.5 (max  82) amp 0.18 ruwe 1.19 multi 22
+0.20-0.30" dm 1-2.5 n  2 split  2 | high median  31.0 (max  62) amp 0.04 ruwe 1.36 multi 22
+0.20-0.30" dm 2.5-4 n  1 split  1 | high median   0.0 (max   0) amp nan ruwe nan multi 0
+0.20-0.30" dm 4-9 n  1 split  0 | high median   5.0 (max   5) amp 1.22 ruwe 3.30 multi 0
+0.30-0.45" dm -1-1 n 18 split 12 | high median   1.0 (max  86) amp 0.07 ruwe 1.11 multi 0
+0.30-0.45" dm 1-2.5 n  6 split  5 | high median   0.0 (max  67) amp 0.09 ruwe 1.03 multi 0
+0.30-0.45" dm 2.5-4 n  1 split  1 | high median   0.0 (max   0) amp nan ruwe nan multi 0
+0.30-0.45" dm 4-9 n  1 split  0 | high median   1.0 (max   1) amp 0.05 ruwe 0.95 multi 0
+0.45-0.70" dm -1-1 n 10 split 10 | high median   0.0 (max  89) amp 0.61 ruwe 1.82 multi 0
+0.45-0.70" dm 1-2.5 n 10 split  8 | high median   0.0 (max   9) amp 1.27 ruwe 1.15 multi 0
+0.45-0.70" dm 2.5-4 n  2 split  2 | high median   0.0 (max   0) amp 1.10 ruwe 1.34 multi 53
+0.45-0.70" dm 4-9 n  2 split  1 | high median   0.0 (max   0) amp 0.77 ruwe 1.42 multi 30
+0.70-1.30" dm -1-1 n 17 split 17 | high median  20.0 (max  94) amp 1.26 ruwe 1.49 multi 26
+0.70-1.30" dm 1-2.5 n 29 split 26 | high median  16.0 (max  51) amp 0.72 ruwe 1.22 multi 19
+0.70-1.30" dm 2.5-4 n 18 split 16 | high median   3.0 (max  33) amp 0.98 ruwe 1.13 multi 6
+0.70-1.30" dm 4-9 n  8 split  5 | high median   1.5 (max   7) amp 0.47 ruwe 1.02 multi 0
+like TIC 423270845 (35-90% bad images, never a second peak):
+     koi   sep     pa    dm      G   ruwe   amp      ph  high  multi  split
+0   5971  0.04  132.6  0.72  13.78   5.25  2.47  129.13  39.0    0.0      0
+2   2124  0.06   54.0  0.18  14.29   3.87  2.91   54.02  51.0    0.0      0
+5    307  0.08  244.8  0.26  12.77  10.93  2.22   64.31  45.0    0.0      0
+7   5545  0.08  284.0  0.50  13.59   9.15  3.11  102.19  75.0    0.0      0
+13   112  0.11  115.9  1.78  12.77  13.79  2.17  111.07  42.0    0.0      0
+phase minus true direction: [-32.  -5.  -3.  -2.  -1.  -1.   0.  -0.  -0.   1.   3.   3.  28.]

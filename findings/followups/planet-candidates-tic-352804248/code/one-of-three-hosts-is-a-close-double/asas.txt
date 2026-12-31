@@ -1,0 +1,6 @@
+2141 visits -777 4405
+352804248 ASAS-SN   points 2085 of 2141 scatter 1.00% in dip 52: depth +0.13 +- 0.21 % ; shuffled clocks as strong 523 of 2000
+1785 visits -771 4402
+423270845 ASAS-SN   points 1759 of 1785 scatter 2.28% in dip 66: depth +2.26 +- 0.26 % ; shuffled clocks as strong 0 of 2000
+2047 visits -1049 4397
+91027771 ASAS-SN   points 2004 of 2047 scatter 1.47% in dip 97: depth +0.73 +- 0.22 % ; shuffled clocks as strong 0 of 2000

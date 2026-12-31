@@ -1,0 +1,15 @@
+352804248 Gaia g    points 65 of 65 scatter 0.08% in dip 0: depth +nan +- inf % ; shuffled clocks as strong 0 of 1597
+352804248 Gaia bp   points 54 of 57 scatter 0.20% in dip 0: depth +nan +- inf % ; shuffled clocks as strong 0 of 1477
+352804248 Gaia rp   points 57 of 57 scatter 0.20% in dip 0: depth +nan +- inf % ; shuffled clocks as strong 0 of 1502
+352804248 ZTF g     points 536 of 539 scatter 0.96% in dip 9: depth -0.21 +- 0.40 % ; shuffled clocks as strong 1342 of 2000
+352804248 ZTF r     points 49 of 51 scatter 0.97% in dip 0: depth +nan +- inf % ; shuffled clocks as strong 0 of 1205
+423270845 Gaia g    points 99 of 100 scatter 0.20% in dip 4: depth +1.59 +- 0.09 % ; shuffled clocks as strong 0 of 1981
+423270845 Gaia bp   points 53 of 55 scatter 0.32% in dip 2: depth +1.89 +- 0.29 % ; shuffled clocks as strong 0 of 1829
+423270845 Gaia rp   points 47 of 51 scatter 0.35% in dip 2: depth +1.57 +- 0.23 % ; shuffled clocks as strong 0 of 1765
+423270845 ZTF g     points 584 of 585 scatter 1.24% in dip 25: depth +1.73 +- 0.31 % ; shuffled clocks as strong 0 of 2000
+423270845 ZTF r     points 629 of 641 scatter 1.05% in dip 21: depth +1.44 +- 0.29 % ; shuffled clocks as strong 0 of 2000
+91027771 Gaia g    points 94 of 94 scatter 0.14% in dip 4: depth +0.78 +- 0.10 % ; shuffled clocks as strong 0 of 2000
+91027771 Gaia bp   points 42 of 45 scatter 0.23% in dip 1: depth +0.97 +- 0.29 % ; shuffled clocks as strong 0 of 1853
+91027771 Gaia rp   points 40 of 42 scatter 0.21% in dip 1: depth +0.82 +- 0.26 % ; shuffled clocks as strong 0 of 1659
+91027771 ZTF g     points 1241 of 1249 scatter 0.93% in dip 66: depth +0.55 +- 0.22 % ; shuffled clocks as strong 0 of 2000
+91027771 ZTF r     points 1615 of 1631 scatter 1.14% in dip 85: depth +0.49 +- 0.15 % ; shuffled clocks as strong 0 of 2000

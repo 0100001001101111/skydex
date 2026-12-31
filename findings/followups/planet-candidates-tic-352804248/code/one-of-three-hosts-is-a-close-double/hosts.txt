@@ -1,0 +1,10 @@
+parallax 1.43: M_G 4.94 without dust, 4.52 with 0.42 mag; colour 0.88 star in the table: M_G 5.01
+parallax 1.65: M_G 5.25 without dust, 4.83 with 0.42 mag; colour 0.88 star in the table: M_G 5.01
+dm  faint share  on bright: k, size RJ, longest dip h | on faint: star R M, k, size RJ, longest dip h (circular, central)
+0.0 0.50 | 0.158 1.55 2.92 | 1.03 1.01 0.158 1.58 2.97
+0.2 0.45 | 0.151 1.48 2.90 | 0.98 0.98 0.166 1.59 2.89
+0.7 0.34 | 0.138 1.35 2.87 | 0.87 0.91 0.190 1.61 2.67
+1.2 0.25 | 0.129 1.26 2.84 | 0.79 0.83 0.224 1.71 2.56
+1.8 0.16 | 0.122 1.20 2.83 | 0.73 0.75 0.279 1.99 2.58
+2.5 0.09 | 0.117 1.15 2.82 | 0.66 0.68 0.370 2.39 2.59
+3.5 0.04 | 0.114 1.12 2.81 | 0.60 0.58 0.570 3.33 2.83

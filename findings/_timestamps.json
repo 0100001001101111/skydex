@@ -7420,6 +7420,10 @@
       "at": "2026-12-22T18:45:19Z",
       "sha": "3a1b5a4"
     },
+    "j1857-6926-three-points-on-an-arc-probable-lensed-quasar-hendrik": {
+      "at": "2026-12-31T09:06:13Z",
+      "sha": "d824801"
+    },
     "j190459-optical-clock": {
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
@@ -8960,6 +8964,10 @@
       "at": "2026-12-13T08:05:53Z",
       "sha": "1ba57e3"
     },
+    "ogle-blg704-31-1645-fading-since-1889-probable-unnoticed-old-nova-hendrik": {
+      "at": "2026-12-31T09:06:48Z",
+      "sha": "efe64b0"
+    },
     "ogle-delta-scuti-timing-orbits": {
       "at": "2026-12-27T15:11:52Z",
       "sha": "13d6bf1"
@@ -9459,6 +9467,10 @@
     "quasar-j0127-3037-two-points-93-mas-hendrik": {
       "at": "2026-12-30T07:29:52Z",
       "sha": "45d44da"
+    },
+    "quasar-j0526-1850-probable-quadruple-lens-ring-radius-0-13-arcsec-hendrik": {
+      "at": "2026-12-31T09:06:13Z",
+      "sha": "d824801"
     },
     "quasar-j1354-3148-hidden-behind-fast-wind-hendrik": {
       "at": "2026-12-30T06:08:54Z",
@@ -28528,7 +28540,10 @@
     "5884": "/gc-eruptive-16yr-baseline-candidate#followup-star-kept-its-brightness-one-pixel-misled",
     "5885": "/decam-archive-32-tnos-landi",
     "5886": "/decam-archive-32-tnos-landi",
-    "5887": "/xray-pulsar-ngc-3109-june-2025-hendrik#followup-dark-before-and-a-hot-star"
+    "5887": "/xray-pulsar-ngc-3109-june-2025-hendrik#followup-dark-before-and-a-hot-star",
+    "5888": "/j1857-6926-three-points-on-an-arc-probable-lensed-quasar-hendrik",
+    "5889": "/ninety-seven-technology-searches",
+    "5890": "/ogle-blg704-31-1645-fading-since-1889-probable-unnoticed-old-nova-hendrik"
   },
   "verifications": {
     "jws059": [

@@ -1,0 +1,18 @@
+campaign 6
+  ('main', 0.5, 12, 15) noise of a dip 18.1 ppm, planted 100 comes back as 90 -> expected 5.0 sigma
+  ('main', 0.5, 12, 9) noise of a dip 18.9 ppm, planted 100 comes back as 93 -> expected 4.9 sigma
+  ('main', 0.5, 5, 15) noise of a dip 19.1 ppm, planted 100 comes back as 94 -> expected 4.9 sigma
+  ('main', 0.75, 12, 15) noise of a dip 19.0 ppm, planted 100 comes back as 91 -> expected 4.8 sigma
+  ('main', 0.5, 5, 9) noise of a dip 20.0 ppm, planted 100 comes back as 96 -> expected 4.8 sigma
+  ('small', 1.0, 12, 9) noise of a dip 36.0 ppm, planted 100 comes back as 89 -> expected 2.5 sigma
+  ('small', 1.0, 8, 9) noise of a dip 32.9 ppm, planted 100 comes back as 81 -> expected 2.5 sigma
+  real dip, corrected for the loss: chosen 89 +- 20 ppm; all 54 settings: 35 to 112, middle 85
+campaign 17
+  ('wide', 0.75, 12, 9) noise of a dip 20.9 ppm, planted 100 comes back as 93 -> expected 4.5 sigma
+  ('wide', 0.5, 12, 9) noise of a dip 20.9 ppm, planted 100 comes back as 92 -> expected 4.4 sigma
+  ('wide', 0.75, 8, 9) noise of a dip 21.4 ppm, planted 100 comes back as 95 -> expected 4.4 sigma
+  ('wide', 0.75, 8, 15) noise of a dip 21.1 ppm, planted 100 comes back as 92 -> expected 4.3 sigma
+  ('wide', 1.0, 12, 15) noise of a dip 20.9 ppm, planted 100 comes back as 90 -> expected 4.3 sigma
+  ('small', 1.0, 5, 15) noise of a dip 44.1 ppm, planted 100 comes back as 85 -> expected 1.9 sigma
+  ('small', 1.0, 5, 9) noise of a dip 49.5 ppm, planted 100 comes back as 87 -> expected 1.7 sigma
+  real dip, corrected for the loss: chosen 89 +- 22 ppm; all 54 settings: 43 to 148, middle 96

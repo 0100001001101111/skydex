@@ -1,0 +1,17 @@
+ours scatter [282, 290]
+   orbits -3: period 0.292560, gain 16.2, worse than best by 39.3, depth 55 ppm, start 206.5 min from the entry clock
+   orbits -2: period 0.292644, gain 20.4, worse than best by 35.1, depth 61 ppm, start 0.8 min from the entry clock
+   orbits -1: period 0.292738, gain 35.4, worse than best by 20.1, depth 81 ppm, start 206.7 min from the entry clock
+   orbits +0: period 0.292827, gain 55.5, worse than best by 0.0, depth 101 ppm, start 1.6 min from the entry clock
+   orbits +1: period 0.292917, gain 55.5, worse than best by 0.0, depth 101 ppm, start -206.0 min from the entry clock
+   orbits +2: period 0.293009, gain 39.6, worse than best by 15.9, depth 86 ppm, start 4.9 min from the entry clock
+   orbits +3: period 0.293102, gain 26.5, worse than best by 29.0, depth 70 ppm, start -206.1 min from the entry clock
+light of the entry scatter [197, 195]
+   orbits -3: period 0.292562, gain 51.1, worse than best by 63.2, depth 68 ppm, start 199.1 min from the entry clock
+   orbits -2: period 0.292650, gain 73.7, worse than best by 40.6, depth 82 ppm, start -11.5 min from the entry clock
+   orbits -1: period 0.292739, gain 99.0, worse than best by 15.3, depth 94 ppm, start 203.4 min from the entry clock
+   orbits +0: period 0.292827, gain 114.3, worse than best by 0.0, depth 102 ppm, start 0.8 min from the entry clock
+   orbits +1: period 0.292916, gain 96.8, worse than best by 17.5, depth 93 ppm, start -206.0 min from the entry clock
+   orbits +2: period 0.293007, gain 59.4, worse than best by 54.9, depth 73 ppm, start 9.1 min from the entry clock
+   orbits +3: period 0.293086, gain 33.4, worse than best by 80.9, depth 55 ppm, start -177.2 min from the entry clock
+planted at the claimed count: right count wins in 76 of 90; margin middle 3.7, 16-84% 0.2 to 7.3

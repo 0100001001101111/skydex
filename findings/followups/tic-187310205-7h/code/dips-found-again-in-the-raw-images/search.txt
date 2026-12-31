@@ -1,0 +1,14 @@
+campaign 6 real strongest 5.12 at P 0.2928 d; at 0.2928 d 5.12, rank 1 of 4217
+campaign 6 upside down strongest 4.53 at P 0.2356 d; at 0.2928 d 3.76, rank 21 of 4217
+campaign 17 real strongest 5.44 at P 0.2929 d; at 0.2928 d 5.44, rank 1 of 4217
+campaign 17 upside down strongest 5.06 at P 0.4186 d; at 0.2928 d 3.53, rank 35 of 4217
+both campaigns real [(np.float64(0.292826), np.float64(7.22)), (np.float64(0.292915), np.float64(7.09)), (np.float64(0.292737), np.float64(5.89)), (np.float64(0.293008), np.float64(5.69)), (np.float64(0.263435), np.float64(5.17))]
+both campaigns upside down [(np.float64(0.384355), np.float64(4.97)), (np.float64(0.257313), np.float64(4.97)), (np.float64(0.228423), np.float64(4.9)), (np.float64(0.228477), np.float64(4.81)), (np.float64(0.20934), np.float64(4.69))]
+campaign 6 at the period of campaign 17: 5.15; 900 shuffled: middle 2.56, largest 4.36
+own best: P 0.292827 T-shift -2.9 min strength 7.60; at the entry clock 6.92
+even 66 +- 17 ppm
+odd 96 +- 16 ppm
+campaign 6 halves ['67 +- 23', '96 +- 22']
+campaign 17 halves ['91 +- 25', '74 +- 25']
+folded (ppm): [  16.   22.    1.   28.   38.   42.   10.   -7.    5.  -11.  -17.  -58.
+ -102.  -19.   -2.   -7.   19.    3.  -12.   15.    9.   -3.   14.   20.] error 17

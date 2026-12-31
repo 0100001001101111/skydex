@@ -1,0 +1,4 @@
+ev 06 not usable OSError('No SIMPLE card found, this file does not appear to be a valid FITS file
+K2SFF scatter [268, 275] [(-3, np.float64(27.6), '69 ppm'), (-2, np.float64(36.0), '79 ppm'), (-1, np.float64(46.4), '89 ppm'), (0, np.float64(51.9), '95 ppm'), (1, np.float64(42.3), '85 ppm'), (2, np.float64(23.6), '64 ppm'), (3, np.float64(12.2), '46 ppm')]
+planted at count +0: gain(0)-gain(+1): middle 19.3, 5-95% 5.3 to 34.5; claimed count wins by 17.5 or more in 86 of 150; right count is best in 146
+planted at count +1: gain(0)-gain(+1): middle -18.6, 5-95% -31.5 to -5.1; claimed count wins by 17.5 or more in 0 of 150; right count is best in 146

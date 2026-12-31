@@ -1,0 +1,10 @@
+campaign 6 3655 images; position moves 0.19 0.11 px
+  small  5 px light 38835, scatter 378 ppm; dip 38 +- 27 ppm; dips left out of the cleaning 24 +- 27
+  main   9 px light 42378, scatter 310 ppm; dip 64 +- 19 ppm; dips left out of the cleaning 60 +- 19
+  wide  14 px light 43319, scatter 364 ppm; dip 81 +- 21 ppm; dips left out of the cleaning 82 +- 21
+   other settings: [(0.5, 8, 9, '66 +- 18'), (1.2, 8, 9, '59 +- 20'), (0.75, 5, 9, '87 +- 19'), (0.75, 12, 7, '60 +- 18'), (0.75, 8, 15, '66 +- 18')]
+campaign 17 3019 images; position moves 0.29 0.09 px
+  small  7 px light 34964, scatter 372 ppm; dip 77 +- 28 ppm; dips left out of the cleaning 131 +- 34
+  main  11 px light 37660, scatter 322 ppm; dip 100 +- 24 ppm; dips left out of the cleaning 82 +- 27
+  wide  18 px light 38736, scatter 284 ppm; dip 81 +- 18 ppm; dips left out of the cleaning 95 +- 19
+   other settings: [(0.5, 8, 9, '86 +- 24'), (1.2, 8, 9, '64 +- 30'), (0.75, 5, 9, '70 +- 26'), (0.75, 12, 7, '80 +- 27'), (0.75, 8, 15, '125 +- 21')]

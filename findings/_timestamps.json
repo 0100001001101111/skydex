@@ -19278,6 +19278,10 @@
       "at": "2026-12-29T15:55:32Z",
       "sha": "1f571a5"
     },
+    "jwst-7700-tiles-t1-t3/t1-1-is-2023-bd23": {
+      "at": "2026-12-31T13:11:11Z",
+      "sha": "ea053f1"
+    },
     "jwst-brown-dwarf-phosphine-census/jwst-phosphine-extended-search": {
       "at": "2026-12-30T10:54:53Z",
       "sha": "1c70bd4"
@@ -22699,6 +22703,9 @@
     ],
     "jws059/same-object-as-2025-mf442": [
       "findings/followups/jws059/assets/same-object-as-2025-mf442/figure.webp"
+    ],
+    "jwst-7700-tiles-t1-t3/t1-1-is-2023-bd23": [
+      "findings/followups/jwst-7700-tiles-t1-t3/assets/t1-1-is-2023-bd23/figure.webp"
     ],
     "jwst-brown-dwarf-phosphine-census/ulas-j1316-exomol-test": [
       "findings/followups/jwst-brown-dwarf-phosphine-census/assets/ulas-j1316-exomol-test/figure.webp"
@@ -29171,7 +29178,8 @@
     "5980": "/cfht-d4tnok",
     "5981": "/no-repeated-passage-two-radio-burst-sources",
     "5982": "/tic-270778428",
-    "5983": "/asteroids-listed-as-stars-around-1900"
+    "5983": "/asteroids-listed-as-stars-around-1900",
+    "5984": "/jwst-7700-deep-tno-stack"
   },
   "verifications": {
     "jws059": [

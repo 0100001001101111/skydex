@@ -1,9 +1,9 @@
 ---
 id: moonsearch-iii-jupiter-2003-2026
-name: 8 candidate retrograde satellites of Jupiter from ITF linkages and archival astrometry
-batch_count: 8
-short_description: MoonSearch III — Eight possible moons of Jupiter traced in observations from 2003 to 2026
-claim: Eight candidate retrograde orbits around Jupiter link 90 ITF positions with 95 archival measurements. Joint radial RMS residuals range from 0.162″ to 0.358″. Sensitivity to a missing season varies widely.
+name: 9 candidate retrograde satellites of Jupiter from archival images and ITF astrometry
+batch_count: 9
+short_description: MoonSearch III — Nine possible moons of Jupiter traced in observations from 2003 to 2026
+claim: Nine candidate retrograde orbits around Jupiter link 92 ITF positions with 109 archival measurements. Joint radial RMS residuals range from 0.128″ to 0.358″, with larger differences when predicting an omitted season.
 claim_type: recovery
 status: candidate
 kind: Jovian irregular satellite candidates
@@ -59,6 +59,7 @@ identifiers:
 - J-F303DF
 - MLJ05
 - JQ-6FCE8A2D18
+- JUL0005
 - C3za1Lm
 - as02c2b
 - j005c3
@@ -78,6 +79,7 @@ identifiers:
 - j4c0041
 - j4c013a
 - j4c0321
+- j4c103b
 - j4c1201
 - j4c3seb
 summary_rows:
@@ -105,6 +107,9 @@ summary_rows:
 - label: JQ-6FCE8A2D18
   value: 19 positions · 0.181″ RMS
   dim: 11 nights · 6 seasons · 22.90 yr
+- label: JUL0005
+  value: 16 positions · 0.128″ RMS
+  dim: 12 nights · 8 seasons · 19.73 yr
 viewer_data:
   plot:
     mode: scatter
@@ -505,21 +510,56 @@ viewer_data:
         - 0.027477
       - - 0.009749
         - 0.320071
+    - label: JUL0005
+      color: '#fc7060'
+      points:
+      - - -0.074177
+        - 0.060305
+      - - 0.031883
+        - 0.097965
+      - - 0.066510
+        - 0.111872
+      - - -0.105614
+        - -0.142326
+      - - -0.139900
+        - -0.006561
+      - - 0.065077
+        - 0.051044
+      - - 0.071002
+        - -0.057875
+      - - 0.004515
+        - 0.002789
+      - - 0.070767
+        - -0.041832
+      - - 0.010877
+        - 0.060346
+      - - -0.055601
+        - 0.070538
+      - - -0.088505
+        - -0.011482
+      - - -0.045136
+        - 0.110642
+      - - 0.039998
+        - -0.117313
+      - - -0.018396
+        - 0.159563
+      - - -0.032014
+        - 0.279223
 reproduce:
   command: null
   files:
   - path: findings/code/moonsearch-iii-jupiter-2003-2026/catalog.csv
-    label: Eight orbits and links to their data
+    label: Nine orbits and links to their data
   - path: findings/code/moonsearch-iii-jupiter-2003-2026/NOTES.md
     label: Reading the measurements, testing the orbits and tracing the data
   - path: findings/code/moonsearch-iii-jupiter-2003-2026/observations.csv
-    label: 185 positions with uncertainties, weights, photometry and residuals
+    label: 201 positions with uncertainties, weights, photometry and residuals
   - path: findings/code/moonsearch-iii-jupiter-2003-2026/exposures.csv
     label: Archive measurements and their constituent images
   - path: findings/code/moonsearch-iii-jupiter-2003-2026/orbits.json
-    label: Joint and ITF-only states with formal covariance matrices
+    label: Joint and subset states with formal covariance matrices
   - path: findings/code/moonsearch-iii-jupiter-2003-2026/seasons.csv
-    label: 42 predictions with one season withheld at a time
+    label: 50 predictions with one season withheld at a time
   - path: findings/code/moonsearch-iii-jupiter-2003-2026/forecast.csv
     label: JW-56EA46 · Subaru predictions before adding the seven positions
   - path: findings/code/moonsearch-iii-jupiter-2003-2026/comparison.csv
@@ -556,47 +596,54 @@ reproduce:
     label: MLJ05 · 28 DECam exposures · times, geometry and coverage
   - path: findings/code/moonsearch-iii-jupiter-2003-2026/MLJ05-DECam-trial-21.json
     label: MLJ05 · 21-position trial · state, uncertainty, residuals and holdouts
+  - path: findings/code/moonsearch-iii-jupiter-2003-2026/JUL0005.psv
+    label: JUL0005 · 16 positions in ADES 2022
+  - path: findings/code/moonsearch-iii-jupiter-2003-2026/JUL0005-exposures.csv
+    label: JUL0005 · 89 archive exposures, weights and two ITF image checks
+  - path: findings/code/moonsearch-iii-jupiter-2003-2026/JUL0005-tests.csv
+    label: JUL0005 · Predictions for the new images and the ITF pair
   repo: null
-  data_inputs: Use the eight reference ADES files for astrometry and observations.csv for the fitted directions and errors. All eight candidate pages include archival images and an interactive Jupiter-centred fit. The two additions include archive-only predictions of the ITF data. Use the separate 21-position trial on its own. It contains all 19 MLJ05 reference positions.
+  data_inputs: Use the nine reference ADES files and observations.csv for the measured directions and fit uncertainties. The candidate pages provide images, prediction tests and interactive Jupiter-centred fits. Use the 21-position MLJ05 and 19-position JUL0005 trials separately. They repeat the main arcs.
 credit:
   observed_by: MPC contributors and observers at Las Campanas, CFHT, CTIO Blanco and Subaru.
-  measured_by: MPC contributors measured the 90 ITF positions. Anton Sibilev measured 95 archival positions with software developed with OpenAI Codex. Jovian Moon Hunt reported five DECam positions for MLJ05. Sibilev remeasured the 6 July r and i stacks for the separate trial.
+  measured_by: MPC contributors measured the 92 ITF positions. Anton Sibilev measured 109 archival positions with software developed with OpenAI Codex. Jovian Moon Hunt reported five DECam positions for MLJ05. Sibilev remeasured the 6 July r and i stacks for the separate trial.
   found_by: Anton Sibilev (@Recoil77) with OpenAI Codex, MoonSearch III. Aditya Singh previously paired j4c013a and j2139c2. Jovian Moon Hunt credits MoonSearch with the initial four linkages and lists additional positions for j17E21a. The team independently linked MLJ05 and recovered it on 5 and 6 July 2019. No priority claimed.
 data:
   survey: MPC Isolated Tracklet File, CFHT MegaCam via CADC, Blanco DECam via NOIRLab and Subaru Suprime-Cam and Hyper Suprime-Cam via SMOKA
-  release: Archive measurements from 2003 to 2022 and ITF positions through January 2026. First six solutions checked on 26 December 2026 and two additions on 29 December. DECam follow-up checked on 30 December.
+  release: Archive measurements from 2003 to 2022 and ITF positions through January 2026. First six solutions checked on 26 December 2026 and two additions on 29 December. DECam follow-up checked on 30 December. JUL0005 added on 31 December 2026.
   usage_rules: Credit the original observers, CFHT, CADC and NOIRLab. The gallery shows processed Subaru HSC observations from programme o17231. Based in part on data collected at Subaru Telescope and obtained from the SMOKA, which is operated by the Astronomy Data Center, National Astronomical Observatory of Japan.
 known_check:
-  date: '2026-12-30'
+  date: '2026-12-31'
   sources:
   - MPC ITF and assigned observations
   - JPL and MPC satellite ephemerides, local orbit fits and SkyBoT at Subaru for the first gallery exposure
   - SkyDex entries, follow-ups and open proposals
   - Jovian Moon Hunt, James Mifflin and Aditya Singh
-  result: Jovian Moon Hunt lists the initial four MoonSearch III candidates. Aditya Singh previously paired two tracklets of J-F303DF. For the first six candidates the closest nominal known moon was 102.7″ away. The 29 December comparison used 1,209 Moon Hunt positions. Their 30 December update includes all 19 positions for each of MLJ05 and JQ-6FCE8A2D18. The additional check on 30 December covers MLJ05 and these shared data. Uncertain and unpublished orbits may overlap.
+  result: Jovian Moon Hunt lists the initial four MoonSearch III candidates. Aditya Singh previously paired two tracklets of J-F303DF. For the first six candidates the closest nominal known moon was 102.7″ away. The 29 December comparison used 1,209 Moon Hunt positions. Their 30 December update includes all 19 positions for each of MLJ05 and JQ-6FCE8A2D18. For JUL0005 on 31 December the nearest nominal predictions across the 16 primary positions were 223″ from 115 known moons and 487″ from 48 Jovian Moon Hunt solutions. No shared position emerged in the SkyDex checks. Uncertain and unpublished orbits may overlap.
 reported_to: not yet
 ---
 
 ## Plain-language summary
 
-Can old telescope images predict where a possible moon appeared years later? For each of two additions, nine measurements from archived images predict ten observations from the Minor Planet Center to about half an arcsecond or better. I used the latter observations to locate the images in the first place. The test measures how well the two sets agree after that search.
+A moving dot on two nights in July 2010 led me to a ninth possible moon of Jupiter. I traced it back to 2005 and used the images alone to predict its two recorded positions in 2024 to within a third of an arcsecond.
 
 ## Introduction
 
-Following [MoonSearch I](https://skydex.org/jupiter-saturn-itf-2003-2026) and [II](https://skydex.org/jupiter-irregulars-itf-2003-2026), I tested how well each orbit predicts a missing season. The 29 December update adds MLJ05 and JQ-6FCE8A2D18. The first six solutions are unchanged. Each name in the table opens the images, astrometry and interactive fit for that candidate.
+Following [MoonSearch I](https://skydex.org/jupiter-saturn-itf-2003-2026) and [II](https://skydex.org/jupiter-irregulars-itf-2003-2026), I tested whether each candidate orbit predicts a missing observing season. Each name below opens the images, measurements and interactive fit.
 
 ## Methods
 
-I linked measurements in the Minor Planet Center’s Isolated Tracklet File (ITF) and searched CFHT, DECam and Subaru images. I measured centres freely on single exposures or images aligned along the predicted motion. [Jupiter Fitter](https://sso.fullnode.pro/n-sats/methods/#dec26) includes Jupiter’s oblateness, the four Galilean moons, Himalia and Amalthea.
+Eight searches began with the Minor Planet Center’s Isolated Tracklet File (ITF). For JUL0005 I first searched CFHT images without a target orbit, then used possible ITF matches to locate further images. I measured centroids freely in single exposures or motion-aligned stacks and refitted with [Jupiter Fitter](https://sso.fullnode.pro/n-sats/methods/#dec31).
 
-The gallery follows JW-56EA46 for 115 minutes on 24 February 2017. Its motion in five Subaru frames agrees with the forecast to 0.044″. Two Subaru measurements replace overlapping ITF positions in the [joint fit](https://sso.fullnode.pro/orbit-fit/n-sats/jw-56ea46). The plot shows east and north residuals for all eight fits.
+The gallery follows JW-56EA46 through five Subaru images over 115 minutes. Its motion agrees with the forecast to 0.044″. The plot shows all nine fits.
 
 ## Results
 
-Errors are radial RMS in arcseconds. The last column gives the largest error when predicting one omitted season at a time.
+Errors are radial RMS in arcseconds. The last column gives the largest season RMS after refitting without that season.
 
 | Candidate | ITF + archive | Arc (yr) | Joint | Worst withheld season |
 | --- | ---: | ---: | ---: | ---: |
+| [JUL0005](https://sso.fullnode.pro/n-sats/jul0005/) | 2 + 14 | 19.73 | 0.128 | 0.264 (2024) |
 | [JW-56EA46](https://sso.fullnode.pro/n-sats/jw-56ea46/) | 16 + 20 | 21.77 | 0.206 | 0.317 (2003) |
 | [JD-30932A4A89-B](https://sso.fullnode.pro/n-sats/jd-30932a4a89-b/) | 8 + 29 | 19.73 | 0.244 | 0.404 (2005) |
 | [J-F303DF](https://sso.fullnode.pro/n-sats/j-f303df/) | 13 + 9 | 22.90 | 0.310 | 0.557 (2011) |
@@ -606,27 +653,23 @@ Errors are radial RMS in arcseconds. The last column gives the largest error whe
 | [MLJ05](https://sso.fullnode.pro/n-sats/mlj05/) | 10 + 9 | 21.82 | 0.358 | 2.186 (2003) |
 | [JD-E853F0683D](https://sso.fullnode.pro/n-sats/jd-e853f0683d/) | 13 + 6 | 9.88 | 0.162 | 55.306 (2017) |
 
-The two additions span six seasons each. For MLJ05 I measured 24 exposures at CFHT, Subaru and Blanco. For JQ-6FCE8A2D18 I used 42 CFHT exposures. PyRoOrb fitted to the archival measurements alone predicted their ten ITF positions with 0.319″ and 0.501″ RMS respectively.
+### JUL0005 · From CFHT images to a 19.73-year arc
 
-MLJ05 is sensitive to weighting. In Jupiter Fitter the 2003 prediction error decreases from 2.186″ to 0.699″ when I change the input uncertainties. The [measurement notes](https://github.com/dexes-org/skydex/blob/main/findings/code/moonsearch-iii-jupiter-2003-2026/NOTES.md#two-additions-on-29-december-2026) give the alternative fits, search areas and controls.
+The [16-position orbit](https://sso.fullnode.pro/orbit-fit/n-sats/jul0005) combines 14 measurements from 89 exposures and two Subaru positions from j4c103b. It has a period of 725 days and an inclination of 166.89°. The [image-only fit](https://sso.fullnode.pro/n-sats/jul0005/JUL0005-images-14.ades.psv) predicts the ITF pair to 0.197″ and 0.317″. That pair helped guide the search, so this tests consistency after selection.
 
-For [JD-30932A4A89-B](https://sso.fullnode.pro/orbit-fit/n-sats/jd-30932a4a89-b), 29 archive positions predict the eight withheld ITF measurements to 0.303″ RMS. I excluded one CFHT measurement after finding a feature fixed against the stars.
+The earlier 13-position orbit predicted the [July 2019 stack](https://sso.fullnode.pro/n-sats/jul0005/#frame-N190704RIG) to 0.098″ and [two August 2022 measurements](https://sso.fullnode.pro/n-sats/jul0005/#frame-D1127055) to 0.119″ and 0.125″. The source moved 4.16″ in just under 15 minutes, against 4.13″ predicted.
 
-[Aditya Singh](https://github.com/adonis-singh/jovian-candidate/blob/2c2b949a491a0e079781d909b279dd99570ab9bb/orbit/controls.json#L14) previously listed the pair j4c013a and j2139c2. For [J-F303DF](https://sso.fullnode.pro/orbit-fit/n-sats/j-f303df), I linked it to as02c2b and measured nine positions from 73 exposures. The offsets for the three earlier CFHT nights were 0.20″, 0.41″ and 0.33″.
+I excluded both J4c8 nights because the mean east residual shifted by 0.75″. Three tentative CFHT measurements in 2003 remain in a [separate trial](https://sso.fullnode.pro/n-sats/jul0005/#trial). The [measurement notes](https://github.com/dexes-org/skydex/blob/main/findings/code/moonsearch-iii-jupiter-2003-2026/NOTES.md#jul0005) give the controls and overlap checks.
 
 ### MLJ05 on 6 July 2019
 
-[Jovian Moon Hunt](https://github.com/thunkii/jovian-moon-hunt/blob/b5d26eff911cc793354271a65e174a3e4296ee6c/SOURCES.md#L75-L76) independently linked MLJ05 (j17E18b and j1c044a) and recovered it with DECam. Their [five archived measurements](https://github.com/thunkii/jovian-moon-hunt/blob/00fe2a52c41996a6f3b24178fcb755ec426a3701/data/astrometry/extra_unpublished_moons.txt#L613-L617) led me to recheck 28 exposures. The 5 July r stack probably overlaps the reference observation. I counted it once.
-
-Two groups of six frames on 6 July support an additional night. After withholding all of 2019, the orbit predicted the freely measured r and i centres to 0.173″ and 0.240″. The [21-position trial and motion checks](https://sso.fullnode.pro/n-sats/mlj05/#moon-hunt) give 0.343″ radial RMS. The prediction error for the omitted 2003 season fell from 2.186″ to 1.870″. This is a targeted check on the selected branch. The eight reference solutions above retain 185 positions.
+[Jovian Moon Hunt](https://github.com/thunkii/jovian-moon-hunt/blob/b5d26eff911cc793354271a65e174a3e4296ee6c/SOURCES.md#L75-L76) independently linked MLJ05 and reported [five DECam positions](https://github.com/thunkii/jovian-moon-hunt/blob/00fe2a52c41996a6f3b24178fcb755ec426a3701/data/astrometry/extra_unpublished_moons.txt#L613-L617). Their work led me to recheck 28 exposures. With 2019 withheld, the orbit predicted my r and i centres on 6 July to 0.173″ and 0.240″. The separate [21-position trial and motion checks](https://sso.fullnode.pro/n-sats/mlj05/#moon-hunt) reduce the 2003 prediction RMS from 2.186″ to 1.870″.
 
 ## Discussion
 
-[Jovian Moon Hunt](https://github.com/thunkii/jovian-moon-hunt/blob/b4fade6e5bb8a3e226aeae74723f3823259581b3/SOURCES.md#L59-L65) credits MoonSearch for the original four linkages. Six of its nine extra JW-56EA46 positions may share exposures with my stacks. The other three agree to 0.291″ RMS.
+[Jovian Moon Hunt](https://github.com/thunkii/jovian-moon-hunt/blob/b4fade6e5bb8a3e226aeae74723f3823259581b3/SOURCES.md#L59-L65) credits MoonSearch for the original four linkages. [Aditya Singh](https://github.com/adonis-singh/jovian-candidate/blob/2c2b949a491a0e079781d909b279dd99570ab9bb/orbit/controls.json#L14) previously paired j4c013a and j2139c2, which I linked to as02c2b for J-F303DF.
 
-JD-E853F0683D fits tightly but depends on 2017. Its ITF fit predicts the six archive positions to 0.150″ RMS with four measurements from that season retained. JW-2D4E47 lay 42.5″ from the nominal prediction. J-C1C88A has nightly east offsets of −0.260″ and +0.366″.
-
-These tests retain the selected orbital branches. Further observations could distinguish competing solutions.
+JD-E853F0683D illustrates the risk of relying on joint residuals alone. Its 0.162″ fit misses 2017 by 55.3″ when that season is withheld. A new epoch could distinguish competing orbits. The [earlier tests](https://github.com/dexes-org/skydex/blob/main/findings/code/moonsearch-iii-jupiter-2003-2026/NOTES.md#earlier-comparisons) document sensitivity to weighting, shared exposures and other limitations.
 
 ## Corrections
 
@@ -635,3 +678,5 @@ These tests retain the selected orbital branches. Further observations could dis
 29 December 2026 · Linked the MLJ05 and JQ-6FCE8A2D18 galleries, data files and interactive fits. Added the corresponding web fit uncertainties to observations.csv. All measurements and published orbital solutions are unchanged.
 
 30 December 2026 · Credited Jovian Moon Hunt for the independent MLJ05 linkage and July recovery. Added a separate DECam trial and updated the comparison with their catalogue.
+
+31 December 2026 · Added JUL0005, 16 positions, eight omitted-year tests and predictions of the ITF pair from the images alone. Updated the plot and totals. The eight previous solutions, the JW-56EA46 gallery and the separate MLJ05 trial are unchanged.

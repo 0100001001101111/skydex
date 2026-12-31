@@ -1,0 +1,6 @@
+relativity strength at 1,223 au, round outer orbit: 1.25; largest value that still allows e = 0.856: 0.88
+outer eccentricity 0.0: strength 1.25
+outer eccentricity 0.3: strength 1.08
+outer eccentricity 0.5: strength 0.81
+outer eccentricity 0.7: strength 0.45
+outer period about 28263 years, tilting time about 75 million years

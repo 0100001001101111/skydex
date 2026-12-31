@@ -1,0 +1,5 @@
+S8 star at [5.3 6. ] 470 hours, rms 2440 ppm
+S34 star at [5.7 5.2] 562 hours, rms 1128 ppm
+S61 star at [5.2 5.6] 565 hours, rms 661 ppm
+S88 star at [5.1 5.4] 548 hours, rms 587 ppm
+S99 star at [5.2 5.6] 375 hours, rms 1044 ppm

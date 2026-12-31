@@ -1,0 +1,10 @@
+passes 89 speeds 58 median speed error 0.22 speed days -978 to 887
+node 1 tied chi2 positions 63.5 speeds 58.5 worst position 2.5 speed 5.2
+   P 1721.8+-5.4 tp 549.66+-1.36 e 0.8560+-0.0041 w 256.3+-9.6 W 96.0 i 193.3+-1.5 a 7.006+-0.080 plx 14.937 K from size -1.32  M2 0.199 0.215
+node 1 free chi2 positions 62.5 speeds 58.3 worst position 2.5 speed 5.2
+   P 1717.4+-6.8 tp 549.48+-1.41 e 0.8642+-0.0095 w 263.2+-6.9 W 102.7 i 161.6+-4.8 a 7.204+-0.235 plx 14.941 K from size 1.91 K free -1.31+-0.18 M2 0.205 0.222
+node -1 tied chi2 positions 63.5 speeds 58.5 worst position 2.5 speed 5.2
+   P 1721.8+-5.4 tp 549.66+-1.36 e 0.8560+-0.0041 w 436.3+-9.6 W 276.0 i 166.7+-1.5 a 7.006+-0.080 plx 14.937 K from size 1.32  M2 0.199 0.215
+node -1 free chi2 positions 62.5 speeds 58.3 worst position 2.5 speed 5.2
+   P 1717.4+-6.8 tp 549.48+-1.41 e 0.8642+-0.0095 w 443.2+-6.9 W 282.7 i 161.6+-4.8 a 7.204+-0.235 plx 14.941 K from size 1.91 K free 1.31+-0.18 M2 0.205 0.222
+[(473, np.float64(-0.76), np.float64(0.23)), (498, np.float64(-1.37), np.float64(0.23)), (524, np.float64(-0.75), np.float64(0.2)), (677, np.float64(-2.97), np.float64(0.24))]

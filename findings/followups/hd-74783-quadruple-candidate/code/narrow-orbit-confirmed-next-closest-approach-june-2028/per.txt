@@ -1,0 +1,5 @@
+8 [(np.float64(18.18), 1322), (np.float64(6.21), 558), (np.float64(4.76), 509), (np.float64(3.17), 247)] rest 329
+34 [(np.float64(6.9), 377), (np.float64(5.46), 243), (np.float64(20.0), 210), (np.float64(2.85), 189)] rest 234
+61 [(np.float64(6.45), 204), (np.float64(8.26), 168), (np.float64(3.22), 138), (np.float64(3.7), 101)] rest 186
+88 [(np.float64(6.9), 327), (np.float64(12.05), 334), (np.float64(5.35), 166), (np.float64(20.0), 140)] rest 190
+99 [(np.float64(14.49), 579), (np.float64(5.29), 277), (np.float64(3.01), 220), (np.float64(18.87), 170)] rest 188

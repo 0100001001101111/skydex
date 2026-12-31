@@ -21242,6 +21242,10 @@
       "at": "2026-12-24T20:29:06Z",
       "sha": "58826a4"
     },
+    "tic-467407928/a-second-eclipse-shows-the-orbit-is-32-days": {
+      "at": "2026-12-31T14:50:42Z",
+      "sha": "f3ef977"
+    },
     "tic-55093314-01/gaia-spectra-rule-out-a-small-star": {
       "at": "2026-12-28T04:19:45Z",
       "sha": "e239f60"
@@ -29356,7 +29360,8 @@
     "6028": "/six-published-orbit-tilts-against-gaia-dr4",
     "6029": "/validated-planets-batch-002-part-2",
     "6030": "/uranus-inner-rings-jwst-moonlet-search",
-    "6031": "/six-published-orbit-tilts-against-gaia-dr4"
+    "6031": "/six-published-orbit-tilts-against-gaia-dr4",
+    "6032": "/tic-467407928#followup-a-second-eclipse-shows-the-orbit-is-32-days"
   },
   "verifications": {
     "jws059": [

@@ -1,0 +1,31 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival data: single CFHT MegaPrime exposures of 180 s (r) of programme 15AH06 and
+! line 345 s (g, r) of programme 15AP07 (field of NGC 4078), 2015 February 16, 22 and 24;
+! line Elixir images (CADC).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (MJD-OBS plus half of
+! line EXPTIME). Positions were registered on Gaia DR3 stars of the same CCD at the epoch of each
+! line exposure. Magnitudes use Pan-STARRS1 stars on the same CCD.
+! line remarks give the exposure number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1021|CCD|568|2015-02-16T15:28:45.7Z|181.387565|10.925401|0.09|0.05|Gaia3|23.66|0.12|r|PS1_DR1|180|0.98||CFHT exp 1785647p CCD 05; r 180s; S/N 9.5
+DSO1021|CCD|568|2015-02-16T15:32:38.3Z|181.387522|10.925416|0.09|0.05|Gaia3|23.95|0.16|r|PS1_DR1|180|0.85||CFHT exp 1785648p CCD 05; r 180s; S/N 7.1
+DSO1021|CCD|568|2015-02-22T10:39:45.3Z|181.297955|10.975619|0.10|0.09|Gaia3|24.39|0.16|g|PS1_DR1|345|0.84||CFHT exp 1786568p CCD 04; g 345s; S/N 6.9
+DSO1021|CCD|568|2015-02-22T10:46:23.3Z|181.297871|10.975617|0.09|0.08|Gaia3|24.47|0.19|g|PS1_DR1|345|0.76||CFHT exp 1786569p CCD 02; g 345s; S/N 5.7
+DSO1021|CCD|568|2015-02-22T10:59:41.9Z|181.297737|10.975693|0.10|0.11|Gaia3|24.44|0.16|g|PS1_DR1|345|0.83||CFHT exp 1786571p CCD 02; g 345s; S/N 6.8
+DSO1021|CCD|568|2015-02-24T10:02:37.6Z|181.265883|10.992746|0.05|0.05|Gaia3|23.83|0.10|r|PS1_DR1|345|1.04||CFHT exp 1786848p CCD 03; r 345s; S/N 11.0
+DSO1021|CCD|568|2015-02-24T10:09:20.8Z|181.265807|10.992783|0.05|0.05|Gaia3|23.73|0.08|r|PS1_DR1|345|1.19||CFHT exp 1786849p CCD 04; r 345s; S/N 15.6
+DSO1021|CCD|568|2015-02-24T10:15:57.2Z|181.265736|10.992828|0.05|0.05|Gaia3|23.73|0.08|r|PS1_DR1|345|1.18||CFHT exp 1786850p CCD 15; r 345s; S/N 15.2
+DSO1021|CCD|568|2015-02-24T10:22:34.3Z|181.265654|10.992851|0.05|0.05|Gaia3|23.85|0.08|r|PS1_DR1|345|1.18||CFHT exp 1786851p CCD 04; r 345s; S/N 15.1

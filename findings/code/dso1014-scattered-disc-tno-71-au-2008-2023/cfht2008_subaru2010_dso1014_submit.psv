@@ -1,0 +1,86 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival data: single CFHT MegaPrime exposures of 500 to 700 s (u, g, r) of programme
+! line 08BO03, field of the quasar UM 366, 2008 November 25 to 29; Elixir images (CADC).
+! line No magnitudes for the u exposures (no reference stars in u).
+! line Same object as tracklet ALA08d (568, 2008 November 26); its three exposures are left out.
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (MJD-OBS plus half of
+! line EXPTIME). Positions were registered on Gaia DR3 stars of the same CCD at the epoch of each
+! line exposure. Magnitudes use Pan-STARRS1 stars on the same CCD.
+! line remarks give the exposure number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1014|CCD|568|2008-11-25T07:05:50.9Z|26.261157|-1.004695|0.05|0.05|Gaia3|22.95|0.05|r|PS1_DR1|500|1.50||CFHT exp 1045315p CCD 15; r 500s; S/N 31.9
+DSO1014|CCD|568|2008-11-25T07:14:59.2Z|26.261049|-1.004697|0.05|0.05|Gaia3|22.97|0.04|r|PS1_DR1|500|1.59||CFHT exp 1045316p CCD 15; r 500s; S/N 39.1
+DSO1014|CCD|568|2008-11-25T07:24:09.2Z|26.260941|-1.004705|0.05|0.05|Gaia3|22.97|0.04|r|PS1_DR1|500|1.53||CFHT exp 1045317p CCD 15; r 500s; S/N 34.2
+DSO1014|CCD|568|2008-11-25T07:33:25.3Z|26.260821|-1.004715|0.05|0.05|Gaia3|22.90|0.05|r|PS1_DR1|500|1.46||CFHT exp 1045318p CCD 15; r 500s; S/N 28.6
+DSO1014|CCD|568|2008-11-26T06:21:05.5Z|26.244272|-1.005855|0.05|0.05|Gaia3|23.76|0.05|g|PS1_DR1|700|1.43||CFHT exp 1045422p CCD 15; g 700s; S/N 26.9
+DSO1014|CCD|568|2008-11-26T10:04:58.6Z|26.241541|-1.006024|0.06|0.05|Gaia3|23.61|0.08|g|PS1_DR1|700|1.18||CFHT exp 1045437p CCD 15; g 700s; S/N 15.3
+DSO1014|CCD|568|2008-11-26T10:17:33.4Z|26.241373|-1.006039|0.06|0.05|Gaia3|23.56|0.06|g|PS1_DR1|700|1.28||CFHT exp 1045438p CCD 15; g 700s; S/N 19.0
+DSO1014|CCD|568|2008-11-27T08:05:07.8Z|26.225872|-1.006930|0.07|0.06|Gaia3|||||673|0.91||CFHT exp 1045530p CCD 15; u 673s; S/N 8.2
+DSO1014|CCD|568|2008-11-27T08:17:08.8Z|26.225777|-1.006967|0.07|0.08|Gaia3|||||673|0.79||CFHT exp 1045531p CCD 15; u 673s; S/N 6.2
+DSO1014|CCD|568|2008-11-27T08:29:10.6Z|26.225548|-1.006924|0.10|0.08|Gaia3|||||673|0.78||CFHT exp 1045532p CCD 15; u 673s; S/N 6.0
+DSO1014|CCD|568|2008-11-28T08:00:51.8Z|26.209121|-1.007731|0.08|0.10|Gaia3|||||673|0.78||CFHT exp 1045694p CCD 15; u 673s; S/N 6.0
+DSO1014|CCD|568|2008-11-28T08:12:53.1Z|26.208983|-1.007728|0.09|0.07|Gaia3|||||673|0.95||CFHT exp 1045695p CCD 15; u 673s; S/N 9.0
+DSO1014|CCD|568|2008-11-28T08:38:04.5Z|26.208683|-1.007752|0.10|0.07|Gaia3|||||673|0.87||CFHT exp 1045697p CCD 15; u 673s; S/N 7.4
+DSO1014|CCD|568|2008-11-28T08:50:11.5Z|26.208467|-1.007748|0.14|0.12|Gaia3|||||673|0.72||CFHT exp 1045698p CCD 15; u 673s; S/N 5.2
+DSO1014|CCD|568|2008-11-29T08:06:26.2Z|26.192602|-1.008316|0.09|0.07|Gaia3|||||673|0.83||CFHT exp 1045820p CCD 16; u 673s; S/N 6.7
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: one DECam exposure of 90 s (i), programme 2019A-0305, 2023 November 4,
+! line survey image of the Legacy Surveys (DR11, public). obsTime is the UTC mid-exposure time.
+! line Position registered on Gaia DR3 stars of the same CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1014|CCD|W84|2023-11-04T06:38:35.0Z|54.662609|17.740518|0.08|0.08|Gaia3|22.47|0.13|i|PS1_DR1|90|0.94||DECam exp 1252032 CCD S6; i 90s; S/N 8.7
+# observatory
+! mpcCode T09
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 8.2
+! detector CCD
+# comment
+! line Archival data: single Subaru Suprime-Cam exposures of 30 s (W-S-Z+, W-J-B), field
+! line MRC0200+015, programme o10011, 2010 November 2; processed images from the CADC archive
+! line (public).
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO1014|CCD|T09|2010-11-02T10:38:31.0Z|30.435254|1.715442|0.06|0.06|Gaia3|22.63|0.11|z|PS1_DR1|30|1.07||Suprime-Cam SUPA0125424 CCD 3; W-S-Z+ 30s; S/N 11.6
+DSO1014|CCD|T09|2010-11-02T10:40:28.7Z|30.435232|1.715420|0.05|0.05|Gaia3|22.35|0.08|z|PS1_DR1|30|1.22||Suprime-Cam SUPA0125426 CCD 3; W-S-Z+ 30s; S/N 16.7
+DSO1014|CCD|T09|2010-11-02T10:42:28.6Z|30.435171|1.715400|0.06|0.06|Gaia3|22.66|0.10|z|PS1_DR1|30|1.13||Suprime-Cam SUPA0125428 CCD 3; W-S-Z+ 30s; S/N 13.3
+DSO1014|CCD|T09|2010-11-02T10:46:38.7Z|30.435114|1.715378|0.06|0.06|Gaia3|22.65|0.11|z|PS1_DR1|30|1.07||Suprime-Cam SUPA0125432 CCD 3; W-S-Z+ 30s; S/N 11.6
+DSO1014|CCD|T09|2010-11-02T10:48:51.4Z|30.435073|1.715381|0.06|0.06|Gaia3|22.64|0.10|z|PS1_DR1|30|1.09||Suprime-Cam SUPA0125434 CCD 3; W-S-Z+ 30s; S/N 12.4
+DSO1014|CCD|T09|2010-11-02T12:11:00.7Z|30.433740|1.715095|0.06|0.06|Gaia3|23.38|0.11|g|PS1_DR1|30|1.04||Suprime-Cam SUPA0125491 CCD 3; W-J-B 30s; S/N 11.0
+DSO1014|CCD|T09|2010-11-02T12:17:31.6Z|30.433651|1.715037|0.07|0.07|Gaia3|23.57|0.12|g|PS1_DR1|30|1.01||Suprime-Cam SUPA0125497 CCD 3; W-J-B 30s; S/N 10.2
+DSO1014|CCD|T09|2010-11-02T12:24:10.1Z|30.433555|1.715010|0.06|0.06|Gaia3|23.52|0.11|g|PS1_DR1|30|1.07||Suprime-Cam SUPA0125503 CCD 3; W-J-B 30s; S/N 11.7
+DSO1014|CCD|T09|2010-11-02T12:30:49.1Z|30.433451|1.714990|0.06|0.06|Gaia3|23.54|0.11|g|PS1_DR1|30|1.05||Suprime-Cam SUPA0125509 CCD 3; W-J-B 30s; S/N 11.2
+DSO1014|CCD|T09|2010-11-02T12:37:24.0Z|30.433340|1.714933|0.06|0.06|Gaia3|23.40|0.11|g|PS1_DR1|30|1.03||Suprime-Cam SUPA0125515 CCD 3; W-J-B 30s; S/N 10.7
+DSO1014|CCD|T09|2010-11-02T12:46:57.3Z|30.433213|1.714919|0.11|0.11|Gaia3|23.77|0.18|g|PS1_DR1|30|0.80||Suprime-Cam SUPA0125521 CCD 3; W-J-B 30s; S/N 6.4
+DSO1014|CCD|T09|2010-11-02T12:54:48.6Z|30.433031|1.714878|0.09|0.09|Gaia3|23.39|0.13|g|PS1_DR1|30|0.96||Suprime-Cam SUPA0125527 CCD 3; W-J-B 30s; S/N 9.2
+DSO1014|CCD|T09|2010-11-02T13:02:49.5Z|30.432954|1.714892|0.08|0.08|Gaia3|23.17|0.12|g|PS1_DR1|30|1.00||Suprime-Cam SUPA0125533 CCD 3; W-J-B 30s; S/N 10.1

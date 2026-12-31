@@ -18890,6 +18890,10 @@
       "at": "2026-12-23T22:28:20Z",
       "sha": "297378b"
     },
+    "macs0600-c01/december-dot-and-lens-models": {
+      "at": "2026-12-31T08:33:15Z",
+      "sha": "886484e"
+    },
     "magnetic-white-dwarf-lines-between-exposures/j1637-1905-light-cycle": {
       "at": "2026-12-28T03:36:17Z",
       "sha": "adfc4ca"
@@ -20277,6 +20281,10 @@
     "tic-186937636-01/gaia-dr4-and-triceratops": {
       "at": "2026-12-21T09:31:08Z",
       "sha": "d38929c"
+    },
+    "tic-187310205-7h/dips-found-again-in-the-raw-images": {
+      "at": "2026-12-31T08:32:39Z",
+      "sha": "5482ad6"
     },
     "tic-201816114-transit-candidate/independent-recovery": {
       "at": "2026-12-11T10:12:42Z",
@@ -22184,6 +22192,9 @@
     ],
     "macs0416-system6/two-phase-class-fit": [
       "findings/followups/macs0416-system6/assets/two-phase-class-fit/figure.webp"
+    ],
+    "macs0600-c01/december-dot-and-lens-models": [
+      "findings/followups/macs0600-c01/assets/december-dot-and-lens-models/december.webp"
     ],
     "magnetic-white-dwarf-lines-between-exposures/j1637-1905-light-cycle": [
       "findings/followups/magnetic-white-dwarf-lines-between-exposures/assets/j1637-1905-light-cycle/j1637.webp"
@@ -28496,7 +28507,9 @@
     "5876": "/gaia-dr4-6728764699590514176#followup-infrared-fades-2021-and-2026",
     "5878": "/noy-j0645-5711-u-chans-ears",
     "5879": "/kondojiro-carbon-dioxide-june-2025",
-    "5880": "/harvard-plate-colours"
+    "5880": "/harvard-plate-colours",
+    "5881": "/tic-187310205-7h#followup-dips-found-again-in-the-raw-images",
+    "5882": "/macs0600-c01#followup-december-dot-and-lens-models"
   },
   "verifications": {
     "jws059": [

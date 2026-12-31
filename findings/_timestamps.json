@@ -944,6 +944,10 @@
       "at": "2026-12-18T14:48:47Z",
       "sha": "336cc21"
     },
+    "carte-du-ciel-plates-wrong-dates": {
+      "at": "2026-12-31T00:01:17Z",
+      "sha": "5b978bd"
+    },
     "casa-jwst-pid8527-light-echo-f070w-delay": {
       "at": "2026-12-22T16:57:20Z",
       "sha": "c0feffb"
@@ -19106,6 +19110,10 @@
       "at": "2026-12-12T06:29:58Z",
       "sha": "71d3f38"
     },
+    "red-giant-eclipses-harvard-plates-tess/asas-sn-shows-all-fifteen-eclipses": {
+      "at": "2026-12-31T00:01:22Z",
+      "sha": "590a658"
+    },
     "red-giant-unseen-companion-j1808-2034-hendrik/orbit-confirmed-nature-still-open": {
       "at": "2026-12-30T08:00:13Z",
       "sha": "e859410"
@@ -28124,8 +28132,11 @@
     "5790": "/ucac4-805-020623-quadruple-candidate",
     "5791": "/kepler-74b-tess-transit-timing",
     "5792": "/decam-archive-32-tnos-landi",
+    "5793": "/red-giant-eclipses-harvard-plates-tess#followup-asas-sn-shows-all-fifteen-eclipses",
     "5795": "/asteroid-positions-wrong-times",
-    "5796": "/first-j0849-4755-faded-radio-source#followup-the-core-may-be-gone-and-the-2021-flare-is-a-supernova"
+    "5796": "/first-j0849-4755-faded-radio-source#followup-the-core-may-be-gone-and-the-2021-flare-is-a-supernova",
+    "5797": "/carte-du-ciel-plates-wrong-dates",
+    "5798": "/decam-archive-32-tnos-landi"
   },
   "verifications": {
     "jws059": [

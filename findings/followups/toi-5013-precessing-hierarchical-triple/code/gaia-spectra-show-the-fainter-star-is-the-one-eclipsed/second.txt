@@ -1,0 +1,2 @@
+main: 0.74+-0.05
+elsewhere: scatter of depth 0.045 percent, deepest five: [(np.float64(0.317), np.float64(0.08), np.float64(0.05)), (np.float64(0.294), np.float64(0.08), np.float64(0.05)), (np.float64(0.878), np.float64(0.08), np.float64(0.04)), (np.float64(0.722), np.float64(0.07), np.float64(0.04)), (np.float64(0.217), np.float64(0.07), np.float64(0.04))]

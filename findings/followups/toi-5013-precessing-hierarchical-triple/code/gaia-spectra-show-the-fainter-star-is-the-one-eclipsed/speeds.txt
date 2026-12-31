@@ -1,0 +1,4 @@
+valid N 37: no 9-day 132.06 | phase from eclipses: gain in 2lnL 15.0, K 13.5, outer 13.6, noise 7.2 | phase free: gain 15.0, sin 13.5 cos -0.0
+valid, probability of outlier < 0.5 N 31: no 9-day 107.02 | phase from eclipses: gain in 2lnL 10.5, K 14.8, outer 12.6, noise 7.2 | phase free: gain 10.5, sin 14.8 cos 0.0
+all but -935 N 44: no 9-day 154.74 | phase from eclipses: gain in 2lnL 17.2, K 12.8, outer 14.5, noise 7.5 | phase free: gain 17.2, sin 12.8 cos -0.0
+120 random periods 6-14 d, fixed phase: gain median 0.6, 95% 3.1, max 5.6

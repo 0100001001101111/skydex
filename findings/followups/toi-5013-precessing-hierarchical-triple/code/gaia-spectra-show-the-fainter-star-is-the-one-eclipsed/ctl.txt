@@ -1,0 +1,7 @@
+smoother spectra: host B better by 111.0 (A swing 20, B swing 50, outer 16)
+   B swing 0: -56.5   B swing 15: 25.5   B swing 25: 78.9   B swing 35: 107.6   B swing 45: 114.6   B swing 55: 105.1   B swing 70: 96.2   B swing 90: 101.1
+   other phases, B swing 45, steps 0.1: [115, 73, 36, -2, -27, 46, 59, 15, -13, 53] 4 s
+300 random periods and phases: median -11.4, 95% 39.9, max 69.8 9 s
+one spectrum left out: B better by 117.7 to 155.3
+planted host A, 40 sets: B better by -167 to -38, middle -91
+planted host B, 40 sets: B better by 145 to 307, middle 238

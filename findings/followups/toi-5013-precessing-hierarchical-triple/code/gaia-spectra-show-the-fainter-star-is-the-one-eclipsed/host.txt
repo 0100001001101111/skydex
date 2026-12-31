@@ -1,0 +1,17 @@
+model A gain 83.2: outer 10.9, share of second star 0.00, its outer 21.6, 9-day 13.6
+model A gain 83.1: outer 10.7, share of second star 0.00, its outer 32.4, 9-day 13.7
+model A gain 78.0: outer 12.6, share of second star 0.00, its outer 59.9, 9-day 11.6
+model B gain 66.7: outer 15.0, share of second star 0.25, its outer 3.5, 9-day 86.1
+model B gain 66.7: outer 15.1, share of second star 0.25, its outer 3.3, 9-day 86.6
+model B gain 66.7: outer 15.1, share of second star 0.25, its outer 3.1, 9-day 86.7
+model B gain 55.7: outer 7.9, share of second star 0.17, its outer 14.6, 9-day 114.8
+model B gain 56.9: outer 14.9, share of second star 0.21, its outer 42.5, 9-day 63.2
+model B gain 66.7: outer 15.1, share of second star 0.25, its outer 3.2, 9-day 86.6
+halves (one star, Ko 8): 9-day speed gain for K9 = 12
+   odd -8.7
+   even 23.6
+   first half 54.5
+   second half 2.0
+300 random periods and phases: 95% 6.8, max 44.7; true clock 50.0
+true period, other phases (steps of 0.1): [50, 22, -5, -33, -76, -102, -114, -103, -36, 19]
+period scan near the eclipse period, phase free: [(4.495, 13), (8.5, -25), (8.9, 8), (8.95, -23), (8.98, 45), (8.989, 48), (9.0, 38), (9.03, -23), (9.1, -1), (9.5, 7), (17.979, -3)]

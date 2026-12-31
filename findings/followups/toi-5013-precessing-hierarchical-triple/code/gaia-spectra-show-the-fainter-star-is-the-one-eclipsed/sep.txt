@@ -1,0 +1,17 @@
+host A, 9-day swing    0: gain 462.6 at outer 16.0 / 22
+host A, 9-day swing    7: gain 483.7 at outer 12.0 / 22
+host A, 9-day swing   11: gain 496.9 at outer 12.0 / 22
+host A, 9-day swing   15: gain 504.0 at outer 12.0 / 22
+host A, 9-day swing   20: gain 516.9 at outer 7.5 / 6
+host B, 9-day swing  -60: gain 584.4 at outer 7.5 / 22
+host B, 9-day swing  -35: gain 591.6 at outer 7.5 / 14
+host B, 9-day swing  -15: gain 496.1 at outer 7.5 / 6
+host B, 9-day swing   15: gain 552.7 at outer 16.0 / 22
+host B, 9-day swing   25: gain 615.0 at outer 16.0 / 14
+host B, 9-day swing   35: gain 632.0 at outer 16.0 / 14
+host B, 9-day swing   45: gain 635.9 at outer 16.0 / 14
+host B, 9-day swing   55: gain 631.6 at outer 16.0 / 22
+host B, 9-day swing   70: gain 611.1 at outer 16.0 / 14
+host B, 9-day swing   85: gain 650.8 at outer 16.0 / 14
+host B, 9-day swing  100: gain 617.4 at outer 12.0 / 6
+host B, 9-day swing  120: gain 648.4 at outer 7.5 / 22

@@ -1,0 +1,19 @@
+outer speed of the bright star expected from its path on the sky: 7.44 km/s; light time 7.84 min
+as published, no 9-day     -2lnL 266.5, K9 0.0
+flipped, no 9-day          -2lnL 281.3, K9 0.0
+as published, 9-day        -2lnL 252.6, K9 15.6
+flipped, 9-day             -2lnL 270.7, K9 20.4
+no outer, 9-day            -2lnL 261.3, K9 18.3
+outer free, 9-day          -2lnL 249.1, K9 13.5 Ko 13.6
+profile K9: [(0, np.float64(264.1)), (2, np.float64(260.5)), (4, np.float64(257.1)), (6, np.float64(254.1)), (8, np.float64(251.8)), (10, np.float64(250.2)), (12, np.float64(249.3)), (14, np.float64(249.1)), (16, np.float64(249.6)), (18, np.float64(250.5)), (20, np.float64(251.9)), (22, np.float64(253.7)), (24, np.float64(255.7)), (26, np.float64(258.0))]
+timing: straight line                            chi2 126.4, 2 numbers
+timing: line + bright star published             chi2 33.7, 3 numbers | size in units of the bright star's light time -1.47 +- 0.15
+timing: line + curve                             chi2 125.9, 3 numbers
+timing: line + curve + light time                chi2 32.6, 4 numbers | size in units of the bright star's light time -1.50 +- 0.16
+timing: line + P/2 waves                         chi2 107.7, 4 numbers
+timing: line + P/2 waves + light time            chi2 27.8, 5 numbers | size in units of the bright star's light time -1.53 +- 0.17
+timing: line + curve + P/2 waves + light time    chi2 27.4, 6 numbers | size in units of the bright star's light time -1.47 +- 0.21
+timing, bright star fixed at +1: 295.5 ; at -1: 43.2
+51 own eclipse times, seasons (array([2019., 2021., 2023., 2025., 2026.]), array([ 1,  8, 17, 12, 13]))
+own minus entry: middle 0.5 min, scatter 12.7 min, 41 common
+straight line chi2 128.7, with light time 85.9; size -1.60 +- 0.32 of the bright star's own

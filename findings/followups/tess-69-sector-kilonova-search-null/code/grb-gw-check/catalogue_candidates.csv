@@ -1,0 +1,7 @@
+event,candidate,days_from_peak,p_bns,p_nsbh,p_bbh,p_terrestrial,credible_level_at_event,source
+J2152-8035,GW230610_061439,-1.10,0.0,0.0,0.529,0.471,,"zenodo 20276095, search_summary"
+J0513-6349,GW230606_024545,-2.12,0.0,0.0,0.877,0.123,,"zenodo 20276095, search_summary"
+J0513-6349,GW230603_174756,-4.49,0.0,0.0,0.789,0.211,,"zenodo 20276095, search_summary"
+J1916+6535,GW200311_103121 (GstLAL map),-4.46,0.0014,0.0000,0.000,0.9986,1.0000,zenodo 5546665
+J1916+6535,GW200311_103121 (MBTA map),-4.46,0.0286,0.0001,0,0.9713,1.0000,zenodo 5546665
+J1916+6535,GW200311_103121 (PyCBC map),-4.46,,,,,1.0000,zenodo 5546665; highest p_astro 0.19 (GWTC-3)

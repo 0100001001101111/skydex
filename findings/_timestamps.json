@@ -6116,6 +6116,14 @@
       "at": "2026-12-30T16:15:41Z",
       "sha": "3d8ba7d"
     },
+    "gaia-dr4-spherex-wave2-simbad-lp-refutation-and-ism-control": {
+      "at": "2026-12-31T15:28:56Z",
+      "sha": "f248b18"
+    },
+    "gaia-dr4-spherex-wave2-southern-sky-dippers": {
+      "at": "2026-12-31T15:29:03Z",
+      "sha": "ed7f42e"
+    },
     "gaia-dr4-spherex-wave2-super-chandrasekhar-heroes": {
       "at": "2026-12-27T15:35:12Z",
       "sha": "68c290c"
@@ -15823,6 +15831,10 @@
     "white-dwarf-black-hole-close-companion-rate-gaia-dr4": {
       "at": "2026-12-11T20:44:15Z",
       "sha": "05c7129"
+    },
+    "white-dwarf-candidates-too-faint-for-gaia": {
+      "at": "2026-12-31T15:29:38Z",
+      "sha": "b18dbdd"
     },
     "white-dwarf-clocks-no-drift": {
       "at": "2026-12-29T05:24:51Z",
@@ -29379,10 +29391,14 @@
     "6032": "/tic-467407928#followup-a-second-eclipse-shows-the-orbit-is-32-days",
     "6033": "/roman-1400-xmm-lss-tnos",
     "6034": "/fifty-four-eclipsing-cataclysmic-variables",
+    "6035": "/gaia-dr4-spherex-wave2-southern-sky-dippers",
+    "6036": "/gaia-dr4-spherex-wave2-simbad-lp-refutation-and-ism-control",
     "6037": "/tic-270778428#followup-two-near-equal-stars-weighed-with-faint-gaia-spectra",
     "6038": "/rubin-lsst-37-optical-transients-dec2026",
     "6039": "/sdss5-dr20-84-changing-look-agns",
-    "6041": "/euclid-desi-j0940-6838-strong-lens-candidate"
+    "6041": "/euclid-desi-j0940-6838-strong-lens-candidate",
+    "6043": "/euclid-dr1-j1209-hei10830-quasar-wind",
+    "6045": "/white-dwarf-candidates-too-faint-for-gaia"
   },
   "verifications": {
     "jws059": [

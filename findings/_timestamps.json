@@ -15168,6 +15168,10 @@
       "at": "2026-12-31T04:11:58Z",
       "sha": "8904f3c"
     },
+    "validated-planets-batch-012": {
+      "at": "2026-12-31T12:41:28Z",
+      "sha": "24f8211"
+    },
     "van-maanen-2-dr4-orbit-perspective-artefact": {
       "at": "2026-12-15T14:40:21Z",
       "sha": "a6e5f6e"
@@ -29132,7 +29136,8 @@
     "5973": "/s2023-u1-subaru-2008",
     "5974": "/gaia-supernovae-missed-or-untyped-2014-2020",
     "5975": "/two-eclipsing-star-pairs-orion-corot#followup-gaia-confirms-both-pairs",
-    "5976": "/tess-69-sector-kilonova-search-null#followup-atlas-open-events"
+    "5976": "/tess-69-sector-kilonova-search-null#followup-atlas-open-events",
+    "5977": "/validated-planets-batch-012"
   },
   "verifications": {
     "jws059": [

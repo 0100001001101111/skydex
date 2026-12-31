@@ -20806,6 +20806,10 @@
       "at": "2026-12-30T13:59:10Z",
       "sha": "95cb464"
     },
+    "wdj0551-1230/the-doubted-gaia-point-is-real-and-the-fade-looks-grey": {
+      "at": "2026-12-31T00:59:27Z",
+      "sha": "d4e20f4"
+    },
     "wdj0629-2805/skymapper-panstarrs-clock-test": {
       "at": "2026-12-24T21:39:44Z",
       "sha": "6fb4fd4"
@@ -28152,7 +28156,8 @@
     "5799": "/nsv-19992-second-binary#followup-aat-1996-velocity-test",
     "5800": "/asteroid-positions-wrong-times",
     "5801": "/k2-tess-13-eclipsing-binaries#followup-two-are-triple-stars-and-one-hides-a-red-dwarf",
-    "5802": "/tic-422288503-2d"
+    "5802": "/tic-422288503-2d",
+    "5803": "/wdj0551-1230#followup-the-doubted-gaia-point-is-real-and-the-fade-looks-grey"
   },
   "verifications": {
     "jws059": [

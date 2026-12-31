@@ -1828,6 +1828,10 @@
       "at": "2026-12-30T16:31:42Z",
       "sha": "7caf6bd"
     },
+    "dp2684-large-tno-2024-2025": {
+      "at": "2026-12-31T02:20:20Z",
+      "sha": "f9377a5"
+    },
     "dr11-gaia-dr4-milky-way-satellite-search-limits": {
       "at": "2026-12-20T08:37:05Z",
       "sha": "7cc149e"
@@ -28176,7 +28180,8 @@
     "5807": "/roman-1400-t-dwarfs-proper-motion",
     "5808": "/uranus-subaru-2008-2024",
     "5810": "/2025-mt387",
-    "5811": "/gaia-dr3-5291458055806647168-close-triple#followup-the-third-body-is-probably-an-ordinary-k-dwarf"
+    "5811": "/gaia-dr3-5291458055806647168-close-triple#followup-the-third-body-is-probably-an-ordinary-k-dwarf",
+    "5812": "/dp2684-large-tno-2024-2025"
   },
   "verifications": {
     "jws059": [

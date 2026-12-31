@@ -656,6 +656,10 @@
       "at": "2026-12-25T09:11:18Z",
       "sha": "cca6ab6"
     },
+    "asteroids-listed-as-stars-around-1900": {
+      "at": "2026-12-31T13:08:18Z",
+      "sha": "a22bfcc"
+    },
     "astral-1": {
       "at": "2026-12-14T22:40:35Z",
       "sha": "666d41a"
@@ -29166,7 +29170,8 @@
     "5979": "/s2023-u1-subaru-2008",
     "5980": "/cfht-d4tnok",
     "5981": "/no-repeated-passage-two-radio-burst-sources",
-    "5982": "/tic-270778428"
+    "5982": "/tic-270778428",
+    "5983": "/asteroids-listed-as-stars-around-1900"
   },
   "verifications": {
     "jws059": [

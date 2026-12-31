@@ -1,0 +1,150 @@
+{
+ "orbit": {
+  "readings": 587,
+  "dropped": 7,
+  "period_d": 1504,
+  "ecc": 0.122,
+  "a_mas": 1.118,
+  "incl": 128.1,
+  "parallax_raw": 0.481,
+  "chi2": 537,
+  "chi2_no_orbit": 7532,
+  "span_yr": 4.63
+ },
+ "blend": {
+  "chi2_free_function_of_separation": 3018
+ },
+ "faint_star": {
+  "chi2_drop_for_4_orbit_terms": 3.1,
+  "share_of_bright_star_wobble": [
+   -0.05,
+   0.033
+  ]
+ },
+ "bootstrap": {
+  "period_d": [
+   1355.998,
+   1465.686,
+   1601.18
+  ],
+  "ecc": [
+   0.056,
+   0.129,
+   0.206
+  ],
+  "a_mas": [
+   1.062,
+   1.116,
+   1.163
+  ],
+  "parallax_raw": [
+   0.459,
+   0.481,
+   0.506
+  ]
+ },
+ "odds_bound_to_chance": {
+  "Gaia orbit, 3.6 Msun, companion rate 0.003": 61,
+  "Gaia orbit, 3.6 Msun, companion rate 0.01": 202,
+  "this refit, 3.6 Msun, companion rate 0.003": 42,
+  "this refit, 3.6 Msun, companion rate 0.01": 141,
+  "Gaia orbit, 4.4 Msun, companion rate 0.003": 72,
+  "Gaia orbit, 4.4 Msun, companion rate 0.01": 240,
+  "this refit, 4.4 Msun, companion rate 0.003": 44,
+  "this refit, 4.4 Msun, companion rate 0.01": 148
+ },
+ "companion": {
+  "this refit, disc": {
+   "mass_if_dark": [
+    1.69,
+    1.84,
+    2.04
+   ],
+   "below_1p4": 0.001,
+   "share_possible": {
+    "one dwarf": 0.0,
+    "two dwarfs": 0.0,
+    "three equal dwarfs": 0.808,
+    "white dwarf + dwarf": 0.838
+   }
+  },
+  "Gaia orbit, disc": {
+   "mass_if_dark": [
+    1.74,
+    1.88,
+    2.02
+   ],
+   "below_1p4": 0.0,
+   "share_possible": {
+    "one dwarf": 0.0,
+    "two dwarfs": 0.0,
+    "three equal dwarfs": 0.802,
+    "white dwarf + dwarf": 0.85
+   }
+  },
+  "this refit, loose": {
+   "mass_if_dark": [
+    1.44,
+    1.72,
+    1.99
+   ],
+   "below_1p4": 0.119,
+   "share_possible": {
+    "one dwarf": 0.0,
+    "two dwarfs": 0.022,
+    "three equal dwarfs": 0.892,
+    "white dwarf + dwarf": 0.906
+   }
+  },
+  "Gaia orbit, loose": {
+   "mass_if_dark": [
+    1.47,
+    1.74,
+    1.99
+   ],
+   "below_1p4": 0.085,
+   "share_possible": {
+    "one dwarf": 0.0,
+    "two dwarfs": 0.014,
+    "three equal dwarfs": 0.884,
+    "white dwarf + dwarf": 0.892
+   }
+  }
+ },
+ "shared_age": {
+  "disc": {
+   "age_gyr": [
+    1.51,
+    1.82,
+    2.4
+   ],
+   "mass_a": [
+    1.5,
+    1.6,
+    1.72
+   ],
+   "mass_b": [
+    1.11,
+    1.17,
+    1.24
+   ]
+  },
+  "loose": {
+   "age_gyr": [
+    1.38,
+    2.63,
+    6.61
+   ],
+   "mass_a": [
+    0.97,
+    1.42,
+    1.75
+   ],
+   "mass_b": [
+    0.85,
+    1.08,
+    1.27
+   ]
+  }
+ }
+}

@@ -8088,6 +8088,10 @@
       "at": "2026-12-23T00:41:31Z",
       "sha": "320b0ae"
     },
+    "lotss-j1517-4843-ring-shaped-lobe": {
+      "at": "2026-12-31T05:37:24Z",
+      "sha": "4f436fd"
+    },
     "lotss-j1606-5320-radio-ring": {
       "at": "2026-12-28T16:29:58Z",
       "sha": "b316bb5"
@@ -28351,8 +28355,10 @@
     "5849": "/four-distant-worlds-roman-1400-orbits#followup-five-orbits-older-images",
     "5850": "/roman-xmm-lss-nine-distant#followup-rxl0204-12-year-orbit",
     "5851": "/roman-lmc-wfi06-wfi08-faint-eclipsing-binaries",
+    "5852": "/validated-planets-batch-002-part-5",
     "5853": "/ucac4-805-020623-quadruple-candidate#followup-no-eclipses-and-a-spin-out-of-step-with-the-orbit",
-    "5854": "/validated-planets-batch-003#followup-credit-correction-2026-12-31"
+    "5854": "/validated-planets-batch-003#followup-credit-correction-2026-12-31",
+    "5855": "/lotss-j1517-4843-ring-shaped-lobe"
   },
   "verifications": {
     "jws059": [

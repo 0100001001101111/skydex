@@ -1,0 +1,47 @@
+UTC,facility,role,method,exposures,used,fixed,first,last,reverse,stationary,controls_ge,controls,detail
+1999-07-18,CFHT,outside fit,filtered cutouts,4,4,0.09362,0.08373,-0.11209,,,468,1024,
+2001-07-27,CFHT,outside fit,filtered cutouts,2,1,-0.61108,-0.74927,,,,711,999,one usable exposure
+2001-08-13,CTIO Mosaic II,outside fit,filtered cutouts,19,19,-0.14531,-0.42406,0.00885,,,570,1024,
+2001-08-25,CFHT,outside fit,filtered cutouts,17,17,0.09906,0.13082,-0.07953,,,462,1024,
+2002-08-05,CFHT,outside fit,filtered cutouts,3,3,1.0577,-0.90879,1.92242,,,146,1024,
+2002-08-07,CFHT,outside fit,filtered cutouts,1,1,0.86,,,,,200,1024,one usable exposure
+2002-08-08,CFHT,outside fit,filtered cutouts,2,2,0.23022,-0.11662,0.45454,,,429,1024,
+2002-08-09,CFHT,outside fit,filtered cutouts,1,1,-2.2624,,,,,1004,1024,one usable exposure
+2002-08-13,CTIO Mosaic II,outside fit,filtered cutouts,6,6,0.46428,0.47027,0.30191,,,336,1024,
+2002-08-15,CTIO Mosaic II,outside fit,filtered cutouts,6,6,-0.42229,0.01638,-0.70525,,,611,959,
+2002-08-31,Subaru,outside fit,within-night sky subtraction,5,3,0.19299,0.7531,,-0.17316,-0.05238,1312,3070,Halves use a common field model.
+2002-09-01,Subaru,outside fit,within-night sky subtraction,9,7,1.42381,1.0166,1.19715,0.24489,-1.23754,250,3072,Halves use a common field model.
+2002-10-05,Subaru,outside fit,within-night sky subtraction,8,4,-0.50114,-0.29428,-0.39128,-0.32568,0.55351,2067,3072,Halves use a common field model.
+2002-10-06,Subaru,outside fit,within-night sky subtraction,9,6,0.78478,0.8193,0.37715,-0.81332,2.15783,661,3072,Halves use a common field model.
+2003-07-26,Subaru,outside fit,filtered cutouts,2,2,0.37202,0.23135,0.57828,-0.83621,-0.83333,359,1009,
+2003-08-20,CTIO Mosaic II,outside fit,filtered cutouts,31,31,-0.30575,-0.11484,-0.40674,,,644,1024,
+2003-08-29,Subaru,outside fit,filtered cutouts,3,3,0.60556,0.7347,0.37613,-0.22276,0.95119,283,1024,
+2003-08-30,Subaru,outside fit,filtered cutouts,2,2,1.00559,1.67332,-0.2928,-0.07853,0.54232,173,991,
+2004-09-15,CFHT,orbit selection,native remeasurement,50,49,2.20561,1.27929,2.23915,-0.67637,-0.51939,16,2048,Halves use separate sky models.
+2004-09-16,CFHT,orbit selection,native remeasurement,46,46,3.83593,2.3332,1.86829,-1.92368,1.20922,1,2048,Halves use separate sky models.
+2005-08-02,Subaru,outside fit,other night as sky template,10,10,0.31671,1.00866,-0.57755,-1.09927,-0.92512,1123,2955,Halves share the template.
+2005-08-03,Subaru,outside fit,other night as sky template,7,7,2.49152,1.43433,2.28709,-0.63108,-0.59205,74,3040,Halves share the template.
+2007-10-16,Subaru,previously considered,within-night sky subtraction,16,15,0.95698,1.66178,-0.26939,1.20421,-0.32281,445,2787,Original map masked. Partial recovery in separate reduction.
+2007-10-17,Subaru,previously considered,within-night sky subtraction,17,17,2.58077,1.75581,2.3513,-1.22547,0.60503,18,3072,Halves use a common field model.
+2008-09-01,Subaru,training,fitted position,69,,,,,,,,,archive calibrated score 5.56 at fitted location
+2008-09-02,Subaru,training,fitted position,66,,,,,,,,,archive calibrated score 7.66 at fitted location
+2008-09-29,Subaru,training,fitted position,58,,,,,,,,,archive calibrated score 7.22 at fitted location
+2010-09-08,CFHT,outside fit,native remeasurement,60,60,1.50864,-0.36991,2.34622,-1.95554,0.668,127,1984,Halves use separate sky models.
+2010-12-31,CFHT,outside fit,filtered cutouts,4,4,1.31509,1.08508,0.77764,,,99,1024,
+2011-01-01,CFHT,outside fit,filtered cutouts,4,4,-1.72165,-1.51463,-1.00829,,,989,1024,
+2014-09-23,Subaru,outside fit,filtered cutouts,2,2,1.22194,0.59857,1.16397,0.7913,0.5791,81,726,
+2018-11-08,Subaru,outside fit,filtered cutouts,2,2,-0.7203,-0.88829,-0.28422,,0.66763,804,1024,
+2019-07-04,DECam,outside fit,moving stack,18,18,0.44426,0.58312,0.10657,0.96353,,982,3072,estimated score for mag 27 = 0.24
+2019-07-05,DECam,outside fit,moving stack,25,25,0.07274,0.00178,0.80244,-0.20272,,1441,3072,estimated score for mag 27 = 0.45
+2019-07-06,DECam,outside fit,moving stack,25,25,-0.05017,-0.03838,-0.04077,0.43903,,1598,3072,estimated score for mag 27 = 1.16
+2019-09-01,DECam,outside fit,moving stack,20,20,-0.03116,0.89849,1.19556,1.00833,,1116,2179,estimated score for mag 27 = 0.97
+2019-09-02,DECam,outside fit,moving stack,20,20,-0.10298,0.83274,0.58733,3.05239,,1414,2596,estimated score for mag 27 = 1.11
+2021-09-08,Subaru,outside fit,existing fixed-rate map,12,12,-0.75736,,,,,773,1024,Screen at predicted position. Map rate held fixed.
+2023-09-17,DECam,outside fit,moving stack,31,31,0.81587,1.03241,0.13701,0.66485,,652,3072,estimated score for mag 27 = 0.98
+2024-10-04,VST,outside fit,moving stack,8,,1.0701,1.50828,0.0007,0.46861,-0.10583,443,2995,
+2024-10-05,VST,outside fit,moving stack,8,,2.0384,1.84424,1.15856,-0.40741,-0.30511,50,2736,
+2024-11-27,Subaru,outside fit,moving stack,36,,3.15991,4.72908,2.04872,0.28828,,1,148,
+2024-11-28,VST,outside fit,moving stack,5,,-0.18683,-0.19291,-0.13019,0.07918,0.91842,1623,2808,
+2024-11-29,VST,outside fit,moving stack,5,,0.11231,1.4351,-1.09573,-1.40979,-3.91061,1402,3053,
+2024-12-02,Subaru,training,position and motion profile,24,,,6.18659,,0.1887,,,,archive fitted score 9.11
+2024-12-03,Subaru,training,position and motion profile,25,,,8.48805,,-0.94836,,,,archive fitted score 9.53

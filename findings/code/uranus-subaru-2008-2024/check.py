@@ -220,3 +220,75 @@ for ref, main, expected in [("D101_01","D101_profiles_664",(0,0,89)),
     for k in ("main_in_other","interleaved_in_other"):
         count = sum(float(r[k]) >= float(group[0][k]) for r in group[1:])
         assert (count,len(group)-1) == ((0,79) if ref=="D101_01" else (4,148))
+
+# D102. Replay the August 3 time assignments, the fixed-location score
+# and the six-period comparison using only archived measurements.
+from itertools import permutations
+from statistics import median
+aug=read("d102_august_matrix.csv")
+assert len(aug)==7 and len({r["sensor"] for r in aug})==7
+w=[float(r["weight"]) for r in aug]
+m=[[float(r["p%d"%j]) for j in range(7)] for r in aug]
+def clamp(v):
+    return max(-3.5,min(3.5,v))
+def assignment(order):
+    return sum(w[i]*clamp(m[i][j]) for i,j in enumerate(order))
+actual=assignment(range(7))
+assert all(m[i][i]>0 for i in range(7))
+nt=sum(assignment(p)>=actual for p in permutations(range(7)))
+assert nt==9
+rays=read("d102_august_offsets.csv")
+assert len(rays)==3073 and int(rays[0]["offset"])==0
+points=[[float(r["f%d"%i]) for i in range(7)] for r in rays]
+assert all(abs(points[0][i]-m[i][i])<1e-6 for i in range(7))
+def response(v,ix):
+    use=[i for i in ix if math.isfinite(v[i])]
+    den=math.sqrt(sum(w[i]**2 for i in use))
+    if den<0.78*math.sqrt(sum(w[i]**2 for i in ix)):
+        return math.nan
+    return sum(w[i]*clamp(v[i]) for i in use)/den
+def replay(ix):
+    values=[response(p,ix) for p in points]
+    valid=[v for v in values[1:] if math.isfinite(v)]
+    center=median(valid)
+    sd=1.4826*median(abs(v-center) for v in valid)
+    return (values[0]-center)/sd,sum(v>=values[0] for v in valid),len(valid)
+idx=list(range(7))
+groups=dict(all=idx,first=idx[:3],last=idx[3:],odd=idx[::2],even=idx[1::2])
+for chip in ("7","9"):
+    groups["CCD"+chip]=[j for j,r in enumerate(aug) if r["sensor"].endswith("_"+chip)]
+for j in idx:
+    groups["drop"+str(j)]=[k for k in idx if k!=j]
+for r in read("d102_august_subsets.csv"):
+    z,g,n=replay(groups[r["subset"]])
+    assert abs(z-float(r["score"]))<0.0001
+    assert (g,n)==(int(r["ge"]),int(r["controls"]))
+print("D102 August 3",replay(idx),"assignment count",nt,"of 5040")
+def comparison(file,ref):
+    rr=[r for r in read(file) if not ref or r["reference"]==ref]
+    keys=sorted(k for k in rr[0] if k.startswith("D102_endpoints_"))
+    assert len(keys)==6 and int(rr[0]["offset"])==0
+    data=[tuple(float(r[k]) for k in keys) for r in rr]
+    assert keys[data[0].index(max(data[0]))]=="D102_endpoints_948"
+    valid=[v for v in data[1:] if all(map(math.isfinite,v))]
+    return keys,data[0],valid
+ka,fa,va=comparison("d102_august_controls.csv",None)
+kb,fb,vb=comparison("november_controls.csv","D102_02")
+assert ka==kb and (len(va),len(vb))==(2458,148)
+assert (sum(max(x)>=max(fa) for x in va),sum(max(x)>=max(fb) for x in vb))==(239,8)
+assert abs(max(fa)-replay(idx)[0])<0.0001
+both=combined=0
+for a in va:
+    for b in vb:
+        both+=any(x>=max(fa) and y>=max(fb) for x,y in zip(a,b))
+        combined+=max(x+y for x,y in zip(a,b))>=max(fa)+max(fb)
+assert (both,combined)==(311,1409)
+print("D102 paired controls",both,combined,"of",len(va)*len(vb))
+series=read("d102_timeline.csv")
+assert len({r["UTC"] for r in series})==46
+assert sum(r["UTC"].startswith("2002") for r in series)==10
+selection=read("d102_trials.csv")
+assert len(selection)==41
+choice=max(selection,key=lambda r:float(r["sep15"])+float(r["sep16"]))
+assert abs(float(choice["period"])-947.3501823)<1e-5
+print("D102 September 2004 choice",choice["period"],"days")

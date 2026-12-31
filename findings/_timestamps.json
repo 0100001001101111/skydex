@@ -21166,6 +21166,10 @@
       "at": "2026-12-16T22:49:20Z",
       "sha": "8e7d3a9"
     },
+    "two-eclipsing-star-pairs-orion-corot/gaia-confirms-both-pairs": {
+      "at": "2026-12-31T12:35:53Z",
+      "sha": "0ca6b28"
+    },
     "two-gaia-dr4-sb2-eclipse-confirmations/tic-358108126-orbit-turns-as-einstein-predicts": {
       "at": "2026-12-28T01:48:49Z",
       "sha": "37091de"
@@ -29122,7 +29126,8 @@
     "5971": "/genetic-code-message-count",
     "5972": "/v393-carinae-orbit-gaia-dr4",
     "5973": "/s2023-u1-subaru-2008",
-    "5974": "/gaia-supernovae-missed-or-untyped-2014-2020"
+    "5974": "/gaia-supernovae-missed-or-untyped-2014-2020",
+    "5975": "/two-eclipsing-star-pairs-orion-corot#followup-gaia-confirms-both-pairs"
   },
   "verifications": {
     "jws059": [

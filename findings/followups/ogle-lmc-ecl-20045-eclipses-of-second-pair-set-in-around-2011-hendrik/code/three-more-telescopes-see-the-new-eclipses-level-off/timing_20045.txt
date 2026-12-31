@@ -1,0 +1,5 @@
+shape depth A 0.090 B 0.240 mag non-flat share A 0.33 B 0.22
+Gaia visits 79 years 2014.7-2020.0 error 0.0015
+Gaia 2016.1 n 27 A 83+-10% B 63+-3% scatter 0.008; in A 3 in B 6
+Gaia 2017.9 n 28 A 111+-6% B 118+-3% scatter 0.006; in A 7 in B 5
+Gaia 2019.4 n 23 A 105+-10% B 124+-3% scatter 0.007; in A 3 in B 7

@@ -1,0 +1,42 @@
+20045 expected full light 179 e/s
+S02 2018.7 n 498 A 102+-3% B 116+-5% scatter 2.0 e/s; A with free shift of up to 1.5 h or less: 102%
+S03 2018.8 n 471 A 122+-2% B 134+-11% scatter 2.3 e/s; A with free shift of up to 1.5 h or less: 122%
+S05 2018.9 n 531 A 96+-6% B 121+-15% scatter 2.7 e/s; A with free shift of up to 1.5 h or less: 97%
+S06 2019.0 n 478 A 201+-24% B 228+-58% scatter 39.2 e/s; A with free shift of up to 1.5 h or less: 242%
+S07 2019.1 n 534 A 150+-47% B 140+-74% scatter 34.5 e/s; A with free shift of up to 1.5 h or less: 150%
+S09 2019.2 n 450 A 159+-18% B 193+-62% scatter 30.6 e/s; A with free shift of up to 1.5 h or less: 190%
+S11 2019.4 n 381 A 116+-42% B 150+-68% scatter 20.7 e/s; A with free shift of up to 1.5 h or less: 122%
+S12 2019.5 n 556 A 126+-7% B 150+-17% scatter 3.1 e/s; A with free shift of up to 1.5 h or less: 126%
+S13 2019.5 n 642 A 38+-14% B 55+-38% scatter 38.0 e/s; A with free shift of up to 1.5 h or less: 61%
+S27 2020.6 n 546 A 101+-4% B 138+-19% scatter 3.0 e/s; A with free shift of up to 1.5 h or less: 101%
+S28 2020.6 n 460 A 221+-52% B 173+-50% scatter 27.1 e/s; A with free shift of up to 1.5 h or less: 224%
+S29 2020.7 n 390 A 103+-5% B 152+-20% scatter 2.7 e/s; A with free shift of up to 1.5 h or less: 107%
+S30 2020.8 n 491 A -72+-79% B -302+-146% scatter 89.1 e/s; A with free shift of up to 1.5 h or less: 69%
+S32 2021.0 n 567 A 10+-40% B 21+-42% scatter 53.6 e/s; A with free shift of up to 1.5 h or less: 76%
+S33 2021.0 n 582 A 68+-49% B 201+-56% scatter 35.2 e/s; A with free shift of up to 1.5 h or less: 78%
+S35 2021.2 n 450 A 125+-6% B 161+-18% scatter 2.1 e/s; A with free shift of up to 1.5 h or less: 125%
+S36 2021.2 n 488 A 113+-9% B 171+-25% scatter 6.9 e/s; A with free shift of up to 1.5 h or less: 113%
+S37 2021.3 n 440 A 160+-47% B 71+-27% scatter 31.0 e/s; A with free shift of up to 1.5 h or less: 172%
+S38 2021.4 n 509 A 80+-60% B 119+-196% scatter 56.0 e/s; A with free shift of up to 1.5 h or less: 130%
+S39 2021.5 n 637 A 109+-6% B 157+-16% scatter 4.5 e/s; A with free shift of up to 1.5 h or less: 118%
+S61 2023.1 n 498 A 111+-6% B 159+-8% scatter 2.4 e/s; A with free shift of up to 1.5 h or less: 118%
+S62 2023.2 n 498 A 112+-4% B 174+-7% scatter 2.1 e/s; A with free shift of up to 1.5 h or less: 117%
+S63 2023.3 n 490 A 135+-7% B 145+-33% scatter 10.9 e/s; A with free shift of up to 1.5 h or less: 135%
+S64 2023.3 n 568 A 68+-30% B 62+-84% scatter 41.1 e/s; A with free shift of up to 1.5 h or less: 126%
+S65 2023.4 n 544 A 172+-27% B 114+-31% scatter 19.0 e/s; A with free shift of up to 1.5 h or less: 189%
+S66 2023.5 n 379 A 58+-9% B 134+-16% scatter 10.6 e/s; A with free shift of up to 1.5 h or less: 58%
+S68 2023.6 n 440 A 132+-18% B 144+-15% scatter 6.0 e/s; A with free shift of up to 1.5 h or less: 134%
+S69 2023.7 n 409 A 110+-8% B 148+-24% scatter 6.2 e/s; A with free shift of up to 1.5 h or less: 118%
+S87 2025.0 n 397 A 83+-16% B 146+-77% scatter 17.7 e/s; A with free shift of up to 1.5 h or less: 83%
+S88 2025.1 n 436 A 60+-69% B -9+-205% scatter 88.7 e/s; A with free shift of up to 1.5 h or less: 125%
+S89 2025.2 n 576 A 169+-12% B 183+-44% scatter 38.3 e/s; A with free shift of up to 1.5 h or less: 178%
+S93 2025.5 n 482 A 97+-6% B 134+-10% scatter 2.2 e/s; A with free shift of up to 1.5 h or less: 104%
+S95 2025.6 n 476 A -15+-67% B 48+-76% scatter 50.9 e/s; A with free shift of up to 1.5 h or less: 33%
+S96 2025.7 n 463 A 135+-48% B 124+-70% scatter 38.5 e/s; A with free shift of up to 1.5 h or less: 135%
+S97 2025.8 n 870 A 119+-4% B 150+-13% scatter 2.6 e/s; A with free shift of up to 1.5 h or less: 119%
+S98 2026.0 n 749 A 109+-4% B 142+-24% scatter 6.3 e/s; A with free shift of up to 1.5 h or less: 113%
+sectors kept: scatter below 5.2 e/s: 12 of 36
+years 2018.0-2020.0, 4 sectors: A 112+-8% B 124+-8%, B/A 1.10
+years 2020.4-2021.6, 4 sectors: A 108+-6% B 153+-10%, B/A 1.41
+years 2022.8-2024.0, 2 sectors: A 112+-5% B 168+-8%, B/A 1.50
+years 2025.4-2026.9, 2 sectors: A 110+-11% B 140+-9%, B/A 1.27

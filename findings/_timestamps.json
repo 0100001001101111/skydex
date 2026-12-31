@@ -12300,6 +12300,10 @@
       "at": "2026-12-30T10:28:38Z",
       "sha": "7876943"
     },
+    "six-published-orbit-tilts-against-gaia-dr4": {
+      "at": "2026-12-31T14:32:07Z",
+      "sha": "1c574e3"
+    },
     "six-stars-faded-away-hendrik": {
       "at": "2026-12-27T07:25:37Z",
       "sha": "e732f8d"
@@ -29344,7 +29348,8 @@
     "6023": "/ztf-asteroid-times-start-of-exposure",
     "6024": "/gaia22ebr-ztf18abtviwp-eclipsing-polar-candidates",
     "6025": "/eleven-eclipsing-white-dwarf-candidates",
-    "6026": "/two-eclipsing-star-pairs-orion-corot"
+    "6026": "/two-eclipsing-star-pairs-orion-corot",
+    "6028": "/six-published-orbit-tilts-against-gaia-dr4"
   },
   "verifications": {
     "jws059": [

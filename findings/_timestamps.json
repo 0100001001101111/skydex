@@ -652,6 +652,10 @@
       "at": "2026-12-27T14:12:16Z",
       "sha": "7c89cf1"
     },
+    "at-2018kld-late-radio-emission-years-after-discovery-hendrik": {
+      "at": "2026-12-31T09:14:22Z",
+      "sha": "0c3311c"
+    },
     "at-2018maf-eclipsing-dwarf-nova-period-gap": {
       "at": "2026-12-24T16:32:08Z",
       "sha": "4648bfd"
@@ -659,6 +663,10 @@
     "at-2018mpu-earlier-flare": {
       "at": "2026-12-28T23:40:22Z",
       "sha": "8ceb77c"
+    },
+    "at-2019dtn-hostless-transient-late-radio-source-hendrik": {
+      "at": "2026-12-31T09:14:22Z",
+      "sha": "0c3311c"
     },
     "at-2019njt-late-radio-flare-hendrik": {
       "at": "2026-12-25T05:32:52Z",
@@ -671,6 +679,10 @@
     "at-2020bgf-2026-optical-brightening": {
       "at": "2026-12-10T19:52:17Z",
       "sha": "e443bba"
+    },
+    "at-2020jma-radio-source-rising-years-after-discovery-hendrik": {
+      "at": "2026-12-31T09:14:22Z",
+      "sha": "0c3311c"
     },
     "at-2021jve-radio-infrared-flare": {
       "at": "2026-12-25T03:37:18Z",
@@ -1831,6 +1843,10 @@
     "don-quixote-carbon-dioxide-at-4-au": {
       "at": "2026-12-30T16:31:42Z",
       "sha": "7caf6bd"
+    },
+    "double-quasars-j1708-1629-likely-lens-and-j1309-0412-hendrik": {
+      "at": "2026-12-31T09:11:37Z",
+      "sha": "940b5c4"
     },
     "dp2684-large-tno-2024-2025": {
       "at": "2026-12-31T02:20:20Z",
@@ -6256,6 +6272,10 @@
       "at": "2026-12-26T00:45:58Z",
       "sha": "a59c424"
     },
+    "galaxy-core-2mfgc-1722-switched-on-in-radio-2019-2024-hendrik": {
+      "at": "2026-12-31T09:14:22Z",
+      "sha": "0c3311c"
+    },
     "galaxy-dust-colour-nitrogen-law": {
       "at": "2026-12-22T22:54:25Z",
       "sha": "dd97206"
@@ -7156,6 +7176,10 @@
       "at": "2026-12-30T15:13:56Z",
       "sha": "a096196"
     },
+    "iras-21204-4913-first-outburst-began-by-august-1945-hendrik": {
+      "at": "2026-12-31T09:13:18Z",
+      "sha": "bce2a4b"
+    },
     "iras-planet-nine-source-stayed-put": {
       "at": "2026-12-12T14:06:52Z",
       "sha": "4447426"
@@ -7327,6 +7351,10 @@
     "j1433-97-minute-eclipse": {
       "at": "2026-12-29T16:17:16Z",
       "sha": "18cced9"
+    },
+    "j144352-761146-visible-flash-before-dust-j135917-513701-transient-dust-hendrik": {
+      "at": "2026-12-31T09:11:31Z",
+      "sha": "506932c"
     },
     "j1458-3730-radio-fading": {
       "at": "2026-12-29T07:55:09Z",
@@ -7927,6 +7955,10 @@
     "landolt-standards-sa114-750-sa95-190": {
       "at": "2026-12-27T21:54:36Z",
       "sha": "f88f478"
+    },
+    "late-radio-at-2021mhn-sn-2019wqq-sn-2018hon-hendrik": {
+      "at": "2026-12-31T09:14:22Z",
+      "sha": "0c3311c"
     },
     "lds-191-wd-compact-quadruple": {
       "at": "2026-12-30T22:57:47Z",
@@ -9380,6 +9412,10 @@
       "at": "2026-12-26T05:42:12Z",
       "sha": "2bd5fc1"
     },
+    "psr-j0857-4424-gaia-dr4-star-candidate-wide-companion-hendrik": {
+      "at": "2026-12-31T09:11:31Z",
+      "sha": "506932c"
+    },
     "psr-j1036-8317-companion-ellipsoidal": {
       "at": "2026-12-23T06:09:25Z",
       "sha": "eb82536"
@@ -9511,6 +9547,14 @@
     "racs-vlass-j135259-2141-rising-radio-source": {
       "at": "2026-12-18T13:32:37Z",
       "sha": "abcad75"
+    },
+    "radio-emission-sn-1941c-80-years-after-explosion-and-sn-2006gi-hendrik": {
+      "at": "2026-12-31T09:14:22Z",
+      "sha": "0c3311c"
+    },
+    "radio-light-after-flare-at-2015gi-in-galaxy-center-hendrik": {
+      "at": "2026-12-31T09:14:22Z",
+      "sha": "0c3311c"
     },
     "radio-optical-ir-desi-galaxy-coupling": {
       "at": "2026-12-20T10:19:35Z",
@@ -14024,6 +14068,10 @@
       "at": "2026-12-27T07:29:54Z",
       "sha": "d04adef"
     },
+    "two-fading-radio-sources-j0541-0613-j1243-4628-probable-missed-supernovae-hendrik": {
+      "at": "2026-12-31T09:14:22Z",
+      "sha": "0c3311c"
+    },
     "two-gaia-dr4-sb2-eclipse-confirmations": {
       "at": "2026-12-26T21:47:44Z",
       "sha": "621496f"
@@ -14492,6 +14540,10 @@
       "at": "2026-12-27T03:35:03Z",
       "sha": "6780ebf"
     },
+    "unreported-supernova-september-1983-ugc-12160-hendrik": {
+      "at": "2026-12-31T09:12:04Z",
+      "sha": "6eb5a00"
+    },
     "unwise-14yr-high-latitude-proper-motion-survey": {
       "at": "2026-12-22T17:04:21Z",
       "sha": "3a6d331"
@@ -14523,6 +14575,10 @@
     "ursa-minor-ii-euclid-ufss1-gemini-gmos-gaia-dr4-6d": {
       "at": "2026-12-21T17:23:00Z",
       "sha": "3a5002b"
+    },
+    "usco-j160018-4-223011-outbursts-of-1902-and-1947-hendrik": {
+      "at": "2026-12-31T09:13:18Z",
+      "sha": "bce2a4b"
     },
     "ushas-cluster": {
       "at": "2026-12-29T14:52:12Z",
@@ -14944,6 +15000,10 @@
       "at": "2026-12-16T21:10:36Z",
       "sha": "ec10940"
     },
+    "vvv-wit-10-vanished-a-second-time-in-2021-hendrik": {
+      "at": "2026-12-31T09:12:43Z",
+      "sha": "7042e5f"
+    },
     "vy-octantis-changes-its-beat": {
       "at": "2026-12-24T01:48:09Z",
       "sha": "a800677"
@@ -15003,6 +15063,10 @@
     "wasp103b-jwst-go5022-reproducible-benchmark": {
       "at": "2026-12-29T14:35:53Z",
       "sha": "52595f3"
+    },
+    "waste-heat-270-nearest-star-systems": {
+      "at": "2026-12-31T09:17:05Z",
+      "sha": "18ddcba"
     },
     "wd-0121-429-gaia-dr4-tess-magnetic-double-white-dwarf": {
       "at": "2026-12-19T20:02:45Z",
@@ -15503,6 +15567,10 @@
     "yaqui-stream-velocity": {
       "at": "2026-12-26T13:44:24Z",
       "sha": "e56197e"
+    },
+    "young-star-cluster-behind-galactic-center-j1810-1028-hendrik": {
+      "at": "2026-12-31T09:11:56Z",
+      "sha": "ce1afa0"
     },
     "young-white-dwarf-red-dwarf-ngc-3532": {
       "at": "2026-12-24T11:40:51Z",
@@ -20597,6 +20665,10 @@
     "tic-55093314-01/gaia-spectra-rule-out-a-small-star": {
       "at": "2026-12-28T04:19:45Z",
       "sha": "e239f60"
+    },
+    "tic-61024636-second-transit/old-light-leaves-50-days-as-the-leading-period": {
+      "at": "2026-12-31T09:16:15Z",
+      "sha": "268bfbf"
     },
     "tic-651059545-eclipse-candidate/decam-eclipse-localization": {
       "at": "2026-12-22T05:29:47Z",
@@ -28543,7 +28615,18 @@
     "5887": "/xray-pulsar-ngc-3109-june-2025-hendrik#followup-dark-before-and-a-hot-star",
     "5888": "/j1857-6926-three-points-on-an-arc-probable-lensed-quasar-hendrik",
     "5889": "/ninety-seven-technology-searches",
-    "5890": "/ogle-blg704-31-1645-fading-since-1889-probable-unnoticed-old-nova-hendrik"
+    "5890": "/ogle-blg704-31-1645-fading-since-1889-probable-unnoticed-old-nova-hendrik",
+    "5891": "/unreported-supernova-september-1983-ugc-12160-hendrik",
+    "5892": "/double-quasars-j1708-1629-likely-lens-and-j1309-0412-hendrik",
+    "5893": "/j144352-761146-visible-flash-before-dust-j135917-513701-transient-dust-hendrik",
+    "5894": "/young-star-cluster-behind-galactic-center-j1810-1028-hendrik",
+    "5895": "/at-2018kld-late-radio-emission-years-after-discovery-hendrik",
+    "5896": "/vvv-wit-10-vanished-a-second-time-in-2021-hendrik",
+    "5897": "/iras-21204-4913-first-outburst-began-by-august-1945-hendrik",
+    "5899": "/decam-archive-32-tnos-landi",
+    "5900": "/hip-8726-26d",
+    "5901": "/waste-heat-270-nearest-star-systems",
+    "5902": "/tic-61024636-second-transit#followup-old-light-leaves-50-days-as-the-leading-period"
   },
   "verifications": {
     "jws059": [

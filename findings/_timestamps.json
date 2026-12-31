@@ -16076,6 +16076,10 @@
       "at": "2026-12-28T23:47:47Z",
       "sha": "2eae589"
     },
+    "ztf-asteroid-times-start-of-exposure": {
+      "at": "2026-12-31T14:21:39Z",
+      "sha": "cec3bf3"
+    },
     "ztf-auriga-eccentric-eclipsing-binary": {
       "at": "2026-12-12T21:37:21Z",
       "sha": "1bd92d1"
@@ -29328,7 +29332,8 @@
     "6019": "/nsv-4926-short-outbursts-micronova-candidate-hendrik",
     "6020": "/grb-240403b-optical-flash-in-tess-images-hendrik",
     "6021": "/tic-356014478-third-star-period-gaia-dr4#followup-the-two-periods-belong-to-two-stars",
-    "6022": "/gaia-dr4-5626179528799058176-dark-companion#followup-cfht-position-remeasured"
+    "6022": "/gaia-dr4-5626179528799058176-dark-companion#followup-cfht-position-remeasured",
+    "6023": "/ztf-asteroid-times-start-of-exposure"
   },
   "verifications": {
     "jws059": [

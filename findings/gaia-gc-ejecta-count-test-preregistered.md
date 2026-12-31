@@ -76,7 +76,7 @@ data:
 known_check:
   date: "2026-12-18"
   sources:
-    - "Skydex index (llms.txt and macrogrants/skydex main 5e781cbf, 1,517 findings, 2026-12-18)"
+    - "Skydex index (llms.txt and dexes-org/skydex main 5e781cbf, 1,517 findings, 2026-12-18)"
     - "Evans et al. 2025 (arXiv:2506.14273)"
     - "Cabrera & Rodriguez 2023 (Zenodo 7599870)"
     - "Battson 2025 MSc (near-cluster regime)"

@@ -38,12 +38,12 @@ reproduce:
       label: Bootstrap of the deep-dip period (≥1.0 mag, 2014–Apr 2025 episodes)
     - path: findings/followups/gaia-dr4-728670102601913728/code/galex-deficit-and-period-significance-audit/results/ztf_irsa_2026-12-11.csv
       label: Our own ZTF pull from IRSA, used to check the ZTF nights of the PR 218 light curve
-  data_inputs: "GALEX GR6 NUV -nd-cnt and -nd-rrhr maps from MAST (AIS_213 tile 85 visits 0001 and 0002, MISGCSN3_11968_0214). Nine-survey nightly light curve from the open follow-up PR macrogrants/skydex#218 at commit a850afb (sha256 a5c9fb0e…955f). ZTF DR light curves from IRSA."
+  data_inputs: "GALEX GR6 NUV -nd-cnt and -nd-rrhr maps from MAST (AIS_213 tile 85 visits 0001 and 0002, MISGCSN3_11968_0214). Nine-survey nightly light curve from the open follow-up PR dexes-org/skydex#218 at commit a850afb (sha256 a5c9fb0e…955f). ZTF DR light curves from IRSA."
 ---
 
 ## Findings
 
-An independent check of two claims made about this star: the 2005 GALEX ultraviolet blackout and the ~108.6-day dip clock, including the "180° phase flip" in April 2025. The claims come from the open follow-up PR [macrogrants/skydex#218](https://github.com/macrogrants/skydex/pull/218) and the merged follow-ups by Joshua Wolk and Tim Lehmann. [Parent finding](https://skydex.org/gaia-dr4-728670102601913728)
+An independent check of two claims made about this star: the 2005 GALEX ultraviolet blackout and the ~108.6-day dip clock, including the "180° phase flip" in April 2025. The claims come from the open follow-up PR [dexes-org/skydex#218](https://github.com/dexes-org/skydex/pull/218) and the merged follow-ups by Joshua Wolk and Tim Lehmann. [Parent finding](https://skydex.org/gaia-dr4-728670102601913728)
 
 - **The GALEX blackout is real.** PR 218 compared the 2005-02-16 visit only with the 2004 visit, which has 48 counts. Here the comparison is with the deep MIS image of 2011 (1,413 s, 763 counts), using the same 7.5″ aperture and a 25–50″ background annulus, normalised by the relative-response map.
   - The star's 2011 rate is 0.341 ± 0.020 counts/s, and the 2004 visit agrees with it.

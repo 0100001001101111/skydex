@@ -1,6 +1,6 @@
 # Ground-based eclipses at TIC 438357439
 
-The neighbor of VULTUR target TIC 438342844 faded in ten optical eclipses predicted from TESS. A resolved infrared source at the neighbor's position also faded in two exposures six minutes apart on 2010-08-10. This adds independent ground-based evidence for the light source identified in Tim Lantin's merged Skydex follow-up. The type of eclipsing companion remains open. [Skydex PR #48](https://github.com/macrogrants/skydex/pull/48)
+The neighbor of VULTUR target TIC 438342844 faded in ten optical eclipses predicted from TESS. A resolved infrared source at the neighbor's position also faded in two exposures six minutes apart on 2010-08-10. This adds independent ground-based evidence for the light source identified in Tim Lantin's merged Skydex follow-up. The type of eclipsing companion remains open. [Skydex PR #48](https://github.com/dexes-org/skydex/pull/48)
 
 ## What the archives show
 
@@ -18,7 +18,7 @@ VIRAC2 source 16028231002302 matches the neighbor within 0.013 arcseconds. The t
 
 ## Prior work and attribution
 
-Kostov et al. had already flagged TIC 438357439 as eclipse-like. Tim Lantin used TESS difference images to identify this neighbor and reported a 28.8136-day recurrence. The archival follow-up here tests that prediction using independent telescopes. In the OGLE Galactic disk eclipsing and ellipsoidal catalog, the nearest entry is OGLE-GD-ECL-256547 at 40.0 arcseconds. The catalog comparison alone cannot establish historical priority. [Kostov et al., Table 2](https://content.cld.iop.org/journals/0067-0049/279/2/50/revision1/apjsade2d8t2_mrt.txt) · [Lantin's Skydex follow-up](https://github.com/macrogrants/skydex/pull/48) · [OGLE catalog paper](https://arxiv.org/abs/2611.25024)
+Kostov et al. had already flagged TIC 438357439 as eclipse-like. Tim Lantin used TESS difference images to identify this neighbor and reported a 28.8136-day recurrence. The archival follow-up here tests that prediction using independent telescopes. In the OGLE Galactic disk eclipsing and ellipsoidal catalog, the nearest entry is OGLE-GD-ECL-256547 at 40.0 arcseconds. The catalog comparison alone cannot establish historical priority. [Kostov et al., Table 2](https://content.cld.iop.org/journals/0067-0049/279/2/50/revision1/apjsade2d8t2_mrt.txt) · [Lantin's Skydex follow-up](https://github.com/dexes-org/skydex/pull/48) · [OGLE catalog paper](https://arxiv.org/abs/2611.25024)
 
 ## Reproduce
 

@@ -110,7 +110,7 @@ data:
 known_check:
   date: "2026-12-13"
   sources:
-    - "macrogrants/skydex repository (full grep on IDs and coordinates)"
+    - "dexes-org/skydex repository (full grep on IDs and coordinates)"
     - "ESA Gaia DR3 TAP (15\" cone)"
     - "NASA IRSA AllWISE TAP (15\" cone)"
     - "2MASS PSC (VizieR II/246/out, 15\" cone)"
@@ -167,7 +167,7 @@ High confidence that the mid-infrared excess is a genuine astrophysical signal c
 
 * TESS Sector 64 cadences with `QUALITY != 0` were excluded (`17,386` clean 2-min cadences retained).
 * Synchronous IRSA TAP query to `neowiser_p1bs_psd` timed out; 10-year NEOWISE-R variability is left for follow-up.
-* Synchronous CDS SIMBAD TAP timed out during the run; prior-art checks were completed via VizieR CfA, MAST TIC, arXiv, web search, and full `macrogrants/skydex` repository grep.
+* Synchronous CDS SIMBAD TAP timed out during the run; prior-art checks were completed via VizieR CfA, MAST TIC, arXiv, web search, and full `dexes-org/skydex` repository grep.
 
 ## Open questions
 

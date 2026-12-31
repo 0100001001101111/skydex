@@ -1,6 +1,6 @@
 # J0838-5943 | TIC 808364853 | Gaia 5302515565071142400
 
-Xinghang Yu, Tianjin University. Position 129.724842, -59.727838 deg. The parent [table](https://github.com/WoshuaJolk/skydex/blob/main/findings/code/gaia-false-quasar-redshift-stars/spike_stars.csv) lists this star. The SDSS-V DR20 pipeline already assigns CV to both spectra. See also [Brink et al.](https://arxiv.org/abs/2607.27960) on the eROSITA-selected programme. I did not verify an individual entry in their full catalogue. The search by source identifiers, position and aliases found no earlier matching eclipse timing in the records checked. The Gaia DR4 classifier frequency corresponds to 751.6 min.
+Xinghang Yu, Tianjin University. Position 129.724842, -59.727838 deg. The parent [table](https://github.com/dexes-org/skydex/blob/main/findings/code/gaia-false-quasar-redshift-stars/spike_stars.csv) lists this star. The SDSS-V DR20 pipeline already assigns CV to both spectra. See also [Brink et al.](https://arxiv.org/abs/2607.27960) on the eROSITA-selected programme. I did not verify an individual entry in their full catalogue. The search by source identifiers, position and aliases found no earlier matching eclipse timing in the records checked. The Gaia DR4 classifier frequency corresponds to 751.6 min.
 
 Run check.py for the profiles and Gaia comparison, timing.py for the slower blind sector searches and cycle counts, then plot.py to draw profiles.webp in the working directory. The reduced inputs allow an offline rerun. Identifiers are decimal strings.
 

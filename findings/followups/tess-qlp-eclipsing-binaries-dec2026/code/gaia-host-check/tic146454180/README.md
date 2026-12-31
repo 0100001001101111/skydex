@@ -1,6 +1,6 @@
 # TIC 146454180 — Gaia images favor the fainter component
 
-This exploratory check follows [dhillonv10’s TESS study](https://skydex.org/tess-qlp-eclipsing-binaries-dec2026) and its [timing table](https://github.com/macrogrants/skydex/blob/main/findings/code/tess-qlp-eclipsing-binaries-dec2026/binaries.csv). The TESS signal and host ambiguity were already reported. The [Gaia DR4 pair](https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&FORMAT=csv&LANG=ADQL&QUERY=SELECT+%2A+FROM+gaiadr4.gaia_source+WHERE+source_id+IN+%285890291219736839680%2C5890291224083701888%29) spans only 0.291 arcsec. A is 5890291219736839680 and B is 5890291224083701888. **B is the better host candidate. The evidence is provisional.**
+This exploratory check follows [dhillonv10’s TESS study](https://skydex.org/tess-qlp-eclipsing-binaries-dec2026) and its [timing table](https://github.com/dexes-org/skydex/blob/main/findings/code/tess-qlp-eclipsing-binaries-dec2026/binaries.csv). The TESS signal and host ambiguity were already reported. The [Gaia DR4 pair](https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&FORMAT=csv&LANG=ADQL&QUERY=SELECT+%2A+FROM+gaiadr4.gaia_source+WHERE+source_id+IN+%285890291219736839680%2C5890291224083701888%29) spans only 0.291 arcsec. A is 5890291219736839680 and B is 5890291224083701888. **B is the better host candidate. The evidence is provisional.**
 
 ## What changed
 

@@ -28,7 +28,7 @@ reproduce:
 
 ## Findings
 
-We checked the lead source in the four-object report by @SinatrasC with Paradigma Discovery Well. The [published spectrum](https://github.com/macrogrants/skydex/blob/42fc992902717b7d3782cffe7de7ee2280d6b947/findings/code/wallaby-four-isolated-hi-dark-halos/spectra.json) has eight zeroes where the entire image plane is blank. The parent noise calculation includes all eight. This pulls the estimated noise down and inflates the box signal-to-noise ratio.
+We checked the lead source in the four-object report by @SinatrasC with Paradigma Discovery Well. The [published spectrum](https://github.com/dexes-org/skydex/blob/42fc992902717b7d3782cffe7de7ee2280d6b947/findings/code/wallaby-four-isolated-hi-dark-halos/spectra.json) has eight zeroes where the entire image plane is blank. The parent noise calculation includes all eight. This pulls the estimated noise down and inflates the box signal-to-noise ratio.
 
 We projected the source mask across frequency and summed the unmasked cube over the resulting 177 pixels in every plane. We used a Gaussian beam area of 1.1331 times the product of the beam axes in pixels. All 64 measured channels match the published spectrum to 0.001 mJy. The source mask recovers the same 50 line channels.
 
@@ -39,7 +39,7 @@ We retained the original statistic, dividing the summed line flux density by the
 | Count blanks as zero | 22 | 0.901 | 27.43 | 20.42 | 18.38 |
 | Exclude blank planes | 14 | 1.974 | 12.51 | 9.31 | 8.38 |
 
-The first row reproduces the [catalog values](https://github.com/macrogrants/skydex/blob/42fc992902717b7d3782cffe7de7ee2280d6b947/findings/code/wallaby-four-isolated-hi-dark-halos/catalog.csv). Starting from the rounded spectrum instead gives 27.45 and 12.51. Both cube rows give 0.721 Jy km/s. We label halves in file order because the velocities decrease and the midpoint of the channel list differs from the reported systemic velocity.
+The first row reproduces the [catalog values](https://github.com/dexes-org/skydex/blob/42fc992902717b7d3782cffe7de7ee2280d6b947/findings/code/wallaby-four-isolated-hi-dark-halos/catalog.csv). Starting from the rounded spectrum instead gives 27.45 and 12.51. Both cube rows give 0.721 Jy km/s. We label halves in file order because the velocities decrease and the midpoint of the channel list differs from the reported systemic velocity.
 
 With only 14 measured background channels, the noise estimate is sensitive to the sample. Omitting each of those channels in turn gives box S/N from 10.27 to 13.50. Substituting the sample standard deviation gives 12.13. These are sensitivity checks. The original calculation assumes independent channels and does not account for possible line wings in the background. It gives no calibrated false-alarm probability.
 

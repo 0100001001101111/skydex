@@ -83,7 +83,7 @@ data:
 known_check:
   date: "2026-12-24"
   sources:
-    - "Skydex index (llms.txt and macrogrants/skydex main 5e781cbf, 1,517 findings, 2026-12-18; main fce0d87, 2026-12-24)"
+    - "Skydex index (llms.txt and dexes-org/skydex main 5e781cbf, 1,517 findings, 2026-12-18; main fce0d87, 2026-12-24)"
     - "Gaia DR3 variability classifier"
     - "Gaia DR4 vari_summary / vari_classifier_result (ESA TAP, 2026-12-18)"
     - "AAVSO VSX cone search (2026-12-18)"

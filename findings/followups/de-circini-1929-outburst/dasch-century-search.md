@@ -130,7 +130,7 @@ We found no public image from October 2003 to March 2004 sharp enough to separat
 
 **Inferred, not measured:** strong He II and a blue, variable remnant would suit a recurrent nova, but ordinary old novae show them too. We also looked for the 1.66971 d period [claimed from TESS](https://doi.org/10.3847/2515-5172/ade5a5). It does not appear in 118 Gaia DR4 epochs (p = 0.81) or in 170-212 SMARTS points per band (p ≥ 0.17). A small-amplitude signal could still be hidden by the star's flickering.
 
-![1929 image sequence, light curves and recovery by year](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/de-circini-1929-outburst/assets/dasch-century-search/century-search.webp)
+![1929 image sequence, light curves and recovery by year](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/followups/de-circini-1929-outburst/assets/dasch-century-search/century-search.webp)
 
 ## Limits
 

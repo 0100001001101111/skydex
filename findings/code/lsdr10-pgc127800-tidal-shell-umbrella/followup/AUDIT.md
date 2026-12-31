@@ -1,6 +1,6 @@
 # PGC 127800 — independent exposure-level validation (2026-12-26)
 
-Independent replication of the published Skydex candidate, not a new discovery claim. Original: https://skydex.org/lsdr10-pgc127800-tidal-shell-umbrella ; original commit https://github.com/macrogrants/skydex/commit/fe43410. Target RA 12.113283°, Dec −59.124091°; pixel scale 0.262 arcsec for coadds. The primary measurement uses prespecified published W/SW sector PA 210–285° and south sector 155–210°; east comparison PA 45–120°. No galaxy-model subtraction is performed in this audit.
+Independent replication of the published Skydex candidate, not a new discovery claim. Original: https://skydex.org/lsdr10-pgc127800-tidal-shell-umbrella ; original commit https://github.com/dexes-org/skydex/commit/fe43410. Target RA 12.113283°, Dec −59.124091°; pixel scale 0.262 arcsec for coadds. The primary measurement uses prespecified published W/SW sector PA 210–285° and south sector 155–210°; east comparison PA 45–120°. No galaxy-model subtraction is performed in this audit.
 
 ## Result: disjoint exposures reproduce the feature
 

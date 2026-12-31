@@ -80,7 +80,7 @@ data:
 known_check:
   date: "2026-12-24"
   sources:
-    - "Skydex index (macrogrants/skydex main f9f2e39c, all entries in findings/, 2026-12-22; entries added up to fce0d87, 2026-12-24)"
+    - "Skydex index (dexes-org/skydex main f9f2e39c, all entries in findings/, 2026-12-22; entries added up to fce0d87, 2026-12-24)"
     - "arXiv, OpenAlex and Zenodo title/abstract searches (2026-12-22, repeated 2026-12-24)"
     - "Geffert et al. 2023 (1962 Boyden plates of the cluster)"
   result: "No Skydex entry or paper found that tests these rates with Gaia DR4 periods."

@@ -28,12 +28,12 @@ identifiers:
 known_check:
   date: "2026-12-14"
   sources:
-    - "macrogrants/skydex (1,272 findings)"
+    - "dexes-org/skydex (1,272 findings)"
     - "Zenodo"
     - "CfA SIMBAD"
     - "AAVSO VSX"
     - "Gaia DR4 gaia_source"
-  result: "Zero prior hypervelocity or high-velocity claims in macrogrants/skydex, Zenodo, SIMBAD, or AAVSO VSX for either Gaia DR4 source."
+  result: "Zero prior hypervelocity or high-velocity claims in dexes-org/skydex, Zenodo, SIMBAD, or AAVSO VSX for either Gaia DR4 source."
 reproduce:
   command: "python3 findings/code/gaia-dr4-hypervelocity-m-subdwarfs/verify_hypervelocity_m_subdwarfs.py"
   files:
@@ -46,7 +46,7 @@ reproduce:
 
 ## Evidence
 
-Two astrometrically clean, visually isolated late-M subdwarfs in Gaia DR4 remain unclaimed across `macrogrants/skydex` (`1,272` entries), Zenodo, SIMBAD, and AAVSO VSX and retain **RV-invariant minimum Galactocentric speeds exceeding the Deason et al. (2019) local escape speed (`531.7 km/s`)** after applying DPAC's official Gaia DR4 parallax zero-point bias correction:
+Two astrometrically clean, visually isolated late-M subdwarfs in Gaia DR4 remain unclaimed across `dexes-org/skydex` (`1,272` entries), Zenodo, SIMBAD, and AAVSO VSX and retain **RV-invariant minimum Galactocentric speeds exceeding the Deason et al. (2019) local escape speed (`531.7 km/s`)** after applying DPAC's official Gaia DR4 parallax zero-point bias correction:
 
 1. **`Gaia DR4 6803979236321664000` (`RA = 316.888453°`, `Dec = -24.891548°`, `G = 19.631`, `BP - RP = 2.296`, `T_eff = 3,409 K`, `RUWE = 0.965`, `25` visibility periods, `astrometric_excess_noise = 0.0`, `ipd_frac_multi_peak = 0`):** `ϖ_raw = 2.1917 mas → ϖ_corr = 2.2167 ± 0.2959 mas` (`d = 451 pc`, matching `GSP-Phot = 462 pc` to `0.1σ`), `μ = (-256.57, -89.06) mas/yr` (`271.58 mas/yr`). A 100,000-draw Monte Carlo including `±0.015 mas` zero-point systematic gives **`v_GC,min = 560.7 [498.4, 643.1] km/s`** (`572.9 km/s` at GSP-Phot distance), with **`P(v_GC,min > 531.7 km/s) = 66.6%`** and **`P(> 450 km/s) = 97.7%`** (minimized only if `RV = -74 km/s`; any other RV yields an even higher 3D speed).
 2. **`Gaia DR4 1179724436996819328` (`RA = 218.994904°`, `Dec = +13.313825°`, `G = 19.098`, `BP - RP = 2.092`, `T_eff = 3,644 K`, `RUWE = 0.997`, `33` visibility periods, `astrometric_excess_noise = 0.0`, `ipd_frac_multi_peak = 0`):** `ϖ_raw = 1.3112 mas → ϖ_corr = 1.3542 ± 0.1883 mas` (`d = 739 pc`, vs `GSP-Phot = 661 pc`), `μ = (-26.97, -214.92) mas/yr` (`216.61 mas/yr`). The 100,000-draw MC gives **`v_GC,min = 577.2 [488.5, 696.8] km/s`** (`501.2 km/s` at GSP-Phot distance), with **`P(v_GC,min > 531.7 km/s) = 68.4%`** and **`P(> 450 km/s) = 93.5%`** (minimized at `RV = -29 km/s`).

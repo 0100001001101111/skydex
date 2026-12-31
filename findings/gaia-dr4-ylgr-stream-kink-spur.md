@@ -65,7 +65,7 @@ known_check:
     - "galstreams (220 tracks) & CATS catalog"
     - "Bonaca & Price-Whelan (arXiv:2405.19410) & Ibata+2021/2024 STREAMFINDER catalogs"
     - "Full 2026H2 / Dec 2026 arXiv stellar-stream preprint sweep (74 preprints)"
-    - "SIMBAD TAP, VizieR, and live Skydex findings index (macrogrants/skydex main on 2026-12-15, verified disjoint from gaia-dr4-23-stream-kinks-and-kshir-n1)"
+    - "SIMBAD TAP, VizieR, and live Skydex findings index (dexes-org/skydex main on 2026-12-15, verified disjoint from gaia-dr4-23-stream-kinks-and-kshir-n1)"
     - "NOT CHECKED / LIMITED: OpenAlex returned HTTP 429; automated NASA ADS API was not queried (no API key configured)"
   result: "0 prior reports of the Ylgr phi1 = -5..+3 deg step-kink or off-track spur across all checked catalogs, Dec 2026 arXiv preprints, and live Skydex findings on 2026-12-15."
 

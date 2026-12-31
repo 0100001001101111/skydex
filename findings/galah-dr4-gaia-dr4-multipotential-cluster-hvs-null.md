@@ -69,7 +69,7 @@ data:
 known_check:
   date: "2026-12-18"
   sources:
-    - "All 11 existing macrogrants/skydex galactic-centre-cluster-hvs submissions checked and 67 Gaia source IDs explicitly excluded"
+    - "All 11 existing dexes-org/skydex galactic-centre-cluster-hvs submissions checked and 67 Gaia source IDs explicitly excluded"
     - "ESA Gaia DR4 TAP (gaia_source, all_source_rvs, ap_xp, nss_two_body_orbit)"
     - "Data Central GALAH DR4 TAP (mainstartable, vacdynamicstable)"
     - "Baumgardt & Vasiliev (2021) 165-GC orbits, Baumgardt & Hilker (2018), Harris (2010), and Hunt & Reffert (2024) via CfA VizieR"

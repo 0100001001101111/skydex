@@ -165,9 +165,9 @@ Of 219 places where the red light faded and the infrared light also changed, Hub
 
 [In Andromeda](https://skydex.org/m31-hsc-31470216-pulsation), a star looked faint twice almost ten years apart. In between, Hubble saw its red light rise nearly tenfold. Older images even predicted which months it would look bright years later. A pulsating red giant is the leading explanation.
 
-[What still looks strange?](https://github.com/macrogrants/skydex/blob/main/findings/code/m31-hsc-31470216-pulsation/report.md) The [Sculptor source](https://skydex.org/ngc-253-hsc-73317313-fade) lost an unusual amount of infrared light. A surviving star behind a patch of dust could explain it. We have no confirmed stellar collapse.
+[What still looks strange?](https://github.com/dexes-org/skydex/blob/main/findings/code/m31-hsc-31470216-pulsation/report.md) The [Sculptor source](https://skydex.org/ngc-253-hsc-73317313-fade) lost an unusual amount of infrared light. A surviving star behind a patch of dust could explain it. We have no confirmed stellar collapse.
 
-[Read the full story, starting in NGC 253](https://github.com/macrogrants/skydex/blob/main/findings/code/hst-f814w-faders-infrared-219/guide.md) · [Find a position in the census](https://github.com/macrogrants/skydex/blob/main/findings/code/hst-f814w-faders-infrared-219/recovery-census.csv)
+[Read the full story, starting in NGC 253](https://github.com/dexes-org/skydex/blob/main/findings/code/hst-f814w-faders-infrared-219/guide.md) · [Find a position in the census](https://github.com/dexes-org/skydex/blob/main/findings/code/hst-f814w-faders-infrared-219/recovery-census.csv)
 
 ## Introduction
 
@@ -185,23 +185,23 @@ Of the 215, **105 lacked an eligible later visit**. At 75 the light failed the r
 
 Only eight returns had another qualifying visit. All eight faded again. Our selection can favor that pattern. A separate original test picked eight well-ordered declines. Those are different positions.
 
-[All 219 outcomes](https://github.com/macrogrants/skydex/blob/main/findings/code/hst-f814w-faders-infrared-219/recovery-census.csv) · [Dates, controls and nine returns outside Andromeda](https://github.com/macrogrants/skydex/blob/main/findings/code/hst-f814w-faders-infrared-219/recovery.md) · [Predictions from competing models](https://github.com/macrogrants/skydex/blob/main/findings/code/hst-f814w-faders-infrared-219/forecasts.md)
+[All 219 outcomes](https://github.com/dexes-org/skydex/blob/main/findings/code/hst-f814w-faders-infrared-219/recovery-census.csv) · [Dates, controls and nine returns outside Andromeda](https://github.com/dexes-org/skydex/blob/main/findings/code/hst-f814w-faders-infrared-219/recovery.md) · [Predictions from competing models](https://github.com/dexes-org/skydex/blob/main/findings/code/hst-f814w-faders-infrared-219/forecasts.md)
 
 ### Could we predict which stars would brighten again?
 
-Using the originally selected faint dates gave us 45 positions where we could test a prediction in red light. [Three models of a single fading event](https://github.com/macrogrants/skydex/blob/main/findings/code/hst-f814w-faders-infrared-219/optical.md) all made larger errors on average than simply guessing half the original brightness. We added that simple comparison after seeing the errors.
+Using the originally selected faint dates gave us 45 positions where we could test a prediction in red light. [Three models of a single fading event](https://github.com/dexes-org/skydex/blob/main/findings/code/hst-f814w-faders-infrared-219/optical.md) all made larger errors on average than simply guessing half the original brightness. We added that simple comparison after seeing the errors.
 
-We also tested [3,176 pairs of Spitzer measurements](https://github.com/macrogrants/skydex/blob/main/findings/code/hst-f814w-faders-infrared-219/cadence.md). At 29 of 69 positions with enough dates, a repeating wave predicted later light better than either a constant or a straight line in both infrared bands. When we restricted the test to observations after the selected faint date, six of 21 passed that comparison.
+We also tested [3,176 pairs of Spitzer measurements](https://github.com/dexes-org/skydex/blob/main/findings/code/hst-f814w-faders-infrared-219/cadence.md). At 29 of 69 positions with enough dates, a repeating wave predicted later light better than either a constant or a straight line in both infrared bands. When we restricted the test to observations after the selected faint date, six of 21 passed that comparison.
 
-[Webb observed 23 positions](https://github.com/macrogrants/skydex/blob/main/findings/code/hst-f814w-faders-infrared-219/webb.md) in the same filter at least 150 days apart after the selected faint date. In NGC 300, two positions that faded in the same Hubble images changed in opposite directions in Webb’s 1.5 micron images. One grew about 2.7 times as bright. The other lost more than four fifths of its light.
+[Webb observed 23 positions](https://github.com/dexes-org/skydex/blob/main/findings/code/hst-f814w-faders-infrared-219/webb.md) in the same filter at least 150 days apart after the selected faint date. In NGC 300, two positions that faded in the same Hubble images changed in opposite directions in Webb’s 1.5 micron images. One grew about 2.7 times as bright. The other lost more than four fifths of its light.
 
 ## Discussion
 
 Two images can catch different lows in a cycle. Nearby stars can supply the infrared light. Even combining exposures can make a bright star look faint, as happened in five extreme M33 cases. The 75 without observed returns could include ordinary variables. This search cannot measure the rate of stellar death.
 
-[Earlier illustrated review of seven investigations](https://github.com/macrogrants/skydex/blob/main/findings/code/hst-f814w-faders-infrared-219/returns.md) · [Original survey](https://github.com/macrogrants/skydex/blob/main/findings/code/hst-f814w-faders-infrared-219/report.md) · [NGC 300 predictions for 2027](https://github.com/macrogrants/skydex/blob/main/findings/code/hst-f814w-faders-infrared-219/forecast.csv)
+[Earlier illustrated review of seven investigations](https://github.com/dexes-org/skydex/blob/main/findings/code/hst-f814w-faders-infrared-219/returns.md) · [Original survey](https://github.com/dexes-org/skydex/blob/main/findings/code/hst-f814w-faders-infrared-219/report.md) · [NGC 300 predictions for 2027](https://github.com/dexes-org/skydex/blob/main/findings/code/hst-f814w-faders-infrared-219/forecast.csv)
 
-[NGC 3621 recovery test](https://skydex.org/ngc-3621-hsc-44261340-fade#followup-recovery-and-infrared-astrometry) · [NGC 4395 nova candidate](https://skydex.org/ngc-4395-hsc-23257348-nova) · [M83 and SPIRITS 14akj](https://skydex.org/m83-spirits-14akj-optical) · [NGC 6946](https://skydex.org/ngc-6946-hsc-21042694-fade) · [M74](https://skydex.org/m74-1293-infrared-pair) · [Comparing three light curves](https://github.com/macrogrants/skydex/blob/main/findings/code/hst-f814w-faders-infrared-219/comparisons.md)
+[NGC 3621 recovery test](https://skydex.org/ngc-3621-hsc-44261340-fade#followup-recovery-and-infrared-astrometry) · [NGC 4395 nova candidate](https://skydex.org/ngc-4395-hsc-23257348-nova) · [M83 and SPIRITS 14akj](https://skydex.org/m83-spirits-14akj-optical) · [NGC 6946](https://skydex.org/ngc-6946-hsc-21042694-fade) · [M74](https://skydex.org/m74-1293-infrared-pair) · [Comparing three light curves](https://github.com/dexes-org/skydex/blob/main/findings/code/hst-f814w-faders-infrared-219/comparisons.md)
 
 ## Corrections
 

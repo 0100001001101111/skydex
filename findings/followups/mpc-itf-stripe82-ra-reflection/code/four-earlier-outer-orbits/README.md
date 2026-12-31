@@ -28,7 +28,7 @@ The four .mpc files are unmodified 80-column observation rows from the [MPC API]
 
 ## Prior work and credit
 
-Checked on 24 December 2026 against the Skydex index, the parent, its RE124 follow-up, Karan Singh’s [four unmirrored objects](https://skydex.org/mpc705-four-unmirrored-tnos), the [61 identification table](https://github.com/macrogrants/skydex/blob/main/findings/code/archival-tnos-matched-to-rubin-designations/identifications.csv), current MPC observations, JPL SBDB, arXiv metadata and Zenodo exact designation searches. None of these checks identified the same early arcs for these four targets. Some OpenAlex requests failed. No claim of first publication or of discovering the bodies is made. The original observers, SDSS, CFHT/MegaCam, CADC, Gaia and DPAC, CDS VizieR, MPC and JPL supplied the data. Archive cutouts should remain credited to their providers.
+Checked on 24 December 2026 against the Skydex index, the parent, its RE124 follow-up, Karan Singh’s [four unmirrored objects](https://skydex.org/mpc705-four-unmirrored-tnos), the [61 identification table](https://github.com/dexes-org/skydex/blob/main/findings/code/archival-tnos-matched-to-rubin-designations/identifications.csv), current MPC observations, JPL SBDB, arXiv metadata and Zenodo exact designation searches. None of these checks identified the same early arcs for these four targets. Some OpenAlex requests failed. No claim of first publication or of discovering the bodies is made. The original observers, SDSS, CFHT/MegaCam, CADC, Gaia and DPAC, CDS VizieR, MPC and JPL supplied the data. Archive cutouts should remain credited to their providers.
 
 ## Reproduce the animations
 

@@ -64,7 +64,7 @@ no latent/multi-epoch claims; headline UNKNOWN table; no class claim.
   and offline validator exit to be appended below.
 
 ## Staging and validation (2026-12-14)
-- Scratch checkout: depth-1 clone of macrogrants/skydex in the session temp
+- Scratch checkout: depth-1 clone of dexes-org/skydex in the session temp
   dir (GIT_CONFIG_GLOBAL=/dev/null needed on this host, as in sibling
   muse_1026varnative).
 - Stage dry run: `staged 52 files, 1714623 bytes; short description 102

@@ -163,7 +163,7 @@ Complete catalog (`findings/code/gaia-dr4-5859908625444588160-erass1-southern-lo
 
 ## Reproduce
 
-Run from the root of `macrogrants/skydex` (requires Python 3 with `numpy`):
+Run from the root of `dexes-org/skydex` (requires Python 3 with `numpy`):
 
 ```bash
 python3 findings/code/gaia-dr4-5859908625444588160-erass1-southern-lowstate-cvs/analyze.py

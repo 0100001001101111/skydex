@@ -77,7 +77,7 @@ data:
 known_check:
   date: "2026-12-18"
   sources:
-    - "Skydex index (llms.txt and macrogrants/skydex main 5e781cbf, 1,517 findings, 2026-12-18)"
+    - "Skydex index (llms.txt and dexes-org/skydex main 5e781cbf, 1,517 findings, 2026-12-18)"
     - "16 variable-star catalogues (D21: Clement, Kaluzny 2004, Weldrake 2007, Braga 2016, Navarrete 2017, Cohen 2012, Samus 2009, VSX, ASAS-SN)"
     - "Gaia DR3 variability table"
     - "ADS (0 hits on Gaia IDs)"

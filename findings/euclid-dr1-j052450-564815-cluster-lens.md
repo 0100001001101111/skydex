@@ -63,7 +63,7 @@ known_check:
     - "SIMBAD TAP (IDIA mirror), 30 arcsec cone: 0 objects"
     - "AAVSO VSX (VizieR B/vsx, IDIA mirror), 30 arcsec cone: no object"
     - "NASA ADS full text: 0 hits for J052450.21-564815.4"
-    - "WoshuaJolk/skydex upstream/main 1352a85be and the 3 open pull requests: no finding for this position"
+    - "dexes-org/skydex upstream/main 1352a85be and the 3 open pull requests: no finding for this position"
   result: "No match found on 2026-12-30 in the catalogs checked (nearest compiled lens 768.1 arcsec away)."
 reported_to: "not yet"
 ---

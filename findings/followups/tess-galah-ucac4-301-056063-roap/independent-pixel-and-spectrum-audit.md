@@ -47,7 +47,7 @@ evidence:
 
 This is an audit of the parent finding from its raw inputs. We wrote new code for the photometry, the spectral comparison and the Gaia tests. The parent's main claims hold: the 22.16-min signal is real, it is on the star in both sectors, and the star has a rare-earth line spectrum like that of HD 101065. Two things weaken the roAp reading somewhat, and one limits the audit. They are listed under "What does not fit".
 
-![Audit summary: amplitude spectra, pixel maps, Nd III lines and cross-correlation with HD 101065](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/tess-galah-ucac4-301-056063-roap/assets/independent-pixel-and-spectrum-audit/audit-summary.png)
+![Audit summary: amplitude spectra, pixel maps, Nd III lines and cross-correlation with HD 101065](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/followups/tess-galah-ucac4-301-056063-roap/assets/independent-pixel-and-spectrum-audit/audit-summary.png)
 
 - **The signal.** From the TESScut pixels (3x3 aperture on the pixel that holds the star, background from the faintest quarter of the pixels, 0.3 d running-median filter) we get 64.9674 ± 0.0020 d^-1 at 449 ± 32 ppm in Sector 99 and 64.9698 ± 0.0049 d^-1 at 244 ± 38 ppm in Sector 35. The parent's 3x3 values are 484 and 292 ppm, so the two reductions agree within the errors. The archive light curves give 243 ± 29 ppm (TESS-SPOC PDCSAP, Sector 35) and 442 ± 37 ppm (QLP, Sector 99). cuPeriod's automatic pre-whitening of the Sector 99 light curve returns this one frequency and stops.
 - **The alias.** In the 200-s data the amplitude at 79.03 d^-1 is 47 ppm, which is the noise level (40 ppm). The true frequency is 64.97 d^-1.

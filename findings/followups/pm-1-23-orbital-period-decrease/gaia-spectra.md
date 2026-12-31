@@ -53,7 +53,7 @@ A response of 1 means the line light stays constant while the star dims. A respo
 
 **Checks.** In 300 sets with scrambled phases, none gives as strong a change for the helium and carbon blend, and two do for H-alpha. Fake lines added at known strengths come back within 0.1. The brightness comes from ASAS-SN and ZTF, not from the Gaia spectra themselves.
 
-**Contact is still preferred.** My [joint model](https://github.com/macrogrants/skydex/blob/main/findings/followups/pm-1-23-orbital-period-decrease/velocities-and-joint-model.md) left out this steady light. With 5 to 10% added, contact gives chi-square 159 to 165 and both stars just filling their lobes gives 214 to 222. Without it they were 160 to 162 and 206. The other weak points of that model remain, so contact is still not proven.
+**Contact is still preferred.** My [joint model](https://github.com/dexes-org/skydex/blob/main/findings/followups/pm-1-23-orbital-period-decrease/velocities-and-joint-model.md) left out this steady light. With 5 to 10% added, contact gives chi-square 159 to 165 and both stars just filling their lobes gives 214 to 222. Without it they were 160 to 162 and 206. The other weak points of that model remain, so contact is still not proven.
 
 **A hint of the wind star's motion.** Gaia's sharper RVS spectra cover 846 to 870 nm. Each of the 39 has a signal-to-noise of only about 2, and none has a valid Gaia velocity. But 21 fall at phases 0 to 0.4, where the VLT data have one spectrum. I shifted them for a range of trial speeds and stacked them.
 

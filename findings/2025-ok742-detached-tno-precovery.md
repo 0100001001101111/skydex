@@ -107,7 +107,7 @@ known_check:
   date: "2026-12-11"
   sources:
     - "Live MPC get-obs & MPChecker for 2025 OK742 (confirmed 1-opposition 113-day arc, 10 X05 obs only, flagged 'TNO : Very desirable')"
-    - "All 308 macrogrants/skydex findings (including withdrawn) and 2,126 code files"
+    - "All 308 dexes-org/skydex findings (including withdrawn) and 2,126 code files"
     - "OrbitSift 407-TNO catalog and SIMBAD"
   result: "2025 OK742 has only 10 Rubin X05 observations (2025) at the MPC and zero prior archival recoveries on Skydex, OrbitSift, or MPC."
 ---

@@ -95,7 +95,7 @@ This star fades briefly every 101.84 minutes. The timing measured from TESS imag
 
 ## Introduction
 
-[Haden Wasserbaech](https://skydex.org/gaia-false-quasar-redshift-stars) included this star in a [sample of 946 stars with suspect Gaia quasar redshifts](https://github.com/macrogrants/skydex/blob/main/findings/code/gaia-false-quasar-redshift-stars/spike_stars.csv). It was outside the six systems timed there. [Gaia DR4](https://gea.esac.esa.int/archive/) classifies it as a cataclysmic variable, but the classifier and short-timescale frequencies correspond to 109.72 and 36.31 minutes.
+[Haden Wasserbaech](https://skydex.org/gaia-false-quasar-redshift-stars) included this star in a [sample of 946 stars with suspect Gaia quasar redshifts](https://github.com/dexes-org/skydex/blob/main/findings/code/gaia-false-quasar-redshift-stars/spike_stars.csv). It was outside the six systems timed there. [Gaia DR4](https://gea.esac.esa.int/archive/) classifies it as a cataclysmic variable, but the classifier and short-timescale frequencies correspond to 109.72 and 36.31 minutes.
 
 [Schwope et al. (2026), Table 5, row 109](https://arxiv.org/html/2607.28066v1) list the same Gaia DR3 source as **1eRASS J150619.5-650333**, a dwarf nova candidate. Both period columns are blank. The new measurement here is the interval between dips and its agreement across Gaia and TESS.
 

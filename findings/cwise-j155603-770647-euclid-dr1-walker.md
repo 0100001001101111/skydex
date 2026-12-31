@@ -108,7 +108,7 @@ All novelty lookups were validated on live positive controls (including known T7
 2. **Harvard VizieR (`91` catalogs, `169` tables across `2000-2025` projected epochs):** no brown-dwarf or proper-motion discovery match; only survey detections (AllWISE, CatWISE, PS1, Legacy, Euclid) and stationary photometric quasar candidate rows (Assef+2018, Ye+2024).
 3. **NASA ADS / SciXplorer full-text search:** `0` astronomy papers matching identifiers or coordinates.
 4. **Recent 2024-2026 papers & Zenodo catalogs:** `0` matches in Brooks+2024, Rothermich+2024, Kirkpatrick+2024, Backyard Worlds (`3,086` names), Euclid Q1/DR1 ultracool-dwarf papers (`arXiv:2503.22442`, `2503.22497`, `2512.17494`, `2611.15740`, `2611.17519`, `2611.21896`, `2611.34388`, `2611.35138` all `614` Table 3 discoveries, `2611.36036`, `2612.17138`, `2612.30391`, `2612.39478`), UltracoolSheet, SIMPLE, and Zenodo records `17380365`, `24527431`, `24885084`, `25244354`, `25270685`.
-5. **Skydex (`macrogrants/skydex` `origin/main` as of 2026-12-24):** `0` matching entries.
+5. **Skydex (`dexes-org/skydex` `origin/main` as of 2026-12-24):** `0` matching entries.
 
 **Explicit caveats (honest claim ceiling):**
 - `arXiv:2611.35138` describes 763 total objects (614 printed in Table 3 plus 149 slated for a future CDS catalog upload not yet publicly accessible on 2026-12-24). While the absence of any released ESA/IRSA spectrum for Visit `7268` makes membership unlikely, those 149 un-uploaded rows cannot yet be formally excluded.

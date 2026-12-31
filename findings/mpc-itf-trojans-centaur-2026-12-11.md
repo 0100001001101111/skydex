@@ -196,7 +196,7 @@ known_check:
   - MPC WAMO API (all 81 verbatim 80-col tracklet lines verified status='I', iau_desig=null on 2026-12-11)
   - IMCCE SkyBoT conesearch (earliest & latest epochs; live Pluto sanity check returned 14 hits)
   - 'Gaia DR3 ESA TAP (3" background star check across all checked nights: 0 stars)'
-  - macrogrants/skydex full repository scan (1,130 files checked; 0 overlaps)
+  - dexes-org/skydex full repository scan (1,130 files checked; 0 overlaps)
   result: 'No known minor planet, comet, designated object, or Skydex duplicate matched any of the 17 candidates on 2026-12-11.
     Every linked tracklet remains status=''I'' (unlinked ITF) in live MPC WAMO. Note: JPL SBDB sb_ident returned HTTP errors
     during our automated check; independent clearance rests on full MPCORB + CometEls + IMCCE SkyBoT + live MPC WAMO.'

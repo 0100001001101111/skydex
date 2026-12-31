@@ -95,7 +95,7 @@ reported_to: not yet
 ## Plain-language summary
 Two stars brighten and fade by more than a tenth of a magnitude in less than an hour. One of them, WDJ0008−2541, appears much hotter than the blue large-amplitude pulsators that first drew our attention. A third star repeats every 54 minutes in space and on the ground.
 
-[Compare Gaia and both ZTF colours](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/gaia-periodic-fields/ztf_folds.webp). We searched 5,458 [ZTF measurements](https://irsa.ipac.caltech.edu/Missions/ztf.html) from 9 fields. The [individual peaks](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-periodic-fields/ztf_peaks.csv) and [source index](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-periodic-fields/periods.json) include disagreements. [Original report](https://github.com/macrogrants/skydex/pull/4256). The extra digits reproduce the folds.
+[Compare Gaia and both ZTF colours](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/gaia-periodic-fields/ztf_folds.webp). We searched 5,458 [ZTF measurements](https://irsa.ipac.caltech.edu/Missions/ztf.html) from 9 fields. The [individual peaks](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/code/gaia-periodic-fields/ztf_peaks.csv) and [source index](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/code/gaia-periodic-fields/periods.json) include disagreements. [Original report](https://github.com/dexes-org/skydex/pull/4256). The extra digits reproduce the folds.
 
 ## Results
 **WDJ000844.56−254142.62 (Gaia DR4 2335510753509244032)** varies every 36.4591 minutes in Gaia. ZTF alone favours other periods. In [a follow-up to this entry](https://skydex.org/gaia-periodic-fields#followup-wdj0008-2541-not-a-blap), Haden Wasserbaech recovered 36.4592 minutes by combining ZTF, Pan-STARRS, SkyMapper and DECam without Gaia. His comparison of ultraviolet and optical colours puts the star above about 60,000 K, well above the usual range for a blue large-amplitude pulsator. What drives the cycle remains open.
@@ -141,12 +141,12 @@ We fitted a sine wave to the Gaia G observations and to each half separately, gi
 
 ## Prior records
 
-The [earlier TESS table](https://github.com/macrogrants/skydex/blob/main/findings/followups/hot-subdwarf-binary-candidates-gaia-dr4-ztf/code/southern-tess-test-85-new-periods/tess_test_all_480.csv) tested 120.02 and 109.09 minutes for the two Sahoo sources. Those tests did not address the 5.47 and 6.30 minute signals. Both Gaia catalogue searches match five of the 24 periods.
+The [earlier TESS table](https://github.com/dexes-org/skydex/blob/main/findings/followups/hot-subdwarf-binary-candidates-gaia-dr4-ztf/code/southern-tess-test-85-new-periods/tess_test_all_480.csv) tested 120.02 and 109.09 minutes for the two Sahoo sources. Those tests did not address the 5.47 and 6.30 minute signals. Both Gaia catalogue searches match five of the 24 periods.
 We separately refit 7 comparison stars with earlier reports or close search peaks. The comparison table links the sources. These checks are excluded from the sample counts and the plotted folds.
 
 We compared identifiers against SkyDex entries, available catalogue cross-matches and selected Zenodo tables. Some stars have earlier variability flags, comparison measurements or automated Gaia frequencies. This report provides measured folds and split tests. It does not assign priority for each period. See the catalogue notes for overlaps and ambiguous sources. Some entries occur in [Sahoo et al.](https://academic.oup.com/mnras/article/499/4/5508/5918385) or in [prior TESS tests](https://skydex.org/hot-subdwarf-binary-candidates-gaia-dr4-ztf).
 
-I thank Haden Wasserbaech (@spartanhaden) for testing the period with ground surveys, identifying the temperature discrepancy and sharing the [photometry, model grid and analysis](https://github.com/macrogrants/skydex/pull/4338).
+I thank Haden Wasserbaech (@spartanhaden) for testing the period with ground surveys, identifying the temperature discrepancy and sharing the [photometry, model grid and analysis](https://github.com/dexes-org/skydex/pull/4338).
 
 Xinghang Yu, Tianjin University. Data from [ESA Gaia and DPAC](https://www.cosmos.esa.int/web/gaia/data-release-4). Additional data from [ZTF via IRSA](https://irsa.ipac.caltech.edu/Missions/ztf.html).
 

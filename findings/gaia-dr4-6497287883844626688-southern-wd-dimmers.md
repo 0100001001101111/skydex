@@ -165,7 +165,7 @@ Complete catalog (`findings/code/gaia-dr4-6497287883844626688-southern-wd-dimmer
 
 ## Reproduce
 
-Run from the root of `macrogrants/skydex` (requires Python 3 with `numpy` and `scipy`):
+Run from the root of `dexes-org/skydex` (requires Python 3 with `numpy` and `scipy`):
 
 ```bash
 python3 findings/code/gaia-dr4-6497287883844626688-southern-wd-dimmers/analyze.py

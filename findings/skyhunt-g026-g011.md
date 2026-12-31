@@ -68,7 +68,7 @@ A duplicate search of the [MPC numbered and unnumbered observation archives](htt
 
 A separate 2026 Dec 16 UTC check used the [MPC obs_sbn table](https://docs.minorplanetcenter.net/mpc-ops-docs/data-and-services/schema/obs-sbn/) via [LIneA](https://userquery.linea.org.br/metadata/mpc_sbn/obs_sbn/). Across all stations, each of the 85 survey positions matched just its original isolated observation within 10 s and 10″. No accepted or published observation matched. All 85 original records remained byte-identical in the 06:28 UTC ITF. Unprocessed submissions and replication delays remain possible.
 
-A [reported coordinate issue in Stripe 82](https://skydex.org/mpc-itf-stripe82-ra-reflection) prompted a sign check on the Apache Point 705 records. The listed right ascensions fit the local scan geometry better than their reflections. I found no common tracklet with the [Skydex snapshot](https://github.com/macrogrants/skydex/tree/6f04056d40209ba8f262213705aa90c5bac5ab04) reviewed.
+A [reported coordinate issue in Stripe 82](https://skydex.org/mpc-itf-stripe82-ra-reflection) prompted a sign check on the Apache Point 705 records. The listed right ascensions fit the local scan geometry better than their reflections. I found no common tracklet with the [Skydex snapshot](https://github.com/dexes-org/skydex/tree/6f04056d40209ba8f262213705aa90c5bac5ab04) reviewed.
 
 The Skydex checker flagged proximity to [SKY-001](https://skydex.org/sky-001). The two coordinates are about 86 arcminutes apart at epochs 8,057 days apart. The proposed orbits differ in semimajor axis (2.623 vs 2.849 au) and inclination (5.33° vs 9.90°), and they share no tracklet IDs.
 

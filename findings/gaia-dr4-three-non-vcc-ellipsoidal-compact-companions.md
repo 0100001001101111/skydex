@@ -59,7 +59,7 @@ data:
 known_check:
   date: "2026-12-18"
   sources:
-    - "Live macrogrants/skydex main (459 existing Gaia IDs and 120 sky coordinates excluded)"
+    - "Live dexes-org/skydex main (459 existing Gaia IDs and 120 sky coordinates excluded)"
     - "ESA Gaia DR4 vari_compact_companion, bh_two_body_orbit, and Gaia DR3 NSS/VCC"
     - "SIMBAD TAP, AAVSO VSX, ASAS-SN, arXiv, OpenAlex, and Zenodo (2 prior Zenodo-cited survivors excluded)"
   result: "All three survivors are absent from Gaia DR4 vari_compact_companion and bh_two_body_orbit, Gaia DR3 NSS/VCC, SIMBAD literature, arXiv, OpenAlex, Zenodo, and live Skydex; listed only as generic ROT variables in ASAS-SN/VSX."

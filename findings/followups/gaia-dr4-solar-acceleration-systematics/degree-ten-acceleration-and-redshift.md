@@ -82,7 +82,7 @@ I retrieved the [DESI DR1 Iron cumulative QSO catalogue](https://data.desi.lbl.g
 
 The global alternatives give p = 0.066, 0.140 and 0.080. This is an independent test. The authors' exact source selection, Gaia color, effective wavenumber and IPD controls differ. Bright-sample X is worth following up. Residual spatial and selection effects, finite sky clusters, and testing several models prevent interpreting it as a cosmological trend. These fits establish neither redshift independence nor a secure detection.
 
-The [acceleration script](https://github.com/macrogrants/skydex/blob/main/findings/code/gaia-dr4-solar-acceleration-systematics/verify_gaia_dr4_acceleration.py) stores the unbinned splits, redshift regression, parallax leakage, VLBI summaries and spatial block bootstrap in ARCHIVE_CROSS_CHECKS. Running the file copies those results. I did not independently refit the VLBI data, the leakage regression or the exact unbinned selections.
+The [acceleration script](https://github.com/dexes-org/skydex/blob/main/findings/code/gaia-dr4-solar-acceleration-systematics/verify_gaia_dr4_acceleration.py) stores the unbinned splits, redshift regression, parallax leakage, VLBI summaries and spatial block bootstrap in ARCHIVE_CROSS_CHECKS. Running the file copies those results. I did not independently refit the VLBI data, the leakage regression or the exact unbinned selections.
 
 ### Which acceleration is being measured?
 

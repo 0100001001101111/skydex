@@ -111,7 +111,7 @@ known_check:
     - "NED TAP (NEDTAP.objdir, HTTP 200, 10″ box): 0 matches within 4.0″ (nearest entry is unrelated Chandra X-ray source 2CXO J193152.0-263224 at 4.05″, confirming X-ray non-detection)"
     - "VizieR targeted cones (3″ across 9 catalogs: Gaia DR3, CatWISE2020, AllWISE, PS1 DR1, DES DR2, Milliquas v8, SkyMapper DR4, WDS, Asiago SN): 0 matches"
     - "Live arXiv API and Zenodo exact-title record audit (including published VENUS cluster preprints such as SN Eos in MACSJ1931-2635, A383-LRD1, and dual-LRD systems): 0 matches"
-    - "Skydex repository (macrogrants/skydex main, all 588 existing findings): 0 matches within 60″"
+    - "Skydex repository (dexes-org/skydex main, all 588 existing findings): 0 matches within 60″"
   result: "Unclaimed as of 2026-12-12 across SIMBAD (10″), NED (0 within 4.0″; nearest 2CXO J193152.0-263224 at 4.05″), 9 VizieR catalogs (3″), arXiv, Zenodo, and all 588 Skydex findings."
 reported_to: "Zenodo preprint (2026-12-12): Concept DOI https://doi.org/10.5281/zenodo.25128907 · v2 https://doi.org/10.5281/zenodo.25131462"
 ---

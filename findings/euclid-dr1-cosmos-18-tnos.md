@@ -104,7 +104,7 @@ data:
 known_check:
   date: "2026-12-11"
   sources:
-    - "Live GitHub macrogrants/skydex/contents/findings (364 files) + full local skydex/findings/ (including withdrawn)"
+    - "Live GitHub dexes-org/skydex/contents/findings (364 files) + full local skydex/findings/ (including withdrawn)"
     - "MPC Distant.txt (9,551 bodies projected from exact Euclid -680 L2 SSB)"
     - "Live MPC MPChecker (10 arcmin radius, V < 27.5) and IMCCE SkyBoT (3 arcmin cone)"
     - "OrbitSift 407-TNO catalog (gct-archive-407-tnos/catalog.csv) and SIMBAD CfA TAP"

@@ -102,7 +102,7 @@ reproduce:
 
 ## A prediction from Gaia
 
-Arawnisia is a possible black hole lens in GaiaDR4-ULENS-0263, source 1863548552693642496. As the source brightens, a nearby star can shift the apparent centre of light. The [previous Gaia analysis](https://github.com/macrogrants/skydex/pull/3790) showed that a single neighbour contributing 11% of baseline light could mimic much of the apparent deflection if it moved at 80.8 milliarcseconds per year relative to the source.
+Arawnisia is a possible black hole lens in GaiaDR4-ULENS-0263, source 1863548552693642496. As the source brightens, a nearby star can shift the apparent centre of light. The [previous Gaia analysis](https://github.com/dexes-org/skydex/pull/3790) showed that a single neighbour contributing 11% of baseline light could mimic much of the apparent deflection if it moved at 80.8 milliarcseconds per year relative to the source.
 
 **Where was that star before the 2019 event?** Extrapolating its motion places it just south of due west in two independent archives. The more distant star visible to the upper right in the animation lies in a different direction.
 

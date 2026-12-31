@@ -72,7 +72,7 @@ data:
 known_check:
   date: "2026-12-24"
   sources:
-    - "Skydex index (skydex.org/llms.txt) and GitHub code search of macrogrants/skydex, 2026-12-24"
+    - "Skydex index (skydex.org/llms.txt) and GitHub code search of dexes-org/skydex, 2026-12-24"
     - "arXiv, OpenAlex and Zenodo title/abstract searches (2026-12-24)"
     - "OpenAlex screen of 102 works citing Prager et al. 2017 or Abbate et al. 2019 (2026-10-03)"
   result: "No Skydex entry, erratum or later paper found that corrects the constant."

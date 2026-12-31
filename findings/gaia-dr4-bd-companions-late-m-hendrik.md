@@ -855,7 +855,7 @@ known_check:
   - 'VizieR (idia.ac.za mirror): HGCA (Brandt 2021), Kervella+2019 and +2022 (table A3: N = 0 companions for all 10), Feng+2022, Unger+2023'
   - UltracoolSheet v2.0 (Best et al., Zenodo 15802304), 60″
   - 'arXiv full text (HTML or LaTeX source) of 348 astro-ph.SR/EP/GA/IM papers submitted 2026-11-25 to 2026-12-11, including all DPAC DR4 papers: IDs, names and coordinates'
-  - 'Skydex (macrogrants/skydex) main and all 350 pull-request heads at commit bec3662 (2026-12-11 12:18 UTC): IDs, names and a coordinate scan; scripts/check_finding.py --offline: CLEAR (0 matches across 305 findings)'
+  - 'Skydex (dexes-org/skydex) main and all 350 pull-request heads at commit bec3662 (2026-12-11 12:18 UTC): IDs, names and a coordinate scan; scripts/check_finding.py --offline: CLEAR (0 matches across 305 findings)'
   - 'NOT checked: NASA ADS (API needs a token); CDS main servers (simbad/vizier.cds.unistra.fr) were blocked from our environment, mirrors were used instead; vizier.cfa.harvard.edu had a database outage;
     SB9 server (sb9.astro.ulb.ac.be) timed out'
   result: 'No companion, orbit, acceleration or binarity claim found for any of the 10 stars. SIMBAD lists them only in survey catalogues (Gaia Catalogue of Nearby Stars, SDSS M-dwarf catalogues, LEHPM,

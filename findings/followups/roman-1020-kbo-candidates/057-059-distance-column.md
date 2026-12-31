@@ -15,9 +15,9 @@ evidence:
 
 ## Findings
 
-In Aleks Keda’s [published distance scan](https://github.com/macrogrants/skydex/blob/89559c7bcc371c20fc334f39ca76d9a69dabb8fd/findings/code/roman-1020-kbo-candidates/sh-r1020-057-059_distance_scan.csv), the rows at 72 and 73 au from the Sun both give an Earth distance of zero. For the same object at the same epoch, the two distances can differ by at most the [Earth–Sun separation](https://science.nasa.gov/earth/facts/), about 1 au. Even the smallest difference in the table is 25.18 au.
+In Aleks Keda’s [published distance scan](https://github.com/dexes-org/skydex/blob/89559c7bcc371c20fc334f39ca76d9a69dabb8fd/findings/code/roman-1020-kbo-candidates/sh-r1020-057-059_distance_scan.csv), the rows at 72 and 73 au from the Sun both give an Earth distance of zero. For the same object at the same epoch, the two distances can differ by at most the [Earth–Sun separation](https://science.nasa.gov/earth/facts/), about 1 au. Even the smallest difference in the table is 25.18 au.
 
-The [parent analysis](https://github.com/macrogrants/skydex/blob/89559c7bcc371c20fc334f39ca76d9a69dabb8fd/findings/roman-1020-kbo-candidates.md#L122) gives 26 degrees of freedom. The minimum printed chi-squared is 24.56. Rescale chi-squared so that its minimum is 26, then subtract 26. This reproduces every value in the last column after rounding. The numerical match suggests a dimensionless fit statistic. Could the author confirm the definition and update the header or regenerate the distances?
+The [parent analysis](https://github.com/dexes-org/skydex/blob/89559c7bcc371c20fc334f39ca76d9a69dabb8fd/findings/roman-1020-kbo-candidates.md#L122) gives 26 degrees of freedom. The minimum printed chi-squared is 24.56. Rescale chi-squared so that its minimum is 26, then subtract 26. This reproduces every value in the last column after rounding. The numerical match suggests a dimensionless fit statistic. Could the author confirm the definition and update the header or regenerate the distances?
 
 This check concerns the column label only. It does not test the two-visit association, orbit fit or separate ephemeris.
 

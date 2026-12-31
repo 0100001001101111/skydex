@@ -93,7 +93,7 @@ known_check:
   sources:
     - "SIMBAD TAP (known HW Vir sdB+dM binary EVR-CB-003 / GALEX J140155.3-751333, Ratzloff+2019, Baran+2021; no published ETV orbit or circumbinary companion)"
     - "ExoFOP-TESS (0 TOIs, 0 CTOIs, 0 planet parameters), NASA Exoplanet Archive, AAVSO VSX, Gaia DR4 nss_* (RUWE = 0.944, no NSS orbit)"
-    - "Serialized 8-alias search across arXiv, Zenodo, and live macrogrants/skydex main (2026-12-13) covering TIC 396004353, GALEX J140155.3-751333, EVR-CB-003, and Gaia DR4 5790285036556643072"
+    - "Serialized 8-alias search across arXiv, Zenodo, and live dexes-org/skydex main (2026-12-13) covering TIC 396004353, GALEX J140155.3-751333, EVR-CB-003, and Gaia DR4 5790285036556643072"
     - "Disclosure: automated NASA ADS API was not queried (no API key configured) and OpenAlex returned HTTP 429; SIMBAD bibliography + 8-alias arXiv + Zenodo + Exoplanet Archive + Skydex were checked directly"
   result: "Known HW Vir binary (credited to Ratzloff+2019 / Baran+2021); no prior eclipse-timing orbit or circumbinary planet claim found."
 reported_to: "not yet"

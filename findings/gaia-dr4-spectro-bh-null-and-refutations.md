@@ -61,7 +61,7 @@ known_check:
   date: "2026-12-21"
   sources:
     - "File-level grep of Nov-Dec 2026 Gaia DR4 Zenodo records (positive control 3409965993053229952 verified in 10.5281/zenodo.25110127)"
-    - "Live tap.gams-triage.org (caught & excluded published GAMS Class-III target 5527637826381435776 / Shahaf et al. 2026 arXiv:2612.15890), skydex.org/llms.txt, macrogrants/skydex, arXiv Dec 2026"
+    - "Live tap.gams-triage.org (caught & excluded published GAMS Class-III target 5527637826381435776 / Shahaf et al. 2026 arXiv:2612.15890), skydex.org/llms.txt, dexes-org/skydex, arXiv Dec 2026"
     - "Live CfA Sesame, VizieR, and strict dtype=str local known_compact_objects.csv audit"
 ---
 

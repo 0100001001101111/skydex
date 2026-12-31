@@ -6,7 +6,7 @@ The reference epoch is BJD 2458310.0. Tables below use **barycentric MJD on the 
 
 Python 3.12 with NumPy, SciPy, Numba, REBOUND 5, Matplotlib and Astropy. The numerical runs used NumPy 2.5.5, SciPy 1.18.1, Numba 0.68.1 and REBOUND 5.2.5. Run `python run.py` from this directory to recompute fits, checks and figure without network access. The default command reads grazing.csv as supplied. Use `--saved` for a faster check of the supplied orbital elements and separate profile grid.
 
-For individual steps, in a checkout of Skydex with Josh Ludan's [parent tables](https://github.com/macrogrants/skydex/tree/main/findings/code/tic-167692429-eclipses-ending), run
+For individual steps, in a checkout of Skydex with Josh Ludan's [parent tables](https://github.com/dexes-org/skydex/tree/main/findings/code/tic-167692429-eclipses-ending), run
 
 ```sh
 p=../../../../code/tic-167692429-eclipses-ending

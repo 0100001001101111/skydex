@@ -117,4 +117,4 @@ Smaller scores fit better. Changes are relative to a fixed-period clock anchored
 
 None of the 39 Gaia spectroscopy visits has a valid archive velocity. Measure velocities through the full orbit in January 2027 and repeat in January and April 2028. Compare the same stellar lines and check for wind contamination. If spectroscopic conjunctions shift with both minima while the system's mean velocity stays steady, the case for genuine orbital decay gets much stronger.
 
-Methods and sensitivity tests are in [the attached notes](https://github.com/macrogrants/skydex/blob/main/findings/followups/pm-1-23-orbital-period-decrease/code/asas-baseline-and-companion-test/methods.md). This work uses data from ESA’s Gaia mission processed by DPAC, NASA TESS via MAST, ASAS and ASAS-SN. It also uses ZTF data via IRSA.
+Methods and sensitivity tests are in [the attached notes](https://github.com/dexes-org/skydex/blob/main/findings/followups/pm-1-23-orbital-period-decrease/code/asas-baseline-and-companion-test/methods.md). This work uses data from ESA’s Gaia mission processed by DPAC, NASA TESS via MAST, ASAS and ASAS-SN. It also uses ZTF data via IRSA.

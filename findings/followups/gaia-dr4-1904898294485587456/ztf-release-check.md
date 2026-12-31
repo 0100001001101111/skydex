@@ -27,7 +27,7 @@ reproduce:
 
 ## Which ZTF release reproduces this sample?
 
-Wilson Ching Wai Fung’s [summary](https://github.com/macrogrants/skydex/blob/main/findings/code/gaia-dr4-1904898294485587456/summary.json) lists MJD 60772 among the faint nights under `ztf_dr22_clean`. The [DR22 release notes, §2](https://irsa.ipac.caltech.edu/data/ZTF/docs/releases/dr22/ztf_release_notes_dr22.pdf) end public-survey light-curve coverage at MJD 60491. The DR23 public cutoff also precedes this night.
+Wilson Ching Wai Fung’s [summary](https://github.com/dexes-org/skydex/blob/main/findings/code/gaia-dr4-1904898294485587456/summary.json) lists MJD 60772 among the faint nights under `ztf_dr22_clean`. The [DR22 release notes, §2](https://irsa.ipac.caltech.edu/data/ZTF/docs/releases/dr22/ztf_release_notes_dr22.pdf) end public-survey light-curve coverage at MJD 60491. The DR23 public cutoff also precedes this night.
 
 For the reported red object ID 1732210400004009, IRSA’s `ztf_dr22` and `ztf_dr23` each returned 111 measurements in total, 101 with `catflags=0`. Both `ztf_dr24` and `ztf_dr25` returned the reported 117 clean red measurements, including two program 1 exposures on MJD 60772. All four returned 58 clean green measurements at ID 1732110400002527.
 

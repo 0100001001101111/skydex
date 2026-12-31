@@ -82,7 +82,7 @@ known_check:
     - "ESA Gaia DR4 rv_constrained_single_systems, rv_constrained_multiple_systems, nss_two_body_orbit, gaia_exoplanet_candidates"
     - "NASA Exoplanet Archive ps & pscomppars (all literature rows)"
     - "47 Dec 2026 Gaia DR4 arXiv preprints (including arXiv:2612.15775 & CLS-Gaia II arXiv:2612.06266)"
-    - "SIMBAD TAP, VizieR, and live Skydex findings index (macrogrants/skydex main on 2026-12-15, verified disjoint from hd-22781-b-and-six-gaia-dr4-true-masses and gaia-dr4-fifteen-exoplanet-astrometric-orbits)"
+    - "SIMBAD TAP, VizieR, and live Skydex findings index (dexes-org/skydex main on 2026-12-15, verified disjoint from hd-22781-b-and-six-gaia-dr4-true-masses and gaia-dr4-fifteen-exoplanet-astrometric-orbits)"
     - "NOT CHECKED / LIMITED: OpenAlex returned HTTP 429; automated NASA ADS API was not queried (no API key configured)"
   result: "Both hosts appear in ESA Gaia DR4 rv_constrained_* / nss_two_body_orbit tables (0 mentions in arXiv:2612.15775 text; CLS-Gaia II noted HD 134987 b as astrometrically unresolved), where ESA's pipeline ingested Stassun+2017 rows with missing t0_rv = w_rv = 0; 0 overlap with existing live Skydex exoplanet entries on 2026-12-15."
 

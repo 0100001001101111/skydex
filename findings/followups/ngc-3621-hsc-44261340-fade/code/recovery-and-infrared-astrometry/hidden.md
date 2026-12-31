@@ -25,4 +25,4 @@ A separate comparison assumes an early 2007 event, negligible direct light and u
 
 [hidden.py](hidden.py) checks the adopted allowances, tabulated bounds and model scores with Python 3. It uses derived outputs, without repeating image reduction or spectral integration. Absolute H and Kₛ photometry separating the neighbor would sharpen this energy test. A repeat Hubble F814W image remains the direct test of the conditional 2.7-fold recovery.
 
-[Common heating models for NGC 3621 and NGC 253](https://github.com/macrogrants/skydex/blob/main/findings/code/ngc-253-hsc-73317313-fade/heaters.md)
+[Common heating models for NGC 3621 and NGC 253](https://github.com/dexes-org/skydex/blob/main/findings/code/ngc-253-hsc-73317313-fade/heaters.md)

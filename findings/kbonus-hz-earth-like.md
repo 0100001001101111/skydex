@@ -115,7 +115,7 @@ known_check:
   - NASA Exoplanet Archive (ps, cumulative and DR25 KOI, Q1–Q12 to DR25 TCE, toi, Kepler stellar)
   - ExoFOP TOI and CTOI; Kepler Eclipsing Binary Catalog; VSX; ZTF periodic variables; SIMBAD
   - Gaia DR3 variability and non-single-star tables; TIC 8.2; TESScut
-  - Skydex checker (macrogrants/skydex 3f71197) at the first host, including NED and ALeRCE
+  - Skydex checker (dexes-org/skydex 3f71197) at the first host, including NED and ALeRCE
   result: I find no known planet, KOI, TCE, Kepler eclipsing binary, TOI, CTOI, catalogued variable or Gaia DR3
     non-single-star solution on any host. Four hosts are KIC stars that Kepler never targeted; the other two are not
     in the KIC. The TIC 8.2 counterparts have Tmag = 14.8–17.9 and 7–9 TESS sectors each. The nearest catalogued

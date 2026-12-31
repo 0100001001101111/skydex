@@ -134,7 +134,7 @@ Xinghang Yu, Tianjin University. Data from [ESA Gaia / DPAC](https://www.cosmos.
 ## Measurements and credit
 We used [NASA TESS full-frame images via TESSCut](https://mast.stsci.edu/tesscut/) for TIC 310631509.
 
-[Periods and evidence by source](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/two-multifrequency-fields/periods.json). The digits reproduce the folds. Report history [#4179](https://github.com/macrogrants/skydex/pull/4179).
+[Periods and evidence by source](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/code/two-multifrequency-fields/periods.json). The digits reproduce the folds. Report history [#4179](https://github.com/dexes-org/skydex/pull/4179).
 
 Scan thresholds and the period tests are in the attached README.
 

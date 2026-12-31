@@ -11,7 +11,7 @@ python audit.py
 python plot.py
 ```
 
-The audit downloads four public CSVs if absent, checks their hashes, recomputes the selections and verifies the derived files. To supply local originals or change the default download folder `fashi-flux-inputs`, add `--cache DIR` containing `dr1.csv`, `dr2.csv`, `dark_class_sources.csv` and `monaci_dgc_ids.csv`. The two small inputs are from the [original audit at its published commit](https://github.com/macrogrants/skydex/tree/35eeee73cf3ae7e484a4dbbc27786f07853210ba/findings/code/fashi-dr1-dark-galaxy-candidates-dr2-audit). No external scripts are run. Option `--write` overwrites only derived tables in this folder. The plot reads `returns.csv`.
+The audit downloads four public CSVs if absent, checks their hashes, recomputes the selections and verifies the derived files. To supply local originals or change the default download folder `fashi-flux-inputs`, add `--cache DIR` containing `dr1.csv`, `dr2.csv`, `dark_class_sources.csv` and `monaci_dgc_ids.csv`. The two small inputs are from the [original audit at its published commit](https://github.com/dexes-org/skydex/tree/35eeee73cf3ae7e484a4dbbc27786f07853210ba/findings/code/fashi-dr1-dark-galaxy-candidates-dr2-audit). No external scripts are run. Option `--write` overwrites only derived tables in this folder. The plot reads `returns.csv`.
 
 ## Matching and checks
 

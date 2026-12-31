@@ -56,7 +56,7 @@ viewer_data:
 
 I applied the four-block test from this collection to 28 additional stars. Their strongest short cycles differ from both the Lomb–Scargle and hybrid frequencies in the [Gaia DR4 classifier feature table](https://gea.esac.esa.int/archive/). I selected them for this disagreement, so the sample cannot measure the catalog error rate.
 
-The [supplemental catalog](https://github.com/macrogrants/skydex/blob/main/findings/followups/gaia-four-block-periods/code/28-more-short-cycles/catalog.csv) keeps these 28 fields separate from the original 126. It lists the preferred and competing frequencies, evidence by survey and nearby Gaia sources.
+The [supplemental catalog](https://github.com/dexes-org/skydex/blob/main/findings/followups/gaia-four-block-periods/code/28-more-short-cycles/catalog.csv) keeps these 28 fields separate from the original 126. It lists the preferred and competing frequencies, evidence by survey and nearby Gaia sources.
 
 ## Four-block test
 

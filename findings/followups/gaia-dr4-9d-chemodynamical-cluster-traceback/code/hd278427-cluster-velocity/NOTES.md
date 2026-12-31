@@ -8,7 +8,7 @@ Numba 0.68.1 and Matplotlib 3.11.2. The last library is only needed for the imag
 ## Independent inputs
 
 The six targets and comparison times come from the parent
-[table](https://github.com/macrogrants/skydex/blob/main/findings/code/gaia-dr4-9d-chemodynamical-cluster-traceback/escaped_9d_siblings.csv)
+[table](https://github.com/dexes-org/skydex/blob/main/findings/code/gaia-dr4-9d-chemodynamical-cluster-traceback/escaped_9d_siblings.csv)
 by @SinatrasC with Paradigma Discovery Well. No parent orbit or chemistry score
 enters the fit. Positions, proper motions, parallaxes, uncertainties, correlations
 and radial velocities come from the public ESA Gaia Archive on 2026-12-26.

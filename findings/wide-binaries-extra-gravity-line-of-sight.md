@@ -137,7 +137,7 @@ The rest was not planned. A star's gravity and the rising gas at its surface shi
 
 ## Results
 
-![Gravity from sky and line-of-sight motion](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/wide-binaries-extra-gravity-line-of-sight/chart.webp)
+![Gravity from sky and line-of-sight motion](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/wide-binaries-extra-gravity-line-of-sight/chart.webp)
 
 | Gravity compared with Newton | all directions | sky only | line of sight only |
 |---|---|---|---|

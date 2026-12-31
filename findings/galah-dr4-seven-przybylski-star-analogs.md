@@ -94,7 +94,7 @@ known_check:
     - "Harvard CfA SIMBAD TAP (15 arcsec cone + full has_ref/ref bibliographic joins): all 7 stars otype = *, zero Ap/roAp/Cp classifications"
     - "Harvard CfA VizieR (10 arcsec cone): zero hits across III/260 (Renson & Manfroid 2009), J/ApJ/873/L5, J/ApJ/900/130, J/MNRAS/487/3523, J/MNRAS/495/2738, J/MNRAS/498/6013, J/MNRAS/506/1073, J/MNRAS/513/274, J/MNRAS/527/9548, J/A+A/639/A31, J/A+A/640/A40; B/mk lists only a 1939 A2 type for HD 314622"
     - "ESA Gaia DR4 TAP (gaiadr4.gaia_source): RUWE_DR4 <= 1.159, ipd_frac_multi_peak = 0, rv_assumed_sb2 = False for all stars with DR4 RV"
-    - "macrogrants/skydex live merged & open PR audit (2026-12-15): zero overlap with submitted findings in PRs #1712, #1694, #1668; UCAC4 300-080651 (PR #1694 control) explicitly excluded; 4 held-out unrefereed PR #1712 peers explicitly attributed"
+    - "dexes-org/skydex live merged & open PR audit (2026-12-15): zero overlap with submitted findings in PRs #1712, #1694, #1668; UCAC4 300-080651 (PR #1694 control) explicitly excluded; 4 held-out unrefereed PR #1712 peers explicitly attributed"
     - "NOT CHECKED / LIMITED: export.arxiv.org API and ESA Gaia DR4 nss_* TAP tables timed out during the 2026-12-15 audit window"
 ---
 
@@ -104,7 +104,7 @@ We searched the public GALAH DR3 and DR4 spectroscopic catalogs (`917,588` stars
 
 This release presents **7 SIMBAD/VizieR-unreported Przybylski's Star (`HD 101065`) / extreme cool-Ap analog candidates** with full independent `CLEAN_ROOM` blind-referee verification (`VERDICT: ACCEPT_WITH_EDITS`; all 4 required edits applied; `7/7` pytest checks passing on raw FITS files):
 
-1. **3 completely novel Skydex targets** (zero prior mention anywhere in `macrogrants/skydex` or astronomy literature):
+1. **3 completely novel Skydex targets** (zero prior mention anywhere in `dexes-org/skydex` or astronomy literature):
    - **`TYC 5146-1522-1`** (`GALAH 161007002301083`, `Gaia DR4 4235031856325684224`, `V = 10.43`, `RUWE_DR4 = 0.981`, `rv_gof = -0.18`): strongest line excesses in the batch (`Eu II 6645` `+162.0 mÅ / +53.3σ`, `Nd III 5851` `+132.3 mÅ / +35.4σ`, `Pr III 6706` `+37.9 mÅ / +11.1σ`, `Ba II 6496` `-22.3σ`, `O I 7772` `-39.8σ`).
    - **`UCAC4 566-009455`** (`GALAH 181226001601163`, `Gaia DR4 53651498808148096`, `V = 13.12`, `RUWE_DR4 = 0.984`): `Eu II 6645` `+83.3 mÅ (+17.5σ)`, `Nd III 5851` `+74.2 mÅ (+10.4σ)`, `Pr III 6706` `+55.1 mÅ (+10.3σ)` (`O I 7772` in CCD4 gap).
    - **`TYC 8242-3256-1`** (`GALAH 160513001101371`, `Gaia DR4 6126294385562012288`, `V = 11.74`, `RUWE_DR4 = 1.159`, `rv_gof = 1.18`, Gaia DR4 `VARIABLE`): `Eu II 6645` `+73.7 mÅ (+18.6σ)`, `Nd III 5851` `+74.9 mÅ (+13.8σ)`, `Pr III 6706` `+21.7 mÅ (+5.0σ)`, `Ba II 6496` `-12.5σ`, `O I 7772` `-28.2σ`.

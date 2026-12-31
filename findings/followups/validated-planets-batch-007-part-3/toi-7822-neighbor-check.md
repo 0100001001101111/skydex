@@ -60,7 +60,7 @@ viewer_data:
 
 Could TIC 146320239, just 5.1 arcsec from the listed target TIC 146320244, account for the dips? The [Santa Cruz Carrión screening catalog](https://doi.org/10.5281/zenodo.25446210) identifies this star as the leading alternative. Gaia measured the two stars separately. TESS collects light from both in the same aperture.
 
-I used the [parent catalog’s times](https://github.com/WoshuaJolk/skydex/blob/a61ee2b552809cf75796445a7b0e54a9d67da09a/findings/code/validated-planets-batch-007-part-3/catalog.csv) to look for a deep fade of the neighbor. The chart shows all 18 of its Gaia G visits within ten hours of predicted center. Positive values mean fainter. Both points in the shaded interval lie close to the usual brightness.
+I used the [parent catalog’s times](https://github.com/dexes-org/skydex/blob/a61ee2b552809cf75796445a7b0e54a9d67da09a/findings/code/validated-planets-batch-007-part-3/catalog.csv) to look for a deep fade of the neighbor. The chart shows all 18 of its Gaia G visits within ten hours of predicted center. Positive values mean fainter. Both points in the shaded interval lie close to the usual brightness.
 
 | Minutes from center | Loss of G light | Formal flux error | Stricter screen |
 | ---: | ---: | ---: | --- |

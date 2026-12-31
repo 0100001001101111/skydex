@@ -4,7 +4,7 @@ James Mifflin first linked the 17 ITF positions in case K. MLJ01 is our local na
 
 ## Reproduce
 
-In a checkout of macrogrants/skydex, run the following from the repository root. Python 3.10 or later suffices for the first command. The other commands use NumPy, SciPy, Astropy with its bundled IERS tables, jplephem and Matplotlib.
+In a checkout of dexes-org/skydex, run the following from the repository root. Python 3.10 or later suffices for the first command. The other commands use NumPy, SciPy, Astropy with its bundled IERS tables, jplephem and Matplotlib.
 
     python3 findings/followups/jupiter-itf-2011-2026/code/as09c2b-cfht-decam/audit.py
     python3 findings/followups/jupiter-itf-2011-2026/code/as09c2b-cfht-decam/project.py --kernel de440s.bsp

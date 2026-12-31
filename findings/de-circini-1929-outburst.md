@@ -125,7 +125,7 @@ I used [Gaia](https://arxiv.org/abs/1609.04153) positions and [DR4](https://arxi
 
 On March 15 the star was undetected to a photographic limit near B = 15.5. It reached B = 10.3 ± 0.3 on March 19 and faded to B = 13.7 ± 0.3 by April 3–4. These working allowances include a shared April calibration uncertainty.
 
-Four plates give the main detections. The graph includes a fifth, supporting detection on [April 6](https://starglass.cfa.harvard.edu/plate/rb00245). The first two April exposures were 47 minutes apart and nearly overlap in the graph. The [two-panel figure](https://raw.githubusercontent.com/macrogrants/skydex/5cedc8930729a9d4db2a58fcc46b79a1c514a247/findings/assets/de-circini-1929-outburst/measurements.png) also shows five limits and the positions.
+Four plates give the main detections. The graph includes a fifth, supporting detection on [April 6](https://starglass.cfa.harvard.edu/plate/rb00245). The first two April exposures were 47 minutes apart and nearly overlap in the graph. The [two-panel figure](https://raw.githubusercontent.com/dexes-org/skydex/5cedc8930729a9d4db2a58fcc46b79a1c514a247/findings/assets/de-circini-1929-outburst/measurements.png) also shows five limits and the positions.
 
 The mean position on [MF12944](https://starglass.cfa.harvard.edu/plate/mf12944), [MF12945](https://starglass.cfa.harvard.edu/plate/mf12945) and [MF12956](https://starglass.cfa.harvard.edu/plate/mf12956) lies 0.33″ from the proposed counterpart (P) and 1.73″ from its northwestern neighbor (Gaia DR4 5875274747102303616). The 68th percentile of 92 isolated comparison-star offsets is 0.64″.
 

@@ -130,4 +130,4 @@ The data support a stellar contribution. Long-lived activity can absorb a planet
 
 ## Corrections
 
-**2026-12-17 UTC.** This revision supersedes the [original interpretation](https://github.com/macrogrants/skydex/blob/3133097/findings/hip-48714-b-rotation-refutation.md). I missed the prior Ribas analysis and cited the wrong Feng paper. I withdraw the claims of four independent proofs, an exact spot signature from Hα and an exclusion from HIRES alone. I replaced the figure and verifier, added the eccentric and combined tests, and removed the unsupported pre-upgrade activity correlation and the unreproduced outer-companion analysis.
+**2026-12-17 UTC.** This revision supersedes the [original interpretation](https://github.com/dexes-org/skydex/blob/3133097/findings/hip-48714-b-rotation-refutation.md). I missed the prior Ribas analysis and cited the wrong Feng paper. I withdraw the claims of four independent proofs, an exact spot signature from Hα and an exclusion from HIRES alone. I replaced the figure and verifier, added the eccentric and combined tests, and removed the unsupported pre-upgrade activity correlation and the unreproduced outer-companion analysis.

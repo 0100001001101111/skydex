@@ -37,7 +37,7 @@ reproduce:
 
 Thank you, David Jiménez Alba, for publishing this linkage. All ten Rubin source IDs and measurements match your [DJA26C01 file](https://github.com/Belzedar94/rubin-x05-com1-edfs-b66-retrograde-polar-comet/blob/main/DJA26C01_X05_ADES2022.psv). Our local label `HIN0001` refers to the same object. I found the additional observations in the Blanco 4 m archive (W84).
 
-**[Five DECam positions only](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/rubin-x05-com1-edfs-b66-retrograde-polar-comet/code/decam-precovery-2025/W84-only-5.psv) · [Joint ADES file](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/rubin-x05-com1-edfs-b66-retrograde-polar-comet/code/decam-precovery-2025/joint-15.psv) · [Exposure list](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/rubin-x05-com1-edfs-b66-retrograde-polar-comet/code/decam-precovery-2025/W84-exposures.csv)**
+**[Five DECam positions only](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/followups/rubin-x05-com1-edfs-b66-retrograde-polar-comet/code/decam-precovery-2025/W84-only-5.psv) · [Joint ADES file](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/followups/rubin-x05-com1-edfs-b66-retrograde-polar-comet/code/decam-precovery-2025/joint-15.psv) · [Exposure list](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/followups/rubin-x05-com1-edfs-b66-retrograde-polar-comet/code/decam-precovery-2025/W84-exposures.csv)**
 
 The joint file already includes all ten Rubin detections. Both files are for research. The October stack contributes **one** position at the mean exposure midpoint.
 

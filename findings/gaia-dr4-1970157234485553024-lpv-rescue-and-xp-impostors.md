@@ -67,7 +67,7 @@ known_check:
   sources:
     - "Strict dtype=str int64 local known_compact_objects.csv (23,930 rows, 23,495 exact int64 IDs; 34/34 positive controls verified, 0 hits on audited leads)"
     - "Full-text LaTeX and machine-readable tables of all 8 Dec 2026 Gaia DR4 BH/NS papers on arXiv through 2026-12-22: 2612.30798, 2612.29369, 2612.29017, 2612.21716, 2612.21534, 2612.15890, 2612.15148, 2612.13669v2 (0 hits)"
-    - "Live skydex.org/llms.txt, GitHub macrogrants/skydex PRs, live tap.gams-triage.org, Nov-Dec 2026 Zenodo Gaia DR4 records, CfA Sesame/SIMBAD, and VizieR binary/composite catalogs (B/mk, WDS, INT4, SB9, SkyMapper DR4)"
+    - "Live skydex.org/llms.txt, GitHub dexes-org/skydex PRs, live tap.gams-triage.org, Nov-Dec 2026 Zenodo Gaia DR4 records, CfA Sesame/SIMBAD, and VizieR binary/composite catalogs (B/mk, WDS, INT4, SB9, SkyMapper DR4)"
 ---
 
 ## Plain-language summary

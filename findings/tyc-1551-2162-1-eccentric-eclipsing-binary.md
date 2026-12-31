@@ -571,7 +571,7 @@ Cross-checks performed on 2026-12-20:
 | AAVSO VSX (`B/vsx/vsx`, 15" cone) | Absent (0 matches) |
 | ASAS-SN variable catalog (`II/366`) | Absent (0 matches) |
 | NASA ADS / OpenAlex / arXiv | 0 published articles matching any identifier |
-| `macrogrants/skydex` (`upstream/main`) | 0 matches within 60" across 1,804 findings |
+| `dexes-org/skydex` (`upstream/main`) | 0 matches within 60" across 1,804 findings |
 
 ## Limitations and Follow-Up
 

@@ -20,7 +20,7 @@ The diagonal stellar error estimate in ranking.csv is a two-axis scale without c
 
 ## Reproduction
 
-Run replay.py with NumPy and pandas for the offline checks. Run figures.py with matplotlib and Pillow from a working copy to regenerate the chart. The Webb animation is available verbatim at https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/s44-01-decam-webb-tno/webb1.6.webp.
+Run replay.py with NumPy and pandas for the offline checks. Run figures.py with matplotlib and Pillow from a working copy to regenerate the chart. The Webb animation is available verbatim at https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/s44-01-decam-webb-tno/webb1.6.webp.
 
 For a full reconstruction, work in a fresh copy of this directory. Install Python 3.12, numpy, pandas, scipy, astropy, pyerfa, jplephem and requests. Supply [de440s.bsp](https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de440s.bsp) in the working directory, SHA-256 c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2.
 

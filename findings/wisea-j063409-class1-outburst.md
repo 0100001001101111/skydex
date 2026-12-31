@@ -185,7 +185,7 @@ known_check:
     0 hits'
   - 'AAVSO VSX (B/vsx), ASAS-SN Variables (II/366), ZTF Periodic (J/ApJS/249/18), ALeRCE ZTF alerts: 0 hits'
   - '2MASS (II/246), IPHAS DR2 (II/321), Pan-STARRS1 DR2, Gaia DR3: 0 optical/NIR counterparts at the protostar position'
-  - 'macrogrants/skydex full repository scan: 0 overlaps'
+  - 'dexes-org/skydex full repository scan: 0 overlaps'
   result: No prior variability report, YSO classification, or literature mention of WISEA J063409.55+082319.0 was found across
     any catalog or search checked on 2026-12-11.
 reported_to: not yet

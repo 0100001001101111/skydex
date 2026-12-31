@@ -63,7 +63,7 @@ known_check:
   date: "2026-12-13"
   sources:
     - "SIMBAD TAP, AAVSO VSX, Prsa+2022 TESS EB catalog, ASAS-SN, ATLAS, OGLE, Gaia DR3/DR4 vari_eclipsing_binary & nss_*"
-    - "arXiv, Zenodo, and live macrogrants/skydex main (checked 2026-12-13 under both Gaia DR4 and TIC IDs)"
+    - "arXiv, Zenodo, and live dexes-org/skydex main (checked 2026-12-13 under both Gaia DR4 and TIC IDs)"
     - "Disclosure: automated NASA ADS API was not queried (no API key configured) and OpenAlex returned HTTP 429; SIMBAD + VSX + Prsa+2022 + arXiv + Zenodo + Skydex were checked directly"
   result: "Completely uncatalogued eclipsing binaries outside periodless Gaia DR4 vari_unsupervised / ECL flags (absent from DR4 vari_eclipsing_binary and nss_multiplicity)."
 reported_to: "not yet"

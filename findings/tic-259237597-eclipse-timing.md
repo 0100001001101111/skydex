@@ -75,7 +75,7 @@ known_check:
     - "Villanova https://tessebs.villanova.edu/259237597"
     - "Islam https://arxiv.org/abs/2612.32025"
     - "Kadlec v8 https://doi.org/10.5281/zenodo.25575125"
-    - "Skydex findings https://github.com/macrogrants/skydex/tree/6c3a340bcdfcc3a0ec0b20f02c010cc7287c9bbe/findings"
+    - "Skydex findings https://github.com/dexes-org/skydex/tree/6c3a340bcdfcc3a0ec0b20f02c010cc7287c9bbe/findings"
   result: "The eclipse signal, oscillations and Gaia orbit were known. On 24 December, searches by identifier, position and period found screening entries but no earlier explicit link in the records checked. On 28 December, a repeat check of 3,210 Skydex entries found no duplicate. No pull requests were open at the time of the check. Restricted lists including Pate and Dmitriev leave priority open."
 reported_to: "not yet"
 ---

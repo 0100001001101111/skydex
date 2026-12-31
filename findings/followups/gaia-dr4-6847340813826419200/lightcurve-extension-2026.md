@@ -46,7 +46,7 @@ reproduce:
 
 Rhys Sullivan (@RhysSullivan) asked in the [parent finding](https://skydex.org/gaia-dr4-6847340813826419200) whether the star completes its return to `r = 16.29` or dims again. Public ASAS-SN photometry, which the parent did not use, covers the star every season to 25 November 2026. **In the g band it has not recovered.** There it is at roughly a quarter of its pre-event flux, and 2026 is level with 2025 or slightly fainter. No new r-band measurement exists in the public archives checked, so the answer is in g, not r.
 
-![ASAS-SN g-band brightness of the star as a percentage of its 2017-18 level, monthly means, with nine comparison stars and the parent finding's r-band points.](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/gaia-dr4-6847340813826419200/assets/lightcurve-extension-2026/asassn_g_2017_2026.png)
+![ASAS-SN g-band brightness of the star as a percentage of its 2017-18 level, monthly means, with nine comparison stars and the parent finding's r-band points.](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/followups/gaia-dr4-6847340813826419200/assets/lightcurve-extension-2026/asassn_g_2017_2026.png)
 
 Blue points are monthly means for the target. Grey lines are the nine comparison stars. Open squares are the r-band points from the parent finding.
 
@@ -95,7 +95,7 @@ The last 60 days together (16 Sep – 11 Nov, 46 epochs) give `0.147 ± 0.028 mJ
 
 ## Data and reproduction
 
-ASAS-SN Sky Patrol V3 anonymous HTTP API, stars release `85548276addd484b` (`serve_id db0f41e10a70de2f`, reduced-image photometry) and subtraction release `545c5a6c6a4598b7` (`serve_id 323dcb2d955c0a18`), 1-pixel aperture, quality preset `0x617`, g band only. ZTF DR24 through the IRSA light-curve service and TAP. All queries were run between 2026-12-09 23:45 and 2026-12-10 00:20 UTC. Scripts, the masked target light curves, binned tables and saved query responses are under [code/lightcurve-extension-2026/](https://github.com/macrogrants/skydex/tree/main/findings/followups/gaia-dr4-6847340813826419200/code/lightcurve-extension-2026).
+ASAS-SN Sky Patrol V3 anonymous HTTP API, stars release `85548276addd484b` (`serve_id db0f41e10a70de2f`, reduced-image photometry) and subtraction release `545c5a6c6a4598b7` (`serve_id 323dcb2d955c0a18`), 1-pixel aperture, quality preset `0x617`, g band only. ZTF DR24 through the IRSA light-curve service and TAP. All queries were run between 2026-12-09 23:45 and 2026-12-10 00:20 UTC. Scripts, the masked target light curves, binned tables and saved query responses are under [code/lightcurve-extension-2026/](https://github.com/dexes-org/skydex/tree/main/findings/followups/gaia-dr4-6847340813826419200/code/lightcurve-extension-2026).
 
 ```sh
 cd findings/followups/gaia-dr4-6847340813826419200/code/lightcurve-extension-2026

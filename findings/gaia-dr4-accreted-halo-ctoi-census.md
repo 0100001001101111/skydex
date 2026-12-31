@@ -91,7 +91,7 @@ data:
 known_check:
   date: "2026-12-15"
   sources:
-    - "macrogrants/skydex (findings/ and all PRs, explicitly crediting PR #1695 and PR #1686)"
+    - "dexes-org/skydex (findings/ and all PRs, explicitly crediting PR #1695 and PR #1686)"
     - "ExoFOP-TESS live JSON (target.php?id=<TIC>&json) and NASA Exoplanet Archive toi table"
     - "arXiv API (TIC and TOI/CTOI designations)"
     - "ESA Gaia DR4 nss_* and vari_eclipsing_binary on exact int64 source_ids"

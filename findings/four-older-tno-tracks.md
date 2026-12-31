@@ -167,7 +167,7 @@ In July 2004 an observer at Cerro Tololo recorded a faint point twice. A month l
 
 ## Introduction
 
-[Federico M. Giorgi’s catalog](https://doi.org/10.5281/zenodo.25157200) gives orbits for objects found in archival images. Some already have short groups of measurements on file at the Minor Planet Center. I looked for earlier dates that could extend the published arcs. Three cases suggest longer records. The fourth recovers [Sergiy Usatyuk’s earlier Skydex link](https://github.com/macrogrants/skydex/blob/main/findings/hsc-coias-itf-0010.md) and allows a test of his two-season prediction against a third season.
+[Federico M. Giorgi’s catalog](https://doi.org/10.5281/zenodo.25157200) gives orbits for objects found in archival images. Some already have short groups of measurements on file at the Minor Planet Center. I looked for earlier dates that could extend the published arcs. Three cases suggest longer records. The fourth recovers [Sergiy Usatyuk’s earlier Skydex link](https://github.com/dexes-org/skydex/blob/main/findings/hsc-coias-itf-0010.md) and allows a test of his two-season prediction against a third season.
 
 ## Methods
 
@@ -196,7 +196,7 @@ FMG1505 has the longest extension but only two positions per earlier date. The r
 
 ### Third-season check on a prior Skydex link
 
-Usatyuk linked the three COIAS tracks of July 2015 with H489648 and other 2016 measurements. His [25-position orbit and covariance](https://github.com/macrogrants/skydex/blob/main/findings/code/hsc-coias-itf-0010/link_0010.json) predict the three detections in Giorgi’s Table S5 on 24 June and 19 July 2017 to 2.92″ RMS without refitting. Each falls 1.21 to 1.25 standard deviations from that prediction in the modeled error ellipse. These predictions share the same orbit error. Some 2016 exposures occur in both studies, so only 2017 tests a separate season.
+Usatyuk linked the three COIAS tracks of July 2015 with H489648 and other 2016 measurements. His [25-position orbit and covariance](https://github.com/dexes-org/skydex/blob/main/findings/code/hsc-coias-itf-0010/link_0010.json) predict the three detections in Giorgi’s Table S5 on 24 June and 19 July 2017 to 2.92″ RMS without refitting. Each falls 1.21 to 1.25 standard deviations from that prediction in the modeled error ellipse. These predictions share the same orbit error. Some 2016 exposures occur in both studies, so only 2017 tests a separate season.
 
 For FMG1540 I used the 12 detections in S5, consistent with S1. Table S3 lists 11. Dropping each in turn still reduced the formal semimajor-axis uncertainty at least 27-fold when adding the 2015 tracks to S5 under the shared-error model. That comparison uses S5 alone as its baseline. No new object, physical size or official orbit update is claimed.
 

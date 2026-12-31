@@ -899,7 +899,7 @@ known_check:
   - 'TIC 60649942: SIMBAD (simbad.cfa.harvard.edu TAP, query path verified on SS Cyg): no object within 60 arcsec'
   - 'TIC 60649942: Gaia DR3: RUWE 0.99, non_single_star 0, no nss_two_body_orbit, vari_classifier_result or vari_eclipsing_binary entry'
   - 'TIC 60649942: Planet Hunters TESS: published candidates are on the CTOI list (no match); the VizieR tables were not reachable'
-  - 'TIC 60649942: Skydex (macrogrants/skydex) main at 5fcf38aa (2026-12-11 14:14 UTC) and all 372 pull-request heads: no match for the TIC, Gaia ID or coordinates'
+  - 'TIC 60649942: Skydex (dexes-org/skydex) main at 5fcf38aa (2026-12-11 14:14 UTC) and all 372 pull-request heads: no match for the TIC, Gaia ID or coordinates'
   - 'TIC 60649942: NOT checked: AAVSO VSX (CDS VizieR blocked, AAVSO API behind Cloudflare, the CfA VizieR mirror returned nothing even for the SS Cyg control), MAST TCE lists, literature search, ground-based surveys (WASP, HATNet, KELT, ZTF light curves)'
   - 'TIC 435235950: ExoFOP target page (JSON): no TOI, no CTOI, no confirmed planet, no follow-up imaging, spectroscopy or time series, no files'
   - 'TIC 435235950: ExoFOP TOI list (8183 rows) and CTOI list (5139 rows), 60 arcsec: no match'
@@ -907,7 +907,7 @@ known_check:
   - 'TIC 435235950: SIMBAD (simbad.cfa.harvard.edu TAP, query path verified on SS Cyg): only "UCAC4 523-151273", type * (no variable type), 0.56 arcsec'
   - 'TIC 435235950: Gaia DR3: RUWE 1.31, non_single_star 0, no nss_two_body_orbit; phot_variable_flag VARIABLE, vari_classifier_result SOLAR_LIKE; no vari_eclipsing_binary entry'
   - 'TIC 435235950: Planet Hunters TESS: published candidates are on the CTOI list (no match); the VizieR tables were not reachable'
-  - 'TIC 435235950: Skydex (macrogrants/skydex) main at 5fcf38aa (2026-12-11 14:14 UTC) and all 372 pull-request heads: no match for the TIC, Gaia ID or coordinates'
+  - 'TIC 435235950: Skydex (dexes-org/skydex) main at 5fcf38aa (2026-12-11 14:14 UTC) and all 372 pull-request heads: no match for the TIC, Gaia ID or coordinates'
   - 'TIC 435235950: NOT checked: AAVSO VSX (CDS VizieR blocked, AAVSO API behind Cloudflare, the CfA VizieR mirror returned nothing even for the SS Cyg control), MAST TCE lists, literature search, ground-based surveys (WASP, HATNet, KELT, ZTF light curves)'
   - 'TIC 91638966: ExoFOP target page (JSON): no TOI, no CTOI, no confirmed planet, no follow-up imaging, spectroscopy or time series, no files'
   - 'TIC 91638966: ExoFOP TOI list (8183 rows) and CTOI list (5139 rows), 42 arcsec: no match'
@@ -918,7 +918,7 @@ known_check:
   - 'TIC 91638966: Gaia DR3: RUWE 0.90, non_single_star 0, no nss_two_body_orbit, nss_acceleration_astro, vari_classifier_result, vari_eclipsing_binary or vari_rotation_modulation entry'
   - 'TIC 91638966: AAVSO VSX via the CfA VizieR mirror: no entry within 60 arcsec (query during vetting); a repeat with an SS Cyg control at the end failed (mirror timeout), so this check is not fully verified'
   - 'TIC 91638966: JPL sb_ident + Horizons (observer TESS): no asteroid within the field at any of the three times'
-  - 'TIC 91638966: Skydex (macrogrants/skydex) main at 5fcf38aa (2026-12-11 14:14 UTC) and all 372 pull-request heads: no match for the TIC, Gaia ID or coordinates'
+  - 'TIC 91638966: Skydex (dexes-org/skydex) main at 5fcf38aa (2026-12-11 14:14 UTC) and all 372 pull-request heads: no match for the TIC, Gaia ID or coordinates'
   - 'TIC 91638966: NOT checked: MAST TCE lists, literature search, ground-based surveys (WASP, HATNet, KELT, ASAS-SN light curves)'
   result: None of the three is in a planet-candidate list checked; none has a SIMBAD variable type; Gaia shows no binarity signal (TIC 435235950 is an active, solar-like variable).
 reported_to: not yet

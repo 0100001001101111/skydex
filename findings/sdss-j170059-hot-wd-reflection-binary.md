@@ -59,7 +59,7 @@ known_check:
   sources:
     - "SIMBAD TAP (host listed as DA WD SDSS J170059.04+614440.6 with 6 non-variable WD catalog refs: Girven+2011, Jimenez-Esteban+2018, Gentile Fusillo+2019/2021; no variability or binary designation)"
     - "AAVSO VSX, ZTF variable catalogs, ASAS-SN, ATLAS, Gaia DR3/DR4 vari_eclipsing_binary & nss_*"
-    - "arXiv, Zenodo, and live macrogrants/skydex main (checked 2026-12-13 under Gaia DR4 1630481877482706304 and SDSS J170059.04+614440.6)"
+    - "arXiv, Zenodo, and live dexes-org/skydex main (checked 2026-12-13 under Gaia DR4 1630481877482706304 and SDSS J170059.04+614440.6)"
     - "Disclosure: automated NASA ADS API was not queried (no API key configured) and OpenAlex returned HTTP 429 during bulk sweep; SIMBAD bibliography + arXiv + Zenodo + Skydex were checked directly"
   result: "Known non-variable DA white dwarf in SDSS/Gaia catalogs; uncatalogued as a periodic variable or binary."
 reported_to: "not yet"

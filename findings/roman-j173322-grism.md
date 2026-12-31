@@ -108,7 +108,7 @@ Is Roman seeing the same galaxy twice? A bright stripe of light above the centra
 
 ## Introduction
 
-[Lines (2026)](https://arxiv.org/pdf/2612.29317#page=2) classified this object as a probable gravitational lens, while the [Cao team's grading table](https://github.com/macrogrants/skydex/blob/5d7b5ff775e06f8affb3c9dcd122a5cc1acda391/findings/code/roman-j173416p731800-lens-candidate/graded_1084.csv#L140) favoured a group containing a disc galaxy. Matching 300 real targets from that search against [579 Roman candidates](https://doi.org/10.5281/zenodo.25235257) within 1″ yielded six matches, including this one, so we asked whether the two arcs share a spectrum.
+[Lines (2026)](https://arxiv.org/pdf/2612.29317#page=2) classified this object as a probable gravitational lens, while the [Cao team's grading table](https://github.com/dexes-org/skydex/blob/5d7b5ff775e06f8affb3c9dcd122a5cc1acda391/findings/code/roman-j173416p731800-lens-candidate/graded_1084.csv#L140) favoured a group containing a disc galaxy. Matching 300 real targets from that search against [579 Roman candidates](https://doi.org/10.5281/zenodo.25235257) within 1″ yielded six matches, including this one, so we asked whether the two arcs share a spectrum.
 
 ## Methods
 

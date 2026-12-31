@@ -67,7 +67,7 @@ data:
 known_check:
   checked_date: "2026-12-26"
   sources:
-    - "All merged findings and open PRs in macrogrants/skydex (0 matches)"
+    - "All merged findings and open PRs in dexes-org/skydex (0 matches)"
     - "ESO/Uppsala (VII/34C), RC3 (VII/155/rc3), Arp-Madore (VII/170), Malin & Carter (1983)"
     - "Martinez-Delgado et al. (2023 A&A 669 A103, NGC 922); Miro-Carretero et al. (2023 A&A 669 L13; 2024 A&A 691 A196, DES streams) and Tanoglidis et al. (2021 J/ApJS/254/28)"
     - "MATLAS (Bilek+2020), Kado-Fong+2018, Sola+2022, Desmons+2023, 6dFGS DR3, HyperLEDA (VII/237/pgc)"

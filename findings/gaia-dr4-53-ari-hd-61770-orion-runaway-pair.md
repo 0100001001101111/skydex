@@ -79,7 +79,7 @@ known_check:
     - "OpenAlex API (0 works matching 'HD 61770', '3138559381760273152', or '53 Ari' + 'HD 61770')"
     - "Zenodo API (0 records matching 'HD 61770')"
     - "Blaauw (1956, 1961), Hoogerwerf et al. (2001), Tetzlaff et al. (2011), Bhat et al. (2022), Maiz Apellaniz et al. (2022)"
-    - "Live macrogrants/skydex main branch (0 prior findings on 53 Arietis or HD 61770)"
+    - "Live dexes-org/skydex main branch (0 prior findings on 53 Arietis or HD 61770)"
   result: "53 Arietis is a classic Orion OB1 runaway whose ejection partner was previously unidentified; HD 61770 had no Gaia DR3 or ground-based radial velocity and has never been linked to 53 Arietis or Orion OB1. Known pairs HD 201795 + HD 195965, HD 30112 + HD 43112, AE Aur + mu Col, and zeta Oph + PSR J1932+1059 are recovered strictly as blind positive controls."
 
 reported_to: "not yet"

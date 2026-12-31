@@ -83,9 +83,9 @@ viewer_data:
 
 ## What to do with the rows
 
-- **Use 187 of the 191.** [This table](https://github.com/macrogrants/skydex/blob/main/findings/followups/applause-dr4-timing-transpose-midpoint-color-audit/code/potsdam-star-time-second-clock/provisional_191.csv) lists all of them, with "use" or "hold back" for each.
+- **Use 187 of the 191.** [This table](https://github.com/dexes-org/skydex/blob/main/findings/followups/applause-dr4-timing-transpose-midpoint-color-audit/code/potsdam-star-time-second-clock/provisional_191.csv) lists all of them, with "use" or "hold back" for each.
 - **Hold back four:** exposures 78719, 78878, 78880 and 78882. The reasons are below.
-- **Correct 424 more, as provisional times.** We haven't compared them with the logbook. [This table](https://github.com/macrogrants/skydex/blob/main/findings/followups/applause-dr4-timing-transpose-midpoint-color-audit/code/potsdam-star-time-second-clock/new_times_424.csv) gives the listed time, the new time, and the earliest and latest possible time.
+- **Correct 424 more, as provisional times.** We haven't compared them with the logbook. [This table](https://github.com/dexes-org/skydex/blob/main/findings/followups/applause-dr4-timing-transpose-midpoint-color-audit/code/potsdam-star-time-second-clock/new_times_424.csv) gives the listed time, the new time, and the earliest and latest possible time.
 - **Leave out 156 others.** Their starts are blank, too, but we have no new time for them. They are the rows of `potsdam_exposures.csv` that start at 00:00:00 and stand in neither batch C nor our table.
 
 ## The fault, and the second reading

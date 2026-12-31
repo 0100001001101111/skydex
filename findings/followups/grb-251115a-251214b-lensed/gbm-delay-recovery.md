@@ -67,7 +67,7 @@ and 64 ms templates respectively. Sharper templates can retain noise that
 repeats artificially in both copies.
 
 The 14 ms difference fits comfortably within the simulated scatter. The
-[parent verifier](https://github.com/macrogrants/skydex/blob/057a1066a95f4c11d103717a10f8211db040c835/findings/code/grb-251115a-251214b-lensed/verify_lensing_stats.py)
+[parent verifier](https://github.com/dexes-org/skydex/blob/057a1066a95f4c11d103717a10f8211db040c835/findings/code/grb-251115a-251214b-lensed/verify_lensing_stats.py)
 reads the 4 ms uncertainty from a summary file. Testing that precision requires
 running the original alignment procedure on known delays. These simulations
 calibrate only this GBM estimator and leave the lensing interpretation open.

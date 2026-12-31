@@ -4,7 +4,7 @@ This audit concerns row 34989 in the **late-selected** list of [Tharindu Jayasin
 
 ## Reproduce the measurement
 
-Use the Python 3.12 dependencies in `requirements.txt`. The command in the follow-up runs `run.py` in this folder. It reads the [public source table](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/ngc-7250-hsc-85058936-fading/code/field-census-control/sources.csv), then reads the seven headers and both pairs of SCI and DQ arrays of two public WFC3/UVIS files. The images are the calibrated, charge-transfer-corrected FLC exposures of 11 October 2015 from HST programme 14149. Each exposure is 390 seconds in F814W.
+Use the Python 3.12 dependencies in `requirements.txt`. The command in the follow-up runs `run.py` in this folder. It reads the [public source table](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/followups/ngc-7250-hsc-85058936-fading/code/field-census-control/sources.csv), then reads the seven headers and both pairs of SCI and DQ arrays of two public WFC3/UVIS files. The images are the calibrated, charge-transfer-corrected FLC exposures of 11 October 2015 from HST programme 14149. Each exposure is 390 seconds in F814W.
 
 * [icuq03ksq](https://stpubdata.s3.amazonaws.com/hst/public/icuq/icuq03ksq/icuq03ksq_flc.fits)
 * [icuq03kvq](https://stpubdata.s3.amazonaws.com/hst/public/icuq/icuq03kvq/icuq03kvq_flc.fits)

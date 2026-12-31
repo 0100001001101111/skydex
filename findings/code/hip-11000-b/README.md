@@ -38,4 +38,4 @@ Runs 7 and 8 contribute equal numbers of draws to the reported medians and equal
 
 ## Earlier transit fit
 
-The [earlier SkyDex analysis](https://github.com/macrogrants/skydex/pull/3760) used transit means, a different parallax scale and different priors. Its 39-year median, node tests, fixed-period profile and sensitivity estimates are retained separately in summary.json and period_profile.csv. Run python3 verify.py to check that earlier analysis against the same measurements.
+The [earlier SkyDex analysis](https://github.com/dexes-org/skydex/pull/3760) used transit means, a different parallax scale and different priors. Its 39-year median, node tests, fixed-period profile and sensitivity estimates are retained separately in summary.json and period_profile.csv. Run python3 verify.py to check that earlier analysis against the same measurements.

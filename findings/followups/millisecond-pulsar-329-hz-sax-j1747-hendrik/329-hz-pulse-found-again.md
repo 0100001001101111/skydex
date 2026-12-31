@@ -82,4 +82,4 @@ reproduce:
 - **X-ray bursts do not help.** None of the six in observations -00 to -06 shows a significant oscillation within 5 Hz of the spin. The best hint, at 329.6 Hz in one burst, is weak: in six bursts, noise alone would give one like it about one time in four. We left out a stronger peak, at 324 Hz in another burst, because the noise in that stretch is raised at all frequencies.
 - We did not check the outbursts or NICER data in which the page reports no pulse.
 
-@rpinho's [pull request 5456](https://github.com/WoshuaJolk/skydex/pull/5456), still open, also finds this pulse, using the page's orbit.
+@rpinho's [pull request 5456](https://github.com/dexes-org/skydex/pull/5456), still open, also finds this pulse, using the page's orbit.

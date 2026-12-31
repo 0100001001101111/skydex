@@ -64,7 +64,7 @@ known_check:
   date: "2026-12-13"
   sources:
     - "SIMBAD TAP, AAVSO VSX, ASAS-SN, ATLAS, OGLE, Prsa+2022, Snowdon+2025 SALT sdB list, Mowlavi+2021 (J/A+A/648/A44)"
-    - "arXiv, Zenodo, and live macrogrants/skydex main (checked 2026-12-13 under all 3 Gaia DR4 and TIC IDs)"
+    - "arXiv, Zenodo, and live dexes-org/skydex main (checked 2026-12-13 under all 3 Gaia DR4 and TIC IDs)"
     - "Disclosure: automated NASA ADS API was not queried (no API key configured) and OpenAlex returned HTTP 429; SIMBAD + VSX + VizieR + arXiv + Zenodo + Skydex were checked directly"
   result: "5842699035034520320 is a known SALT sdB2V with no prior variability detection; 5252806816177947008 and 5855452785819020032 have only periodless/unclassified Mowlavi+2021 DR2 scatter flags plus credited Gaia DR4 variability rows."
 reported_to: "not yet"

@@ -28,7 +28,7 @@ identifiers:
 known_check:
   date: "2026-12-14"
   sources:
-    - "macrogrants/skydex (1,272 findings)"
+    - "dexes-org/skydex (1,272 findings)"
     - "Zenodo"
     - "CfA SIMBAD"
     - "AAVSO VSX"

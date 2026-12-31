@@ -87,4 +87,4 @@ The fit had missed its own best solution. A denser search, chosen after seeing t
 - **Which source.** RXTE does not make images, and our position test cannot tell which source in its one-degree field is pulsing.
 - **Shape of the orbit.** About a third of the orbit was never observed, so an elongated orbit is not excluded.
 
-@rpinho's [pull request 5456](https://github.com/WoshuaJolk/skydex/pull/5456), still open, also finds this pulse. It uses the page's orbit and compares it with RXTE's period.
+@rpinho's [pull request 5456](https://github.com/dexes-org/skydex/pull/5456), still open, also finds this pulse. It uses the page's orbit and compares it with RXTE's period.

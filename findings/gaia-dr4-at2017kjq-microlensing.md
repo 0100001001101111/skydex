@@ -175,7 +175,7 @@ viewer_data:
 
 We document the archival registration and multi-archive vetting of **[AT 2017kjq](https://www.wis-tns.org/object/2017kjq)** (DR4-BH-5944; Gaia DR4 `5944287514233111296`; TNS Report No. 338322; [AstroNote 2026-398](https://www.wis-tns.org/astronotes/astronote/2026-398); Zenodo DOI [10.5281/zenodo.25458639](https://doi.org/10.5281/zenodo.25458639)), a long-timescale gravitational microlensing event recovered in a 97-object audit of `gaiadr4.vari_microlensing`.
 
-**Correction (30 December 2026).** This event was discovered by [Mroz et al. (2020)](https://doi.org/10.3847/1538-4365/ab9366) as OGLE GD1112.22.37868, 0.13 arcsec from the Gaia position. Credit for the microlensing discovery is theirs. Hendrik (@Ginandstocks) pointed this out in a [follow-up](https://github.com/WoshuaJolk/skydex/pull/5175). What this entry adds is the Gaia DR4 photometry, astrometry and parallax.
+**Correction (30 December 2026).** This event was discovered by [Mroz et al. (2020)](https://doi.org/10.3847/1538-4365/ab9366) as OGLE GD1112.22.37868, 0.13 arcsec from the Gaia position. Credit for the microlensing discovery is theirs. Hendrik (@Ginandstocks) pointed this out in a [follow-up](https://github.com/dexes-org/skydex/pull/5175). What this entry adds is the Gaia DR4 photometry, astrometry and parallax.
 
 ## Verified Gaia DR4 Parameters
 

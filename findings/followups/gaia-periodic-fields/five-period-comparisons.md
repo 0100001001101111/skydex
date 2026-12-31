@@ -49,7 +49,7 @@ In the figure, colour distinguishes time blocks. The curve is a fit to all visit
 
 ## Gaia DR4 periods by source
 
-[Period index (JSON)](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/gaia-periodic-fields/code/five-period-comparisons/periods.json) and [full measurements (CSV)](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/gaia-periodic-fields/code/five-period-comparisons/catalog.csv) include positions, visit counts, time spans, fitted amplitudes and phase shifts. The index includes prediction gains at P, with a harmonic and at twice P. The digits reproduce the folds. They do not specify the period uncertainties.
+[Period index (JSON)](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/followups/gaia-periodic-fields/code/five-period-comparisons/periods.json) and [full measurements (CSV)](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/followups/gaia-periodic-fields/code/five-period-comparisons/catalog.csv) include positions, visit counts, time spans, fitted amplitudes and phase shifts. The index includes prediction gains at P, with a harmonic and at twice P. The digits reproduce the folds. They do not specify the period uncertainties.
 
 The longer fold tests whether successive cycles differ. It does not establish an orbital period.
 

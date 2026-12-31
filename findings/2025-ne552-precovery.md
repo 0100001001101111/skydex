@@ -112,7 +112,7 @@ known_check:
     - "IMCCE SkyBoT conesearch across all 5 precovery epochs (5/5 OK, 0 other Solar System objects within 30\")"
     - "Gaia DR3 TAP across all 5 precovery epochs (min star separation 24.73\"–42.64\")"
     - "Legacy Survey DR10 deep static stacks across all 5 epochs (max static SNR +0.73σ)"
-    - "MPCORB.DAT.gz, CometEls.txt, OrbitSift 407-GCT catalog (nearest GCT0050 at pole 2.286°, a=45.3 AU, H=7.2 — unrelated), and full macrogrants/skydex repository scan"
+    - "MPCORB.DAT.gz, CometEls.txt, OrbitSift 407-GCT catalog (nearest GCT0050 at pole 2.286°, a=45.3 AU, H=7.2 — unrelated), and full dexes-org/skydex repository scan"
   result: "No archival 2016–2018 detections of 2025 NE552 exist in the MPC record, Skydex, or OrbitSift as of 2026-12-11. SkyBoT is 5/5 clean (0 other moving bodies within 30\"), 0 Gaia DR3 stars lie within 24.7\", and DR10 static sky is empty on all 5 epochs."
 reported_to: "Zenodo preprint doi:10.5281/zenodo.25099487 (2026-12-11); not yet submitted to MPC"
 ---

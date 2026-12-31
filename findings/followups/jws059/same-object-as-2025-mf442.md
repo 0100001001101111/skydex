@@ -44,7 +44,7 @@ images:
 
 ## Findings
 
-Joshua Wolk, Will DePue and Luke Farritor linked JWS059 across two Rubin observing seasons. **Their 388-day track belongs to 2025 MF442.** The original [Skydex entry](https://github.com/macrogrants/skydex/pull/1340) reported no known match on 13 December. Three days later, the Minor Planet Center (MPC) listed 2025 MF442 as K25Mi2F in [MPEC 2026-Y09](https://www.minorplanetcenter.net/mpec/K26/K26Y09.html).
+Joshua Wolk, Will DePue and Luke Farritor linked JWS059 across two Rubin observing seasons. **Their 388-day track belongs to 2025 MF442.** The original [Skydex entry](https://github.com/dexes-org/skydex/pull/1340) reported no known match on 13 December. Three days later, the Minor Planet Center (MPC) listed 2025 MF442 as K25Mi2F in [MPEC 2026-Y09](https://www.minorplanetcenter.net/mpec/K26/K26Y09.html).
 
 **The same exposures.** All 12 observations from 2025 in the authors’ table match MPC times within a millisecond and positions within 0.19 arcseconds. Five have identical Rubin source IDs. The others use different catalog entries from the same exposures. The MPC lists one additional observation on 23 July 2025.
 

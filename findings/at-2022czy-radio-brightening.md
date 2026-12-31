@@ -106,7 +106,7 @@ known_check:
   date: "2026-12-15"
   sources:
     - >-
-      Skydex findings on macrogrants/skydex main c3bec998adee, 911f610cb9e2 and 22d2b3b27cea, including follow-ups.
+      Skydex findings on dexes-org/skydex main c3bec998adee, 911f610cb9e2 and 22d2b3b27cea, including follow-ups.
       Searched Markdown for 2022czy (AT, SN, TDE and compact forms), 22bvf, 22gtw,
       J122201 +16594 prefixes and Gaia DR3 3946468087621428224. No hit.
       The latest scan found no paired ra_deg/dec_deg within 60 arcsec of either

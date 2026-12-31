@@ -214,7 +214,7 @@ known_check:
   - '2MASS (`II/246/out`, 6" cone): 0 2MASS detections within 6" (undetected in J, H, and Ks)'
   - 'NED TAP (15" cone): plain AllWISE photometric cross-ID only (no galaxy/AGN/redshift classification)'
   - 'OpenAlex & live web literature search (covering WISEA/CWISE/2MASS/coordinate strings and recent non-VizieR NEOWISE/VVV eruptive-YSO papers including Lucas+2024, Contreras Peña+2024, Zakri+2022, and Guo+2021): 0 papers'
-  - 'Live GitHub pre-flight check (`tools/github_preflight.py`) against upstream `macrogrants/skydex` `main`, all live open PRs, and 29,000+ batch CSV coordinates (60" cone + aliases): CLEAR (exit 0)'
+  - 'Live GitHub pre-flight check (`tools/github_preflight.py`) against upstream `dexes-org/skydex` `main`, all live open PRs, and 29,000+ batch CSV coordinates (60" cone + aliases): CLEAR (exit 0)'
   result: 0 prior variability reports, eruptive-YSO classifications, or literature mentions of WISEA J010754.97+653944.5 (CWISE J010755.00+653944.2) found across any catalog or literature search on 2026-12-11.
 reported_to: not yet
 ---
@@ -300,7 +300,7 @@ Five independent lines of evidence establish that this mid-infrared event is ast
 ## Confidence
 
 - **Astrophysical reality of the mid-IR variability — High (computed & pixel-verified):** Independently confirmed across `228` single exposures (`r(W1, W2) = 0.9906`, bright-vs-faint centroid shift `0.237"`), split-half odd/even exposures, `14.9σ` above `16` local matched-brightness control stars, `0/200` shuffled-epoch coherence permutations, and `8.13×` calibrated unWISE W2 difference imaging (`0.150"` centroid).
-- **Novelty — High (checked 2026-12-11, subject to catalog lag):** Zero prior variability or YSO catalog matches across SIMBAD, AAVSO VSX, Gaia DR3 vari tables, verified CfA VizieR YSO/variable catalogs (positive control `V1647 Ori` verified), OpenAlex, web search, and live upstream `macrogrants/skydex` + open PRs.
+- **Novelty — High (checked 2026-12-11, subject to catalog lag):** Zero prior variability or YSO catalog matches across SIMBAD, AAVSO VSX, Gaia DR3 vari tables, verified CfA VizieR YSO/variable catalogs (positive control `V1647 Ori` verified), OpenAlex, web search, and live upstream `dexes-org/skydex` + open PRs.
 - **Physical classification (eruptive/dipping embedded Class I/flat-spectrum YSO candidate) — Moderate (judgment call pending spectroscopy):** Strongly supported by Galactic-plane location, rising/flat mid-IR SED, heavy optical obscuration, and multi-year color/flux evolution, but definitive separation from an obscured evolved star or background dust-enshrouded flare requires near-IR spectroscopy.
 
 ---

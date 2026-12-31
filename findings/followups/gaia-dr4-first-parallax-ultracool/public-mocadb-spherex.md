@@ -10,7 +10,7 @@ summary: "Four single stars in the catalog match spectroscopically confirmed L d
 
 ## Findings
 
-Four of the eight single stars were already known as L dwarfs. I matched both the Gaia DR4 source identifiers and the CatWISE designations in the [candidate table](https://github.com/macrogrants/skydex/blob/d239bea11fc84de2663610c47587fe98b3930d7e/findings/code/gaia-dr4-first-parallax-ultracool/catalog.csv) to the public MOCAdb records. The 2MASS designations below are the names we used in the full SPHEREx spectral classification table.
+Four of the eight single stars were already known as L dwarfs. I matched both the Gaia DR4 source identifiers and the CatWISE designations in the [candidate table](https://github.com/dexes-org/skydex/blob/d239bea11fc84de2663610c47587fe98b3930d7e/findings/code/gaia-dr4-first-parallax-ultracool/catalog.csv) to the public MOCAdb records. The 2MASS designations below are the names we used in the full SPHEREx spectral classification table.
 
 | Gaia DR4 source ID | CWISE designation | 2MASS designation in MOCAdb | MOCA object | SPHEREx type |
 |---|---|---|---:|---|

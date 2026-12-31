@@ -57,7 +57,7 @@ The parent asks whether a separate visit gives positions on a common orbit. It d
 ## Found by
 
 - The October and November positions, and their provisional link: Henry Paradiz (@hparadiz), the parent entry.
-- The 15 December track: Nickolas Oberg (@obergnick), [J100300.0+020042](https://github.com/macrogrants/skydex/blob/main/findings/roman-1091-j1003000p020042.md).
+- The 15 December track: Nickolas Oberg (@obergnick), [J100300.0+020042](https://github.com/dexes-org/skydex/blob/main/findings/roman-1091-j1003000p020042.md).
 
 We add only the link between them and the orbit.
 

@@ -347,7 +347,7 @@ We have high confidence in recurring changes in these small regions and lower co
 
 ### Prior work checked on December 14, 2026
 
-No report of the same changes was identified in the sources checked. This is a limited search. In particular we compared the [Roman short-period catalog and accompanying tables](https://github.com/macrogrants/skydex/tree/54c09c6c960dca094f4c9db10d2fbf0d9ad433aa/findings/code/roman-lmc-short-period-variable-candidates), including eclipses, slow sources and rejections, and checked Skydex and relevant pending contributions. The nearest matches in our Roman comparison tables are 6.93 arcsec from 31080 and 2.92 arcsec from 11637. We measured neighboring light explicitly. We found no matching report of variability within 0.3 arcsec in those tables.
+No report of the same changes was identified in the sources checked. This is a limited search. In particular we compared the [Roman short-period catalog and accompanying tables](https://github.com/dexes-org/skydex/tree/54c09c6c960dca094f4c9db10d2fbf0d9ad433aa/findings/code/roman-lmc-short-period-variable-candidates), including eclipses, slow sources and rejections, and checked Skydex and relevant pending contributions. The nearest matches in our Roman comparison tables are 6.93 arcsec from 31080 and 2.92 arcsec from 11637. We measured neighboring light explicitly. We found no matching report of variability within 0.3 arcsec in those tables.
 
 We checked seven [OGLE collections](https://www.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/), including [eclipsing systems](https://ogle.astrouw.edu.pl/cont/4_main/var/ogleiv/ecl_ms/), SIMBAD, VSX, other VizieR tables and Gaia source lists. Nearby known Cepheids served as positive checks. Gaia DR4 4658172476772252032, flagged as possibly variable, lies 0.99 arcsec from 31080. The nearest Gaia entry found for 11637 is 1.65 arcsec away. The nearest source we found in the Roman comparison tables lies 5.61 arcsec from 12491 W. Gaia DR4 4658166017161531392 is flagged as possibly variable, 0.88 arcsec away. These separations exceed the measured offsets and neither flagged Gaia position coincides with the changing light.
 
@@ -363,7 +363,7 @@ An observation on a new night spanning several pairs of dips could discriminate 
 
 ## Reproduce
 
-See the [guide and column definitions](https://github.com/macrogrants/skydex/blob/main/findings/code/roman-lmc-three-visits/README.md). The attached code recomputes timing, positions and the plotted measurements offline. It includes the full [three-region catalog](https://github.com/macrogrants/skydex/blob/main/findings/code/roman-lmc-three-visits/catalog.csv). It includes a separate, optional procedure to repeat extraction from public images. The search population and full archive queries are outside this compact release.
+See the [guide and column definitions](https://github.com/dexes-org/skydex/blob/main/findings/code/roman-lmc-three-visits/README.md). The attached code recomputes timing, positions and the plotted measurements offline. It includes the full [three-region catalog](https://github.com/dexes-org/skydex/blob/main/findings/code/roman-lmc-three-visits/catalog.csv). It includes a separate, optional procedure to repeat extraction from public images. The search population and full archive queries are outside this compact release.
 
 ## Corrections
 

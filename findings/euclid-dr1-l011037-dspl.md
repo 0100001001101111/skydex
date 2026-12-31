@@ -156,7 +156,7 @@ The `H1_pert` fit yields `theta_E1 = 1.047" +/- 0.025"`, `theta_E2 = 2.064" +/- 
 | Published Euclid DSPL catalogs (88 systems) | Absent; nearest published Euclid DSPL lies `9,065"` (`2.52 deg`) away |
 | NED (30" cone search) | Unreferenced IR sources only; closest is `WISEA J104915.66+781317.3` at `0.78"` (0 references, 0 redshifts) |
 | NASA ADS | 0 matches |
-| `macrogrants/skydex` (`upstream/main`) | 0 matches |
+| `dexes-org/skydex` (`upstream/main`) | 0 matches |
 | CDS SIMBAD | Unchecked at verification time (TAP endpoint returned HTTP 404); should be re-queried before submission |
 
 ## Limitations and Follow-Up

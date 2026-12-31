@@ -60,7 +60,7 @@ known_check:
   - Akhmetov, Crosta, Lattanzi et al. (2026, arXiv:2612.03621v1, Gaia DR4 SGWB & quadrupole systematics; full text read)
   - Zimmerman (2026, Zenodo 24851154, Gaia DR4 quasar glide vs circular-orbit acceleration; full PDF read)
   - MacMillan et al. (2019, A&A 630, A93, IVS WG8 VLBI 5.8 +/- 0.3 uas/yr) and Truebenbach & Darling (2017, ApJS 233, 3)
-  - OpenAlex, arXiv Dec 2026 astro-ph, and macrogrants/skydex (0 existing Gaia-CRF4 acceleration entries)
+  - OpenAlex, arXiv Dec 2026 astro-ph, and dexes-org/skydex (0 existing Gaia-CRF4 acceleration entries)
   result: "Klioner et al. (2026) reported 5.83 +/- 0.14 uas/yr using single-quasar bootstrap (3-5% inflation), l=2..14 VSH powers (0.5-1.5 (uas/yr)^2), nearby galaxy CPM (HECATEv2/CF4), and a pseudocolor warning, without proper-motion C(theta) GLS propagation, GC-AC ecliptic-belt splits, or spectroscopic quasar redshift tomography. Lindegren et al. (2026) reported 2.8 uas/yr residual proper-motion RMS at 5 deg smoothing and qualitatively noted larger systematics at |beta_ecl| <= 45 deg, publishing C(theta) only for parallaxes (Appendix E). Zimmerman (2026) first quantified the formal 6.3-6.9 sigma excess over V_c^2/R_0 and explicitly reported no redshift/color columns, no spatial systematic model, and null b/beta-sign splits (|z| <= 1.84). This reanalysis directly resolves those three open gaps."
 reported_to: "not yet"
 ---

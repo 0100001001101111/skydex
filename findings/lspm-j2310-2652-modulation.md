@@ -114,7 +114,7 @@ known_check:
   date: "2026-12-15"
   sources:
     - >-
-      Checks dated 2026-12-15 Eastern unless stated. GitHub macrogrants/skydex main
+      Checks dated 2026-12-15 Eastern unless stated. GitHub dexes-org/skydex main
       8b0dadca refreshed through c40710cf to 22d2b3b2. Searched findings including follow-ups,
       2,026 Markdown files and associated CSV, TSV, PSV, TXT and JSON (8,407 files
       total), for the TIC, all four field Gaia IDs, 2310+2652, J231043 with 2652,

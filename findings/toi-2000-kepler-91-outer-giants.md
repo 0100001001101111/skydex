@@ -175,17 +175,17 @@ We searched public velocities of 193 hot Jupiter hosts for slow changes, and ran
 | Distance (au) | 2.9 (2.75 to 3.15) | 4.9 (3.9 to 7.4) |
 | Seen by | velocities and Gaia | velocities |
 
-![TOI-2000's planets and the star's velocity](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/toi-2000-kepler-91-outer-giants/toi2000_motion.webp)
+![TOI-2000's planets and the star's velocity](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/toi-2000-kepler-91-outer-giants/toi2000_motion.webp)
 
 - **Gaia agrees.** The velocity orbit cuts Gaia's misfit (chi-squared) by 24.5. None of 3,000 noise trials does as well. Of 366 comparison stars, one does better, and that star has a wobble of its own about six times larger.
 - **Spots do not explain it.** Velocities alone fit spots as well as a planet. With Gaia included, a planet wins by about 4,000 to 1. The star is also very quiet: its brightness varies by about 0.1% over five years.
 - **The telescope was steady.** Nineteen quiet stars moved by 1 m/s between 2021 and 2024 (scatter 7), against about 36 m/s for TOI-2000.
 
-![Gaia's view of TOI-2000 and the comparison stars](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/toi-2000-kepler-91-outer-giants/toi2000_gaia.webp)
+![Gaia's view of TOI-2000 and the comparison stars](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/toi-2000-kepler-91-outer-giants/toi2000_gaia.webp)
 
 Kepler-91 is a swollen red giant close to swallowing its hot Jupiter. Its velocity fell by 21.5 ± 3.1 m/s a year in 2013-14, then rose by about 50 m/s from 2016 to 2020.
 
-![Kepler-91's velocity](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/toi-2000-kepler-91-outer-giants/kepler91_velocity.webp)
+![Kepler-91's velocity](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/toi-2000-kepler-91-outer-giants/kepler91_velocity.webp)
 
 ## Discussion
 - **No violent past.** A giant thrown inward on a stretched orbit should have destroyed the small inner planet. TOI-2000's outer giant may have shaped the system, but it probably did not kick the hot Saturn in.

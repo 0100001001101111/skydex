@@ -205,7 +205,7 @@ Two stars outside the sample illustrate the possible overlap between these class
 Xinghang Yu, Tianjin University. Data from [ESA Gaia / DPAC](https://www.cosmos.esa.int/web/gaia/data-release-4), [ZTF via NASA/IPAC IRSA](https://irsa.ipac.caltech.edu/Missions/ztf.html) and [DREAMS DR1](https://doi.org/10.3847/1538-4365/ae8fd4).
 
 ## Measurements and credit
-[Periods and evidence by source](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/minute-hot-subdwarfs/periods.json). The digits reproduce the folds. Report history [#4178](https://github.com/macrogrants/skydex/pull/4178), [#4204](https://github.com/macrogrants/skydex/pull/4204), [#4245](https://github.com/macrogrants/skydex/pull/4245).
+[Periods and evidence by source](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/code/minute-hot-subdwarfs/periods.json). The digits reproduce the folds. Report history [#4178](https://github.com/dexes-org/skydex/pull/4178), [#4204](https://github.com/dexes-org/skydex/pull/4204), [#4245](https://github.com/dexes-org/skydex/pull/4245).
 
 The [scan-angle screen](https://gea.esac.esa.int/archive/documentation/GDR4/Data_analysis/chap_cu7var/sec_cu7var_spursig/ssec_cu7var_spursig_intro.html) uses Gaia DR4 spurious_signal. We flag G ≥ 15 if phot_g_scanangle_sig24 exceeds 7.206. At brighter magnitudes we flag values above 7.984, or above 5.469 with astro_scanangle_sig35 above 3.715. The CSV lists catalogue periods in minutes, computed as 1440 divided by frequency in cycles per day. Blank cells denote unavailable or unqueried quantities.
 

@@ -4,7 +4,7 @@
 
 From any directory run the listed check.py with Python 3, NumPy, pandas and SciPy. It refits the eleven target cutouts, including the alternative source fractions, checks the first sampled path per sharp image, and recomputes summaries from all tabulated injections and trajectories. It does not redownload survey images or regenerate the held-out stars. Run analyze.py to replace the entire trajectory scan. Run figures.py with Matplotlib and Pillow to replace the WebPs.
 
-For a complete reduction, make a scratch copy of this directory and work inside it. The following commands write local intermediate files and replace tables. The optional predict.py step needs the sibling [arawnisia-moving-blend](https://github.com/macrogrants/skydex/pull/3790) folder and reproduces paths.csv, joint.csv and draws.csv. These inputs are already included. Only fetch.py needs network access.
+For a complete reduction, make a scratch copy of this directory and work inside it. The following commands write local intermediate files and replace tables. The optional predict.py step needs the sibling [arawnisia-moving-blend](https://github.com/dexes-org/skydex/pull/3790) folder and reproduces paths.csv, joint.csv and draws.csv. These inputs are already included. Only fetch.py needs network access.
 
 ```sh
 export OPENBLAS_NUM_THREADS=1

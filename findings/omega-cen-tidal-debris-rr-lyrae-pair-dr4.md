@@ -75,7 +75,7 @@ data:
 known_check:
   date: "2026-12-24"
   sources:
-    - "Skydex index (macrogrants/skydex main 8c8a1af5, 2026-12-24)"
+    - "Skydex index (dexes-org/skydex main 8c8a1af5, 2026-12-24)"
     - "arXiv and Zenodo title/abstract searches (2026-12-24)"
     - "Kuzma & Ishigaki 2025 catalogue (157,481 stars, by Gaia ID and within 10 arcsec)"
     - "Printed rows of the Kuzma et al. 2026 member table"

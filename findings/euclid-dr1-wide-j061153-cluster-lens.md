@@ -61,7 +61,7 @@ known_check:
   date: "2026-12-25"
   sources:
     - "29,465-object local known-lens compilation (nearest 435.6 arcsec), 13 DES/Legacy/KiDS/SuGOHI VizieR lens catalogs, NASA ADS"
-    - "macrogrants/skydex (upstream/main at 194608e98, plus open and closed pull requests)"
+    - "dexes-org/skydex (upstream/main at 194608e98, plus open and closed pull requests)"
     - "SIMBAD Harvard mirror sim-coo, 30 arcsec: HTTP 200, 0 astronomical objects (2026-12-25)"
   result: "No match found on 2026-12-25 in the catalogs checked (nearest compiled lens 435.6 arcsec away)."
 reported_to: "not yet"
@@ -71,7 +71,7 @@ reported_to: "not yet"
 Euclid DR1 space imaging shows a short, curved blue arc lying 3.15 arcseconds from the brightest galaxy of a z_phot = 0.52 galaxy group. The arc is nearly one magnitude bluer than the red central galaxy, and a gravitational-lens model reproduces it far better than an unlensed galaxy, so it is a strong-lens candidate.
 
 ## Introduction
-Group-scale tangential arcs magnify background galaxies and constrain the mass of the deflector and its satellites. This system was prepared on a fork branch on 2026-12-20 but was never opened as a pull request on macrogrants/skydex.
+Group-scale tangential arcs magnify background galaxies and constrain the mass of the deflector and its satellites. This system was prepared on a fork branch on 2026-12-20 but was never opened as a pull request on dexes-org/skydex.
 
 ## Methods
 A giant-arc search across 2,077 rich red-sequence groups and clusters from Euclid DR1 Wide flagged this system. Vetting used 4-band PSF-matched photometry (VIS, Y, J, H) and lenstronomy modeling on 5,466 VIS pixels, comparing an SIE + external shear + 3 red-member SIS model with unlensed 1-disk and 2-disk baselines via Delta BIC. Catalog checks covered the local known-lens compilation, VizieR lens catalogs, NASA ADS, Skydex, and SIMBAD, with a live SIMBAD and Skydex recheck on 2026-12-25.

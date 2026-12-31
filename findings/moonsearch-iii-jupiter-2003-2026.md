@@ -608,7 +608,7 @@ Errors are radial RMS in arcseconds. The last column gives the largest error whe
 
 The two additions span six seasons each. For MLJ05 I measured 24 exposures at CFHT, Subaru and Blanco. For JQ-6FCE8A2D18 I used 42 CFHT exposures. PyRoOrb fitted to the archival measurements alone predicted their ten ITF positions with 0.319″ and 0.501″ RMS respectively.
 
-MLJ05 is sensitive to weighting. In Jupiter Fitter the 2003 prediction error decreases from 2.186″ to 0.699″ when I change the input uncertainties. The [measurement notes](https://github.com/WoshuaJolk/skydex/blob/main/findings/code/moonsearch-iii-jupiter-2003-2026/NOTES.md#two-additions-on-29-december-2026) give the alternative fits, search areas and controls.
+MLJ05 is sensitive to weighting. In Jupiter Fitter the 2003 prediction error decreases from 2.186″ to 0.699″ when I change the input uncertainties. The [measurement notes](https://github.com/dexes-org/skydex/blob/main/findings/code/moonsearch-iii-jupiter-2003-2026/NOTES.md#two-additions-on-29-december-2026) give the alternative fits, search areas and controls.
 
 For [JD-30932A4A89-B](https://sso.fullnode.pro/orbit-fit/n-sats/jd-30932a4a89-b), 29 archive positions predict the eight withheld ITF measurements to 0.303″ RMS. I excluded one CFHT measurement after finding a feature fixed against the stars.
 

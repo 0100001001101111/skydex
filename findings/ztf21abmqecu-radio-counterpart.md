@@ -118,7 +118,7 @@ known_check:
       The six files changed between that revision and fc38019ad9bd contained no matching
       alias. The sole new finding lay outside the 60″ radius.
       Nonstandard fields, images and unmerged changes can escape these searches.
-      GitHub search repo:macrogrants/skydex is:pr "ZTF21abmqecu" OR "J200211" OR "762335"
+      GitHub search repo:dexes-org/skydex is:pr "ZTF21abmqecu" OR "J200211" OR "762335"
       returned no hits.
     - >-
       Web searches for "ZTF21abmqecu", the radio, 2MASX or WISEA names with radio transient,

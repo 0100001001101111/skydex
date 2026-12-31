@@ -86,7 +86,7 @@ known_check:
   date: "2026-12-15"
   sources:
     - "TNS 2026-12-13 HATS snapshot (215,418 transients; 0 matches across all 5 targets)"
-    - "SIMBAD, AAVSO VSX, Milliquas v8, Gaia DR3/DR4 (including Gaia DR4 variability & UCA tables), eROSITA eRASS1/eRASS3, Fink broker, arXiv, Zenodo, and full macrogrants/skydex repository scan"
+    - "SIMBAD, AAVSO VSX, Milliquas v8, Gaia DR3/DR4 (including Gaia DR4 variability & UCA tables), eROSITA eRASS1/eRASS3, Fink broker, arXiv, Zenodo, and full dexes-org/skydex repository scan"
   result: "Zero TNS, SIMBAD, VSX, Milliquas, arXiv, Zenodo, or Skydex transient/CL-AGN reports across all 5 targets as of 2026-12-15. W7B-V2B-01, W7B-V2B-02, and W7B-V2B-05 are CLEAR_NOVEL across all queried catalogs; W7B-V2B-03 is a previously cataloged X-ray/Gaia AGN (Gaia DR4 4830354760656042624, 1eRASS J040754.3-492824, 3eRASS J040754.3-492827) with a newly reported Rubin optical turn-off and 40.9% eROSITA X-ray fade; W7B-V2B-04 has prior supplementary/threshold X-ray detections (1eRASS J040338.5-495854, 3eRASS J040338.3-495855) with a newly reported Rubin rapid optical turn-off."
 reported_to: "not yet"
 viewer_data:

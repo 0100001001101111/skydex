@@ -41,7 +41,7 @@ Thomas Marchand (@Th0rgal) asked whether TIC 69912982 or the alert source ZTF19a
 
 **Result:** inconclusive. The neighbour is neither confirmed nor excluded as the source of the dip. ZTF19absvkdn is not a second object to test: see below.
 
-![Left: separation of the pair against time, with the TESS sectors, the ZTF and PS1 baselines and the speckle measurement. Middle: ZTF g photometry folded on the parent ephemeris. Right: depths from folds at wrong periods.](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/bovi-tic-69912980/assets/ztf-blend-test/blend.png)
+![Left: separation of the pair against time, with the TESS sectors, the ZTF and PS1 baselines and the speckle measurement. Middle: ZTF g photometry folded on the parent ephemeris. Right: depths from folds at wrong periods.](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/followups/bovi-tic-69912980/assets/ztf-blend-test/blend.png)
 
 ## What this changes for the parent finding
 

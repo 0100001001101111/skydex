@@ -62,7 +62,7 @@ The parent finding gives three eclipses (2017, 2020, 2023) and a period of 1050.
 
 **Check with a plate-by-plate correction.** Subtracting the comparison stars' median residual on each plate does not lower the target's scatter (0.096 mag on 1,026 plates). With that correction the scan excludes 12% of the 3σ range instead of 17%; neither choice gives a detection.
 
-![DASCH eclipse search](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/tic-369602295-eclipses/assets/dasch-plates/dasch_eclipse_search.png)
+![DASCH eclipse search](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/followups/tic-369602295-eclipses/assets/dasch-plates/dasch_eclipse_search.png)
 
 *(a) DASCH residuals of the target; the dashed line is the eclipse depth. (b) Uncertainty of the back-projected mid-eclipse time against year; plate epochs are marked at the bottom. (c) Fitted depth scale A against trial period; grey is the 3σ range from the three known eclipses, orange marks excluded periods. Where no plate falls near an eclipse (around 1050.41 d) there is no curve. (d) The plates folded at P = 1050.356 d, inside the first excluded interval.*
 

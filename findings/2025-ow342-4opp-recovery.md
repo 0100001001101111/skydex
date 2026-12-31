@@ -107,7 +107,7 @@ known_check:
     - "Live MPC get-obs & Distant.txt for 2025 OW342 (K25OY2W): confirmed 1-opposition 37-day arc (19 X05 obs, 2025-07-08 to 2025-08-14 only; zero 2021, 2024, or 2026 observations)"
     - "ALeRCE TAP (sid=1) & Fink LSST broker: all 3 June-July 2026 Rubin detections carry ssObjectId = 0 (unlinked orphan alerts)"
     - "IMCCE SkyBoT 3-arcmin conesearch across 2026 Rubin, 2024 DECam, and 2021 DECam epochs (0 unrelated TNOs; only a bright 21.8 mag middle main-belt asteroid 2014 WM69 0.78' away at 2026 Rubin epoch)"
-    - "Live arXiv & Zenodo literature queries for '2025 OW342' (0 hits), Cerati et al. (arXiv:2611.38833) & rubin.community exclusion lists (0 overlap), and full macrogrants/skydex repository scan (0 matches)"
+    - "Live arXiv & Zenodo literature queries for '2025 OW342' (0 hits), Cerati et al. (arXiv:2611.38833) & rubin.community exclusion lists (0 overlap), and full dexes-org/skydex repository scan (0 matches)"
   result: "2025 OW342 (K25OY2W) has only a 37-day 2025 MPC arc (19 X05 obs) and zero prior 2021, 2024, or 2026 observations in MPC, arXiv, Zenodo, Cerati et al., or Skydex as of 2026-12-15."
 reported_to: "not yet"
 ---

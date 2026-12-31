@@ -142,7 +142,7 @@ known_check:
     - "X-ray (eROSITA DR1, XMM-Newton, Chandra, Swift, ROSAT): nothing within 60″; no HST or JWST observations"
     - "Euclid DR1, Legacy Surveys DR10, NSC DR2, DES DR2: anonymous entries only, none with a usable proper motion"
     - "Literature (arXiv to 2026-12-10, ADS-indexed papers): no report of this object"
-    - "Skydex repository (macrogrants/skydex main at 2026-12-13 13:57 UTC, 845 entries, all 10,960 text files and 153,756 table rows, plus all 30 open pull requests): no match by name, designation, catalogue ID or position; nearest coordinate 102″; the same scan finds a known Skydex entry at 0.0″ (control)"
+    - "Skydex repository (dexes-org/skydex main at 2026-12-13 13:57 UTC, 845 entries, all 10,960 text files and 153,756 table rows, plus all 30 open pull requests): no match by name, designation, catalogue ID or position; nearest coordinate 102″; the same scan finds a known Skydex entry at 0.0″ (control)"
   result: "No prior report found as of 2026-12-13. Not checked: DELVE DR2 (service failing), CDS Strasbourg services (offline)."
 
 reported_to: "Zenodo record (published 2026-12-12 21:24 UTC): https://doi.org/10.5281/zenodo.25135856. Research Note of the AAS: submitted 2026-12-13, with the editor. Roman data at MAST: https://doi.org/10.17909/2dkk-fe28."

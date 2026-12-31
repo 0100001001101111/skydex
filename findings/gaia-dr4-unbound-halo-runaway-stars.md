@@ -85,7 +85,7 @@ known_check:
     - "Harvard SIMBAD TAP (10 arcsec cone; CDS Strasbourg returned HTTP 404)"
     - "Harvard VizieR (14 published HVS/runaway catalogs at 10 arcsec + all J/* catalogs at 2 arcsec)"
     - "arXiv API (exact 19-digit source_id)"
-    - "macrogrants/skydex (findings/ and PRs)"
+    - "dexes-org/skydex (findings/ and PRs)"
   result: "Zero matches for all three surviving candidates (5702846138134737152, 6319177312362752384, 6036514244636913408) across all checked catalogs on 2026-12-15."
 reported_to: "Zenodo, DOI 10.5281/zenodo.25243620"
 ---

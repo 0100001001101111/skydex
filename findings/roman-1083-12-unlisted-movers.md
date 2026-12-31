@@ -212,7 +212,7 @@ reproduce:
   - path: findings/assets/roman-1083-12-unlisted-movers/montage.webp
     label: Montage of the co-moving stacks
   repo: null
-  data_inputs: 'Public Roman data, anonymous: s3://stpubdata/roman/public/1083/ (L4 *_cat.parquet for the 2,160 pass-01 detector-exposures, 7.8 GB, for the search; L2 *_cal.asdf images, about 26 GB per detector, for the pixel test). JPL SB Identification and Horizons (Roman = -211, observatory-centred state vectors), IMCCE SkyBoT, MPC MPChecker and Isolated Tracklet File, Gaia DR3 and Pan-STARRS1 DR2 cone searches. Skydex: github.com/macrogrants/skydex main at 5fcf38a.'
+  data_inputs: 'Public Roman data, anonymous: s3://stpubdata/roman/public/1083/ (L4 *_cat.parquet for the 2,160 pass-01 detector-exposures, 7.8 GB, for the search; L2 *_cal.asdf images, about 26 GB per detector, for the pixel test). JPL SB Identification and Horizons (Roman = -211, observatory-centred state vectors), IMCCE SkyBoT, MPC MPChecker and Isolated Tracklet File, Gaia DR3 and Pan-STARRS1 DR2 cone searches. Skydex: github.com/dexes-org/skydex main at 5fcf38a.'
 credit:
   observed_by: NASA Nancy Grace Roman Space Telescope, Wide Field Instrument, commissioning program 1083 (CAR-916, PI Hedges); public data from STScI/MAST
   measured_by: Roman Science Operations Center pipeline at STScI (L2 images, L4 source catalogues); tracklet linking, null calibration, known-object matching and pixel verification by Alhwyn Geonzon with Grok Bot (Orbit Lab and a second verification run)
@@ -351,7 +351,7 @@ python3 findings/code/roman-1083-12-unlisted-movers/build_catalog.py
 python3 findings/code/roman-1083-12-unlisted-movers/make_entry.py
 ```
 
-Rebuilding the detections and the pixel boxes needs the public Roman data (`pipeline/` and README.md give the order). Bulk intermediates (L2 boxes, parquet catalogues) are not committed. Tools: Python 3, numpy, pandas, scipy, astropy, asdf, gwcs, pyarrow; JPL SB Identification and Horizons APIs; checker `scripts/check_finding.py` from macrogrants/skydex main at 5fcf38a.
+Rebuilding the detections and the pixel boxes needs the public Roman data (`pipeline/` and README.md give the order). Bulk intermediates (L2 boxes, parquet catalogues) are not committed. Tools: Python 3, numpy, pandas, scipy, astropy, asdf, gwcs, pyarrow; JPL SB Identification and Horizons APIs; checker `scripts/check_finding.py` from dexes-org/skydex main at 5fcf38a.
 
 ## Corrections
 

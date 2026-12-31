@@ -164,7 +164,7 @@ Complete catalog (`findings/code/gaia-dr4-5371240367570089728-southern-eclipsing
 
 ## Reproduce
 
-Run from the root of `macrogrants/skydex` (requires Python 3 with `numpy` and `scipy`):
+Run from the root of `dexes-org/skydex` (requires Python 3 with `numpy` and `scipy`):
 
 ```bash
 python3 findings/code/gaia-dr4-5371240367570089728-southern-eclipsing-wd-binaries/analyze.py

@@ -10,7 +10,7 @@ Checked 20 December 2026 UTC. All three objects and their TESS signals come from
 
 Live [VSX](https://vsx.aavso.org/index.php?view=api.list&ra=47.0422&dec=40.9556&radius=0.035&format=json) returned no entries within 0.035° of the three catalog positions and recovered Algol in a control query. We checked 15″ [VizieR](https://vizier.cfa.harvard.edu/viz-bin/VizieR) cones in VSX, Prša, Kostov, ASAS-SN, ZTF, ATLAS and WISE variability catalogs, 18″ NED cones and ExoFOP by TIC and position. All three ExoFOP records had empty TOI and CTOI lists. Alternate name lookups were inconsistent.
 
-Searches of arXiv, OpenAlex and Zenodo used TIC, Gaia, 2MASS, nearby AllWISE identifiers and rounded coordinate strings. No competing analysis surfaced. Text searches can miss tables and differently formatted positions. Live SIMBAD and TNS checks failed. See Fowdar’s [earlier checks](https://github.com/macrogrants/skydex/blob/main/findings/code/tess-red-dwarf-eclipsers-batch/known_check_2026-12-10.csv) for SIMBAD. This search concerns stellar variability and does not assess moving objects.
+Searches of arXiv, OpenAlex and Zenodo used TIC, Gaia, 2MASS, nearby AllWISE identifiers and rounded coordinate strings. No competing analysis surfaced. Text searches can miss tables and differently formatted positions. Live SIMBAD and TNS checks failed. See Fowdar’s [earlier checks](https://github.com/dexes-org/skydex/blob/main/findings/code/tess-red-dwarf-eclipsers-batch/known_check_2026-12-10.csv) for SIMBAD. This search concerns stellar variability and does not assess moving objects.
 
 ### Repeat the searches
 

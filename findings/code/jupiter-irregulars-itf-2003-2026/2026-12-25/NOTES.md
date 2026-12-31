@@ -1,6 +1,6 @@
 # MoonSearch II · measurements of 25 December 2026
 
-This directory contains the complete revised arcs. Use one revision at a time. The [previous release](https://github.com/macrogrants/skydex/tree/2781db51328fe6ecda10b863209781268450379e/findings/code/jupiter-irregulars-itf-2003-2026) preserves the original measurements, CFHT and DECam frame lists, controls and historical tests on 75 positions. Its row numbers and numerical results refer to those shorter arcs. The original MPC receipts concern the ITF links. The archive measurements here are research data. The names are local and imply no designation or priority.
+This directory contains the complete revised arcs. Use one revision at a time. The [previous release](https://github.com/dexes-org/skydex/tree/2781db51328fe6ecda10b863209781268450379e/findings/code/jupiter-irregulars-itf-2003-2026) preserves the original measurements, CFHT and DECam frame lists, controls and historical tests on 75 positions. Its row numbers and numerical results refer to those shorter arcs. The original MPC receipts concern the ITF links. The archive measurements here are research data. The names are local and imply no designation or priority.
 
 Across MoonSearch I and II, Subaru supplied 17 positions from 15 exposures on six UTC dates. Counting nights separately by candidate gives seven. On 24 February 2017 both MLJ03 and JW-174BF7 appear on different detectors in exposures HSCE00103524 and HSCE00103552. Each object contributes its own direction in each exposure.
 

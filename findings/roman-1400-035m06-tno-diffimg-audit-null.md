@@ -88,7 +88,7 @@ data:
   usage_rules: 'Public data without exclusive access'
 known_check:
   date: '2026-12-30'
-  sources: ['WoshuaJolk/skydex (8,700 rows across 139 XMM-LSS entries)', 'IMCCE SkyBoT (returned HTTP 403 during this run)']
+  sources: ['dexes-org/skydex (8,700 rows across 139 XMM-LSS entries)', 'IMCCE SkyBoT (returned HTTP 403 during this run)']
   result: 'All 4 Track A survivors match published Skydex Program 1400 TNOs (R1400-S056, S059, S062, S063); 0 unmatched four-group tracklets and 0 clean multi-band stationary coincidences.'
 ---
 

@@ -34,7 +34,7 @@ The search threshold was selected after inspecting the field. Chance alignments 
 
 ## Recheck the observations
 
-The check uses the same Roman observations reported in [PR #669](https://github.com/macrogrants/skydex/pull/669). The [positions and source exposures](positions.csv), [checks](checks.csv) and [ADES draft for J053925.8-050939](J053925.8-050939.psv) belong to this track alone. Its name and ADES code are working identifiers. We have not submitted this draft to the Minor Planet Center.
+The check uses the same Roman observations reported in [PR #669](https://github.com/dexes-org/skydex/pull/669). The [positions and source exposures](positions.csv), [checks](checks.csv) and [ADES draft for J053925.8-050939](J053925.8-050939.psv) belong to this track alone. Its name and ADES code are working identifiers. We have not submitted this draft to the Minor Planet Center.
 
 Run [audit.py](audit.py) with Python 3.11 or later from this directory to reproduce the motion fit and each omitted-position error.
 

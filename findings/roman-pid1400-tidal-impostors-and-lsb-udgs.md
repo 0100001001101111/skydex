@@ -83,7 +83,7 @@ known_check:
     - "Live Huang & Fan 2022 HSC-SSP tidal ETG catalog (2,649 rows)"
     - "Live arXiv API (PGC hosts, Roman PID 1400 topic, and ROMAN1400-LSB-1 coords)"
     - "Live SIMBAD TAP 15 arcsec cone + reference audit via simbad.idia.ac.za (2026-12-29)"
-    - "SGA-2020 & live macrogrants/skydex main + open PRs"
+    - "SGA-2020 & live dexes-org/skydex main + open PRs"
   result: "NED returned OK on all 7 targets. Zero target (<=25 arcsec) and zero host (<=90 arcsec) hits across all 6 working VizieR CfA catalogs, Huang+22, arXiv, SGA-2020, and Skydex. SIMBAD TAP via simbad.idia.ac.za returns 0 matches within 15 arcsec on ROMAN1400-LSB-1, 1B-B6, XMM-06, and XMM-08, 0 within 5 arcsec on XMM-04, and only ordinary VIDEO NIR survey galaxy entries on XMM-07 (VIDEO J022554.42-052151.14 @ 2.60 arcsec) and XMM-10 (VIDEO J022357.31-044737.91 @ 2.47 arcsec), each citing only the VIDEO survey paper (2013MNRAS.428.1281J) with zero tidal/LSB reports. Desmons+25 (Zenodo 15022908) matches XMM-04 host (object_id 37488969935508746, sep 3.4 arcsec, tail=1), credited as a prior detection; zero Desmons+25 tidal matches on the other 5 hosts or ROMAN1400-LSB-1. Unavailable/not checked: VizieR CfA mirrors of Kado-Fong+18 and Sola+22 (note: live SDSS DR16 check finds 1/6 hosts with SDSS spectra required by Kado-Fong+18)."
 reported_to: "not yet"
 viewer_data:

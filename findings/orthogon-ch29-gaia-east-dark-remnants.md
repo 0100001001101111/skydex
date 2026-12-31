@@ -87,7 +87,7 @@ viewer_data:
 known_check:
   date: '2026-12-16'
   sources:
-  - Live macrogrants/skydex upstream main + open PRs + batch CSVs (tools/github_preflight.py)
+  - Live dexes-org/skydex upstream main + open PRs + batch CSVs (tools/github_preflight.py)
   - arXiv, OpenAlex, Crossref, IOP/CDS MRTs, arXiv HTML, Zenodo & Figshare full-text archives across all 6 identifiers incl. GALEX J195500.1+034746, GALAH 160530006001211, TIC 228947764, 2MASS J19550015+0347464, UCAC4 469-115765 (tools/gate6_check.py --fulltext-lit)
   - Harvard CfA SIMBAD TAP (J2000 sep=0.006", otype=*, nbref=2 GALAH DR2/DR3 only) & verified root Harvard CfA VizieR catalogs (J/MNRAS/463/2125 Parsons+2016, J/A+A/638/A145 Traven+2020 GALAH SB2s, J/MNRAS/458/3808, J/ApJ/905/38, J/MNRAS/518/2991 Shahaf+2023, J/MNRAS/506/2269 El-Badry+2021, J/MNRAS/508/3877 GF21, II/366/catv2021 ASAS-SN, J/ApJS/249/18 ZTF, B/vsx/vsx VSX, I/357/tbooc/tbosb1/tbosb2)
   - Live ESA Gaia DR3 NSS TAP (gaiadr3.nss_two_body_orbit=0, nss_acceleration_astro=0), STScI MAST Pan-STARRS DR2 API (objID 112552987507055884 @ 0.021", 0 genuine g-band/multi-epoch neighbors <5"), Official GALAH Data Central TAP (galah_dr3.main_star flag_sp=0 & galah_dr3.vac_rv), & persistent Project ORTHOGON rejected ledger

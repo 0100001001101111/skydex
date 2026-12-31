@@ -67,7 +67,7 @@ known_check:
     - "SIMBAD Harvard TAP (2 arcsec): no match"
     - "DES DR2 (2 arcsec): no match (cand15 query timed out in run-2 record; treated as incomplete)"
     - "Legacy DR10 (2 arcsec): cand13 EXP at 1.57 arcsec; cand22 PSF (flux_z only) at 0.10 arcsec"
-    - "macrogrants/skydex at 2c4079a (296 findings): no coordinate, Abell 3128, or 1061 match"
+    - "dexes-org/skydex at 2c4079a (296 findings): no coordinate, Abell 3128, or 1061 match"
     - "PaulB7/astronomy-candidates CSV exports: no match"
   result: "No catalogue counterpart at the dropout positions except the two recorded Legacy DR10 neighbours. No prior Skydex entry."
 reported_to: "Zenodo note to be minted before submission (draft in source bundle paper/)."

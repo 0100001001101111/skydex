@@ -173,7 +173,7 @@ We see only what comes out of ATLAS's program, and we didn't ask the team. We do
 
 By program: `python3 correct.py T05 2026-01-01 01:06:49.0 -32:39:36`
 
-By hand: multiply both motions (thousandths of an arcsecond a year) in the nearest line of [star_motions_measured.csv](https://github.com/macrogrants/skydex/blob/main/findings/code/atlas-asteroid-positions-stars-of-2015/star_motions_measured.csv) by the years since 2015.5, and add them. East is measured along the sky: for seconds of right ascension, divide by 15 and by the cosine of the declination.
+By hand: multiply both motions (thousandths of an arcsecond a year) in the nearest line of [star_motions_measured.csv](https://github.com/dexes-org/skydex/blob/main/findings/code/atlas-asteroid-positions-stars-of-2015/star_motions_measured.csv) by the years since 2015.5, and add them. East is measured along the sky: for seconds of right ascension, divide by 15 and by the cosine of the declination.
 
 **How exact:** to about a tenth. The table leaves out the few stars that move by more than 0.1 arcseconds a year to the east, west, north or south. With them the correction for early 2026 would be 0.004 to 0.012 arcseconds larger in the five parts of the sky that we looked at.
 
@@ -206,9 +206,9 @@ By hand: multiply both motions (thousandths of an arcsecond a year) in the neare
 
 *Means within 10 degrees of that path. For other years multiply by (year - 2015.5) / 11.*
 
-![Map of the shift in mid-2026, largest around 0 and 10 to 14 hours.](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/atlas-asteroid-positions-stars-of-2015/sky-map-2026.webp)
+![Map of the shift in mid-2026, largest around 0 and 10 to 14 hours.](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/atlas-asteroid-positions-stars-of-2015/sky-map-2026.webp)
 
-**Orbit programs** usually subtract their corrections for star lists. This one is added. The [README](https://github.com/macrogrants/skydex/blob/main/findings/code/atlas-asteroid-positions-stars-of-2015/README.md) gives it in their form, too. If ATLAS changes its program, the table no longer holds. Please send no corrected positions to the Minor Planet Center.
+**Orbit programs** usually subtract their corrections for star lists. This one is added. The [README](https://github.com/dexes-org/skydex/blob/main/findings/code/atlas-asteroid-positions-stars-of-2015/README.md) gives it in their form, too. If ATLAS changes its program, the table no longer holds. Please send no corrected positions to the Minor Planet Center.
 
 ## What we measured
 
@@ -243,7 +243,7 @@ If all of it is missing, ATLAS's stars stand where they stood at 2015.62 ± 0.07
 
 ## How we tested it
 
-We saw the effect in 477 other asteroids, wrote down [what had to come out](https://github.com/macrogrants/skydex/blob/main/findings/code/atlas-asteroid-positions-stars-of-2015/plan.md), and only then looked at the 1,441 asteroids and the 62 pictures.
+We saw the effect in 477 other asteroids, wrote down [what had to come out](https://github.com/dexes-org/skydex/blob/main/findings/code/atlas-asteroid-positions-stars-of-2015/plan.md), and only then looked at the 1,441 asteroids and the 62 pictures.
 
 | Test | Mark | Result |
 |---|---|---|

@@ -87,7 +87,7 @@ known_check:
     - "SIMBAD, AAVSO VSX, VizieR (Chen+20, Sahoo+20, El-Badry+21, GF21, Culpan+22, ATLAS, ASAS-SN, eRASS1)"
     - "ESA Gaia DR4 vari_short_timescale, vari_eclipsing_binary, vari_classifier_result, nss_two_body_orbit"
     - "arXiv full-text HTML & OpenAlex (2017-2026 incl. arXiv:1705.05856, 2204.01604, 2309.15905, 2405.00089, 2407.05214, 2608.06453, 2612.09953) and Zenodo API (10.5281/zenodo.24805011)"
-    - "Internal macrogrants/skydex archive (2,017 findings and code CSVs checked by Gaia source_id, TIC, and 120-arcsec sky cone)"
+    - "Internal dexes-org/skydex archive (2,017 findings and code CSVs checked by Gaia source_id, TIC, and 120-arcsec sky cone)"
   result: "Gaia-BHOI-111 (unrefuted in prior Skydex bundle), GALEX J025627.6-151532, Gaia DR3 2088610400970853760, GALEX J085651.6-332636, and the 3 Tier-2 targets have no prior publication or Skydex finding. GALEX J055704.9-574404 has zero journal literature but carries a Dec 2026 Gaia DR4 vari_short_timescale entry (110.4392 min, CV p=0.869) and appeared in Left out of two-short-period-compact-binary-candidates. G 49-7 and GALEX J054714.2-392253 have prior Dec 2026 Skydex entries (white-dwarf-periodic-candidates-gaia-dr4-ztf-tess and two-short-period-compact-binary-candidates) and are credited here as independent multi-year TESS recoveries."
 reported_to: "not yet"
 ---

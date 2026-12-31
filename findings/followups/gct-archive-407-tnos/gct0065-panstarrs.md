@@ -99,7 +99,7 @@ Gioele Cerati’s [published positions](https://arxiv.org/abs/2611.14330v6) for 
 
 ## An orbit without the test images
 
-I fitted 35 DECam positions and ten Rubin reports labeled RL00jqx. DECam alone predicts the Rubin reports to 0.149″ radial RMS. Cerati’s first paper already used isolated tracklets for this object, and an [earlier screen](https://github.com/macrogrants/skydex/blob/main/findings/code/four-older-tno-tracks/eligible.csv) lists seven Rubin reports under Federico Giorgi’s name NSC0521.
+I fitted 35 DECam positions and ten Rubin reports labeled RL00jqx. DECam alone predicts the Rubin reports to 0.149″ radial RMS. Cerati’s first paper already used isolated tracklets for this object, and an [earlier screen](https://github.com/dexes-org/skydex/blob/main/findings/code/four-older-tno-tracks/eligible.csv) lists seven Rubin reports under Federico Giorgi’s name NSC0521.
 
 Neither orbit used Pan-STARRS. Of 103 archival exposures, 46 had usable pixels at the forecast position. I measured their brightness without moving the prediction to a local peak.
 

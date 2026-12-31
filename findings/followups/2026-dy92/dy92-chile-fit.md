@@ -195,7 +195,7 @@ reproduce:
       label: vr.py
 ---
 
-Can the photographs from Chile recover the path that Subaru saw from Hawaiʻi? I fitted an orbit to five measurements from the Dark Energy Camera on the Blanco 4 m telescope. Two come from combining faint signals in 2014 and 2022. The other three are the isolated positions from 2017 and 2024 in the [earlier analysis](https://github.com/macrogrants/skydex/blob/main/findings/followups/2026-dy92/dy92-decam-2014.md).
+Can the photographs from Chile recover the path that Subaru saw from Hawaiʻi? I fitted an orbit to five measurements from the Dark Energy Camera on the Blanco 4 m telescope. Two come from combining faint signals in 2014 and 2022. The other three are the isolated positions from 2017 and 2024 in the [earlier analysis](https://github.com/dexes-org/skydex/blob/main/findings/followups/2026-dy92/dy92-decam-2014.md).
 
 ## A test across two telescopes
 

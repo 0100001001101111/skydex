@@ -147,4 +147,4 @@ Both 2017 positions fall outside the area enclosed by the local calibration star
 
 ## Reproduction details
 
-The image panels are centered separately on the measured positions, with native pixels and 2″ scale bars. The [orbit replay](https://github.com/macrogrants/skydex/blob/main/findings/followups/decam-etno-psdn01/code/rubin-rl00jyk-orbit-test/replay.py) repeats the fitted and omitted-night tests. These are retrospective tests of the selected association. The original six-position analysis remains available separately.
+The image panels are centered separately on the measured positions, with native pixels and 2″ scale bars. The [orbit replay](https://github.com/dexes-org/skydex/blob/main/findings/followups/decam-etno-psdn01/code/rubin-rl00jyk-orbit-test/replay.py) repeats the fitted and omitted-night tests. These are retrospective tests of the selected association. The original six-position analysis remains available separately.

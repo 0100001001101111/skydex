@@ -39,7 +39,7 @@ evidence:
 
 ## Findings
 
-The question was how bright the star was before the ZTF era, and whether it had earlier outbursts. The Digitized Sky Survey (DSS) has six Palomar plates of this position. The star is detected on four of them, marginally on one, and not on one. [Figure (PNG)](https://github.com/macrogrants/skydex/blob/main/findings/followups/gaia24bux-early-rise/assets/dss-plates/dss_plates.png)
+The question was how bright the star was before the ZTF era, and whether it had earlier outbursts. The Digitized Sky Survey (DSS) has six Palomar plates of this position. The star is detected on four of them, marginally on one, and not on one. [Figure (PNG)](https://github.com/dexes-org/skydex/blob/main/findings/followups/gaia24bux-early-rise/assets/dss-plates/dss_plates.png)
 
 | Plate | Date | Band | Star | S/N | Plate limit (50%, S/N 3) |
 |---|---|---|---|---|---|
@@ -71,4 +71,4 @@ So yes, the plates show earlier bright states. On two of six dates, 1953 and 198
 
 ## Data and reproduction
 
-The DSS cutouts come from the STScI DSS server. They are licensed CC BY-NC-SA 4.0, so they are not committed; the script downloads them to a git-ignored folder. The PS1 DR2 mean catalogue comes from the MAST catalogs API. Run `dss_plates.py` with astropy, numpy, scipy, requests and photutils, then `make_figure.py` (adds matplotlib, reproject and pillow), from the script folder. [Results per plate (JSON)](https://github.com/macrogrants/skydex/blob/main/findings/followups/gaia24bux-early-rise/code/dss-plates/dss_plates.json) · [Table (CSV)](https://github.com/macrogrants/skydex/blob/main/findings/followups/gaia24bux-early-rise/code/dss-plates/dss_plates.csv) · [Analysis script](https://github.com/macrogrants/skydex/blob/main/findings/followups/gaia24bux-early-rise/code/dss-plates/dss_plates.py)
+The DSS cutouts come from the STScI DSS server. They are licensed CC BY-NC-SA 4.0, so they are not committed; the script downloads them to a git-ignored folder. The PS1 DR2 mean catalogue comes from the MAST catalogs API. Run `dss_plates.py` with astropy, numpy, scipy, requests and photutils, then `make_figure.py` (adds matplotlib, reproject and pillow), from the script folder. [Results per plate (JSON)](https://github.com/dexes-org/skydex/blob/main/findings/followups/gaia24bux-early-rise/code/dss-plates/dss_plates.json) · [Table (CSV)](https://github.com/dexes-org/skydex/blob/main/findings/followups/gaia24bux-early-rise/code/dss-plates/dss_plates.csv) · [Analysis script](https://github.com/dexes-org/skydex/blob/main/findings/followups/gaia24bux-early-rise/code/dss-plates/dss_plates.py)

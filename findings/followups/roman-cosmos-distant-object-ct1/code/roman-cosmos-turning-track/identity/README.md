@@ -8,7 +8,7 @@ The second test refits five state coordinates at fixed line-of-sight speeds from
 
 ## Replay from this directory in a working copy
 
-Use Python with pandas, NumPy, SciPy, astropy and jplephem. Retrieve the following sources or matching cached releases. The URLs are mutable. The 25 Dec 2026 input digests are in inputs.sha256. The three Rubin and one Euclid tables are credited by the exact Skydex finding slugs in that file. Copy those paths under repo/ from macrogrants/skydex at db903312e0ea14616c307b38fb1b1d6c7f41f26d.
+Use Python with pandas, NumPy, SciPy, astropy and jplephem. Retrieve the following sources or matching cached releases. The URLs are mutable. The 25 Dec 2026 input digests are in inputs.sha256. The three Rubin and one Euclid tables are credited by the exact Skydex finding slugs in that file. Copy those paths under repo/ from dexes-org/skydex at db903312e0ea14616c307b38fb1b1d6c7f41f26d.
 
 - num.gz https://ssd.jpl.nasa.gov/dat/ELEMENTS.NUMBR.gz
 - unnum.gz https://ssd.jpl.nasa.gov/dat/ELEMENTS.UNNUM.gz

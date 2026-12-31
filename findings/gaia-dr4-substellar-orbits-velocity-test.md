@@ -155,7 +155,7 @@ As a control, the same velocities were fitted with orbits borrowed from other st
 
 For the lead stars we then went back to Gaia's raw positions. We searched for the period from scratch and fitted positions and velocities together.
 
-![Share of real orbits by period, and the pile-up near 1,750 days](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/gaia-dr4-substellar-orbits-velocity-test/periods.webp)
+![Share of real orbits by period, and the pile-up near 1,750 days](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/gaia-dr4-substellar-orbits-velocity-test/periods.webp)
 
 ## Results
 The nine lightest confirmed companions have 19 to 36 Jupiter masses. Eight have no earlier confirmation that we found. The ninth, LP 341-28, is a check: our refit gives 26.4 ± 0.9 Jupiter masses and 664.5 ± 0.8 days, and the published values are 25.6 ± 0.6 and 665.3 ± 0.7 (arXiv:2609.08590).
@@ -173,9 +173,9 @@ The nine lightest confirmed companions have 19 to 36 Jupiter masses. Eight have 
 
 Masses, periods and eccentricities come from raw positions and velocities together, assume a dark companion, and include 5% uncertainty in the star's mass. A comes from the velocity test against Gaia's published orbit.
 
-![Sky orbits of the eight lead stars from Gaia's raw positions](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/gaia-dr4-substellar-orbits-velocity-test/sky_orbits.webp)
+![Sky orbits of the eight lead stars from Gaia's raw positions](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/gaia-dr4-substellar-orbits-velocity-test/sky_orbits.webp)
 
-![Velocity curves of the eight lead stars](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/gaia-dr4-substellar-orbits-velocity-test/eight_stars.webp)
+![Velocity curves of the eight lead stars](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/gaia-dr4-substellar-orbits-velocity-test/eight_stars.webp)
 
 - **Short periods are often false.** Among all orbits below 80 Jupiter masses around dwarf stars, 26% are real under 30 days, 58% at 30 to 100 days, and 91 to 94% at 100 to 1,000 days.
 - **There is a pile-up near 1,750 days.** The catalogue holds about three times more orbits per day of period at 1,600 to 1,900 days than at 1,000 to 1,500 days. In that range only 47% (44 to 50%) of the dwarf stars and 21% (19 to 24%) of the giants move as claimed.
@@ -184,7 +184,7 @@ Masses, periods and eccentricities come from raw positions and velocities togeth
 - **Raw positions tell the same story.** Adding an orbit cuts the misfit (chi-squared) of HD 22584 from 7,390 to 65 for 76 transits. For the refuted HD 76151 it falls only from 56 to 42, and 41 other periods fit better than the claimed one.
 - **Gaia and APOGEE agree with each other.** For the 14 stars where Gaia and APOGEE velocities each detect the motion on their own, the direction matches in all 14.
 
-![Line widening separates twin stars from dark companions](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/gaia-dr4-substellar-orbits-velocity-test/twins.webp)
+![Line widening separates twin stars from dark companions](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/gaia-dr4-substellar-orbits-velocity-test/twins.webp)
 
 ## Discussion
 - **Chance passes.** The borrowed orbits pass about 18 times where the true ones pass 260 times, before the later cuts, so a few of the 183 are probably wrong. The lead stars are safest where several velocity sets agree; HD 222451 rotates fast enough to broaden its lines (24 km/s).

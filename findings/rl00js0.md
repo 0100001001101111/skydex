@@ -200,7 +200,7 @@ known_check:
   - MPChecker
   - JPL SBDB
   - IMCCE SkyBoT
-  - macrogrants/skydex
+  - dexes-org/skydex
   result: >-
     7-source fail-closed check passed cleanly across all 5 oppositions (2016–2026) with injected known-TNO
     positive controls recovered; 0 conflicting known objects; prior community disclosure on

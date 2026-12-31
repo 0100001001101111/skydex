@@ -61,7 +61,7 @@ known_check:
   date: "2026-12-13"
   sources:
     - "OGLE-BLG-ECL & OGLE-LMC-ECL, VIVACE (Molnar+2022), EROS-2 (VizieR II/390), AAVSO VSX, SIMBAD TAP, Gaia DR3/DR4 variable tables"
-    - "Existing macrogrants/skydex Roman LMC entries (explicit 3.0-arcsec exclusion mask of 103,210 coordinates including prior Skydex Roman LMC findings; live main re-checked 2026-12-13)"
+    - "Existing dexes-org/skydex Roman LMC entries (explicit 3.0-arcsec exclusion mask of 103,210 coordinates including prior Skydex Roman LMC findings; live main re-checked 2026-12-13)"
     - "Disclosure: automated NASA ADS API was not queried (no API key configured) and OpenAlex returned HTTP 429; OGLE + VIVACE + EROS-2 + VSX + SIMBAD + Skydex were checked directly"
   result: "Both sources are absent from OGLE, VIVACE, EROS-2, VSX, SIMBAD, and all existing Skydex Roman findings. Roman J175157.37-283415.8 matches static infrared star VIRAC2 13497321018490 (unclassified, KsSkew = +1.555)."
 reported_to: "not yet"

@@ -61,7 +61,7 @@ known_check:
   date: "2026-12-13"
   sources:
     - "SIMBAD TAP, AAVSO VSX, ASAS-SN, Prsa+2022, Mowlavi+2021 DR2 LAV, Gaia DR3 vari_compact_companion & vari_eclipsing_binary"
-    - "arXiv, Zenodo, and live macrogrants/skydex main (checked 2026-12-13 under both Gaia DR4 and TIC IDs)"
+    - "arXiv, Zenodo, and live dexes-org/skydex main (checked 2026-12-13 under both Gaia DR4 and TIC IDs)"
     - "Disclosure: automated NASA ADS API was not queried (no API key configured) and OpenAlex returned HTTP 429; SIMBAD + VSX + Gaia DR3 + arXiv + Zenodo + Skydex were checked directly"
   result: "Uncatalogued outside Gaia DR4; all four Gaia DR4 variability tables (vcc, veb, vst, vcr) are explicitly credited."
 reported_to: "not yet"

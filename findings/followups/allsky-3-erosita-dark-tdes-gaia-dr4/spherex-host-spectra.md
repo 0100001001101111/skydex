@@ -399,7 +399,7 @@ The frames are then combined into bins whose width follows the SPHEREx resolutio
 
 Fluxes are in µJy.
 
-![SPHEREx host spectra](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/assets/spherex-host-spectra/spherex_host_spectra.webp)
+![SPHEREx host spectra](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/assets/spherex-host-spectra/spherex_host_spectra.webp)
 
 - **Starlight, with no hot dust.** All three spectra peak at the 1.6 µm stellar H⁻ feature, which appears at the expected observed wavelength for each redshift (1.75-1.81 µm). From there, Fν falls steadily to 5 µm. None of the three shows the rise at 2-5 µm in the rest frame that hot dust around an active nucleus would produce. CatWISE gives W1-W2 = 0.09, 0.05 and 0.13 mag (Vega), far below the usual 0.8 mag AGN cut.
   - This supports the parent's description of these galaxies as having no luminous AGN in the near-IR.
@@ -425,8 +425,8 @@ Fluxes are in µJy.
 
 ## Data and reproduction
 
-The scripts are in `code/spherex-host-spectra/`; [README](https://github.com/macrogrants/skydex/blob/main/findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/code/spherex-host-spectra/README.md) gives the order to run them in. Run `01_framelist.py` to `05_variability.py` in order. The cutouts (about 260 MB) are downloaded again and not committed. Steps 3-5 reproduce the committed CSVs byte for byte.
+The scripts are in `code/spherex-host-spectra/`; [README](https://github.com/dexes-org/skydex/blob/main/findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/code/spherex-host-spectra/README.md) gives the order to run them in. Run `01_framelist.py` to `05_variability.py` in order. The cutouts (about 260 MB) are downloaded again and not committed. Steps 3-5 reproduce the committed CSVs byte for byte.
 
-Binned spectra (CSV): [J161001](https://github.com/macrogrants/skydex/blob/main/findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/code/spherex-host-spectra/spectrum_J161001.csv) · [J064449](https://github.com/macrogrants/skydex/blob/main/findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/code/spherex-host-spectra/spectrum_J064449.csv) · [J145622](https://github.com/macrogrants/skydex/blob/main/findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/code/spherex-host-spectra/spectrum_J145622.csv)
+Binned spectra (CSV): [J161001](https://github.com/dexes-org/skydex/blob/main/findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/code/spherex-host-spectra/spectrum_J161001.csv) · [J064449](https://github.com/dexes-org/skydex/blob/main/findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/code/spherex-host-spectra/spectrum_J064449.csv) · [J145622](https://github.com/dexes-org/skydex/blob/main/findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/code/spherex-host-spectra/spectrum_J145622.csv)
 
 SPHEREx data are from the NASA/IPAC Infrared Science Archive (SPHEREx DR1 and Quick Release).

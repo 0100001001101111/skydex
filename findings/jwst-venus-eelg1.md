@@ -110,7 +110,7 @@ known_check:
     - "NED TAP (NEDTAP.objdir, HTTP 200, 10″ box): 0 matches within 6.0″ (nearest unrelated WISEA entries lie at >6″)"
     - "VizieR targeted cones (3″ across 9 catalogs: Gaia DR3, CatWISE2020, AllWISE, PS1 DR1, DES DR2, Milliquas v8, SkyMapper DR4, WDS, Asiago SN): 0 matches"
     - "Live arXiv API and Zenodo exact-title record audit: 0 astronomical matches"
-    - "Skydex repository (macrogrants/skydex main, all 588 existing findings): 0 matches within 60″"
+    - "Skydex repository (dexes-org/skydex main, all 588 existing findings): 0 matches within 60″"
   result: "Unclaimed as of 2026-12-12 across SIMBAD (10″), NED (0 within 6.0″), 9 VizieR catalogs (3″), arXiv, Zenodo, and all 588 Skydex findings."
 reported_to: "Zenodo preprint (2026-12-12): Concept DOI https://doi.org/10.5281/zenodo.25128907 · v2 https://doi.org/10.5281/zenodo.25131462"
 ---

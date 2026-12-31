@@ -85,7 +85,7 @@ I independently generated vector spherical harmonics (VSH) from scalar associate
 
 The matched DR3/DR4 table also reproduces the outside-belt spheroidal amplitude decrease from 12.46 to 1.71 μas/yr. Resampling 50 occupied sky tiles in paired draws preserves the direction in 99.9% of 4,000 draws but yields a broad 2.28–12.59 central 95% ratio range. The observed 7.27 is a ratio of fitted norms for that sample. It does not measure universal improvement of Gaia calibration. The DR3 check used the submitted matched cells.
 
-The [quadrupole script](https://github.com/macrogrants/skydex/blob/main/findings/code/gaia-dr4-quadrupole-sgwb-shear-systematics/verify_gaia_dr4_quadrupole.py) actually fits the three cell maps. It uses WLS for the faint and matched checks and drops the off-diagonal term induced by rotating unequal errors. The latter has a small numerical effect on the 30° result.
+The [quadrupole script](https://github.com/dexes-org/skydex/blob/main/findings/code/gaia-dr4-quadrupole-sgwb-shear-systematics/verify_gaia_dr4_quadrupole.py) actually fits the three cell maps. It uses WLS for the faint and matched checks and drops the off-diagonal term induced by rotating unequal errors. The latter has a small numerical effect on the 30° result.
 
 ### Transfer to the degree-10 estimator
 

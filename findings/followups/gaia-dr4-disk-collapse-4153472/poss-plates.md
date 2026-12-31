@@ -51,7 +51,7 @@ Positive offsets mean fainter. The plate errors are the leave-one-out scatter of
 - **1984.** The Quick V plate gives +0.71 ± 0.31 mag. The plate is in V, the star is very red (PS1 g−r = 1.90), and the signal is weak (fit S/N 11). We treat it as inconclusive.
 - **Blue plates.** POSS-I O and POSS-II J are not usable. The star is near g = 20, and the comparison stars scatter by 0.79 and 0.68 mag. The neighbour comes out 0.25 and 0.43 mag too bright on them.
 
-[Figure (PNG)](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/gaia-dr4-disk-collapse-4153472/assets/poss-plates/poss_plates.png): cutouts of each plate, with the plate offsets set beside PS1, Gaia DR4 and ZTF on the same quiescent scale.
+[Figure (PNG)](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/followups/gaia-dr4-disk-collapse-4153472/assets/poss-plates/poss_plates.png): cutouts of each plate, with the plate offsets set beside PS1, Gaia DR4 and ZTF on the same quiescent scale.
 
 ## What the plates can and cannot test
 
@@ -86,4 +86,4 @@ uv run --no-project -q --with numpy,scipy,astropy,photutils python plates.py
 uv run --no-project -q --with numpy,matplotlib,astropy python figure.py
 ```
 
-[Per-plate table (CSV)](https://github.com/macrogrants/skydex/blob/main/findings/followups/gaia-dr4-disk-collapse-4153472/code/poss-plates/plates.csv) · [Full results (JSON)](https://github.com/macrogrants/skydex/blob/main/findings/followups/gaia-dr4-disk-collapse-4153472/code/poss-plates/plates.json) · [Photometry script](https://github.com/macrogrants/skydex/blob/main/findings/followups/gaia-dr4-disk-collapse-4153472/code/poss-plates/plates.py)
+[Per-plate table (CSV)](https://github.com/dexes-org/skydex/blob/main/findings/followups/gaia-dr4-disk-collapse-4153472/code/poss-plates/plates.csv) · [Full results (JSON)](https://github.com/dexes-org/skydex/blob/main/findings/followups/gaia-dr4-disk-collapse-4153472/code/poss-plates/plates.json) · [Photometry script](https://github.com/dexes-org/skydex/blob/main/findings/followups/gaia-dr4-disk-collapse-4153472/code/poss-plates/plates.py)

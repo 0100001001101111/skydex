@@ -34,7 +34,7 @@ This path was first identified on one detector. The checks share data with the b
 
 ## Recheck the observations
 
-The check uses the same Roman observations reported in [PR #669](https://github.com/macrogrants/skydex/pull/669). The [positions and source exposures](positions.csv), [checks](checks.csv) and [ADES draft for J053859.6-050548](J053859.6-050548.psv) belong to this track alone. Its name and ADES code are working identifiers. We have not submitted this draft to the Minor Planet Center.
+The check uses the same Roman observations reported in [PR #669](https://github.com/dexes-org/skydex/pull/669). The [positions and source exposures](positions.csv), [checks](checks.csv) and [ADES draft for J053859.6-050548](J053859.6-050548.psv) belong to this track alone. Its name and ADES code are working identifiers. We have not submitted this draft to the Minor Planet Center.
 
 Run [audit.py](audit.py) with Python 3.11 or later from this directory to reproduce the motion fit and each omitted-position error.
 

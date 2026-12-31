@@ -106,7 +106,7 @@ Pieces of one comet follow one path and differ mainly in arrival date. We fitted
 | Jan 2028 | 15 May 2027 | 209.2, −40.3 | 0.5° | 151° |
 | Jan 2029 | 15 May 2027 | 221.0, −54.4 | 0.7° | 143° |
 
-The [full table](https://github.com/macrogrants/skydex/blob/main/findings/code/comet-zanotti-1739-missing-pieces/search_map.csv) covers every two weeks of 2027. Pieces due from August to November stay near the Sun in the sky, so some may already have passed unseen.
+The [full table](https://github.com/dexes-org/skydex/blob/main/findings/code/comet-zanotti-1739-missing-pieces/search_map.csv) covers every two weeks of 2027. Pieces due from August to November stay near the Sun in the sky, so some may already have passed unseen.
 
 **Blind test.** A map made from W1 alone passes 0.03° to 0.5° from X2, depending on the fit, and gives its arrival date to about a day.
 

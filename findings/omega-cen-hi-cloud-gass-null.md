@@ -72,7 +72,7 @@ data:
 known_check:
   date: "2026-12-24"
   sources:
-    - "Skydex index (macrogrants/skydex main f9f2e39c, all entries in findings/, 2026-12-22; entries added up to fce0d87, 2026-12-24)"
+    - "Skydex index (dexes-org/skydex main f9f2e39c, all entries in findings/, 2026-12-22; entries added up to fce0d87, 2026-12-24)"
     - "arXiv, OpenAlex and Zenodo title/abstract searches (2026-12-22, repeated 2026-12-24)"
     - "Smith et al. 1990; Boyer et al. 2008; Wang et al. 2025 (oMEGACat VII)"
   result: "The HI feature is not a new detection: Smith et al. (1990) and Boyer et al. (2008) reported it and both raised the Magellanic Stream origin. New here are the GASS limit at the cluster velocity and the velocity trend toward the Stream cloud. No Skydex entry or later paper found on this gas."

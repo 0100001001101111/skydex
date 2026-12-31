@@ -1,6 +1,6 @@
 # TIC 10747609 | A revised period points to the brighter southern star
 
-[Yuvraj Fowdar](https://skydex.org/tess-red-dwarf-eclipsers-batch) reported an eclipsing pair near a companion 2.4 arcsec away. His [catalogue](https://github.com/macrogrants/skydex/blob/main/findings/code/tess-red-dwarf-eclipsers-batch/catalog.csv) gives BTJD 3385.8993, period 5.98383 d, secondary phase 0.482 and duration 1.76 h. A multi-season TESS fit yields **5.98422745 d**, longer by 34.34 s per cycle. That difference accumulates to hours by the Gaia epochs.
+[Yuvraj Fowdar](https://skydex.org/tess-red-dwarf-eclipsers-batch) reported an eclipsing pair near a companion 2.4 arcsec away. His [catalogue](https://github.com/dexes-org/skydex/blob/main/findings/code/tess-red-dwarf-eclipsers-batch/catalog.csv) gives BTJD 3385.8993, period 5.98383 d, secondary phase 0.482 and duration 1.76 h. A multi-season TESS fit yields **5.98422745 d**, longer by 34.34 s per cycle. That difference accumulates to hours by the Gaia epochs.
 
 Run `python -B replay.py` and `python -B challenge.py` with NumPy, pandas and SciPy. Optional `python -B reduce.py` uses Astropy and network access to rebuild the three CSVs in the current directory. The archive queries are in that script. Derived times use BJD (TDB) minus 2457000. Extra digits facilitate replay.
 

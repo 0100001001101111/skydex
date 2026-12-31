@@ -126,7 +126,7 @@ known_check:
     - "ADS / arXiv (including Jayaraman et al. 2024, 2025 arXiv:2507.06285)"
     - "ESA Gaia DR3 TAP (0 stars G < 19.5 within 25 arcsec)"
     - "IMCCE SkyBoT at MJD 60950.84365 (0 asteroids within 115 arcsec)"
-    - "SIMBAD / NED / macrogrants/skydex main branch"
+    - "SIMBAD / NED / dexes-org/skydex main branch"
   result: "No prior TESS detection or optical precovery reported for GRB 251002A anywhere in GCN Circulars, arXiv/ADS, or Skydex. (Archival screening also recovered GRB 250502A in TESS Sector 91, which was excluded because Jayaraman et al. already reported it in GCN 40459.)"
 reported_to: "not yet"
 ---

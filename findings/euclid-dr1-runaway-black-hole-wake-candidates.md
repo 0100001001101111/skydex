@@ -120,7 +120,7 @@ known_check:
     answered
   - 'arXiv: papers on RBH-1 and on black hole trails; strong-lens and odd-object lists from Euclid (arXiv 2611.15883; Zenodo
     19654904, 24531470, 15025832, 25537232)'
-  - macrogrants/skydex by position, Euclid number and subject (all text files, copy of 28 December, 21:37 UTC); arXiv, GitHub
+  - dexes-org/skydex by position, Euclid number and subject (all text files, copy of 28 December, 21:37 UTC); arXiv, GitHub
     and Zenodo by subject; web search
   result: 'No earlier listing found for any of the eight, no Hubble or Webb picture, no radio or X-ray source, and no published
     Euclid search for such trails. A public code project, github.com/FZenji/rbh-search, names Euclid as a later step of

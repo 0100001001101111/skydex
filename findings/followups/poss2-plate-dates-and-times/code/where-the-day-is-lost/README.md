@@ -18,7 +18,7 @@ Save the following three inputs in a directory named `inputs`. The checks used d
 
 - [STScI SurveyPlateList.txt](https://gsss.stsci.edu/SkySurveys/SurveyPlateList.txt) as `Surv.txt`, retaining UTF-16 encoding.
 - [VizieR VI/114, all columns](https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VI/114&-out.all&-out.max=unlimited) as `vi114.tsv`. [Catalogue note 1](https://vizier.cfa.harvard.edu/vizier/ftp/cats/VI/114/ReadMe) identifies the epoch as a start time despite the column description. This is a compilation, so an error here need not be in a handwritten log.
-- [Coffy’s POSS-II table](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/poss2-plate-dates-and-times/poss2_corrected_times.csv) as `parent.csv`.
+- [Coffy’s POSS-II table](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/code/poss2-plate-dates-and-times/poss2_corrected_times.csv) as `parent.csv`.
 
 ```sh
 python3 catalog.py inputs > rebuilt.csv
@@ -58,7 +58,7 @@ The initial midpoint test inferred a start by subtracting half the recorded expo
 
 - Of 42 clock checks, six gave shifts over five minutes and six agreed with the catalogue within five minutes. The other 30 were inconclusive. We excluded 15 apparent agreements that depended on a looser four-minute grouping without the signal cut.
 - `placeholders.csv` separates 22 rows without a start from 17 estimated starts. Seven pass the endpoint rule within three minutes, including SF01181, which matches the existing header. All 50 selected paths beat their shifted controls, but only 15 plates had two peaks within three minutes. SN07952 relies on two trails. Two short paths on SF07095 peak nine minutes early and twelve minutes late.
-- `discrepancies.csv` compares the [original 11 offsets](https://github.com/macrogrants/skydex/blob/main/findings/code/poss2-plate-dates-and-times/asteroid_checks.csv) with the new midpoint estimates. Both ends support the catalogue within five minutes on three plates. The other eight remain inconclusive. No corrected midpoints are proposed for disputed exposures.
+- `discrepancies.csv` compares the [original 11 offsets](https://github.com/dexes-org/skydex/blob/main/findings/code/poss2-plate-dates-and-times/asteroid_checks.csv) with the new midpoint estimates. Both ends support the catalogue within five minutes on three plates. The other eight remain inconclusive. No corrected midpoints are proposed for disputed exposures.
 
 ## Data credits
 

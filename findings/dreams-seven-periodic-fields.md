@@ -91,4 +91,4 @@ The 488.72-second modulation could arise from a rapid pulsator. The colours alon
 Xinghang Yu, Tianjin University. Data from [DREAMS DR1, Westlake University](https://nadc.china-vo.org/article/20261022100030).
 
 ## Measurements and credit
-[Periods and evidence by source](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/dreams-seven-periodic-fields/periods.json). The digits reproduce the folds. Report history [#4255](https://github.com/macrogrants/skydex/pull/4255).
+[Periods and evidence by source](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/code/dreams-seven-periodic-fields/periods.json). The digits reproduce the folds. Report history [#4255](https://github.com/dexes-org/skydex/pull/4255).

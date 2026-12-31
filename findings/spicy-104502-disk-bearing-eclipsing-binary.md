@@ -58,7 +58,7 @@ known_check:
   sources:
     - "SIMBAD TAP, AAVSO VSX, ZTF variable catalogs, ASAS-SN, OGLE, Gaia DR3 vari_eclipsing_binary"
     - "SPICY catalog (Kuhn et al. 2021, J/ApJS/254/33 — lists SPICY 104502 as class='uncertain', var=3; no eclipse period or binary classification)"
-    - "arXiv, Zenodo, and live macrogrants/skydex main (checked 2026-12-13 under SPICY 104502 and Gaia DR4 4323046800067480320)"
+    - "arXiv, Zenodo, and live dexes-org/skydex main (checked 2026-12-13 under SPICY 104502 and Gaia DR4 4323046800067480320)"
     - "Disclosure: automated NASA ADS API was not queried (no API key configured) and OpenAlex returned HTTP 429; SIMBAD + VSX + arXiv + Zenodo + Skydex were checked directly"
   result: "Catalogued separately as a SPICY mid-IR YSO candidate (no period) and a Gaia DR4 9.104734 d EB; uncatalogued as a disk-bearing eclipsing binary link with ZTF+NEOWISE confirmation."
 reported_to: "not yet"

@@ -26,72 +26,72 @@ coords:
 viewer: data-plot
 images:
   cutouts:
-  - src: https://cdn.jsdelivr.net/gh/macrogrants/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/1110583p.webp
+  - src: https://cdn.jsdelivr.net/gh/dexes-org/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/1110583p.webp
     label: Held out · 22 Aug 2009 · 07:43:27 UTC
     crosshair:
     - 0.349418
     - 0.444358
-  - src: https://cdn.jsdelivr.net/gh/macrogrants/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/1110584p.webp
+  - src: https://cdn.jsdelivr.net/gh/dexes-org/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/1110584p.webp
     label: Held out · 22 Aug 2009 · 07:47:27 UTC
     crosshair:
     - 0.451153
     - 0.481964
-  - src: https://cdn.jsdelivr.net/gh/macrogrants/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/1110585p.webp
+  - src: https://cdn.jsdelivr.net/gh/dexes-org/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/1110585p.webp
     label: Held out · 22 Aug 2009 · 07:51:20 UTC
     crosshair:
     - 0.550172
     - 0.518546
-  - src: https://cdn.jsdelivr.net/gh/macrogrants/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/1110586p.webp
+  - src: https://cdn.jsdelivr.net/gh/dexes-org/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/1110586p.webp
     label: Held out · 22 Aug 2009 · 07:55:14 UTC
     crosshair:
     - 0.649258
     - 0.555132
-  - src: https://cdn.jsdelivr.net/gh/macrogrants/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/2003-02-25.webp
+  - src: https://cdn.jsdelivr.net/gh/dexes-org/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/2003-02-25.webp
     label: 25 Feb 2003 · CFHT · 3 exposures
     crosshair:
     - 0.5
     - 0.5
-  - src: https://cdn.jsdelivr.net/gh/macrogrants/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/2003-02-27.webp
+  - src: https://cdn.jsdelivr.net/gh/dexes-org/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/2003-02-27.webp
     label: 27 Feb 2003 · CFHT · 3 exposures
     crosshair:
     - 0.5
     - 0.5
-  - src: https://cdn.jsdelivr.net/gh/macrogrants/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/2003-02-28.webp
+  - src: https://cdn.jsdelivr.net/gh/dexes-org/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/2003-02-28.webp
     label: 28 Feb 2003 · CFHT · 3 exposures
     crosshair:
     - 0.5
     - 0.5
-  - src: https://cdn.jsdelivr.net/gh/macrogrants/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/2003-03-27.webp
+  - src: https://cdn.jsdelivr.net/gh/dexes-org/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/2003-03-27.webp
     label: 27 Mar 2003 · CFHT · 2 exposures
     crosshair:
     - 0.5
     - 0.5
-  - src: https://cdn.jsdelivr.net/gh/macrogrants/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/2010-07-08.webp
+  - src: https://cdn.jsdelivr.net/gh/dexes-org/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/2010-07-08.webp
     label: 8 Jul 2010 · CFHT · 16 exposures
     crosshair:
     - 0.5
     - 0.5
-  - src: https://cdn.jsdelivr.net/gh/macrogrants/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/2010-07-10.webp
+  - src: https://cdn.jsdelivr.net/gh/dexes-org/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/2010-07-10.webp
     label: 10 Jul 2010 · CFHT · 3 exposures
     crosshair:
     - 0.5
     - 0.5
-  - src: https://cdn.jsdelivr.net/gh/macrogrants/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/2010-07-12.webp
+  - src: https://cdn.jsdelivr.net/gh/dexes-org/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/2010-07-12.webp
     label: 12 Jul 2010 · CFHT · 9 exposures
     crosshair:
     - 0.5
     - 0.5
-  - src: https://cdn.jsdelivr.net/gh/macrogrants/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/2021-08-31.webp
+  - src: https://cdn.jsdelivr.net/gh/dexes-org/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/2021-08-31.webp
     label: 31 Aug 2021 · DECam · 2 exposures
     crosshair:
     - 0.5
     - 0.5
-  - src: https://cdn.jsdelivr.net/gh/macrogrants/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/2022-08-30.webp
+  - src: https://cdn.jsdelivr.net/gh/dexes-org/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/2022-08-30.webp
     label: 30 Aug 2022 · DECam · 2 exposures
     crosshair:
     - 0.5
     - 0.5
-  - src: https://cdn.jsdelivr.net/gh/macrogrants/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/2022-09-02.webp
+  - src: https://cdn.jsdelivr.net/gh/dexes-org/skydex@4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link/2022-09-02.webp
     label: 2 Sep 2022 · DECam · 2 exposures
     crosshair:
     - 0.5
@@ -268,7 +268,7 @@ The original fit had 0.111″ RMS error, rising to 0.127″ when each night was 
 
 ## Orbital and physical properties
 
-The 28-position fit places JML001 on a **retrograde orbit** around Jupiter. At the fit epoch (25 February 2003, MJD 52695.4427444 TDB), the [osculating elements](https://github.com/macrogrants/skydex/blob/main/findings/code/u1-jovian-link/orbit.json) give a semimajor axis of **24.23 million km**, an eccentricity of **0.1586** and an inclination of **165.72°** to the J2000 ecliptic. The corresponding Keplerian period is **770 days**. The Sun’s gravity perturbs the orbit, so the duration of a revolution varies.
+The 28-position fit places JML001 on a **retrograde orbit** around Jupiter. At the fit epoch (25 February 2003, MJD 52695.4427444 TDB), the [osculating elements](https://github.com/dexes-org/skydex/blob/main/findings/code/u1-jovian-link/orbit.json) give a semimajor axis of **24.23 million km**, an eccentricity of **0.1586** and an inclination of **165.72°** to the J2000 ecliptic. The corresponding Keplerian period is **770 days**. The Sun’s gravity perturbs the orbit, so the duration of a revolution varies.
 
 I estimate an apparent magnitude of **r ≈ 23.2** from the four CFHT images taken on 22 August 2009. Applying the [CFHT image calibration](https://www.cfht.hawaii.edu/Instruments/Imaging/MegaPrime/specsinformation.html) to the fitted trail fluxes gives individual magnitudes of 23.28, 23.20, 23.14 and 23.25 in time order. A smaller, more reflective body could appear as bright as a larger, darker one, so these measurements alone cannot determine JML001’s diameter or albedo.
 
@@ -280,10 +280,10 @@ The earlier MPC tracks guided the search. Their agreement is a retrospective che
 
 ## Corrections
 
-2026-12-26 — I changed the working label from U1 to JML001 and replaced the [single-night comparison](https://github.com/macrogrants/skydex/tree/36e41e4d1a8c60d0115b024e379dba03b6872385/findings/assets/u1-jovian-link) and east–north plot with dated stacks and prediction errors by year. The underlying measurements and full orbit fit are unchanged.
+2026-12-26 — I changed the working label from U1 to JML001 and replaced the [single-night comparison](https://github.com/dexes-org/skydex/tree/36e41e4d1a8c60d0115b024e379dba03b6872385/findings/assets/u1-jovian-link) and east–north plot with dated stacks and prediction errors by year. The underlying measurements and full orbit fit are unchanged.
 
 2026-12-26 — Added the four held-out August 2009 CFHT images, measurements, chart points and replay code. The original 28-position fit and all earlier chart values are unchanged.
 
-2026-12-26 — Pinned the viewer to the [same 14 image files](https://github.com/macrogrants/skydex/tree/4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link) via jsDelivr after intermittent loading failures.
+2026-12-26 — Pinned the viewer to the [same 14 image files](https://github.com/dexes-org/skydex/tree/4a34cb8834ca843ab195361af724064835feff10/findings/assets/u1-jovian-link) via jsDelivr after intermittent loading failures.
 
 2026-12-26 — Added the orbital elements and a preliminary brightness estimate. The 2009 replay now prints the four magnitudes. The orbit fit and all 41 chart points are unchanged.

@@ -73,7 +73,7 @@ evidence:
 
 [Original Skydex finding](https://skydex.org/2017-ht119) · The finding classifies 2017 HT119 as "likely" in the 5:2 resonance with Neptune. We refit its orbit, tested the resonance with clones, and searched the public archives for positions before 2013 or in the 2019-2025 gap.
 
-![(a) The 5:2 resonant angle of the nominal orbit and five clones over 10 Myr. (b) Libration amplitude of 200 1σ and 100 3σ clones. (c) Every archival image that covers the predicted position: expected S/N and outcome.](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/2017-ht119/assets/resonance-and-archive-search/resonance_archive.png)
+![(a) The 5:2 resonant angle of the nominal orbit and five clones over 10 Myr. (b) Libration amplitude of 200 1σ and 100 3σ clones. (c) Every archival image that covers the predicted position: expected S/N and outcome.](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/followups/2017-ht119/assets/resonance-and-archive-search/resonance_archive.png)
 
 ### What the MPC holds
 - The MPC has 22 positions, all from the discoverers' submission (MPEC 2026-X26): CFHT MegaCam (T14) 2013 and 2017, DECam (W84) 2014-2019, and Rubin (X05) 2025. The 2017 in the designation comes from the CFHT discovery observation of 2017 April 21. No other observer reported the object before 2026.

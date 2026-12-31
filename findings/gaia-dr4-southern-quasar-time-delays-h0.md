@@ -88,7 +88,7 @@ known_check:
     - "COSMOGRAIL / TDCOSMO (Millon et al. 2020)"
     - "Lemon et al. (2023) confirmed lensed quasar database"
     - "SIMBAD / NED / STScI MAST CAOM"
-    - "Skydex ledger (macrogrants/skydex, including gaia-dr4-grav-lens-nine-new-quasar-time-delays)"
+    - "Skydex ledger (dexes-org/skydex, including gaia-dr4-grav-lens-nine-new-quasar-time-delays)"
   result: "None of our five newly measured delays (J0504-2446, PS J2244-0550, GraL J0045-3937, J0209-3841, J1206-2543) appear in Galluccio et al. (2026), Raiteri et al. (2026), COSMOGRAIL, or the independent Skydex catalog gaia-dr4-grav-lens-nine-new-quasar-time-delays (0/9 overlap). DR4Gaia055735.500-295936.06 (Dossier #11) had an archival HST SNAP 17308 F814W observation (PI: C. Lemon) with no published lens-galaxy astrometry or time delay."
 
 reported_to: "not yet"

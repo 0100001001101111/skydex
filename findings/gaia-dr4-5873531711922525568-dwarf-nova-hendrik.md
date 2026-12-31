@@ -542,7 +542,7 @@ known_check:
   - 'Gaia DR4: vari_summary (no vari_* table entry), vari_classifier_result (no class), science_alerts (no alert); gaia_source phot_variable_flag = VARIABLE (flag only, no class)'
   - 'Gaia DR3: vari_classifier_result and vari_eclipsing_binary (no entry), phot_variable_flag NOT_AVAILABLE'
   - 'NASA Exoplanet Archive TOI list and pscomppars, 10 arcsec: no match'
-  - 'Skydex (macrogrants/skydex) main at 0192b4d5 (2026-12-11 12:24 UTC) and 355 pull-request heads: no match for the Gaia ID or coordinates'
+  - 'Skydex (dexes-org/skydex) main at 0192b4d5 (2026-12-11 12:24 UTC) and 355 pull-request heads: no match for the Gaia ID or coordinates'
   - 'NOT checked: ASAS-SN (Sky Patrol / variable-star database not reachable from our environment), CDS main servers (blocked; mirrors used), TNS, OGLE/VVV variable catalogues, literature search'
   result: Not in VSX and without a variable type in SIMBAD; Gaia DR4 flags it VARIABLE but gives no class and no alert. Not covered by ZTF (Dec -63 deg). ASAS-SN not checked.
 reported_to: not yet

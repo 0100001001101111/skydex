@@ -57,7 +57,7 @@ known_check:
     - https://arxiv.org/abs/2509.05414
     - https://arxiv.org/abs/2512.07695
     - https://arxiv.org/abs/2609.37722
-    - https://github.com/macrogrants/skydex/blob/main/findings/jwst-hst-54-planet-bvoc-refutation.md
+    - https://github.com/dexes-org/skydex/blob/main/findings/jwst-hst-54-planet-bvoc-refutation.md
     - https://www.stsci.edu/jwst-program-info/program/?program=1331
     - https://www.stsci.edu/jwst-program-info/program/?program=6456
     - https://www.stsci.edu/jwst-program-info/program/?program=9256
@@ -83,7 +83,7 @@ Priority is scoped to the combined public 19-transit PRISM stack of e and its 15
 
 Espinoza et al. published four PRISM transits of e. Allen et al. developed the close-transit program and published its first observations. Rathcke & Buchhave calibrated a four-transit PRISM analysis of planet c against archival spectra of b. The present stack builds on both the original observations and the published reference method. [Espinoza et al., arXiv 2509.05414](https://arxiv.org/abs/2509.05414) · [Allen et al., arXiv 2512.07695](https://arxiv.org/abs/2512.07695) · [Rathcke & Buchhave, arXiv 2609.37722](https://arxiv.org/abs/2609.37722)
 
-Rhys Sullivan's earlier 54-planet Skydex audit includes TRAPPIST-1 e in a survey of volatile organic compounds. [54-planet audit](https://github.com/macrogrants/skydex/blob/main/findings/jwst-hst-54-planet-bvoc-refutation.md)
+Rhys Sullivan's earlier 54-planet Skydex audit includes TRAPPIST-1 e in a survey of volatile organic compounds. [54-planet audit](https://github.com/dexes-org/skydex/blob/main/findings/jwst-hst-54-planet-bvoc-refutation.md)
 
 The host position is ICRS at epoch J2000.0. The catalog query, cross-identification and position are preserved in the versioned data manifest. [Astrometric source](https://gea.esac.esa.int/archive/)
 

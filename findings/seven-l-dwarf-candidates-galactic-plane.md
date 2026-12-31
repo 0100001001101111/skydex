@@ -57,7 +57,7 @@ reproduce:
   data_inputs: "unwise.me coadds; IRSA catalogue cone searches (CatWISE2020, Gaia DR3, AllWISE, 2MASS); VizieR II/349 (PS1)"
 known_check:
   date: "2026-12-26"
-  sources: "UltracoolSheet; Honaker et al. 2026 (arXiv 2612.08216) and Karpov et al. 2025 (Zenodo 14651236), full tables matched by position; Schneider et al. 2026; Gagne et al. 2026 (arXiv 2604.22012); Brooks et al. 2024; VizieR tables of Kirkpatrick et al. 2011, 2019, 2021, 2024, Meisner et al. 2020b, Best et al. 2018, 2021, Mace et al. 2013; SIMBAD (live, 2026-12-26); Zenodo full-text search; macrogrants/skydex, derek/starlord and GitHub code search"
+  sources: "UltracoolSheet; Honaker et al. 2026 (arXiv 2612.08216) and Karpov et al. 2025 (Zenodo 14651236), full tables matched by position; Schneider et al. 2026; Gagne et al. 2026 (arXiv 2604.22012); Brooks et al. 2024; VizieR tables of Kirkpatrick et al. 2011, 2019, 2021, 2024, Meisner et al. 2020b, Best et al. 2018, 2021, Mace et al. 2013; SIMBAD (live, 2026-12-26); Zenodo full-text search; dexes-org/skydex, derek/starlord and GitHub code search"
   result: "Six of seven already published: J0601+3831 and J0621+2200 in Honaker et al. 2026 with IRTF/SpeX spectra (L7 +- 1 and d/sdL1 +- 2); J0621+2200, J2346+6657, J2331+5214, J0541+4352 and J0643-1036 in Karpov et al. 2025 as photometric candidates. The first version of this entry missed both papers. No match for J0533+3738. SIMBAD lists none of the seven."
 reported_to: "not yet"
 ---

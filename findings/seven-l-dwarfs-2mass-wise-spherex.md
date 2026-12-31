@@ -192,7 +192,7 @@ known_check:
   - source files of twelve papers, most from 2026, including arXiv 2612.08216 and 2604.22012
   - Gaia DR3 ultracool-dwarf temperatures
   - Zenodo full-text search and GitHub code search by name
-  - macrogrants/skydex code and pull-request search by name
+  - dexes-org/skydex code and pull-request search by name
   result: No spectral type found for any of the seven. SIMBAD has no object at four positions; it lists J0258+5959,
     J0148-8403 and J0455-1725 as high-proper-motion objects without a type, from Kirkpatrick et al. 2016 (AllWISE
     motion survey). J0148-8403 and J0455-1725 are also in the input list of Gagne et al. 2015. For these three only

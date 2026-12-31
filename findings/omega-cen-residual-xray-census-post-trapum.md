@@ -78,7 +78,7 @@ data:
 known_check:
   date: "2026-12-18"
   sources:
-    - "Skydex index (llms.txt and macrogrants/skydex main 5e781cbf, 1,517 findings, 2026-12-18)"
+    - "Skydex index (llms.txt and dexes-org/skydex main 5e781cbf, 1,517 findings, 2026-12-18)"
     - "Henleywillis et al. 2018"
     - "Zhao & Heinke 2023"
     - "Colom i Bernadich et al. 2026 (A&A 715, A312)"

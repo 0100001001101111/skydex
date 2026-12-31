@@ -65,7 +65,7 @@ known_check:
   date: "2026-12-25"
   sources:
     - "gaiadr3.nss_two_body_orbit, gaiadr4.bh_two_body_orbit, gaiadr4.vari_compact_companion, gaiadr4.vari_eclipsing_binary"
-    - "macrogrants/skydex (upstream/main at 194608e98, plus open and closed pull requests)"
+    - "dexes-org/skydex (upstream/main at 194608e98, plus open and closed pull requests)"
     - "SIMBAD Harvard mirror sim-coo 30 arcsec (HTTP 200, 0 objects) and identifier queries"
     - "AAVSO VSX, NASA ADS, OpenAlex, and arXiv checks recorded on 2026-12-20"
   result: "No match found on 2026-12-25 in the catalogs checked."

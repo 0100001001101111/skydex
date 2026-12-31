@@ -69,7 +69,7 @@ data:
 known_check:
   date: "2026-12-24"
   sources:
-    - "Skydex index (skydex.org/llms.txt) and GitHub code search of macrogrants/skydex, 2026-12-24"
+    - "Skydex index (skydex.org/llms.txt) and GitHub code search of dexes-org/skydex, 2026-12-24"
     - "arXiv, OpenAlex and Zenodo title/abstract searches (2026-12-24)"
     - "Pawlowski & Kroupa 2020; Sawala et al. 2023; Taibi et al. 2024; Martinez-Garcia 2026; Xu et al. 2026 (arXiv:2612.07677)"
   result: "No Skydex entry found on satellite planes, and no paper found that uses this symmetry test. Two deposits this week address the same plane with Gaia DR4 motions: Canli (doi:10.5281/zenodo.25582476) counts faint satellites near it, and Bayraktar (doi:10.5281/zenodo.25577194) compares the classical poles with simulations."

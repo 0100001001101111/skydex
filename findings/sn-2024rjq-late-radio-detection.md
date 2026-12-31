@@ -154,7 +154,7 @@ known_check:
       2024rjq, ZTF24aayucpn, ATLAS24mni, GOTO24ejz, Gaia24cfq and J140016, and for any of 225,185 parsed
       coordinate pairs within 60″: no match (nearest 2,380″). The live skydex.org index (1,302 findings,
       1,043 with coordinates) gave no name match and nothing within 60″ (nearest 7,928″); entries without
-      parsed positions are not covered. GitHub pull requests on macrogrants/skydex, open and closed: 0 for
+      parsed positions are not covered. GitHub pull requests on dexes-org/skydex, open and closed: 0 for
       2024rjq, ZTF24aayucpn and J140016 (control "VLASS" returned 1 open and 34 closed).
     - >-
       TNS: the first batch returned HTTP 429 with empty results for both the target and the AT 2021jve control.

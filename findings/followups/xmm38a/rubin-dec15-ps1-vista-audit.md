@@ -36,7 +36,7 @@ reproduce:
   files:
     - path: findings/followups/xmm38a/code/rubin-dec15-ps1-vista-audit/check_xmm38a.py
       label: "Match source IDs and refit the parent W84 and X05 positions"
-  data_inputs: "Parent ADES files at macrogrants/skydex ac8eb90ae657e14096105a77482444f3de27d37d, pinned external audit and JPL DE440. Run from the Skydex checkout."
+  data_inputs: "Parent ADES files at dexes-org/skydex ac8eb90ae657e14096105a77482444f3de27d37d, pinned external audit and JPL DE440. Run from the Skydex checkout."
 ---
 
 ## Findings

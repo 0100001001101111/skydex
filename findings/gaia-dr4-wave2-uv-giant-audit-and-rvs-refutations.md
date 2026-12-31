@@ -72,7 +72,7 @@ data:
   usage_rules: "Public archival data; open community analysis"
 known_check:
   date: "2026-12-27"
-  sources: ["macrogrants/skydex full recursive git tree (49,736 paths)", "Zenodo 10.5281/zenodo.24805011 (2026-12-04)", "arXiv:2612.15148", "Gaia DR3 nss_two_body_orbit", "eRASS1-DE / 4XMM-DR13 / CSC2.1", "AAVSO VSX"]
+  sources: ["dexes-org/skydex full recursive git tree (49,736 paths)", "Zenodo 10.5281/zenodo.24805011 (2026-12-04)", "arXiv:2612.15148", "Gaia DR3 nss_two_body_orbit", "eRASS1-DE / 4XMM-DR13 / CSC2.1", "AAVSO VSX"]
   result: "Audits 100 Wave 1 SED-unconstrained giants plus 36 Wave 2 Stage 4 elites; refutes novel DR4-only impostor 3432836796984616320 via high-S/N Gaia all_source_rvs, characterizes a warm ~15 kK WD UV excess on actively debated SB1 3798169910636154368, and provides independent SPHEREx DR1 + ZTF dark-companion confirmation for 3723361785181985280 (prior Zenodo 10.5281/zenodo.24805011 & Skydex scorecard)."
 reported_to: "not yet"
 ---

@@ -95,7 +95,7 @@ viewer_data:
 known_check:
   date: '2026-12-16'
   sources:
-  - Live macrogrants/skydex upstream main + 203 open PRs + 157,894 batch CSV rows (tools/github_preflight.py)
+  - Live dexes-org/skydex upstream main + 203 open PRs + 157,894 batch CSV rows (tools/github_preflight.py)
   - arXiv, OpenAlex, Crossref, IOP/CDS MRTs, arXiv HTML, Zenodo (19 records / 75 files / 261 archive members) & Figshare (10 records) across all 8 aliases incl. Gaia DR4/DR3 872222306365537152, SDSS J073700.04+270250.8, GALEX J073700.1+270250, 2MASS J07370005+2702508, AllWISE J073700.06+270250.9, TIC 95008567 (tools/gate6_check.py --fulltext-lit)
   - Harvard CfA SIMBAD TAP (0 matches < 5"), Harvard CfA VizieR WD/binary/variable catalogs (J/MNRAS/508/3877 GF21, J/MNRAS/463/2125 Parsons+2016, J/MNRAS/518/2991 Shahaf+2023, J/MNRAS/506/2269 El-Badry+2021, J/A+A/638/A145, J/MNRAS/467/1414, J/A+A/638/A131, II/366/catv2021 ASAS-SN, J/ApJS/249/18 ZTF, B/vsx/vsx VSX, I/357/tbooc/tbosb1/tbosb2 Gaia DR3 NSS)
   - STScI MAST Pan-STARRS1 DR2 (objID 140451142502607526 @ 0.083", 0 genuine neighbors < 6", 2 halo ghosts filtered), SDSS DR16 (V/154/sdss16, class=6 clean=1), Gaia DR4 variability tables (0 hits), & persistent Project ORTHOGON rejected ledger

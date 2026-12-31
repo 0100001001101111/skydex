@@ -33,7 +33,7 @@ known_check:
     - "AAVSO VSX (VizieR B/vsx/vsx): all 3 catalogued as ZTF automated 'SR' (semiregular red giants) — refuted here"
     - "Frostbyrne (2026-12-07, Zenodo 10.5281/zenodo.24943347): 0 curated hits in gold_new_dimming_events.csv & all_candidates.csv (present only as unlabeled IDs in 12,269-star candidates_pathwayA.txt pre-filter dump, dropped due to VSX SR label)"
     - "R. Xu (2026, Zenodo 10.5281/zenodo.25037381), R. Pinho (2026, Zenodo 10.5281/zenodo.25106902), V. Mathur (2026, Zenodo 10.5281/zenodo.25104247): 0 hits across all 3 sources"
-    - "macrogrants/skydex (3,173 findings, 1,530 coords): 0 hits across all 3 sources"
+    - "dexes-org/skydex (3,173 findings, 1,530 coords): 0 hits across all 3 sources"
     - "Gaia DR4 vari_classifier_result: UNCLASSIFIED for all 3 sources"
     - "GALEX AIS UV archive: 0 detections across all 3 sources"
     - "CDS SIMBAD TAP/HTTP: unavailable (HTTP 404/timeout during audit; marked not retrieved)"
@@ -43,7 +43,7 @@ known_check:
 
 ## Summary
 
-Automated optical period-finding pipelines frequently misclassify multi-month, dust-reddened circumstellar disk occultations as semiregular (`SR`) pulsating red giants — causing standard novelty filters that reject VSX-labeled variables to discard genuine dusty-disk systems. Using **ESA Gaia DR4 parallaxes and epoch photometry**, **SNAD ZTF DR23**, **NEOWISE-R**, **Cardelli-Clayton-Mathis (1989) interstellar-extinction-corrected 71–74 channel NASA SPHEREx DR1 spectrophotometry**, and **PSF-deblended CatWISE2020 + AllWISE photometry**, we refute the automated AAVSO VSX `SR` classifications of three Gaia `UNCLASSIFIED` stars (**0 curated hits** across all December 2026 Gaia DR4 dipper releases and `macrogrants/skydex`) and reclassify all three as **IR-clean warm-disk FGK circumstellar dippers**:
+Automated optical period-finding pipelines frequently misclassify multi-month, dust-reddened circumstellar disk occultations as semiregular (`SR`) pulsating red giants — causing standard novelty filters that reject VSX-labeled variables to discard genuine dusty-disk systems. Using **ESA Gaia DR4 parallaxes and epoch photometry**, **SNAD ZTF DR23**, **NEOWISE-R**, **Cardelli-Clayton-Mathis (1989) interstellar-extinction-corrected 71–74 channel NASA SPHEREx DR1 spectrophotometry**, and **PSF-deblended CatWISE2020 + AllWISE photometry**, we refute the automated AAVSO VSX `SR` classifications of three Gaia `UNCLASSIFIED` stars (**0 curated hits** across all December 2026 Gaia DR4 dipper releases and `dexes-org/skydex`) and reclassify all three as **IR-clean warm-disk FGK circumstellar dippers**:
 
 | Gaia DR4 Source ID | Refuted VSX Label (`SR` Period) | $d$ (pc) / $M_G$ (mag) | Gaia $T_{\mathrm{eff}}$ (K) / $A_{V,\mathrm{SFD}}$ | Multi-Archive Dipping (Gaia + ZTF) | CCM89 SPHEREx (71–74 ch) | Deblended CatWISE2020 / IR Blend Check |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -61,6 +61,6 @@ Automated optical period-finding pipelines frequently misclassify multi-month, d
 ## Honest Caveats & Null Upper Limits
 
 - **Narrow Ice & PAH Upper Limits:** In CCM89-corrected 71–74 channel SPHEREx DR1 spectra (6% continuum floor), narrow $3.05\,\mu\mathrm{m}$ $\mathrm{H_2O}$ ice, $3.29\,\mu\mathrm{m}$ PAH, and $4.27\,\mu\mathrm{m}$ $\mathrm{CO_2}$ ice features remain below $2.5\sigma$ ($Z_{3.05} \in [-1.69, +2.40]$, $Z_{\mathrm{PAH}} \in [-1.13, +2.32]$) and are reported strictly as upper limits.
-- **Prior-Art Transparency:** All three stars have **0 curated hits** in Frostbyrne (2026) `gold_new_dimming_events.csv` / `all_candidates.csv`, R. Xu (2026), R. Pinho (2026), V. Mathur (2026), and `macrogrants/skydex`. Their bare Gaia IDs appeared inside Frostbyrne's `12,269`-star `candidates_pathwayA.txt` raw pre-filter dump before being discarded as "known" due to their automated VSX `SR` labels — directly illustrating the scientific value of refuting misclassified VSX entries.
-- **SIMBAD Outage:** CDS/CfA SIMBAD endpoints returned `HTTP 404`/timeout during the audit (`simbad_status = unavailable`); classification status is directly verified against AAVSO VSX (`VizieR B/vsx/vsx`), Gaia DR4, all December 2026 Zenodo dipper archives, and `macrogrants/skydex`.
+- **Prior-Art Transparency:** All three stars have **0 curated hits** in Frostbyrne (2026) `gold_new_dimming_events.csv` / `all_candidates.csv`, R. Xu (2026), R. Pinho (2026), V. Mathur (2026), and `dexes-org/skydex`. Their bare Gaia IDs appeared inside Frostbyrne's `12,269`-star `candidates_pathwayA.txt` raw pre-filter dump before being discarded as "known" due to their automated VSX `SR` labels — directly illustrating the scientific value of refuting misclassified VSX entries.
+- **SIMBAD Outage:** CDS/CfA SIMBAD endpoints returned `HTTP 404`/timeout during the audit (`simbad_status = unavailable`); classification status is directly verified against AAVSO VSX (`VizieR B/vsx/vsx`), Gaia DR4, all December 2026 Zenodo dipper archives, and `dexes-org/skydex`.
 

@@ -67,7 +67,7 @@ known_check:
   date: "2026-12-22"
   sources:
     - "All 8 resolved aliases (5407740790666066816, DR2 5407740786353655552, TIC 134100174, TYC 8190-401-1, CPD-48 2905, CD-48 5213, UCAC4 206-036518, 2MASS J10003846-4858359) across VizieR EB/binary/triple/wide-binary catalogs (VSX, GCVS, WDS, INT4, SB9, Tokovinin MSC, Prsa+22 TESS EB, Gaia DR3 VEB, Borkovits/Rappaport/Czavalinga/Kostov compact-triple catalogs, El-Badry+21) -> 0 eclipsing/triple/quadruple hits (only DR3 single-orbit 847 d Orbital entry)"
-    - "Live GAMS, Skydex / macrogrants/skydex, arXiv API, Zenodo -> 0 hits"
+    - "Live GAMS, Skydex / dexes-org/skydex, arXiv API, Zenodo -> 0 hits"
     - "Caveat: live CDS/Harvard SIMBAD endpoints timed out on 2026-12-22; one manual SIMBAD/ADS check noted prior to publication."
 ---
 

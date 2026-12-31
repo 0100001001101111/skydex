@@ -86,7 +86,7 @@ known_check:
     - "GALAH DR4 Europium VAC (Zenodo 17737173)"
     - "ESA Gaia DR4 gaia_source & nss_* tables (all-sky; lead target Dec = -46.04 deg south of PS1)"
     - "arXiv API (multi-alias queries, HTTP 200 OK across all aliases) & Zenodo"
-    - "Skydex live findings index (macrogrants/skydex main on 2026-12-15)"
+    - "Skydex live findings index (dexes-org/skydex main on 2026-12-15)"
     - "NOT CHECKED / LIMITED: OpenAlex returned HTTP 429 rate limits; automated NASA ADS API was not queried (no API key configured)"
   result: "0 prior Ap/roAp/Przybylski-analog classifications or literature claims for all four targets across SIMBAD, Renson & Manfroid III/260, VizieR, GALAH DR4 Eu VAC, arXiv, Zenodo, and live Skydex on 2026-12-15."
 

@@ -135,7 +135,7 @@ Resolved photometry at a predicted eclipse and precise velocities through conjun
 
 ## Reproduce
 
-Run the command above in a dedicated copy. See the [analysis notes](https://github.com/macrogrants/skydex/tree/main/findings/code/tic-263176654-halo-audit) for input hashes, time conversions, assumptions, local freezes and survey credits.
+Run the command above in a dedicated copy. See the [analysis notes](https://github.com/dexes-org/skydex/tree/main/findings/code/tic-263176654-halo-audit) for input hashes, time conversions, assumptions, local freezes and survey credits.
 
 ## Corrections
 

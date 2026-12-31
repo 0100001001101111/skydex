@@ -187,7 +187,7 @@ known_check:
       coordinate pairs within 60″. The only string hit is an unrelated white dwarf (WDJ162027.70+204455.13,
       Dec +20.7°); nothing lies within 60″ (nearest 2,733″). The live skydex.org index (1,302 findings) gave no
       name match and nothing within 60″ (nearest 14,285″). Positional indexing is incomplete. GitHub pull
-      requests on macrogrants/skydex, open and closed: 0 for 2023cmt, Gaia23avj, ZTF18aaowtgn and J162027
+      requests on dexes-org/skydex, open and closed: 0 for 2023cmt, Gaia23avj, ZTF18aaowtgn and J162027
       (control "VLASS" returned 1 open and 34 closed).
     - >-
       TNS: the 60″ cone and the name query return only AT 2023cmt (ID 125233); the AT 2021jve control cone

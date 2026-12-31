@@ -35,7 +35,7 @@ evidence:
 
 [Original Skydex finding](https://skydex.org/cep-ob3b-yso-j22572702) · The finding reports a 2.1 mag fade of 2MASS J22572702+6241074 in late 2017 and a 2.4 mag rise in ZTF r from 2019 to 2025. We asked which state the star was in on the photographic sky surveys. The Digitized Sky Survey (DSS) has six plates of the field, taken on four nights from 1953 to 1993. The star is detected on all six. On every plate it is bright: 2.3-3.7 mag brighter than the 2018-2019 ZTF minimum, and close to the brightest Pan-STARRS1 (PS1) epochs of 2013.
 
-![The star on the six DSS plates and its light curve from 1953 to 2025](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/cep-ob3b-yso-j22572702/assets/dss-plates/plates_lightcurve.png)
+![The star on the six DSS plates and its light curve from 1953 to 2025](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/followups/cep-ob3b-yso-j22572702/assets/dss-plates/plates_lightcurve.png)
 
 | Plate | Date (UT) | Band | Magnitude | S/N | 5σ limit | Minus ZTF faintest year | Minus ZTF brightest year |
 |---|---|---|---|---|---|---|---|

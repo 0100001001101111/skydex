@@ -74,7 +74,7 @@ data:
 known_check:
   date: "2026-12-24"
   sources:
-    - "Skydex index (skydex.org/llms.txt) and GitHub code search of macrogrants/skydex, 2026-12-24"
+    - "Skydex index (skydex.org/llms.txt) and GitHub code search of dexes-org/skydex, 2026-12-24"
     - "arXiv, OpenAlex and Zenodo title/abstract searches (2026-12-24)"
     - "Mahida et al. 2026; Haggard et al. 2013; Tremou et al. 2018"
   result: "No Skydex entry found on accretion limits for omega Centauri. Mahida et al. (2026) and the JWST team published their own limits from single bands, and a deposit of accretion budgets for an 8,200 Msun black hole (doi:10.5281/zenodo.24219017, 2026-11-14) computes a Bondi rate without combining these non-detections. No other combined limit on this efficiency was found."

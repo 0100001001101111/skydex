@@ -44,7 +44,7 @@ data:
 known_check:
   date: "2026-12-19"
   sources:
-    - "macrogrants/skydex resolve-hubble-tension ledger"
+    - "dexes-org/skydex resolve-hubble-tension ledger"
     - "arXiv, OpenAlex, SIMBAD, NED, and COSMOGRAIL/TDCOSMO time-delay compilations"
     - "ESA Gaia DR4 grav_lens_component and DESI Legacy Surveys DR10 Tractor catalogs"
   result: "The 103-pair blind-calibrated optical+MIR chromatic microlensing ΔH₀ budget is unclaimed. Prior art is explicitly credited for GraL J1651-0417 (Stern et al. 2021 discovery; Núñez-Pizarro et al. 2026, A&A, ZTF-only delays implying C-B = +213 ± 48 d, refined here 6.0x tighter via Gaia DR4+ZTF g) and SDSS J1406+6126 (prior Skydex Gaia DR4 claim at 27.39 ± 13.94 d; 0.29σ match)."

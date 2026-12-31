@@ -113,7 +113,7 @@ Siraj, Chyba and Tremaine measured the tilt from 46 objects on orbits averaging 
 We took all 296 designated objects with well-known orbital planes, sorted them with the paper's own tool (SBDynT), and let each count by the share of its 91 possible orbits that stay free of Neptune. The fit is the paper's. For chances we used a mirror test: where an object was found, an orbit rising through the belt and its sinking twin are equally likely, wherever telescopes looked, so we swapped them at random. Plan and decision rule were fixed beforehand, though a rough first look had hinted at the answer.
 
 ## Results
-![Two maps of the belt's tilt. The centre means none, further out means more. Coloured areas show what the 46 objects and the 250 others allow, with the places of May 2025 and with the places of discovery.](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/planet-y-tilted-kuiper-belt-retest/axis_map.webp)
+![Two maps of the belt's tilt. The centre means none, further out means more. Coloured areas show what the 46 objects and the 250 others allow, with the places of May 2025 and with the places of discovery.](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/planet-y-tilted-kuiper-belt-retest/axis_map.webp)
 
 The paper does not state the date of its places, but its tilt comes back with those of May 2025, typically 11 years and 23° after discovery. Väätäinen first noticed that the signal drops with places of discovery. The reason: the 46 were found lopsidedly, north of the plane on one side of the sky and south on the other. The fit corrects for this through each object's place. With places 23° further on, the correction is wrong, and a flat belt looks tilted by 4.9 ± 3.6°.
 

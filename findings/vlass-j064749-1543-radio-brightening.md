@@ -132,7 +132,7 @@ known_check:
       RACS_0643-14_1411 and RACS_0644-12_3751, and for any decimal RA/Dec pair within 60 arcsec.
       No entry matched. The two string hits were a timestamp and a numeric grid. Positive controls
       at VLASS J093308.22+091106.3 (local) and ap-col-gaia-dr4-jwst-1184 (changed on main) returned
-      their entries. GitHub pull-request searches on macrogrants/skydex for J064749, J0647-1543 and
+      their entries. GitHub pull-request searches on dexes-org/skydex for J064749, J0647-1543 and
       89121019553469864 returned zero open or closed hits; a "VLASS" control returned hits.
       A separate scan of the public Skydex listings (1,401 entry/position pairs, 1,236 names,
       ten VLASS bundles) found no name match; the closest listed position is 7,631.5 arcsec away

@@ -57,7 +57,7 @@ known_check:
     - https://arxiv.org/abs/2406.15136
     - https://doi.org/10.3847/2041-8213/aebf65
     - https://www.stsci.edu/jwst-program-info/download/jwst/pdf/7073/
-    - https://github.com/macrogrants/skydex/blob/main/findings/lhs-1140-b-miri-eclipse3.md
+    - https://github.com/dexes-org/skydex/blob/main/findings/lhs-1140-b-miri-eclipse3.md
   result: "Known host. The LHS 1140 b MIRI entry also records the 06543/002 transit of c. The dated search located no earlier broadband analysis combining both G395M transits of c with both SOSS epochs."
 reported_to: "not yet"
 ---
@@ -74,7 +74,7 @@ The joint localized peaks are −17 ± 19 ppm at 3.3 µm and +8 ± 20 ppm at 4.3
 
 This P2 calibrated null constrains two defined template shapes on a rocky super-Earth with radius 1.27 Earth radii and equilibrium temperature 422 K. These wavelength-local limits depend on the measured correlated-noise model. Several atmospheric compositions, cloud levels and surface pressures could yield such small peaks.
 
-The existing Skydex entry by Rhys Sullivan analyzes planet b's 15 µm thermal eclipses and records the overlapping transit of c in 06543/002. That SOSS transit is common to both entries. The primary band limits here come from planet c's two G395M transits in GO 7073. [Same-host MIRI finding](https://github.com/macrogrants/skydex/blob/main/findings/lhs-1140-b-miri-eclipse3.md)
+The existing Skydex entry by Rhys Sullivan analyzes planet b's 15 µm thermal eclipses and records the overlapping transit of c in 06543/002. That SOSS transit is common to both entries. The primary band limits here come from planet c's two G395M transits in GO 7073. [Same-host MIRI finding](https://github.com/dexes-org/skydex/blob/main/findings/lhs-1140-b-miri-eclipse3.md)
 
 ## Open questions
 

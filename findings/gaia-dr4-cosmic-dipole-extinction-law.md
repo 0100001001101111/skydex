@@ -63,8 +63,8 @@ known_check:
   - Storey-Fisher et al. (2024, ApJ 964, 69; Quaia Gaia-unWISE quasar catalog) and Mittal et al. (2024, JCAP 03, 040; Quaia dipole & dust-mask sensitivity)
   - Schlafly et al. (2010, ApJ 725, 1175), Schlafly & Finkbeiner (2011, ApJ 737, 103), Schlafly et al. (2016, ApJ 821, 78), Chiang (2023, ApJ 958, 118, CSFD), Zhang & Green (2025, Science, 3D Gaia XP R_V map)
   - Lenz, Hensley & Dore (2017, ApJ 846, 38, HI4PI 21-cm E(B-V)) and Planck Collaboration XLVIII (2016, A&A 596, A109, GNILC dust)
-  - Companion Gaia DR4 astrometric quasar systematics audits (macrogrants/skydex#1878, #1885; Zenodo 10.5281/zenodo.25298054)
-  - OpenAlex, arXiv Dec 2026 astro-ph, and macrogrants/skydex (0 existing Gaia DR4 Ellis-Baldwin cosmic dipole or DR4 TGE extinction-law dipole entries)
+  - Companion Gaia DR4 astrometric quasar systematics audits (dexes-org/skydex#1878, #1885; Zenodo 10.5281/zenodo.25298054)
+  - OpenAlex, arXiv Dec 2026 astro-ph, and dexes-org/skydex (0 existing Gaia DR4 Ellis-Baldwin cosmic dipole or DR4 TGE extinction-law dipole entries)
   result: "Previous works established the >5 sigma CatWISE mid-IR dipole (Secrest+2021/2022), Quaia dust-mask sensitivity (Mittal+2024), large-scale SFD98 North-South / emissivity variations (Schlafly+2010/2016), CIB removal (Chiang 2023), and 3D Milky Way R_V maps (Zhang & Green 2025), but no prior study has (i) performed a pure-optical all-sky Gaia DR4 Ellis-Baldwin dipole test (~922k zero-prior variability quasars), (ii) detected the 14-sigma multiplicative optical extinction-law dipole across SFD98, CSFD, Planck GNILC, and 21-cm HI4PI using extragalactic quasars and demonstrated its direct CMB-axis alignment, (iii) exposed the 96-sigma multiplicative slope and SGC-NGC bias in ESA's Dec 2026 Gaia DR4 TotalGalacticExtinctionMap, or (iv) refuted a universal 3.1x CMB kinematic dipole in pure optical at 4.3-6.9 sigma."
 reported_to: "not yet"
 ---
@@ -109,7 +109,7 @@ Computed and cross-checked across six independent dust maps (`SFD98`, `CSFD`, `P
 
 ## Left out
 - Full unbinned per-quasar Parquet tables (`~120 MB` across `3.64M` QSOs) and full-resolution `Nside = 2048` FITS dust maps (`~850 MB`) are omitted per SkyDex's `500 KB` per-file limit; the exact `1,424`-cell `Nside = 16` sufficient-statistics table (`cells_nside16_dipole.csv`, `272 KB`) and `4,588`-star `Dec = 0°` table (`triangulation_dec0_stars.csv`, `483 KB`) reproduce every headline result in `results.json` offline under pure NumPy in `< 0.5 s` (and closely match full `Nside = 64` fits to `≤ 0.001` in `D_par`, where `Planck + R_G(n̂)` gives `+0.00229 ± 0.00214` [`0.47×`, `-5.99σ` vs `CatWISE`], `|b| ≥ 45°` gives `0.91×` [`-0.15σ`], and `z = 1.8–4.0` gives `1.03×` [`+0.05σ`]).
-- Companion `Gaia DR4` proper-motion astrometric systematics (`l = 1` Solar acceleration and `l = 2` SGWB/shear quadrupole) live separately in `macrogrants/skydex#1878` and `#1885`.
+- Companion `Gaia DR4` proper-motion astrometric systematics (`l = 1` Solar acceleration and `l = 2` SGWB/shear quadrupole) live separately in `dexes-org/skydex#1878` and `#1885`.
 
 ## Open questions
 - **Direct decomposition against `Zhang & Green (2025, Science)` 3D $R_V$ maps:** Separating the exact fraction of our `14σ` $\Delta R/R_0$ dipole driven by $R_V$ grain-size variations vs. dark `H₂` / far-IR emissivity variations across `Q2` (Perseus/Cetus) vs. `Q3` (Loop I / Sco–Cen) will sharpen the optical-to-mid-IR transfer function for `Rubin/LSST` and `Euclid`.

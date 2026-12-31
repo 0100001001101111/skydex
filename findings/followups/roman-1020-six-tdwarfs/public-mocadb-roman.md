@@ -19,6 +19,6 @@ I compared the six positions in Section 3 of [Fung (2026)](https://doi.org/10.52
 | T4 | T6 | 13 | J151354.7+393140.4 | T6.5 | 6355318 | 0.007 |
 | T5 | T9 | 18 | J201643.5−295644.3 | T9 | 6355323 | 0.016 |
 
-I used the more precise coordinates in the parent finding for T1 and the published positions for T2–T6. The separations are angular distances between the reported Roman positions. T2 and T6 have no counterpart in the [145-candidate table](https://github.com/macrogrants/skydex/blob/d239bea11fc84de2663610c47587fe98b3930d7e/findings/code/roman-wfi-t-dwarf-candidates/catalog.csv). The Cao et al. SkyDex catalog has no ADS bibcode listed in MOCAdb.
+I used the more precise coordinates in the parent finding for T1 and the published positions for T2–T6. The separations are angular distances between the reported Roman positions. T2 and T6 have no counterpart in the [145-candidate table](https://github.com/dexes-org/skydex/blob/d239bea11fc84de2663610c47587fe98b3930d7e/findings/code/roman-wfi-t-dwarf-candidates/catalog.csv). The Cao et al. SkyDex catalog has no ADS bibcode listed in MOCAdb.
 
 The parent finding dates Fung’s submission to December 11, one day before the Cao et al. entry. The matches document independent selections from the same imaging. The order in which the objects entered MOCAdb does not establish discovery priority.

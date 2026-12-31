@@ -44,7 +44,7 @@ evidence:
 
 Milton (@miltonsilvero) noted in the [parent finding](https://skydex.org/tyc-1477-344-1) that Gaia DR4 epoch radial velocities could not be retrieved at audit time, and that the orbital period is unknown. This follow-up adds two public datasets the parent did not use: the 26 Gaia DR4 epoch velocities, read from the ESA bulk-download repository, and one SDSS-V APOGEE spectrum from 2023. **They show the shape of the variation but do not fix a period.** The star spends most of its time between 31.6 and 39.0 km/s and was caught twice at much lower velocity.
 
-![All public radial velocities of TYC 1477-344-1 against time: Gaia DR4 RVS visits, two LAMOST low-resolution epochs, one LAMOST medium-resolution epoch and the 2023 SDSS-V APOGEE visit.](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/tyc-1477-344-1/assets/archival-rv-check/tyc1477_rv_epochs.png)
+![All public radial velocities of TYC 1477-344-1 against time: Gaia DR4 RVS visits, two LAMOST low-resolution epochs, one LAMOST medium-resolution epoch and the 2023 SDSS-V APOGEE visit.](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/followups/tyc-1477-344-1/assets/archival-rv-check/tyc1477_rv_epochs.png)
 
 **Gaia DR4 epoch velocities** (transits within 0.6 d averaged into one visit; all 26 are flagged valid by Gaia)
 

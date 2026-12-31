@@ -57,8 +57,8 @@ known_check:
     - https://arxiv.org/abs/2406.15136
     - https://arxiv.org/abs/2608.19120
     - https://arxiv.org/abs/2403.13265
-    - https://github.com/macrogrants/skydex/blob/main/findings/lhs-1140-b-miri-eclipse3.md
-    - https://github.com/macrogrants/skydex/blob/main/findings/lhs-1140-c-jwst.md
+    - https://github.com/dexes-org/skydex/blob/main/findings/lhs-1140-b-miri-eclipse3.md
+    - https://github.com/dexes-org/skydex/blob/main/findings/lhs-1140-c-jwst.md
     - https://www.stsci.edu/jwst-program-info/program/?program=2334
     - https://www.stsci.edu/jwst-program-info/program/?program=6543
     - https://www.stsci.edu/jwst-program-info/program/?program=7073
@@ -81,9 +81,9 @@ The atmosphere-family H2 improves on a flat spectrum by 23.1 BIC units, yet the 
 
 Priority is scoped to the combined nine-visit broadband transmission stack incorporating all three GO 7073 G395M visits. The two carbon limits depend on the stellar model and measured noise. The observations leave room for an atmosphere with weak bands. Their peak contrasts alone cannot establish an ocean or distinguish a surface from a cloud deck.
 
-Damiano et al. published the G235H/G395H spectrum. Cadieux et al. reported NIRISS broadband transmission and Gressier et al. analyzed four SOSS transits around the helium line. Rhys Sullivan's Skydex entry lhs-1140-b-miri-eclipse3 measures the planet's 15 µm thermal emission during secondary eclipse. This release measures wavelength-dependent starlight blocked during transit. [Damiano et al., arXiv 2403.13265](https://arxiv.org/abs/2403.13265) · [Cadieux et al., arXiv 2406.15136](https://arxiv.org/abs/2406.15136) · [Gressier et al., arXiv 2608.19120](https://arxiv.org/abs/2608.19120) · [Rhys Sullivan's Skydex finding](https://github.com/macrogrants/skydex/blob/main/findings/lhs-1140-b-miri-eclipse3.md)
+Damiano et al. published the G235H/G395H spectrum. Cadieux et al. reported NIRISS broadband transmission and Gressier et al. analyzed four SOSS transits around the helium line. Rhys Sullivan's Skydex entry lhs-1140-b-miri-eclipse3 measures the planet's 15 µm thermal emission during secondary eclipse. This release measures wavelength-dependent starlight blocked during transit. [Damiano et al., arXiv 2403.13265](https://arxiv.org/abs/2403.13265) · [Cadieux et al., arXiv 2406.15136](https://arxiv.org/abs/2406.15136) · [Gressier et al., arXiv 2608.19120](https://arxiv.org/abs/2608.19120) · [Rhys Sullivan's Skydex finding](https://github.com/dexes-org/skydex/blob/main/findings/lhs-1140-b-miri-eclipse3.md)
 
-The same host also has a Skydex transmission study of planet c. The two reductions share the double-transit visit DD 6543/002. [Sibling c transmission study](https://github.com/macrogrants/skydex/blob/main/findings/lhs-1140-c-jwst.md)
+The same host also has a Skydex transmission study of planet c. The two reductions share the double-transit visit DD 6543/002. [Sibling c transmission study](https://github.com/dexes-org/skydex/blob/main/findings/lhs-1140-c-jwst.md)
 
 The host position is ICRS at epoch J2000.0. The catalog query, cross-identification and position are preserved in the versioned data manifest. [Astrometric source](https://gea.esac.esa.int/archive/)
 

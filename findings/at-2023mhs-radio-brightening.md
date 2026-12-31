@@ -103,7 +103,7 @@ known_check:
   date: "2026-12-15"
   sources:
     - >-
-      Skydex macrogrants/skydex main 3e31ebf2, refreshed at 68d7caad, 00102b48 and d5fa64aa.
+      Skydex dexes-org/skydex main 3e31ebf2, refreshed at 68d7caad, 00102b48 and d5fa64aa.
       Searched tracked findings, follow-ups and supporting text for 2023mhs, ZTF23aaqdjhi,
       ATLAS23njv, J134315.6x+19150x, J1343+1915, GLADE+ 2444194 and sexagesimal variants.
       ZTF23aadjahi was a search variant only. No name hit or coordinate match within 60 arcsec of

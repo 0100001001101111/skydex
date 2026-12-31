@@ -41,7 +41,7 @@ reproduce:
 
 We looked for images of PSDN01 taken before 2019 and for DECam exposures that the discovery did not use. We also tested the Pan-STARRS1 (PS1) precovery with a separate method. All predictions come from our own N-body fit to the 12 DECam (W84) positions in `PSDN01_ades.psv`. That fit reproduces the skydex DECam-only orbit and every residual to 0.001 arcsec (a = 730.43 au, rms 0.0966 arcsec). [Original Skydex finding](https://skydex.org/decam-etno-psdn01)
 
-![Four panels: DECam forced photometry, PS1 stack map, a over 20 Myr, and the semimajor axis with errors](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/decam-etno-psdn01/assets/archive-precovery-audit/fig_psdn01_precovery.png)
+![Four panels: DECam forced photometry, PS1 stack map, a over 20 Myr, and the semimajor axis with errors](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/followups/decam-etno-psdn01/assets/archive-precovery-audit/fig_psdn01_precovery.png)
 
 - **The prediction is tight.** The DECam-only orbit places PSDN01 to 1.2 × 0.13 arcsec (1 sigma) in January 2010 and to 0.55 arcsec in 2014. A search before 2019 therefore needs depth, not area. The predicted V is 24.0 in 2010, 23.8 in 2013 and 23.6 in 2016 (H_V = 7.32, r_h = 45.7 to 42.1 au).
 - **No archive image before 2019 is deep enough.**

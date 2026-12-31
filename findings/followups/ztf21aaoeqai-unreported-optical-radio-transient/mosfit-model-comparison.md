@@ -47,7 +47,7 @@ reproduce:
 
 ## What this adds
 
-[Joshua Wolk's follow-up](https://github.com/macrogrants/skydex/blob/main/findings/followups/ztf21aaoeqai-unreported-optical-radio-transient/radio-brightening-2026.md) showed that a supernova template matches the 2021 flare. Here I fit physical models to see which power sources the light curve allows, and what each one implies for the redshift and the radio source.
+[Joshua Wolk's follow-up](https://github.com/dexes-org/skydex/blob/main/findings/followups/ztf21aaoeqai-unreported-optical-radio-transient/radio-brightening-2026.md) showed that a supernova template matches the 2021 flare. Here I fit physical models to see which power sources the light curve allows, and what each one implies for the redshift and the radio source.
 
 - **Not classified.** Radioactive nickel, a magnetar and shocks in dense gas all fit. The light curve does not choose between them.
 - **Tidal disruption fits badly**, at least as MOSFiT models it.

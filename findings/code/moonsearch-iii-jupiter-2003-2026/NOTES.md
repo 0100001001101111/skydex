@@ -74,7 +74,7 @@ I also propagated the two orbits to observations behind the SkyDex field-proximi
 
 ## Two additions on 26 December 2026
 
-The [first release](https://github.com/macrogrants/skydex/tree/dc1167ddd431f2e94473910ba5280b05d4ddadf5/findings/code/moonsearch-iii-jupiter-2003-2026) contained four orbits and 88 positions. The additional 59 positions extend the same study. They contribute 21 ITF measurements and 38 archival positions on 102 exposures. The earlier orbit solutions, measurements and gallery are unchanged. The two new fits use the original ITF directions and a 0.35″ input uncertainty per axis where no errors were reported. The archive r magnitudes are approximate Pan-STARRS r estimates. The exposure table gives the physical filters.
+The [first release](https://github.com/dexes-org/skydex/tree/dc1167ddd431f2e94473910ba5280b05d4ddadf5/findings/code/moonsearch-iii-jupiter-2003-2026) contained four orbits and 88 positions. The additional 59 positions extend the same study. They contribute 21 ITF measurements and 38 archival positions on 102 exposures. The earlier orbit solutions, measurements and gallery are unchanged. The two new fits use the original ITF directions and a 0.35″ input uncertainty per axis where no errors were reported. The archive r magnitudes are approximate Pan-STARRS r estimates. The exposure table gives the physical filters.
 
 ### JD-30932A4A89-B
 

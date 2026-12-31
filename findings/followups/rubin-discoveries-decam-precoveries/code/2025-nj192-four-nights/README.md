@@ -10,7 +10,7 @@ In joint.csv, mjd gives UTC, ra and dec are degrees and site is the MPC observat
 
 - stack — Eight disjoint half-night centroids from this reduction. The times average the exposure midpoints. Centroids within one night share the same astrometric calibration environment.
 - rubin — All 24 X05 positions returned for 2025 NJ192 by the [Minor Planet Center](https://data.minorplanetcenter.net/api/get-obs) on 2026-12-30 (ADES_DF). Both fits share these observations.
-- cerati — The three probable W84 positions in Gioele Cerati’s [published table](https://github.com/macrogrants/skydex/blob/3c27592dab36ddc0239d8ed20adeded4bb5b6b7f/findings/code/rubin-discoveries-decam-precoveries/psv/archival_positions_ades.psv), [arXiv:2611.38833](https://arxiv.org/abs/2611.38833). They were excluded from our four-night fit and image search.
+- cerati — The three probable W84 positions in Gioele Cerati’s [published table](https://github.com/dexes-org/skydex/blob/3c27592dab36ddc0239d8ed20adeded4bb5b6b7f/findings/code/rubin-discoveries-decam-precoveries/psv/archival_positions_ades.psv), [arXiv:2611.38833](https://arxiv.org/abs/2611.38833). They were excluded from our four-night fit and image search.
 
 ## Repeat the image measurement
 

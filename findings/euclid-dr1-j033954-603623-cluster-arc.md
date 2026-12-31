@@ -60,7 +60,7 @@ known_check:
   date: "2026-12-20"
   sources:
     - "29,377 local known-lens compilation (incl. ECLIPSE DR1, Euclid Q1, Lemon+2023; nearest 364.0 arcsec)"
-    - "VizieR strong-lens catalogs, NASA ADS, OpenAlex, DESI DR1, macrogrants/skydex (upstream/main)"
+    - "VizieR strong-lens catalogs, NASA ADS, OpenAlex, DESI DR1, dexes-org/skydex (upstream/main)"
     - "SIMBAD: CDS TAP returned HTTP 404 on 2026-12-20; Harvard SIMBAD mirror (sim-coo, 30 arcsec) returned HTTP 200 with 0 objects; NED timed out on initial query"
   result: "No match found on 2026-12-20 in the catalogs checked (nearest known lens EUCL-DR1-L019951 is 364.0 arcsec away)."
 reported_to: "not yet"

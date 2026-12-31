@@ -121,7 +121,7 @@ We flew 17,244 asteroids forward to 2050 and noted each pass in front of 942 nak
 | Houston, Bush Airport | 3:20:40 am | 33% |
 | Havana, old town | 4:21:36 am | 36% |
 
-The two paths cross near Bronte, Texas, a town of about 1,000 people. The [full table](https://github.com/macrogrants/skydex/blob/main/findings/code/bright-stars-vanish-autumn-2027/bright-star-vanishings.csv) runs to 2050.
+The two paths cross near Bronte, Texas, a town of about 1,000 people. The [full table](https://github.com/dexes-org/skydex/blob/main/findings/code/bright-stars-vanish-autumn-2027/bright-star-vanishings.csv) runs to 2050.
 
 **Tests.** The same method puts New York 2 km from the centre line for Regulus in 2014, and Córdoba and Miami inside Betelgeuse's shadow in 2023.
 

@@ -61,7 +61,7 @@ known_check:
   date: "2026-12-21"
   sources:
     - "Strict dtype=str int64 local known_compact_objects.csv (23,930 rows, 41,085 IDs; caught 95 leaked Hipparcos IDs including positive control HIP 83714 = 4U 1700+24)"
-    - "Live skydex.org/llms.txt (620 KB; caught and excluded HIP 26152 / HD 37044 / 2909176963869265536 published 2026-12-13) and GitHub macrogrants/skydex (100 PRs)"
+    - "Live skydex.org/llms.txt (620 KB; caught and excluded HIP 26152 / HD 37044 / 2909176963869265536 published 2026-12-13) and GitHub dexes-org/skydex (100 PRs)"
     - "Live tap.gams-triage.org (4 tables), 101 Nov-Dec 2026 Gaia DR4 Zenodo records (150 unpacked files; positive control 3409965993053229952 verified), arXiv API, CfA Sesame, 23 VizieR binary/RV/composite catalogs"
     - "Zenodo archive Concept DOI 10.5281/zenodo.25403307 (release v1.3.1)"
 ---

@@ -74,7 +74,7 @@ known_check:
     - "17 targeted VizieR strong-lens catalogs (15 arcsec cone: Jacobs+19, Rojas+22, Huang+20/21, Storfer+24, Dawes+23, Canameras+20/21, Diehl+17, O'Donnell+22, Savary+22, Zaborowski+23, Lemon+20/23, GraL, Shu+22)"
     - "ESA Gaia DR4 TAP (5 arcsec foreground star check & 60 arcsec bright-star check; Dec = -52.70 deg)"
     - "MAST CAOM HST/JWST/HLA archive (1 arcmin footprint)"
-    - "Live Skydex findings index & recent PRs (macrogrants/skydex main on 2026-12-16; previously listed as an unaudited held-out candidate in roman-wfi-three-strong-lenses)"
+    - "Live Skydex findings index & recent PRs (dexes-org/skydex main on 2026-12-16; previously listed as an unaudited held-out candidate in roman-wfi-three-strong-lenses)"
     - "NOT CHECKED / LIMITED: SLED (CAPTCHA-gated), lenscat GitHub CSV (HTTP 404), IRSA AllWISE TAP & OpenAlex (timeout/HTTP 429), automated NASA ADS API not queried (no API key configured)"
   result: "0 prior strong-lens claims across SIMBAD, 17 VizieR lens catalogs, MAST HST/JWST frames, and live Skydex findings on 2026-12-16 (held out of our earlier roman-wfi-three-strong-lenses submission pending this independent true-PSF & raw-L2 audit)."
 

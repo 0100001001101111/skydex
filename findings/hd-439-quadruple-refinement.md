@@ -650,7 +650,7 @@ reported_to: not yet
 ---
 ## Credit and prior listing
 
-[Skydex PR #184](https://github.com/macrogrants/skydex/pull/184) listed HD 439 and its neighbour as `CAND_5EX_059`, with **four robust components and a possible fifth**. It left the 4.58-day signal on B open pending a velocity test. That listing called the long-period companion Bc. Here Ba+Bb denotes the candidate long-period pair on B.
+[Skydex PR #184](https://github.com/dexes-org/skydex/pull/184) listed HD 439 and its neighbour as `CAND_5EX_059`, with **four robust components and a possible fifth**. It left the 4.58-day signal on B open pending a velocity test. That listing called the long-period companion Bc. Here Ba+Bb denotes the candidate long-period pair on B.
 
 The orbits themselves are ESA's. Gaia DR4 `nss_two_body_orbit` published the 915-day orbit of HD 439 (`Orbital`, `OrbitalAlternative` and `SB1` rows), the ~1,973-day orbit of B, and `nss_multiple_orbits` published B's `OrbitalAlternativeMultiple` solution with the 2,022-day outer and 4.58-day inner periods. `nss_masses` published the companion masses. What this page adds is an independent refit of both stars' epoch data and a radial-velocity test of the 4.58-day orbit.
 

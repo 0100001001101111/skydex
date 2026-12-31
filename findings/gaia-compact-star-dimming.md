@@ -196,7 +196,7 @@ Eighteen fields have a qualifying visit with both blue and red measurements fain
 
 Fast imaging could help separate J1727−5909 from its neighbors and test whether the decline recurs. The comparison visits generally have higher signal-to-noise for this star. The time between visits does not establish an orbital period. Faint stars and crowded fields can mimic dips, and the comparison counts are descriptive because the visits were selected for faintness.
 
-The [catalog](https://github.com/macrogrants/skydex/blob/main/findings/code/gaia-compact-star-dimming/catalog.csv) lists 15 earlier ID matches. A source may appear as a comparison or rejected candidate. These matches alone do not establish a prior report of a dip. Examples include [Hixson's eclipse search](https://skydex.org/wd-j1624-j1804-eclipse-candidates) and an [earlier TESS test](https://skydex.org/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-tess-confirms-16-more-outside-ztf) of the last star.
+The [catalog](https://github.com/dexes-org/skydex/blob/main/findings/code/gaia-compact-star-dimming/catalog.csv) lists 15 earlier ID matches. A source may appear as a comparison or rejected candidate. These matches alone do not establish a prior report of a dip. Examples include [Hixson's eclipse search](https://skydex.org/wd-j1624-j1804-eclipse-candidates) and an [earlier TESS test](https://skydex.org/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-tess-confirms-16-more-outside-ztf) of the last star.
 
 ## Corrections
 

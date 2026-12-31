@@ -66,7 +66,7 @@ known_check:
   date: "2026-12-21"
   sources:
     - "All 19 CfA Sesame aliases (HIP 18880, HD 25140, BD+58 687, SAO 24363, NSV 1435, TIC 356034417, 470429112263179520) across 2026 DR4 Zenodo records (0 hits for dark-companion claims)"
-    - "Live skydex.org/llms.txt, GitHub macrogrants/skydex, GAMS DR4, arXiv API, and NASA ADS (0 hits)"
+    - "Live skydex.org/llms.txt, GitHub dexes-org/skydex, GAMS DR4, arXiv API, and NASA ADS (0 hits)"
     - "Composite-binary and multiplicity catalogs: WDS, INT4, SB9, Hipparcos-1 MultFlag (0 hits; de Medeiros & Mayor 1999 previously flagged HD 25140 as SB)"
 reported_to: "Prepared for AAS Research Notes (RNAAS); archived in v1.5.2 at https://doi.org/10.5281/zenodo.25633718 (Concept DOI https://doi.org/10.5281/zenodo.25403307; GitHub https://github.com/AlchemistChaos/gaia-dr4-dark-companions/releases/tag/v1.5.2)"
 ---

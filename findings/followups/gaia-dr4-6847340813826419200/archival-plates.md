@@ -47,7 +47,7 @@ reproduce:
 
 The parent finding shows a 4.2-year flat Gaia baseline before the 2019 fade. Here I ask what the star did before the modern surveys and whether the plates show an earlier fade. The answer from the Digitized Sky Survey is that **the star was at its pre-event brightness on every plate that reaches it: 1954, 1977, 1992 and 1994.** The Harvard plates (DASCH) are too shallow to say anything.
 
-![DSS cutouts of the star on five plates from 1954 to 1994, and its brightness relative to the pre-event level from 1890 to 2026: DSS plates, DASCH limits, Gaia DR4 G, r-band points from the parent finding and ASAS-SN g monthly means.](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/gaia-dr4-6847340813826419200/assets/archival-plates/dss_plates_lightcurve.png)
+![DSS cutouts of the star on five plates from 1954 to 1994, and its brightness relative to the pre-event level from 1890 to 2026: DSS plates, DASCH limits, Gaia DR4 G, r-band points from the parent finding and ASAS-SN g monthly means.](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/followups/gaia-dr4-6847340813826419200/assets/archival-plates/dss_plates_lightcurve.png)
 
 Top: 80″ cutouts, north up, east left; the ticks mark the star. Bottom: brightness relative to the pre-event level, fainter down. Squares are the DSS plates. Grey symbols are DASCH, shown only for the 90 plates whose limit comes within 0.5 mag of the star. On the right are Gaia DR4 G, the r-band points from the parent finding, and the ASAS-SN g monthly means from the [lightcurve-extension-2026](https://skydex.org/gaia-dr4-6847340813826419200#followup-lightcurve-extension-2026) follow-up.
 

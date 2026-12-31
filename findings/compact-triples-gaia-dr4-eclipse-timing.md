@@ -609,7 +609,7 @@ known_check:
   - AAVSO VSX detail pages (no remarks on file)
   - VizieR, including Multiple Star Catalog 2026-06-19 and Shahaf et al. 2023 and 2024
   - 'Zenodo: metadata by every name and id, and the files of 76 related deposits searched by id and position'
-  - 'Skydex: fresh clone of macrogrants/skydex at babb5ceb (2026-12-15 02:38 UTC), names, ids and 120 arcsec around each star'
+  - 'Skydex: fresh clone of dexes-org/skydex at babb5ceb (2026-12-15 02:38 UTC), names, ids and 120 arcsec around each star'
   - 'arXiv: API by every name and id, and the astro-ph listing of the past week (640 papers, to 2612.19019)'
   - 'Published times of minima of V572 Lyr: IBVS 5060, 5224 and 6149, OEJV 94, Marchini et al. 2011 (JAAVSO 39, 102)'
   result: No earlier claim of a third body found for any of the three. Roberts 2026 ran the same method on 1,839 systems and did not test these three. A Zenodo record of Gaia SB1 inclinations (doi:10.5281/zenodo.25208722) lists the Gaia SB1 row of TYC 7755-1138-1 without a triple claim. Each search had a control that it found.

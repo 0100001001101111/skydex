@@ -645,7 +645,7 @@ Judgment, per signal, with the reasons for and against:
 
 ## Reproduce
 
-All code, per-candidate results and the binned folds are in findings/code/k2-m-dwarf-transit-candidates-5/. The plotted folds rebuild with python3 findings/code/k2-m-dwarf-transit-candidates-5/pipeline/fold_data.py given the search helpers (k2lib.py is included; the exolib detrending helper and the data directory are not committed, and the paths in the scripts point at the working directory used). Public inputs: MAST EVEREST v2, K2SFF, target pixel files (C13, C14), Gaia DR3, TESScut. Checker: scripts/check_finding.py from macrogrants/skydex main.
+All code, per-candidate results and the binned folds are in findings/code/k2-m-dwarf-transit-candidates-5/. The plotted folds rebuild with python3 findings/code/k2-m-dwarf-transit-candidates-5/pipeline/fold_data.py given the search helpers (k2lib.py is included; the exolib detrending helper and the data directory are not committed, and the paths in the scripts point at the working directory used). Public inputs: MAST EVEREST v2, K2SFF, target pixel files (C13, C14), Gaia DR3, TESScut. Checker: scripts/check_finding.py from dexes-org/skydex main.
 
 ## Corrections
 

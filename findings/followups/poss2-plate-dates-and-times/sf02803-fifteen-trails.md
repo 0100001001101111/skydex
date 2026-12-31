@@ -280,7 +280,7 @@ reproduce:
 
 ## When did the shutter open?
 
-The [survey list](https://gsss.stsci.edu/SkySurveys/SurveyPlateList.txt) puts this photograph in 1952. Thomas Coffy identified the placeholder and proposed October 2, 1989. Erich Hixson recovered 17 starts among the 39 placeholders. His [table](https://github.com/macrogrants/skydex/blob/main/findings/followups/poss2-plate-dates-and-times/code/where-the-day-is-lost/placeholders.csv) leaves this one open. The ESO header for SF02803 (XP553, A0AN) gives that October date and an 85-minute exposure, with no usable time.
+The [survey list](https://gsss.stsci.edu/SkySurveys/SurveyPlateList.txt) puts this photograph in 1952. Thomas Coffy identified the placeholder and proposed October 2, 1989. Erich Hixson recovered 17 starts among the 39 placeholders. His [table](https://github.com/dexes-org/skydex/blob/main/findings/followups/poss2-plate-dates-and-times/code/where-the-day-is-lost/placeholders.csv) leaves this one open. The ESO header for SF02803 (XP553, A0AN) gives that October date and an 85-minute exposure, with no usable time.
 
 I estimate **10:48 to 12:12 UT**, with several minutes of uncertainty. A moving asteroid draws a line during an exposure. Given its motion, both ends of that line can tell time.
 

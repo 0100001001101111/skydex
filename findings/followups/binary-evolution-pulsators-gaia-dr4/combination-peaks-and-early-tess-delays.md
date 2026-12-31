@@ -174,4 +174,4 @@ A comparison star, TIC 201252114, has an even stronger periodic timing signal. I
 
 Both candidates' pulsations have sped up recently. Two of ten comparison stars show faster decreases in ASAS-SN g. Neither that trend nor the unusually strong combination peaks establish low mass. I found no convincing second set of calcium lines, and the inferred inclinations depend strongly on companion light. High-resolution spectra of Cas at opposite orbital quadratures would be my first choice to look for the companion.
 
-Methods and sensitivity tests are in [the attached notes](https://github.com/macrogrants/skydex/blob/main/findings/followups/binary-evolution-pulsators-gaia-dr4/code/combination-peaks-and-early-tess-delays/methods.md). This work uses data from ESA’s Gaia mission processed by DPAC, NASA TESS via MAST, ASAS and ASAS-SN.
+Methods and sensitivity tests are in [the attached notes](https://github.com/dexes-org/skydex/blob/main/findings/followups/binary-evolution-pulsators-gaia-dr4/code/combination-peaks-and-early-tess-delays/methods.md). This work uses data from ESA’s Gaia mission processed by DPAC, NASA TESS via MAST, ASAS and ASAS-SN.

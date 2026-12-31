@@ -12,7 +12,7 @@ Run from the folder containing this file with Python, NumPy, pandas and SciPy.
 python3 -B replay_release.py
 ```
 
-With Matplotlib and Pillow installed, add `--figure rates.webp` to regenerate the eastward rate plot. The animation is the original SkyDex [Webb blink](https://github.com/macrogrants/skydex/blob/main/findings/assets/jpb25-webb-three-visit-distance/motion.webp) of visits B and C. The [original code package](https://github.com/macrogrants/skydex/tree/main/findings/code/jpb25-webb-three-visit-distance) supplies the image and calibration workflow.
+With Matplotlib and Pillow installed, add `--figure rates.webp` to regenerate the eastward rate plot. The animation is the original SkyDex [Webb blink](https://github.com/dexes-org/skydex/blob/main/findings/assets/jpb25-webb-three-visit-distance/motion.webp) of visits B and C. The [original code package](https://github.com/dexes-org/skydex/tree/main/findings/code/jpb25-webb-three-visit-distance) supplies the image and calibration workflow.
 
 This offline script fits the reduced records, checks the output tables, tests the association and screens the Hubble archive footprints. It needs no credentials, network or external files. To compare the input tables against the actual public release, install Astropy and requests and run the optional command below. It reads four files, about 5.6 MB total, from the CADC public archive into a directory of your choice. The script retries the public CADC archive and checks every SHA-256 digest before using the file.
 

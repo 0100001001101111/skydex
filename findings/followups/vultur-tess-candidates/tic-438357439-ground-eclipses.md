@@ -29,7 +29,7 @@ reproduce:
     - {label: "Optical recurrence and resolved infrared photometry", path: findings/followups/vultur-tess-candidates/assets/tic-438357439-ground-eclipses/ground-eclipses.png}
 ---
 
-Gilang Adam reported a dip in the TESS aperture of TIC 438342844. Kostov et al. had flagged its neighbor TIC 438357439 as eclipse-like. Tim Lantin then traced five TESS eclipses, recurring every 28.8136 days, to that neighbor. This follow-up asks whether independent telescopes saw the neighbor dim at the predicted times. [VULTUR finding](https://skydex.org/vultur-tess-candidates) · [Kostov et al., Table 2](https://content.cld.iop.org/journals/0067-0049/279/2/50/revision1/apjsade2d8t2_mrt.txt) · [Lantin's TESS analysis](https://github.com/macrogrants/skydex/pull/48)
+Gilang Adam reported a dip in the TESS aperture of TIC 438342844. Kostov et al. had flagged its neighbor TIC 438357439 as eclipse-like. Tim Lantin then traced five TESS eclipses, recurring every 28.8136 days, to that neighbor. This follow-up asks whether independent telescopes saw the neighbor dim at the predicted times. [VULTUR finding](https://skydex.org/vultur-tess-candidates) · [Kostov et al., Table 2](https://content.cld.iop.org/journals/0067-0049/279/2/50/revision1/apjsade2d8t2_mrt.txt) · [Lantin's TESS analysis](https://github.com/dexes-org/skydex/pull/48)
 
 ![Left, the neighbor dims more than the original target at all ten ASAS-SN events. Right, two VISTA measurements of the neighbor are fainter than their comparison stars.](assets/tic-438357439-ground-eclipses/ground-eclipses.png)
 

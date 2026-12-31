@@ -130,7 +130,7 @@ known_check:
   sources:
     - "Live MPC get-obs & fresh Distant.txt (2026-12-16): confirmed 2025 LJ2 (41 X05 obs, 2025 only), 2026 EH143 (15 X05 obs, 2026 only), and 2026 EV140 (22 X05 obs, 2026 only) are strictly 1-opposition objects with zero 2019–2024 archival observations"
     - "IMCCE SkyBoT 30\" conesearch & JPL Horizons ephemeris checks across all 11 archival epochs: 0 interlopers within 10\" (closest known mover is numbered outer MBA (800149) 2014 DR32 at 13.86\" / 208σ via JPL Horizons POS_3sigma = 0.200\" from 2025 LJ2 on 2021-05-23)"
-    - "Full macrogrants/skydex main & PR scan, Cerati et al. (arXiv:2611.38833), rubin.community/latest, Belzedar94/rubin-fink-146-tno-recoveries, arXiv, and Zenodo: 0 prior archival recovery claims for 2025 LJ2, 2026 EH143, or 2026 EV140"
+    - "Full dexes-org/skydex main & PR scan, Cerati et al. (arXiv:2611.38833), rubin.community/latest, Belzedar94/rubin-fink-146-tno-recoveries, arXiv, and Zenodo: 0 prior archival recovery claims for 2025 LJ2, 2026 EH143, or 2026 EV140"
   result: "All three targets are strictly single-opposition Rubin (X05) objects in MPC with zero prior 2019–2024 archival recoveries across MPC, SkyBoT, arXiv, Zenodo, Cerati et al., Belzedar94, rubin.community, or Skydex as of 2026-12-16."
 reported_to: "not yet"
 ---

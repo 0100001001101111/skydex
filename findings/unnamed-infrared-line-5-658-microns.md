@@ -358,7 +358,7 @@ The attached `numbers.py` has a simpler fit and gets 55 times the noise for IC 4
 
 ## How we tested it
 
-The plan for the Orion Bar was frozen on 24 December 2026, before we read any data of the 18 lines. It allowed "very probably germanium" only if every test was passed. Two can't tell, so the word is "candidate". More tests are in the [README of the code folder](https://github.com/macrogrants/skydex/blob/main/findings/code/unnamed-infrared-line-5-658-microns/README.md).
+The plan for the Orion Bar was frozen on 24 December 2026, before we read any data of the 18 lines. It allowed "very probably germanium" only if every test was passed. Two can't tell, so the word is "candidate". More tests are in the [README of the code folder](https://github.com/dexes-org/skydex/blob/main/findings/code/unnamed-infrared-line-5-658-microns/README.md).
 
 | Test | Mark | Outcome |
 |---|---|---|

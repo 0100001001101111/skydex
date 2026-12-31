@@ -367,7 +367,7 @@ On **2026-12-16 and 2026-12-17 UTC**, I audited all primary stellar, TOI, KOI/KI
    - **RAVEN (Lafarga et al. 2026, all 4 tables):** `0` validated entries across all `7` planets (`TOI-5519.01` appears only as vetted-not-validated with `prob_raven = 0.9468 < 0.99`; `TOI-2101.01` appears only in `vet_table.csv` with `prob_positional = 0.9783 < 0.99`).
    - **Piccinini et al. (2026), Escolà-Rodrigo et al. (2026), Sharma (2026, where queried), & Eumemic catalogs:** `0` prior validations across all `7` targets.
    - **`auto-fpp.com` live API** (queried for `TOI-2101` and `TOI-280`): `0` hits for `TOI-2101`; `TOI-280.01` classified strictly as `Inconclusive` (`NFPP = 1.31e-3 > 1e-3`, unvalidated).
-   - **arXiv, Crossref, DataCite, OpenAlex, Zenodo, Skydex (`macrogrants/skydex` `main`, `findings/code/`, and open PRs), & global GitHub search:** `0` competing validations or confirmations across all `7` targets (all non-blocking catalog mentions — such as Dzygunenko et al. 2026 recording the `4.07 d` rotational modulation of `TIC 43276438`, Nabbie et al. 2026 TTV catalog, and survey/metallicity tables — were individually triaged).
+   - **arXiv, Crossref, DataCite, OpenAlex, Zenodo, Skydex (`dexes-org/skydex` `main`, `findings/code/`, and open PRs), & global GitHub search:** `0` competing validations or confirmations across all `7` targets (all non-blocking catalog mentions — such as Dzygunenko et al. 2026 recording the `4.07 d` rotational modulation of `TIC 43276438`, Nabbie et al. 2026 TTV catalog, and survey/metallicity tables — were individually triaged).
 
 ## Confidence & Caveats
 

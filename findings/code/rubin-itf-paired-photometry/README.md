@@ -42,7 +42,7 @@ The offline extract omits unrelated X05 reports. To check completeness or the sh
 | 22 December 2026 01:27:00 | 8,946,542 | 70,682 | 69,014 |
 | 24 December 2026 07:27:01 | 8,932,631 | 70,621 | 68,953 |
 
-Input SHA256 checksums are in `audit.py`. The third input is the [Schlichter finding](https://github.com/macrogrants/skydex/blob/main/findings/sky-hunt-itf-links-2026-12.md) as retrieved on 25 December. The main branch can change too.
+Input SHA256 checksums are in `audit.py`. The third input is the [Schlichter finding](https://github.com/dexes-org/skydex/blob/main/findings/sky-hunt-itf-links-2026-12.md) as retrieved on 25 December. The main branch can change too.
 
 ```sh
 python3 findings/code/rubin-itf-paired-photometry/audit.py \

@@ -2,7 +2,7 @@
 
 ## Sources, times and reference frames
 
-[R1400-S084 and R1400-K004 are local IDs in the original Roman study](https://skydex.org/roman-1400-xmm-lss-tnos). Credit for the catalog and the proposed identifications belongs to @lbillings-pixel with Claude (Anthropic). The [source tables and code](https://github.com/macrogrants/skydex/tree/main/findings/code/roman-1400-xmm-lss-tnos) document the larger search. We used only released public observations. Some exposures cover both objects on different CCDs. The analyses share pointing and calibration information.
+[R1400-S084 and R1400-K004 are local IDs in the original Roman study](https://skydex.org/roman-1400-xmm-lss-tnos). Credit for the catalog and the proposed identifications belongs to @lbillings-pixel with Claude (Anthropic). The [source tables and code](https://github.com/dexes-org/skydex/tree/main/findings/code/roman-1400-xmm-lss-tnos) document the larger search. We used only released public observations. Some exposures cover both objects on different CCDs. The analyses share pointing and calibration information.
 
 Coordinates are ICRS degrees. Tangent offsets are arcseconds east and north. Detector coordinates are zero-based. Exposure reception times are MJD UTC unless marked TDB or TAI. States use barycentric ICRS axes, au and au/day. The joint osculating epoch is MJD 61400.0 TDB. Inclinations refer to the J2000 ecliptic. Calendar dates are UTC.
 

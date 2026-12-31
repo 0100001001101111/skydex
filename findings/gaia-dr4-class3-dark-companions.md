@@ -719,7 +719,7 @@ Sky-plane orbit plotted from measured Gaia DR4 Campbell angles (i, omega, Omega)
 - Quantitative SED & inner MS+MS triple falsification: At bias-corrected orbital distance `1020.7 pc` (`A_G = 0.0367 mag`, `A_Ks = 0.004 mag`): observed `M_Ks,0 = 3.433` vs single-primary model `3.4` and equal-mass inner MS+MS triple model `2.615` — observed star is `+0.82 mag` fainter than the MS+MS triple prediction (decisively ruling out a luminous main-sequence inner binary).
 - X-ray coverage & upper limits: ROSAT 2RXS all-sky CLEAR (`L_X < 2.49e+31 erg/s`); 4XMM-DR14 / Chandra CSC / Swift 2SXPS CLEAR (outside eRASS1 DE_SKY).
 - Radio, pulsar & variability archives: HEASARC NVSS/SUMSS, ASKAP RACS-low2/RACS-mid, ATNF Pulsars, Fermi 4FGL CLEAR; AAVSO VSX `0` match(es) within `30"`.
-- Literature & preprint check: Automated Zenodo, arXiv, OpenAlex, and live macrogrants/skydex identifier/sky-cone checks (`2026-12-10`): `CLEAR`.
+- Literature & preprint check: Automated Zenodo, arXiv, OpenAlex, and live dexes-org/skydex identifier/sky-cone checks (`2026-12-10`): `CLEAR`.
 
 ### Measured
 - Source ID: `Gaia DR4 1544909842430404480` (`gaiadr4.nss_two_body_orbit`, solution `Orbital`)
@@ -786,7 +786,7 @@ Sky-plane orbit plotted from measured Gaia DR4 Campbell angles (i, omega, Omega)
 - Quantitative SED & inner MS+MS triple falsification: At bias-corrected orbital distance `574.2 pc` (`A_G = 0.628 mag`, `A_Ks = 0.069 mag`): observed `M_Ks,0 = 3.857` vs single-primary model `3.559` and equal-mass inner MS+MS triple model `2.801` — observed star is `+1.06 mag` fainter than the MS+MS triple prediction (decisively ruling out a luminous main-sequence inner binary).
 - X-ray coverage & upper limits: ROSAT 2RXS all-sky CLEAR (`L_X < 7.89e+30 erg/s`); 4XMM-DR14 / Chandra CSC / Swift 2SXPS CLEAR (outside eRASS1 DE_SKY).
 - Radio, pulsar & variability archives: HEASARC NVSS/SUMSS, ASKAP RACS-low2/RACS-mid, ATNF Pulsars, Fermi 4FGL CLEAR; AAVSO VSX `0` match(es) within `30"`.
-- Literature & preprint check: Automated Zenodo, arXiv, OpenAlex, and live macrogrants/skydex identifier/sky-cone checks (`2026-12-10`): `CLEAR`.
+- Literature & preprint check: Automated Zenodo, arXiv, OpenAlex, and live dexes-org/skydex identifier/sky-cone checks (`2026-12-10`): `CLEAR`.
 
 ### Measured
 - Source ID: `Gaia DR4 407317999522242944` (`gaiadr4.nss_two_body_orbit`, solution `Orbital`)
@@ -853,7 +853,7 @@ Sky-plane orbit plotted from measured Gaia DR4 Campbell angles (i, omega, Omega)
 - Quantitative SED & inner MS+MS triple falsification: At bias-corrected orbital distance `481.4 pc` (`A_G = 0.0464 mag`, `A_Ks = 0.005 mag`): observed `M_Ks,0 = 4.559` vs single-primary model `4.432` and equal-mass inner MS+MS triple model `3.378` — observed star is `+1.18 mag` fainter than the MS+MS triple prediction (decisively ruling out a luminous main-sequence inner binary).
 - X-ray coverage & upper limits: Direct MPE eROSITA eRASS1 DE_SKY (`field 76138`, `exp = 298.6 s`, `UL_B = 3.38e-14 erg/cm²/s`) -> `L_X < 9.38e+29 erg/s`; ROSAT 2RXS / 4XMM / CSC / Swift 2SXPS CLEAR.
 - Radio, pulsar & variability archives: HEASARC NVSS/SUMSS, ASKAP RACS-low2/RACS-mid, ATNF Pulsars, Fermi 4FGL CLEAR; AAVSO VSX `0` match(es) within `30"`.
-- Literature & preprint check: Automated Zenodo, arXiv, OpenAlex, and live macrogrants/skydex identifier/sky-cone checks (`2026-12-10`): `CLEAR`.
+- Literature & preprint check: Automated Zenodo, arXiv, OpenAlex, and live dexes-org/skydex identifier/sky-cone checks (`2026-12-10`): `CLEAR`.
 
 ### Measured
 - Source ID: `Gaia DR4 4786110245252437632` (`gaiadr4.nss_two_body_orbit`, solution `Orbital`)
@@ -920,7 +920,7 @@ Sky-plane orbit plotted from measured Gaia DR4 Campbell angles (i, omega, Omega)
 - Quantitative SED & inner MS+MS triple falsification: At bias-corrected orbital distance `463.7 pc` (`A_G = 0.1449 mag`, `A_Ks = 0.016 mag`): observed `M_Ks,0 = 4.553` vs single-primary model `4.656` and equal-mass inner MS+MS triple model `3.511` — observed star is `+1.04 mag` fainter than the MS+MS triple prediction (decisively ruling out a luminous main-sequence inner binary).
 - X-ray coverage & upper limits: Direct MPE eROSITA eRASS1 DE_SKY (`field 13129`, `exp = 101.1 s`, `UL_B = 1.05e-13 erg/cm²/s`) -> `L_X < 2.70e+30 erg/s`; ROSAT 2RXS / 4XMM / CSC / Swift 2SXPS CLEAR.
 - Radio, pulsar & variability archives: HEASARC NVSS/SUMSS, ASKAP RACS-low2/RACS-mid, ATNF Pulsars, Fermi 4FGL CLEAR; AAVSO VSX `0` match(es) within `30"`.
-- Literature & preprint check: Automated Zenodo, arXiv, OpenAlex, and live macrogrants/skydex identifier/sky-cone checks (`2026-12-10`): `CLEAR`.
+- Literature & preprint check: Automated Zenodo, arXiv, OpenAlex, and live dexes-org/skydex identifier/sky-cone checks (`2026-12-10`): `CLEAR`.
 
 ### Measured
 - Source ID: `Gaia DR4 4999856267763593088` (`gaiadr4.nss_two_body_orbit`, solution `Orbital`)

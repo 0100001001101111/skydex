@@ -90,7 +90,7 @@ known_check:
   - Barbere, An Inconclusive Two-Beam FASHI–ALFALFA Test for H I Beam Blending, public manuscript and code
   - FASHI DR2 full Table 3 matched by identifiers
   - arXiv and OpenAlex FASHI searches
-  - GitHub code, issues and pull requests including macrogrants/skydex
+  - GitHub code, issues and pull requests including dexes-org/skydex
   result: Catalog associations and the surveys are published. No prior report of the 9,127 exact positions was found in the records reviewed. Full DR2 Table 3 independently defines a sample of 28,352 associations, with 9,062 exact positions in the source tables. Some live indexes remained unavailable. Priority and mechanism remain unverified.
 reported_to: not yet
 ---

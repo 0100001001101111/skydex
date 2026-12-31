@@ -87,7 +87,7 @@ viewer_data:
 
 ## What changes across the eight filters?
 
-Thanks to @pmcao, Anna Cao and Alex Cao for sharing their [eight-filter measurements](https://github.com/macrogrants/skydex/blob/ef264d2f56afd2c143a88ddf93a41b52826db238/findings/code/roman-desi-dr1-spec-lenses-dual-agn/flagship_j1621_8band_sed.csv) of J162107.2+554114. I reproduce the close F062 − F158 color match they reported. A and B differ by just 0.033 mag in that color. Using the same table, I find a larger difference of **1.117 mag** in F106 − F184.
+Thanks to @pmcao, Anna Cao and Alex Cao for sharing their [eight-filter measurements](https://github.com/dexes-org/skydex/blob/ef264d2f56afd2c143a88ddf93a41b52826db238/findings/code/roman-desi-dr1-spec-lenses-dual-agn/flagship_j1621_8band_sed.csv) of J162107.2+554114. I reproduce the close F062 − F158 color match they reported. A and B differ by just 0.033 mag in that color. Using the same table, I find a larger difference of **1.117 mag** in F106 − F184.
 
 In the Roman cutouts, A is at the center, B is at upper left and the extended source G is at upper right.
 

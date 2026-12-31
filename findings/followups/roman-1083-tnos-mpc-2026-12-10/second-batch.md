@@ -75,8 +75,8 @@ H uses the AB magnitude in the Roman filters (no V conversion) and the circular-
 - PBR312 moves almost due west, with no Dec component, which sets it slightly apart from the other TNO candidates in this field (about -0.8, -0.2 arcsec/h). It is clean in all three filters, but the MPC may classify it differently.
 - The new candidates are near the shift-and-stack threshold (about 2 false peaks expected above S/N 12 across the 18 detectors). The two-method detection and the per-filter, split-half pixel checks are what make them worth reporting; three other shift-and-stack peaks seen by one method only were not submitted.
 
-![PBR603: per-filter and split-half co-moving stacks on static-sky-subtracted Roman WFI images, with control apertures.](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/roman-1083-tnos-mpc-2026-12-10/assets/second-batch/PBR603_pixcheck.webp)
+![PBR603: per-filter and split-half co-moving stacks on static-sky-subtracted Roman WFI images, with control apertures.](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/followups/roman-1083-tnos-mpc-2026-12-10/assets/second-batch/PBR603_pixcheck.webp)
 
-![PBR327: per-filter and split-half co-moving stacks.](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/roman-1083-tnos-mpc-2026-12-10/assets/second-batch/PBR327_pixcheck.webp)
+![PBR327: per-filter and split-half co-moving stacks.](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/followups/roman-1083-tnos-mpc-2026-12-10/assets/second-batch/PBR327_pixcheck.webp)
 
-![PBR312: per-filter and split-half co-moving stacks.](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/roman-1083-tnos-mpc-2026-12-10/assets/second-batch/PBR312_pixcheck.webp)
+![PBR312: per-filter and split-half co-moving stacks.](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/followups/roman-1083-tnos-mpc-2026-12-10/assets/second-batch/PBR312_pixcheck.webp)

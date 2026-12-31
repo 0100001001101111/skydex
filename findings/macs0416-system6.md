@@ -179,7 +179,7 @@ Four models of the cluster predict that light from the same moment in the outbur
 
 Supernovae with multiple distinct images are rare. For [Supernova Encore](https://doi.org/10.3847/1538-4357/ae3159), astronomers combined a measured delay with models of the foreground cluster to estimate how fast the universe is expanding today. **Here the delay is a prediction.** The two visits, 129 days apart, do not measure it or the expansion rate.
 
-The viewer marks A at upper right. B lies at lower left. The third frame shows the galaxy before the event. Bright and dark lobes near other galaxies are subtraction residuals. The [close-ups at fixed positions](https://github.com/macrogrants/skydex/blob/main/findings/assets/macs0416-system6/sequence.webp) compare the two telescopes without shifting either spot to its brightest pixel.
+The viewer marks A at upper right. B lies at lower left. The third frame shows the galaxy before the event. Bright and dark lobes near other galaxies are subtraction residuals. The [close-ups at fixed positions](https://github.com/dexes-org/skydex/blob/main/findings/assets/macs0416-system6/sequence.webp) compare the two telescopes without shifting either spot to its brightest pixel.
 
 ### An independent Hubble visit tests the Webb positions
 
@@ -272,7 +272,7 @@ Compare the July 6 and August 2026 Hubble visits with the same 2014 reference af
 
 ## Reproduce
 
-Run `python3 -B findings/code/macs0416-system6/run.py` from the repository root. The [methods and replay instructions](https://github.com/macrogrants/skydex/tree/main/findings/code/macs0416-system6) cover the per-exposure measurements, input hashes, archive downloads, negative controls, lens calculations and competing models. The three networked replays use separate clean copies. The offline check compares the graph to the measured table. This entry used Skydex checker SHA256 `d3a6004d156de03df4e8771b443c6af215b9c12a0127b6ccd384050038cd12fc`.
+Run `python3 -B findings/code/macs0416-system6/run.py` from the repository root. The [methods and replay instructions](https://github.com/dexes-org/skydex/tree/main/findings/code/macs0416-system6) cover the per-exposure measurements, input hashes, archive downloads, negative controls, lens calculations and competing models. The three networked replays use separate clean copies. The offline check compares the graph to the measured table. This entry used Skydex checker SHA256 `d3a6004d156de03df4e8771b443c6af215b9c12a0127b6ccd384050038cd12fc`.
 
 ## Corrections
 

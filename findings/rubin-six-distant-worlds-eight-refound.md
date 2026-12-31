@@ -122,13 +122,13 @@ Repeating the hunt at 1,324 false places never gave an object on three nights. W
 
 **Found again:** 2025 ML387, NK191, NP552, NS546, NT548, NU546, NW547 and NY547 were 5 to 69 arcminutes from where NASA's orbits put them. Each new orbit, fitted without one 2026 night, predicted that night to 0.23 arcseconds or better.
 
-Some orbits change a lot. NASA had 2025 NP552 at 131 au on average; it is really at 43.7. 2025 NK191 goes from 41 to 55.6 au. All are in the [catalog](https://github.com/macrogrants/skydex/blob/main/findings/code/rubin-six-distant-worlds-eight-refound/catalog.csv).
+Some orbits change a lot. NASA had 2025 NP552 at 131 au on average; it is really at 43.7. 2025 NK191 goes from 41 to 55.6 au. All are in the [catalog](https://github.com/dexes-org/skydex/blob/main/findings/code/rubin-six-distant-worlds-eight-refound/catalog.csv).
 
 ## Discussion
 
 None of these is a dwarf planet. DW1 to DW5 rest on four or five sightings each, fewer than the Minor Planet Center asks for, so they are candidates until someone sees them again. The ranges assume ordinary forward orbits.
 
-Rubin's team may already have some of these, and official credit would normally go to the observatory. The [README](https://github.com/macrogrants/skydex/blob/main/findings/code/rubin-six-distant-worlds-eight-refound/README.md) lists the checks and the gaps. New Rubin nights on the COS1 field would settle its orbit.
+Rubin's team may already have some of these, and official credit would normally go to the observatory. The [README](https://github.com/dexes-org/skydex/blob/main/findings/code/rubin-six-distant-worlds-eight-refound/README.md) lists the checks and the gaps. New Rubin nights on the COS1 field would settle its orbit.
 
 ## Corrections
 

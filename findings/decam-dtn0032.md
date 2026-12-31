@@ -126,7 +126,7 @@ known_check:
 reported_to: "IAU Minor Planet Center, 2026-12-26, submission 2026-12-26T10:48:30.753_0000CSDZ, held until the MPC verifies the submitter of archival data"
 ---
 
-![Poster of the distant object DTN0032. Its orbit is drawn to scale from above with the orbits of Jupiter, Saturn, Uranus and Neptune: about 45.4 times the distance between Earth and Sun, period about 306 years. A bar chart gives its signal on 6 nights, between 10.4 and 18.5 times the noise. Pictures below show the object as a dot in the middle.](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/decam-dtn0032/poster.webp)
+![Poster of the distant object DTN0032. Its orbit is drawn to scale from above with the orbits of Jupiter, Saturn, Uranus and Neptune: about 45.4 times the distance between Earth and Sun, period about 306 years. A bar chart gives its signal on 6 nights, between 10.4 and 18.5 times the noise. Pictures below show the object as a dot in the middle.](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/decam-dtn0032/poster.webp)
 
 ## Evidence
 - An AI-run shift-and-stack search (Claude, Anthropic, working under my direction) found it in public CTIO DECam (W84) images of the archive programs 2019A-0337 (DEEP; 2019-2021) and 2022B-563562 (2023). The exposures of a night are added along many possible motions, and every spot that then stands out is written into a list of sightings.

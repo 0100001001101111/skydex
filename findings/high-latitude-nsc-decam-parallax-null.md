@@ -5876,8 +5876,8 @@ We found 595 groups of related catalog tracks and 622 in the reversed control. N
 
 On a separate 20-field test, the revised image search recovered **450 of 2,000** artificial objects (22.5%, 95% field interval 17.25–27.20%) and **17 of 200** at 60–100 km/s (8.5%, 4.5–12.5%). Only 42 fast trials had enough observations on the detector. The search fell short of our 60% overall and 50% fast recovery targets. This null result cannot establish a population limit.
 
-[Survey methods, recovery tests and candidate evidence](https://github.com/macrogrants/skydex/blob/main/findings/code/high-latitude-nsc-decam-parallax-null/survey/Survey.md)
+[Survey methods, recovery tests and candidate evidence](https://github.com/dexes-org/skydex/blob/main/findings/code/high-latitude-nsc-decam-parallax-null/survey/Survey.md)
 
 ## Corrections
 
-**2026-12-22** — Extended the [original 635-field result](https://github.com/macrogrants/skydex/blob/28bb2f11f989ced3cd6d39affa18d8d12cba62f1/findings/high-latitude-nsc-decam-parallax-null.md) through Phase 6 and the final candidate reviews. Updated the sky map, coverage and recovery measurements. The conclusion remains unchanged.
+**2026-12-22** — Extended the [original 635-field result](https://github.com/dexes-org/skydex/blob/28bb2f11f989ced3cd6d39affa18d8d12cba62f1/findings/high-latitude-nsc-decam-parallax-null.md) through Phase 6 and the final candidate reviews. Updated the sky map, coverage and recovery measurements. The conclusion remains unchanged.

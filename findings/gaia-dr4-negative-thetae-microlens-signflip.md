@@ -62,7 +62,7 @@ known_check:
   sources:
   - Wyrzykowski et al. (2026, arXiv:2612.04044, Sec. 3.4 & 4.2 read verbatim)
   - Kaczmarek et al. (2026, arXiv:2612.06217, full text read)
-  - Zenodo API, OpenAlex API, and macrogrants/skydex (all 1,819 merged findings and code tables)
+  - Zenodo API, OpenAlex API, and dexes-org/skydex (all 1,819 merged findings and code tables)
   result: "Wyrzykowski et al. (2026) held Level-2 pi_E fixed in Level 3, preferred any positive-theta_E u0 branch irrespective of chi2, and filtered out all 298 'unphysical negative theta_E' fits without diagnosing the directional sign-flip mechanism or recovering the positive-mass lenses. Gaia DR4 4288641363257025664 appears only in their Table A.1 brightness index (GaiaDR4-ULENS-0007) with no recovered astrometric lens fit. Disclosed overlaps in Tier-B / rejected events: 4056581080471475456 was PSF-checked in Roman F158 in roman-gaia-dr4-microlensing-deblend (fwhm_ratio = 1.52), and mp = 1 Tier-B events 4093461453632265600 and 4049241707294231424 appear in Dec 2026 Zenodo preprints 24904710 and 25110907."
 reported_to: "not yet"
 ---

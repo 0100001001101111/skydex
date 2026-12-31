@@ -73,7 +73,7 @@ data:
 known_check:
   date: "2026-12-24"
   sources:
-    - "Skydex index (macrogrants/skydex main f9f2e39c, all entries in findings/, 2026-12-22; entries added up to fce0d87, 2026-12-24)"
+    - "Skydex index (dexes-org/skydex main f9f2e39c, all entries in findings/, 2026-12-22; entries added up to fce0d87, 2026-12-24)"
     - "arXiv, OpenAlex and Zenodo title/abstract searches (2026-12-22, repeated 2026-12-24)"
     - "Henleywillis et al. 2018; Haggard et al. 2009; Gendre et al. 2003 (pointed X-ray surveys of the cluster)"
   result: "No Skydex entry or paper found that combines eROSITA with omega Centauri. The Skydex entry omega-cen-residual-xray-census-post-trapum covers a different data set (Chandra) and the inner field. An ADS full-text search was not run."

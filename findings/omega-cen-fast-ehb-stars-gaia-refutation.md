@@ -77,7 +77,7 @@ data:
 known_check:
   date: "2026-12-24"
   sources:
-    - "Skydex index (macrogrants/skydex main f9f2e39c, all entries in findings/, 2026-12-22; entries added up to fce0d87, 2026-12-24)"
+    - "Skydex index (dexes-org/skydex main f9f2e39c, all entries in findings/, 2026-12-22; entries added up to fce0d87, 2026-12-24)"
     - "arXiv, OpenAlex and Zenodo title/abstract searches (2026-12-22, repeated 2026-12-24)"
     - "Semantic Scholar citations of Gao et al. 2015 (2026-12-20): one citing paper, Koch-Hansen et al. 2021, which does not re-test the stars"
   result: "No Skydex entry or paper found that re-tests these stars. The Skydex entry omega-cen-gaia-dr4-fast-core-stars-spurious concerns six different stars within 20 arcsec of the centre."

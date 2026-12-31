@@ -107,7 +107,7 @@ known_check:
   sources:
     - "rpinho1/roman-1083-ecl-moving-objects (176 objects, 10,557 epoch detections)"
     - "Skydex roman-1083-tnos-mpc-2026-12-10 + second-batch (all 7 PBR* ADES files)"
-    - "Skydex roman-ecliptic-stare-asteroids (188 objects) & all 308 macrogrants/skydex findings (including withdrawn)"
+    - "Skydex roman-ecliptic-stare-asteroids (188 objects) & all 308 dexes-org/skydex findings (including withdrawn)"
     - "MPC Distant.txt (9,551 bodies) projected from Roman L2 (JPL Horizons -211), live MPChecker, and SIMBAD"
   result: "33 of 46 confirmed movers match prior catalogs to 0.0-0.1 arcsec (26 rpinho1, 6/7 PBR*, 1 stare K0052). All 13 objects reported here (NMSR01-NMSR13) have zero matches across every checked catalog (nearest rpinho1 object is 19.7-171.4 arcsec away; lost 28-day TNO 2020 KO54 near NMSR05 is ruled out by ~2.5 mag brightness and 0.21 arcsec/h rate mismatch)."
 ---

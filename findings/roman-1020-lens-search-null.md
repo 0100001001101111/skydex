@@ -203,7 +203,7 @@ data:
 known_check:
   date: "2026-12-14"
   sources:
-    - "Skydex (macrogrants/skydex main, 2026-12-14): roman-j162850-750754 (@montnyc, PR #226) is this search's w172; roman-wfi-lens-candidates-hendrik (@Ginandstocks, PR #338) lists 1020_A inside two searched cells. No entry at w175"
+    - "Skydex (dexes-org/skydex main, 2026-12-14): roman-j162850-750754 (@montnyc, PR #226) is this search's w172; roman-wfi-lens-candidates-hendrik (@Ginandstocks, PR #338) lists 1020_A inside two searched cells. No entry at w175"
     - "VizieR (CfA mirror), 2026-12-14: 22 tables of 14 lens and lens-candidate catalogues, 10\" cones at w175 and w172: no rows"
     - "SIMBAD TAP (CfA mirror), 2026-12-14: nothing within 30\" of w175 or w172"
     - "2026-12-10: 8 lens-candidate catalogues (Diehl+2017, Jacobs+2019 x2, Huang+2020, Huang+2021, Rojas+2022, O'Donnell+2022, Zaborowski+2023), 7,360 entries, downloaded whole from VizieR and matched to every searched cell: 1 entry inside a searched cell (not on a target); none within 3\" of the 96 A/B/C-graded galaxies. Coverage is partial: the DES/DELVE lists reach 5 of the 26 searched fields; 6 fields (119 cells) have no entry of any list within 6 deg"

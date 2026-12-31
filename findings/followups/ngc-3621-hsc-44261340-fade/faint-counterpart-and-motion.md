@@ -59,7 +59,7 @@ reproduce:
 
 I revisited [Craig Vander Galien’s finding](https://doi.org/10.5281/zenodo.25269907) using the two 515-second Hubble exposures from separate visits on December 28, 2023. Both show a faint F814W peak. Their combined peak is 0.02″ from the 2003 position. At the assumed 6.64 Mpc, even 0.04″ spans 1.3 parsecs. The light could come from the original star, a companion, scattered light or a different source.
 
-Four of 114 nearby comparison sources showed the largest apparent declines at their old positions. [Recentering on peaks](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/ngc-3621-hsc-44261340-fade/assets/faint-counterpart-and-motion/motion.webp) displaced by 0.14–0.22″ recovered 95–103% of their original light. Around HSC 44261340, no tested position within 3″ reached half its 2003 brightness. The brightest reached 38% and was already visible in 2003.
+Four of 114 nearby comparison sources showed the largest apparent declines at their old positions. [Recentering on peaks](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/followups/ngc-3621-hsc-44261340-fade/assets/faint-counterpart-and-motion/motion.webp) displaced by 0.14–0.22″ recovered 95–103% of their original light. Around HSC 44261340, no tested position within 3″ reached half its 2003 brightness. The brightest reached 38% and was already visible in 2003.
 
 ## Which star does Webb favor?
 

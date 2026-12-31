@@ -106,7 +106,7 @@ The other eight came or will come in 1914, 1918, 1925, 1957, 2011, 2075, 2135 (B
 
 ## Discussion
 
-We chose the limits after seeing the run, which makes it look rarer than it is. Out to 2.5 Moon distances it is still the busiest 20 months, but only by four passes to three. With a limit of 400 metres Apophis drops out, and the run is no longer unusual. The [README](https://github.com/macrogrants/skydex/blob/main/findings/code/big-asteroid-run-2027-2029/README.md) lists every version.
+We chose the limits after seeing the run, which makes it look rarer than it is. Out to 2.5 Moon distances it is still the busiest 20 months, but only by four passes to three. With a limit of 400 metres Apophis drops out, and the run is no longer unusual. The [README](https://github.com/dexes-org/skydex/blob/main/findings/code/big-asteroid-run-2027-2029/README.md) lists every version.
 
 Four of the 11 widths are guesses from brightness. The list also holds only known asteroids, and more will be found.
 

@@ -70,7 +70,7 @@ data:
 known_check:
   date: "2026-12-24"
   sources:
-    - "Skydex index (macrogrants/skydex main f9f2e39c, all entries in findings/, 2026-12-22; entries added up to fce0d87, 2026-12-24)"
+    - "Skydex index (dexes-org/skydex main f9f2e39c, all entries in findings/, 2026-12-22; entries added up to fce0d87, 2026-12-24)"
     - "arXiv, OpenAlex and Zenodo title/abstract searches (2026-12-22, repeated 2026-12-24)"
     - "Abbate et al. 2018, 2020, 2023; Zhang et al. 2025; Dai et al. 2023 (pulsar-based gas and field studies)"
   result: "No Skydex entry or paper found that uses background rotation measures to limit gas in omega Centauri."

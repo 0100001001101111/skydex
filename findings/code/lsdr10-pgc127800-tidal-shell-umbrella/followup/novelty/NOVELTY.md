@@ -1,6 +1,6 @@
 # PGC 127800 follow-up: catalog and systematics audit (2026-12-26)
 
-Follow-up analysis. Target ICRS 12.113283°, −59.124091°; FK4/B1950 00h46m16.482s, −59°23′47.966″. Original [finding](https://skydex.org/lsdr10-pgc127800-tidal-shell-umbrella), [commit fe43410](https://github.com/macrogrants/skydex/commit/fe43410).
+Follow-up analysis. Target ICRS 12.113283°, −59.124091°; FK4/B1950 00h46m16.482s, −59°23′47.966″. Original [finding](https://skydex.org/lsdr10-pgc127800-tidal-shell-umbrella), [commit fe43410](https://github.com/dexes-org/skydex/commit/fe43410).
 
 ## Coordinate-based novelty screen
 

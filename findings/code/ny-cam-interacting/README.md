@@ -49,4 +49,4 @@ Run `python3 grid.py` to verify age.csv from 35,311 [Geneva isochrone rows](http
 
 ## Prior work
 
-On 12 December 2026 we checked [SIMBAD](https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A+NY+Cam), VSX, Gaia and 6″ VizieR searches in J/A+A/638/A21, J/ApJS/280/24 and J/A+A/714/A90. We searched [Skydex](https://github.com/macrogrants/skydex/tree/9e72fe86c004342c5b7f6ee34b7e7d083c4621c2) including public PRs through #792 and checked indexed literature by aliases. We found the prior records cited in the entry. Unindexed material, alternate identifiers and information confined to images could escape these checks.
+On 12 December 2026 we checked [SIMBAD](https://simbad.cds.unistra.fr/simbad/sim-id?Ident=V%2A+NY+Cam), VSX, Gaia and 6″ VizieR searches in J/A+A/638/A21, J/ApJS/280/24 and J/A+A/714/A90. We searched [Skydex](https://github.com/dexes-org/skydex/tree/9e72fe86c004342c5b7f6ee34b7e7d083c4621c2) including public PRs through #792 and checked indexed literature by aliases. We found the prior records cited in the entry. Unindexed material, alternate identifiers and information confined to images could escape these checks.

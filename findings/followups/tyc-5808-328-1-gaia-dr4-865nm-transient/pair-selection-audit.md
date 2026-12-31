@@ -40,7 +40,7 @@ reproduce:
 
 [Craig Vander Galien’s audit](https://skydex.org/tyc-5808-328-1-gaia-dr4-865nm-transient#followup-independent-check-significance) asked how often a survey would find two peaks on one star **at least as close in wavelength and at least as strong** as the pair Cameron Buccellato reported. I get **3.09%** by direct counting, consistent with Craig’s 3.11% from 50,000 shuffles.
 
-I checked all 42 TYC visits against [Gaia’s original file](https://cdn.gea.esac.esa.int/Gaia/gdr4/Golden_sample/RvsEpochSpectrumGoldenSample/data/region=B313/sector_001/RvsEpochSpectrumGoldenSample_B313_001_005.parquet). The two peaks pass the selection across the full band. My fixed-width fits put them 7.41 picometers apart, with a combined score of 7.61 at their common peak bin. I reused Craig’s [comparison tables](https://github.com/macrogrants/skydex/pull/1050). Of 246 actual same-star pairs, 50 pass the shape and strength tests. The closest of those 50 was 401.45 pm apart.
+I checked all 42 TYC visits against [Gaia’s original file](https://cdn.gea.esac.esa.int/Gaia/gdr4/Golden_sample/RvsEpochSpectrumGoldenSample/data/region=B313/sector_001/RvsEpochSpectrumGoldenSample_B313_001_005.parquet). The two peaks pass the selection across the full band. My fixed-width fits put them 7.41 picometers apart, with a combined score of 7.61 at their common peak bin. I reused Craig’s [comparison tables](https://github.com/dexes-org/skydex/pull/1050). Of 246 actual same-star pairs, 50 pass the shape and strength tests. The closest of those 50 was 401.45 pm apart.
 
 ## What changes if a stronger pair could be farther apart?
 

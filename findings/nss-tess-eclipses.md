@@ -240,13 +240,13 @@ Our original check covered VizieR, VSX, SIMBAD, Gaia, Kostov et al. 2025 and arX
 
 **Looked at.** After the cut, the folded light curve of every survivor was drawn on contact sheets (`findings/assets/nss-tess-eclipses/sheet_01.png` to `sheet_04.png`; the control is on `control_sheet_01.png`) and inspected. Two stars were removed: TIC 207148517 (a dip of about 1 ppt that is not clearly visible above the scatter of its fold) and TIC 363264601 (a dip of about 3 ppt judged not convincing at review). The rest show a narrow dip with a flat or slowly varying baseline, and most show a secondary dip. Two have noticeably weaker folds and are the least secure: TIC 239649487 (a deep dip on a light curve with about 50 ppt scatter, unusual for its brightness) and TIC 351595900 (a 5 ppt dip with residual trends). Several (for example TIC 353049875, 430533716, 184783254) show smooth out-of-eclipse modulation as well as eclipses, and TIC 188258837 shows two eclipses of similar depth 0.37 apart in phase with a brightening between them, as an eccentric orbit would. The sheets were inspected by the AI assistant and then by a reviewer.
 
-![Folded TESS light curves, sheet 1 of 4](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/nss-tess-eclipses/sheet_01.png)
+![Folded TESS light curves, sheet 1 of 4](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/nss-tess-eclipses/sheet_01.png)
 
-![Folded TESS light curves, sheet 2 of 4](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/nss-tess-eclipses/sheet_02.png)
+![Folded TESS light curves, sheet 2 of 4](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/nss-tess-eclipses/sheet_02.png)
 
-![Folded TESS light curves, sheet 3 of 4](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/nss-tess-eclipses/sheet_03.png)
+![Folded TESS light curves, sheet 3 of 4](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/nss-tess-eclipses/sheet_03.png)
 
-![Folded TESS light curves, sheet 4 of 4](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/nss-tess-eclipses/sheet_04.png)
+![Folded TESS light curves, sheet 4 of 4](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/nss-tess-eclipses/sheet_04.png)
 
 
 **Positive controls on the lookups.** Kostov et al. 2025: 24 of 24 Prizmic 2026 stars (drawn from Kostov table 2) found in table 2. For each VizieR catalogue, one of its own rows was asked for by position and had to come back. FU Pup, a known Algol in the sample, comes back from the VSX file, SIMBAD and Gaia DR3 and DR4; TIC 185259483 from the Villanova list; a TOI from the ExoFOP table; an ASAS-SN variable from the ASAS-SN file. An empty position returns nothing on each path. The VSX file was first downloaded truncated at half its length and was re-fetched until the row count matched its ReadMe.

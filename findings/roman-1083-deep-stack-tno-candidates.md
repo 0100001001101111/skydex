@@ -263,7 +263,7 @@ reproduce:
   - path: findings/code/roman-1083-deep-stack-tno-candidates/pipeline/stamps.py
     label: Co-moving stack stamps
   repo: null
-  data_inputs: 'Public Roman data, anonymous: s3://stpubdata/roman/public/1083/ (L2 *_cal.asdf images for the 120 pass-01 exposures of each of the 18 detectors). Large intermediates (binned frames, matched-filter maps) are not committed. Skydex: github.com/macrogrants/skydex main at 8b40b03.'
+  data_inputs: 'Public Roman data, anonymous: s3://stpubdata/roman/public/1083/ (L2 *_cal.asdf images for the 120 pass-01 exposures of each of the 18 detectors). Large intermediates (binned frames, matched-filter maps) are not committed. Skydex: github.com/dexes-org/skydex main at 8b40b03.'
 credit:
   observed_by: NASA Nancy Grace Roman Space Telescope, Wide Field Instrument, commissioning program 1083 (CAR-916, PI Hedges); public data from STScI/MAST
   measured_by: Roman Science Operations Center pipeline at STScI (L2 images); shift-and-stack, controls, vetting and known-object matching by Alhwyn Geonzon with Grok Bot
@@ -380,7 +380,7 @@ All code is in `findings/code/roman-1083-deep-stack-tno-candidates/`. The cross-
 python3 findings/code/roman-1083-deep-stack-tno-candidates/skydex_crossmatch.py --repo .
 ```
 
-Rebuilding the stacks needs the public Roman data and the Orbit Lab detection tables: pipeline/ gives the stages (prep, psf, build, stack_fast, vet, final) in order; paths in those scripts point at the working directory used and must be edited. Bulk intermediates (2x2 binned frames, matched-filter maps) are not committed. Tools: Python 3, numpy, pandas, scipy, astropy, asdf, gwcs, pyarrow; checker `scripts/check_finding.py` from macrogrants/skydex main at 8b40b03.
+Rebuilding the stacks needs the public Roman data and the Orbit Lab detection tables: pipeline/ gives the stages (prep, psf, build, stack_fast, vet, final) in order; paths in those scripts point at the working directory used and must be edited. Bulk intermediates (2x2 binned frames, matched-filter maps) are not committed. Tools: Python 3, numpy, pandas, scipy, astropy, asdf, gwcs, pyarrow; checker `scripts/check_finding.py` from dexes-org/skydex main at 8b40b03.
 
 ## Corrections
 

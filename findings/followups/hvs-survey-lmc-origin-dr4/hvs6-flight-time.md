@@ -40,7 +40,7 @@ Over 400 Myr, 185–243 of 4,096 paths came within 5 kpc using the distance from
 
 ## Method and limits
 
-I used the parent’s [published gravity model](https://github.com/macrogrants/skydex/blob/ce52e3f1525095ba0095c801bfd9fc0a5342543d/findings/code/hvs-survey-lmc-origin-dr4/lmcmodel.py) with its four mass combinations, fixed initial galaxy coordinates and 0.05 Myr time steps. The two distance estimates were 55.36 ± 6.88 kpc and 52 (+6, −5) kpc. Paired draws used the same Gaussian deviates, the DR4 proper-motion covariance and the heliocentric radial velocity of 609.4 ± 6.8 km/s. I added uncertainty floors of 0.02 mas/yr per axis and 2 km/s in quadrature. The runs share inputs and cannot be pooled as independent trials.
+I used the parent’s [published gravity model](https://github.com/dexes-org/skydex/blob/ce52e3f1525095ba0095c801bfd9fc0a5342543d/findings/code/hvs-survey-lmc-origin-dr4/lmcmodel.py) with its four mass combinations, fixed initial galaxy coordinates and 0.05 Myr time steps. The two distance estimates were 55.36 ± 6.88 kpc and 52 (+6, −5) kpc. Paired draws used the same Gaussian deviates, the DR4 proper-motion covariance and the heliocentric radial velocity of 609.4 ± 6.8 km/s. I added uncertainty floors of 0.02 mas/yr per axis and 2 km/s in quadrature. The runs share inputs and cannot be pooled as independent trials.
 
 The 5 kpc radius is a generous screen for a central origin. This test does not repeat the parent’s population classifier or determine origin probabilities. The quoted age has no hard upper bound. Stellar evolution assumptions, possible rejuvenation and age–distance covariance warrant further spectroscopy and a joint fit. The result concerns one known star and leaves the population claim open.
 

@@ -42,6 +42,6 @@ This comparison covers one named asteroid. It cannot establish which object was 
 
 ## Reproduction
 
-The first four CSV columns come from the [MPC observations tabulated by James Guillochon](https://github.com/macrogrants/skydex/blob/main/findings/followups/2017-ht119/code/resonance-and-archive-search/mpc_resid.csv). The last two give Horizons astrometric RA and Dec for the asteroid at T14, W84 or X05. Run the command above with Python 3.9 or later. Append `--refresh` to query Horizons again in memory. The default uses the saved predictions.
+The first four CSV columns come from the [MPC observations tabulated by James Guillochon](https://github.com/dexes-org/skydex/blob/main/findings/followups/2017-ht119/code/resonance-and-archive-search/mpc_resid.csv). The last two give Horizons astrometric RA and Dec for the asteroid at T14, W84 or X05. Run the command above with Python 3.9 or later. Append `--refresh` to query Horizons again in memory. The default uses the saved predictions.
 
 Credit goes to Joshua Wolk, Will DePue and Luke Farritor for the discovery and to CFHT, DECam and Rubin for the observations. Cătălin Ionescu directed the review. OpenAI Codex retrieved data, computed separations and drafted the note.

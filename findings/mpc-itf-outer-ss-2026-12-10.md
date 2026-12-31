@@ -124,7 +124,7 @@ known_check:
   - MPC MPChecker (live 5' cone, V<=26.0 across all 4 candidates)
   - IMCCE SkyBoT conesearch (3'-5' cone at earliest & latest epochs; live Pluto sanity check returned 14 hits)
   - Gaia DR3 ESA TAP (3" background star check across nights)
-  - macrogrants/skydex existing findings
+  - dexes-org/skydex existing findings
   result: "No known minor planet, comet, designated object, or Skydex duplicate matched any of the four candidates on 2026-12-10 in MPCORB, CometEls, WAMO, live MPChecker, or SkyBoT. Every linked observation remains status='I' (unlinked ITF) in MPC WAMO. Note: JPL SBDB sb_ident timed out at 75 s."
 reported_to: MPC Identifications Pipeline (2026-12-10, HTTP 200 acknowledged, payload sha256 ae2eb748e83ce1cd)
 ---

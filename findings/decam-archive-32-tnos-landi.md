@@ -293,7 +293,7 @@ I also used images of other years, from the same three cameras, to find the obje
 
 **7. Comparing with known objects.** I compare each candidate with the orbit catalogue of the Minor Planet Center (MPC), its file of unidentified detections, its service that compares positions with all the published observations, the Skydex tables, and the lists of Cerati, Giorgi and Huang et al.
 
-The search improved with time, so the fields were not all treated in the same way. Some limits were chosen after seeing the data. The [notes on single objects](https://github.com/WoshuaJolk/skydex/blob/main/findings/code/decam-archive-32-tnos-landi/object_notes.md) say where, and give the tests for each field.
+The search improved with time, so the fields were not all treated in the same way. Some limits were chosen after seeing the data. The [notes on single objects](https://github.com/dexes-org/skydex/blob/main/findings/code/decam-archive-32-tnos-landi/object_notes.md) say where, and give the tests for each field.
 
 ## Results
 

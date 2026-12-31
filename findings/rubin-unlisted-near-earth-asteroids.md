@@ -122,7 +122,7 @@ We took 3.9 million unmatched alerts from the ALeRCE broker, joined dots that mo
 | NE14 | 11 m | 2 | 9 March 2026 | 2.5 million km |
 | NE15 | 9 m | 2 | 17 February 2026 | 2.3 million km |
 
-The other 14 are in the [catalog](https://github.com/macrogrants/skydex/blob/main/findings/code/rubin-unlisted-near-earth-asteroids/catalog.csv). Nine of the 19 came within 11 million km between January and March 2026. None was a danger on these passes.
+The other 14 are in the [catalog](https://github.com/dexes-org/skydex/blob/main/findings/code/rubin-unlisted-near-earth-asteroids/catalog.csv). Nine of the 19 came within 11 million km between January and March 2026. None was a danger on these passes.
 
 **NE03 can still be seen.** On 4 January 2027 at 06:00 UTC it should be near RA 164.80, Dec -6.49, within about 13 by 7 arcminutes, at magnitude 22.5. That needs a large telescope.
 
@@ -132,7 +132,7 @@ Four objects (NE02, NE06, NE09, NE18) lean on one short track and are weaker. Ac
 
 Two nights show what kind of orbit an asteroid has, but not where it will be next year. Without more sightings, most of these are lost again. Some could also be asteroids that were seen for a few days once and then lost. Widths are guesses from brightness.
 
-Rubin may already have some of them, and official credit for a discovery would normally go to the observatory. The [README](https://github.com/macrogrants/skydex/blob/main/findings/code/rubin-unlisted-near-earth-asteroids/README.md) lists the checks and the gaps. A sighting of NE03 in early January would be the best test.
+Rubin may already have some of them, and official credit for a discovery would normally go to the observatory. The [README](https://github.com/dexes-org/skydex/blob/main/findings/code/rubin-unlisted-near-earth-asteroids/README.md) lists the checks and the gaps. A sighting of NE03 in early January would be the best test.
 
 ## Corrections
 

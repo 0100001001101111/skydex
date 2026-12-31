@@ -117,7 +117,7 @@ We fitted an orbit to every approach within 0.1 au since 1995 (1.24 million publ
 
 ## Results
 
-![Asteroid 2025 JA as 30 stations placed it, as reported and corrected](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/asteroid-station-time-offsets/flyby.svg)
+![Asteroid 2025 JA as 30 stations placed it, as reported and corrected](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/asteroid-station-time-offsets/flyby.svg)
 
 - **How many:** 191 dated periods are off, 182 of them early. At 67 stations the offset was above 1 s at some time. Data from the past year alone still show an offset at 35 stations, which sent 23% of that year's flyby positions.
 - **Checked against stations with tested times:** four stations are known to test their times on navigation satellites. On the same asteroids within six hours, all 80 periods that can be compared have the sign we found.
@@ -125,7 +125,7 @@ We fitted an orbit to every approach within 0.1 au since 1995 (1.24 million publ
 - **Cut-off seconds:** at 23 stations that have sent both kinds of time stamps, whole seconds are 0.44 ± 0.07 s earlier than stamps with fractions. Cutting the fraction off gives 0.5 s, rounding gives 0. In 2026, 68 of 164 stations sent whole seconds only, but just 12% of the positions. This cannot explain all early times. The campaign paper of 2022 names slow shutters as the most common cause.
 - **It helps:** on flybys left out of the solution, the typical error of the listed stations falls from 0.66 to 0.34 s.
 
-![Whole seconds against fractions](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/asteroid-station-time-offsets/cause.webp)
+![Whole seconds against fractions](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/asteroid-station-time-offsets/cause.webp)
 
 | Survey (code) | Reported minus true time, in the archived data |
 |---|---|
@@ -138,9 +138,9 @@ We fitted an orbit to every approach within 0.1 au since 1995 (1.24 million publ
 
 The dates fit what is published: the Catalina Sky Survey, which runs Mt. Lemmon, shows shutter times taken in hardware from 31 May 2016, and the campaigns saw Pan-STARRS 2 at −0.5 s in 2021 and at zero in November 2022.
 
-![Eight stations through the years](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/asteroid-station-time-offsets/histories.webp)
+![Eight stations through the years](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/asteroid-station-time-offsets/histories.webp)
 
-![Four tests](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/asteroid-station-time-offsets/tests.webp)
+![Four tests](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/asteroid-station-time-offsets/tests.webp)
 
 ## Discussion
 An offset is not proof of a wrong clock or of a mistake: a slow shutter, the software or a conversion acts the same way. Until about 2020 the usual step of a time stamp was 0.86 s, and 90 of the 191 offsets are no larger. Some codes are shared by many groups, so the table says which programme, rental company or kind of report an offset belongs to. The Minor Planet Center has itself changed some archived times, so an offset describes the archive and not always what a station first sent. The zero is good to about 0.04 s, while JPL's own orbits give offsets 0.10 s less negative. Our corrections hardly improve orbits that radar can check. A station can test its value in one night by imaging navigation satellites, and sending the fraction of the second would win back up to half a second at stations that now drop it. No observatory has been contacted. AI-assisted analysis, not peer reviewed.

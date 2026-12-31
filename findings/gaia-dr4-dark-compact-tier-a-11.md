@@ -115,7 +115,7 @@ known_check:
   date: "2026-12-15"
   sources:
     - "ESA Gaia DR4 gaiadr4.bh_two_body_orbit (0/11 present)"
-    - "Skydex catalog (macrogrants/skydex main, 1,110 findings checked by ID and <60 arcsec cone — 0/11 matches; 4 previously claimed stars from our full 18-star sweep were explicitly excluded)"
+    - "Skydex catalog (dexes-org/skydex main, 1,110 findings checked by ID and <60 arcsec cone — 0/11 matches; 4 previously claimed stars from our full 18-star sweep were explicitly excluded)"
     - "GAMS DR4 triage TAP (gams_dr4.catalog_best — 0/11 in clean status='ok' Class III harvest; exact status recorded per star in catalog_11.csv)"
     - "Full-text search across 13 Dec 2026 Gaia DR4 compact-companion arXiv preprints (0/11 matches)"
     - "SIMBAD, SB9, VSX, WDS, X-ray catalogs (0/11 known compact-companion or spectroscopic binaries)"

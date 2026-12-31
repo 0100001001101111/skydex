@@ -129,7 +129,7 @@ known_check:
     - >-
       Separate scans of changed finding Markdown in open and closed-unmerged Skydex pull requests
       found no J003135 text or nearby paired ra_deg/dec_deg. GitHub search on
-      macrogrants/skydex PR titles, bodies and comments, separately for open and closed PRs,
+      dexes-org/skydex PR titles, bodies and comments, separately for open and closed PRs,
       and a separate search of public repository names, descriptions and READMEs returned no hits
       for "J003135" OR "J003135-260802" OR "J003135.09-260801.9" OR "TGS139Z231" OR "2346674408599159936".
       The "VLASS" control returned hits in each search. These queries do not cover all code or private work.

@@ -139,7 +139,7 @@ known_check:
     - "Cerati et al. OrbitSift (arXiv:2611.14330, all 476 rows)"
     - "huangzs/decam-tno-candidates (all 510 DECam + 346 Rubin rows)"
     - "ESA Gaia DR3/DR4 TAP & Pan-STARRS1 DR2 (nDet >= 3 static-star veto)"
-    - "macrogrants/skydex GitHub (all 62 published findings & 38 PRs)"
+    - "dexes-org/skydex GitHub (all 62 published findings & 38 PRs)"
   result: "Zero matches in any catalog, preprint, or live ephemeris service. SkyBoT returned HTTP 204 (0 objects in 10 arcmin cone) at 2019-01-24 and 2025-02-06, and only main-belt asteroid 842899 (2016 AZ144) 500.7 arcsec away at 2022-03-02, while recovering control object 136199 Eris to 0.039 arcsec. Closest known JPL SBDB object in orbital elements (2014 TU115, a=360 AU, i=23.5 deg, peri=225.5 deg) differs by >370 AU in a, 5.5 deg in i, and 101 deg in peri."
 reported_to: "MPC submission ID 2026-12-10T02:19:20.997_0000COS2 (2026-12-10 UTC, 12 W84 obs, submit.xsd validated; supersedes bounced 2026-12-10T01:05:16.890_0000CORo); SARC W84 archival review pending"
 ---

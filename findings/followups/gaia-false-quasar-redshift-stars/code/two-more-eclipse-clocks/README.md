@@ -1,6 +1,6 @@
 # Two eclipse clocks
 
-The comparison period is VSX 0.0412112 days for 5198 and the DR4 vari_short_timescale frequency 39.86046219 per day for 6429. Gaia DR4 gives 54.60690308 per day for 5198. The original sample is [spike_stars.csv](https://github.com/WoshuaJolk/skydex/blob/main/findings/code/gaia-false-quasar-redshift-stars/spike_stars.csv). The comparison does not test whether other types of variability coexist. For 6429 the comparison stars in this table lie at about 8.7 and 9.4 arcsec. The fitted windows have half-widths of about three minutes.
+The comparison period is VSX 0.0412112 days for 5198 and the DR4 vari_short_timescale frequency 39.86046219 per day for 6429. Gaia DR4 gives 54.60690308 per day for 5198. The original sample is [spike_stars.csv](https://github.com/dexes-org/skydex/blob/main/findings/code/gaia-false-quasar-redshift-stars/spike_stars.csv). The comparison does not test whether other types of variability coexist. For 6429 the comparison stars in this table lie at about 8.7 and 9.4 arcsec. The fitted windows have half-widths of about three minutes.
 
 ## Measurements and checks
 

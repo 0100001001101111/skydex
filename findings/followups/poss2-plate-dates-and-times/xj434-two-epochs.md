@@ -90,7 +90,7 @@ reproduce:
 
 For POSS-II blue field XJ434, [ESO](https://archive.eso.org/dss/dss) returned SJ01752 (A1WR), dated March 19, 1988 with a 90-minute exposure. [STScI](https://archive.stsci.edu/dss/) returned SJ07576 (A2N8), dated January 1, 1998 with a 40-minute exposure. **The same measured pixels carry dates 3,575 calendar days apart.**
 
-Thomas Coffy flagged SJ01752’s placeholder and gave a corrected time for SJ07576. Erich Hixson’s [follow-up](https://github.com/macrogrants/skydex/pull/4565) left the earlier start open. These cutouts cannot recover that start. The practical risk is treating these samples as two epochs for a moving or disappearing object.
+Thomas Coffy flagged SJ01752’s placeholder and gave a corrected time for SJ07576. Erich Hixson’s [follow-up](https://github.com/dexes-org/skydex/pull/4565) left the earlier start open. These cutouts cannot recover that start. The practical risk is treating these samples as two epochs for a moving or disappearing object.
 
 ## Check the integers first
 

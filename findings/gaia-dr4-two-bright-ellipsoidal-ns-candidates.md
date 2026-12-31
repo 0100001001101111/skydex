@@ -96,7 +96,7 @@ known_check:
     - "VizieR (Harvard CfA mirror, 15 arcsec cone: AAVSO VSX, SB9, 4XMM-DR14, eRASS1)"
     - "Gaia DR3 nss_two_body_orbit"
     - "arXiv API (Gaia DR4 IDs, TIC IDs, Tycho-2 IDs, 2MASS IDs)"
-    - "macrogrants/skydex (all existing findings/ and ellipsoidal PRs)"
+    - "dexes-org/skydex (all existing findings/ and ellipsoidal PRs)"
   result: >-
     Zero prior compact-companion, variable-star, X-ray, or literature claims for either candidate.
     SIMBAD lists TYC 4278-433-1 (TIC 435074133) as an unstudied plain star (otype='*', nbref=0) and

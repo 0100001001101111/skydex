@@ -31,7 +31,7 @@ Wilson Ching Wai Fung’s report gives a 7.5-year baseline and 798 g and 1,023 r
 
 With `catflags=0`, fixed object IDs and the published ephemeris, the DR22 query yields 688 g and 922 r measurements, of which 49 fall in the primary windows over 19 cycles. DR24 reproduces the published g and r counts, with 60 points over 24 cycles. Of the DR24 g and r measurements, 207 postdate the DR22 cutoff.
 
-The [summary](https://github.com/macrogrants/skydex/blob/main/findings/code/gaia-dr4-2024978231455049984/summary.json) also lists 1,862 ZTF points. Including i, this total can be obtained in DR24 by masking only bit 32768 or in DR25 with zero flags. Neither selection gives the reported g and r counts simultaneously. Please specify the collections and masks for each reported sample. These counts test reproducibility and do not revise the binary ephemeris.
+The [summary](https://github.com/dexes-org/skydex/blob/main/findings/code/gaia-dr4-2024978231455049984/summary.json) also lists 1,862 ZTF points. Including i, this total can be obtained in DR24 by masking only bit 32768 or in DR25 with zero flags. Neither selection gives the reported g and r counts simultaneously. Please specify the collections and masks for each reported sample. These counts test reproducibility and do not revise the binary ephemeris.
 
 ## Reproduction
 

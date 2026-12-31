@@ -86,7 +86,7 @@ known_check:
   sources:
     - "galstreams (Gaia-6-I21 / Ibata+2021, 2024) & CATS catalog"
     - "arXiv API full-text search for 'Gaia-6' stream gap/kink/spur/perturbation: 0 hits"
-    - "Live macrogrants/skydex main (2026-12-17, verified disjoint from gaia-dr4-23-stream-kinks-and-kshir-n1, Gaia1-Gap-p10, and Ylgr-Kink-Spur-0): 0 hits"
+    - "Live dexes-org/skydex main (2026-12-17, verified disjoint from gaia-dr4-23-stream-kinks-and-kshir-n1, Gaia1-Gap-p10, and Ylgr-Kink-Spur-0): 0 hits"
   result: "0 prior reports of a density gap or empty core in the Gaia-6 stream across arXiv and live Skydex findings on 2026-12-17."
 
 reported_to: "not yet"

@@ -230,4 +230,4 @@ For the follow-up run python third/replay.py --fetch from a separate fresh copy 
 
 2026-12-13. Updated the report byline from Project Skywatch to Logan Jacobs, Tampa Florida.
 
-2026-12-13. Clarified the byline in response to [#1276](https://github.com/macrogrants/skydex/issues/1276). Logan Jacobs contributed archival analysis and auditing with OpenAI Codex assistance. Logan Jacobs claims no original observations, discovery credit, or priority. The scientific results are unchanged.
+2026-12-13. Clarified the byline in response to [#1276](https://github.com/dexes-org/skydex/issues/1276). Logan Jacobs contributed archival analysis and auditing with OpenAI Codex assistance. Logan Jacobs claims no original observations, discovery credit, or priority. The scientific results are unchanged.

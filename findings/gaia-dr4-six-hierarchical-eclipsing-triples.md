@@ -95,7 +95,7 @@ known_check:
   date: "2026-12-13"
   sources:
     - "SIMBAD TAP, AAVSO VSX, Prsa+2022 TESS EB catalog, Tokovinin MSC, Borkovits/Rappaport/Czavalinga triple catalogs, GAMS triple tables"
-    - "arXiv, Zenodo, and live macrogrants/skydex main (checked 2026-12-13 under all 6 Gaia DR4 IDs, TIC IDs, and TYC 9212-3925-1)"
+    - "arXiv, Zenodo, and live dexes-org/skydex main (checked 2026-12-13 under all 6 Gaia DR4 IDs, TIC IDs, and TYC 9212-3925-1)"
     - "Disclosure: automated NASA ADS API was not queried (no API key configured) and OpenAlex returned HTTP 429; SIMBAD + VSX + triple catalogs + arXiv + Zenodo + Skydex were checked directly"
   result: "Zero external variable/EB/triple prior art across all 6 targets (5238115829002223744 has only static Tycho entry TYC 9212-3925-1); all Gaia DR4 NSS and EB tables are explicitly credited."
 reported_to: "not yet"

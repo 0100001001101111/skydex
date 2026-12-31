@@ -213,7 +213,7 @@ plot:
 
 In two Roman observing windows, the fitted 62.31-minute variation of RLMCV 17-049829 is strongest in the quarter-cycle leading up to the crest of the 80.61-minute fundamental. The crest here refers to a sine wave fitted to the slower pulse. The maximum of the combined light can occur at a different time. An earlier observing window failed the fast-wave timing prediction.
 
-[The Cao team's entry](https://skydex.org/roman-lmc-short-period-variable-candidates) identifies the source at 80.059521°, -69.903261°. Its [catalog row](https://github.com/macrogrants/skydex/blob/797233338754f17fd3dff19628871bed08b48ecd/findings/code/roman-lmc-short-period-variable-candidates/periodic_dsct_dateA_confirmed.csv#L1897) already [flags multiple periods](https://github.com/macrogrants/skydex/blob/797233338754f17fd3dff19628871bed08b48ecd/findings/code/roman-lmc-short-period-variable-candidates/12_deliver.py#L23). This follow-up concerns how the fitted strength of the faster variation changes through the slower cycle.
+[The Cao team's entry](https://skydex.org/roman-lmc-short-period-variable-candidates) identifies the source at 80.059521°, -69.903261°. Its [catalog row](https://github.com/dexes-org/skydex/blob/797233338754f17fd3dff19628871bed08b48ecd/findings/code/roman-lmc-short-period-variable-candidates/periodic_dsct_dateA_confirmed.csv#L1897) already [flags multiple periods](https://github.com/dexes-org/skydex/blob/797233338754f17fd3dff19628871bed08b48ecd/findings/code/roman-lmc-short-period-variable-candidates/12_deliver.py#L23). This follow-up concerns how the fitted strength of the faster variation changes through the slower cycle.
 
 ## What carried over between dates
 

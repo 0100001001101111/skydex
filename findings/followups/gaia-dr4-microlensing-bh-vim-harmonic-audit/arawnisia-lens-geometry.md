@@ -98,7 +98,7 @@ reproduce:
 
 ## Could the extra light come from the lens?
 
-Arawnisia is a possible black hole lens in GaiaDR4-ULENS-0263, source 1863548552693642496. The [earlier archive test](https://github.com/macrogrants/skydex/pull/3802) left room for two stars very close together. If all the additional light comes from the lens, the same motion and distances must explain where Gaia sees the light and how the image narrows.
+Arawnisia is a possible black hole lens in GaiaDR4-ULENS-0263, source 1863548552693642496. The [earlier archive test](https://github.com/dexes-org/skydex/pull/3802) left room for two stars very close together. If all the additional light comes from the lens, the same motion and distances must explain where Gaia sees the light and how the image narrows.
 
 I fitted 122 Gaia brightness measurements, 1,613 ZTF band-nights and 118 Gaia positions. At each assumed source fraction I required a nonnegative source parallax and tied the relative motion to the light curve. I then predicted how the two gravitational images and the lens light together would broaden Gaia’s scans.
 

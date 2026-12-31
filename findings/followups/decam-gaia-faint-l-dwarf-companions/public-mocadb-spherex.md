@@ -10,7 +10,7 @@ summary: "We classified CWISE J230802.45−453709.2 as L3 and ULAS J142112.16+01
 
 ## Findings
 
-Two of the three photometric candidates identified in the [DECam companion list](https://github.com/macrogrants/skydex/blob/0dd2c0305fc3c114d610e4dc5fe39d276c8b2d6e/findings/code/decam-gaia-faint-l-dwarf-companions/catalog.csv) also have published SPHEREx spectra. I used the NSC DR2 source identifiers to match the three objects to MOCAdb. The second column gives the names we used in the full SPHEREx classification table for the two spectroscopically confirmed L dwarfs.
+Two of the three photometric candidates identified in the [DECam companion list](https://github.com/dexes-org/skydex/blob/0dd2c0305fc3c114d610e4dc5fe39d276c8b2d6e/findings/code/decam-gaia-faint-l-dwarf-companions/catalog.csv) also have published SPHEREx spectra. I used the NSC DR2 source identifiers to match the three objects to MOCAdb. The second column gives the names we used in the full SPHEREx classification table for the two spectroscopically confirmed L dwarfs.
 
 | NSC DR2 | Object in MOCAdb | Earlier photometric type | SPHEREx type |
 |---|---|---|---|

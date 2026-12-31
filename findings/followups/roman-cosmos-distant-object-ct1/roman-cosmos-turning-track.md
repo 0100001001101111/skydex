@@ -207,7 +207,7 @@ At 06:40 UTC on 7 January 2027, the Roman-only model places CT1 in a strip about
 
 ## A later Roman visit
 
-[@pmcao’s earlier check](https://github.com/macrogrants/skydex/pull/441) covered Roman data through December 9. I compared 41 published positions from five movers found by Nickolas Oberg in program 1091 on December 15. Even the closest was over 18 arcminutes from the simulated CT1 positions. The archive failed to return the full program, so coverage of CT1 itself is unknown.
+[@pmcao’s earlier check](https://github.com/dexes-org/skydex/pull/441) covered Roman data through December 9. I compared 41 published positions from five movers found by Nickolas Oberg in program 1091 on December 15. Even the closest was over 18 arcminutes from the simulated CT1 positions. The archive failed to return the full program, so coverage of CT1 itself is unknown.
 
 ## Limitations
 

@@ -104,4 +104,4 @@ A search for shorter cycles in the blended Spitzer light gave a best fit near 17
 
 A northern neighbor fits the pooled infrared change almost as well and fits two dates better. A second resolved Webb image at 4.44 µm and a new red optical exposure could distinguish the two candidates. The data allow a return during gaps of up to 431 days.
 
-[Full analysis and figures](https://github.com/macrogrants/skydex/blob/main/findings/code/m83-spirits-14akj-optical/report.md) · [Tables and numerical checks](https://github.com/macrogrants/skydex/tree/main/findings/code/m83-spirits-14akj-optical) · [Survey and related cases](https://skydex.org/hst-f814w-faders-infrared-219)
+[Full analysis and figures](https://github.com/dexes-org/skydex/blob/main/findings/code/m83-spirits-14akj-optical/report.md) · [Tables and numerical checks](https://github.com/dexes-org/skydex/tree/main/findings/code/m83-spirits-14akj-optical) · [Survey and related cases](https://skydex.org/hst-f814w-faders-infrared-219)

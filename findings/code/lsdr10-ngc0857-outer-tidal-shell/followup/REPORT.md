@@ -1,7 +1,7 @@
 # NGC 0857 independent DSS2 and catalogue audit
 2026-12-26 · Dated follow-up to the original finding.
 
-The published candidate [Skydex](https://skydex.org/lsdr10-ngc0857-outer-tidal-shell) (merged PR #4007, https://github.com/macrogrants/skydex/pull/4007) is a southeastern arc ~152″ from the host, originally deferred as a possibly unrelated diffuse galaxy. The cutoff is claimed near 168″. Independent audit centre RA 33.15396537650555°, Dec −31.944630212617°; feature-centred searches RA 33.1990°, Dec −31.9626°.
+The published candidate [Skydex](https://skydex.org/lsdr10-ngc0857-outer-tidal-shell) (merged PR #4007, https://github.com/dexes-org/skydex/pull/4007) is a southeastern arc ~152″ from the host, originally deferred as a possibly unrelated diffuse galaxy. The cutoff is claimed near 168″. Independent audit centre RA 33.15396537650555°, Dec −31.944630212617°; feature-centred searches RA 33.1990°, Dec −31.9626°.
 
 ## Independent telescope plate
 Actual public STScI DSS FITS retrieval (see retrieval.tsv), AAO-SES red UK Schmidt plate A2XE / OR17812, header 1997-11-22T12:55:00; 494×493 scanner image; WCS pixel size ~1.009″. This is not DECam data. Native WCS, no host subtraction, robust sky plane on 190–235″ annulus, compact mask using 5× high-pass scatter, uniform 15″ and 30″ known-star masks. No claim of calibrated surface brightness or a global statistical significance on a photographic scanner image.

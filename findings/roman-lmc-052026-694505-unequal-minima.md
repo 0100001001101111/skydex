@@ -384,7 +384,7 @@ This is a stellar eclipse candidate. The target and alternative timings were alr
 
 ## Prior work
 
-The nearest coordinate in the [Skydex records checked on December 29 UTC](https://github.com/macrogrants/skydex/blob/14783917162495376cb5e1dffdef7d15f9781ec5/findings/code/roman-lmc-gaia-dr4-proper-motion-outlier-census-measurement/tables.txt#L1958) was 7.801″ away. No VSX entry was within 2″. The Roman source near Gaia DR4 variable 4658164681402190336, 1.870″ away, dimmed by 0.35% on November 17 versus 11.29% here. [OGLE-LMC-ECL-13141](https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/) lies 3.68″ away with a period of 2.5754647 days. SIMBAD on December 28 placed OGLE J052025.49-694503.0 at 3.20″. Fresh SIMBAD queries failed. Catalogs, parsed coordinates and literature searches can miss prior reports. We make no priority claim.
+The nearest coordinate in the [Skydex records checked on December 29 UTC](https://github.com/dexes-org/skydex/blob/14783917162495376cb5e1dffdef7d15f9781ec5/findings/code/roman-lmc-gaia-dr4-proper-motion-outlier-census-measurement/tables.txt#L1958) was 7.801″ away. No VSX entry was within 2″. The Roman source near Gaia DR4 variable 4658164681402190336, 1.870″ away, dimmed by 0.35% on November 17 versus 11.29% here. [OGLE-LMC-ECL-13141](https://ogle.astrouw.edu.pl/ogle/ogle4/OCVS/lmc/ecl/) lies 3.68″ away with a period of 2.5754647 days. SIMBAD on December 28 placed OGLE J052025.49-694503.0 at 3.20″. Fresh SIMBAD queries failed. Catalogs, parsed coordinates and literature searches can miss prior reports. We make no priority claim.
 
 ## Data and credit
 

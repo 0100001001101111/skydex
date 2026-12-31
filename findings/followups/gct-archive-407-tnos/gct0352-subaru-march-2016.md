@@ -80,7 +80,7 @@ reproduce:
 
 ## What the Subaru observations add
 
-I propose that three sets of earlier Subaru observations belong to **Gioele Cerati’s GCT0352**. I call this linkage 36a in the data files. Cerati’s [catalog](https://github.com/macrogrants/skydex/blob/main/findings/code/gct-archive-407-tnos/catalog.csv) lists 12 observations from 7 June 2016 to 29 March 2026. The earliest Subaru track would add 83 calendar days to the start of that span.
+I propose that three sets of earlier Subaru observations belong to **Gioele Cerati’s GCT0352**. I call this linkage 36a in the data files. Cerati’s [catalog](https://github.com/dexes-org/skydex/blob/main/findings/code/gct-archive-407-tnos/catalog.csv) lists 12 observations from 7 June 2016 to 29 March 2026. The earliest Subaru track would add 83 calendar days to the start of that span.
 
 | Date in 2016 (UTC) | Public MPC label | Positions |
 | --- | --- | ---: |
@@ -113,7 +113,7 @@ Thanks to the Subaru and Blanco observing teams and to the NOIRLab Astro Data Ar
 
 ## Reproduce the orbit test
 
-The [shared replay script](https://github.com/macrogrants/skydex/blob/main/findings/followups/decam-etno-psdn01/code/rubin-rl00jyk-orbit-test/replay.py) uses the [gravity integrator](https://github.com/macrogrants/skydex/blob/main/findings/code/mifflin-decam-subaru-links/gravity.c) from my earlier SkyDex entry. From a Linux checkout, place [DE440s](https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de440s.bsp) at the repository root. Use a C compiler and Python with NumPy, SciPy, Astropy, astropy-iers-data, pyerfa and jplephem. Run the command in Reproduce.
+The [shared replay script](https://github.com/dexes-org/skydex/blob/main/findings/followups/decam-etno-psdn01/code/rubin-rl00jyk-orbit-test/replay.py) uses the [gravity integrator](https://github.com/dexes-org/skydex/blob/main/findings/code/mifflin-decam-subaru-links/gravity.c) from my earlier SkyDex entry. From a Linux checkout, place [DE440s](https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de440s.bsp) at the repository root. Use a C compiler and Python with NumPy, SciPy, Astropy, astropy-iers-data, pyerfa and jplephem. Run the command in Reproduce.
 
 The script fits six barycentric state components with equal weights per coordinate, allowing for light time and observatory motion. It compares each prediction with the measured position in the local tangent plane. RMS here means the square root of the mean squared two-dimensional separation. The script checks the integration step and reproduces the signed offsets in the attached table. The test uses existing astrometry and does not repeat the image reductions.
 

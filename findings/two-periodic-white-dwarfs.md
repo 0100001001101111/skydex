@@ -132,7 +132,7 @@ We fit a sinusoid and a constant to each Gaia G series at its selected period wi
 
 ## Results
 
-**Gaia DR4 5377345337161802880** · 101 visits · 268.53 min trial fold. [A public Skydex table by @joce](https://github.com/macrogrants/skydex/blob/092d0a6641c720d4d02cfed6a7700f3ee168337b/findings/followups/white-dwarf-periodic-candidates-gaia-dr4-ztf-tess/code/fainter-batch-g18-19/tess_test_all_134.csv#L59) already lists 134.26653 min, with none of four TESS sectors passing that analysis. Alternating cycles in Gaia suggest twice this period. The four-harmonic fit spans 0.098 mag peak to peak. Relative to a constant, the double wave reduces held-out weighted squared error by 90.2%, compared with 53.9% for two harmonics and 48.7% for four harmonics at 134.27 min. The periods were selected using the full Gaia series.
+**Gaia DR4 5377345337161802880** · 101 visits · 268.53 min trial fold. [A public Skydex table by @joce](https://github.com/dexes-org/skydex/blob/092d0a6641c720d4d02cfed6a7700f3ee168337b/findings/followups/white-dwarf-periodic-candidates-gaia-dr4-ztf-tess/code/fainter-batch-g18-19/tess_test_all_134.csv#L59) already lists 134.26653 min, with none of four TESS sectors passing that analysis. Alternating cycles in Gaia suggest twice this period. The four-harmonic fit spans 0.098 mag peak to peak. Relative to a constant, the double wave reduces held-out weighted squared error by 90.2%, compared with 53.9% for two harmonics and 48.7% for four harmonics at 134.27 min. The periods were selected using the full Gaia series.
 
 The strongest peak in 64,339 combined TESS measurements across eight sectors lies at 268.532 min. It loses first place in time subsets and after tighter clipping. A brighter star lies 15.59 arcsec away. The TESS result alone cannot identify the source.
 
@@ -144,7 +144,7 @@ The 36.21-minute signal is a useful test for rotational modulation. Repeating ci
 Xinghang Yu, Tianjin University. Data from [ESA Gaia / DPAC](https://www.cosmos.esa.int/web/gaia/data-release-4), [ZTF via NASA/IPAC IRSA](https://irsa.ipac.caltech.edu/Missions/ztf.html) and [TESS via MAST](https://archive.stsci.edu/missions-and-data/tess).
 
 ## Measurements and credit
-[Periods and evidence by source](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/two-periodic-white-dwarfs/periods.json). The digits reproduce the folds. Report history [#4180](https://github.com/macrogrants/skydex/pull/4180), [#4240](https://github.com/macrogrants/skydex/pull/4240), [#4246](https://github.com/macrogrants/skydex/pull/4246).
+[Periods and evidence by source](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/code/two-periodic-white-dwarfs/periods.json). The digits reproduce the folds. Report history [#4180](https://github.com/dexes-org/skydex/pull/4180), [#4240](https://github.com/dexes-org/skydex/pull/4240), [#4246](https://github.com/dexes-org/skydex/pull/4246).
 
 The [scan-angle screen](https://gea.esac.esa.int/archive/documentation/GDR4/Data_analysis/chap_cu7var/sec_cu7var_spursig/ssec_cu7var_spursig_intro.html) uses Gaia DR4 spurious_signal. We flag G ≥ 15 if phot_g_scanangle_sig24 exceeds 7.206. At brighter magnitudes we flag values above 7.984, or above 5.469 with astro_scanangle_sig35 above 3.715. The CSV lists catalogue periods in minutes, computed as 1440 divided by frequency in cycles per day. Blank cells denote unavailable or unqueried quantities.
 

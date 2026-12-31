@@ -5,7 +5,7 @@ Entry: findings/roman-1083-12-unlisted-movers.md. Everything in the entry comes 
 ## What rebuilds from this folder (no Roman download needed)
 ```
 python3 known_object_check.py                      # inputs/ -> crosschecks_known.csv
-python3 skydex_crossmatch.py --repo /path/to/skydex  # inputs/detections.csv + a clone of macrogrants/skydex -> skydex_crossmatch.csv
+python3 skydex_crossmatch.py --repo /path/to/skydex  # inputs/detections.csv + a clone of dexes-org/skydex -> skydex_crossmatch.csv
 python3 build_catalog.py                           # -> catalog.csv, summary.json
 python3 make_entry.py                              # -> ../../roman-1083-12-unlisted-movers.md  (use --exclude OL-0494 to drop the weakest object)
 ```

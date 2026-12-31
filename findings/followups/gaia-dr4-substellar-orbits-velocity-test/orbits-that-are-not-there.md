@@ -57,7 +57,7 @@ Two controls: orbits that Gaia fitted to positions and velocities together come 
 
 For the warning signs we trained a model on 70% of the stars, using only columns that contain no spectra. We then scored it on the other 30% and on companions below 80 Jupiter masses, which it had never seen.
 
-![Sweep through the claimed period: how fast the stars move compared with what their orbits demand](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/gaia-dr4-substellar-orbits-velocity-test/assets/orbits-that-are-not-there/sweep.webp)
+![Sweep through the claimed period: how fast the stars move compared with what their orbits demand](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/followups/gaia-dr4-substellar-orbits-velocity-test/assets/orbits-that-are-not-there/sweep.webp)
 
 ## Results
 **Where the false orbits are** (precise sample, share of decided orbits):
@@ -78,11 +78,11 @@ For the warning signs we trained a model on 70% of the stars, using only columns
 - **False orbits follow Gaia's scanning.** They peak at 25, 47 and 92 days, where 16 to 24% are false (wider sample).
 - **The pile-up near 1,800 days is mostly a problem of giants.** At 1,600 to 1,900 days 18% of giants fail, against 1 of 591 dwarfs. The failing giants show about a quarter of the demanded speed, typically 1 km/s, which their own pulsations could cause.
 
-![4.5 million velocities of the precise sample against the predicted velocity](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/gaia-dr4-substellar-orbits-velocity-test/assets/orbits-that-are-not-there/stack.webp)
+![4.5 million velocities of the precise sample against the predicted velocity](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/followups/gaia-dr4-substellar-orbits-velocity-test/assets/orbits-that-are-not-there/stack.webp)
 
 **Warning signs without velocities.** The model ranks a real orbit above a false one 94.8 ± 0.2% of the time on stars kept aside (81% with the period alone) and 95.8 ± 0.6% for companions below 80 Jupiter masses (85%). A few single columns already do much of the work:
 
-![Share of false orbits for each warning sign](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/gaia-dr4-substellar-orbits-velocity-test/assets/orbits-that-are-not-there/signs.webp)
+![Share of false orbits for each warning sign](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/followups/gaia-dr4-substellar-orbits-velocity-test/assets/orbits-that-are-not-there/signs.webp)
 
 - **Tilt error** is the most useful single cut. If the inclination is known to 4.3 degrees or better, 1% of orbits are false, or 9% for light companions.
 - **A low RUWE is a bad sign.** Only 1.4% of the orbits come with a RUWE at all. Where it is given and is 1.11 or less, 81% are false.

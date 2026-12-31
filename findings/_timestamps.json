@@ -29343,7 +29343,8 @@
     "6022": "/gaia-dr4-5626179528799058176-dark-companion#followup-cfht-position-remeasured",
     "6023": "/ztf-asteroid-times-start-of-exposure",
     "6024": "/gaia22ebr-ztf18abtviwp-eclipsing-polar-candidates",
-    "6025": "/eleven-eclipsing-white-dwarf-candidates"
+    "6025": "/eleven-eclipsing-white-dwarf-candidates",
+    "6026": "/two-eclipsing-star-pairs-orion-corot"
   },
   "verifications": {
     "jws059": [
